@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "Agenti s LLM: dovednosti"
 og_image = "og/cs-skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "shell", "html", "claude-code", "github-actions", "javascript", "postgresql", "python", "typescript", "alpine-js", "claude-api"]
+terms = ["skill", "ai-agent", "shell", "html", "javascript", "python", "typescript", "claude-code", "elixir", "flowbite-pro", "github-actions", "github-pages"]
 keywords = ["Agenti s LLM", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [AI agent](@/glossary/ai-agent.cs.md).
 
 Služby, které z ní čerpají: [Podpora rozhodování a AI agenti pro analytiky](@/services/decision-support-ai.cs.md) a [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [Shell](@/glossary/shell.cs.md), [HTML](@/glossary/html.cs.md), [Claude Code](@/glossary/claude-code.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [JavaScript](@/glossary/javascript.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md), [Python](@/glossary/python.cs.md) a [TypeScript](@/glossary/typescript.cs.md).
+Praktikovaná s: [Shell](@/glossary/shell.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Python](@/glossary/python.cs.md), [TypeScript](@/glossary/typescript.cs.md), [Claude Code](@/glossary/claude-code.cs.md), [Elixir](@/glossary/elixir.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://gitlab.com/korczis/sig), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) a [llm](https://gitlab.com/korczis/llm).
 

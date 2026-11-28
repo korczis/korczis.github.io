@@ -3,8 +3,8 @@
 title = "prismatic-flipperzero"
 description = "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a…"
 template = "work.html"
-weight = 1
-updated = "2026-11-28T14:50:27Z"
+weight = 2
+updated = "2026-11-28T20:28:40Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "Python", "JavaScript"]
@@ -30,7 +30,7 @@ tone = "night"
 +++
 **prismatic-flipperzero** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [C](@/glossary/c.md) (42.5 %), with [Python](@/glossary/python.md), [JavaScript](@/glossary/javascript.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 25 November 2026; its latest [commit](@/glossary/commit.md) is from 28 November 2026. It reads “fix(site): the sidebar drawer is usable on a narrow screen”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 November 2026; its latest [commit](@/glossary/commit.md) is from 28 November 2026. It reads “chore(release): record v0.3.5 and the assets it publishes”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/prismatic-flipperzero/>.
 

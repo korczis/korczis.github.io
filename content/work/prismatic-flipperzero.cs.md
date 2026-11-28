@@ -3,8 +3,8 @@
 title = "prismatic-flipperzero"
 description = "prismatic-flipperzero: projekt z kategorie Věda a vizualizace, hlavní jazyk C, poslední commit 28. listopadu 2026."
 template = "work.html"
-weight = 1
-updated = "2026-11-28T14:50:27Z"
+weight = 2
+updated = "2026-11-28T20:28:40Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "Python", "JavaScript"]
@@ -30,7 +30,7 @@ tone = "night"
 +++
 **prismatic-flipperzero** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [C](@/glossary/c.cs.md) (42,5 %), dále [Python](@/glossary/python.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 28. listopadu 2026. Zní „fix(site): the sidebar drawer is usable on a narrow screen“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 28. listopadu 2026. Zní „chore(release): record v0.3.5 and the assets it publishes“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/prismatic-flipperzero/>.
 

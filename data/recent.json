@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-11-28T17:14:07Z",
+ "generated_at": "2026-11-28T23:06:02Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,8 +18,204 @@
  ],
  "archive": 162,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 3,
+ "asked": 4,
  "repos": [
+  {
+   "name": "sonic-playground",
+   "period": 12,
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "category": "media",
+   "language": "JavaScript",
+   "created_at": "2026-11-12T00:48:36Z",
+   "pushed_at": "2026-11-28T20:51:42Z",
+   "last_commit": "2026-11-28T20:36:29Z",
+   "last_message": "Merge branch 'chore/add-song-evidence': the add-song case recorded against SKILL v2",
+   "commits": [
+    {
+     "at": "2026-11-28T20:36:29Z",
+     "message": "Merge branch 'chore/add-song-evidence': the add-song case recorded against SKILL v2",
+     "url": "https://github.com/korczis/sonic-playground/commit/e6532cc97dfbb6873db4576f4b9180ebade50639"
+    },
+    {
+     "at": "2026-11-28T20:35:06Z",
+     "message": "Merge branch 'fix/viz-mix-low-fps': the mastered mix's onsets are not judged below 30 fps",
+     "url": "https://github.com/korczis/sonic-playground/commit/a36209d357266aa66fdf2b3027a5f0482e8f4555"
+    },
+    {
+     "at": "2026-11-28T20:22:38Z",
+     "message": "fix(smoke): the mastered mix's onsets are not judged below 30 fps",
+     "url": "https://github.com/korczis/sonic-playground/commit/e5f01fa8428ee0e80bf04086e7ed063e3a710fff"
+    },
+    {
+     "at": "2026-11-28T19:23:14Z",
+     "message": "chore(evidence): the add-song case recorded against SKILL v2",
+     "url": "https://github.com/korczis/sonic-playground/commit/4a279ba4374f384d14f24aa1a7a9b4f93f71dd04"
+    },
+    {
+     "at": "2026-11-28T18:23:28Z",
+     "message": "Merge branch 'fix/ci-smoke-deadline': the smoke job's deadline fits its feature checks",
+     "url": "https://github.com/korczis/sonic-playground/commit/7c154c894a1e9faee3859139f26baea0485b17ca"
+    },
+    {
+     "at": "2026-11-28T18:21:32Z",
+     "message": "fix(ci): the smoke job's deadline fits its feature checks",
+     "url": "https://github.com/korczis/sonic-playground/commit/448d22339a6d0f859162697e57b2ed6b85c79326"
+    },
+    {
+     "at": "2026-11-28T17:05:11Z",
+     "message": "Merge branch 'feature/song-versions': MAINVIBE - Lauter and song versions as data",
+     "url": "https://github.com/korczis/sonic-playground/commit/e1bd95ed3f5d80fb2d9533fd6b03611fd878b569"
+    },
+    {
+     "at": "2026-11-28T16:48:58Z",
+     "message": "fix(ui): versions rows fit phones and a version's video plays its review",
+     "url": "https://github.com/korczis/sonic-playground/commit/9f43700df24978f9c2005adf43688d754efa7fc8"
+    },
+    {
+     "at": "2026-11-28T16:26:43Z",
+     "message": "Merge branch 'fix/visualizer-ci3': visualiser time constants and checks follow the clock at CI's 4-44 fps",
+     "url": "https://github.com/korczis/sonic-playground/commit/37802850edfb81bec6d325c92a43092f95fcdc0a"
+    },
+    {
+     "at": "2026-11-28T16:08:27Z",
+     "message": "fix(visualizer): time constants and checks follow the clock at CI's 4-44 fps",
+     "url": "https://github.com/korczis/sonic-playground/commit/ce0cfd8454adc8381431a9079f9ceda7637bedf4"
+    },
+    {
+     "at": "2026-11-28T14:35:43Z",
+     "message": "fix(tooling): versions discovery fails loudly and retries dropped connections",
+     "url": "https://github.com/korczis/sonic-playground/commit/3f80ff0d2f011e519cdfc897f7a5d95f509970c0"
+    },
+    {
+     "at": "2026-11-28T14:27:11Z",
+     "message": "fix(live): a deployed run fails a missing versions section and a 404 backlink",
+     "url": "https://github.com/korczis/sonic-playground/commit/67d0299cb41148af76ab30250b097921495e49e4"
+    },
+    {
+     "at": "2026-11-28T14:26:03Z",
+     "message": "feat(ui): a track page lists the song's versions and plays them in the player",
+     "url": "https://github.com/korczis/sonic-playground/commit/af09e1186121cab8cd676014341e146521517707"
+    },
+    {
+     "at": "2026-11-28T14:00:37Z",
+     "message": "docs(skills): add-song v2: versions as data, a fact-check before the commit, done = live",
+     "url": "https://github.com/korczis/sonic-playground/commit/809f418086425655459d3669c72d9ec5cef6034e"
+    },
+    {
+     "at": "2026-11-28T13:59:05Z",
+     "message": "feat(tooling): track.py versions finds, writes and verifies a song's versions",
+     "url": "https://github.com/korczis/sonic-playground/commit/a7debb5df5cff7d68efa58ac0a4702ac129a2004"
+    },
+    {
+     "at": "2026-11-28T13:58:10Z",
+     "message": "feat(contract): a song's versions are data (extra.versions)",
+     "url": "https://github.com/korczis/sonic-playground/commit/9bf5c22c6419bf629f704328da0c99c7827b1ebe"
+    },
+    {
+     "at": "2026-11-28T12:49:54Z",
+     "message": "feat(content): add MAINVIBE – Lauter with its remix family",
+     "url": "https://github.com/korczis/sonic-playground/commit/4ca8e27bff70f1a6a7001826209e35f05ae0320e"
+    },
+    {
+     "at": "2026-11-25T14:57:33Z",
+     "message": "Merge branch 'fix/visualizer-r2': visualiser round 2 (metrical tempo, kicks not snares, metered snares and hats) and waves 33-35, 71 songs",
+     "url": "https://github.com/korczis/sonic-playground/commit/c185ee71e149fad409282dbc5c06cb6ccbdc4178"
+    },
+    {
+     "at": "2026-11-25T13:53:10Z",
+     "message": "Merge branch 'feature/wave-35' into fix/visualizer-r2: waves 33-35, 71 songs, and the smoke's shared-link route",
+     "url": "https://github.com/korczis/sonic-playground/commit/5f06cc9b255c1d87e196f3136b0646e6308c8362"
+    },
+    {
+     "at": "2026-11-25T13:52:19Z",
+     "message": "docs(knowledge): the owner's answer on the verifies stopped for memory: restart them one at a time",
+     "url": "https://github.com/korczis/sonic-playground/commit/14f9d0bb130575f61fdde53f954b9388f8c0267a"
+    },
+    {
+     "at": "2026-11-25T12:51:42Z",
+     "message": "fix(smoke): the delayed play.json of the shared-link check comes from the tested build",
+     "url": "https://github.com/korczis/sonic-playground/commit/b37f6c674e40c3b9aead90fc6da34a215fe25813"
+    },
+    {
+     "at": "2026-11-25T07:56:27Z",
+     "message": "fix(visualizer): what the review of round 2 found: every comb lag computed, every snare light metered",
+     "url": "https://github.com/korczis/sonic-playground/commit/3075ac284d713511ed1745ecaa3113ca2ac7ad51"
+    },
+    {
+     "at": "2026-11-25T07:05:22Z",
+     "message": "feat(content): wave 35, 24 Spotify picks in English and Czech",
+     "url": "https://github.com/korczis/sonic-playground/commit/be8e2a876e553adbb0fc7f20f0a80c529455d41d"
+    },
+    {
+     "at": "2026-11-25T06:43:12Z",
+     "message": "Merge branch 'fix/visualizer-ci2' into fix/visualizer-r2: the toolbar after a mouse click, rave at rest",
+     "url": "https://github.com/korczis/sonic-playground/commit/ccda8b28ae9a4dc2345bb925451a1f410fbdc0e7"
+    },
+    {
+     "at": "2026-11-25T06:35:39Z",
+     "message": "fix(visualizer): round 2 pass 1: metrical tempo, kicks not snares, snares and hats drawn",
+     "url": "https://github.com/korczis/sonic-playground/commit/43d4278ccdb11690b7fa0af0ee62d4064e807b60"
+    },
+    {
+     "at": "2026-11-25T06:13:58Z",
+     "message": "fix(visualizer): the toolbar fades after a mouse click; rave's rings rest in silence",
+     "url": "https://github.com/korczis/sonic-playground/commit/38ff4bc1ef344e34f052fc423323d4456fca3c5e"
+    },
+    {
+     "at": "2026-11-25T05:45:04Z",
+     "message": "feat(content): wave 34, 23 Spotify picks in English and Czech",
+     "url": "https://github.com/korczis/sonic-playground/commit/e2189594e277af449374324992775c78fff3365b"
+    },
+    {
+     "at": "2026-11-25T04:40:19Z",
+     "message": "feat(content): wave 33, 24 Spotify picks in English and Czech",
+     "url": "https://github.com/korczis/sonic-playground/commit/aa5cec054dbe83f2f707da123741d4f804d76157"
+    },
+    {
+     "at": "2026-11-25T02:51:49Z",
+     "message": "fix(visualizer): controls stay under the pointer, tests click as a reader, the tempo lock holds a dip",
+     "url": "https://github.com/korczis/sonic-playground/commit/95d6f38cf0e1993f7f47b8d32255f75b7da03cc9"
+    },
+    {
+     "at": "2026-11-25T01:50:09Z",
+     "message": "Merge branch 'fix/visualizer-ci': light independent of the frame rate, look checks where the picture is fluent",
+     "url": "https://github.com/korczis/sonic-playground/commit/cdedbc8eb9c0e7794961e173ea8c36a1230856d0"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 48.2
+    },
+    {
+     "name": "Python",
+     "share": 35
+    },
+    {
+     "name": "HTML",
+     "share": 11.7
+    },
+    {
+     "name": "Shell",
+     "share": 4.2
+    },
+    {
+     "name": "CSS",
+     "share": 0.9
+    }
+   ],
+   "readme": "A hand-picked music journal: one review per track, explored by genre, feeling and mood, played in a bottom-bar player that keeps going while you browse. Live at https://korczis.github.io/sonic-playground/.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [],
+   "hosts": {
+    "github": "https://github.com/korczis/sonic-playground"
+   },
+   "site": "https://korczis.github.io/sonic-playground/",
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
   {
    "name": "prismatic-flipperzero",
    "period": 12,
@@ -27,10 +223,50 @@
    "category": "science",
    "language": "C",
    "created_at": "2026-11-25T03:06:03Z",
-   "pushed_at": "2026-11-28T14:56:29Z",
-   "last_commit": "2026-11-28T14:50:27Z",
-   "last_message": "fix(site): the sidebar drawer is usable on a narrow screen",
+   "pushed_at": "2026-11-28T20:29:14Z",
+   "last_commit": "2026-11-28T20:28:40Z",
+   "last_message": "chore(release): record v0.3.5 and the assets it publishes",
    "commits": [
+    {
+     "at": "2026-11-28T20:28:40Z",
+     "message": "chore(release): record v0.3.5 and the assets it publishes",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/06ff1c2ddf0614131cbc1e74a0ef23e013c2fdc7"
+    },
+    {
+     "at": "2026-11-28T20:12:02Z",
+     "message": "chore(release): 0.3.5 Find, Majordomus 1.4.0: version, changelog, release notes",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/bbd055e2982ea2f6fb40a7d1bb5092892c3107eb"
+    },
+    {
+     "at": "2026-11-28T20:03:53Z",
+     "message": "chore(ai): vendor the Majordomus 1.4.0 standard rules; CI pins v1.4.0",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/c55dcab12c72bbffa25269b4682d82401a512ce6"
+    },
+    {
+     "at": "2026-11-28T20:02:04Z",
+     "message": "chore(release): record v0.3.4 and the assets it publishes",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/1cda0007244d190da60a6ca4bb6ddaed02d104e7"
+    },
+    {
+     "at": "2026-11-28T19:52:36Z",
+     "message": "chore(release): 0.3.4 Find, governance in scope: version, changelog, release notes",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/1a7ca8ebfcf3b99254d9e4727c3b7b0e1a3530d3"
+    },
+    {
+     "at": "2026-11-28T19:21:34Z",
+     "message": "chore(ai): scope admits the explorer tests and the root documents",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/e0f05ed79a6f74d00be07681e85b00e8f01494ed"
+    },
+    {
+     "at": "2026-11-28T19:01:12Z",
+     "message": "chore(release): record v0.3.3 and the assets it publishes",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/35c5c020c9170d53fb0598e05f11451c12540496"
+    },
+    {
+     "at": "2026-11-28T18:46:39Z",
+     "message": "chore(release): 0.3.3 Find, a usable drawer: version, changelog, release notes",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/ad57e173f9b0aaa4372e15a22ef7e981d6724bcb"
+    },
     {
      "at": "2026-11-28T14:50:27Z",
      "message": "fix(site): the sidebar drawer is usable on a narrow screen",
@@ -140,46 +376,6 @@
      "at": "2026-11-26T14:31:53Z",
      "message": "docs(evidence): device gallery recaptured on the 0.2.0 build",
      "url": "https://github.com/korczis/prismatic-flipperzero/commit/7ee93101e8d1301d66a73c9f7fc9751a93e79be0"
-    },
-    {
-     "at": "2026-11-26T13:55:10Z",
-     "message": "fix(screen): end an RPC session only after the device confirms it",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/64de98df6fac8faafd840293789cf96e17503a6d"
-    },
-    {
-     "at": "2026-11-26T13:50:58Z",
-     "message": "docs(release): v0.2.0 notes say which build the device gallery shows",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/0fc3fd4aaf1ca73a2328c3155137b614c9f5064d"
-    },
-    {
-     "at": "2026-11-26T13:46:22Z",
-     "message": "docs(evidence): parity 24 of 24 on the 0.2.0 build",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/1a6f1d5d26428dd37c62125b747df0f0177a4811"
-    },
-    {
-     "at": "2026-11-26T13:42:19Z",
-     "message": "chore(release): 0.2.0 Bridge: version, changelog, release notes, security",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/3c8502ad8aa57e8bc07b347cb2e315470c89dfa8"
-    },
-    {
-     "at": "2026-11-26T13:38:56Z",
-     "message": "docs(adr): ADR 0001-0005 accepted by the owner; UI workflow invokes the Flowbite skill",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/24ee70d1279e7eb0307e8b2bbaff856f9dfe418c"
-    },
-    {
-     "at": "2026-11-26T13:18:25Z",
-     "message": "chore(just): run the bridge recipe without echoing its shell line",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/8755d42b2447f3d1029e22b50bfcbc2691cf1168"
-    },
-    {
-     "at": "2026-11-26T13:16:53Z",
-     "message": "docs(evidence): the bridge proven on the device, end to end",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/8413a03285a0536f8ecb14b4e4260340e91ab774"
-    },
-    {
-     "at": "2026-11-26T13:16:47Z",
-     "message": "fix(bridge): never release the port while the device is still working",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/8f539065cbadda985a1aa6df6bcbcaa05c549710"
     }
    ],
    "languages": [
@@ -227,10 +423,20 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-11-28T17:03:52Z",
-   "last_commit": "2026-11-28T13:55:19Z",
-   "last_message": "Merge pull request #3209 from korczis/integration/train-20261128a",
+   "pushed_at": "2026-11-28T22:50:11Z",
+   "last_commit": "2026-11-28T20:15:43Z",
+   "last_message": "Merge pull request #3221 from korczis/release/record-v1.4.0",
    "commits": [
+    {
+     "at": "2026-11-28T20:15:43Z",
+     "message": "Merge pull request #3221 from korczis/release/record-v1.4.0",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/54fcf798031378b5cdb6a25ae1e824b6d0a7c550"
+    },
+    {
+     "at": "2026-11-28T19:40:36Z",
+     "message": "chore(release): record v1.4.0 and the metadata it publishes",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/0a6e470d5aa17d8fa540ea4cd2c94751cf828825"
+    },
     {
      "at": "2026-11-28T13:55:19Z",
      "message": "Merge pull request #3209 from korczis/integration/train-20261128a",
@@ -370,16 +576,6 @@
      "at": "2026-11-27T09:36:59Z",
      "message": "test(worktree): a path no tree holds and a mesh that names nothing are judged (I4346, #2979)",
      "url": "https://github.com/korczis/prismatic-majordomus/commit/d7c95a86e171c7a36b4c29caee9bc01ddfe29e98"
-    },
-    {
-     "at": "2026-11-27T09:25:50Z",
-     "message": "test(mesh): every changed line of the build host observation is run by a test (I4343, #2745)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/67cf9d4fd75f72103b2116f564c570d909bb784c"
-    },
-    {
-     "at": "2026-11-27T09:00:00Z",
-     "message": "test(worktree): every line the liveness predicate adds runs under a test (I4346, #2979)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/0cfca8700cbce0af3f12b9ee407fb8c2e0d41e78"
     }
    ],
    "languages": [
@@ -447,10 +643,15 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-11-28T08:25:33Z",
-   "last_commit": "2026-11-28T08:24:38Z",
+   "pushed_at": "2026-11-28T17:15:40Z",
+   "last_commit": "2026-11-28T17:14:43Z",
    "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-11-28T17:14:43Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c0c9dc23143ed5c9e6f0c8258b61766be42f1132"
+    },
     {
      "at": "2026-11-28T08:24:38Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -595,11 +796,6 @@
      "at": "2026-11-22T05:32:20Z",
      "message": "fix(mesh): trust the owner's fleet and register with its hubs",
      "url": "https://github.com/korczis/korczis.github.io/commit/12607a7f7b2d133ecd9d87eee73e2dc92178911b"
-    },
-    {
-     "at": "2026-11-21T19:40:51Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b68bf7560a2c6ee8b2d79177fc53207d4595d970"
     }
    ],
    "languages": [
@@ -1064,202 +1260,6 @@
    "site": "https://korczis.github.io/oscilla/",
    "curated": true,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "sonic-playground",
-   "period": 12,
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "category": "media",
-   "language": "JavaScript",
-   "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-11-25T15:06:29Z",
-   "last_commit": "2026-11-25T14:57:33Z",
-   "last_message": "Merge branch 'fix/visualizer-r2': visualiser round 2 (metrical tempo, kicks not snares, metered snares and hats) and waves 33-35, 71 songs",
-   "commits": [
-    {
-     "at": "2026-11-25T14:57:33Z",
-     "message": "Merge branch 'fix/visualizer-r2': visualiser round 2 (metrical tempo, kicks not snares, metered snares and hats) and waves 33-35, 71 songs",
-     "url": "https://github.com/korczis/sonic-playground/commit/c185ee71e149fad409282dbc5c06cb6ccbdc4178"
-    },
-    {
-     "at": "2026-11-25T13:53:10Z",
-     "message": "Merge branch 'feature/wave-35' into fix/visualizer-r2: waves 33-35, 71 songs, and the smoke's shared-link route",
-     "url": "https://github.com/korczis/sonic-playground/commit/5f06cc9b255c1d87e196f3136b0646e6308c8362"
-    },
-    {
-     "at": "2026-11-25T13:52:19Z",
-     "message": "docs(knowledge): the owner's answer on the verifies stopped for memory: restart them one at a time",
-     "url": "https://github.com/korczis/sonic-playground/commit/14f9d0bb130575f61fdde53f954b9388f8c0267a"
-    },
-    {
-     "at": "2026-11-25T12:51:42Z",
-     "message": "fix(smoke): the delayed play.json of the shared-link check comes from the tested build",
-     "url": "https://github.com/korczis/sonic-playground/commit/b37f6c674e40c3b9aead90fc6da34a215fe25813"
-    },
-    {
-     "at": "2026-11-25T07:56:27Z",
-     "message": "fix(visualizer): what the review of round 2 found: every comb lag computed, every snare light metered",
-     "url": "https://github.com/korczis/sonic-playground/commit/3075ac284d713511ed1745ecaa3113ca2ac7ad51"
-    },
-    {
-     "at": "2026-11-25T07:05:22Z",
-     "message": "feat(content): wave 35, 24 Spotify picks in English and Czech",
-     "url": "https://github.com/korczis/sonic-playground/commit/be8e2a876e553adbb0fc7f20f0a80c529455d41d"
-    },
-    {
-     "at": "2026-11-25T06:43:12Z",
-     "message": "Merge branch 'fix/visualizer-ci2' into fix/visualizer-r2: the toolbar after a mouse click, rave at rest",
-     "url": "https://github.com/korczis/sonic-playground/commit/ccda8b28ae9a4dc2345bb925451a1f410fbdc0e7"
-    },
-    {
-     "at": "2026-11-25T06:35:39Z",
-     "message": "fix(visualizer): round 2 pass 1: metrical tempo, kicks not snares, snares and hats drawn",
-     "url": "https://github.com/korczis/sonic-playground/commit/43d4278ccdb11690b7fa0af0ee62d4064e807b60"
-    },
-    {
-     "at": "2026-11-25T06:13:58Z",
-     "message": "fix(visualizer): the toolbar fades after a mouse click; rave's rings rest in silence",
-     "url": "https://github.com/korczis/sonic-playground/commit/38ff4bc1ef344e34f052fc423323d4456fca3c5e"
-    },
-    {
-     "at": "2026-11-25T05:45:04Z",
-     "message": "feat(content): wave 34, 23 Spotify picks in English and Czech",
-     "url": "https://github.com/korczis/sonic-playground/commit/e2189594e277af449374324992775c78fff3365b"
-    },
-    {
-     "at": "2026-11-25T04:40:19Z",
-     "message": "feat(content): wave 33, 24 Spotify picks in English and Czech",
-     "url": "https://github.com/korczis/sonic-playground/commit/aa5cec054dbe83f2f707da123741d4f804d76157"
-    },
-    {
-     "at": "2026-11-25T02:51:49Z",
-     "message": "fix(visualizer): controls stay under the pointer, tests click as a reader, the tempo lock holds a dip",
-     "url": "https://github.com/korczis/sonic-playground/commit/95d6f38cf0e1993f7f47b8d32255f75b7da03cc9"
-    },
-    {
-     "at": "2026-11-25T01:50:09Z",
-     "message": "Merge branch 'fix/visualizer-ci': light independent of the frame rate, look checks where the picture is fluent",
-     "url": "https://github.com/korczis/sonic-playground/commit/cdedbc8eb9c0e7794961e173ea8c36a1230856d0"
-    },
-    {
-     "at": "2026-11-25T00:29:10Z",
-     "message": "fix(visualizer): light independent of the frame rate; look checks judged where the picture is fluent",
-     "url": "https://github.com/korczis/sonic-playground/commit/ceb3230335e9653a5885d9d753654da65b90b75d"
-    },
-    {
-     "at": "2026-11-24T23:18:41Z",
-     "message": "Merge branch 'fix/visualizer-rest': three analysis passes on real recordings, algoglyph's methods",
-     "url": "https://github.com/korczis/sonic-playground/commit/d48a69d4cbe873b9e2a1c67132cc89282c9b78fd"
-    },
-    {
-     "at": "2026-11-24T22:06:26Z",
-     "message": "fix(visualizer): the modes pass 3 measured: with the music, lit, smooth chrome, distinct palettes",
-     "url": "https://github.com/korczis/sonic-playground/commit/6487bee3f21729d589904a2a44d7d2e0b2710f90"
-    },
-    {
-     "at": "2026-11-24T21:36:51Z",
-     "message": "docs(knowledge): the visualiser as three passes on real recordings measured it; algoglyph both ways",
-     "url": "https://github.com/korczis/sonic-playground/commit/047c3c4ec9494002c64bf4a7833b756308e7c994"
-    },
-    {
-     "at": "2026-11-24T21:35:11Z",
-     "message": "fix(visualizer): what pass 3 measured: sections by algoglyph's Page-Hinkley, phase on the beat",
-     "url": "https://github.com/korczis/sonic-playground/commit/934a309346fc25d212817b214ce2e3fdb93faa79"
-    },
-    {
-     "at": "2026-11-24T20:26:45Z",
-     "message": "test(visualizer): the modes' harmony checks wait for a key, not a chord",
-     "url": "https://github.com/korczis/sonic-playground/commit/2d196497729668e7d23514f54982bc68ff249721"
-    },
-    {
-     "at": "2026-11-24T20:17:58Z",
-     "message": "fix(visualizer): the modes pass 2 measured: loud passages move, sparse modes lit, the beat shows",
-     "url": "https://github.com/korczis/sonic-playground/commit/4d4e66ad0feef321d1ff5e0ee9deeff36b554a9a"
-    },
-    {
-     "at": "2026-11-24T19:57:08Z",
-     "message": "fix(visualizer): what pass 2 measured on real music: warm-up, peak exposure, key, tempo by range",
-     "url": "https://github.com/korczis/sonic-playground/commit/92a19cac14d6436f74028df78dfe2cb6f25868ae"
-    },
-    {
-     "at": "2026-11-24T18:54:05Z",
-     "message": "feat(visualizer): the beat's phase phase-locked (algoglyph's Kuramoto), SuperFlux novelty",
-     "url": "https://github.com/korczis/sonic-playground/commit/bac19dc5ee2960ed2b1a3ad8bc4c2c363e215fd3"
-    },
-    {
-     "at": "2026-11-24T18:34:39Z",
-     "message": "docs(knowledge): the owner's orders of 2026-11-24: three passes, algoglyph, knowledge both ways",
-     "url": "https://github.com/korczis/sonic-playground/commit/10885041ec0258a9db1d87ae6173e1f96dd911cf"
-    },
-    {
-     "at": "2026-11-24T18:27:29Z",
-     "message": "fix(visualizer): the tempo from the novelty's autocorrelation, measured on real recordings",
-     "url": "https://github.com/korczis/sonic-playground/commit/510178f7d4e88d019eb3e5503f9c3510349de22f"
-    },
-    {
-     "at": "2026-11-23T04:23:32Z",
-     "message": "fix(visualizer): a tempo only from three agreeing estimates in a row",
-     "url": "https://github.com/korczis/sonic-playground/commit/b3e12d22081c2b442cb41c3e161c65840ed80624"
-    },
-    {
-     "at": "2026-11-23T03:36:39Z",
-     "message": "fix(visualizer): the toast keeps off the open sheet, fold reads rich, reduced motion keeps calm",
-     "url": "https://github.com/korczis/sonic-playground/commit/599be34972a712cbce35b98c5048e43187c8b96e"
-    },
-    {
-     "at": "2026-11-23T03:24:03Z",
-     "message": "Merge branch 'fix/visualizer-audio': the visualiser follows the real sound in every dimension, without the microphone",
-     "url": "https://github.com/korczis/sonic-playground/commit/b9f7cd5e0aa09a3d3428dcf02886312357035ecb"
-    },
-    {
-     "at": "2026-11-23T02:13:39Z",
-     "message": "fix(test): the serve-port case reads a header with grep -m1, no head under pipefail",
-     "url": "https://github.com/korczis/sonic-playground/commit/1d013c3668b360113b9d26b397c6b37513a4e5e5"
-    },
-    {
-     "at": "2026-11-23T02:07:28Z",
-     "message": "fix(visualizer): what two reviews found: flash limit, GPU leak, source races, phone radios",
-     "url": "https://github.com/korczis/sonic-playground/commit/b2ecb5ef581c49250f4d443dfd78a3f0336fc072"
-    },
-    {
-     "at": "2026-11-23T01:47:43Z",
-     "message": "Merge branch 'feature/viz-modes-gl' into fix/visualizer-audio",
-     "url": "https://github.com/korczis/sonic-playground/commit/f8ca501e773173bc58421b0fc4b7a150f1b4879d"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 50
-    },
-    {
-     "name": "Python",
-     "share": 32.1
-    },
-    {
-     "name": "HTML",
-     "share": 12.3
-    },
-    {
-     "name": "Shell",
-     "share": 4.7
-    },
-    {
-     "name": "CSS",
-     "share": 0.9
-    }
-   ],
-   "readme": "A hand-picked music journal: one review per track, explored by genre, feeling and mood, played in a bottom-bar player that keeps going while you browse. Live at https://korczis.github.io/sonic-playground/.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [],
-   "hosts": {
-    "github": "https://github.com/korczis/sonic-playground"
-   },
-   "site": "https://korczis.github.io/sonic-playground/",
-   "curated": true,
-   "stars": 0,
    "supervised": true
   },
   {

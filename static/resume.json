@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
+    "sonic-playground",
     "korczis.github.io",
-    "oscilla",
-    "sonic-playground"
+    "oscilla"
    ]
   },
   {
@@ -540,6 +540,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-11-28T17:14:06Z"
+  "lastModified": "2026-11-28T23:06:02Z"
  }
 }
