@@ -4,7 +4,7 @@ title = "Science and visualisation"
 description = "Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured."
 template = "category.html"
 weight = 2
-updated = "2026-11-28T08:07:52Z"
+updated = "2026-11-28T14:56:29Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "Oscilla", "algoglyph", "maze-rs", "big-png"]

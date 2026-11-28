@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-11-28T08:24:02Z",
+ "generated_at": "2026-11-28T17:14:07Z",
  "window_days": 1461,
  "periods": [
   {
@@ -27,10 +27,25 @@
    "category": "science",
    "language": "C",
    "created_at": "2026-11-25T03:06:03Z",
-   "pushed_at": "2026-11-28T08:07:52Z",
-   "last_commit": "2026-11-28T08:04:50Z",
-   "last_message": "chore(release): 0.3.2 Find, steady captures: version, changelog, release notes",
+   "pushed_at": "2026-11-28T14:56:29Z",
+   "last_commit": "2026-11-28T14:50:27Z",
+   "last_message": "fix(site): the sidebar drawer is usable on a narrow screen",
    "commits": [
+    {
+     "at": "2026-11-28T14:50:27Z",
+     "message": "fix(site): the sidebar drawer is usable on a narrow screen",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/625fafacb0d88feda5d56a6c8864b2d8a86d330b"
+    },
+    {
+     "at": "2026-11-28T14:36:38Z",
+     "message": "fix(tools): release_record refuses by name what it used to crash on",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/5451bdf44ab38686845e5e14bb06bc57bce50d32"
+    },
+    {
+     "at": "2026-11-28T14:23:46Z",
+     "message": "chore(release): record v0.3.2 and the assets it publishes",
+     "url": "https://github.com/korczis/prismatic-flipperzero/commit/551808cb88b3a4c6c4cd136422097da1519d5217"
+    },
     {
      "at": "2026-11-28T08:04:50Z",
      "message": "chore(release): 0.3.2 Find, steady captures: version, changelog, release notes",
@@ -165,39 +180,24 @@
      "at": "2026-11-26T13:16:47Z",
      "message": "fix(bridge): never release the port while the device is still working",
      "url": "https://github.com/korczis/prismatic-flipperzero/commit/8f539065cbadda985a1aa6df6bcbcaa05c549710"
-    },
-    {
-     "at": "2026-11-26T12:56:47Z",
-     "message": "docs(evidence): bridge device run: status and small installs proven",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/c8d58d76ff9dd6e9ace0dc2d9353a3314d5438c1"
-    },
-    {
-     "at": "2026-11-26T12:47:36Z",
-     "message": "fix(bridge): install a pack in one CLI session, never mixing RPC and CLI",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/85f461a01013a5fed7cfa3a1d8d1737e2d78691a"
-    },
-    {
-     "at": "2026-11-26T12:39:01Z",
-     "message": "fix(bridge): push-pack over acknowledged CLI chunks; never end a busy session",
-     "url": "https://github.com/korczis/prismatic-flipperzero/commit/b33816e927c7cedfe55b29d0f5ab3f47d0f4c69b"
     }
    ],
    "languages": [
     {
      "name": "C",
-     "share": 43.3
+     "share": 42.5
     },
     {
      "name": "Python",
-     "share": 38.5
+     "share": 39.2
     },
     {
      "name": "JavaScript",
-     "share": 10.7
+     "share": 10.8
     },
     {
      "name": "Shell",
-     "share": 5.7
+     "share": 5.6
     },
     {
      "name": "HTML",
@@ -221,16 +221,241 @@
    "supervised": true
   },
   {
+   "name": "prismatic-majordomus",
+   "period": 12,
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "category": "ai",
+   "language": "Rust",
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-11-28T17:03:52Z",
+   "last_commit": "2026-11-28T13:55:19Z",
+   "last_message": "Merge pull request #3209 from korczis/integration/train-20261128a",
+   "commits": [
+    {
+     "at": "2026-11-28T13:55:19Z",
+     "message": "Merge pull request #3209 from korczis/integration/train-20261128a",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a6ec54678deeaa4b448802e56e29b2c3dc4bb6b0"
+    },
+    {
+     "at": "2026-11-28T10:22:08Z",
+     "message": "test(runtimes): the host's version question and the test log writer are run",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/98c508fffbedf3760d257f9c126b95b9f0aed3c9"
+    },
+    {
+     "at": "2026-11-28T09:45:54Z",
+     "message": "test(runtimes): cover every changed line of the host inventory (I3184)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/0c8d53a23b6c49f80c0e063c95834c018f1482b5"
+    },
+    {
+     "at": "2026-11-28T08:06:31Z",
+     "message": "fix(test): case 3991 waits for the released state as it waits for the release event",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a83174d78977dd23b1e0c509eb24dcb71e796642"
+    },
+    {
+     "at": "2026-11-28T07:20:05Z",
+     "message": "chore(derive): top 20261128a's derived data follows its last merge",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/aa4aec40e4d8e9cae0aeef02f137ec1e0ae48acd"
+    },
+    {
+     "at": "2026-11-28T06:24:53Z",
+     "message": "Merge #3205 (plan/merged-not-recorded-20261128) into the combined top on 649e41282d",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/51dbd69749ddc2547c79a14a58121b58442269f3"
+    },
+    {
+     "at": "2026-11-28T06:22:25Z",
+     "message": "chore(release): top 20261128a declares 1.4.0; server.rs owns its second discovery (I3184)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/0f0c83cd09d982f0da3d5a7856495a6000f85be9"
+    },
+    {
+     "at": "2026-11-28T05:58:58Z",
+     "message": "Merge #2853 (integration/train-21b-20261102) into the combined top on 7da72b420f",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/97b51fe400d3cc816942b44798769aa15d70423b"
+    },
+    {
+     "at": "2026-11-28T05:57:08Z",
+     "message": "Merge #2745 (fix/a-build-hosts-disk-guard-is-observed-live) into the combined top on 7da72b420f",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/d87d6c6f91a6eb92bd5f145a341ab0125b135274"
+    },
+    {
+     "at": "2026-11-28T05:48:29Z",
+     "message": "Merge #2973 (feature/I3395-a-criterion-cites-the-repositorys-own-check) into the combined top on 7da72b420f",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/3f96b167c35a51f933942d1bc03e61723c15732a"
+    },
+    {
+     "at": "2026-11-28T05:45:27Z",
+     "message": "chore(plan): record I4634, I4721, I4810 done from merged work (merged_not_recorded drift)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/5befc37a4c737850fb7b4f9c6773468e2fe54063"
+    },
+    {
+     "at": "2026-11-28T05:35:05Z",
+     "message": "Merge #2979 (feature/I4346-every-deleting-sweep-asks-one-liveness-predicate) into the combined top on 649e41282d",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/329c0c22f384045f4040110872e8b61b31b03f87"
+    },
+    {
+     "at": "2026-11-28T05:23:12Z",
+     "message": "Merge #3203 (feature/I3184-host-runtime-inventory) into the combined top on 649e41282d",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7da72b420fa6772f4f4f8d402418f570d01b8111"
+    },
+    {
+     "at": "2026-11-28T05:19:57Z",
+     "message": "Merge #3204 (fix/process-bounds-and-boot-identity) into the combined top on 649e41282d",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/9b59ebdd01dc4cd3ca6587c584f5a62b6f39454b"
+    },
+    {
+     "at": "2026-11-27T17:52:06Z",
+     "message": "Merge remote-tracking branch 'origin/master' into integration/train-21b-20261102",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/ff4b00fc49e70ca92117aef180553209e8ab4f1f"
+    },
+    {
+     "at": "2026-11-27T17:44:01Z",
+     "message": "Merge remote-tracking branch 'origin/master' into fix/a-build-hosts-disk-guard-is-observed-live",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/61ee5f87c31452e01bbbc55eac63d038aa9cdd24"
+    },
+    {
+     "at": "2026-11-27T17:36:26Z",
+     "message": "Merge remote-tracking branch 'origin/master' into feature/I3395-a-criterion-cites-the-repositorys-own-check",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/49e2925abf64e6b40686e8d2cd769cbea2633a1b"
+    },
+    {
+     "at": "2026-11-27T17:28:09Z",
+     "message": "Merge remote-tracking branch 'origin/master' into feature/I4346-every-deleting-sweep-asks-one-liveness-predicate",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/ef55ed65dd577b75ae40afa348c1b8c26e177b83"
+    },
+    {
+     "at": "2026-11-27T17:19:11Z",
+     "message": "Merge remote-tracking branch 'origin/master' into feature/I3184-host-runtime-inventory",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/dffe39fcf3c0b9b4ac57456578e175929694769d"
+    },
+    {
+     "at": "2026-11-27T17:15:21Z",
+     "message": "Merge remote-tracking branch 'origin/master' into fix/process-bounds-and-boot-identity",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/00844db3e28e6c2eece6528c686971fed3b8b05f"
+    },
+    {
+     "at": "2026-11-27T15:40:35Z",
+     "message": "Merge pull request #3202 from korczis/release/record-v1.3.0",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/649e41282d4ffd28c830670f4ddf1eae5e60603d"
+    },
+    {
+     "at": "2026-11-27T15:05:22Z",
+     "message": "chore(release): record v1.3.0 and the metadata it publishes",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/ff07ab53f9936b20e3428f5f9ea2077e20e2f009"
+    },
+    {
+     "at": "2026-11-27T11:58:35Z",
+     "message": "fix(worktree): a bounded fetch runs ssh in batch mode unless the person chose the ssh",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/55fdd713ef655fdea7172382eeb317a0b4979604"
+    },
+    {
+     "at": "2026-11-27T11:57:02Z",
+     "message": "fix(integration): a drain's second signal ends the groups it leads before it ends the process",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/5583f7f6455f9a0b9e164927d0f1a0e0c616927e"
+    },
+    {
+     "at": "2026-11-27T11:55:16Z",
+     "message": "fix(process): name the macOS boot by its session uuid and bound the reader past the kill",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/cb00b23fef32d4db0cc4c4d6f3e13cacfed1dc3e"
+    },
+    {
+     "at": "2026-11-27T11:04:51Z",
+     "message": "Merge pull request #3186 from korczis/integration/train-20261127b",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/030d81974cb47826091a5c9e5c7793ed6384eb08"
+    },
+    {
+     "at": "2026-11-27T10:57:25Z",
+     "message": "test(mesh): mesh.doctor not asked for the build host observes none (I4343, #2745)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/9551f8a9a7027f9bb28ba48261f3d1072f52f5e9"
+    },
+    {
+     "at": "2026-11-27T09:36:59Z",
+     "message": "test(worktree): a path no tree holds and a mesh that names nothing are judged (I4346, #2979)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/d7c95a86e171c7a36b4c29caee9bc01ddfe29e98"
+    },
+    {
+     "at": "2026-11-27T09:25:50Z",
+     "message": "test(mesh): every changed line of the build host observation is run by a test (I4343, #2745)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/67cf9d4fd75f72103b2116f564c570d909bb784c"
+    },
+    {
+     "at": "2026-11-27T09:00:00Z",
+     "message": "test(worktree): every line the liveness predicate adds runs under a test (I4346, #2979)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/0cfca8700cbce0af3f12b9ee407fb8c2e0d41e78"
+    }
+   ],
+   "languages": [
+    {
+     "name": "Rust",
+     "share": 61.1
+    },
+    {
+     "name": "Shell",
+     "share": 29.3
+    },
+    {
+     "name": "JavaScript",
+     "share": 4
+    },
+    {
+     "name": "HTML",
+     "share": 3.7
+    },
+    {
+     "name": "CSS",
+     "share": 0.6
+    },
+    {
+     "name": "Python",
+     "share": 0.4
+    }
+   ],
+   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "curated": true,
+   "stars": 1,
+   "supervised": true
+  },
+  {
    "name": "korczis.github.io",
    "period": 12,
    "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-11-27T23:45:16Z",
-   "last_commit": "2026-11-27T23:44:32Z",
+   "pushed_at": "2026-11-28T08:25:33Z",
+   "last_commit": "2026-11-28T08:24:38Z",
    "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-11-28T08:24:38Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b563980833204f4577478656e97def566b068094"
+    },
     {
      "at": "2026-11-27T23:44:32Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -375,11 +600,6 @@
      "at": "2026-11-21T19:40:51Z",
      "message": "chore(data): refresh the snapshot and the index",
      "url": "https://github.com/korczis/korczis.github.io/commit/b68bf7560a2c6ee8b2d79177fc53207d4595d970"
-    },
-    {
-     "at": "2026-11-21T11:36:39Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/76eb074704989ea56ef7ecc1e83e31c03166d984"
     }
    ],
    "languages": [
@@ -425,226 +645,6 @@
    "site": null,
    "curated": false,
    "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "period": 12,
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "category": "ai",
-   "language": "Rust",
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-11-28T08:13:37Z",
-   "last_commit": "2026-11-27T15:40:35Z",
-   "last_message": "Merge pull request #3202 from korczis/release/record-v1.3.0",
-   "commits": [
-    {
-     "at": "2026-11-27T15:40:35Z",
-     "message": "Merge pull request #3202 from korczis/release/record-v1.3.0",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/649e41282d4ffd28c830670f4ddf1eae5e60603d"
-    },
-    {
-     "at": "2026-11-27T15:05:22Z",
-     "message": "chore(release): record v1.3.0 and the metadata it publishes",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ff07ab53f9936b20e3428f5f9ea2077e20e2f009"
-    },
-    {
-     "at": "2026-11-27T11:04:51Z",
-     "message": "Merge pull request #3186 from korczis/integration/train-20261127b",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/030d81974cb47826091a5c9e5c7793ed6384eb08"
-    },
-    {
-     "at": "2026-11-27T08:06:03Z",
-     "message": "fix(plan): intake records serve a criterion, I4337 waits on its blocker; derive top 20261127b",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/8a58a4ad8176b7f85bc6c406f4080fd7234de3e1"
-    },
-    {
-     "at": "2026-11-27T07:59:29Z",
-     "message": "Merge #3146 (fix/fleet-skill-enforced-by-pack) into the combined top on b12715aee7",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/7469f3cb81b4880980c4d45161f2f9bd8359eaf9"
-    },
-    {
-     "at": "2026-11-27T07:59:26Z",
-     "message": "Merge #3123 (adr/0199-fabric-host-agent) into the combined top on b12715aee7",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/6bc09723622c11cd8396dbc2b4f155a70c4649d7"
-    },
-    {
-     "at": "2026-11-27T07:59:24Z",
-     "message": "Merge #3121 (decision/fabric-starts-with-p00-20261124) into the combined top on b12715aee7",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ca4c7bdcfdb33ae23ce14f692fce1574c82a6f96"
-    },
-    {
-     "at": "2026-11-27T07:59:21Z",
-     "message": "Merge #3131 (plan/claims-and-landing-order-20261125) into the combined top on b12715aee7",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/19fb431e3711bbbe14fbcafc3084d9e27f50723a"
-    },
-    {
-     "at": "2026-11-27T07:59:18Z",
-     "message": "Merge #3147 (plan/intake-records-20261122) into the combined top on b12715aee7",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/0f0e3332bcd7cf22be6aac060db815349be5335d"
-    },
-    {
-     "at": "2026-11-27T07:59:16Z",
-     "message": "Merge #3145 (plan/merged-not-recorded-20261126) into the combined top on b12715aee7",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/b11496eca7ff431a951b1980fdc361df7a49621c"
-    },
-    {
-     "at": "2026-11-27T07:59:11Z",
-     "message": "Merge #3148 (fix/homepage-check-reads-the-delivery-it-renders) into the combined top on b12715aee7",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/45ab34fecdc676a7ec330755b243a3332c8e16eb"
-    },
-    {
-     "at": "2026-11-27T01:47:28Z",
-     "message": "fix(generate): regenerate the artifact registry from this tree, not the primary checkout's share",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a615e38a4b2da1d9479d96710d6648c0e42ba63d"
-    },
-    {
-     "at": "2026-11-27T01:33:39Z",
-     "message": "Merge origin/master (b12715aee72) into plan/merged-not-recorded-20261126",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/49b6bd194e69a93937bfe49d8e34b80d8691954d"
-    },
-    {
-     "at": "2026-11-27T01:29:48Z",
-     "message": "Merge origin/master (train 20261125a, b12715aee72) into fix/homepage-check-reads-the-delivery-it-renders",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/02cfc92fb9f60ff78644372fc08c460058af36ca"
-    },
-    {
-     "at": "2026-11-27T01:16:47Z",
-     "message": "Merge pull request #3139 from korczis/integration/train-20261125a",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/b12715aee72f6dcb8be1079bdee2e5b339489d07"
-    },
-    {
-     "at": "2026-11-26T17:13:00Z",
-     "message": "fix(pages): homepage-check holds the hero's delivery counts to the delivery the page renders (I4810)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/6c773ada06a633dd84a0c068a0eab58bde179dfd"
-    },
-    {
-     "at": "2026-11-26T16:55:00Z",
-     "message": "docs(plan): file eleven intake records of 2026-11-22 (I4673-I4683) and extend three",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/929b77ce77c4ed4d12964307aa022f882c7eb63c"
-    },
-    {
-     "at": "2026-11-26T16:47:10Z",
-     "message": "docs(adr): ADR 0199 is accepted with its Fabric amendment (gate G0)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/8c46bc1581a6a9312d4669206d7d04a858574c95"
-    },
-    {
-     "at": "2026-11-26T16:42:44Z",
-     "message": "docs(knowledge): record the owner's 2026-11-25 answers on Fabric gate G0 and I3184",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/344ab341f47cd2ba085b5c9944fbd8502b8b996b"
-    },
-    {
-     "at": "2026-11-26T16:21:02Z",
-     "message": "fix(skills): a fleet skill the pack proves owes no local skills verify gate (I4336)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/701267435c802dfbc47ef073b021c4d41b8272ed"
-    },
-    {
-     "at": "2026-11-26T16:06:40Z",
-     "message": "chore(plan): record 44 issues delivered by merged work (merged_not_recorded drift)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/edd3e0cac457464ee2c10145c4ca8854453bec87"
-    },
-    {
-     "at": "2026-11-26T15:32:46Z",
-     "message": "Merge remote-tracking branch 'origin/master' into adr/0199-fabric-host-agent",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a4635e3d514bfe43d8ba9bacb4e7f14e48e8038d"
-    },
-    {
-     "at": "2026-11-26T15:32:31Z",
-     "message": "Merge remote-tracking branch 'origin/master' into decision/fabric-starts-with-p00-20261124",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/d3f2cbfdf0f91e919c9b7d186cc8f65ef5873306"
-    },
-    {
-     "at": "2026-11-26T14:47:58Z",
-     "message": "fix(board): the milestones #3140 and #3130 open have a lane in share/board.yaml",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/5cd2b9b29e15a7b1bd849adb06ffa52201675b4d"
-    },
-    {
-     "at": "2026-11-26T14:10:54Z",
-     "message": "docs(plan): I4754 serves the mesh intent's criterion that two sessions never share an item",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/6b93dd024606c71b587b6084a1780deede6eddb3"
-    },
-    {
-     "at": "2026-11-26T13:52:26Z",
-     "message": "chore(derive): the combined top derives to itself after #3092's fix and five plan pull requests",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/706ba20a6be9e21dc735967fcd01689b845712b9"
-    },
-    {
-     "at": "2026-11-26T13:49:43Z",
-     "message": "Merge #3141 (feature/fleet-adoption-records) 34349bf8dd6 into the combined top on 46775282570",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a7f579f8193c41e2b3d418b23a60fcfa4af1c650"
-    },
-    {
-     "at": "2026-11-26T13:49:41Z",
-     "message": "Merge #3129 (plan/offloaded-delivery-observes-a-throwaway-commit) 5f179cdf377 into the combined top on 46775282570",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/bfe83131cb8df0e06362937aa727b442d056a1cc"
-    },
-    {
-     "at": "2026-11-26T13:49:26Z",
-     "message": "Merge #3130 (plan/fabric-gates-and-phases) 72679d9df9e into the combined top on 46775282570",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/05749de5cffe87cb2cf6cbba34f98f4d3142b7d3"
-    },
-    {
-     "at": "2026-11-26T13:49:23Z",
-     "message": "Merge #3135 (plan/openttd-lessons-liveness) d948df025b4 into the combined top on 46775282570",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ffa15f87e1921f151af968b7541474846270c8a0"
-    }
-   ],
-   "languages": [
-    {
-     "name": "Rust",
-     "share": 60.8
-    },
-    {
-     "name": "Shell",
-     "share": 29.5
-    },
-    {
-     "name": "JavaScript",
-     "share": 4.1
-    },
-    {
-     "name": "HTML",
-     "share": 3.8
-    },
-    {
-     "name": "CSS",
-     "share": 0.6
-    },
-    {
-     "name": "Python",
-     "share": 0.4
-    }
-   ],
-   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "curated": true,
-   "stars": 1,
    "supervised": true
   },
   {
