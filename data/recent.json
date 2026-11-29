@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-11-29T13:50:02Z",
+ "generated_at": "2026-11-29T22:00:07Z",
  "window_days": 1461,
  "periods": [
   {
@@ -9,16 +9,16 @@
   },
   {
    "months": 24,
-   "repos": 10
+   "repos": 9
   },
   {
    "months": 48,
-   "repos": 12
+   "repos": 13
   }
  ],
  "archive": 162,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 3,
+ "asked": 2,
  "repos": [
   {
    "name": "korczis.github.io",
@@ -27,10 +27,15 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-11-28T23:07:34Z",
-   "last_commit": "2026-11-28T23:06:39Z",
+   "pushed_at": "2026-11-29T13:51:58Z",
+   "last_commit": "2026-11-29T13:50:49Z",
    "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-11-29T13:50:49Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/05fbb2561afa0181ad2df55378155cc48524620e"
+    },
     {
      "at": "2026-11-28T23:06:39Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -175,11 +180,6 @@
      "at": "2026-11-22T05:32:35Z",
      "message": "docs(knowledge): record the owner's answers on the fleet mesh, auto-update and the upgrade",
      "url": "https://github.com/korczis/korczis.github.io/commit/ac693faa1b336081a810f798aded6d48cc4cf6a2"
-    },
-    {
-     "at": "2026-11-22T05:32:24Z",
-     "message": "docs(mesh): name the machine behind each trusted key",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c77de9c3661ec2a42ad25988c3dae8651327a16e"
     }
    ],
    "languages": [
@@ -630,7 +630,7 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-11-29T12:26:05Z",
+   "pushed_at": "2026-11-29T20:33:31Z",
    "last_commit": "2026-11-28T20:15:43Z",
    "last_message": "Merge pull request #3221 from korczis/release/record-v1.4.0",
    "commits": [
@@ -4283,7 +4283,7 @@
   },
   {
    "name": "kuzu-ex",
-   "period": 24,
+   "period": 48,
    "description": null,
    "category": "data",
    "language": "Elixir",
