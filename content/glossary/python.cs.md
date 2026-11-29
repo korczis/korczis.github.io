@@ -44,7 +44,7 @@ Python jsem psal v 20 veřejných repozitářích, od roku 2014 do 2026; v 6 z n
 
 K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (5), [Média a umění](@/projects/media.cs.md) (4), [Nástroje](@/projects/tools.cs.md) (4) a [Data a GIS](@/projects/data.cs.md) (3).
 
-Naposledy: [prismatic-flipperzero](@/work/prismatic-flipperzero.cs.md); [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [astronomists](@/work/astronomists.cs.md).
+Naposledy: [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [prismatic-flipperzero](@/work/prismatic-flipperzero.cs.md); [astronomists](@/work/astronomists.cs.md).
 
 9 z těchto projektů běží jako živé weby.
 

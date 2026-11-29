@@ -1,15 +1,15 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-11-28T23:06:02Z",
+ "generated_at": "2026-11-29T13:50:02Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
-  "github": 449,
+  "github": 450,
   "gitlab": 417,
-  "merged": 500,
+  "merged": 501,
   "own": 206,
   "forks": 250,
   "mirrors": 35,
-  "empty": 3,
+  "empty": 4,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-11-28T23:06:02Z",
+  "measured_at": "2026-11-29T13:50:02Z",
   "kept": 0
  },
  "all_repos": [
@@ -1664,7 +1664,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-11-28T17:15:40Z",
+   "pushed_at": "2026-11-28T23:07:34Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -2470,7 +2470,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-11-28T22:50:11Z",
+   "pushed_at": "2026-11-29T12:26:05Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -3073,7 +3073,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-11-28T20:51:42Z",
+   "pushed_at": "2026-11-29T06:52:43Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4349,8 +4349,8 @@
  "by_category": {
   "ai": 5,
   "media": 8,
-  "science": 13,
   "web": 14,
+  "science": 13,
   "tools": 63,
   "knowledge": 5,
   "data": 49,
@@ -4372,16 +4372,16 @@
    "top_language": "JavaScript",
    "since": "2015"
   },
-  "science": {
-   "repos": 13,
-   "sites": 4,
-   "top_language": "Rust",
-   "since": "2014"
-  },
   "web": {
    "repos": 14,
    "sites": 0,
    "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "science": {
+   "repos": 13,
+   "sites": 4,
+   "top_language": "Rust",
    "since": "2014"
   },
   "tools": {
@@ -5124,7 +5124,7 @@
  "recent": {
   "size": 100,
   "from": "2018-03-10T17:02:00Z",
-  "to": "2026-11-28T22:50:11Z",
+  "to": "2026-11-29T12:26:05Z",
   "mix": {
    "ai": {
     "Rust": 1,
@@ -5138,18 +5138,18 @@
     "Dockerfile": 1,
     "Elixir": 1
    },
+   "web": {
+    "JavaScript": 2,
+    "HTML": 2,
+    "CSS": 3,
+    "Elixir": 1
+   },
    "science": {
     "C": 1,
     "TypeScript": 1,
     "JavaScript": 1,
     "Elixir": 1,
     "Rust": 1
-   },
-   "web": {
-    "JavaScript": 2,
-    "HTML": 2,
-    "CSS": 3,
-    "Elixir": 1
    },
    "tools": {
     "Python": 3,
@@ -5219,7 +5219,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-11-28T22:50:11Z",
+   "pushed_at": "2026-11-29T12:26:05Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5237,7 +5237,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-11-28T20:51:42Z",
+   "pushed_at": "2026-11-29T06:52:43Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5247,24 +5247,6 @@
    "supervised": true,
    "category": "media",
    "curated": true
-  },
-  {
-   "name": "prismatic-flipperzero",
-   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-   "language": "C",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-25T03:06:03Z",
-   "pushed_at": "2026-11-28T20:29:14Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-flipperzero"
-   },
-   "site": "https://korczis.github.io/prismatic-flipperzero/",
-   "supervised": true,
-   "category": "science",
-   "curated": false
   },
   {
    "name": "korczis.github.io",
@@ -5288,7 +5270,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-11-28T17:15:40Z",
+   "pushed_at": "2026-11-28T23:07:34Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -5297,6 +5279,24 @@
    "site": null,
    "supervised": true,
    "category": "web",
+   "curated": false
+  },
+  {
+   "name": "prismatic-flipperzero",
+   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+   "language": "C",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-25T03:06:03Z",
+   "pushed_at": "2026-11-28T20:29:14Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-flipperzero"
+   },
+   "site": "https://korczis.github.io/prismatic-flipperzero/",
+   "supervised": true,
+   "category": "science",
    "curated": false
   },
   {

@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-11-28T22:58:51Z",
-  "index": "2026-11-28T23:06:02Z"
+  "snapshot": "2026-11-29T13:42:58Z",
+  "index": "2026-11-29T13:50:02Z"
  },
  "pages": [
   {
@@ -5597,10 +5597,10 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
+    "korczis.github.io",
     "sonic-playground",
     "prismatic-flipperzero",
     "prismatic-majordomus",
-    "korczis.github.io",
     "algoglyph",
     "oscilla",
     "kompendium-epistemicke-anihilace",
@@ -14873,10 +14873,10 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
+    "korczis.github.io",
     "sonic-playground",
     "prismatic-flipperzero",
     "prismatic-majordomus",
-    "korczis.github.io",
     "algoglyph",
     "oscilla",
     "kompendium-epistemicke-anihilace",
@@ -19172,7 +19172,7 @@
    "gitlab": null,
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-11-28T22:50:11Z",
+   "active": "2026-11-29T12:26:05Z",
    "last_commit": "2026-11-28T20:15:43Z",
    "period": 12,
    "archive": false,
@@ -19193,8 +19193,29 @@
    "gitlab": null,
    "site": "https://korczis.github.io/sonic-playground/",
    "created": "2026-11-12T00:48:36Z",
-   "active": "2026-11-28T20:51:42Z",
+   "active": "2026-11-29T06:52:43Z",
    "last_commit": "2026-11-28T20:36:29Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-11-28T23:07:34Z",
+   "last_commit": "2026-11-28T23:06:39Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19216,27 +19237,6 @@
    "created": "2026-11-25T03:06:03Z",
    "active": "2026-11-28T20:29:14Z",
    "last_commit": "2026-11-28T20:28:40Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-11-28T17:15:40Z",
-   "last_commit": "2026-11-28T17:14:43Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -23486,13 +23486,13 @@
   }
  ],
  "counts": {
-  "github": 449,
+  "github": 450,
   "gitlab": 417,
-  "merged": 500,
+  "merged": 501,
   "own": 206,
   "forks": 250,
   "mirrors": 35,
-  "empty": 3,
+  "empty": 4,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,

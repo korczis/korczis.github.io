@@ -3,7 +3,7 @@
 title = "prismatic-flipperzero"
 description = "prismatic-flipperzero: projekt z kategorie Věda a vizualizace, hlavní jazyk C, poslední commit 28. listopadu 2026."
 template = "work.html"
-weight = 2
+weight = 3
 updated = "2026-11-28T20:28:40Z"
 
 [taxonomies]

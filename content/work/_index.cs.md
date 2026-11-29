@@ -11,7 +11,7 @@ og_title = "206 projektů od roku 2012, 44 aktivních za poslední 4 roky."
 og_image = "og/cs-work.png"
 schema = "collection"
 terms = ["commit", "fork", "mirror", "repository", "open-source"]
-keywords = ["Tomáš Korčák: projekty", "korczis", "sonic-playground", "prismatic-flipperzero", "prismatic-majordomus", "korczis.github.io", "algoglyph", "oscilla", "kompendium-epistemicke-anihilace", "openttd-prismatic-bridge"]
+keywords = ["Tomáš Korčák: projekty", "korczis", "korczis.github.io", "sonic-playground", "prismatic-flipperzero", "prismatic-majordomus", "algoglyph", "oscilla", "kompendium-epistemicke-anihilace", "openttd-prismatic-bridge"]
 
 [[extra.viz]]
 kind = "pulse"

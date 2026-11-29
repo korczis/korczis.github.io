@@ -1670,7 +1670,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-11-28",
+          "pushed": "2026-11-29",
           "skill": "orchestration"
         },
         {
@@ -2201,7 +2201,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-11-28",
+          "pushed": "2026-11-29",
           "skill": "llm-agents"
         },
         {
@@ -2318,7 +2318,7 @@
           "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
           "category": "media",
           "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-11-28",
+          "pushed": "2026-11-29",
           "skill": "llm-agents"
         },
         {
@@ -2528,7 +2528,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-11-28",
+          "pushed": "2026-11-29",
           "skill": "policy-as-code"
         },
         {
@@ -2684,7 +2684,7 @@
           "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
           "category": "media",
           "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-11-28",
+          "pushed": "2026-11-29",
           "skill": "llm-agents"
         },
         {
@@ -2922,7 +2922,7 @@
           "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
           "category": "media",
           "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-11-28",
+          "pushed": "2026-11-29",
           "skill": "interactive-visualisation"
         },
         {
@@ -5177,7 +5177,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-11-28"
+          "pushed": "2026-11-29"
         },
         {
           "name": "osint-case-ratcliffe-moscow-2026",
@@ -5225,7 +5225,7 @@
           "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
           "category": "media",
           "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-11-28"
+          "pushed": "2026-11-29"
         }
       ],
       "engagements": [
@@ -5469,7 +5469,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-11-28"
+          "pushed": "2026-11-29"
         }
       ],
       "engagements": [
@@ -6505,7 +6505,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-11-28"
+          "pushed": "2026-11-29"
         },
         {
           "name": "korczis.github.io",
@@ -6717,7 +6717,7 @@
           "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
           "category": "media",
           "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-11-28"
+          "pushed": "2026-11-29"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
