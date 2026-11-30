@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-11-29T21:51:21Z",
-  "index": "2026-11-29T22:00:07Z"
+  "snapshot": "2026-11-30T03:38:54Z",
+  "index": "2026-11-30T03:47:04Z"
  },
  "pages": [
   {
@@ -19172,7 +19172,7 @@
    "gitlab": null,
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-11-29T20:33:31Z",
+   "active": "2026-11-30T03:34:51Z",
    "last_commit": "2026-11-28T20:15:43Z",
    "period": 12,
    "archive": false,
@@ -19193,8 +19193,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-11-29T13:51:58Z",
-   "last_commit": "2026-11-29T13:50:49Z",
+   "active": "2026-11-29T22:02:03Z",
+   "last_commit": "2026-11-29T22:00:54Z",
    "period": 12,
    "archive": false,
    "stars": 0,

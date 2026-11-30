@@ -4,7 +4,7 @@ title = "korczis.github.io"
 description = "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 29. listopadu 2026."
 template = "work.html"
 weight = 1
-updated = "2026-11-29T13:50:49Z"
+updated = "2026-11-29T22:00:54Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "CSS"]
