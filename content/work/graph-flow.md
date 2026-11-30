@@ -3,7 +3,7 @@
 title = "graph-flow"
 description = "graph-flow: an archived project in Science and visualisation, main language Rust, 2017; last commit on 16 April 2017."
 template = "work.html"
-weight = 95
+weight = 96
 updated = "2017-04-16T23:02:47Z"
 
 [taxonomies]

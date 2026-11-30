@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-11-30T03:38:54Z",
-  "index": "2026-11-30T03:47:04Z"
+  "snapshot": "2026-11-30T15:49:30Z",
+  "index": "2026-11-30T15:58:02Z"
  },
  "pages": [
   {
@@ -4789,12 +4789,12 @@
    "og_image": "https://korczis.github.io/og/cs-category-web.png",
    "keywords": [
     "Web",
+    "prismatic-site",
     "korczis.github.io",
     "ApolloCrawler-github-io",
     "korczis-com",
     "korczis-github-com",
     "korczis.gitlab.io",
-    "nestravenkam",
     "Tomáš Korčák"
    ]
   },
@@ -5589,22 +5589,22 @@
   {
    "url": "https://korczis.github.io/cs/work/",
    "lang": "cs",
-   "title": "Práce: 206 projektů od roku 2012 · Tomáš Korčák",
-   "description": "206 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 44 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
+   "title": "Práce: 207 projektů od roku 2012 · Tomáš Korčák",
+   "description": "207 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 45 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-work.png",
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
+    "prismatic-site",
     "korczis.github.io",
     "sonic-playground",
     "prismatic-flipperzero",
     "prismatic-majordomus",
     "algoglyph",
     "oscilla",
-    "kompendium-epistemicke-anihilace",
-    "openttd-prismatic-bridge"
+    "kompendium-epistemicke-anihilace"
    ]
   },
   {
@@ -7426,7 +7426,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 29. listopadu 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 30. listopadu 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -8567,6 +8567,32 @@
     "ai-governance",
     "claude-code",
     "cli",
+    "2026",
+    "GitHub",
+    "Tomáš Korčák",
+    "korczis"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/work/prismatic-site/",
+   "lang": "cs",
+   "title": "prismatic-site: Web, JavaScript, 2026 · Tomáš Korčák",
+   "description": "prismatic-site: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 30. listopadu 2026.",
+   "type": "project",
+   "category": "web",
+   "og_image": "https://korczis.github.io/og/cs-work-prismatic-site.png",
+   "keywords": [
+    "prismatic-site",
+    "Web",
+    "JavaScript",
+    "HTML",
+    "Shell",
+    "due-diligence",
+    "echarts",
+    "elixir",
+    "flowbite",
+    "majordomus",
+    "osint",
     "2026",
     "GitHub",
     "Tomáš Korčák",
@@ -14065,12 +14091,12 @@
    "og_image": "https://korczis.github.io/og/category-web.png",
    "keywords": [
     "Web",
+    "prismatic-site",
     "korczis.github.io",
     "ApolloCrawler-github-io",
     "korczis-com",
     "korczis-github-com",
     "korczis.gitlab.io",
-    "nestravenkam",
     "Tomas Korcak"
    ]
   },
@@ -14865,22 +14891,22 @@
   {
    "url": "https://korczis.github.io/work/",
    "lang": "en",
-   "title": "Work: 206 projects since 2012 · Tomas Korcak",
-   "description": "All 206 original repositories on GitHub and GitLab since 2012, each with its own page: 44 active in the last 48 months, the rest as dated archive.",
+   "title": "Work: 207 projects since 2012 · Tomas Korcak",
+   "description": "All 207 original repositories on GitHub and GitLab since 2012, each with its own page: 45 active in the last 48 months, the rest as dated archive.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/work.png",
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
+    "prismatic-site",
     "korczis.github.io",
     "sonic-playground",
     "prismatic-flipperzero",
     "prismatic-majordomus",
     "algoglyph",
     "oscilla",
-    "kompendium-epistemicke-anihilace",
-    "openttd-prismatic-bridge"
+    "kompendium-epistemicke-anihilace"
    ]
   },
   {
@@ -17850,6 +17876,32 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/work/prismatic-site/",
+   "lang": "en",
+   "title": "prismatic-site: Web in JavaScript, 2026 · Tomas Korcak",
+   "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's…",
+   "type": "project",
+   "category": "web",
+   "og_image": "https://korczis.github.io/og/work-prismatic-site.png",
+   "keywords": [
+    "prismatic-site",
+    "Web",
+    "JavaScript",
+    "HTML",
+    "Shell",
+    "due-diligence",
+    "echarts",
+    "elixir",
+    "flowbite",
+    "majordomus",
+    "osint",
+    "2026",
+    "GitHub",
+    "Tomas Korcak",
+    "korczis"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/work/prismatic/",
    "lang": "en",
    "title": "prismatic: Tools in Elixir, 2025 · Tomas Korcak",
@@ -18963,7 +19015,7 @@
    "name": "Web",
    "description": "Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.",
    "url": "https://korczis.github.io/projects/web/",
-   "repositories": 14
+   "repositories": 15
   },
   {
    "key": "libraries",
@@ -19172,7 +19224,7 @@
    "gitlab": null,
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-11-30T03:34:51Z",
+   "active": "2026-11-30T12:38:41Z",
    "last_commit": "2026-11-28T20:15:43Z",
    "period": 12,
    "archive": false,
@@ -19180,21 +19232,21 @@
    "supervised": true
   },
   {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "name": "prismatic-site",
+   "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
    "language": "JavaScript",
    "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "page": "https://korczis.github.io/work/prismatic-site/",
    "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+    "en": "https://korczis.github.io/work/prismatic-site/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-site/"
    },
-   "github": "https://github.com/korczis/korczis.github.io",
+   "github": "https://github.com/korczis/prismatic-site",
    "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-11-29T22:02:03Z",
-   "last_commit": "2026-11-29T22:00:54Z",
+   "site": "https://korczis.github.io/prismatic-site/",
+   "created": "2026-11-29T09:53:42Z",
+   "active": "2026-11-30T12:09:55Z",
+   "last_commit": "2026-11-30T12:03:21Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19214,8 +19266,29 @@
    "gitlab": null,
    "site": "https://korczis.github.io/sonic-playground/",
    "created": "2026-11-12T00:48:36Z",
-   "active": "2026-11-29T06:52:43Z",
+   "active": "2026-11-30T09:32:24Z",
    "last_commit": "2026-11-28T20:36:29Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-11-30T06:59:04Z",
+   "last_commit": "2026-11-30T03:47:38Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -23486,16 +23559,16 @@
   }
  ],
  "counts": {
-  "github": 450,
+  "github": 451,
   "gitlab": 417,
-  "merged": 501,
-  "own": 206,
+  "merged": 502,
+  "own": 207,
   "forks": 250,
-  "mirrors": 35,
-  "empty": 4,
+  "mirrors": 36,
+  "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 9
+  "supervised": 10
  }
 }

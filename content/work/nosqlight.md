@@ -3,7 +3,7 @@
 title = "nosqlight"
 description = "Document Oriented SQLite like Database. Archive, 2014; data and gis."
 template = "work.html"
-weight = 190
+weight = 191
 updated = "2014-04-24T19:56:58Z"
 
 [taxonomies]

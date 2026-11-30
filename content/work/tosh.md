@@ -3,7 +3,7 @@
 title = "tosh"
 description = "Yet Another Web Application Template/Framework. Archive, 2019; web."
 template = "work.html"
-weight = 72
+weight = 73
 updated = "2019-01-20T22:31:07Z"
 
 [taxonomies]

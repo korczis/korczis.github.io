@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A small JavaScript library for interactive maps: tile layers, markers, popups and GeoJSON in the browser."
 aliases = []
 reference = { title = "Leaflet documentation", url = "https://leafletjs.com/reference.html" }
-pages = ["services/reputation-intelligence.md", "skills/decision-support.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/openttd-prismatic-bridge.md"]
-related = ["flowbite-pro", "javascript", "elixir", "html", "phoenix", "tailwind-css", "fastapi", "python"]
+pages = ["skills/registry-intelligence.md", "work/crisis-map.md", "work/openttd-prismatic-bridge.md"]
+related = ["flowbite-pro", "javascript", "commit", "css", "ecto", "elixir", "html", "mcp"]
 og_title = "Leaflet: glossary"
 og_image = "og/glossary-leaflet.png"
 keywords = ["Leaflet", "Technology", "Glossary", "Tomas Korcak"]

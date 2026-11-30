@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Zola is part of 10 of my public repositories, from 2024 to 2026.
+Zola is part of 11 of my public repositories, from 2024 to 2026.
 
-What it was for: [Media and art](@/projects/media.md) (3), [Tools](@/projects/tools.md) (3), [Web](@/projects/web.md) (2) and [AI engineering](@/projects/ai.md) (1).
+What it was for: [Media and art](@/projects/media.md) (3), [Tools](@/projects/tools.md) (3), [Web](@/projects/web.md) (3) and [AI engineering](@/projects/ai.md) (1).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
+Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [prismatic-site](@/work/prismatic-site.md): The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.
 
-8 of these projects run as live sites.
+9 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Zola: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Zola to the repositories and to the other languages and technologies they use together.

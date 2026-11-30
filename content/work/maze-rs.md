@@ -3,7 +3,7 @@
 title = "maze-rs"
 description = "Mazes for Programmers, in Rust. Archive, 2016; science and visualisation."
 template = "work.html"
-weight = 111
+weight = 112
 updated = "2016-11-18T00:21:50Z"
 
 [taxonomies]

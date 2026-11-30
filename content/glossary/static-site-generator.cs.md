@@ -16,7 +16,7 @@ kind = "concept"
 definition = "Program, který z obsahu a šablon vyrobí hotové soubory ještě před návštěvou, takže web nepotřebuje serverový kód."
 aliases = []
 reference = { title = "Static site generator (Wikipedia)", url = "https://en.wikipedia.org/wiki/Static_site_generator" }
-pages = ["_index.cs.md", "projects/web.cs.md", "work/annasabatova-cz.cs.md", "work/apollocrawler-github-io.cs.md", "work/craftsmen.cs.md", "work/korczis-com.cs.md", "work/korczis-github-com.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/microscratch-react.cs.md", "work/microscratch.cs.md", "work/nestravenkam.cs.md", "work/pavian-eu.cs.md", "work/the-scratch.cs.md", "work/tosh.cs.md", "work/web-spa.cs.md"]
+pages = ["_index.cs.md", "projects/web.cs.md", "work/annasabatova-cz.cs.md", "work/apollocrawler-github-io.cs.md", "work/craftsmen.cs.md", "work/korczis-com.cs.md", "work/korczis-github-com.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/microscratch-react.cs.md", "work/microscratch.cs.md", "work/nestravenkam.cs.md", "work/pavian-eu.cs.md", "work/prismatic-site.cs.md", "work/the-scratch.cs.md", "work/tosh.cs.md", "work/web-spa.cs.md"]
 related = ["repository", "commit", "open-source", "javascript", "css", "html", "elixir", "bootstrap"]
 og_title = "Generátor statických webů: slovník"
 og_image = "og/cs-glossary-static-site-generator.png"

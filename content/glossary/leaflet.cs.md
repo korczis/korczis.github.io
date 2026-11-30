@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Malá JavaScriptová knihovna pro interaktivní mapy: dlaždicové vrstvy, značky, popupy a GeoJSON v prohlížeči."
 aliases = []
 reference = { title = "Leaflet documentation", url = "https://leafletjs.com/reference.html" }
-pages = ["services/reputation-intelligence.cs.md", "skills/decision-support.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/openttd-prismatic-bridge.cs.md"]
-related = ["flowbite-pro", "javascript", "elixir", "html", "phoenix", "tailwind-css", "fastapi", "python"]
+pages = ["skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/openttd-prismatic-bridge.cs.md"]
+related = ["flowbite-pro", "javascript", "commit", "css", "ecto", "elixir", "html", "mcp"]
 og_title = "Leaflet: slovník"
 og_image = "og/cs-glossary-leaflet.png"
 keywords = ["Leaflet", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -1,11 +1,11 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-11-30T03:47:04Z",
+ "generated_at": "2026-11-30T15:58:02Z",
  "window_days": 1461,
  "periods": [
   {
    "months": 12,
-   "repos": 22
+   "repos": 23
   },
   {
    "months": 24,
@@ -18,8 +18,104 @@
  ],
  "archive": 162,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 2,
+ "asked": 4,
  "repos": [
+  {
+   "name": "prismatic-site",
+   "period": 12,
+   "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2026-11-29T09:53:42Z",
+   "pushed_at": "2026-11-30T12:09:55Z",
+   "last_commit": "2026-11-30T12:03:21Z",
+   "last_message": "fix(coverage): report a stale exemption first and let the report flush",
+   "commits": [
+    {
+     "at": "2026-11-30T12:03:21Z",
+     "message": "fix(coverage): report a stale exemption first and let the report flush",
+     "url": "https://github.com/korczis/prismatic-site/commit/2a2e9dd400fec10075ca9cb7ca68e1e4e0ea3070"
+    },
+    {
+     "at": "2026-11-30T11:36:38Z",
+     "message": "fix(ops): retry reading the public mirror before judging it",
+     "url": "https://github.com/korczis/prismatic-site/commit/50e782f39b560fec823bb3dcca612ab2c24b9fa7"
+    },
+    {
+     "at": "2026-11-30T11:20:57Z",
+     "message": "fix(ops): read the public mirror's main over HTTPS",
+     "url": "https://github.com/korczis/prismatic-site/commit/ededcacca768c35f0819e10b40d4daa3e5f9dfcc"
+    },
+    {
+     "at": "2026-11-30T09:39:07Z",
+     "message": "test(gates): the mine gate skips when the published mirror is absent",
+     "url": "https://github.com/korczis/prismatic-site/commit/399bd8590763bfd679192ea2ae03add931aab6ef"
+    },
+    {
+     "at": "2026-11-30T09:30:51Z",
+     "message": "fix(gates): render the cards of the mirror's numbers, run every gate before a push",
+     "url": "https://github.com/korczis/prismatic-site/commit/358551aa4435a37935dcbb1c7fb9e7dcf0e8c780"
+    },
+    {
+     "at": "2026-11-30T09:23:29Z",
+     "message": "fix(ops): let filter-repo compose the commit map across both passes",
+     "url": "https://github.com/korczis/prismatic-site/commit/190f6786bb3c78edf59260ca88f64485dd329f1b"
+    },
+    {
+     "at": "2026-11-30T03:34:56Z",
+     "message": "fix(ops): push the mirror in retried fast-forward steps, proven by the remote ref",
+     "url": "https://github.com/korczis/prismatic-site/commit/347a8b2217cfe7d79818253e2f8c5f2e92b87e7d"
+    },
+    {
+     "at": "2026-11-30T02:04:55Z",
+     "message": "feat(data): mine the published mirror, not the private history",
+     "url": "https://github.com/korczis/prismatic-site/commit/f6bbd0e155762053bebcf5b1ec0597d11f9ef670"
+    },
+    {
+     "at": "2026-11-29T15:45:41Z",
+     "message": "feat(site): public site for Prismatic mined from the platform repository",
+     "url": "https://github.com/korczis/prismatic-site/commit/4ea8a408c847321bb77812dc983dbf4be8e98ed9"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 66.4
+    },
+    {
+     "name": "HTML",
+     "share": 29
+    },
+    {
+     "name": "Shell",
+     "share": 3.3
+    },
+    {
+     "name": "CSS",
+     "share": 1.3
+    }
+   ],
+   "readme": "The public site of Prismatic, a decision-support and OSINT workspace for due diligence, investigation and M&A analysis.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "due-diligence",
+    "echarts",
+    "elixir",
+    "flowbite",
+    "majordomus",
+    "osint",
+    "phoenix-liveview",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-site"
+   },
+   "site": "https://korczis.github.io/prismatic-site/",
+   "curated": false,
+   "stars": 0,
+   "supervised": true
+  },
   {
    "name": "korczis.github.io",
    "period": 12,
@@ -27,10 +123,15 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-11-29T22:02:03Z",
-   "last_commit": "2026-11-29T22:00:54Z",
+   "pushed_at": "2026-11-30T06:59:04Z",
+   "last_commit": "2026-11-30T03:47:38Z",
    "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-11-30T03:47:38Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/0a543b032cc48e601d92d94a3d623fb2ab48ab64"
+    },
     {
      "at": "2026-11-29T22:00:54Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -175,11 +276,6 @@
      "at": "2026-11-22T06:23:33Z",
      "message": "chore(merge): integrate #47, the fleet mesh",
      "url": "https://github.com/korczis/korczis.github.io/commit/43921f195ce5eeab25f9b321ae70f1a7c542c678"
-    },
-    {
-     "at": "2026-11-22T05:33:29Z",
-     "message": "chore(interfaces): measure the .ai layer with the new knowledge record",
-     "url": "https://github.com/korczis/korczis.github.io/commit/9f941ac9bb276f38c71ff6b8edad6ae8ed8a8d96"
     }
    ],
    "languages": [
@@ -234,7 +330,7 @@
    "category": "media",
    "language": "JavaScript",
    "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-11-29T06:52:43Z",
+   "pushed_at": "2026-11-30T09:32:24Z",
    "last_commit": "2026-11-28T20:36:29Z",
    "last_message": "Merge branch 'chore/add-song-evidence': the add-song case recorded against SKILL v2",
    "commits": [
@@ -630,7 +726,7 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-11-30T03:34:51Z",
+   "pushed_at": "2026-11-30T12:38:41Z",
    "last_commit": "2026-11-28T20:15:43Z",
    "last_message": "Merge pull request #3221 from korczis/release/record-v1.4.0",
    "commits": [

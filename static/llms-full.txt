@@ -20,9 +20,9 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-11-30T03:47:04Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-11-30T15:58:02Z.
 
-- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 43 original repositories; evidence: [korczis.github.io](https://github.com/korczis/korczis.github.io), [sonic-playground](https://github.com/korczis/sonic-playground), [oscilla](https://github.com/korczis/oscilla)
+- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 44 original repositories; evidence: [prismatic-site](https://github.com/korczis/prismatic-site), [sonic-playground](https://github.com/korczis/sonic-playground), [korczis.github.io](https://github.com/korczis/korczis.github.io)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 26 original repositories; evidence: [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [crisis-map](https://github.com/korczis/crisis-map), [the-psycho](https://gitlab.com/korczis/the-psycho)
 - [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 20 original repositories; evidence: [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet), [cluster](https://github.com/korczis/cluster)
 - [Shell](https://korczis.github.io/glossary/shell/): primary language of 13 original repositories; evidence: [microcrawler](https://gitlab.com/korczis/microcrawler), [home](https://github.com/korczis/home), [server-archlinux](https://github.com/korczis/server-archlinux)
@@ -111,7 +111,7 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 - [Services](https://korczis.github.io/services/): Due diligence, M&A, digital investigation, forensics and reputation: the problem each service solves, its method, its skills and the evidence.
 - [Skills](https://korczis.github.io/skills/): Every skill my services draw on, defined, with the public work that shows it, the client use cases and the technologies behind it.
 - [Stack](https://korczis.github.io/stack/): The tools and practices behind every project, and how this site itself is built, checked and deployed.
-- [Work](https://korczis.github.io/work/): All 206 original repositories on GitHub and GitLab since 2012, each with its own page: 44 active in the last 48 months, the rest as dated archive.
+- [Work](https://korczis.github.io/work/): All 207 original repositories on GitHub and GitLab since 2012, each with its own page: 45 active in the last 48 months, the rest as dated archive.
 - [Tomáš Korčák (cs)](https://korczis.github.io/cs/): Software, který svou práci dokládá: AI agenti, kteří prokazují výsledky, poctivé přístroje v prohlížeči, ověřitelné znalosti.
 
 ## AI engineering
@@ -167,8 +167,8 @@ Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist s
 
 ## Every original repository
 
-> 206 repositories on GitHub and GitLab where the owner wrote at least half of the commits,
-> derived 2026-11-30T03:47:04Z. Forks and mirrors (285) are not listed.
+> 207 repositories on GitHub and GitLab where the owner wrote at least half of the commits,
+> derived 2026-11-30T15:58:02Z. Forks and mirrors (286) are not listed.
 
 ### AI engineering (5)
 
@@ -293,8 +293,9 @@ Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist s
 - apollon: Your own personal cluster built on top of the cloud. (Ruby, 2014–2015, archive, 4 stars). page https://korczis.github.io/work/apollon/; cs page https://korczis.github.io/cs/work/apollon/; GitHub https://github.com/korczis/apollon; GitLab https://gitlab.com/korczis/apollon; site https://korczis.github.io/apollon/
 - social-icons: Social Networks icons from Devise Example (2013, archive, 1 stars). page https://korczis.github.io/work/social-icons/; cs page https://korczis.github.io/cs/work/social-icons/; GitHub https://github.com/korczis/social-icons; GitLab https://gitlab.com/korczis/social-icons
 
-### Web (14)
+### Web (15)
 
+- prismatic-site: The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository. (JavaScript, 2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/prismatic-site/; cs page https://korczis.github.io/cs/work/prismatic-site/; GitHub https://github.com/korczis/prismatic-site; site https://korczis.github.io/prismatic-site/
 - korczis.github.io: Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus. (JavaScript, 2024–2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/korczis-github-io/; cs page https://korczis.github.io/cs/work/korczis-github-io/; GitHub https://github.com/korczis/korczis.github.io
 - ApolloCrawler-github-io (HTML, 2016, archive). page https://korczis.github.io/work/apollocrawler-github-io/; cs page https://korczis.github.io/cs/work/apollocrawler-github-io/; GitLab https://gitlab.com/korczis/ApolloCrawler-github-io
 - korczis-com: korczis.com website (HTML, 2014–2015, archive). page https://korczis.github.io/work/korczis-com/; cs page https://korczis.github.io/cs/work/korczis-com/; GitLab https://gitlab.com/korczis/korczis-com

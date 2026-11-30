@@ -3,7 +3,7 @@
 title = "astronomists"
 description = "astronomists: a project in Tools, main language Python, last commit on 20 July 2026."
 template = "work.html"
-weight = 17
+weight = 18
 updated = "2026-07-20T17:36:39Z"
 
 [taxonomies]

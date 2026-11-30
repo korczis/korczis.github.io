@@ -3,7 +3,7 @@
 title = "korczis.gitlab.io"
 description = "korczis.gitlab.io: projekt z kategorie Web, hlavní jazyk CSS, poslední commit 22. srpna 2025."
 template = "work.html"
-weight = 26
+weight = 27
 updated = "2025-08-22T20:21:57Z"
 
 [taxonomies]
@@ -35,6 +35,6 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/korczis.gitlab.io).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [tosh](@/work/tosh.cs.md) (2019), [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [nestravenkam](@/work/nestravenkam.cs.md) (2019) a [the-scratch](@/work/the-scratch.cs.md) (2017–2018).
+Související práce v kategorii [Web](@/projects/web.cs.md): [tosh](@/work/tosh.cs.md) (2019), [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [prismatic-site](@/work/prismatic-site.cs.md) (2026) a [nestravenkam](@/work/nestravenkam.cs.md) (2019).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

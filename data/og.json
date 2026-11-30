@@ -73,9 +73,9 @@
    "by": "pngquant 4.0.3"
   },
   "category-web": {
-   "svg": "315ec790edd66f4e",
-   "png": "8abec241154d32a0",
-   "by": "pngquant 3.0.3"
+   "svg": "a98bed26520384f7",
+   "png": "ad1b35ab8cca1b36",
+   "by": "pngquant 4.0.3"
   },
   "cs-about": {
    "svg": "0699f276af61c93d",
@@ -148,9 +148,9 @@
    "by": "pngquant 4.0.3"
   },
   "cs-category-web": {
-   "svg": "bcc751c4e5993b38",
-   "png": "864825c8a4ad3eff",
-   "by": "pngquant 3.0.3"
+   "svg": "f57447268d9a8896",
+   "png": "4b412698cf1a5cc6",
+   "by": "pngquant 4.0.3"
   },
   "cs-glossary": {
    "svg": "4a3867673562029e",
@@ -1793,8 +1793,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work": {
-   "svg": "9cd05f1cb14f5622",
-   "png": "988f16da4b9433b6",
+   "svg": "3699cee6c12d4cfd",
+   "png": "3258a9042ca09966",
    "by": "pngquant 4.0.3"
   },
   "cs-work-3d-print": {
@@ -2561,6 +2561,11 @@
    "svg": "fd09de11684221da",
    "png": "5b6ecbca51459dbc",
    "by": "pngquant 3.0.3"
+  },
+  "cs-work-prismatic-site": {
+   "svg": "9cfdd64a78815318",
+   "png": "fecfec0746cfceb7",
+   "by": "pngquant 4.0.3"
   },
   "cs-work-ratnet": {
    "svg": "e4df5aebcec47bd9",
@@ -4468,8 +4473,8 @@
    "by": "pngquant 3.0.3"
   },
   "work": {
-   "svg": "c2951fc8449e2e07",
-   "png": "14828f29a349a755",
+   "svg": "1a954789b634ed10",
+   "png": "fdc9a54fa161644f",
    "by": "pngquant 4.0.3"
   },
   "work-3d-print": {
@@ -5236,6 +5241,11 @@
    "svg": "bd2e6c5a18c416c9",
    "png": "9fad8d5c0e20b0f1",
    "by": "pngquant 3.0.3"
+  },
+  "work-prismatic-site": {
+   "svg": "df8cf698f9e0d966",
+   "png": "a90dbefd2fd3f885",
+   "by": "pngquant 4.0.3"
   },
   "work-ratnet": {
    "svg": "7ffca376df058300",

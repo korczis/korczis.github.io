@@ -14,7 +14,7 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 4,
+          "n": 5,
           "declared": true
         },
         {
@@ -65,6 +65,19 @@
           "site": "https://korczis.github.io/vomaste.cz/",
           "pushed": "2026-11-08",
           "skill": "due-diligence"
+        },
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "how": "words",
+          "score": 2.6,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "web",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-11-30",
+          "skill": "decision-support"
         },
         {
           "name": "openttd-prismatic-bridge",
@@ -154,12 +167,17 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 13
+          "n": 14
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 11
+          "n": 12
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 9
         },
         {
           "id": "python",
@@ -167,19 +185,14 @@
           "n": 9
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 8
-        },
-        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
           "n": 7
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 5
+          "id": "shell",
+          "name": "Shell",
+          "n": 6
         },
         {
           "id": "dockerfile",
@@ -192,9 +205,19 @@
           "n": 5
         },
         {
-          "id": "shell",
-          "name": "Shell",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 5
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 4
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 4
         },
         {
           "id": "react",
@@ -217,16 +240,6 @@
           "n": 3
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 3
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 2
-        },
-        {
           "id": "github-pages",
           "name": "GitHub Pages",
           "n": 2
@@ -238,7 +251,7 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 3,
+          "n": 4,
           "declared": true
         },
         {
@@ -297,6 +310,19 @@
           "site": null,
           "pushed": "2014-01-07",
           "skill": "market-intelligence"
+        },
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "how": "words",
+          "score": 2.6,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "web",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-11-30",
+          "skill": "decision-support"
         },
         {
           "name": "openttd-prismatic-bridge",
@@ -401,27 +427,22 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 15
+          "n": 16
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 14
+          "n": 15
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 10
         },
         {
           "id": "python",
           "name": "Python",
           "n": 10
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 9
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 7
         },
         {
           "id": "dockerfile",
@@ -434,8 +455,23 @@
           "n": 7
         },
         {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 7
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 6
+        },
+        {
           "id": "playwright",
           "name": "Playwright",
+          "n": 6
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 6
         },
         {
@@ -454,18 +490,8 @@
           "n": 5
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 5
-        },
-        {
           "id": "react",
           "name": "React",
-          "n": 5
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
           "n": 5
         },
         {
@@ -485,7 +511,7 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 5,
+          "n": 6,
           "declared": true
         },
         {
@@ -740,6 +766,19 @@
           "skill": "web-automation"
         },
         {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "how": "words",
+          "score": 2,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "web",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-11-30",
+          "skill": "osint-investigation"
+        },
+        {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
           "how": "words",
@@ -864,12 +903,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 22
+          "n": 23
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 10
+          "n": 11
         },
         {
           "id": "nodejs",
@@ -884,16 +923,16 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 8
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 7
         },
         {
           "id": "dockerfile",
           "name": "Dockerfile",
-          "n": 6
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
           "n": 6
         },
         {
@@ -904,6 +943,11 @@
         {
           "id": "cheerio",
           "name": "Cheerio",
+          "n": 4
+        },
+        {
+          "id": "css",
+          "name": "CSS",
           "n": 4
         },
         {
@@ -934,11 +978,6 @@
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 3
-        },
-        {
-          "id": "leaflet",
-          "name": "Leaflet",
           "n": 3
         }
       ]
@@ -1192,7 +1231,7 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 4,
+          "n": 6,
           "declared": true
         },
         {
@@ -1216,7 +1255,7 @@
         {
           "id": "phoenix",
           "name": "Phoenix",
-          "n": 4,
+          "n": 2,
           "declared": true
         }
       ],
@@ -1240,6 +1279,19 @@
           "site": null,
           "pushed": "2026-02-04",
           "skill": "osint-investigation"
+        },
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "how": "words",
+          "score": 2.6,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "web",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-11-30",
+          "skill": "decision-support"
         },
         {
           "name": "openttd-prismatic-bridge",
@@ -1378,12 +1430,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 12
+          "n": 14
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 10
+          "n": 12
         },
         {
           "id": "python",
@@ -1393,7 +1445,12 @@
         {
           "id": "shell",
           "name": "Shell",
-          "n": 7
+          "n": 9
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 8
         },
         {
           "id": "tailwind-css",
@@ -1401,14 +1458,14 @@
           "n": 7
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 6
-        },
-        {
           "id": "postgresql",
           "name": "PostgreSQL",
           "n": 6
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 5
         },
         {
           "id": "dockerfile",
@@ -1448,11 +1505,6 @@
         {
           "id": "bower",
           "name": "Bower",
-          "n": 2
-        },
-        {
-          "id": "couchdb",
-          "name": "CouchDB",
           "n": 2
         }
       ]
@@ -2140,7 +2192,7 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 6,
+          "n": 7,
           "declared": true
         },
         {
@@ -2231,6 +2283,19 @@
           "skill": "llm-agents"
         },
         {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "how": "words",
+          "score": 2.6,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "web",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-11-30",
+          "skill": "decision-support"
+        },
+        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "how": "words",
@@ -2318,7 +2383,7 @@
           "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
           "category": "media",
           "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-11-29",
+          "pushed": "2026-11-30",
           "skill": "llm-agents"
         },
         {
@@ -2384,17 +2449,17 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 18
+          "n": 19
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 18
+          "n": 19
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 15
+          "n": 16
         },
         {
           "id": "python",
@@ -2404,7 +2469,7 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 11
+          "n": 12
         },
         {
           "id": "tailwind-css",
@@ -2424,7 +2489,7 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 8
+          "n": 7
         },
         {
           "id": "github-actions",
@@ -2442,6 +2507,11 @@
           "n": 5
         },
         {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 5
+        },
+        {
           "id": "playwright",
           "name": "Playwright",
           "n": 5
@@ -2455,11 +2525,6 @@
           "id": "typescript",
           "name": "TypeScript",
           "n": 4
-        },
-        {
-          "id": "kubernetes",
-          "name": "Kubernetes",
-          "n": 3
         }
       ]
     },
@@ -2486,7 +2551,7 @@
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 5,
+          "n": 6,
           "declared": true
         },
         {
@@ -2554,7 +2619,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-11-29",
+          "pushed": "2026-11-30",
           "skill": "policy-as-code"
         },
         {
@@ -2568,6 +2633,19 @@
           "category": "knowledge",
           "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
           "pushed": "2026-11-22",
+          "skill": "policy-as-code"
+        },
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "how": "words",
+          "score": 3.2,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "web",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-11-30",
           "skill": "policy-as-code"
         },
         {
@@ -2684,7 +2762,7 @@
           "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
           "category": "media",
           "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-11-29",
+          "pushed": "2026-11-30",
           "skill": "llm-agents"
         },
         {
@@ -2747,22 +2825,22 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 21
+          "n": 22
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 21
+          "n": 22
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 19
+          "n": 20
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 13
+          "n": 14
         },
         {
           "id": "python",
@@ -2785,19 +2863,24 @@
           "n": 9
         },
         {
+          "id": "zola",
+          "name": "Zola",
+          "n": 9
+        },
+        {
           "id": "playwright",
           "name": "Playwright",
           "n": 8
         },
         {
-          "id": "zola",
-          "name": "Zola",
-          "n": 8
-        },
-        {
           "id": "css",
           "name": "CSS",
-          "n": 6
+          "n": 7
+        },
+        {
+          "id": "elixir",
+          "name": "Elixir",
+          "n": 7
         },
         {
           "id": "dockerfile",
@@ -2815,13 +2898,8 @@
           "n": 5
         },
         {
-          "id": "elixir",
-          "name": "Elixir",
-          "n": 4
-        },
-        {
-          "id": "p5-js",
-          "name": "p5.js",
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
           "n": 4
         }
       ]
@@ -2922,7 +3000,7 @@
           "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
           "category": "media",
           "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-11-29",
+          "pushed": "2026-11-30",
           "skill": "interactive-visualisation"
         },
         {
@@ -3015,6 +3093,19 @@
           "site": "https://korczis.github.io/data-atlas/",
           "pushed": "2026-11-16",
           "skill": "geospatial-analysis"
+        },
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "how": "words",
+          "score": 2.6,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "web",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-11-30",
+          "skill": "decision-support"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -3218,17 +3309,22 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 25
+          "n": 26
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 12
+          "n": 13
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 11
+          "n": 12
+        },
+        {
+          "id": "elixir",
+          "name": "Elixir",
+          "n": 10
         },
         {
           "id": "nodejs",
@@ -3241,19 +3337,14 @@
           "n": 9
         },
         {
-          "id": "elixir",
-          "name": "Elixir",
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
           "n": 9
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
           "n": 9
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 8
         },
         {
           "id": "postgresql",
@@ -3268,7 +3359,12 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 6
+          "n": 5
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 5
         },
         {
           "id": "typescript",
@@ -3288,11 +3384,6 @@
         {
           "id": "claude-api",
           "name": "Claude API",
-          "n": 3
-        },
-        {
-          "id": "ecto",
-          "name": "Ecto",
           "n": 3
         }
       ]
@@ -3922,6 +4013,18 @@
       ],
       "repos": [
         {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "how": "words",
+          "score": 2.6,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "web",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-11-30"
+        },
+        {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
           "how": "words",
@@ -3994,16 +4097,21 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 5
+          "n": 6
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 4
+          "n": 5
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 4
+        },
+        {
+          "id": "elixir",
+          "name": "Elixir",
           "n": 3
         },
         {
@@ -4012,18 +4120,23 @@
           "n": 3
         },
         {
+          "id": "shell",
+          "name": "Shell",
+          "n": 3
+        },
+        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
           "n": 3
         },
         {
-          "id": "dockerfile",
-          "name": "Dockerfile",
+          "id": "css",
+          "name": "CSS",
           "n": 2
         },
         {
-          "id": "elixir",
-          "name": "Elixir",
+          "id": "dockerfile",
+          "name": "Dockerfile",
           "n": 2
         },
         {
@@ -4034,6 +4147,11 @@
         {
           "id": "leaflet",
           "name": "Leaflet",
+          "n": 2
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 2
         },
         {
@@ -4052,23 +4170,8 @@
           "n": 2
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 2
-        },
-        {
           "id": "absinthe",
           "name": "Absinthe",
-          "n": 1
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 1
-        },
-        {
-          "id": "brunch",
-          "name": "Brunch",
           "n": 1
         }
       ]
@@ -4116,6 +4219,18 @@
           "category": "security",
           "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
           "pushed": "2026-08-26"
+        },
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "how": "words",
+          "score": 2,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "web",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-11-30"
         },
         {
           "name": "data-atlas",
@@ -4178,12 +4293,12 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 5
+          "n": 6
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 5
+          "n": 6
         },
         {
           "id": "python",
@@ -4191,13 +4306,18 @@
           "n": 5
         },
         {
-          "id": "postgresql",
-          "name": "PostgreSQL",
+          "id": "shell",
+          "name": "Shell",
+          "n": 5
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
           "n": 4
         },
         {
-          "id": "shell",
-          "name": "Shell",
+          "id": "postgresql",
+          "name": "PostgreSQL",
           "n": 4
         },
         {
@@ -4206,9 +4326,14 @@
           "n": 4
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
+          "id": "elixir",
+          "name": "Elixir",
           "n": 3
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 2
         },
         {
           "id": "dockerfile",
@@ -4218,11 +4343,6 @@
         {
           "id": "ecto",
           "name": "Ecto",
-          "n": 2
-        },
-        {
-          "id": "elixir",
-          "name": "Elixir",
           "n": 2
         },
         {
@@ -4248,11 +4368,6 @@
         {
           "id": "leaflet",
           "name": "Leaflet",
-          "n": 2
-        },
-        {
-          "id": "phoenix",
-          "name": "Phoenix",
           "n": 2
         }
       ]
@@ -5225,7 +5340,7 @@
           "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
           "category": "media",
           "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-11-29"
+          "pushed": "2026-11-30"
         }
       ],
       "engagements": [
@@ -6517,7 +6632,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-11-29"
+          "pushed": "2026-11-30"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -6530,6 +6645,18 @@
           "category": "knowledge",
           "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
           "pushed": "2026-11-22"
+        },
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "how": "words",
+          "score": 3.2,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "web",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-11-30"
         },
         {
           "name": "data-atlas",
@@ -6609,12 +6736,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 10
+          "n": 11
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 9
+          "n": 10
         },
         {
           "id": "tailwind-css",
@@ -6624,6 +6751,16 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 7
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 7
+        },
+        {
+          "id": "css",
+          "name": "CSS",
           "n": 6
         },
         {
@@ -6632,14 +6769,9 @@
           "n": 6
         },
         {
-          "id": "shell",
-          "name": "Shell",
+          "id": "zola",
+          "name": "Zola",
           "n": 6
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 5
         },
         {
           "id": "playwright",
@@ -6652,13 +6784,18 @@
           "n": 5
         },
         {
-          "id": "zola",
-          "name": "Zola",
-          "n": 5
-        },
-        {
           "id": "alpine-js",
           "name": "Alpine.js",
+          "n": 4
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 4
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 4
         },
         {
@@ -6667,23 +6804,13 @@
           "n": 4
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 3
-        },
-        {
           "id": "cytoscape-js",
           "name": "Cytoscape.js",
           "n": 3
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 3
-        },
-        {
-          "id": "nodejs",
-          "name": "Node.js",
+          "id": "elixir",
+          "name": "Elixir",
           "n": 3
         }
       ]
@@ -6717,7 +6844,7 @@
           "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
           "category": "media",
           "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-11-29"
+          "pushed": "2026-11-30"
         },
         {
           "name": "kompendium-epistemicke-anihilace",

@@ -3,7 +3,7 @@
 title = "datasciencecoursera"
 description = "Data Science Coursera Coursera. Archive, 2015; data and gis."
 template = "work.html"
-weight = 155
+weight = 156
 updated = "2015-05-08T16:30:19Z"
 
 [taxonomies]

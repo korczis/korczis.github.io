@@ -4,18 +4,18 @@ title = "Web"
 description = "Weby a webové aplikace: single-page aplikace, frontendy v Phoenixu a Elmu, landing pages a weby přátel."
 template = "category.html"
 weight = 8
-updated = "2026-11-29T22:02:03Z"
+updated = "2026-11-30T12:09:55Z"
 
 [taxonomies]
-tags = ["Web", "korczis.github.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com"]
+tags = ["Web", "prismatic-site", "korczis.github.io", "ApolloCrawler-github-io", "korczis-com"]
 
 [extra]
 category = "web"
-og_title = "Web: 14 repozitářů."
+og_title = "Web: 15 repozitářů."
 og_image = "og/cs-category-web.png"
 schema = "collection"
 terms = ["static-site-generator", "javascript", "css", "html", "apacheconf", "elixir", "repository"]
-keywords = ["Web", "korczis.github.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "nestravenkam", "Tomáš Korčák"]
+keywords = ["Web", "prismatic-site", "korczis.github.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Weby a webové aplikace: single-page aplikace, frontendy v Phoenixu a Elmu, landing pages a weby přátel.
 
-Kategorie má 14 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [CSS](@/glossary/css.cs.md), [HTML](@/glossary/html.cs.md), [ApacheConf](@/glossary/apacheconf.cs.md) a [Elixir](@/glossary/elixir.cs.md).
+Kategorie má 15 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [CSS](@/glossary/css.cs.md), [HTML](@/glossary/html.cs.md), [ApacheConf](@/glossary/apacheconf.cs.md) a [Elixir](@/glossary/elixir.cs.md).
 
 Klíčový pojem: [Generátor statických webů](@/glossary/static-site-generator.cs.md).
 

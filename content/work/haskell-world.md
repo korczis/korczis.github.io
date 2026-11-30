@@ -3,7 +3,7 @@
 title = "haskell-world"
 description = "Haskell Mathematics. Archive, 2016; science and visualisation."
 template = "work.html"
-weight = 136
+weight = 137
 updated = "2016-04-09T00:01:56Z"
 
 [taxonomies]

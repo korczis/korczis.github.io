@@ -3,7 +3,7 @@
 title = "babel-plugin-transform-graphql"
 description = "Babel Plugin for Transforming GraphQL. Archive, 2016; libraries."
 template = "work.html"
-weight = 134
+weight = 135
 updated = "2016-04-15T11:56:20Z"
 
 [taxonomies]

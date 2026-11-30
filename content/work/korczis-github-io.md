@@ -3,8 +3,8 @@
 title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus."
 template = "work.html"
-weight = 1
-updated = "2026-11-29T22:00:54Z"
+weight = 2
+updated = "2026-11-30T03:47:38Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "CSS"]
@@ -30,10 +30,10 @@ tone = "night"
 +++
 **korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (61.9 %), with [HTML](@/glossary/html.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 29 November 2026. It reads “chore(data): refresh the snapshot and the index”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 30 November 2026. It reads “chore(data): refresh the snapshot and the index”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitHub](https://github.com/korczis/korczis.github.io).
 
-Related work in [Web](@/projects/web.md): [nestravenkam](@/work/nestravenkam.md) (2019), [tosh](@/work/tosh.md) (2019), [korczis-github-com](@/work/korczis-github-com.md) (2014–2015) and [korczis-com](@/work/korczis-com.md) (2014–2015).
+Related work in [Web](@/projects/web.md): [prismatic-site](@/work/prismatic-site.md) (2026), [nestravenkam](@/work/nestravenkam.md) (2019), [tosh](@/work/tosh.md) (2019) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

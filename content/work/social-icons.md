@@ -3,7 +3,7 @@
 title = "social-icons"
 description = "Social Networks icons from Devise Example. Archive, 2013; systems and infrastructure."
 template = "work.html"
-weight = 201
+weight = 202
 updated = "2013-04-14T19:59:26Z"
 
 [taxonomies]

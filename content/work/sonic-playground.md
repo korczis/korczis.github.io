@@ -3,7 +3,7 @@
 title = "Sonic Playground"
 description = "Music that moves you, not algorithmic noise. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 2
+weight = 3
 updated = "2026-11-28T20:36:29Z"
 
 [taxonomies]

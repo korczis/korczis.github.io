@@ -3,7 +3,7 @@
 title = "craftsmen"
 description = "craftsmen: archivní projekt z kategorie Web, hlavní jazyk JavaScript, 2014; poslední commit 24. února 2014."
 template = "work.html"
-weight = 192
+weight = 193
 updated = "2014-02-24T01:38:24Z"
 
 [taxonomies]
@@ -34,6 +34,6 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/craftsmen) a [GitLab](https://gitlab.com/korczis/craftsmen).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [annasabatova.cz](@/work/annasabatova-cz.cs.md) (2014), [microscratch](@/work/microscratch.cs.md) (2014–2015) a [pavian.eu](@/work/pavian-eu.cs.md) (2015).
+Související práce v kategorii [Web](@/projects/web.cs.md): [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [prismatic-site](@/work/prismatic-site.cs.md) (2026), [annasabatova.cz](@/work/annasabatova-cz.cs.md) (2014) a [microscratch](@/work/microscratch.cs.md) (2014–2015).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

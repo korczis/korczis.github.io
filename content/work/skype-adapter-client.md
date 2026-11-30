@@ -3,7 +3,7 @@
 title = "skype-adapter-client"
 description = "Ruby client application for korczis/skype-adapter. Archive, 2013; libraries."
 template = "work.html"
-weight = 200
+weight = 201
 updated = "2013-05-01T20:29:51Z"
 
 [taxonomies]

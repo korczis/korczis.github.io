@@ -3,7 +3,7 @@
 title = "books"
 description = "books: archivní projekt z kategorie Znalosti, 2013; poslední commit 20. prosince 2013."
 template = "work.html"
-weight = 197
+weight = 198
 updated = "2013-12-20T18:16:19Z"
 
 [taxonomies]

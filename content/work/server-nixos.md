@@ -3,7 +3,7 @@
 title = "server-nixos"
 description = "NixOS Configuration. Archive, 2019; systems and infrastructure."
 template = "work.html"
-weight = 70
+weight = 71
 updated = "2019-02-06T06:42:06Z"
 
 [taxonomies]
