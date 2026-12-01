@@ -14,7 +14,7 @@ icon = "graph"
 og_title = "Interactive data products and simulators"
 og_image = "og/service-interactive-data-products.png"
 schema = "service"
-terms = ["service", "apache-echarts", "d3", "p5-js", "web-audio", "postgis", "zola", "data-visualisation", "gis", "data-integration", "knowledge-graph", "decision-support-system", "javascript", "html", "shell", "elixir", "nodejs", "dockerfile", "flowbite-pro", "tailwind-css", "postgresql", "python"]
+terms = ["service", "apache-echarts", "d3", "p5-js", "web-audio", "postgis", "zola", "data-visualisation", "gis", "data-integration", "knowledge-graph", "decision-support-system", "javascript", "html", "shell", "elixir", "flowbite-pro", "tailwind-css", "nodejs", "python", "dockerfile", "postgresql"]
 keywords = ["Interactive data products and simulators", "Interactive visualisation", "Geospatial analysis", "Data integration", "Knowledge graph", "Decision support", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [Interactive visualisation](@/skills/interactive-visua
 
 It is built with [Apache ECharts](@/glossary/apache-echarts.md), [D3.js](@/glossary/d3.md), [p5.js](@/glossary/p5-js.md), [Web Audio](@/glossary/web-audio.md), [PostGIS](@/glossary/postgis.md) and [Zola](@/glossary/zola.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md), [Elixir](@/glossary/elixir.md), [Node.js](@/glossary/nodejs.md), [Dockerfile](@/glossary/dockerfile.md), [Flowbite Pro](@/glossary/flowbite-pro.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md), [Elixir](@/glossary/elixir.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Node.js](@/glossary/nodejs.md) and [Python](@/glossary/python.md).
 
 25 public repositories show its skills (25 by their own words).
 

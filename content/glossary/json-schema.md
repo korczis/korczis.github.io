@@ -46,6 +46,6 @@ What it was for: [Tools](@/projects/tools.md) (2) and [Media and art](@/projects
 
 Most recently: [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [vomaste.cz](@/work/vomaste-cz.md); [comtesse](@/work/comtesse.md).
 
-2 of these projects run as live sites.
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses JSON Schema: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links JSON Schema to the repositories and to the other languages and technologies they use together.

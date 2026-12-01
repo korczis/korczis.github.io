@@ -3,7 +3,7 @@
 title = "vomaste.cz"
 description = "Otevřený, Git-native systém pro tvorbu a publikaci dohledatelných dossierů ve veřejném zájmu. Tvrzení, zdroje, entity, kauzy a vztahy jsou strukturovaná,…"
 template = "work.html"
-weight = 14
+weight = 15
 updated = "2026-11-08T20:48:37Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Nástroje", "JavaScript", "HTML", "Shell"]
 repo = "vomaste.cz"
 seo_title = "vomaste.cz: Nástroje, JavaScript, 2026 · Tomáš Korčák"
 og_title = "vomaste.cz: Otevřený, Git-native systém pro tvorbu a publikaci dohledatelných dossierů…"
-og_description = "vomaste.cz: Nástroje, JavaScript, HTML a Shell, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web."
+og_description = "vomaste.cz: Nástroje, JavaScript, HTML a Shell, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub."
 og_image = "og/cs-work-vomaste-cz.png"
 schema = "project"
 keywords = ["vomaste.cz", "Nástroje", "JavaScript", "HTML", "Shell", "2026", "GitHub", "Tomáš Korčák", "korczis"]
@@ -32,10 +32,8 @@ tone = "night"
 
 [Repozitář](@/glossary/repository.cs.md) vznikl 21. července 2026; poslední [commit](@/glossary/commit.cs.md) je z 8. listopadu 2026. Zní „feat(validate): chyby tvaru záznamu říkají, co opravit“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
-Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/vomaste.cz/>.
-
 Zdrojový kód: [GitHub](https://github.com/korczis/vomaste.cz).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [Gists search](@/work/gists-search.cs.md) (2026), [astronomists](@/work/astronomists.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [u-tygra](@/work/u-tygra.cs.md) (2024–2025).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [Gists search](@/work/gists-search.cs.md) (2026), [astronomists](@/work/astronomists.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [u-tygra](@/work/u-tygra.cs.md) (2024–2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

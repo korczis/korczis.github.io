@@ -35,6 +35,6 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/dispatcher).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [bubbler](@/work/bubbler.cs.md) (2024), [u-tygra](@/work/u-tygra.cs.md) (2024–2025) a [prismatic](@/work/prismatic.cs.md) (2025).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [bubbler](@/work/bubbler.cs.md) (2024), [prismatic](@/work/prismatic.cs.md) (2025) a [the-psycho](@/work/the-psycho.cs.md) (2025–2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 15 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

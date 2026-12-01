@@ -14,7 +14,7 @@ icon = "puzzle"
 og_title = "Decision support and AI agents for analysts"
 og_image = "og/service-decision-support-ai.png"
 schema = "service"
-terms = ["service", "elixir", "mcp", "claude-api", "ollama", "phoenix", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "html", "javascript", "shell", "python", "flowbite-pro", "tailwind-css", "dockerfile", "postgresql", "alpine-js", "github-actions"]
+terms = ["service", "elixir", "mcp", "claude-api", "ollama", "phoenix", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "html", "javascript", "shell", "flowbite-pro", "python", "postgresql", "dockerfile", "tailwind-css", "alpine-js", "github-actions"]
 keywords = ["Decision support and AI agents for analysts", "LLM agents", "Decision support", "Contestable decisions", "AI transformation", "Orchestration", "Document extraction", "Audit trail", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [LLM agents](@/skills/llm-agents.md), [Decision suppor
 
 It is built with [Elixir](@/glossary/elixir.md), [MCP](@/glossary/mcp.md), [Claude API](@/glossary/claude-api.md), [Ollama](@/glossary/ollama.md) and [Phoenix](@/glossary/phoenix.md).
 
-The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Shell](@/glossary/shell.md), [Python](@/glossary/python.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Dockerfile](@/glossary/dockerfile.md) and [PostgreSQL](@/glossary/postgresql.md).
+The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Shell](@/glossary/shell.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Python](@/glossary/python.md), [PostgreSQL](@/glossary/postgresql.md), [Dockerfile](@/glossary/dockerfile.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
 
 14 public repositories show its skills (14 by their own words).
 

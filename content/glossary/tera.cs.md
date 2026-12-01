@@ -46,6 +46,4 @@ K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (1) a [Web](@/projects
 
 Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [vomaste.cz](@/work/vomaste-cz.cs.md).
 
-1 z těchto projektů běží jako živý web.
-
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Tera používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Tera s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

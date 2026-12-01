@@ -4,10 +4,10 @@ title = "Nástroje"
 description = "Malé, ostré nástroje pro příkazovou řádku a indexy: převody dat, CSV do SQL, hledání v gistech."
 template = "category.html"
 weight = 11
-updated = "2026-11-23T18:17:39Z"
+updated = "2026-11-30T22:22:24Z"
 
 [taxonomies]
-tags = ["Nástroje", "Gists search", "json2csv", "csv2psql", "astronomists"]
+tags = ["Nástroje", "Gists search", "json2csv", "csv2psql", "u-tygra"]
 
 [extra]
 category = "tools"
@@ -15,7 +15,7 @@ og_title = "Nástroje: 63 repozitářů."
 og_image = "og/cs-category-tools.png"
 schema = "collection"
 terms = ["open-source", "javascript", "elixir", "ruby", "rust", "python", "shell", "typescript", "csharp", "cpp", "just", "openscad", "swift", "tex", "postgresql", "repository"]
-keywords = ["Nástroje", "Gists search", "json2csv", "csv2psql", "astronomists", "vomaste.cz", "the-psycho", "u-tygra", "tinder-nomics", "prism", "Tomáš Korčák"]
+keywords = ["Nástroje", "Gists search", "json2csv", "csv2psql", "u-tygra", "astronomists", "vomaste.cz", "the-psycho", "tinder-nomics", "prism", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"

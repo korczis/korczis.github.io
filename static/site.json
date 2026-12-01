@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-11-30T15:49:30Z",
-  "index": "2026-11-30T15:58:02Z"
+  "snapshot": "2026-12-01T07:14:12Z",
+  "index": "2026-12-01T07:22:16Z"
  },
  "pages": [
   {
@@ -4770,10 +4770,10 @@
     "Gists search",
     "json2csv",
     "csv2psql",
+    "u-tygra",
     "astronomists",
     "vomaste.cz",
     "the-psycho",
-    "u-tygra",
     "tinder-nomics",
     "prism",
     "Tomáš Korčák"
@@ -5597,14 +5597,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "prismatic-site",
-    "korczis.github.io",
     "sonic-playground",
-    "prismatic-flipperzero",
+    "prismatic-site",
+    "u-tygra",
     "prismatic-majordomus",
+    "korczis.github.io",
+    "prismatic-flipperzero",
     "algoglyph",
-    "oscilla",
-    "kompendium-epistemicke-anihilace"
+    "oscilla"
    ]
   },
   {
@@ -8577,7 +8577,7 @@
    "url": "https://korczis.github.io/cs/work/prismatic-site/",
    "lang": "cs",
    "title": "prismatic-site: Web, JavaScript, 2026 · Tomáš Korčák",
-   "description": "prismatic-site: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 30. listopadu 2026.",
+   "description": "prismatic-site: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 1. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-prismatic-site.png",
@@ -9475,8 +9475,8 @@
   {
    "url": "https://korczis.github.io/cs/work/u-tygra/",
    "lang": "cs",
-   "title": "u-tygra: Nástroje, JavaScript, 2024–2025 · Tomáš Korčák",
-   "description": "u-tygra: projekt z kategorie Nástroje, hlavní jazyk JavaScript, poslední commit 3. června 2025.",
+   "title": "u-tygra: Nástroje, JavaScript, 2024–2026 · Tomáš Korčák",
+   "description": "u-tygra: projekt z kategorie Nástroje, hlavní jazyk JavaScript, poslední commit 30. listopadu 2026.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/cs-work-u-tygra.png",
@@ -9486,7 +9486,7 @@
     "JavaScript",
     "HTML",
     "CSS",
-    "2024–2025",
+    "2024–2026",
     "GitHub",
     "GitLab",
     "Tomáš Korčák",
@@ -14072,10 +14072,10 @@
     "Gists search",
     "json2csv",
     "csv2psql",
+    "u-tygra",
     "astronomists",
     "vomaste.cz",
     "the-psycho",
-    "u-tygra",
     "tinder-nomics",
     "prism",
     "Tomas Korcak"
@@ -14899,14 +14899,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "prismatic-site",
-    "korczis.github.io",
     "sonic-playground",
-    "prismatic-flipperzero",
+    "prismatic-site",
+    "u-tygra",
     "prismatic-majordomus",
+    "korczis.github.io",
+    "prismatic-flipperzero",
     "algoglyph",
-    "oscilla",
-    "kompendium-epistemicke-anihilace"
+    "oscilla"
    ]
   },
   {
@@ -18777,8 +18777,8 @@
   {
    "url": "https://korczis.github.io/work/u-tygra/",
    "lang": "en",
-   "title": "u-tygra: Tools in JavaScript, 2024–2025 · Tomas Korcak",
-   "description": "u-tygra: a project in Tools, main language JavaScript, last commit on 3 June 2025.",
+   "title": "u-tygra: Tools in JavaScript, 2024–2026 · Tomas Korcak",
+   "description": "Webova prezentace Pivnice U Tygra — ceske hospody v Brne u parku Luzanky. Budvar, remeslna piva, studena i tepla kuchyne, soukromy salonek.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/work-u-tygra.png",
@@ -18788,7 +18788,7 @@
     "JavaScript",
     "HTML",
     "CSS",
-    "2024–2025",
+    "2024–2026",
     "GitHub",
     "GitLab",
     "Tomas Korcak",
@@ -19224,32 +19224,11 @@
    "gitlab": null,
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-11-30T12:38:41Z",
-   "last_commit": "2026-11-28T20:15:43Z",
+   "active": "2026-12-01T06:08:29Z",
+   "last_commit": "2026-11-30T18:06:32Z",
    "period": 12,
    "archive": false,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-site",
-   "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/prismatic-site/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-site/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-site/"
-   },
-   "github": "https://github.com/korczis/prismatic-site",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-site/",
-   "created": "2026-11-29T09:53:42Z",
-   "active": "2026-11-30T12:09:55Z",
-   "last_commit": "2026-11-30T12:03:21Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -19266,12 +19245,75 @@
    "gitlab": null,
    "site": "https://korczis.github.io/sonic-playground/",
    "created": "2026-11-12T00:48:36Z",
-   "active": "2026-11-30T09:32:24Z",
-   "last_commit": "2026-11-28T20:36:29Z",
+   "active": "2026-12-01T04:15:20Z",
+   "last_commit": "2026-12-01T04:06:26Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
+  },
+  {
+   "name": "prismatic-site",
+   "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/prismatic-site/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-site/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-site/"
+   },
+   "github": "https://github.com/korczis/prismatic-site",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-site/",
+   "created": "2026-11-29T09:53:42Z",
+   "active": "2026-12-01T03:16:23Z",
+   "last_commit": "2026-12-01T03:07:41Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "u-tygra",
+   "description": null,
+   "language": "JavaScript",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/u-tygra/",
+   "pages": {
+    "en": "https://korczis.github.io/work/u-tygra/",
+    "cs": "https://korczis.github.io/cs/work/u-tygra/"
+   },
+   "github": "https://github.com/korczis/u-tygra",
+   "gitlab": "https://gitlab.com/korczis/u-tygra",
+   "site": "https://korczis.github.io/u-tygra/",
+   "created": "2024-12-27T03:22:04Z",
+   "active": "2026-11-30T22:22:24Z",
+   "last_commit": "2026-11-30T22:20:57Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "astronomists",
+   "description": null,
+   "language": "Python",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/astronomists/",
+   "pages": {
+    "en": "https://korczis.github.io/work/astronomists/",
+    "cs": "https://korczis.github.io/cs/work/astronomists/"
+   },
+   "github": "https://github.com/korczis/astronomists",
+   "gitlab": null,
+   "site": null,
+   "created": "2026-06-15T09:04:31Z",
+   "active": "2026-11-30T19:36:55Z",
+   "last_commit": "2026-07-20T17:36:39Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
   },
   {
    "name": "korczis.github.io",
@@ -19287,8 +19329,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-11-30T06:59:04Z",
-   "last_commit": "2026-11-30T03:47:38Z",
+   "active": "2026-11-30T15:59:39Z",
+   "last_commit": "2026-11-30T15:58:41Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19377,27 +19419,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "astronomists",
-   "description": null,
-   "language": "Python",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/astronomists/",
-   "pages": {
-    "en": "https://korczis.github.io/work/astronomists/",
-    "cs": "https://korczis.github.io/cs/work/astronomists/"
-   },
-   "github": "https://github.com/korczis/astronomists",
-   "gitlab": null,
-   "site": "https://korczis.github.io/astronomists/",
-   "created": "2026-06-15T09:04:31Z",
-   "active": "2026-11-23T18:17:39Z",
-   "last_commit": "2026-07-20T17:36:39Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "kompendium-epistemicke-anihilace",
@@ -19516,7 +19537,7 @@
    },
    "github": "https://github.com/korczis/vomaste.cz",
    "gitlab": null,
-   "site": "https://korczis.github.io/vomaste.cz/",
+   "site": null,
    "created": "2026-07-21T08:54:25Z",
    "active": "2026-11-08T20:49:20Z",
    "last_commit": "2026-11-08T20:48:37Z",
@@ -19605,27 +19626,6 @@
    "active": "2026-08-21T12:51:42.304Z",
    "last_commit": "2026-08-21T15:01:31.000+02:00",
    "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "u-tygra",
-   "description": null,
-   "language": "JavaScript",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/u-tygra/",
-   "pages": {
-    "en": "https://korczis.github.io/work/u-tygra/",
-    "cs": "https://korczis.github.io/cs/work/u-tygra/"
-   },
-   "github": "https://github.com/korczis/u-tygra",
-   "gitlab": "https://gitlab.com/korczis/u-tygra",
-   "site": "https://korczis.github.io/u-tygra/",
-   "created": "2024-12-27T03:22:04Z",
-   "active": "2026-03-22T17:36:41Z",
-   "last_commit": "2025-06-03T05:15:05Z",
-   "period": 24,
    "archive": false,
    "stars": 0,
    "supervised": false
@@ -23559,16 +23559,16 @@
   }
  ],
  "counts": {
-  "github": 451,
+  "github": 452,
   "gitlab": 417,
-  "merged": 502,
+  "merged": 503,
   "own": 207,
-  "forks": 250,
+  "forks": 251,
   "mirrors": 36,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 10
+  "supervised": 11
  }
 }

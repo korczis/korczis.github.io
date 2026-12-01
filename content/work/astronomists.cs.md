@@ -3,7 +3,7 @@
 title = "astronomists"
 description = "Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy, jednáme vědecky.\" Veřejný web: astronautiste.cz."
 template = "work.html"
-weight = 18
+weight = 19
 updated = "2026-07-20T17:36:39Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Nástroje", "Python", "HTML", "TypeScript"]
 repo = "astronomists"
 seo_title = "astronomists: Nástroje, Python, 2026 · Tomáš Korčák"
 og_title = "astronomists: Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy, jednáme…"
-og_description = "astronomists: Nástroje, Python, HTML a TypeScript, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web."
+og_description = "astronomists: Nástroje, Python, HTML a TypeScript, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub."
 og_image = "og/cs-work-astronomists.png"
 schema = "project"
 keywords = ["astronomists", "Nástroje", "Python", "HTML", "TypeScript", "2026", "GitHub", "Tomáš Korčák", "korczis"]
@@ -32,10 +32,8 @@ tone = "night"
 
 [Repozitář](@/glossary/repository.cs.md) vznikl 15. června 2026; poslední [commit](@/glossary/commit.cs.md) je z 20. července 2026. Zní „docs: correct and expand CLAUDE.md for current build pipeline“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
-Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/astronomists/>.
-
 Zdrojový kód: [GitHub](https://github.com/korczis/astronomists).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [Gists search](@/work/gists-search.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [u-tygra](@/work/u-tygra.cs.md) (2024–2025).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [Gists search](@/work/gists-search.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [u-tygra](@/work/u-tygra.cs.md) (2024–2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 28 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

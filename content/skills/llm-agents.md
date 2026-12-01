@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "LLM agents: skills"
 og_image = "og/skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "shell", "html", "javascript", "python", "typescript", "claude-code", "elixir", "flowbite-pro", "github-actions", "github-pages"]
+terms = ["skill", "ai-agent", "shell", "html", "claude-code", "github-actions", "javascript", "postgresql", "python", "typescript", "alpine-js", "claude-api"]
 keywords = ["LLM agents", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [AI agent](@/glossary/ai-agent.md).
 
 Services that draw on it: [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [Shell](@/glossary/shell.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md), [TypeScript](@/glossary/typescript.md), [Claude Code](@/glossary/claude-code.md), [Elixir](@/glossary/elixir.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
+Practised with: [Shell](@/glossary/shell.md), [HTML](@/glossary/html.md), [Claude Code](@/glossary/claude-code.md), [GitHub Actions](@/glossary/github-actions.md), [JavaScript](@/glossary/javascript.md), [PostgreSQL](@/glossary/postgresql.md), [Python](@/glossary/python.md) and [TypeScript](@/glossary/typescript.md).
 
 Public work whose own words show it: [sig](https://gitlab.com/korczis/sig), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) and [llm](https://gitlab.com/korczis/llm).
 

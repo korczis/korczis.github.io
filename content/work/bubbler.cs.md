@@ -36,6 +36,6 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/bubbler).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [u-tygra](@/work/u-tygra.cs.md) (2024–2025), [prismatic](@/work/prismatic.cs.md) (2025), [astronomists](@/work/astronomists.cs.md) (2026) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [astronomists](@/work/astronomists.cs.md) (2026), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022) a [vomaste.cz](@/work/vomaste-cz.cs.md) (2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

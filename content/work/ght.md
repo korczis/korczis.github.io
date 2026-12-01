@@ -3,7 +3,7 @@
 title = "GHT"
 description = "Copyright © 2024–2025 Tomas Korcak. ALL RIGHTS RESERVED."
 template = "work.html"
-weight = 25
+weight = 26
 updated = "2025-08-28T19:47:43Z"
 
 [taxonomies]
@@ -35,6 +35,6 @@ The [repository](@/glossary/repository.md) was created on 28 August 2025; its la
 
 Its source is on [GitLab](https://gitlab.com/korczis/GHT).
 
-Related work in [Tools](@/projects/tools.md): [comtesse](@/work/comtesse.md) (2025), [prismatic](@/work/prismatic.md) (2025), [u-tygra](@/work/u-tygra.md) (2024–2025) and [corvidae](@/work/corvidae.md) (2025).
+Related work in [Tools](@/projects/tools.md): [comtesse](@/work/comtesse.md) (2025), [prismatic](@/work/prismatic.md) (2025), [corvidae](@/work/corvidae.md) (2025) and [past](@/work/past.md) (2025–2026).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -14,7 +14,7 @@ icon = "graph"
 og_title = "Interaktivní datové produkty a simulátory"
 og_image = "og/cs-service-interactive-data-products.png"
 schema = "service"
-terms = ["service", "apache-echarts", "d3", "p5-js", "web-audio", "postgis", "zola", "data-visualisation", "gis", "data-integration", "knowledge-graph", "decision-support-system", "javascript", "html", "shell", "elixir", "nodejs", "dockerfile", "flowbite-pro", "tailwind-css", "postgresql", "python"]
+terms = ["service", "apache-echarts", "d3", "p5-js", "web-audio", "postgis", "zola", "data-visualisation", "gis", "data-integration", "knowledge-graph", "decision-support-system", "javascript", "html", "shell", "elixir", "flowbite-pro", "tailwind-css", "nodejs", "python", "dockerfile", "postgresql"]
 keywords = ["Interaktivní datové produkty a simulátory", "Interaktivní vizualizace", "Geoprostorová analýza", "Integrace dat", "Znalostní graf", "Podpora rozhodování", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ Nejdřív postavit model a nechat čtenáře ho řídit: parametry, čas a filtr
 
 Je postavená na: [Apache ECharts](@/glossary/apache-echarts.cs.md), [D3.js](@/glossary/d3.cs.md), [p5.js](@/glossary/p5-js.cs.md), [Web Audio](@/glossary/web-audio.cs.md), [PostGIS](@/glossary/postgis.cs.md) a [Zola](@/glossary/zola.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md), [Elixir](@/glossary/elixir.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md) a [Tailwind CSS](@/glossary/tailwind-css.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md), [Elixir](@/glossary/elixir.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Node.js](@/glossary/nodejs.cs.md) a [Python](@/glossary/python.cs.md).
 
 Její dovednosti dokládá 25 veřejných repozitářů (25 vlastními slovy).
 

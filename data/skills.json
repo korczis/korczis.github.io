@@ -926,7 +926,7 @@
       "counts": {
         "repos": 80,
         "primary": 44,
-        "sites": 17,
+        "sites": 15,
         "work": 80,
         "engagements": 2
       },
@@ -980,6 +980,140 @@
       ],
       "repos": [
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": 4,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "Git",
+            "YAML",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "web",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": true,
+          "share": 68.3,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Apache ECharts",
+            "Elixir",
+            "Flowbite Pro",
+            "Majordomus",
+            "Zola"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": true,
+          "share": 51.1,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "JSON Schema",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": 2.4,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -1020,54 +1154,20 @@
           ]
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
+          "name": "u-tygra",
+          "title": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": 4,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "Git",
-            "YAML",
-            "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-site",
-          "title": "prismatic-site",
-          "url": "https://github.com/korczis/prismatic-site",
-          "work": true,
-          "slug": "prismatic-site",
-          "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
-          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "tools",
+          "description": null,
           "summary": null,
           "summary_cs": null,
-          "created": "2026-11-29",
+          "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": true,
-          "share": 66.4,
+          "share": 91.8,
           "via": [
             "primary",
             "code"
@@ -1076,46 +1176,11 @@
           "uses": [
             "JavaScript",
             "HTML",
-            "Shell",
             "CSS",
-            "Apache ECharts",
-            "Elixir",
-            "Flowbite Pro",
-            "Majordomus",
-            "Zola"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-11-30",
-          "primary": true,
-          "share": 48.2,
-          "via": [
-            "primary",
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
             "Zola",
-            "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
-            "JSON Schema",
+            "Alpine.js",
             "GitHub Pages"
           ]
         },
@@ -1218,40 +1283,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": false,
-          "share": 2.4,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -1476,7 +1507,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -1563,37 +1594,6 @@
             "Shell",
             "Meilisearch",
             "GitHub API",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-27",
-          "pushed": "2026-03-22",
-          "primary": true,
-          "share": 91.8,
-          "via": [
-            "primary",
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
             "GitHub Pages"
           ]
         },
@@ -3477,7 +3477,7 @@
       "counts": {
         "repos": 6,
         "primary": 3,
-        "sites": 3,
+        "sites": 2,
         "work": 6,
         "engagements": 1
       },
@@ -3514,7 +3514,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
@@ -3532,6 +3532,41 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "JSON Schema",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": 14.8,
+          "via": [
+            "code",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -3573,41 +3608,6 @@
             "Vite",
             "Vitest",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": false,
-          "share": 14.8,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -4583,7 +4583,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2026-11-29",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
@@ -4614,7 +4614,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
@@ -6423,7 +6423,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": true,
           "share": 61.1,
           "via": [
@@ -7469,7 +7469,7 @@
       "counts": {
         "repos": 20,
         "primary": 6,
-        "sites": 9,
+        "sites": 8,
         "work": 20,
         "engagements": 2
       },
@@ -7518,9 +7518,9 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
-          "share": 35,
+          "share": 32.3,
           "via": [
             "code",
             "files"
@@ -7537,6 +7537,42 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "JSON Schema",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": true,
+          "share": 41.1,
+          "via": [
+            "primary",
+            "code",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -7565,42 +7601,6 @@
             "JavaScript",
             "Shell",
             "HTML"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": true,
-          "share": 41.1,
-          "via": [
-            "primary",
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
-            "GitHub Pages"
           ]
         },
         {
@@ -8190,7 +8190,7 @@
       "counts": {
         "repos": 44,
         "primary": 13,
-        "sites": 11,
+        "sites": 9,
         "work": 44,
         "engagements": 1
       },
@@ -8255,9 +8255,9 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
-          "share": 29.3,
+          "share": 29.4,
           "via": [
             "code",
             "files"
@@ -8290,9 +8290,9 @@
           "summary": null,
           "summary_cs": null,
           "created": "2026-11-29",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
-          "share": 3.3,
+          "share": 2.4,
           "via": [
             "code"
           ],
@@ -8321,9 +8321,9 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
-          "share": 4.2,
+          "share": 3.6,
           "via": [
             "code"
           ],
@@ -8339,6 +8339,41 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "JSON Schema",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": 8.5,
+          "via": [
+            "code",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -8367,41 +8402,6 @@
             "JavaScript",
             "Shell",
             "HTML"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": false,
-          "share": 8.5,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
-            "GitHub Pages"
           ]
         },
         {
@@ -8553,7 +8553,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -9628,7 +9628,7 @@
       "counts": {
         "repos": 40,
         "primary": 5,
-        "sites": 18,
+        "sites": 16,
         "work": 40,
         "engagements": 2
       },
@@ -9674,6 +9674,138 @@
       ],
       "repos": [
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": 3.7,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "Git",
+            "YAML",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "web",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": 28.4,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Apache ECharts",
+            "Elixir",
+            "Flowbite Pro",
+            "Majordomus",
+            "Zola"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": 12.2,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "JSON Schema",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": 32.2,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -9713,54 +9845,20 @@
           ]
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
+          "name": "u-tygra",
+          "title": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": 3.7,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "Git",
-            "YAML",
-            "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-site",
-          "title": "prismatic-site",
-          "url": "https://github.com/korczis/prismatic-site",
-          "work": true,
-          "slug": "prismatic-site",
-          "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
-          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "tools",
+          "description": null,
           "summary": null,
           "summary_cs": null,
-          "created": "2026-11-29",
+          "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
-          "share": 29,
+          "share": 5.9,
           "via": [
             "code"
           ],
@@ -9768,45 +9866,11 @@
           "uses": [
             "JavaScript",
             "HTML",
-            "Shell",
             "CSS",
-            "Apache ECharts",
-            "Elixir",
-            "Flowbite Pro",
-            "Majordomus",
-            "Zola"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": 11.7,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
             "Zola",
-            "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
-            "JSON Schema",
+            "Alpine.js",
             "GitHub Pages"
           ]
         },
@@ -9905,40 +9969,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": false,
-          "share": 32.2,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -10127,7 +10157,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -10214,36 +10244,6 @@
             "Just",
             "jq",
             "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-27",
-          "pushed": "2026-03-22",
-          "primary": false,
-          "share": 5.9,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
             "GitHub Pages"
           ]
         },
@@ -10967,7 +10967,7 @@
       "counts": {
         "repos": 27,
         "primary": 4,
-        "sites": 8,
+        "sites": 6,
         "work": 27,
         "engagements": 0
       },
@@ -11000,6 +11000,71 @@
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "web",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": 1,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Apache ECharts",
+            "Elixir",
+            "Flowbite Pro",
+            "Majordomus",
+            "Zola"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": 1,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -11040,20 +11105,20 @@
           ]
         },
         {
-          "name": "prismatic-site",
-          "title": "prismatic-site",
-          "url": "https://github.com/korczis/prismatic-site",
+          "name": "u-tygra",
+          "title": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "prismatic-site",
-          "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
-          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "tools",
+          "description": null,
           "summary": null,
           "summary_cs": null,
-          "created": "2026-11-29",
+          "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
-          "share": 1.3,
+          "share": 2.3,
           "via": [
             "code"
           ],
@@ -11061,13 +11126,12 @@
           "uses": [
             "JavaScript",
             "HTML",
-            "Shell",
             "CSS",
-            "Apache ECharts",
-            "Elixir",
+            "Zola",
+            "Tailwind CSS",
             "Flowbite Pro",
-            "Majordomus",
-            "Zola"
+            "Alpine.js",
+            "GitHub Pages"
           ]
         },
         {
@@ -11101,40 +11165,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": false,
-          "share": 1,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -11214,7 +11244,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -11240,36 +11270,6 @@
             "esbuild",
             "Playwright",
             "Just",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-27",
-          "pushed": "2026-03-22",
-          "primary": false,
-          "share": 2.3,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
             "GitHub Pages"
           ]
         },
@@ -14119,7 +14119,7 @@
       "counts": {
         "repos": 12,
         "primary": 0,
-        "sites": 10,
+        "sites": 9,
         "work": 12,
         "engagements": 1
       },
@@ -14152,6 +14152,104 @@
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "web",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Apache ECharts",
+            "Elixir",
+            "Flowbite Pro",
+            "Majordomus",
+            "Zola"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "JSON Schema",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -14193,48 +14291,17 @@
           ]
         },
         {
-          "name": "prismatic-site",
-          "title": "prismatic-site",
-          "url": "https://github.com/korczis/prismatic-site",
+          "name": "u-tygra",
+          "title": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "prismatic-site",
-          "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
-          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "tools",
+          "description": null,
           "summary": null,
           "summary_cs": null,
-          "created": "2026-11-29",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Shell",
-            "CSS",
-            "Apache ECharts",
-            "Elixir",
-            "Flowbite Pro",
-            "Majordomus",
-            "Zola"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
+          "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
           "share": null,
@@ -14244,15 +14311,12 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "HTML",
-            "Shell",
-            "Elixir",
+            "CSS",
             "Zola",
-            "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
-            "JSON Schema",
+            "Alpine.js",
             "GitHub Pages"
           ]
         },
@@ -14326,40 +14390,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -14542,36 +14572,6 @@
             "Flowbite Pro",
             "OpenAPI"
           ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-27",
-          "pushed": "2026-03-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "GitHub Pages"
-          ]
         }
       ],
       "engagements": [
@@ -14599,7 +14599,7 @@
       "counts": {
         "repos": 16,
         "primary": 0,
-        "sites": 11,
+        "sites": 9,
         "work": 16,
         "engagements": 1
       },
@@ -14632,6 +14632,73 @@
         }
       ],
       "repos": [
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "JSON Schema",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -14673,17 +14740,17 @@
           ]
         },
         {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
+          "name": "u-tygra",
+          "title": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
           "share": null,
@@ -14693,15 +14760,12 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "HTML",
-            "Shell",
-            "Elixir",
+            "CSS",
             "Zola",
-            "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
-            "JSON Schema",
+            "Alpine.js",
             "GitHub Pages"
           ]
         },
@@ -14774,40 +14838,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -15028,7 +15058,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -15084,36 +15114,6 @@
             "Ecto",
             "PostgreSQL",
             "Tailwind CSS"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-27",
-          "pushed": "2026-03-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "GitHub Pages"
           ]
         },
         {
@@ -15214,7 +15214,7 @@
       "counts": {
         "repos": 7,
         "primary": 0,
-        "sites": 6,
+        "sites": 5,
         "work": 7,
         "engagements": 1
       },
@@ -15243,6 +15243,40 @@
         }
       ],
       "repos": [
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -15281,6 +15315,36 @@
             "Node.js",
             "Playwright",
             "axe-core"
+          ]
+        },
+        {
+          "name": "u-tygra",
+          "title": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-27",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "GitHub Pages"
           ]
         },
         {
@@ -15357,40 +15421,6 @@
           ]
         },
         {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "url": "https://github.com/korczis/catharsis-as-a-service",
@@ -15460,36 +15490,6 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-27",
-          "pushed": "2026-03-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
             "GitHub Pages"
           ]
         }
@@ -15687,6 +15687,37 @@
       ],
       "repos": [
         {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "web",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Apache ECharts",
+            "Elixir",
+            "Flowbite Pro",
+            "Majordomus",
+            "Zola"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -15724,37 +15755,6 @@
             "Node.js",
             "Playwright",
             "axe-core"
-          ]
-        },
-        {
-          "name": "prismatic-site",
-          "title": "prismatic-site",
-          "url": "https://github.com/korczis/prismatic-site",
-          "work": true,
-          "slug": "prismatic-site",
-          "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
-          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-11-29",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Shell",
-            "CSS",
-            "Apache ECharts",
-            "Elixir",
-            "Flowbite Pro",
-            "Majordomus",
-            "Zola"
           ]
         },
         {
@@ -16173,7 +16173,7 @@
       "counts": {
         "repos": 11,
         "primary": 0,
-        "sites": 9,
+        "sites": 7,
         "work": 11,
         "engagements": 0
       },
@@ -16202,6 +16202,138 @@
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "Git",
+            "YAML",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "web",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Apache ECharts",
+            "Elixir",
+            "Flowbite Pro",
+            "Majordomus",
+            "Zola"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "JSON Schema",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -16243,134 +16375,32 @@
           ]
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
+          "name": "u-tygra",
+          "title": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "Git",
-            "YAML",
-            "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-site",
-          "title": "prismatic-site",
-          "url": "https://github.com/korczis/prismatic-site",
-          "work": true,
-          "slug": "prismatic-site",
-          "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
-          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-11-29",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Shell",
-            "CSS",
-            "Apache ECharts",
-            "Elixir",
-            "Flowbite Pro",
-            "Majordomus",
-            "Zola"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "JSON Schema",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "tools",
           "description": null,
           "summary": null,
           "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
+          "created": "2024-12-27",
+          "pushed": "2026-11-30",
           "primary": false,
           "share": null,
           "via": [
             "files"
           ],
-          "supervised": false,
+          "supervised": true,
           "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
             "JavaScript",
+            "HTML",
             "CSS",
             "Zola",
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
-            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -16455,7 +16485,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -16481,36 +16511,6 @@
             "esbuild",
             "Playwright",
             "Just",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-27",
-          "pushed": "2026-03-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
             "GitHub Pages"
           ]
         },
@@ -16612,6 +16612,37 @@
       ],
       "repos": [
         {
+          "name": "prismatic-site",
+          "title": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "web",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Apache ECharts",
+            "Elixir",
+            "Flowbite Pro",
+            "Majordomus",
+            "Zola"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -16648,37 +16679,6 @@
             "Node.js",
             "Playwright",
             "axe-core"
-          ]
-        },
-        {
-          "name": "prismatic-site",
-          "title": "prismatic-site",
-          "url": "https://github.com/korczis/prismatic-site",
-          "work": true,
-          "slug": "prismatic-site",
-          "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
-          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-11-29",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Shell",
-            "CSS",
-            "Apache ECharts",
-            "Elixir",
-            "Flowbite Pro",
-            "Majordomus",
-            "Zola"
           ]
         },
         {
@@ -16903,7 +16903,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
@@ -17959,7 +17959,7 @@
       "counts": {
         "repos": 15,
         "primary": 0,
-        "sites": 13,
+        "sites": 11,
         "work": 15,
         "engagements": 0
       },
@@ -17996,6 +17996,73 @@
         }
       ],
       "repos": [
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "JSON Schema",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -18037,17 +18104,17 @@
           ]
         },
         {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
+          "name": "u-tygra",
+          "title": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
           "share": null,
@@ -18057,15 +18124,12 @@
           "supervised": true,
           "uses": [
             "JavaScript",
-            "Python",
             "HTML",
-            "Shell",
-            "Elixir",
+            "CSS",
             "Zola",
-            "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
-            "JSON Schema",
+            "Alpine.js",
             "GitHub Pages"
           ]
         },
@@ -18137,40 +18201,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -18286,7 +18316,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -18372,36 +18402,6 @@
             "Just",
             "jq",
             "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-27",
-          "pushed": "2026-03-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
             "GitHub Pages"
           ]
         },
@@ -19048,7 +19048,7 @@
       "counts": {
         "repos": 5,
         "primary": 1,
-        "sites": 4,
+        "sites": 3,
         "work": 5,
         "engagements": 0
       },
@@ -19109,7 +19109,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -19885,7 +19885,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
@@ -20312,7 +20312,7 @@
       "counts": {
         "repos": 6,
         "primary": 0,
-        "sites": 5,
+        "sites": 3,
         "work": 6,
         "engagements": 1
       },
@@ -20341,6 +20341,40 @@
         }
       ],
       "repos": [
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Playwright",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -20411,40 +20445,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "work": true,
-          "slug": "astronomists",
-          "site": "https://korczis.github.io/astronomists/",
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2026-06-15",
-          "pushed": "2026-11-23",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "HTML",
-            "TypeScript",
-            "Shell",
-            "JavaScript",
-            "CSS",
-            "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Playwright",
             "GitHub Pages"
           ]
         },
@@ -20522,7 +20522,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -20780,7 +20780,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
@@ -22789,7 +22789,7 @@
       "counts": {
         "repos": 37,
         "primary": 0,
-        "sites": 2,
+        "sites": 1,
         "work": 37,
         "engagements": 0
       },
@@ -22902,7 +22902,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -32105,7 +32105,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
@@ -32844,7 +32844,7 @@
       "counts": {
         "repos": 3,
         "primary": 0,
-        "sites": 2,
+        "sites": 1,
         "work": 3,
         "engagements": 0
       },
@@ -32873,7 +32873,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
@@ -32900,7 +32900,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -37099,7 +37099,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
@@ -38486,7 +38486,7 @@
       "counts": {
         "repos": 2,
         "primary": 0,
-        "sites": 2,
+        "sites": 1,
         "work": 2,
         "engagements": 0
       },
@@ -38543,7 +38543,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -38659,7 +38659,7 @@
       "counts": {
         "repos": 2,
         "primary": 0,
-        "sites": 1,
+        "sites": 0,
         "work": 2,
         "engagements": 0
       },
@@ -38721,7 +38721,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": "https://korczis.github.io/vomaste.cz/",
+          "site": null,
           "category": "tools",
           "description": null,
           "summary": null,
@@ -42028,7 +42028,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
@@ -42199,7 +42199,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [

@@ -46,6 +46,6 @@ K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1) a [Ná
 
 Naposledy: [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu; [vomaste.cz](@/work/vomaste-cz.cs.md).
 
-2 z těchto projektů běží jako živé weby.
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak esbuild používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje esbuild s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

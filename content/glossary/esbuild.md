@@ -46,6 +46,6 @@ What it was for: [Science and visualisation](@/projects/science.md) (1) and [Too
 
 Most recently: [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty; [vomaste.cz](@/work/vomaste-cz.md).
 
-2 of these projects run as live sites.
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses esbuild: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links esbuild to the repositories and to the other languages and technologies they use together.

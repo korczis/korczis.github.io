@@ -3,7 +3,7 @@
 title = "GHT"
 description = "GHT: projekt z kategorie Nástroje, poslední commit 28. srpna 2025."
 template = "work.html"
-weight = 25
+weight = 26
 updated = "2025-08-28T19:47:43Z"
 
 [taxonomies]
@@ -35,6 +35,6 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/GHT).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [comtesse](@/work/comtesse.cs.md) (2025), [prismatic](@/work/prismatic.cs.md) (2025), [u-tygra](@/work/u-tygra.cs.md) (2024–2025) a [corvidae](@/work/corvidae.cs.md) (2025).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [comtesse](@/work/comtesse.cs.md) (2025), [prismatic](@/work/prismatic.cs.md) (2025), [corvidae](@/work/corvidae.cs.md) (2025) a [past](@/work/past.cs.md) (2025–2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -46,6 +46,6 @@ K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2) a [Média a uměn�
 
 Naposledy: [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [vomaste.cz](@/work/vomaste-cz.cs.md); [comtesse](@/work/comtesse.cs.md).
 
-2 z těchto projektů běží jako živé weby.
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak JSON Schema používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje JSON Schema s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

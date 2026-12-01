@@ -35,6 +35,6 @@ The [repository](@/glossary/repository.md) was created on 18 October 2024; its l
 
 Its source is on [GitLab](https://gitlab.com/korczis/dispatcher).
 
-Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [bubbler](@/work/bubbler.md) (2024), [u-tygra](@/work/u-tygra.md) (2024–2025) and [prismatic](@/work/prismatic.md) (2025).
+Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [bubbler](@/work/bubbler.md) (2024), [prismatic](@/work/prismatic.md) (2025) and [the-psycho](@/work/the-psycho.md) (2025–2026).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 15 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

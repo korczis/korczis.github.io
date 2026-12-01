@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Hosting statických webů od GitHubu nasazovaný z repozitáře; žije tam tento web i většina webů projektů."
 aliases = ["github-pages"]
 reference = { title = "GitHub Pages documentation", url = "https://docs.github.com/en/pages" }
-pages = ["interfaces.cs.md", "services/ai-engineering-governance.cs.md", "skills/interactive-visualisation.cs.md", "skills/llm-agents.cs.md", "skills/narrative-analysis.cs.md", "skills/ownership-analysis.cs.md", "skills/policy-as-code.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/apollon.cs.md", "work/astronomists.cs.md", "work/bubbler.cs.md", "work/catharsis-as-a-service.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/data-atlas.cs.md", "work/gists-search.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-com.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/maze-rs.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md"]
-related = ["html", "javascript", "commit", "open-source", "repository", "shell", "flowbite-pro", "tailwind-css"]
+pages = ["interfaces.cs.md", "services/ai-engineering-governance.cs.md", "skills/interactive-visualisation.cs.md", "skills/narrative-analysis.cs.md", "skills/ownership-analysis.cs.md", "skills/policy-as-code.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/apollon.cs.md", "work/astronomists.cs.md", "work/bubbler.cs.md", "work/catharsis-as-a-service.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/data-atlas.cs.md", "work/gists-search.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-com.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/maze-rs.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md"]
+related = ["html", "commit", "javascript", "open-source", "repository", "shell", "tailwind-css", "css"]
 og_title = "GitHub Pages: slovník"
 og_image = "og/cs-glossary-github-pages.png"
 keywords = ["GitHub Pages", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,8 +44,8 @@ GitHub Pages je součástí 15 mých veřejných repozitářů, od roku 2019 do 
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (5), [Média a umění](@/projects/media.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (2) a [Web](@/projects/web.cs.md) (2).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.
+Naposledy: [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [astronomists](@/work/astronomists.cs.md); [korczis.github.io](@/work/korczis-github-io.cs.md).
 
-13 z těchto projektů běží jako živé weby.
+11 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak GitHub Pages používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje GitHub Pages s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

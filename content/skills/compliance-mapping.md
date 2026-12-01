@@ -13,7 +13,7 @@ skill = "compliance-mapping"
 og_title = "Regulatory compliance mapping: skills"
 og_image = "og/skill-compliance-mapping.png"
 schema = "skill"
-terms = ["skill", "regulatory-compliance"]
+terms = ["skill", "regulatory-compliance", "apache-echarts", "css", "elixir", "flowbite-pro", "html", "javascript", "majordomus", "shell", "zola"]
 keywords = ["Regulatory compliance mapping", "Sanctions, PEP and beneficial-ownership screening", "External attack surface and cyber-exposure assessment", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -30,5 +30,9 @@ Findings turned into regulatory evidence: exposures and vetting results mapped t
 The concept behind it: [Regulatory compliance](@/glossary/regulatory-compliance.md).
 
 Services that draw on it: [Sanctions, PEP and beneficial-ownership screening](@/services/compliance-screening.md) and [External attack surface and cyber-exposure assessment](@/services/attack-surface.md).
+
+Practised with: [Apache ECharts](@/glossary/apache-echarts.md), [CSS](@/glossary/css.md), [Elixir](@/glossary/elixir.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Majordomus](@/glossary/majordomus.md) and [Shell](@/glossary/shell.md).
+
+Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

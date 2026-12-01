@@ -3,7 +3,7 @@
 title = "vomaste.cz"
 description = "vomaste.cz: a project in Tools, main language JavaScript, last commit on 8 November 2026."
 template = "work.html"
-weight = 14
+weight = 15
 updated = "2026-11-08T20:48:37Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "JavaScript", "HTML", "Shell"]
 repo = "vomaste.cz"
 seo_title = "vomaste.cz: Tools in JavaScript, 2026 · Tomas Korcak"
 og_title = "vomaste.cz: Tools in JavaScript"
-og_description = "vomaste.cz: Tools in JavaScript, HTML and Shell, 2026, active in the last 12 months. Source on GitHub. Live site."
+og_description = "vomaste.cz: Tools in JavaScript, HTML and Shell, 2026, active in the last 12 months. Source on GitHub."
 og_image = "og/work-vomaste-cz.png"
 schema = "project"
 keywords = ["vomaste.cz", "Tools", "JavaScript", "HTML", "Shell", "2026", "GitHub", "Tomas Korcak", "korczis"]
@@ -32,10 +32,8 @@ tone = "night"
 
 The [repository](@/glossary/repository.md) was created on 21 July 2026; its latest [commit](@/glossary/commit.md) is from 8 November 2026. It reads “feat(validate): chyby tvaru záznamu říkají, co opravit”. That places it among the projects active in the last 12 months.
 
-It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/vomaste.cz/>.
-
 Its source is on [GitHub](https://github.com/korczis/vomaste.cz).
 
-Related work in [Tools](@/projects/tools.md): [Gists search](@/work/gists-search.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [u-tygra](@/work/u-tygra.md) (2024–2025).
+Related work in [Tools](@/projects/tools.md): [Gists search](@/work/gists-search.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [u-tygra](@/work/u-tygra.md) (2024–2026).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "prismatic-flipperzero"
 description = "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a…"
 template = "work.html"
-weight = 4
+weight = 6
 updated = "2026-11-28T20:28:40Z"
 
 [taxonomies]

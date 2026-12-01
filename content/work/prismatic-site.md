@@ -3,8 +3,8 @@
 title = "prismatic-site"
 description = "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's…"
 template = "work.html"
-weight = 1
-updated = "2026-11-30T12:03:21Z"
+weight = 2
+updated = "2026-12-01T03:07:41Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Shell"]
@@ -28,9 +28,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**prismatic-site** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.4 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
+**prismatic-site** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (68.3 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 29 November 2026; its latest [commit](@/glossary/commit.md) is from 30 November 2026. It reads “fix(coverage): report a stale exemption first and let the report flush”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 29 November 2026; its latest [commit](@/glossary/commit.md) is from 1 December 2026. It reads “fix(gates): the live audit opens closed tabs and samples every kind of page”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/prismatic-site/>.
 
@@ -38,4 +38,4 @@ Its source is on [GitHub](https://github.com/korczis/prismatic-site).
 
 Related work in [Web](@/projects/web.md): [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [nestravenkam](@/work/nestravenkam.md) (2019), [tosh](@/work/tosh.md) (2019) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 9 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 22 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
