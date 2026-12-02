@@ -70,6 +70,13 @@
         "github": "https://github.com/example/hidden-one"
       },
       "created_at": "2020-01-01T00:00:00Z"
+    },
+    {
+      "name": "kappa",
+      "hosts": {
+        "github": "https://github.com/example/kappa"
+      },
+      "created_at": "2020-01-01T00:00:00Z"
     }
   ]
 }

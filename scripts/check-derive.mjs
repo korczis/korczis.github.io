@@ -13,7 +13,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, clip, cutAtWord, identity, languages, permalink, plural, roleNoun, slug } from './lib/derive.mjs';
 import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, ruleFindings, words } from './lib/repos.mjs';
-import { batch, judge, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
+import { batch, judge, refreshSubjects, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs();
@@ -127,6 +127,18 @@ check('never pushed, never read: current', judge({ dossier: { sources: { read_at
 check('undated originals without hosts: missing, ordered by name', staleDossiers({ index: { repos: [{ name: 'y' }, { name: 'x' }] },
   recent: { generated_at: measuredAt, repos: [{ name: 'x' }, { name: 'y' }] }, dossiers: new Map() }).entries.map((e) => [e.repo, e.hosts, e.since, e.days]),
   [['x', {}, null, null], ['y', {}, null, null]]);
+// A data refresh never makes a dossier stale: the subjects come from the refresh workflow itself.
+const ignore = refreshSubjects(readFileSync(join(ROOT, '.github/workflows/refresh.yml'), 'utf8'));
+check('the refresh commit subject is read from its workflow', ignore, ['chore(data): refresh the snapshot and the index']);
+let noSubject = null;
+try { refreshSubjects('steps:\n  - run: npm run refresh\n'); } catch (e) { noSubject = e.message; }
+check('a refresh workflow without a commit step is refused', noSubject, 'the refresh workflow has no git commit -m "<subject>" step');
+const refreshed = { commits: [{ at: '2026-06-09T00:00:00Z', message: `${ignore[0]}\n\nbody`, url: `u/${'c'.repeat(40)}` },
+  { at: '2026-06-08T00:00:00Z', url: `u/${'f'.repeat(40)}` }, { at: '2026-06-01T00:00:00Z', message: 'feat: x', url: `u/${'d'.repeat(40)}` }] };
+check('only data refreshes since the dossier: data-only', judge({ dossier: { sources: { commit: 'f'.repeat(40) } }, measured: refreshed, measuredAt, ignore }).state, 'data-only');
+check('a commit without a message is a change', judge({ dossier: { sources: { commit: 'd'.repeat(40) } }, measured: refreshed, measuredAt, ignore }),
+  { head: 'c'.repeat(40), head_at: '2026-06-09T00:00:00Z', reason: 'behind', behind: 1, since: '2026-06-08T00:00:00Z' });
+check('without the subjects a refresh is a change', judge({ dossier: { sources: { commit: 'f'.repeat(40) } }, measured: refreshed, measuredAt }).behind, 1);
 const FIXD = join(ROOT, 'scripts/fixtures/dossiers');
 const tree = (name) => {
   const data = join(FIXD, name, 'data');
@@ -136,19 +148,20 @@ const tree = (name) => {
     recent: JSON.parse(readFileSync(join(data, 'recent.json'), 'utf8')),
     dossiers: new Map(readdirSync(dir).map((f) => JSON.parse(readFileSync(join(dir, f), 'utf8'))).map((d) => [d.repo, d])),
     hidden: ['hidden-one'],
+    ignore,
   };
 };
 const stale = staleDossiers(tree('pass'));
 check('stale, most recently active first, then related breadth-first', stale.entries.map((e) => [e.repo, e.reason, e.depth, e.days]), [
-  ['gamma', 'unlisted', 0, 40], ['beta', 'behind', 0, 2], ['eta', 'missing', 0, 5], ['epsilon', 'pushed-after-read', 0, 9],
+  ['gamma', 'unlisted', 0, 40], ['beta', 'behind', 0, 0], ['eta', 'missing', 0, 5], ['epsilon', 'pushed-after-read', 0, 9],
   ['iota', 'unlisted', 0, 101], ['delta', 'related', 1, null], ['alpha', 'related', 1, null], ['zeta', 'related', 1, null]]);
-check('behind counts the commits and dates the first one after the dossier', stale.entries.find((e) => e.repo === 'beta'),
+check('behind counts the commits that change more than data and dates the oldest of them', stale.entries.find((e) => e.repo === 'beta'),
   { repo: 'beta', hosts: { github: 'https://github.com/example/beta' }, dossier_commit: 'd'.repeat(40), read_at: '2026-06-01',
-    head: 'b'.repeat(40), head_at: '2026-06-09T10:00:00Z', reason: 'behind', behind: 2, since: '2026-06-08T00:00:00Z', days: 2, depth: 0 });
+    head: 'b'.repeat(40), head_at: '2026-06-09T10:00:00Z', reason: 'behind', behind: 1, since: '2026-06-09T10:00:00Z', days: 0, depth: 0 });
 check('a GitLab head and a related entry says who named it', [stale.entries.find((e) => e.repo === 'iota').head, stale.entries.find((e) => e.repo === 'delta').via],
   ['3'.repeat(40), 'gamma']);
-check('current, read after the measurement, unmeasured, hidden left out', [stale.current, stale.ahead, stale.unmeasured, stale.originals],
-  [['alpha', 'zeta'], ['delta'], ['theta'], 9]);
+check('current, data-only, read after the measurement, unmeasured, hidden left out',
+  [stale.current, stale['data-only'], stale.ahead, stale.unmeasured, stale.originals], [['alpha', 'zeta'], ['kappa'], ['delta'], ['theta'], 10]);
 check('a batch is the first entries', batch(stale.entries, 3).map((e) => e.repo), ['gamma', 'beta', 'eta']);
 check('within the policy', verdict(stale.entries, { stale_budget: 5, stale_max_days: 101 }), []);
 check('over the budget and the days', verdict(stale.entries, { stale_budget: 4, stale_max_days: 40 }), [
@@ -156,7 +169,7 @@ check('over the budget and the days', verdict(stale.entries, { stale_budget: 4, 
 const script = (...args) => spawnSync('node', ['scripts/dossiers-stale.mjs', ...args], { cwd: ROOT, encoding: 'utf8' });
 const pass = script('--root', 'scripts/fixtures/dossiers/pass', '--check');
 check('the script lists, explains and passes within the policy', [pass.status,
-  /5 stale, 2 current, 1 read after the measurement, 1 unmeasured/.test(pass.stdout), /beta: behind by 2 commit\(s\)/.test(pass.stdout),
+  /5 stale, 2 current, 1 behind only by data refreshes, 1 read after the measurement, 1 unmeasured/.test(pass.stdout), /beta: behind by 1 commit\(s\)/.test(pass.stdout),
   /delta: named by gamma/.test(pass.stdout), /read after the measurement \(.*\): delta/.test(pass.stdout),
   /not in data\/recent\.json .*: theta/.test(pass.stdout), /PASS/.test(pass.stdout)], [0, true, true, true, true, true, true]);
 const json = script('--root', join(FIXD, 'pass'), '--json', '--batch');
@@ -166,6 +179,10 @@ check('the script fails over the policy, with no dossiers directory', [over.stat
   /more than the budget of 0/.test(over.stderr), /alpha is stale for 7 days/.test(over.stderr)], [1, true, true, true]);
 const invalid = script('--root', 'scripts/fixtures/dossiers/invalid');
 check('the script refuses a catalogue without its policy', [invalid.status, /stale_budget must be a whole number/.test(invalid.stderr)], [1, true]);
+const noCommit = script('--root', 'scripts/fixtures/dossiers/pass', '--workflow', join(FIXD, 'invalid/refresh.yml'));
+check('the script refuses a refresh workflow without its commit subject', [noCommit.status, /no git commit -m/.test(noCommit.stderr)], [1, true]);
+const report = script('--root', 'scripts/fixtures/dossiers/fail');
+check('without --check the script only reports, over the policy too', [report.status, /1 stale/.test(report.stdout)], [0, true]);
 
 // No identity or URL literal in the derivation: the owner's logins, names, host and Majordomus
 // URLs live in zola.toml [extra] only (audit F5). Schema ids ("korczis-hub-index/v1") are format

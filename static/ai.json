@@ -3,7 +3,7 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "85491a8a6e10893ca859754d7772bd8d531e304ef58e65636f5a08db2c5ef78d",
+ "tree": "c29ca1e0fb0f23020f4740c828bdedfc7dc97b1d88b488c2f46d0f95b011b5c9",
  "counts": {
   "objects": 155,
   "kinds": {
@@ -1039,7 +1039,7 @@
    "kind": "rule",
    "identity": "project.dossiers-inferred@1",
    "title": "Repository dossiers are inferred, carry their provenance and say so wherever shown",
-   "description": "data/dossiers/<repo>.json holds, for each original public repository, a problem, a solution, a stack and a Mermaid architecture inferred from the repository's own files; each carries the commit and date it was read at and a confidence, is labelled inferred wherever it is shown, is re-mined by a daily agent when the repository's head moves (scripts/dossiers-stale.mjs, within a budget the gate enforces), and passes the NDA gate.",
+   "description": "data/dossiers/<repo>.json holds, for each original public repository, a problem, a solution, a stack and a Mermaid architecture inferred from the repository's own files; each carries the commit and date it was read at and a confidence, is labelled inferred wherever it is shown, is re-mined by a daily agent when the repository's head moves (scripts/dossiers-stale.mjs, within a budget the daily monitor enforces), and passes the NDA gate.",
    "path": ".ai/repo/rules/project/dossiers-inferred.v1.md"
   },
   {

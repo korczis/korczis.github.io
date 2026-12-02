@@ -48,11 +48,13 @@ commits = 30
 # stale when its sources.commit is not the head data/recent.json measured (scripts/dossiers-stale.mjs).
 #   per_run         how many dossiers one run of the daily agent re-mines, most recently active
 #                   first (.ai/repo/workflows/daily-dossiers.md)
-#   stale_budget    the gate fails when more dossiers than this are stale
-#   stale_max_days  the gate fails when a dossier is stale for longer than this (days to the
-#                   measurement): the agent stopped, or its pull requests are not merged
-# About 8 repositories move in a week and 15 in a month: a daily run of per_run keeps up, and the
-# budget and the days leave the owner a week to merge before the gate (and the refresh) turns red.
+#   stale_budget    the daily monitor fails when more dossiers than this are stale
+#   stale_max_days  the daily monitor fails when a dossier is stale for longer than this (days to
+#                   the measurement): the agent stopped, or its pull requests are not merged
+# A commit with the refresh workflow's own subject never makes a dossier stale (data-only). About
+# 8 repositories move in a week and 15 in a month: a daily run of per_run keeps up, and the budget
+# and the days leave the owner a week to merge before the monitor turns red. The refresh and CI
+# only list the stale dossiers (gate dossiers-report); they never fail on them.
 [dossiers]
 per_run = 8
 stale_budget = 15

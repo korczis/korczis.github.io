@@ -5,8 +5,11 @@
 // The measured head of a repository is the newest commit data/recent.json read for it: the sha at
 // the end of commits[0].url (GitHub /commit/<sha>, GitLab /-/commit/<sha>). A dossier is
 //   current   its sources.commit is that head;
-//   behind    its sources.commit is an older commit of the measured list: stale since the commit
-//             right after it;
+//   data-only its sources.commit is an older commit of the measured list and every commit after it
+//             only refreshes data (its subject is one the refresh workflow commits with, read from
+//             .github/workflows/refresh.yml by refreshSubjects): nothing the dossier read changed;
+//   behind    its sources.commit is an older commit of the measured list and a commit after it does
+//             more than refresh data: stale since the oldest such commit;
 //   ahead     its sources.commit is not in the list but it was read on or after the day of the
 //             measurement: the dossier is newer than the measurement, which the next refresh
 //             settles (the commit then is the head, or an older commit of the list);
@@ -23,8 +26,19 @@ const day = (iso) => (iso ? iso.slice(0, 10) : null);
 
 export const shaOf = (url) => (typeof url === 'string' ? url.match(SHA)?.[1] ?? null : null);
 
-// How one dossier stands against its repository's measurement (null when it is current or ahead).
-export function judge({ dossier, measured, measuredAt }) {
+// The subjects the refresh workflow commits with (every `git commit -m "<subject>"` of its YAML),
+// so that a data refresh never makes a dossier stale. Throws when it has none: a renamed commit
+// step would otherwise make every refresh count as a change.
+export function refreshSubjects(yaml) {
+  const subjects = [...yaml.matchAll(/git commit -m "([^"]+)"/g)].map((m) => m[1]);
+  if (!subjects.length) throw new Error('the refresh workflow has no git commit -m "<subject>" step');
+  return subjects;
+}
+const subjectOf = (message) => (message ?? '').split('\n')[0].trim();
+
+// How one dossier stands against its repository's measurement: { state } when it is not stale
+// (current, data-only, ahead), else { reason, since }. ignore: the subjects of data-only commits.
+export function judge({ dossier, measured, measuredAt, ignore = [] }) {
   const commits = measured.commits ?? [];
   const head = shaOf(commits[0]?.url);
   const headAt = commits[0]?.at ?? measured.pushed_at ?? null;
@@ -38,7 +52,11 @@ export function judge({ dossier, measured, measuredAt }) {
   }
   const at = commits.findIndex((c) => shaOf(c.url) === own);
   if (at === 0) return { ...base, state: 'current' };
-  if (at > 0) return { ...base, reason: 'behind', behind: at, since: commits[at - 1].at };
+  if (at > 0) {
+    const real = commits.slice(0, at).filter((c) => !ignore.includes(subjectOf(c.message)));
+    if (!real.length) return { ...base, state: 'data-only' };
+    return { ...base, reason: 'behind', behind: real.length, since: real.at(-1).at };
+  }
   if (readAt && readAt >= day(measuredAt)) return { ...base, state: 'ahead' };
   const oldest = commits.at(-1).at;
   const since = readAt && `${readAt}T00:00:00Z` > oldest ? `${readAt}T00:00:00Z` : oldest;
@@ -47,14 +65,14 @@ export function judge({ dossier, measured, measuredAt }) {
 
 // Every stale dossier, most recently active first, then (breadth-first, depth 1) the current
 // dossiers the stale ones name in related; with the originals counted by state.
-export function staleDossiers({ index, recent, dossiers, hidden = [] }) {
+export function staleDossiers({ index, recent, dossiers, hidden = [], ignore = [] }) {
   const hide = new Set(hidden.map((n) => n.toLowerCase()));
   const originals = index.repos.filter((r) => !hide.has(r.name.toLowerCase()));
   const measured = new Map(recent.repos.map((r) => [r.name, r]));
   const measuredAt = recent.generated_at;
   const now = Date.parse(measuredAt);
   const stale = [];
-  const states = { current: [], ahead: [], unmeasured: [] };
+  const states = { current: [], 'data-only': [], ahead: [], unmeasured: [] };
   const entry = (repo, dossier, j) => ({
     repo: repo.name,
     hosts: repo.hosts ?? {},
@@ -67,7 +85,7 @@ export function staleDossiers({ index, recent, dossiers, hidden = [] }) {
     const m = measured.get(repo.name);
     if (!m) { states.unmeasured.push(repo.name); continue; }
     const dossier = dossiers.get(repo.name) ?? null;
-    const j = judge({ dossier, measured: m, measuredAt });
+    const j = judge({ dossier, measured: m, measuredAt, ignore });
     if (j.state) { states[j.state].push(repo.name); continue; }
     const days = j.since ? Math.max(0, Math.floor((now - Date.parse(j.since)) / DAY)) : null;
     stale.push({ ...entry(repo, dossier, j), reason: j.reason, behind: j.behind ?? null, since: j.since ?? null, days, depth: 0 });
@@ -82,7 +100,7 @@ export function staleDossiers({ index, recent, dossiers, hidden = [] }) {
       const repo = byName.get(name);
       if (!repo || seen.has(name) || !dossiers.has(name) || !measured.has(name)) continue;
       seen.add(name);
-      const j = judge({ dossier: dossiers.get(name), measured: measured.get(name), measuredAt });
+      const j = judge({ dossier: dossiers.get(name), measured: measured.get(name), measuredAt, ignore });
       related.push({ ...entry(repo, dossiers.get(name), j), reason: 'related', via: e.repo, behind: null, since: null, days: null, depth: 1 });
     }
   }

@@ -126,9 +126,12 @@ Pages are front matter over data. Nothing on them is typed, so nothing needs upd
   first, then the dossiers they name in `related`. It re-reads at most `[dossiers] per_run` of
   them at that head through the GitHub and GitLab APIs, rewrites them in both languages, runs
   `npm run derive` and `npm run check`, and opens a pull request on `chore/dossiers-<date>`. It
-  never merges. CI's NDA denylist judges that pull request. The `dossiers-stale` gate fails once
-  more than `stale_budget` dossiers are stale, or one has been stale for longer than
-  `stale_max_days`, so a stopped agent or an unmerged pull request turns the refresh red.
+  never merges. CI's NDA denylist judges that pull request. Commits that only refresh data (the
+  subject `refresh.yml` commits with) never make a dossier stale. The daily Monitor runs the
+  `dossiers-stale` gate, which fails once more than `stale_budget` dossiers are stale, or one has
+  been stale for longer than `stale_max_days`. A stopped agent or an unmerged pull request turns
+  the Monitor red, never the refresh. `npm run check`, CI and the refresh only list the stale
+  dossiers (gate `dossiers-report`).
 
 ## Common tasks
 
@@ -157,7 +160,7 @@ Pages are front matter over data. Nothing on them is typed, so nothing needs upd
 
 - **See or re-mine stale dossiers.** `node scripts/dossiers-stale.mjs` lists the dossiers behind
   their repository's measured head and says why each one is stale; `--json` prints the same list
-  for an agent, `--batch` one run's share, and `--check` is the gate. To re-mine by hand, follow
+  for an agent, `--batch` one run's share, and `--check` is the daily Monitor's gate. To re-mine by hand, follow
   `.ai/repo/workflows/daily-dossiers.md`. The policy (`per_run`, `stale_budget`, `stale_max_days`)
   is `[dossiers]` in `data/projects.toml`.
 
@@ -196,7 +199,7 @@ from it:
 | Inference, authorship and derivation behave on their fixtures | `node scripts/check-derive.mjs` | check, verify, CI | `project.data-measured` |
 | Experience data matches its schema | `node scripts/check-experience.mjs` | check, verify, CI |  |
 | Repository dossiers are inferred, sourced, bilingual and NDA-clean | `node scripts/check-dossiers.mjs` | check, verify, CI | `project.dossiers-inferred` |
-| Stale dossiers stay within the re-mining budget and age | `node scripts/dossiers-stale.mjs --check` | check, verify, CI | `project.dossiers-inferred` |
+| Stale dossiers are listed (report only; the daily monitor enforces the budget) | `node scripts/dossiers-stale.mjs` | check, verify, CI | `project.dossiers-inferred` |
 | Category pages are current | `node scripts/build-categories.mjs --check` | check, verify, CI | `project.data-measured` |
 | Work pages are current | `node scripts/build-work.mjs --check` | check, verify, CI | `project.data-measured` |
 | Service and skill pages are current | `node scripts/build-services.mjs --check` | check, verify, CI | `project.services-derived` |
@@ -223,6 +226,7 @@ from it:
 | Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links | `scripts/verify-all.sh --audit-only` | npm run verify; ci.yml validate; pages.yml and monitor.yml against production | `project.ui-quality-gate` |
 | Every live project site answers | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily | `project.data-measured` |
 | The measured data is younger than 24 hours | `node scripts/check-fresh.mjs` | monitor.yml daily | `project.data-measured` |
+| Stale dossiers stay within the re-mining budget and age | `node scripts/dossiers-stale.mjs --check` | monitor.yml daily | `project.dossiers-inferred` |
 <!-- gates:end -->
 
 ## Deploy

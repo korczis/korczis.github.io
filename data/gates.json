@@ -258,8 +258,8 @@
       ]
     },
     {
-      "id": "dossiers-stale",
-      "name": "Stale dossiers stay within the re-mining budget and age",
+      "id": "dossiers-report",
+      "name": "Stale dossiers are listed (report only; the daily monitor enforces the budget)",
       "rule": "project.dossiers-inferred",
       "rule_file": ".ai/repo/rules/project/dossiers-inferred.v1.md",
       "ci": true,
@@ -708,6 +708,19 @@
       "name": "The measured data is younger than 24 hours",
       "rule": "project.data-measured",
       "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": false,
+      "where": [
+        {
+          "kind": "online",
+          "file": ".github/workflows/monitor.yml"
+        }
+      ]
+    },
+    {
+      "id": "dossiers-stale",
+      "name": "Stale dossiers stay within the re-mining budget and age",
+      "rule": "project.dossiers-inferred",
+      "rule_file": ".ai/repo/rules/project/dossiers-inferred.v1.md",
       "ci": false,
       "where": [
         {

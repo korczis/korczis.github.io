@@ -24,7 +24,7 @@
         },
         {
           "at": "2026-06-08T00:00:00Z",
-          "message": "change c",
+          "message": "chore(data): refresh the snapshot and the index\n\nbody",
           "url": "https://github.com/example/beta/commit/cccccccccccccccccccccccccccccccccccccccc"
         },
         {
@@ -95,6 +95,27 @@
           "at": "2026-03-01T00:00:00Z",
           "message": "change 4",
           "url": "https://gitlab.com/example/iota/-/commit/4444444444444444444444444444444444444444"
+        }
+      ]
+    },
+    {
+      "name": "kappa",
+      "pushed_at": "2026-06-09T00:00:00Z",
+      "commits": [
+        {
+          "at": "2026-06-09T00:00:00Z",
+          "message": "chore(data): refresh the snapshot and the index",
+          "url": "https://github.com/example/kappa/commit/5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a"
+        },
+        {
+          "at": "2026-06-08T00:00:00Z",
+          "message": "chore(data): refresh the snapshot and the index",
+          "url": "https://github.com/example/kappa/commit/5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b"
+        },
+        {
+          "at": "2026-06-01T00:00:00Z",
+          "message": "feat: the thing the dossier read",
+          "url": "https://github.com/example/kappa/commit/5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c5c"
         }
       ]
     }

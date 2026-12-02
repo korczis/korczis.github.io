@@ -1,0 +1,6 @@
+# Fixture of scripts/dossiers-stale.mjs --workflow: a refresh workflow with no commit step.
+name: Refresh
+jobs:
+  refresh:
+    steps:
+      - run: npm run refresh

@@ -3,7 +3,7 @@ id: project.dossiers-inferred
 version: 1
 kind: rule
 title: Repository dossiers are inferred, carry their provenance and say so wherever shown
-description: data/dossiers/<repo>.json holds, for each original public repository, a problem, a solution, a stack and a Mermaid architecture inferred from the repository's own files; each carries the commit and date it was read at and a confidence, is labelled inferred wherever it is shown, is re-mined by a daily agent when the repository's head moves (scripts/dossiers-stale.mjs, within a budget the gate enforces), and passes the NDA gate.
+description: data/dossiers/<repo>.json holds, for each original public repository, a problem, a solution, a stack and a Mermaid architecture inferred from the repository's own files; each carries the commit and date it was read at and a confidence, is labelled inferred wherever it is shown, is re-mined by a daily agent when the repository's head moves (scripts/dossiers-stale.mjs, within a budget the daily monitor enforces), and passes the NDA gate.
 statement: Write a repository dossier only as data/dossiers/<repo>.json in the shape of static/schemas/dossier.schema.json, for an original of data/index.json that is not hidden, inferred from that repository's own files with sources.commit, sources.read_at and a confidence; label it inferred wherever it is shown, never present it as measured fact, name no client, person or private source, and keep scripts/check-dossiers.mjs and scripts/check-nda.mjs passing.
 status: active
 class: blocking
@@ -11,7 +11,7 @@ depends_on: [project.data-measured@1, project.nda-never-named@1, project.i18n-ev
 tags: [data, honesty, inferred, content, nda]
 
 x-majordomus:
-  reviewed_because: the decision is the repository's own gates scripts/check-dossiers.mjs and scripts/dossiers-stale.mjs --check together with scripts/check-nda.mjs, which the gate manifest runs in npm run check, npm run verify, the pre-push hook and CI; no validator of the Majordomus doctrine dispatches them
+  reviewed_because: the decision is the repository's own gates scripts/check-dossiers.mjs and scripts/check-nda.mjs, which the gate manifest runs in npm run check, npm run verify, the pre-push hook and CI, and scripts/dossiers-stale.mjs --check, which the daily monitor runs; no validator of the Majordomus doctrine dispatches them
 ---
 
 # Rationale
@@ -47,7 +47,9 @@ client's or a person's name, so the dossier passes the same NDA gate as every ot
   files, and `scripts/check-dossiers.mjs` runs the denylist on each dossier as well.
 - A dossier is re-mined when its repository's head moves past `sources.commit`. The list of
   stale dossiers is derived by `scripts/dossiers-stale.mjs`. A dossier is stale when it is
-  missing, or when its commit is not the head that `data/recent.json` measured. When the refresh
+  missing, or when its commit is not the head that `data/recent.json` measured. A dossier is not
+  stale when every commit after its own only refreshes data, that is, when each commit's subject
+  is one that `.github/workflows/refresh.yml` commits with (state `data-only`). When the refresh
   read no commits, a push later than `sources.read_at` makes it stale. The most recently active
   come first, then, breadth-first, the dossiers that the stale ones name in `related`. A daily
   Claude Code cloud agent follows `.ai/repo/workflows/daily-dossiers.md`. It re-reads at most
@@ -58,7 +60,10 @@ client's or a person's name, so the dossier passes the same NDA gate as every ot
 - The `dossiers-stale` gate (`scripts/dossiers-stale.mjs --check`) fails in two cases: more than
   `[dossiers] stale_budget` dossiers are stale, or one has been stale for longer than
   `stale_max_days` days, counted to the measurement. Either means the job stopped, or its pull
-  requests are not being merged.
+  requests are not being merged. The daily Monitor (`.github/workflows/monitor.yml`) runs it,
+  never the refresh or CI: a late re-mining must never stop the data from landing. In
+  `npm run check`, CI and the refresh, the gate `dossiers-report` runs the script without
+  `--check`, so every run lists the stale dossiers and exits 0.
 - An original without a dossier is reported by the gate, not failed: a dossier waits until its
   repository has been read, and a repository may be left without one on purpose.
 
@@ -70,8 +75,8 @@ source URLs that differ from the index; a `related` name that is not another ori
 repeated; a Mermaid block that is not `flowchart LR`/`TD`, has fewer than 4 or more than 12 nodes,
 or contains HTML or a `click`, `style` or init directive; a missing or blank `en` or `cs` text; or
 a denylisted name. It lists the originals without a dossier and still exits 0 for them.
-`scripts/dossiers-stale.mjs --check` exits 1 when more dossiers are stale than the budget, or one
-has been stale for longer than the days the policy allows. Each stale dossier is listed with its
+In the daily Monitor, `scripts/dossiers-stale.mjs --check` exits 1 when more dossiers are stale
+than the budget, or one has been stale for longer than the days the policy allows. Each stale dossier is listed with its
 reason.
 
 # Verification

@@ -8,8 +8,10 @@ owner's machine follows the same steps by hand.
 The list of what to re-mine is derived, never chosen: `scripts/dossiers-stale.mjs` compares each
 dossier's `sources.commit` with the head that `data/recent.json` measured (the six-hourly refresh
 writes it). The policy is `[dossiers]` in `data/projects.toml`: `per_run` dossiers per run, the most
-recently active first. `stale_budget` and `stale_max_days` are the limits of the `dossiers-stale`
-gate. When the gate fails, the refresh stops committing until the dossiers are current again.
+recently active first. A dossier whose repository has only gained data refreshes since it was
+read (commits with the subject that `.github/workflows/refresh.yml` uses) is not stale.
+`stale_budget` and `stale_max_days` are the limits of the `dossiers-stale` gate, which the daily
+Monitor runs. When the gate fails, the Monitor turns red, but the refresh keeps landing data.
 
 ## Hard limits
 
@@ -53,7 +55,7 @@ is nothing to do and no pull request to open. Each entry has the following field
 | `repo`, `hosts` | the repository and its GitHub and/or GitLab URL (the index's own) |
 | `dossier_commit`, `read_at` | where and when the current dossier was read (`null`: no dossier yet) |
 | `head`, `head_at` | the measured head to read at (`null` when the refresh read no commits) |
-| `reason` | `behind` (by `behind` commits), `unlisted` (another branch, or moved further than the `[recent] commits` the refresh reads), `pushed-after-read`, `missing`, or `related` |
+| `reason` | `behind` (by `behind` commits that do more than refresh data), `unlisted` (another branch, or moved further than the `[recent] commits` the refresh reads), `pushed-after-read`, `missing`, or `related` |
 | `depth`, `via` | 0: stale itself; 1: a current dossier that the stale dossier `via` names in `related` |
 
 Check whether an open pull request on a `chore/dossiers-*` branch already covers an entry
