@@ -11,9 +11,10 @@
 import { spawnSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, clip, cutAtWord, identity, languages, permalink, plural, roleNoun, slug } from './lib/derive.mjs';
+import { ROOT, clip, cutAtWord, identity, languages, permalink, plural, readToml, roleNoun, slug, t } from './lib/derive.mjs';
 import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, ruleFindings, words } from './lib/repos.mjs';
 import { batch, judge, refreshSubjects, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
+import { hireLead } from './lib/hire.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs();
@@ -183,6 +184,18 @@ const noCommit = script('--root', 'scripts/fixtures/dossiers/pass', '--workflow'
 check('the script refuses a refresh workflow without its commit subject', [noCommit.status, /no git commit -m/.test(noCommit.stderr)], [1, true]);
 const report = script('--root', 'scripts/fixtures/dossiers/fail');
 check('without --check the script only reports, over the policy too', [report.status, /1 stale/.test(report.stdout)], [0, true]);
+
+// The hire lead (scripts/lib/hire.mjs) says when the owner can start in every form data/cv.toml
+// [hire] start takes: immediately, a date, or nothing; and is no sentence at all while not available.
+const cv = readToml('data/cv.toml');
+const withStart = (start) => ({ ...cv, hire: { ...cv.hire, available: true, start } });
+for (const lang of languages()) {
+  check(`hire lead (${lang}) starts immediately`, hireLead(lang, withStart('immediately')).includes(t('hire_lead_now', lang)), true);
+  check(`hire lead (${lang}) starts on a date`, hireLead(lang, withStart('2027-03-01')).includes(t('hire_lead_from', lang, { date: '2027-03-01' })), true);
+  check(`hire lead (${lang}) with no start names none`, [t('hire_lead_now', lang), t('hire_lead_from', lang, { date: '' })]
+    .some((x) => hireLead(lang, withStart(undefined)).includes(x)), false);
+  check(`hire lead (${lang}) while not available`, hireLead(lang, { ...cv, hire: { ...cv.hire, available: false } }), null);
+}
 
 // No identity or URL literal in the derivation: the owner's logins, names, host and Majordomus
 // URLs live in zola.toml [extra] only (audit F5). Schema ids ("korczis-hub-index/v1") are format
