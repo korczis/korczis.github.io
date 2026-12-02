@@ -44,7 +44,7 @@ Apache ECharts je součástí 5 mých veřejných repozitářů, od roku 2024 do
 
 K čemu to sloužilo: [Web](@/projects/web.cs.md) (2), [Znalosti](@/projects/knowledge.cs.md) (1), [Média a umění](@/projects/media.cs.md) (1) a [Věda a vizualizace](@/projects/science.cs.md) (1).
 
-Naposledy: [prismatic-site](@/work/prismatic-site.cs.md); [korczis.github.io](@/work/korczis-github-io.cs.md); [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.
+Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [prismatic-site](@/work/prismatic-site.cs.md); [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.
 
 4 z těchto projektů běží jako živé weby.
 

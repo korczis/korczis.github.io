@@ -34,6 +34,6 @@ The [repository](@/glossary/repository.md) was created on 31 January 2014; its l
 
 Its source is on [GitHub](https://github.com/korczis/craftsmen) and [GitLab](https://gitlab.com/korczis/craftsmen).
 
-Related work in [Web](@/projects/web.md): [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [prismatic-site](@/work/prismatic-site.md) (2026), [annasabatova.cz](@/work/annasabatova-cz.md) (2014) and [microscratch](@/work/microscratch.md) (2014–2015).
+Related work in [Web](@/projects/web.md): [prismatic-site](@/work/prismatic-site.md) (2026), [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [annasabatova.cz](@/work/annasabatova-cz.md) (2014) and [microscratch](@/work/microscratch.md) (2014–2015).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

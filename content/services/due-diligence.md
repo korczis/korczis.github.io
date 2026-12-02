@@ -36,7 +36,7 @@ It is built with [Elixir](@/glossary/elixir.md), [Phoenix](@/glossary/phoenix.md
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Python](@/glossary/python.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Shell](@/glossary/shell.md), [Dockerfile](@/glossary/dockerfile.md) and [FastAPI](@/glossary/fastapi.md).
 
-7 public repositories show its skills (7 by their own words).
+6 public repositories show its skills (6 by their own words).
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

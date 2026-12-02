@@ -34,6 +34,6 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/craftsmen) a [GitLab](https://gitlab.com/korczis/craftsmen).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [prismatic-site](@/work/prismatic-site.cs.md) (2026), [annasabatova.cz](@/work/annasabatova-cz.cs.md) (2014) a [microscratch](@/work/microscratch.cs.md) (2014–2015).
+Související práce v kategorii [Web](@/projects/web.cs.md): [prismatic-site](@/work/prismatic-site.cs.md) (2026), [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [annasabatova.cz](@/work/annasabatova-cz.cs.md) (2014) a [microscratch](@/work/microscratch.cs.md) (2014–2015).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

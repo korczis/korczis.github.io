@@ -44,7 +44,7 @@ Flowbite Pro je součástí 12 mých veřejných repozitářů, od roku 2024 do 
 
 K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (4), [Věda a vizualizace](@/projects/science.cs.md) (2), [Nástroje](@/projects/tools.cs.md) (2) a [Web](@/projects/web.cs.md) (2).
 
-Naposledy: [prismatic-site](@/work/prismatic-site.cs.md); [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [astronomists](@/work/astronomists.cs.md).
+Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [prismatic-site](@/work/prismatic-site.cs.md); [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.
 
 9 z těchto projektů běží jako živé weby.
 

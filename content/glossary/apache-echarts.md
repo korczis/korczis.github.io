@@ -44,7 +44,7 @@ Apache ECharts is part of 5 of my public repositories, from 2024 to 2026.
 
 What it was for: [Web](@/projects/web.md) (2), [Knowledge](@/projects/knowledge.md) (1), [Media and art](@/projects/media.md) (1) and [Science and visualisation](@/projects/science.md) (1).
 
-Most recently: [prismatic-site](@/work/prismatic-site.md): The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.
+Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [prismatic-site](@/work/prismatic-site.md): The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.
 
 4 of these projects run as live sites.
 

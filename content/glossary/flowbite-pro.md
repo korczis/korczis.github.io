@@ -44,7 +44,7 @@ Flowbite Pro is part of 12 of my public repositories, from 2024 to 2026.
 
 What it was for: [Media and art](@/projects/media.md) (4), [Science and visualisation](@/projects/science.md) (2), [Tools](@/projects/tools.md) (2) and [Web](@/projects/web.md) (2).
 
-Most recently: [prismatic-site](@/work/prismatic-site.md): The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [astronomists](@/work/astronomists.md).
+Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [prismatic-site](@/work/prismatic-site.md): The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
 
 9 of these projects run as live sites.
 

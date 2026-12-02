@@ -3,7 +3,7 @@
 title = "u-tygra"
 description = "Webova prezentace Pivnice U Tygra — ceske hospody v Brne u parku Luzanky. Budvar, remeslna piva, studena i tepla kuchyne, soukromy salonek."
 template = "work.html"
-weight = 3
+weight = 5
 updated = "2026-11-30T22:20:57Z"
 
 [taxonomies]

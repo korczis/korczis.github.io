@@ -3,7 +3,7 @@
 title = "prismatic-site"
 description = "prismatic-site: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 1. prosince 2026."
 template = "work.html"
-weight = 2
+weight = 4
 updated = "2026-12-01T03:07:41Z"
 
 [taxonomies]

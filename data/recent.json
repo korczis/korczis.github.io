@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-01T07:22:16Z",
+ "generated_at": "2026-12-02T04:51:12Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,8 +18,228 @@
  ],
  "archive": 162,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 6,
+ "asked": 3,
  "repos": [
+  {
+   "name": "prismatic-majordomus",
+   "period": 12,
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "category": "ai",
+   "language": "Rust",
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-02T02:00:48Z",
+   "last_commit": "2026-12-02T00:53:49Z",
+   "last_message": "Merge pull request #3273 from korczis/integration/train-20261130h",
+   "commits": [
+    {
+     "at": "2026-12-02T00:53:49Z",
+     "message": "Merge pull request #3273 from korczis/integration/train-20261130h",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2e99e676e5efaf3de0b8ff14ebd6df540ca80877"
+    },
+    {
+     "at": "2026-12-01T15:33:32Z",
+     "message": "fix(site): /plan/dag/ lists milestone edges, the issue pairs move to the waiting milestone",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/44a0aae60d0b8c56a1c67c664ef50289fec3dd41"
+    },
+    {
+     "at": "2026-12-01T12:42:06Z",
+     "message": "chore(site): derive top 20261130h observed at its master merge 7a3a8a635f3",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/85ba75350f65696bd24c2b16034a78ddf2fb3b33"
+    },
+    {
+     "at": "2026-12-01T12:23:47Z",
+     "message": "Merge master cbbca8e33af (#3286) into the combined top 20261130h on a4c2312888d",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7a3a8a635f32e5357924d76b7ce70224fa933fd3"
+    },
+    {
+     "at": "2026-12-01T12:08:00Z",
+     "message": "Merge pull request #3286 from korczis/integration/train-20261129f2",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/cbbca8e33aff6702cb01f9d84d414c5d3f6f128f"
+    },
+    {
+     "at": "2026-12-01T07:23:53Z",
+     "message": "chore(site): derive top 20261129f2 observed at its last commit",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a8b4fb666e7f7388f73fc6e42281c6a06b5793c6"
+    },
+    {
+     "at": "2026-12-01T07:15:06Z",
+     "message": "fix(board): one-frame-one-kit-one-library-per-job has a lane in share/board.yaml",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/0a17c2bbf2eeb0540d1abac705b6b6b3dd913f41"
+    },
+    {
+     "at": "2026-12-01T07:12:39Z",
+     "message": "fix(plan): I4848, I4812 and I4813 claim the files they write",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2c493a1500bed1de911b0c2775dfba65606914e8"
+    },
+    {
+     "at": "2026-12-01T07:00:51Z",
+     "message": "Merge #3210 (plan/intent-chain-unblocked-20261128) 111e85c6547 into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/9db662a6a3dfdf771bb1650da2e9bcd0093ea42d"
+    },
+    {
+     "at": "2026-12-01T06:54:55Z",
+     "message": "fix(test): case 4778's bare remote names the branch the case pushes",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a4c2312888dc26c4487c37f64d2421369fb25e3e"
+    },
+    {
+     "at": "2026-12-01T06:43:07Z",
+     "message": "fix(plan): I4849 I4850 I4852 I4853 I4854 I4856 I4859 I4865 I4534 claim the files they write",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2fc98d9d1c8d99c0e7558e549d8b1a8f762a1f3a"
+    },
+    {
+     "at": "2026-12-01T06:34:12Z",
+     "message": "Merge #3237 (feature/I4841-the-version-workflow-proposes-nothing-under-landing) 6655053ba4a into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/1b62ded3f34ebd43cea74181af52792b3ec58299"
+    },
+    {
+     "at": "2026-12-01T06:22:07Z",
+     "message": "fix(plan): eight new issues serve a criterion of their intent; derive top 20261129f",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/54d49c17a00505a554c3ade80494f6f3dce455ff"
+    },
+    {
+     "at": "2026-12-01T06:13:37Z",
+     "message": "Merge #3242 (fix/I2106-the-installer-falls-back-to-musl) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/f71a76ace16853869416d442bf79ba3f525850ae"
+    },
+    {
+     "at": "2026-12-01T06:05:16Z",
+     "message": "fix(plan): the link scanners compile under mawk; derive top 20261129f",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/54dfc235acba0a118e424015adb7544f3adf2a51"
+    },
+    {
+     "at": "2026-12-01T05:56:49Z",
+     "message": "Merge #3240 (feature/I4862-hand-written-links-resolve) 14f8658819a into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/f5c1c3290783eaffd6e72b77be970b42efe47ebc"
+    },
+    {
+     "at": "2026-12-01T05:45:05Z",
+     "message": "Merge #3282 (plan/one-kit-on-every-surface-v2) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/f1588e3eb775a7ec5cbf05740120ea56780564d8"
+    },
+    {
+     "at": "2026-12-01T05:31:54Z",
+     "message": "Merge #2758 (fix/finish-verify-does-not-inherit-the-launcher-env) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/584459f646a8b41b07070de7db88683cfa3dd947"
+    },
+    {
+     "at": "2026-12-01T05:22:47Z",
+     "message": "Merge #2595 (docs/what-attribution-guarantees-is-published) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/5d912c29b7aeb57c82efb68ab10c54b1f6c42d0d"
+    },
+    {
+     "at": "2026-12-01T05:18:43Z",
+     "message": "fix(ui): the UI's bar carries the site map count #3263 and #3266 raised",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/6f0e2cc6aa4fdd1622067fef08a83ade69981e2d"
+    },
+    {
+     "at": "2026-12-01T05:10:58Z",
+     "message": "Merge #3238 (fix/the-jetson-hub-boots-into-the-mesh) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/f55d136c9fe2c3081e16ebe6bf830935c4097b69"
+    },
+    {
+     "at": "2026-12-01T05:05:26Z",
+     "message": "fix(ci): plan-record-cases runs case 4778, which reads the plan",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/45a6e1f274b6cd9ae31055d535e0fe179479c29a"
+    },
+    {
+     "at": "2026-12-01T04:59:14Z",
+     "message": "Merge #3240 (feature/I4862-hand-written-links-resolve) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/d5aab87a37eb6ae26ee83228207bfc417cbf5b4d"
+    },
+    {
+     "at": "2026-12-01T04:50:46Z",
+     "message": "Merge #3237 (feature/I4841-the-version-workflow-proposes-nothing-under-landing) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/c19c50a0354c274ebc750328322804baf9c05c61"
+    },
+    {
+     "at": "2026-12-01T04:42:12Z",
+     "message": "Merge #3241 (evolve/knowledge-20261129) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/4d112dee2dc323d6b15b36488e8e8aa617e22299"
+    },
+    {
+     "at": "2026-12-01T04:33:33Z",
+     "message": "Merge #3218 (plan/obsolete-and-delivered-20261128b) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/d1a532e0a5416882865a178e906b391ee766402f"
+    },
+    {
+     "at": "2026-12-01T04:27:47Z",
+     "message": "fix(plan): I4893 and I4896 lead with no loopback address in their objective",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/c05497a30367d1d4802c4112de988ef9a1487fd0"
+    },
+    {
+     "at": "2026-12-01T04:21:33Z",
+     "message": "Merge #3235 (plan/adopter-findings-20261129) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/0403a9d367a1196a01c8d17059cb7b1547a7eb92"
+    },
+    {
+     "at": "2026-12-01T04:13:08Z",
+     "message": "Merge #3233 (plan/ai-unfinished-20261129) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/1f861a5ec9612adff3282599c6626eac031b9dab"
+    },
+    {
+     "at": "2026-12-01T04:04:02Z",
+     "message": "Merge #3234 (plan/merged-not-recorded-20261129) into the combined top on ce920ad21fc",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/c0b15745eb50f454ab278cabde54768d3ba14bce"
+    }
+   ],
+   "languages": [
+    {
+     "name": "Rust",
+     "share": 60.7
+    },
+    {
+     "name": "Shell",
+     "share": 29.5
+    },
+    {
+     "name": "JavaScript",
+     "share": 4.2
+    },
+    {
+     "name": "HTML",
+     "share": 3.7
+    },
+    {
+     "name": "CSS",
+     "share": 0.6
+    },
+    {
+     "name": "Python",
+     "share": 0.4
+    }
+   ],
+   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "curated": true,
+   "stars": 1,
+   "supervised": true
+  },
   {
    "name": "sonic-playground",
    "period": 12,
@@ -27,181 +247,181 @@
    "category": "media",
    "language": "JavaScript",
    "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-01T04:15:20Z",
-   "last_commit": "2026-12-01T04:06:26Z",
-   "last_message": "Merge branch 'fix/smoke-meta-classes': social meta finds its page classes in the sitemap",
+   "pushed_at": "2026-12-01T23:02:33Z",
+   "last_commit": "2026-12-01T22:44:11Z",
+   "last_message": "test(smoke): judge the riff's let-go at 50 fps over its own window",
    "commits": [
     {
-     "at": "2026-12-01T04:06:26Z",
-     "message": "Merge branch 'fix/smoke-meta-classes': social meta finds its page classes in the sitemap",
-     "url": "https://github.com/korczis/sonic-playground/commit/52a26ee8dc779143d0af38b954a3b3659c518318"
+     "at": "2026-12-01T22:44:11Z",
+     "message": "test(smoke): judge the riff's let-go at 50 fps over its own window",
+     "url": "https://github.com/korczis/sonic-playground/commit/9fa649ede62bb24746d439882cd8e6f54934706e"
     },
     {
-     "at": "2026-12-01T03:57:43Z",
-     "message": "fix(smoke): social meta finds its page classes in the sitemap",
-     "url": "https://github.com/korczis/sonic-playground/commit/d69bd404e9b0289e5670f6de42b566531d2f4a71"
+     "at": "2026-12-01T19:14:36Z",
+     "message": "test(smoke): shard 1 runs the feature checks only; shards 2-4 share the sweep",
+     "url": "https://github.com/korczis/sonic-playground/commit/98533df89ede769e12710d11605c6f4b48f8aa44"
     },
     {
-     "at": "2026-12-01T03:55:52Z",
-     "message": "test(smoke): the viz-reset chip steps use liquid, an offered mode",
-     "url": "https://github.com/korczis/sonic-playground/commit/8f7a4818dd4937ea163fbc3f2fdec46258c05e25"
+     "at": "2026-12-01T18:24:58Z",
+     "message": "test(smoke): judge the techno riff's 124 bpm at 50 fps over its own window",
+     "url": "https://github.com/korczis/sonic-playground/commit/a4f4ac9bc1220fa666e92eedf2514cb36fdab013"
     },
     {
-     "at": "2026-12-01T03:53:27Z",
-     "message": "Merge branch 'fix/withhold-beams-lasers': withhold beams and lasers, over WCAG's flash limit",
-     "url": "https://github.com/korczis/sonic-playground/commit/195dd391a4f9ec0940e441617b25442b2a9b69bf"
+     "at": "2026-12-01T17:37:30Z",
+     "message": "fix(visualizer): withhold starlane, over WCAG's flash limit at the default setting",
+     "url": "https://github.com/korczis/sonic-playground/commit/331878fccd471ae6095fe5da70a9a935a6629430"
     },
     {
-     "at": "2026-12-01T03:52:18Z",
-     "message": "fix(visualizer): withhold beams and lasers, over WCAG's flash limit",
-     "url": "https://github.com/korczis/sonic-playground/commit/f381d4f73b78f5041d97964ba63351ec4f6dae36"
+     "at": "2026-12-01T17:08:40Z",
+     "message": "Merge commit '649481bd' into fix/smoke-verify-first-listen: the starlane lit lines say fps and seconds",
+     "url": "https://github.com/korczis/sonic-playground/commit/7c8aca3986882d486312ac798edbfb8bf8c37c2a"
     },
     {
-     "at": "2026-12-01T01:46:03Z",
-     "message": "Merge branch 'fix/viz-flash-safety-2': withhold prism and fold, cap density at 1",
-     "url": "https://github.com/korczis/sonic-playground/commit/4bc2757ef10143da8e27f2da25474e5c2e08228c"
+     "at": "2026-12-01T17:07:35Z",
+     "message": "fix(smoke): first listen and constellation checks hold against production",
+     "url": "https://github.com/korczis/sonic-playground/commit/77eaade1e5123a7be4711df54cee4eece59c687f"
     },
     {
-     "at": "2026-12-01T01:44:46Z",
-     "message": "fix(visualizer): withhold prism and fold, cap density at 1",
-     "url": "https://github.com/korczis/sonic-playground/commit/623bca654cd0282554e65708defe3094fb6cff1e"
+     "at": "2026-12-01T17:05:11Z",
+     "message": "test(smoke): the lit checks say the picture's fps and the seconds of music",
+     "url": "https://github.com/korczis/sonic-playground/commit/649481bd66362e4403c8695b3a5859a30f494722"
     },
     {
-     "at": "2026-12-01T01:44:11Z",
-     "message": "Merge branch 'docs/provider-decisions': the owner's provider decisions, tab capture only when the reader picks it",
-     "url": "https://github.com/korczis/sonic-playground/commit/70b5cc6c52bd62292a4464051836abd0ffb5bb3a"
+     "at": "2026-12-01T13:55:31Z",
+     "message": "test(smoke): judge the riff's 4/3 lock at 50 fps over its own window",
+     "url": "https://github.com/korczis/sonic-playground/commit/9021340fc76f9b83a36762b6b6ee5b17945cbe4f"
     },
     {
-     "at": "2026-12-01T01:00:11Z",
-     "message": "Merge remote-tracking branch 'origin/main' into docs/provider-decisions: wave 1",
-     "url": "https://github.com/korczis/sonic-playground/commit/de435f4b89b1024ff068c08d8394d3c01908f0ca"
+     "at": "2026-12-01T13:36:41Z",
+     "message": "Merge branch 'fix/first-listen-fonts': the first listen holds in CI's wider fonts",
+     "url": "https://github.com/korczis/sonic-playground/commit/5d0437cc872e97714a3c77fdbc2f61e18e7c678f"
     },
     {
-     "at": "2026-12-01T00:41:04Z",
-     "message": "Merge branch 'integrate/wave-1': club visuals and the projector, facet views, welcome and author",
-     "url": "https://github.com/korczis/sonic-playground/commit/7d63c45f4c260bf40286c660360596963e96aa46"
+     "at": "2026-12-01T12:59:08Z",
+     "message": "fix(home): the first listen and the hero's calls to action hold in CI's wider fonts",
+     "url": "https://github.com/korczis/sonic-playground/commit/91834d4dd88b5ae427e1d28113f24c92f937a586"
     },
     {
-     "at": "2026-12-01T00:40:04Z",
-     "message": "Merge remote-tracking branch 'origin/main' into integrate/wave-1: social previews final",
-     "url": "https://github.com/korczis/sonic-playground/commit/bbf86b85e8572c287ca98d884969adab6a70c31e"
+     "at": "2026-12-01T12:51:48Z",
+     "message": "test(smoke): judge veil's motion with the music at 30 fps",
+     "url": "https://github.com/korczis/sonic-playground/commit/7c5b94b8660bdf9f71cdbd13a861d02abdaef9bf"
     },
     {
-     "at": "2026-12-01T00:27:51Z",
-     "message": "test(coverage): the family-spec guard of viz-gl is exempt with its reason",
-     "url": "https://github.com/korczis/sonic-playground/commit/b6fe105849c99c911d26c947ea7a463416bd9433"
+     "at": "2026-12-01T12:50:59Z",
+     "message": "test(smoke): judge the flash governor on the frames drawn while it is fed",
+     "url": "https://github.com/korczis/sonic-playground/commit/9966f23b85cd56a22ee33dff59ffe3eba21a14e2"
     },
     {
-     "at": "2026-12-01T00:14:01Z",
-     "message": "Merge branch 'feature/social-previews': a render test for og.cjs's drawing path",
-     "url": "https://github.com/korczis/sonic-playground/commit/f221a08c440931e60c85e4c3eb05b5cd248c957a"
+     "at": "2026-12-01T12:50:00Z",
+     "message": "test(smoke): run gl-music, flashes and analysis beside the sweep shards",
+     "url": "https://github.com/korczis/sonic-playground/commit/8210b6f5a32d9c2ab515f77c21d6dd3fc7548429"
     },
     {
-     "at": "2026-12-01T00:12:02Z",
-     "message": "test(og): a render of the fixture writes every card and its digest",
-     "url": "https://github.com/korczis/sonic-playground/commit/2069ee9879c8b0b190184868494bb50d89d64b51"
+     "at": "2026-12-01T12:38:54Z",
+     "message": "test(smoke): withheld modes reported in the flash checks; strict onsets at 50 fps",
+     "url": "https://github.com/korczis/sonic-playground/commit/6ab1689c14b752ae7733d2aa9c034c6d9a1980ce"
     },
     {
-     "at": "2026-11-30T23:39:45Z",
-     "message": "Merge branch 'feature/social-previews': app.css for the merged templates",
-     "url": "https://github.com/korczis/sonic-playground/commit/2d8204ae08184c727378e53301e3eac427e7bb10"
+     "at": "2026-12-01T12:37:52Z",
+     "message": "fix(visualizer): withhold garden, over WCAG's flash limit at react 1",
+     "url": "https://github.com/korczis/sonic-playground/commit/ae0ad7b685b49c59e659b1c86e75b93b56936616"
     },
     {
-     "at": "2026-11-30T23:37:55Z",
-     "message": "build(css): app.css carries the classes of the merged templates",
-     "url": "https://github.com/korczis/sonic-playground/commit/2e5955bb6f5930f586a35284e5d328ae32b2c1ea"
+     "at": "2026-12-01T11:39:35Z",
+     "message": "fix(visualizer): withhold whirlpool and mercury, at the flash limit with no margin",
+     "url": "https://github.com/korczis/sonic-playground/commit/52e407c138f9384a363794ca5846ac8b8ee426d7"
     },
     {
-     "at": "2026-11-30T23:11:14Z",
-     "message": "Merge commit '16cc2698' into integrate/wave-1: social previews for every page",
-     "url": "https://github.com/korczis/sonic-playground/commit/1128db6ef825b1af6e0191e603f6f8090e55e248"
+     "at": "2026-12-01T11:09:32Z",
+     "message": "Merge branch 'fix/smoke-prod-verify': social meta and the facets badge hold against production",
+     "url": "https://github.com/korczis/sonic-playground/commit/6b6b9820a64c788f8a7c4754f7a6c538891059af"
     },
     {
-     "at": "2026-11-30T23:08:37Z",
-     "message": "Merge branch 'feature/social-previews': a polished social card and full social/SEO meta for every page in every language",
-     "url": "https://github.com/korczis/sonic-playground/commit/39a8360b8e3ccf4c4f484603b09958afbe757453"
+     "at": "2026-12-01T11:08:34Z",
+     "message": "fix(smoke): social meta and the facets artist badge hold against production",
+     "url": "https://github.com/korczis/sonic-playground/commit/cb40ae05dbdb1ff9f4fd898b937e18943a06f830"
     },
     {
-     "at": "2026-11-30T22:45:49Z",
-     "message": "fix(catalog): no dateModified from git history",
-     "url": "https://github.com/korczis/sonic-playground/commit/16cc2698dfcaf5185ad2fe3d3be299bc6c929638"
+     "at": "2026-12-01T11:03:35Z",
+     "message": "Merge branch 'fix/visualizer-r2p3': flash meter and governor, CI-rate gates, 12 modes withheld",
+     "url": "https://github.com/korczis/sonic-playground/commit/cfe044adc9f470ec7f935b1ce738c6e89fb11803"
     },
     {
-     "at": "2026-11-30T21:45:50Z",
-     "message": "fix(visualizer): analyse a tab's audio only when the reader picks it",
-     "url": "https://github.com/korczis/sonic-playground/commit/57cb54c815ba4b6a9cd45064371ad76c78645917"
+     "at": "2026-12-01T10:27:00Z",
+     "message": "Merge branch 'feature/constellation': the Musical Constellation and the first listen",
+     "url": "https://github.com/korczis/sonic-playground/commit/da714030189e3fe2892ae48cabdb8f05d302d4cc"
     },
     {
-     "at": "2026-11-30T21:43:14Z",
-     "message": "docs(providers): record the owner's provider decisions of 2026-11-30",
-     "url": "https://github.com/korczis/sonic-playground/commit/8055498882096328a5f6b4f2d5042e8d1e4e7ee1"
+     "at": "2026-12-01T10:25:22Z",
+     "message": "test(smoke): each picture judged on its own rate; metered means read",
+     "url": "https://github.com/korczis/sonic-playground/commit/f61edba36c4eef5b51818e188fc5afe4888248c2"
     },
     {
-     "at": "2026-11-30T21:31:20Z",
-     "message": "Merge branch 'feature/og-cards-every-lang': stills fail fast, still_ok checked",
-     "url": "https://github.com/korczis/sonic-playground/commit/7ef84f870cac9192a5eb1485b4bfdbcf9adb5c7c"
+     "at": "2026-12-01T10:24:40Z",
+     "message": "fix(visualizer): a held arrow key steps the mode once",
+     "url": "https://github.com/korczis/sonic-playground/commit/66ff7411e0dfdbb498153ae86b26370e3a511cb0"
     },
     {
-     "at": "2026-11-30T21:28:18Z",
-     "message": "Merge branch 'feature/social-meta-every-page': every page class shares its own meta and JSON-LD",
-     "url": "https://github.com/korczis/sonic-playground/commit/ba0459578729af702e36d4721bf938890123b4c2"
+     "at": "2026-12-01T10:23:54Z",
+     "message": "fix(visualizer): the redesigned modes stay withheld until the meter is linear",
+     "url": "https://github.com/korczis/sonic-playground/commit/310ee5e5849b183a23ef10a6f765a11facc74648"
     },
     {
-     "at": "2026-11-30T20:45:41Z",
-     "message": "Merge branch 'feature/og-cards-every-lang': a social card of its own for every page in every language",
-     "url": "https://github.com/korczis/sonic-playground/commit/5eee1548a348308239eb53bb346632f355fc1683"
+     "at": "2026-12-01T09:40:53Z",
+     "message": "test(smoke): CI-rate gates, safe-design floors, withheld modes noted",
+     "url": "https://github.com/korczis/sonic-playground/commit/009ea2e2c04e78909372e73b0a1c7c7cc6545ac5"
     },
     {
-     "at": "2026-11-30T20:44:42Z",
-     "message": "refactor(og): one guard for the stills' deadline and cap",
-     "url": "https://github.com/korczis/sonic-playground/commit/1a005f7dd6055a8d37f61fceeb4333a67acfda63"
+     "at": "2026-12-01T09:39:58Z",
+     "message": "fix(visualizer): the flash meter's eye takes the canvas at 16x its grid",
+     "url": "https://github.com/korczis/sonic-playground/commit/29823f21a9d5038de2196b3d6f1541cacbae5348"
     },
     {
-     "at": "2026-11-30T20:37:26Z",
-     "message": "Merge commit 'c09ca903' into integrate/wave-1: the flash-safety hotfix",
-     "url": "https://github.com/korczis/sonic-playground/commit/a42928521b1516ec2d3764cbc46587cf351a47b6"
+     "at": "2026-12-01T09:38:58Z",
+     "message": "fix(visualizer): tidal withheld until safe at every frame rate",
+     "url": "https://github.com/korczis/sonic-playground/commit/18adf3f8bf0538db692efd9fbc186c71ef9b1473"
     },
     {
-     "at": "2026-11-30T20:12:48Z",
-     "message": "fix(og): an outage fails fast; still_ok is checked",
-     "url": "https://github.com/korczis/sonic-playground/commit/805c61a32a561abad0dc31521bfa963597f69cc9"
+     "at": "2026-12-01T08:52:25Z",
+     "message": "Merge branch 'fix/social-meta-shapes' into feature/constellation: social meta reads the tracks as one shape",
+     "url": "https://github.com/korczis/sonic-playground/commit/0051c728819a604cd86652fdfc1c61144514e43a"
     },
     {
-     "at": "2026-11-30T19:56:39Z",
-     "message": "Merge branch 'fix/viz-flash-safety': withhold the visualiser modes over WCAG's flash limit",
-     "url": "https://github.com/korczis/sonic-playground/commit/c09ca90336639149a6417414db5101132134cafa"
+     "at": "2026-12-01T08:51:36Z",
+     "message": "fix(smoke): social meta reads the catalogue's tracks as one path shape",
+     "url": "https://github.com/korczis/sonic-playground/commit/cd9bd68dd9e4398a3a693f4805ee8b0031be6f84"
     },
     {
-     "at": "2026-11-30T19:52:57Z",
-     "message": "fix(visualizer): withhold the modes over WCAG's flash limit",
-     "url": "https://github.com/korczis/sonic-playground/commit/b2a40bad36ad609ffaa318edd1bd9fc2ad04f5af"
+     "at": "2026-12-01T06:31:22Z",
+     "message": "test(smoke): the pictures' light is judged after 40 s of music",
+     "url": "https://github.com/korczis/sonic-playground/commit/54cd1f61fe8396f4c135fcaca86f4e3833b8ea41"
     },
     {
-     "at": "2026-11-30T19:36:10Z",
-     "message": "docs(knowledge): JSON-LD sources and the sentence-end rule",
-     "url": "https://github.com/korczis/sonic-playground/commit/f1dde46b10ee9551c013dd8b4f59afc35ab4ea9f"
+     "at": "2026-12-01T06:30:35Z",
+     "message": "test(smoke): a withheld mode's colouring is reported, not judged",
+     "url": "https://github.com/korczis/sonic-playground/commit/26ab85c09d65b018e665b144f44394db11939a1f"
     }
    ],
    "languages": [
     {
      "name": "JavaScript",
-     "share": 51.1
+     "share": 53.2
     },
     {
      "name": "Python",
-     "share": 32.3
+     "share": 30.7
     },
     {
      "name": "HTML",
-     "share": 12.2
+     "share": 11.8
     },
     {
      "name": "Shell",
-     "share": 3.6
+     "share": 3.4
     },
     {
      "name": "CSS",
-     "share": 0.8
+     "share": 0.9
     }
    ],
    "readme": "A hand-picked music journal: one review per track, explored by genre, feeling and mood, played in a bottom-bar player that keeps going while you browse. Live at https://korczis.github.io/sonic-playground/.",
@@ -213,6 +433,213 @@
    },
    "site": "https://korczis.github.io/sonic-playground/",
    "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "period": 12,
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-01T07:23:55Z",
+   "last_commit": "2026-12-01T07:22:56Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
+   "commits": [
+    {
+     "at": "2026-12-01T07:22:56Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/611ec6bb085ec431bc132c98c9c8f05b473bff26"
+    },
+    {
+     "at": "2026-11-30T15:58:41Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/750a3bdf7d2c45a3ee05c2f4ff54d9392449b908"
+    },
+    {
+     "at": "2026-11-30T03:47:38Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/0a543b032cc48e601d92d94a3d623fb2ab48ab64"
+    },
+    {
+     "at": "2026-11-29T22:00:54Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b7f010da73d182a16135dbe8244bb4faf8fd8014"
+    },
+    {
+     "at": "2026-11-29T13:50:49Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/05fbb2561afa0181ad2df55378155cc48524620e"
+    },
+    {
+     "at": "2026-11-28T23:06:39Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8c52c74f398c69a57331147077cfdbd19640ae2b"
+    },
+    {
+     "at": "2026-11-28T17:14:43Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c0c9dc23143ed5c9e6f0c8258b61766be42f1132"
+    },
+    {
+     "at": "2026-11-28T08:24:38Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b563980833204f4577478656e97def566b068094"
+    },
+    {
+     "at": "2026-11-27T23:44:32Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/1935e0685796ffed8b706e5d843fb3486b7806a5"
+    },
+    {
+     "at": "2026-11-27T15:30:43Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/22ddfea1cc80e801bf50b79f6b1e207dfe0e2ea7"
+    },
+    {
+     "at": "2026-11-27T05:18:33Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/1266568562cc7f1906f46d7279f895e5a65c4176"
+    },
+    {
+     "at": "2026-11-26T23:26:48Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/033aca9083ccab2b89bec5a85d3919698547d125"
+    },
+    {
+     "at": "2026-11-26T13:01:46Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9a0c74e232139882b04669d44c4936cb16db2d35"
+    },
+    {
+     "at": "2026-11-26T03:05:52Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/465f718349b08b8b7937c0f38be401f6c5e970ab"
+    },
+    {
+     "at": "2026-11-25T19:36:54Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a950a1ff393ad82cf00b3ed25ce05764aac5676f"
+    },
+    {
+     "at": "2026-11-25T13:59:56Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/930d64fcbf69776d124a097ef7e8ab87e2abefb3"
+    },
+    {
+     "at": "2026-11-25T13:42:52Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/cb988d69032a4cf4b7cf01f02a27fa35ced6399a"
+    },
+    {
+     "at": "2026-11-25T09:05:39Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/0f4c5c2e16573fc0b262df069555c33c88768ed4"
+    },
+    {
+     "at": "2026-11-24T23:40:41Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/1966f002ed48cfce1d5b849c1cd6cbe5fda823bf"
+    },
+    {
+     "at": "2026-11-24T14:06:50Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a23dc88f1d8a274a24c6a8c4eee3c4ee7319455f"
+    },
+    {
+     "at": "2026-11-24T02:32:41Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/e2527f12dd56f3d882114246e8dbd7af49f83885"
+    },
+    {
+     "at": "2026-11-23T15:08:46Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/2e61e8e9b8e032b7dd06c30a361f4df6a1039631"
+    },
+    {
+     "at": "2026-11-23T03:57:37Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f1a7277138d2c3d8c2045232f6344d8313b33cf2"
+    },
+    {
+     "at": "2026-11-22T22:49:54Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/faad2042607f996a49df57046ccb58d56922bb5e"
+    },
+    {
+     "at": "2026-11-22T16:37:42Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c804178bddf152d76407768c500f03017ffba9aa"
+    },
+    {
+     "at": "2026-11-22T08:22:12Z",
+     "message": "chore(merge): integrate #49, the mesh declaration loads again",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ca38b66e703a932af13176e409bd83d1dc571c32"
+    },
+    {
+     "at": "2026-11-22T07:42:58Z",
+     "message": "fix(mesh): the mesh gate takes the shared CLI",
+     "url": "https://github.com/korczis/korczis.github.io/commit/595b84c740b22adcede255f95971df786935dd24"
+    },
+    {
+     "at": "2026-11-22T07:41:51Z",
+     "message": "fix(mesh): write the trusted keys bare, so Majordomus loads the declaration",
+     "url": "https://github.com/korczis/korczis.github.io/commit/049cacb971a257ccae599859297fc4ecd3824177"
+    },
+    {
+     "at": "2026-11-22T07:37:18Z",
+     "message": "chore(merge): integrate #48, quoted mesh keys",
+     "url": "https://github.com/korczis/korczis.github.io/commit/96449d3ea60defc7fa09bf6c3e67f5c69a18431e"
+    },
+    {
+     "at": "2026-11-22T07:08:24Z",
+     "message": "chore(interfaces): measure the .ai layer after the mesh quoting",
+     "url": "https://github.com/korczis/korczis.github.io/commit/d4d1ca72bb84333cf5bd1c30a53b2cf24e83ef68"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 61.9
+    },
+    {
+     "name": "HTML",
+     "share": 36.1
+    },
+    {
+     "name": "CSS",
+     "share": 1.1
+    },
+    {
+     "name": "Shell",
+     "share": 0.8
+    }
+   ],
+   "readme": "The personal hub of Tomas Korcak (korczis). It covers who I am, the projects I build with their live sites, the stack behind them, and Majordomus, which supervises the work.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "curated": false,
    "stars": 0,
    "supervised": true
   },
@@ -562,433 +989,6 @@
     "gitlab": "https://gitlab.com/korczis/u-tygra"
    },
    "site": "https://korczis.github.io/u-tygra/",
-   "curated": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "period": 12,
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "category": "ai",
-   "language": "Rust",
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-01T06:08:29Z",
-   "last_commit": "2026-11-30T18:06:32Z",
-   "last_message": "Merge pull request #3244 from korczis/integration/train-20261129d",
-   "commits": [
-    {
-     "at": "2026-11-30T18:06:32Z",
-     "message": "Merge pull request #3244 from korczis/integration/train-20261129d",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ce920ad21fc3dcf86610fa14458fd53721edbeb0"
-    },
-    {
-     "at": "2026-11-29T11:31:00Z",
-     "message": "fix(test): every fixture brings the workflows its cases declare they cover (#3089, I4524)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/b1bde5eddda4210cc79d2c24244df37edea9de6a"
-    },
-    {
-     "at": "2026-11-29T10:43:40Z",
-     "message": "Merge #3109 (I4701-I4706) into the combined top on 998f0b7b67",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/846d502a4b2b5b3286aced719148efba7bc6eb20"
-    },
-    {
-     "at": "2026-11-29T10:39:02Z",
-     "message": "Merge #3089 (I4524) into the combined top on 3c0f1b6d66",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/998f0b7b67f6abb77c178af98cef996d394deae5"
-    },
-    {
-     "at": "2026-11-29T10:32:06Z",
-     "message": "Merge #3087 (I4652) into the combined top on 55aba52c3e",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/3c0f1b6d6635d25142eee5075680d75bc1f6755f"
-    },
-    {
-     "at": "2026-11-29T10:28:37Z",
-     "message": "Merge #3075 (readme-film) into the combined top on a780b5c17f",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/55aba52c3e6bfb929896224eb87c6d1da1076fd8"
-    },
-    {
-     "at": "2026-11-29T10:23:25Z",
-     "message": "Merge #3045 (I4610) into the combined top on db5d1d90a8",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a780b5c17fbd952c30dc8c5fb7bf46c46381db44"
-    },
-    {
-     "at": "2026-11-29T10:18:01Z",
-     "message": "Merge #3039 (I3123) into the combined top on 4465c739e6",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/db5d1d90a83a0cc878178777493adbf31f692dd8"
-    },
-    {
-     "at": "2026-11-29T09:57:10Z",
-     "message": "Merge #2981 (ADR-0124) into the combined top on 8ea88fba62",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/4465c739e6ea291d810ed446ea2e966ace5df15e"
-    },
-    {
-     "at": "2026-11-29T09:53:43Z",
-     "message": "Merge #2965 (I4000) into the combined top on ad0a3ad462",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/8ea88fba628525c57481f764139daf54cef63a6f"
-    },
-    {
-     "at": "2026-11-29T09:34:28Z",
-     "message": "Merge #2963 (I2858) into the combined top on 54fcf79803",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ad0a3ad462990d5f5c20b790a617fea01b57fb5a"
-    },
-    {
-     "at": "2026-11-28T20:19:06Z",
-     "message": "Merge origin/master a6ec54678de into plan/generic-findings-adopter-20261122",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/eeb542b899fb6e3a04dc16c2486370eea5da35b1"
-    },
-    {
-     "at": "2026-11-28T20:15:43Z",
-     "message": "Merge pull request #3221 from korczis/release/record-v1.4.0",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/54fcf798031378b5cdb6a25ae1e824b6d0a7c550"
-    },
-    {
-     "at": "2026-11-28T19:49:27Z",
-     "message": "Merge origin/master a6ec54678de into fix/I4524-telemetry-skips-cancelled",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/58c2bc9c6cecf1325ec8f1d44fbf66b2e5525fc0"
-    },
-    {
-     "at": "2026-11-28T19:40:36Z",
-     "message": "chore(release): record v1.4.0 and the metadata it publishes",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/0a6e470d5aa17d8fa540ea4cd2c94751cf828825"
-    },
-    {
-     "at": "2026-11-28T19:13:45Z",
-     "message": "Merge origin/master a6ec54678de into fix/I4652-start-refusal-names-the-active-task-owner",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/973055ee44190afa84dcbaf50c561eb7eb1e6257"
-    },
-    {
-     "at": "2026-11-28T18:48:02Z",
-     "message": "Merge origin/master a6ec54678de into feature/the-film-is-linked",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/9ece31c35d5840af4db27b6f5297b273366a2187"
-    },
-    {
-     "at": "2026-11-28T18:11:39Z",
-     "message": "Merge origin/master a6ec54678de into feature/I4610-pre-push-compares-the-verified-tree",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/45c36e347e068c859135efdff34e34cb73ac2414"
-    },
-    {
-     "at": "2026-11-28T17:35:19Z",
-     "message": "Merge origin/master a6ec54678de into feature/I3123-finish-keeps-its-verify-output",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/e5fca6840f5b76a235979a1f39db400890f97205"
-    },
-    {
-     "at": "2026-11-28T17:12:09Z",
-     "message": "Merge origin/master a6ec54678de into fix/adr-0124-heading-number",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ac4d75a168056099657293dd24e70a177b72a8b1"
-    },
-    {
-     "at": "2026-11-28T16:35:41Z",
-     "message": "Merge origin/master a6ec54678de into feature/I4000-executions-start-takes-an-idempotency-key",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/bf487e6b248efdb969fe59885d58f894c291e8a3"
-    },
-    {
-     "at": "2026-11-28T16:03:47Z",
-     "message": "Merge origin/master a6ec54678de into chore/evolve-20261107-p1",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/61629898b68cdb388f57e1974ef949064d95d6ce"
-    },
-    {
-     "at": "2026-11-28T13:55:19Z",
-     "message": "Merge pull request #3209 from korczis/integration/train-20261128a",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a6ec54678deeaa4b448802e56e29b2c3dc4bb6b0"
-    },
-    {
-     "at": "2026-11-28T10:22:08Z",
-     "message": "test(runtimes): the host's version question and the test log writer are run",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/98c508fffbedf3760d257f9c126b95b9f0aed3c9"
-    },
-    {
-     "at": "2026-11-28T09:45:54Z",
-     "message": "test(runtimes): cover every changed line of the host inventory (I3184)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/0c8d53a23b6c49f80c0e063c95834c018f1482b5"
-    },
-    {
-     "at": "2026-11-28T08:06:31Z",
-     "message": "fix(test): case 3991 waits for the released state as it waits for the release event",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a83174d78977dd23b1e0c509eb24dcb71e796642"
-    },
-    {
-     "at": "2026-11-28T07:20:05Z",
-     "message": "chore(derive): top 20261128a's derived data follows its last merge",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/aa4aec40e4d8e9cae0aeef02f137ec1e0ae48acd"
-    },
-    {
-     "at": "2026-11-28T06:24:53Z",
-     "message": "Merge #3205 (plan/merged-not-recorded-20261128) into the combined top on 649e41282d",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/51dbd69749ddc2547c79a14a58121b58442269f3"
-    },
-    {
-     "at": "2026-11-28T06:22:25Z",
-     "message": "chore(release): top 20261128a declares 1.4.0; server.rs owns its second discovery (I3184)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/0f0c83cd09d982f0da3d5a7856495a6000f85be9"
-    },
-    {
-     "at": "2026-11-28T05:58:58Z",
-     "message": "Merge #2853 (integration/train-21b-20261102) into the combined top on 7da72b420f",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/97b51fe400d3cc816942b44798769aa15d70423b"
-    }
-   ],
-   "languages": [
-    {
-     "name": "Rust",
-     "share": 61.1
-    },
-    {
-     "name": "Shell",
-     "share": 29.4
-    },
-    {
-     "name": "JavaScript",
-     "share": 4
-    },
-    {
-     "name": "HTML",
-     "share": 3.7
-    },
-    {
-     "name": "CSS",
-     "share": 0.6
-    },
-    {
-     "name": "Python",
-     "share": 0.4
-    }
-   ],
-   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "curated": true,
-   "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "period": 12,
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "category": "web",
-   "language": "JavaScript",
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-11-30T15:59:39Z",
-   "last_commit": "2026-11-30T15:58:41Z",
-   "last_message": "chore(data): refresh the snapshot and the index",
-   "commits": [
-    {
-     "at": "2026-11-30T15:58:41Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/750a3bdf7d2c45a3ee05c2f4ff54d9392449b908"
-    },
-    {
-     "at": "2026-11-30T03:47:38Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/0a543b032cc48e601d92d94a3d623fb2ab48ab64"
-    },
-    {
-     "at": "2026-11-29T22:00:54Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b7f010da73d182a16135dbe8244bb4faf8fd8014"
-    },
-    {
-     "at": "2026-11-29T13:50:49Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/05fbb2561afa0181ad2df55378155cc48524620e"
-    },
-    {
-     "at": "2026-11-28T23:06:39Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/8c52c74f398c69a57331147077cfdbd19640ae2b"
-    },
-    {
-     "at": "2026-11-28T17:14:43Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c0c9dc23143ed5c9e6f0c8258b61766be42f1132"
-    },
-    {
-     "at": "2026-11-28T08:24:38Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b563980833204f4577478656e97def566b068094"
-    },
-    {
-     "at": "2026-11-27T23:44:32Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/1935e0685796ffed8b706e5d843fb3486b7806a5"
-    },
-    {
-     "at": "2026-11-27T15:30:43Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/22ddfea1cc80e801bf50b79f6b1e207dfe0e2ea7"
-    },
-    {
-     "at": "2026-11-27T05:18:33Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/1266568562cc7f1906f46d7279f895e5a65c4176"
-    },
-    {
-     "at": "2026-11-26T23:26:48Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/033aca9083ccab2b89bec5a85d3919698547d125"
-    },
-    {
-     "at": "2026-11-26T13:01:46Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/9a0c74e232139882b04669d44c4936cb16db2d35"
-    },
-    {
-     "at": "2026-11-26T03:05:52Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/465f718349b08b8b7937c0f38be401f6c5e970ab"
-    },
-    {
-     "at": "2026-11-25T19:36:54Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a950a1ff393ad82cf00b3ed25ce05764aac5676f"
-    },
-    {
-     "at": "2026-11-25T13:59:56Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/930d64fcbf69776d124a097ef7e8ab87e2abefb3"
-    },
-    {
-     "at": "2026-11-25T13:42:52Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/cb988d69032a4cf4b7cf01f02a27fa35ced6399a"
-    },
-    {
-     "at": "2026-11-25T09:05:39Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/0f4c5c2e16573fc0b262df069555c33c88768ed4"
-    },
-    {
-     "at": "2026-11-24T23:40:41Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/1966f002ed48cfce1d5b849c1cd6cbe5fda823bf"
-    },
-    {
-     "at": "2026-11-24T14:06:50Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a23dc88f1d8a274a24c6a8c4eee3c4ee7319455f"
-    },
-    {
-     "at": "2026-11-24T02:32:41Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/e2527f12dd56f3d882114246e8dbd7af49f83885"
-    },
-    {
-     "at": "2026-11-23T15:08:46Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/2e61e8e9b8e032b7dd06c30a361f4df6a1039631"
-    },
-    {
-     "at": "2026-11-23T03:57:37Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f1a7277138d2c3d8c2045232f6344d8313b33cf2"
-    },
-    {
-     "at": "2026-11-22T22:49:54Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/faad2042607f996a49df57046ccb58d56922bb5e"
-    },
-    {
-     "at": "2026-11-22T16:37:42Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c804178bddf152d76407768c500f03017ffba9aa"
-    },
-    {
-     "at": "2026-11-22T08:22:12Z",
-     "message": "chore(merge): integrate #49, the mesh declaration loads again",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ca38b66e703a932af13176e409bd83d1dc571c32"
-    },
-    {
-     "at": "2026-11-22T07:42:58Z",
-     "message": "fix(mesh): the mesh gate takes the shared CLI",
-     "url": "https://github.com/korczis/korczis.github.io/commit/595b84c740b22adcede255f95971df786935dd24"
-    },
-    {
-     "at": "2026-11-22T07:41:51Z",
-     "message": "fix(mesh): write the trusted keys bare, so Majordomus loads the declaration",
-     "url": "https://github.com/korczis/korczis.github.io/commit/049cacb971a257ccae599859297fc4ecd3824177"
-    },
-    {
-     "at": "2026-11-22T07:37:18Z",
-     "message": "chore(merge): integrate #48, quoted mesh keys",
-     "url": "https://github.com/korczis/korczis.github.io/commit/96449d3ea60defc7fa09bf6c3e67f5c69a18431e"
-    },
-    {
-     "at": "2026-11-22T07:08:24Z",
-     "message": "chore(interfaces): measure the .ai layer after the mesh quoting",
-     "url": "https://github.com/korczis/korczis.github.io/commit/d4d1ca72bb84333cf5bd1c30a53b2cf24e83ef68"
-    },
-    {
-     "at": "2026-11-22T07:07:06Z",
-     "message": "chore(mesh): quote the trusted keys and say why the tailnet hubs stay",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b6701e6f99b5a8e2cf3a742b7d1380f4498c8016"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 61.9
-    },
-    {
-     "name": "HTML",
-     "share": 36.1
-    },
-    {
-     "name": "CSS",
-     "share": 1.1
-    },
-    {
-     "name": "Shell",
-     "share": 0.8
-    }
-   ],
-   "readme": "The personal hub of Tomas Korcak (korczis). It covers who I am, the projects I build with their live sites, the stack behind them, and Majordomus, which supervises the work.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
    "curated": false,
    "stars": 0,
    "supervised": true

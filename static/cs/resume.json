@@ -121,8 +121,8 @@
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
     "sonic-playground",
-    "prismatic-site",
-    "u-tygra"
+    "korczis.github.io",
+    "prismatic-site"
    ]
   },
   {
@@ -540,6 +540,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-01T07:22:16Z"
+  "lastModified": "2026-12-02T04:51:12Z"
  }
 }

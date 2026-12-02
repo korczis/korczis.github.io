@@ -3,7 +3,7 @@
 title = "u-tygra"
 description = "u-tygra: projekt z kategorie Nástroje, hlavní jazyk JavaScript, poslední commit 30. listopadu 2026."
 template = "work.html"
-weight = 3
+weight = 5
 updated = "2026-11-30T22:20:57Z"
 
 [taxonomies]

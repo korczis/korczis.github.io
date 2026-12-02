@@ -35,6 +35,6 @@ The [repository](@/glossary/repository.md) was created on 22 August 2025; its la
 
 Its source is on [GitLab](https://gitlab.com/korczis/korczis.gitlab.io).
 
-Related work in [Web](@/projects/web.md): [tosh](@/work/tosh.md) (2019), [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [prismatic-site](@/work/prismatic-site.md) (2026) and [nestravenkam](@/work/nestravenkam.md) (2019).
+Related work in [Web](@/projects/web.md): [tosh](@/work/tosh.md) (2019), [prismatic-site](@/work/prismatic-site.md) (2026), [korczis.github.io](@/work/korczis-github-io.md) (2024–2026) and [nestravenkam](@/work/nestravenkam.md) (2019).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

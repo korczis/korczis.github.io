@@ -3,7 +3,7 @@
 title = "prismatic-site"
 description = "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's…"
 template = "work.html"
-weight = 2
+weight = 4
 updated = "2026-12-01T03:07:41Z"
 
 [taxonomies]
