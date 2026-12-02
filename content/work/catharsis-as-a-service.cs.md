@@ -17,7 +17,18 @@ og_description = "Catharsis as a Service: Média a umění, HTML, Python a JavaS
 og_image = "og/cs-work-catharsis-as-a-service.png"
 schema = "project"
 keywords = ["Catharsis as a Service", "catharsis-as-a-service", "Média a umění", "HTML", "Python", "JavaScript", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["html", "python", "javascript", "css", "rust", "shell", "zola", "tailwind-css", "alpine-js", "flowbite-pro", "pytest", "playwright", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["html", "python", "javascript", "css", "rust", "shell", "zola", "tailwind-css", "alpine-js", "flowbite-pro", "pytest", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["kompendium-epistemicke-anihilace", "korczis.github.io", "prismatic-majordomus", "sonic-playground", "the-psycho"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -37,5 +48,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/catharsis-as-a-service).
 
 Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [Sonic Playground](@/work/sonic-playground.cs.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026) a [dj-schnapps](@/work/dj-schnapps.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
+
+Za související ho označují dossiery projektů [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 27 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

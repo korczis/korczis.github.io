@@ -18,6 +18,17 @@ og_image = "og/work-generator-microscratch.png"
 schema = "project"
 keywords = ["generator-microscratch", "Tools", "JavaScript", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "nodejs", "yeoman", "bower", "mocha", "travis-ci", "open-source", "repository", "commit"]
+related_work = ["apollocrawler.com", "generator-the-scratch", "lethe.it", "microscratch", "microscratch-react"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 2 February 2014; its l
 Its source is on [GitHub](https://github.com/korczis/generator-microscratch) and [GitLab](https://gitlab.com/korczis/generator-microscratch).
 
 Related work in [Tools](@/projects/tools.md): [lola](@/work/lola.md) (2013–2014), [lethe.it](@/work/lethe-it.md) (2014–2015), [peg-loader](@/work/peg-loader.md) (2016) and [mapoffacts](@/work/mapoffacts.md) (2017).
+
+Its dossier, inferred from its files, relates it to [generator-the-scratch](@/work/generator-the-scratch.md), [microscratch](@/work/microscratch.md) and [microscratch-react](@/work/microscratch-react.md).
+
+The dossiers of [apollocrawler.com](@/work/apollocrawler-com.md), [generator-the-scratch](@/work/generator-the-scratch.md), [lethe.it](@/work/lethe-it.md), [microscratch](@/work/microscratch.md) and [microscratch-react](@/work/microscratch-react.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

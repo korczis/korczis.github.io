@@ -18,6 +18,17 @@ og_image = "og/work-inspectors.png"
 schema = "project"
 keywords = ["inspectors", "Tools", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = ["peacemaker"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 20 November 2012; its 
 Its source is on [GitHub](https://github.com/korczis/inspectors) and [GitLab](https://gitlab.com/korczis/inspectors).
 
 Related work in [Tools](@/projects/tools.md): [ares](@/work/ares.md) (2012), [reflex](@/work/reflex.md) (2012), [lola](@/work/lola.md) (2013–2014) and [generator-microscratch](@/work/generator-microscratch.md) (2014).
+
+The dossiers of [peacemaker](@/work/peacemaker.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

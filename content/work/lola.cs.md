@@ -18,6 +18,17 @@ og_image = "og/cs-work-lola.png"
 schema = "project"
 keywords = ["lola", "Nástroje", "JavaScript", "2013–2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "nodejs", "jasmine", "travis-ci", "open-source", "repository", "commit"]
+related_work = ["generator-the-scratch", "the-scratch"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/lola) a [GitLab](https://gitlab.com/korczis/lola).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [generator-microscratch](@/work/generator-microscratch.cs.md) (2014), [lethe.it](@/work/lethe-it.cs.md) (2014–2015), [peg-loader](@/work/peg-loader.cs.md) (2016) a [mapoffacts](@/work/mapoffacts.cs.md) (2017).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [generator-the-scratch](@/work/generator-the-scratch.cs.md) a [the-scratch](@/work/the-scratch.cs.md).
+
+Za související ho označují dossiery projektů [generator-the-scratch](@/work/generator-the-scratch.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 18 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

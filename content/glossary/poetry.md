@@ -3,7 +3,7 @@
 title = "Poetry"
 description = "Dependency management and packaging for Python with a lock file and isolated environments."
 template = "term.html"
-weight = 173
+weight = 176
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

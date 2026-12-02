@@ -18,6 +18,17 @@ og_image = "og/cs-work-server-ansible.png"
 schema = "project"
 keywords = ["server-ansible", "Systémy a infrastruktura", "Shell", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "ansible", "dockerfile", "elasticsearch", "logstash", "kibana", "grafana", "postgresql", "fail2ban", "repository", "commit", "open-source"]
+related_work = ["k8s-orbis-pictus", "server-archlinux", "server-atomic", "server-nixos"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/server-ansible) a [GitLab](https://gitlab.com/korczis/server-ansible).
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [server-nixos](@/work/server-nixos.cs.md) (2019), [server-atomic](@/work/server-atomic.cs.md) (2019), [aws-lambda-docker](@/work/aws-lambda-docker.cs.md) (2018) a [zdeny-docker](@/work/zdeny-docker.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [server-archlinux](@/work/server-archlinux.cs.md), [server-atomic](@/work/server-atomic.cs.md) a [server-nixos](@/work/server-nixos.cs.md).
+
+Za související ho označují dossiery projektů [k8s-orbis-pictus](@/work/k8s-orbis-pictus.cs.md), [server-archlinux](@/work/server-archlinux.cs.md), [server-atomic](@/work/server-atomic.cs.md) a [server-nixos](@/work/server-nixos.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

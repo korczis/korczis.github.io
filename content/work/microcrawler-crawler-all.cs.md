@@ -18,6 +18,17 @@ og_image = "og/cs-work-microcrawler-crawler-all.png"
 schema = "project"
 keywords = ["microcrawler-crawler-all", "Data a GIS", "2016–2017", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "nodejs", "gis", "repository", "commit", "open-source"]
+related_work = ["microcrawler-crawler-bam-brno-cz", "microcrawler-crawler-base", "microcrawler-crawler-craiglist-com", "microcrawler-crawler-firmy-cz", "microcrawler-crawler-google-com", "microcrawler-crawler-heureka-cz", "microcrawler-crawler-news-ycombinator-com", "microcrawler-crawler-sreality-cz", "microcrawler-crawler-xkcd-com", "microcrawler-crawler-yelp-com", "microcrawler-js"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-crawler-all).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.cs.md) (2016–2017), [microcrawler](@/work/microcrawler.cs.md) (2016–2017), [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.cs.md) (2017) a [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md) (2016–2017).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.cs.md), [microcrawler-crawler-base](@/work/microcrawler-crawler-base.cs.md), [microcrawler-crawler-craiglist-com](@/work/microcrawler-crawler-craiglist-com.cs.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md), [microcrawler-crawler-google-com](@/work/microcrawler-crawler-google-com.cs.md), [microcrawler-crawler-heureka-cz](@/work/microcrawler-crawler-heureka-cz.cs.md), [microcrawler-crawler-news-ycombinator-com](@/work/microcrawler-crawler-news-ycombinator-com.cs.md), [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.cs.md), [microcrawler-crawler-xkcd-com](@/work/microcrawler-crawler-xkcd-com.cs.md), [microcrawler-crawler-yelp-com](@/work/microcrawler-crawler-yelp-com.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
+
+Za související ho označují dossiery projektů [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.cs.md), [microcrawler-crawler-base](@/work/microcrawler-crawler-base.cs.md), [microcrawler-crawler-craiglist-com](@/work/microcrawler-crawler-craiglist-com.cs.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md), [microcrawler-crawler-google-com](@/work/microcrawler-crawler-google-com.cs.md), [microcrawler-crawler-heureka-cz](@/work/microcrawler-crawler-heureka-cz.cs.md), [microcrawler-crawler-news-ycombinator-com](@/work/microcrawler-crawler-news-ycombinator-com.cs.md), [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.cs.md), [microcrawler-crawler-xkcd-com](@/work/microcrawler-crawler-xkcd-com.cs.md), [microcrawler-crawler-yelp-com](@/work/microcrawler-crawler-yelp-com.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje posledních 18 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

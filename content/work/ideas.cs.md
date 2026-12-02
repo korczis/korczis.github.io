@@ -18,6 +18,17 @@ og_image = "og/cs-work-ideas.png"
 schema = "project"
 keywords = ["ideas", "Nástroje", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["markdown", "open-source", "repository", "commit"]
+related_work = ["magicbiz", "marketing-ideas", "wangsta"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/ideas) a [GitLab](https://gitlab.com/korczis/ideas).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [rustler\_mix](@/work/rustler-mix.cs.md) (2016), [charon](@/work/charon.cs.md) (2016), [wims](@/work/wims.cs.md) (2017) a [sli2dli](@/work/sli2dli.cs.md) (2017).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [marketing-ideas](@/work/marketing-ideas.cs.md).
+
+Za související ho označují dossiery projektů [magicbiz](@/work/magicbiz.cs.md), [marketing-ideas](@/work/marketing-ideas.cs.md) a [wangsta](@/work/wangsta.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

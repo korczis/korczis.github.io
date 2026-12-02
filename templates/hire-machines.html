@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+
+{% block content %}
+{%- set lp = "" %}{% if lang is defined and lang != config.default_language %}{% set lp = "/" ~ lang %}{% endif -%}
+{%- set sfx = "" %}{% if lang is defined and lang != config.default_language %}{% set sfx = "_" ~ lang %}{% endif -%}
+{#- How machines read /hire/ (rule project.bot-discoverability): every channel an answer engine, a
+    crawler or a sourcing tool reads, shown as the build produces it, never typed. The first reads
+    come from the same partials as /hire/ (partials/hire-lead.html, partials/role-evidence.html), the
+    structured data rows from data/discoverability.toml [[parity]], the top of llms.txt and the
+    resume fields from the published files, the crawlers from data/crawlers.toml, the scores from
+    data/discoverability.json (scripts/check-discoverability.mjs). That script checks the built
+    /hire/ against every row here. -#}
+{%- set base = config.base_url ~ lp ~ "/" -%}
+{%- set hire_url = base ~ "hire/" -%}
+{%- set cv = load_data(path="data/cv.toml") -%}
+{%- set dc = load_data(path="data/discoverability.toml") -%}
+{%- set cr = load_data(path="data/crawlers.toml") -%}
+{%- set ds = load_data(path="data/discoverability.json", required=false) -%}
+{%- set th = "px-4 py-3" -%}
+{%- set td = "px-4 py-3 align-top" -%}
+{%- set code = "rounded bg-gray-100 px-1.5 py-0.5 font-mono text-xs text-gray-800 dark:bg-gray-700 dark:text-gray-200" -%}
+{%- set link = "font-medium text-primary-700 hover:underline dark:text-primary-400" -%}
+{{ <page_header title={page.title} lead={page.description} lang={lang} parent={trans(key="hire", lang=lang)} parent_url={hire_url} /> }}
+<div class="space-y-4 px-4 pb-2 pt-6">
+  {%- if cv.hire is defined and cv.hire.available %}
+  {%- set h = cv.hire %}
+  {%- set headline = h["headline" ~ sfx] | default(value=h.headline) %}
+  {%- set mlead %}{% include "partials/hire-lead.html" %}{% endset %}
+  {#- 1. What a reader-mode extractor keeps first, from the partials /hire/ renders it with. #}
+  {% <card labelledby="extract-title"> %}
+    {{ <card_head id="extract-title" title={trans(key="machines_extract_title", lang=lang)} lead={trans(key="machines_extract_lead", lang=lang) | replace(from="{n}", to=dc.extractor.budget | num_format(locale=lang))} action={trans(key="machines_extract_twin", lang=lang)} href={hire_url ~ "index.md"} icon="external" /> }}
+    <dl class="divide-y divide-gray-200 rounded-lg border border-gray-200 dark:divide-gray-700 dark:border-gray-700" data-machines-extract>
+      <div class="p-4"><dt class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">h1</dt>
+        <dd class="mt-1 text-lg font-bold text-gray-900 dark:text-white" data-extract="h1"><a class="hover:underline" href="{{ hire_url }}#hire-title">{{ config.extra.author }} · {{ headline }}</a></dd></div>
+      <div class="p-4"><dt class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="machines_extract_first", lang=lang) }}</dt>
+        <dd class="mt-1 text-gray-900 dark:text-white" data-extract="lead">{{ mlead | trim }}</dd></div>
+      <div class="p-4"><dt class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="machines_extract_proof", lang=lang) }}</dt>
+        <dd class="mt-2" data-extract="proof">{% set ri = 0 %}{% set re_mode = "proof" %}{% set re_limit = dc.extractor.proof %}{% include "partials/role-evidence.html" %}</dd></div>
+    </dl>
+  {% </card> %}
+  {%- endif %}
+
+  {#- 2. The JSON-LD of /hire/ and the visible part each property states. #}
+  {% <card labelledby="jsonld-title"> %}
+    {{ <card_head id="jsonld-title" title={trans(key="machines_jsonld_title", lang=lang)} lead={trans(key="machines_jsonld_lead", lang=lang)} /> }}
+    <div class="relative overflow-x-auto rounded-lg border border-gray-200 dark:border-gray-700" tabindex="0" role="region" aria-labelledby="jsonld-title">
+      <table class="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+        <thead class="bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-300">
+          <tr><th scope="col" class="{{ th }}">{{ trans(key="machines_col_node", lang=lang) }}</th><th scope="col" class="{{ th }}">{{ trans(key="machines_col_property", lang=lang) }}</th><th scope="col" class="{{ th }}">{{ trans(key="machines_col_visible", lang=lang) }}</th></tr>
+        </thead>
+        <tbody>
+          {%- for row in dc.parity %}
+          <tr class="border-t border-gray-200 dark:border-gray-700" data-parity="{{ row.node }}.{{ row.property }}">
+            <td class="{{ td }}"><code class="{{ code }}">{{ row.node }}</code></td>
+            <th scope="row" class="{{ td }} font-medium text-gray-900 dark:text-white"><code class="{{ code }}">{{ row.property }}</code></th>
+            <td class="{{ td }}"><a class="{{ link }}" href="{{ hire_url }}#{{ row.anchor }}">{{ trans(key=row.label, lang=lang) }}</a></td>
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% </card> %}
+
+  <div class="grid grid-cols-1 gap-4 xl:grid-cols-2">
+    {#- 3. The top of llms.txt, as published (up to its second section). #}
+    {% <card labelledby="llms-title"> %}
+      {{ <card_head id="llms-title" title={trans(key="machines_llms_title", lang=lang)} lead={trans(key="machines_llms_lead", lang=lang)} action="llms.txt" href={get_url(path="llms.txt")} icon="external" /> }}
+      {%- set llms = load_data(path="static/llms.txt", format="plain") %}
+      {%- set parts = llms | split(pat="\n## ") %}
+      <pre class="overflow-x-auto whitespace-pre-wrap break-words rounded-lg bg-gray-50 p-4 font-mono text-xs text-gray-800 dark:bg-gray-900 dark:text-gray-200" data-llms-top>{{ parts[0] | trim }}{% if parts | length > 1 %}
+
+## {{ parts[1] | trim }}{% endif %}</pre>
+    {% </card> %}
+
+    {#- 4. What a sourcing filter reads in resume.json, as published in this language. #}
+    {% <card labelledby="resume-title"> %}
+      {%- set rz = load_data(path="static" ~ lp ~ "/resume.json") %}
+      {{ <card_head id="resume-title" title={trans(key="machines_resume_title", lang=lang)} lead={trans(key="machines_resume_lead", lang=lang)} action="resume.json" href={base ~ "resume.json"} icon="external" /> }}
+      <dl class="divide-y divide-gray-200 text-sm dark:divide-gray-700" data-resume-fields>
+        <div class="flex justify-between gap-4 py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">basics.label</code> {{ trans(key="machines_resume_label", lang=lang) }}</dt><dd class="text-end font-medium text-gray-900 dark:text-white">{{ rz.basics.label }}</dd></div>
+        {%- if rz.basics.summary is defined %}
+        <div class="py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">basics.summary</code> {{ trans(key="machines_resume_summary", lang=lang) }}</dt><dd class="mt-1 font-medium text-gray-900 dark:text-white">{{ rz.basics.summary }}</dd></div>
+        {%- endif %}
+        <div class="flex justify-between gap-4 py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">basics.location</code> {{ trans(key="machines_resume_location", lang=lang) }}</dt><dd class="text-end font-medium text-gray-900 dark:text-white">{{ rz.basics.location.city | default(value="") }}{% if rz.basics.location.countryCode is defined %}, {{ rz.basics.location.countryCode }}{% endif %}</dd></div>
+        <div class="flex justify-between gap-4 py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">basics.profiles</code> {{ trans(key="machines_resume_profiles", lang=lang) }}</dt><dd class="text-end font-medium text-gray-900 dark:text-white">{% for p in rz.basics.profiles %}<a class="{{ link }}" href="{{ p.url }}">{{ p.network }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>
+        <div class="flex justify-between gap-4 py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">work</code> {{ trans(key="machines_resume_work", lang=lang) }}</dt><dd class="tabular text-end font-medium text-gray-900 dark:text-white">{{ rz.work | length | num_format(locale=lang) }}</dd></div>
+        <div class="flex justify-between gap-4 py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">skills</code> {{ trans(key="machines_resume_skills", lang=lang) }}</dt><dd class="text-end font-medium text-gray-900 dark:text-white">{% for s in rz.skills %}{% if loop.index <= 8 %}{{ s.name }}{% if loop.index < 8 and not loop.last %}, {% endif %}{% endif %}{% endfor %}{% if rz.skills | length > 8 %} (+{{ (rz.skills | length) - 8 }}){% endif %}</dd></div>
+      </dl>
+    {% </card> %}
+  </div>
+
+  {#- 5. The crawlers robots.txt admits by name, from data/crawlers.toml. #}
+  {% <card labelledby="robots-title"> %}
+    {%- set vd = cr.verified | date(format=trans(key="fmt_date_long", lang=lang), locale=trans(key="date_locale", lang=lang)) %}
+    {{ <card_head id="robots-title" title={trans(key="machines_robots_title", lang=lang)} lead={trans(key="machines_robots_lead", lang=lang) | replace(from="{date}", to='<time datetime="' ~ cr.verified ~ '">' ~ vd ~ '</time>')} action="robots.txt" href={config.base_url ~ "/robots.txt"} icon="external" /> }}
+    <div class="relative overflow-x-auto rounded-lg border border-gray-200 dark:border-gray-700" tabindex="0" role="region" aria-labelledby="robots-title">
+      <table class="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+        <thead class="bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-300">
+          <tr><th scope="col" class="{{ th }}">{{ trans(key="machines_col_agent", lang=lang) }}</th><th scope="col" class="{{ th }}">{{ trans(key="machines_col_vendor", lang=lang) }}</th><th scope="col" class="{{ th }}">{{ trans(key="machines_col_kind", lang=lang) }}</th><th scope="col" class="{{ th }}">{{ trans(key="machines_col_doc", lang=lang) }}</th></tr>
+        </thead>
+        <tbody>
+          {%- for c in cr.crawlers %}
+          <tr class="border-t border-gray-200 dark:border-gray-700" data-crawler="{{ c.ua }}">
+            <th scope="row" class="{{ td }} font-medium text-gray-900 dark:text-white"><code class="{{ code }}">{{ c.ua }}</code></th>
+            <td class="{{ td }}">{{ c.vendor }}</td>
+            <td class="{{ td }}">{{ trans(key="machines_kind_" ~ c.kind, lang=lang) }}</td>
+            <td class="{{ td }}"><a class="{{ link }}" href="{{ c.doc }}">{% if c.source is defined and c.source == "directory" %}{{ trans(key="machines_doc_directory", lang=lang) }}{% else %}{{ trans(key="machines_doc_vendor", lang=lang) }}{% endif %}<span class="sr-only">: {{ c.ua }}</span></a></td>
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% </card> %}
+
+  <div class="grid grid-cols-1 gap-4 xl:grid-cols-2">
+    {#- 6. The scores of the last derivation (data/discoverability.json). #}
+    {% <card labelledby="scores-title"> %}
+      {{ <card_head id="scores-title" title={trans(key="machines_scores_title", lang=lang)} lead={trans(key="machines_scores_lead", lang=lang)} /> }}
+      {%- if ds %}
+      <ul class="space-y-3" data-scores>
+        {%- for c in ds.channels %}
+        {%- set pct = 0 %}{% if c.total > 0 %}{% set pct = (c.passed * 100 / c.total) | round | int %}{% endif %}
+        <li data-channel="{{ c.id }}">
+          <div class="mb-1 flex justify-between gap-3 text-sm"><span class="font-medium text-gray-900 dark:text-white">{{ trans(key="machines_channel_" ~ c.id, lang=lang) }}</span><span class="tabular text-gray-600 dark:text-gray-400">{{ c.passed }}/{{ c.total }}</span></div>
+          <div class="h-2.5 w-full rounded-full bg-gray-200 dark:bg-gray-700" role="meter" aria-valuemin="0" aria-valuemax="{{ c.total }}" aria-valuenow="{{ c.passed }}" aria-label="{{ trans(key="machines_channel_" ~ c.id, lang=lang) }}"><div class="h-2.5 rounded-full {% if pct == 100 %}bg-green-600{% else %}bg-yellow-400{% endif %}" style="width: {{ pct }}%"></div></div>
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    {% </card> %}
+
+    {#- 7. The honesty rules, and why (ADR 0007). #}
+    {% <card labelledby="honesty-title"> %}
+      {{ <card_head id="honesty-title" title={trans(key="machines_honesty_title", lang=lang)} /> }}
+      <ul class="space-y-3 text-sm text-gray-700 dark:text-gray-300">
+        {%- for k in ["machines_honesty_hidden", "machines_honesty_instructions", "machines_honesty_parity"] %}
+        <li class="flex gap-3">{{ <icon name="check" class="mt-0.5 h-5 w-5 shrink-0 text-green-600 dark:text-green-500" /> }}<span>{{ trans(key=k, lang=lang) }}</span></li>
+        {%- endfor %}
+      </ul>
+      <p class="mt-4 text-sm text-gray-600 dark:text-gray-400">{{ trans(key="machines_honesty_why", lang=lang) }}</p>
+    {% </card> %}
+  </div>
+</div>
+{% endblock %}

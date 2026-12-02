@@ -18,6 +18,17 @@ og_image = "og/work-the-psycho.png"
 schema = "project"
 keywords = ["the-psycho", "Tools", "Elixir", "HTML+EEX", "JavaScript", "2025–2026", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "eex", "javascript", "css", "phoenix", "ecto", "postgresql", "tailwind-css", "open-source", "repository", "commit"]
+related_work = ["bubbler", "catharsis-as-a-service", "kompendium-epistemicke-anihilace", "prism", "prismatic-flipperzero", "sig"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 25 January 2025; its l
 Its source is on [GitLab](https://gitlab.com/korczis/the-psycho).
 
 Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [astudo](@/work/astudo.md) (2022) and [kanec](@/work/kanec.md) (2019).
+
+Its dossier, inferred from its files, relates it to [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [prism](@/work/prism.md) and [sig](@/work/sig.md).
+
+The dossiers of [bubbler](@/work/bubbler.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [prism](@/work/prism.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md) and [sig](@/work/sig.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

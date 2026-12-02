@@ -18,6 +18,17 @@ og_image = "og/work-data.png"
 schema = "project"
 keywords = ["data", "Data and GIS", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["gis", "repository", "commit", "open-source"]
+related_work = ["data-playground", "datascience", "esri"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 28 January 2014; its l
 Its source is on [GitHub](https://github.com/korczis/data) and [GitLab](https://gitlab.com/korczis/data).
 
 Related work in [Data and GIS](@/projects/data.md): [jetel-modules](@/work/jetel-modules.md) (2015), [mapofffacts.com](@/work/mapofffacts-com.md) (2015), [microcrawler-ng](@/work/microcrawler-ng.md) (2016) and [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) (2014–2015).
+
+Its dossier, inferred from its files, relates it to [datascience](@/work/datascience.md) and [esri](@/work/esri.md).
+
+The dossiers of [data-playground](@/work/data-playground.md) and [datascience](@/work/datascience.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 6 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

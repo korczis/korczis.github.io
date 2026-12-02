@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Rychlý parser HTML pro Node.js s API podobným jQuery, používaný k vytěžování dat ze stažených stránek."
 aliases = []
 reference = { title = "Cheerio", url = "https://cheerio.js.org/" }
-pages = ["services/attack-surface.cs.md", "services/digital-investigation.cs.md", "skills/data-integration.cs.md", "skills/web-automation.cs.md", "work/microcrawler-crawler-sreality-cz.cs.md", "work/microcrawler-crawler-xkcd-com.cs.md", "work/microcrawler-crawler-yelp-com.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md"]
-related = ["javascript", "nodejs", "commit", "dockerfile", "gis", "open-source", "repository", "html"]
+pages = ["services/attack-surface.cs.md", "skills/data-integration.cs.md", "skills/web-automation.cs.md", "work/microcrawler-crawler-sreality-cz.cs.md", "work/microcrawler-crawler-xkcd-com.cs.md", "work/microcrawler-crawler-yelp-com.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md"]
+related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "dockerfile", "babel"]
 og_title = "Cheerio: slovník"
 og_image = "og/cs-glossary-cheerio.png"
 keywords = ["Cheerio", "Technologie", "Slovník", "Tomáš Korčák"]

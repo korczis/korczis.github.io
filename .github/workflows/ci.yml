@@ -98,18 +98,31 @@ jobs:
           browser: 'true'
       # Every offline gate, from the one list (scripts/gates.mjs); ci: false gates say why they skip.
       # --keep-going: one failing gate (a missing secret) must not hide every other gate's verdict.
+      # Every node process of the gates writes V8's coverage there (rule project.new-code-tested).
       - name: Every gate (scripts/gates.mjs)
         env:
           NDA_DENYLIST: ${{ secrets.NDA_DENYLIST }}
+          NODE_V8_COVERAGE: ${{ runner.temp }}/coverage/node
         run: node scripts/gates.mjs run --ci --keep-going
       - name: Stamp the revision
         run: printf '%s\n' "$GITHUB_SHA" > public/revision.txt
       # The same audit as npm run verify: its own build on a free port, the server stopped by a trap.
+      # With COVERAGE_DIR it records the browser's coverage of static/js for the next step.
       - name: Accessibility, layout, visuals and links (axe-core WCAG 2.2 AA, CLS, overflow)
         if: ${{ !cancelled() }}
         env:
           NDA_DENYLIST: ${{ secrets.NDA_DENYLIST }}
+          COVERAGE_DIR: ${{ runner.temp }}/coverage
         run: scripts/verify-all.sh --audit-only --shots "$RUNNER_TEMP/shots"
+      # New code is tested: every line the change adds or modifies in scripts/ and static/js ran
+      # under the gates or the audit, or is exempt with a written reason (data/coverage-exemptions.toml).
+      # The change is judged from the pull request's base, or from the commit before the push.
+      - name: New code is tested (scripts/coverage.mjs)
+        if: ${{ !cancelled() }}
+        env:
+          COVERAGE_DIR: ${{ runner.temp }}/coverage
+          COVERAGE_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: node scripts/coverage.mjs
       - name: Upload screenshots
         if: always()
         uses: actions/upload-artifact@v7

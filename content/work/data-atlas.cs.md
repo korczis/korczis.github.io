@@ -18,6 +18,17 @@ og_image = "og/cs-work-data-atlas.png"
 schema = "project"
 keywords = ["Data Atlas", "data-atlas", "Data a GIS", "Python", "HTML", "JavaScript", "catalog", "czech-republic", "geodata", "geospatial", "gis", "open-data", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["python", "html", "javascript", "plpgsql", "just", "shell", "postgresql", "tailwind-css", "playwright", "github-pages", "gis", "repository", "commit", "open-source"]
+related_work = ["ares", "crisis-map", "ctu-cz", "czech-stats", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "vomaste.cz"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -37,5 +48,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/data-atlas).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [Crisis map](@/work/crisis-map.cs.md) (2026), [ctu-cz](@/work/ctu-cz.cs.md) (2020) a [czech-stats](@/work/czech-stats.cs.md) (2020).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ares](@/work/ares.cs.md), [Crisis map](@/work/crisis-map.cs.md), [czech-stats](@/work/czech-stats.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
+
+Za související ho označují dossiery projektů [Crisis map](@/work/crisis-map.cs.md), [ctu-cz](@/work/ctu-cz.cs.md), [czech-stats](@/work/czech-stats.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

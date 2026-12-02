@@ -124,6 +124,16 @@ footer = true
 palette = true
 
 [[nav]]
+key = "nav_quality"
+path = "/quality/"
+icon = "check"
+badge = ""
+hint = "hint_quality"
+sidebar = false
+footer = true
+palette = true
+
+[[nav]]
 key = "glossary"
 path = "/glossary/"
 icon = "academic"

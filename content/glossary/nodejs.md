@@ -3,7 +3,7 @@
 title = "Node.js"
 description = "The JavaScript runtime outside the browser, with npm, its package registry and installer; servers, crawlers and command-line tools are written in it."
 template = "term.html"
-weight = 152
+weight = 155
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The JavaScript runtime outside the browser, with npm, its package registry and installer; servers, crawlers and command-line tools are written in it."
 aliases = ["npm", "Node"]
 reference = { title = "Node.js documentation", url = "https://nodejs.org/en/docs" }
-pages = ["services/attack-surface.md", "services/digital-investigation.md", "services/interactive-data-products.md", "skills/chain-of-custody.md", "skills/data-integration.md", "skills/web-automation.md", "work/annasabatova-cz.md", "work/apollo-box.md", "work/apollocrawler-com.md", "work/bcnode-old.md", "work/brepta.md", "work/craftsmen.md", "work/docker-conf2015.md", "work/docker-datasciencetoolbox.md", "work/generator-microscratch.md", "work/generator-the-scratch.md", "work/gh-exec-3000.md", "work/github-extractor.md", "work/gooddata-proxy.md", "work/happ.md", "work/korczis-github-io.md", "work/lethe-it.md", "work/lola.md", "work/majordomus-reel.md", "work/microcrawler-crawler-all.md", "work/microcrawler-crawler-bam-brno-cz.md", "work/microcrawler-crawler-base.md", "work/microcrawler-crawler-craiglist-com.md", "work/microcrawler-crawler-firmy-cz.md", "work/microcrawler-crawler-google-com.md", "work/microcrawler-crawler-heureka-cz.md", "work/microcrawler-crawler-news-ycombinator-com.md", "work/microcrawler-crawler-sreality-cz.md", "work/microcrawler-crawler-xkcd-com.md", "work/microcrawler-crawler-yelp-com.md", "work/microcrawler-js.md", "work/microcrawler-ng.md", "work/microscratch.md", "work/node-proxy-upload.md", "work/peg-loader.md", "work/skull-nodejs.md", "work/talkie.md", "work/vomaste-cz.md"]
-related = ["commit", "javascript", "open-source", "repository", "gis", "shell", "dockerfile", "css"]
+pages = ["projects/security.md", "services/attack-surface.md", "services/digital-investigation.md", "services/interactive-data-products.md", "skills/chain-of-custody.md", "skills/data-integration.md", "skills/web-automation.md", "work/annasabatova-cz.md", "work/apollo-box.md", "work/apollocrawler-com.md", "work/bcnode-old.md", "work/brepta.md", "work/craftsmen.md", "work/docker-conf2015.md", "work/docker-datasciencetoolbox.md", "work/generator-microscratch.md", "work/generator-the-scratch.md", "work/gh-exec-3000.md", "work/github-extractor.md", "work/gooddata-proxy.md", "work/happ.md", "work/korczis-github-io.md", "work/lethe-it.md", "work/lola.md", "work/majordomus-reel.md", "work/microcrawler-crawler-all.md", "work/microcrawler-crawler-bam-brno-cz.md", "work/microcrawler-crawler-base.md", "work/microcrawler-crawler-craiglist-com.md", "work/microcrawler-crawler-firmy-cz.md", "work/microcrawler-crawler-google-com.md", "work/microcrawler-crawler-heureka-cz.md", "work/microcrawler-crawler-news-ycombinator-com.md", "work/microcrawler-crawler-sreality-cz.md", "work/microcrawler-crawler-xkcd-com.md", "work/microcrawler-crawler-yelp-com.md", "work/microcrawler-js.md", "work/microcrawler-ng.md", "work/microscratch.md", "work/node-proxy-upload.md", "work/peg-loader.md", "work/prismatic-site.md", "work/ratnet.md", "work/skull-nodejs.md", "work/talkie.md", "work/vomaste-cz.md"]
+related = ["repository", "commit", "javascript", "open-source", "gis", "shell", "dockerfile", "html"]
 og_title = "Node.js: glossary"
 og_image = "og/glossary-nodejs.png"
 keywords = ["Node.js", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Node.js is part of 37 of my public repositories, from 2013 to 2026.
+Node.js is part of 39 of my public repositories, from 2013 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (17), [Tools](@/projects/tools.md) (6), [Learning and experiments](@/projects/learning.md) (4) and [Web](@/projects/web.md) (4).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Majordomus reel](@/work/majordomus-reel.md): Voice, frames, music and sound, all generated and versioned like software; [vomaste.cz](@/work/vomaste-cz.md).
+Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy; [Majordomus reel](@/work/majordomus-reel.md): Voice, frames, music and sound, all generated and versioned like software.
 
-1 of these projects runs as a live site.
+2 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Node.js: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Node.js to the repositories and to the other languages and technologies they use together.

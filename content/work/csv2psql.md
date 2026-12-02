@@ -18,6 +18,17 @@ og_image = "og/work-csv2psql.png"
 schema = "project"
 keywords = ["csv2psql", "Tools", "Ruby", "HTML", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "html", "postgresql", "gli", "rspec", "open-source", "github-pages", "repository", "commit"]
+related_work = ["ctu-cz", "esri", "gooddata-lcm-tool", "jetel", "json2csv", "sli2dli", "streamflow", "zeman-ucet"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -39,5 +50,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/csv2psql) and [GitLab](https://gitlab.com/korczis/csv2psql).
 
 Related work in [Tools](@/projects/tools.md): [json2csv](@/work/json2csv.md) (2014–2015), [grache](@/work/grache.md) (2015), [codecademy](@/work/codecademy.md) (2014) and [mapoffacts](@/work/mapoffacts.md) (2017).
+
+Its dossier, inferred from its files, relates it to [jetel](@/work/jetel.md) and [json2csv](@/work/json2csv.md).
+
+The dossiers of [ctu-cz](@/work/ctu-cz.md), [esri](@/work/esri.md), [gooddata-lcm-tool](@/work/gooddata-lcm-tool.md), [jetel](@/work/jetel.md), [json2csv](@/work/json2csv.md), [sli2dli](@/work/sli2dli.md), [streamflow](@/work/streamflow.md) and [zeman-ucet](@/work/zeman-ucet.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -1,0 +1,56 @@
+{
+  "layout": [
+    {
+      "name": "a chain is one row",
+      "source": "flowchart LR\n  A --> B --> C",
+      "expect": { "layers": 3, "breadth": 1, "crossings": 0, "nodes": [
+        { "id": "A", "layer": 0, "slot": 0 }, { "id": "B", "layer": 1, "slot": 0 }, { "id": "C", "layer": 2, "slot": 0 }] }
+    },
+    {
+      "name": "a cycle is broken at its back edge, which then spans two layers past a virtual node",
+      "source": "flowchart LR\n  A --> B --> C --> A",
+      "expect": { "layers": 3, "breadth": 2, "crossings": 0, "nodes": [
+        { "id": "A", "layer": 0, "slot": 0 }, { "id": "B", "layer": 1, "slot": -0.5 }, { "id": "C", "layer": 2, "slot": 0 }] }
+    },
+    {
+      "name": "a barycentre sweep removes the crossing declaration order made",
+      "source": "flowchart LR\n  D\n  C\n  A --> C\n  B --> D",
+      "expect": { "layers": 2, "breadth": 2, "crossings": 0, "nodes": [
+        { "id": "D", "layer": 1, "slot": 0.5 }, { "id": "C", "layer": 1, "slot": -0.5 },
+        { "id": "A", "layer": 0, "slot": -0.5 }, { "id": "B", "layer": 0, "slot": 0.5 }] }
+    },
+    {
+      "name": "without sweeps the crossing stays",
+      "source": "flowchart LR\n  D\n  C\n  A --> C\n  B --> D",
+      "options": { "sweeps": 0 },
+      "expect": { "layers": 2, "breadth": 2, "crossings": 1, "nodes": [
+        { "id": "D", "layer": 1, "slot": -0.5 }, { "id": "C", "layer": 1, "slot": 0.5 },
+        { "id": "A", "layer": 0, "slot": -0.5 }, { "id": "B", "layer": 0, "slot": 0.5 }] }
+    },
+    {
+      "name": "a complete bipartite pair keeps its one crossing through every sweep",
+      "source": "flowchart LR\n  A --> C\n  A --> D\n  B --> C\n  B --> D",
+      "expect": { "layers": 2, "breadth": 2, "crossings": 1, "nodes": [
+        { "id": "A", "layer": 0, "slot": -0.5 }, { "id": "C", "layer": 1, "slot": -0.5 },
+        { "id": "D", "layer": 1, "slot": 0.5 }, { "id": "B", "layer": 0, "slot": 0.5 }] }
+    },
+    {
+      "name": "parallel edges are one pair, a self-loop no layer, an isolated node a slot of the first layer",
+      "source": "flowchart TD\n  A --> B\n  A --> B\n  A --> A\n  Z",
+      "expect": { "layers": 2, "breadth": 2, "crossings": 0, "nodes": [
+        { "id": "A", "layer": 0, "slot": -0.5 }, { "id": "B", "layer": 1, "slot": 0 }, { "id": "Z", "layer": 0, "slot": 0.5 }] }
+    }
+  ],
+  "trace": {
+    "source": "flowchart LR\n  A --> B --> C\n  B --> D\n  E --> B",
+    "cases": [
+      { "name": "downstream of B", "from": "B", "mode": "down", "nodes": ["B", "C", "D"], "edges": [1, 2] },
+      { "name": "downstream is the default", "from": "B", "nodes": ["B", "C", "D"], "edges": [1, 2] },
+      { "name": "upstream of B", "from": "B", "mode": "up", "nodes": ["A", "B", "E"], "edges": [0, 3] },
+      { "name": "both ways from B", "from": "B", "mode": "both", "nodes": ["A", "B", "C", "D", "E"], "edges": [0, 1, 2, 3] },
+      { "name": "an unknown part traces nothing", "from": "Q", "mode": "both", "nodes": [], "edges": [] }
+    ],
+    "cycle": { "source": "flowchart LR\n  A --> B --> A", "from": "A", "nodes": ["A", "B"], "edges": [0, 1] },
+    "neighbours": { "B": { "in": ["A", "E"], "out": ["C", "D"] }, "A": { "in": [], "out": ["B"] } }
+  }
+}

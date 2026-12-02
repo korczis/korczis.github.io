@@ -18,6 +18,17 @@ og_image = "og/cs-work-maze-js.png"
 schema = "project"
 keywords = ["maze-js", "Věda a vizualizace", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["maze", "maze-rs"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/maze-js) a [GitLab](https://gitlab.com/korczis/maze-js).
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze-rs](@/work/maze-rs.cs.md) (2016), [maze](@/work/maze.cs.md) (2016), [graph-flow](@/work/graph-flow.cs.md) (2017) a [haskell-world](@/work/haskell-world.cs.md) (2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [maze](@/work/maze.cs.md) a [maze-rs](@/work/maze-rs.cs.md).
+
+Za související ho označují dossiery projektů [maze](@/work/maze.cs.md) a [maze-rs](@/work/maze-rs.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

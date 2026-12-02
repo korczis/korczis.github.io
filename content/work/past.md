@@ -18,6 +18,17 @@ og_image = "og/work-past.png"
 schema = "project"
 keywords = ["past", "Tools", "2025–2026", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["markdown", "llm", "open-source", "repository", "commit"]
+related_work = ["cognitive-reasoning", "prism", "tinder-nomics"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 28 April 2025; its lat
 Its source is on [GitLab](https://gitlab.com/korczis/past).
 
 Related work in [Tools](@/projects/tools.md): [prism](@/work/prism.md) (2024–2026), [the-psycho](@/work/the-psycho.md) (2025–2026), [tinder-nomics](@/work/tinder-nomics.md) (2025–2026) and [GHT](@/work/ght.md) (2025).
+
+Its dossier, inferred from its files, relates it to [cognitive-reasoning](@/work/cognitive-reasoning.md), [prism](@/work/prism.md) and [tinder-nomics](@/work/tinder-nomics.md).
+
+The dossiers of [prism](@/work/prism.md) and [tinder-nomics](@/work/tinder-nomics.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

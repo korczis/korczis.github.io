@@ -13,7 +13,7 @@ skill = "ownership-analysis"
 og_title = "Ownership and link analysis: skills"
 og_image = "og/skill-ownership-analysis.png"
 schema = "skill"
-terms = ["skill", "beneficial-ownership", "alpine-js", "apache-echarts", "cytoscape-js", "elixir", "flowbite-pro", "github-pages", "html", "javascript", "majordomus", "p5-js"]
+terms = ["skill", "beneficial-ownership", "alpine-js", "apache-echarts", "axe-core", "cytoscape-js", "elixir", "flowbite-pro", "github-pages", "html", "javascript", "majordomus"]
 keywords = ["Ownership and link analysis", "Corporate and counterparty due diligence", "M&A pre-deal screening and analysis", "Digital investigation and OSINT dossiers", "Sanctions, PEP and beneficial-ownership screening", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Beneficial ownership](@/glossary/beneficial-ownership.md
 
 Services that draw on it: [Corporate and counterparty due diligence](@/services/due-diligence.md), [M&A pre-deal screening and analysis](@/services/m-and-a.md), [Digital investigation and OSINT dossiers](@/services/digital-investigation.md) and [Sanctions, PEP and beneficial-ownership screening](@/services/compliance-screening.md).
 
-Practised with: [Alpine.js](@/glossary/alpine-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [Cytoscape.js](@/glossary/cytoscape-js.md), [Elixir](@/glossary/elixir.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md) and [JavaScript](@/glossary/javascript.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [axe-core](@/glossary/axe-core.md), [Cytoscape.js](@/glossary/cytoscape-js.md), [Elixir](@/glossary/elixir.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md) and [HTML](@/glossary/html.md).
 
 Public work whose own words show it: [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace).
 

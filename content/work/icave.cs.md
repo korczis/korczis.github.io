@@ -18,6 +18,17 @@ og_image = "og/cs-work-icave.png"
 schema = "project"
 keywords = ["iCave", "Nástroje", "C++", "Arduino", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["cpp", "arduino", "c", "open-source", "repository", "commit"]
+related_work = ["3d-print", "MinervaEye", "home", "korczis-github-com", "skull-cpp"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/iCave) a [GitLab](https://gitlab.com/korczis/iCave).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [grache](@/work/grache.cs.md) (2015), [lethe.it](@/work/lethe-it.cs.md) (2014–2015), [wangsta](@/work/wangsta.cs.md) (2015) a [magicbiz](@/work/magicbiz.cs.md) (2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [3d-print](@/work/3d-print.cs.md), [MinervaEye](@/work/minervaeye.cs.md), [home](@/work/home.cs.md) a [skull-cpp](@/work/skull-cpp.cs.md).
+
+Za související ho označují dossiery projektů [korczis-github-com](@/work/korczis-github-com.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

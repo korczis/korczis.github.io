@@ -18,6 +18,17 @@ og_image = "og/work-server-nixos.png"
 schema = "project"
 keywords = ["server-nixos", "Systems and infrastructure", "Shell", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "nix", "ansible", "python", "repository", "commit", "open-source"]
+related_work = ["server-ansible", "server-archlinux", "server-atomic", "server-coreos"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 3 February 2019; its l
 Its source is on [GitHub](https://github.com/korczis/server-nixos) and [GitLab](https://gitlab.com/korczis/server-nixos).
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [server-atomic](@/work/server-atomic.md) (2019), [server-ansible](@/work/server-ansible.md) (2019), [zdeny-docker](@/work/zdeny-docker.md) (2019) and [server-archlinux](@/work/server-archlinux.md) (2019).
+
+Its dossier, inferred from its files, relates it to [server-ansible](@/work/server-ansible.md), [server-archlinux](@/work/server-archlinux.md) and [server-atomic](@/work/server-atomic.md).
+
+The dossiers of [server-ansible](@/work/server-ansible.md), [server-archlinux](@/work/server-archlinux.md) and [server-coreos](@/work/server-coreos.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

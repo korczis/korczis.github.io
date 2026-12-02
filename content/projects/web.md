@@ -7,15 +7,15 @@ weight = 8
 updated = "2026-12-01T07:23:55Z"
 
 [taxonomies]
-tags = ["Web", "korczis.github.io", "prismatic-site", "ApolloCrawler-github-io", "korczis-com"]
+tags = ["Web", "U Tygra", "korczis.github.io", "ApolloCrawler-github-io", "korczis-com"]
 
 [extra]
 category = "web"
 og_title = "Web: 15 repositories."
 og_image = "og/category-web.png"
 schema = "collection"
-terms = ["static-site-generator", "javascript", "css", "html", "apacheconf", "elixir", "repository"]
-keywords = ["Web", "korczis.github.io", "prismatic-site", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "Tomas Korcak"]
+terms = ["static-site-generator", "javascript", "css", "html", "apacheconf", "elixir", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "repository"]
+keywords = ["Web", "U Tygra", "korczis.github.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "nestravenkam", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
 
-The category holds 15 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md), [HTML](@/glossary/html.md), [ApacheConf](@/glossary/apacheconf.md) and [Elixir](@/glossary/elixir.md).
+The category holds 15 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md), [HTML](@/glossary/html.md), [ApacheConf](@/glossary/apacheconf.md) and [Elixir](@/glossary/elixir.md). Featured: **U Tygra**.
 
 Key concept: [Static site generator](@/glossary/static-site-generator.md).
 

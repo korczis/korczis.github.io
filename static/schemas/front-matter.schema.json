@@ -85,9 +85,10 @@
             "hire",
             "service",
             "skill",
-            "case"
+            "case",
+            "page"
           ],
-          "description": "Which JSON-LD page type templates/partials/seo.html emits."
+          "description": "Which JSON-LD page type templates/partials/seo.html emits. page: a plain WebPage."
         },
         "category": {
           "type": "string",
@@ -108,6 +109,15 @@
           "minLength": 1,
           "description": "Work pages only: the repository name in data/recent.json."
         },
+        "related_work": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "description": "Work pages only: the repositories its dossier relates it to and those whose dossiers relate them to it (data/dossiers related, inferred, both ways), by name; the sidebar links their work pages."
+        },
         "viz": {
           "type": "array",
           "maxItems": 9,
@@ -127,11 +137,13 @@
                   "atlas",
                   "constellation",
                   "experience",
+                  "flow",
                   "graph",
                   "languages",
                   "pack",
                   "provenance",
                   "pulse",
+                  "ratchet",
                   "skillset",
                   "spiral",
                   "stream"
@@ -140,6 +152,7 @@
               },
               "source": {
                 "enum": [
+                  "work.architecture",
                   "github.contributions",
                   "github.languages",
                   "index.languages",
@@ -147,6 +160,7 @@
                   "index.years",
                   "index.repos",
                   "recent.commits",
+                  "recent.related",
                   "work.commits",
                   "work.all",
                   "glossary.terms",
@@ -156,6 +170,7 @@
                   "catalogue.graph",
                   "tags.all",
                   "tags.together",
+                  "quality.history",
                   "experience.engagements"
                 ]
               },

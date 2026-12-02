@@ -3,7 +3,7 @@
 title = "Three.js"
 description = "JavaScriptová 3D knihovna nad WebGL: scény, kamery, sítě, materiály a světla v prohlížeči."
 template = "term.html"
-weight = 208
+weight = 212
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "JavaScriptová 3D knihovna nad WebGL: scény, kamery, sítě, materiály a světla v prohlížeči."
 aliases = ["three.js"]
 reference = { title = "three.js manual", url = "https://threejs.org/manual/" }
-pages = ["work/ctu-cz.cs.md", "work/maze.cs.md"]
-related = ["commit", "html", "javascript", "open-source", "repository", "brunch", "css", "csv"]
+pages = ["work/algoglyph.cs.md", "work/ctu-cz.cs.md", "work/maze.cs.md", "work/sonic-playground.cs.md"]
+related = ["commit", "html", "javascript", "open-source", "repository", "data-visualisation", "shell", "apache-echarts"]
 og_title = "Three.js: slovník"
 og_image = "og/cs-glossary-three-js.png"
 keywords = ["Three.js", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Three.js je součástí 2 mých veřejných repozitářů, od roku 2016 do 2020.
+Three.js je součástí 4 mých veřejných repozitářů, od roku 2016 do 2026.
 
-K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1) a [Věda a vizualizace](@/projects/science.cs.md) (1).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [ctu-cz](@/work/ctu-cz.cs.md); [maze](@/work/maze.cs.md).
+Naposledy: [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [ctu-cz](@/work/ctu-cz.cs.md).
+
+2 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Three.js používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Three.js s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

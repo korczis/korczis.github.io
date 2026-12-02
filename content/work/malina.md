@@ -18,6 +18,17 @@ og_image = "og/work-malina.png"
 schema = "project"
 keywords = ["malina", "Learning and experiments", "Shell", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "raspberry-pi", "repository", "commit", "open-source"]
+related_work = ["home"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 6 January 2013; its la
 Its source is on [GitHub](https://github.com/korczis/malina) and [GitLab](https://gitlab.com/korczis/malina).
 
 Related work in [Learning and experiments](@/projects/learning.md): [skull](@/work/skull.md) (2014), [grache-test](@/work/grache-test.md) (2015), [skull-elixir](@/work/skull-elixir.md) (2016) and [happ](@/work/happ.md) (2021).
+
+Its dossier, inferred from its files, relates it to [home](@/work/home.md).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

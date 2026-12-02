@@ -18,6 +18,17 @@ og_image = "og/work-gooddata-fs.png"
 schema = "project"
 keywords = ["gooddata-fs", "Data and GIS", "Rust", "Makefile", "Shell", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "makefile", "shell", "dockerfile", "gis", "repository", "commit", "open-source"]
+related_work = ["gdc-dumpator", "gooddata-graphql", "gooddata-proxy", "gooddata-ruby-examples", "gooddata_connectors_metadata", "sli2dli", "wims"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 25 May 2016; its lates
 Its source is on [GitHub](https://github.com/korczis/gooddata-fs) and [GitLab](https://gitlab.com/korczis/gooddata-fs).
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-js](@/work/microcrawler-js.md) (2016), [microcrawler-elixir](@/work/microcrawler-elixir.md) (2016), [ctu-cz](@/work/ctu-cz.md) (2020) and [jetel](@/work/jetel.md) (2015–2016).
+
+Its dossier, inferred from its files, relates it to [gdc-dumpator](@/work/gdc-dumpator.md) and [gooddata-proxy](@/work/gooddata-proxy.md).
+
+The dossiers of [gdc-dumpator](@/work/gdc-dumpator.md), [gooddata-graphql](@/work/gooddata-graphql.md), [gooddata-proxy](@/work/gooddata-proxy.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.md), [sli2dli](@/work/sli2dli.md) and [wims](@/work/wims.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

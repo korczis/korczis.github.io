@@ -18,6 +18,17 @@ og_image = "og/cs-work-peacemaker.png"
 schema = "project"
 keywords = ["peacemaker", "Bezpečnost a OSINT", "C++", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["cpp", "c", "libpcap", "boost", "cmake", "google-test", "travis-ci", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["charon", "inspectors", "korczis-github-com", "ratnet", "skull-cpp"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/peacemaker) a [GitLab](https://gitlab.com/korczis/peacemaker).
 
 Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [magic](@/work/magic.cs.md) (2017), [ratnet](@/work/ratnet.cs.md) (2014), [zlown](@/work/zlown.cs.md) (2016) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [charon](@/work/charon.cs.md), [inspectors](@/work/inspectors.cs.md), [ratnet](@/work/ratnet.cs.md) a [skull-cpp](@/work/skull-cpp.cs.md).
+
+Za související ho označují dossiery projektů [korczis-github-com](@/work/korczis-github-com.cs.md) a [ratnet](@/work/ratnet.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

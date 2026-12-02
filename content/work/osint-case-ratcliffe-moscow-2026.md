@@ -18,6 +18,17 @@ og_image = "og/work-osint-case-ratcliffe-moscow-2026.png"
 schema = "project"
 keywords = ["osint-case-ratcliffe-moscow-2026", "Security and OSINT", "HTML", "Python", "Shell", "claude-code", "intelligence-analysis", "open-source-intelligence", "osint", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["html", "python", "shell", "just", "claude-code", "jq", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["data-atlas", "gists-search", "prismatic-site", "vomaste.cz"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,6 +47,10 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
-Related work in [Security and OSINT](@/projects/security.md): [zlown](@/work/zlown.md) (2016), [magic](@/work/magic.md) (2017), [peacemaker](@/work/peacemaker.md) (2014) and [ratnet](@/work/ratnet.md) (2014).
+Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [zlown](@/work/zlown.md) (2016), [magic](@/work/magic.md) (2017) and [peacemaker](@/work/peacemaker.md) (2014).
+
+Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [Gists search](@/work/gists-search.md) and [vomaste.cz](@/work/vomaste-cz.md).
+
+The dossiers of [Prismatic site](@/work/prismatic-site.md) and [vomaste.cz](@/work/vomaste-cz.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 10 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

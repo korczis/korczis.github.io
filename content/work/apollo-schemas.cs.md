@@ -18,6 +18,17 @@ og_image = "og/cs-work-apollo-schemas.png"
 schema = "project"
 keywords = ["apollo-schemas", "Data a GIS", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["json", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "apollon", "microcrawler-couchapp", "nosqlight"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/apollo-schemas) a [GitLab](https://gitlab.com/korczis/apollo-schemas).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014), [esri](@/work/esri.cs.md) (2014), [apollo-crawler](@/work/apollo-crawler.cs.md) (2014) a [github-extractor](@/work/github-extractor.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-crawler](@/work/apollo-crawler.cs.md), [apollon](@/work/apollon.cs.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) a [nosqlight](@/work/nosqlight.cs.md).
+
+Za související ho označují dossiery projektů [apollo-crawler](@/work/apollo-crawler.cs.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) a [nosqlight](@/work/nosqlight.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje posledních 7 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

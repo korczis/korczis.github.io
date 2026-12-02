@@ -3,7 +3,7 @@
 title = "JSON Schema"
 description = "A vocabulary for describing and validating the structure of JSON documents."
 template = "term.html"
-weight = 133
+weight = 136
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,7 +16,7 @@ kind = "technology"
 definition = "A vocabulary for describing and validating the structure of JSON documents."
 aliases = []
 reference = { title = "JSON Schema", url = "https://json-schema.org/" }
-pages = ["work/comtesse.md", "work/sonic-playground.md", "work/vomaste-cz.md"]
+pages = ["work/comtesse.md", "work/prismatic-majordomus.md", "work/sonic-playground.md", "work/vomaste-cz.md"]
 related = ["commit", "open-source", "repository", "shell", "css", "github-pages", "html", "javascript"]
 og_title = "JSON Schema: glossary"
 og_image = "og/glossary-json-schema.png"
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-JSON Schema is part of 3 of my public repositories, from 2025 to 2026.
+JSON Schema is part of 4 of my public repositories, from 2025 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (2) and [Media and art](@/projects/media.md) (1).
+What it was for: [Tools](@/projects/tools.md) (2), [AI engineering](@/projects/ai.md) (1) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [vomaste.cz](@/work/vomaste-cz.md); [comtesse](@/work/comtesse.md).
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [vomaste.cz](@/work/vomaste-cz.md).
 
-1 of these projects runs as a live site.
+2 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses JSON Schema: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links JSON Schema to the repositories and to the other languages and technologies they use together.

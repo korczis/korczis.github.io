@@ -224,6 +224,40 @@
       ]
     },
     {
+      "id": "quality-lib",
+      "name": "The quality ratchet behaves on its fixtures, every line of scripts/quality.mjs run",
+      "rule": "project.quality-ratchet",
+      "rule_file": ".ai/repo/rules/project/quality-ratchet.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "coverage-self",
+      "name": "The coverage gate refuses an added line no test ran (proven on a scratch repository)",
+      "rule": "project.new-code-tested",
+      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "experience",
       "name": "Experience data matches its schema",
       "rule": null,
@@ -243,6 +277,40 @@
     {
       "id": "dossiers",
       "name": "Repository dossiers are inferred, sourced, bilingual and NDA-clean",
+      "rule": "project.dossiers-inferred",
+      "rule_file": ".ai/repo/rules/project/dossiers-inferred.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "dossiers-report",
+      "name": "Stale dossiers are listed (report only; the daily monitor enforces the budget)",
+      "rule": "project.dossiers-inferred",
+      "rule_file": ".ai/repo/rules/project/dossiers-inferred.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "flowchart",
+      "name": "Every dossier architecture parses and lays out; the grammar holds on its fixtures, in Node and the browser bundle",
       "rule": "project.dossiers-inferred",
       "rule_file": ".ai/repo/rules/project/dossiers-inferred.v1.md",
       "ci": true,
@@ -530,6 +598,40 @@
       ]
     },
     {
+      "id": "twins",
+      "name": "Every declared markdown twin is the page as a reader extracts it",
+      "rule": "project.bot-discoverability",
+      "rule_file": ".ai/repo/rules/project/bot-discoverability.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "discoverability",
+      "name": "Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity",
+      "rule": "project.bot-discoverability",
+      "rule_file": ".ai/repo/rules/project/bot-discoverability.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "mesh",
       "name": "The mesh declaration trusts the fleet, names its hubs and loads",
       "rule": "project.mesh-fleet",
@@ -602,6 +704,40 @@
       "name": "The landing keeps its contract: sections, links, CTA budget, nothing hidden",
       "rule": "project.landing-contract",
       "rule_file": ".ai/repo/rules/project/landing-contract.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "name": "Quality only ratchets up: no hard metric below its bar in data/quality.json, every gain written",
+      "rule": "project.quality-ratchet",
+      "rule_file": ".ai/repo/rules/project/quality-ratchet.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "refusals",
+      "name": "Every site gate refuses the build it must refuse: one defect put into a copy, named by the gate",
+      "rule": "project.new-code-tested",
+      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
       "ci": true,
       "where": [
         {
@@ -696,6 +832,45 @@
         {
           "kind": "online",
           "file": ".github/workflows/monitor.yml"
+        }
+      ]
+    },
+    {
+      "id": "dossiers-stale",
+      "name": "Stale dossiers stay within the re-mining budget and age",
+      "rule": "project.dossiers-inferred",
+      "rule_file": ".ai/repo/rules/project/dossiers-inferred.v1.md",
+      "ci": false,
+      "where": [
+        {
+          "kind": "online",
+          "file": ".github/workflows/monitor.yml"
+        }
+      ]
+    },
+    {
+      "id": "crawlers-fresh",
+      "name": "The crawler list and its note were checked against the vendors' pages within max_age_days",
+      "rule": "project.bot-discoverability",
+      "rule_file": ".ai/repo/rules/project/bot-discoverability.v1.md",
+      "ci": false,
+      "where": [
+        {
+          "kind": "online",
+          "file": ".github/workflows/monitor.yml"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "name": "New code is tested: every changed line of scripts/ and static/js ran under the gates or the audit",
+      "rule": "project.new-code-tested",
+      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
+      "ci": false,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
         }
       ]
     }

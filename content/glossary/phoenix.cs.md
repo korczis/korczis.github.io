@@ -3,7 +3,7 @@
 title = "Phoenix"
 description = "Webový framework Elixiru; LiveView vykresluje interaktivní stránky na serveru a přes socket posílá jen změny."
 template = "term.html"
-weight = 169
+weight = 172
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

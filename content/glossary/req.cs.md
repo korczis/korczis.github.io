@@ -3,7 +3,7 @@
 title = "Req"
 description = "HTTP klient pro Elixir nad Finch se vším potřebným: opakování, dekódování a skládatelné kroky."
 template = "term.html"
-weight = 188
+weight = 191
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

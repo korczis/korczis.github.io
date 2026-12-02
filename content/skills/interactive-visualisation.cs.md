@@ -13,7 +13,7 @@ skill = "interactive-visualisation"
 og_title = "Interaktivní vizualizace: dovednosti"
 og_image = "og/cs-skill-interactive-visualisation.png"
 schema = "skill"
-terms = ["skill", "data-visualisation", "html", "javascript", "flowbite-pro", "github-pages", "tailwind-css", "alpine-js", "elixir", "python", "shell", "typescript"]
+terms = ["skill", "data-visualisation", "html", "javascript", "flowbite-pro", "github-pages", "p5-js", "playwright", "tailwind-css", "alpine-js", "apache-echarts", "axe-core"]
 keywords = ["Interaktivní vizualizace", "Interaktivní datové produkty a simulátory", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [Vizualizace dat](@/glossary/data-visualisation.cs.md)
 
 Služby, které z ní čerpají: [Interaktivní datové produkty a simulátory](@/services/interactive-data-products.cs.md).
 
-Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Elixir](@/glossary/elixir.cs.md) a [Python](@/glossary/python.cs.md).
+Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [p5.js](@/glossary/p5-js.cs.md), [Playwright](@/glossary/playwright.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [algoglyph](https://github.com/korczis/algoglyph), [sonic-playground](https://github.com/korczis/sonic-playground), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace) a [gooddata-graphql](https://github.com/korczis/gooddata-graphql).
 

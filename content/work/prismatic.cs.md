@@ -18,6 +18,17 @@ og_image = "og/cs-work-prismatic.png"
 schema = "project"
 keywords = ["prismatic", "Nástroje", "Elixir", "JavaScript", "Python", "2025", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "javascript", "python", "shell", "css", "html", "phoenix", "postgresql", "ecto", "broadway", "genstage", "elixir-flow", "req", "finch", "tailwind-css", "gitlab-ci", "github-actions", "open-source", "repository", "commit"]
+related_work = ["MindScape", "cognitive-reasoning", "kompendium-epistemicke-anihilace", "prismatic-blog", "prismatic-majordomus", "prismatic-site"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [Gists search](@/work/gists-search.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [prismatic-blog](@/work/prismatic-blog.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+
+Za související ho označují dossiery projektů [MindScape](@/work/mindscape.cs.md), [cognitive-reasoning](@/work/cognitive-reasoning.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [prismatic-blog](@/work/prismatic-blog.cs.md) a [Prismatic site](@/work/prismatic-site.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -1,16 +1,24 @@
-{#- robots.txt (ADR 0007): every crawler is welcome, AI search and training crawlers by name, so a
-    policy that defaults to "deny unknown bots" still reads an explicit invitation. The bot list is
-    data/ui.toml [robots] (names, the same in every language); nothing here is typed per bot. -#}
-{%- set site = load_data(path="data/ui.toml") -%}
+{#- robots.txt (ADR 0007, rule project.bot-discoverability): every crawler is welcome, and the search,
+    assistant, training and preview agents of data/crawlers.toml are admitted by name, one group per
+    vendor, so a policy that defaults to "deny unknown bots" still reads an explicit invitation.
+    Nothing here is typed per bot; scripts/check-discoverability.mjs parses the built file as RFC 9309
+    does and fails when a listed agent is refused a path of data/crawlers.toml `paths`. -#}
+{%- set cr = load_data(path="data/crawlers.toml") -%}
 # {{ config.title }}: {{ config.description }}
-# For language models: {{ get_url(path="llms.txt") }} (summary) and {{ get_url(path="llms-full.txt") }} (every repository).
-# Availability for hire: {{ config.base_url }}/hire/
+# For language models: {{ get_url(path="llms.txt") }} (summary, hire first) and {{ get_url(path="llms-full.txt") }} (every repository).
+# Availability for hire: {{ config.base_url }}/hire/ (markdown: {{ config.base_url }}/hire/index.md; how machines read it: {{ config.base_url }}/hire/machines/)
+# Agents admitted by name, as their vendors document them (verified {{ cr.verified }}).
 
 User-agent: *
 Allow: /
-{% for bot in site.robots.ai_crawlers %}
-User-agent: {{ bot }}
-{%- endfor %}
+{%- set_global vendors = "|" %}
+{%- for c in cr.crawlers %}{% if not ("|" ~ c.vendor ~ "|") in vendors %}{% set_global vendors = vendors ~ c.vendor ~ "|" %}
+
+# {{ c.vendor }}: {{ c.doc }}
+{%- for d in cr.crawlers %}{% if d.vendor == c.vendor %}
+User-agent: {{ d.ua }}
+{%- endif %}{% endfor %}
 Allow: /
+{%- endif %}{% endfor %}
 
 Sitemap: {{ get_url(path="sitemap.xml") }}

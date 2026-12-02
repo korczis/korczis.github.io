@@ -18,6 +18,17 @@ og_image = "og/cs-work-simple-geocoder.png"
 schema = "project"
 keywords = ["simple_geocoder", "Nástroje", "Elixir", "Shell", "HTML+EEX", "2024", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "shell", "eex", "erlang", "cachex", "tesla", "csv", "openstreetmap", "nominatim", "dockerfile", "open-source", "repository", "commit"]
+related_work = ["distance-calculator", "docker-dstk", "esri"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/simple_geocoder).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [corvidae](@/work/corvidae.cs.md) (2025), [el-magico-cache](@/work/el-magico-cache.cs.md) (2023), [prismatic](@/work/prismatic.cs.md) (2025) a [the-psycho](@/work/the-psycho.cs.md) (2025–2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [distance-calculator](@/work/distance-calculator.cs.md).
+
+Za související ho označují dossiery projektů [distance-calculator](@/work/distance-calculator.cs.md), [docker-dstk](@/work/docker-dstk.cs.md) a [esri](@/work/esri.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 27 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

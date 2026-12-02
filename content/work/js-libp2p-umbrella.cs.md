@@ -18,6 +18,17 @@ og_image = "og/cs-work-js-libp2p-umbrella.png"
 schema = "project"
 keywords = ["js-libp2p-umbrella", "Nástroje", "2018", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "libp2p", "open-source", "repository", "commit"]
+related_work = ["bcnode-extra-scripts", "bcnode-old"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/js-libp2p-umbrella) a [GitLab](https://gitlab.com/korczis/js-libp2p-umbrella).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [bcnode-old](@/work/bcnode-old.cs.md) (2018), [bc-apple](@/work/bc-apple.cs.md) (2018), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) (2018) a [models](@/work/models.cs.md) (2017).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) a [bcnode-old](@/work/bcnode-old.cs.md).
+
+Za související ho označují dossiery projektů [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) a [bcnode-old](@/work/bcnode-old.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

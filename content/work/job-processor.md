@@ -18,6 +18,17 @@ og_image = "og/work-job-processor.png"
 schema = "project"
 keywords = ["job-processor", "Tools", "Elixir", "2024", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "erlang", "plug", "cowboy", "jason", "exdoc", "credo", "dialyzer", "gitlab-ci", "open-source", "repository", "commit"]
+related_work = ["ares", "el-magico-cache", "pdf_renderer", "ts-logger"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 1 August 2024; its lat
 Its source is on [GitLab](https://gitlab.com/korczis/job-processor).
 
 Related work in [Tools](@/projects/tools.md): [simple\_geocoder](@/work/simple-geocoder.md) (2024), [corvidae](@/work/corvidae.md) (2025), [prismatic](@/work/prismatic.md) (2025) and [el-magico-cache](@/work/el-magico-cache.md) (2023).
+
+Its dossier, inferred from its files, relates it to [pdf\_renderer](@/work/pdf-renderer.md).
+
+The dossiers of [ares](@/work/ares.md), [el-magico-cache](@/work/el-magico-cache.md), [pdf\_renderer](@/work/pdf-renderer.md) and [ts-logger](@/work/ts-logger.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

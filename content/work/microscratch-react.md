@@ -18,6 +18,17 @@ og_image = "og/work-microscratch-react.png"
 schema = "project"
 keywords = ["microscratch-react", "Web", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["react", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["generator-microscratch", "lethe.it", "microscratch", "the-scratch"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 18 July 2015; its late
 Its source is on [GitHub](https://github.com/korczis/microscratch-react) and [GitLab](https://gitlab.com/korczis/microscratch-react).
 
 Related work in [Web](@/projects/web.md): [pavian.eu](@/work/pavian-eu.md) (2015), [korczis-com](@/work/korczis-com.md) (2014–2015), [korczis-github-com](@/work/korczis-github-com.md) (2014–2015) and [microscratch](@/work/microscratch.md) (2014–2015).
+
+Its dossier, inferred from its files, relates it to [generator-microscratch](@/work/generator-microscratch.md), [microscratch](@/work/microscratch.md) and [the-scratch](@/work/the-scratch.md).
+
+The dossiers of [generator-microscratch](@/work/generator-microscratch.md), [lethe.it](@/work/lethe-it.md) and [microscratch](@/work/microscratch.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

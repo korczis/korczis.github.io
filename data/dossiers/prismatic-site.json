@@ -1,0 +1,92 @@
+{
+  "schema": "korczis-hub-dossier/v1",
+  "repo": "prismatic-site",
+  "sources": {
+    "github": "https://github.com/korczis/prismatic-site",
+    "gitlab": null,
+    "commit": "31fe0e4171bd521822721e95add2f914183c2ba9",
+    "read_at": "2026-12-02",
+    "read": [
+      "README.md",
+      "top-level tree",
+      "package.json",
+      "zola.toml",
+      "data/gates.toml",
+      "scripts/mine.mjs",
+      "scripts/lib/guard.mjs",
+      ".github/workflows/pages.yml",
+      ".github/workflows/refresh.yml",
+      "static/js/viz/",
+      "content/"
+    ]
+  },
+  "provenance": "inferred",
+  "kind": "site",
+  "summary": {
+    "en": "prismatic-site is the public site of Prismatic, a decision-support and OSINT workspace for due diligence, investigation and M&A analysis built as one Elixir umbrella. Every page is derived from facts mined from the platform's scrubbed public mirror at one named commit: its applications and the dependencies between them, its domains, architecture decisions, engineering doctrine, governance rules and activity. Each domain and application has its own detail page with ECharts visuals, Markdown and JSON copies for language models, and a share card.",
+    "cs": "prismatic-site je veřejný web Prismaticu, pracovního prostředí pro podporu rozhodování a OSINT při due diligence, vyšetřování a analýze M&A, postaveného jako jeden Elixir umbrella. Každá stránka je odvozená z faktů vytěžených z očištěného veřejného zrcadla platformy v jednom pojmenovaném commitu: z jejích aplikací a závislostí mezi nimi, domén, architektonických rozhodnutí, inženýrské doktríny, pravidel governance a aktivity. Každá doména i aplikace má vlastní detailní stránku s vizualizacemi v ECharts, kopiemi v Markdownu a JSON pro jazykové modely a kartou pro sdílení."
+  },
+  "problem": {
+    "en": "A platform whose history and prose were written for insiders, and which touches client work, needs a public face that is accurate and current without leaking a single client or subject name. A hand-written site would drift from the code and could repeat a name copied from an internal document.",
+    "cs": "Platforma, jejíž historie a texty vznikaly pro zasvěcené a která se dotýká klientské práce, potřebuje veřejnou tvář, která je přesná a aktuální a přitom neprozradí jediné jméno klienta ani subjektu. Ručně psaný web by se od kódu vzdaloval a mohl by zopakovat jméno opsané z interního dokumentu."
+  },
+  "solution": {
+    "en": "A miner reads one commit through git plumbing, never a working tree, skips case and data directories, and passes every sentence through a guard that drops a field whole when it carries a denylisted name, an e-mail, an IP address, an eight-digit company id, a local path or a private host. A deriver turns the mined JSON into every page, view, search index, llms.txt and Open Graph card, and a gate refuses hand edits. A daily workflow mines the public mirror, derives, commits only on change, and the push runs every gate before GitHub Pages deploys the tested build and a live audit checks production.",
+    "cs": "Těžař čte jeden commit přes git plumbing, nikdy pracovní strom, vynechává adresáře s případy a daty a každou větu posílá přes strážce, který celé pole zahodí, pokud obsahuje jméno z denylistu, e-mail, IP adresu, osmimístné IČO, lokální cestu nebo privátní hostname. Generátor z vytěženého JSON vyrobí každou stránku, pohled, vyhledávací index, llms.txt i Open Graph kartu a brána odmítne ruční úpravy. Denní workflow vytěží veřejné zrcadlo, vše odvodí a commitne jen při změně; push spustí všechny brány, než GitHub Pages nasadí otestovaný build a živý audit zkontroluje produkci."
+  },
+  "highlights": [
+    {
+      "en": "Facts mined at one commit through git plumbing, with every sentence passed through an NDA text guard.",
+      "cs": "Fakta vytěžená v jednom commitu přes git plumbing, každá věta prošlá NDA strážcem textu."
+    },
+    {
+      "en": "A five-block page contract on every page: what it is, why it matters, learn, explore and connected, each checked by a gate.",
+      "cs": "Pětiblokový kontrakt na každé stránce: co to je, proč na tom záleží, nauč se, prozkoumej a souvislosti, každý hlídaný bránou."
+    },
+    {
+      "en": "Domain and application detail pages with treemaps, ranked bars, dependency sankeys, layered graphs and an application explorer whose state lives in the address.",
+      "cs": "Detailní stránky domén a aplikací s treemapami, řazenými sloupci, sankey diagramy závislostí, vrstvenými grafy a průzkumníkem aplikací, jehož stav je v adrese."
+    },
+    {
+      "en": "Markdown and JSON for every page, llms.txt and llms-full.txt, and hover preview cards on every linked name.",
+      "cs": "Markdown a JSON ke každé stránce, llms.txt a llms-full.txt a náhledové karty při najetí na každé odkazované jméno."
+    },
+    {
+      "en": "One list of gates covering toolchain pins, derivation, NDA, SEO, links, detail pages, Open Graph cards, a browser audit and line coverage, plus a live audit after each deploy.",
+      "cs": "Jeden seznam bran pokrývá připnuté nástroje, odvození, NDA, SEO, odkazy, detailní stránky, Open Graph karty, audit v prohlížeči a pokrytí řádků, plus živý audit po každém nasazení."
+    },
+    {
+      "en": "A landing block reads the public mirror's GitHub API in the browser for the newest commit and CI run, falling back to the mined snapshot.",
+      "cs": "Blok na úvodní stránce čte v prohlížeči GitHub API veřejného zrcadla kvůli nejnovějšímu commitu a běhu CI a při nedostupnosti se vrací k vytěženému snímku."
+    }
+  ],
+  "stack": [
+    "Zola",
+    "Tera",
+    "Node.js",
+    "Tailwind CSS",
+    "Flowbite Pro",
+    "Alpine.js",
+    "Apache ECharts",
+    "esbuild",
+    "Playwright",
+    "axe-core",
+    "GitHub Actions",
+    "GitHub Pages"
+  ],
+  "architecture": {
+    "mermaid": "flowchart LR\n  Mirror[Platform public mirror] --> Mine[mine.mjs at one commit]\n  Deny[External denylist] --> Guard[Text guard]\n  Mine --> Guard\n  Guard --> Facts[platform.json]\n  Facts --> Derive[derive.mjs]\n  Derive --> Pages[Pages, views, llms.txt]\n  Derive --> OG[Open Graph cards]\n  Pages --> Build[Zola build]\n  Build --> Gates[Gates]\n  Gates --> Deploy[GitHub Pages]\n  Deploy --> Live[Live audit]",
+    "caption": {
+      "en": "The miner reads one commit of the public mirror, the guard drops any unsafe sentence, and everything published is derived from the mined JSON, gated and audited live.",
+      "cs": "Těžař čte jeden commit veřejného zrcadla, strážce zahodí každou nebezpečnou větu a vše publikované je odvozené z vytěženého JSON, prověřené branami a auditované naživo."
+    }
+  },
+  "related": [
+    "prismatic-flipperzero",
+    "prismatic-majordomus",
+    "prismatic",
+    "korczis.github.io",
+    "osint-case-ratcliffe-moscow-2026"
+  ],
+  "confidence": "high"
+}

@@ -1,0 +1,9 @@
+# Fixture of scripts/dossiers-stale.mjs (scripts/check-derive.mjs): five stale dossiers, within
+# the budget, none older than the days.
+[index]
+hidden = ["hidden-one"]
+
+[dossiers]
+per_run = 3
+stale_budget = 5
+stale_max_days = 120

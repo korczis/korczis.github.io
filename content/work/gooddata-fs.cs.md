@@ -18,6 +18,17 @@ og_image = "og/cs-work-gooddata-fs.png"
 schema = "project"
 keywords = ["gooddata-fs", "Data a GIS", "Rust", "Makefile", "Shell", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "makefile", "shell", "dockerfile", "gis", "repository", "commit", "open-source"]
+related_work = ["gdc-dumpator", "gooddata-graphql", "gooddata-proxy", "gooddata-ruby-examples", "gooddata_connectors_metadata", "sli2dli", "wims"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/gooddata-fs) a [GitLab](https://gitlab.com/korczis/gooddata-fs).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-js](@/work/microcrawler-js.cs.md) (2016), [microcrawler-elixir](@/work/microcrawler-elixir.cs.md) (2016), [ctu-cz](@/work/ctu-cz.cs.md) (2020) a [jetel](@/work/jetel.cs.md) (2015–2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gdc-dumpator](@/work/gdc-dumpator.cs.md) a [gooddata-proxy](@/work/gooddata-proxy.cs.md).
+
+Za související ho označují dossiery projektů [gdc-dumpator](@/work/gdc-dumpator.cs.md), [gooddata-graphql](@/work/gooddata-graphql.cs.md), [gooddata-proxy](@/work/gooddata-proxy.cs.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.cs.md), [sli2dli](@/work/sli2dli.cs.md) a [wims](@/work/wims.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

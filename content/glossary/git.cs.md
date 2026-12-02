@@ -3,7 +3,7 @@
 title = "Git"
 description = "Distribuovaný systém správy verzí: každý klon drží celou historii commitů, větví a tagů."
 template = "term.html"
-weight = 107
+weight = 109
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

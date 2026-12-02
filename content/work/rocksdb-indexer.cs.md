@@ -18,6 +18,17 @@ og_image = "og/cs-work-rocksdb-indexer.png"
 schema = "project"
 keywords = ["rocksdb_indexer", "Data a GIS", "2022", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "rocksdb", "serde", "env-logger", "gis", "repository", "commit", "open-source"]
+related_work = ["el-magico-cache", "in-rust-we-trust", "kuzu-ex", "nosqlight", "rustas"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/rocksdb_indexer).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [ctu-cz](@/work/ctu-cz.cs.md) (2020), [data-playground](@/work/data-playground.cs.md) (2020), [czech-stats](@/work/czech-stats.cs.md) (2020) a [meili\_rsex](@/work/meili-rsex.cs.md) (2024).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [el-magico-cache](@/work/el-magico-cache.cs.md), [in-rust-we-trust](@/work/in-rust-we-trust.cs.md), [nosqlight](@/work/nosqlight.cs.md) a [rustas](@/work/rustas.cs.md).
+
+Za související ho označují dossiery projektů [kuzu-ex](@/work/kuzu-ex.cs.md) a [nosqlight](@/work/nosqlight.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

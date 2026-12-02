@@ -18,6 +18,17 @@ og_image = "og/work-vomaste-cz.png"
 schema = "project"
 keywords = ["vomaste.cz", "Tools", "JavaScript", "HTML", "Shell", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "shell", "css", "just", "zola", "tera", "json-schema", "json-ld", "nodejs", "tailwind-css", "esbuild", "playwright", "github-pages", "open-source", "repository", "commit"]
+related_work = ["annasabatova.cz", "astronomists", "data-atlas", "korczis.github.io", "nestravenkam", "osint-case-ratcliffe-moscow-2026", "u-tygra"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -34,6 +45,10 @@ The [repository](@/glossary/repository.md) was created on 21 July 2026; its late
 
 Its source is on [GitHub](https://github.com/korczis/vomaste.cz).
 
-Related work in [Tools](@/projects/tools.md): [Gists search](@/work/gists-search.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [u-tygra](@/work/u-tygra.md) (2024–2026).
+Related work in [Tools](@/projects/tools.md): [Gists search](@/work/gists-search.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [bubbler](@/work/bubbler.md) (2024).
+
+Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [korczis.github.io](@/work/korczis-github-io.md) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md).
+
+The dossiers of [annasabatova.cz](@/work/annasabatova-cz.md), [astronomists](@/work/astronomists.md), [Data Atlas](@/work/data-atlas.md), [nestravenkam](@/work/nestravenkam.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) and [U Tygra](@/work/u-tygra.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

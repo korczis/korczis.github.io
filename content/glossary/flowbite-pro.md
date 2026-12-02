@@ -3,7 +3,7 @@
 title = "Flowbite Pro"
 description = "A licensed library of interface blocks and an application shell on Tailwind CSS; every page of this site is built from it."
 template = "term.html"
-weight = 102
+weight = 104
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A licensed library of interface blocks and an application shell on Tailwind CSS; every page of this site is built from it."
 aliases = ["Flowbite"]
 reference = { title = "Flowbite", url = "https://flowbite.com/" }
-pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/data-room.md", "skills/decision-support.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/ownership-analysis.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "skills/risk-scoring.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/openttd-prismatic-bridge.md", "work/oscilla.md", "work/sonic-playground.md", "work/u-tygra.md"]
-related = ["javascript", "html", "alpine-js", "shell", "python", "tailwind-css", "elixir", "dockerfile"]
+pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "projects/web.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/data-room.md", "skills/decision-support.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/ownership-analysis.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "skills/risk-scoring.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/openttd-prismatic-bridge.md", "work/oscilla.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md"]
+related = ["javascript", "html", "alpine-js", "github-actions", "tailwind-css", "shell", "python", "playwright"]
 og_title = "Flowbite Pro: glossary"
 og_image = "og/glossary-flowbite-pro.png"
 keywords = ["Flowbite Pro", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Flowbite Pro is part of 12 of my public repositories, from 2024 to 2026.
+Flowbite Pro is part of 14 of my public repositories, from 2024 to 2026.
 
-What it was for: [Media and art](@/projects/media.md) (4), [Science and visualisation](@/projects/science.md) (2), [Tools](@/projects/tools.md) (2) and [Web](@/projects/web.md) (2).
+What it was for: [Media and art](@/projects/media.md) (4), [Knowledge](@/projects/knowledge.md) (2), [Science and visualisation](@/projects/science.md) (2) and [Web](@/projects/web.md) (2).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [prismatic-site](@/work/prismatic-site.md): The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.
 
-9 of these projects run as live sites.
+11 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

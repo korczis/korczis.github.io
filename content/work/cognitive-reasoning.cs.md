@@ -18,6 +18,17 @@ og_image = "og/cs-work-cognitive-reasoning.png"
 schema = "project"
 keywords = ["cognitive-reasoning", "Inženýrství AI", "2025", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["ai-agent", "repository", "commit", "open-source"]
+related_work = ["MindScape", "llm", "past", "prismatic"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/cognitive-reasoning).
 
 Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [edna](@/work/edna.cs.md) (2025), [sig](@/work/sig.cs.md) (2025–2026), [llm](@/work/llm.cs.md) (2026) a [Majordomus](@/work/prismatic-majordomus.cs.md) (2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [llm](@/work/llm.cs.md) a [prismatic](@/work/prismatic.cs.md).
+
+Za související ho označují dossiery projektů [MindScape](@/work/mindscape.cs.md) a [past](@/work/past.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -17,7 +17,18 @@ og_description = "Sonic Playground: Media and art in JavaScript, Python and HTML
 og_image = "og/work-sonic-playground.png"
 schema = "project"
 keywords = ["Sonic Playground", "sonic-playground", "Media and art", "JavaScript", "Python", "HTML", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "python", "html", "shell", "css", "elixir", "zola", "typescript", "tailwind-css", "flowbite-pro", "json-schema", "json-ld", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["javascript", "python", "html", "shell", "css", "elixir", "zola", "typescript", "tailwind-css", "flowbite-pro", "p5-js", "three-js", "apache-echarts", "web-audio", "json-schema", "json-ld", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "catharsis-as-a-service", "dj-schnapps", "kompendium-epistemicke-anihilace", "korczis.github.io", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-majordomus", "talkie"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -39,5 +50,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/sonic-playground).
 
 Related work in [Media and art](@/projects/media.md): [Majordomus reel](@/work/majordomus-reel.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026) and [dj-schnapps](@/work/dj-schnapps.md) (2019).
+
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Oscilla](@/work/oscilla.md) and [Majordomus](@/work/prismatic-majordomus.md).
+
+The dossiers of [algoglyph](@/work/algoglyph.md), [dj-schnapps](@/work/dj-schnapps.md), [korczis.github.io](@/work/korczis-github-io.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Majordomus](@/work/prismatic-majordomus.md) and [talkie](@/work/talkie.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

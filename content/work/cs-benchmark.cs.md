@@ -18,6 +18,17 @@ og_image = "og/cs-work-cs-benchmark.png"
 schema = "project"
 keywords = ["cs-benchmark", "Učení a experimenty", "C#", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["csharp", "dotnet", "repository", "commit", "open-source"]
+related_work = ["reflex", "rest-hello-world-benchmark"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/cs-benchmark) a [GitLab](https://gitlab.com/korczis/cs-benchmark).
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [Rocnikac4](@/work/rocnikac4.cs.md) (2013), [generator-the-scratch](@/work/generator-the-scratch.cs.md) (2013), [skull-erlang](@/work/skull-erlang.cs.md) (2014) a [skull-haskell](@/work/skull-haskell.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [reflex](@/work/reflex.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
+
+Za související ho označují dossiery projektů [reflex](@/work/reflex.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 12 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

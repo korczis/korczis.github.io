@@ -18,6 +18,17 @@ og_image = "og/work-principal.png"
 schema = "project"
 keywords = ["principal", "Tools", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = []
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"

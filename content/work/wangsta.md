@@ -18,6 +18,17 @@ og_image = "og/work-wangsta.png"
 schema = "project"
 keywords = ["wangsta", "Tools", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["postgresql", "couchbase", "open-source", "repository", "commit"]
+related_work = ["ideas", "magicbiz", "nosqlight"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 3 April 2015; its late
 Its source is on [GitHub](https://github.com/korczis/wangsta) and [GitLab](https://gitlab.com/korczis/wangsta).
 
 Related work in [Tools](@/projects/tools.md): [iCave](@/work/icave.md) (2014–2015), [grache](@/work/grache.md) (2015), [magicbiz](@/work/magicbiz.md) (2015) and [lethe.it](@/work/lethe-it.md) (2014–2015).
+
+Its dossier, inferred from its files, relates it to [ideas](@/work/ideas.md), [magicbiz](@/work/magicbiz.md) and [nosqlight](@/work/nosqlight.md).
+
+The dossiers of [magicbiz](@/work/magicbiz.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

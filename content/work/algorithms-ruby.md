@@ -18,6 +18,17 @@ og_image = "og/work-algorithms-ruby.png"
 schema = "project"
 keywords = ["algorithms-ruby", "Science and visualisation", "C++", "Ruby", "Shell", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["cpp", "ruby", "shell", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algorithms", "codecademy", "kpmap-ruby", "rustler-test", "skull-cpp", "skull-ruby"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 2 March 2015; its late
 Its source is on [GitHub](https://github.com/korczis/algorithms-ruby) and [GitLab](https://gitlab.com/korczis/algorithms-ruby).
 
 Related work in [Science and visualisation](@/projects/science.md): [algorithms](@/work/algorithms.md) (2014), [haskell-world](@/work/haskell-world.md) (2016), [maze](@/work/maze.md) (2016) and [Oscilla](@/work/oscilla.md) (2026).
+
+Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md), [rustler-test](@/work/rustler-test.md), [skull-cpp](@/work/skull-cpp.md) and [skull-ruby](@/work/skull-ruby.md).
+
+The dossiers of [algorithms](@/work/algorithms.md), [codecademy](@/work/codecademy.md), [kpmap-ruby](@/work/kpmap-ruby.md) and [skull-ruby](@/work/skull-ruby.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 12 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

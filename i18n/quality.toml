@@ -1,0 +1,247 @@
+# The quality ratchet (/quality/, templates/quality.html, static/js/viz/ratchet.js): the metrics
+# scripts/quality.mjs measures, each with its label and the reason it is hard or warn-only
+# (quality_m_<id with _ for .> and its _why; scripts/check-quality.mjs fails a metric without
+# both in every language), the page's texts and the simulator's controls.
+
+[nav_quality]
+en = "Quality"
+cs = "Kvalita"
+
+[hint_quality]
+en = "The site's measured quality and the bar it may not fall below"
+cs = "Naměřená kvalita webu a laťka, pod kterou nesmí klesnout"
+
+# --- the page ----------------------------------------------------------------------------------
+[quality_kpi_metrics]
+en = "Metrics"
+cs = "Metriky"
+
+[quality_kpi_metrics_note]
+en = "Hard: {h} · warn-only: {w}"
+cs = "Tvrdé: {h} · jen varování: {w}"
+
+[quality_kpi_history]
+en = "Measurements kept"
+cs = "Uchovaná měření"
+
+[quality_kpi_history_note]
+en = "Since {date}; a new one whenever a value changes"
+cs = "Od {date}; nové pokaždé, když se hodnota změní"
+
+[quality_kpi_measured]
+en = "Ledger written"
+cs = "Záznam zapsán"
+
+[quality_kpi_measured_note]
+en = "By the refresh or by a change that raised a bar"
+cs = "Obnovou dat nebo změnou, která zvedla laťku"
+
+[quality_kpi_commit]
+en = "Measured on commit"
+cs = "Měřeno na commitu"
+
+[quality_kpi_commit_note]
+en = "The tree the ledger was written on top of"
+cs = "Strom, nad kterým byl záznam zapsán"
+
+[quality_table_eyebrow]
+en = "The ledger"
+cs = "Záznam"
+
+[quality_table_title]
+en = "Every metric and its bar"
+cs = "Každá metrika a její laťka"
+
+[quality_table_lead]
+en = "The bar is the best value ever written. A hard metric that falls below it by more than its tolerance fails the gate; a warn-only one, moved by something outside this repository, prints a warning."
+cs = "Laťka je nejlepší kdy zapsaná hodnota. Tvrdá metrika, která pod ni klesne o víc než o svou toleranci, zastaví gate; metrika jen pro varování, kterou posouvá něco mimo tento repozitář, vypíše varování."
+
+[quality_col_metric]
+en = "Metric"
+cs = "Metrika"
+
+[quality_col_gate]
+en = "Gate"
+cs = "Gate"
+
+[quality_col_bar]
+en = "Bar"
+cs = "Laťka"
+
+[quality_col_now]
+en = "Latest"
+cs = "Poslední"
+
+[quality_col_tolerance]
+en = "Tolerance"
+cs = "Tolerance"
+
+[quality_col_why]
+en = "Why this gate"
+cs = "Proč tento gate"
+
+[quality_better_up]
+en = "higher is better"
+cs = "víc je lépe"
+
+[quality_better_down]
+en = "lower is better"
+cs = "méně je lépe"
+
+[quality_gate_hard]
+en = "Hard"
+cs = "Tvrdá"
+
+[quality_gate_warn]
+en = "Warn-only"
+cs = "Jen varování"
+
+[quality_written_by]
+en = "Measured and written by"
+cs = "Měří a zapisuje"
+
+[quality_viz_title]
+en = "The bar over time"
+cs = "Laťka v čase"
+
+[quality_viz_lead]
+en = "Every measurement the ledger keeps, per metric or every share at once, with the bar the gate holds. A point opens the commit it was measured on."
+cs = "Každé měření, které záznam uchovává, po metrikách nebo všechny podíly najednou, s laťkou, kterou gate drží. Bod otevře commit, na kterém se měřilo."
+
+# --- static/js/viz/ratchet.js -------------------------------------------------------------------
+[js_ratchet_metric]
+en = "Metric"
+cs = "Metrika"
+
+[js_ratchet_shares]
+en = "Every share (per cent)"
+cs = "Všechny podíly (v procentech)"
+
+[js_ratchet_last]
+en = "Latest measurements"
+cs = "Poslední měření"
+
+[js_ratchet_show_bar]
+en = "Draw the bar"
+cs = "Kreslit laťku"
+
+[js_ratchet_bar]
+en = "Bar"
+cs = "Laťka"
+
+[js_ratchet_open]
+en = "Click to open the commit"
+cs = "Kliknutím otevřete commit"
+
+# --- the metrics (scripts/quality.mjs METRICS) ------------------------------------------------
+[quality_m_dossiers_count]
+en = "Dossiers"
+cs = "Dossiery"
+
+[quality_m_dossiers_count_why]
+en = "Dossiers are files of this repository: only a commit here adds or removes one."
+cs = "Dossiery jsou soubory tohoto repozitáře: přidat nebo odebrat je může jen commit sem."
+
+[quality_m_dossiers_coverage]
+en = "Originals with a dossier"
+cs = "Originály s dossierem"
+
+[quality_m_dossiers_coverage_why]
+en = "A new public repository joins the index at the next refresh, before anyone has read it."
+cs = "Nový veřejný repozitář se do indexu dostane při další obnově, dřív než ho někdo přečte."
+
+[quality_m_dossiers_fresh]
+en = "Dossiers read at the measured head"
+cs = "Dossiery přečtené v naměřené hlavě"
+
+[quality_m_dossiers_fresh_why]
+en = "The repositories keep committing elsewhere: a dossier ages without any change here."
+cs = "Repozitáře dál přibírají commity jinde: dossier stárne bez jakékoli změny zde."
+
+[quality_m_dossiers_high]
+en = "Dossiers of high confidence"
+cs = "Dossiery s vysokou jistotou"
+
+[quality_m_dossiers_high_why]
+en = "Confidence is written here when a repository is read; a new dossier may start lower, within the tolerance."
+cs = "Jistota se zapisuje zde při čtení repozitáře; nový dossier smí začít níž, v rámci tolerance."
+
+[quality_m_links_mean]
+en = "Internal links per work page (mean)"
+cs = "Vnitřní odkazy na stránku práce (průměr)"
+
+[quality_m_links_mean_why]
+en = "Work pages and the links on them are generated here from the data and the dossiers."
+cs = "Stránky prací a odkazy na nich se generují zde z dat a z dossierů."
+
+[quality_m_links_min]
+en = "Internal links per work page (minimum)"
+cs = "Vnitřní odkazy na stránku práce (minimum)"
+
+[quality_m_links_min_why]
+en = "One new repository without a dossier sets it until its dossier is written."
+cs = "Určuje ho jediný nový repozitář bez dossieru, dokud se jeho dossier nenapíše."
+
+[quality_m_links_orphans]
+en = "Pages no other page links to"
+cs = "Stránky, na které neodkazuje žádná jiná"
+
+[quality_m_links_orphans_why]
+en = "Every page is reached from a listing the generators write: an orphan is a defect here."
+cs = "Na každou stránku vede výpis, který píšou generátory: osiřelá stránka je chyba zde."
+
+[quality_m_glossary_evidenced]
+en = "Glossary terms with evidence"
+cs = "Pojmy glosáře s doklady"
+
+[quality_m_glossary_evidenced_why]
+en = "Evidence is measured in the repositories, which are archived or renamed elsewhere."
+cs = "Doklady se měří v repozitářích, které se archivují nebo přejmenovávají jinde."
+
+[quality_m_live_answering]
+en = "Live project sites answering"
+cs = "Odpovídající živé weby projektů"
+
+[quality_m_live_answering_why]
+en = "The project sites are served elsewhere; the snapshot records whether they answered."
+cs = "Weby projektů běží jinde; snímek zaznamenává, zda odpověděly."
+
+[quality_m_seo_jsonld]
+en = "Pages with JSON-LD"
+cs = "Stránky s JSON-LD"
+
+[quality_m_seo_jsonld_why]
+en = "Every page carries JSON-LD derived from its front matter by the templates here."
+cs = "Každá stránka nese JSON-LD odvozené z její front matter šablonami zde."
+
+[quality_m_og_present]
+en = "Pages with an Open Graph card"
+cs = "Stránky s kartou Open Graph"
+
+[quality_m_og_present_why]
+en = "Every Open Graph card is rendered here from front matter (npm run og)."
+cs = "Každá karta Open Graph se vykresluje zde z front matter (npm run og)."
+
+[quality_m_og_own]
+en = "Pages with a card of their own"
+cs = "Stránky s vlastní kartou"
+
+[quality_m_og_own_why]
+en = "Tag pages share the home card, and a new language in the index adds tag pages."
+cs = "Stránky štítků sdílejí kartu úvodní stránky a nový jazyk v indexu přidá stránky štítků."
+
+[quality_m_i18n_parity]
+en = "Pages in every language"
+cs = "Stránky ve všech jazycích"
+
+[quality_m_i18n_parity_why]
+en = "Every page is written or generated here in every language of the site."
+cs = "Každá stránka se zde píše nebo generuje ve všech jazycích webu."
+
+[quality_m_pages_total]
+en = "Pages"
+cs = "Stránky"
+
+[quality_m_pages_total_why]
+en = "The index decides how many repositories have pages; one deleted elsewhere removes two."
+cs = "Kolik repozitářů má stránky, rozhoduje index; jeden smazaný jinde odebere dvě."

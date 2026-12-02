@@ -13,7 +13,7 @@ skill = "compliance-mapping"
 og_title = "Mapování regulatorní shody: dovednosti"
 og_image = "og/cs-skill-compliance-mapping.png"
 schema = "skill"
-terms = ["skill", "regulatory-compliance", "apache-echarts", "css", "elixir", "flowbite-pro", "html", "javascript", "majordomus", "shell", "zola"]
+terms = ["skill", "regulatory-compliance", "alpine-js", "apache-echarts", "axe-core", "css", "elixir", "esbuild", "flowbite-pro", "github-actions", "github-pages", "html"]
 keywords = ["Mapování regulatorní shody", "Sankční a PEP prověrky a skuteční majitelé", "Hodnocení vnější útočné plochy a kybernetické expozice", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [Regulatorní shoda](@/glossary/regulatory-compliance.
 
 Služby, které z ní čerpají: [Sankční a PEP prověrky a skuteční majitelé](@/services/compliance-screening.cs.md) a [Hodnocení vnější útočné plochy a kybernetické expozice](@/services/attack-surface.cs.md).
 
-Praktikovaná s: [Apache ECharts](@/glossary/apache-echarts.cs.md), [CSS](@/glossary/css.cs.md), [Elixir](@/glossary/elixir.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Majordomus](@/glossary/majordomus.cs.md) a [Shell](@/glossary/shell.cs.md).
+Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [axe-core](@/glossary/axe-core.cs.md), [CSS](@/glossary/css.cs.md), [Elixir](@/glossary/elixir.cs.md), [esbuild](@/glossary/esbuild.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md) a [GitHub Actions](@/glossary/github-actions.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-site](https://github.com/korczis/prismatic-site).
 

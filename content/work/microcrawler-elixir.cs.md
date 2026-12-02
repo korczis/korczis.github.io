@@ -18,6 +18,17 @@ og_image = "og/cs-work-microcrawler-elixir.png"
 schema = "project"
 keywords = ["microcrawler-elixir", "Data a GIS", "Elixir", "Shell", "Makefile", "2016", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "shell", "makefile", "erlang", "rabbitmq", "couchbase", "elasticsearch", "httpoison", "gis", "repository", "commit", "open-source"]
+related_work = ["docks", "gauc.ex", "hydra", "microcrawler", "microcrawler-js", "microcrawler-ng"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-elixir).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-js](@/work/microcrawler-js.cs.md) (2016), [gooddata-fs](@/work/gooddata-fs.cs.md) (2016), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016) a [jetel](@/work/jetel.cs.md) (2015–2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [docks](@/work/docks.cs.md), [gauc.ex](@/work/gauc-ex.cs.md), [microcrawler](@/work/microcrawler.cs.md), [microcrawler-js](@/work/microcrawler-js.cs.md) a [microcrawler-ng](@/work/microcrawler-ng.cs.md).
+
+Za související ho označují dossiery projektů [hydra](@/work/hydra.cs.md), [microcrawler](@/work/microcrawler.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

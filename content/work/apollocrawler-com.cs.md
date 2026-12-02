@@ -18,6 +18,17 @@ og_image = "og/cs-work-apollocrawler-com.png"
 schema = "project"
 keywords = ["apollocrawler.com", "Data a GIS", "JavaScript", "CSS", "Shell", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "css", "shell", "nodejs", "express", "mongodb", "mongoose", "socket-io", "ember-js", "handlebars", "solr", "grunt", "mocha", "travis-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["ApolloCrawler-github-io", "apollo-crawler", "craftsmen", "generator-microscratch", "microscratch", "solr-core-minimal"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/apollocrawler.com) a [GitLab](https://gitlab.com/korczis/apollocrawler-com).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [solr-core-minimal](@/work/solr-core-minimal.cs.md) (2014) a [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-crawler](@/work/apollo-crawler.cs.md), [craftsmen](@/work/craftsmen.cs.md), [generator-microscratch](@/work/generator-microscratch.cs.md), [microscratch](@/work/microscratch.cs.md) a [solr-core-minimal](@/work/solr-core-minimal.cs.md).
+
+Za související ho označují dossiery projektů [ApolloCrawler-github-io](@/work/apollocrawler-github-io.cs.md), [apollo-crawler](@/work/apollo-crawler.cs.md), [craftsmen](@/work/craftsmen.cs.md) a [solr-core-minimal](@/work/solr-core-minimal.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

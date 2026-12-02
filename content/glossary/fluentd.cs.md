@@ -3,7 +3,7 @@
 title = "Fluentd"
 description = "Sběrač logů, který sjednocuje logování: sbírá události z mnoha zdrojů, bufferuje je a směruje do úložišť."
 template = "term.html"
-weight = 103
+weight = 105
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

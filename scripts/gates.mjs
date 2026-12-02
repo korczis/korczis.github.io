@@ -53,8 +53,12 @@ export const GATES = [
   { id: 'index-derived', name: 'The index follows its rules (offline re-derivation)', run: ['node', 'scripts/fetch-index.mjs', '--derive', '--check'], ci: true, rule: 'project.data-measured' },
   { id: 'recent-derived', name: 'recent.json follows the index', run: ['node', 'scripts/fetch-recent.mjs', '--derive', '--check'], ci: true, rule: 'project.data-measured' },
   { id: 'derive-lib', name: 'Inference, authorship and derivation behave on their fixtures', run: ['node', 'scripts/check-derive.mjs'], ci: true, rule: 'project.data-measured' },
+  { id: 'quality-lib', name: 'The quality ratchet behaves on its fixtures, every line of scripts/quality.mjs run', run: ['node', '--test', '--experimental-test-coverage', '--test-coverage-include=scripts/quality.mjs', '--test-coverage-lines=100', 'scripts/check-quality.mjs'], ci: true, rule: 'project.quality-ratchet' },
+  { id: 'coverage-self', name: 'The coverage gate refuses an added line no test ran (proven on a scratch repository)', run: ['node', 'scripts/coverage.mjs', '--self-test'], ci: true, rule: 'project.new-code-tested' },
   { id: 'experience', name: 'Experience data matches its schema', run: ['node', 'scripts/check-experience.mjs'], ci: true },
   { id: 'dossiers', name: 'Repository dossiers are inferred, sourced, bilingual and NDA-clean', run: ['node', 'scripts/check-dossiers.mjs'], ci: true, rule: 'project.dossiers-inferred' },
+  { id: 'dossiers-report', name: 'Stale dossiers are listed (report only; the daily monitor enforces the budget)', run: ['node', 'scripts/dossiers-stale.mjs'], ci: true, rule: 'project.dossiers-inferred' },
+  { id: 'flowchart', name: 'Every dossier architecture parses and lays out; the grammar holds on its fixtures, in Node and the browser bundle', run: ['node', 'scripts/check-flowchart.mjs'], ci: true, rule: 'project.dossiers-inferred' },
   { id: 'categories', name: 'Category pages are current', run: ['node', 'scripts/build-categories.mjs', '--check'], ci: true, rule: 'project.data-measured' },
   { id: 'work', name: 'Work pages are current', run: ['node', 'scripts/build-work.mjs', '--check'], ci: true, rule: 'project.data-measured' },
   { id: 'services', name: 'Service and skill pages are current', run: ['node', 'scripts/build-services.mjs', '--check'], ci: true, rule: 'project.services-derived' },
@@ -71,23 +75,33 @@ export const GATES = [
   { id: 'seo', name: 'SEO derived from front matter (titles, descriptions, OG, JSON-LD, sitemap)', run: ['node', 'scripts/check-seo.mjs'], ci: true, needs: 'build', rule: 'project.seo-derived' },
   { id: 'work-pages', name: 'Every original repository has its own complete page (en, cs: SEO, OG, hreflang, JSON-LD on every forge)', run: ['node', 'scripts/check-work-pages.mjs'], ci: true, needs: 'build', rule: 'project.every-repository-page' },
   { id: 'profile', name: 'One positioning from the hire headline; every page links /hire/', run: ['node', 'scripts/check-profile.mjs'], ci: true, needs: 'build', lands: 'W1A', rule: 'project.hire-surfaces' },
+  { id: 'twins', name: 'Every declared markdown twin is the page as a reader extracts it', run: ['node', 'scripts/build-twins.mjs', '--check'], ci: true, needs: 'build', rule: 'project.bot-discoverability' },
+  { id: 'discoverability', name: 'Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity', run: ['node', 'scripts/check-discoverability.mjs', '--check'], ci: true, needs: 'build', rule: 'project.bot-discoverability' },
   { id: 'mesh', name: 'The mesh declaration trusts the fleet, names its hubs and loads', run: ['node', 'scripts/check-mesh.mjs'], ci: true, rule: 'project.mesh-fleet' },
   { id: 'numerals', name: 'Every count agrees with its word (en, cs plural forms)', run: ['node', 'scripts/check-numerals.mjs'], ci: true, needs: 'build', rule: 'project.numerals-agree' },
   { id: 'nda-site', name: 'No denylisted name in the built site (NDA)', run: ['node', 'scripts/check-nda.mjs', '--site', 'public'], ci: true, needs: 'build' },
   { id: 'gates-json', name: 'data/gates.json is this gate list', run: ['node', 'scripts/gates.mjs', 'json', '--check'], ci: true, rule: 'project.landing-contract' },
   { id: 'landing', name: 'The landing keeps its contract: sections, links, CTA budget, nothing hidden', run: ['node', 'scripts/check-landing.mjs'], ci: true, needs: 'build', rule: 'project.landing-contract' },
+  { id: 'quality', name: 'Quality only ratchets up: no hard metric below its bar in data/quality.json, every gain written', run: ['node', 'scripts/quality.mjs', '--check'], ci: true, needs: 'build', rule: 'project.quality-ratchet' },
+  { id: 'refusals', name: 'Every site gate refuses the build it must refuse: one defect put into a copy, named by the gate', run: ['node', 'scripts/check-refusals.mjs'], ci: true, needs: 'build', rule: 'project.new-code-tested' },
   { id: 'flowbite', name: 'Flowbite Pro fidelity', run: ['test/cases/10_fleet_flowbite_pro.sh'], ci: false, needs: 'flowbite-scanner',
     why: 'the scanner lives on the owner\'s machine; in CI majordomus doctor judges the licence', rule: 'project.ui-uses-flowbite-pro' },
   { id: 'doctor', name: 'Majordomus supervision', run: ['majordomus', 'doctor'], ci: false, needs: 'majordomus',
     job: 'supervision', why: 'the supervision job installs the pinned majordomus and runs it with the licence evidence' },
 ];
 
-// Gates that need a browser or the network, run by the workflows named here (never offline).
+// Gates that need a browser or the network, or judge how much time has passed, run by the
+// workflows named here (never offline): a gate of time must not stop the six-hourly refresh.
 export const ONLINE = [
   { id: 'audit', name: 'Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links', run: ['scripts/verify-all.sh', '--audit-only'],
     script: 'scripts/audit-ui.mjs', where: 'npm run verify; ci.yml validate; pages.yml and monitor.yml against production', rule: 'project.ui-quality-gate' },
   { id: 'live', name: 'Every live project site answers', run: ['node', 'scripts/check-live.mjs'], where: 'pages.yml after deploy; monitor.yml daily', rule: 'project.data-measured' },
   { id: 'fresh', name: 'The measured data is younger than 24 hours', run: ['node', 'scripts/check-fresh.mjs'], where: 'monitor.yml daily', rule: 'project.data-measured' },
+  { id: 'dossiers-stale', name: 'Stale dossiers stay within the re-mining budget and age', run: ['node', 'scripts/dossiers-stale.mjs', '--check'], where: 'monitor.yml daily', rule: 'project.dossiers-inferred' },
+  { id: 'crawlers-fresh', name: 'The crawler list and its note were checked against the vendors\' pages within max_age_days', run: ['node', 'scripts/check-discoverability.mjs', '--freshness'], where: 'monitor.yml daily', rule: 'project.bot-discoverability' },
+  // Last, because it judges what every gate and the audit ran: their V8 coverage (COVERAGE_DIR).
+  { id: 'coverage', name: 'New code is tested: every changed line of scripts/ and static/js ran under the gates or the audit', run: ['node', 'scripts/coverage.mjs'],
+    where: 'npm run verify after the audit (--fast: scripts/ only); ci.yml validate after the audit', rule: 'project.new-code-tested' },
 ];
 
 // Prerequisites, for README (generated). Versions are read from the files that pin them.
@@ -225,11 +239,30 @@ function list() {
 }
 
 // --- parity --------------------------------------------------------------------------------------
-// A gate script is a scripts/check-*.mjs, a scripts/build-*.mjs that has --check, the browser audit
-// or the commit linter. What runs one, and how, is read from every place that can run one.
-const GATE_SCRIPT = /scripts\/(?:check-[\w-]+\.mjs|build-[\w-]+\.mjs\s+--check|audit-ui\.mjs|lint-commits\.sh)/g;
+// A gate script is a scripts/check-*.mjs, a scripts/build-*.mjs that has --check, the browser audit,
+// the coverage judgement (and its --self-test) or the commit linter. What runs one, and how, is read
+// from every place that can run one.
+const GATE_SCRIPT = /scripts\/(?:check-[\w-]+\.mjs|build-[\w-]+\.mjs\s+--check|audit-ui\.mjs|coverage\.mjs(?:\s+--self-test)?|lint-commits\.sh)/g;
 const scriptOf = (argv) => argv.find((a) => a.startsWith('scripts/') && a !== 'scripts/gates.mjs') ?? null;
 const keyOf = (text) => text.replace(/\s+/g, ' ');
+const modeOf = (argv) => ['--check', '--self-test'].find((flag) => argv.includes(flag)) ?? '';
+
+// The gate keys each script in scripts/ declares (its text read only when needed), and a finding for
+// every key no entry of the manifest runs. A script that proves itself (--self-test) is a gate in
+// that mode as well.
+function unlisted(files, known) {
+  const findings = [];
+  for (const [file, text] of files) {
+    const rel = `scripts/${file}`;
+    const keys = [];
+    if (/^check-[\w-]+\.mjs$/.test(file)) keys.push(rel);
+    else if (/^build-[\w-]+\.mjs$/.test(file) && /--check/.test(text())) keys.push(`${rel} --check`);
+    else if (['audit-ui.mjs', 'lint-commits.sh', 'coverage.mjs'].includes(file)) keys.push(rel);
+    if (/\.mjs$/.test(file) && /'--self-test':\s*true/.test(text())) keys.push(`${rel} --self-test`);
+    for (const key of keys.filter((k) => !known.has(k))) findings.push(`${key} is a gate no entry of scripts/gates.mjs runs: add it to GATES (or ONLINE)`);
+  }
+  return findings;
+}
 
 function jobs(yaml) {
   const out = {};
@@ -248,17 +281,14 @@ function parity() {
   for (const g of all) {
     const script = g.script ?? scriptOf(g.run);
     if (!script) continue;
-    known.set(keyOf(`${script}${g.run.includes('--check') ? ' --check' : ''}`), g);
+    known.set(keyOf(`${script} ${modeOf(g.run)}`.trim()), g);
   }
-  // 1. Every gate script on disk is in the manifest.
-  for (const file of readdirSync(join(ROOT, 'scripts')).sort()) {
-    const rel = `scripts/${file}`;
-    let key = null;
-    if (/^check-[\w-]+\.mjs$/.test(file)) key = rel;
-    else if (/^build-[\w-]+\.mjs$/.test(file) && /--check/.test(read(rel))) key = `${rel} --check`;
-    else if (file === 'audit-ui.mjs' || file === 'lint-commits.sh') key = rel;
-    if (key && !known.has(key)) findings.push(`${key} is a gate no entry of scripts/gates.mjs runs: add it to GATES (or ONLINE)`);
-  }
+  // 1. Every gate script on disk is in the manifest; the check is first proven against what it must
+  // refuse (rule project.new-code-tested): an unlisted check script and an unlisted --self-test.
+  // ('\t' keeps this file's own text from declaring a self-test.)
+  const proof = unlisted([['check-x.mjs', () => ''], ['x.mjs', () => "cliArgs({ '--self-test':\ttrue })"]], new Map());
+  if (proof.length !== 2) findings.push(`parity no longer refuses an unlisted gate script (found ${proof.length} of 2): fix unlisted() in scripts/gates.mjs`);
+  findings.push(...unlisted(readdirSync(join(ROOT, 'scripts')).sort().map((file) => [file, () => read(`scripts/${file}`)]), known));
   // 2. Nothing runs a gate script the manifest does not know, and nothing keeps a second list.
   const sites = [
     ...readdirSync(join(ROOT, '.github/workflows')).filter((f) => /\.ya?ml$/.test(f)).map((f) => `.github/workflows/${f}`),

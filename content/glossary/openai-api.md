@@ -3,7 +3,7 @@
 title = "OpenAI API"
 description = "OpenAI's API to its language and embedding models, used for text generation, extraction and search."
 template = "term.html"
-weight = 160
+weight = 163
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -1,0 +1,25 @@
+{#- The /hire/ additions to the JSON-LD Person (rule project.bot-discoverability, ADR 0007), each in
+    parity with a visible part of /hire/; templates/partials/seo.html includes it inside the Person
+    node with hj_part set:
+      "occupations"  one Occupation per hire role, as the roles card lists it, its skills the
+                     role's glossary chips (partials/role-evidence.html re_mode = "json") and its
+                     place the visible regions; followed by a comma, the cv.toml titles come next;
+      "seeks"        seeks: a Demand whose description is the lead sentence (partials/hire-lead.html),
+                     and workLocation: the workplace and regions of the terms card, with the time
+                     zone row (#terms-timezone) as a property; each followed by a comma.
+    scripts/check-seo.mjs proves every value against the built page. -#}
+{%- set hj_sfx = "" %}{% if lang is defined and lang != config.default_language %}{% set hj_sfx = "_" ~ lang %}{% endif -%}
+{%- set hj_cv = load_data(path="data/cv.toml") -%}
+{%- set hj = hj_cv.hire -%}
+{%- set hj_regions = hj["regions" ~ hj_sfx] | default(value=hj.regions) -%}
+{%- set hj_work = trans(key="hire_workplace_" ~ hj.workplace | replace(from="-", to="_"), lang=lang) -%}
+{%- if hj_part == "occupations" -%}
+{%- for r in hj["roles" ~ hj_sfx] | default(value=hj.roles) %}{% set ri = loop.index0 %}{% set re_mode = "json" %}
+{"@type": "Occupation", "name": {{ r | json_encode | safe }}, "occupationLocation": {"@type": "Place", "name": {{ (hj_work ~ ", " ~ hj_regions) | json_encode | safe }}}, "skills": {% include "partials/role-evidence.html" %}}, {% endfor -%}
+{%- elif hj_part == "seeks" -%}
+{%- set hj_lead %}{% include "partials/hire-lead.html" %}{% endset -%}
+{%- set_global hj_eng = "" %}{% for e in hj.engagement %}{% if hj_eng %}{% set_global hj_eng = hj_eng ~ ", " %}{% endif %}{% set_global hj_eng = hj_eng ~ trans(key="hire_engagement_" ~ e | replace(from="-", to="_"), lang=lang) %}{% endfor %}
+     "seeks": {"@type": "Demand", "name": {{ (trans(key="hire_status", lang=lang) ~ ": " ~ hj_eng) | json_encode | safe }}, "description": {{ hj_lead | trim | json_encode | safe }}, "eligibleRegion": {"@type": "Place", "name": {{ hj_regions | json_encode | safe }}}},
+     "workLocation": {"@type": "Place", "name": {{ (hj_work ~ ", " ~ hj_regions) | json_encode | safe }}
+       {%- if hj.timezone is defined %}{% set hj_tz = hj.timezone %}{% if hj.overlap is defined %}{% set hj_tz = hj.timezone ~ "; " ~ (hj["overlap" ~ hj_sfx] | default(value=hj.overlap)) %}{% endif %}, "additionalProperty": [{"@type": "PropertyValue", "name": {{ trans(key="hire_timezone_label", lang=lang) | json_encode | safe }}, "value": {{ hj_tz | json_encode | safe }}}]{% endif %}},
+{%- endif -%}

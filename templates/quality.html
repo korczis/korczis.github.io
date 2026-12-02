@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block content %}
+{#- The quality ratchet: everything below is data/quality.json, written by scripts/quality.mjs
+    --write (rule project.quality-ratchet): each metric's definition, its bar (the best value
+    written) and the history of what was measured. -#}
+{%- set q = load_data(path="data/quality.json") -%}
+{%- set latest = q.history | last -%}
+{%- set_global nhard = 0 %}{% set_global nwarn = 0 %}{% for m in q.metrics %}{% if m.gate == "hard" %}{% set_global nhard = nhard + 1 %}{% else %}{% set_global nwarn = nwarn + 1 %}{% endif %}{% endfor -%}
+{%- set th = "px-4 py-3" -%}
+{%- set td = "px-4 py-3 align-top" -%}
+{%- set code = "rounded bg-gray-100 px-1.5 py-0.5 font-mono text-xs text-gray-800 dark:bg-gray-700 dark:text-gray-200" -%}
+{%- set source = config.extra.repo_url ~ "/blob/master/" -%}
+{%- set qscript = "scripts/quality.mjs" -%}
+{%- set qrule = ".ai/repo/rules/project/quality-ratchet.v1.md" -%}
+{{ <page_header title={page.title} lead={page.description} lang={lang} /> }}
+
+<div class="grid grid-cols-2 gap-4 px-4 pt-6 xl:grid-cols-4">
+  <a href="#metrics" class="block rounded-lg focus:outline-none focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-800">{{ <kpi value={q.metrics | length ~ ""} label={trans(key="quality_kpi_metrics", lang=lang)} note={trans(key="quality_kpi_metrics_note", lang=lang) | replace(from="{h}", to=nhard ~ "") | replace(from="{w}", to=nwarn ~ "")} /> }}</a>
+  <a href="#ratchet-title" class="block rounded-lg focus:outline-none focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-800">{{ <kpi value={q.history | length ~ ""} label={trans(key="quality_kpi_history", lang=lang)} note={trans(key="quality_kpi_history_note", lang=lang) | replace(from="{date}", to=q.history[0].at | truncate(length=10, end=""))} /> }}</a>
+  {{ <kpi value={q.measured_at | truncate(length=10, end="")} label={trans(key="quality_kpi_measured", lang=lang)} note={trans(key="quality_kpi_measured_note", lang=lang)} /> }}
+  {%- if q.commit %}
+  <a href="{{ config.extra.repo_url }}/commit/{{ q.commit }}" class="block rounded-lg focus:outline-none focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-800">{{ <kpi value={q.commit | truncate(length=7, end="")} label={trans(key="quality_kpi_commit", lang=lang)} note={trans(key="quality_kpi_commit_note", lang=lang)} /> }}</a>
+  {%- endif %}
+</div>
+
+<div class="px-4 pt-6">{%- include "partials/viz-grid.html" %}</div>
+
+<div class="space-y-4 px-4 pb-2 pt-6">
+  {#- Flowbite Pro advanced table: one row per metric, from the ledger's own definitions. #}
+  {% <card labelledby="metrics-title" attrs='id="metrics"'> %}
+    {{ <card_head eyebrow={trans(key="quality_table_eyebrow", lang=lang)} title={trans(key="quality_table_title", lang=lang)} id="metrics-title" lead={trans(key="quality_table_lead", lang=lang)} action="quality.json" href={source ~ "data/quality.json"} icon="external" /> }}
+    <div class="relative overflow-x-auto rounded-lg border border-gray-200 dark:border-gray-700" tabindex="0" role="region" aria-label="{{ trans(key="quality_table_title", lang=lang) }}">
+      <table class="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+        <thead class="bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-300">
+          <tr>
+            <th scope="col" class="{{ th }}">{{ trans(key="quality_col_metric", lang=lang) | safe }}</th>
+            <th scope="col" class="{{ th }}">{{ trans(key="quality_col_gate", lang=lang) | safe }}</th>
+            <th scope="col" class="{{ th }} text-right">{{ trans(key="quality_col_bar", lang=lang) | safe }}</th>
+            <th scope="col" class="{{ th }} text-right">{{ trans(key="quality_col_now", lang=lang) | safe }}</th>
+            <th scope="col" class="{{ th }} text-right">{{ trans(key="quality_col_tolerance", lang=lang) | safe }}</th>
+            <th scope="col" class="{{ th }}">{{ trans(key="quality_col_why", lang=lang) | safe }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {%- for m in q.metrics %}
+          {%- set mid = m.id | replace(from=".", to="_") %}{% set mk = "quality_m_" ~ mid %}
+          {%- set bar = q.bar[m.id] %}{% set now = latest.values[m.id] %}
+          {%- if m.unit == "share" %}{% set f_bar = (bar * 100) | round(precision=2) ~ " %" %}{% set f_now = (now * 100) | round(precision=2) ~ " %" %}{% set f_tol = (m.tolerance * 100) | round(precision=2) ~ " pp" %}
+          {%- else %}{% set f_bar = bar ~ "" %}{% set f_now = now ~ "" %}{% set f_tol = m.tolerance ~ "" %}{% endif %}
+          {%- if lang != config.default_language %}{% set f_bar = f_bar | replace(from=".", to=",") %}{% set f_now = f_now | replace(from=".", to=",") %}{% set f_tol = f_tol | replace(from=".", to=",") %}{% endif %}
+          <tr id="m-{{ m.id | replace(from=".", to="-") }}" class="border-t border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800">
+            <th scope="row" class="{{ td }} font-medium text-gray-900 dark:text-white">
+              {{ trans(key=mk, lang=lang) }}
+              <p class="mt-1 text-xs font-normal text-gray-600 dark:text-gray-400"><code class="{{ code }}">{{ m.id }}</code> · {% if m.better == "up" %}{{ trans(key="quality_better_up", lang=lang) }}{% else %}{{ trans(key="quality_better_down", lang=lang) }}{% endif %}</p>
+            </th>
+            <td class="{{ td }} whitespace-nowrap">{% if m.gate == "hard" %}{{ <badge label={trans(key="quality_gate_hard", lang=lang)} tone="primary" /> }}{% else %}{{ <badge label={trans(key="quality_gate_warn", lang=lang)} /> }}{% endif %}</td>
+            <td class="{{ td }} tabular whitespace-nowrap text-right font-semibold text-gray-900 dark:text-white">{{ f_bar }}</td>
+            <td class="{{ td }} tabular whitespace-nowrap text-right">{{ f_now }}</td>
+            <td class="{{ td }} tabular whitespace-nowrap text-right">{{ f_tol }}</td>
+            <td class="{{ td }} min-w-64">{{ trans(key=mk ~ "_why", lang=lang) }}</td>
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-4 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="quality_written_by", lang=lang) | safe }} <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ source }}{{ qscript }}"><code class="{{ code }}">{{ qscript }}</code></a> · <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ source }}{{ qrule }}"><code class="{{ code }}">{{ qrule | split(pat="/") | last }}</code></a></p>
+  {% </card> %}
+</div>
+{% endblock content %}

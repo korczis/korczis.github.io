@@ -18,6 +18,17 @@ og_image = "og/cs-work-caregiver.png"
 schema = "project"
 keywords = ["caregiver", "Nástroje", "2022", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "open-source", "repository", "commit"]
+related_work = ["cluster-kubernetes", "server-coreos", "zdeny-docker"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/caregiver).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [astudo](@/work/astudo.cs.md) (2022), [el-magico-cache](@/work/el-magico-cache.cs.md) (2023) a [MindScape](@/work/mindscape.cs.md) (2023).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [cluster-kubernetes](@/work/cluster-kubernetes.cs.md), [server-coreos](@/work/server-coreos.cs.md) a [zdeny-docker](@/work/zdeny-docker.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

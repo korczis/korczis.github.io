@@ -18,6 +18,17 @@ og_image = "og/cs-work-gooddata-connectors-metadata.png"
 schema = "project"
 keywords = ["gooddata_connectors_metadata", "Data a GIS", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "mongodb", "rspec", "travis-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["gooddata-fs", "gooddata-lcm-tool", "gooddata-ruby-examples", "grache"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/gooddata_connectors_metadata) a [GitLab](https://gitlab.com/korczis/gooddata_connectors_metadata).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md) (2014), [apollo-crawler](@/work/apollo-crawler.cs.md) (2014), [esri](@/work/esri.cs.md) (2014) a [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md) (2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gooddata-fs](@/work/gooddata-fs.cs.md), [gooddata-lcm-tool](@/work/gooddata-lcm-tool.cs.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md) a [grache](@/work/grache.cs.md).
+
+Za související ho označují dossiery projektů [gooddata-lcm-tool](@/work/gooddata-lcm-tool.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

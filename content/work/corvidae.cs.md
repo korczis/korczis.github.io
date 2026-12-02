@@ -18,6 +18,17 @@ og_image = "og/cs-work-corvidae.png"
 schema = "project"
 keywords = ["corvidae", "Nástroje", "TeX", "Elixir", "Shell", "2025", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["tex", "elixir", "shell", "markdown", "geojson", "phoenix", "open-source", "repository", "commit"]
+related_work = []
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"

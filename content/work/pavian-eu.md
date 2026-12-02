@@ -18,6 +18,17 @@ og_image = "og/work-pavian-eu.png"
 schema = "project"
 keywords = ["pavian.eu", "Web", "ApacheConf", "HTML", "CSS", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["apacheconf", "html", "css", "javascript", "bootstrap", "jquery", "bower", "static-site-generator", "repository", "commit", "open-source"]
+related_work = []
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"

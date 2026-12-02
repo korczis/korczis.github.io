@@ -18,6 +18,17 @@ og_image = "og/work-microcrawler-ng.png"
 schema = "project"
 keywords = ["microcrawler-ng", "Data and GIS", "JavaScript", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "nodejs", "babel", "cheerio", "superagent", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "microcrawler", "microcrawler-elixir", "microcrawler-js"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 20 January 2016; its l
 Its source is on [GitHub](https://github.com/korczis/microcrawler-ng) and [GitLab](https://gitlab.com/korczis/microcrawler-ng).
 
 Related work in [Data and GIS](@/projects/data.md): [gooddata-proxy](@/work/gooddata-proxy.md) (2016), [microcrawler-crawler-craiglist-com](@/work/microcrawler-crawler-craiglist-com.md) (2016), [microcrawler-crawler-google-com](@/work/microcrawler-crawler-google-com.md) (2016) and [microcrawler-crawler-news-ycombinator-com](@/work/microcrawler-crawler-news-ycombinator-com.md) (2016).
+
+Its dossier, inferred from its files, relates it to [apollo-crawler](@/work/apollo-crawler.md), [microcrawler](@/work/microcrawler.md) and [microcrawler-js](@/work/microcrawler-js.md).
+
+The dossiers of [microcrawler-elixir](@/work/microcrawler-elixir.md) and [microcrawler-js](@/work/microcrawler-js.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 16 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

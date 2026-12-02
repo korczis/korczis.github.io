@@ -69,6 +69,15 @@ decides which repositories are the owner's work; this rule gives each of them a 
   `sameAs`) for every forge, languages, genre (category), topics, image, dates and state;
   `llms-full.txt` names the page in every language, `site.json` too (`repositories[].pages`, and
   `pages[]` with the repository's category); the sitemap lists every page with `lastmod`.
+- **Dossier, labelled.** A repository with a dossier (rule `project.dossiers-inferred`) carries its
+  summary as the SoftwareSourceCode's `abstract` and its stack in `keywords`, and is `subjectOf` the
+  dossier as a CreativeWork (`#dossier`) whose `creativeWorkStatus` is inferred, with the commit
+  (`version`), date, confidence and the files at that commit (`isBasedOn`); `programmingLanguage`,
+  `description` and `og_description` stay measured. `llms-full.txt` gives each dossier's summary,
+  problem and solution under its repository, labelled inferred with the commit and date; the
+  command palette finds the page by its dossier's stack and summary; and the sidebar lists the
+  work pages its dossier relates it to and those whose dossiers relate them to it (front matter
+  `extra.related_work`, both ways), labelled inferred.
 - **Tag pages.** The page links each of its tags (its category and languages) to the tag's own
   page (`/tags/<tag>/`), not only the tag index.
 - **Interlinked.** The repositories table and the landing's recently-active list link each
@@ -96,7 +105,11 @@ its title, description, Open Graph tags or image (1200x630), canonical in the si
 lastmod, hreflang for every language and x-default, a SoftwareSourceCode with every forge, its
 dates and its measured state, a non-empty `programmingLanguage` when a language is known, a link
 to one of its own tag pages, or its entry in every language in `llms-full.txt` and `site.json`
-(with its category in `pages[]`). `node scripts/check-seo.mjs` exits 1 on a duplicate
+(with its category in `pages[]`), or, for a repository with a dossier, when the abstract, keywords,
+programmingLanguage or the inferred dossier CreativeWork differ from the dossier, a description
+carries its summary, the palette does not find it by its stack and summary, or the sidebar's
+related work differs from the dossiers' relations both ways; `node scripts/build-llms.mjs --check`
+when a dossier is missing from `llms-full.txt` or not labelled inferred with its commit and date. `node scripts/check-seo.mjs` exits 1 on a duplicate
 description or `og:description`; `node scripts/build-og.mjs --check` on a card over its byte
 budget or a renderer `.github/workflows/refresh.yml` does not install; `node scripts/check-data.mjs`
 on a dropped repository called gone that is the twin of a listed one.

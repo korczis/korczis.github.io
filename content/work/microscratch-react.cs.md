@@ -18,6 +18,17 @@ og_image = "og/cs-work-microscratch-react.png"
 schema = "project"
 keywords = ["microscratch-react", "Web", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["react", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["generator-microscratch", "lethe.it", "microscratch", "the-scratch"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/microscratch-react) a [GitLab](https://gitlab.com/korczis/microscratch-react).
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [pavian.eu](@/work/pavian-eu.cs.md) (2015), [korczis-com](@/work/korczis-com.cs.md) (2014–2015), [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015) a [microscratch](@/work/microscratch.cs.md) (2014–2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [generator-microscratch](@/work/generator-microscratch.cs.md), [microscratch](@/work/microscratch.cs.md) a [the-scratch](@/work/the-scratch.cs.md).
+
+Za související ho označují dossiery projektů [generator-microscratch](@/work/generator-microscratch.cs.md), [lethe.it](@/work/lethe-it.cs.md) a [microscratch](@/work/microscratch.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

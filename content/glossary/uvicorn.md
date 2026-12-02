@@ -3,7 +3,7 @@
 title = "Uvicorn"
 description = "An ASGI web server for Python that serves asynchronous apps such as FastAPI and Starlette."
 template = "term.html"
-weight = 215
+weight = 219
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

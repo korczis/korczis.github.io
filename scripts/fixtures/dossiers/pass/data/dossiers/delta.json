@@ -1,0 +1,9 @@
+{
+  "repo": "delta",
+  "sources": {
+    "github": "https://github.com/example/delta",
+    "commit": "8888888888888888888888888888888888888888",
+    "read_at": "2026-06-10"
+  },
+  "related": []
+}

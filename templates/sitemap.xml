@@ -1,16 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 {#- Zola's sitemap, less the tags with a single page: templates/partials/seo.html marks those noindex,
-    and a sitemap lists only what may be indexed. lastmod comes from each page's derived `updated`. #}
-{%- set_global thin = " " %}
+    and a sitemap lists only what may be indexed. lastmod is a real date or nothing (rule
+    project.bot-discoverability): a page's derived `updated` (the last commit of its repository);
+    on a tag page the newest `updated` of the pages it lists; on the pages that present the owner
+    (front matter schema home, profile, hire) the measurement they show (data/index.json
+    generated_at), because their figures change with it. Any other page has no known date and
+    gets none: a guessed lastmod teaches a search engine to ignore the field. #}
+{%- set ix = load_data(path="data/index.json") %}
+{%- set_global thin = " " %}{% set_global tagdates = " " %}
 {%- for l in ["en", "cs"] %}{% set tx = get_taxonomy(kind="tags", lang=l) %}
-{%- for item in tx.items %}{% if item.pages | length < 2 %}{% set_global thin = thin ~ item.permalink ~ " " %}{% endif %}{% endfor %}
+{%- for item in tx.items %}{% if item.pages | length < 2 %}{% set_global thin = thin ~ item.permalink ~ " " %}{% else %}
+{%- set_global tmax = "" %}{% for p in item.pages %}{% if p.updated and p.updated > tmax %}{% set_global tmax = p.updated %}{% endif %}{% endfor %}
+{%- if tmax %}{% set_global tagdates = tagdates ~ item.permalink ~ "=" ~ tmax ~ " " %}{% endif %}{% endif %}{% endfor %}
 {%- endfor %}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     {%- for sitemap_entry in entries %}{% if not (" " ~ sitemap_entry.permalink ~ " ") in thin %}
+    {%- set_global lm = "" %}
+    {%- if sitemap_entry.updated %}{% set_global lm = sitemap_entry.updated %}
+    {%- elif sitemap_entry.extra and sitemap_entry.extra.schema is defined and sitemap_entry.extra.schema in ["home", "profile", "hire"] %}{% set_global lm = ix.generated_at %}
+    {%- elif (" " ~ sitemap_entry.permalink ~ "=") in tagdates %}{% set_global lm = tagdates | split(pat=" " ~ sitemap_entry.permalink ~ "=") | last | split(pat=" ") | first %}
+    {%- endif %}
     <url>
         <loc>{{ sitemap_entry.permalink | escape_xml | safe }}</loc>
-        {%- if sitemap_entry.updated %}
-        <lastmod>{{ sitemap_entry.updated }}</lastmod>
+        {%- if lm %}
+        <lastmod>{{ lm }}</lastmod>
         {%- endif %}
     </url>
     {%- endif %}{% endfor %}

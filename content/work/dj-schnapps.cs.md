@@ -18,6 +18,17 @@ og_image = "og/cs-work-dj-schnapps.png"
 schema = "project"
 keywords = ["dj-schnapps", "Média a umění", "Elixir", "CSS", "JavaScript", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "css", "javascript", "m4", "html", "makefile", "graphviz", "shell", "rust", "phoenix", "gitlab-ci", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["kanec", "oscilla", "sonic-playground"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/dj-schnapps) a [GitLab](https://gitlab.com/korczis/dj-schnapps).
 
 Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [Sonic Playground](@/work/sonic-playground.cs.md) (2026) a [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [kanec](@/work/kanec.cs.md), [Oscilla](@/work/oscilla.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
+
+Za související ho označují dossiery projektů [kanec](@/work/kanec.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

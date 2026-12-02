@@ -11,7 +11,7 @@
     {
       "id": "nodejs",
       "name": "Node.js",
-      "repos": 37
+      "repos": 39
     },
     {
       "id": "travis-ci",
@@ -29,24 +29,34 @@
       "repos": 23
     },
     {
-      "id": "tailwind-css",
-      "name": "Tailwind CSS",
-      "repos": 16
-    },
-    {
       "id": "github-pages",
       "name": "GitHub Pages",
+      "repos": 19
+    },
+    {
+      "id": "tailwind-css",
+      "name": "Tailwind CSS",
+      "repos": 19
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions",
       "repos": 15
     },
     {
       "id": "flowbite-pro",
       "name": "Flowbite Pro",
-      "repos": 12
+      "repos": 14
     },
     {
       "id": "gitlab-ci",
       "name": "GitLab CI",
-      "repos": 11
+      "repos": 12
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "repos": 12
     },
     {
       "id": "webpack",
@@ -64,6 +74,11 @@
       "repos": 10
     },
     {
+      "id": "alpine-js",
+      "name": "Alpine.js",
+      "repos": 9
+    },
+    {
       "id": "ecto",
       "name": "Ecto",
       "repos": 9
@@ -72,6 +87,11 @@
       "id": "rustler",
       "name": "Rustler",
       "repos": 9
+    },
+    {
+      "id": "apache-echarts",
+      "name": "Apache ECharts",
+      "repos": 8
     },
     {
       "id": "couchbase",
@@ -89,8 +109,13 @@
       "repos": 8
     },
     {
-      "id": "alpine-js",
-      "name": "Alpine.js",
+      "id": "p5-js",
+      "name": "p5.js",
+      "repos": 8
+    },
+    {
+      "id": "axe-core",
+      "name": "axe-core",
       "repos": 7
     },
     {
@@ -134,28 +159,13 @@
       "repos": 6
     },
     {
-      "id": "github-actions",
-      "name": "GitHub Actions",
-      "repos": 6
-    },
-    {
       "id": "json",
       "name": "JSON",
       "repos": 6
     },
     {
-      "id": "playwright",
-      "name": "Playwright",
-      "repos": 6
-    },
-    {
       "id": "ansible",
       "name": "Ansible",
-      "repos": 5
-    },
-    {
-      "id": "apache-echarts",
-      "name": "Apache ECharts",
       "repos": 5
     },
     {
@@ -214,11 +224,6 @@
       "repos": 5
     },
     {
-      "id": "p5-js",
-      "name": "p5.js",
-      "repos": 5
-    },
-    {
       "id": "socket-io",
       "name": "Socket.IO",
       "repos": 5
@@ -239,6 +244,11 @@
       "repos": 4
     },
     {
+      "id": "esbuild",
+      "name": "esbuild",
+      "repos": 4
+    },
+    {
       "id": "handlebars",
       "name": "Handlebars",
       "repos": 4
@@ -246,6 +256,11 @@
     {
       "id": "jason",
       "name": "Jason",
+      "repos": 4
+    },
+    {
+      "id": "json-schema",
+      "name": "JSON Schema",
       "repos": 4
     },
     {
@@ -279,13 +294,18 @@
       "repos": 4
     },
     {
-      "id": "dotnet",
-      "name": ".NET",
-      "repos": 3
+      "id": "tera",
+      "name": "Tera",
+      "repos": 4
     },
     {
-      "id": "axe-core",
-      "name": "axe-core",
+      "id": "three-js",
+      "name": "Three.js",
+      "repos": 4
+    },
+    {
+      "id": "dotnet",
+      "name": ".NET",
       "repos": 3
     },
     {
@@ -344,11 +364,6 @@
       "repos": 3
     },
     {
-      "id": "json-schema",
-      "name": "JSON Schema",
-      "repos": 3
-    },
-    {
       "id": "libp2p",
       "name": "libp2p",
       "repos": 3
@@ -404,6 +419,11 @@
       "repos": 3
     },
     {
+      "id": "webassembly",
+      "name": "WebAssembly",
+      "repos": 3
+    },
+    {
       "id": "xcode",
       "name": "Xcode",
       "repos": 3
@@ -444,11 +464,6 @@
       "repos": 2
     },
     {
-      "id": "esbuild",
-      "name": "esbuild",
-      "repos": 2
-    },
-    {
       "id": "exdoc",
       "name": "ExDoc",
       "repos": 2
@@ -466,6 +481,11 @@
     {
       "id": "github-api",
       "name": "GitHub API",
+      "repos": 2
+    },
+    {
+      "id": "gitlab-pages",
+      "name": "GitLab Pages",
       "repos": 2
     },
     {
@@ -534,6 +554,11 @@
       "repos": 2
     },
     {
+      "id": "openapi",
+      "name": "OpenAPI",
+      "repos": 2
+    },
+    {
       "id": "open-api-spex",
       "name": "OpenApiSpex",
       "repos": 2
@@ -584,6 +609,11 @@
       "repos": 2
     },
     {
+      "id": "rhai",
+      "name": "Rhai",
+      "repos": 2
+    },
+    {
       "id": "rocksdb",
       "name": "RocksDB",
       "repos": 2
@@ -604,16 +634,6 @@
       "repos": 2
     },
     {
-      "id": "tera",
-      "name": "Tera",
-      "repos": 2
-    },
-    {
-      "id": "three-js",
-      "name": "Three.js",
-      "repos": 2
-    },
-    {
       "id": "tokio",
       "name": "Tokio",
       "repos": 2
@@ -631,6 +651,11 @@
     {
       "id": "vitest",
       "name": "Vitest",
+      "repos": 2
+    },
+    {
+      "id": "web-audio",
+      "name": "Web Audio",
       "repos": 2
     },
     {
@@ -754,6 +779,16 @@
       "repos": 1
     },
     {
+      "id": "firebase",
+      "name": "Firebase",
+      "repos": 1
+    },
+    {
+      "id": "flipper-zero",
+      "name": "Flipper Zero",
+      "repos": 1
+    },
+    {
       "id": "flow",
       "name": "Flow",
       "repos": 1
@@ -816,11 +851,6 @@
     {
       "id": "oban",
       "name": "Oban",
-      "repos": 1
-    },
-    {
-      "id": "openapi",
-      "name": "OpenAPI",
       "repos": 1
     },
     {
@@ -899,16 +929,6 @@
       "repos": 1
     },
     {
-      "id": "web-audio",
-      "name": "Web Audio",
-      "repos": 1
-    },
-    {
-      "id": "webassembly",
-      "name": "WebAssembly",
-      "repos": 1
-    },
-    {
       "id": "websocket",
       "name": "WebSocket",
       "repos": 1
@@ -939,7 +959,7 @@
         },
         {
           "key": "tools",
-          "n": 19
+          "n": 18
         },
         {
           "key": "web",
@@ -951,7 +971,7 @@
         },
         {
           "key": "science",
-          "n": 6
+          "n": 5
         },
         {
           "key": "learning",
@@ -962,15 +982,15 @@
           "n": 3
         },
         {
-          "key": "ai",
-          "n": 1
-        },
-        {
           "key": "knowledge",
-          "n": 1
+          "n": 2
         },
         {
           "key": "security",
+          "n": 2
+        },
+        {
+          "key": "ai",
           "n": 1
         },
         {
@@ -1008,9 +1028,20 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -1049,21 +1080,23 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
           "name": "prismatic-site",
-          "title": "prismatic-site",
+          "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
           "work": true,
           "slug": "prismatic-site",
           "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
+          "category": "security",
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
           "created": "2026-11-29",
           "pushed": "2026-12-01",
           "primary": true,
@@ -1078,11 +1111,20 @@
             "HTML",
             "Shell",
             "CSS",
+            "Zola",
+            "Node.js",
             "Apache ECharts",
-            "Elixir",
+            "Alpine.js",
             "Flowbite Pro",
+            "Elixir",
             "Majordomus",
-            "Zola"
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -1102,7 +1144,8 @@
           "share": 53.2,
           "via": [
             "primary",
-            "code"
+            "code",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -1115,7 +1158,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -1149,21 +1199,23 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
         {
           "name": "u-tygra",
-          "title": "u-tygra",
+          "title": "U Tygra",
           "url": "https://github.com/korczis/u-tygra",
           "work": true,
           "slug": "u-tygra",
           "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
+          "category": "web",
           "description": null,
-          "summary": null,
-          "summary_cs": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": true,
@@ -1178,23 +1230,30 @@
             "HTML",
             "CSS",
             "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
             "Alpine.js",
-            "GitHub Pages"
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
           "name": "prismatic-flipperzero",
-          "title": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
           "url": "https://github.com/korczis/prismatic-flipperzero",
           "work": true,
           "slug": "prismatic-flipperzero",
           "site": "https://korczis.github.io/prismatic-flipperzero/",
-          "category": "science",
+          "category": "knowledge",
           "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
           "created": "2026-11-25",
           "pushed": "2026-11-28",
           "primary": false,
@@ -1208,7 +1267,15 @@
             "Python",
             "JavaScript",
             "Shell",
-            "HTML"
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -1242,9 +1309,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -1283,6 +1355,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -1319,6 +1392,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -1357,6 +1431,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -1392,9 +1468,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         },
         {
@@ -1413,7 +1490,8 @@
           "primary": false,
           "share": 7.1,
           "via": [
-            "code"
+            "code",
+            "files"
           ],
           "supervised": false,
           "uses": [
@@ -3531,7 +3609,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -3566,7 +3651,9 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -3605,9 +3692,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -4534,11 +4626,11 @@
           "n": 6
         },
         {
-          "key": "web",
-          "n": 5
+          "key": "learning",
+          "n": 4
         },
         {
-          "key": "learning",
+          "key": "web",
           "n": 4
         },
         {
@@ -4558,11 +4650,11 @@
           "n": 2
         },
         {
-          "key": "knowledge",
-          "n": 1
+          "key": "security",
+          "n": 2
         },
         {
-          "key": "security",
+          "key": "knowledge",
           "n": 1
         },
         {
@@ -4573,15 +4665,15 @@
       "repos": [
         {
           "name": "prismatic-site",
-          "title": "prismatic-site",
+          "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
           "work": true,
           "slug": "prismatic-site",
           "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
+          "category": "security",
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
           "created": "2026-11-29",
           "pushed": "2026-12-01",
           "primary": false,
@@ -4595,11 +4687,20 @@
             "HTML",
             "Shell",
             "CSS",
+            "Zola",
+            "Node.js",
             "Apache ECharts",
-            "Elixir",
+            "Alpine.js",
             "Flowbite Pro",
+            "Elixir",
             "Majordomus",
-            "Zola"
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -4631,7 +4732,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -4672,6 +4780,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -5095,6 +5205,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -6444,9 +6555,20 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -6481,9 +6603,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -6520,6 +6647,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -6559,6 +6687,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -6657,6 +6787,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -7493,11 +7624,11 @@
           "n": 3
         },
         {
-          "key": "science",
+          "key": "knowledge",
           "n": 2
         },
         {
-          "key": "knowledge",
+          "key": "science",
           "n": 1
         },
         {
@@ -7536,7 +7667,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -7572,27 +7710,31 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
         {
           "name": "prismatic-flipperzero",
-          "title": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
           "url": "https://github.com/korczis/prismatic-flipperzero",
           "work": true,
           "slug": "prismatic-flipperzero",
           "site": "https://korczis.github.io/prismatic-flipperzero/",
-          "category": "science",
+          "category": "knowledge",
           "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
           "created": "2026-11-25",
           "pushed": "2026-11-28",
           "primary": false,
           "share": 39.2,
           "via": [
-            "code"
+            "code",
+            "stack",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -7600,7 +7742,15 @@
             "Python",
             "JavaScript",
             "Shell",
-            "HTML"
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -7636,6 +7786,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -7675,6 +7826,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -7708,9 +7861,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         },
         {
@@ -8218,27 +8372,23 @@
           "n": 4
         },
         {
+          "key": "security",
+          "n": 3
+        },
+        {
           "key": "ai",
           "n": 2
         },
         {
-          "key": "science",
-          "n": 2
-        },
-        {
-          "key": "security",
-          "n": 2
-        },
-        {
           "key": "knowledge",
-          "n": 1
+          "n": 2
         },
         {
           "key": "libraries",
           "n": 1
         },
         {
-          "key": "web",
+          "key": "science",
           "n": 1
         }
       ],
@@ -8273,22 +8423,33 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
           "name": "prismatic-site",
-          "title": "prismatic-site",
+          "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
           "work": true,
           "slug": "prismatic-site",
           "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
+          "category": "security",
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
           "created": "2026-11-29",
           "pushed": "2026-12-01",
           "primary": false,
@@ -8302,11 +8463,20 @@
             "HTML",
             "Shell",
             "CSS",
+            "Zola",
+            "Node.js",
             "Apache ECharts",
-            "Elixir",
+            "Alpine.js",
             "Flowbite Pro",
+            "Elixir",
             "Majordomus",
-            "Zola"
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -8338,7 +8508,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -8373,21 +8550,23 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
         {
           "name": "prismatic-flipperzero",
-          "title": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
           "url": "https://github.com/korczis/prismatic-flipperzero",
           "work": true,
           "slug": "prismatic-flipperzero",
           "site": "https://korczis.github.io/prismatic-flipperzero/",
-          "category": "science",
+          "category": "knowledge",
           "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
           "created": "2026-11-25",
           "pushed": "2026-11-28",
           "primary": false,
@@ -8401,7 +8580,15 @@
             "Python",
             "JavaScript",
             "Shell",
-            "HTML"
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -8436,6 +8623,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -8474,6 +8662,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -8507,9 +8697,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         },
         {
@@ -9636,10 +9827,6 @@
       "last": 2026,
       "categories": [
         {
-          "key": "tools",
-          "n": 9
-        },
-        {
           "key": "web",
           "n": 9
         },
@@ -9648,27 +9835,31 @@
           "n": 8
         },
         {
+          "key": "tools",
+          "n": 8
+        },
+        {
           "key": "media",
           "n": 5
         },
         {
           "key": "science",
-          "n": 5
+          "n": 4
+        },
+        {
+          "key": "knowledge",
+          "n": 2
+        },
+        {
+          "key": "security",
+          "n": 2
         },
         {
           "key": "ai",
           "n": 1
         },
         {
-          "key": "knowledge",
-          "n": 1
-        },
-        {
           "key": "learning",
-          "n": 1
-        },
-        {
-          "key": "security",
           "n": 1
         }
       ],
@@ -9702,9 +9893,20 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -9742,21 +9944,23 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
           "name": "prismatic-site",
-          "title": "prismatic-site",
+          "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
           "work": true,
           "slug": "prismatic-site",
           "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
+          "category": "security",
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
           "created": "2026-11-29",
           "pushed": "2026-12-01",
           "primary": false,
@@ -9770,11 +9974,20 @@
             "HTML",
             "Shell",
             "CSS",
+            "Zola",
+            "Node.js",
             "Apache ECharts",
-            "Elixir",
+            "Alpine.js",
             "Flowbite Pro",
+            "Elixir",
             "Majordomus",
-            "Zola"
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -9806,7 +10019,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -9840,21 +10060,23 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
         {
           "name": "u-tygra",
-          "title": "u-tygra",
+          "title": "U Tygra",
           "url": "https://github.com/korczis/u-tygra",
           "work": true,
           "slug": "u-tygra",
           "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
+          "category": "web",
           "description": null,
-          "summary": null,
-          "summary_cs": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
@@ -9868,23 +10090,30 @@
             "HTML",
             "CSS",
             "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
             "Alpine.js",
-            "GitHub Pages"
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
           "name": "prismatic-flipperzero",
-          "title": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
           "url": "https://github.com/korczis/prismatic-flipperzero",
           "work": true,
           "slug": "prismatic-flipperzero",
           "site": "https://korczis.github.io/prismatic-flipperzero/",
-          "category": "science",
+          "category": "knowledge",
           "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
           "created": "2026-11-25",
           "pushed": "2026-11-28",
           "primary": false,
@@ -9898,7 +10127,15 @@
             "Python",
             "JavaScript",
             "Shell",
-            "HTML"
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -9932,9 +10169,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -9969,6 +10211,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -10006,6 +10249,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -10044,6 +10288,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -10078,9 +10324,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         },
         {
@@ -10414,6 +10661,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -10980,7 +11228,7 @@
         },
         {
           "key": "tools",
-          "n": 7
+          "n": 6
         },
         {
           "key": "data",
@@ -10996,6 +11244,10 @@
         },
         {
           "key": "science",
+          "n": 1
+        },
+        {
+          "key": "security",
           "n": 1
         }
       ],
@@ -11035,21 +11287,23 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
           "name": "prismatic-site",
-          "title": "prismatic-site",
+          "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
           "work": true,
           "slug": "prismatic-site",
           "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
+          "category": "security",
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
           "created": "2026-11-29",
           "pushed": "2026-12-01",
           "primary": false,
@@ -11063,11 +11317,20 @@
             "HTML",
             "Shell",
             "CSS",
+            "Zola",
+            "Node.js",
             "Apache ECharts",
-            "Elixir",
+            "Alpine.js",
             "Flowbite Pro",
+            "Elixir",
             "Majordomus",
-            "Zola"
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -11100,21 +11363,23 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
         {
           "name": "u-tygra",
-          "title": "u-tygra",
+          "title": "U Tygra",
           "url": "https://github.com/korczis/u-tygra",
           "work": true,
           "slug": "u-tygra",
           "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
+          "category": "web",
           "description": null,
-          "summary": null,
-          "summary_cs": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
@@ -11128,10 +11393,17 @@
             "HTML",
             "CSS",
             "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
             "Alpine.js",
-            "GitHub Pages"
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -11165,6 +11437,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -11200,6 +11473,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -11454,6 +11728,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -11881,15 +12156,19 @@
           "n": 2
         },
         {
-          "key": "science",
-          "n": 2
-        },
-        {
           "key": "security",
           "n": 2
         },
         {
           "key": "data",
+          "n": 1
+        },
+        {
+          "key": "knowledge",
+          "n": 1
+        },
+        {
+          "key": "science",
           "n": 1
         },
         {
@@ -11900,22 +12179,23 @@
       "repos": [
         {
           "name": "prismatic-flipperzero",
-          "title": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
           "url": "https://github.com/korczis/prismatic-flipperzero",
           "work": true,
           "slug": "prismatic-flipperzero",
           "site": "https://korczis.github.io/prismatic-flipperzero/",
-          "category": "science",
+          "category": "knowledge",
           "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
           "created": "2026-11-25",
           "pushed": "2026-11-28",
           "primary": true,
           "share": 42.5,
           "via": [
             "primary",
-            "code"
+            "code",
+            "stack"
           ],
           "supervised": true,
           "uses": [
@@ -11923,7 +12203,15 @@
             "Python",
             "JavaScript",
             "Shell",
-            "HTML"
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -14117,10 +14405,10 @@
       "name": "Flowbite Pro",
       "kind": "technology",
       "counts": {
-        "repos": 12,
+        "repos": 14,
         "primary": 0,
-        "sites": 9,
-        "work": 12,
+        "sites": 11,
+        "work": 14,
         "engagements": 1
       },
       "first": 2024,
@@ -14131,11 +14419,11 @@
           "n": 4
         },
         {
-          "key": "science",
+          "key": "knowledge",
           "n": 2
         },
         {
-          "key": "tools",
+          "key": "science",
           "n": 2
         },
         {
@@ -14143,15 +14431,68 @@
           "n": 2
         },
         {
+          "key": "ai",
+          "n": 1
+        },
+        {
           "key": "data",
           "n": 1
         },
         {
-          "key": "knowledge",
+          "key": "security",
+          "n": 1
+        },
+        {
+          "key": "tools",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -14188,27 +14529,31 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
           "name": "prismatic-site",
-          "title": "prismatic-site",
+          "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
           "work": true,
           "slug": "prismatic-site",
           "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
+          "category": "security",
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
           "created": "2026-11-29",
           "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
-            "topic"
+            "stack",
+            "topic",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -14216,11 +14561,20 @@
             "HTML",
             "Shell",
             "CSS",
+            "Zola",
+            "Node.js",
             "Apache ECharts",
-            "Elixir",
+            "Alpine.js",
             "Flowbite Pro",
+            "Elixir",
             "Majordomus",
-            "Zola"
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -14252,7 +14606,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -14286,26 +14647,29 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
         {
           "name": "u-tygra",
-          "title": "u-tygra",
+          "title": "U Tygra",
           "url": "https://github.com/korczis/u-tygra",
           "work": true,
           "slug": "u-tygra",
           "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
+          "category": "web",
           "description": null,
-          "summary": null,
-          "summary_cs": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
           "share": null,
           "via": [
+            "stack",
             "files"
           ],
           "supervised": true,
@@ -14314,9 +14678,51 @@
             "HTML",
             "CSS",
             "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
+          ]
+        },
+        {
+          "name": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
+          "url": "https://github.com/korczis/prismatic-flipperzero",
+          "work": true,
+          "slug": "prismatic-flipperzero",
+          "site": "https://korczis.github.io/prismatic-flipperzero/",
+          "category": "knowledge",
+          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
+          "created": "2026-11-25",
+          "pushed": "2026-11-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "Python",
+            "JavaScript",
+            "Shell",
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
             "Tailwind CSS",
             "Flowbite Pro",
-            "Alpine.js",
+            "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -14353,9 +14759,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -14390,6 +14801,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -14425,6 +14837,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -14465,6 +14878,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -14498,9 +14913,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         },
         {
@@ -14597,25 +15013,33 @@
       "name": "Tailwind CSS",
       "kind": "technology",
       "counts": {
-        "repos": 16,
+        "repos": 19,
         "primary": 0,
-        "sites": 9,
-        "work": 16,
+        "sites": 12,
+        "work": 19,
         "engagements": 1
       },
       "first": 2024,
       "last": 2026,
       "categories": [
         {
-          "key": "tools",
-          "n": 5
-        },
-        {
           "key": "media",
           "n": 4
         },
         {
+          "key": "tools",
+          "n": 4
+        },
+        {
+          "key": "web",
+          "n": 3
+        },
+        {
           "key": "data",
+          "n": 2
+        },
+        {
+          "key": "knowledge",
           "n": 2
         },
         {
@@ -14623,15 +15047,60 @@
           "n": 2
         },
         {
-          "key": "web",
-          "n": 2
+          "key": "ai",
+          "n": 1
         },
         {
-          "key": "knowledge",
+          "key": "security",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -14668,8 +15137,50 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "Prismatic site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "security",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Zola",
+            "Node.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Elixir",
+            "Majordomus",
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -14701,7 +15212,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -14735,21 +15253,23 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
         {
           "name": "u-tygra",
-          "title": "u-tygra",
+          "title": "U Tygra",
           "url": "https://github.com/korczis/u-tygra",
           "work": true,
           "slug": "u-tygra",
           "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
+          "category": "web",
           "description": null,
-          "summary": null,
-          "summary_cs": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
@@ -14763,9 +15283,51 @@
             "HTML",
             "CSS",
             "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
+          ]
+        },
+        {
+          "name": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
+          "url": "https://github.com/korczis/prismatic-flipperzero",
+          "work": true,
+          "slug": "prismatic-flipperzero",
+          "site": "https://korczis.github.io/prismatic-flipperzero/",
+          "category": "knowledge",
+          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
+          "created": "2026-11-25",
+          "pushed": "2026-11-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "Python",
+            "JavaScript",
+            "Shell",
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
             "Tailwind CSS",
             "Flowbite Pro",
-            "Alpine.js",
+            "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -14801,9 +15363,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -14838,6 +15405,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -14873,6 +15441,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -14911,6 +15480,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -14944,9 +15515,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         },
         {
@@ -15148,6 +15720,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -15212,10 +15785,10 @@
       "name": "Alpine.js",
       "kind": "technology",
       "counts": {
-        "repos": 7,
+        "repos": 9,
         "primary": 0,
-        "sites": 5,
-        "work": 7,
+        "sites": 7,
+        "work": 9,
         "engagements": 1
       },
       "first": 2024,
@@ -15226,8 +15799,12 @@
           "n": 2
         },
         {
-          "key": "tools",
+          "key": "web",
           "n": 2
+        },
+        {
+          "key": "ai",
+          "n": 1
         },
         {
           "key": "knowledge",
@@ -15238,11 +15815,60 @@
           "n": 1
         },
         {
-          "key": "web",
+          "key": "security",
+          "n": 1
+        },
+        {
+          "key": "tools",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -15279,8 +15905,51 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "Prismatic site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "security",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Zola",
+            "Node.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Elixir",
+            "Majordomus",
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -15313,26 +15982,29 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
         {
           "name": "u-tygra",
-          "title": "u-tygra",
+          "title": "U Tygra",
           "url": "https://github.com/korczis/u-tygra",
           "work": true,
           "slug": "u-tygra",
           "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
+          "category": "web",
           "description": null,
-          "summary": null,
-          "summary_cs": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
           "share": null,
           "via": [
+            "stack",
             "files"
           ],
           "supervised": true,
@@ -15341,10 +16013,17 @@
             "HTML",
             "CSS",
             "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
             "Alpine.js",
-            "GitHub Pages"
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -15380,9 +16059,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -15417,6 +16101,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -15452,6 +16137,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -15471,7 +16157,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -15490,6 +16177,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         }
@@ -15517,15 +16206,19 @@
       "name": "Cytoscape.js",
       "kind": "technology",
       "counts": {
-        "repos": 3,
+        "repos": 4,
         "primary": 0,
-        "sites": 2,
-        "work": 3,
+        "sites": 3,
+        "work": 4,
         "engagements": 0
       },
       "first": 2024,
       "last": 2026,
       "categories": [
+        {
+          "key": "ai",
+          "n": 1
+        },
         {
           "key": "knowledge",
           "n": 1
@@ -15540,6 +16233,51 @@
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -15575,8 +16313,10 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
@@ -15614,6 +16354,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -15647,9 +16389,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         }
       ],
@@ -15659,33 +16402,86 @@
       "name": "Apache ECharts",
       "kind": "technology",
       "counts": {
-        "repos": 5,
+        "repos": 8,
         "primary": 0,
-        "sites": 4,
-        "work": 5,
+        "sites": 7,
+        "work": 8,
         "engagements": 0
       },
       "first": 2024,
       "last": 2026,
       "categories": [
         {
-          "key": "web",
+          "key": "knowledge",
           "n": 2
         },
         {
-          "key": "knowledge",
-          "n": 1
+          "key": "media",
+          "n": 2
         },
         {
-          "key": "media",
+          "key": "ai",
           "n": 1
         },
         {
           "key": "science",
           "n": 1
+        },
+        {
+          "key": "security",
+          "n": 1
+        },
+        {
+          "key": "web",
+          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -15722,27 +16518,31 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
           "name": "prismatic-site",
-          "title": "prismatic-site",
+          "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
           "work": true,
           "slug": "prismatic-site",
           "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
+          "category": "security",
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
           "created": "2026-11-29",
           "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
-            "topic"
+            "stack",
+            "topic",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -15750,11 +16550,96 @@
             "HTML",
             "Shell",
             "CSS",
+            "Zola",
+            "Node.js",
             "Apache ECharts",
-            "Elixir",
+            "Alpine.js",
             "Flowbite Pro",
+            "Elixir",
             "Majordomus",
-            "Zola"
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
+          "url": "https://github.com/korczis/prismatic-flipperzero",
+          "work": true,
+          "slug": "prismatic-flipperzero",
+          "site": "https://korczis.github.io/prismatic-flipperzero/",
+          "category": "knowledge",
+          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
+          "created": "2026-11-25",
+          "pushed": "2026-11-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "Python",
+            "JavaScript",
+            "Shell",
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -15773,7 +16658,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -15788,9 +16674,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -15810,7 +16701,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -15829,6 +16721,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -15862,9 +16756,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         }
       ],
@@ -15940,8 +16835,10 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
           ]
         }
       ],
@@ -15951,25 +16848,33 @@
       "name": "p5.js",
       "kind": "technology",
       "counts": {
-        "repos": 5,
+        "repos": 8,
         "primary": 0,
-        "sites": 4,
-        "work": 5,
+        "sites": 6,
+        "work": 8,
         "engagements": 0
       },
       "first": 2024,
       "last": 2026,
       "categories": [
         {
+          "key": "media",
+          "n": 2
+        },
+        {
           "key": "science",
           "n": 2
+        },
+        {
+          "key": "ai",
+          "n": 1
         },
         {
           "key": "knowledge",
           "n": 1
         },
         {
-          "key": "media",
+          "key": "tools",
           "n": 1
         },
         {
@@ -15978,6 +16883,51 @@
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -16014,8 +16964,86 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -16051,9 +17079,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -16088,6 +17121,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -16126,6 +17160,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -16159,9 +17195,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         }
       ],
@@ -16185,12 +17222,12 @@
           "n": 3
         },
         {
-          "key": "tools",
+          "key": "web",
           "n": 3
         },
         {
-          "key": "web",
-          "n": 3
+          "key": "tools",
+          "n": 2
         },
         {
           "key": "ai",
@@ -16198,6 +17235,10 @@
         },
         {
           "key": "knowledge",
+          "n": 1
+        },
+        {
+          "key": "security",
           "n": 1
         }
       ],
@@ -16218,7 +17259,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -16231,9 +17273,20 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -16272,27 +17325,31 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
           "name": "prismatic-site",
-          "title": "prismatic-site",
+          "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
           "work": true,
           "slug": "prismatic-site",
           "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
+          "category": "security",
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
           "created": "2026-11-29",
           "pushed": "2026-12-01",
           "primary": false,
           "share": null,
           "via": [
-            "topic"
+            "stack",
+            "topic",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -16300,11 +17357,20 @@
             "HTML",
             "Shell",
             "CSS",
+            "Zola",
+            "Node.js",
             "Apache ECharts",
-            "Elixir",
+            "Alpine.js",
             "Flowbite Pro",
+            "Elixir",
             "Majordomus",
-            "Zola"
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -16336,7 +17402,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -16370,26 +17443,29 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
         {
           "name": "u-tygra",
-          "title": "u-tygra",
+          "title": "U Tygra",
           "url": "https://github.com/korczis/u-tygra",
           "work": true,
           "slug": "u-tygra",
           "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
+          "category": "web",
           "description": null,
-          "summary": null,
-          "summary_cs": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
           "share": null,
           "via": [
+            "stack",
             "files"
           ],
           "supervised": true,
@@ -16398,10 +17474,17 @@
             "HTML",
             "CSS",
             "Zola",
-            "Tailwind CSS",
-            "Flowbite Pro",
             "Alpine.js",
-            "GitHub Pages"
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -16436,6 +17519,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -16476,6 +17560,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -16546,6 +17632,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -16594,10 +17681,6 @@
       "last": 2026,
       "categories": [
         {
-          "key": "web",
-          "n": 2
-        },
-        {
           "key": "knowledge",
           "n": 1
         },
@@ -16607,6 +17690,14 @@
         },
         {
           "key": "science",
+          "n": 1
+        },
+        {
+          "key": "security",
+          "n": 1
+        },
+        {
+          "key": "web",
           "n": 1
         }
       ],
@@ -16646,21 +17737,23 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
           "name": "prismatic-site",
-          "title": "prismatic-site",
+          "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
           "work": true,
           "slug": "prismatic-site",
           "site": "https://korczis.github.io/prismatic-site/",
-          "category": "web",
+          "category": "security",
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
           "created": "2026-11-29",
           "pushed": "2026-12-01",
           "primary": false,
@@ -16674,11 +17767,20 @@
             "HTML",
             "Shell",
             "CSS",
+            "Zola",
+            "Node.js",
             "Apache ECharts",
-            "Elixir",
+            "Alpine.js",
             "Flowbite Pro",
+            "Elixir",
             "Majordomus",
-            "Zola"
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -16712,9 +17814,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -16753,6 +17860,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -16786,9 +17895,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         }
       ],
@@ -16815,21 +17925,70 @@
       "name": "OpenAPI",
       "kind": "technology",
       "counts": {
-        "repos": 1,
+        "repos": 2,
         "primary": 0,
-        "sites": 1,
-        "work": 1,
+        "sites": 2,
+        "work": 2,
         "engagements": 0
       },
       "first": 2026,
       "last": 2026,
       "categories": [
         {
+          "key": "ai",
+          "n": 1
+        },
+        {
           "key": "data",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "crisis-map",
           "title": "Crisis map",
@@ -16922,9 +18081,20 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -17899,21 +19069,65 @@
       "name": "Web Audio",
       "kind": "technology",
       "counts": {
-        "repos": 1,
+        "repos": 2,
         "primary": 0,
-        "sites": 1,
-        "work": 1,
+        "sites": 2,
+        "work": 2,
         "engagements": 0
       },
       "first": 2026,
       "last": 2026,
       "categories": [
         {
+          "key": "media",
+          "n": 1
+        },
+        {
           "key": "science",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "oscilla",
           "title": "Oscilla",
@@ -17947,6 +19161,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         }
@@ -17957,45 +19172,94 @@
       "name": "GitHub Pages",
       "kind": "technology",
       "counts": {
-        "repos": 15,
+        "repos": 19,
         "primary": 0,
-        "sites": 11,
-        "work": 15,
+        "sites": 15,
+        "work": 19,
         "engagements": 0
       },
       "first": 2019,
       "last": 2026,
       "categories": [
         {
-          "key": "tools",
-          "n": 5
+          "key": "media",
+          "n": 4
         },
         {
-          "key": "media",
+          "key": "tools",
+          "n": 4
+        },
+        {
+          "key": "web",
           "n": 3
+        },
+        {
+          "key": "knowledge",
+          "n": 2
         },
         {
           "key": "science",
           "n": 2
         },
         {
-          "key": "web",
+          "key": "security",
           "n": 2
+        },
+        {
+          "key": "ai",
+          "n": 1
         },
         {
           "key": "data",
           "n": 1
-        },
-        {
-          "key": "knowledge",
-          "n": 1
-        },
-        {
-          "key": "security",
-          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -18032,8 +19296,50 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "Prismatic site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "security",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Zola",
+            "Node.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Elixir",
+            "Majordomus",
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -18065,7 +19371,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -18099,21 +19412,23 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
         {
           "name": "u-tygra",
-          "title": "u-tygra",
+          "title": "U Tygra",
           "url": "https://github.com/korczis/u-tygra",
           "work": true,
           "slug": "u-tygra",
           "site": "https://korczis.github.io/u-tygra/",
-          "category": "tools",
+          "category": "web",
           "description": null,
-          "summary": null,
-          "summary_cs": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
           "pushed": "2026-11-30",
           "primary": false,
@@ -18127,9 +19442,51 @@
             "HTML",
             "CSS",
             "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
+          ]
+        },
+        {
+          "name": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
+          "url": "https://github.com/korczis/prismatic-flipperzero",
+          "work": true,
+          "slug": "prismatic-flipperzero",
+          "site": "https://korczis.github.io/prismatic-flipperzero/",
+          "category": "knowledge",
+          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
+          "created": "2026-11-25",
+          "pushed": "2026-11-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "Python",
+            "JavaScript",
+            "Shell",
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
             "Tailwind CSS",
             "Flowbite Pro",
-            "Alpine.js",
+            "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -18164,9 +19521,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -18201,6 +19563,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -18236,6 +19599,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -18274,6 +19638,44 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "majordomus-reel",
+          "title": "Majordomus reel",
+          "url": "https://github.com/korczis/majordomus-reel",
+          "work": true,
+          "slug": "majordomus-reel",
+          "site": "https://korczis.github.io/majordomus-reel/",
+          "category": "media",
+          "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
+          "summary": "Voice, frames, music and sound, all generated and versioned like software.",
+          "summary_cs": "Hlas, snímky, hudba i zvuk, vše generované a verzované jako software.",
+          "created": "2026-10-23",
+          "pushed": "2026-11-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "FFmpeg",
+            "Majordomus",
+            "Puppeteer",
+            "Node.js",
+            "p5.js",
+            "Apache ECharts",
+            "Cytoscape.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Python",
             "GitHub Pages"
           ]
         },
@@ -18483,6 +19885,331 @@
             "HTML",
             "CSS",
             "JSON",
+            "GitHub Pages"
+          ]
+        }
+      ],
+      "engagements": []
+    },
+    "gitlab-pages": {
+      "name": "GitLab Pages",
+      "kind": "technology",
+      "counts": {
+        "repos": 2,
+        "primary": 0,
+        "sites": 1,
+        "work": 2,
+        "engagements": 0
+      },
+      "first": 2024,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "web",
+          "n": 2
+        }
+      ],
+      "repos": [
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
+          ]
+        },
+        {
+          "name": "korczis.gitlab.io",
+          "title": "korczis.gitlab.io",
+          "url": "https://gitlab.com/korczis/korczis.gitlab.io",
+          "work": true,
+          "slug": "korczis-gitlab-io",
+          "site": null,
+          "category": "web",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2025-08-22",
+          "pushed": "2025-12-20",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "CSS",
+            "Elixir",
+            "SCSS",
+            "HTML",
+            "EEx and HEEx",
+            "Zola",
+            "Tailwind CSS",
+            "Phoenix",
+            "SQLite",
+            "Rust",
+            "Rustler",
+            "GitLab CI",
+            "GitLab Pages",
+            "Fly.io"
+          ]
+        }
+      ],
+      "engagements": []
+    },
+    "firebase": {
+      "name": "Firebase",
+      "kind": "technology",
+      "counts": {
+        "repos": 1,
+        "primary": 0,
+        "sites": 1,
+        "work": 1,
+        "engagements": 0
+      },
+      "first": 2024,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "web",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
+          ]
+        }
+      ],
+      "engagements": []
+    },
+    "rhai": {
+      "name": "Rhai",
+      "kind": "technology",
+      "counts": {
+        "repos": 2,
+        "primary": 0,
+        "sites": 2,
+        "work": 2,
+        "engagements": 0
+      },
+      "first": 2026,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "ai",
+          "n": 1
+        },
+        {
+          "key": "science",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-11-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        }
+      ],
+      "engagements": []
+    },
+    "flipper-zero": {
+      "name": "Flipper Zero",
+      "kind": "technology",
+      "counts": {
+        "repos": 1,
+        "primary": 0,
+        "sites": 1,
+        "work": 1,
+        "engagements": 0
+      },
+      "first": 2026,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "knowledge",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
+          "url": "https://github.com/korczis/prismatic-flipperzero",
+          "work": true,
+          "slug": "prismatic-flipperzero",
+          "site": "https://korczis.github.io/prismatic-flipperzero/",
+          "category": "knowledge",
+          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
+          "created": "2026-11-25",
+          "pushed": "2026-11-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "Python",
+            "JavaScript",
+            "Shell",
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         }
@@ -19046,10 +20773,10 @@
       "name": "Just",
       "kind": "language",
       "counts": {
-        "repos": 5,
+        "repos": 6,
         "primary": 1,
-        "sites": 3,
-        "work": 5,
+        "sites": 4,
+        "work": 6,
         "engagements": 0
       },
       "first": 2025,
@@ -19064,11 +20791,50 @@
           "n": 1
         },
         {
+          "key": "knowledge",
+          "n": 1
+        },
+        {
           "key": "security",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
+          "url": "https://github.com/korczis/prismatic-flipperzero",
+          "work": true,
+          "slug": "prismatic-flipperzero",
+          "site": "https://korczis.github.io/prismatic-flipperzero/",
+          "category": "knowledge",
+          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
+          "created": "2026-11-25",
+          "pushed": "2026-11-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "Python",
+            "JavaScript",
+            "Shell",
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "data-atlas",
           "title": "Data Atlas",
@@ -19785,6 +21551,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -19889,7 +21656,8 @@
           "primary": false,
           "share": null,
           "via": [
-            "topic"
+            "topic",
+            "files"
           ],
           "supervised": true,
           "uses": [
@@ -19902,9 +21670,20 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -19996,6 +21775,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -20310,17 +22090,33 @@
       "name": "Playwright",
       "kind": "technology",
       "counts": {
-        "repos": 6,
+        "repos": 12,
         "primary": 0,
-        "sites": 3,
-        "work": 6,
+        "sites": 9,
+        "work": 12,
         "engagements": 1
       },
       "first": 2024,
       "last": 2026,
       "categories": [
         {
+          "key": "knowledge",
+          "n": 2
+        },
+        {
+          "key": "media",
+          "n": 2
+        },
+        {
+          "key": "science",
+          "n": 2
+        },
+        {
           "key": "tools",
+          "n": 2
+        },
+        {
+          "key": "web",
           "n": 2
         },
         {
@@ -20328,15 +22124,7 @@
           "n": 1
         },
         {
-          "key": "media",
-          "n": 1
-        },
-        {
-          "key": "science",
-          "n": 1
-        },
-        {
-          "key": "web",
+          "key": "security",
           "n": 1
         }
       ],
@@ -20376,8 +22164,90 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "Prismatic site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "security",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Zola",
+            "Node.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Elixir",
+            "Majordomus",
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -20410,7 +22280,124 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Alpine.js",
+            "p5.js",
             "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
+          ]
+        },
+        {
+          "name": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
+          "url": "https://github.com/korczis/prismatic-flipperzero",
+          "work": true,
+          "slug": "prismatic-flipperzero",
+          "site": "https://korczis.github.io/prismatic-flipperzero/",
+          "category": "knowledge",
+          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
+          "created": "2026-11-25",
+          "pushed": "2026-11-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "Python",
+            "JavaScript",
+            "Shell",
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-11-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -20445,6 +22432,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -20480,6 +22468,47 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "kompendium-epistemicke-anihilace",
+          "title": "Kompendium",
+          "url": "https://github.com/korczis/kompendium-epistemicke-anihilace",
+          "work": true,
+          "slug": "kompendium-epistemicke-anihilace",
+          "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+          "category": "knowledge",
+          "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
+          "summary": "A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore.",
+          "summary_cs": "Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat.",
+          "created": "2026-11-09",
+          "pushed": "2026-11-22",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Rust",
+            "Zola",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "p5.js",
+            "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         },
@@ -20737,17 +22766,33 @@
       "name": "GitHub Actions",
       "kind": "technology",
       "counts": {
-        "repos": 6,
+        "repos": 15,
         "primary": 0,
-        "sites": 3,
-        "work": 6,
+        "sites": 10,
+        "work": 15,
         "engagements": 1
       },
       "first": 2022,
       "last": 2026,
       "categories": [
         {
+          "key": "media",
+          "n": 3
+        },
+        {
           "key": "tools",
+          "n": 3
+        },
+        {
+          "key": "science",
+          "n": 2
+        },
+        {
+          "key": "security",
+          "n": 2
+        },
+        {
+          "key": "web",
           "n": 2
         },
         {
@@ -20755,11 +22800,7 @@
           "n": 1
         },
         {
-          "key": "media",
-          "n": 1
-        },
-        {
-          "key": "security",
+          "key": "knowledge",
           "n": 1
         },
         {
@@ -20797,9 +22838,362 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "Prismatic site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "security",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Zola",
+            "Node.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Elixir",
+            "Majordomus",
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "work": true,
+          "slug": "astronomists",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-06-15",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Python",
+            "HTML",
+            "TypeScript",
+            "Shell",
+            "JavaScript",
+            "CSS",
+            "Zola",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "p5.js",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
+          ]
+        },
+        {
+          "name": "prismatic-flipperzero",
+          "title": "Prismatic Pocket",
+          "url": "https://github.com/korczis/prismatic-flipperzero",
+          "work": true,
+          "slug": "prismatic-flipperzero",
+          "site": "https://korczis.github.io/prismatic-flipperzero/",
+          "category": "knowledge",
+          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+          "summary": "Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.",
+          "summary_cs": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
+          "created": "2026-11-25",
+          "pushed": "2026-11-28",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "Python",
+            "JavaScript",
+            "Shell",
+            "HTML",
+            "Flipper Zero",
+            "Apache ECharts",
+            "Just",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-11-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-11-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "catharsis-as-a-service",
+          "title": "Catharsis as a Service",
+          "url": "https://github.com/korczis/catharsis-as-a-service",
+          "work": true,
+          "slug": "catharsis-as-a-service",
+          "site": "https://korczis.github.io/catharsis-as-a-service/",
+          "category": "media",
+          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
+          "summary": "A Sig Nihl / Prismatic digital artifact.",
+          "summary_cs": "Digitální artefakt Sig Nihl / Prismatic.",
+          "created": "2026-09-14",
+          "pushed": "2026-11-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "HTML",
+            "Python",
+            "JavaScript",
+            "CSS",
+            "Rust",
+            "Shell",
+            "Zola",
+            "Tailwind CSS",
+            "Alpine.js",
+            "Flowbite Pro",
+            "pytest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -21478,6 +23872,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -22787,10 +25182,10 @@
       "name": "Node.js",
       "kind": "technology",
       "counts": {
-        "repos": 37,
+        "repos": 39,
         "primary": 0,
-        "sites": 1,
-        "work": 37,
+        "sites": 2,
+        "work": 39,
         "engagements": 0
       },
       "first": 2013,
@@ -22819,6 +25214,10 @@
         {
           "key": "systems",
           "n": 3
+        },
+        {
+          "key": "security",
+          "n": 2
         }
       ],
       "repos": [
@@ -22857,8 +25256,51 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "Prismatic site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "security",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Zola",
+            "Node.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Elixir",
+            "Majordomus",
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -22891,9 +25333,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         },
         {
@@ -23638,6 +26081,29 @@
             "Express",
             "jQuery",
             "HTML5 Boilerplate"
+          ]
+        },
+        {
+          "name": "ratnet",
+          "title": "ratnet",
+          "url": "https://github.com/korczis/ratnet",
+          "work": true,
+          "slug": "ratnet",
+          "site": null,
+          "category": "security",
+          "description": "Educational Purposes Botnet",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2014-08-23",
+          "pushed": "2014-08-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Node.js"
           ]
         },
         {
@@ -24599,10 +27065,10 @@
       "name": "GitLab CI",
       "kind": "technology",
       "counts": {
-        "repos": 11,
+        "repos": 12,
         "primary": 0,
-        "sites": 0,
-        "work": 11,
+        "sites": 1,
+        "work": 12,
         "engagements": 0
       },
       "first": 2019,
@@ -24614,6 +27080,10 @@
         },
         {
           "key": "data",
+          "n": 2
+        },
+        {
+          "key": "web",
           "n": 2
         },
         {
@@ -24635,13 +27105,46 @@
         {
           "key": "science",
           "n": 1
-        },
-        {
-          "key": "web",
-          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
+          ]
+        },
         {
           "name": "llm",
           "title": "llm",
@@ -24825,6 +27328,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -26392,6 +28896,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -31999,6 +34504,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -32122,9 +34628,20 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -32842,10 +35359,10 @@
       "name": "JSON Schema",
       "kind": "technology",
       "counts": {
-        "repos": 3,
+        "repos": 4,
         "primary": 0,
-        "sites": 1,
-        "work": 3,
+        "sites": 2,
+        "work": 4,
         "engagements": 0
       },
       "first": 2025,
@@ -32856,11 +35373,60 @@
           "n": 2
         },
         {
+          "key": "ai",
+          "n": 1
+        },
+        {
           "key": "media",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "sonic-playground",
           "title": "Sonic Playground",
@@ -32890,7 +35456,14 @@
             "TypeScript",
             "Tailwind CSS",
             "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
             "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -33198,10 +35771,10 @@
       "name": "axe-core",
       "kind": "technology",
       "counts": {
-        "repos": 3,
+        "repos": 7,
         "primary": 0,
-        "sites": 2,
-        "work": 3,
+        "sites": 6,
+        "work": 7,
         "engagements": 0
       },
       "first": 2024,
@@ -33213,6 +35786,18 @@
         },
         {
           "key": "web",
+          "n": 2
+        },
+        {
+          "key": "knowledge",
+          "n": 1
+        },
+        {
+          "key": "media",
+          "n": 1
+        },
+        {
+          "key": "security",
           "n": 1
         }
       ],
@@ -33252,8 +35837,127 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "Prismatic site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "security",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Zola",
+            "Node.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Elixir",
+            "Majordomus",
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -33287,9 +35991,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -33322,6 +36031,47 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "kompendium-epistemicke-anihilace",
+          "title": "Kompendium",
+          "url": "https://github.com/korczis/kompendium-epistemicke-anihilace",
+          "work": true,
+          "slug": "kompendium-epistemicke-anihilace",
+          "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+          "category": "knowledge",
+          "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
+          "summary": "A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore.",
+          "summary_cs": "Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat.",
+          "created": "2026-11-09",
+          "pushed": "2026-11-22",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Rust",
+            "Zola",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "p5.js",
+            "WebAssembly",
             "Playwright",
             "axe-core",
             "GitHub Pages"
@@ -34638,6 +37388,7 @@
             "Rust",
             "Rustler",
             "GitLab CI",
+            "GitLab Pages",
             "Fly.io"
           ]
         },
@@ -35632,9 +38383,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -35891,6 +38647,7 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -37116,9 +39873,20 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -37336,25 +40104,111 @@
       "name": "Three.js",
       "kind": "technology",
       "counts": {
-        "repos": 2,
+        "repos": 4,
         "primary": 0,
-        "sites": 0,
-        "work": 2,
+        "sites": 2,
+        "work": 4,
         "engagements": 0
       },
       "first": 2016,
-      "last": 2020,
+      "last": 2026,
       "categories": [
+        {
+          "key": "science",
+          "n": 2
+        },
         {
           "key": "data",
           "n": 1
         },
         {
-          "key": "science",
+          "key": "media",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-11-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "ctu-cz",
           "title": "ctu-cz",
@@ -38484,13 +41338,13 @@
       "name": "esbuild",
       "kind": "technology",
       "counts": {
-        "repos": 2,
+        "repos": 4,
         "primary": 0,
-        "sites": 1,
-        "work": 2,
+        "sites": 2,
+        "work": 4,
         "engagements": 0
       },
-      "first": 2026,
+      "first": 2024,
       "last": 2026,
       "categories": [
         {
@@ -38498,11 +41352,100 @@
           "n": 1
         },
         {
+          "key": "security",
+          "n": 1
+        },
+        {
           "key": "tools",
+          "n": 1
+        },
+        {
+          "key": "web",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "Prismatic site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "security",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Zola",
+            "Node.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Elixir",
+            "Majordomus",
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "oscilla",
           "title": "Oscilla",
@@ -38534,6 +41477,7 @@
             "esbuild",
             "Playwright",
             "axe-core",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -38657,21 +41601,25 @@
       "name": "Tera",
       "kind": "technology",
       "counts": {
-        "repos": 2,
+        "repos": 4,
         "primary": 0,
-        "sites": 0,
-        "work": 2,
+        "sites": 2,
+        "work": 4,
         "engagements": 0
       },
       "first": 2024,
       "last": 2026,
       "categories": [
         {
-          "key": "tools",
+          "key": "web",
+          "n": 2
+        },
+        {
+          "key": "security",
           "n": 1
         },
         {
-          "key": "web",
+          "key": "tools",
           "n": 1
         }
       ],
@@ -38711,8 +41659,87 @@
             "Tera",
             "D3.js",
             "Node.js",
+            "esbuild",
             "Playwright",
-            "axe-core"
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-site",
+          "title": "Prismatic site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "work": true,
+          "slug": "prismatic-site",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "category": "security",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "summary": "Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.",
+          "summary_cs": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
+          "created": "2026-11-29",
+          "pushed": "2026-12-01",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "CSS",
+            "Zola",
+            "Node.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Elixir",
+            "Majordomus",
+            "Tera",
+            "Tailwind CSS",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-11-30",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -39624,21 +42651,116 @@
       "name": "WebAssembly",
       "kind": "technology",
       "counts": {
-        "repos": 1,
+        "repos": 3,
         "primary": 0,
-        "sites": 1,
-        "work": 1,
+        "sites": 3,
+        "work": 3,
         "engagements": 0
       },
       "first": 2026,
       "last": 2026,
       "categories": [
         {
+          "key": "ai",
+          "n": 1
+        },
+        {
           "key": "knowledge",
+          "n": 1
+        },
+        {
+          "key": "science",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-02",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-11-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
@@ -39674,6 +42796,8 @@
             "Tailwind CSS",
             "p5.js",
             "WebAssembly",
+            "Playwright",
+            "axe-core",
             "GitHub Pages"
           ]
         }
@@ -40326,9 +43450,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         }
@@ -40487,9 +43616,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         }
       ],
@@ -40545,9 +43675,10 @@
             "p5.js",
             "Apache ECharts",
             "Cytoscape.js",
-            "Flowbite Pro",
             "Tailwind CSS",
-            "Python"
+            "Flowbite Pro",
+            "Python",
+            "GitHub Pages"
           ]
         }
       ],
@@ -40603,9 +43734,14 @@
             "Majordomus",
             "Tailwind CSS",
             "WebGL",
+            "Three.js",
             "Vite",
             "Vitest",
+            "Playwright",
             "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -42045,9 +45181,20 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -42216,9 +45363,20 @@
             "Claude Code",
             "LLM",
             "Mermaid",
+            "WebAssembly",
             "Git",
             "YAML",
-            "GitHub Actions"
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         }
       ],

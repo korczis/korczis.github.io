@@ -3,7 +3,7 @@
 title = "scikit-learn"
 description = "Knihovna Pythonu pro klasické strojové učení: klasifikace, regrese, shlukování a vyhodnocení modelů."
 template = "term.html"
-weight = 194
+weight = 198
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

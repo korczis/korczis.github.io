@@ -18,6 +18,17 @@ og_image = "og/work-mapoffacts.png"
 schema = "project"
 keywords = ["mapoffacts", "Tools", "JavaScript", "Elixir", "Elm", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "elixir", "elm", "rust", "html", "phoenix", "absinthe", "graphql", "guardian", "ueberauth", "postgresql", "webpack", "open-source", "repository", "commit"]
+related_work = ["mapofffacts.com", "microcrawler", "microcrawler-crawler-bam-brno-cz", "microcrawler-crawler-sreality-cz", "the-scratch", "web-spa", "zaas"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 21 July 2017; its late
 Its source is on [GitHub](https://github.com/korczis/mapoffacts) and [GitLab](https://gitlab.com/korczis/mapoffacts).
 
 Related work in [Tools](@/projects/tools.md): [zaas](@/work/zaas.md) (2017), [kanec](@/work/kanec.md) (2019), [astudo](@/work/astudo.md) (2022) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022).
+
+Its dossier, inferred from its files, relates it to [mapofffacts.com](@/work/mapofffacts-com.md), [the-scratch](@/work/the-scratch.md), [web-spa](@/work/web-spa.md) and [zaas](@/work/zaas.md).
+
+The dossiers of [mapofffacts.com](@/work/mapofffacts-com.md), [microcrawler](@/work/microcrawler.md), [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.md), [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.md), [web-spa](@/work/web-spa.md) and [zaas](@/work/zaas.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

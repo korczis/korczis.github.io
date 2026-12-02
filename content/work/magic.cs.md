@@ -18,6 +18,17 @@ og_image = "og/cs-work-magic.png"
 schema = "project"
 keywords = ["magic", "Bezpečnost a OSINT", "Rust", "JavaScript", "Elixir", "elixir-phoenix", "hackrf", "rtl", "sdr", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "javascript", "elixir", "elm", "c", "java", "rustler", "opencl", "software-defined-radio", "phoenix", "travis-ci", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["rustler-test", "rustler_mix", "streamflow"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -34,6 +45,10 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/magic) a [GitLab](https://gitlab.com/korczis/magic).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [peacemaker](@/work/peacemaker.cs.md) (2014), [zlown](@/work/zlown.cs.md) (2016), [ratnet](@/work/ratnet.cs.md) (2014) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [peacemaker](@/work/peacemaker.cs.md) (2014), [Prismatic site](@/work/prismatic-site.cs.md) (2026), [zlown](@/work/zlown.cs.md) (2016) a [ratnet](@/work/ratnet.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [rustler-test](@/work/rustler-test.cs.md), [rustler\_mix](@/work/rustler-mix.cs.md) a [streamflow](@/work/streamflow.cs.md).
+
+Za související ho označují dossiery projektů [rustler-test](@/work/rustler-test.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

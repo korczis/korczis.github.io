@@ -1,0 +1,11 @@
+{
+  "repo": "epsilon",
+  "sources": {
+    "github": "https://github.com/example/epsilon",
+    "commit": "7777777777777777777777777777777777777777",
+    "read_at": "2026-05-20"
+  },
+  "related": [
+    "zeta"
+  ]
+}

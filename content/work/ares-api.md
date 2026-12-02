@@ -18,6 +18,17 @@ og_image = "og/work-ares-api.png"
 schema = "project"
 keywords = ["ares-api", "Tools", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["java", "open-source", "repository", "commit"]
+related_work = ["ares", "craftsmen", "microcrawler-crawler-firmy-cz", "sig"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 28 January 2014; its l
 Its source is on [GitHub](https://github.com/korczis/ares-api) and [GitLab](https://gitlab.com/korczis/ares-api).
 
 Related work in [Tools](@/projects/tools.md): [photos](@/work/photos.md) (2014), [principal](@/work/principal.md) (2014), [codecademy](@/work/codecademy.md) (2014) and [lethe.it](@/work/lethe-it.md) (2014–2015).
+
+Its dossier, inferred from its files, relates it to [ares](@/work/ares.md), [craftsmen](@/work/craftsmen.md) and [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md).
+
+The dossiers of [craftsmen](@/work/craftsmen.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) and [sig](@/work/sig.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

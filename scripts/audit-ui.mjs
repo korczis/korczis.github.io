@@ -8,7 +8,14 @@
 // internal page link stays in that language. While data/cv.toml [hire] available is true, the
 // home's first viewport (375x667 and 1440x900, both themes, every language) shows the h1 and a
 // /hire/ link, the topbar's Hire me is at least 24x24 px, and the proof band precedes the visuals
-// (check name home-first-viewport). Any finding exits 1.
+// (check name home-first-viewport). The architecture of a work page (check name flow, static/js/viz/
+// flow.js) lists every part of its dossier's flowchart and answers every gesture of its model.
+// The pointer on the charts answers (check name frames): the home graph's tooltips name a latest
+// repository and both ends of an edge, the quality ratchet's names every metric and its point opens
+// the commit it was measured on.
+// /hire/'s text as a reader-mode extractor keeps it leads with the h1, the lead, the availability
+// and the proof, and nothing in its <main> is unrendered (check name hire-reader). Any finding
+// exits 1.
 //
 // The pages are derived, never named: one page per template and language, read from the built
 // site's sitemap.xml, each URL's template inferred from the content front matter that renders it
@@ -20,15 +27,23 @@
 //          [--json <file>] [--shots <dir>] [--only <regexp on the page name>]
 //        SITE_DIR=<built site> node scripts/audit-ui.mjs --pages   the derived pages and their
 //          coverage, without a browser
+//        --coverage <file>   also records V8's block coverage of the site's own scripts (static/js,
+//          not vendor/) on every page the audit opens, from before its first byte, and writes the
+//          lines that ran and never ran for scripts/coverage.mjs (rule project.new-code-tested)
 // scripts/verify-all.sh builds, serves and calls this; CI does the same. One browser launch.
+import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join, relative } from 'node:path';
 import { parse } from 'smol-toml';
 import { cliArgs } from './lib/cli.mjs';
+import { neighbours, parse as parseFlowchart, trace } from './lib/flowchart.mjs';
+import { lines, paint } from './lib/v8lines.mjs';
+import { hireLead } from './lib/hire.mjs';
+import { t } from './lib/derive.mjs';
 
 // Flags first: --help or a typo must answer before a browser is looked for.
-const opts = cliArgs({ '--json': '<file>', '--shots': '<dir>', '--only': '<regexp>', '--pages': true });
+const opts = cliArgs({ '--json': '<file>', '--shots': '<dir>', '--only': '<regexp>', '--pages': true, '--coverage': '<file>' });
 const require = createRequire(import.meta.url);
 
 const BASE = (process.env.BASE_URL || 'http://127.0.0.1:1111/').replace(/\/?$/, '/');
@@ -76,7 +91,9 @@ function derivePages() {
     const fm = front(file);
     const section = /\/_index(\.[a-z]{2})?\.md$/.test(file);
     const stem = file.split('/').pop().replace(/(\.[a-z]{2})?\.md$/, '');
-    const kind = section ? (dir ? `${dir}/` : '') : (dir ? `${dir}/*` : `${stem}/`);
+    // A page with its own `path` (front matter) is served there, its language prefix aside.
+    const own = !section && fm.path ? fm.path.replace(new RegExp(`^${lang}/`), '').replace(/\/?$/, '/') : null;
+    const kind = own ?? (section ? (dir ? `${dir}/` : '') : (dir ? `${dir}/*` : `${stem}/`));
     const template = fm.template ?? (section ? (dir ? 'section.html' : 'index.html') : pageTemplate(lang, dir));
     const key = `${lang} ${kind}`;
     if (kinds.has(key) && kinds.get(key) !== template) findings.push(`${kind} (${lang}) is rendered by both ${kinds.get(key)} and ${template}; the audit samples one per kind`);
@@ -569,11 +586,15 @@ async function checkPalette(browser) {
   if (st.visible) findings.push('Escape did not close the palette');
   await page.keyboard.press('Control+k');
   await page.keyboard.type('oscilla');
+  // The index (palette.json, with the dossiers' stacks and summaries) loads on first open.
+  await page.waitForSelector('#palette-option-0', { timeout: 10000 }).catch(() => {});
   await page.waitForTimeout(200);
   const first = await page.evaluate(() => document.querySelector('#palette-option-0')?.textContent?.replace(/\s+/g, ' ').trim());
   if (!first?.includes('Oscilla')) findings.push(`first result for "oscilla" is ${first}`);
   // Enter opens the first result, whichever page that is (the work page or the catalogue detail);
   // the destination must then show Oscilla as its heading or open detail.
+  // Enter leaves the page, and Chrome drops a document's script coverage with it: read it first.
+  await takeCoverage(page);
   await Promise.all([page.waitForURL(/oscilla/i, { timeout: 15000 }), page.keyboard.press('Enter')]);
   await page.waitForTimeout(800);
   const shown = await page.evaluate(() => {
@@ -582,6 +603,35 @@ async function checkPalette(browser) {
     return document.querySelector('h1')?.textContent?.trim();
   });
   if (shown !== 'Oscilla') findings.push(`Enter did not open Oscilla (shown: ${shown})`);
+  // A work page is found by what its dossier infers: a technology of one dossier's stack that no
+  // other entry of the built palette names, typed, ranks that work page first (data/dossiers).
+  const items = JSON.parse(readFileSync(join(SITE_DIR, 'palette.json'), 'utf8'));
+  const hay = (i) => `${i.name} ${i.hint} ${i.terms ?? ''} ${i.about ?? ''} ${i.kind}`.toLowerCase();
+  const dossiers = readdirSync(join(ROOT, 'data/dossiers')).filter((f) => f.endsWith('.json')).sort()
+    .map((f) => JSON.parse(readFileSync(join(ROOT, 'data/dossiers', f), 'utf8')));
+  let probe = null;
+  for (const d of dossiers) {
+    for (const tech of d.stack) {
+      const w = tech.toLowerCase();
+      if (!/^[a-z][a-z0-9-]{3,}$/.test(w)) continue;
+      const hits = items.filter((i) => hay(i).includes(w));
+      if (hits.length === 1 && hits[0].url.endsWith(`/work/${d.repo.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}/`)) { probe = { w, url: hits[0].url }; break; }
+    }
+    if (probe) break;
+  }
+  if (!probe) findings.push('no dossier stack term names exactly one work page in palette.json');
+  else {
+    await page.goto(`${BASE}stack/`, { waitUntil: 'networkidle' });
+    await page.keyboard.press('Control+k');
+    await page.keyboard.type(probe.w);
+    await page.waitForSelector('#palette-option-0', { timeout: 10000 }).catch(() => {});
+    await page.waitForTimeout(300);
+    const href = await page.evaluate(() => document.querySelector('#palette-option-0 a, #palette-option-0')?.closest('[id^="palette-option-"]')?.textContent?.replace(/\s+/g, ' ').trim());
+    await takeCoverage(page);
+    await Promise.all([page.waitForURL((u) => u.pathname.includes('/work/'), { timeout: 15000 }), page.keyboard.press('Enter')]);
+    const landed = new URL(page.url()).pathname;
+    if (landed !== new URL(probe.url).pathname) findings.push(`typing the dossier term "${probe.w}" opened ${landed} (first: ${href}), not ${new URL(probe.url).pathname}`);
+  }
   await context.close();
   return findings;
 }
@@ -702,7 +752,10 @@ async function checkFrames(browser) {
         }
         return out;
       });
+      // The address follows the parameters on the visual's own schedule (a heavy simulator under
+      // the coverage recording takes longer than 400 ms): wait up to 5 s for every key.
       await page.waitForTimeout(400);
+      await page.waitForFunction((keys) => keys.every((k) => new URL(location.href).searchParams.has(k)), Object.keys(set).map((k) => `${id}.${k}`), { timeout: 5000 }).catch(() => {});
       const address = page.url();
       for (const key of Object.keys(set)) if (!new URL(address).searchParams.has(`${id}.${key}`)) findings.push(`${where}: parameter ${key} changed, but the address does not carry ${id}.${key}`);
       if (Object.keys(set).length) {
@@ -753,7 +806,271 @@ async function checkFrames(browser) {
   }
   if (!visuals) findings.push('no framed visual on any page: the gate would pass vacuously');
   await context.close();
+  findings.push(...await checkGestures(browser));
   return { findings, visuals };
+}
+
+// The pointer on the charts (rule project.viz-ergonomics), with the mouse a visitor moves: on the
+// home's graph of the latest activity a ringed (marked) repository's tooltip names it and says it is
+// among the latest, and an edge's names both its ends; on /quality/ the ratchet's axis tooltip names
+// every drawn metric at a measurement, and a click on that point opens the commit it was measured
+// on (data/quality.json, a new tab: an external address, answered here without the network).
+async function checkGestures(browser) {
+  const findings = [];
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
+  await context.route((url) => !url.href.startsWith(BASE), (route) => route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html><title>elsewhere</title>' }));
+  const page = await context.newPage();
+  const ready = async (box) => {
+    await box.scrollIntoViewIfNeeded();
+    await page.waitForFunction((el) => ['ready', 'error'].includes(el.dataset.vizState), await box.elementHandle(), { timeout: 15000 }).catch(() => {});
+    await page.waitForTimeout(400);
+  };
+  // ECharts puts its tooltip last into the element the chart was made on.
+  const tip = (box) => box.evaluate((el) => (el.querySelector('[data-canvas]') || el).lastElementChild?.innerText ?? '').catch(() => '');
+  const latest = t('js_graph_latest', DEFAULT_LANG);
+
+  // The graph whose nodes are ringed: every node and edge as drawn, in page pixels.
+  await page.goto(BASE, { waitUntil: 'load' });
+  const graphs = page.locator('[data-viz="graph"]');
+  let graph = null;
+  for (let i = 0; i < await graphs.count() && !graph; i += 1) {
+    const box = graphs.nth(i);
+    await ready(box);
+    const m = await box.evaluate((el) => {
+      const canvas = el.querySelector('[data-canvas]') || el;
+      const chart = echarts.getInstanceByDom(canvas);
+      const s = chart.getModel().getSeriesByIndex(0);
+      const data = s.getData();
+      const r = canvas.getBoundingClientRect();
+      const at = (i) => chart.convertToPixel({ seriesIndex: 0 }, data.getItemLayout(i)).map((v, k) => v + (k ? r.top : r.left));
+      const nodes = [];
+      for (let i = 0; i < data.count(); i += 1) nodes.push({ id: data.getId(i), name: data.getName(i), at: at(i), marked: data.getItemModel(i).get(['itemStyle', 'borderWidth']) === 2.5 });
+      const links = [];
+      s.getGraph().eachEdge((e) => links.push({ from: e.node1.id, to: e.node2.id, a: at(e.node1.dataIndex), b: at(e.node2.dataIndex) }));
+      return { nodes, links };
+    });
+    if (m.nodes.some((n) => n.marked)) graph = { box, ...m };
+  }
+  if (!graph) findings.push('the home has no graph with a ringed (latest) repository');
+  else {
+    // Nodes and labels overlap, so the pointer tries the points with the most room first: every
+    // tooltip it raises names one node, which says it is among the latest exactly when it is ringed,
+    // until a ringed one has answered; the same for an edge, whose tooltip names both its ends.
+    const room = (p, but = null) => Math.min(...graph.nodes.filter((n) => n !== but).map((n) => Math.hypot(n.at[0] - p[0], n.at[1] - p[1])));
+    const hover = async (p) => { await page.mouse.move(0, 0); await page.mouse.move(...p); await page.waitForTimeout(300); return tip(graph.box); };
+    let ringed = null;
+    for (const node of graph.nodes.filter((n) => n.marked).sort((x, y) => room(y.at, y) - room(x.at, x))) {
+      const text = await hover(node.at);
+      const shown = graph.nodes.find((n) => n.name === text.split('\n')[0]);
+      if (shown && shown.marked !== text.includes(latest)) findings.push(`/: the tooltip of ${shown.name} ${shown.marked ? 'does not say' : 'says'} "${latest}" (${JSON.stringify(text)})`);
+      if (shown?.marked) { ringed = shown; break; }
+    }
+    if (!ringed) findings.push(`/: no ringed repository of the graph answered the pointer with its tooltip`);
+    const mid = (l) => [(l.a[0] + l.b[0]) / 2, (l.a[1] + l.b[1]) / 2];
+    const label = (id) => graph.nodes.find((n) => n.id === id).name;
+    let edged = false;
+    for (const edge of graph.links.slice().sort((x, y) => room(mid(y)) - room(mid(x))).slice(0, 5)) {
+      const text = await hover(mid(edge));
+      if (text.includes(label(edge.from)) && text.includes(label(edge.to))) { edged = true; break; }
+    }
+    if (!edged) findings.push('/: no edge of the graph answered the pointer with a tooltip naming both its ends');
+  }
+
+  // The ratchet: the newest measurement, hovered, then clicked.
+  await page.goto(`${BASE}quality/`, { waitUntil: 'load' });
+  const ratchet = page.locator('[data-viz="ratchet"]').first();
+  await ready(ratchet);
+  const q = JSON.parse(readFileSync(join(ROOT, 'data/quality.json'), 'utf8'));
+  const newest = q.history.at(-1);
+  const r = await ratchet.evaluate((el) => {
+    const canvas = el.querySelector('[data-canvas]') || el;
+    const chart = echarts.getInstanceByDom(canvas);
+    const box = canvas.getBoundingClientRect();
+    const s = chart.getOption().series;
+    const i = s[0].data.length - 1;
+    return { names: s.map((x) => x.name), at: chart.convertToPixel({ seriesIndex: 0 }, [i, s[0].data[i]]).map((v, k) => v + (k ? box.top : box.left)) };
+  });
+  await page.mouse.move(...r.at);
+  await page.waitForTimeout(300);
+  const ratchetTip = await tip(ratchet);
+  const unnamed = r.names.filter((n) => !ratchetTip.includes(n));
+  if (unnamed.length) findings.push(`/quality/: the ratchet's tooltip at the newest measurement does not name ${unnamed.join(', ')} (${JSON.stringify(ratchetTip)})`);
+  const want = `${CONFIG.extra.repo_url}/commit/${newest.commit}`;
+  const [opened] = await Promise.all([context.waitForEvent('page', { timeout: 5000 }).catch(() => null), page.mouse.click(...r.at)]);
+  await opened?.waitForLoadState('load').catch(() => {});
+  if (opened?.url() !== want) findings.push(`/quality/: a click on the newest measurement opened ${opened?.url() ?? 'nothing'}, not its commit ${want}`);
+  await context.close();
+  return findings;
+}
+
+// The architecture of a work page (static/js/viz/flow.js, rule project.dossiers-inferred), in every
+// language, on the work page PAGES samples (or, when that one has no dossier, the first work page of
+// the sitemap that has one, named in the result): the flow mounts; its caption is the dossier's,
+// labelled inferred; its list twin holds every part the island's flowchart has (parsed here with
+// scripts/lib/flowchart.mjs, the module the browser bundles), each with the parts flowing in and out;
+// and the model answers the visitor: hover shows a part and an edge, a click on a part traces
+// downstream from it (the lit parts are exactly the module's trace), a drag is not a click, a click
+// on the empty canvas lets the trace go, a click on an edge traces from its source, a second click
+// on the traced part opens its page (the list twin's link), the direction turns the drawing, edge
+// labels hide, Ctrl + wheel zooms (and stops at the limit), the theme event redraws, and the reset
+// action clears the address.
+async function checkFlow(browser) {
+  const findings = [];
+  const checked = [];
+  const workPages = DERIVED.pages.filter(([, , template]) => template === 'work.html');
+  const sitemap = [...readFileSync(join(SITE_DIR, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)]
+    .map(([, loc]) => decodeURIComponent(new URL(loc).pathname).replace(/^\//, ''));
+  const html = (rel) => { try { return readFileSync(join(SITE_DIR, rel, 'index.html'), 'utf8'); } catch { return ''; } };
+  const hasFlow = (rel) => html(rel).includes('data-viz="flow"');
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
+  const page = await context.newPage();
+  page.on('pageerror', (e) => findings.push(`page error: ${e.message}`));
+  for (const [, sampled, , lang] of workPages) {
+    const prefix = lang === DEFAULT_LANG ? 'work/' : `${lang}/work/`;
+    const rel = hasFlow(sampled) ? sampled : sitemap.find((r) => r.startsWith(prefix) && r !== prefix && hasFlow(r));
+    if (!rel) { findings.push(`no ${lang} work page has an architecture: no dossier is drawn`); continue; }
+    if (rel !== sampled) findings.push(`/${sampled}: the sampled work page has no architecture; checked /${rel} instead`);
+    checked.push(`/${rel}`);
+    const where = `/${rel}`;
+    const island = JSON.parse(html(rel).match(/<script type="application\/json" id="architecture-data">([\s\S]*?)<\/script>/)[1]);
+    const graph = parseFlowchart(island.mermaid);
+    const near = neighbours(graph);
+    const dossier = JSON.parse(readFileSync(join(ROOT, 'data/dossiers', `${island.repo}.json`), 'utf8'));
+    const open = async (query = '') => {
+      await page.goto(`${BASE}${rel}${query}`, { waitUntil: 'load' });
+      const box = page.locator('[data-viz="flow"]');
+      await box.scrollIntoViewIfNeeded();
+      await page.waitForFunction((el) => ['ready', 'error'].includes(el.dataset.vizState), await box.elementHandle(), { timeout: 15000 }).catch(() => {});
+      return box;
+    };
+    // The chart's own model: every node and edge as drawn, in page pixels.
+    const model = () => page.evaluate(() => {
+      const canvas = document.querySelector('[data-viz="flow"] [data-canvas]');
+      const chart = echarts.getInstanceByDom(canvas);
+      const s = chart.getOption().series[0];
+      const r = canvas.getBoundingClientRect();
+      const px = (d) => chart.convertToPixel({ seriesIndex: 0 }, [d.x, d.y]).map((v, i) => v + (i ? r.top : r.left));
+      const points = Object.fromEntries(s.data.map((d) => [d.id, px(d)]));
+      return {
+        nodes: s.data.filter((d) => d.name).map((d) => ({ id: d.id, at: points[d.id], opacity: d.itemStyle.opacity })),
+        links: s.links.map((l) => ({ index: l.index, from: points[l.source], to: points[l.target], labelled: l.label.show, curved: l.lineStyle.curveness })),
+        box: [r.left, r.top, r.width, r.height],
+      };
+    });
+    const param = (key) => new URL(page.url()).searchParams.get(`architecture.${key}`);
+
+    let box = await open();
+    if ((await box.getAttribute('data-viz-state')) !== 'ready') { findings.push(`${where}: the architecture is ${await box.getAttribute('data-viz-state')}, not ready`); continue; }
+    // The caption: the dossier's own, in this language, labelled inferred.
+    const caption = (await page.locator('[data-flow-caption]').innerText()).replace(/\s+/g, ' ');
+    const want = dossier.architecture.caption[lang === DEFAULT_LANG ? DEFAULT_LANG : lang].replace(/\s+/g, ' ');
+    if (!caption.includes(want)) findings.push(`${where}: the caption "${caption}" is not the dossier's "${want}"`);
+    // The list twin: every part, with what flows in and out of it.
+    const details = page.locator('[data-viz-frame="architecture"] + details[data-viz-list]');
+    await details.locator('summary').click();
+    await details.locator('ul a[href]').first().waitFor({ timeout: 3000 }).catch(() => {});
+    const listed = await details.locator('li').evaluateAll((lis) => lis.map((li) => ({ label: li.querySelector('a').textContent, href: li.querySelector('a').href, note: li.querySelector('span')?.textContent ?? '' })));
+    const labels = graph.nodes.map((n) => n.label).sort();
+    if (JSON.stringify(listed.map((x) => x.label).sort()) !== JSON.stringify(labels)) findings.push(`${where}: the list twin holds ${JSON.stringify(listed.map((x) => x.label))}, the flowchart ${JSON.stringify(labels)}`);
+    for (const n of graph.nodes) {
+      const item = listed.find((x) => x.label === n.label);
+      const ends = [...near.get(n.id).in.map((e) => e.from), ...near.get(n.id).out.map((e) => e.to)];
+      const missing = item ? ends.filter((id) => !item.note.includes(graph.nodes.find((x) => x.id === id).label)) : [];
+      if (missing.length) findings.push(`${where}: the list twin's ${n.label} does not name ${missing.join(', ')}`);
+    }
+    // Hover: a part and an edge each show their tooltip.
+    let m = await model();
+    const first = graph.nodes.find((n) => near.get(n.id).out.length) ?? graph.nodes[0];
+    const at = (id) => m.nodes.find((n) => n.id === id).at;
+    await page.mouse.move(...at(first.id));
+    await page.waitForTimeout(250);
+    const tip = await page.locator('[data-viz="flow"] [data-canvas] > div').last().innerText().catch(() => '');
+    if (!tip.includes(first.label)) findings.push(`${where}: hovering ${first.label} shows no tooltip naming it (${JSON.stringify(tip)})`);
+    const straight = m.links.find((l) => !l.curved);
+    if (straight) {
+      await page.mouse.move((straight.from[0] + straight.to[0]) / 2, (straight.from[1] + straight.to[1]) / 2);
+      await page.waitForTimeout(250);
+    }
+    // A drag is not a click: the view pans, nothing is traced.
+    await page.mouse.move(...at(first.id));
+    await page.mouse.down();
+    await page.mouse.move(at(first.id)[0] + 40, at(first.id)[1] + 20, { steps: 4 });
+    await page.mouse.up();
+    await page.waitForTimeout(300);
+    if (param('from')) findings.push(`${where}: a drag from ${first.label} traced from it`);
+    // A click traces downstream: the lit parts are the module's trace.
+    box = await open();
+    m = await model();
+    await page.mouse.click(...at(first.id));
+    await page.waitForTimeout(400);
+    if (param('from') !== first.id) findings.push(`${where}: a click on ${first.label} did not trace from it (from=${param('from')})`);
+    m = await model();
+    const lit = m.nodes.filter((n) => n.opacity === 1).map((n) => n.id).sort();
+    const expect = [...trace(graph, first.id, 'down').nodes].sort();
+    if (JSON.stringify(lit) !== JSON.stringify(expect)) findings.push(`${where}: traced from ${first.label}, lit ${lit.join(', ')}, the module traces ${expect.join(', ')}`);
+    // The empty canvas lets it go.
+    const [bx, by, bw, bh] = m.box;
+    await page.mouse.click(bx + bw - 30, by + bh - 10);
+    await page.waitForTimeout(400);
+    if (param('from')) findings.push(`${where}: a click on the empty canvas kept the trace from ${param('from')}`);
+    // An edge traces from its source.
+    if (straight) {
+      m = await model();
+      const link = m.links.find((l) => l.index === straight.index);
+      await page.mouse.click((link.from[0] + link.to[0]) / 2, (link.from[1] + link.to[1]) / 2);
+      await page.waitForTimeout(400);
+      const from = graph.edges[straight.index].from;
+      if (param('from') !== from) findings.push(`${where}: a click on the edge ${graph.edges[straight.index].from} → ${graph.edges[straight.index].to} did not trace from its source (from=${param('from')})`);
+    } else findings.push(`${where}: no straight edge to click`);
+    // A second click on the traced part opens its page, the list twin's link.
+    box = await open(`?architecture.from=${encodeURIComponent(first.id)}`);
+    m = await model();
+    // The address without its query: a fragment link keeps the page's own query.
+    const bare = (href) => { const u = new URL(href); return `${u.origin}${u.pathname}${u.hash}`; };
+    const target = bare(listed.find((x) => x.label === first.label).href);
+    await Promise.all([page.waitForURL((u) => bare(u.href) === target, { timeout: 5000 }).catch(() => {}), page.mouse.click(...at(first.id))]);
+    if (bare(page.url()) !== target) findings.push(`${where}: the second click on ${first.label} opened ${page.url()}, not ${target}`);
+    // The direction turns the drawing: an edge down the first layer runs along x (LR), y (TD), against x (RL).
+    const e0 = graph.edges.find((e) => e.from === first.id);
+    for (const [dir, axis, sign] of [['LR', 0, 1], ['TD', 1, 1], ['RL', 0, -1], ['BT', 1, -1]]) {
+      box = await open(`?architecture.dir=${dir}`);
+      m = await model();
+      const d = (at(e0.to)[axis] - at(e0.from)[axis]) * sign;
+      if (!(d > 0)) findings.push(`${where}: with dir=${dir}, ${e0.from} → ${e0.to} does not run along the flow`);
+    }
+    // Edge labels hide.
+    box = await open('?architecture.labels=0');
+    m = await model();
+    if (m.links.some((l) => l.labelled)) findings.push(`${where}: labels=0 still shows edge labels`);
+    // Ctrl + wheel zooms and writes the address; a plain wheel scrolls the page; at the limit it stops.
+    box = await open();
+    m = await model();
+    const centre = [m.box[0] + m.box[2] / 2, m.box[1] + m.box[3] / 2];
+    await page.mouse.move(...centre);
+    await page.mouse.wheel(0, 120);
+    await page.keyboard.down('Control');
+    await page.mouse.wheel(0, -200);
+    await page.keyboard.up('Control');
+    await page.waitForTimeout(400);
+    if (!param('zoom')) findings.push(`${where}: Ctrl + wheel did not zoom (no architecture.zoom in the address)`);
+    box = await open('?architecture.zoom=3');
+    m = await model();
+    await page.mouse.move(m.box[0] + m.box[2] / 2, m.box[1] + m.box[3] / 2);
+    await page.keyboard.down('Control');
+    await page.mouse.wheel(0, -200);
+    await page.keyboard.up('Control');
+    await page.waitForTimeout(400);
+    if (param('zoom') !== '3') findings.push(`${where}: zoom went past its limit of 3 (${param('zoom')})`);
+    // The theme event redraws; the reset action clears every parameter.
+    await page.evaluate(() => document.dispatchEvent(new Event('dark-mode')));
+    await page.locator('[data-viz-frame="architecture"] [data-viz-tool="sliders"]').click();
+    await page.locator('[data-viz-frame="architecture"] [data-viz-control="reset"]').click();
+    await page.waitForTimeout(400);
+    if ([...new URL(page.url()).searchParams.keys()].some((k) => k.startsWith('architecture.'))) findings.push(`${where}: reset left ${new URL(page.url()).search} in the address`);
+    if ((await box.getAttribute('data-viz-state')) !== 'ready') findings.push(`${where}: not ready after the theme event and reset`);
+  }
+  await context.close();
+  return { findings, checked };
 }
 
 // The home's first viewport, as a hiring manager sees it in ten seconds (rule project.hire-surfaces,
@@ -922,6 +1239,153 @@ async function checkFirstViewport(browser) {
   return { findings, runs };
 }
 
+// --- coverage of the site's own scripts (rule project.new-code-tested) ---------------------------
+// With --coverage every page any check opens records V8's precise block coverage over the Chrome
+// DevTools Protocol from before it navigates. Chrome drops a document's script coverage when the
+// page loads another one, so it is taken before every navigation the audit asks for and when the
+// context closes; each script's paintings merge (executed anywhere is executed). The source painted
+// is the served file, and its hash goes with the reading so a stale reading is never judged.
+// A function this file hands to the page (page.evaluate and the like) is compiled there from its own
+// text, as a script with no URL: found once in this file (by the script's hash), its coverage paints
+// this file's lines, written as this file's browser reading (scripts/coverage.mjs counts it with
+// Node's, which never runs those functions).
+const COVERAGE = opts.coverage;
+const painted = new Map(); // static/js/<path> -> { source, state }
+const sessions = new Map(); // page -> { cdp, parsed: scriptId -> Debugger.scriptParsed }
+const OWN = { file: 'scripts/audit-ui.mjs', source: readFileSync(new URL(import.meta.url), 'utf8'), state: null, at: new Map() };
+async function ownFunction(cdp, parsed, functions) {
+  if (!parsed || parsed.length > OWN.source.length) return;
+  if (!OWN.at.has(parsed.hash)) {
+    const text = await cdp.send('Debugger.getScriptSource', { scriptId: parsed.scriptId }).then((r) => r.scriptSource, () => '');
+    const at = text ? OWN.source.indexOf(text) : -1;
+    OWN.at.set(parsed.hash, at >= 0 && OWN.source.lastIndexOf(text) === at ? at : -1);
+  }
+  const at = OWN.at.get(parsed.hash);
+  if (at < 0) return;
+  const moved = functions.map((f) => ({ ...f, ranges: f.ranges.map((r) => ({ ...r, startOffset: r.startOffset + at, endOffset: r.endOffset + at })) }));
+  OWN.state = paint(OWN.source, moved, OWN.state);
+}
+async function takeCoverage(page, last = false) {
+  const { cdp, parsed } = sessions.get(page) ?? {};
+  if (!cdp) return;
+  if (last) sessions.delete(page);
+  let result = [];
+  try { ({ result } = await cdp.send('Profiler.takePreciseCoverage')); } catch { return; } // a page already gone
+  for (const script of result) {
+    if (!script.url) await ownFunction(cdp, parsed.get(script.scriptId), script.functions);
+    if (!script.url.startsWith(BASE)) continue;
+    const rel = script.url.slice(BASE.length).split(/[?#]/)[0];
+    if (!/^js\/(?!vendor\/).+\.js$/.test(rel) || !existsSync(join(SITE_DIR, rel))) continue;
+    const file = `static/${rel}`;
+    const was = painted.get(file);
+    const source = was?.source ?? readFileSync(join(SITE_DIR, rel), 'utf8');
+    painted.set(file, { source, state: paint(source, script.functions, was?.state) });
+  }
+}
+function instrument(browser) {
+  const newContext = browser.newContext.bind(browser);
+  browser.newContext = async (...args) => {
+    const context = await newContext(...args);
+    const newPage = context.newPage.bind(context);
+    context.newPage = async () => {
+      const page = await newPage();
+      const cdp = await context.newCDPSession(page);
+      await cdp.send('Profiler.enable');
+      await cdp.send('Profiler.startPreciseCoverage', { callCount: true, detailed: true });
+      const parsed = new Map();
+      cdp.on('Debugger.scriptParsed', (e) => { if (!e.url) parsed.set(e.scriptId, e); });
+      await cdp.send('Debugger.enable');
+      sessions.set(page, { cdp, parsed });
+      for (const name of ['goto', 'reload', 'goBack', 'goForward']) {
+        const go = page[name].bind(page);
+        page[name] = async (...a) => { await takeCoverage(page); return go(...a); };
+      }
+      return page;
+    };
+    const close = context.close.bind(context);
+    context.close = async (...a) => {
+      for (const page of context.pages()) await takeCoverage(page, true);
+      return close(...a);
+    };
+    return context;
+  };
+}
+async function writeCoverage() {
+  for (const page of [...sessions.keys()]) await takeCoverage(page, true);
+  const files = {};
+  for (const [file, { source, state }] of [...painted].sort(([a], [b]) => a.localeCompare(b))) {
+    files[file] = { sha256: createHash('sha256').update(source).digest('hex'), ...lines(source, state) };
+  }
+  if (OWN.state) files[OWN.file] = { sha256: createHash('sha256').update(OWN.source).digest('hex'), ...lines(OWN.source, OWN.state) };
+  writeFileSync(COVERAGE, `${JSON.stringify({ schema: 'korczis-hub-coverage-browser/v1', base: BASE, files })}\n`);
+  const ran = Object.values(files).reduce((n, f) => n + f.covered.length, 0);
+  const all = ran + Object.values(files).reduce((n, f) => n + f.uncovered.length, 0);
+  console.log(`coverage: ${Object.keys(files).length} site scripts, ${ran} of ${all} executable lines ran -> ${COVERAGE}`);
+}
+
+// /hire/ as a reader reads it, in a real browser (rule project.bot-discoverability, check name
+// hire-reader): at 375 and 1440 px, the main text is extracted the way a reader-mode extractor keeps
+// it (text in document order, without nav, footer, aside, buttons, form controls and what the page
+// does not render), and within the first data/discoverability.toml [extractor] budget characters come
+// the h1, the lead sentence (scripts/lib/hire.mjs), the availability and the first [extractor] proof
+// evidence links. And nothing is hidden: every text of <main> is rendered, except an answer inside
+// a closed disclosure (<details>) and a screen-reader label (.sr-only) of a visible control.
+async function checkHireReader(browser) {
+  const findings = [];
+  const cv = parse(readFileSync(join(ROOT, 'data/cv.toml'), 'utf8'));
+  if (cv.hire?.available !== true) return { findings, runs: 0 };
+  const conf = parse(readFileSync(join(ROOT, 'data/discoverability.toml'), 'utf8')).extractor;
+  const squash = (x) => (x ?? '').replace(/[\s\u00a0\u202f]+/g, ' ').trim();
+  let runs = 0;
+  for (const lang of LANGS) {
+    const rel = `${lang === DEFAULT_LANG ? '' : `${lang}/`}hire/`;
+    for (const width of [375, 1440]) {
+      const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
+      const page = await context.newPage();
+      await page.goto(BASE + rel, { waitUntil: 'networkidle', timeout: 90000 });
+      const r = await page.evaluate((proofN) => {
+        const SKIP = 'nav, footer, aside, script, style, noscript, template, svg, button, input, select, textarea, [hidden], [aria-hidden="true"]';
+        const BLOCK = /^(P|LI|DT|DD|H[1-6]|SUMMARY|TD|TH|BLOCKQUOTE|PRE|DIV|SECTION|ARTICLE|HEADER|UL|OL|DL|TABLE|TR|DETAILS|FIGCAPTION)$/;
+        const main = document.querySelector('main');
+        const walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
+        const parts = [];
+        const hidden = [];
+        let lastBlock = null;
+        for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+          const el = n.parentElement;
+          if (!n.nodeValue.trim() || el.closest(SKIP)) continue;
+          const rendered = el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true });
+          if (!rendered) {
+            // A responsive layout shows a text at another width (md:hidden, hidden md:table-cell):
+            // the element that hides it carries a breakpoint display variant. Anything else is hidden.
+            let hider = el;
+            while (hider !== main && getComputedStyle(hider).display !== 'none') hider = hider.parentElement;
+            const responsive = [...hider.classList].some((c) => /^(sm|md|lg|xl|2xl):(hidden|block|inline|inline-block|flex|inline-flex|grid|table|table-cell|table-row|table-header-group|contents)$/.test(c));
+            if (!responsive && !el.closest('details:not([open])') && !el.closest('.sr-only')) hidden.push(`${el.tagName.toLowerCase()} "${n.nodeValue.trim().slice(0, 40)}"`);
+            continue;
+          }
+          let b = el;
+          while (b !== main && !BLOCK.test(b.tagName)) b = b.parentElement;
+          parts.push(b !== lastBlock && parts.length ? `\n${n.nodeValue}` : n.nodeValue);
+          lastBlock = b;
+        }
+        const proof = [...document.querySelectorAll('[data-proof-list] > [data-proof] > p:first-child a')].slice(0, proofN).map((a) => a.textContent);
+        return { text: parts.join(''), h1: document.querySelector('h1')?.textContent ?? '', proof, hidden };
+      }, conf.proof);
+      const where = `/${rel} ${width}px`;
+      const first = squash(r.text).slice(0, conf.budget);
+      const wants = [['the h1', squash(r.h1)], ['the lead sentence', squash(hireLead(lang, cv))], ['the availability', squash(t('hire_status', lang))],
+        ...r.proof.map((p) => [`the proof link "${squash(p)}"`, squash(p)])];
+      for (const [what, want] of wants) if (!want || !first.includes(want)) findings.push(`${where}: ${what} is not within the first ${conf.budget} characters a reader extracts`);
+      if (r.proof.length !== conf.proof) findings.push(`${where}: ${r.proof.length} proof links, [extractor] proof asks for ${conf.proof}`);
+      for (const h of r.hidden) findings.push(`${where}: text in <main> is not rendered: ${h}`);
+      runs += 1;
+      await context.close();
+    }
+  }
+  return { findings, runs };
+}
+
 const results = [];
 let failed = 0;
 let pageFailures = 0;
@@ -933,6 +1397,7 @@ if (DERIVED.findings.length) {
   console.log(`ok   pages: ${PAGES.length} pages, one per template and language (${LANGS.join(', ')}), derived from ${SITE_DIR}/sitemap.xml`);
 }
 const browser = await chromium.launch();
+if (COVERAGE) instrument(browser);
 try {
   if (!ONLY || ONLY.test('home-first-viewport')) {
     const { findings: first, runs } = await checkFirstViewport(browser).catch((error) => ({ findings: [`threw: ${error.message.split('\n')[0]}`], runs: 0 }));
@@ -945,6 +1410,17 @@ try {
         : 'ok   home first viewport: not available for hire (data/cv.toml), nothing to show');
     }
   }
+  if (!ONLY || ONLY.test('hire-reader')) {
+    const { findings: reader, runs } = await checkHireReader(browser).catch((error) => ({ findings: [`threw: ${error.message.split('\n')[0]}`], runs: 0 }));
+    if (reader.length) {
+      failed += 1;
+      console.log('FAIL /hire/ as a reader extracts it');
+      for (const f of reader) console.log(`     ${f}`);
+    } else {
+      console.log(runs ? `ok   hire-reader: h1, lead, availability and the first proof links lead the extracted text of /hire/, nothing in <main> unrendered, in ${runs} runs`
+        : 'ok   hire-reader: not available for hire (data/cv.toml), nothing to read');
+    }
+  }
   if (!ONLY || ONLY.test('palette')) {
     const palette = await checkPalette(browser).catch((error) => [`threw: ${error.message.split('\n')[0]}`]);
     if (palette.length) {
@@ -952,7 +1428,7 @@ try {
       console.log('FAIL command palette');
       for (const f of palette) console.log(`     ${f}`);
     } else {
-      console.log('ok   palette: Ctrl+K opens with focus, Escape closes, search ranks, Enter opens the project');
+      console.log('ok   palette: Ctrl+K opens with focus, Escape closes, search ranks, Enter opens the project, a dossier term finds its work page');
     }
   }
   if (!ONLY || ONLY.test('lists')) {
@@ -972,7 +1448,17 @@ try {
       console.log('FAIL maximizable simulators');
       for (const f of frames) console.log(`     ${f}`);
     } else {
-      console.log(`ok   frames: ${visuals} visuals maximize to the viewport, redraw, restore with Escape, deep-link, and round-trip every parameter`);
+      console.log(`ok   frames: ${visuals} visuals maximize to the viewport, redraw, restore with Escape, deep-link, and round-trip every parameter; tooltips and clicks answer the pointer`);
+    }
+  }
+  if (!ONLY || ONLY.test('flow')) {
+    const { findings: flow, checked } = await checkFlow(browser).catch((error) => ({ findings: [`threw: ${error.message.split('\n')[0]}`], checked: [] }));
+    if (flow.length) {
+      failed += 1;
+      console.log('FAIL work page architecture (flow)');
+      for (const f of flow) console.log(`     ${f}`);
+    } else {
+      console.log(`ok   flow: the architecture on ${checked.join(', ')} mounts, lists every part with its edges, traces, opens, turns, zooms and resets`);
     }
   }
   if (!ONLY || ONLY.test('detail')) {
@@ -1029,6 +1515,7 @@ try {
     }
   }
 } finally {
+  if (COVERAGE) await writeCoverage();
   await browser.close();
 }
 

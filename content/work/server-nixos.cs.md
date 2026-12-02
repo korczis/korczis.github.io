@@ -18,6 +18,17 @@ og_image = "og/cs-work-server-nixos.png"
 schema = "project"
 keywords = ["server-nixos", "Systémy a infrastruktura", "Shell", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "nix", "ansible", "python", "repository", "commit", "open-source"]
+related_work = ["server-ansible", "server-archlinux", "server-atomic", "server-coreos"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/server-nixos) a [GitLab](https://gitlab.com/korczis/server-nixos).
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [server-atomic](@/work/server-atomic.cs.md) (2019), [server-ansible](@/work/server-ansible.cs.md) (2019), [zdeny-docker](@/work/zdeny-docker.cs.md) (2019) a [server-archlinux](@/work/server-archlinux.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [server-ansible](@/work/server-ansible.cs.md), [server-archlinux](@/work/server-archlinux.cs.md) a [server-atomic](@/work/server-atomic.cs.md).
+
+Za související ho označují dossiery projektů [server-ansible](@/work/server-ansible.cs.md), [server-archlinux](@/work/server-archlinux.cs.md) a [server-coreos](@/work/server-coreos.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

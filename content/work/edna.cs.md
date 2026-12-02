@@ -18,6 +18,17 @@ og_image = "og/cs-work-edna.png"
 schema = "project"
 keywords = ["edna", "Inženýrství AI", "2025", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "phoenix", "postgresql", "mnesia", "erlang", "llm", "ai-agent", "repository", "commit", "open-source"]
+related_work = []
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"

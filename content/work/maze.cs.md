@@ -18,6 +18,17 @@ og_image = "og/cs-work-maze.png"
 schema = "project"
 keywords = ["maze", "Věda a vizualizace", "JavaScript", "Elixir", "HTML", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "elixir", "html", "css", "shell", "phoenix", "guardian", "erlang", "react", "redux", "three-js", "webgl", "brunch", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algorithms", "gooddata-graphql", "maze-js", "maze-rs"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -34,6 +45,10 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/maze) a [GitLab](https://gitlab.com/korczis/maze).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Oscilla](@/work/oscilla.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026), [prismatic-flipperzero](@/work/prismatic-flipperzero.cs.md) (2026) a [maze-rs](@/work/maze-rs.cs.md) (2016).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Oscilla](@/work/oscilla.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016) a [haskell-world](@/work/haskell-world.cs.md) (2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gooddata-graphql](@/work/gooddata-graphql.cs.md), [maze-js](@/work/maze-js.cs.md) a [maze-rs](@/work/maze-rs.cs.md).
+
+Za související ho označují dossiery projektů [algorithms](@/work/algorithms.cs.md), [gooddata-graphql](@/work/gooddata-graphql.cs.md), [maze-js](@/work/maze-js.cs.md) a [maze-rs](@/work/maze-rs.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

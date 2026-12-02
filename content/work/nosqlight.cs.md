@@ -18,6 +18,17 @@ og_image = "og/cs-work-nosqlight.png"
 schema = "project"
 keywords = ["nosqlight", "Data a GIS", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["c", "cpp", "json", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-schemas", "kuzu-ex", "rocksdb_indexer", "wangsta"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/nosqlight) a [GitLab](https://gitlab.com/korczis/nosqlight).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [apollo-box](@/work/apollo-box.cs.md) (2014), [github-extractor](@/work/github-extractor.cs.md) (2014), [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014) a [apollocrawler.com](@/work/apollocrawler-com.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-schemas](@/work/apollo-schemas.cs.md), [kuzu-ex](@/work/kuzu-ex.cs.md) a [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md).
+
+Za související ho označují dossiery projektů [apollo-schemas](@/work/apollo-schemas.cs.md), [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md) a [wangsta](@/work/wangsta.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje posledních 12 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

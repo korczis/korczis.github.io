@@ -18,6 +18,17 @@ og_image = "og/work-rustler-mix.png"
 schema = "project"
 keywords = ["rustler_mix", "Tools", "Elixir", "Erlang", "Rust", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "erlang", "rust", "rustler", "eex", "open-source", "repository", "commit"]
+related_work = ["astudo", "gauc.ex", "happ", "in-rust-we-trust", "magic", "meili_rsex", "rustler-test"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 17 October 2016; its l
 Its source is on [GitHub](https://github.com/korczis/rustler_mix) and [GitLab](https://gitlab.com/korczis/rustler_mix).
 
 Related work in [Tools](@/projects/tools.md): [mapoffacts](@/work/mapoffacts.md) (2017), [zaas](@/work/zaas.md) (2017), [astudo](@/work/astudo.md) (2022) and [charon](@/work/charon.md) (2016).
+
+Its dossier, inferred from its files, relates it to [in-rust-we-trust](@/work/in-rust-we-trust.md) and [rustler-test](@/work/rustler-test.md).
+
+The dossiers of [astudo](@/work/astudo.md), [gauc.ex](@/work/gauc-ex.md), [happ](@/work/happ.md), [magic](@/work/magic.md), [meili\_rsex](@/work/meili-rsex.md) and [rustler-test](@/work/rustler-test.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

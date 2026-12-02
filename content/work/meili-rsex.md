@@ -18,6 +18,17 @@ og_image = "og/work-meili-rsex.png"
 schema = "project"
 keywords = ["meili_rsex", "Data and GIS", "Elixir", "Rust", "2024", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "rust", "rustler", "meilisearch", "gitlab-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["astudo", "comtesse", "gists-search", "rustler-test", "rustler_mix"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 3 June 2024; its lates
 Its source is on [GitLab](https://gitlab.com/korczis/meili_rsex).
 
 Related work in [Data and GIS](@/projects/data.md): [kuzu-ex](@/work/kuzu-ex.md) (2024), [Crisis map](@/work/crisis-map.md) (2026), [ctu-cz](@/work/ctu-cz.md) (2020) and [czech-stats](@/work/czech-stats.md) (2020).
+
+Its dossier, inferred from its files, relates it to [astudo](@/work/astudo.md), [comtesse](@/work/comtesse.md), [rustler-test](@/work/rustler-test.md) and [rustler\_mix](@/work/rustler-mix.md).
+
+The dossiers of [astudo](@/work/astudo.md), [comtesse](@/work/comtesse.md) and [Gists search](@/work/gists-search.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 7 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

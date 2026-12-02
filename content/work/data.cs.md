@@ -18,6 +18,17 @@ og_image = "og/cs-work-data.png"
 schema = "project"
 keywords = ["data", "Data a GIS", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["gis", "repository", "commit", "open-source"]
+related_work = ["data-playground", "datascience", "esri"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/data) a [GitLab](https://gitlab.com/korczis/data).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [jetel-modules](@/work/jetel-modules.cs.md) (2015), [mapofffacts.com](@/work/mapofffacts-com.cs.md) (2015), [microcrawler-ng](@/work/microcrawler-ng.cs.md) (2016) a [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md) (2014–2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [datascience](@/work/datascience.cs.md) a [esri](@/work/esri.cs.md).
+
+Za související ho označují dossiery projektů [data-playground](@/work/data-playground.cs.md) a [datascience](@/work/datascience.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje posledních 6 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

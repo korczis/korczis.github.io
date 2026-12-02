@@ -17,7 +17,18 @@ og_description = "Sonic Playground: Média a umění, JavaScript, Python a HTML,
 og_image = "og/cs-work-sonic-playground.png"
 schema = "project"
 keywords = ["Sonic Playground", "sonic-playground", "Média a umění", "JavaScript", "Python", "HTML", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "python", "html", "shell", "css", "elixir", "zola", "typescript", "tailwind-css", "flowbite-pro", "json-schema", "json-ld", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["javascript", "python", "html", "shell", "css", "elixir", "zola", "typescript", "tailwind-css", "flowbite-pro", "p5-js", "three-js", "apache-echarts", "web-audio", "json-schema", "json-ld", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "catharsis-as-a-service", "dj-schnapps", "kompendium-epistemicke-anihilace", "korczis.github.io", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-majordomus", "talkie"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -39,5 +50,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/sonic-playground).
 
 Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026) a [dj-schnapps](@/work/dj-schnapps.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Oscilla](@/work/oscilla.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [dj-schnapps](@/work/dj-schnapps.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [talkie](@/work/talkie.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

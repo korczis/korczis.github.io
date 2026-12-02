@@ -18,6 +18,17 @@ og_image = "og/cs-work-rustler-mix.png"
 schema = "project"
 keywords = ["rustler_mix", "Nástroje", "Elixir", "Erlang", "Rust", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "erlang", "rust", "rustler", "eex", "open-source", "repository", "commit"]
+related_work = ["astudo", "gauc.ex", "happ", "in-rust-we-trust", "magic", "meili_rsex", "rustler-test"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/rustler_mix) a [GitLab](https://gitlab.com/korczis/rustler_mix).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [mapoffacts](@/work/mapoffacts.cs.md) (2017), [zaas](@/work/zaas.cs.md) (2017), [astudo](@/work/astudo.cs.md) (2022) a [charon](@/work/charon.cs.md) (2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [in-rust-we-trust](@/work/in-rust-we-trust.cs.md) a [rustler-test](@/work/rustler-test.cs.md).
+
+Za související ho označují dossiery projektů [astudo](@/work/astudo.cs.md), [gauc.ex](@/work/gauc-ex.cs.md), [happ](@/work/happ.cs.md), [magic](@/work/magic.cs.md), [meili\_rsex](@/work/meili-rsex.cs.md) a [rustler-test](@/work/rustler-test.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

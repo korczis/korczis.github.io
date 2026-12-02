@@ -18,6 +18,17 @@ og_image = "og/cs-work-twitter-analysis.png"
 schema = "project"
 keywords = ["twitter-analysis", "Nástroje", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = ["Test-Elixir", "github-extractor", "ratnet", "sandbox"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/twitter-analysis) a [GitLab](https://gitlab.com/korczis/twitter-analysis).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [kanec](@/work/kanec.cs.md) (2019), [home](@/work/home.cs.md) (2019), [ts-logger](@/work/ts-logger.cs.md) (2019) a [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) (2018).
+
+Za související ho označují dossiery projektů [Test-Elixir](@/work/test-elixir.cs.md), [github-extractor](@/work/github-extractor.cs.md), [ratnet](@/work/ratnet.cs.md) a [sandbox](@/work/sandbox.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

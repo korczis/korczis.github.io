@@ -18,6 +18,17 @@ og_image = "og/work-home.png"
 schema = "project"
 keywords = ["home", "Tools", "Shell", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "homebrew", "ruby", "open-source", "repository", "commit"]
+related_work = ["iCave", "malina"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 27 June 2019; its late
 Its source is on [GitHub](https://github.com/korczis/home) and [GitLab](https://gitlab.com/korczis/home).
 
 Related work in [Tools](@/projects/tools.md): [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018), [bcnode-old](@/work/bcnode-old.md) (2018), [zeman-ucet](@/work/zeman-ucet.md) (2017) and [el-magico-cache](@/work/el-magico-cache.md) (2023).
+
+The dossiers of [iCave](@/work/icave.md) and [malina](@/work/malina.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

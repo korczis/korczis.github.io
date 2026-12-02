@@ -18,6 +18,17 @@ og_image = "og/work-docker-dstk.png"
 schema = "project"
 keywords = ["docker-dstk", "Systems and infrastructure", "Shell", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "dockerfile", "ubuntu", "ruby", "postgresql", "python", "java", "repository", "commit", "open-source"]
+related_work = ["apollo-box", "data-playground", "datascience", "docker-datasciencetoolbox", "simple_geocoder"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 6 June 2015; its lates
 Its source is on [GitHub](https://github.com/korczis/docker-dstk) and [GitLab](https://gitlab.com/korczis/docker-dstk).
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [docks](@/work/docks.md) (2015–2017), [cluster-kubernetes](@/work/cluster-kubernetes.md) (2017–2018), [aws-lambda-docker](@/work/aws-lambda-docker.md) (2018) and [server-ansible](@/work/server-ansible.md) (2019).
+
+Its dossier, inferred from its files, relates it to [data-playground](@/work/data-playground.md), [datascience](@/work/datascience.md), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md) and [simple\_geocoder](@/work/simple-geocoder.md).
+
+The dossiers of [apollo-box](@/work/apollo-box.md) and [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

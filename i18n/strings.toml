@@ -309,14 +309,6 @@ cs = "Ve stacích vybraných projektů; každá otevře projekt, který ji použ
 en = "Languages, all original work"
 cs = "Jazyky, veškerá původní práce"
 
-[the_last_12_months]
-en = "The last 12 months"
-cs = "Posledních 12 měsíců"
-
-[projects_with_a_commit_this_year]
-en = "projects with a commit this year, newest first; each has its own page."
-cs = "projektů s commitem za poslední rok, od nejnovějšího; každý má vlastní stránku."
-
 [all_recent_work]
 en = "All work"
 cs = "Všechna práce"

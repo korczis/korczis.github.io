@@ -18,6 +18,17 @@ og_image = "og/work-k8s-orbis-pictus.png"
 schema = "project"
 keywords = ["k8s-orbis-pictus", "Systems and infrastructure", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["dockerfile", "kubernetes", "ansible", "vagrant", "virtualbox", "repository", "commit", "open-source"]
+related_work = ["apollon", "cluster", "cluster-kubernetes", "server-ansible"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 14 March 2019; its lat
 Its source is on [GitHub](https://github.com/korczis/k8s-orbis-pictus) and [GitLab](https://gitlab.com/korczis/k8s-orbis-pictus).
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [zdeny-docker](@/work/zdeny-docker.md) (2019), [server-archlinux](@/work/server-archlinux.md) (2019), [server-coreos](@/work/server-coreos.md) (2019) and [server-atomic](@/work/server-atomic.md) (2019).
+
+Its dossier, inferred from its files, relates it to [cluster](@/work/cluster.md), [cluster-kubernetes](@/work/cluster-kubernetes.md) and [server-ansible](@/work/server-ansible.md).
+
+The dossiers of [apollon](@/work/apollon.md), [cluster](@/work/cluster.md) and [cluster-kubernetes](@/work/cluster-kubernetes.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

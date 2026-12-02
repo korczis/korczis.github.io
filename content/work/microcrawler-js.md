@@ -18,6 +18,17 @@ og_image = "og/work-microcrawler-js.png"
 schema = "project"
 keywords = ["microcrawler-js", "Data and GIS", "JavaScript", "Shell", "Dockerfile", "2016", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "shell", "dockerfile", "makefile", "nodejs", "babel", "rabbitmq", "couchbase", "elasticsearch", "kibana", "cheerio", "superagent", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "apollo-crawler-extension", "docks", "microcrawler", "microcrawler-browser", "microcrawler-couchapp", "microcrawler-crawler-all", "microcrawler-crawler-bam-brno-cz", "microcrawler-crawler-base", "microcrawler-crawler-craiglist-com", "microcrawler-crawler-firmy-cz", "microcrawler-crawler-google-com", "microcrawler-crawler-heureka-cz", "microcrawler-crawler-news-ycombinator-com", "microcrawler-crawler-sreality-cz", "microcrawler-crawler-xkcd-com", "microcrawler-crawler-yelp-com", "microcrawler-elixir", "microcrawler-ng"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 16 September 2019; its
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-js).
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-elixir](@/work/microcrawler-elixir.md) (2016), [gooddata-fs](@/work/gooddata-fs.md) (2016), [gooddata-graphql](@/work/gooddata-graphql.md) (2016) and [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014).
+
+Its dossier, inferred from its files, relates it to [apollo-crawler](@/work/apollo-crawler.md), [docks](@/work/docks.md), [microcrawler](@/work/microcrawler.md), [microcrawler-browser](@/work/microcrawler-browser.md), [microcrawler-crawler-all](@/work/microcrawler-crawler-all.md), [microcrawler-crawler-base](@/work/microcrawler-crawler-base.md), [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.md), [microcrawler-elixir](@/work/microcrawler-elixir.md) and [microcrawler-ng](@/work/microcrawler-ng.md).
+
+The dossiers of [apollo-crawler-extension](@/work/apollo-crawler-extension.md), [docks](@/work/docks.md), [microcrawler](@/work/microcrawler.md), [microcrawler-browser](@/work/microcrawler-browser.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.md), [microcrawler-crawler-all](@/work/microcrawler-crawler-all.md), [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.md), [microcrawler-crawler-base](@/work/microcrawler-crawler-base.md), [microcrawler-crawler-craiglist-com](@/work/microcrawler-crawler-craiglist-com.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md), [microcrawler-crawler-google-com](@/work/microcrawler-crawler-google-com.md), [microcrawler-crawler-heureka-cz](@/work/microcrawler-crawler-heureka-cz.md), [microcrawler-crawler-news-ycombinator-com](@/work/microcrawler-crawler-news-ycombinator-com.md), [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.md), [microcrawler-crawler-xkcd-com](@/work/microcrawler-crawler-xkcd-com.md), [microcrawler-crawler-yelp-com](@/work/microcrawler-crawler-yelp-com.md), [microcrawler-elixir](@/work/microcrawler-elixir.md) and [microcrawler-ng](@/work/microcrawler-ng.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "Rayon"
 description = "Knihovna datového paralelismu pro Rust: z iterátoru udělá paralelní a pool s kradením práce ho rozloží na jádra."
 template = "term.html"
-weight = 185
+weight = 188
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

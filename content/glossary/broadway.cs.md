@@ -17,7 +17,7 @@ definition = "Knihovna Elixiru pro souběžné vícestupňové datové pipeline 
 aliases = []
 reference = { title = "Broadway on HexDocs", url = "https://hexdocs.pm/broadway/" }
 pages = ["services/continuous-monitoring.cs.md", "services/digital-investigation.cs.md", "services/reputation-intelligence.cs.md", "work/prismatic.cs.md"]
-related = ["elixir", "html", "javascript", "postgresql", "change-detection", "css", "dockerfile", "flowbite-pro"]
+related = ["elixir", "github-actions", "html", "javascript", "python", "alpine-js", "change-detection", "flowbite-pro"]
 og_title = "Broadway: slovník"
 og_image = "og/cs-glossary-broadway.png"
 keywords = ["Broadway", "Technologie", "Slovník", "Tomáš Korčák"]

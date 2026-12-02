@@ -18,6 +18,17 @@ og_image = "og/cs-work-malina.png"
 schema = "project"
 keywords = ["malina", "Učení a experimenty", "Shell", "2013", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "raspberry-pi", "repository", "commit", "open-source"]
+related_work = ["home"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/malina) a [GitLab](https://gitlab.com/korczis/malina).
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [skull](@/work/skull.cs.md) (2014), [grache-test](@/work/grache-test.cs.md) (2015), [skull-elixir](@/work/skull-elixir.cs.md) (2016) a [happ](@/work/happ.cs.md) (2021).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [home](@/work/home.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -18,6 +18,17 @@ og_image = "og/cs-work-rustler-test.png"
 schema = "project"
 keywords = ["rustler-test", "Učení a experimenty", "Elixir", "Rust", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "rust", "rustler", "erlang", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["algorithms-ruby", "astudo", "gauc.ex", "happ", "magic", "meili_rsex", "rustler_mix", "the-scratch", "zaas"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/rustler-test) a [GitLab](https://gitlab.com/korczis/rustler-test).
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [Test-Elixir](@/work/test-elixir.cs.md) (2017), [skull-elixir](@/work/skull-elixir.cs.md) (2016), [skull-rust](@/work/skull-rust.cs.md) (2016) a [happ](@/work/happ.cs.md) (2021).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [magic](@/work/magic.cs.md), [rustler\_mix](@/work/rustler-mix.cs.md), [the-scratch](@/work/the-scratch.cs.md) a [zaas](@/work/zaas.cs.md).
+
+Za související ho označují dossiery projektů [algorithms-ruby](@/work/algorithms-ruby.cs.md), [astudo](@/work/astudo.cs.md), [gauc.ex](@/work/gauc-ex.cs.md), [happ](@/work/happ.cs.md), [magic](@/work/magic.cs.md), [meili\_rsex](@/work/meili-rsex.cs.md), [rustler\_mix](@/work/rustler-mix.cs.md) a [zaas](@/work/zaas.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 18 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

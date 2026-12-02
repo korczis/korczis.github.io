@@ -3,7 +3,7 @@
 title = "Kibana"
 description = "The dashboard and exploration interface of the Elastic stack, over data stored in Elasticsearch."
 template = "term.html"
-weight = 134
+weight = 137
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

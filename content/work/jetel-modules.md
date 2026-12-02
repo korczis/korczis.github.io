@@ -18,6 +18,17 @@ og_image = "og/work-jetel-modules.png"
 schema = "project"
 keywords = ["jetel-modules", "Data and GIS", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["json", "gis", "repository", "commit", "open-source"]
+related_work = ["jetel"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 7 November 2015; its l
 Its source is on [GitHub](https://github.com/korczis/jetel-modules) and [GitLab](https://gitlab.com/korczis/jetel-modules).
 
 Related work in [Data and GIS](@/projects/data.md): [data](@/work/data.md) (2014–2015), [mapofffacts.com](@/work/mapofffacts-com.md) (2015), [microcrawler-ng](@/work/microcrawler-ng.md) (2016) and [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) (2014–2015).
+
+Its dossier, inferred from its files, relates it to [jetel](@/work/jetel.md).
+
+The dossiers of [jetel](@/work/jetel.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

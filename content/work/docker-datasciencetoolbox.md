@@ -18,6 +18,17 @@ og_image = "og/work-docker-datasciencetoolbox.png"
 schema = "project"
 keywords = ["docker-datasciencetoolbox", "Systems and infrastructure", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["dockerfile", "ubuntu", "python", "numpy", "pandas", "scikit-learn", "java", "go", "nodejs", "jq", "repository", "commit", "open-source"]
+related_work = ["apollo-box", "datascience", "datasciencecoursera", "docker-dstk", "json2csv"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 6 June 2015; its lates
 Its source is on [GitHub](https://github.com/korczis/docker-datasciencetoolbox) and [GitLab](https://gitlab.com/korczis/docker-datasciencetoolbox).
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [docker-dstk](@/work/docker-dstk.md) (2015), [docker-conf2015](@/work/docker-conf2015.md) (2015), [apollon](@/work/apollon.md) (2014–2015) and [docks](@/work/docks.md) (2015–2017).
+
+Its dossier, inferred from its files, relates it to [datascience](@/work/datascience.md), [datasciencecoursera](@/work/datasciencecoursera.md), [docker-dstk](@/work/docker-dstk.md) and [json2csv](@/work/json2csv.md).
+
+The dossiers of [apollo-box](@/work/apollo-box.md), [datasciencecoursera](@/work/datasciencecoursera.md) and [docker-dstk](@/work/docker-dstk.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 8 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

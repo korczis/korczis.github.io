@@ -18,6 +18,17 @@ og_image = "og/cs-work-readingphonenumbersinrealtime.png"
 schema = "project"
 keywords = ["ReadingPhoneNumbersInRealTime", "Znalosti", "Swift", "2021", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["swift", "uikit", "apple-vision", "avfoundation", "xcode", "repository", "commit", "open-source"]
+related_work = ["MinervaEye"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -34,6 +45,10 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/ReadingPhoneNumbersInRealTime).
 
-Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [reading](@/work/reading.cs.md) (2019), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026) a [books](@/work/books.cs.md) (2013).
+Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [reading](@/work/reading.cs.md) (2019), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026) a [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) (2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [MinervaEye](@/work/minervaeye.cs.md).
+
+Za související ho označují dossiery projektů [MinervaEye](@/work/minervaeye.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

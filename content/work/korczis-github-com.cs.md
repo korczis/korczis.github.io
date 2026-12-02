@@ -18,6 +18,17 @@ og_image = "og/cs-work-korczis-github-com.png"
 schema = "project"
 keywords = ["korczis-github-com", "Web", "CSS", "HTML", "JavaScript", "2014–2015", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["css", "html", "javascript", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["algorithms", "apollon", "books", "esri", "github-extractor", "iCave", "korczis-com", "korczis.github.io", "korczis.gitlab.io", "microcrawler", "microcrawler-couchapp", "microscratch", "peacemaker", "ratnet", "skull", "the-scratch"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/korczis-github-com).
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [korczis-com](@/work/korczis-com.cs.md) (2014–2015), [pavian.eu](@/work/pavian-eu.cs.md) (2015), [tosh](@/work/tosh.cs.md) (2019) a [nestravenkam](@/work/nestravenkam.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms](@/work/algorithms.cs.md), [apollon](@/work/apollon.cs.md), [books](@/work/books.cs.md), [esri](@/work/esri.cs.md), [github-extractor](@/work/github-extractor.cs.md), [iCave](@/work/icave.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md), [microcrawler](@/work/microcrawler.cs.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md), [microscratch](@/work/microscratch.cs.md), [peacemaker](@/work/peacemaker.cs.md), [ratnet](@/work/ratnet.cs.md), [skull](@/work/skull.cs.md) a [the-scratch](@/work/the-scratch.cs.md).
+
+Za související ho označují dossiery projektů [korczis-com](@/work/korczis-com.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

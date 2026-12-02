@@ -18,6 +18,17 @@ og_image = "og/work-in-rust-we-trust.png"
 schema = "project"
 keywords = ["in-rust-we-trust", "Tools", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "open-source", "repository", "commit"]
+related_work = ["happ", "rocksdb_indexer", "rustas", "rustler_mix"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 11 October 2017; its l
 Its source is on [GitHub](https://github.com/korczis/in-rust-we-trust) and [GitLab](https://gitlab.com/korczis/in-rust-we-trust).
 
 Related work in [Tools](@/projects/tools.md): [zeman-ucet](@/work/zeman-ucet.md) (2017), [gdc-dumpator](@/work/gdc-dumpator.md) (2017), [zaas](@/work/zaas.md) (2017) and [models](@/work/models.md) (2017).
+
+Its dossier, inferred from its files, relates it to [rustas](@/work/rustas.md).
+
+The dossiers of [happ](@/work/happ.md), [rocksdb\_indexer](@/work/rocksdb-indexer.md), [rustas](@/work/rustas.md) and [rustler\_mix](@/work/rustler-mix.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An accessibility testing engine that checks rendered pages against WCAG rules; this site's browser audit runs it."
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
-pages = ["work/algoglyph.md", "work/korczis-github-io.md", "work/oscilla.md"]
-related = ["alpine-js", "commit", "flowbite-pro", "github-pages", "html", "javascript", "open-source", "p5-js"]
+pages = ["services/compliance-screening.md", "skills/compliance-mapping.md", "skills/interactive-visualisation.md", "skills/ownership-analysis.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md"]
+related = ["flowbite-pro", "html", "alpine-js", "github-pages", "javascript", "apache-echarts", "playwright", "github-actions"]
 og_title = "axe-core: glossary"
 og_image = "og/glossary-axe-core.png"
 keywords = ["axe-core", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-axe-core is part of 3 of my public repositories, from 2024 to 2026.
+axe-core is part of 7 of my public repositories, from 2024 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (2) and [Web](@/projects/web.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (2), [Web](@/projects/web.md) (2), [Knowledge](@/projects/knowledge.md) (1) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.
+Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
 
-2 of these projects run as live sites.
+6 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses axe-core: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links axe-core to the repositories and to the other languages and technologies they use together.

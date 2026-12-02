@@ -18,6 +18,17 @@ og_image = "og/cs-work-babel-plugin-transform-graphql.png"
 schema = "project"
 keywords = ["babel-plugin-transform-graphql", "Knihovny", "JavaScript", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "babel", "graphql", "eslint", "open-source", "repository", "commit"]
+related_work = ["gooddata-graphql", "peg-loader"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/babel-plugin-transform-graphql) a [GitLab](https://gitlab.com/korczis/babel-plugin-transform-graphql).
 
 Související práce v kategorii [Knihovny](@/projects/libraries.cs.md): [peg-parser](@/work/peg-parser.cs.md) (2016), [hydra](@/work/hydra.cs.md) (2019), [easy-plugin-plugins](@/work/easy-plugin-plugins.cs.md) (2016) a [gauc.ex](@/work/gauc-ex.cs.md) (2017–2018).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gooddata-graphql](@/work/gooddata-graphql.cs.md).
+
+Za související ho označují dossiery projektů [gooddata-graphql](@/work/gooddata-graphql.cs.md) a [peg-loader](@/work/peg-loader.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

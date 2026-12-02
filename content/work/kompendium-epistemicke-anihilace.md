@@ -17,7 +17,18 @@ og_description = "Kompendium: Knowledge in Elixir, JavaScript and Python, 2026, 
 og_image = "og/work-kompendium-epistemicke-anihilace.png"
 schema = "project"
 keywords = ["Kompendium", "kompendium-epistemicke-anihilace", "Knowledge", "Elixir", "JavaScript", "Python", "czech", "epistemology", "flowbite", "majordomus", "manipulation", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["elixir", "javascript", "python", "html", "shell", "rust", "zola", "cytoscape-js", "apache-echarts", "alpine-js", "flowbite-pro", "tailwind-css", "p5-js", "webassembly", "github-pages", "repository", "commit", "open-source"]
+terms = ["elixir", "javascript", "python", "html", "shell", "rust", "zola", "cytoscape-js", "apache-echarts", "alpine-js", "flowbite-pro", "tailwind-css", "p5-js", "webassembly", "playwright", "axe-core", "github-pages", "repository", "commit", "open-source"]
+related_work = ["catharsis-as-a-service", "korczis.github.io", "prism", "prismatic", "prismatic-flipperzero", "prismatic-majordomus", "sonic-playground", "the-psycho"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -38,6 +49,10 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/kompendium-epistemicke-anihilace).
 
-Related work in [Knowledge](@/projects/knowledge.md): [MinervaEye](@/work/minervaeye.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021), [reading](@/work/reading.md) (2019) and [books](@/work/books.md) (2013).
+Related work in [Knowledge](@/projects/knowledge.md): [Prismatic Pocket](@/work/prismatic-flipperzero.md) (2026), [MinervaEye](@/work/minervaeye.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021) and [reading](@/work/reading.md) (2019).
+
+Its dossier, inferred from its files, relates it to [Catharsis as a Service](@/work/catharsis-as-a-service.md), [korczis.github.io](@/work/korczis-github-io.md), [prism](@/work/prism.md), [prismatic](@/work/prismatic.md), [Majordomus](@/work/prismatic-majordomus.md) and [the-psycho](@/work/the-psycho.md).
+
+The dossiers of [Catharsis as a Service](@/work/catharsis-as-a-service.md), [korczis.github.io](@/work/korczis-github-io.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Sonic Playground](@/work/sonic-playground.md) and [the-psycho](@/work/the-psycho.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

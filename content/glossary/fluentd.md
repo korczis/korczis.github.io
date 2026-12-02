@@ -3,7 +3,7 @@
 title = "Fluentd"
 description = "A log collector that unifies logging: it gathers events from many sources, buffers them and routes them to stores."
 template = "term.html"
-weight = 103
+weight = 105
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

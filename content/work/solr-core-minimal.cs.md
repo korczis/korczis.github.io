@@ -18,6 +18,17 @@ og_image = "og/cs-work-solr-core-minimal.png"
 schema = "project"
 keywords = ["solr-core-minimal", "Data a GIS", "XSLT", "JavaScript", "CSS", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["xslt", "javascript", "css", "solr", "xml", "gis", "repository", "commit", "open-source"]
+related_work = ["apollocrawler.com", "craftsmen", "microscratch"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/solr-core-minimal) a [GitLab](https://gitlab.com/korczis/solr-core-minimal).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [apollocrawler.com](@/work/apollocrawler-com.cs.md) (2014), [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014), [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md) (2014) a [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollocrawler.com](@/work/apollocrawler-com.cs.md), [craftsmen](@/work/craftsmen.cs.md) a [microscratch](@/work/microscratch.cs.md).
+
+Za související ho označují dossiery projektů [apollocrawler.com](@/work/apollocrawler-com.cs.md) a [craftsmen](@/work/craftsmen.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

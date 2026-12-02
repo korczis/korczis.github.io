@@ -18,6 +18,17 @@ og_image = "og/work-streamflow.png"
 schema = "project"
 keywords = ["streamflow", "Tools", "Rust", "Makefile", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "makefile", "clap", "csv", "tokio", "rayon", "crossbeam", "opencl", "open-source", "repository", "commit"]
+related_work = ["csv2psql", "graph-flow", "jetel", "magic", "sli2dli", "wims"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 15 May 2017; its lates
 Its source is on [GitHub](https://github.com/korczis/streamflow) and [GitLab](https://gitlab.com/korczis/streamflow).
 
 Related work in [Tools](@/projects/tools.md): [sli2dli](@/work/sli2dli.md) (2017), [charon](@/work/charon.md) (2016), [bcnode-old](@/work/bcnode-old.md) (2018) and [wims](@/work/wims.md) (2017).
+
+Its dossier, inferred from its files, relates it to [csv2psql](@/work/csv2psql.md), [graph-flow](@/work/graph-flow.md), [jetel](@/work/jetel.md), [sli2dli](@/work/sli2dli.md) and [wims](@/work/wims.md).
+
+The dossiers of [graph-flow](@/work/graph-flow.md), [magic](@/work/magic.md), [sli2dli](@/work/sli2dli.md) and [wims](@/work/wims.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 6 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

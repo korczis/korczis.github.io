@@ -18,6 +18,17 @@ og_image = "og/work-rocksdb-indexer.png"
 schema = "project"
 keywords = ["rocksdb_indexer", "Data and GIS", "2022", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "rocksdb", "serde", "env-logger", "gis", "repository", "commit", "open-source"]
+related_work = ["el-magico-cache", "in-rust-we-trust", "kuzu-ex", "nosqlight", "rustas"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 11 March 2022; its lat
 Its source is on [GitLab](https://gitlab.com/korczis/rocksdb_indexer).
 
 Related work in [Data and GIS](@/projects/data.md): [ctu-cz](@/work/ctu-cz.md) (2020), [data-playground](@/work/data-playground.md) (2020), [czech-stats](@/work/czech-stats.md) (2020) and [meili\_rsex](@/work/meili-rsex.md) (2024).
+
+Its dossier, inferred from its files, relates it to [el-magico-cache](@/work/el-magico-cache.md), [in-rust-we-trust](@/work/in-rust-we-trust.md), [nosqlight](@/work/nosqlight.md) and [rustas](@/work/rustas.md).
+
+The dossiers of [kuzu-ex](@/work/kuzu-ex.md) and [nosqlight](@/work/nosqlight.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

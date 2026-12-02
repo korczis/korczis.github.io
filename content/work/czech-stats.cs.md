@@ -18,6 +18,17 @@ og_image = "og/cs-work-czech-stats.png"
 schema = "project"
 keywords = ["czech-stats", "Data a GIS", "Elixir", "CSS", "JavaScript", "2020", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "css", "javascript", "html", "phoenix", "webpack", "gis", "repository", "commit", "open-source"]
+related_work = ["crisis-map", "ctu-cz", "data-atlas", "data-playground", "esri", "zeman-ucet"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/czech-stats).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [Crisis map](@/work/crisis-map.cs.md) (2026), [ctu-cz](@/work/ctu-cz.cs.md) (2020) a [microcrawler-browser](@/work/microcrawler-browser.cs.md) (2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Crisis map](@/work/crisis-map.cs.md), [Data Atlas](@/work/data-atlas.cs.md) a [data-playground](@/work/data-playground.cs.md).
+
+Za související ho označují dossiery projektů [ctu-cz](@/work/ctu-cz.cs.md), [Data Atlas](@/work/data-atlas.cs.md), [esri](@/work/esri.cs.md) a [zeman-ucet](@/work/zeman-ucet.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

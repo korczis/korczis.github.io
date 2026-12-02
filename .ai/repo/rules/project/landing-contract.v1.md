@@ -4,7 +4,7 @@ version: 1
 kind: rule
 title: The landing's chapters, their ids and order are a contract; every element links, every figure is measured, nothing is hidden
 description: The home page answers a hiring team in ten seconds and an engineer in ten minutes in fixed chapters with stable ids; every element in its main region leads to its page, every figure comes from data/ or Zola, owner facts only from data/cv.toml, ?role= only reorders and labels, at most four mail links, nothing hidden, and no inflated label.
-statement: Keep the landing's sections hero-title, case-majordomus, experience, terms, track, path, roles, skills, body-of-work, instruments, proven, now, archive, faq and contact in that order and identical in every language; give every element in <main> a link that resolves; take every figure from data/ or Zola and type no digit in a home_*, case_*, body_*, skills_*, proven_* or instruments_* text; take owner facts only from data/cv.toml; let ?role= reorder and label, never add or remove content; keep at most four mailto links in <main>; hide nothing (ADR 0007); never label public evidence "years of experience" or "adopted"; never list a library the owner does not claim as a skill; and keep scripts/check-landing.mjs and node scripts/gates.mjs json --check passing.
+statement: Keep the landing's sections hero-title, case-majordomus, experience, terms, track, path, roles, skills, body-of-work, instruments, proven, latest, now, archive, faq and contact in that order and identical in every language; derive #latest from data/recent.json and the dossiers, each dossier text labelled inferred; give every element in <main> a link that resolves; take every figure from data/ or Zola and type no digit in a home_*, case_*, body_*, skills_*, proven_* or instruments_* text; take owner facts only from data/cv.toml; let ?role= reorder and label, never add or remove content; keep at most four mailto links in <main>; hide nothing (ADR 0007); never label public evidence "years of experience" or "adopted"; never list a library the owner does not claim as a skill; and keep scripts/check-landing.mjs and node scripts/gates.mjs json --check passing.
 status: active
 class: blocking
 depends_on: [project.hire-surfaces@1, project.data-measured@1, project.everything-interlinked@1, project.i18n-everywhere@1, project.ui-uses-flowbite-pro@1, project.viz-ergonomics@1, project.nda-never-named@1, project.ui-quality-gate@1]
@@ -31,9 +31,17 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
   language: `hero-title` (the h1, with the two primary paths of ADR 0010 under it: due diligence
   and M&A, then AI engineering, each with its mail CTA and a link to its case), `case-majordomus`
   (its h2 keeps `majordomus-title`), `experience`, `terms`, `track`, `path`, `roles`, `skills`,
-  `body-of-work`, `instruments`, `proven`, `now`, `archive`, `faq`, `contact` (its heading keeps
-  `cta-title`), then the article. The cases come before the terms and the catalogue (ADR 0010). A
+  `body-of-work`, `instruments`, `proven`, `latest`, `now`, `archive`, `faq`, `contact` (its heading
+  keeps `cta-title`), then the article. The cases come before the terms and the catalogue (ADR 0010). A
   new chapter or a new order changes this rule and its gate together.
+- **Latest activity, derived.** `#latest` lists the first `data/site.toml [landing] latest`
+  repositories of `data/recent.json` that have a period (the file is newest commit first), across
+  GitHub and GitLab. Each links its work page in the page's language, shows its last commit message
+  verbatim (linking the commit), links every forge it is on and its period, and, when it has a
+  dossier, shows the dossier's first sentence labelled inferred, with the commit and date it was read
+  at and its confidence, and links the dossier on its work page (rule `project.dossiers-inferred`).
+  Beside it the graph (viz source `recent.related`, the ecosystem graph's model) marks the same
+  repositories and holds every repository and pair their dossiers relate, in either direction.
 - **Everything links.** Every `<a>` in `<main>` has an href that resolves to a built file or is an
   external URL; every in-page and cross-page fragment the page uses (`#terms-*`, `#role-*`,
   `/hire/#role-*`, `/about/#cv-*`, `#faq-*`) names an element of its target (rule
@@ -73,7 +81,10 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
 # Failure behaviour
 
 `scripts/check-landing.mjs` exits 1 on the built `public/index.html` and `public/cs/index.html` when
-a chapter id is missing, out of order or differs between languages; a fragment or a link in `<main>`
+a chapter id is missing, out of order or differs between languages; `#latest` lists other
+repositories than the newest of `data/recent.json`, or an item's work link, commit message, commit
+link, forges, period, dossier label, dossier commit, summary or dossier link differs from the data,
+or its graph marks or relates other repositories than the dossiers give; a fragment or a link in `<main>`
 resolves to nothing; there are more than four mail links; a landing question differs from `/hire/`'s;
 a role slug is not in `data/role-slugs.json`; the FAQ is not an accordion with the first question
 open; a public-work name in `#experience` is not a link to its page; an unclaimed library shows in

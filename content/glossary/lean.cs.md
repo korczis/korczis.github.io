@@ -17,7 +17,7 @@ definition = "Funkcionální jazyk a asistent důkazů: programy i matematické 
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
 pages = ["services/digital-forensics.cs.md"]
-related = ["alpine-js", "attack-surface", "audit-trail", "c", "chain-of-custody", "claude-api", "claude-code", "css"]
+related = ["alpine-js", "attack-surface", "audit-trail", "chain-of-custody", "digital-forensics", "elixir", "flowbite-pro", "github-actions"]
 og_title = "Lean: slovník"
 og_image = "og/cs-glossary-lean.png"
 keywords = ["Lean", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

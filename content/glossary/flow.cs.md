@@ -3,7 +3,7 @@
 title = "Flow"
 description = "Statický typový checker pro JavaScript od Mety: typové anotace kontrolované před spuštěním a odstraněné při buildu."
 template = "term.html"
-weight = 101
+weight = 103
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

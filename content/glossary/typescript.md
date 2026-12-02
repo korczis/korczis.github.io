@@ -16,8 +16,8 @@ kind = "language"
 definition = "JavaScript with static types, checked before the code runs and compiled to plain JavaScript."
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
-pages = ["projects/science.md", "projects/tools.md", "skills/interactive-visualisation.md", "skills/llm-agents.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "_index.md"]
-related = ["javascript", "repository", "open-source", "shell", "commit", "python", "alpine-js", "elixir"]
+pages = ["projects/science.md", "projects/tools.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "_index.md"]
+related = ["repository", "open-source", "commit", "javascript", "shell", "elixir", "flowbite-pro", "p5-js"]
 og_title = "TypeScript: glossary"
 og_image = "og/glossary-typescript.png"
 keywords = ["TypeScript", "Programming language", "Glossary", "Tomas Korcak"]

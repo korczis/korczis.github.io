@@ -3,7 +3,7 @@
 title = "WCAG"
 description = "The Web Content Accessibility Guidelines; every page here is checked against WCAG 2.2 level AA before it ships."
 template = "term.html"
-weight = 275
+weight = 279
 
 [taxonomies]
 tags = ["Glossary", "Concept"]
@@ -16,8 +16,8 @@ kind = "concept"
 definition = "The Web Content Accessibility Guidelines; every page here is checked against WCAG 2.2 level AA before it ships."
 aliases = []
 reference = { title = "W3C: WCAG 2.2", url = "https://www.w3.org/TR/WCAG22/" }
-pages = ["_index.md"]
-related = ["ai-agent", "apache-echarts", "audit-trail", "commit", "d3", "data-visualisation", "due-diligence", "elixir"]
+pages = ["_index.md", "hire-machines.md"]
+related = ["ai-agent", "front-matter", "json-ld", "open-graph", "apache-echarts", "audit-trail", "commit", "d3"]
 og_title = "WCAG: glossary"
 og_image = "og/glossary-wcag.png"
 keywords = ["WCAG", "Concept", "Glossary", "Tomas Korcak"]

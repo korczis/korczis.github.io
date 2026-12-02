@@ -18,6 +18,17 @@ og_image = "og/cs-work-skull-elixir.png"
 schema = "project"
 keywords = ["skull-elixir", "Učení a experimenty", "Elixir", "Shell", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "shell", "exunit", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["skull", "skull-erlang", "skull-haskell", "skull-nodejs", "skull-ruby", "skull-rust"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-elixir) a [GitLab](https://gitlab.com/korczis/skull-elixir).
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [Test-Elixir](@/work/test-elixir.cs.md) (2017), [rustler-test](@/work/rustler-test.cs.md) (2017), [grache-test](@/work/grache-test.cs.md) (2015) a [skull](@/work/skull.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [skull](@/work/skull.cs.md), [skull-erlang](@/work/skull-erlang.cs.md), [skull-haskell](@/work/skull-haskell.cs.md), [skull-nodejs](@/work/skull-nodejs.cs.md), [skull-ruby](@/work/skull-ruby.cs.md) a [skull-rust](@/work/skull-rust.cs.md).
+
+Za související ho označují dossiery projektů [skull](@/work/skull.cs.md) a [skull-erlang](@/work/skull-erlang.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 7 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

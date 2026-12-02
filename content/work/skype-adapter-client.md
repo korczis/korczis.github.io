@@ -18,6 +18,17 @@ og_image = "og/work-skype-adapter-client.png"
 schema = "project"
 keywords = ["skype-adapter-client", "Libraries", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "open-source", "repository", "commit"]
+related_work = ["talkie"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 1 May 2013; its latest
 Its source is on [GitHub](https://github.com/korczis/skype-adapter-client) and [GitLab](https://gitlab.com/korczis/skype-adapter-client).
 
 Related work in [Libraries](@/projects/libraries.md): [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.md) (2016), [peg-parser](@/work/peg-parser.md) (2016), [easy-plugin-plugins](@/work/easy-plugin-plugins.md) (2016) and [gauc.ex](@/work/gauc-ex.md) (2017–2018).
+
+The dossiers of [talkie](@/work/talkie.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

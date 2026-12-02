@@ -18,6 +18,17 @@ og_image = "og/cs-work-kanec.png"
 schema = "project"
 keywords = ["kanec", "Nástroje", "Elixir", "CSS", "JavaScript", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "css", "javascript", "html", "phoenix", "ecto", "postgresql", "cowboy", "webpack", "open-source", "repository", "commit"]
+related_work = ["Test-Elixir", "dj-schnapps", "rest-hello-world-benchmark"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/kanec) a [GitLab](https://gitlab.com/korczis/kanec).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [prismatic](@/work/prismatic.cs.md) (2025), [zaas](@/work/zaas.cs.md) (2017) a [mapoffacts](@/work/mapoffacts.cs.md) (2017).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Test-Elixir](@/work/test-elixir.cs.md), [dj-schnapps](@/work/dj-schnapps.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
+
+Za související ho označují dossiery projektů [dj-schnapps](@/work/dj-schnapps.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -1,0 +1,11 @@
+# The sidebar's "Related work" on a work page (templates/partials/sidebar.html): the work pages its
+# dossier relates it to and those whose dossiers relate them to it (data/dossiers related, both
+# ways), under the same "Work" parent as the page's breadcrumb; labelled inferred.
+
+[sidebar_related_work]
+en = "Related work"
+cs = "Související práce"
+
+[sidebar_related_inferred]
+en = "Related by the dossiers in either direction; inferred from the repositories' files."
+cs = "Spojené dossiery v obou směrech; odvozeno ze souborů repozitářů."

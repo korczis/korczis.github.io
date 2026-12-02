@@ -3,7 +3,7 @@
 title = "Software-defined radio"
 description = "Rádio, ve kterém filtrování a demodulace běží v softwaru nad surovými vzorky z levných přijímačů jako RTL-SDR a HackRF."
 template = "term.html"
-weight = 197
+weight = 201
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

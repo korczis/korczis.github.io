@@ -18,6 +18,17 @@ og_image = "og/work-cs-benchmark.png"
 schema = "project"
 keywords = ["cs-benchmark", "Learning and experiments", "C#", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["csharp", "dotnet", "repository", "commit", "open-source"]
+related_work = ["reflex", "rest-hello-world-benchmark"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 6 January 2014; its la
 Its source is on [GitHub](https://github.com/korczis/cs-benchmark) and [GitLab](https://gitlab.com/korczis/cs-benchmark).
 
 Related work in [Learning and experiments](@/projects/learning.md): [Rocnikac4](@/work/rocnikac4.md) (2013), [generator-the-scratch](@/work/generator-the-scratch.md) (2013), [skull-erlang](@/work/skull-erlang.md) (2014) and [skull-haskell](@/work/skull-haskell.md) (2014).
+
+Its dossier, inferred from its files, relates it to [reflex](@/work/reflex.md) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md).
+
+The dossiers of [reflex](@/work/reflex.md) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 12 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

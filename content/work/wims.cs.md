@@ -18,6 +18,17 @@ og_image = "og/cs-work-wims.png"
 schema = "project"
 keywords = ["wims", "Nástroje", "Rust", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "clap", "serde", "env-logger", "open-source", "repository", "commit"]
+related_work = ["gooddata-fs", "sli2dli", "streamflow"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/wims) a [GitLab](https://gitlab.com/korczis/wims).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [sli2dli](@/work/sli2dli.cs.md) (2017), [streamflow](@/work/streamflow.cs.md) (2017), [mapoffacts](@/work/mapoffacts.cs.md) (2017) a [zaas](@/work/zaas.cs.md) (2017).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gooddata-fs](@/work/gooddata-fs.cs.md), [sli2dli](@/work/sli2dli.cs.md) a [streamflow](@/work/streamflow.cs.md).
+
+Za související ho označují dossiery projektů [sli2dli](@/work/sli2dli.cs.md) a [streamflow](@/work/streamflow.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

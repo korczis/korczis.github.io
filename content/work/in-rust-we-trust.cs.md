@@ -18,6 +18,17 @@ og_image = "og/cs-work-in-rust-we-trust.png"
 schema = "project"
 keywords = ["in-rust-we-trust", "Nástroje", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "open-source", "repository", "commit"]
+related_work = ["happ", "rocksdb_indexer", "rustas", "rustler_mix"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/in-rust-we-trust) a [GitLab](https://gitlab.com/korczis/in-rust-we-trust).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [zeman-ucet](@/work/zeman-ucet.cs.md) (2017), [gdc-dumpator](@/work/gdc-dumpator.cs.md) (2017), [zaas](@/work/zaas.cs.md) (2017) a [models](@/work/models.cs.md) (2017).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [rustas](@/work/rustas.cs.md).
+
+Za související ho označují dossiery projektů [happ](@/work/happ.cs.md), [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md), [rustas](@/work/rustas.cs.md) a [rustler\_mix](@/work/rustler-mix.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

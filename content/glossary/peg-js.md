@@ -3,7 +3,7 @@
 title = "PEG.js"
 description = "A parser generator for JavaScript: a grammar in parsing-expression form becomes a fast parser with good error messages."
 template = "term.html"
-weight = 168
+weight = 171
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -18,6 +18,17 @@ og_image = "og/cs-work-skull-haskell.png"
 schema = "project"
 keywords = ["skull-haskell", "Učení a experimenty", "Haskell", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["haskell", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["haskell-world", "skull", "skull-c", "skull-cpp", "skull-elixir", "skull-java", "skull-nodejs", "skull-ruby"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-haskell) a [GitLab](https://gitlab.com/korczis/skull-haskell).
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [skull-erlang](@/work/skull-erlang.cs.md) (2014), [skull-nodejs](@/work/skull-nodejs.cs.md) (2014), [skull-ruby](@/work/skull-ruby.cs.md) (2014) a [skull-java](@/work/skull-java.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [haskell-world](@/work/haskell-world.cs.md), [skull](@/work/skull.cs.md), [skull-c](@/work/skull-c.cs.md), [skull-cpp](@/work/skull-cpp.cs.md), [skull-java](@/work/skull-java.cs.md), [skull-nodejs](@/work/skull-nodejs.cs.md) a [skull-ruby](@/work/skull-ruby.cs.md).
+
+Za související ho označují dossiery projektů [skull](@/work/skull.cs.md), [skull-c](@/work/skull-c.cs.md), [skull-elixir](@/work/skull-elixir.cs.md), [skull-java](@/work/skull-java.cs.md), [skull-nodejs](@/work/skull-nodejs.cs.md) a [skull-ruby](@/work/skull-ruby.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

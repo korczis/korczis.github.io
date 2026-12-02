@@ -18,6 +18,17 @@ og_image = "og/work-mindscape.png"
 schema = "project"
 keywords = ["MindScape", "Tools", "2023", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["rust", "elixir", "phoenix", "prolog", "open-source", "repository", "commit"]
+related_work = ["cognitive-reasoning", "prismatic"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 18 February 2023; its 
 Its source is on [GitHub](https://github.com/korczis/MindScape).
 
 Related work in [Tools](@/projects/tools.md): [el-magico-cache](@/work/el-magico-cache.md) (2023), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [caregiver](@/work/caregiver.md) (2022) and [astudo](@/work/astudo.md) (2022).
+
+Its dossier, inferred from its files, relates it to [cognitive-reasoning](@/work/cognitive-reasoning.md) and [prismatic](@/work/prismatic.md).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

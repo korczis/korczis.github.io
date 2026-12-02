@@ -18,6 +18,17 @@ og_image = "og/work-bubbler.png"
 schema = "project"
 keywords = ["bubbler", "Tools", "JavaScript", "HTML", "CSS", "2024", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "css", "json", "github-pages", "open-source", "repository", "commit"]
+related_work = ["korczis.github.io", "the-psycho"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -37,5 +48,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/bubbler).
 
 Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [astronomists](@/work/astronomists.md) (2026), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022) and [vomaste.cz](@/work/vomaste-cz.md) (2026).
+
+Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md) and [the-psycho](@/work/the-psycho.md).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

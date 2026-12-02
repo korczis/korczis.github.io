@@ -18,6 +18,17 @@ og_image = "og/cs-work-zeman-ucet.png"
 schema = "project"
 keywords = ["zeman-ucet", "Nástroje", "Ruby", "Shell", "czech-republic", "nokogiri", "prezident", "transparentni-ucet", "zeman", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "r", "shell", "nokogiri", "csv", "json", "open-source", "repository", "commit"]
+related_work = ["csv2psql", "czech-stats", "json2csv", "zaas"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/zeman-ucet) a [GitLab](https://gitlab.com/korczis/zeman-ucet).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [gdc-dumpator](@/work/gdc-dumpator.cs.md) (2017), [bcnode-old](@/work/bcnode-old.cs.md) (2018), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) (2018) a [home](@/work/home.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [csv2psql](@/work/csv2psql.cs.md), [czech-stats](@/work/czech-stats.cs.md), [json2csv](@/work/json2csv.cs.md) a [zaas](@/work/zaas.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

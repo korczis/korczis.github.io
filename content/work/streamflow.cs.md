@@ -18,6 +18,17 @@ og_image = "og/cs-work-streamflow.png"
 schema = "project"
 keywords = ["streamflow", "Nástroje", "Rust", "Makefile", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "makefile", "clap", "csv", "tokio", "rayon", "crossbeam", "opencl", "open-source", "repository", "commit"]
+related_work = ["csv2psql", "graph-flow", "jetel", "magic", "sli2dli", "wims"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/streamflow) a [GitLab](https://gitlab.com/korczis/streamflow).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [sli2dli](@/work/sli2dli.cs.md) (2017), [charon](@/work/charon.cs.md) (2016), [bcnode-old](@/work/bcnode-old.cs.md) (2018) a [wims](@/work/wims.cs.md) (2017).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [csv2psql](@/work/csv2psql.cs.md), [graph-flow](@/work/graph-flow.cs.md), [jetel](@/work/jetel.cs.md), [sli2dli](@/work/sli2dli.cs.md) a [wims](@/work/wims.cs.md).
+
+Za související ho označují dossiery projektů [graph-flow](@/work/graph-flow.cs.md), [magic](@/work/magic.cs.md), [sli2dli](@/work/sli2dli.cs.md) a [wims](@/work/wims.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 6 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

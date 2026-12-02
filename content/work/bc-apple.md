@@ -18,6 +18,17 @@ og_image = "og/work-bc-apple.png"
 schema = "project"
 keywords = ["bc-apple", "Tools", "Swift", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["swift", "uikit", "xcode", "socket-io", "open-source", "repository", "commit"]
+related_work = ["bcnode-extra-scripts", "bcnode-old"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 3 June 2018; its lates
 Its source is on [GitHub](https://github.com/korczis/bc-apple) and [GitLab](https://gitlab.com/korczis/bc-apple).
 
 Related work in [Tools](@/projects/tools.md): [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018), [js-libp2p-umbrella](@/work/js-libp2p-umbrella.md) (2018), [bcnode-old](@/work/bcnode-old.md) (2018) and [models](@/work/models.md) (2017).
+
+Its dossier, inferred from its files, relates it to [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) and [bcnode-old](@/work/bcnode-old.md).
+
+The dossiers of [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) and [bcnode-old](@/work/bcnode-old.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

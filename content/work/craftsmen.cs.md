@@ -18,6 +18,17 @@ og_image = "og/cs-work-craftsmen.png"
 schema = "project"
 keywords = ["craftsmen", "Web", "JavaScript", "CSS", "Shell", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "css", "shell", "nodejs", "express", "mongodb", "mongoose", "solr", "socket-io", "ember-js", "handlebars", "bootstrap", "grunt", "mocha", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["apollocrawler.com", "ares", "ares-api", "microcrawler-crawler-firmy-cz", "microscratch", "solr-core-minimal"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -34,6 +45,10 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/craftsmen) a [GitLab](https://gitlab.com/korczis/craftsmen).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [prismatic-site](@/work/prismatic-site.cs.md) (2026), [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [annasabatova.cz](@/work/annasabatova-cz.cs.md) (2014) a [microscratch](@/work/microscratch.cs.md) (2014–2015).
+Související práce v kategorii [Web](@/projects/web.cs.md): [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [annasabatova.cz](@/work/annasabatova-cz.cs.md) (2014), [microscratch](@/work/microscratch.cs.md) (2014–2015) a [pavian.eu](@/work/pavian-eu.cs.md) (2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollocrawler.com](@/work/apollocrawler-com.cs.md), [ares](@/work/ares.cs.md), [ares-api](@/work/ares-api.cs.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md), [microscratch](@/work/microscratch.cs.md) a [solr-core-minimal](@/work/solr-core-minimal.cs.md).
+
+Za související ho označují dossiery projektů [apollocrawler.com](@/work/apollocrawler-com.cs.md), [ares-api](@/work/ares-api.cs.md) a [solr-core-minimal](@/work/solr-core-minimal.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

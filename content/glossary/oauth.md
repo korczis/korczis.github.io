@@ -3,7 +3,7 @@
 title = "OAuth"
 description = "The authorisation framework that lets an application act on a user's behalf with a scoped token instead of a password."
 template = "term.html"
-weight = 157
+weight = 160
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

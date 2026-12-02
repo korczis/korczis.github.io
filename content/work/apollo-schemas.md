@@ -18,6 +18,17 @@ og_image = "og/work-apollo-schemas.png"
 schema = "project"
 keywords = ["apollo-schemas", "Data and GIS", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["json", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "apollon", "microcrawler-couchapp", "nosqlight"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 10 July 2014; its late
 Its source is on [GitHub](https://github.com/korczis/apollo-schemas) and [GitLab](https://gitlab.com/korczis/apollo-schemas).
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [esri](@/work/esri.md) (2014), [apollo-crawler](@/work/apollo-crawler.md) (2014) and [github-extractor](@/work/github-extractor.md) (2014).
+
+Its dossier, inferred from its files, relates it to [apollo-crawler](@/work/apollo-crawler.md), [apollon](@/work/apollon.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.md) and [nosqlight](@/work/nosqlight.md).
+
+The dossiers of [apollo-crawler](@/work/apollo-crawler.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.md) and [nosqlight](@/work/nosqlight.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 7 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -18,6 +18,17 @@ og_image = "og/cs-work-apollocrawler-github-io.png"
 schema = "project"
 keywords = ["ApolloCrawler-github-io", "Web", "HTML", "2016", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["html", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "apollo-crawler-extension", "apollocrawler.com"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/ApolloCrawler-github-io).
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [web-spa](@/work/web-spa.cs.md) (2017), [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015), [korczis-com](@/work/korczis-com.cs.md) (2014–2015) a [pavian.eu](@/work/pavian-eu.cs.md) (2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-crawler](@/work/apollo-crawler.cs.md), [apollo-crawler-extension](@/work/apollo-crawler-extension.cs.md) a [apollocrawler.com](@/work/apollocrawler-com.cs.md).
+
+Za související ho označují dossiery projektů [apollo-crawler](@/work/apollo-crawler.cs.md) a [apollo-crawler-extension](@/work/apollo-crawler-extension.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

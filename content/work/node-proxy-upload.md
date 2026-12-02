@@ -18,6 +18,17 @@ og_image = "og/work-node-proxy-upload.png"
 schema = "project"
 keywords = ["node-proxy-upload", "Learning and experiments", "JavaScript", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "nodejs", "express", "repository", "commit", "open-source"]
+related_work = []
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"

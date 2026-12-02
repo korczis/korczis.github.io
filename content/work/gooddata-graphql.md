@@ -18,6 +18,17 @@ og_image = "og/work-gooddata-graphql.png"
 schema = "project"
 keywords = ["gooddata-graphql", "Data and GIS", "Elixir", "JavaScript", "HTML", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "javascript", "html", "css", "shell", "phoenix", "absinthe", "graphql", "httpoison", "cachex", "react", "redux", "brunch", "dockerfile", "gis", "repository", "commit", "open-source"]
+related_work = ["babel-plugin-transform-graphql", "gooddata-fs", "gooddata-proxy", "gooddata-ruby-examples", "gooddata_rails_app", "maze"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 1 December 2016; its l
 Its source is on [GitHub](https://github.com/korczis/gooddata-graphql) and [GitLab](https://gitlab.com/korczis/gooddata-graphql).
 
 Related work in [Data and GIS](@/projects/data.md): [czech-stats](@/work/czech-stats.md) (2020), [Crisis map](@/work/crisis-map.md) (2026), [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014) and [apollocrawler.com](@/work/apollocrawler-com.md) (2014).
+
+Its dossier, inferred from its files, relates it to [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.md), [gooddata-fs](@/work/gooddata-fs.md), [gooddata-proxy](@/work/gooddata-proxy.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) and [maze](@/work/maze.md).
+
+The dossiers of [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md), [gooddata\_rails\_app](@/work/gooddata-rails-app.md) and [maze](@/work/maze.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -18,6 +18,17 @@ og_image = "og/work-kpmap-ruby.png"
 schema = "project"
 keywords = ["kpmap-ruby", "Data and GIS", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "gis", "repository", "commit", "open-source"]
+related_work = ["algorithms-ruby", "skull-ruby"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 2 February 2017; its l
 Its source is on [GitHub](https://github.com/korczis/kpmap-ruby) and [GitLab](https://gitlab.com/korczis/kpmap-ruby).
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-crawler-xkcd-com](@/work/microcrawler-crawler-xkcd-com.md) (2016–2017), [microcrawler-crawler-heureka-cz](@/work/microcrawler-crawler-heureka-cz.md) (2017), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) (2016–2017) and [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.md) (2017).
+
+Its dossier, inferred from its files, relates it to [algorithms-ruby](@/work/algorithms-ruby.md) and [skull-ruby](@/work/skull-ruby.md).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

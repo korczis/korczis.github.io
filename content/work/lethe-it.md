@@ -18,6 +18,17 @@ og_image = "og/work-lethe-it.png"
 schema = "project"
 keywords = ["lethe.it", "Tools", "JavaScript", "Shell", "CSS", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "shell", "css", "nodejs", "express", "ember-js", "mongodb", "mongoose", "socket-io", "gulp", "bootstrap", "open-source", "repository", "commit"]
+related_work = ["generator-microscratch", "microscratch", "microscratch-react"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 20 December 2014; its 
 Its source is on [GitHub](https://github.com/korczis/lethe.it) and [GitLab](https://gitlab.com/korczis/lethe-it).
 
 Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [bcnode-old](@/work/bcnode-old.md) (2018).
+
+Its dossier, inferred from its files, relates it to [generator-microscratch](@/work/generator-microscratch.md), [microscratch](@/work/microscratch.md) and [microscratch-react](@/work/microscratch-react.md).
+
+The dossiers of [microscratch](@/work/microscratch.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

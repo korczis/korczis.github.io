@@ -3,7 +3,7 @@
 title = "Vite"
 description = "A front-end build tool with a dev server on native ES modules and production bundles from Rollup."
 template = "term.html"
-weight = 219
+weight = 223
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -17,7 +17,7 @@ definition = "A front-end build tool with a dev server on native ES modules and 
 aliases = []
 reference = { title = "Vite guide", url = "https://vite.dev/guide/" }
 pages = ["work/algoglyph.md"]
-related = ["alpine-js", "apache-echarts", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-pages", "html"]
+related = ["alpine-js", "apache-echarts", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "Vite: glossary"
 og_image = "og/glossary-vite.png"
 keywords = ["Vite", "Technology", "Glossary", "Tomas Korcak"]

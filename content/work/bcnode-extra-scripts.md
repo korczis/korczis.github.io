@@ -18,6 +18,17 @@ og_image = "og/work-bcnode-extra-scripts.png"
 schema = "project"
 keywords = ["bcnode-extra-scripts", "Tools", "Shell", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "dockerfile", "prometheus", "grafana", "libp2p", "homebrew", "open-source", "repository", "commit"]
+related_work = ["bc-apple", "bcnode-old", "js-libp2p-umbrella", "magicbiz"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 24 June 2018; its late
 Its source is on [GitHub](https://github.com/korczis/bcnode-extra-scripts) and [GitLab](https://gitlab.com/korczis/bcnode-extra-scripts).
 
 Related work in [Tools](@/projects/tools.md): [bcnode-old](@/work/bcnode-old.md) (2018), [zeman-ucet](@/work/zeman-ucet.md) (2017), [home](@/work/home.md) (2019) and [lethe.it](@/work/lethe-it.md) (2014–2015).
+
+Its dossier, inferred from its files, relates it to [bc-apple](@/work/bc-apple.md), [bcnode-old](@/work/bcnode-old.md) and [js-libp2p-umbrella](@/work/js-libp2p-umbrella.md).
+
+The dossiers of [bc-apple](@/work/bc-apple.md), [bcnode-old](@/work/bcnode-old.md), [js-libp2p-umbrella](@/work/js-libp2p-umbrella.md) and [magicbiz](@/work/magicbiz.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

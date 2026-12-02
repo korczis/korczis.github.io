@@ -9,7 +9,9 @@
 //  - every data-viz="<name>" in templates/ has a registered visual, the template loads
 //    js/viz/<name>.js, and its box has a role and an aria-label (or is aria-hidden);
 //  - no template loads a script or stylesheet from another origin (everything is self-hosted);
-//  - every ECharts series type a visual draws is registered in scripts/lib/echarts-entry.mjs;
+//  - every ECharts series type a visual draws, and the tooltip where one is used, is registered by
+//    scripts/lib/echarts-entry.mjs: the entry the site's bundle is built from is loaded here and its
+//    ECharts registry asked, so what it imports and what it registers are what is judged;
 //  - the front-matter schema's viz kind enum is the set of registered non-static visuals and its
 //    source enum the set of data sources templates/partials/viz-grid.html renders (--fix writes
 //    both enums from those registries); every declared source is one viz-grid renders.
@@ -29,7 +31,7 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { parse } from 'smol-toml';
 import { basename, dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { cliArgs } from './lib/cli.mjs';
 
 const opts = cliArgs({ '--fix': true });
@@ -41,6 +43,9 @@ const ROOT = process.env.VIZ_ROOT || join(dirname(fileURLToPath(import.meta.url)
 const findings = [];
 const CONSTRUCTORS = /\bnew\s+p5\s*\(|\bcytoscape\s*\(\s*\{|\becharts\.init\s*\(|\bnew\s+Chart\s*\(/;
 const SCHEMA = 'static/schemas/front-matter.schema.json';
+// The ECharts the site ships, as scripts/vendor.mjs bundles it: the entry sets the global echarts.
+await import(pathToFileURL(join(ROOT, 'scripts/lib/echarts-entry.mjs')).href);
+const { echarts } = globalThis;
 
 function walk(dir) {
   return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -167,7 +172,7 @@ for (const file of walk(join(ROOT, 'static/js')).filter((f) => f.endsWith('.js')
   const all = [...nodes(ast)];
 
   if (reg.lib === 'echarts') {
-    const entry = readFileSync(join(ROOT, 'scripts/lib/echarts-entry.mjs'), 'utf8').match(/echarts\.use\(\[([^\]]*)\]/)?.[1] ?? '';
+    const inEcharts = (main, sub) => Boolean(echarts.ComponentModel.getClass(main, sub));
     // Only a series object's own `type` names a chart; a nested one (lineStyle, markLine, areaStyle)
     // is a style, not a series.
     for (const s of all.filter((n) => n.type === 'Property' && keyName(n) === 'series')) {
@@ -176,10 +181,10 @@ for (const file of walk(join(ROOT, 'static/js')).filter((f) => f.endsWith('.js')
         const t = o.properties.find((p) => p.type === 'Property' && keyName(p) === 'type');
         if (!t || t.value.type !== 'Literal' || typeof t.value.value !== 'string') continue;
         const chart = `${t.value.value[0].toUpperCase()}${t.value.value.slice(1)}Chart`;
-        if (!new RegExp(`\\b${chart}\\b`).test(entry)) findings.push(`${rel}: draws an ECharts '${t.value.value}' series, but scripts/lib/echarts-entry.mjs does not register ${chart}`);
+        if (!inEcharts('series', t.value.value)) findings.push(`${rel}: draws an ECharts '${t.value.value}' series, but scripts/lib/echarts-entry.mjs does not register ${chart}`);
       }
     }
-    if (all.some((n) => n.type === 'Property' && keyName(n) === 'tooltip') && !/\bTooltipComponent\b/.test(entry)) findings.push(`${rel}: uses an ECharts tooltip, but scripts/lib/echarts-entry.mjs does not register TooltipComponent`);
+    if (all.some((n) => n.type === 'Property' && keyName(n) === 'tooltip') && !inEcharts('tooltip')) findings.push(`${rel}: uses an ECharts tooltip, but scripts/lib/echarts-entry.mjs does not register TooltipComponent`);
   }
 
   // Navigation goes through go() in every visual file, static or not.

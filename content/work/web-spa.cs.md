@@ -18,6 +18,17 @@ og_image = "og/cs-work-web-spa.png"
 schema = "project"
 keywords = ["web-spa", "Web", "JavaScript", "Elixir", "Elm", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "elixir", "elm", "html", "phoenix", "ueberauth", "bootstrap", "webpack", "bower", "dockerfile", "travis-ci", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["Test-Elixir", "mapoffacts", "microscratch", "the-scratch", "zaas"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/web-spa) a [GitLab](https://gitlab.com/korczis/web-spa).
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [the-scratch](@/work/the-scratch.cs.md) (2017–2018), [tosh](@/work/tosh.cs.md) (2019), [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015) a [korczis-com](@/work/korczis-com.cs.md) (2014–2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [mapoffacts](@/work/mapoffacts.cs.md), [microscratch](@/work/microscratch.cs.md), [the-scratch](@/work/the-scratch.cs.md) a [zaas](@/work/zaas.cs.md).
+
+Za související ho označují dossiery projektů [Test-Elixir](@/work/test-elixir.cs.md), [mapoffacts](@/work/mapoffacts.cs.md) a [zaas](@/work/zaas.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

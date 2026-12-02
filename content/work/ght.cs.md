@@ -18,6 +18,17 @@ og_image = "og/cs-work-ght.png"
 schema = "project"
 keywords = ["GHT", "Nástroje", "2025", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["markdown", "open-source", "repository", "commit"]
+related_work = ["comtesse"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/GHT).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [comtesse](@/work/comtesse.cs.md) (2025), [prismatic](@/work/prismatic.cs.md) (2025), [corvidae](@/work/corvidae.cs.md) (2025) a [past](@/work/past.cs.md) (2025–2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [comtesse](@/work/comtesse.cs.md).
+
+Za související ho označují dossiery projektů [comtesse](@/work/comtesse.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

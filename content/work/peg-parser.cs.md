@@ -18,6 +18,17 @@ og_image = "og/cs-work-peg-parser.png"
 schema = "project"
 keywords = ["peg-parser", "Knihovny", "JavaScript", "HTML", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "html", "peg-js", "babel", "webpack", "jest", "eslint", "open-source", "repository", "commit"]
+related_work = ["peg-loader"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/peg-parser) a [GitLab](https://gitlab.com/korczis/peg-parser).
 
 Související práce v kategorii [Knihovny](@/projects/libraries.cs.md): [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.cs.md) (2016), [hydra](@/work/hydra.cs.md) (2019), [easy-plugin-plugins](@/work/easy-plugin-plugins.cs.md) (2016) a [gauc.ex](@/work/gauc-ex.cs.md) (2017–2018).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [peg-loader](@/work/peg-loader.cs.md).
+
+Za související ho označují dossiery projektů [peg-loader](@/work/peg-loader.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 21 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

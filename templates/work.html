@@ -106,6 +106,56 @@
     {% </card> %}
   </div>
 
+  {#- The dossier: what an agent inferred from the repository's own files (data/dossiers/<repo>.json),
+      labelled as inferred with the commit, date and confidence it was read at, and the files at that
+      commit as its source (rule project.dossiers-inferred). A repository may have none yet. Each
+      technology of its stack leads to its glossary term when there is one. #}
+  {%- set ds = load_data(path="data/dossiers/" ~ r.name ~ ".json", required=false) -%}
+  {%- if ds %}
+  {%- if lang is defined and lang != config.default_language %}{% set dl = lang %}{% else %}{% set dl = config.default_language %}{% endif -%}
+  {%- set gl = load_data(path="data/glossary.toml") -%}
+  {%- if ds.sources.github %}{% set ds_tree = ds.sources.github ~ "/tree/" ~ ds.sources.commit %}{% else %}{% set ds_tree = ds.sources.gitlab ~ "/-/tree/" ~ ds.sources.commit %}{% endif -%}
+  {%- set mi = (ds.sources.read_at | date(format="%-m") | int) - 1 -%}
+  {%- set ds_date = date_l | replace(from="{day}", to=ds.sources.read_at | date(format="%-d")) | replace(from="{month}", to=months_l[mi]) | replace(from="{year}", to=ds.sources.read_at | date(format="%Y")) -%}
+  {%- set ds_lead = trans(key="dossier_lead", lang=lang) | replace(from="{n}", to=ds.sources.read | length ~ "") | replace(from="{commit}", to="<code>" ~ ds.sources.commit | truncate(length=8, end="") ~ "</code>") | replace(from="{date}", to=ds_date) | replace(from="{confidence}", to=trans(key="dossier_confidence_" ~ ds.confidence, lang=lang)) -%}
+  {% <card tag="section" labelledby="dossier-title"> %}
+    {{ <card_head id="dossier-title" title={trans(key="dossier_title", lang=lang)} eyebrow={trans(key="dossier_eyebrow", lang=lang)} lead={ds_lead} action={trans(key="dossier_source", lang=lang)} href={ds_tree} icon="external" /> }}
+    {%- if r.commits | length > 0 and r.commits[0].url and not ds.sources.commit in r.commits[0].url %}
+    <p class="mb-4 text-sm text-gray-600 dark:text-gray-400" data-dossier-stale>{{ trans(key="dossier_stale", lang=lang) | safe }}</p>
+    {%- endif %}
+    <p class="text-gray-700 dark:text-gray-200">{{ ds.summary[dl] }}</p>
+    <div class="mt-5 grid grid-cols-1 gap-4 lg:grid-cols-2">
+      <div class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+        <h3 class="mb-2 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="dossier_problem", lang=lang) | safe }}</h3>
+        <p class="text-sm text-gray-700 dark:text-gray-200">{{ ds.problem[dl] }}</p>
+      </div>
+      <div class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+        <h3 class="mb-2 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="dossier_solution", lang=lang) | safe }}</h3>
+        <p class="text-sm text-gray-700 dark:text-gray-200">{{ ds.solution[dl] }}</p>
+      </div>
+    </div>
+    {%- if ds.highlights | length > 0 %}
+    <h3 class="mb-2 mt-6 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="dossier_highlights", lang=lang) | safe }}</h3>
+    <ul class="list-inside list-disc space-y-1 text-sm text-gray-700 dark:text-gray-200">
+      {%- for h in ds.highlights %}<li>{{ h[dl] }}</li>{% endfor %}
+    </ul>
+    {%- endif %}
+    {%- if ds.stack | length > 0 %}
+    <h3 class="mb-2 mt-6 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="dossier_stack", lang=lang) | safe }}</h3>
+    <ul class="flex flex-wrap gap-2">
+      {%- for name in ds.stack %}
+      {%- set_global th = "" %}{% for gt in gl.terms %}{% if gt.term | lower == name | lower or name in gt.aliases | default(value=[]) %}{% set_global th = get_url(path="@/glossary/" ~ gt.id ~ ".md", lang=lang) %}{% endif %}{% endfor %}
+      <li>{{ <chip label={name} href={th} size="xs" /> }}</li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  {% </card> %}
+  {#- Its architecture, right under it: the first visual of the front matter, declared by
+      build-work.mjs only when the dossier exists (work.architecture); the rest come below. #}
+  {%- set viz_from = 1 %}{% set viz_to = 1 %}
+  {%- include "partials/viz-grid.html" %}
+  {%- endif %}
+
   {#- The README, live: the repository's own README as its forge serves it now, rendered in the browser
       (static/js/components/readme.js), so this page is as current as the repository. The excerpt
       above is the measured fallback for readers and crawlers without JavaScript. #}
@@ -119,8 +169,12 @@
     <div x-ref="body" x-cloak x-show="state === 'ready'" class="format format-blue max-w-none dark:format-invert"></div>
   {% </card> %}
 
-  {#- The project's pulse, declared in its front matter ([[extra.viz]], written by build-work). #}
+  {#- The project's pulse, declared in its front matter ([[extra.viz]], written by build-work), after
+      the architecture when there is one. #}
+  {%- if ds %}{% set viz_from = 2 %}{% else %}{% set viz_from = 1 %}{% endif %}{% set viz_to = 99 %}
+  {%- if page.extra.viz is defined and page.extra.viz | length >= viz_from %}
   {%- include "partials/viz-grid.html" %}
+  {%- endif %}
 
   {#- Neighbours: the work before and after in time, and the same category (derived). #}
   {%- if page.lower %}{% set lo = page.lower %}{% else %}{% set lo = {"permalink": "", "title": "", "description": ""} %}{% endif %}

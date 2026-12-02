@@ -3,7 +3,7 @@
 title = "Poetry"
 description = "Správa závislostí a balíčkování pro Python se zámkovým souborem a izolovanými prostředími."
 template = "term.html"
-weight = 173
+weight = 176
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

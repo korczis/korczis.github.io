@@ -18,6 +18,17 @@ og_image = "og/work-icave.png"
 schema = "project"
 keywords = ["iCave", "Tools", "C++", "Arduino", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["cpp", "arduino", "c", "open-source", "repository", "commit"]
+related_work = ["3d-print", "MinervaEye", "home", "korczis-github-com", "skull-cpp"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 1 March 2014; its late
 Its source is on [GitHub](https://github.com/korczis/iCave) and [GitLab](https://gitlab.com/korczis/iCave).
 
 Related work in [Tools](@/projects/tools.md): [grache](@/work/grache.md) (2015), [lethe.it](@/work/lethe-it.md) (2014–2015), [wangsta](@/work/wangsta.md) (2015) and [magicbiz](@/work/magicbiz.md) (2015).
+
+Its dossier, inferred from its files, relates it to [3d-print](@/work/3d-print.md), [MinervaEye](@/work/minervaeye.md), [home](@/work/home.md) and [skull-cpp](@/work/skull-cpp.md).
+
+The dossiers of [korczis-github-com](@/work/korczis-github-com.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

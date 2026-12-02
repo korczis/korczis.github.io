@@ -18,6 +18,17 @@ og_image = "og/cs-work-easy-plugin-plugins.png"
 schema = "project"
 keywords = ["easy-plugin-plugins", "Knihovny", "Rust", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "open-source", "repository", "commit"]
+related_work = []
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"

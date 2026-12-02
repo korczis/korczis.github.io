@@ -18,6 +18,17 @@ og_image = "og/work-solr-core-minimal.png"
 schema = "project"
 keywords = ["solr-core-minimal", "Data and GIS", "XSLT", "JavaScript", "CSS", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["xslt", "javascript", "css", "solr", "xml", "gis", "repository", "commit", "open-source"]
+related_work = ["apollocrawler.com", "craftsmen", "microscratch"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 5 February 2014; its l
 Its source is on [GitHub](https://github.com/korczis/solr-core-minimal) and [GitLab](https://gitlab.com/korczis/solr-core-minimal).
 
 Related work in [Data and GIS](@/projects/data.md): [apollocrawler.com](@/work/apollocrawler-com.md) (2014), [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [gooddata\_rails\_app](@/work/gooddata-rails-app.md) (2014) and [gooddata-graphql](@/work/gooddata-graphql.md) (2016).
+
+Its dossier, inferred from its files, relates it to [apollocrawler.com](@/work/apollocrawler-com.md), [craftsmen](@/work/craftsmen.md) and [microscratch](@/work/microscratch.md).
+
+The dossiers of [apollocrawler.com](@/work/apollocrawler-com.md) and [craftsmen](@/work/craftsmen.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

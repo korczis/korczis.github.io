@@ -1,0 +1,156 @@
+{
+  "valid": [
+    {
+      "name": "every shape, labels kept as written",
+      "source": "flowchart LR\n  A[Rect label] --> B(Round)\n  B --> C{Is it?}\n  C --> D[(Store)]\n  D --> E([Stadium])\n  E --> F[[Subroutine]]\n  F --> G((Circle))\n  G --> H{{Hexagon}}\n  H --> I>Flag]",
+      "expect": {
+        "direction": "LR",
+        "nodes": [
+          { "id": "A", "label": "Rect label", "shape": "rect", "group": null },
+          { "id": "B", "label": "Round", "shape": "round", "group": null },
+          { "id": "C", "label": "Is it?", "shape": "diamond", "group": null },
+          { "id": "D", "label": "Store", "shape": "cylinder", "group": null },
+          { "id": "E", "label": "Stadium", "shape": "stadium", "group": null },
+          { "id": "F", "label": "Subroutine", "shape": "subroutine", "group": null },
+          { "id": "G", "label": "Circle", "shape": "circle", "group": null },
+          { "id": "H", "label": "Hexagon", "shape": "hexagon", "group": null },
+          { "id": "I", "label": "Flag", "shape": "flag", "group": null }
+        ],
+        "edges": [
+          { "from": "A", "to": "B", "label": "", "line": "solid", "arrow": true },
+          { "from": "B", "to": "C", "label": "", "line": "solid", "arrow": true },
+          { "from": "C", "to": "D", "label": "", "line": "solid", "arrow": true },
+          { "from": "D", "to": "E", "label": "", "line": "solid", "arrow": true },
+          { "from": "E", "to": "F", "label": "", "line": "solid", "arrow": true },
+          { "from": "F", "to": "G", "label": "", "line": "solid", "arrow": true },
+          { "from": "G", "to": "H", "label": "", "line": "solid", "arrow": true },
+          { "from": "H", "to": "I", "label": "", "line": "solid", "arrow": true }
+        ],
+        "groups": []
+      }
+    },
+    {
+      "name": "every link, with pipe and inline labels and the long forms",
+      "source": "flowchart TD\n  A --> B\n  A --- C\n  A -.-> D\n  A -.- E\n  A ==> F\n  A === G\n  A --->|\"long\"| B\n  B -->|yes| C\n  C -- not loaded --> D\n  D -. maybe .-> E\n  E == strong ==> F\n  F -- plain ---G\n  G -..-> A",
+      "expect": {
+        "direction": "TD",
+        "nodes": [
+          { "id": "A", "label": "A", "shape": "rect", "group": null },
+          { "id": "B", "label": "B", "shape": "rect", "group": null },
+          { "id": "C", "label": "C", "shape": "rect", "group": null },
+          { "id": "D", "label": "D", "shape": "rect", "group": null },
+          { "id": "E", "label": "E", "shape": "rect", "group": null },
+          { "id": "F", "label": "F", "shape": "rect", "group": null },
+          { "id": "G", "label": "G", "shape": "rect", "group": null }
+        ],
+        "edges": [
+          { "from": "A", "to": "B", "label": "", "line": "solid", "arrow": true },
+          { "from": "A", "to": "C", "label": "", "line": "solid", "arrow": false },
+          { "from": "A", "to": "D", "label": "", "line": "dotted", "arrow": true },
+          { "from": "A", "to": "E", "label": "", "line": "dotted", "arrow": false },
+          { "from": "A", "to": "F", "label": "", "line": "thick", "arrow": true },
+          { "from": "A", "to": "G", "label": "", "line": "thick", "arrow": false },
+          { "from": "A", "to": "B", "label": "long", "line": "solid", "arrow": true },
+          { "from": "B", "to": "C", "label": "yes", "line": "solid", "arrow": true },
+          { "from": "C", "to": "D", "label": "not loaded", "line": "solid", "arrow": true },
+          { "from": "D", "to": "E", "label": "maybe", "line": "dotted", "arrow": true },
+          { "from": "E", "to": "F", "label": "strong", "line": "thick", "arrow": true },
+          { "from": "F", "to": "G", "label": "plain", "line": "solid", "arrow": false },
+          { "from": "G", "to": "A", "label": "", "line": "dotted", "arrow": true }
+        ],
+        "groups": []
+      }
+    },
+    {
+      "name": "& fans out, chains continue, ; and %% end statements, graph TB is TD",
+      "source": "graph TB;\n  A[One] & B[Two] --> C --> D & E; E --> A\n\n  %% a comment line\n  D --> F[\"Quoted [with] (brackets); and %% inside\"] %% trailing comment\n  C[Later label]\n  G[]",
+      "expect": {
+        "direction": "TD",
+        "nodes": [
+          { "id": "A", "label": "One", "shape": "rect", "group": null },
+          { "id": "B", "label": "Two", "shape": "rect", "group": null },
+          { "id": "C", "label": "Later label", "shape": "rect", "group": null },
+          { "id": "D", "label": "D", "shape": "rect", "group": null },
+          { "id": "E", "label": "E", "shape": "rect", "group": null },
+          { "id": "F", "label": "Quoted [with] (brackets); and %% inside", "shape": "rect", "group": null },
+          { "id": "G", "label": "G", "shape": "rect", "group": null }
+        ],
+        "edges": [
+          { "from": "A", "to": "C", "label": "", "line": "solid", "arrow": true },
+          { "from": "B", "to": "C", "label": "", "line": "solid", "arrow": true },
+          { "from": "C", "to": "D", "label": "", "line": "solid", "arrow": true },
+          { "from": "C", "to": "E", "label": "", "line": "solid", "arrow": true },
+          { "from": "E", "to": "A", "label": "", "line": "solid", "arrow": true },
+          { "from": "D", "to": "F", "label": "", "line": "solid", "arrow": true }
+        ],
+        "groups": []
+      }
+    },
+    {
+      "name": "subgraphs: id with title, quoted title, plain id, nesting, direction inside",
+      "source": "flowchart RL\n  subgraph web[Web tier]\n    direction LR\n    A --> B\n    subgraph inner\n      C\n    end\n  end\n  subgraph \"Data tier\"\n    D[(DB)]\n  end\n  B --> D\n  C --> E",
+      "expect": {
+        "direction": "RL",
+        "nodes": [
+          { "id": "A", "label": "A", "shape": "rect", "group": "web" },
+          { "id": "B", "label": "B", "shape": "rect", "group": "web" },
+          { "id": "C", "label": "C", "shape": "rect", "group": "inner" },
+          { "id": "D", "label": "DB", "shape": "cylinder", "group": "subgraph3" },
+          { "id": "E", "label": "E", "shape": "rect", "group": null }
+        ],
+        "edges": [
+          { "from": "A", "to": "B", "label": "", "line": "solid", "arrow": true },
+          { "from": "B", "to": "D", "label": "", "line": "solid", "arrow": true },
+          { "from": "C", "to": "E", "label": "", "line": "solid", "arrow": true }
+        ],
+        "groups": [
+          { "id": "web", "label": "Web tier", "parent": null },
+          { "id": "inner", "label": "inner", "parent": "web" },
+          { "id": "subgraph3", "label": "Data tier", "parent": null }
+        ]
+      }
+    },
+    {
+      "name": "BT stays BT",
+      "source": "flowchart BT\n  A --> B",
+      "expect": {
+        "direction": "BT",
+        "nodes": [
+          { "id": "A", "label": "A", "shape": "rect", "group": null },
+          { "id": "B", "label": "B", "shape": "rect", "group": null }
+        ],
+        "edges": [{ "from": "A", "to": "B", "label": "", "line": "solid", "arrow": true }],
+        "groups": []
+      }
+    }
+  ],
+  "invalid": [
+    { "name": "not a flowchart", "source": "sequenceDiagram\n  A->>B: hi", "error": "line 1: \"sequenceDiagram\" is not a flowchart header" },
+    { "name": "unknown direction", "source": "flowchart XY\n  A --> B", "error": "line 1: \"flowchart XY\" is not a flowchart header" },
+    { "name": "extra words in the header", "source": "flowchart LR TD\n  A --> B", "error": "line 1: \"flowchart LR TD\" is not a flowchart header" },
+    { "name": "no source at all", "source": null, "error": "line 1: \"\" is not a flowchart header" },
+    { "name": "an unclosed label", "source": "flowchart LR\n  A[open --> B", "error": "line 2: a label is not closed with ]" },
+    { "name": "an unclosed quoted label", "source": "flowchart LR\n  A[\"open] --> B", "error": "line 2: a quoted label is not closed" },
+    { "name": "text after a quoted label", "source": "flowchart LR\n  A[\"q\" more] --> B", "error": "line 2: a quoted label is not followed by ]" },
+    { "name": "an unclosed inline label", "source": "flowchart LR\n  A -- dangling B", "error": "line 2: an inline link label is not closed" },
+    { "name": "an unclosed pipe label", "source": "flowchart LR\n  A -->|yes B", "error": "line 2: an edge label is not closed with |" },
+    { "name": "a cross head", "source": "flowchart LR\n  A --x B", "error": "line 2: only the > arrow head is allowed" },
+    { "name": "a circle head", "source": "flowchart LR\n  A --o B", "error": "line 2: only the > arrow head is allowed" },
+    { "name": "a head at the start", "source": "flowchart LR\n  A <--> B", "error": "line 2: only the > arrow head is allowed" },
+    { "name": "a statement that starts with a head", "source": "flowchart LR\n  <-- B", "error": "line 2: only the > arrow head is allowed" },
+    { "name": "a click directive", "source": "flowchart LR\n  A --> B\n  click A callback", "error": "line 3: click is not a node id here (an unsupported directive)" },
+    { "name": "a style directive", "source": "flowchart LR\n  A --> B\n  style A fill:red", "error": "line 3: style is not a node id here (an unsupported directive)" },
+    { "name": "a :::class", "source": "flowchart LR\n  A:::hot --> B", "error": "line 2: a :::class is not allowed" },
+    { "name": "a link to nothing", "source": "flowchart LR\n  A -->", "error": "line 2: expected a node id at \"\"" },
+    { "name": "an id that is a number", "source": "flowchart LR\n  1 --> B", "error": "line 2: expected a node id at \"1 --> B\"" },
+    { "name": "two nodes without a link", "source": "flowchart LR\n  A B", "error": "line 2: unexpected \"B\"" },
+    { "name": "a head after a node", "source": "flowchart LR\n  A <-- B", "error": "line 2: only the > arrow head is allowed" },
+    { "name": "a subgraph with no id", "source": "flowchart LR\n  subgraph\n  end", "error": "line 2: \"subgraph\" is not subgraph id, subgraph id[title] or subgraph \"title\"" },
+    { "name": "a subgraph with loose words", "source": "flowchart LR\n  subgraph two words\n  end", "error": "is not subgraph id, subgraph id[title] or subgraph \"title\"" },
+    { "name": "a subgraph that reuses a node id", "source": "flowchart LR\n  A --> B\n  subgraph A\n  end", "error": "line 3: subgraph A reuses an id" },
+    { "name": "an end without a subgraph", "source": "flowchart LR\n  A --> B\n  end", "error": "line 3: end without a subgraph" },
+    { "name": "end used as a node", "source": "flowchart LR\n  end --> B", "error": "line 2: end is not a node id here (an unsupported directive)" },
+    { "name": "a direction that is none", "source": "flowchart LR\n  direction XY\n  A --> B", "error": "line 2: \"direction XY\" names no direction" },
+    { "name": "an unclosed subgraph", "source": "flowchart LR\n  subgraph g\n  A --> B", "error": "line 3: subgraph g is not closed with end" }
+  ]
+}

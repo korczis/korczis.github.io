@@ -18,6 +18,17 @@ og_image = "og/work-3d-print.png"
 schema = "project"
 keywords = ["3d-print", "Tools", "OpenSCAD", "2021", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["openscad", "open-source", "repository", "commit"]
+related_work = ["iCave", "photos"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 3 March 2021; its late
 Its source is on [GitHub](https://github.com/korczis/3d-print).
 
 Related work in [Tools](@/projects/tools.md): [astudo](@/work/astudo.md) (2022), [caregiver](@/work/caregiver.md) (2022), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022) and [ts-logger](@/work/ts-logger.md) (2019).
+
+Its dossier, inferred from its files, relates it to [photos](@/work/photos.md).
+
+The dossiers of [iCave](@/work/icave.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 6 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

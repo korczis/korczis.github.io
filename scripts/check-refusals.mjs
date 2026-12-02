@@ -1,0 +1,212 @@
+#!/usr/bin/env node
+// Every gate is proven against the build it must refuse (rule project.new-code-tested): each case
+// below puts one defect into a copy of the built site (public/, or SITE_DIR) or of the dossiers,
+// runs the gate over that copy, and requires exit 1 with the gate naming that defect. A gate that
+// passes a broken input is itself broken, and this gate fails then. The defects are mutations of the
+// real build and data, derived (the first dossier with related work, the newest #latest entry), so
+// they follow the site rather than a fixture that drifts from it. A mode of a gate that only
+// reports, or that judges the calendar (--freshness, as of the day the list was verified), is run
+// once on the real build and must answer (exit 0 and its verdict).
+//
+// The copy of the site is linked file by file into a scratch directory (copied where a link cannot
+// be made); a mutated file replaces its link and is put back after its case, so the build itself is
+// never written. Every gate runs as its own process: under NODE_V8_COVERAGE (npm run verify, CI)
+// their refusal branches count as run.
+//
+// usage: npm run build && node scripts/check-refusals.mjs
+//        exit 0 when every gate refused its defect, 1 naming each that did not
+import { spawnSync } from 'node:child_process';
+import {
+  copyFileSync, existsSync, linkSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, unlinkSync, writeFileSync,
+} from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { ROOT, slug } from './lib/derive.mjs';
+import { freshness } from './lib/discoverability.mjs';
+import { cliArgs } from './lib/cli.mjs';
+
+cliArgs();
+const SITE = process.env.SITE_DIR || join(ROOT, 'public');
+const DOSSIERS = join(ROOT, 'data/dossiers');
+
+if (!existsSync(join(SITE, 'index.html'))) { console.error(`✗ ${SITE}/index.html does not exist: run npm run build first`); process.exit(1); }
+
+const dossiers = readdirSync(DOSSIERS).filter((f) => f.endsWith('.json')).sort()
+  .map((f) => ({ file: f, data: JSON.parse(readFileSync(join(DOSSIERS, f), 'utf8')) }));
+const related = dossiers.find((d) => d.data.related?.length);
+const page = (d) => `work/${slug(d.data.repo)}/index.html`;
+
+// Every JSON-LD block of a page, each passed through edit(json) and written back.
+const editJsonLd = (html, edit) => html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g,
+  (_, open, body, close) => `${open}${JSON.stringify(edit(JSON.parse(body)))}${close}`);
+const walk = (node, visit) => {
+  if (Array.isArray(node)) node.forEach((n) => walk(n, visit));
+  else if (node && typeof node === 'object') { visit(node); Object.values(node).forEach((v) => walk(v, visit)); }
+  return node;
+};
+const verified = (() => { const f = freshness(); return [f.crawlers.date, f.note.date].sort().at(-1); })();
+const broken = (d, mermaid) => JSON.stringify({ ...d.data, architecture: { ...d.data.architecture, mermaid } }, null, 2);
+
+// A case: the gate's argv ({work}: the scratch directory, {dossiers}: the case's dossiers), the
+// site files it mutates ({ rel: text => text }), the dossier directory it is handed ({ omit: [files],
+// put: { file: text } }, copied from data/dossiers otherwise), its environment, the exit status it
+// must give (1 unless said) and the texts its output must hold.
+const CASES = [
+  {
+    id: 'landing-latest',
+    gate: ['scripts/check-landing.mjs'],
+    site: { 'index.html': (html) => html.replace(/(<li\b[^>]*\sdata-latest=")[^"]*"/, '$1refused-repository"') },
+    expect: ['#latest lists [refused-repository'],
+  },
+  {
+    id: 'seo-abstract',
+    gate: ['scripts/check-seo.mjs'],
+    site: { [page(dossiers[0])]: (html) => editJsonLd(html, (ld) => walk(ld, (n) => { if (n.abstract !== undefined) delete n.subjectOf; })) },
+    expect: ['has an abstract no CreativeWork labels'],
+  },
+  {
+    id: 'work-pages-related',
+    gate: ['scripts/check-work-pages.mjs'],
+    site: { [page(related)]: (html) => html.replace(/<a href="[^"]*"[^>]*\sdata-related="[^"]*"[^>]*>/, '<a>') },
+    expect: [`sidebar related work is [`],
+  },
+  {
+    id: 'work-pages-no-dossier',
+    gate: ['scripts/check-work-pages.mjs', '--dossiers', '{dossiers}'],
+    dossiers: { omit: [dossiers[0].file] },
+    expect: ['JSON-LD has an abstract but the repository has no dossier'],
+  },
+  {
+    id: 'dossiers-parse',
+    gate: ['scripts/check-dossiers.mjs', '--dir', '{dossiers}'],
+    dossiers: { put: { [dossiers[0].file]: broken(dossiers[0], 'flowchart LR\n  a[an unclosed label --> b') } },
+    expect: ['architecture.mermaid does not parse ('],
+  },
+  {
+    id: 'flowchart',
+    gate: ['scripts/check-flowchart.mjs', '--dir', '{dossiers}', '--bundle', '{skewed}'],
+    dossiers: {
+      put: {
+        [dossiers[0].file]: broken(dossiers[0], 'flowchart LR\n  a[an unclosed label --> b'),
+        [dossiers[1].file]: broken(dossiers[1], 'flowchart LR\n  a --> b\n  b --> c'),
+      },
+    },
+    expect: [`/${dossiers[0].file}: does not parse (`, `/${dossiers[1].file}: 4 to 12 nodes: got false`,
+      `/${dossiers[2].file}: the browser bundle parses or lays it out differently`, 'flowchart: '],
+  },
+  {
+    id: 'twins-stale',
+    gate: ['scripts/build-twins.mjs', '--check'],
+    site: { 'hire/index.md': (md) => `${md}\nA line the page does not have.\n` },
+    expect: ["hire/index.md differs from its page's extraction"],
+  },
+  {
+    id: 'twins-no-build',
+    gate: ['scripts/build-twins.mjs', '--check', '--site', '{work}/no-build'],
+    expect: ['no-build does not exist: run zola build first'],
+  },
+  {
+    id: 'discoverability-robots',
+    gate: ['scripts/check-discoverability.mjs', '--check'],
+    site: { 'robots.txt': () => 'User-agent: *\nDisallow: /\n' },
+    expect: ['✗ robots: '],
+  },
+  {
+    id: 'discoverability-no-build',
+    gate: ['scripts/check-discoverability.mjs', '--check'],
+    env: { SITE_DIR: '{work}/no-build' },
+    expect: ['no-build/index.html does not exist: run npm run build first'],
+  },
+  {
+    id: 'crawlers-stale',
+    gate: ['scripts/check-discoverability.mjs', '--freshness', '--at', '2999-01-01'],
+    expect: ['data/crawlers.toml verified ', 'days old (at most'],
+  },
+  {
+    id: 'crawlers-fresh',
+    gate: ['scripts/check-discoverability.mjs', '--freshness', '--at', verified],
+    status: 0,
+    expect: ['crawlers: the list', 'PASS'],
+  },
+  {
+    id: 'discoverability-report',
+    gate: ['scripts/check-discoverability.mjs', '--report'],
+    status: 0,
+    expect: ['discoverability, per channel', 'weakest: ', 'next strategy (', 'crawler list verified '],
+  },
+  {
+    id: 'discoverability-report-weakest',
+    gate: ['scripts/check-discoverability.mjs', '--report'],
+    site: { 'robots.txt': () => 'User-agent: *\nDisallow: /\n' },
+    status: 0,
+    expect: ['weakest: robots (', 'sourcing-tools.md): `robots`'],
+  },
+];
+
+// The site's files linked into dir (copied where the file system refuses a link).
+function mirror(from, to) {
+  mkdirSync(to, { recursive: true });
+  for (const e of readdirSync(from, { withFileTypes: true })) {
+    const [a, b] = [join(from, e.name), join(to, e.name)];
+    if (e.isDirectory()) mirror(a, b);
+    else {
+      try { linkSync(a, b); } catch { copyFileSync(a, b); }
+    }
+  }
+}
+// A file of the copy replaced by new text (never written through its link), and put back.
+function replace(file, text) {
+  unlinkSync(file);
+  writeFileSync(file, text);
+}
+function restore(file, original) {
+  unlinkSync(file);
+  try { linkSync(original, file); } catch { copyFileSync(original, file); }
+}
+
+const work = mkdtempSync(join(tmpdir(), 'refusals-'));
+const failures = [];
+let passed = 0;
+try {
+  const site = join(work, 'site');
+  mirror(SITE, site);
+  // The browser's copy of the flowchart module, skewed: it parses every architecture to nothing.
+  const skewed = join(work, 'skewed.js');
+  writeFileSync(skewed, 'var KorczisFlowchart = { parse: () => ({ nodes: [], edges: [], groups: [] }), layout: () => ({ nodes: [] }),'
+    + ' trace: () => ({}), neighbours: () => new Map(), FlowchartError: function FlowchartError() {} };\n');
+  for (const c of CASES) {
+    const dir = join(work, `dossiers-${c.id}`);
+    if (c.dossiers) {
+      mkdirSync(dir);
+      for (const { file } of dossiers) {
+        if ((c.dossiers.omit ?? []).includes(file)) continue;
+        if (c.dossiers.put?.[file] !== undefined) writeFileSync(join(dir, file), c.dossiers.put[file]);
+        else copyFileSync(join(DOSSIERS, file), join(dir, file));
+      }
+    }
+    const changed = Object.entries(c.site ?? {}).map(([rel, mutate]) => {
+      const file = join(site, rel);
+      const was = readFileSync(file, 'utf8');
+      const now = mutate(was);
+      if (now === was) failures.push(`${c.id}: the mutation of ${rel} changed nothing: the site no longer has what it breaks`);
+      replace(file, now);
+      return [file, join(SITE, rel)];
+    });
+    const fill = (a) => a.replace('{dossiers}', dir).replace('{skewed}', skewed).replace('{work}', work);
+    const argv = c.gate.map(fill);
+    const env = Object.fromEntries(Object.entries(c.env ?? {}).map(([k, v]) => [k, fill(v)]));
+    const r = spawnSync(process.execPath, argv, { cwd: ROOT, env: { ...process.env, SITE_DIR: site, ...env }, encoding: 'utf8' });
+    for (const [file, original] of changed) restore(file, original);
+    const out = `${r.stdout}${r.stderr}`;
+    const missing = c.expect.filter((t) => !out.includes(t));
+    const status = c.status ?? 1;
+    const held = r.status === status && !missing.length;
+    if (held) { passed += 1; console.log(`ok   ${c.id}: ${argv[0]} ${status ? 'refused it' : 'answered'}`); }
+    if (!held) failures.push(`${c.id}: ${argv.join(' ')} exited ${r.status} (expected ${status})${missing.length ? `, without ${missing.map((t) => JSON.stringify(t)).join(', ')}` : ''}\n${out.split('\n').slice(-15).join('\n')}`);
+  }
+} finally {
+  rmSync(work, { recursive: true, force: true });
+}
+for (const f of failures) console.error(`✗ ${f}`);
+console.log(`refusals: ${passed} of ${CASES.length} cases held (${CASES.filter((c) => (c.status ?? 1) === 1).length} defects put in, each to be refused), ${failures.length ? 'FAIL' : 'PASS'}`);
+process.exit(failures.length ? 1 : 0);

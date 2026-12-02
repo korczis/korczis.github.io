@@ -17,7 +17,18 @@ og_description = "Majordomus: AI engineering in Rust, Shell and JavaScript, 2026
 og_image = "og/work-prismatic-majordomus.png"
 schema = "project"
 keywords = ["Majordomus", "prismatic-majordomus", "AI engineering", "Rust", "Shell", "JavaScript", "agentic-ai", "ai", "ai-agents", "ai-governance", "claude-code", "cli", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "git", "yaml", "github-actions", "ai-agent", "github-pages", "repository", "commit", "open-source"]
+terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "webassembly", "git", "yaml", "json-schema", "openapi", "rhai", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "mermaid", "p5-js", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "catharsis-as-a-service", "crisis-map", "kompendium-epistemicke-anihilace", "korczis.github.io", "llm", "majordomus-reel", "oscilla", "prismatic", "prismatic-flipperzero", "prismatic-site", "sonic-playground", "u-tygra"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -39,5 +50,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/prismatic-majordomus).
 
 Related work in [AI engineering](@/projects/ai.md): [sig](@/work/sig.md) (2025–2026), [llm](@/work/llm.md) (2026), [edna](@/work/edna.md) (2025) and [cognitive-reasoning](@/work/cognitive-reasoning.md) (2025).
+
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Prismatic site](@/work/prismatic-site.md), [Sonic Playground](@/work/sonic-playground.md) and [U Tygra](@/work/u-tygra.md).
+
+The dossiers of [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Crisis map](@/work/crisis-map.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [llm](@/work/llm.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [prismatic](@/work/prismatic.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Prismatic site](@/work/prismatic-site.md), [Sonic Playground](@/work/sonic-playground.md) and [U Tygra](@/work/u-tygra.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

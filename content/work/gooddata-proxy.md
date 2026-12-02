@@ -18,6 +18,17 @@ og_image = "og/work-gooddata-proxy.png"
 schema = "project"
 keywords = ["gooddata-proxy", "Data and GIS", "JavaScript", "HTML", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "nodejs", "express", "react", "webpack", "babel", "gis", "repository", "commit", "open-source"]
+related_work = ["gooddata-fs", "gooddata-graphql", "gooddata_rails_app"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 17 May 2016; its lates
 Its source is on [GitHub](https://github.com/korczis/gooddata-proxy) and [GitLab](https://gitlab.com/korczis/gooddata-proxy).
 
 Related work in [Data and GIS](@/projects/data.md): [apollo-crawler-extension](@/work/apollo-crawler-extension.md) (2013–2016), [microcrawler-browser](@/work/microcrawler-browser.md) (2016), [gooddata-graphql](@/work/gooddata-graphql.md) (2016) and [czech-stats](@/work/czech-stats.md) (2020).
+
+Its dossier, inferred from its files, relates it to [gooddata-fs](@/work/gooddata-fs.md).
+
+The dossiers of [gooddata-fs](@/work/gooddata-fs.md), [gooddata-graphql](@/work/gooddata-graphql.md) and [gooddata\_rails\_app](@/work/gooddata-rails-app.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

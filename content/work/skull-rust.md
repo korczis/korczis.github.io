@@ -18,6 +18,17 @@ og_image = "og/work-skull-rust.png"
 schema = "project"
 keywords = ["skull-rust", "Learning and experiments", "Rust", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "repository", "commit", "open-source"]
+related_work = ["skull", "skull-cpp", "skull-elixir", "skull-emscripten"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 24 May 2016; its lates
 Its source is on [GitHub](https://github.com/korczis/skull-rust) and [GitLab](https://gitlab.com/korczis/skull-rust).
 
 Related work in [Learning and experiments](@/projects/learning.md): [rustler-test](@/work/rustler-test.md) (2017), [happ](@/work/happ.md) (2021), [node-proxy-upload](@/work/node-proxy-upload.md) (2016) and [skull-elixir](@/work/skull-elixir.md) (2016).
+
+Its dossier, inferred from its files, relates it to [skull](@/work/skull.md) and [skull-cpp](@/work/skull-cpp.md).
+
+The dossiers of [skull](@/work/skull.md), [skull-cpp](@/work/skull-cpp.md), [skull-elixir](@/work/skull-elixir.md) and [skull-emscripten](@/work/skull-emscripten.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

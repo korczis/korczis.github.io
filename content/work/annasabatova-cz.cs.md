@@ -18,6 +18,17 @@ og_image = "og/cs-work-annasabatova-cz.png"
 schema = "project"
 keywords = ["annasabatova.cz", "Web", "CSS", "JavaScript", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["css", "javascript", "nodejs", "express", "jquery", "html5-boilerplate", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["korczis-com", "nestravenkam", "vomaste.cz"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/annasabatova.cz) a [GitLab](https://gitlab.com/korczis/annasabatova-cz).
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [microscratch](@/work/microscratch.cs.md) (2014–2015), [craftsmen](@/work/craftsmen.cs.md) (2014), [pavian.eu](@/work/pavian-eu.cs.md) (2015) a [korczis-com](@/work/korczis-com.cs.md) (2014–2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis-com](@/work/korczis-com.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
+
+Za související ho označují dossiery projektů [nestravenkam](@/work/nestravenkam.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 8 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

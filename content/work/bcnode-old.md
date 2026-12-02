@@ -18,6 +18,17 @@ og_image = "og/work-bcnode-old.png"
 schema = "project"
 keywords = ["bcnode-old", "Tools", "JavaScript", "Rust", "Yacc", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "rust", "shell", "makefile", "nodejs", "flow", "babel", "grpc", "protobuf", "libp2p", "rocksdb", "dockerfile", "jest", "webpack", "open-source", "repository", "commit"]
+related_work = ["bc-apple", "bcnode-extra-scripts", "js-libp2p-umbrella"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 7 January 2018; its la
 Its source is on [GitHub](https://github.com/korczis/bcnode-old) and [GitLab](https://gitlab.com/korczis/bcnode-old).
 
 Related work in [Tools](@/projects/tools.md): [zaas](@/work/zaas.md) (2017), [mapoffacts](@/work/mapoffacts.md) (2017), [streamflow](@/work/streamflow.md) (2017) and [sli2dli](@/work/sli2dli.md) (2017).
+
+Its dossier, inferred from its files, relates it to [bc-apple](@/work/bc-apple.md), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) and [js-libp2p-umbrella](@/work/js-libp2p-umbrella.md).
+
+The dossiers of [bc-apple](@/work/bc-apple.md), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) and [js-libp2p-umbrella](@/work/js-libp2p-umbrella.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

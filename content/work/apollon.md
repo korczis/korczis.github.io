@@ -18,6 +18,17 @@ og_image = "og/work-apollon.png"
 schema = "project"
 keywords = ["apollon", "Systems and infrastructure", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "gli", "coreos", "etcd", "fleet", "kubernetes", "dockerfile", "aws", "digitalocean", "rspec", "github-pages", "repository", "commit", "open-source"]
+related_work = ["apollo-schemas", "cluster", "cluster-kubernetes", "docker-conf2015", "k8s-orbis-pictus", "korczis-github-com", "server-coreos"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -37,5 +48,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/apollon) and [GitLab](https://gitlab.com/korczis/apollon).
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [cluster](@/work/cluster.md) (2017), [docker-conf2015](@/work/docker-conf2015.md) (2015), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md) (2015) and [docker-dstk](@/work/docker-dstk.md) (2015).
+
+Its dossier, inferred from its files, relates it to [cluster](@/work/cluster.md), [cluster-kubernetes](@/work/cluster-kubernetes.md), [docker-conf2015](@/work/docker-conf2015.md), [k8s-orbis-pictus](@/work/k8s-orbis-pictus.md) and [server-coreos](@/work/server-coreos.md).
+
+The dossiers of [apollo-schemas](@/work/apollo-schemas.md), [docker-conf2015](@/work/docker-conf2015.md) and [korczis-github-com](@/work/korczis-github-com.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -17,7 +17,18 @@ og_description = "astronomists: Tools in Python, HTML and TypeScript, 2026, acti
 og_image = "og/work-astronomists.png"
 schema = "project"
 keywords = ["astronomists", "Tools", "Python", "HTML", "TypeScript", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["python", "html", "typescript", "shell", "javascript", "css", "zola", "tailwind-css", "flowbite-pro", "alpine-js", "playwright", "github-pages", "open-source", "repository", "commit"]
+terms = ["python", "html", "typescript", "shell", "javascript", "css", "zola", "tailwind-css", "flowbite-pro", "alpine-js", "p5-js", "playwright", "github-actions", "github-pages", "open-source", "repository", "commit"]
+related_work = ["korczis.github.io", "u-tygra", "vomaste.cz"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -34,6 +45,10 @@ The [repository](@/glossary/repository.md) was created on 15 June 2026; its late
 
 Its source is on [GitHub](https://github.com/korczis/astronomists).
 
-Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [Gists search](@/work/gists-search.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [u-tygra](@/work/u-tygra.md) (2024–2026).
+Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [Gists search](@/work/gists-search.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [bubbler](@/work/bubbler.md) (2024).
+
+Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md).
+
+The dossiers of [U Tygra](@/work/u-tygra.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 28 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

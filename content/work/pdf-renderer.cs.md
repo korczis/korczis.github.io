@@ -18,6 +18,17 @@ og_image = "og/cs-work-pdf-renderer.png"
 schema = "project"
 keywords = ["pdf_renderer", "Nástroje", "Python", "Dockerfile", "Makefile", "2024", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["python", "dockerfile", "makefile", "django", "django-rest-framework", "dramatiq", "rabbitmq", "postgresql", "poetry", "open-source", "repository", "commit"]
+related_work = ["job-processor"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/pdf_renderer).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [el-magico-cache](@/work/el-magico-cache.cs.md) (2023), [prismatic](@/work/prismatic.cs.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022) a [astudo](@/work/astudo.cs.md) (2022).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [job-processor](@/work/job-processor.cs.md).
+
+Za související ho označují dossiery projektů [job-processor](@/work/job-processor.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

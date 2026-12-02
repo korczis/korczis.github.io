@@ -4,66 +4,107 @@
   "sources": {
     "github": "https://github.com/korczis/prismatic-majordomus",
     "gitlab": null,
-    "commit": "5bc2ddb10ccc5f2e5528e03c08b0af8ed4e26a9e",
-    "read_at": "2026-11-18",
+    "commit": "2e99e676e5efaf3de0b8ff14ebd6df540ca80877",
+    "read_at": "2026-12-02",
     "read": [
       "README.md",
       "top-level tree",
-      "apps/"
+      "apps/",
+      "apps/majordomus-cli/Cargo.toml",
+      "apps/majordomus-core/Cargo.toml",
+      "docs/",
+      ".ai/repo/adrs/0199-a-hub-is-a-declared-host-service-a-working-checkout-s-server-sta.md",
+      "commit history since 5bc2ddb10ccc5f2e5528e03c08b0af8ed4e26a9e"
     ]
   },
   "provenance": "inferred",
   "kind": "cli",
   "summary": {
-    "en": "Prismatic Majordomus is a supervisory control layer for AI coding agents working in a git repository. It keeps one canonical policy, generates the instruction file each AI tool reads, records tasks, scopes and handovers in the repository, and refuses to call work finished until a declared contract is met. It never invokes a model itself.",
-    "cs": "Prismatic Majordomus je dohledová vrstva pro AI agenty, kteří pracují v git repozitáři. Drží jednu kanonickou politiku, generuje z ní instrukční soubor pro každý AI nástroj, zapisuje úkoly, rozsahy a předávky přímo do repozitáře a odmítne označit práci za hotovou, dokud není splněný deklarovaný kontrakt. Sám žádný model nevolá."
+    "en": "Prismatic Majordomus is a supervisory control layer for AI coding agents working in a git repository. It keeps one canonical policy in a portable .ai/ layer, generates the instruction file each AI tool reads, records tasks, scopes and handovers in the repository, and refuses to call work finished until a declared contract is met. A portable shell tool answers the task cycle and a Rust executable, released as 1.4.0, serves everything else; it never invokes a model.",
+    "cs": "Prismatic Majordomus je dohledová vrstva pro AI agenty, kteří pracují v git repozitáři. Drží jednu kanonickou politiku v přenositelné vrstvě .ai/, generuje z ní instrukční soubor pro každý AI nástroj, zapisuje úkoly, rozsahy a předávky přímo do repozitáře a odmítne označit práci za hotovou, dokud není splněný deklarovaný kontrakt. Životní cyklus úkolu obslouží přenositelný shellový nástroj, vše ostatní Rust binárka vydaná jako 1.4.0; sám žádný model nevolá."
   },
   "problem": {
-    "en": "Instruction files for different AI tools in the same repository drift apart, checks documented as blocking are often not wired, and an agent can declare a task done without proof. State that should be durable ends up in conversation transcripts, and parallel workers collide on the same files.",
-    "cs": "Instrukční soubory různých AI nástrojů v jednom repozitáři se rozcházejí, kontroly popsané jako blokující často vůbec nejsou zapojené a agent může prohlásit úkol za hotový bez důkazu. Stav, který má přežít, končí v přepisech konverzací, a paralelní workeři si šlapou do stejných souborů."
+    "en": "Instruction files for different AI tools in the same repository drift apart, checks documented as blocking are often not wired, and an agent can declare a task done without proof. State that should be durable ends up in conversation transcripts, parallel workers on one or several machines collide on the same files, and merged work is not the same as delivered work.",
+    "cs": "Instrukční soubory různých AI nástrojů v jednom repozitáři se rozcházejí, kontroly popsané jako blokující často vůbec nejsou zapojené a agent může prohlásit úkol za hotový bez důkazu. Stav, který má přežít, končí v přepisech konverzací, paralelní workeři na jednom i více strojích si šlapou do stejných souborů a začleněná práce ještě není dodaná práce."
   },
   "solution": {
-    "en": "A task lifecycle of start, check and finish records the task, its path scope and branch state computed from git. The finish step runs the verification command for real and checks scope, blockers and state, failing with a reproducible command per finding. A Rust executable adds a local server with MCP, HTTP and a cockpit, a worker mesh, planning and an integration queue, while a small portable shell tool answers the basic task cycle.",
-    "cs": "Životní cyklus úkolu start, check a finish zapisuje úkol, jeho rozsah cest a stav větve spočítaný z gitu. Krok finish verifikační příkaz opravdu spustí a zkontroluje rozsah, blokery i stav, přičemž ke každému nálezu dá příkaz pro reprodukci. Rust binárka přidává lokální server s MCP, HTTP a cockpitem, mesh workerů, plánování a integrační frontu; základní cyklus zvládne i malý přenositelný shellový nástroj."
+    "en": "A task lifecycle of start, check and finish records the task, its path scope and branch state computed from git; finish runs the verification command for real and refuses with a reproducible command per unmet line. Rules are portable rule objects, each blocking or advisory, and doctor proves every declared rule is actually wired. Every operation is one capability in a registry projected to the command line, MCP, HTTP with OpenAPI, the Cockpit, the delivery UI and the generated docs and site. An opt-in mesh links machines by signed handshakes and one replicated journal, and an integration engine takes pull requests to master as validated trains.",
+    "cs": "Životní cyklus úkolu start, check a finish zapisuje úkol, jeho rozsah cest a stav větve spočítaný z gitu; finish verifikační příkaz opravdu spustí a ke každému nesplněnému řádku dá příkaz pro reprodukci. Pravidla jsou přenositelné objekty, každé blokující nebo poradní, a doctor dokazuje, že je každé deklarované pravidlo skutečně zapojené. Každá operace je jedna schopnost v registru, který se promítá do příkazové řádky, MCP, HTTP s OpenAPI, Cockpitu, UI dodávky i generované dokumentace a webu. Volitelný mesh propojuje stroje podepsaným handshakem a jedním replikovaným žurnálem a integrační engine dovádí pull requesty do masteru jako ověřené vlaky."
   },
   "highlights": [
     {
-      "en": "One policy projected into per-tool instruction files; generated regions are never hand-edited.",
-      "cs": "Jedna politika promítnutá do instrukčních souborů jednotlivých nástrojů; generované oblasti se ručně needitují."
+      "en": "finish refuses completion unless verification, scope, blockers and state all pass, and writes nothing when a line fails.",
+      "cs": "finish odmítne dokončení, dokud neprojde verifikace, rozsah, blokery i stav, a při nesplněném řádku nic nezapíše."
     },
     {
-      "en": "finish refuses completion unless verification, scope, blockers and state all pass.",
-      "cs": "finish odmítne dokončení, dokud neprojde verifikace, rozsah, blokery i stav."
+      "en": "One policy projected into per-tool bootstrap files that carry no rules of their own; scoped context documents resolve per path.",
+      "cs": "Jedna politika promítnutá do zaváděcích souborů jednotlivých nástrojů, které nenesou žádná vlastní pravidla; kontextové dokumenty se skládají podle cesty."
     },
     {
-      "en": "Collision reporting across worktrees and a peer board for concurrent AI workers.",
-      "cs": "Hlášení kolizí napříč worktree a nástěnka peerů pro souběžné AI workery."
+      "en": "Declare once, derive everything: a capability block yields its CLI command, MCP tool, HTTP route, OpenAPI entry, Cockpit page and benchmark target.",
+      "cs": "Deklarovat jednou, odvodit vše: z bloku schopnosti vznikne příkaz CLI, MCP nástroj, HTTP route, záznam v OpenAPI, stránka v Cockpitu i cíl benchmarku."
     },
     {
-      "en": "Runs entirely on local machines; MCP and HTTP projections of one capability registry.",
-      "cs": "Běží čistě na vlastních strojích; MCP a HTTP projekce jednoho registru schopností."
+      "en": "Opt-in mesh with Ed25519 node identities and a signed, replicated journal of sessions, claims and handovers; since 1.2 typed coordination records live in it too.",
+      "cs": "Volitelný mesh s identitami uzlů Ed25519 a podepsaným replikovaným žurnálem relací, claimů a předávek; od verze 1.2 v něm žijí i typované koordinační záznamy."
+    },
+    {
+      "en": "Pull requests reach master through one engine: a disposition per pull request, a ranked queue, trains validated once at their top and landed by a non-forced fast-forward.",
+      "cs": "Pull requesty se do masteru dostávají jedním enginem: dispozice pro každý pull request, seřazená fronta a vlaky ověřené jednou na vrcholu a začleněné nevynuceným fast-forwardem."
+    },
+    {
+      "en": "Plan derived from a dependency graph of milestones and issues; since 1.4 an intent's criterion can cite the repository's own check.",
+      "cs": "Plán odvozený z grafu závislostí milníků a issues; od verze 1.4 může kritérium záměru odkazovat na vlastní kontrolu repozitáře."
+    },
+    {
+      "en": "Releases 1.2 to 1.4 add a host inventory of every runtime of the user, bounded subprocesses that end with everything they started, and worktree sweeps gated by one fail-closed liveness check.",
+      "cs": "Verze 1.2 až 1.4 přidávají přehled všech běžících instancí uživatele na hostiteli, ohraničené podprocesy, které skončí se vším, co spustily, a úklid worktree podmíněný jednou kontrolou živosti, která při pochybnosti odmítne."
+    },
+    {
+      "en": "A portable core crate computes canonical JSON and its digest identically natively and in the browser's WebAssembly.",
+      "cs": "Přenositelný core crate počítá kanonický JSON a jeho otisk stejně nativně i ve WebAssembly v prohlížeči."
     }
   ],
   "stack": [
     "Rust",
+    "WebAssembly",
     "Shell",
     "MCP",
     "Git",
     "YAML",
-    "GitHub Actions"
+    "JSON Schema",
+    "OpenAPI",
+    "Rhai",
+    "Ed25519",
+    "Zola",
+    "Tailwind CSS",
+    "Flowbite",
+    "Alpine.js",
+    "Cytoscape.js",
+    "Apache ECharts",
+    "Mermaid",
+    "p5.js",
+    "GitHub Actions",
+    "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  P[Person] --> S[start task with scope]\n  S --> G[Git and repository]\n  S --> I[Generated instructions]\n  I --> W[AI worker edits]\n  W --> C[check scope and drift]\n  C --> F[finish runs verification]\n  F --> R{Contract met}\n  R --> D[Done]\n  R --> X[Refused with repro]",
+    "mermaid": "flowchart LR\n  Policy[Policy and rules in .ai] --> Proj[Generated instruction files]\n  Proj --> Worker[AI worker]\n  Worker --> Cycle[start, check, finish]\n  Cycle --> Git[Git and repository]\n  Cycle --> Verdict[Contract verdict]\n  Policy --> Reg[Capability registry]\n  Reg --> Surf[CLI, MCP, HTTP and UI]\n  Reg --> Mesh[Signed mesh journal]\n  Reg --> Trains[Pull request trains]\n  Trains --> Git",
     "caption": {
-      "en": "A task held to its contract: the repository and git decide when work is done, not the worker.",
-      "cs": "Úkol držený kontraktem: o hotovosti rozhoduje repozitář a git, ne worker."
+      "en": "The policy drives both the worker's instructions and the capability registry; git and the finish contract decide when work is done.",
+      "cs": "Politika řídí instrukce workera i registr schopností; o hotovosti práce rozhoduje git a kontrakt kroku finish."
     }
   },
   "related": [
     "korczis.github.io",
     "majordomus-reel",
+    "prismatic-site",
+    "algoglyph",
     "oscilla",
-    "algoglyph"
+    "sonic-playground",
+    "prismatic-flipperzero",
+    "catharsis-as-a-service",
+    "kompendium-epistemicke-anihilace",
+    "u-tygra"
   ],
   "confidence": "high"
 }

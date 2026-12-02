@@ -18,6 +18,17 @@ og_image = "og/work-skull-c.png"
 schema = "project"
 keywords = ["skull-c", "Learning and experiments", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["c", "cmake", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["algorithms", "skull", "skull-cpp", "skull-emscripten", "skull-erlang", "skull-haskell", "skull-java", "skull-nodejs", "skull-ruby"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 22 July 2014; its late
 Its source is on [GitHub](https://github.com/korczis/skull-c) and [GitLab](https://gitlab.com/korczis/skull-c).
 
 Related work in [Learning and experiments](@/projects/learning.md): [skull](@/work/skull.md) (2014), [skull-java](@/work/skull-java.md) (2014), [skull-ruby](@/work/skull-ruby.md) (2014) and [skull-nodejs](@/work/skull-nodejs.md) (2014).
+
+Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md), [skull](@/work/skull.md), [skull-cpp](@/work/skull-cpp.md), [skull-haskell](@/work/skull-haskell.md), [skull-java](@/work/skull-java.md), [skull-nodejs](@/work/skull-nodejs.md) and [skull-ruby](@/work/skull-ruby.md).
+
+The dossiers of [skull](@/work/skull.md), [skull-cpp](@/work/skull-cpp.md), [skull-emscripten](@/work/skull-emscripten.md), [skull-erlang](@/work/skull-erlang.md), [skull-haskell](@/work/skull-haskell.md), [skull-java](@/work/skull-java.md), [skull-nodejs](@/work/skull-nodejs.md) and [skull-ruby](@/work/skull-ruby.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

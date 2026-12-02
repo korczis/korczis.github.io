@@ -16,8 +16,8 @@ kind = "language"
 definition = "Malý, rychlý systémový jazyk pod operačními systémy i většinou ostatních jazyků."
 aliases = []
 reference = { title = "C (Wikipedia)", url = "https://en.wikipedia.org/wiki/C_(programming_language)" }
-pages = ["projects/learning.cs.md", "projects/science.cs.md", "services/digital-forensics.cs.md", "skills/infrastructure-osint.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/icave.cs.md", "work/magic.cs.md", "work/nosqlight.cs.md", "work/peacemaker.cs.md", "work/prismatic-flipperzero.cs.md", "work/skull-c.cs.md"]
-related = ["repository", "commit", "open-source", "cpp", "cmake", "elixir", "javascript", "travis-ci"]
+pages = ["projects/knowledge.cs.md", "projects/learning.cs.md", "skills/infrastructure-osint.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/icave.cs.md", "work/magic.cs.md", "work/nosqlight.cs.md", "work/peacemaker.cs.md", "work/prismatic-flipperzero.cs.md", "work/skull-c.cs.md"]
+related = ["repository", "commit", "open-source", "cmake", "cpp", "travis-ci", "elixir", "javascript"]
 og_title = "C: slovník"
 og_image = "og/cs-glossary-c.png"
 keywords = ["C (programovací jazyk)", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -42,9 +42,9 @@ tone = "night"
 +++
 C jsem psal v 8 veřejných repozitářích, od roku 2014 do 2026; ve 2 z nich je hlavním jazykem.
 
-K čemu to sloužilo: [Učení a experimenty](@/projects/learning.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (2), [Bezpečnost a OSINT](@/projects/security.cs.md) (2) a [Data a GIS](@/projects/data.cs.md) (1).
+K čemu to sloužilo: [Učení a experimenty](@/projects/learning.cs.md) (2), [Bezpečnost a OSINT](@/projects/security.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1) a [Znalosti](@/projects/knowledge.cs.md) (1).
 
-Naposledy: [prismatic-flipperzero](@/work/prismatic-flipperzero.cs.md); [happ](@/work/happ.cs.md); [magic](@/work/magic.cs.md).
+Naposledy: [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md): Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache; [happ](@/work/happ.cs.md); [magic](@/work/magic.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

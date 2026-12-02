@@ -18,6 +18,17 @@ og_image = "og/cs-work-maze-rs.png"
 schema = "project"
 keywords = ["maze-rs", "Věda a vizualizace", "Rust", "HTML", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "html", "clap", "serde", "javascript", "travis-ci", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
+related_work = ["algorithms", "maze", "maze-js", "reading"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -37,5 +48,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/maze-rs) a [GitLab](https://gitlab.com/korczis/maze-rs).
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [maze](@/work/maze.cs.md) (2016), [graph-flow](@/work/graph-flow.cs.md) (2017) a [rustas](@/work/rustas.cs.md) (2018).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms](@/work/algorithms.cs.md), [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
+
+Za související ho označují dossiery projektů [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -18,6 +18,17 @@ og_image = "og/work-astudo.png"
 schema = "project"
 keywords = ["astudo", "Tools", "Elixir", "CSS", "Rust", "2022", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "css", "rust", "dockerfile", "javascript", "phoenix", "rustler", "tokio", "grpc", "protobuf", "open-source", "repository", "commit"]
+related_work = ["meili_rsex", "rustler-test", "rustler_mix"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 29 April 2022; its lat
 Its source is on [GitLab](https://gitlab.com/korczis/astudo).
 
 Related work in [Tools](@/projects/tools.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [kanec](@/work/kanec.md) (2019), [prismatic](@/work/prismatic.md) (2025) and [the-psycho](@/work/the-psycho.md) (2025–2026).
+
+Its dossier, inferred from its files, relates it to [meili\_rsex](@/work/meili-rsex.md), [rustler-test](@/work/rustler-test.md) and [rustler\_mix](@/work/rustler-mix.md).
+
+The dossiers of [meili\_rsex](@/work/meili-rsex.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

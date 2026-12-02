@@ -18,6 +18,17 @@ og_image = "og/cs-work-el-magico-cache.png"
 schema = "project"
 keywords = ["el-magico-cache", "Nástroje", "Elixir", "Shell", "Makefile", "2023", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "shell", "makefile", "nix", "html", "dockerfile", "erlang", "plug", "cowboy", "open-api-spex", "fly-io", "github-actions", "open-source", "repository", "commit"]
+related_work = ["dispatcher", "grache", "job-processor", "rest-hello-world-benchmark", "rocksdb_indexer"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/el-magico-cache).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [prismatic](@/work/prismatic.cs.md) (2025), [astudo](@/work/astudo.cs.md) (2022) a [pdf\_renderer](@/work/pdf-renderer.cs.md) (2024).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [dispatcher](@/work/dispatcher.cs.md), [grache](@/work/grache.cs.md), [job-processor](@/work/job-processor.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
+
+Za související ho označují dossiery projektů [grache](@/work/grache.cs.md), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) a [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 22 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

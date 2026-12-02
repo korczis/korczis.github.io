@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Just in 5 public repositories, from 2025 to 2026; in 1 of them it is the main language.
+I have written Just in 6 public repositories, from 2025 to 2026; in 1 of them it is the main language.
 
-What it was for: [Tools](@/projects/tools.md) (3), [Data and GIS](@/projects/data.md) (1) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [Tools](@/projects/tools.md) (3), [Data and GIS](@/projects/data.md) (1), [Knowledge](@/projects/knowledge.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [vomaste.cz](@/work/vomaste-cz.md); [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists.
+Most recently: [Prismatic Pocket](@/work/prismatic-flipperzero.md): Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache; [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [vomaste.cz](@/work/vomaste-cz.md).
 
-3 of these projects run as live sites.
+4 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Just: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Just to the repositories and to the other languages and technologies they use together.

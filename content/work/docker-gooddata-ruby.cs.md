@@ -18,6 +18,17 @@ og_image = "og/cs-work-docker-gooddata-ruby.png"
 schema = "project"
 keywords = ["docker-gooddata-ruby", "Data a GIS", "Ruby", "Shell", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "shell", "dockerfile", "gis", "repository", "commit", "open-source"]
+related_work = ["gooddata-lcm-tool", "gooddata-ruby-examples", "gooddata_rails_app", "grache", "grache-test"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/docker-gooddata-ruby) a [GitLab](https://gitlab.com/korczis/docker-gooddata-ruby).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [jetel](@/work/jetel.cs.md) (2015–2016), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md) (2014–2015), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.cs.md) (2014–2015) a [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md), [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md), [grache](@/work/grache.cs.md) a [grache-test](@/work/grache-test.cs.md).
+
+Za související ho označují dossiery projektů [gooddata-lcm-tool](@/work/gooddata-lcm-tool.cs.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md), [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md), [grache](@/work/grache.cs.md) a [grache-test](@/work/grache-test.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

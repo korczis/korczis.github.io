@@ -18,6 +18,17 @@ og_image = "og/cs-work-rustas.png"
 schema = "project"
 keywords = ["rustas", "Věda a vizualizace", "Rust", "2018", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "travis-ci", "clippy", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["in-rust-we-trust", "rocksdb_indexer"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/rustas) a [GitLab](https://gitlab.com/korczis/rustas).
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [graph-flow](@/work/graph-flow.cs.md) (2017), [maze-rs](@/work/maze-rs.cs.md) (2016), [algoglyph](@/work/algoglyph.cs.md) (2026) a [maze](@/work/maze.cs.md) (2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [in-rust-we-trust](@/work/in-rust-we-trust.cs.md).
+
+Za související ho označují dossiery projektů [in-rust-we-trust](@/work/in-rust-we-trust.cs.md) a [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 8 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

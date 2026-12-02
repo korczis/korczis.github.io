@@ -18,6 +18,17 @@ og_image = "og/work-haskell-world.png"
 schema = "project"
 keywords = ["haskell-world", "Science and visualisation", "Haskell", "Shell", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["haskell", "shell", "opengl", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["happ", "skull-haskell"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 6 April 2016; its late
 Its source is on [GitHub](https://github.com/korczis/haskell-world) and [GitLab](https://gitlab.com/korczis/haskell-world).
 
 Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.md) (2015), [Oscilla](@/work/oscilla.md) (2026) and [algoglyph](@/work/algoglyph.md) (2026).
+
+The dossiers of [happ](@/work/happ.md) and [skull-haskell](@/work/skull-haskell.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

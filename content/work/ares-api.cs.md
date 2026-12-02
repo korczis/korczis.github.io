@@ -18,6 +18,17 @@ og_image = "og/cs-work-ares-api.png"
 schema = "project"
 keywords = ["ares-api", "Nástroje", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["java", "open-source", "repository", "commit"]
+related_work = ["ares", "craftsmen", "microcrawler-crawler-firmy-cz", "sig"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/ares-api) a [GitLab](https://gitlab.com/korczis/ares-api).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [photos](@/work/photos.cs.md) (2014), [principal](@/work/principal.cs.md) (2014), [codecademy](@/work/codecademy.cs.md) (2014) a [lethe.it](@/work/lethe-it.cs.md) (2014–2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ares](@/work/ares.cs.md), [craftsmen](@/work/craftsmen.cs.md) a [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md).
+
+Za související ho označují dossiery projektů [craftsmen](@/work/craftsmen.cs.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md) a [sig](@/work/sig.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

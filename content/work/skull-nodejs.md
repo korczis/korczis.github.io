@@ -18,6 +18,17 @@ og_image = "og/work-skull-nodejs.png"
 schema = "project"
 keywords = ["skull-nodejs", "Learning and experiments", "Makefile", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["makefile", "nodejs", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["skull", "skull-c", "skull-cpp", "skull-elixir", "skull-emscripten", "skull-erlang", "skull-haskell", "skull-java", "skull-ruby"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 22 July 2014; its late
 Its source is on [GitHub](https://github.com/korczis/skull-nodejs) and [GitLab](https://gitlab.com/korczis/skull-nodejs).
 
 Related work in [Learning and experiments](@/projects/learning.md): [skull-cpp](@/work/skull-cpp.md) (2014–2015), [skull-ruby](@/work/skull-ruby.md) (2014), [skull-haskell](@/work/skull-haskell.md) (2014) and [skull-erlang](@/work/skull-erlang.md) (2014).
+
+Its dossier, inferred from its files, relates it to [skull](@/work/skull.md), [skull-c](@/work/skull-c.md), [skull-cpp](@/work/skull-cpp.md), [skull-haskell](@/work/skull-haskell.md), [skull-java](@/work/skull-java.md) and [skull-ruby](@/work/skull-ruby.md).
+
+The dossiers of [skull](@/work/skull.md), [skull-c](@/work/skull-c.md), [skull-elixir](@/work/skull-elixir.md), [skull-emscripten](@/work/skull-emscripten.md), [skull-erlang](@/work/skull-erlang.md), [skull-haskell](@/work/skull-haskell.md), [skull-java](@/work/skull-java.md) and [skull-ruby](@/work/skull-ruby.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

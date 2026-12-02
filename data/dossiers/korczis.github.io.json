@@ -4,44 +4,59 @@
   "sources": {
     "github": "https://github.com/korczis/korczis.github.io",
     "gitlab": null,
-    "commit": "e7d62bb86bd2a054df6a7d4af75abdd8d1f82012",
-    "read_at": "2026-11-18",
+    "commit": "746b41e33824fab7b19a5d772f1b8002c5e61e9e",
+    "read_at": "2026-12-02",
     "read": [
       "README.md",
       "package.json",
-      "top-level tree"
+      "top-level tree",
+      "scripts/",
+      "scripts/build-cases.mjs",
+      "content/",
+      "data/",
+      "static/js/viz/",
+      ".github/workflows/",
+      "commit history since e7d62bb86bd2a054df6a7d4af75abdd8d1f82012"
     ]
   },
   "provenance": "inferred",
   "kind": "site",
   "summary": {
-    "en": "The owner's personal hub: who he is, the projects he builds with their live sites, the stack behind them, and the Majordomus tool that supervises the work. It is a Zola site on Flowbite Pro and Tailwind, deployed to GitHub Pages from master. Project pages and catalogues are generated from measured snapshots of GitHub and GitLab.",
-    "cs": "Osobní rozcestník autora: kdo je, jaké projekty staví i s jejich živými weby, jaký stack za nimi stojí a nástroj Majordomus, který na práci dohlíží. Je to web na Zole s Flowbite Pro a Tailwindem, nasazovaný na GitHub Pages z větve master. Stránky projektů a katalogy se generují z naměřených snapshotů GitHubu a GitLabu."
+    "en": "The owner's personal hub and hiring page: who he is, what he offers, the projects he builds with their live sites, the evidence behind each skill, and the Majordomus tool that supervises the work. It is a bilingual Zola site on Flowbite Pro and Tailwind, deployed to GitHub Pages from master. Every original public repository gets its own page, and services, skills, technologies and anonymised case studies are derived from measured data.",
+    "cs": "Osobní rozcestník a náborová stránka autora: kdo je, co nabízí, jaké projekty staví i s jejich živými weby, jaké důkazy stojí za každou dovedností a nástroj Majordomus, který na práci dohlíží. Je to dvojjazyčný web na Zole s Flowbite Pro a Tailwindem, nasazovaný na GitHub Pages z větve master. Každý původní veřejný repozitář má vlastní stránku a služby, dovednosti, technologie i anonymizované případové studie se odvozují z naměřených dat."
   },
   "problem": {
-    "en": "A portfolio covering many repositories on two forges goes stale as soon as it is written by hand. Counts, languages and recent activity drift, and per-project pages multiply maintenance.",
-    "cs": "Portfolio pokrývající mnoho repozitářů na dvou forgích zastará v okamžiku, kdy se píše ručně. Počty, jazyky a nedávná aktivita se rozjíždějí a stránky jednotlivých projektů znásobují údržbu."
+    "en": "A portfolio covering many repositories on two forges goes stale as soon as it is written by hand, and claimed skills mean little without evidence. Counts, languages and activity drift, per-project pages multiply maintenance, and describing client work risks naming what must stay private.",
+    "cs": "Portfolio pokrývající mnoho repozitářů na dvou forgích zastará v okamžiku, kdy se píše ručně, a deklarované dovednosti bez důkazů mnoho neznamenají. Počty, jazyky a aktivita se rozjíždějí, stránky jednotlivých projektů znásobují údržbu a popis práce pro klienty hrozí prozrazením toho, co má zůstat soukromé."
   },
   "solution": {
-    "en": "Curated words live in hand-written TOML, while measured data such as the repository index, recent activity and GitHub snapshot are written by scripts through gh and glab. A derive step regenerates every derived page and file, gates run in CI and locally, and a browser audit checks the built site. Visuals go through one component layer over pinned, self-hosted libraries, and git hooks run Majordomus checks on commit and push.",
-    "cs": "Kurátorovaný text je v ručně psaném TOML, zatímco naměřená data jako index repozitářů, nedávná aktivita a snapshot GitHubu zapisují skripty přes gh a glab. Krok derive přegeneruje každou odvozenou stránku a soubor, brány běží v CI i lokálně a prohlížečový audit kontroluje sestavený web. Vizualizace jdou přes jednu komponentovou vrstvu nad připnutými, self-hostovanými knihovnami a git hooky spouštějí kontroly Majordomu při commitu i pushi."
+    "en": "Curated words live in hand-written TOML, while measured data such as the repository index, recent activity and GitHub snapshot are written by scripts through gh and glab and refreshed every six hours by a scheduled workflow. A derive step regenerates work, service, skill, case and glossary pages, llms.txt, a JSON Resume, Open Graph cards and machine-readable interface files. Repository dossiers are inferred from each repository's files and labelled so. One gate manifest runs locally, in CI and in the refresh, including an NDA denylist; the deploy then checks that production is byte-identical to the validated artefact.",
+    "cs": "Kurátorovaný text je v ručně psaném TOML, zatímco naměřená data jako index repozitářů, nedávná aktivita a snapshot GitHubu zapisují skripty přes gh a glab a plánovaný workflow je obnovuje každých šest hodin. Krok derive přegeneruje stránky repozitářů, služeb, dovedností, případových studií i glosáře, llms.txt, JSON Resume, karty Open Graph a strojově čitelné popisy rozhraní. Dossiery repozitářů se odvozují z jejich souborů a jsou tak i označené. Jeden manifest bran běží lokálně, v CI i při obnově dat včetně NDA denylistu; nasazení pak ověří, že produkce je bajtově shodná s ověřeným artefaktem."
   },
   "highlights": [
     {
-      "en": "Hand-written words separated from measured data; derived files are never edited by hand.",
-      "cs": "Ručně psaný text oddělený od naměřených dat; odvozené soubory se ručně neupravují."
+      "en": "A complete page for every original repository in English and Czech, with its README rendered live from the forge and an inferred dossier.",
+      "cs": "Úplná stránka pro každý původní repozitář v angličtině i češtině s README vykresleným živě z forge a odvozeným dossierem."
     },
     {
-      "en": "Every public GitHub and GitLab repository indexed with category and supervision state.",
-      "cs": "Každý veřejný repozitář na GitHubu a GitLabu zaindexovaný s kategorií a stavem dohledu."
+      "en": "Technologies inferred from repository files, each with its own page; services and skills list derived evidence.",
+      "cs": "Technologie odvozené ze souborů repozitářů, každá s vlastní stránkou; služby a dovednosti uvádějí odvozené důkazy."
     },
     {
-      "en": "Generated Open Graph images and a gate set shared between CI and local runs.",
-      "cs": "Generované obrázky Open Graph a sada bran sdílená mezi CI a lokálním během."
+      "en": "Anonymised case studies derived from engagement history, naming sector, period, scale and inferred capabilities only.",
+      "cs": "Anonymizované případové studie odvozené z historie zakázek, které uvádějí jen obor, období, rozsah a odvozené schopnosti."
     },
     {
-      "en": "ECharts, D3 and p5.js behind a single visual component layer.",
-      "cs": "ECharts, D3 a p5.js za jedinou vizuální komponentovou vrstvou."
+      "en": "One hire positioning feeds the landing page, /hire/, titles, Open Graph cards, JSON-LD, llms.txt and the JSON Resume.",
+      "cs": "Jedno náborové sdělení se propisuje na úvodní stránku, /hire/, do titulků, karet Open Graph, JSON-LD, llms.txt i JSON Resume."
+    },
+    {
+      "en": "Gates for numerals that agree with their word, a landing contract, structured data matching the page and the Majordomus mesh declaration.",
+      "cs": "Brány hlídají číslovky ve shodě se slovem, kontrakt úvodní stránky, strukturovaná data odpovídající stránce i deklaraci meshe Majordomu."
+    },
+    {
+      "en": "Visuals are maximizable simulators behind one component layer over ECharts, D3 and p5.js; a browser audit checks WCAG 2.2 AA in CI and against production.",
+      "cs": "Vizualizace jsou maximalizovatelné simulátory za jednou komponentovou vrstvou nad ECharts, D3 a p5.js; prohlížečový audit kontroluje WCAG 2.2 AA v CI i proti produkci."
     }
   ],
   "stack": [
@@ -54,23 +69,35 @@
     "D3",
     "p5.js",
     "Node.js",
+    "esbuild",
     "Playwright",
     "axe-core",
+    "librsvg",
+    "pngquant",
+    "JSON Resume",
+    "GitHub Actions",
     "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Toml[Curated TOML] --> Derive[npm run derive]\n  Forge[GitHub and GitLab] --> Snap[Measured snapshots]\n  Snap --> Derive\n  Derive --> Pages[Generated pages]\n  Pages --> Zola[Zola build]\n  Toml --> Zola\n  Zola --> Gates[Gates and audit]\n  Gates --> Deploy[GitHub Pages]",
+    "mermaid": "flowchart LR\n  Forge[GitHub and GitLab] --> Measure[Measured index and snapshots]\n  Repos[Repository files] --> Dossiers[Inferred dossiers]\n  Toml[Curated TOML and CV] --> Derive[npm run derive]\n  Measure --> Derive\n  Dossiers --> Derive\n  Derive --> Pages[Work, service, case and glossary pages]\n  Derive --> Machine[llms.txt, resume and ai.json]\n  Pages --> Zola[Zola build]\n  Machine --> Zola\n  Zola --> Gates[Gate manifest and browser audit]\n  Gates --> Deploy[GitHub Pages, verified in production]",
     "caption": {
-      "en": "Curated text and measured forge data meet in a derive step; gates decide what is deployed.",
-      "cs": "Kurátorovaný text a naměřená data z forgí se potkávají v kroku derive; o nasazení rozhodují brány."
+      "en": "Curated text, measured forge data and inferred dossiers meet in a derive step; one gate manifest decides what is deployed, and production is checked against the artefact.",
+      "cs": "Kurátorovaný text, naměřená data z forgí a odvozené dossiery se potkávají v kroku derive; o nasazení rozhoduje jeden manifest bran a produkce se ověřuje proti artefaktu."
     }
   },
   "related": [
     "prismatic-majordomus",
+    "majordomus-reel",
     "algoglyph",
     "oscilla",
     "sonic-playground",
-    "majordomus-reel"
+    "prismatic-site",
+    "prismatic-flipperzero",
+    "catharsis-as-a-service",
+    "kompendium-epistemicke-anihilace",
+    "u-tygra",
+    "korczis-github-com",
+    "korczis.gitlab.io"
   ],
   "confidence": "high"
 }

@@ -18,6 +18,17 @@ og_image = "og/cs-work-dispatcher.png"
 schema = "project"
 keywords = ["dispatcher", "Nástroje", "TypeScript", "JavaScript", "2024", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["typescript", "javascript", "rollup", "vitest", "eslint", "prettier", "gitlab-ci", "open-source", "repository", "commit"]
+related_work = ["apollo-crawler-extension", "ares", "el-magico-cache", "microcrawler-browser", "ts-logger"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/dispatcher).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [bubbler](@/work/bubbler.cs.md) (2024), [prismatic](@/work/prismatic.cs.md) (2025) a [the-psycho](@/work/the-psycho.cs.md) (2025–2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-crawler-extension](@/work/apollo-crawler-extension.cs.md), [microcrawler-browser](@/work/microcrawler-browser.cs.md) a [ts-logger](@/work/ts-logger.cs.md).
+
+Za související ho označují dossiery projektů [ares](@/work/ares.cs.md), [el-magico-cache](@/work/el-magico-cache.cs.md) a [ts-logger](@/work/ts-logger.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 15 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

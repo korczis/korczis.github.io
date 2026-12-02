@@ -4,70 +4,86 @@
   "sources": {
     "github": "https://github.com/korczis/kompendium-epistemicke-anihilace",
     "gitlab": null,
-    "commit": "fd11ca9bb3b4a6bf6d6005d6c0c57a53b7bcea35",
-    "read_at": "2026-11-18",
+    "commit": "f3d8cb3e3be42148441a35f191cebd2de3de78aa",
+    "read_at": "2026-12-02",
     "read": [
       "README.md",
       "top-level tree",
+      "package.json",
+      "scripts/",
+      "scripts/verify-all.sh",
+      "static/js/viz/",
       "crates/kompendium-engine/README.md",
-      "repository languages"
+      "archive/README.md",
+      "repository languages",
+      "commit history"
     ]
   },
   "provenance": "inferred",
   "kind": "site",
   "summary": {
-    "en": "A Czech-language compendium that classifies phenomena which systematically erode a person's ability to know: trust in perception and memory, weighing of evidence, meaning of words and shared reality. For each phenomenon it describes the mechanism at a structural level, detection markers, a clinical frame and paths to defence and recovery. It is published as a static book site with chapters, a technique catalogue, case studies, self-defence guides and a generative p5.js gallery.",
-    "cs": "Česky psané kompendium, které třídí jevy systematicky rozkládající schopnost člověka poznávat: důvěru ve vlastní vnímání a paměť, vážení důkazů, význam slov i sdílenou realitu. U každého jevu popisuje mechanismus na úrovni struktury, detekční markery, klinický rámec a cestu k obraně a zotavení. Vychází jako statický knižní web s kapitolami, katalogem technik, případy, návody sebeobrany a generativní galerií v p5.js."
+    "en": "A Czech-language compendium that classifies phenomena which systematically erode a person's ability to know: trust in perception and memory, weighing of evidence, meaning of words and shared reality. For each phenomenon it describes the mechanism at a structural level, detection markers, a clinical frame and paths to defence and recovery. The static book site, about 2,400 pages by its own build-time count, holds numbered chapters, a technique catalogue, historical and composite cases, self-defence guides, catalogues of NLP patterns and argument fallacies, a glossary, references, interactive visualisations, a book map and a generative p5.js gallery.",
+    "cs": "Česky psané kompendium, které třídí jevy systematicky rozkládající schopnost člověka poznávat: důvěru ve vlastní vnímání a paměť, vážení důkazů, význam slov i sdílenou realitu. U každého jevu popisuje mechanismus na úrovni struktury, detekční markery, klinický rámec a cestu k obraně a zotavení. Statický knižní web, podle vlastního počtu při sestavení zhruba 2 400 stránek, obsahuje číslované kapitoly, katalog technik, historické a kompozitní případy, návody sebeobrany, katalogy vzorců NLP a argumentačních faulů, glosář, reference, interaktivní vizualizace, mapu knihy a generativní galerii v p5.js."
   },
   "problem": {
-    "en": "Material on manipulation and disinformation tends to be either scattered or written as an operational how-to. Professionals such as clinicians, investigators and researchers lack a defensive taxonomy that connects mechanisms, markers and recovery.",
-    "cs": "Materiály o manipulaci a dezinformacích bývají buď roztříštěné, nebo psané jako operativní návod. Odborníkům typu klinik, vyšetřovatel či výzkumník chybí defenzivní taxonomie, která propojí mechanismy, markery a zotavení."
+    "en": "Material on manipulation and disinformation tends to be either scattered or written as an operational how-to. Professionals such as clinicians, investigators and researchers lack a defensive taxonomy that connects mechanisms, markers and recovery, and a book of this size drifts quickly: repeated passages, broken cross-links and hand-maintained counts go stale.",
+    "cs": "Materiály o manipulaci a dezinformacích bývají buď roztříštěné, nebo psané jako operativní návod. Odborníkům typu klinik, vyšetřovatel či výzkumník chybí defenzivní taxonomie, která propojí mechanismy, markery a zotavení, a kniha takového rozsahu se rychle rozjíždí: opakované pasáže, rozbité křížové odkazy a ručně udržované počty zastarávají."
   },
   "solution": {
-    "en": "Content is organised into a taxonomy and built with Zola into a navigable site, with a wiki generated from the same content by Python scripts. Search and graph neighbourhood queries run in the browser through a query engine written in Rust for WebAssembly that mirrors a Python reference byte for byte. An ethics section frames the technical chapters, and an archived earlier extraction pipeline in Elixir remains in the repository.",
-    "cs": "Obsah je uspořádaný do taxonomie a Zola z něj staví navigovatelný web; wiki z téhož obsahu generují Python skripty. Vyhledávání a dotazy na sousedství v grafu běží v prohlížeči přes dotazový engine v Rustu pro WebAssembly, který bajt po bajtu odpovídá referenci v Pythonu. Technickým kapitolám předchází oddíl etických aspektů a v repozitáři zůstává archivovaná starší extrakční pipeline v Elixiru."
+    "en": "Content is organised into a taxonomy and built with Zola into a navigable site on a Flowbite Pro shell. Python scripts derive the link graph, metrics, references, catalogues, the wiki and README sections from the content, and the verify gate refuses any derived file that is out of date. Shared framing and repeated diagnostic blocks live in single partials, an information-architecture check only lets counts of unfinished work fall, and every chart and network goes through one Apache ECharts layer with a maximize control. Search and graph neighbourhood queries run in the browser through a Rust query engine compiled to WebAssembly that answers byte for byte as its Python reference. Earlier lines of the book, including an Elixir extraction pipeline, are kept with their history in an archive that the site does not render.",
+    "cs": "Obsah je uspořádaný do taxonomie a Zola z něj staví navigovatelný web v shellu Flowbite Pro. Skripty v Pythonu z obsahu odvozují graf odkazů, metriky, reference, katalogy, wiki i oddíly README a ověřovací brána odmítne každý odvozený soubor, který není aktuální. Sdílené rámování a opakované diagnostické bloky žijí v jediných partialech, kontrola informační architektury dovolí počty nedokončené práce jen snižovat a každý graf i síť jde přes jednu vrstvu Apache ECharts s ovládáním pro zvětšení. Vyhledávání a dotazy na sousedství v grafu běží v prohlížeči přes dotazový engine v Rustu zkompilovaný do WebAssembly, který odpovídá bajt po bajtu jako jeho reference v Pythonu. Starší linie knihy včetně extrakční pipeline v Elixiru zůstávají i s historií v archivu, který web nevykresluje."
   },
   "highlights": [
     {
-      "en": "Defensive taxonomy aimed at qualified readers, explicitly not an operational manual.",
-      "cs": "Defenzivní taxonomie pro kvalifikované čtenáře, výslovně ne operativní manuál."
+      "en": "Defensive taxonomy aimed at qualified readers, explicitly not an operational manual, with an ethics section before the technical chapters.",
+      "cs": "Defenzivní taxonomie pro kvalifikované čtenáře, výslovně ne operativní manuál, s oddílem etických aspektů před technickými kapitolami."
     },
     {
-      "en": "Rust to wasm32 query engine with a conformance test against the Python reference.",
-      "cs": "Dotazový engine v Rustu pro wasm32 s testem shody proti referenci v Pythonu."
+      "en": "Rust to wasm32 query engine under a 300 KB size limit, with a conformance test against the Python reference.",
+      "cs": "Dotazový engine v Rustu pro wasm32 s limitem velikosti 300 KB a testem shody proti referenci v Pythonu."
     },
     {
-      "en": "README sections and wiki generated from the content, not written by hand.",
-      "cs": "Oddíly README i wiki se generují z obsahu, nepíšou se ručně."
+      "en": "Every page shows its backlinks, related pages and a graph of its neighbourhood; a book map and a cases by techniques matrix are derived from the links.",
+      "cs": "Každá stránka ukazuje, co na ni odkazuje, související stránky a graf svého okolí; mapa knihy a matice případů a technik se odvozují z odkazů."
     },
     {
-      "en": "Generative p5.js gallery rendered also into GIFs for the README.",
-      "cs": "Generativní galerie v p5.js renderovaná i do GIFů pro README."
+      "en": "Derived-currency, duplicate-passage and viz-layer gates, a Playwright surfaces run and a JS coverage ratchet in CI.",
+      "cs": "Brány aktuálnosti odvozených dat, duplicitních pasáží a vrstvy vizualizací, běh ploch v Playwrightu a ratchet pokrytí JS v CI."
+    },
+    {
+      "en": "Lineage of the book imported with original history from gists and earlier repositories into an archive.",
+      "cs": "Vývojové linie knihy převzaté i s původní historií z gistů a starších repozitářů do archivu."
     }
   ],
   "stack": [
     "Zola",
     "Tailwind CSS",
-    "Flowbite",
+    "Flowbite Pro",
+    "Alpine.js",
+    "Apache ECharts",
     "p5.js",
     "Python",
     "Rust",
     "WebAssembly",
+    "Playwright",
+    "axe-core",
     "Elixir",
     "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Content[Book content] --> Zola[Zola build]\n  Content --> Wiki[build-wiki.py]\n  Content --> Data[Search and graph data]\n  Data --> Engine[Rust wasm engine]\n  Ref[Python reference engine] --> Conf[Conformance test]\n  Engine --> Conf\n  Engine --> Site[Book site]\n  Zola --> Site\n  P5[p5.js gallery] --> Site",
+    "mermaid": "flowchart LR\n  Content[Book content] --> Derive[Python derivation scripts]\n  Derive --> Data[Graph metrics catalogues]\n  Derive --> Wiki[Wiki and README]\n  Content --> Zola[Zola build]\n  Data --> Viz[ECharts layer]\n  Data --> Engine[Rust wasm engine]\n  Ref[Python reference engine] --> Conf[Conformance test]\n  Engine --> Conf\n  Zola --> Site[Book site]\n  Viz --> Site\n  Engine --> Site",
     "caption": {
-      "en": "One body of content feeds the site, the wiki and the data that the in-browser query engine reads.",
-      "cs": "Jeden obsah napájí web, wiki i data, která čte dotazový engine v prohlížeči."
+      "en": "One body of content feeds the site, the wiki, the README and the derived data that the visualisations and the in-browser query engine read.",
+      "cs": "Jeden obsah napájí web, wiki, README i odvozená data, která čtou vizualizace a dotazový engine v prohlížeči."
     }
   },
   "related": [
     "the-psycho",
     "catharsis-as-a-service",
     "prism",
+    "prismatic",
+    "prismatic-majordomus",
     "korczis.github.io"
   ],
-  "confidence": "medium"
+  "confidence": "high"
 }

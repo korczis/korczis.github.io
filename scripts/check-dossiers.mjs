@@ -7,7 +7,8 @@
 //   - provenance: provenance inferred, sources.commit, sources.read_at and a confidence;
 //   - related: only other originals, each once, never itself;
 //   - its architecture: a Mermaid flowchart LR or TD of 4 to 12 nodes, with no HTML and no click,
-//     style, linkStyle, classDef, class or %% init directive;
+//     style, linkStyle, classDef, class or %% init directive, in the grammar the work pages draw
+//     (scripts/lib/flowchart.mjs: parsed, not pattern-matched);
 //   - every text in every language of the site (zola.toml: en and cs), none blank;
 //   - the NDA denylist (scripts/lib/nda.mjs), which must match nothing in it.
 // Originals with no dossier are reported, not failed (a dossier waits for its repository to be read).
@@ -21,6 +22,7 @@ import { ROOT, languages } from './lib/derive.mjs';
 import { validate } from './lib/experience.mjs';
 import { compileDenylist, loadDenylist, matchingLines } from './lib/nda.mjs';
 import { cliArgs } from './lib/cli.mjs';
+import { parse as parseFlowchart } from './lib/flowchart.mjs';
 
 const opts = cliArgs({ '--dir': '<dir>' });
 const DIR = opts.dir ? (isAbsolute(opts.dir) ? opts.dir : resolve(opts.dir)) : join(ROOT, 'data/dossiers');
@@ -29,48 +31,27 @@ const NODES = { min: 4, max: 12 };
 const DIRECTIONS = ['flowchart LR', 'flowchart TD'];
 const DIRECTIVES = /^\s*(click|style|linkStyle|classDef|class)\b|(%%)/gm;
 const HTML = /<\/?[a-z][^>]*>|&[a-z#0-9]+;/i;
-// Words of the flowchart grammar that are not node ids.
-const KEYWORDS = new Set(['flowchart', 'graph', 'subgraph', 'end', 'direction', 'LR', 'RL', 'TD', 'TB', 'BT']);
 
 const findings = [];
 const fail = (where, what) => findings.push(`${where}: ${what}`);
 const shown = (file) => (relative(ROOT, file).startsWith('..') ? file : relative(ROOT, file));
 
-// A line with every label removed: text inside brackets of any shape, quotes and |edge labels|.
-function bare(line) {
-  const open = { '[': ']', '(': ')', '{': '}' };
-  const stack = [];
-  let out = '';
-  let pipe = false;
-  let quote = false;
-  for (const ch of line) {
-    if (quote) { if (ch === '"') quote = false; continue; }
-    if (ch === '"') { quote = true; continue; }
-    if (!stack.length && ch === '|') { pipe = !pipe; continue; }
-    if (pipe) continue;
-    if (open[ch]) { stack.push(open[ch]); continue; }
-    if (stack.length) { if (ch === stack[stack.length - 1]) stack.pop(); continue; }
-    out += ch;
-  }
-  return { out, balanced: !stack.length && !pipe && !quote };
-}
-
-// The node ids of a flowchart, or the reason it is not one this site renders.
+// The node ids of a flowchart, or the reason it is not one this site renders. The grammar is the
+// one the work pages draw (scripts/lib/flowchart.mjs), so a dossier that passes here is drawn there.
 function mermaidNodes(source) {
-  const lines = source.split('\n').map((l) => l.trim()).filter(Boolean);
+  const first = source.split('\n')[0].trim();
   const problems = [];
-  if (!DIRECTIONS.includes(lines[0])) problems.push(`starts with "${lines[0] ?? ''}", not ${DIRECTIONS.join(' or ')}`);
+  if (!DIRECTIONS.includes(first)) problems.push(`starts with "${first}", not ${DIRECTIONS.join(' or ')}`);
   if (HTML.test(source)) problems.push('contains HTML');
   for (const kind of new Set([...source.matchAll(DIRECTIVES)].map((m) => m[1] ?? m[2]))) problems.push(`contains a ${kind} directive`);
-  const nodes = new Set();
-  for (const [i, line] of lines.slice(1).entries()) {
-    const { out, balanced } = bare(line);
-    if (!balanced) problems.push(`line ${i + 2} has an unclosed label`);
-    if (/^(subgraph|end|direction)\b/.test(out.trim())) continue;
-    for (const id of out.match(/[A-Za-z_][\w]*/g) ?? []) if (!KEYWORDS.has(id)) nodes.add(id);
+  if (problems.length) return { nodes: new Set(), problems };
+  try {
+    const nodes = new Set(parseFlowchart(source).nodes.map((n) => n.id));
+    if (nodes.size < NODES.min || nodes.size > NODES.max) problems.push(`has ${nodes.size} nodes, not ${NODES.min} to ${NODES.max}`);
+    return { nodes, problems };
+  } catch (error) {
+    return { nodes: new Set(), problems: [`does not parse (${error.message})`] };
   }
-  if (nodes.size < NODES.min || nodes.size > NODES.max) problems.push(`has ${nodes.size} nodes, not ${NODES.min} to ${NODES.max}`);
-  return { nodes, problems };
 }
 
 // Every text object ({ en, cs, ... }) of a dossier, with where it is.

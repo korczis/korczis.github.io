@@ -18,6 +18,17 @@ og_image = "og/work-gooddata-ruby-examples.png"
 schema = "project"
 keywords = ["gooddata-ruby-examples", "Data and GIS", "HTML", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["html", "ruby", "travis-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["docker-gooddata-ruby", "gdc-dumpator", "gooddata-fs", "gooddata-graphql", "gooddata-lcm-tool", "gooddata_connectors_metadata", "gooddata_rails_app", "grache", "grache-test", "sli2dli"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 19 August 2014; its la
 Its source is on [GitHub](https://github.com/korczis/gooddata-ruby-examples) and [GitLab](https://gitlab.com/korczis/gooddata-ruby-examples).
 
 Related work in [Data and GIS](@/projects/data.md): [jetel](@/work/jetel.md) (2015–2016), [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md) (2015), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.md) (2014–2015) and [gooddata\_rails\_app](@/work/gooddata-rails-app.md) (2014).
+
+Its dossier, inferred from its files, relates it to [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md), [gooddata-fs](@/work/gooddata-fs.md), [gooddata-graphql](@/work/gooddata-graphql.md), [gooddata-lcm-tool](@/work/gooddata-lcm-tool.md) and [gooddata\_rails\_app](@/work/gooddata-rails-app.md).
+
+The dossiers of [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md), [gdc-dumpator](@/work/gdc-dumpator.md), [gooddata-graphql](@/work/gooddata-graphql.md), [gooddata-lcm-tool](@/work/gooddata-lcm-tool.md), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.md), [gooddata\_rails\_app](@/work/gooddata-rails-app.md), [grache](@/work/grache.md), [grache-test](@/work/grache-test.md) and [sli2dli](@/work/sli2dli.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

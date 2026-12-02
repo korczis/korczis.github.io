@@ -3,7 +3,7 @@
 title = "gRPC"
 description = "Framework pro vzdálené volání procedur přes HTTP/2 s kontrakty v Protocol Buffers, streamováním a generovanými klienty v mnoha jazycích."
 template = "term.html"
-weight = 117
+weight = 120
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

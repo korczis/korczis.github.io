@@ -46,6 +46,27 @@
     }
    }
   },
+  "/4a7f5f26b93a02c22d7eb0c789af0714.txt": {
+   "get": {
+    "operationId": "4a7f5f26b93a02c22d7eb0c789af0714_txt",
+    "summary": "4a7f5f26b93a02c22d7eb0c789af0714.txt",
+    "tags": [
+     "text"
+    ],
+    "responses": {
+     "200": {
+      "description": "The file, as published",
+      "content": {
+       "text/plain": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
   "/ai.json": {
    "get": {
     "operationId": "ai_json",

@@ -3,7 +3,7 @@
 title = "scikit-learn"
 description = "The Python library for classical machine learning: classification, regression, clustering and model evaluation."
 template = "term.html"
-weight = 194
+weight = 198
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -18,6 +18,17 @@ og_image = "og/cs-work-peg-loader.png"
 schema = "project"
 keywords = ["peg-loader", "Nástroje", "JavaScript", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "nodejs", "webpack", "peg-js", "open-source", "repository", "commit"]
+related_work = ["babel-plugin-transform-graphql", "peg-parser"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/peg-loader) a [GitLab](https://gitlab.com/korczis/peg-loader).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [lethe.it](@/work/lethe-it.cs.md) (2014–2015), [mapoffacts](@/work/mapoffacts.cs.md) (2017), [zaas](@/work/zaas.cs.md) (2017) a [bcnode-old](@/work/bcnode-old.cs.md) (2018).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.cs.md) a [peg-parser](@/work/peg-parser.cs.md).
+
+Za související ho označují dossiery projektů [peg-parser](@/work/peg-parser.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

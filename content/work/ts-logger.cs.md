@@ -18,6 +18,17 @@ og_image = "og/cs-work-ts-logger.png"
 schema = "project"
 keywords = ["ts-logger", "Nástroje", "TypeScript", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["typescript", "open-source", "repository", "commit"]
+related_work = ["dispatcher", "job-processor"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/ts-logger) a [GitLab](https://gitlab.com/korczis/ts-logger).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [dispatcher](@/work/dispatcher.cs.md) (2024), [astronomists](@/work/astronomists.cs.md) (2026), [home](@/work/home.cs.md) (2019) a [kanec](@/work/kanec.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [dispatcher](@/work/dispatcher.cs.md) a [job-processor](@/work/job-processor.cs.md).
+
+Za související ho označují dossiery projektů [dispatcher](@/work/dispatcher.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

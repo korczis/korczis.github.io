@@ -18,6 +18,17 @@ og_image = "og/cs-work-job-processor.png"
 schema = "project"
 keywords = ["job-processor", "Nástroje", "Elixir", "2024", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "erlang", "plug", "cowboy", "jason", "exdoc", "credo", "dialyzer", "gitlab-ci", "open-source", "repository", "commit"]
+related_work = ["ares", "el-magico-cache", "pdf_renderer", "ts-logger"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/job-processor).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [simple\_geocoder](@/work/simple-geocoder.cs.md) (2024), [corvidae](@/work/corvidae.cs.md) (2025), [prismatic](@/work/prismatic.cs.md) (2025) a [el-magico-cache](@/work/el-magico-cache.cs.md) (2023).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [pdf\_renderer](@/work/pdf-renderer.cs.md).
+
+Za související ho označují dossiery projektů [ares](@/work/ares.cs.md), [el-magico-cache](@/work/el-magico-cache.cs.md), [pdf\_renderer](@/work/pdf-renderer.cs.md) a [ts-logger](@/work/ts-logger.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

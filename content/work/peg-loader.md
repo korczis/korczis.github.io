@@ -18,6 +18,17 @@ og_image = "og/work-peg-loader.png"
 schema = "project"
 keywords = ["peg-loader", "Tools", "JavaScript", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "nodejs", "webpack", "peg-js", "open-source", "repository", "commit"]
+related_work = ["babel-plugin-transform-graphql", "peg-parser"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 26 April 2016; its lat
 Its source is on [GitHub](https://github.com/korczis/peg-loader) and [GitLab](https://gitlab.com/korczis/peg-loader).
 
 Related work in [Tools](@/projects/tools.md): [lethe.it](@/work/lethe-it.md) (2014–2015), [mapoffacts](@/work/mapoffacts.md) (2017), [zaas](@/work/zaas.md) (2017) and [bcnode-old](@/work/bcnode-old.md) (2018).
+
+Its dossier, inferred from its files, relates it to [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.md) and [peg-parser](@/work/peg-parser.md).
+
+The dossiers of [peg-parser](@/work/peg-parser.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

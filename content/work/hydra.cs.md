@@ -18,6 +18,17 @@ og_image = "og/cs-work-hydra.png"
 schema = "project"
 keywords = ["hydra", "Knihovny", "Elixir", "CSS", "JavaScript", "2019", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "css", "javascript", "dockerfile", "shell", "phoenix", "erlang", "httpoison", "gitlab-ci", "open-source", "repository", "commit"]
+related_work = ["apollo-crawler-extension", "microcrawler-browser", "microcrawler-elixir"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,7 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/hydra).
 
 Související práce v kategorii [Knihovny](@/projects/libraries.cs.md): [gauc.ex](@/work/gauc-ex.cs.md) (2017–2018), [peg-parser](@/work/peg-parser.cs.md) (2016), [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.cs.md) (2016) a [easy-plugin-plugins](@/work/easy-plugin-plugins.cs.md) (2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-crawler-extension](@/work/apollo-crawler-extension.cs.md), [microcrawler-browser](@/work/microcrawler-browser.cs.md) a [microcrawler-elixir](@/work/microcrawler-elixir.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

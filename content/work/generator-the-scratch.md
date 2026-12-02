@@ -18,6 +18,17 @@ og_image = "og/work-generator-the-scratch.png"
 schema = "project"
 keywords = ["generator-the-scratch", "Learning and experiments", "JavaScript", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "nodejs", "yeoman", "git", "mocha", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["generator-microscratch", "lola", "the-scratch"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 31 August 2013; its la
 Its source is on [GitHub](https://github.com/korczis/generator-the-scratch) and [GitLab](https://gitlab.com/korczis/generator-the-scratch).
 
 Related work in [Learning and experiments](@/projects/learning.md): [node-proxy-upload](@/work/node-proxy-upload.md) (2016), [Test-Elixir](@/work/test-elixir.md) (2017), [Rocnikac4](@/work/rocnikac4.md) (2013) and [cs-benchmark](@/work/cs-benchmark.md) (2014).
+
+Its dossier, inferred from its files, relates it to [generator-microscratch](@/work/generator-microscratch.md), [lola](@/work/lola.md) and [the-scratch](@/work/the-scratch.md).
+
+The dossiers of [generator-microscratch](@/work/generator-microscratch.md), [lola](@/work/lola.md) and [the-scratch](@/work/the-scratch.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 7 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

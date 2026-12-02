@@ -6,7 +6,9 @@
 //  - every built page has a link to its language's /hire/ (/<lang>/hire/ in another tree) inside
 //    the topbar (<nav id="topbar">), so a reader who lands anywhere from search can hire;
 //  - /about/'s role line ([data-role-line]) is the headline, and its Open to work badge links /hire/;
-//  - the home's closing section is the hiring section ([data-hire-cta]) and links /hire/.
+//  - the home's closing section is the hiring section ([data-hire-cta]) and links /hire/;
+//  - /hire/'s header ([data-hire-header]) holds the h1, the lead ([data-hire-lead], naming the author
+//    and the headline) and a mailto: before any card, and /hire/ and /hire/machines/ link each other.
 // While it is false: the home h1 does not carry the headline, and no topbar links /hire/.
 // Always: availability has one source; no template reads gh.profile.hireable (GitHub's flag).
 // Reads public/ (or SITE_DIR).
@@ -118,9 +120,37 @@ if (available) {
   }
 }
 
+// 5. /hire/ leads with the person, the role and the availability (rule project.bot-discoverability):
+// its header ([data-hire-header]) holds the h1 and the lead ([data-hire-lead]) before the first card,
+// the lead names the author, the headline and the availability, and the page links
+// /hire/machines/, which links back.
+if (available) {
+  for (const lang of langs) {
+    const rel = `${prefix(lang)}hire/index.html`;
+    if (!existsSync(join(SITE, rel))) { fail(rel, 'does not exist'); continue; }
+    const page = readFileSync(join(SITE, rel), 'utf8');
+    const at = page.search(/<div\b[^>]*data-hire-header/);
+    const firstCard = page.search(/<section\b/);
+    // The header runs from its opening tag to the first card (its divs nest, so no closing tag is
+    // searched for).
+    const header = at === -1 ? '' : page.slice(at, firstCard === -1 ? undefined : firstCard);
+    const h1 = element(page, /<h1\b/, 'h1');
+    const lead = page.match(/<p\b[^>]*data-hire-lead[^>]*>([\s\S]*?)<\/p>/);
+    if (at === -1 || !h1 || page.indexOf(h1) < at || !lead) fail(rel, 'the h1 and the lead ([data-hire-lead]) are not in the header ([data-hire-header])');
+    else if (firstCard !== -1 && firstCard < page.indexOf(lead[0])) fail(rel, 'a card comes before the lead');
+    const words = lead ? text(lead[1]) : '';
+    for (const part of [author, headlineIn(lang)]) if (!words.includes(part)) fail(rel, `the lead "${words.slice(0, 60)}" does not name "${part}"`);
+    if (!header.includes('href="mailto:')) fail(rel, 'the header has no mailto: call to action');
+    if (!hrefs(page).some((h) => new RegExp(`/${prefix(lang)}hire/machines/$`).test(h))) fail(rel, `does not link /${prefix(lang)}hire/machines/`);
+    const mrel = `${prefix(lang)}hire/machines/index.html`;
+    if (!existsSync(join(SITE, mrel))) fail(mrel, 'does not exist');
+    else if (!hrefs(readFileSync(join(SITE, mrel), 'utf8')).some((h) => hireHref(lang).test(h))) fail(mrel, `does not link /${prefix(lang)}hire/`);
+  }
+}
+
 if (findings.length) {
   for (const f of findings) console.error(`✗ ${f}`);
   process.exit(1);
 }
 console.log(`profile: ${available ? 'available' : 'not available'}; home h1 in ${langs.join(', ')}, `
-  + `the topbar of ${pages} pages, /about/'s role line and no second source of availability, PASS`);
+  + `the topbar of ${pages} pages, /about/'s role line, /hire/'s header and lead, and no second source of availability, PASS`);

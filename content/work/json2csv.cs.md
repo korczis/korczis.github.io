@@ -18,6 +18,17 @@ og_image = "og/cs-work-json2csv.png"
 schema = "project"
 keywords = ["json2csv", "Nástroje", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "open-source", "repository", "commit"]
+related_work = ["apollo-box", "csv2psql", "docker-datasciencetoolbox", "github-extractor", "jetel", "zeman-ucet"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/json2csv) a [GitLab](https://gitlab.com/korczis/json2csv).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [csv2psql](@/work/csv2psql.cs.md) (2014–2015), [grache](@/work/grache.cs.md) (2015), [codecademy](@/work/codecademy.cs.md) (2014) a [zeman-ucet](@/work/zeman-ucet.cs.md) (2017).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [csv2psql](@/work/csv2psql.cs.md).
+
+Za související ho označují dossiery projektů [apollo-box](@/work/apollo-box.cs.md), [csv2psql](@/work/csv2psql.cs.md), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md), [github-extractor](@/work/github-extractor.cs.md), [jetel](@/work/jetel.cs.md) a [zeman-ucet](@/work/zeman-ucet.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -18,6 +18,17 @@ og_image = "og/cs-work-mapoffacts.png"
 schema = "project"
 keywords = ["mapoffacts", "Nástroje", "JavaScript", "Elixir", "Elm", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "elixir", "elm", "rust", "html", "phoenix", "absinthe", "graphql", "guardian", "ueberauth", "postgresql", "webpack", "open-source", "repository", "commit"]
+related_work = ["mapofffacts.com", "microcrawler", "microcrawler-crawler-bam-brno-cz", "microcrawler-crawler-sreality-cz", "the-scratch", "web-spa", "zaas"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/mapoffacts) a [GitLab](https://gitlab.com/korczis/mapoffacts).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [zaas](@/work/zaas.cs.md) (2017), [kanec](@/work/kanec.cs.md) (2019), [astudo](@/work/astudo.cs.md) (2022) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [mapofffacts.com](@/work/mapofffacts-com.cs.md), [the-scratch](@/work/the-scratch.cs.md), [web-spa](@/work/web-spa.cs.md) a [zaas](@/work/zaas.cs.md).
+
+Za související ho označují dossiery projektů [mapofffacts.com](@/work/mapofffacts-com.cs.md), [microcrawler](@/work/microcrawler.cs.md), [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.cs.md), [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.cs.md), [web-spa](@/work/web-spa.cs.md) a [zaas](@/work/zaas.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

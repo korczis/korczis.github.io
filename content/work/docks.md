@@ -18,6 +18,17 @@ og_image = "og/work-docks.png"
 schema = "project"
 keywords = ["docks", "Systems and infrastructure", "Dockerfile", "Shell", "PHP", "2015–2017", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["dockerfile", "shell", "php", "couchbase", "elasticsearch", "mongodb", "postgis", "rabbitmq", "nominatim", "repository", "commit", "open-source"]
+related_work = ["gauc.ex", "microcrawler", "microcrawler-elixir", "microcrawler-js", "server-coreos"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 16 September 2019; its
 Its source is on [GitLab](https://gitlab.com/korczis/docks).
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [aws-lambda-docker](@/work/aws-lambda-docker.md) (2018), [zdeny-docker](@/work/zdeny-docker.md) (2019), [gh-exec-3000](@/work/gh-exec-3000.md) (2022) and [cluster-kubernetes](@/work/cluster-kubernetes.md) (2017–2018).
+
+Its dossier, inferred from its files, relates it to [gauc.ex](@/work/gauc-ex.md), [microcrawler](@/work/microcrawler.md), [microcrawler-js](@/work/microcrawler-js.md) and [server-coreos](@/work/server-coreos.md).
+
+The dossiers of [microcrawler](@/work/microcrawler.md), [microcrawler-elixir](@/work/microcrawler-elixir.md) and [microcrawler-js](@/work/microcrawler-js.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

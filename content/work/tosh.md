@@ -18,6 +18,17 @@ og_image = "og/work-tosh.png"
 schema = "project"
 keywords = ["tosh", "Web", "Elixir", "JavaScript", "CSS", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "javascript", "css", "html", "dockerfile", "phoenix", "ecto", "postgresql", "webpack", "rust", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["the-scratch"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 20 January 2019; its l
 Its source is on [GitHub](https://github.com/korczis/tosh) and [GitLab](https://gitlab.com/korczis/tosh).
 
 Related work in [Web](@/projects/web.md): [nestravenkam](@/work/nestravenkam.md) (2019), [the-scratch](@/work/the-scratch.md) (2017–2018), [web-spa](@/work/web-spa.md) (2017) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
+
+Its dossier, inferred from its files, relates it to [the-scratch](@/work/the-scratch.md).
+
+The dossiers of [the-scratch](@/work/the-scratch.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 16 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

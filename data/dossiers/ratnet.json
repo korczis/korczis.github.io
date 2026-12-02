@@ -1,0 +1,62 @@
+{
+  "schema": "korczis-hub-dossier/v1",
+  "repo": "ratnet",
+  "sources": {
+    "github": "https://github.com/korczis/ratnet",
+    "gitlab": "https://gitlab.com/korczis/ratnet",
+    "commit": "91a548c7cbf2f7a015389fb9f630a9575c94bb25",
+    "read_at": "2026-12-02",
+    "read": [
+      "README.md",
+      ".gitignore",
+      "LICENSE",
+      "top-level tree",
+      "commit history"
+    ]
+  },
+  "provenance": "inferred",
+  "kind": "experiment",
+  "summary": {
+    "en": "A 2014 educational research note on how botnet command channels are structured. The repository holds only a short README, an MIT licence and a Node.js .gitignore: it describes a master and slave design in which a public microblogging service would act as the communication channel. No code was ever committed.",
+    "cs": "Vzdělávací výzkumná poznámka z roku 2014 o tom, jak jsou uspořádané řídicí kanály botnetů. Repozitář obsahuje jen krátké README, licenci MIT a .gitignore pro Node.js: popisuje návrh master a slave, ve kterém by jako komunikační kanál sloužila veřejná mikroblogovací služba. Žádný kód nikdy nebyl commitnut."
+  },
+  "problem": {
+    "en": "Defending against botnets requires understanding how their operators coordinate machines, and one pattern of that period hid command traffic inside ordinary use of public social platforms, where it blends with legitimate traffic.",
+    "cs": "Obrana proti botnetům vyžaduje porozumět tomu, jak jejich provozovatelé koordinují stroje, a jeden ze vzorců té doby schovával řídicí provoz do běžného používání veřejných sociálních platforem, kde splývá s legitimním provozem."
+  },
+  "solution": {
+    "en": "The README names the two roles of such a design at the level of a learning exercise: a master that publishes commands to a public channel and clients that watch it. The repository stops at that outline, so its value is as a record of a study topic, not as software; it contains no implementation, configuration or instructions.",
+    "cs": "README pojmenovává obě role takového návrhu na úrovni studijního cvičení: master, který zveřejňuje příkazy do veřejného kanálu, a klienty, kteří ho sledují. Repozitář u tohoto náčrtu končí, jeho hodnota je tedy v záznamu studijního tématu, ne v softwaru; neobsahuje žádnou implementaci, konfiguraci ani návod."
+  },
+  "highlights": [
+    {
+      "en": "Labelled as educational from its first commit; three commits on a single day in August 2014.",
+      "cs": "Od prvního commitu označené jako vzdělávací; tři commity během jednoho dne v srpnu 2014."
+    },
+    {
+      "en": "Design outline only: two roles and one public channel, no source code.",
+      "cs": "Pouze náčrt návrhu: dvě role a jeden veřejný kanál, žádný zdrojový kód."
+    },
+    {
+      "en": "The Node.js .gitignore suggests the intended runtime; nothing beyond it was built.",
+      "cs": "Soubor .gitignore pro Node.js naznačuje zamýšlený runtime; nic dalšího nevzniklo."
+    }
+  ],
+  "stack": [
+    "Node.js",
+    "Twitter"
+  ],
+  "architecture": {
+    "mermaid": "flowchart LR\n  Repo[Repository] --> Readme[README design outline]\n  Readme --> Master[Master role]\n  Readme --> Slave[Slave role]\n  Master --> Channel[Public microblog channel]\n  Channel --> Slave",
+    "caption": {
+      "en": "The outline in the README as described, not as implemented: the repository contains no code for either role.",
+      "cs": "Náčrt z README tak, jak je popsaný, ne jak by byl implementovaný: repozitář pro žádnou z rolí neobsahuje kód."
+    }
+  },
+  "related": [
+    "peacemaker",
+    "zlown",
+    "twitter-analysis"
+  ],
+  "confidence": "high"
+}

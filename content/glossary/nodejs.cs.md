@@ -3,7 +3,7 @@
 title = "Node.js"
 description = "Běhové prostředí JavaScriptu mimo prohlížeč, s registrem a instalátorem balíčků npm; píšou se v něm servery, crawlery i nástroje pro příkazovou řádku."
 template = "term.html"
-weight = 152
+weight = 155
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Běhové prostředí JavaScriptu mimo prohlížeč, s registrem a instalátorem balíčků npm; píšou se v něm servery, crawlery i nástroje pro příkazovou řádku."
 aliases = ["npm", "Node"]
 reference = { title = "Node.js documentation", url = "https://nodejs.org/en/docs" }
-pages = ["services/attack-surface.cs.md", "services/digital-investigation.cs.md", "services/interactive-data-products.cs.md", "skills/chain-of-custody.cs.md", "skills/data-integration.cs.md", "skills/web-automation.cs.md", "work/annasabatova-cz.cs.md", "work/apollo-box.cs.md", "work/apollocrawler-com.cs.md", "work/bcnode-old.cs.md", "work/brepta.cs.md", "work/craftsmen.cs.md", "work/docker-conf2015.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/generator-microscratch.cs.md", "work/generator-the-scratch.cs.md", "work/gh-exec-3000.cs.md", "work/github-extractor.cs.md", "work/gooddata-proxy.cs.md", "work/happ.cs.md", "work/korczis-github-io.cs.md", "work/lethe-it.cs.md", "work/lola.cs.md", "work/majordomus-reel.cs.md", "work/microcrawler-crawler-all.cs.md", "work/microcrawler-crawler-bam-brno-cz.cs.md", "work/microcrawler-crawler-base.cs.md", "work/microcrawler-crawler-craiglist-com.cs.md", "work/microcrawler-crawler-firmy-cz.cs.md", "work/microcrawler-crawler-google-com.cs.md", "work/microcrawler-crawler-heureka-cz.cs.md", "work/microcrawler-crawler-news-ycombinator-com.cs.md", "work/microcrawler-crawler-sreality-cz.cs.md", "work/microcrawler-crawler-xkcd-com.cs.md", "work/microcrawler-crawler-yelp-com.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md", "work/microscratch.cs.md", "work/node-proxy-upload.cs.md", "work/peg-loader.cs.md", "work/skull-nodejs.cs.md", "work/talkie.cs.md", "work/vomaste-cz.cs.md"]
-related = ["commit", "javascript", "open-source", "repository", "gis", "shell", "dockerfile", "css"]
+pages = ["projects/security.cs.md", "services/attack-surface.cs.md", "services/digital-investigation.cs.md", "services/interactive-data-products.cs.md", "skills/chain-of-custody.cs.md", "skills/data-integration.cs.md", "skills/web-automation.cs.md", "work/annasabatova-cz.cs.md", "work/apollo-box.cs.md", "work/apollocrawler-com.cs.md", "work/bcnode-old.cs.md", "work/brepta.cs.md", "work/craftsmen.cs.md", "work/docker-conf2015.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/generator-microscratch.cs.md", "work/generator-the-scratch.cs.md", "work/gh-exec-3000.cs.md", "work/github-extractor.cs.md", "work/gooddata-proxy.cs.md", "work/happ.cs.md", "work/korczis-github-io.cs.md", "work/lethe-it.cs.md", "work/lola.cs.md", "work/majordomus-reel.cs.md", "work/microcrawler-crawler-all.cs.md", "work/microcrawler-crawler-bam-brno-cz.cs.md", "work/microcrawler-crawler-base.cs.md", "work/microcrawler-crawler-craiglist-com.cs.md", "work/microcrawler-crawler-firmy-cz.cs.md", "work/microcrawler-crawler-google-com.cs.md", "work/microcrawler-crawler-heureka-cz.cs.md", "work/microcrawler-crawler-news-ycombinator-com.cs.md", "work/microcrawler-crawler-sreality-cz.cs.md", "work/microcrawler-crawler-xkcd-com.cs.md", "work/microcrawler-crawler-yelp-com.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md", "work/microscratch.cs.md", "work/node-proxy-upload.cs.md", "work/peg-loader.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/skull-nodejs.cs.md", "work/talkie.cs.md", "work/vomaste-cz.cs.md"]
+related = ["repository", "commit", "javascript", "open-source", "gis", "shell", "dockerfile", "html"]
 og_title = "Node.js: slovník"
 og_image = "og/cs-glossary-nodejs.png"
 keywords = ["Node.js", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Node.js je součástí 37 mých veřejných repozitářů, od roku 2013 do 2026.
+Node.js je součástí 39 mých veřejných repozitářů, od roku 2013 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (17), [Nástroje](@/projects/tools.cs.md) (6), [Učení a experimenty](@/projects/learning.cs.md) (4) a [Web](@/projects/web.cs.md) (4).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Majordomus reel](@/work/majordomus-reel.cs.md): Hlas, snímky, hudba i zvuk, vše generované a verzované jako software; [vomaste.cz](@/work/vomaste-cz.cs.md).
+Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami; [Majordomus reel](@/work/majordomus-reel.cs.md): Hlas, snímky, hudba i zvuk, vše generované a verzované jako software.
 
-1 z těchto projektů běží jako živý web.
+2 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Node.js používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Node.js s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

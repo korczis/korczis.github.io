@@ -3,7 +3,7 @@
 title = "Helm"
 description = "Správce balíčků pro Kubernetes: charty, které šablonují, verzují a instalují sady prostředků clusteru."
 template = "term.html"
-weight = 122
+weight = 125
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

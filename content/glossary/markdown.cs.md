@@ -3,7 +3,7 @@
 title = "Markdown"
 description = "Formát prostého textu, jehož jednoduché značky (nadpisy, seznamy, odkazy) se vykreslují jako HTML; píšou se v něm README i stránky tohoto webu."
 template = "term.html"
-weight = 144
+weight = 147
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

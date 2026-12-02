@@ -18,6 +18,17 @@ og_image = "og/work-microcrawler-browser.png"
 schema = "project"
 keywords = ["microcrawler-browser", "Data and GIS", "JavaScript", "HTML", "2016", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "babel", "gulp", "webpack", "mocha", "jquery", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler-extension", "dispatcher", "hydra", "microcrawler", "microcrawler-couchapp", "microcrawler-js"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 16 September 2019; its
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-browser).
 
 Related work in [Data and GIS](@/projects/data.md): [apollo-crawler-extension](@/work/apollo-crawler-extension.md) (2013–2016), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [gooddata-proxy](@/work/gooddata-proxy.md) (2016) and [czech-stats](@/work/czech-stats.md) (2020).
+
+Its dossier, inferred from its files, relates it to [apollo-crawler-extension](@/work/apollo-crawler-extension.md), [microcrawler](@/work/microcrawler.md) and [microcrawler-js](@/work/microcrawler-js.md).
+
+The dossiers of [apollo-crawler-extension](@/work/apollo-crawler-extension.md), [dispatcher](@/work/dispatcher.md), [hydra](@/work/hydra.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.md) and [microcrawler-js](@/work/microcrawler-js.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 6 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

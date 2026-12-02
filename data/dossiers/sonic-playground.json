@@ -4,67 +4,94 @@
   "sources": {
     "github": "https://github.com/korczis/sonic-playground",
     "gitlab": null,
-    "commit": "aad7683aa9a7f8393db4dcfe693d891a594ab40c",
-    "read_at": "2026-11-18",
+    "commit": "661a21880a3c3e28f572247f41ee299aca2b15c1",
+    "read_at": "2026-12-02",
     "read": [
       "README.md",
-      "top-level tree"
+      "package.json",
+      "top-level tree",
+      "content/",
+      "data/",
+      "data/visualizer.json",
+      "static/js/",
+      ".ai/repo/adrs/",
+      ".github/workflows/"
     ]
   },
   "provenance": "inferred",
   "kind": "site",
   "summary": {
-    "en": "Sonic Playground is a bilingual static music journal with one review per track, browsable by genre, feeling and mood. A persistent bottom-bar player keeps playing while the visitor navigates between pages. Every page has its own social card and the site exists in English and Czech.",
-    "cs": "Sonic Playground je dvojjazyčný statický hudební deník: jedna recenze na skladbu, procházení podle žánru, pocitu a nálady. Přehrávač ve spodní liště hraje dál, i když návštěvník přechází mezi stránkami. Každá stránka má vlastní sociální kartu a celý web existuje anglicky i česky."
+    "en": "Sonic Playground is a bilingual static music journal with one review per track, about 1,330 of them, browsable by genre, feeling, mood, concept and yearbook. A persistent bottom-bar player keeps playing while the visitor navigates, a music visualiser draws reactive 2D and WebGL pictures, and each review shows its connections to other tracks on an annotated map. Every page exists in English and Czech and has its own social card.",
+    "cs": "Sonic Playground je dvojjazyčný statický hudební deník s jednou recenzí na skladbu, kterých je zhruba 1 330, a s procházením podle žánru, pocitu, nálady, pojmu a ročenky. Přehrávač ve spodní liště hraje dál, i když návštěvník přechází mezi stránkami, hudební vizualizér kreslí reaktivní 2D a WebGL obrazy a každá recenze ukazuje své vazby na další skladby na popsané mapě. Každá stránka existuje anglicky i česky a má vlastní sociální kartu."
   },
   "problem": {
-    "en": "A hand-written music journal quickly accumulates facets, related tracks, translations and media that are tedious and error-prone to maintain by hand. A static host also cannot run server-side search or a player that survives navigation.",
-    "cs": "Ručně psaný hudební deník rychle nabírá fasety, související skladby, překlady a média, jejichž ruční údržba je otravná a náchylná k chybám. Statický hosting navíc neumí serverové vyhledávání ani přehrávač, který přežije navigaci."
+    "en": "A hand-written music journal of this size accumulates facets, related tracks, versions, translations and media that are tedious and error-prone to maintain by hand. A static host cannot run server-side search or a player that survives navigation, and an audio-reactive visualiser can produce flashes that exceed photosensitivity limits.",
+    "cs": "Ručně psaný hudební deník této velikosti nabírá fasety, související skladby, verze, překlady a média, jejichž ruční údržba je otravná a náchylná k chybám. Statický hosting neumí serverové vyhledávání ani přehrávač, který přežije navigaci, a vizualizér reagující na zvuk může vytvářet záblesky nad limity pro fotosenzitivitu."
   },
   "solution": {
-    "en": "Articles carry front matter validated against a JSON schema, and Python scripts derive the catalogue, search indexes, a compact player feed, glossary pages, JSON-LD and responsive images from them. Zola builds the pages, a client-side router swaps content under the persistent player, and Czech translations sit beside each page with checks for staleness and structure. Metadata enrichment from MusicBrainz and probing for removed videos are separate scripted steps.",
-    "cs": "Články mají front matter validovaný JSON schématem a Python skripty z nich odvozují katalog, vyhledávací indexy, kompaktní data pro přehrávač, stránky glosáře, JSON-LD i responzivní obrázky. Stránky staví Zola, klientský router vyměňuje obsah pod stálým přehrávačem a české překlady leží vedle každé stránky s kontrolou zastaralosti a struktury. Doplnění metadat z MusicBrainz a detekce smazaných videí jsou samostatné skriptované kroky."
+    "en": "Articles carry front matter validated against a JSON schema, and Python scripts derive the catalogue, search indexes, a compact player feed, the glossary, yearbooks, JSON-LD, responsive images and a typed graph of connections with provenance from them. A song's versions are data that the player can play, Zola builds the pages, a client-side router swaps content under the persistent player, and Czech translations sit beside each page with checks for staleness and structure. The visualiser's modes are declared in one file; a flash meter reading in linear light and a governor keep the picture within WCAG's three flashes a second, and modes measured over the limit are withheld.",
+    "cs": "Články mají front matter validovaný JSON schématem a Python skripty z nich odvozují katalog, vyhledávací indexy, kompaktní data pro přehrávač, glosář, ročenky, JSON-LD, responzivní obrázky a typovaný graf vazeb s původem každé hrany. Verze skladby jsou data, která umí přehrát přehrávač, stránky staví Zola, klientský router vyměňuje obsah pod stálým přehrávačem a české překlady leží vedle každé stránky s kontrolou zastaralosti a struktury. Režimy vizualizéru jsou deklarované v jednom souboru; měřič záblesků počítající v lineárním světle spolu s regulátorem drží obraz v mezích WCAG, tedy nejvýš tři záblesky za sekundu, a režimy naměřené nad limitem se nenabízejí."
   },
   "highlights": [
     {
-      "en": "Catalogue, search and player data derived from article front matter, never hand-maintained.",
-      "cs": "Katalog, vyhledávání i data přehrávače odvozené z front matter článků, nikdy ručně."
+      "en": "Catalogue, search, player data and the connection graph derived from article front matter, never hand-maintained.",
+      "cs": "Katalog, vyhledávání, data přehrávače i graf vazeb odvozené z front matter článků, nikdy ručně."
     },
     {
-      "en": "Persistent player across client-side page swaps on a fully static site.",
-      "cs": "Stálý přehrávač napříč klientským přepínáním stránek na čistě statickém webu."
+      "en": "Persistent player across client-side page swaps; the URL names the playing track and time, and a track page plays the song's versions.",
+      "cs": "Stálý přehrávač napříč klientským přepínáním stránek; URL nese hranou skladbu i čas a stránka skladby přehrává její verze."
+    },
+    {
+      "en": "Visualiser with p5 and three.js modes, beat tracking and loudness analysis, photosensitivity measured per mode in the browser tests.",
+      "cs": "Vizualizér s režimy v p5 a three.js, sledováním beatu a analýzou hlasitosti; fotosenzitivita každého režimu se měří v prohlížečových testech."
     },
     {
       "en": "Full English and Czech parity with CLDR plural rules and refused stale translations.",
       "cs": "Plná parita angličtiny a češtiny s plurálovými pravidly CLDR a odmítáním zastaralých překladů."
     },
     {
-      "en": "Per-page social cards and JSON-LD for articles and recordings.",
-      "cs": "Sociální karta a JSON-LD pro každou stránku i nahrávku."
+      "en": "A social card and JSON-LD per page class, checked on the built site together with links, canonicals and counterparts.",
+      "cs": "Sociální karta a JSON-LD pro každý typ stránky, kontrolované na hotovém webu spolu s odkazy, kanonickými URL a jazykovými protějšky."
+    },
+    {
+      "en": "Playwright smoke tests with axe-core on every page class, a sitemap sweep, and a coverage gate that refuses any new line no test ran.",
+      "cs": "Smoke testy v Playwrightu s axe-core na každém typu stránky, průchod celou sitemapou a brána pokrytí, která odmítne každý nový řádek, který žádný test nespustil."
     }
   ],
   "stack": [
     "Zola",
     "Python",
+    "JavaScript",
     "TypeScript",
     "Tailwind CSS",
     "Flowbite Pro",
+    "p5.js",
+    "three.js",
+    "Apache ECharts",
+    "Web Audio API",
     "JSON Schema",
     "JSON-LD",
     "MusicBrainz API",
+    "Spotify Web API",
+    "Playwright",
+    "axe-core",
+    "GitHub Actions",
     "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  MD[Track articles] --> Cat[catalog.py]\n  Sch[Track schema] --> Cat\n  MB[MusicBrainz] --> Enr[track.py enrich]\n  Enr --> MD\n  Cat --> Data[Catalogue and search JSON]\n  I18n[Czech translations] --> Cat\n  Data --> Zola[Zola build]\n  Zola --> Site[Static pages]\n  Site --> Player[Persistent player]",
+    "mermaid": "flowchart LR\n  MD[Track articles] --> Cat[Catalogue scripts]\n  Sch[Track schema] --> Cat\n  MB[MusicBrainz and Spotify] --> MD\n  I18n[Czech translations] --> Cat\n  Cat --> Data[Catalogue, search and graph JSON]\n  Data --> Zola[Zola build]\n  Zola --> Site[Static pages and cards]\n  Site --> Player[Persistent player]\n  Player --> Viz[Visualiser]\n  Gate[Smoke and flash gates] --> Site",
     "caption": {
-      "en": "Written articles are the only source; scripts derive every catalogue and index file the static site and player read.",
-      "cs": "Jediným zdrojem jsou napsané články; skripty z nich odvodí všechny katalogy a indexy, které čte statický web a přehrávač."
+      "en": "Written articles are the only source; scripts derive every catalogue, index and graph file the static site, player and visualiser read.",
+      "cs": "Jediným zdrojem jsou napsané články; skripty z nich odvodí všechny katalogy, indexy i graf, které čte statický web, přehrávač a vizualizér."
     }
   },
   "related": [
     "oscilla",
+    "algoglyph",
     "korczis.github.io",
-    "kompendium-epistemicke-anihilace"
+    "prismatic-majordomus",
+    "kompendium-epistemicke-anihilace",
+    "catharsis-as-a-service"
   ],
   "confidence": "high"
 }

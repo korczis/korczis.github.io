@@ -1,0 +1,29 @@
+# Lines the coverage gate (scripts/coverage.mjs, rule project.new-code-tested) does not require a
+# test to run, each with the written reason why no test can. Every entry is listed with its reason
+# in every run of the gate, with the number of changed lines it exempted; an entry without a
+# reason, for a file that is gone, or for text no longer in its file, fails the gate.
+#
+#   [[exempt]]
+#   file = "scripts/<name>.mjs"      the file, from the repository root
+#   contains = "<text>"              optional: only the lines holding this text (else the file)
+#   reason = "<why no test can run it>"
+#
+# Prefer a test to an entry: an offline fixture (scripts/fixtures/) reaches most network code
+# through its pure parts (see scripts/check-derive.mjs). An entry is for what only the network,
+# the owner's machine or a person at a terminal can run.
+
+[[exempt]]
+file = "scripts/fetch-github.mjs"
+reason = "measures GitHub through the authenticated gh CLI and probes every live site over HTTPS; the gates are offline and the refresh workflow runs it"
+
+[[exempt]]
+file = "scripts/check-live.mjs"
+reason = "asks every live project site over the network; pages.yml runs it after each deploy and monitor.yml daily, never the offline gates"
+
+[[exempt]]
+file = "scripts/mine-experience.mjs"
+reason = "reads the owner's private engagement map outside the repository (NDA); no test may hold that map, check-experience judges what it writes"
+
+[[exempt]]
+file = "scripts/dev.mjs"
+reason = "the interactive dev loop: two watchers that run until Ctrl-C; a person at a terminal runs it, no gate can"

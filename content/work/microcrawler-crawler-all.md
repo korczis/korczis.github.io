@@ -18,6 +18,17 @@ og_image = "og/work-microcrawler-crawler-all.png"
 schema = "project"
 keywords = ["microcrawler-crawler-all", "Data and GIS", "2016–2017", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "nodejs", "gis", "repository", "commit", "open-source"]
+related_work = ["microcrawler-crawler-bam-brno-cz", "microcrawler-crawler-base", "microcrawler-crawler-craiglist-com", "microcrawler-crawler-firmy-cz", "microcrawler-crawler-google-com", "microcrawler-crawler-heureka-cz", "microcrawler-crawler-news-ycombinator-com", "microcrawler-crawler-sreality-cz", "microcrawler-crawler-xkcd-com", "microcrawler-crawler-yelp-com", "microcrawler-js"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 16 September 2019; its
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-crawler-all).
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.md) (2016–2017), [microcrawler](@/work/microcrawler.md) (2016–2017), [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.md) (2017) and [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) (2016–2017).
+
+Its dossier, inferred from its files, relates it to [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.md), [microcrawler-crawler-base](@/work/microcrawler-crawler-base.md), [microcrawler-crawler-craiglist-com](@/work/microcrawler-crawler-craiglist-com.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md), [microcrawler-crawler-google-com](@/work/microcrawler-crawler-google-com.md), [microcrawler-crawler-heureka-cz](@/work/microcrawler-crawler-heureka-cz.md), [microcrawler-crawler-news-ycombinator-com](@/work/microcrawler-crawler-news-ycombinator-com.md), [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.md), [microcrawler-crawler-xkcd-com](@/work/microcrawler-crawler-xkcd-com.md), [microcrawler-crawler-yelp-com](@/work/microcrawler-crawler-yelp-com.md) and [microcrawler-js](@/work/microcrawler-js.md).
+
+The dossiers of [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.md), [microcrawler-crawler-base](@/work/microcrawler-crawler-base.md), [microcrawler-crawler-craiglist-com](@/work/microcrawler-crawler-craiglist-com.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md), [microcrawler-crawler-google-com](@/work/microcrawler-crawler-google-com.md), [microcrawler-crawler-heureka-cz](@/work/microcrawler-crawler-heureka-cz.md), [microcrawler-crawler-news-ycombinator-com](@/work/microcrawler-crawler-news-ycombinator-com.md), [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.md), [microcrawler-crawler-xkcd-com](@/work/microcrawler-crawler-xkcd-com.md), [microcrawler-crawler-yelp-com](@/work/microcrawler-crawler-yelp-com.md) and [microcrawler-js](@/work/microcrawler-js.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 18 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -18,6 +18,17 @@ og_image = "og/cs-work-server-coreos.png"
 schema = "project"
 keywords = ["server-coreos", "Systémy a infrastruktura", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["coreos", "repository", "commit", "open-source"]
+related_work = ["apollon", "caregiver", "cluster", "docker-conf2015", "docks", "microcrawler", "server-archlinux", "server-atomic", "server-nixos"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/server-coreos) a [GitLab](https://gitlab.com/korczis/server-coreos).
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [server-atomic](@/work/server-atomic.cs.md) (2019), [server-nixos](@/work/server-nixos.cs.md) (2019), [server-ansible](@/work/server-ansible.cs.md) (2019) a [k8s-orbis-pictus](@/work/k8s-orbis-pictus.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [server-archlinux](@/work/server-archlinux.cs.md), [server-atomic](@/work/server-atomic.cs.md) a [server-nixos](@/work/server-nixos.cs.md).
+
+Za související ho označují dossiery projektů [apollon](@/work/apollon.cs.md), [caregiver](@/work/caregiver.cs.md), [cluster](@/work/cluster.cs.md), [docker-conf2015](@/work/docker-conf2015.cs.md), [docks](@/work/docks.cs.md), [microcrawler](@/work/microcrawler.cs.md), [server-archlinux](@/work/server-archlinux.cs.md) a [server-atomic](@/work/server-atomic.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

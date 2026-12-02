@@ -18,6 +18,17 @@ og_image = "og/cs-work-happ.png"
 schema = "project"
 keywords = ["happ", "Učení a experimenty", "C++", "Objective-C", "Swift", "2021", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["cpp", "objective-c", "swift", "rust", "shell", "cmake", "c", "elixir", "phoenix", "haskell", "nodejs", "prolog", "swiftui", "qt", "opengl", "dockerfile", "postgresql", "elasticsearch", "kibana", "gitlab-ci", "repository", "commit", "open-source"]
+related_work = ["haskell-world", "in-rust-we-trust", "rustler-test", "rustler_mix", "skull"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/happ) a [GitLab](https://gitlab.com/korczis/happ).
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [skull-cpp](@/work/skull-cpp.cs.md) (2014–2015), [rustler-test](@/work/rustler-test.cs.md) (2017), [skull-elixir](@/work/skull-elixir.cs.md) (2016) a [skull-rust](@/work/skull-rust.cs.md) (2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [haskell-world](@/work/haskell-world.cs.md), [in-rust-we-trust](@/work/in-rust-we-trust.cs.md), [rustler-test](@/work/rustler-test.cs.md), [rustler\_mix](@/work/rustler-mix.cs.md) a [skull](@/work/skull.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

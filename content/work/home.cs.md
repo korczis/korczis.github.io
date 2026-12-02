@@ -18,6 +18,17 @@ og_image = "og/cs-work-home.png"
 schema = "project"
 keywords = ["home", "Nástroje", "Shell", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "homebrew", "ruby", "open-source", "repository", "commit"]
+related_work = ["iCave", "malina"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/home) a [GitLab](https://gitlab.com/korczis/home).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) (2018), [bcnode-old](@/work/bcnode-old.cs.md) (2018), [zeman-ucet](@/work/zeman-ucet.cs.md) (2017) a [el-magico-cache](@/work/el-magico-cache.cs.md) (2023).
+
+Za související ho označují dossiery projektů [iCave](@/work/icave.cs.md) a [malina](@/work/malina.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

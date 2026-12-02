@@ -13,7 +13,7 @@ skill = "compliance-mapping"
 og_title = "Regulatory compliance mapping: skills"
 og_image = "og/skill-compliance-mapping.png"
 schema = "skill"
-terms = ["skill", "regulatory-compliance", "apache-echarts", "css", "elixir", "flowbite-pro", "html", "javascript", "majordomus", "shell", "zola"]
+terms = ["skill", "regulatory-compliance", "alpine-js", "apache-echarts", "axe-core", "css", "elixir", "esbuild", "flowbite-pro", "github-actions", "github-pages", "html"]
 keywords = ["Regulatory compliance mapping", "Sanctions, PEP and beneficial-ownership screening", "External attack surface and cyber-exposure assessment", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Regulatory compliance](@/glossary/regulatory-compliance.
 
 Services that draw on it: [Sanctions, PEP and beneficial-ownership screening](@/services/compliance-screening.md) and [External attack surface and cyber-exposure assessment](@/services/attack-surface.md).
 
-Practised with: [Apache ECharts](@/glossary/apache-echarts.md), [CSS](@/glossary/css.md), [Elixir](@/glossary/elixir.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Majordomus](@/glossary/majordomus.md) and [Shell](@/glossary/shell.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [axe-core](@/glossary/axe-core.md), [CSS](@/glossary/css.md), [Elixir](@/glossary/elixir.md), [esbuild](@/glossary/esbuild.md), [Flowbite Pro](@/glossary/flowbite-pro.md) and [GitHub Actions](@/glossary/github-actions.md).
 
 Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site).
 

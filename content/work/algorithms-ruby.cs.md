@@ -18,6 +18,17 @@ og_image = "og/cs-work-algorithms-ruby.png"
 schema = "project"
 keywords = ["algorithms-ruby", "Věda a vizualizace", "C++", "Ruby", "Shell", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["cpp", "ruby", "shell", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algorithms", "codecademy", "kpmap-ruby", "rustler-test", "skull-cpp", "skull-ruby"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/algorithms-ruby) a [GitLab](https://gitlab.com/korczis/algorithms-ruby).
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algorithms](@/work/algorithms.cs.md) (2014), [haskell-world](@/work/haskell-world.cs.md) (2016), [maze](@/work/maze.cs.md) (2016) a [Oscilla](@/work/oscilla.cs.md) (2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms](@/work/algorithms.cs.md), [rustler-test](@/work/rustler-test.cs.md), [skull-cpp](@/work/skull-cpp.cs.md) a [skull-ruby](@/work/skull-ruby.cs.md).
+
+Za související ho označují dossiery projektů [algorithms](@/work/algorithms.cs.md), [codecademy](@/work/codecademy.cs.md), [kpmap-ruby](@/work/kpmap-ruby.cs.md) a [skull-ruby](@/work/skull-ruby.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 12 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

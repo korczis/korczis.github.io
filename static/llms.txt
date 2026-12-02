@@ -2,6 +2,13 @@
 
 > Tomas Korcak: Staff engineer for AI agent infrastructure, Elixir and Rust. Remote, worldwide, working in the Central European time zone. Available for full-time, contract, and fractional work: https://korczis.github.io/hire/
 
+Tomas Korcak, Staff engineer for AI agent infrastructure, Elixir and Rust, is available now for full-time, contract or fractional work: remote, worldwide, working in the Central European time zone.
+
+- [Hire page](https://korczis.github.io/hire/), also as [Markdown](https://korczis.github.io/hire/index.md)
+- [How machines read the hire page](https://korczis.github.io/hire/machines/): robots.txt, JSON-LD, llms.txt and resume.json, each gated
+- [CV as data](https://korczis.github.io/resume.json) (JSON Resume)
+- Contact: korczis@gmail.com
+
 Software for evidence: AI agents that prove their work, honest instruments in the browser, knowledge you can check.
 
 ## Hire
@@ -47,13 +54,17 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [R](https://korczis.github.io/glossary/r/): primary language of 1 original repository; evidence: [datascience](https://github.com/korczis/datascience)
 - [TeX](https://korczis.github.io/glossary/tex/): primary language of 1 original repository; evidence: [corvidae](https://gitlab.com/korczis/corvidae)
 - [XSLT](https://korczis.github.io/glossary/xslt/): primary language of 1 original repository; evidence: [solr-core-minimal](https://github.com/korczis/solr-core-minimal)
-- [Alpine.js](https://korczis.github.io/glossary/alpine-js/): in the stack of 2 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
-- [Apache ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 2 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
-- [Flowbite Pro](https://korczis.github.io/glossary/flowbite-pro/): in the stack of 2 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
+- [Alpine.js](https://korczis.github.io/glossary/alpine-js/): in the stack of 4 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
+- [Apache ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 4 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
+- [Flowbite Pro](https://korczis.github.io/glossary/flowbite-pro/): in the stack of 4 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
+- [Zola](https://korczis.github.io/glossary/zola/): in the stack of 4 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
 - [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 2 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Crisis map](https://github.com/korczis/crisis-map)
-- [Zola](https://korczis.github.io/glossary/zola/): in the stack of 2 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
 - [Cytoscape.js](https://korczis.github.io/glossary/cytoscape-js/): in the stack of 1 curated project; evidence: [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
+- [Firebase](https://korczis.github.io/glossary/firebase/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
+- [Flipper Zero](https://korczis.github.io/glossary/flipper-zero/): in the stack of 1 curated project; evidence: [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
+- [Node.js](https://korczis.github.io/glossary/nodejs/): in the stack of 1 curated project; evidence: [Prismatic site](https://github.com/korczis/prismatic-site)
 - [p5.js](https://korczis.github.io/glossary/p5-js/): in the stack of 1 curated project; evidence: [algoglyph](https://github.com/korczis/algoglyph)
+- [Playwright](https://korczis.github.io/glossary/playwright/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [PostGIS](https://korczis.github.io/glossary/postgis/): in the stack of 1 curated project; evidence: [Crisis map](https://github.com/korczis/crisis-map)
 - [PostgreSQL](https://korczis.github.io/glossary/postgresql/): in the stack of 1 curated project; evidence: [csv2psql](https://github.com/korczis/csv2psql)
 - [Web Audio](https://korczis.github.io/glossary/web-audio/): in the stack of 1 curated project; evidence: [Oscilla](https://github.com/korczis/oscilla)
@@ -103,10 +114,12 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 - [Tomas Korcak](https://korczis.github.io/): Tomas Korcak, staff engineer for AI agent infrastructure (Elixir, Rust): technical due diligence before a deal, and AI agents whose work you can check.
 - [About](https://korczis.github.io/about/): Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote roles: the CV, my languages over the years, and where to find the work.
 - [Case studies](https://korczis.github.io/cases/): Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred.
-- [Glossary](https://korczis.github.io/glossary/): The 276 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
-- [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, Elixir and Rust: available remote, full-time or contract. Roles, terms, rate and evidence.
+- [Glossary](https://korczis.github.io/glossary/): The 280 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
+- [How machines read /hire/](https://korczis.github.io/hire-machines/): What answer engines, crawlers and sourcing tools keep of the hire page: the extracted text, JSON-LD in parity, llms.txt, robots.txt and resume.json, all gated.
+- [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, MCP, Elixir and Rust: available now for remote full-time, contract or fractional work. Proof inside.
 - [Interfaces](https://korczis.github.io/interfaces/): The site for machines: its Majordomus layer with MCP resource URIs, how to connect an agent over MCP, and every published file described in OpenAPI.
 - [Projects](https://korczis.github.io/projects/): Every project in the catalogue: what it is, what it is built with, whether it is live, and whether Majordomus supervises it.
+- [Quality](https://korczis.github.io/quality/): The site's quality, measured from its data and its build: every metric with the bar it may not fall below, enforced by a gate and raised by every refresh.
 - [Repositories](https://korczis.github.io/repositories/): Every original public repository on GitHub and GitLab, merged by name, with its inferred category, language and both links.
 - [Services](https://korczis.github.io/services/): Due diligence, M&A, digital investigation, forensics and reputation: the problem each service solves, its method, its skills and the evidence.
 - [Skills](https://korczis.github.io/skills/): Every skill my services draw on, defined, with the public work that shows it, the client use cases and the technologies behind it.
@@ -134,6 +147,7 @@ Honest instruments and drawn algorithms in the browser: acoustics, physics, sort
 Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs. https://korczis.github.io/projects/knowledge/
 
 - [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace): A defensive taxonomy of epistemic and cognitive manipulation (Czech). Live: https://korczis.github.io/kompendium-epistemicke-anihilace/
+- [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero): A book on epistemic self-defence, compiled into a Flipper Zero app. Live: https://korczis.github.io/prismatic-flipperzero/
 
 ## Data and GIS
 
@@ -149,6 +163,18 @@ Work made from code: a promo reel rendered end to end, a music blog, and a digit
 - [Majordomus reel](https://github.com/korczis/majordomus-reel): A promo reel rendered entirely from code. Live: https://korczis.github.io/majordomus-reel/
 - [Catharsis as a Service](https://github.com/korczis/catharsis-as-a-service): An emotional state transition endpoint. Live: https://korczis.github.io/catharsis-as-a-service/
 - [Sonic Playground](https://github.com/korczis/sonic-playground): Music that moves you, not algorithmic noise. Live: https://korczis.github.io/sonic-playground/
+
+## Security and OSINT
+
+Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them. https://korczis.github.io/projects/security/
+
+- [Prismatic site](https://github.com/korczis/prismatic-site): The public site of an OSINT platform, every page mined from its own source. Live: https://korczis.github.io/prismatic-site/
+
+## Web
+
+Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends. https://korczis.github.io/projects/web/
+
+- [U Tygra](https://github.com/korczis/u-tygra): A pub website with live beer lists, TV signage and a staff admin panel (Czech). Live: https://korczis.github.io/u-tygra/
 
 ## Tools
 

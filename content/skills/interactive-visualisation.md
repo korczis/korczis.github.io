@@ -13,7 +13,7 @@ skill = "interactive-visualisation"
 og_title = "Interactive visualisation: skills"
 og_image = "og/skill-interactive-visualisation.png"
 schema = "skill"
-terms = ["skill", "data-visualisation", "html", "javascript", "flowbite-pro", "github-pages", "tailwind-css", "alpine-js", "elixir", "python", "shell", "typescript"]
+terms = ["skill", "data-visualisation", "html", "javascript", "flowbite-pro", "github-pages", "p5-js", "playwright", "tailwind-css", "alpine-js", "apache-echarts", "axe-core"]
 keywords = ["Interactive visualisation", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Data visualisation](@/glossary/data-visualisation.md).
 
 Services that draw on it: [Interactive data products and simulators](@/services/interactive-data-products.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [Elixir](@/glossary/elixir.md) and [Python](@/glossary/python.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [p5.js](@/glossary/p5-js.md), [Playwright](@/glossary/playwright.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Alpine.js](@/glossary/alpine-js.md).
 
 Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph), [sonic-playground](https://github.com/korczis/sonic-playground), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace) and [gooddata-graphql](https://github.com/korczis/gooddata-graphql).
 

@@ -18,6 +18,17 @@ og_image = "og/work-big-png.png"
 schema = "project"
 keywords = ["big-png", "Science and visualisation", "Python", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["python", "png", "data-visualisation", "repository", "commit", "open-source"]
+related_work = []
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -34,6 +45,6 @@ The [repository](@/glossary/repository.md) was created on 2 September 2015; its 
 
 Its source is on [GitHub](https://github.com/korczis/big-png) and [GitLab](https://gitlab.com/korczis/big-png).
 
-Related work in [Science and visualisation](@/projects/science.md): [prismatic-flipperzero](@/work/prismatic-flipperzero.md) (2026), [algorithms-ruby](@/work/algorithms-ruby.md) (2015), [haskell-world](@/work/haskell-world.md) (2016) and [algorithms](@/work/algorithms.md) (2014).
+Related work in [Science and visualisation](@/projects/science.md): [algorithms-ruby](@/work/algorithms-ruby.md) (2015), [haskell-world](@/work/haskell-world.md) (2016), [algorithms](@/work/algorithms.md) (2014) and [maze-rs](@/work/maze-rs.md) (2016).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 10 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

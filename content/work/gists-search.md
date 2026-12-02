@@ -18,6 +18,17 @@ og_image = "og/work-gists-search.png"
 schema = "project"
 keywords = ["Gists search", "gists-search", "Tools", "Python", "JavaScript", "HTML", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["python", "javascript", "html", "just", "shell", "meilisearch", "github-api", "github-pages", "open-source", "repository", "commit"]
+related_work = ["korczis.github.io", "llm", "meili_rsex", "osint-case-ratcliffe-moscow-2026"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,6 +47,10 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/gists-search).
 
-Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [u-tygra](@/work/u-tygra.md) (2024–2026).
+Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [comtesse](@/work/comtesse.md) (2025).
+
+Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [llm](@/work/llm.md) and [meili\_rsex](@/work/meili-rsex.md).
+
+The dossiers of [llm](@/work/llm.md) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

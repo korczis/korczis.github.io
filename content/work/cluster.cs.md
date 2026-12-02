@@ -18,6 +18,17 @@ og_image = "og/cs-work-cluster.png"
 schema = "project"
 keywords = ["cluster", "Systémy a infrastruktura", "Ruby", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "gli", "kubernetes", "coreos", "aws", "repository", "commit", "open-source"]
+related_work = ["apollon", "aws-lambda-docker", "cluster-kubernetes", "k8s-orbis-pictus", "server-coreos"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/cluster) a [GitLab](https://gitlab.com/korczis/cluster).
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [apollon](@/work/apollon.cs.md) (2014–2015), [docks](@/work/docks.cs.md) (2015–2017), [cluster-kubernetes](@/work/cluster-kubernetes.cs.md) (2017–2018) a [aws-lambda-docker](@/work/aws-lambda-docker.cs.md) (2018).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [aws-lambda-docker](@/work/aws-lambda-docker.cs.md), [cluster-kubernetes](@/work/cluster-kubernetes.cs.md), [k8s-orbis-pictus](@/work/k8s-orbis-pictus.cs.md) a [server-coreos](@/work/server-coreos.cs.md).
+
+Za související ho označují dossiery projektů [apollon](@/work/apollon.cs.md), [cluster-kubernetes](@/work/cluster-kubernetes.cs.md) a [k8s-orbis-pictus](@/work/k8s-orbis-pictus.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

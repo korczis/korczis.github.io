@@ -3,7 +3,7 @@
 title = "Raspberry Pi"
 description = "Jednodeskový linuxový počítač velikosti platební karty s piny GPIO, používaný pro hardwarové projekty a malé servery."
 template = "term.html"
-weight = 184
+weight = 187
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

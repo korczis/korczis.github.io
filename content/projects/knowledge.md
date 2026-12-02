@@ -4,18 +4,18 @@ title = "Knowledge"
 description = "Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs."
 template = "category.html"
 weight = 3
-updated = "2026-11-22T16:57:08Z"
+updated = "2026-11-28T20:29:14Z"
 
 [taxonomies]
-tags = ["Knowledge", "Kompendium", "ReadingPhoneNumbersInRealTime", "MinervaEye", "reading"]
+tags = ["Knowledge", "Kompendium", "Prismatic Pocket", "ReadingPhoneNumbersInRealTime", "MinervaEye"]
 
 [extra]
 category = "knowledge"
-og_title = "Knowledge: 5 repositories."
+og_title = "Knowledge: 6 repositories."
 og_image = "og/category-knowledge.png"
 schema = "collection"
-terms = ["swift", "elixir", "zola", "cytoscape-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
-keywords = ["Knowledge", "Kompendium", "ReadingPhoneNumbersInRealTime", "MinervaEye", "reading", "books", "Tomas Korcak"]
+terms = ["swift", "c", "elixir", "zola", "cytoscape-js", "apache-echarts", "alpine-js", "flowbite-pro", "flipper-zero", "python", "repository"]
+keywords = ["Knowledge", "Kompendium", "Prismatic Pocket", "ReadingPhoneNumbersInRealTime", "MinervaEye", "reading", "books", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,6 +28,6 @@ tone = "night"
 +++
 Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs.
 
-The category holds 5 original repositories, written most often in [Swift](@/glossary/swift.md) and [Elixir](@/glossary/elixir.md). Featured: **Kompendium**.
+The category holds 6 original repositories, written most often in [Swift](@/glossary/swift.md), [C](@/glossary/c.md) and [Elixir](@/glossary/elixir.md). Featured: **Kompendium** and **Prismatic Pocket**.
 
 *How categories are made:* nobody assigns them by hand. Every keyword of every category's rule is scored against a [repository](@/glossary/repository.md)'s name, topics and description, the name counting most, and the best score wins; when no keyword fits, its primary language decides. [Forks](@/glossary/fork.md) and [mirrors](@/glossary/mirror.md) never count as the owner's work.

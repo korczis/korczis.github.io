@@ -18,6 +18,17 @@ og_image = "og/work-peacemaker.png"
 schema = "project"
 keywords = ["peacemaker", "Security and OSINT", "C++", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["cpp", "c", "libpcap", "boost", "cmake", "google-test", "travis-ci", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["charon", "inspectors", "korczis-github-com", "ratnet", "skull-cpp"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 8 June 2014; its lates
 Its source is on [GitHub](https://github.com/korczis/peacemaker) and [GitLab](https://gitlab.com/korczis/peacemaker).
 
 Related work in [Security and OSINT](@/projects/security.md): [magic](@/work/magic.md) (2017), [ratnet](@/work/ratnet.md) (2014), [zlown](@/work/zlown.md) (2016) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026).
+
+Its dossier, inferred from its files, relates it to [charon](@/work/charon.md), [inspectors](@/work/inspectors.md), [ratnet](@/work/ratnet.md) and [skull-cpp](@/work/skull-cpp.md).
+
+The dossiers of [korczis-github-com](@/work/korczis-github-com.md) and [ratnet](@/work/ratnet.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

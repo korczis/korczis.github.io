@@ -18,6 +18,17 @@ og_image = "og/work-pissaleck.png"
 schema = "project"
 keywords = ["pissaleck", "Tools", "2024", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = []
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"

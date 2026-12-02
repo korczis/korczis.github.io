@@ -18,6 +18,17 @@ og_image = "og/cs-work-prismatic-blog.png"
 schema = "project"
 keywords = ["prismatic-blog", "Média a umění", "Dockerfile", "2025", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["dockerfile", "zola", "markdown", "github-actions", "github-pages", "dev-containers", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["korczis.github.io", "korczis.gitlab.io", "prismatic"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -37,5 +48,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-blog).
 
 Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026) a [Sonic Playground](@/work/sonic-playground.cs.md) (2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md) a [prismatic](@/work/prismatic.cs.md).
+
+Za související ho označují dossiery projektů [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md) a [prismatic](@/work/prismatic.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -18,6 +18,17 @@ og_image = "og/work-distance-calculator.png"
 schema = "project"
 keywords = ["distance-calculator", "Science and visualisation", "Elixir", "2024", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "tesla", "jason", "csv", "erlang", "exdoc", "gitlab-ci", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["esri", "simple_geocoder"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,6 +46,10 @@ The [repository](@/glossary/repository.md) was created on 20 March 2024; its lat
 
 Its source is on [GitLab](https://gitlab.com/korczis/distance-calculator).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [Oscilla](@/work/oscilla.md) (2026), [algoglyph](@/work/algoglyph.md) (2026) and [prismatic-flipperzero](@/work/prismatic-flipperzero.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [Oscilla](@/work/oscilla.md) (2026), [algoglyph](@/work/algoglyph.md) (2026) and [rustas](@/work/rustas.md) (2018).
+
+Its dossier, inferred from its files, relates it to [simple\_geocoder](@/work/simple-geocoder.md).
+
+The dossiers of [esri](@/work/esri.md) and [simple\_geocoder](@/work/simple-geocoder.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 11 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

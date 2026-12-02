@@ -11,6 +11,7 @@
 // usage: node scripts/build-work.mjs           write them (and remove stale ones)
 //        node scripts/build-work.mjs --check   exit 1 if any is missing, stale or orphaned, or an
 //                                              original repository of data/index.json has no page
+import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import {
   ROOT, cadence, clip, identity, isDefault, languages, limits, local, ogPrefix, q, readJson, readToml, report, slug, suffix, t, writeOrCheck,
@@ -18,7 +19,7 @@ import {
 import { REPOSITORY_TERMS, linkedTerms, listing, loadGlossary, mdEscape, nameLink, onGithubPages, termsForRepo, tl } from './lib/terms.mjs';
 import { vizBlock } from './lib/viz.mjs';
 import { cliArgs } from './lib/cli.mjs';
-import { loadDossierStacks } from './lib/skills.mjs';
+import { loadDossierLinks, loadDossierStacks } from './lib/skills.mjs';
 
 cliArgs({ '--check': true }, { derived: true });
 
@@ -29,6 +30,12 @@ const recent = readJson('data/recent.json');
 const index = readJson('data/index.json');
 const glossary = loadGlossary(ROOT);
 const DOSSIER_STACKS = loadDossierStacks();
+// What each dossier names as related, both ways: the repositories its dossier relates it to, and
+// the repositories whose dossiers name it (data/dossiers/*.json related, inferred).
+const DOSSIER_LINKS = loadDossierLinks();
+// Both ways in one list, by name: what the sidebar of a work page leads to (extra.related_work).
+const dossierRelated = (name) => [...new Set([...(DOSSIER_LINKS.out.get(name) ?? []), ...(DOSSIER_LINKS.in.get(name) ?? [])])]
+  .filter((n) => n !== name && recent.repos.some((o) => o.name === n)).sort();
 const me = identity();
 const LIMITS = limits();
 const periods = recent.periods.map((p) => p.months);
@@ -233,6 +240,12 @@ function article(r, curated, lang) {
       category, list: listing(near.map((o) => `[${mdEscape(curatedOf(o)?.name ?? o.name)}](@/work/${slug(o.name)}${suffix(lang)}.md) (${years(o)})`), lang),
     }));
   }
+  const page = (names) => names.map((n) => recent.repos.find((o) => o.name === n)).filter(Boolean)
+    .map((o) => `[${mdEscape(curatedOf(o)?.name ?? o.name)}](@/work/${slug(o.name)}${suffix(lang)}.md)`);
+  const out = page(DOSSIER_LINKS.out.get(r.name) ?? []);
+  if (out.length) p.push(t('derive_work_dossier_out', lang, { list: listing(out, lang) }));
+  const back = page(DOSSIER_LINKS.in.get(r.name) ?? []);
+  if (back.length) p.push(t('derive_work_dossier_in', lang, { list: listing(back, lang) }));
   p.push(t(r.commits.length ? 'derive_work_how' : 'derive_work_how_facts', lang, {
     shares: r.languages.length ? t('derive_work_how_shares', lang) : '',
     latest: t('derive_work_latest_commits', lang, { n: r.commits.length }),
@@ -316,7 +329,10 @@ og_image = ${q(`og/${ogPrefix(lang)}work-${slug(r.name)}.png`)}
 schema = "project"
 keywords = [${keywords(r, lang).map(q).join(', ')}]
 terms = [${termsForRepo(glossary, r, curated, DOSSIER_STACKS.get(r.name) ?? []).map(q).join(', ')}]
-${r.commits.length ? vizBlock({
+related_work = [${dossierRelated(r.name).map(q).join(', ')}]
+${existsSync(join(ROOT, 'data/dossiers', `${r.name}.json`)) ? vizBlock({
+    id: 'architecture', kind: 'flow', source: 'work.architecture', title: 'viz_flow_title', lead: 'viz_flow_lead', height: 'lg',
+  }) : ''}${r.commits.length ? vizBlock({
     kind: 'pulse', source: 'work.commits', title: 'viz_commits_title', lead: r.hosts.github ? 'viz_commits_lead_live' : 'viz_commits_lead_snapshot',
     vars: r.hosts.github ? null : { cadence: cadenceIn(lang) },
   }) : ''}+++

@@ -3,7 +3,7 @@
 title = "Kubernetes"
 description = "A system that runs containers across a cluster: scheduling, scaling, networking and rollouts declared as resources."
 template = "term.html"
-weight = 136
+weight = 139
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

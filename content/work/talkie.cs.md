@@ -18,6 +18,17 @@ og_image = "og/cs-work-talkie.png"
 schema = "project"
 keywords = ["talkie", "Média a umění", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["nodejs", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["skype-adapter-client", "sonic-playground"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/talkie) a [GitLab](https://gitlab.com/korczis/talkie).
 
 Související práce v kategorii [Média a umění](@/projects/media.cs.md): [brepta](@/work/brepta.cs.md) (2017), [dj-schnapps](@/work/dj-schnapps.cs.md) (2019), [prismatic-blog](@/work/prismatic-blog.cs.md) (2025) a [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [skype-adapter-client](@/work/skype-adapter-client.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

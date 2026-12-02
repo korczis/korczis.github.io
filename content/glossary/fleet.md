@@ -3,7 +3,7 @@
 title = "fleet"
 description = "CoreOS's distributed init system: it scheduled systemd units across a cluster of machines, a predecessor of Kubernetes scheduling."
 template = "term.html"
-weight = 100
+weight = 101
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

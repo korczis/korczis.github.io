@@ -18,6 +18,17 @@ og_image = "og/work-aws-lambda-docker.png"
 schema = "project"
 keywords = ["aws-lambda-docker", "Systems and infrastructure", "Shell", "Dockerfile", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "dockerfile", "aws", "python", "repository", "commit", "open-source"]
+related_work = ["cluster", "gh-exec-3000", "zdeny-docker"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 4 December 2018; its l
 Its source is on [GitHub](https://github.com/korczis/aws-lambda-docker) and [GitLab](https://gitlab.com/korczis/aws-lambda-docker).
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [zdeny-docker](@/work/zdeny-docker.md) (2019), [docks](@/work/docks.md) (2015–2017), [gh-exec-3000](@/work/gh-exec-3000.md) (2022) and [server-ansible](@/work/server-ansible.md) (2019).
+
+Its dossier, inferred from its files, relates it to [zdeny-docker](@/work/zdeny-docker.md).
+
+The dossiers of [cluster](@/work/cluster.md), [gh-exec-3000](@/work/gh-exec-3000.md) and [zdeny-docker](@/work/zdeny-docker.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 7 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

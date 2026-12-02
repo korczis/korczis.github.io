@@ -18,6 +18,17 @@ og_image = "og/work-json2csv.png"
 schema = "project"
 keywords = ["json2csv", "Tools", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "open-source", "repository", "commit"]
+related_work = ["apollo-box", "csv2psql", "docker-datasciencetoolbox", "github-extractor", "jetel", "zeman-ucet"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 29 August 2014; its la
 Its source is on [GitHub](https://github.com/korczis/json2csv) and [GitLab](https://gitlab.com/korczis/json2csv).
 
 Related work in [Tools](@/projects/tools.md): [csv2psql](@/work/csv2psql.md) (2014–2015), [grache](@/work/grache.md) (2015), [codecademy](@/work/codecademy.md) (2014) and [zeman-ucet](@/work/zeman-ucet.md) (2017).
+
+Its dossier, inferred from its files, relates it to [csv2psql](@/work/csv2psql.md).
+
+The dossiers of [apollo-box](@/work/apollo-box.md), [csv2psql](@/work/csv2psql.md), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md), [github-extractor](@/work/github-extractor.md), [jetel](@/work/jetel.md) and [zeman-ucet](@/work/zeman-ucet.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

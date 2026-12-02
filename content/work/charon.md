@@ -18,6 +18,17 @@ og_image = "og/work-charon.png"
 schema = "project"
 keywords = ["charon", "Tools", "Rust", "Makefile", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "makefile", "libpcap", "clap", "travis-ci", "open-source", "repository", "commit"]
+related_work = ["peacemaker", "zlown"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 1 July 2016; its lates
 Its source is on [GitHub](https://github.com/korczis/charon) and [GitLab](https://gitlab.com/korczis/charon).
 
 Related work in [Tools](@/projects/tools.md): [sli2dli](@/work/sli2dli.md) (2017), [streamflow](@/work/streamflow.md) (2017), [bcnode-old](@/work/bcnode-old.md) (2018) and [rustler\_mix](@/work/rustler-mix.md) (2016).
+
+Its dossier, inferred from its files, relates it to [zlown](@/work/zlown.md).
+
+The dossiers of [peacemaker](@/work/peacemaker.md) and [zlown](@/work/zlown.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 17 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

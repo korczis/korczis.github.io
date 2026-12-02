@@ -39,6 +39,27 @@
           </li>
           {%- endif %}{% endfor %}
         </ul>
+        {#- On a work page: the work pages its dossier relates it to and those whose dossiers relate
+            them to it (extra.related_work, from data/dossiers related by scripts/build-work.mjs, inferred,
+            both ways), by name, each under /work/ like the page's breadcrumb, in the page's language. -#}
+        {%- if page is defined and page.extra.repo is defined and page.extra.related_work is defined and page.extra.related_work | length > 0 %}
+        {%- set sxl = "" %}{% if lang is defined and lang != config.default_language %}{% set sxl = "." ~ lang %}{% endif %}
+        <div class="pb-2" data-related-work>
+          <p data-sidebar-label class="{{ heading }}" id="sidebar-related">{{ trans(key="sidebar_related_work", lang=lang) }}</p>
+          <p data-sidebar-label class="px-2 pb-2 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="sidebar_related_inferred", lang=lang) }}</p>
+          <ul class="space-y-1" aria-labelledby="sidebar-related">
+            {%- for name in page.extra.related_work %}
+            {%- set swp = get_page(path="work/" ~ (name | slugify) ~ sxl ~ ".md") %}
+            {%- set_global scat = "" %}{% for x in src.repos %}{% if x.name == name %}{% set_global scat = x.category %}{% endif %}{% endfor %}
+            <li>
+              <a href="{{ swp.permalink }}" class="{{ item }}" data-related="{{ name }}">
+                {{ <category_icon key={scat} class={ico} /> }}<span data-sidebar-label class="ml-3 flex-1 truncate text-sm leading-tight">{{ swp.title }}</span>
+              </a>
+            </li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endif %}
         <div class="pb-2">
           <p data-sidebar-label class="{{ heading }}" id="sidebar-categories">{{ trans(key="categories", lang=lang) | safe }}</p>
           <ul class="space-y-1" aria-labelledby="sidebar-categories">

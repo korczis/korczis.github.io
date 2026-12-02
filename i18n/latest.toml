@@ -1,0 +1,45 @@
+# The landing's "Latest activity" chapter (templates/index.html #latest, rule
+# project.landing-contract): the most recently active original repositories on GitHub and GitLab
+# (data/recent.json), each with its last commit verbatim, its forges, its period, its work page and
+# its dossier's summary labelled inferred (rule project.dossiers-inferred), beside the graph of how
+# their dossiers relate them. No value types a digit: every figure is a {placeholder}.
+
+[home_latest_title]
+en = "Latest activity"
+cs = "Poslední aktivita"
+
+[home_latest_lead]
+en = "The original repositories with the newest commits on GitHub and GitLab, newest first: {n} had a commit within {months} months, {commits} commits read. Each opens its page; the summary under it is its dossier's, inferred from its files."
+cs = "Původní repozitáře s nejnovějšími commity na GitHubu a GitLabu, od nejnovějšího: commit za posledních {months} měsíců má {n} z nich, přečteno {commits} commitů. Každý vede na svou stránku; shrnutí pod ním je z jeho dossieru, odvozené z jeho souborů."
+
+[home_latest_commit]
+en = "Last commit"
+cs = "Poslední commit"
+
+[home_latest_inferred]
+en = "Inferred"
+cs = "Odvozeno"
+
+[home_latest_dossier_note]
+en = "Dossier read at commit {commit} on {date}, confidence {confidence}: an inference from its files, not a measurement."
+cs = "Dossier přečtený v commitu {commit} dne {date}, jistota {confidence}: odvození z jeho souborů, ne měření."
+
+[home_latest_dossier_link]
+en = "Read the dossier"
+cs = "Přečíst dossier"
+
+[home_latest_graph_title]
+en = "How they relate"
+cs = "Jak spolu souvisejí"
+
+[home_latest_graph_lead]
+en = "These repositories and every one their dossiers relate them to, in either direction (inferred from their files). Drag a node, zoom with Ctrl and the wheel, open any repository."
+cs = "Tyto repozitáře a všechny, se kterými je jejich dossiery spojují, v obou směrech (odvozeno z jejich souborů). Uzel jde přetáhnout, Ctrl s kolečkem přibližuje, každý repozitář se otevře."
+
+[js_graph_related]
+en = "{a} and {b} are related (inferred from a dossier)"
+cs = "{a} a {b} spolu souvisejí (odvozeno z dossieru)"
+
+[js_graph_latest]
+en = "latest activity"
+cs = "poslední aktivita"

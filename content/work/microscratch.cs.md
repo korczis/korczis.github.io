@@ -18,6 +18,17 @@ og_image = "og/cs-work-microscratch.png"
 schema = "project"
 keywords = ["microscratch", "Web", "JavaScript", "CSS", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "css", "nodejs", "express", "ember-js", "couchdb", "socket-io", "gulp", "handlebars", "scss", "bootstrap", "bower", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["apollocrawler.com", "craftsmen", "generator-microscratch", "korczis-github-com", "lethe.it", "microscratch-react", "solr-core-minimal", "the-scratch", "web-spa"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/microscratch) a [GitLab](https://gitlab.com/korczis/microscratch).
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [annasabatova.cz](@/work/annasabatova-cz.cs.md) (2014), [pavian.eu](@/work/pavian-eu.cs.md) (2015), [korczis-com](@/work/korczis-com.cs.md) (2014–2015) a [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [generator-microscratch](@/work/generator-microscratch.cs.md), [lethe.it](@/work/lethe-it.cs.md), [microscratch-react](@/work/microscratch-react.cs.md) a [the-scratch](@/work/the-scratch.cs.md).
+
+Za související ho označují dossiery projektů [apollocrawler.com](@/work/apollocrawler-com.cs.md), [craftsmen](@/work/craftsmen.cs.md), [generator-microscratch](@/work/generator-microscratch.cs.md), [korczis-github-com](@/work/korczis-github-com.cs.md), [lethe.it](@/work/lethe-it.cs.md), [microscratch-react](@/work/microscratch-react.cs.md), [solr-core-minimal](@/work/solr-core-minimal.cs.md), [the-scratch](@/work/the-scratch.cs.md) a [web-spa](@/work/web-spa.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

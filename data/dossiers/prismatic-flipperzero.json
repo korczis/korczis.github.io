@@ -1,0 +1,92 @@
+{
+  "schema": "korczis-hub-dossier/v1",
+  "repo": "prismatic-flipperzero",
+  "sources": {
+    "github": "https://github.com/korczis/prismatic-flipperzero",
+    "gitlab": null,
+    "commit": "06ff1c2ddf0614131cbc1e74a0ef23e013c2fdc7",
+    "read_at": "2026-12-02",
+    "read": [
+      "README.md",
+      "top-level tree",
+      "VERSION",
+      "justfile",
+      "app/",
+      "app/core/bayes.c",
+      "tools/",
+      "tools/prismatic_import.py",
+      "tests/",
+      "site/package.json",
+      "site/src/viz.js"
+    ]
+  },
+  "provenance": "inferred",
+  "kind": "app",
+  "summary": {
+    "en": "Prismatic Pocket is a Flipper Zero application that carries a whole Czech book on epistemic self-defence offline: about two thousand two hundred articles, detectors that walk observable markers one at a time, response guidance, source-grading assessments, scorecards, crisis simulations, a Bayesian fusion calculator and spaced-repetition quizzes. A deterministic Python compiler turns the book's Markdown into a binary pack on the SD card, read by a portable C99 core on the device. A browser explorer on GitHub Pages shows the same pack.",
+    "cs": "Prismatic Pocket je aplikace pro Flipper Zero, která nese offline celou českou knihu o epistemické sebeobraně: zhruba dva tisíce dvě stě článků, detektory procházející pozorovatelné markery jeden po druhém, doporučené reakce, hodnocení zdrojů, skórovací karty, krizové simulace, kalkulačku bayesovské fúze a kvízy s opakováním v intervalech. Deterministický kompilátor v Pythonu převede markdown knihy do binárního balíčku na SD kartě, který na zařízení čte přenositelné jádro v C99. Stejný balíček ukazuje prohlížečový průzkumník na GitHub Pages."
+  },
+  "problem": {
+    "en": "A book is the wrong shape for the moment manipulation happens: you need to know fast whether a pattern fits, what it could be confused with and what to do. A Flipper Zero offers a 128 by 64 monochrome screen, five buttons, a few tens of kilobytes of heap and an SD card read over SPI.",
+    "cs": "Kniha má špatný tvar pro chvíli, kdy manipulace probíhá: je třeba rychle vědět, jestli vzorec sedí, s čím jde zaměnit a co dělat. Flipper Zero nabízí monochromatický displej 128 na 64, pět tlačítek, pár desítek kilobajtů haldy a SD kartu čtenou přes SPI."
+  },
+  "solution": {
+    "en": "One declarative map says which collections become which kind of object and which headings play which role, so the compiler derives articles, markers, actions, confusables and quiz items with no per-topic code, and encodes them deterministically as a pack with a string pool, CRCs and a sorted search index. The device treats the pack as untrusted input: every section and record is bounds-checked, buffers are allocated once, lists are paged and reads go through a 2 KiB LRU block cache. Live tools keep only their choices and recompute the result on each key press; the detector records the user's marks and never scores anyone.",
+    "cs": "Jedna deklarativní mapa určuje, které kolekce se stanou kterým druhem objektu a které nadpisy hrají jakou roli, takže kompilátor odvodí články, markery, akce, zaměnitelné pojmy i kvízové otázky bez kódu pro jednotlivá témata a deterministicky je zakóduje do balíčku s poolem řetězců, CRC a seřazeným vyhledávacím indexem. Zařízení bere balíček jako nedůvěryhodný vstup: každá sekce i záznam se kontroluje na meze, buffery se alokují jednou, seznamy se stránkují a čtení jde přes 2 KiB LRU cache bloků. Živé nástroje si drží jen volby a výsledek přepočítají při každém stisku; detektor zaznamenává značky uživatele a nikoho nehodnotí."
+  },
+  "highlights": [
+    {
+      "en": "Small Memory Software patterns in the code: fixed allocation, paging, an LRU block cache with measured hit rate, shared strings and a two-copy progress file.",
+      "cs": "Vzory Small Memory Software přímo v kódu: pevná alokace, stránkování, LRU cache bloků se změřenou úspěšností, sdílené řetězce a soubor postupu ve dvou kopiích."
+    },
+    {
+      "en": "Find by name on a letter wheel over an index of 16-byte keys and postings, a few card reads per letter instead of a title scan.",
+      "cs": "Hledání podle jména na kolečku písmen nad indexem 16bajtových klíčů a postingů, pár čtení karty na písmeno místo procházení titulků."
+    },
+    {
+      "en": "The pack reader is fuzzed with mutated packs under ASan and UBSan and checked against an independent Python decoder with zero disagreements.",
+      "cs": "Čtečka balíčků je fuzzovaná mutovanými balíčky pod ASan a UBSan a porovnávaná s nezávislým dekodérem v Pythonu bez jediného rozdílu."
+    },
+    {
+      "en": "A simulator renders a pixel-exact atlas of every screen in CI, and frames read from a real device over USB serve as hardware evidence.",
+      "cs": "Simulátor v CI vykreslí pixelově přesný atlas všech obrazovek a snímky čtené ze skutečného zařízení přes USB slouží jako hardwarový důkaz."
+    },
+    {
+      "en": "A host bridge over USB RPC installs a pack with checksum checks and pulls saved detector sessions and quiz progress as JSON.",
+      "cs": "Hostitelský most přes USB RPC instaluje balíček s kontrolou kontrolních součtů a stahuje uložené relace detektoru a postup v kvízech jako JSON."
+    },
+    {
+      "en": "Line-coverage gates for the Python tools and the C core, a deterministic double compile in CI, and versioned releases with SHA256SUMS for official and Momentum firmware.",
+      "cs": "Brány pokrytí řádků pro nástroje v Pythonu i jádro v C, deterministická dvojí kompilace v CI a verzovaná vydání se SHA256SUMS pro oficiální firmware i Momentum."
+    }
+  ],
+  "stack": [
+    "C99",
+    "Flipper Zero SDK",
+    "Python",
+    "just",
+    "AddressSanitizer",
+    "llvm-cov",
+    "Apache ECharts",
+    "Tailwind CSS",
+    "Flowbite",
+    "Playwright",
+    "GitHub Actions",
+    "GitHub Pages"
+  ],
+  "architecture": {
+    "mermaid": "flowchart LR\n  Book[Kompendium at pinned commit] --> Map[sources.json role map]\n  Map --> Compiler[pocket.py compiler]\n  Scen[Imported scenarios] --> Compiler\n  Compiler --> Pack[PKP pack]\n  Pack --> SD[SD card]\n  SD --> Core[C99 core with cache]\n  Core --> UI[Reader, detector, tools, trainer]\n  Bridge[USB bridge] --> SD\n  Pack --> Explorer[Browser explorer]\n  Fuzz[Fuzz and differential tests] --> Core",
+    "caption": {
+      "en": "The compiler derives a deterministic pack from the pinned book; the device core reads it record by record, and the same pack feeds the browser explorer.",
+      "cs": "Kompilátor odvodí z připnuté knihy deterministický balíček; jádro na zařízení ho čte záznam po záznamu a stejný balíček napájí prohlížečový průzkumník."
+    }
+  },
+  "related": [
+    "kompendium-epistemicke-anihilace",
+    "prismatic-site",
+    "prismatic-majordomus",
+    "the-psycho",
+    "korczis.github.io"
+  ],
+  "confidence": "high"
+}

@@ -18,6 +18,17 @@ og_image = "og/work-codecademy.png"
 schema = "project"
 keywords = ["codecademy", "Tools", "Ruby", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "open-source", "repository", "commit"]
+related_work = ["algorithms-ruby", "datasciencecoursera", "skull-ruby"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 20 May 2014; its lates
 Its source is on [GitHub](https://github.com/korczis/codecademy) and [GitLab](https://gitlab.com/korczis/codecademy).
 
 Related work in [Tools](@/projects/tools.md): [grache](@/work/grache.md) (2015), [json2csv](@/work/json2csv.md) (2014–2015), [csv2psql](@/work/csv2psql.md) (2014–2015) and [ares](@/work/ares.md) (2012).
+
+Its dossier, inferred from its files, relates it to [algorithms-ruby](@/work/algorithms-ruby.md) and [skull-ruby](@/work/skull-ruby.md).
+
+The dossiers of [datasciencecoursera](@/work/datasciencecoursera.md) and [skull-ruby](@/work/skull-ruby.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 13 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

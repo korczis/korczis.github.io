@@ -18,6 +18,17 @@ og_image = "og/cs-work-skull-ruby.png"
 schema = "project"
 keywords = ["skull-ruby", "Učení a experimenty", "Ruby", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["algorithms-ruby", "codecademy", "kpmap-ruby", "skull", "skull-c", "skull-cpp", "skull-elixir", "skull-erlang", "skull-haskell", "skull-java", "skull-nodejs"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-ruby) a [GitLab](https://gitlab.com/korczis/skull-ruby).
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [skull](@/work/skull.cs.md) (2014), [grache-test](@/work/grache-test.cs.md) (2015), [sandbox](@/work/sandbox.cs.md) (2012) a [skull-nodejs](@/work/skull-nodejs.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms-ruby](@/work/algorithms-ruby.cs.md), [codecademy](@/work/codecademy.cs.md), [skull](@/work/skull.cs.md), [skull-c](@/work/skull-c.cs.md), [skull-cpp](@/work/skull-cpp.cs.md), [skull-haskell](@/work/skull-haskell.cs.md), [skull-java](@/work/skull-java.cs.md) a [skull-nodejs](@/work/skull-nodejs.cs.md).
+
+Za související ho označují dossiery projektů [algorithms-ruby](@/work/algorithms-ruby.cs.md), [codecademy](@/work/codecademy.cs.md), [kpmap-ruby](@/work/kpmap-ruby.cs.md), [skull](@/work/skull.cs.md), [skull-c](@/work/skull-c.cs.md), [skull-elixir](@/work/skull-elixir.cs.md), [skull-erlang](@/work/skull-erlang.cs.md), [skull-haskell](@/work/skull-haskell.cs.md), [skull-java](@/work/skull-java.cs.md) a [skull-nodejs](@/work/skull-nodejs.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -18,6 +18,17 @@ og_image = "og/cs-work-microcrawler-ng.png"
 schema = "project"
 keywords = ["microcrawler-ng", "Data a GIS", "JavaScript", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "nodejs", "babel", "cheerio", "superagent", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "microcrawler", "microcrawler-elixir", "microcrawler-js"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/microcrawler-ng) a [GitLab](https://gitlab.com/korczis/microcrawler-ng).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata-proxy](@/work/gooddata-proxy.cs.md) (2016), [microcrawler-crawler-craiglist-com](@/work/microcrawler-crawler-craiglist-com.cs.md) (2016), [microcrawler-crawler-google-com](@/work/microcrawler-crawler-google-com.cs.md) (2016) a [microcrawler-crawler-news-ycombinator-com](@/work/microcrawler-crawler-news-ycombinator-com.cs.md) (2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-crawler](@/work/apollo-crawler.cs.md), [microcrawler](@/work/microcrawler.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
+
+Za související ho označují dossiery projektů [microcrawler-elixir](@/work/microcrawler-elixir.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 16 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

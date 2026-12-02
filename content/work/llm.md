@@ -18,6 +18,17 @@ og_image = "og/work-llm.png"
 schema = "project"
 keywords = ["llm", "AI engineering", "Elixir", "AI", "chatgpt", "claude", "claude-code", "gemini", "2026", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "ecto", "postgresql", "jason", "streamdata", "gitlab-ci", "ai-agent", "repository", "commit", "open-source"]
+related_work = ["cognitive-reasoning", "gists-search", "prismatic-majordomus", "sig"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 20 August 2026; its la
 Its source is on [GitLab](https://gitlab.com/korczis/llm).
 
 Related work in [AI engineering](@/projects/ai.md): [sig](@/work/sig.md) (2025–2026), [Majordomus](@/work/prismatic-majordomus.md) (2026), [edna](@/work/edna.md) (2025) and [cognitive-reasoning](@/work/cognitive-reasoning.md) (2025).
+
+Its dossier, inferred from its files, relates it to [Gists search](@/work/gists-search.md), [Majordomus](@/work/prismatic-majordomus.md) and [sig](@/work/sig.md).
+
+The dossiers of [cognitive-reasoning](@/work/cognitive-reasoning.md), [Gists search](@/work/gists-search.md) and [sig](@/work/sig.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 16 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

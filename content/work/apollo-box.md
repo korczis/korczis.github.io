@@ -18,6 +18,17 @@ og_image = "og/work-apollo-box.png"
 schema = "project"
 keywords = ["apollo-box", "Data and GIS", "Shell", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "vagrant", "ubuntu", "python", "numpy", "pandas", "r", "go", "nodejs", "jq", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "datascience", "docker-datasciencetoolbox", "docker-dstk", "json2csv"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 5 May 2014; its latest
 Its source is on [GitHub](https://github.com/korczis/apollo-box) and [GitLab](https://gitlab.com/korczis/apollo-box).
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [apollocrawler.com](@/work/apollocrawler-com.md) (2014), [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md) (2015) and [gooddata-fs](@/work/gooddata-fs.md) (2016).
+
+Its dossier, inferred from its files, relates it to [apollo-crawler](@/work/apollo-crawler.md), [datascience](@/work/datascience.md), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md), [docker-dstk](@/work/docker-dstk.md) and [json2csv](@/work/json2csv.md).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

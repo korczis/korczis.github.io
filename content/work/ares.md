@@ -18,6 +18,17 @@ og_image = "og/work-ares.png"
 schema = "project"
 keywords = ["ares", "Tools", "Ruby", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "rabbitmq", "mongodb", "open-source", "repository", "commit"]
+related_work = ["ares-api", "craftsmen", "data-atlas", "dispatcher", "job-processor", "microcrawler-crawler-firmy-cz", "sig"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 7 October 2012; its la
 Its source is on [GitHub](https://github.com/korczis/ares) and [GitLab](https://gitlab.com/korczis/ares).
 
 Related work in [Tools](@/projects/tools.md): [codecademy](@/work/codecademy.md) (2014), [grache](@/work/grache.md) (2015), [json2csv](@/work/json2csv.md) (2014–2015) and [csv2psql](@/work/csv2psql.md) (2014–2015).
+
+Its dossier, inferred from its files, relates it to [dispatcher](@/work/dispatcher.md) and [job-processor](@/work/job-processor.md).
+
+The dossiers of [ares-api](@/work/ares-api.md), [craftsmen](@/work/craftsmen.md), [Data Atlas](@/work/data-atlas.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) and [sig](@/work/sig.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

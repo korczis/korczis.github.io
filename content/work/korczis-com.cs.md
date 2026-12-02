@@ -18,6 +18,17 @@ og_image = "og/cs-work-korczis-com.png"
 schema = "project"
 keywords = ["korczis-com", "Web", "HTML", "CSS", "JavaScript", "2014–2015", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["html", "css", "javascript", "bootstrap", "jquery", "bower", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["annasabatova.cz", "korczis-github-com", "korczis.github.io", "korczis.gitlab.io"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ vars = { cadence = "každých 6 hodin" }
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/korczis-com).
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [pavian.eu](@/work/pavian-eu.cs.md) (2015), [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015), [tosh](@/work/tosh.cs.md) (2019) a [nestravenkam](@/work/nestravenkam.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis-github-com](@/work/korczis-github-com.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md).
+
+Za související ho označují dossiery projektů [annasabatova.cz](@/work/annasabatova-cz.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

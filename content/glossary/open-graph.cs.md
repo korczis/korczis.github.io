@@ -3,7 +3,7 @@
 title = "Open Graph"
 description = "Meta tagy, které sociálním sítím říkají, jak zobrazit náhled odkazu: titulek, popis a obrázek."
 template = "term.html"
-weight = 259
+weight = 263
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]
@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Meta tagy, které sociálním sítím říkají, jak zobrazit náhled odkazu: titulek, popis a obrázek."
 aliases = []
 reference = { title = "ogp.me", url = "https://ogp.me/" }
-pages = ["_index.cs.md"]
-related = ["ai-agent", "apache-echarts", "audit-trail", "commit", "d3", "data-visualisation", "due-diligence", "elixir"]
+pages = ["_index.cs.md", "hire-machines.cs.md", "quality.cs.md"]
+related = ["json-ld", "ai-agent", "apache-echarts", "commit", "front-matter", "repository", "wcag", "audit-trail"]
 og_title = "Open Graph: slovník"
 og_image = "og/cs-glossary-open-graph.png"
 keywords = ["Open Graph", "Koncept", "Slovník", "Tomáš Korčák"]

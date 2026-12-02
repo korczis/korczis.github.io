@@ -3,7 +3,7 @@
 title = "Qt"
 description = "A cross-platform C++ framework for graphical applications: widgets, QML, signals and slots."
 template = "term.html"
-weight = 182
+weight = 185
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

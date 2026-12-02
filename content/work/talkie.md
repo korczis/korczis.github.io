@@ -18,6 +18,17 @@ og_image = "og/work-talkie.png"
 schema = "project"
 keywords = ["talkie", "Media and art", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["nodejs", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["skype-adapter-client", "sonic-playground"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 12 March 2015; its lat
 Its source is on [GitHub](https://github.com/korczis/talkie) and [GitLab](https://gitlab.com/korczis/talkie).
 
 Related work in [Media and art](@/projects/media.md): [brepta](@/work/brepta.md) (2017), [dj-schnapps](@/work/dj-schnapps.md) (2019), [prismatic-blog](@/work/prismatic-blog.md) (2025) and [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026).
+
+Its dossier, inferred from its files, relates it to [skype-adapter-client](@/work/skype-adapter-client.md) and [Sonic Playground](@/work/sonic-playground.md).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -18,6 +18,17 @@ og_image = "og/work-sandbox.png"
 schema = "project"
 keywords = ["sandbox", "Learning and experiments", "Ruby", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "postgresql", "oauth", "repository", "commit", "open-source"]
+related_work = ["the-scratch", "twitter-analysis"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 1 January 2012; its la
 Its source is on [GitHub](https://github.com/korczis/sandbox) and [GitLab](https://gitlab.com/korczis/sandbox).
 
 Related work in [Learning and experiments](@/projects/learning.md): [skull-ruby](@/work/skull-ruby.md) (2014), [skull](@/work/skull.md) (2014), [grache-test](@/work/grache-test.md) (2015) and [malina](@/work/malina.md) (2013).
+
+Its dossier, inferred from its files, relates it to [the-scratch](@/work/the-scratch.md) and [twitter-analysis](@/work/twitter-analysis.md).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 9 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

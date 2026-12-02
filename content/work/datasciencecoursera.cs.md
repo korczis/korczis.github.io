@@ -18,6 +18,17 @@ og_image = "og/cs-work-datasciencecoursera.png"
 schema = "project"
 keywords = ["datasciencecoursera", "Data a GIS", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["markdown", "git", "gis", "repository", "commit", "open-source"]
+related_work = ["codecademy", "datascience", "docker-datasciencetoolbox"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/datasciencecoursera) a [GitLab](https://gitlab.com/korczis/datasciencecoursera).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md) (2015), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md) (2014–2015), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.cs.md) (2014–2015) a [data](@/work/data.cs.md) (2014–2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [codecademy](@/work/codecademy.cs.md), [datascience](@/work/datascience.cs.md) a [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md).
+
+Za související ho označují dossiery projektů [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

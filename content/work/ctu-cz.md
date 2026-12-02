@@ -18,6 +18,17 @@ og_image = "og/work-ctu-cz.png"
 schema = "project"
 keywords = ["ctu-cz", "Data and GIS", "JavaScript", "HTML", "Rust", "2020", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "rust", "makefile", "csv", "curl", "three-js", "gis", "repository", "commit", "open-source"]
+related_work = ["csv2psql", "czech-stats", "data-atlas", "data-playground"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 24 April 2020; its lat
 Its source is on [GitHub](https://github.com/korczis/ctu-cz).
 
 Related work in [Data and GIS](@/projects/data.md): [czech-stats](@/work/czech-stats.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [microcrawler-browser](@/work/microcrawler-browser.md) (2016) and [apollo-crawler-extension](@/work/apollo-crawler-extension.md) (2013–2016).
+
+Its dossier, inferred from its files, relates it to [csv2psql](@/work/csv2psql.md), [czech-stats](@/work/czech-stats.md), [Data Atlas](@/work/data-atlas.md) and [data-playground](@/work/data-playground.md).
+
+The dossiers of [data-playground](@/work/data-playground.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 9 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

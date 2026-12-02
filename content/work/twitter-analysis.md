@@ -18,6 +18,17 @@ og_image = "og/work-twitter-analysis.png"
 schema = "project"
 keywords = ["twitter-analysis", "Tools", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = ["Test-Elixir", "github-extractor", "ratnet", "sandbox"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 3 May 2019; its latest
 Its source is on [GitHub](https://github.com/korczis/twitter-analysis) and [GitLab](https://gitlab.com/korczis/twitter-analysis).
 
 Related work in [Tools](@/projects/tools.md): [kanec](@/work/kanec.md) (2019), [home](@/work/home.md) (2019), [ts-logger](@/work/ts-logger.md) (2019) and [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018).
+
+The dossiers of [Test-Elixir](@/work/test-elixir.md), [github-extractor](@/work/github-extractor.md), [ratnet](@/work/ratnet.md) and [sandbox](@/work/sandbox.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

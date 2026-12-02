@@ -18,6 +18,17 @@ og_image = "og/cs-work-csv2psql.png"
 schema = "project"
 keywords = ["csv2psql", "Nástroje", "Ruby", "HTML", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "html", "postgresql", "gli", "rspec", "open-source", "github-pages", "repository", "commit"]
+related_work = ["ctu-cz", "esri", "gooddata-lcm-tool", "jetel", "json2csv", "sli2dli", "streamflow", "zeman-ucet"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -39,5 +50,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/csv2psql) a [GitLab](https://gitlab.com/korczis/csv2psql).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [json2csv](@/work/json2csv.cs.md) (2014–2015), [grache](@/work/grache.cs.md) (2015), [codecademy](@/work/codecademy.cs.md) (2014) a [mapoffacts](@/work/mapoffacts.cs.md) (2017).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [jetel](@/work/jetel.cs.md) a [json2csv](@/work/json2csv.cs.md).
+
+Za související ho označují dossiery projektů [ctu-cz](@/work/ctu-cz.cs.md), [esri](@/work/esri.cs.md), [gooddata-lcm-tool](@/work/gooddata-lcm-tool.cs.md), [jetel](@/work/jetel.cs.md), [json2csv](@/work/json2csv.cs.md), [sli2dli](@/work/sli2dli.cs.md), [streamflow](@/work/streamflow.cs.md) a [zeman-ucet](@/work/zeman-ucet.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

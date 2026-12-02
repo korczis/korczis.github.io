@@ -18,6 +18,17 @@ og_image = "og/cs-work-skull-cpp.png"
 schema = "project"
 keywords = ["skull-cpp", "Učení a experimenty", "CMake", "Makefile", "C++", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["cmake", "makefile", "cpp", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["algorithms", "algorithms-ruby", "iCave", "peacemaker", "skull", "skull-c", "skull-emscripten", "skull-erlang", "skull-haskell", "skull-java", "skull-nodejs", "skull-ruby", "skull-rust"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-cpp) a [GitLab](https://gitlab.com/korczis/skull-cpp).
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [happ](@/work/happ.cs.md) (2021), [skull-emscripten](@/work/skull-emscripten.cs.md) (2014), [skull-nodejs](@/work/skull-nodejs.cs.md) (2014) a [grache-test](@/work/grache-test.cs.md) (2015).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [skull](@/work/skull.cs.md), [skull-c](@/work/skull-c.cs.md) a [skull-rust](@/work/skull-rust.cs.md).
+
+Za související ho označují dossiery projektů [algorithms](@/work/algorithms.cs.md), [algorithms-ruby](@/work/algorithms-ruby.cs.md), [iCave](@/work/icave.cs.md), [peacemaker](@/work/peacemaker.cs.md), [skull](@/work/skull.cs.md), [skull-c](@/work/skull-c.cs.md), [skull-emscripten](@/work/skull-emscripten.cs.md), [skull-erlang](@/work/skull-erlang.cs.md), [skull-haskell](@/work/skull-haskell.cs.md), [skull-java](@/work/skull-java.cs.md), [skull-nodejs](@/work/skull-nodejs.cs.md), [skull-ruby](@/work/skull-ruby.cs.md) a [skull-rust](@/work/skull-rust.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

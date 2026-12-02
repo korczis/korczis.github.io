@@ -18,6 +18,17 @@ og_image = "og/work-babel-plugin-transform-graphql.png"
 schema = "project"
 keywords = ["babel-plugin-transform-graphql", "Libraries", "JavaScript", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "babel", "graphql", "eslint", "open-source", "repository", "commit"]
+related_work = ["gooddata-graphql", "peg-loader"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 15 April 2016; its lat
 Its source is on [GitHub](https://github.com/korczis/babel-plugin-transform-graphql) and [GitLab](https://gitlab.com/korczis/babel-plugin-transform-graphql).
 
 Related work in [Libraries](@/projects/libraries.md): [peg-parser](@/work/peg-parser.md) (2016), [hydra](@/work/hydra.md) (2019), [easy-plugin-plugins](@/work/easy-plugin-plugins.md) (2016) and [gauc.ex](@/work/gauc-ex.md) (2017–2018).
+
+Its dossier, inferred from its files, relates it to [gooddata-graphql](@/work/gooddata-graphql.md).
+
+The dossiers of [gooddata-graphql](@/work/gooddata-graphql.md) and [peg-loader](@/work/peg-loader.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

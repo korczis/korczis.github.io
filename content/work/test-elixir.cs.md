@@ -18,6 +18,17 @@ og_image = "og/cs-work-test-elixir.png"
 schema = "project"
 keywords = ["Test-Elixir", "Učení a experimenty", "Elixir", "JavaScript", "HTML", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "javascript", "html", "css", "phoenix", "ecto", "postgresql", "elasticsearch", "logstash", "kibana", "dockerfile", "repository", "commit", "open-source"]
+related_work = ["kanec", "twitter-analysis", "web-spa"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/Test-Elixir) a [GitLab](https://gitlab.com/korczis/Test-Elixir).
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [rustler-test](@/work/rustler-test.cs.md) (2017), [skull-elixir](@/work/skull-elixir.cs.md) (2016), [node-proxy-upload](@/work/node-proxy-upload.cs.md) (2016) a [generator-the-scratch](@/work/generator-the-scratch.cs.md) (2013).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [twitter-analysis](@/work/twitter-analysis.cs.md) a [web-spa](@/work/web-spa.cs.md).
+
+Za související ho označují dossiery projektů [kanec](@/work/kanec.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 13 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

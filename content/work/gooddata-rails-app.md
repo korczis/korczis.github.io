@@ -18,6 +18,17 @@ og_image = "og/work-gooddata-rails-app.png"
 schema = "project"
 keywords = ["gooddata_rails_app", "Data and GIS", "Ruby", "CSS", "JavaScript", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "css", "javascript", "coffeescript", "ruby-on-rails", "sqlite", "scss", "jquery", "gis", "repository", "commit", "open-source"]
+related_work = ["docker-gooddata-ruby", "gooddata-graphql", "gooddata-proxy", "gooddata-ruby-examples"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 31 October 2014; its l
 Its source is on [GitHub](https://github.com/korczis/gooddata_rails_app) and [GitLab](https://gitlab.com/korczis/gooddata_rails_app).
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [apollocrawler.com](@/work/apollocrawler-com.md) (2014), [solr-core-minimal](@/work/solr-core-minimal.md) (2014) and [gooddata-graphql](@/work/gooddata-graphql.md) (2016).
+
+Its dossier, inferred from its files, relates it to [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md), [gooddata-graphql](@/work/gooddata-graphql.md), [gooddata-proxy](@/work/gooddata-proxy.md) and [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md).
+
+The dossiers of [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md) and [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 6 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

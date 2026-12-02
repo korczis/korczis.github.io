@@ -18,6 +18,17 @@ og_image = "og/work-nestravenkam.png"
 schema = "project"
 keywords = ["nestravenkam", "Web", "CSS", "HTML", "JavaScript", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["css", "html", "javascript", "html5-boilerplate", "jquery", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["annasabatova.cz", "u-tygra", "vomaste.cz"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ The [repository](@/glossary/repository.md) was created on 9 August 2019; its lat
 Its source is on [GitHub](https://github.com/korczis/nestravenkam) and [GitLab](https://gitlab.com/korczis/nestravenkam).
 
 Related work in [Web](@/projects/web.md): [tosh](@/work/tosh.md) (2019), [korczis-github-com](@/work/korczis-github-com.md) (2014–2015), [korczis-com](@/work/korczis-com.md) (2014–2015) and [pavian.eu](@/work/pavian-eu.md) (2015).
+
+Its dossier, inferred from its files, relates it to [annasabatova.cz](@/work/annasabatova-cz.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 8 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

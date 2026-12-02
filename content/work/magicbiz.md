@@ -18,6 +18,17 @@ og_image = "og/work-magicbiz.png"
 schema = "project"
 keywords = ["magicbiz", "Tools", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["tor", "aws", "open-source", "repository", "commit"]
+related_work = ["bcnode-extra-scripts", "ideas", "wangsta"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 17 June 2015; its late
 Its source is on [GitHub](https://github.com/korczis/magicbiz) and [GitLab](https://gitlab.com/korczis/magicbiz).
 
 Related work in [Tools](@/projects/tools.md): [wangsta](@/work/wangsta.md) (2015), [json2csv](@/work/json2csv.md) (2014–2015), [iCave](@/work/icave.md) (2014–2015) and [grache](@/work/grache.md) (2015).
+
+Its dossier, inferred from its files, relates it to [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md), [ideas](@/work/ideas.md) and [wangsta](@/work/wangsta.md).
+
+The dossiers of [wangsta](@/work/wangsta.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 24 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

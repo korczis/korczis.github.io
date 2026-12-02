@@ -18,6 +18,17 @@ og_image = "og/work-apollocrawler-com.png"
 schema = "project"
 keywords = ["apollocrawler.com", "Data and GIS", "JavaScript", "CSS", "Shell", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "css", "shell", "nodejs", "express", "mongodb", "mongoose", "socket-io", "ember-js", "handlebars", "solr", "grunt", "mocha", "travis-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["ApolloCrawler-github-io", "apollo-crawler", "craftsmen", "generator-microscratch", "microscratch", "solr-core-minimal"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 31 January 2014; its l
 Its source is on [GitHub](https://github.com/korczis/apollocrawler.com) and [GitLab](https://gitlab.com/korczis/apollocrawler-com).
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [solr-core-minimal](@/work/solr-core-minimal.md) (2014) and [gooddata\_rails\_app](@/work/gooddata-rails-app.md) (2014).
+
+Its dossier, inferred from its files, relates it to [apollo-crawler](@/work/apollo-crawler.md), [craftsmen](@/work/craftsmen.md), [generator-microscratch](@/work/generator-microscratch.md), [microscratch](@/work/microscratch.md) and [solr-core-minimal](@/work/solr-core-minimal.md).
+
+The dossiers of [ApolloCrawler-github-io](@/work/apollocrawler-github-io.md), [apollo-crawler](@/work/apollo-crawler.md), [craftsmen](@/work/craftsmen.md) and [solr-core-minimal](@/work/solr-core-minimal.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

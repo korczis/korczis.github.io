@@ -18,6 +18,17 @@ og_image = "og/work-skull-elixir.png"
 schema = "project"
 keywords = ["skull-elixir", "Learning and experiments", "Elixir", "Shell", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "shell", "exunit", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["skull", "skull-erlang", "skull-haskell", "skull-nodejs", "skull-ruby", "skull-rust"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 22 September 2016; its
 Its source is on [GitHub](https://github.com/korczis/skull-elixir) and [GitLab](https://gitlab.com/korczis/skull-elixir).
 
 Related work in [Learning and experiments](@/projects/learning.md): [Test-Elixir](@/work/test-elixir.md) (2017), [rustler-test](@/work/rustler-test.md) (2017), [grache-test](@/work/grache-test.md) (2015) and [skull](@/work/skull.md) (2014).
+
+Its dossier, inferred from its files, relates it to [skull](@/work/skull.md), [skull-erlang](@/work/skull-erlang.md), [skull-haskell](@/work/skull-haskell.md), [skull-nodejs](@/work/skull-nodejs.md), [skull-ruby](@/work/skull-ruby.md) and [skull-rust](@/work/skull-rust.md).
+
+The dossiers of [skull](@/work/skull.md) and [skull-erlang](@/work/skull-erlang.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 7 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

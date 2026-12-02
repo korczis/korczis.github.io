@@ -18,6 +18,17 @@ og_image = "og/cs-work-inspectors.png"
 schema = "project"
 keywords = ["inspectors", "Nástroje", "2012", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = ["peacemaker"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/inspectors) a [GitLab](https://gitlab.com/korczis/inspectors).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [ares](@/work/ares.cs.md) (2012), [reflex](@/work/reflex.cs.md) (2012), [lola](@/work/lola.cs.md) (2013–2014) a [generator-microscratch](@/work/generator-microscratch.cs.md) (2014).
+
+Za související ho označují dossiery projektů [peacemaker](@/work/peacemaker.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

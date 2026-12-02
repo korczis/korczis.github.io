@@ -18,6 +18,17 @@ og_image = "og/work-prismatic-blog.png"
 schema = "project"
 keywords = ["prismatic-blog", "Media and art", "Dockerfile", "2025", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["dockerfile", "zola", "markdown", "github-actions", "github-pages", "dev-containers", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["korczis.github.io", "korczis.gitlab.io", "prismatic"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -37,5 +48,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/prismatic-blog).
 
 Related work in [Media and art](@/projects/media.md): [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026), [Majordomus reel](@/work/majordomus-reel.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026) and [Sonic Playground](@/work/sonic-playground.md) (2026).
+
+Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md) and [prismatic](@/work/prismatic.md).
+
+The dossiers of [korczis.gitlab.io](@/work/korczis-gitlab-io.md) and [prismatic](@/work/prismatic.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

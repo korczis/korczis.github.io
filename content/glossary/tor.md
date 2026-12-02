@@ -3,7 +3,7 @@
 title = "Tor"
 description = "The onion-routing network that relays traffic through volunteer nodes to hide who talks to whom."
 template = "term.html"
-weight = 210
+weight = 214
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -66,6 +66,23 @@ jobs:
           NDA_DENYLIST: ${{ secrets.NDA_DENYLIST }}
         run: |
           node scripts/check-nda.mjs --site site
+      # IndexNow submits what changed (scripts/indexnow.mjs, after the production verify): the
+      # sitemap production serves before this deploy is the baseline. Missing on a first deploy.
+      - name: Snapshot the production sitemap (IndexNow baseline)
+        continue-on-error: true
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          mkdir -p previous
+          curl -fsS "${PAGES_BASE_URL%/}/sitemap.xml?nocache=${GITHUB_SHA}" -o previous/sitemap.xml || echo "no previous sitemap"
+      - name: Keep the baseline for the verify job
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: previous-sitemap
+          path: previous
+          retention-days: 1
+          if-no-files-found: ignore
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
@@ -144,6 +161,18 @@ jobs:
         run: SITE_DIR=site node scripts/audit-ui.mjs --shots "$RUNNER_TEMP/shots"
       - name: Every live project site answers
         run: node scripts/check-live.mjs
+      # Search-index discovery (rule project.bot-discoverability): the changed pages go to IndexNow
+      # (Bing, which ChatGPT search and Copilot draw on, Seznam, Yandex, Naver) only once production
+      # has been verified; logged, and never a reason to fail the deploy.
+      - name: Download the IndexNow baseline
+        continue-on-error: true
+        uses: actions/download-artifact@v8
+        with:
+          name: previous-sitemap
+          path: previous
+      - name: IndexNow (changed pages)
+        continue-on-error: true
+        run: node scripts/indexnow.mjs --site site --previous previous/sitemap.xml
       - name: Upload production screenshots
         if: always()
         uses: actions/upload-artifact@v7

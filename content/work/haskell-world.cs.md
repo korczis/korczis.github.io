@@ -18,6 +18,17 @@ og_image = "og/cs-work-haskell-world.png"
 schema = "project"
 keywords = ["haskell-world", "Věda a vizualizace", "Haskell", "Shell", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["haskell", "shell", "opengl", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["happ", "skull-haskell"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,7 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/haskell-world) a [GitLab](https://gitlab.com/korczis/haskell-world).
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.cs.md) (2015), [Oscilla](@/work/oscilla.cs.md) (2026) a [algoglyph](@/work/algoglyph.cs.md) (2026).
+
+Za související ho označují dossiery projektů [happ](@/work/happ.cs.md) a [skull-haskell](@/work/skull-haskell.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

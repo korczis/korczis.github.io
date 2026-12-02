@@ -18,6 +18,17 @@ og_image = "og/work-kanec.png"
 schema = "project"
 keywords = ["kanec", "Tools", "Elixir", "CSS", "JavaScript", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "css", "javascript", "html", "phoenix", "ecto", "postgresql", "cowboy", "webpack", "open-source", "repository", "commit"]
+related_work = ["Test-Elixir", "dj-schnapps", "rest-hello-world-benchmark"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +46,9 @@ The [repository](@/glossary/repository.md) was created on 30 May 2019; its lates
 Its source is on [GitHub](https://github.com/korczis/kanec) and [GitLab](https://gitlab.com/korczis/kanec).
 
 Related work in [Tools](@/projects/tools.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [prismatic](@/work/prismatic.md) (2025), [zaas](@/work/zaas.md) (2017) and [mapoffacts](@/work/mapoffacts.md) (2017).
+
+Its dossier, inferred from its files, relates it to [Test-Elixir](@/work/test-elixir.md), [dj-schnapps](@/work/dj-schnapps.md) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md).
+
+The dossiers of [dj-schnapps](@/work/dj-schnapps.md) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

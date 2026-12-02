@@ -18,6 +18,17 @@ og_image = "og/work-korczis-github-com.png"
 schema = "project"
 keywords = ["korczis-github-com", "Web", "CSS", "HTML", "JavaScript", "2014–2015", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["css", "html", "javascript", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["algorithms", "apollon", "books", "esri", "github-extractor", "iCave", "korczis-com", "korczis.github.io", "korczis.gitlab.io", "microcrawler", "microcrawler-couchapp", "microscratch", "peacemaker", "ratnet", "skull", "the-scratch"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -36,5 +47,9 @@ The [repository](@/glossary/repository.md) was created on 16 September 2019; its
 Its source is on [GitLab](https://gitlab.com/korczis/korczis-github-com).
 
 Related work in [Web](@/projects/web.md): [korczis-com](@/work/korczis-com.md) (2014–2015), [pavian.eu](@/work/pavian-eu.md) (2015), [tosh](@/work/tosh.md) (2019) and [nestravenkam](@/work/nestravenkam.md) (2019).
+
+Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md), [apollon](@/work/apollon.md), [books](@/work/books.md), [esri](@/work/esri.md), [github-extractor](@/work/github-extractor.md), [iCave](@/work/icave.md), [korczis.github.io](@/work/korczis-github-io.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [microcrawler](@/work/microcrawler.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.md), [microscratch](@/work/microscratch.md), [peacemaker](@/work/peacemaker.md), [ratnet](@/work/ratnet.md), [skull](@/work/skull.md) and [the-scratch](@/work/the-scratch.md).
+
+The dossiers of [korczis-com](@/work/korczis-com.md), [korczis.github.io](@/work/korczis-github-io.md) and [korczis.gitlab.io](@/work/korczis-gitlab-io.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

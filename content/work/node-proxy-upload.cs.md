@@ -18,6 +18,17 @@ og_image = "og/cs-work-node-proxy-upload.png"
 schema = "project"
 keywords = ["node-proxy-upload", "Učení a experimenty", "JavaScript", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "nodejs", "express", "repository", "commit", "open-source"]
+related_work = []
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
