@@ -571,6 +571,16 @@ async function checkDetail(browser) {
 
 // The command palette: Ctrl+K from any page opens it with focus in the combobox, typing filters,
 // Enter on the first result opens that project's detail in the catalogue; Escape restores focus.
+// Ctrl+K, then the word, once the palette has focused its input (it does so on the next tick, and
+// keys typed before that are lost: a partial query whose first result is another page), and only
+// after the input holds the whole word.
+async function typeInPalette(page, word) {
+  await page.keyboard.press('Control+k');
+  await page.waitForFunction(() => document.activeElement?.id === 'palette-input', null, { timeout: 5000 });
+  await page.keyboard.type(word);
+  await page.waitForFunction((w) => document.getElementById('palette-input')?.value === w, word, { timeout: 5000 });
+}
+
 async function checkPalette(browser) {
   const findings = [];
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
@@ -584,8 +594,7 @@ async function checkPalette(browser) {
   await page.waitForTimeout(150);
   st = await page.evaluate(() => ({ visible: !!document.getElementById('palette-input')?.offsetParent }));
   if (st.visible) findings.push('Escape did not close the palette');
-  await page.keyboard.press('Control+k');
-  await page.keyboard.type('oscilla');
+  await typeInPalette(page, 'oscilla');
   // The index (palette.json, with the dossiers' stacks and summaries) loads on first open.
   await page.waitForSelector('#palette-option-0', { timeout: 10000 }).catch(() => {});
   await page.waitForTimeout(200);
@@ -622,8 +631,7 @@ async function checkPalette(browser) {
   if (!probe) findings.push('no dossier stack term names exactly one work page in palette.json');
   else {
     await page.goto(`${BASE}stack/`, { waitUntil: 'networkidle' });
-    await page.keyboard.press('Control+k');
-    await page.keyboard.type(probe.w);
+    await typeInPalette(page, probe.w);
     await page.waitForSelector('#palette-option-0', { timeout: 10000 }).catch(() => {});
     await page.waitForTimeout(300);
     const href = await page.evaluate(() => document.querySelector('#palette-option-0 a, #palette-option-0')?.closest('[id^="palette-option-"]')?.textContent?.replace(/\s+/g, ' ').trim());
