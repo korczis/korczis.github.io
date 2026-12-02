@@ -93,6 +93,14 @@ jobs:
       - name: Derive (categories, work pages, llms.txt, OG images, site.json)
         if: steps.due.outputs.due == 'true'
         run: npm run --silent derive
+      # The quality ratchet (scripts/quality.mjs, rule project.quality-ratchet) reads the built site,
+      # so this step builds first. --write raises every bar the new data reaches, keeps a warn-only
+      # bar that fell (a repository moved, a site went down: a warning, not a failure) and refuses,
+      # failing the run with nothing committed, when a hard metric fell below its bar. The gates
+      # below then check the ledger it wrote: every scheduled run keeps or raises the bar.
+      - name: Raise the quality bar (build, then scripts/quality.mjs --write)
+        if: steps.due.outputs.due == 'true'
+        run: npm run --silent build && node scripts/quality.mjs --write
       - name: Every gate (scripts/gates.mjs run --ci)
         if: steps.due.outputs.due == 'true'
         env:

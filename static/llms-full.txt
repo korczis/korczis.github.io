@@ -111,6 +111,7 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 - [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, Elixir and Rust: available remote, full-time or contract. Roles, terms, rate and evidence.
 - [Interfaces](https://korczis.github.io/interfaces/): The site for machines: its Majordomus layer with MCP resource URIs, how to connect an agent over MCP, and every published file described in OpenAPI.
 - [Projects](https://korczis.github.io/projects/): Every project in the catalogue: what it is, what it is built with, whether it is live, and whether Majordomus supervises it.
+- [Quality](https://korczis.github.io/quality/): The site's quality, measured from its data and its build: every metric with the bar it may not fall below, enforced by a gate and raised by every refresh.
 - [Repositories](https://korczis.github.io/repositories/): Every original public repository on GitHub and GitLab, merged by name, with its inferred category, language and both links.
 - [Services](https://korczis.github.io/services/): Due diligence, M&A, digital investigation, forensics and reputation: the problem each service solves, its method, its skills and the evidence.
 - [Skills](https://korczis.github.io/skills/): Every skill my services draw on, defined, with the public work that shows it, the client use cases and the technologies behind it.

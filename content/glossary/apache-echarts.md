@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An Apache project for interactive charts: calendars, sunbursts, maps and large data sets."
 aliases = ["ECharts", "echarts"]
 reference = { title = "echarts.apache.org", url = "https://echarts.apache.org/en/index.html" }
-pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/interactive-data-products.md", "skills/compliance-mapping.md", "skills/interactive-visualisation.md", "skills/orchestration.md", "skills/ownership-analysis.md", "stack.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md"]
-related = ["flowbite-pro", "alpine-js", "html", "javascript", "github-pages", "tailwind-css", "repository", "shell"]
+pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "quality.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/interactive-data-products.md", "skills/compliance-mapping.md", "skills/interactive-visualisation.md", "skills/orchestration.md", "skills/ownership-analysis.md", "stack.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md"]
+related = ["flowbite-pro", "alpine-js", "html", "javascript", "github-pages", "repository", "tailwind-css", "github-actions"]
 og_title = "Apache ECharts: glossary"
 og_image = "og/glossary-apache-echarts.png"
 keywords = ["Apache ECharts", "Technology", "Glossary", "Tomas Korcak"]

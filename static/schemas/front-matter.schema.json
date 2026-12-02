@@ -138,6 +138,7 @@
                   "pack",
                   "provenance",
                   "pulse",
+                  "ratchet",
                   "skillset",
                   "spiral",
                   "stream"
@@ -163,6 +164,7 @@
                   "catalogue.graph",
                   "tags.all",
                   "tags.together",
+                  "quality.history",
                   "experience.engagements"
                 ]
               },

@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "d4bf4dd13f960544ad38f3022ad4ec366a8b4fb8d383cdccd02638ac5b52aa5e",
+ "tree": "96a40e7ce30c139089a8f46c38be9c598bbad1659f354c13973da3740b455b8a",
  "counts": {
-  "objects": 155,
+  "objects": 156,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -15,14 +15,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 83,
+   "rule": 84,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 390,
+  "capabilities": 391,
   "mcp_tools": 219,
-  "mcp_resources": 213,
+  "mcp_resources": 214,
   "http_routes": 223
  },
  "objects": [
@@ -1121,6 +1121,14 @@
    "title": "Every page is also an educational, linked article, described in front matter",
    "description": "Every content page carries a Markdown article body and names the glossary terms it builds on (extra.terms); the glossary (data/glossary.toml) defines each term in both languages with a source; term pages and back-links are derived; a gate refuses a page without an article or terms, an unknown term, an unused term or an unchecked link.",
    "path": ".ai/repo/rules/project/pages-are-articles.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.quality-ratchet@1",
+   "kind": "rule",
+   "identity": "project.quality-ratchet@1",
+   "title": "The site's measured quality only ratchets up",
+   "description": "scripts/quality.mjs measures a set of metrics from the repository's data and the built site, each with the direction that is better, and data/quality.json keeps the bar of each (the best value written); a hard metric below its bar beyond its tolerance, a gain not written, a new or dropped metric or stale definitions fail the quality gate, a metric moved from outside the repository only warns, and the refresh raises the bar before its gates.",
+   "path": ".ai/repo/rules/project/quality-ratchet.v1.md"
   },
   {
    "uri": "majordomus://rule/project.seo-derived@2",

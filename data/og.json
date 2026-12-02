@@ -1577,6 +1577,11 @@
    "png": "1f961fe0db052c89",
    "by": "pngquant 3.0.3"
   },
+  "cs-quality": {
+   "svg": "6d15872883864872",
+   "png": "4c7c0eb6afdf853f",
+   "by": "pngquant 3.0.3"
+  },
   "cs-repositories": {
    "svg": "90763d5b6d027bf9",
    "png": "64448de1edbd21c8",
@@ -4275,6 +4280,11 @@
   "projects": {
    "svg": "f2f0a14fd2c6a0e1",
    "png": "82e2c142abc2e1ec",
+   "by": "pngquant 3.0.3"
+  },
+  "quality": {
+   "svg": "d14ab1ec0871b0a7",
+   "png": "36ad8035d96512e4",
    "by": "pngquant 3.0.3"
   },
   "repositories": {
