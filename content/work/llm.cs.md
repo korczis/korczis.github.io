@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/llm).
 
 Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [sig](@/work/sig.cs.md) (2025–2026), [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [edna](@/work/edna.cs.md) (2025) a [cognitive-reasoning](@/work/cognitive-reasoning.cs.md) (2025).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Gists search](@/work/gists-search.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [sig](@/work/sig.cs.md).
+
+Za související ho označují dossiery projektů [cognitive-reasoning](@/work/cognitive-reasoning.cs.md), [Gists search](@/work/gists-search.cs.md) a [sig](@/work/sig.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 16 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

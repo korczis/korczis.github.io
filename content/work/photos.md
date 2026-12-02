@@ -36,4 +36,6 @@ Its source is on [GitHub](https://github.com/korczis/photos) and [GitLab](https:
 
 Related work in [Tools](@/projects/tools.md): [principal](@/work/principal.md) (2014), [codecademy](@/work/codecademy.md) (2014), [ares-api](@/work/ares-api.md) (2014) and [generator-microscratch](@/work/generator-microscratch.md) (2014).
 
+The dossiers of [3d-print](@/work/3d-print.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

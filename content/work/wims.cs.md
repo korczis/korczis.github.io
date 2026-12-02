@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/wims) a [GitLab](https://git
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [sli2dli](@/work/sli2dli.cs.md) (2017), [streamflow](@/work/streamflow.cs.md) (2017), [mapoffacts](@/work/mapoffacts.cs.md) (2017) a [zaas](@/work/zaas.cs.md) (2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gooddata-fs](@/work/gooddata-fs.cs.md), [sli2dli](@/work/sli2dli.cs.md) a [streamflow](@/work/streamflow.cs.md).
+
+Za související ho označují dossiery projektů [sli2dli](@/work/sli2dli.cs.md) a [streamflow](@/work/streamflow.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/skull-nodejs) a [GitLab](htt
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [skull-cpp](@/work/skull-cpp.cs.md) (2014–2015), [skull-ruby](@/work/skull-ruby.cs.md) (2014), [skull-haskell](@/work/skull-haskell.cs.md) (2014) a [skull-erlang](@/work/skull-erlang.cs.md) (2014).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [skull](@/work/skull.cs.md), [skull-c](@/work/skull-c.cs.md), [skull-cpp](@/work/skull-cpp.cs.md), [skull-haskell](@/work/skull-haskell.cs.md), [skull-java](@/work/skull-java.cs.md) a [skull-ruby](@/work/skull-ruby.cs.md).
+
+Za související ho označují dossiery projektů [skull](@/work/skull.cs.md), [skull-c](@/work/skull-c.cs.md), [skull-elixir](@/work/skull-elixir.cs.md), [skull-emscripten](@/work/skull-emscripten.cs.md), [skull-erlang](@/work/skull-erlang.cs.md), [skull-haskell](@/work/skull-haskell.cs.md), [skull-java](@/work/skull-java.cs.md) a [skull-ruby](@/work/skull-ruby.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

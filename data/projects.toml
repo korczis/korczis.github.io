@@ -278,6 +278,48 @@ stack = ["Elixir"]
 featured = false
 
 [[projects]]
+repo = "prismatic-site"
+name = "Prismatic site"
+tagline = "The public site of an OSINT platform, every page mined from its own source."
+summary = """Applications, dependencies, domains, decisions and governance of the Prismatic \
+umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and \
+llms.txt. Refreshed daily and gated before every deploy."""
+category = "security"
+url = "https://korczis.github.io/prismatic-site/"
+tagline_cs = "Veřejný web OSINT platformy, každá stránka vytěžená z jejího vlastního zdroje."
+summary_cs = "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami."
+stack = ["Zola", "Node.js", "Apache ECharts", "Alpine.js", "Flowbite Pro"]
+featured = false
+
+[[projects]]
+repo = "prismatic-flipperzero"
+name = "Prismatic Pocket"
+tagline = "A book on epistemic self-defence, compiled into a Flipper Zero app."
+summary = """Articles, marker detectors, source grading, scorecards, crisis simulations and \
+spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; \
+a bounds-checked C core reads it through a 2 KiB cache."""
+category = "knowledge"
+url = "https://korczis.github.io/prismatic-flipperzero/"
+tagline_cs = "Kniha o epistemické sebeobraně zkompilovaná do aplikace pro Flipper Zero."
+summary_cs = "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache."
+stack = ["C", "Flipper Zero", "Python", "Apache ECharts"]
+featured = false
+
+[[projects]]
+repo = "u-tygra"
+name = "U Tygra"
+tagline = "A pub website with live beer lists, TV signage and a staff admin panel (Czech)."
+summary = """A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from \
+Firestore that only staff can write, a glossary of about four hundred beer terms, and \
+Playwright gates on coverage, accessibility and production."""
+category = "web"
+url = "https://korczis.github.io/u-tygra/"
+tagline_cs = "Web hospody s živou nabídkou piv, TV vývěskou a administrací pro personál."
+summary_cs = "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci."
+stack = ["Zola", "Alpine.js", "Flowbite Pro", "Firebase", "Playwright"]
+featured = false
+
+[[projects]]
 repo = "gists-search"
 name = "Gists search"
 tagline = "Catalogue, enrichment and search over a mirror of my gists."

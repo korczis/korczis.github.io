@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/generator-microscratch) a [G
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [lola](@/work/lola.cs.md) (2013–2014), [lethe.it](@/work/lethe-it.cs.md) (2014–2015), [peg-loader](@/work/peg-loader.cs.md) (2016) a [mapoffacts](@/work/mapoffacts.cs.md) (2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [generator-the-scratch](@/work/generator-the-scratch.cs.md), [microscratch](@/work/microscratch.cs.md) a [microscratch-react](@/work/microscratch-react.cs.md).
+
+Za související ho označují dossiery projektů [apollocrawler.com](@/work/apollocrawler-com.cs.md), [generator-the-scratch](@/work/generator-the-scratch.cs.md), [lethe.it](@/work/lethe-it.cs.md), [microscratch](@/work/microscratch.cs.md) a [microscratch-react](@/work/microscratch-react.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

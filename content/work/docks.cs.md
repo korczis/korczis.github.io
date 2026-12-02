@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/docks).
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [aws-lambda-docker](@/work/aws-lambda-docker.cs.md) (2018), [zdeny-docker](@/work/zdeny-docker.cs.md) (2019), [gh-exec-3000](@/work/gh-exec-3000.cs.md) (2022) a [cluster-kubernetes](@/work/cluster-kubernetes.cs.md) (2017–2018).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gauc.ex](@/work/gauc-ex.cs.md), [microcrawler](@/work/microcrawler.cs.md), [microcrawler-js](@/work/microcrawler-js.cs.md) a [server-coreos](@/work/server-coreos.cs.md).
+
+Za související ho označují dossiery projektů [microcrawler](@/work/microcrawler.cs.md), [microcrawler-elixir](@/work/microcrawler-elixir.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

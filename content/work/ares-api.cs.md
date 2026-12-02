@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/ares-api) a [GitLab](https:/
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [photos](@/work/photos.cs.md) (2014), [principal](@/work/principal.cs.md) (2014), [codecademy](@/work/codecademy.cs.md) (2014) a [lethe.it](@/work/lethe-it.cs.md) (2014–2015).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ares](@/work/ares.cs.md), [craftsmen](@/work/craftsmen.cs.md) a [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md).
+
+Za související ho označují dossiery projektů [craftsmen](@/work/craftsmen.cs.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md) a [sig](@/work/sig.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

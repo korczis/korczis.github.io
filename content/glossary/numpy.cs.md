@@ -3,7 +3,7 @@
 title = "NumPy"
 description = "Knihovna polí pod vědeckým Pythonem: n-rozměrná pole a vektorizovaná matematika, která běží jako kompilovaný kód."
 template = "term.html"
-weight = 155
+weight = 158
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

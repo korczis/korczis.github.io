@@ -3,7 +3,7 @@
 title = "Jasmine"
 description = "Testovací framework pro JavaScript ve stylu BDD se specifikacemi describe/it, matchery a spy, bez dalších závislostí."
 template = "term.html"
-weight = 127
+weight = 130
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

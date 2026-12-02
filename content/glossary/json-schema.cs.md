@@ -3,7 +3,7 @@
 title = "JSON Schema"
 description = "Slovník pro popis a validaci struktury dokumentů JSON."
 template = "term.html"
-weight = 133
+weight = 136
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Slovník pro popis a validaci struktury dokumentů JSON."
 aliases = []
 reference = { title = "JSON Schema", url = "https://json-schema.org/" }
-pages = ["work/comtesse.cs.md", "work/sonic-playground.cs.md", "work/vomaste-cz.cs.md"]
+pages = ["work/comtesse.cs.md", "work/prismatic-majordomus.cs.md", "work/sonic-playground.cs.md", "work/vomaste-cz.cs.md"]
 related = ["commit", "open-source", "repository", "shell", "css", "github-pages", "html", "javascript"]
 og_title = "JSON Schema: slovník"
 og_image = "og/cs-glossary-json-schema.png"
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-JSON Schema je součástí 3 mých veřejných repozitářů, od roku 2025 do 2026.
+JSON Schema je součástí 4 mých veřejných repozitářů, od roku 2025 do 2026.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2) a [Média a umění](@/projects/media.cs.md) (1).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [vomaste.cz](@/work/vomaste-cz.cs.md); [comtesse](@/work/comtesse.cs.md).
+Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [vomaste.cz](@/work/vomaste-cz.cs.md).
 
-1 z těchto projektů běží jako živý web.
+2 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak JSON Schema používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje JSON Schema s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

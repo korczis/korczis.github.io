@@ -40,4 +40,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/csv2psql) a [GitLab](https:/
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [json2csv](@/work/json2csv.cs.md) (2014–2015), [grache](@/work/grache.cs.md) (2015), [codecademy](@/work/codecademy.cs.md) (2014) a [mapoffacts](@/work/mapoffacts.cs.md) (2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [jetel](@/work/jetel.cs.md) a [json2csv](@/work/json2csv.cs.md).
+
+Za související ho označují dossiery projektů [ctu-cz](@/work/ctu-cz.cs.md), [esri](@/work/esri.cs.md), [gooddata-lcm-tool](@/work/gooddata-lcm-tool.cs.md), [jetel](@/work/jetel.cs.md), [json2csv](@/work/json2csv.cs.md), [sli2dli](@/work/sli2dli.cs.md), [streamflow](@/work/streamflow.cs.md) a [zeman-ucet](@/work/zeman-ucet.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

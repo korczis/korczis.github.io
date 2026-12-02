@@ -13,7 +13,7 @@ skill = "osint-investigation"
 og_title = "OSINT šetření: dovednosti"
 og_image = "og/cs-skill-osint-investigation.png"
 schema = "skill"
-terms = ["skill", "osint", "html", "javascript", "python", "shell", "flowbite-pro", "postgresql", "tailwind-css", "elixir", "css", "dockerfile"]
+terms = ["skill", "osint", "html", "javascript", "python", "shell", "tailwind-css", "flowbite-pro", "postgresql", "elixir", "github-actions", "github-pages"]
 keywords = ["OSINT šetření", "Digitální vyšetřování a OSINT dossier", "Reputační zpravodajství a monitoring negativních zpráv", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [OSINT](@/glossary/osint.cs.md).
 
 Služby, které z ní čerpají: [Digitální vyšetřování a OSINT dossier](@/services/digital-investigation.cs.md) a [Reputační zpravodajství a monitoring negativních zpráv](@/services/reputation-intelligence.cs.md).
 
-Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Elixir](@/glossary/elixir.cs.md).
+Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md) a [Elixir](@/glossary/elixir.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://gitlab.com/korczis/sig), [crisis-map](https://github.com/korczis/crisis-map), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) a [prismatic-site](https://github.com/korczis/prismatic-site).
 

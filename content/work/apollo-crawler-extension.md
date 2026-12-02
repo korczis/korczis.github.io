@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/apollo-crawler-extension).
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-browser](@/work/microcrawler-browser.md) (2016), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [gooddata-proxy](@/work/gooddata-proxy.md) (2016) and [czech-stats](@/work/czech-stats.md) (2020).
 
+Its dossier, inferred from its files, relates it to [ApolloCrawler-github-io](@/work/apollocrawler-github-io.md), [apollo-crawler](@/work/apollo-crawler.md), [microcrawler-browser](@/work/microcrawler-browser.md) and [microcrawler-js](@/work/microcrawler-js.md).
+
+The dossiers of [ApolloCrawler-github-io](@/work/apollocrawler-github-io.md), [apollo-crawler](@/work/apollo-crawler.md), [dispatcher](@/work/dispatcher.md), [hydra](@/work/hydra.md) and [microcrawler-browser](@/work/microcrawler-browser.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 18 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

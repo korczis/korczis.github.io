@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/nosqlight) and [GitLab](htt
 
 Related work in [Data and GIS](@/projects/data.md): [apollo-box](@/work/apollo-box.md) (2014), [github-extractor](@/work/github-extractor.md) (2014), [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014) and [apollocrawler.com](@/work/apollocrawler-com.md) (2014).
 
+Its dossier, inferred from its files, relates it to [apollo-schemas](@/work/apollo-schemas.md), [kuzu-ex](@/work/kuzu-ex.md) and [rocksdb\_indexer](@/work/rocksdb-indexer.md).
+
+The dossiers of [apollo-schemas](@/work/apollo-schemas.md), [rocksdb\_indexer](@/work/rocksdb-indexer.md) and [wangsta](@/work/wangsta.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 12 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

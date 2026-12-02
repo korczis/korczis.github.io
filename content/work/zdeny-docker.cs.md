@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/zdeny-docker) a [GitLab](htt
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [aws-lambda-docker](@/work/aws-lambda-docker.cs.md) (2018), [docks](@/work/docks.cs.md) (2015–2017), [gh-exec-3000](@/work/gh-exec-3000.cs.md) (2022) a [server-archlinux](@/work/server-archlinux.cs.md) (2019).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [aws-lambda-docker](@/work/aws-lambda-docker.cs.md).
+
+Za související ho označují dossiery projektů [aws-lambda-docker](@/work/aws-lambda-docker.cs.md), [caregiver](@/work/caregiver.cs.md) a [gh-exec-3000](@/work/gh-exec-3000.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

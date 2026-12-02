@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/ts-logger) and [GitLab](htt
 
 Related work in [Tools](@/projects/tools.md): [dispatcher](@/work/dispatcher.md) (2024), [astronomists](@/work/astronomists.md) (2026), [home](@/work/home.md) (2019) and [kanec](@/work/kanec.md) (2019).
 
+Its dossier, inferred from its files, relates it to [dispatcher](@/work/dispatcher.md) and [job-processor](@/work/job-processor.md).
+
+The dossiers of [dispatcher](@/work/dispatcher.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

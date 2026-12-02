@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/docker-dstk) and [GitLab](h
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [docks](@/work/docks.md) (2015–2017), [cluster-kubernetes](@/work/cluster-kubernetes.md) (2017–2018), [aws-lambda-docker](@/work/aws-lambda-docker.md) (2018) and [server-ansible](@/work/server-ansible.md) (2019).
 
+Its dossier, inferred from its files, relates it to [data-playground](@/work/data-playground.md), [datascience](@/work/datascience.md), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md) and [simple\_geocoder](@/work/simple-geocoder.md).
+
+The dossiers of [apollo-box](@/work/apollo-box.md) and [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

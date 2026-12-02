@@ -3,7 +3,7 @@
 title = "Memcached"
 description = "Distribuovaná cache klíč–hodnota v paměti, která odlehčuje databázím."
 template = "term.html"
-weight = 147
+weight = 150
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

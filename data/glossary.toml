@@ -320,6 +320,40 @@ definition_cs = "Hosting statických webů od GitHubu nasazovaný z repozitáře
 reference = { title = "GitHub Pages documentation", url = "https://docs.github.com/en/pages" }
 
 [[terms]]
+id = "gitlab-pages"
+term = "GitLab Pages"
+kind = "technology"
+aliases = ["gitlab-pages"]
+definition = "GitLab's hosting for static websites, built and deployed by a CI pipeline from a repository."
+definition_cs = "Hosting statických webů od GitLabu, sestavovaný a nasazovaný CI pipeline z repozitáře."
+reference = { title = "GitLab Pages documentation", url = "https://docs.gitlab.com/user/project/pages/" }
+
+[[terms]]
+id = "firebase"
+term = "Firebase"
+kind = "technology"
+aliases = ["Cloud Firestore", "Firestore"]
+definition = "Google's application platform: a document database (Firestore), authentication and hosting, with security rules that decide who may read and write each document."
+definition_cs = "Aplikační platforma Googlu: dokumentová databáze (Firestore), autentizace a hosting s bezpečnostními pravidly, která určují, kdo smí který dokument číst a zapisovat."
+reference = { title = "Firebase documentation", url = "https://firebase.google.com/docs" }
+
+[[terms]]
+id = "rhai"
+term = "Rhai"
+kind = "technology"
+definition = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling."
+definition_cs = "Malý skriptovací jazyk vkládaný do programů v Rustu, ve výchozím stavu v sandboxu; dovoluje dodat logiku daty nebo uživatelem bez nové kompilace."
+reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
+
+[[terms]]
+id = "flipper-zero"
+term = "Flipper Zero"
+kind = "technology"
+definition = "A pocket multi-tool for radio protocols and hardware with a 128x64 screen; its firmware runs third-party apps written in C."
+definition_cs = "Kapesní multinástroj pro rádiové protokoly a hardware s displejem 128x64; jeho firmware spouští aplikace třetích stran psané v C."
+reference = { title = "Flipper Zero developer documentation", url = "https://developer.flipper.net/flipperzero/doxygen/" }
+
+[[terms]]
 id = "open-source"
 term = "Open source"
 term_cs = "Open source"

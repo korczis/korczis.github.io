@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/ApolloCrawler-github-io).
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [web-spa](@/work/web-spa.cs.md) (2017), [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015), [korczis-com](@/work/korczis-com.cs.md) (2014–2015) a [pavian.eu](@/work/pavian-eu.cs.md) (2015).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-crawler](@/work/apollo-crawler.cs.md), [apollo-crawler-extension](@/work/apollo-crawler-extension.cs.md) a [apollocrawler.com](@/work/apollocrawler-com.cs.md).
+
+Za související ho označují dossiery projektů [apollo-crawler](@/work/apollo-crawler.cs.md) a [apollo-crawler-extension](@/work/apollo-crawler-extension.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

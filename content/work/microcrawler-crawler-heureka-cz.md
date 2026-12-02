@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-crawler-heurek
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) (2016–2017), [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.md) (2017), [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.md) (2016–2017) and [microcrawler-crawler-xkcd-com](@/work/microcrawler-crawler-xkcd-com.md) (2016–2017).
 
+Its dossier, inferred from its files, relates it to [microcrawler-crawler-all](@/work/microcrawler-crawler-all.md), [microcrawler-crawler-base](@/work/microcrawler-crawler-base.md) and [microcrawler-js](@/work/microcrawler-js.md).
+
+The dossiers of [microcrawler-crawler-all](@/work/microcrawler-crawler-all.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/prismatic).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [Gists search](@/work/gists-search.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [prismatic-blog](@/work/prismatic-blog.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+
+Za související ho označují dossiery projektů [MindScape](@/work/mindscape.cs.md), [cognitive-reasoning](@/work/cognitive-reasoning.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [prismatic-blog](@/work/prismatic-blog.cs.md) a [Prismatic site](@/work/prismatic-site.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

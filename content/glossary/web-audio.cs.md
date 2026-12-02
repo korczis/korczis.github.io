@@ -3,7 +3,7 @@
 title = "Web Audio"
 description = "Rozhraní prohlížeče pro generování, zpracování a analýzu zvuku v reálném čase."
 template = "term.html"
-weight = 221
+weight = 225
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Rozhraní prohlížeče pro generování, zpracování a analýzu zvuku v reálném čase."
 aliases = ["Web Audio API"]
 reference = { title = "MDN Web Docs: Web Audio API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" }
-pages = ["projects/science.cs.md", "services/interactive-data-products.cs.md", "work/oscilla.cs.md"]
+pages = ["projects/science.cs.md", "services/interactive-data-products.cs.md", "work/oscilla.cs.md", "work/sonic-playground.cs.md"]
 related = ["data-visualisation", "flowbite-pro", "javascript", "p5-js", "alpine-js", "apache-echarts", "elixir", "html"]
 og_title = "Web Audio: slovník"
 og_image = "og/cs-glossary-web-audio.png"
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Web Audio je součástí 1 mého veřejného repozitáře, od roku 2026 do 2026.
+Web Audio je součástí 2 mých veřejných repozitářů, od roku 2026 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1).
+K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (1) a [Věda a vizualizace](@/projects/science.cs.md) (1).
 
-Naposledy: [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.
+Naposledy: [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.
 
-1 z těchto projektů běží jako živý web.
+2 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Web Audio používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Web Audio s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

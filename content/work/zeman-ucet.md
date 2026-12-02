@@ -36,4 +36,6 @@ Its source is on [GitHub](https://github.com/korczis/zeman-ucet) and [GitLab](ht
 
 Related work in [Tools](@/projects/tools.md): [gdc-dumpator](@/work/gdc-dumpator.md) (2017), [bcnode-old](@/work/bcnode-old.md) (2018), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018) and [home](@/work/home.md) (2019).
 
+Its dossier, inferred from its files, relates it to [csv2psql](@/work/csv2psql.md), [czech-stats](@/work/czech-stats.md), [json2csv](@/work/json2csv.md) and [zaas](@/work/zaas.md).
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

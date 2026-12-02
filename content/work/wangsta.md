@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/wangsta) and [GitLab](https
 
 Related work in [Tools](@/projects/tools.md): [iCave](@/work/icave.md) (2014–2015), [grache](@/work/grache.md) (2015), [magicbiz](@/work/magicbiz.md) (2015) and [lethe.it](@/work/lethe-it.md) (2014–2015).
 
+Its dossier, inferred from its files, relates it to [ideas](@/work/ideas.md), [magicbiz](@/work/magicbiz.md) and [nosqlight](@/work/nosqlight.md).
+
+The dossiers of [magicbiz](@/work/magicbiz.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

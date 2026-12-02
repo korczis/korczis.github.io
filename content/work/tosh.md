@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/tosh) and [GitLab](https://
 
 Related work in [Web](@/projects/web.md): [nestravenkam](@/work/nestravenkam.md) (2019), [the-scratch](@/work/the-scratch.md) (2017–2018), [web-spa](@/work/web-spa.md) (2017) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
 
+Its dossier, inferred from its files, relates it to [the-scratch](@/work/the-scratch.md).
+
+The dossiers of [the-scratch](@/work/the-scratch.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 16 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/gooddata-proxy) and [GitLab
 
 Related work in [Data and GIS](@/projects/data.md): [apollo-crawler-extension](@/work/apollo-crawler-extension.md) (2013–2016), [microcrawler-browser](@/work/microcrawler-browser.md) (2016), [gooddata-graphql](@/work/gooddata-graphql.md) (2016) and [czech-stats](@/work/czech-stats.md) (2020).
 
+Its dossier, inferred from its files, relates it to [gooddata-fs](@/work/gooddata-fs.md).
+
+The dossiers of [gooddata-fs](@/work/gooddata-fs.md), [gooddata-graphql](@/work/gooddata-graphql.md) and [gooddata\_rails\_app](@/work/gooddata-rails-app.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

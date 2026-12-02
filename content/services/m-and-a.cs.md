@@ -14,7 +14,7 @@ icon = "briefcase"
 og_title = "Prověrka a analýza M&A transakcí"
 og_image = "og/cs-service-m-and-a.png"
 schema = "service"
-terms = ["service", "elixir", "phoenix", "postgresql", "monte-carlo-simulation", "mergers-and-acquisitions", "due-diligence", "financial-statement-analysis", "beneficial-ownership", "market-intelligence", "contestability", "risk-assessment", "virtual-data-room", "decision-support-system", "javascript", "html", "flowbite-pro", "python", "dockerfile", "fastapi", "majordomus", "alpine-js", "playwright", "shell"]
+terms = ["service", "elixir", "phoenix", "postgresql", "monte-carlo-simulation", "mergers-and-acquisitions", "due-diligence", "financial-statement-analysis", "beneficial-ownership", "market-intelligence", "contestability", "risk-assessment", "virtual-data-room", "decision-support-system", "javascript", "html", "flowbite-pro", "python", "playwright", "alpine-js", "dockerfile", "fastapi", "github-actions", "majordomus"]
 keywords = ["Prověrka a analýza M&A transakcí", "Prověrka M&A", "Due diligence", "Analýza účetních závěrek", "Analýza vlastnictví a vazeb", "Tržní zpravodajství", "Napadnutelná rozhodnutí", "Hodnocení rizik", "Datová místnost", "Podpora rozhodování", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ Transakční týmy prověřují mnoho cílů, ale plnou due diligence si mohou d
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Phoenix](@/glossary/phoenix.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md) a [Monte Carlo simulation](@/glossary/monte-carlo-simulation.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Python](@/glossary/python.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [FastAPI](@/glossary/fastapi.cs.md), [Majordomus](@/glossary/majordomus.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Python](@/glossary/python.cs.md), [Playwright](@/glossary/playwright.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md) a [FastAPI](@/glossary/fastapi.cs.md).
 
 Její dovednosti dokládá 8 veřejných repozitářů (8 vlastními slovy).
 

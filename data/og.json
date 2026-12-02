@@ -33,8 +33,8 @@
    "by": "pngquant 3.0.3"
   },
   "category-knowledge": {
-   "svg": "79fd6212f9571f2c",
-   "png": "03e36347480b63e5",
+   "svg": "47c1350b35c87d51",
+   "png": "6fb7a2263b89ba92",
    "by": "pngquant 3.0.3"
   },
   "category-learning": {
@@ -53,13 +53,13 @@
    "by": "pngquant 3.0.3"
   },
   "category-science": {
-   "svg": "e9f01694a72d5d84",
-   "png": "4ba549cf144d1dd6",
-   "by": "pngquant 4.0.3"
+   "svg": "035e77cc49f750e4",
+   "png": "7744a5268892c0a3",
+   "by": "pngquant 3.0.3"
   },
   "category-security": {
-   "svg": "1759b485982153b3",
-   "png": "2140a5cd74442d50",
+   "svg": "2bdac28512a3eb73",
+   "png": "8b3b6341a225bce4",
    "by": "pngquant 3.0.3"
   },
   "category-systems": {
@@ -68,9 +68,9 @@
    "by": "pngquant 3.0.3"
   },
   "category-tools": {
-   "svg": "394ae70e486e37d0",
-   "png": "89e25a3f6cf4df8d",
-   "by": "pngquant 4.0.3"
+   "svg": "aff08d4ca1474b2b",
+   "png": "f0dd24c3d97a1baa",
+   "by": "pngquant 3.0.3"
   },
   "category-web": {
    "svg": "a98bed26520384f7",
@@ -108,8 +108,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-knowledge": {
-   "svg": "3b1cf367ca222e2c",
-   "png": "203000be898aca91",
+   "svg": "21f986dd89bac679",
+   "png": "4d0e2523c8b82920",
    "by": "pngquant 3.0.3"
   },
   "cs-category-learning": {
@@ -128,13 +128,13 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-science": {
-   "svg": "d9f8bdf3e5468b17",
-   "png": "8fd9fbcd262ef438",
-   "by": "pngquant 4.0.3"
+   "svg": "27ff68b26d8ed98e",
+   "png": "22189a030f4431fe",
+   "by": "pngquant 3.0.3"
   },
   "cs-category-security": {
-   "svg": "8ceaf0f24816fad8",
-   "png": "802104c464add5a2",
+   "svg": "6862e41d7b30314b",
+   "png": "8db7991519bbe623",
    "by": "pngquant 3.0.3"
   },
   "cs-category-systems": {
@@ -143,9 +143,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-tools": {
-   "svg": "350f4c55a319b767",
-   "png": "72bf48700e9637fe",
-   "by": "pngquant 4.0.3"
+   "svg": "6db14e76c61425ab",
+   "png": "f5144b39aecca85e",
+   "by": "pngquant 3.0.3"
   },
   "cs-category-web": {
    "svg": "f57447268d9a8896",
@@ -153,8 +153,8 @@
    "by": "pngquant 4.0.3"
   },
   "cs-glossary": {
-   "svg": "4a3867673562029e",
-   "png": "f35d3bc81d571276",
+   "svg": "24cc8d4182bc7542",
+   "png": "d6d8a0bf2d43e03d",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-absinthe": {
@@ -592,9 +592,19 @@
    "png": "a4c4fae0a4f920ae",
    "by": "pngquant 3.0.3"
   },
+  "cs-glossary-firebase": {
+   "svg": "b5ef22d02b7842f9",
+   "png": "521f338a9aea85bc",
+   "by": "pngquant 3.0.3"
+  },
   "cs-glossary-fleet": {
    "svg": "6437cba0feb3f3be",
    "png": "95053884745b0b49",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-flipper-zero": {
+   "svg": "48d5f0b17bea6e13",
+   "png": "0433fae7094caab8",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-flow": {
@@ -665,6 +675,11 @@
   "cs-glossary-gitlab-ci": {
    "svg": "33eff147d6eea894",
    "png": "8225033e74c73095",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-gitlab-pages": {
+   "svg": "d46150aed609760a",
+   "png": "bac68b8d0625ef69",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-gli": {
@@ -1235,6 +1250,11 @@
   "cs-glossary-req": {
    "svg": "5f61d121e08a012f",
    "png": "bc5f38e7d973a4aa",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-rhai": {
+   "svg": "9bcea17ab24ebeba",
+   "png": "3d68d63b87d9d8ce",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-risk-assessment": {
@@ -2553,9 +2573,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-prismatic-flipperzero": {
-   "svg": "fd980d80e6afb467",
-   "png": "90cf70b60a61ec8b",
-   "by": "pngquant 4.0.3"
+   "svg": "dc6cbda807439d17",
+   "png": "3d753e53cd2ce718",
+   "by": "pngquant 3.0.3"
   },
   "cs-work-prismatic-majordomus": {
    "svg": "fd09de11684221da",
@@ -2563,9 +2583,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-prismatic-site": {
-   "svg": "9cfdd64a78815318",
-   "png": "fecfec0746cfceb7",
-   "by": "pngquant 4.0.3"
+   "svg": "dc4e55faa32a905a",
+   "png": "3b868054b5fcbaed",
+   "by": "pngquant 3.0.3"
   },
   "cs-work-ratnet": {
    "svg": "e4df5aebcec47bd9",
@@ -2788,9 +2808,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-u-tygra": {
-   "svg": "2fc47ab88535df58",
-   "png": "9c630737ab3f2a92",
-   "by": "pngquant 4.0.3"
+   "svg": "f9e29f621c48d5c2",
+   "png": "e8859845ab836611",
+   "by": "pngquant 3.0.3"
   },
   "cs-work-vomaste-cz": {
    "svg": "6dcc595ed83120f4",
@@ -2833,8 +2853,8 @@
    "by": "pngquant 3.0.3"
   },
   "glossary": {
-   "svg": "84bd86c10a3013d6",
-   "png": "c875331e6b5c9347",
+   "svg": "22f355071603f643",
+   "png": "faeed7399b7fec08",
    "by": "pngquant 3.0.3"
   },
   "glossary-absinthe": {
@@ -3272,9 +3292,19 @@
    "png": "1aeeb599009974b2",
    "by": "pngquant 3.0.3"
   },
+  "glossary-firebase": {
+   "svg": "15a6918eb60ce7fb",
+   "png": "10994ae1dc447fe2",
+   "by": "pngquant 3.0.3"
+  },
   "glossary-fleet": {
    "svg": "3a7e5932d3696f2c",
    "png": "0165eba0a884ca00",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-flipper-zero": {
+   "svg": "255ec367e8bfa065",
+   "png": "eb268c65185fe27b",
    "by": "pngquant 3.0.3"
   },
   "glossary-flow": {
@@ -3345,6 +3375,11 @@
   "glossary-gitlab-ci": {
    "svg": "7b3d6bf063c8469f",
    "png": "a36c2f9f38336841",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-gitlab-pages": {
+   "svg": "3892c5ba39116a92",
+   "png": "80d5235664d8c5ab",
    "by": "pngquant 3.0.3"
   },
   "glossary-gli": {
@@ -3915,6 +3950,11 @@
   "glossary-req": {
    "svg": "705848413d7ca5bb",
    "png": "0b82f58c100700cd",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-rhai": {
+   "svg": "bb1c7b8af1d404f3",
+   "png": "18c28db7fe8a84f3",
    "by": "pngquant 3.0.3"
   },
   "glossary-risk-assessment": {
@@ -5233,9 +5273,9 @@
    "by": "pngquant 3.0.3"
   },
   "work-prismatic-flipperzero": {
-   "svg": "f9ceb6cdbc8f1faa",
-   "png": "425f5fce10952d72",
-   "by": "pngquant 4.0.3"
+   "svg": "9a90d4f7a7a9f240",
+   "png": "d350276fe816e6f5",
+   "by": "pngquant 3.0.3"
   },
   "work-prismatic-majordomus": {
    "svg": "bd2e6c5a18c416c9",
@@ -5243,9 +5283,9 @@
    "by": "pngquant 3.0.3"
   },
   "work-prismatic-site": {
-   "svg": "df8cf698f9e0d966",
-   "png": "a90dbefd2fd3f885",
-   "by": "pngquant 4.0.3"
+   "svg": "f3dba02fa44faa8a",
+   "png": "47209e86e4393616",
+   "by": "pngquant 3.0.3"
   },
   "work-ratnet": {
    "svg": "7ffca376df058300",
@@ -5468,9 +5508,9 @@
    "by": "pngquant 3.0.3"
   },
   "work-u-tygra": {
-   "svg": "d5eb400f97d80daa",
-   "png": "d38fe0918ae92263",
-   "by": "pngquant 4.0.3"
+   "svg": "6beb641c30776984",
+   "png": "59b23e931c8a9da8",
+   "by": "pngquant 3.0.3"
   },
   "work-vomaste-cz": {
    "svg": "cb8d5c76f4b280fd",

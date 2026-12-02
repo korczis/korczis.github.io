@@ -3,7 +3,7 @@
 title = "Three.js"
 description = "A JavaScript 3D library over WebGL: scenes, cameras, meshes, materials and lights in the browser."
 template = "term.html"
-weight = 208
+weight = 212
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A JavaScript 3D library over WebGL: scenes, cameras, meshes, materials and lights in the browser."
 aliases = ["three.js"]
 reference = { title = "three.js manual", url = "https://threejs.org/manual/" }
-pages = ["work/ctu-cz.md", "work/maze.md"]
-related = ["commit", "html", "javascript", "open-source", "repository", "brunch", "css", "csv"]
+pages = ["work/algoglyph.md", "work/ctu-cz.md", "work/maze.md", "work/sonic-playground.md"]
+related = ["commit", "html", "javascript", "open-source", "repository", "data-visualisation", "shell", "apache-echarts"]
 og_title = "Three.js: glossary"
 og_image = "og/glossary-three-js.png"
 keywords = ["Three.js", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Three.js is part of 2 of my public repositories, from 2016 to 2020.
+Three.js is part of 4 of my public repositories, from 2016 to 2026.
 
-What it was for: [Data and GIS](@/projects/data.md) (1) and [Science and visualisation](@/projects/science.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (2), [Data and GIS](@/projects/data.md) (1) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [ctu-cz](@/work/ctu-cz.md): Otevrena data ceskeho telekomunikacniho uradu; [maze](@/work/maze.md): Maze Web Application.
+Most recently: [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [ctu-cz](@/work/ctu-cz.md): Otevrena data ceskeho telekomunikacniho uradu.
+
+2 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Three.js: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Three.js to the repositories and to the other languages and technologies they use together.

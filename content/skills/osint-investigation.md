@@ -13,7 +13,7 @@ skill = "osint-investigation"
 og_title = "OSINT investigation: skills"
 og_image = "og/skill-osint-investigation.png"
 schema = "skill"
-terms = ["skill", "osint", "html", "javascript", "python", "shell", "flowbite-pro", "postgresql", "tailwind-css", "elixir", "css", "dockerfile"]
+terms = ["skill", "osint", "html", "javascript", "python", "shell", "tailwind-css", "flowbite-pro", "postgresql", "elixir", "github-actions", "github-pages"]
 keywords = ["OSINT investigation", "Digital investigation and OSINT dossiers", "Reputation intelligence and adverse-media monitoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [OSINT](@/glossary/osint.md).
 
 Services that draw on it: [Digital investigation and OSINT dossiers](@/services/digital-investigation.md) and [Reputation intelligence and adverse-media monitoring](@/services/reputation-intelligence.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [PostgreSQL](@/glossary/postgresql.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Elixir](@/glossary/elixir.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [PostgreSQL](@/glossary/postgresql.md) and [Elixir](@/glossary/elixir.md).
 
 Public work whose own words show it: [sig](https://gitlab.com/korczis/sig), [crisis-map](https://github.com/korczis/crisis-map), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) and [prismatic-site](https://github.com/korczis/prismatic-site).
 

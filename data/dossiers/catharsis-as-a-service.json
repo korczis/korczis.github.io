@@ -5,40 +5,50 @@
     "github": "https://github.com/korczis/catharsis-as-a-service",
     "gitlab": null,
     "commit": "cb59f5ff1a2cca85174104757283e3b753ef999a",
-    "read_at": "2026-11-18",
+    "read_at": "2026-12-02",
     "read": [
       "README.md",
       "top-level tree",
+      "Cargo.toml",
+      "package.json",
+      "content/",
+      "content/detection-sandbox/index.md",
+      "content/artifacts/closure-as-a-service/index.md",
       "crates/",
-      "repository languages"
+      "commit history",
+      "repository branches"
     ]
   },
   "provenance": "inferred",
   "kind": "site",
   "summary": {
-    "en": "An artwork and evidence library about one confusion: the belief that feeling released means something has been resolved. A poster presents collective euphoria and the bilingual site examines it, covering what psychology and neuroscience can and cannot say about catharsis. It contains research notes, graded advice, theory essays, interactive models, an evidence ledger and a versioned JSON API.",
-    "cs": "Umělecké dílo a knihovna důkazů o jednom omylu: přesvědčení, že pocit úlevy znamená, že se něco vyřešilo. Plakát ukazuje kolektivní euforii a dvojjazyčný web ji rozebírá, včetně toho, co psychologie a neurovědy o katarzi říct umí a co ne. Obsahuje výzkumné poznámky, odstupňované rady, teoretické eseje, interaktivní modely, evidenci tvrzení a verzované JSON API."
+    "en": "An artwork and evidence library about one confusion: the belief that feeling released means something has been resolved. Two posters, Catharsis as a Service and Closure as a Service, present the confusion, and the bilingual site examines it, covering what psychology and neuroscience can and cannot say about catharsis, venting, grief and collective euphoria. It contains research notes, graded advice, theory essays, interactive models, a detection sandbox, an evidence ledger with a page per cited study and per glossary term, engineering articles and a versioned JSON API.",
+    "cs": "Umělecké dílo a knihovna důkazů o jednom omylu: přesvědčení, že pocit úlevy znamená, že se něco vyřešilo. Dva plakáty, Catharsis as a Service a Closure as a Service, tento omyl ukazují a dvojjazyčný web ho rozebírá, včetně toho, co psychologie a neurovědy umějí a neumějí říct o katarzi, ventilování, truchlení a kolektivní euforii. Obsahuje výzkumné poznámky, odstupňované rady, teoretické eseje, interaktivní modely, detekční sandbox, evidenci tvrzení se stránkou pro každou citovanou studii a každý pojem slovníku, technické články a verzované JSON API."
   },
   "problem": {
-    "en": "Popular advice about venting and emotional release often presents relief as resolution without stating the strength of the evidence. Readers rarely see which claims are well supported and which are speculative.",
-    "cs": "Populární rady o ventilování a emoční úlevě často vydávají úlevu za vyřešení a neuvádějí, jak silné jsou důkazy. Čtenář tak málokdy vidí, co je dobře podložené a co spekulace."
+    "en": "Popular advice about venting and emotional release often presents relief as resolution without stating the strength of the evidence. Readers rarely see which claims are well supported and which are speculative, and products that claim to read emotions from bodily signals hide how far a signal is from a conclusion.",
+    "cs": "Populární rady o ventilování a emoční úlevě často vydávají úlevu za vyřešení a neuvádějí, jak silné jsou důkazy. Čtenář tak málokdy vidí, co je dobře podložené a co spekulace, a produkty, které tvrdí, že čtou emoce z tělesných signálů, zakrývají, jak daleko je signál od závěru."
   },
   "solution": {
-    "en": "Every public claim is recorded in a ledger with an evidence level, confidence, sources and review dates, and references carry DOIs verified against Crossref. Advice entries are graded by evidence strength, and interactive models illustrate mechanisms such as the relief loop, peak-end memory and Kuramoto synchrony. Zola builds the site with Tailwind CSS, Alpine.js and Flowbite, a Python exporter writes the versioned JSON API, Python validators check claims and references, Playwright tests the pages and Rust crates consume the API as a CLI and content contracts.",
-    "cs": "Každé veřejné tvrzení je v evidenci s úrovní důkazu, jistotou, zdroji a daty revize a reference mají DOI ověřené proti Crossrefu. Rady jsou odstupňované podle síly důkazů a interaktivní modely ukazují mechanismy jako smyčku úlevy, paměť peak-end nebo Kuramotovu synchronizaci. Web staví Zola s Tailwind CSS, Alpine.js a Flowbite, verzované JSON API zapisuje exportér v Pythonu, Python validátory kontrolují tvrzení a reference, Playwright testuje stránky a Rust crates API využívají jako CLI a obsahové kontrakty."
+    "en": "Every public claim is recorded in a ledger with an evidence level, confidence, sources and review dates, and references carry DOIs verified against Crossref. Python generators give every cited work and every glossary term its own page, advice entries are graded by evidence strength, and interactive models illustrate the relief loop, venting and arousal, peak-end memory, Kuramoto synchrony and allostatic load. A detection sandbox ranks invented readings of five synthetic signals and shows that changing the setting changes the leading reading while the signals stay put. Zola builds the site with Tailwind CSS, Alpine.js and Flowbite, a Python exporter writes the JSON API, Playwright tests the pages and Rust crates consume the API as a content library and a CLI.",
+    "cs": "Každé veřejné tvrzení je v evidenci s úrovní důkazu, jistotou, zdroji a daty revize a reference mají DOI ověřené proti Crossrefu. Generátory v Pythonu dávají každé citované práci i každému pojmu slovníku vlastní stránku, rady jsou odstupňované podle síly důkazů a interaktivní modely ukazují smyčku úlevy, ventilování a vzrušení, paměť peak-end, Kuramotovu synchronizaci a alostatickou zátěž. Detekční sandbox řadí vymyšlené interpretace pěti syntetických signálů a ukazuje, že změna prostředí změní vedoucí interpretaci, i když signály zůstanou stejné. Web staví Zola s Tailwind CSS, Alpine.js a Flowbite, JSON API zapisuje exportér v Pythonu, Playwright testuje stránky a Rust crates API využívají jako obsahovou knihovnu a CLI."
   },
   "highlights": [
     {
-      "en": "Claim ledger graded by evidence level and confidence, with review dates.",
-      "cs": "Evidence tvrzení odstupňovaná podle úrovně důkazu a jistoty, s daty revize."
+      "en": "Claim ledger graded by evidence level and confidence, with review dates and a weekly workflow that opens an issue when a review expires.",
+      "cs": "Evidence tvrzení odstupňovaná podle úrovně důkazu a jistoty, s daty revize a týdenním workflow, které při propadlé revizi založí issue."
     },
     {
-      "en": "Crossref-verified references and a versioned JSON API for reuse.",
-      "cs": "Reference ověřené přes Crossref a verzované JSON API pro další použití."
+      "en": "Crossref-verified references, a generated page per cited study and per glossary term, and a versioned JSON API for reuse.",
+      "cs": "Reference ověřené přes Crossref, generovaná stránka pro každou citovanou studii a každý pojem slovníku a verzované JSON API pro další použití."
     },
     {
-      "en": "Interactive models of relief, arousal, memory and synchrony.",
-      "cs": "Interaktivní modely úlevy, vzrušení, paměti a synchronizace."
+      "en": "Interactive models and a detection sandbox that print the rules and assumptions behind every number they show.",
+      "cs": "Interaktivní modely a detekční sandbox, které u každého zobrazeného čísla uvádějí pravidla a předpoklady, z nichž vzniklo."
+    },
+    {
+      "en": "Command registry: every documented command links to its source and to the test that runs it.",
+      "cs": "Registr příkazů: každý zdokumentovaný příkaz odkazuje na svůj zdroj a na test, který ho spouští."
     },
     {
       "en": "Explicitly educational: no diagnostic or treatment claims, no metric measures a person.",
@@ -56,18 +66,20 @@
     "Rust",
     "Playwright",
     "Crossref API",
+    "GitHub Actions",
     "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Claims[Claim ledger] --> Val[Python validators]\n  Refs[References] --> Xref[Crossref check]\n  Content[Research and advice] --> Zola[Zola build]\n  Val --> Zola\n  Xref --> Zola\n  Zola --> Site[Bilingual site]\n  Content --> Exp[Python API export]\n  Exp --> Api[JSON API v1]\n  Api --> Cli[Rust CLI]\n  Models[Interactive models] --> Site\n  Site --> E2E[Playwright tests]",
+    "mermaid": "flowchart LR\n  Claims[Claim ledger] --> Val[Python validators]\n  Xref[Crossref reference check] --> Zola[Zola build]\n  Val --> Zola\n  Content[Research advice theory] --> Gen[Study and term pages]\n  Content --> Zola\n  Gen --> Zola\n  Models[Models and sandbox] --> Site[Bilingual site]\n  Zola --> Site\n  Zola --> Exp[Python API export]\n  Exp --> Api[JSON API v1]\n  Api --> Cli[Rust CLI]\n  Site --> E2E[Playwright tests]",
     "caption": {
-      "en": "Graded claims and verified references are validated before Zola builds the site and a Python exporter writes its JSON API.",
-      "cs": "Odstupňovaná tvrzení a ověřené reference projdou validací dřív, než Zola postaví web a exportér v Pythonu zapíše jeho JSON API."
+      "en": "Graded claims and verified references are validated and study and term pages generated before Zola builds the site and a Python exporter writes its JSON API.",
+      "cs": "Odstupňovaná tvrzení a ověřené reference projdou validací a stránky studií a pojmů se vygenerují dřív, než Zola postaví web a exportér v Pythonu zapíše jeho JSON API."
     }
   },
   "related": [
     "kompendium-epistemicke-anihilace",
     "the-psycho",
+    "prismatic-majordomus",
     "korczis.github.io"
   ],
   "confidence": "high"

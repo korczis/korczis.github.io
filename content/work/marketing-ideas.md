@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/marketing-ideas).
 
 Related work in [Tools](@/projects/tools.md): [simple\_geocoder](@/work/simple-geocoder.md) (2024), [pissaleck](@/work/pissaleck.md) (2024), [pdf\_renderer](@/work/pdf-renderer.md) (2024) and [job-processor](@/work/job-processor.md) (2024).
 
+Its dossier, inferred from its files, relates it to [ideas](@/work/ideas.md).
+
+The dossiers of [ideas](@/work/ideas.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 6 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

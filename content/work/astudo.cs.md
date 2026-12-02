@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/astudo).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [kanec](@/work/kanec.cs.md) (2019), [prismatic](@/work/prismatic.cs.md) (2025) a [the-psycho](@/work/the-psycho.cs.md) (2025–2026).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [meili\_rsex](@/work/meili-rsex.cs.md), [rustler-test](@/work/rustler-test.cs.md) a [rustler\_mix](@/work/rustler-mix.cs.md).
+
+Za související ho označují dossiery projektů [meili\_rsex](@/work/meili-rsex.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

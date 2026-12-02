@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/dispatcher).
 
 Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [bubbler](@/work/bubbler.md) (2024), [prismatic](@/work/prismatic.md) (2025) and [the-psycho](@/work/the-psycho.md) (2025–2026).
 
+Its dossier, inferred from its files, relates it to [apollo-crawler-extension](@/work/apollo-crawler-extension.md), [microcrawler-browser](@/work/microcrawler-browser.md) and [ts-logger](@/work/ts-logger.md).
+
+The dossiers of [ares](@/work/ares.md), [el-magico-cache](@/work/el-magico-cache.md) and [ts-logger](@/work/ts-logger.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 15 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

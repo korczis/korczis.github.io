@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A small JavaScript framework that adds behaviour to HTML in its own attributes; here the filters, drawers and palette."
 aliases = ["alpinejs"]
 reference = { title = "alpinejs.dev", url = "https://alpinejs.dev/" }
-pages = ["projects/knowledge.md", "projects/science.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/due-diligence.md", "services/m-and-a.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/data-room.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/orchestration.md", "skills/ownership-analysis.md", "skills/policy-as-code.md", "skills/risk-scoring.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/u-tygra.md", "_index.md"]
-related = ["flowbite-pro", "javascript", "html", "shell", "python", "claude-api", "dockerfile", "skill"]
+pages = ["projects/knowledge.md", "projects/science.md", "projects/security.md", "projects/web.md", "services/_index.md", "services/ai-engineering-governance.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/data-room.md", "skills/decision-support.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/orchestration.md", "skills/ownership-analysis.md", "skills/policy-as-code.md", "skills/risk-scoring.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/u-tygra.md", "_index.md"]
+related = ["flowbite-pro", "html", "javascript", "github-actions", "tailwind-css", "playwright", "python", "shell"]
 og_title = "Alpine.js: glossary"
 og_image = "og/glossary-alpine-js.png"
 keywords = ["Alpine.js", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Alpine.js is part of 7 of my public repositories, from 2024 to 2026.
+Alpine.js is part of 9 of my public repositories, from 2024 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (2), [Tools](@/projects/tools.md) (2), [Knowledge](@/projects/knowledge.md) (1) and [Media and art](@/projects/media.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (2), [Web](@/projects/web.md) (2), [AI engineering](@/projects/ai.md) (1) and [Knowledge](@/projects/knowledge.md) (1).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [astronomists](@/work/astronomists.md); [u-tygra](@/work/u-tygra.md).
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.
 
-5 of these projects run as live sites.
+7 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/3d-print).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astudo](@/work/astudo.cs.md) (2022), [caregiver](@/work/caregiver.cs.md) (2022), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022) a [ts-logger](@/work/ts-logger.cs.md) (2019).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [photos](@/work/photos.cs.md).
+
+Za související ho označují dossiery projektů [iCave](@/work/icave.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 6 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

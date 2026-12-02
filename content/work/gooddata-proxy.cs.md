@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/gooddata-proxy) a [GitLab](h
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [apollo-crawler-extension](@/work/apollo-crawler-extension.cs.md) (2013–2016), [microcrawler-browser](@/work/microcrawler-browser.cs.md) (2016), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016) a [czech-stats](@/work/czech-stats.cs.md) (2020).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gooddata-fs](@/work/gooddata-fs.cs.md).
+
+Za související ho označují dossiery projektů [gooddata-fs](@/work/gooddata-fs.cs.md), [gooddata-graphql](@/work/gooddata-graphql.cs.md) a [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

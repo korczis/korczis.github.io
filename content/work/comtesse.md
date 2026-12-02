@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/comtesse).
 
 Related work in [Tools](@/projects/tools.md): [Gists search](@/work/gists-search.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [bcnode-old](@/work/bcnode-old.md) (2018) and [prismatic](@/work/prismatic.md) (2025).
 
+Its dossier, inferred from its files, relates it to [GHT](@/work/ght.md) and [meili\_rsex](@/work/meili-rsex.md).
+
+The dossiers of [GHT](@/work/ght.md) and [meili\_rsex](@/work/meili-rsex.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 24 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

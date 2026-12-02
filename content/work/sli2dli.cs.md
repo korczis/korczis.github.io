@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/sli2dli) a [GitLab](https://
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [streamflow](@/work/streamflow.cs.md) (2017), [charon](@/work/charon.cs.md) (2016), [bcnode-old](@/work/bcnode-old.cs.md) (2018) a [wims](@/work/wims.cs.md) (2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [csv2psql](@/work/csv2psql.cs.md), [gooddata-fs](@/work/gooddata-fs.cs.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md), [streamflow](@/work/streamflow.cs.md) a [wims](@/work/wims.cs.md).
+
+Za související ho označují dossiery projektů [streamflow](@/work/streamflow.cs.md) a [wims](@/work/wims.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 24 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

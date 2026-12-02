@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/czech-stats).
 
 Related work in [Data and GIS](@/projects/data.md): [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [Crisis map](@/work/crisis-map.md) (2026), [ctu-cz](@/work/ctu-cz.md) (2020) and [microcrawler-browser](@/work/microcrawler-browser.md) (2016).
 
+Its dossier, inferred from its files, relates it to [Crisis map](@/work/crisis-map.md), [Data Atlas](@/work/data-atlas.md) and [data-playground](@/work/data-playground.md).
+
+The dossiers of [ctu-cz](@/work/ctu-cz.md), [Data Atlas](@/work/data-atlas.md), [esri](@/work/esri.md) and [zeman-ucet](@/work/zeman-ucet.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "Due diligence"
 description = "Prověrka firmy, osoby nebo majetku před rozhodnutím, například před akvizicí nebo investicí: kdo ji vlastní, co drží, co dluží a co se může pokazit."
 template = "term.html"
-weight = 244
+weight = 248
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]
@@ -16,7 +16,7 @@ kind = "concept"
 definition = "Prověrka firmy, osoby nebo majetku před rozhodnutím, například před akvizicí nebo investicí: kdo ji vlastní, co drží, co dluží a co se může pokazit."
 aliases = []
 reference = { title = "Due diligence (Wikipedia)", url = "https://en.wikipedia.org/wiki/Due_diligence" }
-pages = ["_index.cs.md", "cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "hire.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/due-diligence.cs.md", "work/magic.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]
+pages = ["_index.cs.md", "cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "hire.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/due-diligence.cs.md", "work/magic.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]
 related = ["decision-support-system", "mergers-and-acquisitions", "osint", "audit-trail", "record-linkage", "risk-assessment", "market-intelligence", "orchestration"]
 og_title = "Due diligence: slovník"
 og_image = "og/cs-glossary-due-diligence.png"

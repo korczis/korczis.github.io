@@ -14,7 +14,7 @@ icon = "check"
 og_title = "Sanctions, PEP and beneficial-ownership screening"
 og_image = "og/service-compliance-screening.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "flowbite-pro", "majordomus", "python", "alpine-js", "apache-echarts", "claude-api", "dockerfile", "fastapi"]
+terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "majordomus", "playwright", "python", "github-actions", "apache-echarts", "axe-core"]
 keywords = ["Sanctions, PEP and beneficial-ownership screening", "Sanctions and PEP screening", "Ownership and link analysis", "Entity resolution", "Risk scoring", "Contestable decisions", "Regulatory compliance mapping", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [Sanctions and PEP screening](@/skills/sanctions-scree
 
 It is built with [Elixir](@/glossary/elixir.md), [PostgreSQL](@/glossary/postgresql.md) and [OpenAPI](@/glossary/openapi.md).
 
-The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Majordomus](@/glossary/majordomus.md), [Python](@/glossary/python.md), [Alpine.js](@/glossary/alpine-js.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Claude API](@/glossary/claude-api.md).
+The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Majordomus](@/glossary/majordomus.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md) and [GitHub Actions](@/glossary/github-actions.md).
 
 2 public repositories show its skills (2 by their own words).
 

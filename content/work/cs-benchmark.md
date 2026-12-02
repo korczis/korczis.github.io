@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/cs-benchmark) and [GitLab](
 
 Related work in [Learning and experiments](@/projects/learning.md): [Rocnikac4](@/work/rocnikac4.md) (2013), [generator-the-scratch](@/work/generator-the-scratch.md) (2013), [skull-erlang](@/work/skull-erlang.md) (2014) and [skull-haskell](@/work/skull-haskell.md) (2014).
 
+Its dossier, inferred from its files, relates it to [reflex](@/work/reflex.md) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md).
+
+The dossiers of [reflex](@/work/reflex.md) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 12 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

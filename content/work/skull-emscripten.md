@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/skull-emscripten) and [GitL
 
 Related work in [Learning and experiments](@/projects/learning.md): [skull-cpp](@/work/skull-cpp.md) (2014–2015), [happ](@/work/happ.md) (2021), [skull-c](@/work/skull-c.md) (2014) and [skull](@/work/skull.md) (2014).
 
+Its dossier, inferred from its files, relates it to [skull](@/work/skull.md), [skull-c](@/work/skull-c.md), [skull-cpp](@/work/skull-cpp.md), [skull-nodejs](@/work/skull-nodejs.md) and [skull-rust](@/work/skull-rust.md).
+
+The dossiers of [skull](@/work/skull.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

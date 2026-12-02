@@ -4,71 +4,90 @@
   "sources": {
     "github": "https://github.com/korczis/algoglyph",
     "gitlab": null,
-    "commit": "916cdc7240fb02d2b8265790f1ef45421039af49",
-    "read_at": "2026-11-18",
+    "commit": "2e2457be208fe9f27a5a36d8c97efea77d01e44e",
+    "read_at": "2026-12-02",
     "read": [
       "README.md",
       "top-level tree",
-      "crates/"
+      "docs/ARCHITECTURE.md",
+      "package.json",
+      "Cargo.toml",
+      "crates/algoglyph-cli/Cargo.toml",
+      "crates/algoglyph-kernels/Cargo.toml",
+      "catalogue/labs.yaml",
+      "catalogue/entries/",
+      "src/engines/",
+      "src/flow/"
     ]
   },
   "provenance": "inferred",
   "kind": "site",
   "summary": {
-    "en": "algoglyph is a gallery of seeded, interactive p5.js simulations of algorithms and physical systems, each called a plate. Every plate exposes its parameters as controls and reports readouts computed from the running state, such as comparisons and writes for a sort or energy drift for an integrator. The catalogue is organised in thematic wings, from sorting and graphs to physics and distributed systems.",
-    "cs": "algoglyph je galerie seedovaných interaktivních simulací algoritmů a fyzikálních systémů v p5.js, kterým se říká plates. Každá plate vystavuje parametry jako ovládací prvky a ukazuje hodnoty spočítané z běžícího stavu, třeba počet porovnání a zápisů u řazení nebo drift energie u integrátoru. Katalog je rozdělený do tematických křídel od řazení a grafů po fyziku a distribuované systémy."
+    "en": "algoglyph is a static gallery of seeded, interactive simulations of algorithms and physical systems, each called a plate, drawn with p5.js in 2D or three.js in 3D. The catalogue holds 415 live plates in 12 wings, from union-find and 140 sorting plates to physics and distributed systems, plus 21 comparison labs that run several algorithms on one input and measure how their work grows. Every number a plate shows is computed from the running state.",
+    "cs": "algoglyph je statická galerie seedovaných interaktivních simulací algoritmů a fyzikálních systémů, kterým se říká plates; kreslí se v p5.js ve 2D nebo v three.js ve 3D. Katalog má 415 živých plates ve 12 křídlech, od union-find a 140 plates řazení po fyziku a distribuované systémy, a k tomu 21 srovnávacích laboratoří, které pouštějí několik algoritmů na jeden vstup a měří, jak roste jejich práce. Každé číslo, které plate ukazuje, se počítá z běžícího stavu."
   },
   "problem": {
-    "en": "Algorithm visualisations are often decorative: the picture does not match what the code does and displayed numbers are constants or estimates. Shared links rarely reproduce the exact picture someone saw.",
-    "cs": "Vizualizace algoritmů bývají jen ozdobné: obrázek neodpovídá tomu, co kód dělá, a zobrazená čísla jsou konstanty nebo odhady. Sdílený odkaz navíc málokdy zobrazí přesně ten obrázek, který viděl autor."
+    "en": "Algorithm visualisations are often decorative: the picture does not match what the code does, displayed numbers are constants or estimates, and a shared link rarely reproduces the exact picture someone saw. A collection of hundreds of such pieces also drifts unless its description, its code and its tests come from one place.",
+    "cs": "Vizualizace algoritmů bývají jen ozdobné: obrázek neodpovídá tomu, co kód dělá, zobrazená čísla jsou konstanty nebo odhady a sdílený odkaz málokdy ukáže přesně ten obrázek, který viděl autor. Sbírka stovek takových kusů se navíc rozjede, pokud její popis, kód a testy nevycházejí z jednoho místa."
   },
   "solution": {
-    "en": "A single plate contract and one stage own canvas, pausing, export, accessibility and theming, so plates only draw through a provided context. The only randomness is a seeded generator from the URL, which also carries changed parameters, so a link reproduces the same frames. Pure algorithm and integrator modules are unit tested against independent references, and a headless browser gate checks accessibility, console errors, overflow and that each plate mounts and reports.",
-    "cs": "Jednotný kontrakt plate a jedna stage obstarávají canvas, pauzu, export, přístupnost i téma, takže plate kreslí jen přes předaný kontext. Jediná náhodnost je seedovaný generátor z URL, která nese i změněné parametry, a odkaz tedy reprodukuje stejné snímky. Čisté moduly algoritmů a integrátorů jsou unit testované proti nezávislým referencím a headless prohlížeč hlídá přístupnost, chyby v konzoli, přetečení a to, že každá plate naběhne a hlásí hodnoty."
+    "en": "One Markdown catalogue with a taxonomy is the only description of the collection; a single parser feeds the site, the generated README, the plan and the browser gate from it. Engines own a family's input, drawing and measurement, while kernels implement one algorithm through counted operations whose trace the plate replays, so readouts and charts are counted rather than asserted. A seeded generator and the parameters in the URL make every picture reproducible, heavy kernels are written in Rust and shipped as WebAssembly, and a typed flow editor composes engines as nodes.",
+    "cs": "Jediným popisem sbírky je katalog Markdown záznamů s taxonomií; jeden parser z něj krmí web, generované README, plán i prohlížečovou bránu. Enginy obstarávají vstup, kreslení a měření jedné rodiny, kernely implementují jeden algoritmus přes počítané operace, jejichž stopu plate přehrává, takže hodnoty a grafy jsou napočítané, ne tvrzené. Seedovaný generátor a parametry v URL dělají každý obrázek reprodukovatelným, náročné kernely jsou napsané v Rustu a do prohlížeče jdou jako WebAssembly a typovaný flow editor skládá enginy jako uzly."
   },
   "highlights": [
     {
-      "en": "Readouts measured from simulation state; physics plates name their integrator and report conserved quantities.",
-      "cs": "Hodnoty měřené ze stavu simulace; fyzikální plates uvádějí integrátor a hlásí zachovávané veličiny."
+      "en": "Readouts counted from each kernel's operation trace; physics plates name their integrator and report conserved quantities or drift.",
+      "cs": "Hodnoty napočítané ze stopy operací každého kernelu; fyzikální plates uvádějí integrátor a hlásí zachovávané veličiny nebo jejich drift."
     },
     {
-      "en": "Seeded routes make every picture reproducible from its URL.",
-      "cs": "Seedované routy dělají každý obrázek reprodukovatelný z URL."
+      "en": "Every live kernel of an engine runs against an independent reference on every input shape, with no per-kernel test code.",
+      "cs": "Každý živý kernel enginu běží proti nezávislé referenci na všech tvarech vstupu bez testovacího kódu psaného pro jednotlivý kernel."
     },
     {
-      "en": "Catalogue of Markdown entries drives the site and the generated README.",
-      "cs": "Katalog Markdown záznamů řídí web i generované README."
+      "en": "Comparison labs give several algorithms one seeded input and one operation budget per frame and fit how each one's work grows with n.",
+      "cs": "Srovnávací laboratoře dávají několika algoritmům jeden seedovaný vstup a stejný rozpočet operací na snímek a fitují, jak práce každého roste s n."
     },
     {
-      "en": "Accessibility and layout gate in headless Chrome at two widths and both themes before merge.",
-      "cs": "Brána přístupnosti a layoutu v headless Chrome ve dvou šířkách a obou tématech před mergem."
+      "en": "Measured claims in catalogue entries and figures of cited textbooks are executed as tests against the running plate.",
+      "cs": "Měřená tvrzení v záznamech katalogu i obrázky z citovaných učebnic se spouštějí jako testy proti běžící plate."
     },
     {
-      "en": "Rust crates for a CLI and compute kernels alongside the TypeScript site.",
-      "cs": "Rust crates pro CLI a výpočetní jádra vedle webu v TypeScriptu."
+      "en": "Rust workspace: compute kernels compiled to WebAssembly and a CLI whose fact checks are Rhai scripts.",
+      "cs": "Rustový workspace: výpočetní kernely kompilované do WebAssembly a CLI, jehož kontroly faktů jsou Rhai skripty."
+    },
+    {
+      "en": "Browser gate in headless Chrome at two widths and both themes: axe-core WCAG 2.2 AA, console errors, overflow, and that every plate mounts and reports.",
+      "cs": "Prohlížečová brána v headless Chrome ve dvou šířkách a obou tématech: axe-core WCAG 2.2 AA, chyby v konzoli, přetečení a to, že každá plate naběhne a hlásí hodnoty."
     }
   ],
   "stack": [
     "TypeScript",
     "p5.js",
+    "three.js",
+    "Apache ECharts",
     "Vite",
     "Alpine.js",
     "Tailwind CSS",
     "Flowbite Pro",
     "Vitest",
+    "Playwright",
     "axe-core",
     "Rust",
+    "WebAssembly",
+    "Rhai",
+    "GitHub Actions",
     "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Cat[Catalogue entries] --> Reg[Plate registry]\n  Reg --> Stage[Stage]\n  URL[Route with seed] --> Stage\n  Stage --> P5[p5 instance]\n  P5 --> Read[Measured readouts]\n  Tests[Vitest references] --> Reg\n  Audit[Browser audit] --> Site[Static site]\n  Stage --> Site",
+    "mermaid": "flowchart LR\n  Cat[Catalogue entries and taxonomy] --> Parser[Catalogue parser]\n  Parser --> Reg[Plate registry]\n  Parser --> Tests\n  Eng[Engines] --> Reg\n  Ker[Kernels and Rust wasm] --> Eng\n  Reg --> Stage[Stage]\n  URL[Route with seed] --> Stage\n  Stage --> Read[Measured readouts and charts]\n  Reg --> Labs[Comparison labs]\n  Reg --> Flow[Flow editor]\n  Tests[Reference tests and browser gate] --> Site[Static site]\n  Stage --> Site",
     "caption": {
-      "en": "Plates are registered from the catalogue and run only through the shared stage; the route seeds every frame.",
-      "cs": "Plates se registrují z katalogu a běží jen přes sdílenou stage; routa určuje seed každého snímku."
+      "en": "The catalogue is parsed once into the registry, the README and the gates; kernels run inside engines, and every plate runs through the shared stage seeded by its route.",
+      "cs": "Katalog se jednou rozparsuje do registru, README i bran; kernely běží uvnitř enginů a každá plate běží přes sdílenou stage se seedem z routy."
     }
   },
   "related": [
     "oscilla",
+    "sonic-playground",
     "korczis.github.io",
     "prismatic-majordomus"
   ],

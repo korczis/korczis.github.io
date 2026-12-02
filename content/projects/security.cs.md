@@ -4,18 +4,18 @@ title = "Bezpečnost a OSINT"
 description = "Zpravodajství z otevřených zdrojů, výzkum rádiové a síťové bezpečnosti: případy, proof of concept a nástroje kolem nich."
 template = "category.html"
 weight = 6
-updated = "2026-08-26T22:32:55Z"
+updated = "2026-12-01T03:16:23Z"
 
 [taxonomies]
-tags = ["Bezpečnost a OSINT", "osint-case-ratcliffe-moscow-2026", "magic", "zlown", "peacemaker"]
+tags = ["Bezpečnost a OSINT", "Prismatic site", "osint-case-ratcliffe-moscow-2026", "magic", "zlown"]
 
 [extra]
 category = "security"
-og_title = "Bezpečnost a OSINT: 5 repozitářů."
+og_title = "Bezpečnost a OSINT: 6 repozitářů."
 og_image = "og/cs-category-security.png"
 schema = "collection"
-terms = ["osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "cpp", "html", "ruby", "rust", "repository"]
-keywords = ["Bezpečnost a OSINT", "osint-case-ratcliffe-moscow-2026", "magic", "zlown", "peacemaker", "ratnet", "Tomáš Korčák"]
+terms = ["osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "cpp", "html", "javascript", "ruby", "rust", "zola", "nodejs", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
+keywords = ["Bezpečnost a OSINT", "Prismatic site", "osint-case-ratcliffe-moscow-2026", "magic", "zlown", "peacemaker", "ratnet", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Zpravodajství z otevřených zdrojů, výzkum rádiové a síťové bezpečnosti: případy, proof of concept a nástroje kolem nich.
 
-Kategorie má 5 repozitářů; nejčastějšími jazyky jsou [C++](@/glossary/cpp.cs.md), [HTML](@/glossary/html.cs.md), [Ruby](@/glossary/ruby.cs.md) a [Rust](@/glossary/rust.cs.md).
+Kategorie má 6 repozitářů; nejčastějšími jazyky jsou [C++](@/glossary/cpp.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Ruby](@/glossary/ruby.cs.md) a [Rust](@/glossary/rust.cs.md). Vybrané projekty: **Prismatic site**.
 
 Klíčový pojem: [OSINT](@/glossary/osint.cs.md), [Due diligence](@/glossary/due-diligence.cs.md), [Fúze a akvizice](@/glossary/mergers-and-acquisitions.cs.md), [Virtuální datová místnost](@/glossary/virtual-data-room.cs.md), [Hodnocení rizik](@/glossary/risk-assessment.cs.md), [Tržní zpravodajství](@/glossary/market-intelligence.cs.md), [Systém pro podporu rozhodování](@/glossary/decision-support-system.cs.md), [Insolvence](@/glossary/insolvency.cs.md), [Ztotožnění subjektů](@/glossary/record-linkage.cs.md), [Znalostní graf](@/glossary/knowledge-graph.cs.md), [Integrace dat](@/glossary/data-integration.cs.md), [Auditní stopa](@/glossary/audit-trail.cs.md), [Vytěžování informací](@/glossary/information-extraction.cs.md) a [Orchestrace](@/glossary/orchestration.cs.md).
 

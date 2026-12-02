@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/graph-flow) a [GitLab](https
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze-rs](@/work/maze-rs.cs.md) (2016), [rustas](@/work/rustas.cs.md) (2018), [algoglyph](@/work/algoglyph.cs.md) (2026) a [maze](@/work/maze.cs.md) (2016).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [jetel](@/work/jetel.cs.md) a [streamflow](@/work/streamflow.cs.md).
+
+Za související ho označují dossiery projektů [streamflow](@/work/streamflow.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

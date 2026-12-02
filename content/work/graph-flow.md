@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/graph-flow) and [GitLab](ht
 
 Related work in [Science and visualisation](@/projects/science.md): [maze-rs](@/work/maze-rs.md) (2016), [rustas](@/work/rustas.md) (2018), [algoglyph](@/work/algoglyph.md) (2026) and [maze](@/work/maze.md) (2016).
 
+Its dossier, inferred from its files, relates it to [jetel](@/work/jetel.md) and [streamflow](@/work/streamflow.md).
+
+The dossiers of [streamflow](@/work/streamflow.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

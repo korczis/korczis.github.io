@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/peg-loader) and [GitLab](ht
 
 Related work in [Tools](@/projects/tools.md): [lethe.it](@/work/lethe-it.md) (2014–2015), [mapoffacts](@/work/mapoffacts.md) (2017), [zaas](@/work/zaas.md) (2017) and [bcnode-old](@/work/bcnode-old.md) (2018).
 
+Its dossier, inferred from its files, relates it to [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.md) and [peg-parser](@/work/peg-parser.md).
+
+The dossiers of [peg-parser](@/work/peg-parser.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

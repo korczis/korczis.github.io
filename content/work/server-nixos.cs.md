@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/server-nixos) a [GitLab](htt
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [server-atomic](@/work/server-atomic.cs.md) (2019), [server-ansible](@/work/server-ansible.cs.md) (2019), [zdeny-docker](@/work/zdeny-docker.cs.md) (2019) a [server-archlinux](@/work/server-archlinux.cs.md) (2019).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [server-ansible](@/work/server-ansible.cs.md), [server-archlinux](@/work/server-archlinux.cs.md) a [server-atomic](@/work/server-atomic.cs.md).
+
+Za související ho označují dossiery projektů [server-ansible](@/work/server-ansible.cs.md), [server-archlinux](@/work/server-archlinux.cs.md) a [server-coreos](@/work/server-coreos.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

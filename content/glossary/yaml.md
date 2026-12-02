@@ -3,7 +3,7 @@
 title = "YAML"
 description = "A human-readable data format of indented maps and lists, used for configuration, CI pipelines and front matter."
 template = "term.html"
-weight = 228
+weight = 232
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -17,7 +17,7 @@ definition = "A human-readable data format of indented maps and lists, used for 
 aliases = []
 reference = { title = "YAML specification", url = "https://yaml.org/spec/" }
 pages = ["work/prismatic-majordomus.md"]
-related = ["ai-agent", "commit", "css", "git", "github-actions", "github-pages", "html", "javascript"]
+related = ["ai-agent", "alpine-js", "apache-echarts", "commit", "css", "cytoscape-js", "flowbite-pro", "git"]
 og_title = "YAML: glossary"
 og_image = "og/glossary-yaml.png"
 keywords = ["YAML", "Technology", "Glossary", "Tomas Korcak"]

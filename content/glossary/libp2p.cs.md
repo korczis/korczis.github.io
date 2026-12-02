@@ -3,7 +3,7 @@
 title = "libp2p"
 description = "Modulární síťová vrstva pro aplikace peer-to-peer: transporty, vyhledávání, směrování a pub-sub."
 template = "term.html"
-weight = 139
+weight = 142
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

@@ -3,7 +3,7 @@
 title = "Handlebars"
 description = "Šablonovací jazyk bez logiky, který plní HTML šablony daty pomocí výrazů {{…}}."
 template = "term.html"
-weight = 121
+weight = 124
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

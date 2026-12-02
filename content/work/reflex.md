@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/reflex) and [GitLab](https:
 
 Related work in [Tools](@/projects/tools.md): [ares](@/work/ares.md) (2012), [inspectors](@/work/inspectors.md) (2012), [lola](@/work/lola.md) (2013–2014) and [generator-microscratch](@/work/generator-microscratch.md) (2014).
 
+Its dossier, inferred from its files, relates it to [cs-benchmark](@/work/cs-benchmark.md).
+
+The dossiers of [Rocnikac4](@/work/rocnikac4.md) and [cs-benchmark](@/work/cs-benchmark.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

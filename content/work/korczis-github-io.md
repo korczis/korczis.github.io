@@ -17,7 +17,7 @@ og_description = "korczis.github.io: Web in JavaScript, HTML and CSS, 2024–202
 og_image = "og/work-korczis-github-io.png"
 schema = "project"
 keywords = ["korczis.github.io", "Web", "JavaScript", "HTML", "CSS", "accessibility", "ai-agents", "alpinejs", "chartjs", "cytoscape", "echarts", "2024–2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "html", "css", "shell", "zola", "tera", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "d3", "p5-js", "nodejs", "playwright", "axe-core", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
+terms = ["javascript", "html", "css", "shell", "zola", "tera", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "d3", "p5-js", "nodejs", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
 
 [[extra.viz]]
 kind = "pulse"
@@ -34,6 +34,10 @@ The [repository](@/glossary/repository.md) was created on 24 December 2024; its 
 
 Its source is on [GitHub](https://github.com/korczis/korczis.github.io).
 
-Related work in [Web](@/projects/web.md): [prismatic-site](@/work/prismatic-site.md) (2026), [nestravenkam](@/work/nestravenkam.md) (2019), [tosh](@/work/tosh.md) (2019) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
+Related work in [Web](@/projects/web.md): [U Tygra](@/work/u-tygra.md) (2024–2026), [nestravenkam](@/work/nestravenkam.md) (2019), [tosh](@/work/tosh.md) (2019) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
+
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis-github-com](@/work/korczis-github-com.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md), [Sonic Playground](@/work/sonic-playground.md) and [U Tygra](@/work/u-tygra.md).
+
+The dossiers of [algoglyph](@/work/algoglyph.md), [astronomists](@/work/astronomists.md), [bubbler](@/work/bubbler.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Gists search](@/work/gists-search.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis-com](@/work/korczis-com.md), [korczis-github-com](@/work/korczis-github-com.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [prismatic-blog](@/work/prismatic-blog.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md), [Sonic Playground](@/work/sonic-playground.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -324,7 +324,9 @@
    "url": "https://korczis.github.io/cs/glossary/alpine-js/",
    "keywords": [
     "algoglyph",
-    "Kompendium"
+    "Kompendium",
+    "Prismatic site",
+    "U Tygra"
    ]
   },
   {
@@ -332,7 +334,9 @@
    "url": "https://korczis.github.io/cs/glossary/apache-echarts/",
    "keywords": [
     "algoglyph",
-    "Kompendium"
+    "Kompendium",
+    "Prismatic site",
+    "Prismatic Pocket"
    ]
   },
   {
@@ -340,7 +344,19 @@
    "url": "https://korczis.github.io/cs/glossary/flowbite-pro/",
    "keywords": [
     "algoglyph",
-    "Kompendium"
+    "Kompendium",
+    "Prismatic site",
+    "U Tygra"
+   ]
+  },
+  {
+   "name": "Zola",
+   "url": "https://korczis.github.io/cs/glossary/zola/",
+   "keywords": [
+    "Majordomus",
+    "Kompendium",
+    "Prismatic site",
+    "U Tygra"
    ]
   },
   {
@@ -352,14 +368,6 @@
    ]
   },
   {
-   "name": "Zola",
-   "url": "https://korczis.github.io/cs/glossary/zola/",
-   "keywords": [
-    "Majordomus",
-    "Kompendium"
-   ]
-  },
-  {
    "name": "Cytoscape.js",
    "url": "https://korczis.github.io/cs/glossary/cytoscape-js/",
    "keywords": [
@@ -367,10 +375,38 @@
    ]
   },
   {
+   "name": "Firebase",
+   "url": "https://korczis.github.io/cs/glossary/firebase/",
+   "keywords": [
+    "U Tygra"
+   ]
+  },
+  {
+   "name": "Flipper Zero",
+   "url": "https://korczis.github.io/cs/glossary/flipper-zero/",
+   "keywords": [
+    "Prismatic Pocket"
+   ]
+  },
+  {
+   "name": "Node.js",
+   "url": "https://korczis.github.io/cs/glossary/nodejs/",
+   "keywords": [
+    "Prismatic site"
+   ]
+  },
+  {
    "name": "p5.js",
    "url": "https://korczis.github.io/cs/glossary/p5-js/",
    "keywords": [
     "algoglyph"
+   ]
+  },
+  {
+   "name": "Playwright",
+   "url": "https://korczis.github.io/cs/glossary/playwright/",
+   "keywords": [
+    "U Tygra"
    ]
   },
   {
@@ -496,6 +532,41 @@
    ]
   },
   {
+   "name": "Prismatic site",
+   "description": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.",
+   "url": "https://korczis.github.io/prismatic-site/",
+   "keywords": [
+    "Zola",
+    "Node.js",
+    "Apache ECharts",
+    "Alpine.js",
+    "Flowbite Pro"
+   ]
+  },
+  {
+   "name": "Prismatic Pocket",
+   "description": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
+   "url": "https://korczis.github.io/prismatic-flipperzero/",
+   "keywords": [
+    "C",
+    "Flipper Zero",
+    "Python",
+    "Apache ECharts"
+   ]
+  },
+  {
+   "name": "U Tygra",
+   "description": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+   "url": "https://korczis.github.io/u-tygra/",
+   "keywords": [
+    "Zola",
+    "Alpine.js",
+    "Flowbite Pro",
+    "Firebase",
+    "Playwright"
+   ]
+  },
+  {
    "name": "Gists search",
    "description": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
    "url": "https://korczis.github.io/gists-search/",
@@ -540,6 +611,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-02T04:51:12Z"
+  "lastModified": "2026-12-02T13:01:34Z"
  }
 }

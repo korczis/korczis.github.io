@@ -34,6 +34,10 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/MinervaEye).
 
-Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026), [reading](@/work/reading.cs.md) (2019) a [books](@/work/books.cs.md) (2013).
+Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) (2026) a [reading](@/work/reading.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md), [books](@/work/books.cs.md) a [reading](@/work/reading.cs.md).
+
+Za související ho označují dossiery projektů [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md), [iCave](@/work/icave.cs.md) a [reading](@/work/reading.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

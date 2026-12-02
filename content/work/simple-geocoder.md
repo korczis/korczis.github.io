@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/simple_geocoder).
 
 Related work in [Tools](@/projects/tools.md): [corvidae](@/work/corvidae.md) (2025), [el-magico-cache](@/work/el-magico-cache.md) (2023), [prismatic](@/work/prismatic.md) (2025) and [the-psycho](@/work/the-psycho.md) (2025–2026).
 
+Its dossier, inferred from its files, relates it to [distance-calculator](@/work/distance-calculator.md).
+
+The dossiers of [distance-calculator](@/work/distance-calculator.md), [docker-dstk](@/work/docker-dstk.md) and [esri](@/work/esri.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 27 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

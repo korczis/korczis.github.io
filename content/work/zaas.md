@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/zaas) and [GitLab](https://
 
 Related work in [Tools](@/projects/tools.md): [mapoffacts](@/work/mapoffacts.md) (2017), [kanec](@/work/kanec.md) (2019), [astudo](@/work/astudo.md) (2022) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022).
 
+Its dossier, inferred from its files, relates it to [mapoffacts](@/work/mapoffacts.md), [rustler-test](@/work/rustler-test.md), [the-scratch](@/work/the-scratch.md) and [web-spa](@/work/web-spa.md).
+
+The dossiers of [mapoffacts](@/work/mapoffacts.md), [rustler-test](@/work/rustler-test.md), [web-spa](@/work/web-spa.md) and [zeman-ucet](@/work/zeman-ucet.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

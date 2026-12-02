@@ -17,7 +17,7 @@ og_description = "Majordomus: Inženýrství AI, Rust, Shell a JavaScript, 2026,
 og_image = "og/cs-work-prismatic-majordomus.png"
 schema = "project"
 keywords = ["Majordomus", "prismatic-majordomus", "Inženýrství AI", "Rust", "Shell", "JavaScript", "agentic-ai", "ai", "ai-agents", "ai-governance", "claude-code", "cli", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "git", "yaml", "github-actions", "ai-agent", "github-pages", "repository", "commit", "open-source"]
+terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "webassembly", "git", "yaml", "json-schema", "openapi", "rhai", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "mermaid", "p5-js", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
 
 [[extra.viz]]
 kind = "pulse"
@@ -39,5 +39,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-majordomus).
 
 Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [sig](@/work/sig.cs.md) (2025–2026), [llm](@/work/llm.cs.md) (2026), [edna](@/work/edna.cs.md) (2025) a [cognitive-reasoning](@/work/cognitive-reasoning.cs.md) (2025).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Prismatic site](@/work/prismatic-site.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [U Tygra](@/work/u-tygra.cs.md).
+
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Crisis map](@/work/crisis-map.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [llm](@/work/llm.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [prismatic](@/work/prismatic.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Prismatic site](@/work/prismatic-site.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [U Tygra](@/work/u-tygra.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

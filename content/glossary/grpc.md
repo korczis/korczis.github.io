@@ -3,7 +3,7 @@
 title = "gRPC"
 description = "A remote procedure call framework over HTTP/2 with Protocol Buffers contracts, streaming and generated clients in many languages."
 template = "term.html"
-weight = 117
+weight = 120
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

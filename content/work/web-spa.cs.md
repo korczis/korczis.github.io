@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/web-spa) a [GitLab](https://
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [the-scratch](@/work/the-scratch.cs.md) (2017–2018), [tosh](@/work/tosh.cs.md) (2019), [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015) a [korczis-com](@/work/korczis-com.cs.md) (2014–2015).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [mapoffacts](@/work/mapoffacts.cs.md), [microscratch](@/work/microscratch.cs.md), [the-scratch](@/work/the-scratch.cs.md) a [zaas](@/work/zaas.cs.md).
+
+Za související ho označují dossiery projektů [Test-Elixir](@/work/test-elixir.cs.md), [mapoffacts](@/work/mapoffacts.cs.md) a [zaas](@/work/zaas.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

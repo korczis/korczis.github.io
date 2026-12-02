@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/skull-haskell) and [GitLab]
 
 Related work in [Learning and experiments](@/projects/learning.md): [skull-erlang](@/work/skull-erlang.md) (2014), [skull-nodejs](@/work/skull-nodejs.md) (2014), [skull-ruby](@/work/skull-ruby.md) (2014) and [skull-java](@/work/skull-java.md) (2014).
 
+Its dossier, inferred from its files, relates it to [haskell-world](@/work/haskell-world.md), [skull](@/work/skull.md), [skull-c](@/work/skull-c.md), [skull-cpp](@/work/skull-cpp.md), [skull-java](@/work/skull-java.md), [skull-nodejs](@/work/skull-nodejs.md) and [skull-ruby](@/work/skull-ruby.md).
+
+The dossiers of [skull](@/work/skull.md), [skull-c](@/work/skull-c.md), [skull-elixir](@/work/skull-elixir.md), [skull-java](@/work/skull-java.md), [skull-nodejs](@/work/skull-nodejs.md) and [skull-ruby](@/work/skull-ruby.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

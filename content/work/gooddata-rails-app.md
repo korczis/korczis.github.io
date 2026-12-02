@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/gooddata_rails_app) and [Gi
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [apollocrawler.com](@/work/apollocrawler-com.md) (2014), [solr-core-minimal](@/work/solr-core-minimal.md) (2014) and [gooddata-graphql](@/work/gooddata-graphql.md) (2016).
 
+Its dossier, inferred from its files, relates it to [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md), [gooddata-graphql](@/work/gooddata-graphql.md), [gooddata-proxy](@/work/gooddata-proxy.md) and [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md).
+
+The dossiers of [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md) and [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 6 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

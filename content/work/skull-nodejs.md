@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/skull-nodejs) and [GitLab](
 
 Related work in [Learning and experiments](@/projects/learning.md): [skull-cpp](@/work/skull-cpp.md) (2014–2015), [skull-ruby](@/work/skull-ruby.md) (2014), [skull-haskell](@/work/skull-haskell.md) (2014) and [skull-erlang](@/work/skull-erlang.md) (2014).
 
+Its dossier, inferred from its files, relates it to [skull](@/work/skull.md), [skull-c](@/work/skull-c.md), [skull-cpp](@/work/skull-cpp.md), [skull-haskell](@/work/skull-haskell.md), [skull-java](@/work/skull-java.md) and [skull-ruby](@/work/skull-ruby.md).
+
+The dossiers of [skull](@/work/skull.md), [skull-c](@/work/skull-c.md), [skull-elixir](@/work/skull-elixir.md), [skull-emscripten](@/work/skull-emscripten.md), [skull-erlang](@/work/skull-erlang.md), [skull-haskell](@/work/skull-haskell.md), [skull-java](@/work/skull-java.md) and [skull-ruby](@/work/skull-ruby.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

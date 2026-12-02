@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/server-coreos) and [GitLab]
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [server-atomic](@/work/server-atomic.md) (2019), [server-nixos](@/work/server-nixos.md) (2019), [server-ansible](@/work/server-ansible.md) (2019) and [k8s-orbis-pictus](@/work/k8s-orbis-pictus.md) (2019).
 
+Its dossier, inferred from its files, relates it to [server-archlinux](@/work/server-archlinux.md), [server-atomic](@/work/server-atomic.md) and [server-nixos](@/work/server-nixos.md).
+
+The dossiers of [apollon](@/work/apollon.md), [caregiver](@/work/caregiver.md), [cluster](@/work/cluster.md), [docker-conf2015](@/work/docker-conf2015.md), [docks](@/work/docks.md), [microcrawler](@/work/microcrawler.md), [server-archlinux](@/work/server-archlinux.md) and [server-atomic](@/work/server-atomic.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

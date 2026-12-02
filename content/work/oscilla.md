@@ -17,7 +17,7 @@ og_description = "Oscilla: Science and visualisation in JavaScript, HTML and CSS
 og_image = "og/work-oscilla.png"
 schema = "project"
 keywords = ["Oscilla", "Science and visualisation", "JavaScript", "HTML", "CSS", "acoustics", "audio", "dsp", "education", "signal-processing", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "html", "css", "swift", "shell", "web-audio", "alpine-js", "p5-js", "tailwind-css", "flowbite-pro", "esbuild", "playwright", "axe-core", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["javascript", "html", "css", "swift", "shell", "web-audio", "alpine-js", "p5-js", "tailwind-css", "flowbite-pro", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 
 [[extra.viz]]
 kind = "pulse"
@@ -38,6 +38,10 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/oscilla).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [algoglyph](@/work/algoglyph.md) (2026), [prismatic-flipperzero](@/work/prismatic-flipperzero.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016).
+Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [algoglyph](@/work/algoglyph.md) (2026), [maze-rs](@/work/maze-rs.md) (2016) and [haskell-world](@/work/haskell-world.md) (2016).
+
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md) and [Sonic Playground](@/work/sonic-playground.md).
+
+The dossiers of [algoglyph](@/work/algoglyph.md), [dj-schnapps](@/work/dj-schnapps.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Majordomus](@/work/prismatic-majordomus.md) and [Sonic Playground](@/work/sonic-playground.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

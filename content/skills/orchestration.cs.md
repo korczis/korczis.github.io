@@ -13,7 +13,7 @@ skill = "orchestration"
 og_title = "Orchestrace: dovednosti"
 og_image = "og/cs-skill-orchestration.png"
 schema = "skill"
-terms = ["skill", "orchestration", "github-actions", "html", "javascript", "shell", "alpine-js", "claude-api", "claude-code", "dockerfile", "fastapi", "flowbite-pro"]
+terms = ["skill", "orchestration", "alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "shell", "tailwind-css", "apache-echarts", "claude-api", "claude-code"]
 keywords = ["Orchestrace", "Monitoring insolvencí, sporů a změn v rejstřících", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [Orchestrace](@/glossary/orchestration.cs.md).
 
 Služby, které z ní čerpají: [Monitoring insolvencí, sporů a změn v rejstřících](@/services/continuous-monitoring.cs.md), [Podpora rozhodování a AI agenti pro analytiky](@/services/decision-support-ai.cs.md) a [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [GitHub Actions](@/glossary/github-actions.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Shell](@/glossary/shell.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Claude API](@/glossary/claude-api.cs.md), [Claude Code](@/glossary/claude-code.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
+Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Apache ECharts](@/glossary/apache-echarts.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
 

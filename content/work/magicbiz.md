@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/magicbiz) and [GitLab](http
 
 Related work in [Tools](@/projects/tools.md): [wangsta](@/work/wangsta.md) (2015), [json2csv](@/work/json2csv.md) (2014–2015), [iCave](@/work/icave.md) (2014–2015) and [grache](@/work/grache.md) (2015).
 
+Its dossier, inferred from its files, relates it to [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md), [ideas](@/work/ideas.md) and [wangsta](@/work/wangsta.md).
+
+The dossiers of [wangsta](@/work/wangsta.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 24 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "PostGIS"
 description = "The spatial extension of PostgreSQL: points, shapes and geographic queries in SQL."
 template = "term.html"
-weight = 174
+weight = 177
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -17,7 +17,7 @@ definition = "The spatial extension of PostgreSQL: points, shapes and geographic
 aliases = []
 reference = { title = "postgis.net", url = "https://postgis.net/" }
 pages = ["projects/data.md", "services/interactive-data-products.md", "skills/geospatial-analysis.md", "work/crisis-map.md", "work/docks.md", "work/esri.md"]
-related = ["gis", "elixir", "javascript", "postgresql", "repository", "shell", "commit", "dockerfile"]
+related = ["gis", "elixir", "javascript", "repository", "shell", "commit", "dockerfile", "html"]
 og_title = "PostGIS: glossary"
 og_image = "og/glossary-postgis.png"
 keywords = ["PostGIS", "Technology", "Glossary", "Tomas Korcak"]

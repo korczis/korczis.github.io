@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/the-scratch) and [GitLab](h
 
 Related work in [Web](@/projects/web.md): [web-spa](@/work/web-spa.md) (2017), [tosh](@/work/tosh.md) (2019), [nestravenkam](@/work/nestravenkam.md) (2019) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
 
+Its dossier, inferred from its files, relates it to [gauc.ex](@/work/gauc-ex.md), [generator-the-scratch](@/work/generator-the-scratch.md), [microscratch](@/work/microscratch.md) and [tosh](@/work/tosh.md).
+
+The dossiers of [gauc.ex](@/work/gauc-ex.md), [generator-the-scratch](@/work/generator-the-scratch.md), [korczis-github-com](@/work/korczis-github-com.md), [lola](@/work/lola.md), [mapoffacts](@/work/mapoffacts.md), [microscratch](@/work/microscratch.md), [microscratch-react](@/work/microscratch-react.md), [rustler-test](@/work/rustler-test.md), [sandbox](@/work/sandbox.md), [tosh](@/work/tosh.md), [web-spa](@/work/web-spa.md) and [zaas](@/work/zaas.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

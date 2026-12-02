@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/ideas) and [GitLab](https:/
 
 Related work in [Tools](@/projects/tools.md): [rustler\_mix](@/work/rustler-mix.md) (2016), [charon](@/work/charon.md) (2016), [wims](@/work/wims.md) (2017) and [sli2dli](@/work/sli2dli.md) (2017).
 
+Its dossier, inferred from its files, relates it to [marketing-ideas](@/work/marketing-ideas.md).
+
+The dossiers of [magicbiz](@/work/magicbiz.md), [marketing-ideas](@/work/marketing-ideas.md) and [wangsta](@/work/wangsta.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/sig).
 
 Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [llm](@/work/llm.cs.md) (2026), [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [edna](@/work/edna.cs.md) (2025) a [cognitive-reasoning](@/work/cognitive-reasoning.cs.md) (2025).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ares](@/work/ares.cs.md), [ares-api](@/work/ares-api.cs.md), [Crisis map](@/work/crisis-map.cs.md), [llm](@/work/llm.cs.md), [prism](@/work/prism.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
+
+Za související ho označují dossiery projektů [Crisis map](@/work/crisis-map.cs.md), [llm](@/work/llm.cs.md), [prism](@/work/prism.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

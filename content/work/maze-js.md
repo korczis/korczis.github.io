@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/maze-js) and [GitLab](https
 
 Related work in [Science and visualisation](@/projects/science.md): [maze-rs](@/work/maze-rs.md) (2016), [maze](@/work/maze.md) (2016), [graph-flow](@/work/graph-flow.md) (2017) and [haskell-world](@/work/haskell-world.md) (2016).
 
+Its dossier, inferred from its files, relates it to [maze](@/work/maze.md) and [maze-rs](@/work/maze-rs.md).
+
+The dossiers of [maze](@/work/maze.md) and [maze-rs](@/work/maze-rs.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

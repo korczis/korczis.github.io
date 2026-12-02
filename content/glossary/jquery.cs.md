@@ -3,7 +3,7 @@
 title = "jQuery"
 description = "Knihovna JavaScriptu, která sjednotila práci s DOM, událostmi a AJAXem napříč prohlížeči."
 template = "term.html"
-weight = 131
+weight = 134
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

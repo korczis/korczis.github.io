@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/cluster) a [GitLab](https://
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [apollon](@/work/apollon.cs.md) (2014–2015), [docks](@/work/docks.cs.md) (2015–2017), [cluster-kubernetes](@/work/cluster-kubernetes.cs.md) (2017–2018) a [aws-lambda-docker](@/work/aws-lambda-docker.cs.md) (2018).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [aws-lambda-docker](@/work/aws-lambda-docker.cs.md), [cluster-kubernetes](@/work/cluster-kubernetes.cs.md), [k8s-orbis-pictus](@/work/k8s-orbis-pictus.cs.md) a [server-coreos](@/work/server-coreos.cs.md).
+
+Za související ho označují dossiery projektů [apollon](@/work/apollon.cs.md), [cluster-kubernetes](@/work/cluster-kubernetes.cs.md) a [k8s-orbis-pictus](@/work/k8s-orbis-pictus.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

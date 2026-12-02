@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/grache) a [GitLab](https://g
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [json2csv](@/work/json2csv.cs.md) (2014–2015), [codecademy](@/work/codecademy.cs.md) (2014), [csv2psql](@/work/csv2psql.cs.md) (2014–2015) a [ares](@/work/ares.cs.md) (2012).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md), [el-magico-cache](@/work/el-magico-cache.cs.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md) a [grache-test](@/work/grache-test.cs.md).
+
+Za související ho označují dossiery projektů [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md), [el-magico-cache](@/work/el-magico-cache.cs.md), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.cs.md) a [grache-test](@/work/grache-test.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

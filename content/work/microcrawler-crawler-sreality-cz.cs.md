@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-crawler-srealit
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.cs.md) (2017), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md) (2016–2017), [microcrawler-crawler-heureka-cz](@/work/microcrawler-crawler-heureka-cz.cs.md) (2017) a [microcrawler-crawler-xkcd-com](@/work/microcrawler-crawler-xkcd-com.cs.md) (2016–2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [mapoffacts](@/work/mapoffacts.cs.md), [microcrawler-crawler-all](@/work/microcrawler-crawler-all.cs.md), [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.cs.md), [microcrawler-crawler-base](@/work/microcrawler-crawler-base.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
+
+Za související ho označují dossiery projektů [microcrawler-crawler-all](@/work/microcrawler-crawler-all.cs.md), [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.cs.md), [microcrawler-crawler-base](@/work/microcrawler-crawler-base.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 13 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -36,4 +36,6 @@ Its source is on [GitHub](https://github.com/korczis/talkie) and [GitLab](https:
 
 Related work in [Media and art](@/projects/media.md): [brepta](@/work/brepta.md) (2017), [dj-schnapps](@/work/dj-schnapps.md) (2019), [prismatic-blog](@/work/prismatic-blog.md) (2025) and [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026).
 
+Its dossier, inferred from its files, relates it to [skype-adapter-client](@/work/skype-adapter-client.md) and [Sonic Playground](@/work/sonic-playground.md).
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

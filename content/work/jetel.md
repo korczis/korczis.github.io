@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/jetel) and [GitLab](https:/
 
 Related work in [Data and GIS](@/projects/data.md): [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) (2014–2015), [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md) (2015) and [Data Atlas](@/work/data-atlas.md) (2026).
 
+Its dossier, inferred from its files, relates it to [csv2psql](@/work/csv2psql.md), [jetel-modules](@/work/jetel-modules.md) and [json2csv](@/work/json2csv.md).
+
+The dossiers of [csv2psql](@/work/csv2psql.md), [graph-flow](@/work/graph-flow.md), [jetel-modules](@/work/jetel-modules.md) and [streamflow](@/work/streamflow.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

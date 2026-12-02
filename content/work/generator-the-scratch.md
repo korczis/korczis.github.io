@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/generator-the-scratch) and 
 
 Related work in [Learning and experiments](@/projects/learning.md): [node-proxy-upload](@/work/node-proxy-upload.md) (2016), [Test-Elixir](@/work/test-elixir.md) (2017), [Rocnikac4](@/work/rocnikac4.md) (2013) and [cs-benchmark](@/work/cs-benchmark.md) (2014).
 
+Its dossier, inferred from its files, relates it to [generator-microscratch](@/work/generator-microscratch.md), [lola](@/work/lola.md) and [the-scratch](@/work/the-scratch.md).
+
+The dossiers of [generator-microscratch](@/work/generator-microscratch.md), [lola](@/work/lola.md) and [the-scratch](@/work/the-scratch.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 7 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

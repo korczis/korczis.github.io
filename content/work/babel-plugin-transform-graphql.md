@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/babel-plugin-transform-grap
 
 Related work in [Libraries](@/projects/libraries.md): [peg-parser](@/work/peg-parser.md) (2016), [hydra](@/work/hydra.md) (2019), [easy-plugin-plugins](@/work/easy-plugin-plugins.md) (2016) and [gauc.ex](@/work/gauc-ex.md) (2017–2018).
 
+Its dossier, inferred from its files, relates it to [gooddata-graphql](@/work/gooddata-graphql.md).
+
+The dossiers of [gooddata-graphql](@/work/gooddata-graphql.md) and [peg-loader](@/work/peg-loader.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

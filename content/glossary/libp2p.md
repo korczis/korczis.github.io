@@ -3,7 +3,7 @@
 title = "libp2p"
 description = "A modular networking stack for peer-to-peer applications: transports, discovery, routing and pub-sub."
 template = "term.html"
-weight = 139
+weight = 142
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

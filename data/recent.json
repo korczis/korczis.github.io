@@ -647,7 +647,7 @@
    "name": "prismatic-site",
    "period": 12,
    "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-   "category": "web",
+   "category": "security",
    "language": "JavaScript",
    "created_at": "2026-11-29T09:53:42Z",
    "pushed_at": "2026-12-01T03:16:23Z",
@@ -800,7 +800,7 @@
     "github": "https://github.com/korczis/prismatic-site"
    },
    "site": "https://korczis.github.io/prismatic-site/",
-   "curated": false,
+   "curated": true,
    "stars": 0,
    "supervised": true
   },
@@ -808,7 +808,7 @@
    "name": "u-tygra",
    "period": 12,
    "description": null,
-   "category": "tools",
+   "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-27T03:22:04Z",
    "pushed_at": "2026-11-30T22:22:24Z",
@@ -989,7 +989,7 @@
     "gitlab": "https://gitlab.com/korczis/u-tygra"
    },
    "site": "https://korczis.github.io/u-tygra/",
-   "curated": false,
+   "curated": true,
    "stars": 0,
    "supervised": true
   },
@@ -997,7 +997,7 @@
    "name": "prismatic-flipperzero",
    "period": 12,
    "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-   "category": "science",
+   "category": "knowledge",
    "language": "C",
    "created_at": "2026-11-25T03:06:03Z",
    "pushed_at": "2026-11-28T20:29:14Z",
@@ -1189,7 +1189,7 @@
     "github": "https://github.com/korczis/prismatic-flipperzero"
    },
    "site": "https://korczis.github.io/prismatic-flipperzero/",
-   "curated": false,
+   "curated": true,
    "stars": 0,
    "supervised": true
   },

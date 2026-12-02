@@ -3,7 +3,7 @@
 title = "pytest"
 description = "Testovací framework pro Python, kde test je obyčejná funkce s obyčejným assertem, rozšířená o fixtury a pluginy."
 template = "term.html"
-weight = 181
+weight = 184
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

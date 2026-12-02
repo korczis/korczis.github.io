@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/apollo-crawler) and [GitLab
 
 Related work in [Data and GIS](@/projects/data.md): [esri](@/work/esri.md) (2014), [gooddata\_rails\_app](@/work/gooddata-rails-app.md) (2014), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.md) (2014–2015) and [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md) (2015).
 
+Its dossier, inferred from its files, relates it to [ApolloCrawler-github-io](@/work/apollocrawler-github-io.md), [apollo-crawler-extension](@/work/apollo-crawler-extension.md), [apollo-schemas](@/work/apollo-schemas.md), [apollocrawler.com](@/work/apollocrawler-com.md) and [microcrawler](@/work/microcrawler.md).
+
+The dossiers of [ApolloCrawler-github-io](@/work/apollocrawler-github-io.md), [apollo-box](@/work/apollo-box.md), [apollo-crawler-extension](@/work/apollo-crawler-extension.md), [apollo-schemas](@/work/apollo-schemas.md), [apollocrawler.com](@/work/apollocrawler-com.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.md), [microcrawler-js](@/work/microcrawler-js.md) and [microcrawler-ng](@/work/microcrawler-ng.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/sli2dli) and [GitLab](https
 
 Related work in [Tools](@/projects/tools.md): [streamflow](@/work/streamflow.md) (2017), [charon](@/work/charon.md) (2016), [bcnode-old](@/work/bcnode-old.md) (2018) and [wims](@/work/wims.md) (2017).
 
+Its dossier, inferred from its files, relates it to [csv2psql](@/work/csv2psql.md), [gooddata-fs](@/work/gooddata-fs.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md), [streamflow](@/work/streamflow.md) and [wims](@/work/wims.md).
+
+The dossiers of [streamflow](@/work/streamflow.md) and [wims](@/work/wims.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 24 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

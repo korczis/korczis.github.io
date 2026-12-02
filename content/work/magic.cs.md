@@ -34,6 +34,10 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/magic) a [GitLab](https://gitlab.com/korczis/magic).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [peacemaker](@/work/peacemaker.cs.md) (2014), [zlown](@/work/zlown.cs.md) (2016), [ratnet](@/work/ratnet.cs.md) (2014) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [peacemaker](@/work/peacemaker.cs.md) (2014), [Prismatic site](@/work/prismatic-site.cs.md) (2026), [zlown](@/work/zlown.cs.md) (2016) a [ratnet](@/work/ratnet.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [rustler-test](@/work/rustler-test.cs.md), [rustler\_mix](@/work/rustler-mix.cs.md) a [streamflow](@/work/streamflow.cs.md).
+
+Za související ho označují dossiery projektů [rustler-test](@/work/rustler-test.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

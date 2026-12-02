@@ -17,7 +17,7 @@ og_description = "korczis.gitlab.io: Web, CSS, Elixir a SCSS, 2025, aktivní za 
 og_image = "og/cs-work-korczis-gitlab-io.png"
 schema = "project"
 keywords = ["korczis.gitlab.io", "Web", "CSS", "Elixir", "SCSS", "2025", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["css", "elixir", "scss", "html", "eex", "zola", "tailwind-css", "phoenix", "sqlite", "rust", "rustler", "gitlab-ci", "fly-io", "static-site-generator", "repository", "commit", "open-source"]
+terms = ["css", "elixir", "scss", "html", "eex", "zola", "tailwind-css", "phoenix", "sqlite", "rust", "rustler", "gitlab-ci", "gitlab-pages", "fly-io", "static-site-generator", "repository", "commit", "open-source"]
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,6 +35,10 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/korczis.gitlab.io).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [tosh](@/work/tosh.cs.md) (2019), [prismatic-site](@/work/prismatic-site.cs.md) (2026), [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026) a [nestravenkam](@/work/nestravenkam.cs.md) (2019).
+Související práce v kategorii [Web](@/projects/web.cs.md): [tosh](@/work/tosh.cs.md) (2019), [U Tygra](@/work/u-tygra.cs.md) (2024–2026), [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026) a [nestravenkam](@/work/nestravenkam.cs.md) (2019).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis-github-com](@/work/korczis-github-com.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [prismatic-blog](@/work/prismatic-blog.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
+
+Za související ho označují dossiery projektů [korczis-com](@/work/korczis-com.cs.md), [korczis-github-com](@/work/korczis-github-com.cs.md) a [korczis.github.io](@/work/korczis-github-io.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

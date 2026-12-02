@@ -34,6 +34,10 @@ The [repository](@/glossary/repository.md) was created on 29 May 2017; its lates
 
 Its source is on [GitHub](https://github.com/korczis/magic) and [GitLab](https://gitlab.com/korczis/magic).
 
-Related work in [Security and OSINT](@/projects/security.md): [peacemaker](@/work/peacemaker.md) (2014), [zlown](@/work/zlown.md) (2016), [ratnet](@/work/ratnet.md) (2014) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [peacemaker](@/work/peacemaker.md) (2014), [Prismatic site](@/work/prismatic-site.md) (2026), [zlown](@/work/zlown.md) (2016) and [ratnet](@/work/ratnet.md) (2014).
+
+Its dossier, inferred from its files, relates it to [rustler-test](@/work/rustler-test.md), [rustler\_mix](@/work/rustler-mix.md) and [streamflow](@/work/streamflow.md).
+
+The dossiers of [rustler-test](@/work/rustler-test.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

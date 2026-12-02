@@ -38,4 +38,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/apollon) a [GitLab](https://
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [cluster](@/work/cluster.cs.md) (2017), [docker-conf2015](@/work/docker-conf2015.cs.md) (2015), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md) (2015) a [docker-dstk](@/work/docker-dstk.cs.md) (2015).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [cluster](@/work/cluster.cs.md), [cluster-kubernetes](@/work/cluster-kubernetes.cs.md), [docker-conf2015](@/work/docker-conf2015.cs.md), [k8s-orbis-pictus](@/work/k8s-orbis-pictus.cs.md) a [server-coreos](@/work/server-coreos.cs.md).
+
+Za související ho označují dossiery projektů [apollo-schemas](@/work/apollo-schemas.cs.md), [docker-conf2015](@/work/docker-conf2015.cs.md) a [korczis-github-com](@/work/korczis-github-com.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

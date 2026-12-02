@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/codecademy) a [GitLab](https
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [grache](@/work/grache.cs.md) (2015), [json2csv](@/work/json2csv.cs.md) (2014–2015), [csv2psql](@/work/csv2psql.cs.md) (2014–2015) a [ares](@/work/ares.cs.md) (2012).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms-ruby](@/work/algorithms-ruby.cs.md) a [skull-ruby](@/work/skull-ruby.cs.md).
+
+Za související ho označují dossiery projektů [datasciencecoursera](@/work/datasciencecoursera.cs.md) a [skull-ruby](@/work/skull-ruby.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 13 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

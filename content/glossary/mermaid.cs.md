@@ -16,8 +16,8 @@ kind = "language"
 definition = "Textový jazyk pro diagramy (vývojové diagramy, sekvence, stavové automaty) vykreslované ze zdroje podobného Markdownu."
 aliases = []
 reference = { title = "Mermaid documentation", url = "https://mermaid.js.org/intro/" }
-pages = ["work/comtesse.cs.md"]
-related = ["commit", "json-schema", "just", "llm", "meilisearch", "open-source", "repository", "rust"]
+pages = ["work/comtesse.cs.md", "work/prismatic-majordomus.cs.md"]
+related = ["commit", "json-schema", "open-source", "repository", "rust", "shell", "ai-agent", "alpine-js"]
 og_title = "Mermaid: slovník"
 og_image = "og/cs-glossary-mermaid.png"
 keywords = ["Mermaid", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

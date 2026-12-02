@@ -36,4 +36,6 @@ Its source is on [GitHub](https://github.com/korczis/nestravenkam) and [GitLab](
 
 Related work in [Web](@/projects/web.md): [tosh](@/work/tosh.md) (2019), [korczis-github-com](@/work/korczis-github-com.md) (2014–2015), [korczis-com](@/work/korczis-com.md) (2014–2015) and [pavian.eu](@/work/pavian-eu.md) (2015).
 
+Its dossier, inferred from its files, relates it to [annasabatova.cz](@/work/annasabatova-cz.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md).
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 8 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

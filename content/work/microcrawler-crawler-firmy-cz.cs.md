@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-crawler-firmy-c
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-crawler-heureka-cz](@/work/microcrawler-crawler-heureka-cz.cs.md) (2017), [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.cs.md) (2017), [microcrawler-crawler-sreality-cz](@/work/microcrawler-crawler-sreality-cz.cs.md) (2016–2017) a [microcrawler-crawler-xkcd-com](@/work/microcrawler-crawler-xkcd-com.cs.md) (2016–2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ares](@/work/ares.cs.md), [ares-api](@/work/ares-api.cs.md), [microcrawler-crawler-all](@/work/microcrawler-crawler-all.cs.md), [microcrawler-crawler-base](@/work/microcrawler-crawler-base.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
+
+Za související ho označují dossiery projektů [ares-api](@/work/ares-api.cs.md), [craftsmen](@/work/craftsmen.cs.md) a [microcrawler-crawler-all](@/work/microcrawler-crawler-all.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 8 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

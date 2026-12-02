@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/apollo-crawler) a [GitLab](h
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [esri](@/work/esri.cs.md) (2014), [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md) (2014), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.cs.md) (2014–2015) a [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md) (2015).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ApolloCrawler-github-io](@/work/apollocrawler-github-io.cs.md), [apollo-crawler-extension](@/work/apollo-crawler-extension.cs.md), [apollo-schemas](@/work/apollo-schemas.cs.md), [apollocrawler.com](@/work/apollocrawler-com.cs.md) a [microcrawler](@/work/microcrawler.cs.md).
+
+Za související ho označují dossiery projektů [ApolloCrawler-github-io](@/work/apollocrawler-github-io.cs.md), [apollo-box](@/work/apollo-box.cs.md), [apollo-crawler-extension](@/work/apollo-crawler-extension.cs.md), [apollo-schemas](@/work/apollo-schemas.cs.md), [apollocrawler.com](@/work/apollocrawler-com.cs.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md), [microcrawler-js](@/work/microcrawler-js.cs.md) a [microcrawler-ng](@/work/microcrawler-ng.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

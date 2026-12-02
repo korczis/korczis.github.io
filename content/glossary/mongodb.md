@@ -3,7 +3,7 @@
 title = "MongoDB"
 description = "A document database that stores records as JSON-like documents without a fixed schema."
 template = "term.html"
-weight = 150
+weight = 153
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/sig).
 
 Related work in [AI engineering](@/projects/ai.md): [llm](@/work/llm.md) (2026), [Majordomus](@/work/prismatic-majordomus.md) (2026), [edna](@/work/edna.md) (2025) and [cognitive-reasoning](@/work/cognitive-reasoning.md) (2025).
 
+Its dossier, inferred from its files, relates it to [ares](@/work/ares.md), [ares-api](@/work/ares-api.md), [Crisis map](@/work/crisis-map.md), [llm](@/work/llm.md), [prism](@/work/prism.md) and [the-psycho](@/work/the-psycho.md).
+
+The dossiers of [Crisis map](@/work/crisis-map.md), [llm](@/work/llm.md), [prism](@/work/prism.md) and [the-psycho](@/work/the-psycho.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

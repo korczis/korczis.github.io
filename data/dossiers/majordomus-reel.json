@@ -4,44 +4,58 @@
   "sources": {
     "github": "https://github.com/korczis/majordomus-reel",
     "gitlab": null,
-    "commit": "8af6a9a9b75b3fb74acd725eb8884c17132f0c72",
-    "read_at": "2026-11-18",
+    "commit": "6429c67267499b149e25e5bf0562136333e7ca02",
+    "read_at": "2026-12-02",
     "read": [
       "README.md",
       "package.json",
-      "top-level tree"
+      "top-level tree",
+      "site/",
+      "quality.mjs",
+      "quality.json",
+      ".ai/repo/rules/project/",
+      ".ai/repo/rules/project/ui-uses-flowbite-pro.v1.md",
+      "commit history since 8af6a9a9b75b3fb74acd725eb8884c17132f0c72"
     ]
   },
   "provenance": "inferred",
   "kind": "instrument",
   "summary": {
-    "en": "majordomus-reel renders a vertical promotional video for Majordomus entirely from code: narration, frames, music and sound effects. Scenes are declared in JSON, rendered as HTML sections in a local Chrome, voiced by neural text-to-speech and assembled with ffmpeg. The same pipeline produces a short cut, other frame formats and a Czech version.",
-    "cs": "majordomus-reel vyrenderuje vertikální promo video pro Majordomus čistě z kódu: komentář, snímky, hudbu i zvukové efekty. Scény jsou popsané v JSON, renderují se jako HTML sekce v lokálním Chromu, namlouvá je neuronové TTS a skládá ffmpeg. Stejná pipeline vyrobí i krátký střih, jiné formáty snímku a českou verzi."
+    "en": "majordomus-reel renders a promotional film for Majordomus entirely from code: narration, frames, music and sound effects. Scenes are declared in JSON, rendered as HTML sections in a local Chrome, voiced by neural text-to-speech and assembled with ffmpeg, in phone, tablet and desktop formats and in English and Czech. A derived, bilingual GitHub Pages site publishes every cut with its own route.",
+    "cs": "majordomus-reel vyrenderuje promo film pro Majordomus čistě z kódu: komentář, snímky, hudbu i zvukové efekty. Scény jsou popsané v JSON, renderují se jako HTML sekce v lokálním Chromu, namlouvá je neuronové TTS a skládá ffmpeg, a to ve formátech pro telefon, tablet i desktop, anglicky i česky. Každý střih publikuje s vlastní routou odvozený dvojjazyčný web na GitHub Pages."
   },
   "problem": {
-    "en": "A product video usually means filming, licensed assets and manual editing, and every number it states goes stale when the product changes. Translating it means redoing the edit and retyping facts.",
-    "cs": "Produktové video obvykle znamená natáčení, licencované zdroje a ruční střih, a každé číslo, které v něm zazní, s další verzí produktu zastará. Překlad pak znamená nový střih a znovu přepsaná fakta."
+    "en": "A product video usually means filming, licensed assets and manual editing, and every number it states goes stale when the product changes. Translating it or cutting it for another screen means redoing the edit, and a page that serves the videos repeats titles, lengths and counts by hand.",
+    "cs": "Produktové video obvykle znamená natáčení, licencované zdroje a ruční střih, a každé číslo, které v něm zazní, s další verzí produktu zastará. Překlad nebo střih pro jinou obrazovku znamená nový střih a stránka, která videa nabízí, opakuje názvy, délky a počty ručně."
   },
   "solution": {
-    "en": "Facts the film states are derived from the newest release tag of the Majordomus repository, and a check refuses typed or unknown facts. Frames are a pure function of time, music and effects are synthesised sample by sample, and word timings from the voice drive the timeline. Language files translate narration and on-screen text, with a check that refuses missing scenes, untranslated text and stale translations.",
-    "cs": "Fakta, která film uvádí, se odvozují z nejnovějšího release tagu repozitáře Majordomus a kontrola odmítne natvrdo napsaná nebo neznámá fakta. Snímek je čistá funkce času, hudba a efekty se syntetizují po vzorcích a časování slov z hlasu řídí timeline. Jazykové soubory překládají komentář i texty na obrazovce a kontrola odmítne chybějící scénu, nepřeložený text i zastaralý překlad."
+    "en": "Facts the film states are derived from the newest Majordomus release tag, and a check refuses typed or unknown facts. Frames are a pure function of time, audio is synthesised sample by sample, and word timings from the voice drive the timeline. Language files translate narration and on-screen text under a check, and a quality ratchet records every iteration and refuses one that makes a measure worse. The site is built from the renders: routes, chapters, share pictures and structured data come from each cut, and a browser test checks every width and language.",
+    "cs": "Fakta, která film uvádí, se odvozují z nejnovějšího release tagu Majordomu a kontrola odmítne natvrdo napsaná nebo neznámá fakta. Snímek je čistá funkce času, zvuk se syntetizuje po vzorcích a časování slov z hlasu řídí timeline. Jazykové soubory překládají komentář i texty na obrazovce pod kontrolou a kvalitativní ráčna zapisuje každou iteraci a odmítne tu, která některou míru zhorší. Web se staví z renderů: routy, kapitoly, obrázky pro sdílení i strukturovaná data pocházejí z každého střihu a prohlížečový test kontroluje každou šířku a jazyk."
   },
   "highlights": [
     {
-      "en": "Nothing filmed, licensed or generated by a video model; every frame is rendered from HTML.",
-      "cs": "Nic natočeného, licencovaného ani vygenerovaného video modelem; každý snímek vzniká z HTML."
+      "en": "Nothing filmed, licensed or generated by a video model; every frame is rendered from HTML, p5.js, Cytoscape and ECharts.",
+      "cs": "Nic natočeného, licencovaného ani vygenerovaného video modelem; každý snímek vzniká z HTML, p5.js, Cytoscape a ECharts."
     },
     {
-      "en": "Release-derived facts with a check against hand-typed numbers.",
-      "cs": "Fakta odvozená z release s kontrolou proti ručně napsaným číslům."
+      "en": "Release-derived facts; a cut pre-rendered before its tag is published only once the tag derives the same facts.",
+      "cs": "Fakta odvozená z release; střih vyrenderovaný před vznikem tagu se publikuje až poté, co z tagu vyjdou stejná fakta."
     },
     {
-      "en": "Bilingual rendering with Czech number words and grammatical agreement for counts.",
-      "cs": "Dvojjazyčný render s českými číslovkami a správným tvarem podstatného jména podle počtu."
+      "en": "Czech renders of every cut and format, with Czech number words and grammatical agreement for counts.",
+      "cs": "České rendery každého střihu a formátu s českými číslovkami a správným tvarem podstatného jména podle počtu."
     },
     {
-      "en": "Declared output formats for phone, tablet and desktop, plus captions and chapter files.",
-      "cs": "Deklarované výstupní formáty pro telefon, tablet a desktop včetně titulků a kapitol."
+      "en": "Quality ratchet in quality.json: measures derived from the repository and renders, none allowed to get worse.",
+      "cs": "Kvalitativní ráčna v quality.json: míry odvozené z repozitáře a renderů, žádná se nesmí zhoršit."
+    },
+    {
+      "en": "Bilingual site on Tailwind 4 and Flowbite: stories carousel, browser and viewer with state in the URL, hreflang, VideoObject JSON-LD and a video sitemap.",
+      "cs": "Dvojjazyčný web na Tailwindu 4 a Flowbite: carousel příběhů, prohlížeč a přehrávač se stavem v URL, hreflang, JSON-LD VideoObject a video sitemap."
+    },
+    {
+      "en": "Deploy force-pushes one orphan commit to gh-pages so videos never accumulate in history; a live check refuses a film older than the latest release.",
+      "cs": "Nasazení force-pushne jeden osiřelý commit do gh-pages, takže se videa nehromadí v historii; živá kontrola odmítne film starší než poslední release."
     }
   ],
   "stack": [
@@ -50,23 +64,28 @@
     "p5.js",
     "Apache ECharts",
     "Cytoscape",
-    "Flowbite",
     "Tailwind CSS",
+    "Flowbite",
     "Puppeteer",
+    "Chrome",
     "Edge TTS",
     "Python",
-    "ffmpeg"
+    "ffmpeg",
+    "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Scenes[scenes.json] --> Html[reel.html timeline]\n  Facts[Release facts] --> Html\n  Lang[Language files] --> Html\n  Tts[Neural TTS] --> Times[Word timings]\n  Times --> Render[render.mjs in Chrome]\n  Html --> Render\n  Synth[Synth music] --> Mux[ffmpeg]\n  Render --> Mux\n  Mux --> Mp4[Video cut]",
+    "mermaid": "flowchart LR\n  Scenes[Scenes and language files] --> Html[reel.html timeline]\n  Facts[Facts from release tag] --> Html\n  Tts[Neural TTS word timings] --> Render[render.mjs in Chrome]\n  Html --> Render\n  Synth[Synthesised audio] --> Mux[ffmpeg]\n  Render --> Mux\n  Mux --> Cuts[Cuts per format and language]\n  Gates[Facts, i18n and quality gates] --> Render\n  Cuts --> Site[Derived site build]\n  Site --> Pages[GitHub Pages]",
     "caption": {
-      "en": "Scenes, derived facts and voice timings drive a headless render; ffmpeg muxes frames with synthesised audio.",
-      "cs": "Scény, odvozená fakta a časování hlasu řídí headless render; ffmpeg spojí snímky se syntetizovaným zvukem."
+      "en": "Scenes, derived facts and voice timings drive a headless render; ffmpeg muxes it with synthesised audio and the site is built from the resulting cuts.",
+      "cs": "Scény, odvozená fakta a časování hlasu řídí headless render; ffmpeg ho spojí se syntetizovaným zvukem a z výsledných střihů se postaví web."
     }
   },
   "related": [
     "prismatic-majordomus",
-    "korczis.github.io"
+    "korczis.github.io",
+    "algoglyph",
+    "oscilla",
+    "sonic-playground"
   ],
   "confidence": "high"
 }

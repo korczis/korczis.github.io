@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/bc-apple) a [GitLab](https:/
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) (2018), [js-libp2p-umbrella](@/work/js-libp2p-umbrella.cs.md) (2018), [bcnode-old](@/work/bcnode-old.cs.md) (2018) a [models](@/work/models.cs.md) (2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) a [bcnode-old](@/work/bcnode-old.cs.md).
+
+Za související ho označují dossiery projektů [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) a [bcnode-old](@/work/bcnode-old.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

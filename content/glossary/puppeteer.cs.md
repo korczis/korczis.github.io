@@ -3,7 +3,7 @@
 title = "Puppeteer"
 description = "Knihovna pro Node.js, která ovládá Chrome přes protokol DevTools: snímky obrazovky, PDF, scraping a nahrávané relace prohlížeče."
 template = "term.html"
-weight = 179
+weight = 182
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

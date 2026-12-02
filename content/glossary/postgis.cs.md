@@ -3,7 +3,7 @@
 title = "PostGIS"
 description = "Prostorové rozšíření PostgreSQL: body, tvary a geografické dotazy v SQL."
 template = "term.html"
-weight = 174
+weight = 177
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -17,7 +17,7 @@ definition = "Prostorové rozšíření PostgreSQL: body, tvary a geografické d
 aliases = []
 reference = { title = "postgis.net", url = "https://postgis.net/" }
 pages = ["projects/data.cs.md", "services/interactive-data-products.cs.md", "skills/geospatial-analysis.cs.md", "work/crisis-map.cs.md", "work/docks.cs.md", "work/esri.cs.md"]
-related = ["gis", "elixir", "javascript", "postgresql", "repository", "shell", "commit", "dockerfile"]
+related = ["gis", "elixir", "javascript", "repository", "shell", "commit", "dockerfile", "html"]
 og_title = "PostGIS: slovník"
 og_image = "og/cs-glossary-postgis.png"
 keywords = ["PostGIS", "Technologie", "Slovník", "Tomáš Korčák"]

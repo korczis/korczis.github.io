@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/ts-logger) a [GitLab](https:
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [dispatcher](@/work/dispatcher.cs.md) (2024), [astronomists](@/work/astronomists.cs.md) (2026), [home](@/work/home.cs.md) (2019) a [kanec](@/work/kanec.cs.md) (2019).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [dispatcher](@/work/dispatcher.cs.md) a [job-processor](@/work/job-processor.cs.md).
+
+Za související ho označují dossiery projektů [dispatcher](@/work/dispatcher.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

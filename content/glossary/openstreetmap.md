@@ -3,7 +3,7 @@
 title = "OpenStreetMap"
 description = "The free, editable map of the world built by volunteers, with open data for geocoding, routing and tiles."
 template = "term.html"
-weight = 165
+weight = 168
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

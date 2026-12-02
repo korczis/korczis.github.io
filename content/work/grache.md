@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/grache) and [GitLab](https:
 
 Related work in [Tools](@/projects/tools.md): [json2csv](@/work/json2csv.md) (2014–2015), [codecademy](@/work/codecademy.md) (2014), [csv2psql](@/work/csv2psql.md) (2014–2015) and [ares](@/work/ares.md) (2012).
 
+Its dossier, inferred from its files, relates it to [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md), [el-magico-cache](@/work/el-magico-cache.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) and [grache-test](@/work/grache-test.md).
+
+The dossiers of [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md), [el-magico-cache](@/work/el-magico-cache.md), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.md) and [grache-test](@/work/grache-test.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

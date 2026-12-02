@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/zdeny-docker) and [GitLab](
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [aws-lambda-docker](@/work/aws-lambda-docker.md) (2018), [docks](@/work/docks.md) (2015–2017), [gh-exec-3000](@/work/gh-exec-3000.md) (2022) and [server-archlinux](@/work/server-archlinux.md) (2019).
 
+Its dossier, inferred from its files, relates it to [aws-lambda-docker](@/work/aws-lambda-docker.md).
+
+The dossiers of [aws-lambda-docker](@/work/aws-lambda-docker.md), [caregiver](@/work/caregiver.md) and [gh-exec-3000](@/work/gh-exec-3000.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

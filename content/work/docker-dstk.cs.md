@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/docker-dstk) a [GitLab](http
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [docks](@/work/docks.cs.md) (2015–2017), [cluster-kubernetes](@/work/cluster-kubernetes.cs.md) (2017–2018), [aws-lambda-docker](@/work/aws-lambda-docker.cs.md) (2018) a [server-ansible](@/work/server-ansible.cs.md) (2019).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [data-playground](@/work/data-playground.cs.md), [datascience](@/work/datascience.cs.md), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md) a [simple\_geocoder](@/work/simple-geocoder.cs.md).
+
+Za související ho označují dossiery projektů [apollo-box](@/work/apollo-box.cs.md) a [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

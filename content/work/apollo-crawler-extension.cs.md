@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/apollo-crawler-extension).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-browser](@/work/microcrawler-browser.cs.md) (2016), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [gooddata-proxy](@/work/gooddata-proxy.cs.md) (2016) a [czech-stats](@/work/czech-stats.cs.md) (2020).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ApolloCrawler-github-io](@/work/apollocrawler-github-io.cs.md), [apollo-crawler](@/work/apollo-crawler.cs.md), [microcrawler-browser](@/work/microcrawler-browser.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
+
+Za související ho označují dossiery projektů [ApolloCrawler-github-io](@/work/apollocrawler-github-io.cs.md), [apollo-crawler](@/work/apollo-crawler.cs.md), [dispatcher](@/work/dispatcher.cs.md), [hydra](@/work/hydra.cs.md) a [microcrawler-browser](@/work/microcrawler-browser.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 18 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

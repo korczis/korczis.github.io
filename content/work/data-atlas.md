@@ -38,4 +38,8 @@ Its source is on [GitHub](https://github.com/korczis/data-atlas).
 
 Related work in [Data and GIS](@/projects/data.md): [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [Crisis map](@/work/crisis-map.md) (2026), [ctu-cz](@/work/ctu-cz.md) (2020) and [czech-stats](@/work/czech-stats.md) (2020).
 
+Its dossier, inferred from its files, relates it to [ares](@/work/ares.md), [Crisis map](@/work/crisis-map.md), [czech-stats](@/work/czech-stats.md) and [vomaste.cz](@/work/vomaste-cz.md).
+
+The dossiers of [Crisis map](@/work/crisis-map.md), [ctu-cz](@/work/ctu-cz.md), [czech-stats](@/work/czech-stats.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) and [vomaste.cz](@/work/vomaste-cz.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

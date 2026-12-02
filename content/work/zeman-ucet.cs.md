@@ -36,4 +36,6 @@ Zdrojový kód: [GitHub](https://github.com/korczis/zeman-ucet) a [GitLab](https
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [gdc-dumpator](@/work/gdc-dumpator.cs.md) (2017), [bcnode-old](@/work/bcnode-old.cs.md) (2018), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) (2018) a [home](@/work/home.cs.md) (2019).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [csv2psql](@/work/csv2psql.cs.md), [czech-stats](@/work/czech-stats.cs.md), [json2csv](@/work/json2csv.cs.md) a [zaas](@/work/zaas.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

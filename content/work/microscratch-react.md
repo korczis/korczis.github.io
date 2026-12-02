@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/microscratch-react) and [Gi
 
 Related work in [Web](@/projects/web.md): [pavian.eu](@/work/pavian-eu.md) (2015), [korczis-com](@/work/korczis-com.md) (2014–2015), [korczis-github-com](@/work/korczis-github-com.md) (2014–2015) and [microscratch](@/work/microscratch.md) (2014–2015).
 
+Its dossier, inferred from its files, relates it to [generator-microscratch](@/work/generator-microscratch.md), [microscratch](@/work/microscratch.md) and [the-scratch](@/work/the-scratch.md).
+
+The dossiers of [generator-microscratch](@/work/generator-microscratch.md), [lethe.it](@/work/lethe-it.md) and [microscratch](@/work/microscratch.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

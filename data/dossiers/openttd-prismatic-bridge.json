@@ -4,39 +4,40 @@
   "sources": {
     "github": null,
     "gitlab": "https://gitlab.com/korczis/openttd-prismatic-bridge",
-    "commit": "b19ed53f78eea7bdec88e7b512642cfed9c03b23",
-    "read_at": "2026-11-18",
+    "commit": "dd9119b16f32236bdc5a64185adca664f7007104",
+    "read_at": "2026-12-02",
     "read": [
       "README.md",
+      "top-level tree",
       "requirements.txt",
       "package.json",
       "bridge/",
-      "server/",
+      "bridge/main.py",
+      "bridge/decision.py",
+      "bridge/legal_data.py",
+      "bridge/ui_status.py",
+      "bridge/static/brand-menu.js",
+      "tests/test_ui_status.py",
       "ai/PrismaticAI/main.nut",
-      "ai/PrismaticAI/info.nut",
       "ai/PrismaticAI/rail.nut",
       "ai/PrismaticAI/air.nut",
       "ai/PrismaticAI/fleet.nut",
-      "ai/PrismaticAI/intercity.nut",
-      "ai/PrismaticAI/roadstop.nut",
-      "bridge/decision.py",
-      "bridge/main.py",
-      "bridge/legal_data.py"
+      "commit history"
     ]
   },
   "provenance": "inferred",
   "kind": "service",
   "summary": {
-    "en": "A standalone Python service that exposes a running OpenTTD dedicated server through a REST and Swagger API. It speaks the binary Admin Network protocol so that other systems can read game state and steer a company AI over HTTP, and it ships that AI, which builds real road, intercity, air, rail and freight routes. It also carries a dashboard that looks up Czech companies and institutions in live public registries.",
-    "cs": "Samostatná Python služba, která zpřístupňuje běžící dedikovaný server OpenTTD přes REST a Swagger API. Mluví binárním protokolem Admin Network, takže jiné systémy mohou přes HTTP číst stav hry a řídit firemní AI, a tu AI dodává: staví skutečné autobusové, meziměstské, letecké, železniční i nákladní linky. Navíc obsahuje dashboard, který dohledává české firmy a instituce v živých veřejných registrech."
+    "en": "A standalone Python service that exposes a running OpenTTD dedicated server through a REST and Swagger API. It speaks the binary Admin Network protocol so that other systems can read game state and steer a company AI over HTTP, and it ships that AI, which builds road, intercity, air, passenger rail and freight rail lines. Its web pages include a control menu that shows the bridge's own status and a dashboard that looks up Czech companies and institutions in live public registries.",
+    "cs": "Samostatná Python služba, která zpřístupňuje běžící dedikovaný server OpenTTD přes REST a Swagger API. Mluví binárním protokolem Admin Network, takže jiné systémy mohou přes HTTP číst stav hry a řídit firemní AI, a tu AI dodává: staví autobusové, meziměstské, letecké, osobní železniční i nákladní železniční linky. Jeho webové stránky obsahují ovládací menu se stavem samotného bridge a dashboard, který dohledává české firmy a instituce v živých veřejných registrech."
   },
   "problem": {
-    "en": "OpenTTD has no external API for playing: gameplay commands run only in-process and must stay deterministic for multiplayer. The Admin Network gives read-only state and console commands over a binary TCP protocol, which is awkward for an HTTP-based consumer.",
-    "cs": "OpenTTD nemá externí API pro samotné hraní: herní příkazy běží jen uvnitř procesu a musí zůstat deterministické kvůli multiplayeru. Admin Network nabízí jen stav pro čtení a konzolové příkazy přes binární TCP protokol, což se z HTTP klienta používá špatně."
+    "en": "OpenTTD has no external API for playing: gameplay commands run only in-process and must stay deterministic for multiplayer. The Admin Network gives read-only state and console commands over a binary TCP protocol, which is awkward for an HTTP-based consumer, and an operator needs to see the bridge's connection and decision state without exposing its secrets.",
+    "cs": "OpenTTD nemá externí API pro samotné hraní: herní příkazy běží jen uvnitř procesu a musí zůstat deterministické kvůli multiplayeru. Admin Network nabízí jen stav pro čtení a konzolové příkazy přes binární TCP protokol, což se z HTTP klienta používá špatně, a provozovatel potřebuje vidět stav spojení a rozhodnutí, aniž by se odhalila tajemství bridge."
   },
   "solution": {
-    "en": "The bridge owns the TCP connection with automatic reconnects, encodes and decodes admin packets, and maps them to endpoints for state, companies, rcon and AI start, reload, stop and listing. The PrismaticAI company script, split into road stop, intercity, air, rail and fleet modules, builds routes from settings passed through start_ai and reload_ai, and fleet management adds or sells vehicles by waiting cargo. /decision/pull fetches a decision from a configurable external endpoint and applies its settings, through an approval-gated bot set command on an instrumented server build or reload_ai otherwise. A WebSocket feed pushes events, and an optional API key guards endpoints that can affect a game.",
-    "cs": "Bridge drží TCP spojení s automatickým znovupřipojením, kóduje a dekóduje admin pakety a mapuje je na endpointy pro stav, firmy, rcon a start, reload, stop a výpis AI. Skript firemní AI PrismaticAI, rozdělený na moduly pro zastávky, meziměstské linky, letectví, železnici a správu vozového parku, staví linky podle nastavení předaného přes start_ai a reload_ai a správa vozového parku přidává nebo prodává vozidla podle čekajícího nákladu. /decision/pull si vyžádá rozhodnutí z nastavitelného vnějšího endpointu a použije jeho nastavení, na instrumentovaném buildu serveru přes příkaz bot set se schvalovací branou, jinak přes reload_ai. WebSocket posílá události a volitelný API klíč chrání endpointy, které mohou ovlivnit hru."
+    "en": "The bridge owns the TCP connection with automatic reconnects, encodes and decodes admin packets, and maps them to endpoints for state, companies, rcon and AI start, reload, stop and listing. The PrismaticAI company script builds lines from settings passed through start_ai and reload_ai: A* road and rail with bridges, tunnels and level crossings, airports, up to sixteen planned freight lines as money allows, and fleets sized from the game's link graph. /decision/pull fetches a decision from a configurable external endpoint, applies its settings to the running AI and reports a setting the server did not apply as an error. GET /ui/status returns an allow-listed, uncached snapshot in which secrets appear only as set or unset and the decision URL loses credentials, query and fragment; the navbar menu with keyboard navigation reads only that snapshot.",
+    "cs": "Bridge drží TCP spojení s automatickým znovupřipojením, kóduje a dekóduje admin pakety a mapuje je na endpointy pro stav, firmy, rcon a start, reload, stop a výpis AI. Skript firemní AI PrismaticAI staví linky podle nastavení předaného přes start_ai a reload_ai: silnice a tratě přes A* s mosty, tunely a železničními přejezdy, letiště, až šestnáct plánovaných nákladních linek podle dostupných peněz a vozový park dimenzovaný podle grafu přepravních vazeb hry. /decision/pull si vyžádá rozhodnutí z nastavitelného vnějšího endpointu, použije jeho nastavení na běžící AI a nastavení, které server nepřijal, hlásí jako chybu. GET /ui/status vrací necachovaný snímek podle povoleného seznamu, ve kterém jsou tajemství jen jako nastavené či nenastavené a URL rozhodnutí přijde o přihlašovací údaje, query i fragment; menu v navigační liště s ovládáním z klávesnice čte jen tento snímek."
   },
   "highlights": [
     {
@@ -44,12 +45,16 @@
       "cs": "Čistě pythonová implementace drátového protokolu OpenTTD admin, testovaná i bez herního serveru."
     },
     {
-      "en": "Company AI in Squirrel with A* road and rail building, airports and demand-driven fleet sizing.",
-      "cs": "Firemní AI ve Squirrelu se stavbou silnic a tratí přes A*, letišti a velikostí vozového parku podle poptávky."
+      "en": "Company AI in Squirrel with weighted A* rail building, bridges, tunnels, airports, vehicle renewal and demand-driven fleet sizing.",
+      "cs": "Firemní AI ve Squirrelu se stavbou tratí přes vážené A*, mosty, tunely, letišti, obnovou vozidel a velikostí vozového parku podle poptávky."
     },
     {
       "en": "Decision pull from an external engine, applied setting by setting with explicit failure reporting.",
       "cs": "Stažení rozhodnutí z vnějšího enginu, aplikované nastavení po nastavení s výslovným hlášením selhání."
+    },
+    {
+      "en": "Status snapshot built by pure functions, so tests check that no secret reaches the page without FastAPI or a server.",
+      "cs": "Stavový snímek staví čisté funkce, takže testy ověřují, že na stránku neprojde žádné tajemství, i bez FastAPI a serveru."
     },
     {
       "en": "Registry dashboard on verified public sources (ARES, Nominatim, the ČÚZK cadastral WMS, Hlídač státu), deliberately not generating dossiers on people.",
@@ -64,22 +69,23 @@
     "WebSocket",
     "OpenTTD",
     "Squirrel",
+    "JavaScript",
     "Tailwind CSS",
-    "Flowbite",
+    "Flowbite Pro",
     "Leaflet",
     "pytest"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Client[HTTP consumer] --> Rest[FastAPI endpoints]\n  Rest --> AC[Admin client]\n  AC --> Proto[Protocol codec]\n  Proto --> Srv[OpenTTD admin port]\n  Srv --> AI[PrismaticAI script]\n  AI --> Mods[Road air rail fleet modules]\n  Rest --> Dec[Decision pull]\n  Dec --> Ext[External decision endpoint]\n  Dec --> AC\n  Rest --> WS[WebSocket events]\n  Rest --> Legal[Registry dashboard]\n  Legal --> Reg[Public registries]",
+    "mermaid": "flowchart LR\n  Client[HTTP consumer] --> Rest[FastAPI endpoints]\n  Rest --> AC[Admin client and codec]\n  AC --> Srv[OpenTTD admin port]\n  Srv --> AI[PrismaticAI script]\n  AI --> Mods[Road air rail fleet modules]\n  Rest --> Dec[Decision pull]\n  Dec --> Ext[External decision endpoint]\n  Dec --> AC\n  Rest --> Status[UI status snapshot]\n  Status --> Menu[Brand menu]\n  Rest --> Legal[Registry dashboard]\n  Legal --> Reg[Public registries]",
     "caption": {
-      "en": "The bridge is the only component that speaks the OpenTTD admin protocol; consumers and the decision engine use plain HTTP.",
-      "cs": "Bridge je jediná komponenta, která mluví protokolem OpenTTD admin; klienti i rozhodovací engine používají obyčejné HTTP."
+      "en": "The bridge is the only component that speaks the OpenTTD admin protocol; consumers, the decision engine and the web pages use plain HTTP.",
+      "cs": "Bridge je jediná komponenta, která mluví protokolem OpenTTD admin; klienti, rozhodovací engine i webové stránky používají obyčejné HTTP."
     }
   },
   "related": [
-    "ares",
-    "ares-api",
-    "crisis-map"
+    "prismatic-site",
+    "crisis-map",
+    "data-atlas"
   ],
   "confidence": "high"
 }

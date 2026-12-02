@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/apollocrawler.com) and [Git
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [solr-core-minimal](@/work/solr-core-minimal.md) (2014) and [gooddata\_rails\_app](@/work/gooddata-rails-app.md) (2014).
 
+Its dossier, inferred from its files, relates it to [apollo-crawler](@/work/apollo-crawler.md), [craftsmen](@/work/craftsmen.md), [generator-microscratch](@/work/generator-microscratch.md), [microscratch](@/work/microscratch.md) and [solr-core-minimal](@/work/solr-core-minimal.md).
+
+The dossiers of [ApolloCrawler-github-io](@/work/apollocrawler-github-io.md), [apollo-crawler](@/work/apollo-crawler.md), [craftsmen](@/work/craftsmen.md) and [solr-core-minimal](@/work/solr-core-minimal.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

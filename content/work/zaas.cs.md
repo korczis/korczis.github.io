@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/zaas) a [GitLab](https://git
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [mapoffacts](@/work/mapoffacts.cs.md) (2017), [kanec](@/work/kanec.cs.md) (2019), [astudo](@/work/astudo.cs.md) (2022) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [mapoffacts](@/work/mapoffacts.cs.md), [rustler-test](@/work/rustler-test.cs.md), [the-scratch](@/work/the-scratch.cs.md) a [web-spa](@/work/web-spa.cs.md).
+
+Za související ho označují dossiery projektů [mapoffacts](@/work/mapoffacts.cs.md), [rustler-test](@/work/rustler-test.cs.md), [web-spa](@/work/web-spa.cs.md) a [zeman-ucet](@/work/zeman-ucet.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

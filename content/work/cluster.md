@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/cluster) and [GitLab](https
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [apollon](@/work/apollon.md) (2014–2015), [docks](@/work/docks.md) (2015–2017), [cluster-kubernetes](@/work/cluster-kubernetes.md) (2017–2018) and [aws-lambda-docker](@/work/aws-lambda-docker.md) (2018).
 
+Its dossier, inferred from its files, relates it to [aws-lambda-docker](@/work/aws-lambda-docker.md), [cluster-kubernetes](@/work/cluster-kubernetes.md), [k8s-orbis-pictus](@/work/k8s-orbis-pictus.md) and [server-coreos](@/work/server-coreos.md).
+
+The dossiers of [apollon](@/work/apollon.md), [cluster-kubernetes](@/work/cluster-kubernetes.md) and [k8s-orbis-pictus](@/work/k8s-orbis-pictus.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

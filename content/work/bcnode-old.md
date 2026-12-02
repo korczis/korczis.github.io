@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/bcnode-old) and [GitLab](ht
 
 Related work in [Tools](@/projects/tools.md): [zaas](@/work/zaas.md) (2017), [mapoffacts](@/work/mapoffacts.md) (2017), [streamflow](@/work/streamflow.md) (2017) and [sli2dli](@/work/sli2dli.md) (2017).
 
+Its dossier, inferred from its files, relates it to [bc-apple](@/work/bc-apple.md), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) and [js-libp2p-umbrella](@/work/js-libp2p-umbrella.md).
+
+The dossiers of [bc-apple](@/work/bc-apple.md), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) and [js-libp2p-umbrella](@/work/js-libp2p-umbrella.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

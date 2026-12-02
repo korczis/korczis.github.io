@@ -3,7 +3,7 @@
 title = "GitLab CI"
 description = "Pipeline vestavěné v GitLabu: úlohy popsané v .gitlab-ci.yml běží při každém pushi a merge requestu."
 template = "term.html"
-weight = 111
+weight = 113
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Pipeline vestavěné v GitLabu: úlohy popsané v .gitlab-ci.yml běží při každém pushi a merge requestu."
 aliases = ["GitLab CI/CD"]
 reference = { title = "GitLab CI/CD", url = "https://docs.gitlab.com/ee/ci/" }
-pages = ["skills/media-forensics.cs.md", "work/dispatcher.cs.md", "work/distance-calculator.cs.md", "work/dj-schnapps.cs.md", "work/happ.cs.md", "work/hydra.cs.md", "work/job-processor.cs.md", "work/korczis-gitlab-io.cs.md", "work/kuzu-ex.cs.md", "work/llm.cs.md", "work/meili-rsex.cs.md", "work/prismatic.cs.md"]
-related = ["commit", "elixir", "open-source", "repository", "jason", "phoenix", "css", "dockerfile"]
+pages = ["skills/media-forensics.cs.md", "work/dispatcher.cs.md", "work/distance-calculator.cs.md", "work/dj-schnapps.cs.md", "work/happ.cs.md", "work/hydra.cs.md", "work/job-processor.cs.md", "work/korczis-gitlab-io.cs.md", "work/kuzu-ex.cs.md", "work/llm.cs.md", "work/meili-rsex.cs.md", "work/prismatic.cs.md", "work/u-tygra.cs.md"]
+related = ["commit", "open-source", "repository", "elixir", "css", "jason", "javascript", "phoenix"]
 og_title = "GitLab CI: slovník"
 og_image = "og/cs-glossary-gitlab-ci.png"
 keywords = ["GitLab CI", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GitLab CI je součástí 11 mých veřejných repozitářů, od roku 2019 do 2026.
+GitLab CI je součástí 12 mých veřejných repozitářů, od roku 2019 do 2026.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1) a [Učení a experimenty](@/projects/learning.cs.md) (1).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (2), [Web](@/projects/web.cs.md) (2) a [Inženýrství AI](@/projects/ai.cs.md) (1).
 
-Naposledy: [llm](@/work/llm.cs.md); [dispatcher](@/work/dispatcher.cs.md); [distance-calculator](@/work/distance-calculator.cs.md).
+Naposledy: [U Tygra](@/work/u-tygra.cs.md): Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci; [llm](@/work/llm.cs.md); [dispatcher](@/work/dispatcher.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak GitLab CI používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje GitLab CI s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

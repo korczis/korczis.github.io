@@ -36,4 +36,6 @@ Its source is on [GitHub](https://github.com/korczis/inspectors) and [GitLab](ht
 
 Related work in [Tools](@/projects/tools.md): [ares](@/work/ares.md) (2012), [reflex](@/work/reflex.md) (2012), [lola](@/work/lola.md) (2013–2014) and [generator-microscratch](@/work/generator-microscratch.md) (2014).
 
+The dossiers of [peacemaker](@/work/peacemaker.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

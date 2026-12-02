@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/marketing-ideas).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [simple\_geocoder](@/work/simple-geocoder.cs.md) (2024), [pissaleck](@/work/pissaleck.cs.md) (2024), [pdf\_renderer](@/work/pdf-renderer.cs.md) (2024) a [job-processor](@/work/job-processor.cs.md) (2024).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ideas](@/work/ideas.cs.md).
+
+Za související ho označují dossiery projektů [ideas](@/work/ideas.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje posledních 6 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

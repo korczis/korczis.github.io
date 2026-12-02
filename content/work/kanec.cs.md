@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/kanec) a [GitLab](https://gi
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [prismatic](@/work/prismatic.cs.md) (2025), [zaas](@/work/zaas.cs.md) (2017) a [mapoffacts](@/work/mapoffacts.cs.md) (2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Test-Elixir](@/work/test-elixir.cs.md), [dj-schnapps](@/work/dj-schnapps.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
+
+Za související ho označují dossiery projektů [dj-schnapps](@/work/dj-schnapps.cs.md) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

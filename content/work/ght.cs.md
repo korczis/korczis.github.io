@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/GHT).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [comtesse](@/work/comtesse.cs.md) (2025), [prismatic](@/work/prismatic.cs.md) (2025), [corvidae](@/work/corvidae.cs.md) (2025) a [past](@/work/past.cs.md) (2025–2026).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [comtesse](@/work/comtesse.cs.md).
+
+Za související ho označují dossiery projektů [comtesse](@/work/comtesse.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

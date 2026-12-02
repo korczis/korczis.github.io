@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/gooddata_connectors_metadat
 
 Related work in [Data and GIS](@/projects/data.md): [gooddata\_rails\_app](@/work/gooddata-rails-app.md) (2014), [apollo-crawler](@/work/apollo-crawler.md) (2014), [esri](@/work/esri.md) (2014) and [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md) (2015).
 
+Its dossier, inferred from its files, relates it to [gooddata-fs](@/work/gooddata-fs.md), [gooddata-lcm-tool](@/work/gooddata-lcm-tool.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) and [grache](@/work/grache.md).
+
+The dossiers of [gooddata-lcm-tool](@/work/gooddata-lcm-tool.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

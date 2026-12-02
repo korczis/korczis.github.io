@@ -36,4 +36,6 @@ Zdrojový kód: [GitHub](https://github.com/korczis/malina) a [GitLab](https://g
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [skull](@/work/skull.cs.md) (2014), [grache-test](@/work/grache-test.cs.md) (2015), [skull-elixir](@/work/skull-elixir.cs.md) (2016) a [happ](@/work/happ.cs.md) (2021).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [home](@/work/home.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

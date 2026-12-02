@@ -38,4 +38,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/maze-rs) a [GitLab](https://
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [maze](@/work/maze.cs.md) (2016), [graph-flow](@/work/graph-flow.cs.md) (2017) a [rustas](@/work/rustas.cs.md) (2018).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms](@/work/algorithms.cs.md), [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
+
+Za související ho označují dossiery projektů [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

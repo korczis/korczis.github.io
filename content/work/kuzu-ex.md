@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/kuzu-ex).
 
 Related work in [Data and GIS](@/projects/data.md): [meili\_rsex](@/work/meili-rsex.md) (2024), [Crisis map](@/work/crisis-map.md) (2026), [Data Atlas](@/work/data-atlas.md) (2026) and [czech-stats](@/work/czech-stats.md) (2020).
 
+Its dossier, inferred from its files, relates it to [rocksdb\_indexer](@/work/rocksdb-indexer.md).
+
+The dossiers of [nosqlight](@/work/nosqlight.md) and [prism](@/work/prism.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 9 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

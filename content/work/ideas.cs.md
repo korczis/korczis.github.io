@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/ideas) a [GitLab](https://gi
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [rustler\_mix](@/work/rustler-mix.cs.md) (2016), [charon](@/work/charon.cs.md) (2016), [wims](@/work/wims.cs.md) (2017) a [sli2dli](@/work/sli2dli.cs.md) (2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [marketing-ideas](@/work/marketing-ideas.cs.md).
+
+Za související ho označují dossiery projektů [magicbiz](@/work/magicbiz.cs.md), [marketing-ideas](@/work/marketing-ideas.cs.md) a [wangsta](@/work/wangsta.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

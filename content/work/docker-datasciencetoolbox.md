@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/docker-datasciencetoolbox) 
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [docker-dstk](@/work/docker-dstk.md) (2015), [docker-conf2015](@/work/docker-conf2015.md) (2015), [apollon](@/work/apollon.md) (2014–2015) and [docks](@/work/docks.md) (2015–2017).
 
+Its dossier, inferred from its files, relates it to [datascience](@/work/datascience.md), [datasciencecoursera](@/work/datasciencecoursera.md), [docker-dstk](@/work/docker-dstk.md) and [json2csv](@/work/json2csv.md).
+
+The dossiers of [apollo-box](@/work/apollo-box.md), [datasciencecoursera](@/work/datasciencecoursera.md) and [docker-dstk](@/work/docker-dstk.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 8 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "JSON-LD"
 description = "Propojená data ve formátu JSON vložená do stránky, která vyhledávačům a strojům říkají, o čem stránka je (schema.org)."
 template = "term.html"
-weight = 253
+weight = 257
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]
@@ -17,7 +17,7 @@ definition = "Propojená data ve formátu JSON vložená do stránky, která vyh
 aliases = []
 reference = { title = "json-ld.org", url = "https://json-ld.org/" }
 pages = ["_index.cs.md", "interfaces.cs.md", "work/sonic-playground.cs.md", "work/vomaste-cz.cs.md"]
-related = ["commit", "github-pages", "repository", "zola", "ai-agent", "css", "data-visualisation", "elixir"]
+related = ["commit", "github-pages", "repository", "zola", "ai-agent", "apache-echarts", "css", "data-visualisation"]
 og_title = "JSON-LD: slovník"
 og_image = "og/cs-glossary-json-ld.png"
 keywords = ["JSON-LD", "Koncept", "Slovník", "Tomáš Korčák"]

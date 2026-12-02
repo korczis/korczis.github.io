@@ -36,6 +36,10 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [zlown](@/work/zlown.cs.md) (2016), [magic](@/work/magic.cs.md) (2017), [peacemaker](@/work/peacemaker.cs.md) (2014) a [ratnet](@/work/ratnet.cs.md) (2014).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Prismatic site](@/work/prismatic-site.cs.md) (2026), [zlown](@/work/zlown.cs.md) (2016), [magic](@/work/magic.cs.md) (2017) a [peacemaker](@/work/peacemaker.cs.md) (2014).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [Gists search](@/work/gists-search.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
+
+Za související ho označují dossiery projektů [Prismatic site](@/work/prismatic-site.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 10 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

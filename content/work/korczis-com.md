@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/korczis-com).
 
 Related work in [Web](@/projects/web.md): [pavian.eu](@/work/pavian-eu.md) (2015), [korczis-github-com](@/work/korczis-github-com.md) (2014–2015), [tosh](@/work/tosh.md) (2019) and [nestravenkam](@/work/nestravenkam.md) (2019).
 
+Its dossier, inferred from its files, relates it to [korczis-github-com](@/work/korczis-github-com.md), [korczis.github.io](@/work/korczis-github-io.md) and [korczis.gitlab.io](@/work/korczis-gitlab-io.md).
+
+The dossiers of [annasabatova.cz](@/work/annasabatova-cz.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

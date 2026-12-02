@@ -3,7 +3,7 @@
 title = "GitHub Actions"
 description = "GitHub's continuous integration: workflows of jobs that build, test and deploy a repository on every push or on a schedule."
 template = "term.html"
-weight = 108
+weight = 110
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "GitHub's continuous integration: workflows of jobs that build, test and deploy a repository on every push or on a schedule."
 aliases = []
 reference = { title = "GitHub Actions documentation", url = "https://docs.github.com/en/actions" }
-pages = ["services/ai-engineering-governance.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "skills/ai-transformation.md", "skills/data-room.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/m-and-a-screening.md", "skills/narrative-analysis.md", "skills/orchestration.md", "skills/risk-scoring.md", "work/el-magico-cache.md", "work/gh-exec-3000.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-blog.md", "work/prismatic-majordomus.md", "work/prismatic.md", "_index.md"]
-related = ["html", "dockerfile", "javascript", "alpine-js", "claude-api", "flowbite-pro", "shell", "skill"]
+pages = ["services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/data-room.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/m-and-a-screening.md", "skills/narrative-analysis.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/risk-scoring.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/el-magico-cache.md", "work/gh-exec-3000.md", "work/korczis-github-io.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-blog.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/prismatic.md", "work/sonic-playground.md", "work/u-tygra.md", "_index.md"]
+related = ["html", "flowbite-pro", "javascript", "alpine-js", "shell", "python", "tailwind-css", "playwright"]
 og_title = "GitHub Actions: glossary"
 og_image = "og/glossary-github-actions.png"
 keywords = ["GitHub Actions", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GitHub Actions is part of 6 of my public repositories, from 2022 to 2026.
+GitHub Actions is part of 15 of my public repositories, from 2022 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (2), [AI engineering](@/projects/ai.md) (1), [Media and art](@/projects/media.md) (1) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [Media and art](@/projects/media.md) (3), [Tools](@/projects/tools.md) (3), [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (2).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md): Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit; [prismatic](@/work/prismatic.md).
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.
 
-3 of these projects run as live sites.
+10 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

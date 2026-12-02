@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/Test-Elixir) a [GitLab](http
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [rustler-test](@/work/rustler-test.cs.md) (2017), [skull-elixir](@/work/skull-elixir.cs.md) (2016), [node-proxy-upload](@/work/node-proxy-upload.cs.md) (2016) a [generator-the-scratch](@/work/generator-the-scratch.cs.md) (2013).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [twitter-analysis](@/work/twitter-analysis.cs.md) a [web-spa](@/work/web-spa.cs.md).
+
+Za související ho označují dossiery projektů [kanec](@/work/kanec.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 13 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

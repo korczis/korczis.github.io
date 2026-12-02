@@ -36,4 +36,6 @@ Its source is on [GitHub](https://github.com/korczis/Rocnikac4) and [GitLab](htt
 
 Related work in [Learning and experiments](@/projects/learning.md): [cs-benchmark](@/work/cs-benchmark.md) (2014), [generator-the-scratch](@/work/generator-the-scratch.md) (2013), [malina](@/work/malina.md) (2013) and [skull-erlang](@/work/skull-erlang.md) (2014).
 
+Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md) and [reflex](@/work/reflex.md).
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

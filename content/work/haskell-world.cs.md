@@ -36,4 +36,6 @@ Zdrojový kód: [GitHub](https://github.com/korczis/haskell-world) a [GitLab](ht
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.cs.md) (2015), [Oscilla](@/work/oscilla.cs.md) (2026) a [algoglyph](@/work/algoglyph.cs.md) (2026).
 
+Za související ho označují dossiery projektů [happ](@/work/happ.cs.md) a [skull-haskell](@/work/skull-haskell.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

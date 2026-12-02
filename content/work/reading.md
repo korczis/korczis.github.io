@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/reading) and [GitLab](https
 
 Related work in [Knowledge](@/projects/knowledge.md): [MinervaEye](@/work/minervaeye.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021), [books](@/work/books.md) (2013) and [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026).
 
+Its dossier, inferred from its files, relates it to [MinervaEye](@/work/minervaeye.md), [books](@/work/books.md) and [maze-rs](@/work/maze-rs.md).
+
+The dossiers of [MinervaEye](@/work/minervaeye.md), [books](@/work/books.md) and [maze-rs](@/work/maze-rs.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/reflex) a [GitLab](https://g
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [ares](@/work/ares.cs.md) (2012), [inspectors](@/work/inspectors.cs.md) (2012), [lola](@/work/lola.cs.md) (2013–2014) a [generator-microscratch](@/work/generator-microscratch.cs.md) (2014).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [cs-benchmark](@/work/cs-benchmark.cs.md).
+
+Za související ho označují dossiery projektů [Rocnikac4](@/work/rocnikac4.cs.md) a [cs-benchmark](@/work/cs-benchmark.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -3,7 +3,7 @@
 title = "Software-defined radio"
 description = "Radio where filtering and demodulation run in software on raw samples from cheap receivers such as RTL-SDR and HackRF."
 template = "term.html"
-weight = 197
+weight = 201
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

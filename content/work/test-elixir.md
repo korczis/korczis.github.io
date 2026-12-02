@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/Test-Elixir) and [GitLab](h
 
 Related work in [Learning and experiments](@/projects/learning.md): [rustler-test](@/work/rustler-test.md) (2017), [skull-elixir](@/work/skull-elixir.md) (2016), [node-proxy-upload](@/work/node-proxy-upload.md) (2016) and [generator-the-scratch](@/work/generator-the-scratch.md) (2013).
 
+Its dossier, inferred from its files, relates it to [twitter-analysis](@/work/twitter-analysis.md) and [web-spa](@/work/web-spa.md).
+
+The dossiers of [kanec](@/work/kanec.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 13 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -13,7 +13,7 @@ skill = "audit-trail"
 og_title = "Audit trail: skills"
 og_image = "og/skill-audit-trail.png"
 schema = "skill"
-terms = ["skill", "audit-trail", "html", "javascript", "python", "shell", "flowbite-pro", "alpine-js", "claude-api", "css", "elixir", "majordomus"]
+terms = ["skill", "audit-trail", "html", "javascript", "flowbite-pro", "github-actions", "playwright", "python", "shell", "tailwind-css", "alpine-js", "github-pages"]
 keywords = ["Audit trail", "Digital forensics and evidence preservation", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Audit trail](@/glossary/audit-trail.md).
 
 Services that draw on it: [Digital forensics and evidence preservation](@/services/digital-forensics.md), [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [Claude API](@/glossary/claude-api.md) and [CSS](@/glossary/css.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
 
 Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site), [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service), [llm](https://gitlab.com/korczis/llm) and [prismatic-flipperzero](https://github.com/korczis/prismatic-flipperzero).
 

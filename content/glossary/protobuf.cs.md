@@ -3,7 +3,7 @@
 title = "Protocol Buffers"
 description = "Binární serializační formát Googlu nezávislý na jazyce, se schématy v souborech .proto kompilovanými do kódu."
 template = "term.html"
-weight = 178
+weight = 181
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

@@ -36,4 +36,6 @@ Zdrojový kód: [GitHub](https://github.com/korczis/apollo-box) a [GitLab](https
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014), [apollocrawler.com](@/work/apollocrawler-com.cs.md) (2014), [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md) (2015) a [gooddata-fs](@/work/gooddata-fs.cs.md) (2016).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-crawler](@/work/apollo-crawler.cs.md), [datascience](@/work/datascience.cs.md), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md), [docker-dstk](@/work/docker-dstk.cs.md) a [json2csv](@/work/json2csv.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

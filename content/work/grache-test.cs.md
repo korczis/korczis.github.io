@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/grache-test) a [GitLab](http
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [skull](@/work/skull.cs.md) (2014), [skull-ruby](@/work/skull-ruby.cs.md) (2014), [skull-elixir](@/work/skull-elixir.cs.md) (2016) a [malina](@/work/malina.cs.md) (2013).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md) a [grache](@/work/grache.cs.md).
+
+Za související ho označují dossiery projektů [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md) a [grache](@/work/grache.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

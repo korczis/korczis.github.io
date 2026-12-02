@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/skull-ruby) and [GitLab](ht
 
 Related work in [Learning and experiments](@/projects/learning.md): [skull](@/work/skull.md) (2014), [grache-test](@/work/grache-test.md) (2015), [sandbox](@/work/sandbox.md) (2012) and [skull-nodejs](@/work/skull-nodejs.md) (2014).
 
+Its dossier, inferred from its files, relates it to [algorithms-ruby](@/work/algorithms-ruby.md), [codecademy](@/work/codecademy.md), [skull](@/work/skull.md), [skull-c](@/work/skull-c.md), [skull-cpp](@/work/skull-cpp.md), [skull-haskell](@/work/skull-haskell.md), [skull-java](@/work/skull-java.md) and [skull-nodejs](@/work/skull-nodejs.md).
+
+The dossiers of [algorithms-ruby](@/work/algorithms-ruby.md), [codecademy](@/work/codecademy.md), [kpmap-ruby](@/work/kpmap-ruby.md), [skull](@/work/skull.md), [skull-c](@/work/skull-c.md), [skull-elixir](@/work/skull-elixir.md), [skull-erlang](@/work/skull-erlang.md), [skull-haskell](@/work/skull-haskell.md), [skull-java](@/work/skull-java.md) and [skull-nodejs](@/work/skull-nodejs.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

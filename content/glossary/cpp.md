@@ -17,7 +17,7 @@ definition = "C with classes, templates and abstractions that cost nothing at ru
 aliases = ["C++11"]
 reference = { title = "cppreference.com", url = "https://en.cppreference.com/" }
 pages = ["projects/learning.md", "projects/science.md", "projects/security.md", "projects/tools.md", "work/algorithms-ruby.md", "work/algorithms.md", "work/happ.md", "work/icave.md", "work/nosqlight.md", "work/peacemaker.md", "work/skull-cpp.md", "work/skull-emscripten.md"]
-related = ["repository", "open-source", "commit", "c", "cmake", "rust", "elixir", "javascript"]
+related = ["repository", "open-source", "commit", "c", "cmake", "javascript", "rust", "elixir"]
 og_title = "C++: glossary"
 og_image = "og/glossary-cpp.png"
 keywords = ["C++", "Programming language", "Glossary", "Tomas Korcak"]

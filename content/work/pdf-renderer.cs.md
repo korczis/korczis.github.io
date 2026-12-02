@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/pdf_renderer).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [el-magico-cache](@/work/el-magico-cache.cs.md) (2023), [prismatic](@/work/prismatic.cs.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022) a [astudo](@/work/astudo.cs.md) (2022).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [job-processor](@/work/job-processor.cs.md).
+
+Za související ho označují dossiery projektů [job-processor](@/work/job-processor.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

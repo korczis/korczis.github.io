@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/k8s-orbis-pictus) a [GitLab]
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [zdeny-docker](@/work/zdeny-docker.cs.md) (2019), [server-archlinux](@/work/server-archlinux.cs.md) (2019), [server-coreos](@/work/server-coreos.cs.md) (2019) a [server-atomic](@/work/server-atomic.cs.md) (2019).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [cluster](@/work/cluster.cs.md), [cluster-kubernetes](@/work/cluster-kubernetes.cs.md) a [server-ansible](@/work/server-ansible.cs.md).
+
+Za související ho označují dossiery projektů [apollon](@/work/apollon.cs.md), [cluster](@/work/cluster.cs.md) a [cluster-kubernetes](@/work/cluster-kubernetes.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

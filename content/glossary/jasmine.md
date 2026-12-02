@@ -3,7 +3,7 @@
 title = "Jasmine"
 description = "A behaviour-driven JavaScript test framework with describe/it specs, matchers and spies, without other dependencies."
 template = "term.html"
-weight = 127
+weight = 130
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

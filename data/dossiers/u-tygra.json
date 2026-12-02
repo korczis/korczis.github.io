@@ -4,65 +4,89 @@
   "sources": {
     "github": "https://github.com/korczis/u-tygra",
     "gitlab": "https://gitlab.com/korczis/u-tygra",
-    "commit": "4a935f5dc19611b14fc7a6bfc24f9706e8c084e4",
-    "read_at": "2026-11-18",
+    "commit": "72b23c71d7131d39966ee64b35bcef2bf81fb959",
+    "read_at": "2026-12-02",
     "read": [
       "README.md",
-      "index.html",
-      "package.json",
-      "config.toml",
-      "CHANGELOG.md",
       "top-level tree",
-      "data/",
-      "content/"
+      "package.json",
+      "firestore.rules",
+      ".github/workflows/pages.yml",
+      "content/",
+      "content/glosar/",
+      "templates/",
+      "static/js/",
+      "tests/"
     ]
   },
   "provenance": "inferred",
   "kind": "site",
   "summary": {
-    "en": "A small static website for a Czech pub with pages for the food menu, the drinks menu and bottled and draught beers. The GitLab repository holds the Zola source built on an open-source Tailwind theme, and the GitHub repository holds the built output. The live beer table is pulled in the browser from a published Google Sheets spreadsheet.",
-    "cs": "Malý statický web pro českou hospodu se stránkami jídelního a nápojového lístku a lahvových a točených piv. Repozitář na GitLabu obsahuje zdroj v Zole postavený na open-source tématu s Tailwindem, repozitář na GitHubu hotový výstup. Živá tabulka piv se v prohlížeči načítá z publikované tabulky Google."
+    "en": "A Czech-language website for a pub, built with Zola and deployed to both GitHub Pages and GitLab Pages from one source. Besides the home page with the live beer list, food and events, it holds a beer glossary of about four hundred terms, a kiosk view and an ES5 TV signage page for screens in the venue, and a staff admin panel backed by Firebase. The repository is now supervised, with Playwright gates on coverage, accessibility and the production site.",
+    "cs": "Česky psaný web hospody postavený v Zole a nasazovaný z jednoho zdroje na GitHub Pages i GitLab Pages. Kromě úvodní stránky s živou nabídkou piv, jídlem a akcemi obsahuje pivní glosář s asi čtyřmi sty pojmy, kiosk a vývěsku v ES5 pro obrazovky v podniku a administraci pro personál nad Firebase. Repozitář je nyní supervidovaný a Playwright brány hlídají pokrytí, přístupnost i produkční web."
   },
   "problem": {
-    "en": "A small venue needs a cheap, low-maintenance web presence where menus and the beer list can be updated without a CMS or server.",
-    "cs": "Malý podnik potřebuje levnou a nenáročnou webovou prezentaci, kde jde aktualizovat lístky a nabídku piv bez CMS a bez serveru."
+    "en": "A small venue needs a web presence and in-house screens whose beer list, menu and events staff can change without a CMS or a server, on displays that include old smart TVs, and an admin surface that only staff can write to.",
+    "cs": "Malý podnik potřebuje web a obrazovky v provozovně, kde personál mění nabídku piv, lístek a akce bez CMS a bez serveru, na displejích včetně starých chytrých televizí, a administraci, do které smí zapisovat jen personál."
   },
   "solution": {
-    "en": "Zola renders the Czech pages from Markdown content with Tailwind CSS 3 and Flowbite for components and Alpine.js for interactivity. The beer table is fetched and parsed in the browser from a published Google Sheets CSV with PapaParse; a beers.json data file is committed in the source, but the rendered pages read the table from the spreadsheet and the menu content pages are still placeholders. The site produces an Atom feed, sitemap and web manifest.",
-    "cs": "Zola vyrenderuje české stránky z markdownového obsahu; komponenty dodává Tailwind CSS 3 a Flowbite, interaktivitu Alpine.js. Tabulku piv stahuje a parsuje v prohlížeči z publikovaného Google Sheets CSV přes PapaParse; datový soubor beers.json je ve zdroji commitnutý, ale vyrenderované stránky čtou tabulku z tabulky Google a obsahové stránky lístků jsou zatím jen placeholdery. Web generuje Atom feed, sitemapu a web manifest."
+    "en": "Zola renders the pages and the glossary from Markdown with Tera templates on a Flowbite Pro shell, Tailwind CSS built ahead and Alpine.js for interactivity. The beer list, drinks and food are fetched in the browser from published Google Sheets CSV exports; events, photos and the announcement live in Firestore and Storage, and security rules allow writes only to signed-in users listed in an admins collection that no client can write. The kiosk refreshes every ten seconds; the signage page is standalone ES5 with an anti burn-in shift. CI runs quality, coverage, responsive accessibility and Firebase rules tests before either Pages deploy, then tests production.",
+    "cs": "Zola vyrenderuje stránky i glosář z markdownu přes šablony Tera na shellu Flowbite Pro, s předem sestaveným Tailwind CSS a Alpine.js pro interaktivitu. Nabídka piv, nápojů a jídel se v prohlížeči stahuje z publikovaných CSV exportů Google Sheets; akce, fotky a oznámení jsou ve Firestore a Storage a bezpečnostní pravidla povolí zápis jen přihlášeným uživatelům uvedeným v kolekci admins, do které žádný klient zapsat nemůže. Kiosk se obnovuje každých deset sekund; vývěska je samostatné ES5 s posunem proti vypálení displeje. CI před oběma nasazeními na Pages spustí kontroly kvality, pokrytí, responzivní přístupnosti a testy pravidel Firebase a pak otestuje produkci."
   },
   "highlights": [
     {
-      "en": "Static Zola site with source on GitLab and built output on GitHub.",
-      "cs": "Statický web v Zole, zdroj na GitLabu a hotový výstup na GitHubu."
+      "en": "One source deployed to GitHub Pages and GitLab Pages, with a pinned Zola version shared by local builds, CI and deploys.",
+      "cs": "Jeden zdroj nasazovaný na GitHub Pages i GitLab Pages s připnutou verzí Zoly společnou pro lokální build, CI i nasazení."
     },
     {
-      "en": "Beer table loaded in the browser from a published Google Sheets CSV via PapaParse.",
-      "cs": "Tabulka piv načtená v prohlížeči z publikovaného Google Sheets CSV přes PapaParse."
+      "en": "Live beer, drinks and food lists from published Google Sheets CSV, refreshed on the kiosk and signage screens.",
+      "cs": "Živá nabídka piv, nápojů a jídel z publikovaných CSV Google Sheets, obnovovaná na kiosku i vývěsce."
     },
     {
-      "en": "Feed, sitemap and installable web manifest included.",
-      "cs": "Součástí je feed, sitemapa a instalovatelný web manifest."
+      "en": "Beer glossary of about four hundred terms, each with its own page and schema.org DefinedTerm data.",
+      "cs": "Pivní glosář s asi čtyřmi sty pojmy, každý s vlastní stránkou a daty schema.org DefinedTerm."
+    },
+    {
+      "en": "Firebase admin panel for events, photos and settings, writable only by staff listed in admins, with rules tested in emulators.",
+      "cs": "Administrace nad Firebase pro akce, fotky a nastavení, zapisovat smí jen personál uvedený v admins, pravidla testovaná v emulátorech."
+    },
+    {
+      "en": "Playwright gates: a coverage gate that refuses untested changed JavaScript lines, axe WCAG 2.2 AA checks from 320 to 1920 pixels, and a production check after deploy.",
+      "cs": "Brány v Playwrightu: brána pokrytí odmítající neotestované změněné řádky JavaScriptu, kontroly axe WCAG 2.2 AA od 320 do 1920 pixelů a kontrola produkce po nasazení."
+    },
+    {
+      "en": "Installable PWA with a subpath-safe offline page and Google Analytics behind consent mode.",
+      "cs": "Instalovatelná PWA s offline stránkou funkční i v podadresáři a Google Analytics za režimem souhlasu."
     }
   ],
   "stack": [
     "Zola",
+    "Tera",
     "Tailwind CSS",
-    "Flowbite",
+    "Flowbite Pro",
     "Alpine.js",
-    "PapaParse",
-    "GitHub Pages"
+    "Firebase",
+    "Cloud Firestore",
+    "Google Sheets",
+    "Playwright",
+    "axe-core",
+    "GitHub Actions",
+    "GitLab CI",
+    "GitHub Pages",
+    "GitLab Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Content[Menu pages] --> Zola[Zola build]\n  Theme[Tailwind theme] --> Zola\n  Zola --> Out[Built site]\n  Out --> Pages[GitHub Pages]\n  Pages --> Visitor[Visitor]\n  Sheet[Google Sheets CSV] --> Papa[PapaParse in browser]\n  Papa --> Visitor",
+    "mermaid": "flowchart LR\n  Content[Markdown pages and glossary] --> Zola[Zola build]\n  Templates[Flowbite Pro templates] --> Zola\n  Zola --> Gates[Playwright gates]\n  Gates --> GH[GitHub Pages]\n  Gates --> GL[GitLab Pages]\n  Sheets[Google Sheets CSV] --> Browser[Browser pages]\n  GH --> Browser\n  Browser --> Screens[Kiosk and TV signage]\n  Admin[Staff admin panel] --> Fire[Firestore and Storage]\n  Fire --> Browser",
     "caption": {
-      "en": "Zola renders the content into a static site on GitHub Pages; the beer table is loaded client-side from a Google Sheets CSV.",
-      "cs": "Zola vyrenderuje obsah do statického webu na GitHub Pages; tabulka piv se načítá na klientovi z Google Sheets CSV."
+      "en": "Zola builds one static site that gates guard before both Pages deploys; menus come from Google Sheets and events from Firestore, which only staff can write.",
+      "cs": "Zola postaví jeden statický web, který brány prověří před oběma nasazeními na Pages; lístky přicházejí z Google Sheets a akce z Firestore, kam smí zapisovat jen personál."
     }
   },
   "related": [
     "astronomists",
-    "korczis.github.io"
+    "korczis.github.io",
+    "prismatic-majordomus",
+    "vomaste.cz"
   ],
-  "confidence": "medium"
+  "confidence": "high"
 }

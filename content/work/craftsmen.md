@@ -34,6 +34,10 @@ The [repository](@/glossary/repository.md) was created on 31 January 2014; its l
 
 Its source is on [GitHub](https://github.com/korczis/craftsmen) and [GitLab](https://gitlab.com/korczis/craftsmen).
 
-Related work in [Web](@/projects/web.md): [prismatic-site](@/work/prismatic-site.md) (2026), [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [annasabatova.cz](@/work/annasabatova-cz.md) (2014) and [microscratch](@/work/microscratch.md) (2014–2015).
+Related work in [Web](@/projects/web.md): [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [annasabatova.cz](@/work/annasabatova-cz.md) (2014), [microscratch](@/work/microscratch.md) (2014–2015) and [pavian.eu](@/work/pavian-eu.md) (2015).
+
+Its dossier, inferred from its files, relates it to [apollocrawler.com](@/work/apollocrawler-com.md), [ares](@/work/ares.md), [ares-api](@/work/ares-api.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md), [microscratch](@/work/microscratch.md) and [solr-core-minimal](@/work/solr-core-minimal.md).
+
+The dossiers of [apollocrawler.com](@/work/apollocrawler-com.md), [ares-api](@/work/ares-api.md) and [solr-core-minimal](@/work/solr-core-minimal.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

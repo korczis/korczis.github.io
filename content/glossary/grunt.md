@@ -3,7 +3,7 @@
 title = "Grunt"
 description = "An early JavaScript task runner configured by a Gruntfile: concatenation, minification, tests."
 template = "term.html"
-weight = 118
+weight = 121
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

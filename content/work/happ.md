@@ -36,4 +36,6 @@ Its source is on [GitHub](https://github.com/korczis/happ) and [GitLab](https://
 
 Related work in [Learning and experiments](@/projects/learning.md): [skull-cpp](@/work/skull-cpp.md) (2014–2015), [rustler-test](@/work/rustler-test.md) (2017), [skull-elixir](@/work/skull-elixir.md) (2016) and [skull-rust](@/work/skull-rust.md) (2016).
 
+Its dossier, inferred from its files, relates it to [haskell-world](@/work/haskell-world.md), [in-rust-we-trust](@/work/in-rust-we-trust.md), [rustler-test](@/work/rustler-test.md), [rustler\_mix](@/work/rustler-mix.md) and [skull](@/work/skull.md).
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

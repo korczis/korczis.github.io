@@ -3,7 +3,7 @@
 title = "Oban"
 description = "Knihovna pro úlohy na pozadí v Elixiru nad PostgreSQL: fronty, opakování, plánování a unikátnost přímo v databázi."
 template = "term.html"
-weight = 158
+weight = 161
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

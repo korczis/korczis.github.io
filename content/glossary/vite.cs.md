@@ -3,7 +3,7 @@
 title = "Vite"
 description = "Front-endový build nástroj s vývojovým serverem nad nativními ES moduly a produkčními balíky z Rollupu."
 template = "term.html"
-weight = 219
+weight = 223
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -17,7 +17,7 @@ definition = "Front-endový build nástroj s vývojovým serverem nad nativními
 aliases = []
 reference = { title = "Vite guide", url = "https://vite.dev/guide/" }
 pages = ["work/algoglyph.cs.md"]
-related = ["alpine-js", "apache-echarts", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-pages", "html"]
+related = ["alpine-js", "apache-echarts", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "Vite: slovník"
 og_image = "og/cs-glossary-vite.png"
 keywords = ["Vite", "Technologie", "Slovník", "Tomáš Korčák"]

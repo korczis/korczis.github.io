@@ -36,4 +36,6 @@ Its source is on [GitHub](https://github.com/korczis/sandbox) and [GitLab](https
 
 Related work in [Learning and experiments](@/projects/learning.md): [skull-ruby](@/work/skull-ruby.md) (2014), [skull](@/work/skull.md) (2014), [grache-test](@/work/grache-test.md) (2015) and [malina](@/work/malina.md) (2013).
 
+Its dossier, inferred from its files, relates it to [the-scratch](@/work/the-scratch.md) and [twitter-analysis](@/work/twitter-analysis.md).
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 9 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

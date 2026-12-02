@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/in-rust-we-trust) a [GitLab]
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [zeman-ucet](@/work/zeman-ucet.cs.md) (2017), [gdc-dumpator](@/work/gdc-dumpator.cs.md) (2017), [zaas](@/work/zaas.cs.md) (2017) a [models](@/work/models.cs.md) (2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [rustas](@/work/rustas.cs.md).
+
+Za související ho označují dossiery projektů [happ](@/work/happ.cs.md), [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md), [rustas](@/work/rustas.cs.md) a [rustler\_mix](@/work/rustler-mix.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

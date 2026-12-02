@@ -3,7 +3,7 @@
 title = "OAuth"
 description = "Autorizační rámec, díky kterému aplikace jedná jménem uživatele s omezeným tokenem místo hesla."
 template = "term.html"
-weight = 157
+weight = 160
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

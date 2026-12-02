@@ -17,7 +17,7 @@ og_description = "Catharsis as a Service: Media and art in HTML, Python and Java
 og_image = "og/work-catharsis-as-a-service.png"
 schema = "project"
 keywords = ["Catharsis as a Service", "catharsis-as-a-service", "Media and art", "HTML", "Python", "JavaScript", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["html", "python", "javascript", "css", "rust", "shell", "zola", "tailwind-css", "alpine-js", "flowbite-pro", "pytest", "playwright", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["html", "python", "javascript", "css", "rust", "shell", "zola", "tailwind-css", "alpine-js", "flowbite-pro", "pytest", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 
 [[extra.viz]]
 kind = "pulse"
@@ -37,5 +37,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/catharsis-as-a-service).
 
 Related work in [Media and art](@/projects/media.md): [Majordomus reel](@/work/majordomus-reel.md) (2026), [Sonic Playground](@/work/sonic-playground.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026) and [dj-schnapps](@/work/dj-schnapps.md) (2019).
+
+Its dossier, inferred from its files, relates it to [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md) and [the-psycho](@/work/the-psycho.md).
+
+The dossiers of [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md), [Sonic Playground](@/work/sonic-playground.md) and [the-psycho](@/work/the-psycho.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 27 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

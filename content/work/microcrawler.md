@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/microcrawler).
 
 Related work in [Data and GIS](@/projects/data.md): [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [jetel](@/work/jetel.md) (2015–2016), [microcrawler-elixir](@/work/microcrawler-elixir.md) (2016) and [microcrawler-js](@/work/microcrawler-js.md) (2016).
 
+Its dossier, inferred from its files, relates it to [docks](@/work/docks.md), [gauc.ex](@/work/gauc-ex.md), [mapoffacts](@/work/mapoffacts.md), [microcrawler-elixir](@/work/microcrawler-elixir.md), [microcrawler-js](@/work/microcrawler-js.md) and [server-coreos](@/work/server-coreos.md).
+
+The dossiers of [apollo-crawler](@/work/apollo-crawler.md), [cluster-kubernetes](@/work/cluster-kubernetes.md), [docks](@/work/docks.md), [korczis-github-com](@/work/korczis-github-com.md), [microcrawler-browser](@/work/microcrawler-browser.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.md), [microcrawler-elixir](@/work/microcrawler-elixir.md), [microcrawler-js](@/work/microcrawler-js.md) and [microcrawler-ng](@/work/microcrawler-ng.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 24 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

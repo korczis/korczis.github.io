@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/gooddata_rails_app) a [GitLa
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014), [apollocrawler.com](@/work/apollocrawler-com.cs.md) (2014), [solr-core-minimal](@/work/solr-core-minimal.cs.md) (2014) a [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md), [gooddata-graphql](@/work/gooddata-graphql.cs.md), [gooddata-proxy](@/work/gooddata-proxy.cs.md) a [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md).
+
+Za související ho označují dossiery projektů [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md) a [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 6 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

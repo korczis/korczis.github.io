@@ -122,7 +122,7 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-02T04:44:53Z",
+  "snapshot": "2026-12-02T13:01:34Z",
   "index": "2026-12-02T04:51:12Z"
  },
  "pages": [
@@ -328,7 +328,7 @@
    "url": "https://korczis.github.io/cs/glossary/",
    "lang": "cs",
    "title": "Slovník · Tomas Korcak",
-   "description": "276 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
+   "description": "280 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary.png",
@@ -1666,6 +1666,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/glossary/firebase/",
+   "lang": "cs",
+   "title": "Firebase (technologie)",
+   "description": "Aplikační platforma Googlu: dokumentová databáze (Firestore), autentizace a hosting s bezpečnostními pravidly, která určují, kdo smí který dokument číst a zapisovat.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-firebase.png",
+   "keywords": [
+    "Firebase",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/glossary/fleet/",
    "lang": "cs",
    "title": "fleet (technologie)",
@@ -1675,6 +1690,21 @@
    "og_image": "https://korczis.github.io/og/cs-glossary-fleet.png",
    "keywords": [
     "fleet",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/flipper-zero/",
+   "lang": "cs",
+   "title": "Flipper Zero (technologie)",
+   "description": "Kapesní multinástroj pro rádiové protokoly a hardware s displejem 128x64; jeho firmware spouští aplikace třetích stran psané v C.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-flipper-zero.png",
+   "keywords": [
+    "Flipper Zero",
     "Technologie",
     "Slovník",
     "Tomáš Korčák"
@@ -1885,6 +1915,21 @@
    "og_image": "https://korczis.github.io/og/cs-glossary-gitlab-ci.png",
    "keywords": [
     "GitLab CI",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/gitlab-pages/",
+   "lang": "cs",
+   "title": "GitLab Pages (technologie)",
+   "description": "Hosting statických webů od GitLabu, sestavovaný a nasazovaný CI pipeline z repozitáře.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-gitlab-pages.png",
+   "keywords": [
+    "GitLab Pages",
     "Technologie",
     "Slovník",
     "Tomáš Korčák"
@@ -3615,6 +3660,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/glossary/rhai/",
+   "lang": "cs",
+   "title": "Rhai (technologie)",
+   "description": "Malý skriptovací jazyk vkládaný do programů v Rustu, ve výchozím stavu v sandboxu; dovoluje dodat logiku daty nebo uživatelem bez nové kompilace.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-rhai.png",
+   "keywords": [
+    "Rhai",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/glossary/risk-assessment/",
    "lang": "cs",
    "title": "Hodnocení rizik (koncept)",
@@ -4631,6 +4691,7 @@
    "keywords": [
     "Znalosti",
     "Kompendium",
+    "Prismatic Pocket",
     "ReadingPhoneNumbersInRealTime",
     "MinervaEye",
     "reading",
@@ -4711,12 +4772,12 @@
     "algoglyph",
     "maze-rs",
     "big-png",
-    "prismatic-flipperzero",
     "distance-calculator",
     "rustas",
     "graph-flow",
     "maze",
     "maze-js",
+    "haskell-world",
     "Tomáš Korčák"
    ]
   },
@@ -4730,6 +4791,7 @@
    "og_image": "https://korczis.github.io/og/cs-category-security.png",
    "keywords": [
     "Bezpečnost a OSINT",
+    "Prismatic site",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -4770,12 +4832,12 @@
     "Gists search",
     "json2csv",
     "csv2psql",
-    "u-tygra",
     "astronomists",
     "vomaste.cz",
     "the-psycho",
     "tinder-nomics",
     "prism",
+    "past",
     "Tomáš Korčák"
    ]
   },
@@ -4789,12 +4851,13 @@
    "og_image": "https://korczis.github.io/og/cs-category-web.png",
    "keywords": [
     "Web",
+    "U Tygra",
     "korczis.github.io",
-    "prismatic-site",
     "ApolloCrawler-github-io",
     "korczis-com",
     "korczis-github-com",
     "korczis.gitlab.io",
+    "nestravenkam",
     "Tomáš Korčák"
    ]
   },
@@ -8530,14 +8593,15 @@
   {
    "url": "https://korczis.github.io/cs/work/prismatic-flipperzero/",
    "lang": "cs",
-   "title": "prismatic-flipperzero: Věda a vizualizace, C, 2026 · Tomáš Korčák",
-   "description": "prismatic-flipperzero: projekt z kategorie Věda a vizualizace, hlavní jazyk C, poslední commit 28. listopadu 2026.",
+   "title": "Prismatic Pocket: Znalosti, C, 2026 · Tomáš Korčák",
+   "description": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví…",
    "type": "project",
-   "category": "science",
+   "category": "knowledge",
    "og_image": "https://korczis.github.io/og/cs-work-prismatic-flipperzero.png",
    "keywords": [
+    "Prismatic Pocket",
     "prismatic-flipperzero",
-    "Věda a vizualizace",
+    "Znalosti",
     "Python",
     "JavaScript",
     "2026",
@@ -8576,14 +8640,15 @@
   {
    "url": "https://korczis.github.io/cs/work/prismatic-site/",
    "lang": "cs",
-   "title": "prismatic-site: Web, JavaScript, 2026 · Tomáš Korčák",
-   "description": "prismatic-site: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 1. prosince 2026.",
+   "title": "Prismatic site: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák",
+   "description": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a…",
    "type": "project",
-   "category": "web",
+   "category": "security",
    "og_image": "https://korczis.github.io/og/cs-work-prismatic-site.png",
    "keywords": [
+    "Prismatic site",
     "prismatic-site",
-    "Web",
+    "Bezpečnost a OSINT",
     "JavaScript",
     "HTML",
     "Shell",
@@ -9475,14 +9540,15 @@
   {
    "url": "https://korczis.github.io/cs/work/u-tygra/",
    "lang": "cs",
-   "title": "u-tygra: Nástroje, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "u-tygra: projekt z kategorie Nástroje, hlavní jazyk JavaScript, poslední commit 30. listopadu 2026.",
+   "title": "U Tygra: Web, JavaScript, 2024–2026 · Tomáš Korčák",
+   "description": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright…",
    "type": "project",
-   "category": "tools",
+   "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-u-tygra.png",
    "keywords": [
+    "U Tygra",
     "u-tygra",
-    "Nástroje",
+    "Web",
     "JavaScript",
     "HTML",
     "CSS",
@@ -9661,7 +9727,7 @@
    "url": "https://korczis.github.io/glossary/",
    "lang": "en",
    "title": "Glossary · Tomas Korcak",
-   "description": "The 276 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
+   "description": "The 280 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary.png",
@@ -10988,6 +11054,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/glossary/firebase/",
+   "lang": "en",
+   "title": "Firebase (technology)",
+   "description": "Google's application platform: a document database (Firestore), authentication and hosting, with security rules that decide who may read and write each document.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-firebase.png",
+   "keywords": [
+    "Firebase",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/glossary/fleet/",
    "lang": "en",
    "title": "fleet (technology)",
@@ -10997,6 +11078,21 @@
    "og_image": "https://korczis.github.io/og/glossary-fleet.png",
    "keywords": [
     "fleet",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/flipper-zero/",
+   "lang": "en",
+   "title": "Flipper Zero (technology)",
+   "description": "A pocket multi-tool for radio protocols and hardware with a 128x64 screen; its firmware runs third-party apps written in C.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-flipper-zero.png",
+   "keywords": [
+    "Flipper Zero",
     "Technology",
     "Glossary",
     "Tomas Korcak"
@@ -11207,6 +11303,21 @@
    "og_image": "https://korczis.github.io/og/glossary-gitlab-ci.png",
    "keywords": [
     "GitLab CI",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/gitlab-pages/",
+   "lang": "en",
+   "title": "GitLab Pages (technology)",
+   "description": "GitLab's hosting for static websites, built and deployed by a CI pipeline from a repository.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-gitlab-pages.png",
+   "keywords": [
+    "GitLab Pages",
     "Technology",
     "Glossary",
     "Tomas Korcak"
@@ -12924,6 +13035,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/glossary/rhai/",
+   "lang": "en",
+   "title": "Rhai (technology)",
+   "description": "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-rhai.png",
+   "keywords": [
+    "Rhai",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/glossary/risk-assessment/",
    "lang": "en",
    "title": "Risk assessment (concept)",
@@ -13933,6 +14059,7 @@
    "keywords": [
     "Knowledge",
     "Kompendium",
+    "Prismatic Pocket",
     "ReadingPhoneNumbersInRealTime",
     "MinervaEye",
     "reading",
@@ -14013,12 +14140,12 @@
     "algoglyph",
     "maze-rs",
     "big-png",
-    "prismatic-flipperzero",
     "distance-calculator",
     "rustas",
     "graph-flow",
     "maze",
     "maze-js",
+    "haskell-world",
     "Tomas Korcak"
    ]
   },
@@ -14032,6 +14159,7 @@
    "og_image": "https://korczis.github.io/og/category-security.png",
    "keywords": [
     "Security and OSINT",
+    "Prismatic site",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -14072,12 +14200,12 @@
     "Gists search",
     "json2csv",
     "csv2psql",
-    "u-tygra",
     "astronomists",
     "vomaste.cz",
     "the-psycho",
     "tinder-nomics",
     "prism",
+    "past",
     "Tomas Korcak"
    ]
   },
@@ -14091,12 +14219,13 @@
    "og_image": "https://korczis.github.io/og/category-web.png",
    "keywords": [
     "Web",
+    "U Tygra",
     "korczis.github.io",
-    "prismatic-site",
     "ApolloCrawler-github-io",
     "korczis-com",
     "korczis-github-com",
     "korczis.gitlab.io",
+    "nestravenkam",
     "Tomas Korcak"
    ]
   },
@@ -17832,14 +17961,15 @@
   {
    "url": "https://korczis.github.io/work/prismatic-flipperzero/",
    "lang": "en",
-   "title": "prismatic-flipperzero: Science and visualisation, 2026 · Tomas Korcak",
-   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a…",
+   "title": "Prismatic Pocket: Knowledge in C, 2026 · Tomas Korcak",
+   "description": "A book on epistemic self-defence, compiled into a Flipper Zero app.",
    "type": "project",
-   "category": "science",
+   "category": "knowledge",
    "og_image": "https://korczis.github.io/og/work-prismatic-flipperzero.png",
    "keywords": [
+    "Prismatic Pocket",
     "prismatic-flipperzero",
-    "Science and visualisation",
+    "Knowledge",
     "Python",
     "JavaScript",
     "2026",
@@ -17878,14 +18008,15 @@
   {
    "url": "https://korczis.github.io/work/prismatic-site/",
    "lang": "en",
-   "title": "prismatic-site: Web in JavaScript, 2026 · Tomas Korcak",
-   "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's…",
+   "title": "Prismatic site: Security and OSINT in JavaScript, 2026 · Tomas Korcak",
+   "description": "The public site of an OSINT platform, every page mined from its own source.",
    "type": "project",
-   "category": "web",
+   "category": "security",
    "og_image": "https://korczis.github.io/og/work-prismatic-site.png",
    "keywords": [
+    "Prismatic site",
     "prismatic-site",
-    "Web",
+    "Security and OSINT",
     "JavaScript",
     "HTML",
     "Shell",
@@ -18777,14 +18908,15 @@
   {
    "url": "https://korczis.github.io/work/u-tygra/",
    "lang": "en",
-   "title": "u-tygra: Tools in JavaScript, 2024–2026 · Tomas Korcak",
-   "description": "Webova prezentace Pivnice U Tygra — ceske hospody v Brne u parku Luzanky. Budvar, remeslna piva, studena i tepla kuchyne, soukromy salonek.",
+   "title": "U Tygra: Web in JavaScript, 2024–2026 · Tomas Korcak",
+   "description": "A pub website with live beer lists, TV signage and a staff admin panel (Czech).",
    "type": "project",
-   "category": "tools",
+   "category": "web",
    "og_image": "https://korczis.github.io/og/work-u-tygra.png",
    "keywords": [
+    "U Tygra",
     "u-tygra",
-    "Tools",
+    "Web",
     "JavaScript",
     "HTML",
     "CSS",
@@ -18973,14 +19105,14 @@
    "name": "Science and visualisation",
    "description": "Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.",
    "url": "https://korczis.github.io/projects/science/",
-   "repositories": 13
+   "repositories": 12
   },
   {
    "key": "knowledge",
    "name": "Knowledge",
    "description": "Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs.",
    "url": "https://korczis.github.io/projects/knowledge/",
-   "repositories": 5
+   "repositories": 6
   },
   {
    "key": "data",
@@ -19001,7 +19133,7 @@
    "name": "Security and OSINT",
    "description": "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.",
    "url": "https://korczis.github.io/projects/security/",
-   "repositories": 5
+   "repositories": 6
   },
   {
    "key": "systems",
@@ -19036,7 +19168,7 @@
    "name": "Tools",
    "description": "Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.",
    "url": "https://korczis.github.io/projects/tools/",
-   "repositories": 63
+   "repositories": 62
   }
  ],
  "projects": [
@@ -19150,6 +19282,50 @@
    "tagline": "Music that moves you, not algorithmic noise.",
    "stack": [
     "Elixir"
+   ]
+  },
+  {
+   "name": "Prismatic site",
+   "repo": "https://github.com/korczis/prismatic-site",
+   "url": "https://korczis.github.io/projects/?project=prismatic-site",
+   "site": "https://korczis.github.io/prismatic-site/",
+   "category": "security",
+   "tagline": "The public site of an OSINT platform, every page mined from its own source.",
+   "stack": [
+    "Zola",
+    "Node.js",
+    "Apache ECharts",
+    "Alpine.js",
+    "Flowbite Pro"
+   ]
+  },
+  {
+   "name": "Prismatic Pocket",
+   "repo": "https://github.com/korczis/prismatic-flipperzero",
+   "url": "https://korczis.github.io/projects/?project=prismatic-flipperzero",
+   "site": "https://korczis.github.io/prismatic-flipperzero/",
+   "category": "knowledge",
+   "tagline": "A book on epistemic self-defence, compiled into a Flipper Zero app.",
+   "stack": [
+    "C",
+    "Flipper Zero",
+    "Python",
+    "Apache ECharts"
+   ]
+  },
+  {
+   "name": "U Tygra",
+   "repo": "https://github.com/korczis/u-tygra",
+   "url": "https://korczis.github.io/projects/?project=u-tygra",
+   "site": "https://korczis.github.io/u-tygra/",
+   "category": "web",
+   "tagline": "A pub website with live beer lists, TV signage and a staff admin panel (Czech).",
+   "stack": [
+    "Zola",
+    "Alpine.js",
+    "Flowbite Pro",
+    "Firebase",
+    "Playwright"
    ]
   },
   {
@@ -19277,7 +19453,7 @@
    "name": "prismatic-site",
    "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
    "language": "JavaScript",
-   "category": "web",
+   "category": "security",
    "page": "https://korczis.github.io/work/prismatic-site/",
    "pages": {
     "en": "https://korczis.github.io/work/prismatic-site/",
@@ -19298,7 +19474,7 @@
    "name": "u-tygra",
    "description": null,
    "language": "JavaScript",
-   "category": "tools",
+   "category": "web",
    "page": "https://korczis.github.io/work/u-tygra/",
    "pages": {
     "en": "https://korczis.github.io/work/u-tygra/",
@@ -19340,7 +19516,7 @@
    "name": "prismatic-flipperzero",
    "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
    "language": "C",
-   "category": "science",
+   "category": "knowledge",
    "page": "https://korczis.github.io/work/prismatic-flipperzero/",
    "pages": {
     "en": "https://korczis.github.io/work/prismatic-flipperzero/",

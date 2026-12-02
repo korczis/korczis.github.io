@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/bcnode-extra-scripts) and [
 
 Related work in [Tools](@/projects/tools.md): [bcnode-old](@/work/bcnode-old.md) (2018), [zeman-ucet](@/work/zeman-ucet.md) (2017), [home](@/work/home.md) (2019) and [lethe.it](@/work/lethe-it.md) (2014–2015).
 
+Its dossier, inferred from its files, relates it to [bc-apple](@/work/bc-apple.md), [bcnode-old](@/work/bcnode-old.md) and [js-libp2p-umbrella](@/work/js-libp2p-umbrella.md).
+
+The dossiers of [bc-apple](@/work/bc-apple.md), [bcnode-old](@/work/bcnode-old.md), [js-libp2p-umbrella](@/work/js-libp2p-umbrella.md) and [magicbiz](@/work/magicbiz.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

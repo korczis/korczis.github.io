@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/ctu-cz).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [czech-stats](@/work/czech-stats.cs.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [microcrawler-browser](@/work/microcrawler-browser.cs.md) (2016) a [apollo-crawler-extension](@/work/apollo-crawler-extension.cs.md) (2013–2016).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [csv2psql](@/work/csv2psql.cs.md), [czech-stats](@/work/czech-stats.cs.md), [Data Atlas](@/work/data-atlas.cs.md) a [data-playground](@/work/data-playground.cs.md).
+
+Za související ho označují dossiery projektů [data-playground](@/work/data-playground.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 9 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

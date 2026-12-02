@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/docker-conf2015) and [GitLa
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [apollon](@/work/apollon.md) (2014–2015), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md) (2015), [docker-dstk](@/work/docker-dstk.md) (2015) and [social-icons](@/work/social-icons.md) (2013).
 
+Its dossier, inferred from its files, relates it to [apollon](@/work/apollon.md), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) and [server-coreos](@/work/server-coreos.md).
+
+The dossiers of [apollon](@/work/apollon.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 7 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

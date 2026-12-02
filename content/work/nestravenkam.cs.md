@@ -36,4 +36,6 @@ Zdrojový kód: [GitHub](https://github.com/korczis/nestravenkam) a [GitLab](htt
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [tosh](@/work/tosh.cs.md) (2019), [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015), [korczis-com](@/work/korczis-com.cs.md) (2014–2015) a [pavian.eu](@/work/pavian-eu.cs.md) (2015).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [annasabatova.cz](@/work/annasabatova-cz.cs.md), [U Tygra](@/work/u-tygra.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 8 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

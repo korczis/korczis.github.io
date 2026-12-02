@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/github-extractor) and [GitL
 
 Related work in [Data and GIS](@/projects/data.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [apollocrawler.com](@/work/apollocrawler-com.md) (2014), [solr-core-minimal](@/work/solr-core-minimal.md) (2014) and [gooddata\_rails\_app](@/work/gooddata-rails-app.md) (2014).
 
+Its dossier, inferred from its files, relates it to [gh-exec-3000](@/work/gh-exec-3000.md), [json2csv](@/work/json2csv.md) and [twitter-analysis](@/work/twitter-analysis.md).
+
+The dossiers of [korczis-github-com](@/work/korczis-github-com.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "KuzuDB"
 description = "Vestavěná grafová databáze s dotazy v Cypheru a sloupcovým úložištěm, stavěná pro analytické dotazy nad velkými grafy."
 template = "term.html"
-weight = 137
+weight = 140
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

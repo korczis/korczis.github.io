@@ -17,7 +17,7 @@ og_description = "astronomists: Nástroje, Python, HTML a TypeScript, 2026, akti
 og_image = "og/cs-work-astronomists.png"
 schema = "project"
 keywords = ["astronomists", "Nástroje", "Python", "HTML", "TypeScript", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["python", "html", "typescript", "shell", "javascript", "css", "zola", "tailwind-css", "flowbite-pro", "alpine-js", "playwright", "github-pages", "open-source", "repository", "commit"]
+terms = ["python", "html", "typescript", "shell", "javascript", "css", "zola", "tailwind-css", "flowbite-pro", "alpine-js", "p5-js", "playwright", "github-actions", "github-pages", "open-source", "repository", "commit"]
 
 [[extra.viz]]
 kind = "pulse"
@@ -34,6 +34,10 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/astronomists).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [Gists search](@/work/gists-search.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [u-tygra](@/work/u-tygra.cs.md) (2024–2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [Gists search](@/work/gists-search.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [bubbler](@/work/bubbler.cs.md) (2024).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [U Tygra](@/work/u-tygra.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
+
+Za související ho označují dossiery projektů [U Tygra](@/work/u-tygra.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 28 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

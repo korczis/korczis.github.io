@@ -34,6 +34,10 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/vomaste.cz).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [Gists search](@/work/gists-search.cs.md) (2026), [astronomists](@/work/astronomists.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [u-tygra](@/work/u-tygra.cs.md) (2024–2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [Gists search](@/work/gists-search.cs.md) (2026), [astronomists](@/work/astronomists.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [bubbler](@/work/bubbler.cs.md) (2024).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md).
+
+Za související ho označují dossiery projektů [annasabatova.cz](@/work/annasabatova-cz.cs.md), [astronomists](@/work/astronomists.cs.md), [Data Atlas](@/work/data-atlas.cs.md), [nestravenkam](@/work/nestravenkam.cs.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) a [U Tygra](@/work/u-tygra.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

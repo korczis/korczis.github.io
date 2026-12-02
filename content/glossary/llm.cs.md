@@ -3,7 +3,7 @@
 title = "Velké jazykové modely"
 description = "Velké jazykové modely: neuronové sítě trénované na textu, které generují, shrnují, klasifikují a vytěžují přirozený jazyk, používané přes prompty a nástroje."
 template = "term.html"
-weight = 141
+weight = 144
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

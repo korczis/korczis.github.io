@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/gauc.ex) and [GitLab](https
 
 Related work in [Libraries](@/projects/libraries.md): [easy-plugin-plugins](@/work/easy-plugin-plugins.md) (2016), [hydra](@/work/hydra.md) (2019), [peg-parser](@/work/peg-parser.md) (2016) and [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.md) (2016).
 
+Its dossier, inferred from its files, relates it to [cluster-kubernetes](@/work/cluster-kubernetes.md), [rustler-test](@/work/rustler-test.md), [rustler\_mix](@/work/rustler-mix.md) and [the-scratch](@/work/the-scratch.md).
+
+The dossiers of [cluster-kubernetes](@/work/cluster-kubernetes.md), [docks](@/work/docks.md), [microcrawler](@/work/microcrawler.md), [microcrawler-elixir](@/work/microcrawler-elixir.md) and [the-scratch](@/work/the-scratch.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

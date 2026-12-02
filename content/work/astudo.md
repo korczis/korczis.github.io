@@ -37,4 +37,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/astudo).
 
 Related work in [Tools](@/projects/tools.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [kanec](@/work/kanec.md) (2019), [prismatic](@/work/prismatic.md) (2025) and [the-psycho](@/work/the-psycho.md) (2025–2026).
 
+Its dossier, inferred from its files, relates it to [meili\_rsex](@/work/meili-rsex.md), [rustler-test](@/work/rustler-test.md) and [rustler\_mix](@/work/rustler-mix.md).
+
+The dossiers of [meili\_rsex](@/work/meili-rsex.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

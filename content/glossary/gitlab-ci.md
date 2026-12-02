@@ -3,7 +3,7 @@
 title = "GitLab CI"
 description = "GitLab's built-in pipelines: jobs declared in .gitlab-ci.yml run on every push and merge request."
 template = "term.html"
-weight = 111
+weight = 113
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "GitLab's built-in pipelines: jobs declared in .gitlab-ci.yml run on every push and merge request."
 aliases = ["GitLab CI/CD"]
 reference = { title = "GitLab CI/CD", url = "https://docs.gitlab.com/ee/ci/" }
-pages = ["skills/media-forensics.md", "work/dispatcher.md", "work/distance-calculator.md", "work/dj-schnapps.md", "work/happ.md", "work/hydra.md", "work/job-processor.md", "work/korczis-gitlab-io.md", "work/kuzu-ex.md", "work/llm.md", "work/meili-rsex.md", "work/prismatic.md"]
-related = ["commit", "elixir", "open-source", "repository", "jason", "phoenix", "css", "dockerfile"]
+pages = ["skills/media-forensics.md", "work/dispatcher.md", "work/distance-calculator.md", "work/dj-schnapps.md", "work/happ.md", "work/hydra.md", "work/job-processor.md", "work/korczis-gitlab-io.md", "work/kuzu-ex.md", "work/llm.md", "work/meili-rsex.md", "work/prismatic.md", "work/u-tygra.md"]
+related = ["commit", "open-source", "repository", "elixir", "css", "jason", "javascript", "phoenix"]
 og_title = "GitLab CI: glossary"
 og_image = "og/glossary-gitlab-ci.png"
 keywords = ["GitLab CI", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GitLab CI is part of 11 of my public repositories, from 2019 to 2026.
+GitLab CI is part of 12 of my public repositories, from 2019 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (3), [Data and GIS](@/projects/data.md) (2), [AI engineering](@/projects/ai.md) (1) and [Learning and experiments](@/projects/learning.md) (1).
+What it was for: [Tools](@/projects/tools.md) (3), [Data and GIS](@/projects/data.md) (2), [Web](@/projects/web.md) (2) and [AI engineering](@/projects/ai.md) (1).
 
-Most recently: [llm](@/work/llm.md): Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in Elixir/Ecto; [dispatcher](@/work/dispatcher.md); [distance-calculator](@/work/distance-calculator.md).
+Most recently: [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production; [llm](@/work/llm.md): Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in Elixir/Ecto; [dispatcher](@/work/dispatcher.md).
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses GitLab CI: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links GitLab CI to the repositories and to the other languages and technologies they use together.

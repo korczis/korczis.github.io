@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/lethe.it) a [GitLab](https:/
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [astronomists](@/work/astronomists.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [bcnode-old](@/work/bcnode-old.cs.md) (2018).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [generator-microscratch](@/work/generator-microscratch.cs.md), [microscratch](@/work/microscratch.cs.md) a [microscratch-react](@/work/microscratch-react.cs.md).
+
+Za související ho označují dossiery projektů [microscratch](@/work/microscratch.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

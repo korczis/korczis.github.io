@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/prismatic).
 
 Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [Gists search](@/work/gists-search.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022).
 
+Its dossier, inferred from its files, relates it to [prismatic-blog](@/work/prismatic-blog.md) and [Majordomus](@/work/prismatic-majordomus.md).
+
+The dossiers of [MindScape](@/work/mindscape.md), [cognitive-reasoning](@/work/cognitive-reasoning.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [prismatic-blog](@/work/prismatic-blog.md) and [Prismatic site](@/work/prismatic-site.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

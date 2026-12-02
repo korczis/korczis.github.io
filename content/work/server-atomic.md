@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/server-atomic) and [GitLab]
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [server-nixos](@/work/server-nixos.md) (2019), [server-ansible](@/work/server-ansible.md) (2019), [zdeny-docker](@/work/zdeny-docker.md) (2019) and [server-archlinux](@/work/server-archlinux.md) (2019).
 
+Its dossier, inferred from its files, relates it to [cluster-kubernetes](@/work/cluster-kubernetes.md), [server-ansible](@/work/server-ansible.md), [server-archlinux](@/work/server-archlinux.md) and [server-coreos](@/work/server-coreos.md).
+
+The dossiers of [cluster-kubernetes](@/work/cluster-kubernetes.md), [server-ansible](@/work/server-ansible.md), [server-archlinux](@/work/server-archlinux.md), [server-coreos](@/work/server-coreos.md) and [server-nixos](@/work/server-nixos.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

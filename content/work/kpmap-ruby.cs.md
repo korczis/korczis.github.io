@@ -36,4 +36,6 @@ Zdrojový kód: [GitHub](https://github.com/korczis/kpmap-ruby) a [GitLab](https
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-crawler-xkcd-com](@/work/microcrawler-crawler-xkcd-com.cs.md) (2016–2017), [microcrawler-crawler-heureka-cz](@/work/microcrawler-crawler-heureka-cz.cs.md) (2017), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md) (2016–2017) a [microcrawler-crawler-bam-brno-cz](@/work/microcrawler-crawler-bam-brno-cz.cs.md) (2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms-ruby](@/work/algorithms-ruby.cs.md) a [skull-ruby](@/work/skull-ruby.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

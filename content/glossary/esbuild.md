@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An extremely fast JavaScript and CSS bundler and minifier written in Go; Phoenix builds its assets with it."
 aliases = []
 reference = { title = "esbuild documentation", url = "https://esbuild.github.io/" }
-pages = ["work/oscilla.md", "work/vomaste-cz.md"]
-related = ["commit", "css", "github-pages", "html", "javascript", "open-source", "playwright", "repository"]
+pages = ["skills/compliance-mapping.md", "work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-site.md", "work/vomaste-cz.md"]
+related = ["css", "github-pages", "html", "alpine-js", "axe-core", "commit", "flowbite-pro", "github-actions"]
 og_title = "esbuild: glossary"
 og_image = "og/glossary-esbuild.png"
 keywords = ["esbuild", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-esbuild is part of 2 of my public repositories, from 2026 to 2026.
+esbuild is part of 4 of my public repositories, from 2024 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (1) and [Tools](@/projects/tools.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (1), [Security and OSINT](@/projects/security.md) (1), [Tools](@/projects/tools.md) (1) and [Web](@/projects/web.md) (1).
 
-Most recently: [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty; [vomaste.cz](@/work/vomaste-cz.md).
+Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy; [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.
 
-1 of these projects runs as a live site.
+2 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses esbuild: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links esbuild to the repositories and to the other languages and technologies they use together.

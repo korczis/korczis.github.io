@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/aws-lambda-docker) and [Git
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [zdeny-docker](@/work/zdeny-docker.md) (2019), [docks](@/work/docks.md) (2015–2017), [gh-exec-3000](@/work/gh-exec-3000.md) (2022) and [server-ansible](@/work/server-ansible.md) (2019).
 
+Its dossier, inferred from its files, relates it to [zdeny-docker](@/work/zdeny-docker.md).
+
+The dossiers of [cluster](@/work/cluster.md), [gh-exec-3000](@/work/gh-exec-3000.md) and [zdeny-docker](@/work/zdeny-docker.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 7 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

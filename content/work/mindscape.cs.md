@@ -36,4 +36,6 @@ Zdrojový kód: [GitHub](https://github.com/korczis/MindScape).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [el-magico-cache](@/work/el-magico-cache.cs.md) (2023), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [caregiver](@/work/caregiver.cs.md) (2022) a [astudo](@/work/astudo.cs.md) (2022).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [cognitive-reasoning](@/work/cognitive-reasoning.cs.md) a [prismatic](@/work/prismatic.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

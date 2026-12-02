@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/gauc.ex) a [GitLab](https://
 
 Související práce v kategorii [Knihovny](@/projects/libraries.cs.md): [easy-plugin-plugins](@/work/easy-plugin-plugins.cs.md) (2016), [hydra](@/work/hydra.cs.md) (2019), [peg-parser](@/work/peg-parser.cs.md) (2016) a [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.cs.md) (2016).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [cluster-kubernetes](@/work/cluster-kubernetes.cs.md), [rustler-test](@/work/rustler-test.cs.md), [rustler\_mix](@/work/rustler-mix.cs.md) a [the-scratch](@/work/the-scratch.cs.md).
+
+Za související ho označují dossiery projektů [cluster-kubernetes](@/work/cluster-kubernetes.cs.md), [docks](@/work/docks.cs.md), [microcrawler](@/work/microcrawler.cs.md), [microcrawler-elixir](@/work/microcrawler-elixir.cs.md) a [the-scratch](@/work/the-scratch.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

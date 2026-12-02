@@ -36,4 +36,6 @@ Its source is on [GitHub](https://github.com/korczis/twitter-analysis) and [GitL
 
 Related work in [Tools](@/projects/tools.md): [kanec](@/work/kanec.md) (2019), [home](@/work/home.md) (2019), [ts-logger](@/work/ts-logger.md) (2019) and [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018).
 
+The dossiers of [Test-Elixir](@/work/test-elixir.md), [github-extractor](@/work/github-extractor.md), [ratnet](@/work/ratnet.md) and [sandbox](@/work/sandbox.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

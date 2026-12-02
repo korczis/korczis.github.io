@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/kuzu-ex).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [meili\_rsex](@/work/meili-rsex.cs.md) (2024), [Crisis map](@/work/crisis-map.cs.md) (2026), [Data Atlas](@/work/data-atlas.cs.md) (2026) a [czech-stats](@/work/czech-stats.cs.md) (2020).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md).
+
+Za související ho označují dossiery projektů [nosqlight](@/work/nosqlight.cs.md) a [prism](@/work/prism.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 9 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

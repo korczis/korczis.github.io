@@ -34,6 +34,10 @@ The [repository](@/glossary/repository.md) was created on 26 April 2020; its lat
 
 Its source is on [GitHub](https://github.com/korczis/MinervaEye).
 
-Related work in [Knowledge](@/projects/knowledge.md): [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021), [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026), [reading](@/work/reading.md) (2019) and [books](@/work/books.md) (2013).
+Related work in [Knowledge](@/projects/knowledge.md): [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021), [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026), [Prismatic Pocket](@/work/prismatic-flipperzero.md) (2026) and [reading](@/work/reading.md) (2019).
+
+Its dossier, inferred from its files, relates it to [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md), [books](@/work/books.md) and [reading](@/work/reading.md).
+
+The dossiers of [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md), [iCave](@/work/icave.md) and [reading](@/work/reading.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "Uvicorn"
 description = "ASGI webový server pro Python, který servíruje asynchronní aplikace jako FastAPI a Starlette."
 template = "term.html"
-weight = 215
+weight = 219
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

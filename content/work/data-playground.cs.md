@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/data-playground).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [ctu-cz](@/work/ctu-cz.cs.md) (2020), [czech-stats](@/work/czech-stats.cs.md) (2020), [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md) (2022) a [microcrawler-crawler-all](@/work/microcrawler-crawler-all.cs.md) (2016–2017).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ctu-cz](@/work/ctu-cz.cs.md), [data](@/work/data.cs.md) a [datascience](@/work/datascience.cs.md).
+
+Za související ho označují dossiery projektů [ctu-cz](@/work/ctu-cz.cs.md), [czech-stats](@/work/czech-stats.cs.md) a [docker-dstk](@/work/docker-dstk.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje jeho jediný commit jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

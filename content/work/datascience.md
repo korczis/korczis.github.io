@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/datascience) and [GitLab](h
 
 Related work in [Data and GIS](@/projects/data.md): [gooddata-proxy](@/work/gooddata-proxy.md) (2016), [gooddata-fs](@/work/gooddata-fs.md) (2016), [microcrawler-ng](@/work/microcrawler-ng.md) (2016) and [microcrawler-crawler-craiglist-com](@/work/microcrawler-crawler-craiglist-com.md) (2016).
 
+Its dossier, inferred from its files, relates it to [data](@/work/data.md).
+
+The dossiers of [apollo-box](@/work/apollo-box.md), [data](@/work/data.md), [data-playground](@/work/data-playground.md), [datasciencecoursera](@/work/datasciencecoursera.md), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md) and [docker-dstk](@/work/docker-dstk.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

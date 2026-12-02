@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [jetel](@/work/jetel.cs.md) (2015–2016), [microcrawler-elixir](@/work/microcrawler-elixir.cs.md) (2016) a [microcrawler-js](@/work/microcrawler-js.cs.md) (2016).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [docks](@/work/docks.cs.md), [gauc.ex](@/work/gauc-ex.cs.md), [mapoffacts](@/work/mapoffacts.cs.md), [microcrawler-elixir](@/work/microcrawler-elixir.cs.md), [microcrawler-js](@/work/microcrawler-js.cs.md) a [server-coreos](@/work/server-coreos.cs.md).
+
+Za související ho označují dossiery projektů [apollo-crawler](@/work/apollo-crawler.cs.md), [cluster-kubernetes](@/work/cluster-kubernetes.cs.md), [docks](@/work/docks.cs.md), [korczis-github-com](@/work/korczis-github-com.cs.md), [microcrawler-browser](@/work/microcrawler-browser.cs.md), [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md), [microcrawler-elixir](@/work/microcrawler-elixir.cs.md), [microcrawler-js](@/work/microcrawler-js.cs.md) a [microcrawler-ng](@/work/microcrawler-ng.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 24 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

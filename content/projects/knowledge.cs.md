@@ -4,18 +4,18 @@ title = "Znalosti"
 description = "Znalostní báze, které si ověříte: propojené taxonomie se zdroji, stavěné jako knihy, weby a grafy."
 template = "category.html"
 weight = 3
-updated = "2026-11-22T16:57:08Z"
+updated = "2026-11-28T20:29:14Z"
 
 [taxonomies]
-tags = ["Znalosti", "Kompendium", "ReadingPhoneNumbersInRealTime", "MinervaEye", "reading"]
+tags = ["Znalosti", "Kompendium", "Prismatic Pocket", "ReadingPhoneNumbersInRealTime", "MinervaEye"]
 
 [extra]
 category = "knowledge"
-og_title = "Znalosti: 5 repozitářů."
+og_title = "Znalosti: 6 repozitářů."
 og_image = "og/cs-category-knowledge.png"
 schema = "collection"
-terms = ["swift", "elixir", "zola", "cytoscape-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
-keywords = ["Znalosti", "Kompendium", "ReadingPhoneNumbersInRealTime", "MinervaEye", "reading", "books", "Tomáš Korčák"]
+terms = ["swift", "c", "elixir", "zola", "cytoscape-js", "apache-echarts", "alpine-js", "flowbite-pro", "flipper-zero", "python", "repository"]
+keywords = ["Znalosti", "Kompendium", "Prismatic Pocket", "ReadingPhoneNumbersInRealTime", "MinervaEye", "reading", "books", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,6 +28,6 @@ tone = "night"
 +++
 Znalostní báze, které si ověříte: propojené taxonomie se zdroji, stavěné jako knihy, weby a grafy.
 
-Kategorie má 5 repozitářů; nejčastějšími jazyky jsou [Swift](@/glossary/swift.cs.md) a [Elixir](@/glossary/elixir.cs.md). Vybrané projekty: **Kompendium**.
+Kategorie má 6 repozitářů; nejčastějšími jazyky jsou [Swift](@/glossary/swift.cs.md), [C](@/glossary/c.cs.md) a [Elixir](@/glossary/elixir.cs.md). Vybrané projekty: **Kompendium** a **Prismatic Pocket**.
 
 *Jak kategorie vznikají:* nikdo je ručně nepřiřazuje. Každé klíčové slovo pravidel všech kategorií se poměří s názvem, tématy a popisem [repozitáře](@/glossary/repository.cs.md), nejvíc váží název, a vyhraje nejlepší skóre; když nesedí žádné slovo, rozhodne hlavní jazyk. Forky a [mirrory](@/glossary/mirror.cs.md) se nepočítají za vlastní práci.

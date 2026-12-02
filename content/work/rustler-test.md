@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/rustler-test) and [GitLab](
 
 Related work in [Learning and experiments](@/projects/learning.md): [Test-Elixir](@/work/test-elixir.md) (2017), [skull-elixir](@/work/skull-elixir.md) (2016), [skull-rust](@/work/skull-rust.md) (2016) and [happ](@/work/happ.md) (2021).
 
+Its dossier, inferred from its files, relates it to [magic](@/work/magic.md), [rustler\_mix](@/work/rustler-mix.md), [the-scratch](@/work/the-scratch.md) and [zaas](@/work/zaas.md).
+
+The dossiers of [algorithms-ruby](@/work/algorithms-ruby.md), [astudo](@/work/astudo.md), [gauc.ex](@/work/gauc-ex.md), [happ](@/work/happ.md), [magic](@/work/magic.md), [meili\_rsex](@/work/meili-rsex.md), [rustler\_mix](@/work/rustler-mix.md) and [zaas](@/work/zaas.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 18 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "Large language models"
 description = "Large language models: neural networks trained on text that generate, summarise, classify and extract from natural language, used through prompts and tools."
 template = "term.html"
-weight = 141
+weight = 144
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

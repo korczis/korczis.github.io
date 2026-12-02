@@ -3,7 +3,7 @@
 title = "serde"
 description = "Rust's framework for serialising and deserialising data structures to JSON, TOML, YAML and other formats."
 template = "term.html"
-weight = 195
+weight = 199
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -47,13 +47,17 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [R](https://korczis.github.io/glossary/r/): primary language of 1 original repository; evidence: [datascience](https://github.com/korczis/datascience)
 - [TeX](https://korczis.github.io/glossary/tex/): primary language of 1 original repository; evidence: [corvidae](https://gitlab.com/korczis/corvidae)
 - [XSLT](https://korczis.github.io/glossary/xslt/): primary language of 1 original repository; evidence: [solr-core-minimal](https://github.com/korczis/solr-core-minimal)
-- [Alpine.js](https://korczis.github.io/glossary/alpine-js/): in the stack of 2 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
-- [Apache ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 2 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
-- [Flowbite Pro](https://korczis.github.io/glossary/flowbite-pro/): in the stack of 2 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
+- [Alpine.js](https://korczis.github.io/glossary/alpine-js/): in the stack of 4 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
+- [Apache ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 4 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
+- [Flowbite Pro](https://korczis.github.io/glossary/flowbite-pro/): in the stack of 4 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
+- [Zola](https://korczis.github.io/glossary/zola/): in the stack of 4 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
 - [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 2 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Crisis map](https://github.com/korczis/crisis-map)
-- [Zola](https://korczis.github.io/glossary/zola/): in the stack of 2 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
 - [Cytoscape.js](https://korczis.github.io/glossary/cytoscape-js/): in the stack of 1 curated project; evidence: [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
+- [Firebase](https://korczis.github.io/glossary/firebase/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
+- [Flipper Zero](https://korczis.github.io/glossary/flipper-zero/): in the stack of 1 curated project; evidence: [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
+- [Node.js](https://korczis.github.io/glossary/nodejs/): in the stack of 1 curated project; evidence: [Prismatic site](https://github.com/korczis/prismatic-site)
 - [p5.js](https://korczis.github.io/glossary/p5-js/): in the stack of 1 curated project; evidence: [algoglyph](https://github.com/korczis/algoglyph)
+- [Playwright](https://korczis.github.io/glossary/playwright/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [PostGIS](https://korczis.github.io/glossary/postgis/): in the stack of 1 curated project; evidence: [Crisis map](https://github.com/korczis/crisis-map)
 - [PostgreSQL](https://korczis.github.io/glossary/postgresql/): in the stack of 1 curated project; evidence: [csv2psql](https://github.com/korczis/csv2psql)
 - [Web Audio](https://korczis.github.io/glossary/web-audio/): in the stack of 1 curated project; evidence: [Oscilla](https://github.com/korczis/oscilla)
@@ -103,7 +107,7 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 - [Tomas Korcak](https://korczis.github.io/): Tomas Korcak, staff engineer for AI agent infrastructure (Elixir, Rust): technical due diligence before a deal, and AI agents whose work you can check.
 - [About](https://korczis.github.io/about/): Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote roles: the CV, my languages over the years, and where to find the work.
 - [Case studies](https://korczis.github.io/cases/): Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred.
-- [Glossary](https://korczis.github.io/glossary/): The 276 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
+- [Glossary](https://korczis.github.io/glossary/): The 280 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
 - [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, Elixir and Rust: available remote, full-time or contract. Roles, terms, rate and evidence.
 - [Interfaces](https://korczis.github.io/interfaces/): The site for machines: its Majordomus layer with MCP resource URIs, how to connect an agent over MCP, and every published file described in OpenAPI.
 - [Projects](https://korczis.github.io/projects/): Every project in the catalogue: what it is, what it is built with, whether it is live, and whether Majordomus supervises it.
@@ -134,6 +138,7 @@ Honest instruments and drawn algorithms in the browser: acoustics, physics, sort
 Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs. https://korczis.github.io/projects/knowledge/
 
 - [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace): A defensive taxonomy of epistemic and cognitive manipulation (Czech). Live: https://korczis.github.io/kompendium-epistemicke-anihilace/
+- [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero): A book on epistemic self-defence, compiled into a Flipper Zero app. Live: https://korczis.github.io/prismatic-flipperzero/
 
 ## Data and GIS
 
@@ -149,6 +154,18 @@ Work made from code: a promo reel rendered end to end, a music blog, and a digit
 - [Majordomus reel](https://github.com/korczis/majordomus-reel): A promo reel rendered entirely from code. Live: https://korczis.github.io/majordomus-reel/
 - [Catharsis as a Service](https://github.com/korczis/catharsis-as-a-service): An emotional state transition endpoint. Live: https://korczis.github.io/catharsis-as-a-service/
 - [Sonic Playground](https://github.com/korczis/sonic-playground): Music that moves you, not algorithmic noise. Live: https://korczis.github.io/sonic-playground/
+
+## Security and OSINT
+
+Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them. https://korczis.github.io/projects/security/
+
+- [Prismatic site](https://github.com/korczis/prismatic-site): The public site of an OSINT platform, every page mined from its own source. Live: https://korczis.github.io/prismatic-site/
+
+## Web
+
+Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends. https://korczis.github.io/projects/web/
+
+- [U Tygra](https://github.com/korczis/u-tygra): A pub website with live beer lists, TV signage and a staff admin panel (Czech). Live: https://korczis.github.io/u-tygra/
 
 ## Tools
 
@@ -178,9 +195,8 @@ Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist s
 - edna: Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům přinášel denní horoskopy, výklady karet, životní vhledy a psychologické reflexe. (2025, active within 24 months). page https://korczis.github.io/work/edna/; cs page https://korczis.github.io/cs/work/edna/; GitLab https://gitlab.com/korczis/edna
 - cognitive-reasoning (2025, active within 24 months). page https://korczis.github.io/work/cognitive-reasoning/; cs page https://korczis.github.io/cs/work/cognitive-reasoning/; GitHub https://github.com/korczis/cognitive-reasoning
 
-### Science and visualisation (13)
+### Science and visualisation (12)
 
-- prismatic-flipperzero: Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core (C, 2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/prismatic-flipperzero/; cs page https://korczis.github.io/cs/work/prismatic-flipperzero/; GitHub https://github.com/korczis/prismatic-flipperzero; site https://korczis.github.io/prismatic-flipperzero/
 - algoglyph: Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores. (TypeScript, 2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/algoglyph/; cs page https://korczis.github.io/cs/work/algoglyph/; GitHub https://github.com/korczis/algoglyph; site https://korczis.github.io/algoglyph/
 - oscilla: A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted. (JavaScript, 2026, active within 12 months, 1 stars, supervised by Majordomus). page https://korczis.github.io/work/oscilla/; cs page https://korczis.github.io/cs/work/oscilla/; GitHub https://github.com/korczis/oscilla; site https://korczis.github.io/oscilla/
 - distance-calculator (Elixir, 2024, active within 48 months). page https://korczis.github.io/work/distance-calculator/; cs page https://korczis.github.io/cs/work/distance-calculator/; GitLab https://gitlab.com/korczis/distance-calculator
@@ -194,8 +210,9 @@ Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist s
 - algorithms-ruby: Fundamental algorithms in ruby (C++, 2015, archive). page https://korczis.github.io/work/algorithms-ruby/; cs page https://korczis.github.io/cs/work/algorithms-ruby/; GitHub https://github.com/korczis/algorithms-ruby; GitLab https://gitlab.com/korczis/algorithms-ruby
 - algorithms: Algorithms implementation (C++, 2014, archive). page https://korczis.github.io/work/algorithms/; cs page https://korczis.github.io/cs/work/algorithms/; GitHub https://github.com/korczis/algorithms; GitLab https://gitlab.com/korczis/algorithms
 
-### Knowledge (5)
+### Knowledge (6)
 
+- prismatic-flipperzero: Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core (C, 2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/prismatic-flipperzero/; cs page https://korczis.github.io/cs/work/prismatic-flipperzero/; GitHub https://github.com/korczis/prismatic-flipperzero; site https://korczis.github.io/prismatic-flipperzero/
 - kompendium-epistemicke-anihilace: Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki. (Elixir, 2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/kompendium-epistemicke-anihilace/; cs page https://korczis.github.io/cs/work/kompendium-epistemicke-anihilace/; GitHub https://github.com/korczis/kompendium-epistemicke-anihilace; site https://korczis.github.io/kompendium-epistemicke-anihilace/
 - ReadingPhoneNumbersInRealTime (Swift, 2021, archive). page https://korczis.github.io/work/readingphonenumbersinrealtime/; cs page https://korczis.github.io/cs/work/readingphonenumbersinrealtime/; GitHub https://github.com/korczis/ReadingPhoneNumbersInRealTime
 - MinervaEye: iOS application for book management (Swift, 2020–2021, archive). page https://korczis.github.io/work/minervaeye/; cs page https://korczis.github.io/cs/work/minervaeye/; GitHub https://github.com/korczis/MinervaEye
@@ -265,8 +282,9 @@ Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist s
 - brepta: TTS via REST (JavaScript, 2017, archive). page https://korczis.github.io/work/brepta/; cs page https://korczis.github.io/cs/work/brepta/; GitHub https://github.com/korczis/brepta; GitLab https://gitlab.com/korczis/brepta
 - talkie: node.js TTS application (2015, archive). page https://korczis.github.io/work/talkie/; cs page https://korczis.github.io/cs/work/talkie/; GitHub https://github.com/korczis/talkie; GitLab https://gitlab.com/korczis/talkie
 
-### Security and OSINT (5)
+### Security and OSINT (6)
 
+- prismatic-site: The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository. (JavaScript, 2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/prismatic-site/; cs page https://korczis.github.io/cs/work/prismatic-site/; GitHub https://github.com/korczis/prismatic-site; site https://korczis.github.io/prismatic-site/
 - osint-case-ratcliffe-moscow-2026: Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit (HTML, 2026, active within 12 months, 1 stars). page https://korczis.github.io/work/osint-case-ratcliffe-moscow-2026/; cs page https://korczis.github.io/cs/work/osint-case-ratcliffe-moscow-2026/; GitHub https://github.com/korczis/osint-case-ratcliffe-moscow-2026; site https://korczis.github.io/osint-case-ratcliffe-moscow-2026/
 - magic: All the magic happens here! (Rust, 2017, archive, 2 stars). page https://korczis.github.io/work/magic/; cs page https://korczis.github.io/cs/work/magic/; GitHub https://github.com/korczis/magic; GitLab https://gitlab.com/korczis/magic
 - zlown: Rogue and Evil Access Point (Ruby, 2016, archive, 1 stars). page https://korczis.github.io/work/zlown/; cs page https://korczis.github.io/cs/work/zlown/; GitHub https://github.com/korczis/zlown; GitLab https://gitlab.com/korczis/zlown
@@ -296,7 +314,7 @@ Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist s
 ### Web (15)
 
 - korczis.github.io: Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus. (JavaScript, 2024–2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/korczis-github-io/; cs page https://korczis.github.io/cs/work/korczis-github-io/; GitHub https://github.com/korczis/korczis.github.io
-- prismatic-site: The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository. (JavaScript, 2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/prismatic-site/; cs page https://korczis.github.io/cs/work/prismatic-site/; GitHub https://github.com/korczis/prismatic-site; site https://korczis.github.io/prismatic-site/
+- u-tygra (JavaScript, 2024–2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/u-tygra/; cs page https://korczis.github.io/cs/work/u-tygra/; GitHub https://github.com/korczis/u-tygra; GitLab https://gitlab.com/korczis/u-tygra; site https://korczis.github.io/u-tygra/
 - ApolloCrawler-github-io (HTML, 2016, archive). page https://korczis.github.io/work/apollocrawler-github-io/; cs page https://korczis.github.io/cs/work/apollocrawler-github-io/; GitLab https://gitlab.com/korczis/ApolloCrawler-github-io
 - korczis-com: korczis.com website (HTML, 2014–2015, archive). page https://korczis.github.io/work/korczis-com/; cs page https://korczis.github.io/cs/work/korczis-com/; GitLab https://gitlab.com/korczis/korczis-com
 - korczis-github-com: Github Pages (CSS, 2014–2015, archive). page https://korczis.github.io/work/korczis-github-com/; cs page https://korczis.github.io/cs/work/korczis-github-com/; GitLab https://gitlab.com/korczis/korczis-github-com
@@ -344,9 +362,8 @@ Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist s
 - malina: Raspberry Pi playground (Shell, 2013, archive). page https://korczis.github.io/work/malina/; cs page https://korczis.github.io/cs/work/malina/; GitHub https://github.com/korczis/malina; GitLab https://gitlab.com/korczis/malina
 - sandbox: Something just for fun. This is place where I play with new techs... (Ruby, 2012, archive, 1 stars). page https://korczis.github.io/work/sandbox/; cs page https://korczis.github.io/cs/work/sandbox/; GitHub https://github.com/korczis/sandbox; GitLab https://gitlab.com/korczis/sandbox
 
-### Tools (63)
+### Tools (62)
 
-- u-tygra (JavaScript, 2024–2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/u-tygra/; cs page https://korczis.github.io/cs/work/u-tygra/; GitHub https://github.com/korczis/u-tygra; GitLab https://gitlab.com/korczis/u-tygra; site https://korczis.github.io/u-tygra/
 - astronomists (Python, 2026, active within 12 months). page https://korczis.github.io/work/astronomists/; cs page https://korczis.github.io/cs/work/astronomists/; GitHub https://github.com/korczis/astronomists
 - vomaste.cz (JavaScript, 2026, active within 12 months). page https://korczis.github.io/work/vomaste-cz/; cs page https://korczis.github.io/cs/work/vomaste-cz/; GitHub https://github.com/korczis/vomaste.cz
 - the-psycho (Elixir, 2025–2026, active within 12 months). page https://korczis.github.io/work/the-psycho/; cs page https://korczis.github.io/cs/work/the-psycho/; GitLab https://gitlab.com/korczis/the-psycho

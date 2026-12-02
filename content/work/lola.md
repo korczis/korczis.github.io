@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/lola) and [GitLab](https://
 
 Related work in [Tools](@/projects/tools.md): [generator-microscratch](@/work/generator-microscratch.md) (2014), [lethe.it](@/work/lethe-it.md) (2014–2015), [peg-loader](@/work/peg-loader.md) (2016) and [mapoffacts](@/work/mapoffacts.md) (2017).
 
+Its dossier, inferred from its files, relates it to [generator-the-scratch](@/work/generator-the-scratch.md) and [the-scratch](@/work/the-scratch.md).
+
+The dossiers of [generator-the-scratch](@/work/generator-the-scratch.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 18 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "HTTPoison"
 description = "HTTP klient pro Elixir postavený na knihovně hackney."
 template = "term.html"
-weight = 125
+weight = 128
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

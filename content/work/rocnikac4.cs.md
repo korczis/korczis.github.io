@@ -36,4 +36,6 @@ Zdrojový kód: [GitHub](https://github.com/korczis/Rocnikac4) a [GitLab](https:
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [cs-benchmark](@/work/cs-benchmark.cs.md) (2014), [generator-the-scratch](@/work/generator-the-scratch.cs.md) (2013), [malina](@/work/malina.cs.md) (2013) a [skull-erlang](@/work/skull-erlang.cs.md) (2014).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms](@/work/algorithms.cs.md) a [reflex](@/work/reflex.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

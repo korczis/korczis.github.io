@@ -34,6 +34,10 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/algorithms) a [GitLab](https://gitlab.com/korczis/algorithms).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algorithms-ruby](@/work/algorithms-ruby.cs.md) (2015), [prismatic-flipperzero](@/work/prismatic-flipperzero.cs.md) (2026), [big-png](@/work/big-png.cs.md) (2015) a [haskell-world](@/work/haskell-world.cs.md) (2016).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algorithms-ruby](@/work/algorithms-ruby.cs.md) (2015), [big-png](@/work/big-png.cs.md) (2015), [haskell-world](@/work/haskell-world.cs.md) (2016) a [maze-rs](@/work/maze-rs.cs.md) (2016).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms-ruby](@/work/algorithms-ruby.cs.md), [maze](@/work/maze.cs.md), [skull-cpp](@/work/skull-cpp.cs.md) a [skull-java](@/work/skull-java.cs.md).
+
+Za související ho označují dossiery projektů [Rocnikac4](@/work/rocnikac4.cs.md), [algorithms-ruby](@/work/algorithms-ruby.cs.md), [korczis-github-com](@/work/korczis-github-com.cs.md), [maze-rs](@/work/maze-rs.cs.md), [skull-c](@/work/skull-c.cs.md) a [skull-java](@/work/skull-java.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 20 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

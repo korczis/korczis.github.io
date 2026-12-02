@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/esri) a [GitLab](https://git
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [apollo-crawler](@/work/apollo-crawler.cs.md) (2014), [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md) (2014), [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.cs.md) (2014–2015) a [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md) (2015).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [csv2psql](@/work/csv2psql.cs.md), [czech-stats](@/work/czech-stats.cs.md), [distance-calculator](@/work/distance-calculator.cs.md) a [simple\_geocoder](@/work/simple-geocoder.cs.md).
+
+Za související ho označují dossiery projektů [data](@/work/data.cs.md) a [korczis-github-com](@/work/korczis-github-com.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

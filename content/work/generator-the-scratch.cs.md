@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/generator-the-scratch) a [Gi
 
 Související práce v kategorii [Učení a experimenty](@/projects/learning.cs.md): [node-proxy-upload](@/work/node-proxy-upload.cs.md) (2016), [Test-Elixir](@/work/test-elixir.cs.md) (2017), [Rocnikac4](@/work/rocnikac4.cs.md) (2013) a [cs-benchmark](@/work/cs-benchmark.cs.md) (2014).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [generator-microscratch](@/work/generator-microscratch.cs.md), [lola](@/work/lola.cs.md) a [the-scratch](@/work/the-scratch.cs.md).
+
+Za související ho označují dossiery projektů [generator-microscratch](@/work/generator-microscratch.cs.md), [lola](@/work/lola.cs.md) a [the-scratch](@/work/the-scratch.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 7 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

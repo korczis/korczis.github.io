@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/rustas) a [GitLab](https://g
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [graph-flow](@/work/graph-flow.cs.md) (2017), [maze-rs](@/work/maze-rs.cs.md) (2016), [algoglyph](@/work/algoglyph.cs.md) (2026) a [maze](@/work/maze.cs.md) (2016).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [in-rust-we-trust](@/work/in-rust-we-trust.cs.md).
+
+Za související ho označují dossiery projektů [in-rust-we-trust](@/work/in-rust-we-trust.cs.md) a [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 8 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

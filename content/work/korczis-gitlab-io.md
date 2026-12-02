@@ -17,7 +17,7 @@ og_description = "korczis.gitlab.io: Web in CSS, Elixir and SCSS, 2025, active i
 og_image = "og/work-korczis-gitlab-io.png"
 schema = "project"
 keywords = ["korczis.gitlab.io", "Web", "CSS", "Elixir", "SCSS", "2025", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["css", "elixir", "scss", "html", "eex", "zola", "tailwind-css", "phoenix", "sqlite", "rust", "rustler", "gitlab-ci", "fly-io", "static-site-generator", "repository", "commit", "open-source"]
+terms = ["css", "elixir", "scss", "html", "eex", "zola", "tailwind-css", "phoenix", "sqlite", "rust", "rustler", "gitlab-ci", "gitlab-pages", "fly-io", "static-site-generator", "repository", "commit", "open-source"]
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,6 +35,10 @@ The [repository](@/glossary/repository.md) was created on 22 August 2025; its la
 
 Its source is on [GitLab](https://gitlab.com/korczis/korczis.gitlab.io).
 
-Related work in [Web](@/projects/web.md): [tosh](@/work/tosh.md) (2019), [prismatic-site](@/work/prismatic-site.md) (2026), [korczis.github.io](@/work/korczis-github-io.md) (2024–2026) and [nestravenkam](@/work/nestravenkam.md) (2019).
+Related work in [Web](@/projects/web.md): [tosh](@/work/tosh.md) (2019), [U Tygra](@/work/u-tygra.md) (2024–2026), [korczis.github.io](@/work/korczis-github-io.md) (2024–2026) and [nestravenkam](@/work/nestravenkam.md) (2019).
+
+Its dossier, inferred from its files, relates it to [korczis-github-com](@/work/korczis-github-com.md), [korczis.github.io](@/work/korczis-github-io.md), [prismatic-blog](@/work/prismatic-blog.md) and [Sonic Playground](@/work/sonic-playground.md).
+
+The dossiers of [korczis-com](@/work/korczis-com.md), [korczis-github-com](@/work/korczis-github-com.md) and [korczis.github.io](@/work/korczis-github-io.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

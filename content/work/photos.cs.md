@@ -36,4 +36,6 @@ Zdrojový kód: [GitHub](https://github.com/korczis/photos) a [GitLab](https://g
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [principal](@/work/principal.cs.md) (2014), [codecademy](@/work/codecademy.cs.md) (2014), [ares-api](@/work/ares-api.cs.md) (2014) a [generator-microscratch](@/work/generator-microscratch.cs.md) (2014).
 
+Za související ho označují dossiery projektů [3d-print](@/work/3d-print.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

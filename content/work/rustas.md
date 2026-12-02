@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/rustas) and [GitLab](https:
 
 Related work in [Science and visualisation](@/projects/science.md): [graph-flow](@/work/graph-flow.md) (2017), [maze-rs](@/work/maze-rs.md) (2016), [algoglyph](@/work/algoglyph.md) (2026) and [maze](@/work/maze.md) (2016).
 
+Its dossier, inferred from its files, relates it to [in-rust-we-trust](@/work/in-rust-we-trust.md).
+
+The dossiers of [in-rust-we-trust](@/work/in-rust-we-trust.md) and [rocksdb\_indexer](@/work/rocksdb-indexer.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 8 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

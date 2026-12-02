@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/gooddata_connectors_metadata
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md) (2014), [apollo-crawler](@/work/apollo-crawler.cs.md) (2014), [esri](@/work/esri.cs.md) (2014) a [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md) (2015).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gooddata-fs](@/work/gooddata-fs.cs.md), [gooddata-lcm-tool](@/work/gooddata-lcm-tool.cs.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md) a [grache](@/work/grache.cs.md).
+
+Za související ho označují dossiery projektů [gooddata-lcm-tool](@/work/gooddata-lcm-tool.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

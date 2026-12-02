@@ -37,4 +37,6 @@ Its source is on [GitLab](https://gitlab.com/korczis/hydra).
 
 Related work in [Libraries](@/projects/libraries.md): [gauc.ex](@/work/gauc-ex.md) (2017–2018), [peg-parser](@/work/peg-parser.md) (2016), [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.md) (2016) and [easy-plugin-plugins](@/work/easy-plugin-plugins.md) (2016).
 
+Its dossier, inferred from its files, relates it to [apollo-crawler-extension](@/work/apollo-crawler-extension.md), [microcrawler-browser](@/work/microcrawler-browser.md) and [microcrawler-elixir](@/work/microcrawler-elixir.md).
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

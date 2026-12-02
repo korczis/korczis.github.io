@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/datascience) a [GitLab](http
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata-proxy](@/work/gooddata-proxy.cs.md) (2016), [gooddata-fs](@/work/gooddata-fs.cs.md) (2016), [microcrawler-ng](@/work/microcrawler-ng.cs.md) (2016) a [microcrawler-crawler-craiglist-com](@/work/microcrawler-crawler-craiglist-com.cs.md) (2016).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [data](@/work/data.cs.md).
+
+Za související ho označují dossiery projektů [apollo-box](@/work/apollo-box.cs.md), [data](@/work/data.cs.md), [data-playground](@/work/data-playground.cs.md), [datasciencecoursera](@/work/datasciencecoursera.cs.md), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md) a [docker-dstk](@/work/docker-dstk.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

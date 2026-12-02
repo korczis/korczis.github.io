@@ -3,7 +3,7 @@
 title = "systemd"
 description = "The init system and service manager of most Linux distributions: units, dependencies, timers, logging (journald)."
 template = "term.html"
-weight = 203
+weight = 207
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

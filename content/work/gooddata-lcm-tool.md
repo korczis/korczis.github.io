@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/gooddata-lcm-tool) and [Git
 
 Related work in [Data and GIS](@/projects/data.md): [jetel](@/work/jetel.md) (2015–2016), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) (2014–2015), [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md) (2015) and [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.md) (2014–2015).
 
+Its dossier, inferred from its files, relates it to [csv2psql](@/work/csv2psql.md), [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md), [gdc-dumpator](@/work/gdc-dumpator.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) and [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.md).
+
+The dossiers of [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) and [gooddata\_connectors\_metadata](@/work/gooddata-connectors-metadata.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/data-playground).
 
 Related work in [Data and GIS](@/projects/data.md): [ctu-cz](@/work/ctu-cz.md) (2020), [czech-stats](@/work/czech-stats.md) (2020), [rocksdb\_indexer](@/work/rocksdb-indexer.md) (2022) and [microcrawler-crawler-all](@/work/microcrawler-crawler-all.md) (2016–2017).
 
+Its dossier, inferred from its files, relates it to [ctu-cz](@/work/ctu-cz.md), [data](@/work/data.md) and [datascience](@/work/datascience.md).
+
+The dossiers of [ctu-cz](@/work/ctu-cz.md), [czech-stats](@/work/czech-stats.md) and [docker-dstk](@/work/docker-dstk.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws its only commit as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

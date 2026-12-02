@@ -17,7 +17,7 @@ og_description = "ratnet: Bezpečnost a OSINT, 2014, archiv. Zdrojový kód: Git
 og_image = "og/cs-work-ratnet.png"
 schema = "project"
 keywords = ["ratnet", "Bezpečnost a OSINT", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+terms = ["nodejs", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 
 [[extra.viz]]
 kind = "pulse"
@@ -35,5 +35,9 @@ tone = "night"
 Zdrojový kód: [GitHub](https://github.com/korczis/ratnet) a [GitLab](https://gitlab.com/korczis/ratnet).
 
 Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [peacemaker](@/work/peacemaker.cs.md) (2014), [zlown](@/work/zlown.cs.md) (2016), [magic](@/work/magic.cs.md) (2017) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [peacemaker](@/work/peacemaker.cs.md), [twitter-analysis](@/work/twitter-analysis.cs.md) a [zlown](@/work/zlown.cs.md).
+
+Za související ho označují dossiery projektů [korczis-github-com](@/work/korczis-github-com.cs.md) a [peacemaker](@/work/peacemaker.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

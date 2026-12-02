@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/wangsta) a [GitLab](https://
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [iCave](@/work/icave.cs.md) (2014–2015), [grache](@/work/grache.cs.md) (2015), [magicbiz](@/work/magicbiz.cs.md) (2015) a [lethe.it](@/work/lethe-it.cs.md) (2014–2015).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ideas](@/work/ideas.cs.md), [magicbiz](@/work/magicbiz.cs.md) a [nosqlight](@/work/nosqlight.cs.md).
+
+Za související ho označují dossiery projektů [magicbiz](@/work/magicbiz.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

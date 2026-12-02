@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/peg-loader) a [GitLab](https
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [lethe.it](@/work/lethe-it.cs.md) (2014–2015), [mapoffacts](@/work/mapoffacts.cs.md) (2017), [zaas](@/work/zaas.cs.md) (2017) a [bcnode-old](@/work/bcnode-old.cs.md) (2018).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.cs.md) a [peg-parser](@/work/peg-parser.cs.md).
+
+Za související ho označují dossiery projektů [peg-parser](@/work/peg-parser.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

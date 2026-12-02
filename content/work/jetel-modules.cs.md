@@ -36,4 +36,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/jetel-modules) a [GitLab](ht
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [data](@/work/data.cs.md) (2014–2015), [mapofffacts.com](@/work/mapofffacts-com.cs.md) (2015), [microcrawler-ng](@/work/microcrawler-ng.cs.md) (2016) a [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md) (2014–2015).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [jetel](@/work/jetel.cs.md).
+
+Za související ho označují dossiery projektů [jetel](@/work/jetel.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

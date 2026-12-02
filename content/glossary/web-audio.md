@@ -3,7 +3,7 @@
 title = "Web Audio"
 description = "The browser API for generating, processing and analysing sound in real time."
 template = "term.html"
-weight = 221
+weight = 225
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,7 +16,7 @@ kind = "technology"
 definition = "The browser API for generating, processing and analysing sound in real time."
 aliases = ["Web Audio API"]
 reference = { title = "MDN Web Docs: Web Audio API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" }
-pages = ["projects/science.md", "services/interactive-data-products.md", "work/oscilla.md"]
+pages = ["projects/science.md", "services/interactive-data-products.md", "work/oscilla.md", "work/sonic-playground.md"]
 related = ["data-visualisation", "flowbite-pro", "javascript", "p5-js", "alpine-js", "apache-echarts", "elixir", "html"]
 og_title = "Web Audio: glossary"
 og_image = "og/glossary-web-audio.png"
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Web Audio is part of 1 of my public repositories, from 2026 to 2026.
+Web Audio is part of 2 of my public repositories, from 2026 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (1).
+What it was for: [Media and art](@/projects/media.md) (1) and [Science and visualisation](@/projects/science.md) (1).
 
-Most recently: [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.
+Most recently: [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.
 
-1 of these projects runs as a live site.
+2 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Web Audio: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Web Audio to the repositories and to the other languages and technologies they use together.

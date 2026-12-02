@@ -37,4 +37,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/meili_rsex).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [kuzu-ex](@/work/kuzu-ex.cs.md) (2024), [Crisis map](@/work/crisis-map.cs.md) (2026), [ctu-cz](@/work/ctu-cz.cs.md) (2020) a [czech-stats](@/work/czech-stats.cs.md) (2020).
 
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [astudo](@/work/astudo.cs.md), [comtesse](@/work/comtesse.cs.md), [rustler-test](@/work/rustler-test.cs.md) a [rustler\_mix](@/work/rustler-mix.cs.md).
+
+Za související ho označují dossiery projektů [astudo](@/work/astudo.cs.md), [comtesse](@/work/comtesse.cs.md) a [Gists search](@/work/gists-search.cs.md).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 7 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

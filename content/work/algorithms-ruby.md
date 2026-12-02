@@ -36,4 +36,8 @@ Its source is on [GitHub](https://github.com/korczis/algorithms-ruby) and [GitLa
 
 Related work in [Science and visualisation](@/projects/science.md): [algorithms](@/work/algorithms.md) (2014), [haskell-world](@/work/haskell-world.md) (2016), [maze](@/work/maze.md) (2016) and [Oscilla](@/work/oscilla.md) (2026).
 
+Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md), [rustler-test](@/work/rustler-test.md), [skull-cpp](@/work/skull-cpp.md) and [skull-ruby](@/work/skull-ruby.md).
+
+The dossiers of [algorithms](@/work/algorithms.md), [codecademy](@/work/codecademy.md), [kpmap-ruby](@/work/kpmap-ruby.md) and [skull-ruby](@/work/skull-ruby.md) name it as related.
+
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 12 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
