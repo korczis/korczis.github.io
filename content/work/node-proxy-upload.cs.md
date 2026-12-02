@@ -20,6 +20,16 @@ keywords = ["node-proxy-upload", "Učení a experimenty", "JavaScript", "2016", 
 terms = ["javascript", "nodejs", "express", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

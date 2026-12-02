@@ -20,6 +20,16 @@ keywords = ["kuzu-ex", "Data a GIS", "Elixir", "Python", "2024", "GitLab", "Tom√
 terms = ["elixir", "python", "kuzudb", "cypher", "tesla", "jason", "dockerfile", "credo", "gitlab-ci", "gis", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

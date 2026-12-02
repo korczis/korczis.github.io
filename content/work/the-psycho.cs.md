@@ -20,6 +20,16 @@ keywords = ["the-psycho", "Nástroje", "Elixir", "HTML+EEX", "JavaScript", "2025
 terms = ["elixir", "eex", "javascript", "css", "phoenix", "ecto", "postgresql", "tailwind-css", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

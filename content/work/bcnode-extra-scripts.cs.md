@@ -20,6 +20,16 @@ keywords = ["bcnode-extra-scripts", "Nástroje", "Shell", "2018", "GitHub", "Git
 terms = ["shell", "dockerfile", "prometheus", "grafana", "libp2p", "homebrew", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

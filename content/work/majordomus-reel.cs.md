@@ -20,6 +20,16 @@ keywords = ["Majordomus reel", "majordomus-reel", "Média a umění", "JavaScrip
 terms = ["javascript", "html", "shell", "css", "python", "nodejs", "p5-js", "apache-echarts", "cytoscape-js", "tailwind-css", "flowbite-pro", "puppeteer", "ffmpeg", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

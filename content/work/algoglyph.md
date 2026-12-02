@@ -20,6 +20,16 @@ keywords = ["algoglyph", "Science and visualisation", "TypeScript", "Rust", "Jav
 terms = ["typescript", "rust", "javascript", "html", "shell", "just", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "rhai", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

@@ -20,6 +20,16 @@ keywords = ["vomaste.cz", "Nástroje", "JavaScript", "HTML", "Shell", "2026", "G
 terms = ["javascript", "html", "shell", "css", "just", "zola", "tera", "json-schema", "json-ld", "nodejs", "tailwind-css", "esbuild", "playwright", "github-pages", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

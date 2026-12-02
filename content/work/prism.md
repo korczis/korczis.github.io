@@ -20,6 +20,16 @@ keywords = ["prism", "Tools", "2024–2026", "GitLab", "Tomas Korcak", "korczis"
 terms = ["elixir", "nx", "axon", "kuzudb", "meilisearch", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

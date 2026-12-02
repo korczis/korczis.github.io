@@ -20,6 +20,16 @@ keywords = ["Majordomus", "prismatic-majordomus", "Inženýrství AI", "Rust", "
 terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "webassembly", "git", "yaml", "json-schema", "openapi", "rhai", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "mermaid", "p5-js", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

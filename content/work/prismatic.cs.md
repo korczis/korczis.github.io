@@ -20,6 +20,16 @@ keywords = ["prismatic", "Nástroje", "Elixir", "JavaScript", "Python", "2025", 
 terms = ["elixir", "javascript", "python", "shell", "css", "html", "phoenix", "postgresql", "ecto", "broadway", "genstage", "elixir-flow", "req", "finch", "tailwind-css", "gitlab-ci", "github-actions", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

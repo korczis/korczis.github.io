@@ -20,6 +20,16 @@ keywords = ["Kompendium", "kompendium-epistemicke-anihilace", "Knowledge", "Elix
 terms = ["elixir", "javascript", "python", "html", "shell", "rust", "zola", "cytoscape-js", "apache-echarts", "alpine-js", "flowbite-pro", "tailwind-css", "p5-js", "webassembly", "playwright", "axe-core", "github-pages", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

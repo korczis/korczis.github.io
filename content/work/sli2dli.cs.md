@@ -20,6 +20,16 @@ keywords = ["sli2dli", "Nástroje", "Rust", "Makefile", "2017", "GitHub", "GitLa
 terms = ["rust", "makefile", "serde", "csv", "clap", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

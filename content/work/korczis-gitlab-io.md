@@ -20,6 +20,16 @@ keywords = ["korczis.gitlab.io", "Web", "CSS", "Elixir", "SCSS", "2025", "GitLab
 terms = ["css", "elixir", "scss", "html", "eex", "zola", "tailwind-css", "phoenix", "sqlite", "rust", "rustler", "gitlab-ci", "gitlab-pages", "fly-io", "static-site-generator", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

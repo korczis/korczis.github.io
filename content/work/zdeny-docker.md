@@ -20,6 +20,16 @@ keywords = ["zdeny-docker", "Systems and infrastructure", "Dockerfile", "Shell",
 terms = ["dockerfile", "shell", "python", "git", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

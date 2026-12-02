@@ -20,6 +20,16 @@ keywords = ["maze-rs", "Science and visualisation", "Rust", "HTML", "2016", "Git
 terms = ["rust", "html", "clap", "serde", "javascript", "travis-ci", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

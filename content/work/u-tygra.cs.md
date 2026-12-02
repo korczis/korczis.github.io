@@ -20,6 +20,16 @@ keywords = ["U Tygra", "u-tygra", "Web", "JavaScript", "HTML", "CSS", "2024–20
 terms = ["javascript", "html", "css", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "tera", "tailwind-css", "axe-core", "github-actions", "gitlab-ci", "github-pages", "gitlab-pages", "static-site-generator", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

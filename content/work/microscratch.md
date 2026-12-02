@@ -20,6 +20,16 @@ keywords = ["microscratch", "Web", "JavaScript", "CSS", "2014–2015", "GitHub",
 terms = ["javascript", "css", "nodejs", "express", "ember-js", "couchdb", "socket-io", "gulp", "handlebars", "scss", "bootstrap", "bower", "static-site-generator", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

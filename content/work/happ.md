@@ -20,6 +20,16 @@ keywords = ["happ", "Learning and experiments", "C++", "Objective-C", "Swift", "
 terms = ["cpp", "objective-c", "swift", "rust", "shell", "cmake", "c", "elixir", "phoenix", "haskell", "nodejs", "prolog", "swiftui", "qt", "opengl", "dockerfile", "postgresql", "elasticsearch", "kibana", "gitlab-ci", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

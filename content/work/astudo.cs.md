@@ -20,6 +20,16 @@ keywords = ["astudo", "Nástroje", "Elixir", "CSS", "Rust", "2022", "GitLab", "T
 terms = ["elixir", "css", "rust", "dockerfile", "javascript", "phoenix", "rustler", "tokio", "grpc", "protobuf", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

@@ -20,6 +20,16 @@ keywords = ["docker-gooddata-ruby", "Data a GIS", "Ruby", "Shell", "2015", "GitH
 terms = ["ruby", "shell", "dockerfile", "gis", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

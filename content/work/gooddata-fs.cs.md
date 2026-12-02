@@ -20,6 +20,16 @@ keywords = ["gooddata-fs", "Data a GIS", "Rust", "Makefile", "Shell", "2016", "G
 terms = ["rust", "makefile", "shell", "dockerfile", "gis", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

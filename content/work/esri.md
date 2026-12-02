@@ -20,6 +20,16 @@ keywords = ["esri", "Data and GIS", "Ruby", "2014", "GitHub", "GitLab", "Tomas K
 terms = ["ruby", "gli", "postgresql", "postgis", "nokogiri", "rspec", "travis-ci", "gis", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

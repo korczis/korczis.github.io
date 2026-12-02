@@ -20,6 +20,16 @@ keywords = ["cluster-kubernetes", "Systems and infrastructure", "Shell", "Smarty
 terms = ["shell", "smarty", "kubernetes", "helm", "couchbase", "elasticsearch", "kibana", "rabbitmq", "etcd", "grafana", "prometheus", "fluentd", "postgresql", "nominatim", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

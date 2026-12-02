@@ -20,6 +20,16 @@ keywords = ["MindScape", "Tools", "2023", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["rust", "elixir", "phoenix", "prolog", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

@@ -20,6 +20,16 @@ keywords = ["pdf_renderer", "Tools", "Python", "Dockerfile", "Makefile", "2024",
 terms = ["python", "dockerfile", "makefile", "django", "django-rest-framework", "dramatiq", "rabbitmq", "postgresql", "poetry", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

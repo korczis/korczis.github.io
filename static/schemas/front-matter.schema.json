@@ -127,6 +127,7 @@
                   "atlas",
                   "constellation",
                   "experience",
+                  "flow",
                   "graph",
                   "languages",
                   "pack",
@@ -140,6 +141,7 @@
               },
               "source": {
                 "enum": [
+                  "work.architecture",
                   "github.contributions",
                   "github.languages",
                   "index.languages",

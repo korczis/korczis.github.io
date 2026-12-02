@@ -20,6 +20,16 @@ keywords = ["el-magico-cache", "Tools", "Elixir", "Shell", "Makefile", "2023", "
 terms = ["elixir", "shell", "makefile", "nix", "html", "dockerfile", "erlang", "plug", "cowboy", "open-api-spex", "fly-io", "github-actions", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

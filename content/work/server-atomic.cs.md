@@ -20,6 +20,16 @@ keywords = ["server-atomic", "Systémy a infrastruktura", "Shell", "2019", "GitH
 terms = ["shell", "ansible", "dockerfile", "cockpit", "fail2ban", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

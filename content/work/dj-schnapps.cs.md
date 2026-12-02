@@ -20,6 +20,16 @@ keywords = ["dj-schnapps", "Média a umění", "Elixir", "CSS", "JavaScript", "2
 terms = ["elixir", "css", "javascript", "m4", "html", "makefile", "graphviz", "shell", "rust", "phoenix", "gitlab-ci", "data-visualisation", "repository", "commit", "open-source"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

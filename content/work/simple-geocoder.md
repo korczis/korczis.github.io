@@ -20,6 +20,16 @@ keywords = ["simple_geocoder", "Tools", "Elixir", "Shell", "HTML+EEX", "2024", "
 terms = ["elixir", "shell", "eex", "erlang", "cachex", "tesla", "csv", "openstreetmap", "nominatim", "dockerfile", "open-source", "repository", "commit"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"
