@@ -1,0 +1,3 @@
+# Fixture for scripts/check-quality.mjs: the [index] hidden list only.
+[index]
+hidden = ["secret"]

@@ -224,6 +224,23 @@
       ]
     },
     {
+      "id": "quality-lib",
+      "name": "The quality ratchet behaves on its fixtures, every line of scripts/quality.mjs run",
+      "rule": "project.quality-ratchet",
+      "rule_file": ".ai/repo/rules/project/quality-ratchet.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "experience",
       "name": "Experience data matches its schema",
       "rule": null,
@@ -602,6 +619,23 @@
       "name": "The landing keeps its contract: sections, links, CTA budget, nothing hidden",
       "rule": "project.landing-contract",
       "rule_file": ".ai/repo/rules/project/landing-contract.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "name": "Quality only ratchets up: no hard metric below its bar in data/quality.json, every gain written",
+      "rule": "project.quality-ratchet",
+      "rule_file": ".ai/repo/rules/project/quality-ratchet.v1.md",
       "ci": true,
       "where": [
         {
