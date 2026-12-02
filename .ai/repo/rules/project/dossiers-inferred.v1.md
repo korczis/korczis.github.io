@@ -35,9 +35,12 @@ client's or a person's name, so the dossier passes the same NDA gate as every ot
 - Provenance is part of the dossier: `provenance: inferred`, `sources.commit` (the head the files
   were read at), `sources.read_at`, `sources.read` (the files read) and `confidence` (low, medium,
   high).
-- Wherever a dossier is shown (a project page, llms.txt, JSON-LD, an OG card), it is labelled as
-  inferred, with its commit, date and confidence, and links its sources; no page states it as a
-  measured fact.
+- Wherever a dossier is shown (a project page, the landing's `#latest`, llms-full.txt, JSON-LD, an
+  OG card), it is labelled as inferred, with its commit, date and confidence, and links its sources;
+  no page states it as a measured fact. In JSON-LD the summary is an `abstract` disclosed by a
+  CreativeWork whose `creativeWorkStatus` is inferred; no description or `og_description` carries
+  it (`scripts/check-seo.mjs`, `scripts/check-work-pages.mjs`, `scripts/check-landing.mjs`,
+  `scripts/build-llms.mjs --check`).
 - Every text is in every language of the site (`en`, `cs`), none blank (rule `project.i18n-everywhere`).
 - The architecture is a Mermaid `flowchart LR` or `flowchart TD` of 4 to 12 nodes, with no HTML
   and no `click`, `style`, `linkStyle`, `classDef`, `class` or `%%` init directive: the page

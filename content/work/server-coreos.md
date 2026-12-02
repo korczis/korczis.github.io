@@ -18,6 +18,7 @@ og_image = "og/work-server-coreos.png"
 schema = "project"
 keywords = ["server-coreos", "Systems and infrastructure", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["coreos", "repository", "commit", "open-source"]
+related_work = ["apollon", "caregiver", "cluster", "docker-conf2015", "docks", "microcrawler", "server-archlinux", "server-atomic", "server-nixos"]
 
 [[extra.viz]]
 kind = "pulse"

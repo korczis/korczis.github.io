@@ -18,6 +18,7 @@ og_image = "og/work-oscilla.png"
 schema = "project"
 keywords = ["Oscilla", "Science and visualisation", "JavaScript", "HTML", "CSS", "acoustics", "audio", "dsp", "education", "signal-processing", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "css", "swift", "shell", "web-audio", "alpine-js", "p5-js", "tailwind-css", "flowbite-pro", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "dj-schnapps", "korczis.github.io", "majordomus-reel", "prismatic-majordomus", "sonic-playground"]
 
 [[extra.viz]]
 kind = "pulse"

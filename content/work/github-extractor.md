@@ -18,6 +18,7 @@ og_image = "og/work-github-extractor.png"
 schema = "project"
 keywords = ["github-extractor", "Data and GIS", "JavaScript", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "nodejs", "github-api", "gis", "repository", "commit", "open-source"]
+related_work = ["gh-exec-3000", "json2csv", "korczis-github-com", "twitter-analysis"]
 
 [[extra.viz]]
 kind = "pulse"

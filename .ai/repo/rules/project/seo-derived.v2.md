@@ -76,7 +76,10 @@ not parse, a page with other than one `<h1>`, or a canonical URL missing from th
 a `FAQPage` question or answer the page does not show (or a visible one it lacks), a `knowsAbout`
 entry that is not a measured skill or technology, has no built /glossary/ page or is a library the
 bundle keeps out, a `sameAs` host that is not a profile host, a `cv.roles` entry without its dated
-role, or a /hire/ h1 without the author.
+role, or a /hire/ h1 without the author; on a JSON-LD `abstract` (an inferred dossier summary) that
+neither is nor is `subjectOf` a CreativeWork whose `creativeWorkStatus` says inferred in the page's
+language, or a description, `og:description` or `twitter:description` that carries a dossier's
+summary (descriptions stay measured; rule `project.dossiers-inferred`).
 `build-og.mjs --check` exits 1 on a missing PNG, one stale against its card, not the recorded
 render, without its encoder version, over its byte budget, a file of `static/og` no page names,
 or a renderer the refresh workflow does not install; on a drawn URL that differs from the

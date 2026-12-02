@@ -18,6 +18,7 @@ og_image = "og/work-skull-rust.png"
 schema = "project"
 keywords = ["skull-rust", "Learning and experiments", "Rust", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "repository", "commit", "open-source"]
+related_work = ["skull", "skull-cpp", "skull-elixir", "skull-emscripten"]
 
 [[extra.viz]]
 kind = "pulse"

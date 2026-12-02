@@ -18,6 +18,7 @@ og_image = "og/work-web-spa.png"
 schema = "project"
 keywords = ["web-spa", "Web", "JavaScript", "Elixir", "Elm", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "elixir", "elm", "html", "phoenix", "ueberauth", "bootstrap", "webpack", "bower", "dockerfile", "travis-ci", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["Test-Elixir", "mapoffacts", "microscratch", "the-scratch", "zaas"]
 
 [[extra.viz]]
 kind = "pulse"

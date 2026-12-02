@@ -18,6 +18,7 @@ og_image = "og/work-el-magico-cache.png"
 schema = "project"
 keywords = ["el-magico-cache", "Tools", "Elixir", "Shell", "Makefile", "2023", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["elixir", "shell", "makefile", "nix", "html", "dockerfile", "erlang", "plug", "cowboy", "open-api-spex", "fly-io", "github-actions", "open-source", "repository", "commit"]
+related_work = ["dispatcher", "grache", "job-processor", "rest-hello-world-benchmark", "rocksdb_indexer"]
 
 [[extra.viz]]
 kind = "pulse"

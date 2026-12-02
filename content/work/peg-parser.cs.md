@@ -18,6 +18,7 @@ og_image = "og/cs-work-peg-parser.png"
 schema = "project"
 keywords = ["peg-parser", "Knihovny", "JavaScript", "HTML", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "html", "peg-js", "babel", "webpack", "jest", "eslint", "open-source", "repository", "commit"]
+related_work = ["peg-loader"]
 
 [[extra.viz]]
 kind = "pulse"

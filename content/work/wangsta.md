@@ -18,6 +18,7 @@ og_image = "og/work-wangsta.png"
 schema = "project"
 keywords = ["wangsta", "Tools", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["postgresql", "couchbase", "open-source", "repository", "commit"]
+related_work = ["ideas", "magicbiz", "nosqlight"]
 
 [[extra.viz]]
 kind = "pulse"

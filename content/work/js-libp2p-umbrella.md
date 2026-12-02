@@ -18,6 +18,7 @@ og_image = "og/work-js-libp2p-umbrella.png"
 schema = "project"
 keywords = ["js-libp2p-umbrella", "Tools", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "libp2p", "open-source", "repository", "commit"]
+related_work = ["bcnode-extra-scripts", "bcnode-old"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/cs-work-happ.png"
 schema = "project"
 keywords = ["happ", "Učení a experimenty", "C++", "Objective-C", "Swift", "2021", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["cpp", "objective-c", "swift", "rust", "shell", "cmake", "c", "elixir", "phoenix", "haskell", "nodejs", "prolog", "swiftui", "qt", "opengl", "dockerfile", "postgresql", "elasticsearch", "kibana", "gitlab-ci", "repository", "commit", "open-source"]
+related_work = ["haskell-world", "in-rust-we-trust", "rustler-test", "rustler_mix", "skull"]
 
 [[extra.viz]]
 kind = "pulse"

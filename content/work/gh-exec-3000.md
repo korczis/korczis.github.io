@@ -18,6 +18,7 @@ og_image = "og/work-gh-exec-3000.png"
 schema = "project"
 keywords = ["gh-exec-3000", "Systems and infrastructure", "Dockerfile", "Shell", "2022", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["dockerfile", "shell", "github-actions", "elixir", "rust", "nodejs", "repository", "commit", "open-source"]
+related_work = ["aws-lambda-docker", "github-extractor", "zdeny-docker"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/cs-work-cs-benchmark.png"
 schema = "project"
 keywords = ["cs-benchmark", "Učení a experimenty", "C#", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["csharp", "dotnet", "repository", "commit", "open-source"]
+related_work = ["reflex", "rest-hello-world-benchmark"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/work-test-elixir.png"
 schema = "project"
 keywords = ["Test-Elixir", "Learning and experiments", "Elixir", "JavaScript", "HTML", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "javascript", "html", "css", "phoenix", "ecto", "postgresql", "elasticsearch", "logstash", "kibana", "dockerfile", "repository", "commit", "open-source"]
+related_work = ["kanec", "twitter-analysis", "web-spa"]
 
 [[extra.viz]]
 kind = "pulse"

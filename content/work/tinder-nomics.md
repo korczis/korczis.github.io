@@ -18,6 +18,7 @@ og_image = "og/work-tinder-nomics.png"
 schema = "project"
 keywords = ["tinder-nomics", "Tools", "2025–2026", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["markdown", "open-source", "repository", "commit"]
+related_work = ["past", "prism"]
 
 [[extra.viz]]
 kind = "pulse"

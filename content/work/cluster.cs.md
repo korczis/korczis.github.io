@@ -18,6 +18,7 @@ og_image = "og/cs-work-cluster.png"
 schema = "project"
 keywords = ["cluster", "Systémy a infrastruktura", "Ruby", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "gli", "kubernetes", "coreos", "aws", "repository", "commit", "open-source"]
+related_work = ["apollon", "aws-lambda-docker", "cluster-kubernetes", "k8s-orbis-pictus", "server-coreos"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/cs-work-microcrawler.png"
 schema = "project"
 keywords = ["microcrawler", "Data a GIS", "Shell", "2016–2017", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "coreos", "fleet", "systemd", "etcd", "dockerfile", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "cluster-kubernetes", "docks", "gauc.ex", "korczis-github-com", "mapoffacts", "microcrawler-browser", "microcrawler-couchapp", "microcrawler-elixir", "microcrawler-js", "microcrawler-ng", "server-coreos"]
 
 [[extra.viz]]
 kind = "pulse"

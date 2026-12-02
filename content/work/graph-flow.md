@@ -18,6 +18,7 @@ og_image = "og/work-graph-flow.png"
 schema = "project"
 keywords = ["graph-flow", "Science and visualisation", "Rust", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "clap", "env-logger", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["jetel", "streamflow"]
 
 [[extra.viz]]
 kind = "pulse"

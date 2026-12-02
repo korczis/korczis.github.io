@@ -18,6 +18,7 @@ og_image = "og/cs-work-rocksdb-indexer.png"
 schema = "project"
 keywords = ["rocksdb_indexer", "Data a GIS", "2022", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "rocksdb", "serde", "env-logger", "gis", "repository", "commit", "open-source"]
+related_work = ["el-magico-cache", "in-rust-we-trust", "kuzu-ex", "nosqlight", "rustas"]
 
 [[extra.viz]]
 kind = "pulse"

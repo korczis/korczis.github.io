@@ -18,6 +18,7 @@ og_image = "og/work-skull-erlang.png"
 schema = "project"
 keywords = ["skull-erlang", "Learning and experiments", "Erlang", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["erlang", "makefile", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["skull", "skull-c", "skull-cpp", "skull-elixir", "skull-java", "skull-nodejs", "skull-ruby"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/cs-work-skull-ruby.png"
 schema = "project"
 keywords = ["skull-ruby", "Učení a experimenty", "Ruby", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["algorithms-ruby", "codecademy", "kpmap-ruby", "skull", "skull-c", "skull-cpp", "skull-elixir", "skull-erlang", "skull-haskell", "skull-java", "skull-nodejs"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/work-jetel-modules.png"
 schema = "project"
 keywords = ["jetel-modules", "Data and GIS", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["json", "gis", "repository", "commit", "open-source"]
+related_work = ["jetel"]
 
 [[extra.viz]]
 kind = "pulse"

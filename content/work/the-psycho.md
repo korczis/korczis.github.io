@@ -18,6 +18,7 @@ og_image = "og/work-the-psycho.png"
 schema = "project"
 keywords = ["the-psycho", "Tools", "Elixir", "HTML+EEX", "JavaScript", "2025–2026", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "eex", "javascript", "css", "phoenix", "ecto", "postgresql", "tailwind-css", "open-source", "repository", "commit"]
+related_work = ["bubbler", "catharsis-as-a-service", "kompendium-epistemicke-anihilace", "prism", "prismatic-flipperzero", "sig"]
 
 [[extra.viz]]
 kind = "pulse"

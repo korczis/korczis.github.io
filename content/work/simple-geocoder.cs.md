@@ -18,6 +18,7 @@ og_image = "og/cs-work-simple-geocoder.png"
 schema = "project"
 keywords = ["simple_geocoder", "Nástroje", "Elixir", "Shell", "HTML+EEX", "2024", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "shell", "eex", "erlang", "cachex", "tesla", "csv", "openstreetmap", "nominatim", "dockerfile", "open-source", "repository", "commit"]
+related_work = ["distance-calculator", "docker-dstk", "esri"]
 
 [[extra.viz]]
 kind = "pulse"

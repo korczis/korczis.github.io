@@ -18,6 +18,7 @@ og_image = "og/cs-work-cluster-kubernetes.png"
 schema = "project"
 keywords = ["cluster-kubernetes", "Systémy a infrastruktura", "Shell", "Smarty", "kubernetes", "2017–2018", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "smarty", "kubernetes", "helm", "couchbase", "elasticsearch", "kibana", "rabbitmq", "etcd", "grafana", "prometheus", "fluentd", "postgresql", "nominatim", "repository", "commit", "open-source"]
+related_work = ["apollon", "caregiver", "cluster", "gauc.ex", "k8s-orbis-pictus", "microcrawler", "server-archlinux", "server-atomic"]
 
 [[extra.viz]]
 kind = "pulse"

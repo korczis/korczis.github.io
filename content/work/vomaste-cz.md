@@ -18,6 +18,7 @@ og_image = "og/work-vomaste-cz.png"
 schema = "project"
 keywords = ["vomaste.cz", "Tools", "JavaScript", "HTML", "Shell", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "shell", "css", "just", "zola", "tera", "json-schema", "json-ld", "nodejs", "tailwind-css", "esbuild", "playwright", "github-pages", "open-source", "repository", "commit"]
+related_work = ["annasabatova.cz", "astronomists", "data-atlas", "korczis.github.io", "nestravenkam", "osint-case-ratcliffe-moscow-2026", "u-tygra"]
 
 [[extra.viz]]
 kind = "pulse"

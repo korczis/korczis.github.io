@@ -18,6 +18,7 @@ og_image = "og/work-bc-apple.png"
 schema = "project"
 keywords = ["bc-apple", "Tools", "Swift", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["swift", "uikit", "xcode", "socket-io", "open-source", "repository", "commit"]
+related_work = ["bcnode-extra-scripts", "bcnode-old"]
 
 [[extra.viz]]
 kind = "pulse"

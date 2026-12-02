@@ -18,6 +18,7 @@ og_image = "og/work-rocnikac4.png"
 schema = "project"
 keywords = ["Rocnikac4", "Learning and experiments", "C#", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["csharp", "dotnet", "xml", "repository", "commit", "open-source"]
+related_work = ["algorithms", "reflex"]
 
 [[extra.viz]]
 kind = "pulse"

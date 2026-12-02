@@ -18,6 +18,7 @@ og_image = "og/work-k8s-orbis-pictus.png"
 schema = "project"
 keywords = ["k8s-orbis-pictus", "Systems and infrastructure", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["dockerfile", "kubernetes", "ansible", "vagrant", "virtualbox", "repository", "commit", "open-source"]
+related_work = ["apollon", "cluster", "cluster-kubernetes", "server-ansible"]
 
 [[extra.viz]]
 kind = "pulse"

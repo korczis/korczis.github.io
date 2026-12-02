@@ -18,6 +18,7 @@ og_image = "og/cs-work-skull-nodejs.png"
 schema = "project"
 keywords = ["skull-nodejs", "Učení a experimenty", "Makefile", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["makefile", "nodejs", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["skull", "skull-c", "skull-cpp", "skull-elixir", "skull-emscripten", "skull-erlang", "skull-haskell", "skull-java", "skull-ruby"]
 
 [[extra.viz]]
 kind = "pulse"

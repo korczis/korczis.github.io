@@ -18,6 +18,7 @@ og_image = "og/work-sig.png"
 schema = "project"
 keywords = ["sig", "AI engineering", "Elixir", "HTML+EEX", "Shell", "AI", "Knowledge representation and reasoning", "LLMs", "cognitive-science", "multi-agent-systems", "2025–2026", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "eex", "shell", "typescript", "just", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "ai-agent", "repository", "commit", "open-source"]
+related_work = ["ares", "ares-api", "crisis-map", "llm", "prism", "the-psycho"]
 
 [[extra.viz]]
 kind = "pulse"

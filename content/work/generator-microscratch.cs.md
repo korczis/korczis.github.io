@@ -18,6 +18,7 @@ og_image = "og/cs-work-generator-microscratch.png"
 schema = "project"
 keywords = ["generator-microscratch", "Nástroje", "JavaScript", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "nodejs", "yeoman", "bower", "mocha", "travis-ci", "open-source", "repository", "commit"]
+related_work = ["apollocrawler.com", "generator-the-scratch", "lethe.it", "microscratch", "microscratch-react"]
 
 [[extra.viz]]
 kind = "pulse"

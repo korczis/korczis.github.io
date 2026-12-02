@@ -537,15 +537,11 @@ cs = "Publikované soubory jako API"
 en = "CV as JSON Resume"
 cs = "Životopis jako JSON Resume"
 
-# --- 12. Shipping now ---------------------------------------------------------------------------
+# --- 13. Shipping now (12, Latest activity, is i18n/latest.toml) ------------------------------
 
 [home_now_title]
 en = "Shipping now"
 cs = "Co se právě dodává"
-
-[home_recent_commits]
-en = "Commits in the window: {n}."
-cs = "Commity v období: {n}."
 
 # --- 13. Archive --------------------------------------------------------------------------------
 

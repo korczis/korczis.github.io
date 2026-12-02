@@ -18,6 +18,7 @@ og_image = "og/work-prismatic-blog.png"
 schema = "project"
 keywords = ["prismatic-blog", "Media and art", "Dockerfile", "2025", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["dockerfile", "zola", "markdown", "github-actions", "github-pages", "dev-containers", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["korczis.github.io", "korczis.gitlab.io", "prismatic"]
 
 [[extra.viz]]
 kind = "pulse"

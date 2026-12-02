@@ -18,6 +18,7 @@ og_image = "og/cs-work-server-atomic.png"
 schema = "project"
 keywords = ["server-atomic", "Systémy a infrastruktura", "Shell", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "ansible", "dockerfile", "cockpit", "fail2ban", "repository", "commit", "open-source"]
+related_work = ["cluster-kubernetes", "server-ansible", "server-archlinux", "server-coreos", "server-nixos"]
 
 [[extra.viz]]
 kind = "pulse"

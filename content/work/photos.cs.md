@@ -18,6 +18,7 @@ og_image = "og/cs-work-photos.png"
 schema = "project"
 keywords = ["photos", "Nástroje", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = ["3d-print"]
 
 [[extra.viz]]
 kind = "pulse"

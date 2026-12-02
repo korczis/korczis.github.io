@@ -18,6 +18,7 @@ og_image = "og/work-nosqlight.png"
 schema = "project"
 keywords = ["nosqlight", "Data and GIS", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["c", "cpp", "json", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-schemas", "kuzu-ex", "rocksdb_indexer", "wangsta"]
 
 [[extra.viz]]
 kind = "pulse"

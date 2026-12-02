@@ -18,6 +18,7 @@ og_image = "og/work-malina.png"
 schema = "project"
 keywords = ["malina", "Learning and experiments", "Shell", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "raspberry-pi", "repository", "commit", "open-source"]
+related_work = ["home"]
 
 [[extra.viz]]
 kind = "pulse"

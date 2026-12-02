@@ -18,6 +18,7 @@ og_image = "og/work-grache-test.png"
 schema = "project"
 keywords = ["grache-test", "Learning and experiments", "Ruby", "Shell", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "shell", "curl", "repository", "commit", "open-source"]
+related_work = ["docker-gooddata-ruby", "gooddata-ruby-examples", "grache"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/work-books.png"
 schema = "project"
 keywords = ["books", "Knowledge", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["markdown", "repository", "commit", "open-source"]
+related_work = ["MinervaEye", "korczis-github-com", "reading"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/cs-work-server-archlinux.png"
 schema = "project"
 keywords = ["server-archlinux", "Systémy a infrastruktura", "Shell", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "ansible", "arch-linux", "vagrant", "virtualbox", "dockerfile", "cockpit", "repository", "commit", "open-source"]
+related_work = ["cluster-kubernetes", "server-ansible", "server-atomic", "server-coreos", "server-nixos"]
 
 [[extra.viz]]
 kind = "pulse"

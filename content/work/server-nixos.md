@@ -18,6 +18,7 @@ og_image = "og/work-server-nixos.png"
 schema = "project"
 keywords = ["server-nixos", "Systems and infrastructure", "Shell", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "nix", "ansible", "python", "repository", "commit", "open-source"]
+related_work = ["server-ansible", "server-archlinux", "server-atomic", "server-coreos"]
 
 [[extra.viz]]
 kind = "pulse"

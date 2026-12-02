@@ -18,6 +18,7 @@ og_image = "og/cs-work-solr-core-minimal.png"
 schema = "project"
 keywords = ["solr-core-minimal", "Data a GIS", "XSLT", "JavaScript", "CSS", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["xslt", "javascript", "css", "solr", "xml", "gis", "repository", "commit", "open-source"]
+related_work = ["apollocrawler.com", "craftsmen", "microscratch"]
 
 [[extra.viz]]
 kind = "pulse"

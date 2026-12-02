@@ -18,6 +18,7 @@ og_image = "og/cs-work-gooddata-ruby-examples.png"
 schema = "project"
 keywords = ["gooddata-ruby-examples", "Data a GIS", "HTML", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["html", "ruby", "travis-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["docker-gooddata-ruby", "gdc-dumpator", "gooddata-fs", "gooddata-graphql", "gooddata-lcm-tool", "gooddata_connectors_metadata", "gooddata_rails_app", "grache", "grache-test", "sli2dli"]
 
 [[extra.viz]]
 kind = "pulse"

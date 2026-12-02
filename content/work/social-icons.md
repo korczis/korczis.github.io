@@ -18,6 +18,7 @@ og_image = "og/work-social-icons.png"
 schema = "project"
 keywords = ["social-icons", "Systems and infrastructure", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["png", "repository", "commit", "open-source"]
+related_work = []
 
 [[extra.viz]]
 kind = "pulse"

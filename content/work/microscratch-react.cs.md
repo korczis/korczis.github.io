@@ -18,6 +18,7 @@ og_image = "og/cs-work-microscratch-react.png"
 schema = "project"
 keywords = ["microscratch-react", "Web", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["react", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["generator-microscratch", "lethe.it", "microscratch", "the-scratch"]
 
 [[extra.viz]]
 kind = "pulse"

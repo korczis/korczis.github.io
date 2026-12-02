@@ -18,6 +18,7 @@ og_image = "og/work-apollo-box.png"
 schema = "project"
 keywords = ["apollo-box", "Data and GIS", "Shell", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "vagrant", "ubuntu", "python", "numpy", "pandas", "r", "go", "nodejs", "jq", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "datascience", "docker-datasciencetoolbox", "docker-dstk", "json2csv"]
 
 [[extra.viz]]
 kind = "pulse"

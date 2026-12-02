@@ -18,6 +18,7 @@ og_image = "og/work-cognitive-reasoning.png"
 schema = "project"
 keywords = ["cognitive-reasoning", "AI engineering", "2025", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["ai-agent", "repository", "commit", "open-source"]
+related_work = ["MindScape", "llm", "past", "prismatic"]
 
 [[extra.viz]]
 kind = "pulse"

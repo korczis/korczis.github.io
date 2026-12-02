@@ -18,6 +18,7 @@ og_image = "og/work-lola.png"
 schema = "project"
 keywords = ["lola", "Tools", "JavaScript", "2013–2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "nodejs", "jasmine", "travis-ci", "open-source", "repository", "commit"]
+related_work = ["generator-the-scratch", "the-scratch"]
 
 [[extra.viz]]
 kind = "pulse"

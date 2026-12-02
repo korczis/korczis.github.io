@@ -18,6 +18,7 @@ og_image = "og/cs-work-comtesse.png"
 schema = "project"
 keywords = ["comtesse", "Nástroje", "Just", "Shell", "Rust", "2025", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["just", "shell", "rust", "mermaid", "meilisearch", "json-schema", "llm", "open-source", "repository", "commit"]
+related_work = ["GHT", "meili_rsex"]
 
 [[extra.viz]]
 kind = "pulse"

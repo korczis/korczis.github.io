@@ -18,6 +18,7 @@ og_image = "og/cs-work-models.png"
 schema = "project"
 keywords = ["models", "Nástroje", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = []
 
 [[extra.viz]]
 kind = "pulse"

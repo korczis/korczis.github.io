@@ -18,6 +18,7 @@ og_image = "og/cs-work-docker-conf2015.png"
 schema = "project"
 keywords = ["docker-conf2015", "Systémy a infrastruktura", "JavaScript", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "dockerfile", "nodejs", "express", "repository", "commit", "open-source"]
+related_work = ["apollon", "rest-hello-world-benchmark", "server-coreos"]
 
 [[extra.viz]]
 kind = "pulse"

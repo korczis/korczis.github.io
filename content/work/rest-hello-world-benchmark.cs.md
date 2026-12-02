@@ -18,6 +18,7 @@ og_image = "og/cs-work-rest-hello-world-benchmark.png"
 schema = "project"
 keywords = ["rest-hello-world-benchmark", "Nástroje", "Elixir", "CSS", "HTML", "2022", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "css", "html", "javascript", "go", "makefile", "phoenix", "plug", "cowboy", "open-source", "repository", "commit"]
+related_work = ["cs-benchmark", "docker-conf2015", "el-magico-cache", "kanec"]
 
 [[extra.viz]]
 kind = "pulse"

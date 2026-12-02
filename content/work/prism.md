@@ -18,6 +18,7 @@ og_image = "og/work-prism.png"
 schema = "project"
 keywords = ["prism", "Tools", "2024–2026", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "nx", "axon", "kuzudb", "meilisearch", "open-source", "repository", "commit"]
+related_work = ["kompendium-epistemicke-anihilace", "kuzu-ex", "past", "sig", "the-psycho", "tinder-nomics"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -32,6 +32,9 @@ const DOSSIER_STACKS = loadDossierStacks();
 // What each dossier names as related, both ways: the repositories its dossier relates it to, and
 // the repositories whose dossiers name it (data/dossiers/*.json related, inferred).
 const DOSSIER_LINKS = loadDossierLinks();
+// Both ways in one list, by name: what the sidebar of a work page leads to (extra.related_work).
+const dossierRelated = (name) => [...new Set([...(DOSSIER_LINKS.out.get(name) ?? []), ...(DOSSIER_LINKS.in.get(name) ?? [])])]
+  .filter((n) => n !== name && recent.repos.some((o) => o.name === n)).sort();
 const me = identity();
 const LIMITS = limits();
 const periods = recent.periods.map((p) => p.months);
@@ -325,6 +328,7 @@ og_image = ${q(`og/${ogPrefix(lang)}work-${slug(r.name)}.png`)}
 schema = "project"
 keywords = [${keywords(r, lang).map(q).join(', ')}]
 terms = [${termsForRepo(glossary, r, curated, DOSSIER_STACKS.get(r.name) ?? []).map(q).join(', ')}]
+related_work = [${dossierRelated(r.name).map(q).join(', ')}]
 ${r.commits.length ? vizBlock({
     kind: 'pulse', source: 'work.commits', title: 'viz_commits_title', lead: r.hosts.github ? 'viz_commits_lead_live' : 'viz_commits_lead_snapshot',
     vars: r.hosts.github ? null : { cadence: cadenceIn(lang) },

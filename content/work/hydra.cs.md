@@ -18,6 +18,7 @@ og_image = "og/cs-work-hydra.png"
 schema = "project"
 keywords = ["hydra", "Knihovny", "Elixir", "CSS", "JavaScript", "2019", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "css", "javascript", "dockerfile", "shell", "phoenix", "erlang", "httpoison", "gitlab-ci", "open-source", "repository", "commit"]
+related_work = ["apollo-crawler-extension", "microcrawler-browser", "microcrawler-elixir"]
 
 [[extra.viz]]
 kind = "pulse"

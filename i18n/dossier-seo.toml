@@ -1,0 +1,17 @@
+# A work page's dossier in its structured data (templates/partials/seo.html, schema project): the
+# SoftwareSourceCode's abstract is the dossier's summary, and the dossier itself is a CreativeWork
+# the code is subjectOf, whose status and description disclose that it is inferred, with the
+# commit, date and confidence it was read at (rule project.dossiers-inferred). The gates
+# scripts/check-work-pages.mjs and scripts/check-seo.mjs compare both with data/dossiers.
+
+[dossier_ld_name]
+en = "Dossier of {name}, inferred from its files"
+cs = "Dossier repozitáře {name}, odvozený z jeho souborů"
+
+[dossier_ld_status]
+en = "inferred"
+cs = "odvozeno"
+
+[dossier_ld_disclosure]
+en = "Inferred from the repository's own files at commit {commit} on {date}, confidence {confidence}: an inference, not a measurement."
+cs = "Odvozeno ze souborů repozitáře v commitu {commit} dne {date}, jistota {confidence}: odvození, ne měření."

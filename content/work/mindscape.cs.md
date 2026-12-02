@@ -18,6 +18,7 @@ og_image = "og/cs-work-mindscape.png"
 schema = "project"
 keywords = ["MindScape", "Nástroje", "2023", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["rust", "elixir", "phoenix", "prolog", "open-source", "repository", "commit"]
+related_work = ["cognitive-reasoning", "prismatic"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -41,7 +41,8 @@ document.addEventListener('alpine:init', () => {
       const scored = this.items
         .map((item) => {
           const name = item.name.toLowerCase();
-          const hay = `${name} ${item.hint} ${item.terms ?? ''} ${item.kind}`.toLowerCase();
+          // `about` (a work page's inferred dossier summary) is searched, never shown.
+          const hay = `${name} ${item.hint} ${item.terms ?? ''} ${item.about ?? ''} ${item.kind}`.toLowerCase();
           if (!words.every((w) => hay.includes(w))) return null;
           const score = words.reduce((s, w) => s + (name.startsWith(w) ? 3 : name.includes(w) ? 2 : 1), 0);
           return { item, score };

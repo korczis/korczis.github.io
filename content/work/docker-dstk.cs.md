@@ -18,6 +18,7 @@ og_image = "og/cs-work-docker-dstk.png"
 schema = "project"
 keywords = ["docker-dstk", "Systémy a infrastruktura", "Shell", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "dockerfile", "ubuntu", "ruby", "postgresql", "python", "java", "repository", "commit", "open-source"]
+related_work = ["apollo-box", "data-playground", "datascience", "docker-datasciencetoolbox", "simple_geocoder"]
 
 [[extra.viz]]
 kind = "pulse"

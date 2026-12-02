@@ -18,6 +18,7 @@ og_image = "og/work-kpmap-ruby.png"
 schema = "project"
 keywords = ["kpmap-ruby", "Data and GIS", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "gis", "repository", "commit", "open-source"]
+related_work = ["algorithms-ruby", "skull-ruby"]
 
 [[extra.viz]]
 kind = "pulse"

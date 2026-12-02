@@ -18,6 +18,7 @@ og_image = "og/work-ctu-cz.png"
 schema = "project"
 keywords = ["ctu-cz", "Data and GIS", "JavaScript", "HTML", "Rust", "2020", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "rust", "makefile", "csv", "curl", "three-js", "gis", "repository", "commit", "open-source"]
+related_work = ["csv2psql", "czech-stats", "data-atlas", "data-playground"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/cs-work-skull-emscripten.png"
 schema = "project"
 keywords = ["skull-emscripten", "Učení a experimenty", "C++", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["cpp", "emscripten", "javascript", "makefile", "repository", "commit", "open-source"]
+related_work = ["skull", "skull-c", "skull-cpp", "skull-nodejs", "skull-rust"]
 
 [[extra.viz]]
 kind = "pulse"

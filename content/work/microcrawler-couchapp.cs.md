@@ -18,6 +18,7 @@ og_image = "og/cs-work-microcrawler-couchapp.png"
 schema = "project"
 keywords = ["microcrawler-couchapp", "Data a GIS", "JavaScript", "CSS", "Shell", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "css", "shell", "couchdb", "ember-js", "handlebars", "bootstrap", "grunt", "bower", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "apollo-schemas", "korczis-github-com", "microcrawler", "microcrawler-browser", "microcrawler-js"]
 
 [[extra.viz]]
 kind = "pulse"

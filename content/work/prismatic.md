@@ -18,6 +18,7 @@ og_image = "og/work-prismatic.png"
 schema = "project"
 keywords = ["prismatic", "Tools", "Elixir", "JavaScript", "Python", "2025", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["elixir", "javascript", "python", "shell", "css", "html", "phoenix", "postgresql", "ecto", "broadway", "genstage", "elixir-flow", "req", "finch", "tailwind-css", "gitlab-ci", "github-actions", "open-source", "repository", "commit"]
+related_work = ["MindScape", "cognitive-reasoning", "kompendium-epistemicke-anihilace", "prismatic-blog", "prismatic-majordomus", "prismatic-site"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -2,8 +2,15 @@
 // Gate for rule project.landing-contract over the built landing (public/index.html and every
 // language's twin, or SITE_DIR). While data/cv.toml [hire] available is true it asserts:
 //  - the chapter ids hero-title, case-majordomus, experience, terms, track, path, roles, skills,
-//    body-of-work, instruments, proven, now, archive, faq and contact exist, in that order, the
-//    same in every language (without availability: the chapters that do not hire);
+//    body-of-work, instruments, proven, latest, now, archive, faq and contact exist, in that order,
+//    the same in every language (without availability: the chapters that do not hire);
+//  - #latest lists exactly the first data/site.toml [landing] latest repositories of
+//    data/recent.json with a period (newest commit first), each linking its work page in the page's
+//    language, its last commit message verbatim (linking the commit), a link to every forge it is
+//    on, its period, and, when it has a dossier, the dossier's first sentence labelled inferred
+//    with the commit it was read at and a link to the dossier on its work page; the graph beside it
+//    (data island related-data) marks the same repositories and holds exactly every repository and
+//    pair their dossiers relate, in either direction;
 //  - every <a> in <main> has an href that resolves to a built file, the page itself or an external
 //    URL, and every fragment it names (#terms-*, #role-*, /hire/#role-*, /about/#cv-*, #faq-*, ...)
 //    is an id of its target;
@@ -27,9 +34,9 @@
 //        node scripts/check-landing.mjs --write   regenerate data/role-slugs.json ({slug: current
 //          slug}: every current slug maps to itself; a slug a reworded role had keeps mapping to
 //          the role now at its place, so an outreach link sent earlier still works); no build needed
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, identity, isDefault, languages, readToml } from './lib/derive.mjs';
+import { ROOT, identity, isDefault, languages, readToml, slug } from './lib/derive.mjs';
 import { loadStrings } from './lib/strings.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
@@ -126,7 +133,7 @@ const htmlOf = (file) => {
 
 // --- the chapters ---------------------------------------------------------------------------------
 const CHAPTERS = ['hero-title', 'case-majordomus', 'experience', 'terms', 'track', 'path', 'roles', 'skills',
-  'body-of-work', 'instruments', 'proven', 'now', 'archive', 'faq', 'contact'];
+  'body-of-work', 'instruments', 'proven', 'latest', 'now', 'archive', 'faq', 'contact'];
 const HIRE_ONLY = new Set(['terms', 'roles', 'faq']);
 const want = CHAPTERS.filter((id) => available || !HIRE_ONLY.has(id));
 const orders = {};
@@ -138,6 +145,86 @@ const FORBIDDEN = [/years of experience/i, /\badopted\b/i];
 // The project sites under this site's origin (data/projects.toml url) are other repositories' Pages.
 const PROJECT_SITES = (readToml('data/projects.toml').projects ?? []).map((p) => p.url).filter((u) => u && u.startsWith(`${me.base}/`));
 const employers = [...new Set((cv.roles ?? []).filter((r) => r.url).map((r) => slugify(r.organisation)))].sort();
+
+// Latest activity (#latest): the first [landing] latest repositories of data/recent.json with a
+// period (the file is newest commit first), and what their dossiers relate, both ways (inferred).
+const strings = loadStrings();
+const recentRepos = JSON.parse(readFileSync(join(ROOT, 'data/recent.json'), 'utf8')).repos;
+const LATEST = readToml('data/site.toml').landing?.latest ?? 0;
+const latestRepos = recentRepos.filter((r) => r.period).slice(0, LATEST);
+const latestNames = new Set(latestRepos.map((r) => r.name));
+const dossiers = new Map(readdirSync(join(ROOT, 'data/dossiers')).filter((f) => f.endsWith('.json'))
+  .map((f) => JSON.parse(readFileSync(join(ROOT, 'data/dossiers', f), 'utf8'))).map((d) => [d.repo, d]));
+const relatedPairs = new Set();
+const relatedNodes = new Set(latestNames);
+for (const [repo, d] of dossiers) {
+  for (const o of d.related ?? []) {
+    if (o === repo || !(latestNames.has(repo) || latestNames.has(o))) continue;
+    relatedPairs.add([repo, o].sort().join(' '));
+    relatedNodes.add(repo);
+    relatedNodes.add(o);
+  }
+}
+const sameSet = (a, b) => a.size === b.size && [...a].every((x) => b.has(x));
+const attr = (tag, name) => { const v = tag.match(new RegExp(`\\s${name}="([^"]*)"`)); return v ? decode(v[1]) : null; };
+function checkLatest(rel, lang, main) {
+  const part = byId(main, 'latest');
+  if (!part) return;
+  if (!LATEST) fail('data/site.toml', '[landing] latest is not set');
+  const items = [...part.matchAll(/<li\b[^>]*\sdata-latest="([^"]*)"[^>]*>/g)];
+  const shown = items.map((m) => decode(m[1]));
+  if (shown.join(' ') !== latestRepos.map((r) => r.name).join(' ')) {
+    fail(rel, `#latest lists [${shown.join(', ')}], data/recent.json's newest ${LATEST} with a period are [${latestRepos.map((r) => r.name).join(', ')}]`);
+  }
+  for (const m of items) {
+    const r = latestRepos.find((x) => x.name === decode(m[1]));
+    if (!r) continue;
+    const li = elementAt(part, m.index);
+    const where = `${rel} #latest ${r.name}`;
+    const work = `${me.base}/${prefix(lang)}work/${slug(r.name)}/`;
+    const workLink = li.match(/<a\s+href="([^"]+)"[^>]*\sdata-latest-work/);
+    if (decode(workLink?.[1] ?? '') !== work) fail(where, `links ${workLink?.[1] ?? 'no work page'}, not its page ${work}`);
+    const commit = li.match(/<(a|p)\b([^>]*)\sdata-latest-commit[^>]*>([\s\S]*?)<\/\1>/);
+    if (r.last_message) {
+      if (!commit) fail(where, 'shows no last commit ([data-latest-commit])');
+      else {
+        if (text(commit[3]) !== r.last_message.replace(/\s+/g, ' ').trim()) fail(where, `commit "${text(commit[3])}" is not the last message verbatim "${r.last_message}"`);
+        const url = r.commits?.[0]?.url;
+        if (url && attr(`<a${commit[2]}>`, 'href') !== url) fail(where, `the commit does not link ${url}`);
+      }
+    }
+    const row = li.match(/<div\b[^>]*\sdata-latest-forges="([^"]*)"[^>]*\sdata-latest-period="([^"]*)"/);
+    const forges = new Set((row?.[1] ?? '').split(' ').filter(Boolean));
+    if (!sameSet(forges, new Set(Object.keys(r.hosts)))) fail(where, `forges [${[...forges].join(', ')}] are not data/recent.json's [${Object.keys(r.hosts).join(', ')}]`);
+    for (const u of Object.values(r.hosts)) if (!li.includes(`href="${u}"`)) fail(where, `does not link its forge ${u}`);
+    if (row?.[2] !== String(r.period)) fail(where, `period ${row?.[2] ?? '(none)'} is not data/recent.json's ${r.period}`);
+    const d = dossiers.get(r.name);
+    const block = li.match(/<div\b[^>]*\sdata-inferred[^>]*>/);
+    if (!d) { if (block) fail(where, 'shows a dossier it does not have'); continue; }
+    if (!block) { fail(where, 'has a dossier (data/dossiers) but shows no [data-inferred] summary'); continue; }
+    const inferred = elementAt(li, block.index);
+    if (attr(block[0], 'data-dossier-commit') !== d.sources.commit) fail(where, `the dossier is not labelled with the commit it was read at (${d.sources.commit})`);
+    const label = strings.home_latest_inferred?.[lang];
+    if (!label || !text(inferred).startsWith(label)) fail(where, `the dossier summary is not labelled "${label}"`);
+    if (!text(inferred).includes(d.sources.commit.slice(0, 8))) fail(where, 'the dossier note does not name the commit it was read at');
+    const summary = text(inferred.match(/<span\b[^>]*\sdata-latest-summary[^>]*>([\s\S]*?)<\/span>/)?.[1] ?? '');
+    const full = String(d.summary?.[lang] ?? '').replace(/\s+/g, ' ').trim();
+    if (!summary || !full.startsWith(summary.replace(/\.$/, ''))) fail(where, `the summary "${summary.slice(0, 60)}" is not the start of the dossier's ${lang} summary`);
+    const dossierLink = inferred.match(/<a\s+href="([^"]+)"[^>]*\sdata-latest-dossier/);
+    if (decode(dossierLink?.[1] ?? '') !== `${work}#dossier-title`) fail(where, `the dossier link is ${dossierLink?.[1] ?? 'missing'}, not ${work}#dossier-title`);
+  }
+  // The graph beside it: the same repositories marked, every dossier relation that touches one.
+  const island = main.match(/<script type="application\/json" id="related-data">([\s\S]*?)<\/script>/);
+  if (!island) { fail(rel, '#latest has no relation graph (data island related-data)'); return; }
+  let g;
+  try { g = JSON.parse(island[1]); } catch (error) { fail(rel, `related-data does not parse: ${error.message}`); return; }
+  if (!sameSet(new Set(g.marked), latestNames)) fail(rel, `related-data marks [${g.marked.join(', ')}], not #latest's repositories`);
+  const nodes = new Set(g.projects.map((p) => p.repo));
+  if (!sameSet(nodes, relatedNodes)) fail(rel, `related-data holds ${nodes.size} repositories, the dossiers relate ${relatedNodes.size} to the latest`);
+  for (const p of g.projects) if (p.work !== true) fail(rel, `related-data: ${p.repo} does not open its work page`);
+  const pairs = new Set(g.links.map(([a, b]) => [a, b].sort().join(' ')));
+  if (!sameSet(pairs, relatedPairs)) fail(rel, `related-data relates ${pairs.size} pairs, the dossiers ${relatedPairs.size}`);
+}
 
 let links = 0;
 let fragments = 0;
@@ -158,6 +245,7 @@ for (const lang of langs) {
   if (order.join(' ') !== present.map(([id]) => id).join(' ')) fail(rel, `chapters are out of order: ${order.join(', ')}`);
   orders[lang] = order.join(' ');
   if (!main.includes('id="majordomus-title"')) fail(rel, 'the case study lost its heading #majordomus-title');
+  checkLatest(rel, lang, main);
 
   // Every link resolves, every fragment names an element.
   let mailto = 0;
@@ -273,7 +361,6 @@ const distinct = new Set(Object.values(orders));
 if (distinct.size > 1) fail('public/', `the chapters differ between languages: ${Object.entries(orders).map(([l, o]) => `${l}: ${o}`).join(' | ')}`);
 
 // --- i18n: the landing's words type no figure ----------------------------------------------------
-const strings = loadStrings();
 let keys = 0;
 for (const [key, values] of Object.entries(strings)) {
   if (!/^(?:home|case|body|skills|proven|instruments)_/.test(key)) continue;
@@ -290,4 +377,5 @@ if (findings.length) {
   process.exit(1);
 }
 console.log(`landing: ${want.length} chapters in order in ${langs.join(', ')}, ${links} links and ${fragments} fragments resolve, `
-  + `${roleSlugs.length} roles, ${employers.length} employers, nothing hidden, ${keys} keys type no figure, PASS`);
+  + `${roleSlugs.length} roles, ${employers.length} employers, ${latestRepos.length} latest with ${relatedPairs.size} dossier relations, `
+  + `nothing hidden, ${keys} keys type no figure, PASS`);

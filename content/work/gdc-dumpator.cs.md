@@ -18,6 +18,7 @@ og_image = "og/cs-work-gdc-dumpator.png"
 schema = "project"
 keywords = ["gdc-dumpator", "Nástroje", "Ruby", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "json", "open-source", "repository", "commit"]
+related_work = ["gooddata-fs", "gooddata-lcm-tool", "gooddata-ruby-examples"]
 
 [[extra.viz]]
 kind = "pulse"

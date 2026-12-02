@@ -18,6 +18,7 @@ og_image = "og/work-apollo-crawler.png"
 schema = "project"
 keywords = ["apollo-crawler", "Data and GIS", "Ruby", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "rabbitmq", "mongodb", "memcached", "sqlite", "gis", "repository", "commit", "open-source"]
+related_work = ["ApolloCrawler-github-io", "apollo-box", "apollo-crawler-extension", "apollo-schemas", "apollocrawler.com", "microcrawler", "microcrawler-couchapp", "microcrawler-js", "microcrawler-ng"]
 
 [[extra.viz]]
 kind = "pulse"

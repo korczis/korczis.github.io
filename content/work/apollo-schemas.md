@@ -18,6 +18,7 @@ og_image = "og/work-apollo-schemas.png"
 schema = "project"
 keywords = ["apollo-schemas", "Data and GIS", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["json", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "apollon", "microcrawler-couchapp", "nosqlight"]
 
 [[extra.viz]]
 kind = "pulse"

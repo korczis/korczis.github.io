@@ -18,6 +18,7 @@ og_image = "og/work-principal.png"
 schema = "project"
 keywords = ["principal", "Tools", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = []
 
 [[extra.viz]]
 kind = "pulse"

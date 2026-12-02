@@ -18,6 +18,7 @@ og_image = "og/work-corvidae.png"
 schema = "project"
 keywords = ["corvidae", "Tools", "TeX", "Elixir", "Shell", "2025", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["tex", "elixir", "shell", "markdown", "geojson", "phoenix", "open-source", "repository", "commit"]
+related_work = []
 
 [[extra.viz]]
 kind = "pulse"

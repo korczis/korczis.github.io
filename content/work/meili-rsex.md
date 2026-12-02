@@ -18,6 +18,7 @@ og_image = "og/work-meili-rsex.png"
 schema = "project"
 keywords = ["meili_rsex", "Data and GIS", "Elixir", "Rust", "2024", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "rust", "rustler", "meilisearch", "gitlab-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["astudo", "comtesse", "gists-search", "rustler-test", "rustler_mix"]
 
 [[extra.viz]]
 kind = "pulse"

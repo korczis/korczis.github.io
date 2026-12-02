@@ -18,6 +18,7 @@ og_image = "og/cs-work-microscratch.png"
 schema = "project"
 keywords = ["microscratch", "Web", "JavaScript", "CSS", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "css", "nodejs", "express", "ember-js", "couchdb", "socket-io", "gulp", "handlebars", "scss", "bootstrap", "bower", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["apollocrawler.com", "craftsmen", "generator-microscratch", "korczis-github-com", "lethe.it", "microscratch-react", "solr-core-minimal", "the-scratch", "web-spa"]
 
 [[extra.viz]]
 kind = "pulse"

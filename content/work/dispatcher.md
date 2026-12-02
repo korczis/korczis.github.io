@@ -18,6 +18,7 @@ og_image = "og/work-dispatcher.png"
 schema = "project"
 keywords = ["dispatcher", "Tools", "TypeScript", "JavaScript", "2024", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["typescript", "javascript", "rollup", "vitest", "eslint", "prettier", "gitlab-ci", "open-source", "repository", "commit"]
+related_work = ["apollo-crawler-extension", "ares", "el-magico-cache", "microcrawler-browser", "ts-logger"]
 
 [[extra.viz]]
 kind = "pulse"

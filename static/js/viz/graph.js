@@ -14,11 +14,16 @@
 // On a term's page (source.focus, the source term.evidence) the same model is that term's reference
 // graph: the term held at the centre, every repository that uses it (its work page, else the
 // repository) and the other languages and technologies those repositories use with it.
+// On the landing's #latest (source recent.related) it is how the most recently active repositories
+// relate: source.marked are those repositories (always labelled, ringed), source.links the pairs
+// their dossiers relate in either direction (inferred), one undirected edge each, and every project
+// opens its work page.
 KorczisHub.viz('graph', {
   lib: 'echarts',
   mount(box, source, { palette, colour, motion, go, link, escape, hash, t, reflect = () => {} }) {
     const { projects, measured = {} } = source;
     const hub = source.hub || null;
+    const marked = new Set(source.marked ?? []);
     const names = source.categories || null;
     // Every address through ctx.link: the catalogue entry, a term (else the index searched for it),
     // a category page (else the catalogue filtered to it).
@@ -61,7 +66,8 @@ KorczisHub.viz('graph', {
         return nodes.get(id);
       };
       const edge = (from, to, kind) => {
-        if (links.some((l) => l.source === from && l.target === to)) return;
+        // A relation is undirected: A relates B and B relates A are one edge.
+        if (links.some((l) => (l.source === from && l.target === to) || (kind === 'related' && l.source === to && l.target === from))) return;
         links.push({ source: from, target: to, kind });
         nodes.get(from).degree += 1;
         nodes.get(to).degree += 1;
@@ -79,7 +85,7 @@ KorczisHub.viz('graph', {
           node(`s:${k.key}`, { kind: 'tech', skill: true, label: k.name, group: null, url: link('skill', k.key) });
           edge(`p:${p.repo}`, `s:${k.key}`, 'uses');
         }
-        for (const tech of p.stack) {
+        for (const tech of p.stack ?? []) {
           node(`t:${tech}`, { kind: 'tech', label: tech, group: null, url: termUrl(tech) });
           edge(`p:${p.repo}`, `t:${tech}`, 'uses');
         }
@@ -93,6 +99,8 @@ KorczisHub.viz('graph', {
         }
         if (hub && measured[p.repo]?.supervised && p.repo !== hub && nodes.has(`p:${hub}`)) edge(`p:${hub}`, `p:${p.repo}`, 'supervises');
       }
+      // Repositories a dossier relates (source.links, inferred), between projects of this graph.
+      for (const [a, b] of source.links ?? []) if (nodes.has(`p:${a}`) && nodes.has(`p:${b}`)) edge(`p:${a}`, `p:${b}`, 'related');
       // Groups by size, largest first, so the first hues go to the groups that hold the most.
       const counts = new Map();
       for (const n of nodes.values()) if (n.kind === 'project' && n.group) counts.set(n.group, (counts.get(n.group) || 0) + 1);
@@ -147,7 +155,7 @@ KorczisHub.viz('graph', {
     // The list twin: the projects, then every technology, language and group by connections.
     const list = () => [
       ...model.nodes.filter((n) => n.kind === 'project')
-        .map((n) => ({ label: n.label, url: n.url, note: projects.find((p) => p.repo === n.repo)?.stack.join(', ') })),
+        .map((n) => ({ label: n.label, url: n.url, note: projects.find((p) => p.repo === n.repo)?.stack?.join(', ') || t('js_graph_links', { n: n.degree }) })),
       ...model.nodes.filter((n) => n.kind !== 'project')
         .sort((a, b) => b.degree - a.degree || a.label.localeCompare(b.label))
         .map((n) => ({ label: n.label, url: n.url, note: n.uses ? t('js_graph_used_by', { n: n.uses }) : t('js_graph_links', { n: n.degree }) })),
@@ -202,7 +210,7 @@ KorczisHub.viz('graph', {
       // Labels for the best connected nodes only (a hairball of names reads as nothing); the toggle
       // shows every one, and hideOverlap drops those that collide either way.
       const ranked = [...model.nodes].sort((a, b) => b.degree - a.degree);
-      const shown = new Set(ranked.slice(0, Math.max(6, Math.ceil(ranked.length / 3))).map((n) => n.id));
+      const shown = new Set([...ranked.slice(0, Math.max(6, Math.ceil(ranked.length / 3))).map((n) => n.id), ...[...marked].map((r) => `p:${r}`)]);
       const k = scale();
       const width = box.clientWidth || 600;
       const height = box.clientHeight || 400;
@@ -230,7 +238,8 @@ KorczisHub.viz('graph', {
           y: (((h >>> 10) % 1000) / 1000) * height,
           symbol: n.kind === 'category' ? 'roundRect' : n.skill ? 'diamond' : 'circle',
           symbolSize: Math.round((plain ? 6 : 10) + 6 * Math.sqrt(n.degree)),
-          itemStyle: plain ? { color: c.surface, borderColor: c.muted, borderWidth: 2 } : { borderColor: c.surface, borderWidth: 1 },
+          // A marked repository (the landing's latest activity) is ringed in the page's ink.
+          itemStyle: plain ? { color: c.surface, borderColor: c.muted, borderWidth: 2 } : marked.has(n.repo) ? { borderColor: c.strong, borderWidth: 2.5 } : { borderColor: c.surface, borderWidth: 1 },
           label: { show: state.labels || shown.has(n.id), fontWeight: plain ? 400 : 600 },
           url: n.url,
         };
@@ -241,7 +250,8 @@ KorczisHub.viz('graph', {
         kind: l.kind,
         lineStyle: l.kind === 'supervises'
           ? { color: c.primary, width: 1.5, type: 'dashed', opacity: 0.9 }
-          : l.kind === 'member' ? { color: c.muted, width: 1, type: 'dotted', opacity: 0.5 } : { color: c.muted, width: 1, opacity: 0.55 },
+          : l.kind === 'member' ? { color: c.muted, width: 1, type: 'dotted', opacity: 0.5 }
+            : l.kind === 'related' ? { color: c.primary, width: 1.2, opacity: 0.6 } : { color: c.muted, width: 1, opacity: 0.55 },
         symbol: l.kind === 'supervises' ? ['none', 'arrow'] : ['none', 'none'],
         symbolSize: 7,
       }));
@@ -262,7 +272,7 @@ KorczisHub.viz('graph', {
           textStyle: { color: c.strong, fontSize: 12 },
           formatter: (p) => {
             if (p.dataType === 'edge') {
-              const key = p.data.kind === 'supervises' ? 'js_graph_supervises' : p.data.kind === 'member' ? 'js_graph_member' : 'js_graph_uses';
+              const key = { supervises: 'js_graph_supervises', member: 'js_graph_member', related: 'js_graph_related' }[p.data.kind] ?? 'js_graph_uses';
               return escape(t(key, { a: label(p.data.source), b: label(p.data.target) }));
             }
             const n = model.nodes.find((x) => x.id === p.data.id);
@@ -270,6 +280,7 @@ KorczisHub.viz('graph', {
             const facts = [];
             if (n.kind === 'project') {
               facts.push(names?.[projects.find((x) => x.repo === n.repo)?.category], n.facts.language);
+              if (marked.has(n.repo)) facts.push(t('js_graph_latest'));
               if (n.facts.supervised) facts.push(t('js_graph_supervised'));
               if (n.facts.live) facts.push(t('js_live'));
             } else if (n.uses) {

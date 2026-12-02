@@ -18,6 +18,7 @@ og_image = "og/work-job-processor.png"
 schema = "project"
 keywords = ["job-processor", "Tools", "Elixir", "2024", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "erlang", "plug", "cowboy", "jason", "exdoc", "credo", "dialyzer", "gitlab-ci", "open-source", "repository", "commit"]
+related_work = ["ares", "el-magico-cache", "pdf_renderer", "ts-logger"]
 
 [[extra.viz]]
 kind = "pulse"

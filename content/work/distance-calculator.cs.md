@@ -18,6 +18,7 @@ og_image = "og/cs-work-distance-calculator.png"
 schema = "project"
 keywords = ["distance-calculator", "Věda a vizualizace", "Elixir", "2024", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "tesla", "jason", "csv", "erlang", "exdoc", "gitlab-ci", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["esri", "simple_geocoder"]
 
 [[extra.viz]]
 kind = "pulse"

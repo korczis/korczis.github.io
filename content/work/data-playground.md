@@ -18,6 +18,7 @@ og_image = "og/work-data-playground.png"
 schema = "project"
 keywords = ["data-playground", "Data and GIS", "2020", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["gis", "repository", "commit", "open-source"]
+related_work = ["ctu-cz", "czech-stats", "data", "datascience", "docker-dstk"]
 
 [[extra.viz]]
 kind = "pulse"

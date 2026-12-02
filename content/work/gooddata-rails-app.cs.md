@@ -18,6 +18,7 @@ og_image = "og/cs-work-gooddata-rails-app.png"
 schema = "project"
 keywords = ["gooddata_rails_app", "Data a GIS", "Ruby", "CSS", "JavaScript", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "css", "javascript", "coffeescript", "ruby-on-rails", "sqlite", "scss", "jquery", "gis", "repository", "commit", "open-source"]
+related_work = ["docker-gooddata-ruby", "gooddata-graphql", "gooddata-proxy", "gooddata-ruby-examples"]
 
 [[extra.viz]]
 kind = "pulse"

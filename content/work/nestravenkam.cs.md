@@ -18,6 +18,7 @@ og_image = "og/cs-work-nestravenkam.png"
 schema = "project"
 keywords = ["nestravenkam", "Web", "CSS", "HTML", "JavaScript", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["css", "html", "javascript", "html5-boilerplate", "jquery", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["annasabatova.cz", "u-tygra", "vomaste.cz"]
 
 [[extra.viz]]
 kind = "pulse"

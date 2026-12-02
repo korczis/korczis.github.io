@@ -18,6 +18,7 @@ og_image = "og/cs-work-pdf-renderer.png"
 schema = "project"
 keywords = ["pdf_renderer", "Nástroje", "Python", "Dockerfile", "Makefile", "2024", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["python", "dockerfile", "makefile", "django", "django-rest-framework", "dramatiq", "rabbitmq", "postgresql", "poetry", "open-source", "repository", "commit"]
+related_work = ["job-processor"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/cs-work-sandbox.png"
 schema = "project"
 keywords = ["sandbox", "Učení a experimenty", "Ruby", "2012", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "postgresql", "oauth", "repository", "commit", "open-source"]
+related_work = ["the-scratch", "twitter-analysis"]
 
 [[extra.viz]]
 kind = "pulse"

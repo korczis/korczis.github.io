@@ -18,6 +18,7 @@ og_image = "og/cs-work-aws-lambda-docker.png"
 schema = "project"
 keywords = ["aws-lambda-docker", "Systémy a infrastruktura", "Shell", "Dockerfile", "2018", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "dockerfile", "aws", "python", "repository", "commit", "open-source"]
+related_work = ["cluster", "gh-exec-3000", "zdeny-docker"]
 
 [[extra.viz]]
 kind = "pulse"

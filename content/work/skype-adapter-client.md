@@ -18,6 +18,7 @@ og_image = "og/work-skype-adapter-client.png"
 schema = "project"
 keywords = ["skype-adapter-client", "Libraries", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "open-source", "repository", "commit"]
+related_work = ["talkie"]
 
 [[extra.viz]]
 kind = "pulse"

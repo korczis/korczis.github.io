@@ -18,6 +18,7 @@ og_image = "og/work-server-ansible.png"
 schema = "project"
 keywords = ["server-ansible", "Systems and infrastructure", "Shell", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "ansible", "dockerfile", "elasticsearch", "logstash", "kibana", "grafana", "postgresql", "fail2ban", "repository", "commit", "open-source"]
+related_work = ["k8s-orbis-pictus", "server-archlinux", "server-atomic", "server-nixos"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/cs-work-datasciencecoursera.png"
 schema = "project"
 keywords = ["datasciencecoursera", "Data a GIS", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["markdown", "git", "gis", "repository", "commit", "open-source"]
+related_work = ["codecademy", "datascience", "docker-datasciencetoolbox"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/work-crisis-map.png"
 schema = "project"
 keywords = ["Crisis map", "crisis-map", "Data and GIS", "Elixir", "JavaScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["elixir", "javascript", "css", "html", "postgis", "mcp", "phoenix", "ecto", "postgresql", "nominatim", "leaflet", "tailwind-css", "flowbite-pro", "openapi", "gis", "github-pages", "repository", "commit", "open-source"]
+related_work = ["czech-stats", "data-atlas", "openttd-prismatic-bridge", "prismatic-majordomus", "sig"]
 
 [[extra.viz]]
 kind = "pulse"
