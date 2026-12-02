@@ -96,7 +96,9 @@ jobs:
   validate:
     name: Validate, build and audit
     runs-on: ${{ inputs.runner || 'ubuntu-latest' }}
-    timeout-minutes: 30
+    # The audit under V8 coverage (static/js) takes about twice its plain time; on 2026-12-02 the
+    # gates plus the audit outgrew 30 minutes, which cancelled the deploy of ab53f9d8.
+    timeout-minutes: 60
     steps:
       # Full history: the NDA gate scans every commit message of origin/master..HEAD.
       - uses: actions/checkout@v7
