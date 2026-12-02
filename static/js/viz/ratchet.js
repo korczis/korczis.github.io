@@ -85,9 +85,12 @@ KorczisHub.viz('ratchet', {
           },
         },
         grid: { left: 4, right: 24, top: state.metric === SHARES ? 72 : 40, bottom: 4, containLabel: true },
+        // The newest measurement, drawn at the grid's corner, is half outside it, where the axis
+        // tooltip does not answer: the points sit inside bands, and the value axis keeps headroom
+        // above the highest value and below the lowest (its unrounded ends are not labelled).
         xAxis: {
           type: 'category',
-          boundaryGap: false,
+          boundaryGap: true,
           data: rows.map((h) => when(h.at)),
           axisLabel: { color: c.muted, fontSize: 11 },
           axisLine: { lineStyle: { color: c.grid } },
@@ -95,8 +98,10 @@ KorczisHub.viz('ratchet', {
         yAxis: {
           type: 'value',
           scale: true,
+          max: (e) => e.max + (e.max - e.min || Math.abs(e.max) || 1) * 0.1,
+          min: (e) => e.min - (e.max - e.min || Math.abs(e.min) || 1) * 0.1,
           splitLine: { lineStyle: { color: c.grid } },
-          axisLabel: { color: c.muted, fontSize: 11, formatter: (v) => show(v) },
+          axisLabel: { color: c.muted, fontSize: 11, formatter: (v) => show(v), showMaxLabel: false, showMinLabel: false },
         },
         series,
       };
