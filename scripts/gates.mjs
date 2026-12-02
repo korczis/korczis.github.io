@@ -83,6 +83,7 @@ export const GATES = [
   { id: 'gates-json', name: 'data/gates.json is this gate list', run: ['node', 'scripts/gates.mjs', 'json', '--check'], ci: true, rule: 'project.landing-contract' },
   { id: 'landing', name: 'The landing keeps its contract: sections, links, CTA budget, nothing hidden', run: ['node', 'scripts/check-landing.mjs'], ci: true, needs: 'build', rule: 'project.landing-contract' },
   { id: 'quality', name: 'Quality only ratchets up: no hard metric below its bar in data/quality.json, every gain written', run: ['node', 'scripts/quality.mjs', '--check'], ci: true, needs: 'build', rule: 'project.quality-ratchet' },
+  { id: 'refusals', name: 'Every site gate refuses the build it must refuse: one defect put into a copy, named by the gate', run: ['node', 'scripts/check-refusals.mjs'], ci: true, needs: 'build', rule: 'project.new-code-tested' },
   { id: 'flowbite', name: 'Flowbite Pro fidelity', run: ['test/cases/10_fleet_flowbite_pro.sh'], ci: false, needs: 'flowbite-scanner',
     why: 'the scanner lives on the owner\'s machine; in CI majordomus doctor judges the licence', rule: 'project.ui-uses-flowbite-pro' },
   { id: 'doctor', name: 'Majordomus supervision', run: ['majordomus', 'doctor'], ci: false, needs: 'majordomus',

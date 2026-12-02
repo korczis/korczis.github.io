@@ -734,6 +734,23 @@
       ]
     },
     {
+      "id": "refusals",
+      "name": "Every site gate refuses the build it must refuse: one defect put into a copy, named by the gate",
+      "rule": "project.new-code-tested",
+      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "flowbite",
       "name": "Flowbite Pro fidelity",
       "rule": "project.ui-uses-flowbite-pro",

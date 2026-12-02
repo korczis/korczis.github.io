@@ -12,15 +12,18 @@
 //     global KorczisFlowchart) parses and lays out every dossier exactly as the module does.
 //
 // usage: node scripts/check-flowchart.mjs    exit 0 when every assertion holds, 1 with each failure
+//          --dir <dir>      the dossiers in another directory than data/dossiers
+//          --bundle <file>  this script as the browser's copy instead of a fresh bundle of the module
+//        scripts/check-refusals.mjs runs it with both, over a broken architecture and a skewed copy
 import { readFileSync, readdirSync } from 'node:fs';
-import { join } from 'node:path';
+import { isAbsolute, join, relative, resolve } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { buildSync } from 'esbuild';
 import { ROOT } from './lib/derive.mjs';
 import { FlowchartError, layout, neighbours, parse, trace } from './lib/flowchart.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
-cliArgs();
+const opts = cliArgs({ '--dir': '<dir>', '--bundle': '<file>' });
 
 const FIX = join(ROOT, 'scripts/fixtures/flowchart');
 const fixture = (name) => JSON.parse(readFileSync(join(FIX, name), 'utf8'));
@@ -67,12 +70,13 @@ for (const [id, want] of Object.entries(laid.trace.neighbours)) {
 }
 
 // --- every dossier -----------------------------------------------------------------------------------
-const DIR = join(ROOT, 'data/dossiers');
+const DIR = opts.dir ? (isAbsolute(opts.dir) ? opts.dir : resolve(opts.dir)) : join(ROOT, 'data/dossiers');
+const shown = relative(ROOT, DIR).startsWith('..') ? DIR : relative(ROOT, DIR);
 const dossiers = readdirSync(DIR).filter((f) => f.endsWith('.json')).sort()
   .map((f) => [f, JSON.parse(readFileSync(join(DIR, f), 'utf8')).architecture.mermaid]);
 const outcomes = new Map();
 for (const [file, source] of dossiers) {
-  const where = `data/dossiers/${file}`;
+  const where = `${shown}/${file}`;
   let graph;
   try {
     graph = parse(source);
@@ -95,7 +99,7 @@ for (const [file, source] of dossiers) {
 }
 
 // --- the browser's copy ------------------------------------------------------------------------------
-const bundle = buildSync({
+const bundle = opts.bundle ? readFileSync(opts.bundle, 'utf8') : buildSync({
   entryPoints: [join(ROOT, 'scripts/lib/flowchart.mjs')],
   bundle: true, minify: true, format: 'iife', globalName: 'KorczisFlowchart', target: 'es2020', write: false,
 }).outputFiles[0].text;
@@ -108,7 +112,7 @@ for (const [file, source] of dossiers) {
   if (!mine) continue;
   const theirs = { graph: browser.parse(source), layout: browser.layout(browser.parse(source)) };
   if (JSON.stringify(theirs) === JSON.stringify(mine)) same += 1;
-  else failures.push(`data/dossiers/${file}: the browser bundle parses or lays it out differently`);
+  else failures.push(`${shown}/${file}: the browser bundle parses or lays it out differently`);
 }
 check('the bundle exposes the module', ['parse', 'layout', 'trace', 'neighbours', 'FlowchartError'].every((k) => typeof browser[k] === 'function'), true);
 

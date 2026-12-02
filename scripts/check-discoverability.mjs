@@ -21,19 +21,22 @@
 //                                                           "Verified against the vendors' pages")
 //                                                           is older than max_age_days, so the vendors'
 //                                                           pages are read again
+//          --at <YYYY-MM-DD>  judge --freshness as of that day, not today (scripts/check-refusals.mjs
+//                             asks a day past max_age_days, which must be refused, and the day the
+//                             list was verified, which must pass)
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './lib/derive.mjs';
 import { freshness, indexnowSelfTest, measure, metrics } from './lib/discoverability.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
-const opts = cliArgs({ '--check': true, '--write': true, '--report': true, '--freshness': true });
+const opts = cliArgs({ '--check': true, '--write': true, '--report': true, '--freshness': true, '--at': '<YYYY-MM-DD>' });
 const SITE = process.env.SITE_DIR || join(ROOT, 'public');
 const TARGET = join(ROOT, 'data/discoverability.json');
 const NOTE = '.ai/repo/knowledge/curated/ai-readers-and-sourcing-tools.md';
 
 if (opts.freshness) {
-  const f = freshness();
+  const f = freshness(opts.at ? Date.parse(`${opts.at}T00:00:00Z`) : Date.now());
   const stale = [['data/crawlers.toml verified', f.crawlers], [`${NOTE} Verified line`, f.note]].filter(([, x]) => !(x.age <= f.max));
   for (const [what, x] of stale) console.error(`✗ ${what} ${x.date ?? 'is missing'}${x.date ? ` is ${x.age} days old (at most ${f.max})` : ''}: re-read the vendors' pages and update both`);
   if (stale.length) process.exit(1);

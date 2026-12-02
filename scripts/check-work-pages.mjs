@@ -25,14 +25,16 @@
 //   - static/llms-full.txt or static/site.json does not name the page in every language, or
 //     site.json's pages[] gives it no category.
 //
-// usage: npm run build && node scripts/check-work-pages.mjs
+// usage: npm run build && node scripts/check-work-pages.mjs [--dossiers <dir>]
+//          --dossiers  the dossiers in another directory than data/dossiers (scripts/check-refusals.mjs
+//                      hands it one without a dossier the build drew, which must be refused)
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { join } from 'node:path';
+import { isAbsolute, join, resolve } from 'node:path';
 import { ROOT, identity, isDefault, languages, limits, readJson, report, slug, t } from './lib/derive.mjs';
 import { loadStrings } from './lib/strings.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
-cliArgs();
+const opts = cliArgs({ '--dossiers': '<dir>' });
 
 const SITE = process.env.SITE_DIR || join(ROOT, 'public');
 const me = identity();
@@ -46,8 +48,9 @@ const sitePages = new Map(siteJson.pages.map((p) => [p.url, p]));
 const sitemap = existsSync(join(SITE, 'sitemap.xml')) ? readFileSync(join(SITE, 'sitemap.xml'), 'utf8') : '';
 const findings = [];
 const fail = (where, what) => findings.push(`${where}: ${what}`);
-const dossiers = new Map(readdirSync(join(ROOT, 'data/dossiers')).filter((f) => f.endsWith('.json'))
-  .map((f) => readJson(`data/dossiers/${f}`)).map((d) => [d.repo, d]));
+const DOSSIERS = opts.dossiers ? (isAbsolute(opts.dossiers) ? opts.dossiers : resolve(opts.dossiers)) : join(ROOT, 'data/dossiers');
+const dossiers = new Map(readdirSync(DOSSIERS).filter((f) => f.endsWith('.json'))
+  .map((f) => JSON.parse(readFileSync(join(DOSSIERS, f), 'utf8'))).map((d) => [d.repo, d]));
 const strings = loadStrings();
 // The palette's index per language: work page url -> its searchable text (terms and about).
 const palettes = new Map(languages().map((lang) => {
