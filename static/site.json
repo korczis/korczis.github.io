@@ -4862,6 +4862,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/quality/",
+   "lang": "cs",
+   "title": "Kvalita · Tomas Korcak",
+   "description": "Kvalita webu naměřená z jeho dat a buildu: každá metrika s laťkou, pod kterou nesmí klesnout, hlídaná gatem a zvedaná každou obnovou dat.",
+   "type": "about",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-quality.png",
+   "keywords": [
+    "ráčna kvality",
+    "quality gate",
+    "průběžná integrace",
+    "metriky",
+    "JSON-LD",
+    "Open Graph"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/repositories/",
    "lang": "cs",
    "title": "Repozitáře · Tomas Korcak",
@@ -14227,6 +14244,23 @@
     "korczis.gitlab.io",
     "nestravenkam",
     "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/quality/",
+   "lang": "en",
+   "title": "Quality · Tomas Korcak",
+   "description": "The site's quality, measured from its data and its build: every metric with the bar it may not fall below, enforced by a gate and raised by every refresh.",
+   "type": "about",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/quality.png",
+   "keywords": [
+    "quality ratchet",
+    "quality gate",
+    "continuous integration",
+    "metrics",
+    "JSON-LD",
+    "Open Graph"
    ]
   },
   {

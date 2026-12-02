@@ -84,6 +84,11 @@
       {%- elif v.source == "tags.together" %}{% set vtags = get_taxonomy(kind="tags", lang=lang) -%}
        {"focus": {{ term.name | json_encode | safe }}, "unit": "js_n_pages_together", "urls": { {%- for t in vtags.items %}{{ t.name | json_encode | safe }}: {{ t.permalink | json_encode | safe }}{% if not loop.last %}, {% endif %}{% endfor -%} },
        "pages": [{% for p in term.pages %}{% if p.taxonomies.tags is defined %}{{ p.taxonomies.tags | json_encode | safe }}{% else %}[]{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}]}
+      {%- elif v.source == "quality.history" %}{% set vq = load_data(path="data/quality.json") -%}
+       {#- The quality ratchet (data/quality.json, scripts/quality.mjs): each metric with its label in this language, the bars, and every measurement with the commit it was measured on. -#}
+       {"metrics": [{% for m in vq.metrics %}{% set mk = m.id | replace(from=".", to="_") %}{"id": {{ m.id | json_encode | safe }}, "label": {{ trans(key="quality_m_" ~ mk, lang=lang) | json_encode | safe }}, "unit": {{ m.unit | json_encode | safe }}, "better": {{ m.better | json_encode | safe }}, "gate": {{ m.gate | json_encode | safe }}}{% if not loop.last %}, {% endif %}{% endfor %}],
+       "bar": {{ vq.bar | json_encode | safe }},
+       "history": [{% for h in vq.history %}{"at": {{ h.at | json_encode | safe }}, "url": {% if h.commit %}{{ (config.extra.repo_url ~ "/commit/" ~ h.commit) | json_encode | safe }}{% else %}null{% endif %}, "values": {{ h.values | json_encode | safe }}}{% if not loop.last %}, {% endif %}{% endfor %}]}
       {%- elif v.source == "experience.engagements" %}{% include "partials/experience-data.html" %}
       {%- else %}null{% endif -%}
     </script>

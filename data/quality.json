@@ -1,0 +1,192 @@
+{
+  "schema": "korczis-hub-quality/v1",
+  "about": "The quality ratchet of the site (scripts/quality.mjs, rule project.quality-ratchet): each metric's bar is the best value written; the gate fails when a hard metric falls below it. Written by node scripts/quality.mjs --write, never by hand.",
+  "measured_at": "2026-12-02T13:23:37.814Z",
+  "commit": "a05569d0dae57f15f34e84c8bef1099bba9d664b",
+  "metrics": [
+    {
+      "id": "dossiers.count",
+      "better": "up",
+      "gate": "hard",
+      "unit": "count",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "Dossiers are files of this repository: only a commit here adds or removes one."
+    },
+    {
+      "id": "dossiers.coverage",
+      "better": "up",
+      "gate": "warn",
+      "unit": "share",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "A new public repository joins the index at the next refresh, before anyone has read it."
+    },
+    {
+      "id": "dossiers.fresh",
+      "better": "up",
+      "gate": "warn",
+      "unit": "share",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "The repositories keep committing elsewhere: a dossier ages without any change here."
+    },
+    {
+      "id": "dossiers.high",
+      "better": "up",
+      "gate": "hard",
+      "unit": "share",
+      "tolerance": 0.02,
+      "margin": 0,
+      "why": "Confidence is written here when a repository is read; a new dossier may start lower."
+    },
+    {
+      "id": "links.mean",
+      "better": "up",
+      "gate": "hard",
+      "unit": "links",
+      "tolerance": 0.5,
+      "margin": 0.5,
+      "why": "Work pages and the links on them are generated here from the data and the dossiers."
+    },
+    {
+      "id": "links.min",
+      "better": "up",
+      "gate": "warn",
+      "unit": "links",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "One new repository without a dossier sets it until its dossier is written."
+    },
+    {
+      "id": "links.orphans",
+      "better": "down",
+      "gate": "hard",
+      "unit": "count",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "Every page is reached from a listing the generators write: an orphan is a defect here."
+    },
+    {
+      "id": "glossary.evidenced",
+      "better": "up",
+      "gate": "warn",
+      "unit": "share",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "Evidence is measured in the repositories, which are archived or renamed elsewhere."
+    },
+    {
+      "id": "live.answering",
+      "better": "up",
+      "gate": "warn",
+      "unit": "share",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "The project sites are served elsewhere; the snapshot records whether they answered."
+    },
+    {
+      "id": "seo.jsonld",
+      "better": "up",
+      "gate": "hard",
+      "unit": "share",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "Every page carries JSON-LD derived from its front matter by the templates here."
+    },
+    {
+      "id": "og.present",
+      "better": "up",
+      "gate": "hard",
+      "unit": "share",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "Every Open Graph card is rendered here from front matter (npm run og)."
+    },
+    {
+      "id": "og.own",
+      "better": "up",
+      "gate": "warn",
+      "unit": "share",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "Tag pages share the home card, and a new language in the index adds tag pages."
+    },
+    {
+      "id": "i18n.parity",
+      "better": "up",
+      "gate": "hard",
+      "unit": "share",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "Every page is written or generated here in every language of the site."
+    },
+    {
+      "id": "pages.total",
+      "better": "up",
+      "gate": "warn",
+      "unit": "count",
+      "tolerance": 0,
+      "margin": 0,
+      "why": "The index decides how many repositories have pages; one deleted elsewhere removes two."
+    }
+  ],
+  "bar": {
+    "dossiers.count": 207,
+    "dossiers.coverage": 1,
+    "dossiers.fresh": 1,
+    "dossiers.high": 0.2512,
+    "links.mean": 25.19,
+    "links.min": 12,
+    "links.orphans": 0,
+    "glossary.evidenced": 0.825,
+    "live.answering": 1,
+    "seo.jsonld": 1,
+    "og.present": 1,
+    "og.own": 0.9235,
+    "i18n.parity": 1,
+    "pages.total": 1202
+  },
+  "history": [
+    {
+      "at": "2026-12-02T13:22:31.631Z",
+      "commit": "a05569d0dae57f15f34e84c8bef1099bba9d664b",
+      "values": {
+        "dossiers.count": 207,
+        "dossiers.coverage": 1,
+        "dossiers.fresh": 1,
+        "dossiers.high": 0.2512,
+        "links.mean": 25.19,
+        "links.min": 12,
+        "links.orphans": 0,
+        "glossary.evidenced": 0.825,
+        "live.answering": 1,
+        "seo.jsonld": 1,
+        "og.present": 1,
+        "og.own": 0.9233,
+        "i18n.parity": 1,
+        "pages.total": 1200
+      }
+    },
+    {
+      "at": "2026-12-02T13:23:37.814Z",
+      "commit": "a05569d0dae57f15f34e84c8bef1099bba9d664b",
+      "values": {
+        "dossiers.count": 207,
+        "dossiers.coverage": 1,
+        "dossiers.fresh": 1,
+        "dossiers.high": 0.2512,
+        "links.mean": 25.19,
+        "links.min": 12,
+        "links.orphans": 0,
+        "glossary.evidenced": 0.825,
+        "live.answering": 1,
+        "seo.jsonld": 1,
+        "og.present": 1,
+        "og.own": 0.9235,
+        "i18n.parity": 1,
+        "pages.total": 1202
+      }
+    }
+  ]
+}
