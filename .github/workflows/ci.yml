@@ -41,6 +41,15 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+      # A pull request's title becomes the subject of its merge commit (gh pr merge --merge), which
+      # the push to master lints: a title that would fail there fails here, before the merge.
+      - name: Lint the pull request title
+        if: github.event_name == 'pull_request'
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          printf '%s (#%s)\n' "$PR_TITLE" "${{ github.event.pull_request.number }}" > "$RUNNER_TEMP/pr-title"
+          scripts/lint-commits.sh --file "$RUNNER_TEMP/pr-title"
       - name: Lint commit subjects
         env:
           PR_BASE: ${{ github.event.pull_request.base.sha }}
