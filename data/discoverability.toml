@@ -1,0 +1,70 @@
+# How the site is made discoverable to answer engines, crawlers and sourcing tools (rule
+# project.bot-discoverability). scripts/check-discoverability.mjs reads this file, the built site
+# and data/crawlers.toml, scores every channel and writes data/discoverability.json; /hire/machines/
+# renders both. The strategies behind each channel, with their sources, are the curated note
+# .ai/repo/knowledge/curated/ai-readers-and-sourcing-tools.md.
+
+# A reader-mode extractor (Readability, Trafilatura, Jina Reader) keeps the main text in order.
+# Within the first `budget` characters of what it keeps of /hire/ must come: the h1 (author and
+# headline), the lead sentence, the availability and the first `proof` evidence links.
+[extractor]
+budget = 1500
+proof = 3
+
+# The JSON-LD of /hire/ and the visible part each property states: `node` is the @type in the
+# @graph, `property` a key of that node, `anchor` the id of the element on /hire/ that shows it,
+# `label` the i18n key that names that element. The gate fails when a property is missing from the
+# built /hire/ or its anchor is not on the page; /hire/machines/ renders this table.
+[[parity]]
+node = "Person"
+property = "jobTitle"
+anchor = "hire-title"
+label = "machines_extract_h1"
+
+[[parity]]
+node = "Person"
+property = "seeks"
+anchor = "hire-lead"
+label = "machines_extract_first"
+
+[[parity]]
+node = "Person"
+property = "hasOccupation"
+anchor = "roles-title"
+label = "hire_roles_title"
+
+[[parity]]
+node = "Person"
+property = "makesOffer"
+anchor = "terms-rate"
+label = "hire_rate_label"
+
+[[parity]]
+node = "Person"
+property = "workLocation"
+anchor = "terms-timezone"
+label = "hire_timezone_label"
+
+[[parity]]
+node = "Person"
+property = "knowsAbout"
+anchor = "skills-title"
+label = "skills_title"
+
+[[parity]]
+node = "Person"
+property = "alumniOf"
+anchor = "track-title"
+label = "hire_track_title"
+
+[[parity]]
+node = "Person"
+property = "sameAs"
+anchor = "hire-actions"
+label = "hire_linkedin"
+
+[[parity]]
+node = "FAQPage"
+property = "mainEntity"
+anchor = "faq-title"
+label = "hire_faq_title"

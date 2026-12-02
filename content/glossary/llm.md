@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Large language models: neural networks trained on text that generate, summarise, classify and extract from natural language, used through prompts and tools."
 aliases = ["LLM prompting", "large language model"]
 reference = { title = "Anthropic: Claude documentation", url = "https://docs.anthropic.com/" }
-pages = ["skills/media-forensics.md", "work/comtesse.md", "work/edna.md", "work/past.md"]
-related = ["commit", "open-source", "repository", "elixir", "ai-agent", "claude-api", "claude-code", "digital-forensics"]
+pages = ["hire-machines.md", "skills/media-forensics.md", "work/comtesse.md", "work/edna.md", "work/past.md"]
+related = ["commit", "open-source", "repository", "ai-agent", "elixir", "claude-api", "claude-code", "digital-forensics"]
 og_title = "LLM: glossary"
 og_image = "og/glossary-llm.png"
 keywords = ["Large language models", "LLM", "Technology", "Glossary", "Tomas Korcak"]

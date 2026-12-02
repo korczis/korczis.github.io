@@ -15,7 +15,10 @@
 //   - while cv.toml [hire] available: the /hire/ h1 names the author, the FAQPage questions and
 //     answers are exactly the visible accordion (data-faq-item) both ways, every hire role links at
 //     least one built work page of its language (data-hire-evidence; another language's links stay
-//     under its prefix), and every <time> carries a valid datetime.
+//     under its prefix), every <time> carries a valid datetime, and the Person states what the page
+//     shows (rule project.bot-discoverability): hasOccupation opens with one Occupation per visible
+//     role, its skills the role's glossary chips; seeks.description is the visible lead
+//     ([data-hire-lead]); workLocation's time zone is the visible #terms-timezone row.
 //
 // usage: npm run build && node scripts/check-seo.mjs
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -113,6 +116,25 @@ function checkHire(rel, lang, text, graph) {
     if (!work.length) fail(rel, `role ${i} links no built work page under ${prefix(lang)}/work/`);
     if (!isDefault(lang)) for (const u of hrefs) if (u.startsWith(`${BASE}/`) && !u.startsWith(`${prefix(lang)}/`)) fail(rel, `role ${i} links ${u}, outside ${prefix(lang)}/`);
   }
+  // The /hire/ Person states the roles, the lead and the terms the page shows (rule
+  // project.bot-discoverability): one Occupation per visible role, first and in order, its skills
+  // the role's visible glossary chips; seeks.description the visible lead ([data-hire-lead]);
+  // workLocation's time zone the visible #terms-timezone row.
+  const person = graph.find((n) => n['@type'] === 'Person') ?? {};
+  const shownRoles = [...text.matchAll(/<li id="role-[^"]*"[\s\S]*?<p class="[^"]*">([\s\S]*?)<\/p>/g)].map((m) => plain(m[1]));
+  const occupations = (person.hasOccupation ?? []).slice(0, roles.length);
+  if (occupations.map((o) => o.name).join('|') !== shownRoles.join('|')) fail(rel, `hasOccupation starts [${occupations.map((o) => o.name).join('; ')}], the page shows [${shownRoles.join('; ')}]`);
+  for (const [i, body] of blocks.map((b) => [Number(b[1]), b[2]])) {
+    const chips = [...body.matchAll(/<a\b[^>]*href="([^"]*\/glossary\/[^"]*)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => plain(m[2].replace(/<span class="tabular[^"]*">[\s\S]*?<\/span>/g, '')));
+    const skills = (occupations[i]?.skills ?? []).map((k) => k.name);
+    if (skills.join('|') !== chips.join('|')) fail(rel, `Occupation ${i} skills [${skills.join(', ')}] are not the role's glossary chips [${chips.join(', ')}]`);
+    if (!occupations[i]?.occupationLocation?.name) fail(rel, `Occupation ${i} has no occupationLocation`);
+  }
+  const lead = plain((text.match(/<p\b[^>]*data-hire-lead[^>]*>([\s\S]*?)<\/p>/) || [])[1] ?? '');
+  if (!lead || plain(person.seeks?.description ?? '') !== lead) fail(rel, `seeks.description is not the visible lead "${lead.slice(0, 60)}"`);
+  const zone = plain((text.match(/<div id="terms-timezone"[^>]*>[\s\S]*?<dd\b[^>]*>([\s\S]*?)<\/dd>/) || [])[1] ?? '');
+  const zoneLd = person.workLocation?.additionalProperty?.[0]?.value;
+  if (CV.hire.timezone && plain(zoneLd ?? '') !== zone) fail(rel, `workLocation's time zone "${zoneLd}" is not the visible row "${zone}"`);
   // knowsAbout is what the page shows.
   const skills = new Set([...text.matchAll(/data-skill="([^"]*)"/g)].map((m) => decode(m[1])));
   for (const n of KNOWS.values()) if (!skills.has(n)) fail(rel, `knowsAbout ${n} is no visible row of the skills list`);

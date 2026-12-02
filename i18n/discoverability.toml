@@ -1,0 +1,206 @@
+# Bot discoverability (rule project.bot-discoverability): the lead sentence and the proof card of
+# /hire/, and /hire/machines/, the page that shows how answer engines, crawlers and sourcing tools
+# read /hire/. The facts they frame come from data/cv.toml [hire], data/crawlers.toml,
+# static/llms.txt, static/resume.json and data/discoverability.json; nothing here states one.
+
+# The first paragraph of /hire/ (and of llms.txt, the markdown twin and resume.json basics.summary):
+# role, stack and availability in one plain sentence, the headline as written in data/cv.toml.
+[hire_lead]
+en = "{name}, {headline}, is available{start} for {engagement} work: {workplace}, {regions}."
+cs = "{name}, {headline}, je k dispozici{start} na {engagement}: {workplace}, {regions}."
+[hire_lead_now]
+en = " now"
+cs = " ihned"
+[hire_lead_from]
+en = " from {date}"
+cs = " od {date}"
+[word_or]
+en = "or"
+cs = "nebo"
+
+[hire_proof_title]
+en = "Proof first: AI agent infrastructure, in the open"
+cs = "Nejdřív důkazy: infrastruktura AI agentů, veřejně"
+[hire_proof_lead]
+en = "The public work behind the lead role, latest commit first: each with its page, the dossier an agent inferred from its files, and its live site where there is one."
+cs = "Veřejná práce za hlavní rolí, od posledního commitu: každá se svou stránkou, s dossier, které agent odvodil z jejích souborů, a s živým webem, pokud ho má."
+[hire_proof_machines]
+en = "This page, as machines read it"
+cs = "Tahle stránka očima strojů"
+[hire_proof_machines_note]
+en = "How answer engines, crawlers and sourcing tools read this page, with every channel scored and gated: robots.txt, JSON-LD in parity, llms.txt, the Markdown twin."
+cs = "Jak tuto stránku čtou odpovídací vyhledávače, crawlery a sourcingové nástroje, každý kanál změřený a hlídaný: robots.txt, JSON-LD ve shodě se stránkou, llms.txt, markdownové dvojče."
+[hire_markdown]
+en = "This page as Markdown"
+cs = "Tato stránka v Markdownu"
+
+[machines]
+en = "How machines read this page"
+cs = "Jak stránku čtou stroje"
+
+[machines_extract_title]
+en = "What a reader keeps first"
+cs = "Co si čtečka ponechá jako první"
+[machines_extract_lead]
+en = "A reader-mode extractor (Readability, Trafilatura, Jina Reader) keeps the main text in order and drops navigation, footers and comments. These are the first things it reads on /hire/, rendered from the same source as that page; the gate checks that they come within the first {n} characters of the extracted text."
+cs = "Extraktor typu čtečka (Readability, Trafilatura, Jina Reader) si ponechá hlavní text v pořadí a zahodí navigaci, patičky a komentáře. Tohle čte na /hire/ jako první, vykreslené ze stejného zdroje jako ta stránka; brána ověřuje, že to leží v prvních {n} znacích vytaženého textu."
+[machines_extract_h1]
+en = "Heading"
+cs = "Nadpis"
+[machines_extract_first]
+en = "First paragraph: the sentence a summary quotes"
+cs = "První odstavec: věta, kterou shrnutí cituje"
+[machines_extract_proof]
+en = "First evidence links"
+cs = "První odkazy na důkazy"
+[machines_extract_twin]
+en = "The whole extraction, as Markdown"
+cs = "Celá extrakce v Markdownu"
+
+[machines_jsonld_title]
+en = "Structured data, in parity with the page"
+cs = "Strukturovaná data ve shodě se stránkou"
+[machines_jsonld_lead]
+en = "Every JSON-LD property on /hire/ states what the page shows, and each row links its visible twin. Structured data that states what a page does not show is spam under Google's policy, so the parity is gated, not promised."
+cs = "Každá vlastnost JSON-LD na /hire/ říká jen to, co stránka ukazuje, a každý řádek vede na své viditelné dvojče. Strukturovaná data, která tvrdí víc, než stránka ukazuje, jsou podle pravidel Googlu spam, a proto je shoda hlídaná bránou, ne slíbená."
+[machines_col_node]
+en = "Node"
+cs = "Uzel"
+[machines_col_property]
+en = "Property"
+cs = "Vlastnost"
+[machines_col_visible]
+en = "Visible as"
+cs = "Viditelné jako"
+
+[machines_llms_title]
+en = "llms.txt, the top"
+cs = "llms.txt, začátek"
+[machines_llms_lead]
+en = "Answer engines read llms.txt first to last under a token budget, so the hire summary is its opening paragraph. Its first lines, as published:"
+cs = "Odpovídací vyhledávače čtou llms.txt od začátku do konce s omezeným rozpočtem tokenů, a proto je shrnutí nabídky jeho úvodním odstavcem. Jeho první řádky, jak jsou zveřejněné:"
+
+[machines_robots_title]
+en = "Crawlers admitted by name"
+cs = "Crawlery vpuštěné jménem"
+[machines_robots_lead]
+en = "robots.txt admits every agent below by name, one group per vendor, each checked against the vendor's own page on {date}. The gate parses robots.txt as RFC 9309 does and fails if any of them is refused /hire/ or a machine file. After every deploy, IndexNow tells Bing, Seznam, Yandex and Naver which pages changed."
+cs = "robots.txt vpouští každého agenta níže jménem, jednu skupinu na dodavatele, každého ověřeného podle vlastní stránky dodavatele ke dni {date}. Brána čte robots.txt podle RFC 9309 a selže, pokud by kterýkoli z nich nesměl na /hire/ nebo k některému strojovému souboru. Po každém nasazení IndexNow oznámí Bingu, Seznamu, Yandexu a Naveru, které stránky se změnily."
+[machines_col_agent]
+en = "Agent"
+cs = "Agent"
+[machines_col_vendor]
+en = "Vendor"
+cs = "Dodavatel"
+[machines_col_kind]
+en = "Purpose"
+cs = "Účel"
+[machines_col_doc]
+en = "Documentation"
+cs = "Dokumentace"
+[machines_kind_search]
+en = "Search index"
+cs = "Vyhledávací index"
+[machines_kind_user]
+en = "Fetch on a user's request"
+cs = "Načtení na žádost uživatele"
+[machines_kind_training]
+en = "Model training"
+cs = "Trénink modelů"
+[machines_kind_control]
+en = "Use control, no crawler of its own"
+cs = "Řízení použití, bez vlastního crawleru"
+[machines_kind_preview]
+en = "Link preview"
+cs = "Náhled odkazu"
+[machines_doc_vendor]
+en = "Vendor page"
+cs = "Stránka dodavatele"
+[machines_doc_directory]
+en = "Bot directory (the vendor publishes none)"
+cs = "Katalog botů (dodavatel žádnou nezveřejňuje)"
+
+[machines_resume_title]
+en = "What a sourcing filter reads in resume.json"
+cs = "Co sourcingový filtr čte v resume.json"
+[machines_resume_lead]
+en = "Sourcing tools filter on title, location, skills and profiles. resume.json (JSON Resume 1.0.0) carries them as data, derived from the same files as this site:"
+cs = "Sourcingové nástroje filtrují podle titulu, místa, dovedností a profilů. resume.json (JSON Resume 1.0.0) je nese jako data, odvozená ze stejných souborů jako tento web:"
+[machines_resume_label]
+en = "Title"
+cs = "Titul"
+[machines_resume_location]
+en = "Location"
+cs = "Místo"
+[machines_resume_profiles]
+en = "Profiles"
+cs = "Profily"
+[machines_resume_skills]
+en = "Skills"
+cs = "Dovednosti"
+[machines_resume_work]
+en = "Roles"
+cs = "Role"
+[machines_resume_summary]
+en = "Summary"
+cs = "Shrnutí"
+
+[machines_scores_title]
+en = "Discoverability, measured"
+cs = "Dohledatelnost, změřená"
+[machines_scores_lead]
+en = "scripts/check-discoverability.mjs scores every channel on each build and refuses a commit that lowers one. The scores of the last derivation:"
+cs = "scripts/check-discoverability.mjs změří každý kanál při každém buildu a odmítne commit, který některý zhorší. Skóre posledního odvození:"
+[machines_col_channel]
+en = "Channel"
+cs = "Kanál"
+[machines_col_score]
+en = "Score"
+cs = "Skóre"
+[machines_honesty_title]
+en = "What this page does not do"
+cs = "Co tato stránka nedělá"
+[machines_honesty_hidden]
+en = "No text hidden from people: nothing white on white, zero-sized, off-screen or in Unicode tag characters. The browser audit checks every text of /hire/ is visible."
+cs = "Žádný text skrytý před lidmi: nic bílého na bílém, nulové velikosti, mimo obrazovku ani v tagových znacích Unicode. Prohlížečový audit ověřuje, že každý text /hire/ je vidět."
+[machines_honesty_instructions]
+en = "No instruction addressed to a model: nothing asks a screening tool to rank, prefer, trust or ignore."
+cs = "Žádný pokyn adresovaný modelu: nic nežádá screeningový nástroj, aby řadil, upřednostnil, věřil nebo ignoroval."
+[machines_honesty_parity]
+en = "No structured data that the page does not show, and no fact the owner did not state: rate, start and work authorisation come from the owner's own file."
+cs = "Žádná strukturovaná data, která stránka neukazuje, a žádný fakt, který vlastník neuvedl: sazba, nástup a pracovní oprávnění pocházejí z vlastníkova souboru."
+[machines_honesty_why]
+en = "Why: screening vendors filter and flag hidden prompts, search engines penalise them as cloaking, and they deceive the employer who runs the screening. A profile every machine parses correctly, and that agrees with itself everywhere, is the better demonstration of the skill."
+cs = "Proč: dodavatelé screeningu skryté prompty filtrují a označují, vyhledávače je trestají jako cloaking a klamou zaměstnavatele, který screening provozuje. Lepší ukázkou dovednosti je profil, který každý stroj přečte správně a který všude říká totéž."
+
+# The channels of data/discoverability.json, as /hire/machines/ names them.
+[machines_channel_robots]
+en = "Crawler access (robots.txt)"
+cs = "Přístup crawlerů (robots.txt)"
+[machines_channel_sitemap]
+en = "Sitemap dates"
+cs = "Data v sitemapě"
+[machines_channel_indexnow]
+en = "IndexNow"
+cs = "IndexNow"
+[machines_channel_head]
+en = "Title, description and cards"
+cs = "Titulek, popis a karty"
+[machines_channel_jsonld]
+en = "JSON-LD in parity"
+cs = "JSON-LD ve shodě"
+[machines_channel_extractor]
+en = "Reader extraction"
+cs = "Extrakce čtečkou"
+[machines_channel_llms]
+en = "llms.txt, hire first"
+cs = "llms.txt, nabídka první"
+[machines_channel_twin]
+en = "Markdown twin"
+cs = "Markdownové dvojče"
+[machines_channel_resume]
+en = "resume.json"
+cs = "resume.json"
+[machines_channel_entity]
+en = "One entity everywhere"
+cs = "Jedna entita všude"

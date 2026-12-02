@@ -11,8 +11,13 @@ having to remember; the gates below refuse a change that does not.
    `project.everything-interlinked`, `project.front-matter-contract`, `project.data-measured`
    (and `project.dossiers-inferred` for anything that reads or writes `data/dossiers/`);
    for anything a recruiter, a search engine or a machine reader sees (titles, front matter, OG,
-   JSON-LD, `llms.txt`, `resume.json`, the hero, /about/, /hire/), also `project.hire-surfaces`,
-   `project.seo-derived` and the note `ai-readers-and-sourcing-tools`.
+   JSON-LD, `llms.txt`, `resume.json`, `robots.txt`, the sitemap, the hero, /about/, /hire/), also
+   `project.hire-surfaces`, `project.seo-derived`, `project.bot-discoverability` and the note
+   `ai-readers-and-sourcing-tools`.
+   **Evaluate discoverability**, every session and after every change that touches those
+   surfaces: `node scripts/check-discoverability.mjs --report` (after a build) prints the score of
+   every channel, the weakest one and the next strategy from the note; take that strategy when the
+   task allows, and never lower a score (the `discoverability` gate refuses it).
 2. **UI.** Any markup, style or visual follows the skill `majordomus://skill/fleet-flowbite-pro`:
    pick the Pro block first, adapt it, verify it. Charts and graphs follow the owner's ECharts
    standard (`~/.claude/skills/echarts-viz-layer`).

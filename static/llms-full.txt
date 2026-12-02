@@ -2,6 +2,13 @@
 
 > Tomas Korcak: Staff engineer for AI agent infrastructure, Elixir and Rust. Remote, worldwide, working in the Central European time zone. Available for full-time, contract, and fractional work: https://korczis.github.io/hire/
 
+Tomas Korcak, Staff engineer for AI agent infrastructure, Elixir and Rust, is available now for full-time, contract or fractional work: remote, worldwide, working in the Central European time zone.
+
+- [Hire page](https://korczis.github.io/hire/), also as [Markdown](https://korczis.github.io/hire/index.md)
+- [How machines read the hire page](https://korczis.github.io/hire/machines/): robots.txt, JSON-LD, llms.txt and resume.json, each gated
+- [CV as data](https://korczis.github.io/resume.json) (JSON Resume)
+- Contact: korczis@gmail.com
+
 Software for evidence: AI agents that prove their work, honest instruments in the browser, knowledge you can check.
 
 ## Hire
@@ -108,7 +115,8 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 - [About](https://korczis.github.io/about/): Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote roles: the CV, my languages over the years, and where to find the work.
 - [Case studies](https://korczis.github.io/cases/): Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred.
 - [Glossary](https://korczis.github.io/glossary/): The 280 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
-- [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, Elixir and Rust: available remote, full-time or contract. Roles, terms, rate and evidence.
+- [How machines read /hire/](https://korczis.github.io/hire-machines/): What answer engines, crawlers and sourcing tools keep of the hire page: the extracted text, JSON-LD in parity, llms.txt, robots.txt and resume.json, all gated.
+- [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, MCP, Elixir and Rust: available now for remote full-time, contract or fractional work. Proof inside.
 - [Interfaces](https://korczis.github.io/interfaces/): The site for machines: its Majordomus layer with MCP resource URIs, how to connect an agent over MCP, and every published file described in OpenAPI.
 - [Projects](https://korczis.github.io/projects/): Every project in the catalogue: what it is, what it is built with, whether it is live, and whether Majordomus supervises it.
 - [Repositories](https://korczis.github.io/repositories/): Every original public repository on GitHub and GitLab, merged by name, with its inferred category, language and both links.

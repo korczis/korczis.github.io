@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Meta tags that tell social networks how to preview a link: title, description and image."
 aliases = []
 reference = { title = "ogp.me", url = "https://ogp.me/" }
-pages = ["_index.md"]
-related = ["ai-agent", "apache-echarts", "audit-trail", "commit", "d3", "data-visualisation", "due-diligence", "elixir"]
+pages = ["_index.md", "hire-machines.md"]
+related = ["ai-agent", "front-matter", "json-ld", "wcag", "apache-echarts", "audit-trail", "commit", "d3"]
 og_title = "Open Graph: glossary"
 og_image = "og/glossary-open-graph.png"
 keywords = ["Open Graph", "Concept", "Glossary", "Tomas Korcak"]

@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Meta tagy, které sociálním sítím říkají, jak zobrazit náhled odkazu: titulek, popis a obrázek."
 aliases = []
 reference = { title = "ogp.me", url = "https://ogp.me/" }
-pages = ["_index.cs.md"]
-related = ["ai-agent", "apache-echarts", "audit-trail", "commit", "d3", "data-visualisation", "due-diligence", "elixir"]
+pages = ["_index.cs.md", "hire-machines.cs.md"]
+related = ["ai-agent", "front-matter", "json-ld", "wcag", "apache-echarts", "audit-trail", "commit", "d3"]
 og_title = "Open Graph: slovník"
 og_image = "og/cs-glossary-open-graph.png"
 keywords = ["Open Graph", "Koncept", "Slovník", "Tomáš Korčák"]

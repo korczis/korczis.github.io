@@ -547,6 +547,40 @@
       ]
     },
     {
+      "id": "twins",
+      "name": "Every declared markdown twin is the page as a reader extracts it",
+      "rule": "project.bot-discoverability",
+      "rule_file": ".ai/repo/rules/project/bot-discoverability.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "discoverability",
+      "name": "Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity",
+      "rule": "project.bot-discoverability",
+      "rule_file": ".ai/repo/rules/project/bot-discoverability.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "mesh",
       "name": "The mesh declaration trusts the fleet, names its hubs and loads",
       "rule": "project.mesh-fleet",
@@ -721,6 +755,19 @@
       "name": "Stale dossiers stay within the re-mining budget and age",
       "rule": "project.dossiers-inferred",
       "rule_file": ".ai/repo/rules/project/dossiers-inferred.v1.md",
+      "ci": false,
+      "where": [
+        {
+          "kind": "online",
+          "file": ".github/workflows/monitor.yml"
+        }
+      ]
+    },
+    {
+      "id": "crawlers-fresh",
+      "name": "The crawler list and its note were checked against the vendors' pages within max_age_days",
+      "rule": "project.bot-discoverability",
+      "rule_file": ".ai/repo/rules/project/bot-discoverability.v1.md",
       "ci": false,
       "where": [
         {

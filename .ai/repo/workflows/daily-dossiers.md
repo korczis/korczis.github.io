@@ -20,8 +20,9 @@ Monitor runs. When the gate fails, the Monitor turns red, but the refresh keeps 
 - Name no client, employer, person, private repository or local path in a dossier, a commit or the
   pull request (rule `project.nda-never-named`). Describe problems, solutions and stacks only. If a
   repository's files name a company or a person, leave the name out.
-- Change only `data/dossiers/*.json` and the files `npm run derive` regenerates from them. If
-  something else looks wrong, say so in the pull request body and leave it as it is.
+- Change only `data/dossiers/*.json` and the files `npm run derive` regenerates from them, and, in
+  step 6 only, `data/crawlers.toml` and the note it names. If something else looks wrong, say so in
+  the pull request body and leave it as it is.
 - Read only public sources: the repository's own files at a named commit, on GitHub or GitLab.
 
 ## 1. Set up
@@ -138,3 +139,29 @@ the owner:
 
 If `npm run check` stays red for a reason the dossiers did not cause, open the pull request
 anyway as a draft and say which gate failed. Never merge it, and never push to `master`.
+
+## 6. When the crawler list is due
+
+The crawler list (`data/crawlers.toml`) and its note
+(`.ai/repo/knowledge/curated/ai-readers-and-sourcing-tools.md`) must be re-read against the
+vendors' own pages within `max_age_days` (rule `project.bot-discoverability`); the Monitor's
+`crawlers-fresh` check turns red when they are not. Run it every day:
+
+```sh
+node scripts/check-discoverability.mjs --freshness
+```
+
+When it fails, or the list is within three days of `max_age_days`, on a separate branch
+`chore/crawlers-$(date -u +%F)` (never in the dossier pull request):
+
+1. Open every `doc` URL of `data/crawlers.toml` and read what the vendor says today: the token,
+   its purpose, whether robots.txt governs it. Search each vendor's documentation for a crawler
+   or fetcher that is not listed yet (OpenAI, Anthropic, Perplexity, Google, Microsoft, Apple,
+   DuckDuckGo, Amazon, Meta, Mistral AI, You.com, Common Crawl, LinkedIn).
+2. Update `data/crawlers.toml` (tokens, kinds, doc URLs; an agent whose vendor no longer documents
+   it leaves the list, with a line in the note saying why) and set `verified` to today.
+3. Update the table of the note to match, set its line "Verified against the vendors' pages" to today, and add any new strategy
+   under `## Strategies` or `## Next strategies`, each with its source.
+4. `npm run derive && npm run check`, then commit
+   `chore(crawlers): re-verify the crawler list against the vendors' pages` and open a pull request
+   whose body lists every change with its vendor page. Never merge it.

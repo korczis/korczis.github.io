@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Linked data in JSON embedded in a page, telling search engines and machines what the page is about (schema.org)."
 aliases = []
 reference = { title = "json-ld.org", url = "https://json-ld.org/" }
-pages = ["_index.md", "interfaces.md", "work/sonic-playground.md", "work/vomaste-cz.md"]
-related = ["commit", "github-pages", "repository", "zola", "ai-agent", "apache-echarts", "css", "data-visualisation"]
+pages = ["_index.md", "hire-machines.md", "interfaces.md", "work/sonic-playground.md", "work/vomaste-cz.md"]
+related = ["ai-agent", "commit", "github-pages", "repository", "zola", "apache-echarts", "css", "data-visualisation"]
 og_title = "JSON-LD: glossary"
 og_image = "og/glossary-json-ld.png"
 keywords = ["JSON-LD", "Concept", "Glossary", "Tomas Korcak"]

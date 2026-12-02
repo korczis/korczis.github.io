@@ -216,6 +216,8 @@ from it:
 | SEO derived from front matter (titles, descriptions, OG, JSON-LD, sitemap) | `node scripts/check-seo.mjs` | check, verify, CI | `project.seo-derived` |
 | Every original repository has its own complete page (en, cs: SEO, OG, hreflang, JSON-LD on every forge) | `node scripts/check-work-pages.mjs` | check, verify, CI | `project.every-repository-page` |
 | One positioning from the hire headline; every page links /hire/ | `node scripts/check-profile.mjs` | check, verify, CI | `project.hire-surfaces` |
+| Every declared markdown twin is the page as a reader extracts it | `node scripts/build-twins.mjs --check` | check, verify, CI | `project.bot-discoverability` |
+| Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity | `node scripts/check-discoverability.mjs --check` | check, verify, CI | `project.bot-discoverability` |
 | The mesh declaration trusts the fleet, names its hubs and loads | `node scripts/check-mesh.mjs` | check, verify, CI | `project.mesh-fleet` |
 | Every count agrees with its word (en, cs plural forms) | `node scripts/check-numerals.mjs` | check, verify, CI | `project.numerals-agree` |
 | No denylisted name in the built site (NDA) | `node scripts/check-nda.mjs --site public` | check, verify, CI |  |
@@ -227,6 +229,7 @@ from it:
 | Every live project site answers | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily | `project.data-measured` |
 | The measured data is younger than 24 hours | `node scripts/check-fresh.mjs` | monitor.yml daily | `project.data-measured` |
 | Stale dossiers stay within the re-mining budget and age | `node scripts/dossiers-stale.mjs --check` | monitor.yml daily | `project.dossiers-inferred` |
+| The crawler list and its note were checked against the vendors' pages within max_age_days | `node scripts/check-discoverability.mjs --freshness` | monitor.yml daily | `project.bot-discoverability` |
 <!-- gates:end -->
 
 ## Deploy
@@ -255,6 +258,26 @@ The repository is public and declares `ui.kit: flowbite-pro`. Because of that, C
 ~/.claude/skills/flowbite-pro/evidence.sh secret | \
   gh secret set MAJORDOMUS_KIT_EVIDENCE_FLOWBITE_PRO -R korczis/korczis.github.io
 ```
+
+After the production audit, the verify stage also tells the IndexNow engines (Bing, Seznam,
+Yandex, Naver) which pages changed since the previous deploy (`scripts/indexnow.mjs`, key file
+`static/<key>.txt`, key in `data/crawlers.toml`). The step logs what it sent and never fails a
+deploy.
+
+### Owner tasks: search engines
+
+These need the owner's own login, so no worker can do them, and no verification token is kept in
+this repository until the owner chooses one:
+
+1. **Google Search Console**: add `https://korczis.github.io/` as a URL-prefix property, verify it
+   (the HTML-file method needs a file the owner downloads; hand it to a worker to put in `static/`),
+   then submit `sitemap.xml`. Google does not take
+   IndexNow, so this is how Gemini and AI Overviews see new pages early.
+2. **Bing Webmaster Tools**: import the property from Search Console (no token needed) or verify
+   with `BingSiteAuth.xml`, then submit `sitemap.xml`. ChatGPT search and Copilot draw on Bing's
+   index; IndexNow submissions show up there under "IndexNow".
+3. **Profiles**: keep GitHub and GitLab saying what the site says (`node
+   scripts/check-discoverability.mjs --report` prints the next such step).
 
 ## Repository settings
 

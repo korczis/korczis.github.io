@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Structured data at the top of a content file (here TOML) that describes the page to the generator and to machines."
 aliases = []
 reference = { title = "Zola: page front matter", url = "https://www.getzola.org/documentation/content/page/#front-matter" }
-pages = ["_index.md"]
-related = ["ai-agent", "apache-echarts", "audit-trail", "commit", "d3", "data-visualisation", "due-diligence", "elixir"]
+pages = ["_index.md", "hire-machines.md"]
+related = ["ai-agent", "json-ld", "open-graph", "wcag", "apache-echarts", "audit-trail", "commit", "d3"]
 og_title = "Front matter: glossary"
 og_image = "og/glossary-front-matter.png"
 keywords = ["Front matter", "Concept", "Glossary", "Tomas Korcak"]

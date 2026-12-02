@@ -1,0 +1,197 @@
+# The crawlers and answer-engine fetchers this site admits by name (rule project.bot-discoverability,
+# ADR 0007). templates/robots.txt renders one group per vendor from this file, and
+# scripts/check-discoverability.mjs parses the built robots.txt as RFC 9309 does and fails when any
+# agent below is refused /, /hire/, /llms.txt or the markdown twin of /hire/.
+#
+# Every entry is the token as its vendor documents it, with the vendor's page. `verified` is the day
+# those pages were last read; `check-discoverability.mjs --freshness` (monitor.yml, daily) fails
+# once it is older than `max_age_days`, which sends the daily agent back to the vendors' pages
+# (.ai/repo/workflows/daily-dossiers.md). The human-readable twin, with what each vendor says, is
+# .ai/repo/knowledge/curated/ai-readers-and-sourcing-tools.md.
+#
+#   ua      the robots.txt product token (matching is case-insensitive, RFC 9309 section 2.2.1)
+#   vendor  who runs it
+#   kind    search (builds an index answers are drawn from), user (fetches a page a person asked
+#           about, often outside robots.txt), training (model training), control (a token that
+#           governs use of another crawler's fetches, no crawler of its own), preview (link cards)
+#   doc     the vendor's own page; `source = "directory"` marks the one agent whose vendor publishes
+#           none, verified through a bot directory instead
+
+verified = "2026-12-02"
+max_age_days = 30
+
+# The paths every agent below must be allowed to fetch: the profile, the machine files and the
+# markdown twin of /hire/.
+paths = ["/", "/hire/", "/hire/index.md", "/hire/machines/", "/llms.txt", "/llms-full.txt", "/resume.json", "/sitemap.xml"]
+
+[[crawlers]]
+ua = "OAI-SearchBot"
+vendor = "OpenAI"
+kind = "search"
+doc = "https://developers.openai.com/api/docs/bots"
+
+[[crawlers]]
+ua = "ChatGPT-User"
+vendor = "OpenAI"
+kind = "user"
+doc = "https://developers.openai.com/api/docs/bots"
+
+[[crawlers]]
+ua = "GPTBot"
+vendor = "OpenAI"
+kind = "training"
+doc = "https://developers.openai.com/api/docs/bots"
+
+[[crawlers]]
+ua = "Claude-SearchBot"
+vendor = "Anthropic"
+kind = "search"
+doc = "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+
+[[crawlers]]
+ua = "Claude-User"
+vendor = "Anthropic"
+kind = "user"
+doc = "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+
+[[crawlers]]
+ua = "ClaudeBot"
+vendor = "Anthropic"
+kind = "training"
+doc = "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+
+[[crawlers]]
+ua = "PerplexityBot"
+vendor = "Perplexity"
+kind = "search"
+doc = "https://docs.perplexity.ai/guides/bots"
+
+[[crawlers]]
+ua = "Perplexity-User"
+vendor = "Perplexity"
+kind = "user"
+doc = "https://docs.perplexity.ai/guides/bots"
+
+[[crawlers]]
+ua = "Googlebot"
+vendor = "Google"
+kind = "search"
+doc = "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
+
+[[crawlers]]
+ua = "Google-Extended"
+vendor = "Google"
+kind = "control"
+doc = "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
+
+[[crawlers]]
+ua = "bingbot"
+vendor = "Microsoft"
+kind = "search"
+doc = "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0"
+
+[[crawlers]]
+ua = "Applebot"
+vendor = "Apple"
+kind = "search"
+doc = "https://support.apple.com/en-us/119829"
+
+[[crawlers]]
+ua = "Applebot-Extended"
+vendor = "Apple"
+kind = "control"
+doc = "https://support.apple.com/en-us/119829"
+
+[[crawlers]]
+ua = "DuckDuckBot"
+vendor = "DuckDuckGo"
+kind = "search"
+doc = "https://duckduckgo.com/duckduckgo-help-pages/results/duckduckbot"
+
+[[crawlers]]
+ua = "DuckAssistBot"
+vendor = "DuckDuckGo"
+kind = "user"
+doc = "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot"
+
+[[crawlers]]
+ua = "Amzn-SearchBot"
+vendor = "Amazon"
+kind = "search"
+doc = "https://developer.amazon.com/amazonbot"
+
+[[crawlers]]
+ua = "Amzn-User"
+vendor = "Amazon"
+kind = "user"
+doc = "https://developer.amazon.com/amazonbot"
+
+[[crawlers]]
+ua = "Amazonbot"
+vendor = "Amazon"
+kind = "training"
+doc = "https://developer.amazon.com/amazonbot"
+
+[[crawlers]]
+ua = "meta-webindexer"
+vendor = "Meta"
+kind = "search"
+doc = "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
+
+[[crawlers]]
+ua = "meta-externalfetcher"
+vendor = "Meta"
+kind = "user"
+doc = "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
+
+[[crawlers]]
+ua = "meta-externalagent"
+vendor = "Meta"
+kind = "training"
+doc = "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
+
+[[crawlers]]
+ua = "facebookexternalhit"
+vendor = "Meta"
+kind = "preview"
+doc = "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
+
+[[crawlers]]
+ua = "MistralAI-Index"
+vendor = "Mistral AI"
+kind = "search"
+doc = "https://docs.mistral.ai/robots"
+
+[[crawlers]]
+ua = "MistralAI-User"
+vendor = "Mistral AI"
+kind = "user"
+doc = "https://docs.mistral.ai/robots"
+
+[[crawlers]]
+ua = "YouBot"
+vendor = "You.com"
+kind = "search"
+doc = "https://docs.you.com/youbot"
+
+[[crawlers]]
+ua = "CCBot"
+vendor = "Common Crawl"
+kind = "training"
+doc = "https://commoncrawl.org/ccbot"
+
+[[crawlers]]
+ua = "LinkedInBot"
+vendor = "LinkedIn"
+kind = "preview"
+doc = "https://radar.cloudflare.com/bots/directory/linkedin"
+source = "directory"
+
+# IndexNow (https://www.indexnow.org/documentation): one POST tells Bing (whose index ChatGPT search
+# and Copilot draw on), Seznam, Yandex, Naver and the other participating engines which URLs
+# changed. The key is public by design: it is served as static/<key>.txt, which proves the host.
+# scripts/indexnow.mjs submits after the production verify in pages.yml and never fails a deploy.
+[indexnow]
+key = "4a7f5f26b93a02c22d7eb0c789af0714"
+endpoint = "https://api.indexnow.org/indexnow"
+max_urls = 10000
