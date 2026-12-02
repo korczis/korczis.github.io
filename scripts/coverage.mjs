@@ -8,6 +8,11 @@
 // A changed line is covered when any of its characters ran; blank lines, comments and lines of
 // punctuation only are never judged. A script no test loaded is unread as a whole: every changed
 // line of it is refused. A reading of another version of a file than the one on disk is refused.
+// A function literal a script hands to the page (page.evaluate and the like) is compiled and run by
+// the browser, never by Node: the audit finds each such function's text in its own source and
+// records its block coverage as that script's browser reading, which counts with Node's. The audit's
+// own scripts (scripts/audit-*.mjs) run only beside a browser: --no-browser leaves them, like
+// static/js, to the full run and names them.
 //
 // The change is the diff (git diff -U0, plus untracked files whole) from a base: --changed <ref>,
 // else COVERAGE_BASE when it names a commit (CI: the pull request's base, or the commit before the
@@ -21,11 +26,12 @@
 // usage: node scripts/coverage.mjs --dir <dir> [--changed <ref>] [--no-browser]
 //          --dir defaults to COVERAGE_DIR; npm run verify and CI's validate job make it, run the
 //          gates under NODE_V8_COVERAGE=<dir>/node and the audit with --coverage <dir>/browser.json;
-//          --no-browser leaves static/js to the full run, naming each skipped file (verify --fast)
+//          --no-browser leaves static/js and the audit's scripts (scripts/audit-*.mjs) to the full
+//          run, naming each skipped file (verify --fast)
 //        node scripts/coverage.mjs --self-test
 //          proves the gate on a scratch repository: an added line no test ran is refused by file and
 //          line, a covered change passes, exemptions need a reason and are listed, a missing or
-//          stale reading is refused (gate coverage-self)
+//          stale reading is refused, a page function counts by the audit's reading (gate coverage-self)
 // exit 0 pass, 1 a changed line no test ran or a problem with the readings, 2 usage
 import { createHash } from 'node:crypto';
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -48,6 +54,8 @@ const JUDGED = [
   { kind: 'browser', test: (f) => /^static\/js\/(?!vendor\/).+\.js$/.test(f) },
   { kind: 'node', test: (f) => /^scripts\/.+\.mjs$/.test(f) },
 ];
+// The browser audit's own scripts: they run only beside a browser, in the full run.
+const AUDIT = /^scripts\/audit-[\w-]+\.mjs$/;
 const kindOf = (file) => JUDGED.find((j) => j.test(file))?.kind ?? null;
 const sha256 = (text) => createHash('sha256').update(text).digest('hex');
 
@@ -156,6 +164,14 @@ function nodeReading(dir) {
   return { files: out, processes };
 }
 
+// A script's Node reading and the audit's reading of the functions it hands to the page: a line is
+// covered when either ran it.
+function merged(a, b) {
+  const covered = new Set([...(a?.covered ?? []), ...b.covered]);
+  const uncovered = [...new Set([...(a?.uncovered ?? []), ...b.uncovered])].filter((n) => !covered.has(n));
+  return { covered: [...covered], uncovered };
+}
+
 function judge() {
   const dir = opts.dir || process.env.COVERAGE_DIR;
   if (!dir) usage('no coverage directory: --dir <dir> or COVERAGE_DIR (npm run verify makes one)');
@@ -180,13 +196,17 @@ function judge() {
   for (const [file, set] of [...changed].sort(([a], [b]) => a.localeCompare(b))) {
     const kind = kindOf(file);
     if (!kind || !existsSync(join(ROOT, file))) continue;
-    if (kind === 'browser' && opts.noBrowser) { skipped.push(file); continue; }
+    if (opts.noBrowser && (kind === 'browser' || AUDIT.test(file))) { skipped.push(file); continue; }
     const source = readFileSync(join(ROOT, file), 'utf8');
     const text = source.split('\n');
     let reading = null;
     if (kind === 'node') {
       reading = node.files.get(file) ?? null;
       if (reading?.stale) problems.push(`${file}: the Node reading is of another version of the file: run the gates again`);
+      // A function the script hands to the page runs in the browser: the audit reads it there.
+      const page = browser?.files?.[file];
+      if (page && page.sha256 !== sha256(source)) problems.push(`${file}: the browser reading is of another version of the file: run the audit again`);
+      else if (page) reading = merged(reading, page);
     } else if (!browser) {
       problems.push(`${file}: no browser reading (${browserFile}): run the audit with --coverage ${browserFile}`);
       continue;
@@ -215,7 +235,7 @@ function judge() {
     + `${opts.noBrowser ? 'browser skipped (--no-browser)' : `${Object.keys(browser?.files ?? {}).length} browser script(s)`}`);
   console.log(`exemptions (${EXEMPTIONS}): ${entries.length}`);
   for (const e of entries) console.log(`  ${e.file}${e.contains === undefined ? '' : ` [${JSON.stringify(e.contains)}]`}: ${e.reason?.trim?.() ?? ''} (${e.used} changed line(s) this run)`);
-  for (const f of skipped) console.log(`skipped ${f}: no browser reading here (--no-browser); npm run verify and CI judge it`);
+  for (const f of skipped) console.log(`skipped ${f}: ${AUDIT.test(f) ? 'runs only under the browser audit' : 'no browser reading here'} (--no-browser); npm run verify and CI judge it`);
   for (const l of listed) console.log(`exempt  ${l}`);
   for (const m of missing) console.error(`missing ${m}`);
   for (const p of problems) console.error(`problem ${p}`);
@@ -242,9 +262,9 @@ function selfTest() {
   };
   // Node's real coverage of the fixture script, recorded the way the gates record theirs: two
   // processes, so their paintings merge as every gate's do.
-  const record = (rel) => {
+  const record = (...rels) => {
     rmSync(join(cov, 'node'), { recursive: true, force: true });
-    for (let i = 0; i < 2; i += 1) spawnSync(process.execPath, [rel], { cwd: repo, env: { ...clean, NODE_V8_COVERAGE: join(cov, 'node') }, stdio: 'ignore' });
+    for (const rel of rels) for (let i = 0; i < 2; i += 1) spawnSync(process.execPath, [rel], { cwd: repo, env: { ...clean, NODE_V8_COVERAGE: join(cov, 'node') }, stdio: 'ignore' });
   };
   const reading = (files) => writeFileSync(join(cov, 'browser.json'), JSON.stringify({ schema: 'korczis-hub-coverage-browser/v1', files }));
   const browserOf = (rel, covered, uncovered) => ({ [rel]: { sha256: sha256(readFileSync(join(repo, rel), 'utf8')), covered, uncovered } });
@@ -325,6 +345,21 @@ function selfTest() {
     write('scripts/lib/new.mjs', '// a helper\nexport const unused = () => 1;\n');
     expect('a new script no test loaded is refused', run(), 1, 'scripts/lib/new.mjs:2: never loaded by any test (node)');
     rmSync(join(repo, 'scripts/lib'), { recursive: true });
+
+    // A function a script hands to the page runs in the browser: the audit's reading of that script
+    // counts with Node's, and --no-browser leaves the audit's scripts to the full run.
+    write('scripts/audit-page.mjs', 'const page = { evaluate: () => 0 };\npage.evaluate(() => {\n  return document.title;\n});\n');
+    record('scripts/tool.mjs', 'scripts/audit-page.mjs');
+    const app = browserOf('static/js/app.js', [1, 2, 4, 5], []);
+    expect('a page function Node never ran is refused without the audit\'s reading', run(), 1, 'scripts/audit-page.mjs:3: never ran under the tests: return document.title;');
+    reading({ ...app, ...browserOf('scripts/audit-page.mjs', [2, 3], []) });
+    expect('a page function the audit ran in the browser passes', run(), 0, ' 0 never ran, 0 problem(s), PASS');
+    expect('--no-browser leaves the audit\'s scripts to the full run', run(['--no-browser']), 0, 'skipped scripts/audit-page.mjs: runs only under the browser audit');
+    reading({ ...app, 'scripts/audit-page.mjs': { covered: [2, 3], uncovered: [], sha256: sha256('another version') } });
+    expect('a browser reading of another version of a script is refused', run(), 1, 'scripts/audit-page.mjs: the browser reading is of another version');
+    rmSync(join(repo, 'scripts/audit-page.mjs'));
+    record('scripts/tool.mjs');
+    reading(app);
 
     // Committed on a branch: the base is the merge base with origin/master, whatever the tree.
     g('checkout', '-qb', 'feature/x');
