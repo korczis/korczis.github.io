@@ -897,10 +897,21 @@ async function checkGestures(browser) {
     await page.mouse.move(0, 0);
     await page.mouse.move(...r.at, { steps: 4 });
     await page.waitForTimeout(300 + attempt * 200);
-    ratchetTip = await tip(ratchet);
+    // Every text the chart's element holds: the tooltip is its only text, wherever ECharts put it.
+    ratchetTip = await ratchet.evaluate((el) => (el.querySelector('[data-canvas]') || el).innerText).catch(() => '');
   }
   const unnamed = r.names.filter((n) => !ratchetTip.includes(n));
-  if (unnamed.length) findings.push(`/quality/: the ratchet's tooltip at the newest measurement does not name ${unnamed.join(', ')} (${JSON.stringify(ratchetTip)})`);
+  // What the pointer was on and what the chart's element held, so a failure on a runner says why.
+  const seen = await ratchet.evaluate((el, at) => {
+    const canvas = el.querySelector('[data-canvas]') || el;
+    const under = document.elementFromPoint(...at);
+    return {
+      at, state: el.dataset.vizState, scrollY: window.scrollY, box: canvas.getBoundingClientRect().toJSON(),
+      under: under && `${under.tagName}${canvas.contains(under) ? ' (in the chart)' : ` ${under.className}`}`,
+      children: [...canvas.children].map((c) => `${c.tagName} ${getComputedStyle(c).display}: ${c.textContent.slice(0, 40)}`),
+    };
+  }, r.at);
+  if (unnamed.length) findings.push(`/quality/: the ratchet's tooltip at the newest measurement does not name ${unnamed.join(', ')} (${JSON.stringify(ratchetTip)}; ${JSON.stringify(seen)})`);
   const want = `${CONFIG.extra.repo_url}/commit/${newest.commit}`;
   const [opened] = await Promise.all([context.waitForEvent('page', { timeout: 5000 }).catch(() => null), page.mouse.click(...r.at)]);
   await opened?.waitForLoadState('load').catch(() => {});
