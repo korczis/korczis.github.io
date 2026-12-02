@@ -55,6 +55,7 @@ export const GATES = [
   { id: 'derive-lib', name: 'Inference, authorship and derivation behave on their fixtures', run: ['node', 'scripts/check-derive.mjs'], ci: true, rule: 'project.data-measured' },
   { id: 'experience', name: 'Experience data matches its schema', run: ['node', 'scripts/check-experience.mjs'], ci: true },
   { id: 'dossiers', name: 'Repository dossiers are inferred, sourced, bilingual and NDA-clean', run: ['node', 'scripts/check-dossiers.mjs'], ci: true, rule: 'project.dossiers-inferred' },
+  { id: 'dossiers-report', name: 'Stale dossiers are listed (report only; the daily monitor enforces the budget)', run: ['node', 'scripts/dossiers-stale.mjs'], ci: true, rule: 'project.dossiers-inferred' },
   { id: 'categories', name: 'Category pages are current', run: ['node', 'scripts/build-categories.mjs', '--check'], ci: true, rule: 'project.data-measured' },
   { id: 'work', name: 'Work pages are current', run: ['node', 'scripts/build-work.mjs', '--check'], ci: true, rule: 'project.data-measured' },
   { id: 'services', name: 'Service and skill pages are current', run: ['node', 'scripts/build-services.mjs', '--check'], ci: true, rule: 'project.services-derived' },
@@ -82,12 +83,14 @@ export const GATES = [
     job: 'supervision', why: 'the supervision job installs the pinned majordomus and runs it with the licence evidence' },
 ];
 
-// Gates that need a browser or the network, run by the workflows named here (never offline).
+// Gates that need a browser or the network, or judge how much time has passed, run by the
+// workflows named here (never offline): a gate of time must not stop the six-hourly refresh.
 export const ONLINE = [
   { id: 'audit', name: 'Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links', run: ['scripts/verify-all.sh', '--audit-only'],
     script: 'scripts/audit-ui.mjs', where: 'npm run verify; ci.yml validate; pages.yml and monitor.yml against production', rule: 'project.ui-quality-gate' },
   { id: 'live', name: 'Every live project site answers', run: ['node', 'scripts/check-live.mjs'], where: 'pages.yml after deploy; monitor.yml daily', rule: 'project.data-measured' },
   { id: 'fresh', name: 'The measured data is younger than 24 hours', run: ['node', 'scripts/check-fresh.mjs'], where: 'monitor.yml daily', rule: 'project.data-measured' },
+  { id: 'dossiers-stale', name: 'Stale dossiers stay within the re-mining budget and age', run: ['node', 'scripts/dossiers-stale.mjs', '--check'], where: 'monitor.yml daily', rule: 'project.dossiers-inferred' },
 ];
 
 // Prerequisites, for README (generated). Versions are read from the files that pin them.

@@ -2,14 +2,14 @@
  "schema": "korczis-hub-ai/v1",
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
- "majordomus": "1.1.0",
- "tree": "b8411e1f420a5f7c316f08d4b0cec2824eab2fdfbbf1b305438fb5bc9bb637ff",
+ "majordomus": "1.4.0",
+ "tree": "c29ca1e0fb0f23020f4740c828bdedfc7dc97b1d88b488c2f46d0f95b011b5c9",
  "counts": {
-  "objects": 154,
+  "objects": 155,
   "kinds": {
    "adr": 10,
    "context": 21,
-   "document": 9,
+   "document": 10,
    "knowledge": 11,
    "mesh-declaration": 1,
    "policy": 1,
@@ -20,10 +20,10 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 385,
-  "mcp_tools": 215,
-  "mcp_resources": 211,
-  "http_routes": 219
+  "capabilities": 390,
+  "mcp_tools": 219,
+  "mcp_resources": 213,
+  "http_routes": 223
  },
  "objects": [
   {
@@ -281,6 +281,14 @@
    "title": "Continuity",
    "description": null,
    "path": ".ai/repo/workflows/continuity.md"
+  },
+  {
+   "uri": "majordomus://document/.ai/repo/workflows/daily-dossiers.md",
+   "kind": "document",
+   "identity": ".ai/repo/workflows/daily-dossiers.md",
+   "title": "Daily dossiers: re-mine the dossiers whose repository moved",
+   "description": null,
+   "path": ".ai/repo/workflows/daily-dossiers.md"
   },
   {
    "uri": "majordomus://document/.ai/repo/workflows/every-change.md",
@@ -1031,7 +1039,7 @@
    "kind": "rule",
    "identity": "project.dossiers-inferred@1",
    "title": "Repository dossiers are inferred, carry their provenance and say so wherever shown",
-   "description": "data/dossiers/<repo>.json holds, for each original public repository, a problem, a solution, a stack and a Mermaid architecture inferred from the repository's own files; each carries the commit and date it was read at and a confidence, is labelled inferred wherever it is shown, is re-mined when the repository's head moves, and passes the NDA gate.",
+   "description": "data/dossiers/<repo>.json holds, for each original public repository, a problem, a solution, a stack and a Mermaid architecture inferred from the repository's own files; each carries the commit and date it was read at and a confidence, is labelled inferred wherever it is shown, is re-mined by a daily agent when the repository's head moves (scripts/dossiers-stale.mjs, within a budget the daily monitor enforces), and passes the NDA gate.",
    "path": ".ai/repo/rules/project/dossiers-inferred.v1.md"
   },
   {

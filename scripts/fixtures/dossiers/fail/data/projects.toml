@@ -1,0 +1,6 @@
+# Fixture of scripts/dossiers-stale.mjs --check: one original without a dossier (and no
+# data/dossiers/ at all) is over a budget of none and older than zero days.
+[dossiers]
+per_run = 1
+stale_budget = 0
+stale_max_days = 0

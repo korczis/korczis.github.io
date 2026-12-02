@@ -1,0 +1,17 @@
+{
+  "schema": "fixture",
+  "generated_at": "2026-06-10T06:00:00Z",
+  "repos": [
+    {
+      "name": "alpha",
+      "pushed_at": "2026-06-03T00:00:00Z",
+      "commits": [
+        {
+          "at": "2026-06-03T00:00:00Z",
+          "message": "change a",
+          "url": "https://github.com/example/alpha/commit/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    }
+  ]
+}
