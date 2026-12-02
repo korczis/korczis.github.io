@@ -890,9 +890,15 @@ async function checkGestures(browser) {
     const i = s[0].data.length - 1;
     return { names: s.map((x) => x.name), at: chart.convertToPixel({ seriesIndex: 0 }, [i, s[0].data[i]]).map((v, k) => v + (k ? box.top : box.left)) };
   });
-  await page.mouse.move(...r.at);
-  await page.waitForTimeout(300);
-  const ratchetTip = await tip(ratchet);
+  // A slower runner (CI) may not have raised the tooltip 300 ms after one move: move off and back,
+  // waiting a little longer each time, until it names every series or ten tries are spent.
+  let ratchetTip = '';
+  for (let attempt = 0; attempt < 10 && !r.names.every((n) => ratchetTip.includes(n)); attempt += 1) {
+    await page.mouse.move(0, 0);
+    await page.mouse.move(...r.at, { steps: 4 });
+    await page.waitForTimeout(300 + attempt * 200);
+    ratchetTip = await tip(ratchet);
+  }
   const unnamed = r.names.filter((n) => !ratchetTip.includes(n));
   if (unnamed.length) findings.push(`/quality/: the ratchet's tooltip at the newest measurement does not name ${unnamed.join(', ')} (${JSON.stringify(ratchetTip)})`);
   const want = `${CONFIG.extra.repo_url}/commit/${newest.commit}`;
