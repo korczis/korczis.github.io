@@ -36,7 +36,11 @@ into a reading.
   `--coverage <file>` every page any check opens records V8's precise block coverage over the
   DevTools Protocol from before it navigates, taken before each navigation and when its context
   closes, merged per script, with the served source's SHA-256. `scripts/**/*.mjs` by Node's own
-  coverage of every process the gates and the audit start (`NODE_V8_COVERAGE`).
+  coverage of every process the gates and the audit start (`NODE_V8_COVERAGE`). A function literal
+  a script hands to the page (`page.evaluate` and the like) runs in the browser, never in Node: the
+  audit finds each such function's text in its own source and records its block coverage as that
+  script's browser reading, which counts with Node's. The audit's own scripts
+  (`scripts/audit-*.mjs`) run only beside a browser.
 - A changed line is covered when any of its characters ran. Blank lines, comments and lines of
   punctuation only are never judged. A script no test loaded is unread as a whole; a reading of
   another version of a file than the one on disk is refused.
@@ -48,12 +52,19 @@ into a reading.
   fixture reaches most network code through its pure parts).
 - `npm run verify` makes a coverage directory, runs the gates under `NODE_V8_COVERAGE`, the audit
   with `--coverage`, then the judgement. `--fast` (the pre-push hook) judges `scripts/` and names
-  every `static/js` file it leaves to the full run. CI's validate job runs the gates and the audit
+  every `static/js` file and audit script it leaves to the full run. CI's validate job runs the gates and the audit
   with `COVERAGE_DIR`, then `node scripts/coverage.mjs` as its own step.
+- A failure branch of a gate is run by proving the gate against the input it must refuse, never by
+  an exemption: `node scripts/check-refusals.mjs` (gate `refusals`) puts one defect into a linked
+  copy of the build or of the dossiers per site gate and requires exit 1 naming it;
+  `scripts/audit-refusals.mjs` (run by `scripts/verify-all.sh` after the audit, locally and in CI)
+  serves the audited build with defects put into the pages and requires the audit to fail the
+  checks they break.
 - The gate is proven against the change it must refuse: `node scripts/coverage.mjs --self-test`
   (gate `coverage-self`, in the gate list) builds a scratch repository, records Node's real
   coverage of a fixture script with a function no test calls, and requires the refusal by file
-  and line, the pass once it runs, the exemption rules, and the refusal of a missing or stale
+  and line, the pass once it runs, the exemption rules, a page function counted by the audit's
+  reading (and the audit's scripts left to the full run by `--no-browser`), and the refusal of a missing or stale
   reading and of a repository with no base.
 - Tera templates and styles are not lines V8 can measure: they are proven by the browser audit
   (one page of every template in every language) and their content gates.
@@ -69,6 +80,7 @@ against is refused, never judged against nothing.
 
 ```sh
 node scripts/coverage.mjs --self-test       # the gate refuses what it must, on a scratch repository
+node scripts/check-refusals.mjs             # every site gate refuses a build with its defect put in
 npm run verify                              # the gates, the audit, then the judgement of the change
 npm run verify -- --fast                    # the gates, then the judgement of scripts/ only
 ```

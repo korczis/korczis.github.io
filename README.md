@@ -249,6 +249,7 @@ from it:
 | data/gates.json is this gate list | `node scripts/gates.mjs json --check` | check, verify, CI | `project.landing-contract` |
 | The landing keeps its contract: sections, links, CTA budget, nothing hidden | `node scripts/check-landing.mjs` | check, verify, CI | `project.landing-contract` |
 | Quality only ratchets up: no hard metric below its bar in data/quality.json, every gain written | `node scripts/quality.mjs --check` | check, verify, CI | `project.quality-ratchet` |
+| Every site gate refuses the build it must refuse: one defect put into a copy, named by the gate | `node scripts/check-refusals.mjs` | check, verify, CI | `project.new-code-tested` |
 | Flowbite Pro fidelity | `test/cases/10_fleet_flowbite_pro.sh` | verify; CI: no | `project.ui-uses-flowbite-pro` |
 | Majordomus supervision | `majordomus doctor` | verify; CI: supervision job |  |
 | Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links | `scripts/verify-all.sh --audit-only` | npm run verify; ci.yml validate; pages.yml and monitor.yml against production | `project.ui-quality-gate` |
@@ -275,7 +276,9 @@ In `ci`, the validate job runs every gate under `NODE_V8_COVERAGE` and the brows
 `--coverage`, both into one coverage directory, then judges the change (from the pull request's
 base, or from the commit before the push) with `node scripts/coverage.mjs`: a line the change adds
 to `scripts/` or `static/js` that no gate and no page of the audit ran fails the run, so nothing
-untested reaches the deploy. The gate itself is proven in the gate list (`coverage-self`).
+untested reaches the deploy. The gate itself is proven in the gate list (`coverage-self`), every
+site gate against a copy of the build with one defect put in (`refusals`), and the audit against
+its build served with defects put in (`scripts/audit-refusals.mjs`, right after it).
 
 `.github/workflows/ci.yml` runs once per pull request into `master` and as this first stage; a
 branch push does not run it a second time. A branch without a pull request is checked by its
