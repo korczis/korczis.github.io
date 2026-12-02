@@ -68,6 +68,22 @@ export function loadDossierStacks() {
   return out;
 }
 
+// The related repositories of every dossier, both ways: out (repo -> the repositories its dossier
+// names) and in (repo -> the repositories whose dossiers name it), each sorted by name.
+export function loadDossierLinks() {
+  const dir = join(ROOT, 'data/dossiers');
+  const out = new Map();
+  const back = new Map();
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
+    const d = readJson(`data/dossiers/${f}`);
+    const names = [...new Set((d.related ?? []).map(String))].filter((n) => n !== d.repo).sort();
+    out.set(d.repo, names);
+    for (const n of names) back.set(n, [...(back.get(n) ?? []), d.repo]);
+  }
+  for (const [n, from] of back) back.set(n, [...new Set(from)].sort());
+  return { out, in: back };
+}
+
 const year = (iso) => (iso ? Number(iso.slice(0, 4)) : null);
 
 // term id -> { repos, counts, years, categories, engagements }, for every language and technology

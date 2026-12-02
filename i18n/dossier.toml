@@ -1,0 +1,59 @@
+# The dossier card of a work page (templates/work.html) and the dossier links of its article
+# (scripts/build-work.mjs): what was inferred from a repository's own files, labelled as inferred
+# with its commit, date and confidence (rule project.dossiers-inferred).
+
+[dossier_title]
+en = "Dossier"
+cs = "Dossier"
+
+[dossier_eyebrow]
+en = "Inferred from its files"
+cs = "Odvozeno z jeho souborů"
+
+[dossier_lead]
+en = "Read at commit {commit} on {date} (sources read: {n}); confidence {confidence}. An inference, not a measurement: the README below is the repository's own word."
+cs = "Přečteno v commitu {commit} dne {date} (přečtené zdroje: {n}); jistota {confidence}. Je to odvození, ne měření: README níže jsou vlastní slova repozitáře."
+
+[dossier_source]
+en = "Files at that commit"
+cs = "Soubory v tom commitu"
+
+[dossier_problem]
+en = "Problem"
+cs = "Problém"
+
+[dossier_solution]
+en = "Solution"
+cs = "Řešení"
+
+[dossier_highlights]
+en = "Highlights"
+cs = "Hlavní body"
+
+[dossier_stack]
+en = "Stack"
+cs = "Technologie"
+
+[dossier_stale]
+en = "The repository has moved since this dossier was read; it will be read again."
+cs = "Repozitář se od přečtení tohoto dossier posunul; bude přečten znovu."
+
+[dossier_confidence_high]
+en = "high"
+cs = "vysoká"
+
+[dossier_confidence_medium]
+en = "medium"
+cs = "střední"
+
+[dossier_confidence_low]
+en = "low"
+cs = "nízká"
+
+[derive_work_dossier_out]
+en = "Its dossier, inferred from its files, relates it to {list}."
+cs = "Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty {list}."
+
+[derive_work_dossier_in]
+en = "The dossiers of {list} name it as related."
+cs = "Za související ho označují dossiery projektů {list}."
