@@ -54,6 +54,7 @@ export const GATES = [
   { id: 'recent-derived', name: 'recent.json follows the index', run: ['node', 'scripts/fetch-recent.mjs', '--derive', '--check'], ci: true, rule: 'project.data-measured' },
   { id: 'derive-lib', name: 'Inference, authorship and derivation behave on their fixtures', run: ['node', 'scripts/check-derive.mjs'], ci: true, rule: 'project.data-measured' },
   { id: 'quality-lib', name: 'The quality ratchet behaves on its fixtures, every line of scripts/quality.mjs run', run: ['node', '--test', '--experimental-test-coverage', '--test-coverage-include=scripts/quality.mjs', '--test-coverage-lines=100', 'scripts/check-quality.mjs'], ci: true, rule: 'project.quality-ratchet' },
+  { id: 'coverage-self', name: 'The coverage gate refuses an added line no test ran (proven on a scratch repository)', run: ['node', 'scripts/coverage.mjs', '--self-test'], ci: true, rule: 'project.new-code-tested' },
   { id: 'experience', name: 'Experience data matches its schema', run: ['node', 'scripts/check-experience.mjs'], ci: true },
   { id: 'dossiers', name: 'Repository dossiers are inferred, sourced, bilingual and NDA-clean', run: ['node', 'scripts/check-dossiers.mjs'], ci: true, rule: 'project.dossiers-inferred' },
   { id: 'dossiers-report', name: 'Stale dossiers are listed (report only; the daily monitor enforces the budget)', run: ['node', 'scripts/dossiers-stale.mjs'], ci: true, rule: 'project.dossiers-inferred' },
@@ -94,6 +95,9 @@ export const ONLINE = [
   { id: 'live', name: 'Every live project site answers', run: ['node', 'scripts/check-live.mjs'], where: 'pages.yml after deploy; monitor.yml daily', rule: 'project.data-measured' },
   { id: 'fresh', name: 'The measured data is younger than 24 hours', run: ['node', 'scripts/check-fresh.mjs'], where: 'monitor.yml daily', rule: 'project.data-measured' },
   { id: 'dossiers-stale', name: 'Stale dossiers stay within the re-mining budget and age', run: ['node', 'scripts/dossiers-stale.mjs', '--check'], where: 'monitor.yml daily', rule: 'project.dossiers-inferred' },
+  // Last, because it judges what every gate and the audit ran: their V8 coverage (COVERAGE_DIR).
+  { id: 'coverage', name: 'New code is tested: every changed line of scripts/ and static/js ran under the gates or the audit', run: ['node', 'scripts/coverage.mjs'],
+    where: 'npm run verify after the audit (--fast: scripts/ only); ci.yml validate after the audit', rule: 'project.new-code-tested' },
 ];
 
 // Prerequisites, for README (generated). Versions are read from the files that pin them.
@@ -231,11 +235,30 @@ function list() {
 }
 
 // --- parity --------------------------------------------------------------------------------------
-// A gate script is a scripts/check-*.mjs, a scripts/build-*.mjs that has --check, the browser audit
-// or the commit linter. What runs one, and how, is read from every place that can run one.
-const GATE_SCRIPT = /scripts\/(?:check-[\w-]+\.mjs|build-[\w-]+\.mjs\s+--check|audit-ui\.mjs|lint-commits\.sh)/g;
+// A gate script is a scripts/check-*.mjs, a scripts/build-*.mjs that has --check, the browser audit,
+// the coverage judgement (and its --self-test) or the commit linter. What runs one, and how, is read
+// from every place that can run one.
+const GATE_SCRIPT = /scripts\/(?:check-[\w-]+\.mjs|build-[\w-]+\.mjs\s+--check|audit-ui\.mjs|coverage\.mjs(?:\s+--self-test)?|lint-commits\.sh)/g;
 const scriptOf = (argv) => argv.find((a) => a.startsWith('scripts/') && a !== 'scripts/gates.mjs') ?? null;
 const keyOf = (text) => text.replace(/\s+/g, ' ');
+const modeOf = (argv) => ['--check', '--self-test'].find((flag) => argv.includes(flag)) ?? '';
+
+// The gate keys each script in scripts/ declares (its text read only when needed), and a finding for
+// every key no entry of the manifest runs. A script that proves itself (--self-test) is a gate in
+// that mode as well.
+function unlisted(files, known) {
+  const findings = [];
+  for (const [file, text] of files) {
+    const rel = `scripts/${file}`;
+    const keys = [];
+    if (/^check-[\w-]+\.mjs$/.test(file)) keys.push(rel);
+    else if (/^build-[\w-]+\.mjs$/.test(file) && /--check/.test(text())) keys.push(`${rel} --check`);
+    else if (['audit-ui.mjs', 'lint-commits.sh', 'coverage.mjs'].includes(file)) keys.push(rel);
+    if (/\.mjs$/.test(file) && /'--self-test':\s*true/.test(text())) keys.push(`${rel} --self-test`);
+    for (const key of keys.filter((k) => !known.has(k))) findings.push(`${key} is a gate no entry of scripts/gates.mjs runs: add it to GATES (or ONLINE)`);
+  }
+  return findings;
+}
 
 function jobs(yaml) {
   const out = {};
@@ -254,17 +277,14 @@ function parity() {
   for (const g of all) {
     const script = g.script ?? scriptOf(g.run);
     if (!script) continue;
-    known.set(keyOf(`${script}${g.run.includes('--check') ? ' --check' : ''}`), g);
+    known.set(keyOf(`${script} ${modeOf(g.run)}`.trim()), g);
   }
-  // 1. Every gate script on disk is in the manifest.
-  for (const file of readdirSync(join(ROOT, 'scripts')).sort()) {
-    const rel = `scripts/${file}`;
-    let key = null;
-    if (/^check-[\w-]+\.mjs$/.test(file)) key = rel;
-    else if (/^build-[\w-]+\.mjs$/.test(file) && /--check/.test(read(rel))) key = `${rel} --check`;
-    else if (file === 'audit-ui.mjs' || file === 'lint-commits.sh') key = rel;
-    if (key && !known.has(key)) findings.push(`${key} is a gate no entry of scripts/gates.mjs runs: add it to GATES (or ONLINE)`);
-  }
+  // 1. Every gate script on disk is in the manifest; the check is first proven against what it must
+  // refuse (rule project.new-code-tested): an unlisted check script and an unlisted --self-test.
+  // ('\t' keeps this file's own text from declaring a self-test.)
+  const proof = unlisted([['check-x.mjs', () => ''], ['x.mjs', () => "cliArgs({ '--self-test':\ttrue })"]], new Map());
+  if (proof.length !== 2) findings.push(`parity no longer refuses an unlisted gate script (found ${proof.length} of 2): fix unlisted() in scripts/gates.mjs`);
+  findings.push(...unlisted(readdirSync(join(ROOT, 'scripts')).sort().map((file) => [file, () => read(`scripts/${file}`)]), known));
   // 2. Nothing runs a gate script the manifest does not know, and nothing keeps a second list.
   const sites = [
     ...readdirSync(join(ROOT, '.github/workflows')).filter((f) => /\.ya?ml$/.test(f)).map((f) => `.github/workflows/${f}`),

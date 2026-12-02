@@ -3,15 +3,22 @@
 # commit range, the Flowbite scanner and majordomus doctor), in order, and stops at the first
 # failure; then the browser audit. The audit builds the site into a temporary directory, serves
 # it on a free port (never one another session uses), launches the browser once and always stops
-# its server (trap), also when the audit fails or is interrupted.
+# its server (trap), also when the audit fails or is interrupted. Last, new code is tested (rule
+# project.new-code-tested): every node process here writes V8's coverage (NODE_V8_COVERAGE), the
+# audit records the browser's, and scripts/coverage.mjs refuses any line the change adds or
+# modifies that neither ran. COVERAGE_DIR, when set, is where the readings go (CI's validate job
+# runs the gates and the audit in separate steps, then the judgement); else a temporary directory.
 #
 # usage: npm run verify                          every gate, then the browser audit
-#        npm run verify -- --fast                every gate except the browser audit
+#        npm run verify -- --fast                every gate except the browser audit; the coverage
+#                                                judgement leaves static/js to the full run
 #        npm run verify -- --from <id> | --only <id,...> | --skip <id,...>
 #                                                passed to node scripts/gates.mjs run (ids:
-#                                                node scripts/gates.mjs list); no browser audit
+#                                                node scripts/gates.mjs list); no browser audit and
+#                                                no coverage judgement (the reading is partial)
 #        npm run verify -- --audit-only [args]   only the browser audit (args go to audit-ui.mjs,
-#                                                e.g. --shots <dir>; CI runs it this way)
+#                                                e.g. --shots <dir>; CI runs it this way, with
+#                                                COVERAGE_DIR set, and judges in its next step)
 #        npm run verify -- --help                this text; any other flag exits 2
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -31,10 +38,32 @@ while [ $# -gt 0 ]; do
   esac
 done
 
+root=""
+server=""
+cov_own=0
+if [ -z "${COVERAGE_DIR:-}" ]; then
+  COVERAGE_DIR=$(mktemp -d "${TMPDIR:-/tmp}/korczis-hub-coverage.XXXXXX")
+  cov_own=1
+fi
+cleanup() {
+  if [ -n "$server" ]; then kill "$server" 2>/dev/null || true; fi
+  if [ -n "$root" ]; then rm -rf "$root"; fi
+  if [ "$cov_own" = 1 ]; then rm -rf "$COVERAGE_DIR"; fi
+}
+trap cleanup EXIT
+trap 'exit 130' INT TERM
+export COVERAGE_DIR NODE_V8_COVERAGE="$COVERAGE_DIR/node"
+
 if [ "$audit_only" = 0 ]; then
   node scripts/gates.mjs run ${gate_args[@]+"${gate_args[@]}"}
-  if [ "$fast" = 1 ] || [ ${#gate_args[@]} -gt 0 ]; then
-    printf '\nverify: the gates passed; no browser audit (%s)\n' "$([ "$fast" = 1 ] && echo --fast || echo 'a gate selection')"
+  if [ ${#gate_args[@]} -gt 0 ]; then
+    printf '\nverify: the gates passed; no browser audit and no coverage judgement (a gate selection)\n'
+    exit 0
+  fi
+  if [ "$fast" = 1 ]; then
+    printf '\n== %s\n' "New code is tested (Node; static/js is judged by the full run)"
+    node scripts/coverage.mjs --no-browser
+    printf '\nverify: the gates passed; no browser audit (--fast)\n'
     exit 0
   fi
 else
@@ -44,10 +73,6 @@ fi
 printf '\n== %s\n' "Accessibility, layout, visuals and links (axe-core WCAG 2.2 AA, CLS, overflow)"
 port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1", 0)); print(s.getsockname()[1]); s.close()')
 root=$(mktemp -d "${TMPDIR:-/tmp}/korczis-hub-verify.XXXXXX")
-server=""
-cleanup() { if [ -n "$server" ]; then kill "$server" 2>/dev/null || true; fi; rm -rf "$root"; }
-trap cleanup EXIT
-trap 'exit 130' INT TERM
 npm run --silent assets
 zola build --base-url "http://127.0.0.1:$port" --output-dir "$root/site" >/dev/null
 # The NDA gate also reads the build the audit serves. Its verdict is held until the audit has run,
@@ -57,7 +82,15 @@ node scripts/check-nda.mjs --site "$root/site" || nda=$?
 python3 -m http.server "$port" --bind 127.0.0.1 --directory "$root/site" >/dev/null 2>&1 &
 server=$!
 for _ in $(seq 1 50); do curl -fs -o /dev/null "http://127.0.0.1:$port/" && break; sleep 0.2; done
-BASE_URL="http://127.0.0.1:$port/" SITE_DIR="$root/site" node scripts/audit-ui.mjs "$@"
+# The browser's coverage is recorded when it will be judged: here after a full run, or by the caller
+# that set COVERAGE_DIR (CI); an --audit-only run of its own has no Node reading to judge with.
+cov_args=()
+if [ "$audit_only" = 0 ] || [ "$cov_own" = 0 ]; then cov_args=(--coverage "$COVERAGE_DIR/browser.json"); fi
+BASE_URL="http://127.0.0.1:$port/" SITE_DIR="$root/site" node scripts/audit-ui.mjs ${cov_args[@]+"${cov_args[@]}"} "$@"
+if [ "$audit_only" = 0 ]; then
+  printf '\n== %s\n' "New code is tested: every changed line ran under the gates or the audit"
+  node scripts/coverage.mjs
+fi
 if [ "$nda" -ne 0 ]; then printf '\nverify: the audit passed, the NDA gate on the build failed\n' >&2; exit "$nda"; fi
 
 printf '\nverify: every gate passed\n'

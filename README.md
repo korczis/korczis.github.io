@@ -182,6 +182,15 @@ Pages are front matter over data. Nothing on them is typed, so nothing needs upd
   a bar must never be rewritten by a generator. The refresh builds and runs `--write` before its
   gates, so every scheduled run keeps or raises the bar (rule `project.quality-ratchet`).
 
+- **Ship a change with its tests.** Every line a change adds or modifies in `scripts/**/*.mjs` or
+  `static/js` must run under the tests (rule `project.new-code-tested`). `npm run verify` runs the
+  gates under Node's V8 coverage and the browser audit with V8 coverage of every page it opens,
+  then `node scripts/coverage.mjs` lists, by file and line, every changed line neither ran. Cover
+  it with a gate run, a fixture (`scripts/fixtures/`) or an audit interaction; a line no test can
+  run (network, the owner's machine, a terminal) gets an entry with its reason in
+  `data/coverage-exemptions.toml`, which every run lists. `npm run verify -- --fast` judges
+  `scripts/` alone.
+
 - **Add a gate.** Add one entry to `GATES` in `scripts/gates.mjs` and run
   `node scripts/gates.mjs readme`; check, verify, CI and the refresh run it from there. A gate
   whose script another branch is still writing takes `lands: '<lane>'`: it is skipped with that
@@ -211,6 +220,7 @@ from it:
 | recent.json follows the index | `node scripts/fetch-recent.mjs --derive --check` | check, verify, CI | `project.data-measured` |
 | Inference, authorship and derivation behave on their fixtures | `node scripts/check-derive.mjs` | check, verify, CI | `project.data-measured` |
 | The quality ratchet behaves on its fixtures, every line of scripts/quality.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/quality.mjs --test-coverage-lines=100 scripts/check-quality.mjs` | check, verify, CI | `project.quality-ratchet` |
+| The coverage gate refuses an added line no test ran (proven on a scratch repository) | `node scripts/coverage.mjs --self-test` | check, verify, CI | `project.new-code-tested` |
 | Experience data matches its schema | `node scripts/check-experience.mjs` | check, verify, CI |  |
 | Repository dossiers are inferred, sourced, bilingual and NDA-clean | `node scripts/check-dossiers.mjs` | check, verify, CI | `project.dossiers-inferred` |
 | Stale dossiers are listed (report only; the daily monitor enforces the budget) | `node scripts/dossiers-stale.mjs` | check, verify, CI | `project.dossiers-inferred` |
@@ -243,6 +253,7 @@ from it:
 | Every live project site answers | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily | `project.data-measured` |
 | The measured data is younger than 24 hours | `node scripts/check-fresh.mjs` | monitor.yml daily | `project.data-measured` |
 | Stale dossiers stay within the re-mining budget and age | `node scripts/dossiers-stale.mjs --check` | monitor.yml daily | `project.dossiers-inferred` |
+| New code is tested: every changed line of scripts/ and static/js ran under the gates or the audit | `node scripts/coverage.mjs` | npm run verify after the audit (--fast: scripts/ only); ci.yml validate after the audit | `project.new-code-tested` |
 <!-- gates:end -->
 
 ## Deploy
@@ -256,6 +267,12 @@ A push to `master` runs `.github/workflows/pages.yml` in three stages:
    section page, script, stylesheet and machine-readable file it serves is byte-identical to the
    artefact (the list is read from the artefact). It then runs the same browser audit against the
    public site and asks every linked live project whether it answers.
+
+In `ci`, the validate job runs every gate under `NODE_V8_COVERAGE` and the browser audit with
+`--coverage`, both into one coverage directory, then judges the change (from the pull request's
+base, or from the commit before the push) with `node scripts/coverage.mjs`: a line the change adds
+to `scripts/` or `static/js` that no gate and no page of the audit ran fails the run, so nothing
+untested reaches the deploy. The gate itself is proven in the gate list (`coverage-self`).
 
 `.github/workflows/ci.yml` runs once per pull request into `master` and as this first stage; a
 branch push does not run it a second time. A branch without a pull request is checked by its

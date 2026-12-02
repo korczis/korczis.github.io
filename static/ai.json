@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "96a40e7ce30c139089a8f46c38be9c598bbad1659f354c13973da3740b455b8a",
+ "tree": "6dd172c43a16d84f6286b232554f78044b5e0ffae7702786b240badbb1f7a7ce",
  "counts": {
-  "objects": 156,
+  "objects": 157,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -15,14 +15,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 84,
+   "rule": 85,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 391,
+  "capabilities": 392,
   "mcp_tools": 219,
-  "mcp_resources": 214,
+  "mcp_resources": 215,
   "http_routes": 223
  },
  "objects": [
@@ -1105,6 +1105,14 @@
    "title": "No client, person or private source is ever named in this public repository",
    "description": "Work done under a non-disclosure agreement reaches the site only as anonymised, mined facts; no client or person name, private repository, path or copied text appears in any tracked file, built page or commit message, and the gate that checks it reads its list from outside the repository.",
    "path": ".ai/repo/rules/project/nda-never-named.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.new-code-tested@1",
+   "kind": "rule",
+   "identity": "project.new-code-tested@1",
+   "title": "Every line a change adds runs under the tests, the site's scripts in a real browser",
+   "description": "A change to scripts/**/*.mjs or static/js ships with tests that run every line it adds or modifies; the site's scripts are exercised end to end by the Playwright browser audit in a real Chromium, the Node scripts by the gates themselves. scripts/coverage.mjs refuses, by file and line, a changed line no test ran, unless data/coverage-exemptions.toml exempts it with a written reason.",
+   "path": ".ai/repo/rules/project/new-code-tested.v1.md"
   },
   {
    "uri": "majordomus://rule/project.numerals-agree@1",
