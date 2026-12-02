@@ -21,6 +21,16 @@ terms = ["html", "css", "javascript", "bootstrap", "jquery", "bower", "static-si
 related_work = ["annasabatova.cz", "korczis-github-com", "korczis.github.io", "korczis.gitlab.io"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

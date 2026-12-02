@@ -21,6 +21,16 @@ terms = ["shell", "coreos", "fleet", "systemd", "etcd", "dockerfile", "gis", "re
 related_work = ["apollo-crawler", "cluster-kubernetes", "docks", "gauc.ex", "korczis-github-com", "mapoffacts", "microcrawler-browser", "microcrawler-couchapp", "microcrawler-elixir", "microcrawler-js", "microcrawler-ng", "server-coreos"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

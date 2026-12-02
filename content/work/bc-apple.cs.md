@@ -21,6 +21,16 @@ terms = ["swift", "uikit", "xcode", "socket-io", "open-source", "repository", "c
 related_work = ["bcnode-extra-scripts", "bcnode-old"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

@@ -21,6 +21,16 @@ terms = ["cmake", "makefile", "cpp", "travis-ci", "repository", "commit", "open-
 related_work = ["algorithms", "algorithms-ruby", "iCave", "peacemaker", "skull", "skull-c", "skull-emscripten", "skull-erlang", "skull-haskell", "skull-java", "skull-nodejs", "skull-ruby", "skull-rust"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

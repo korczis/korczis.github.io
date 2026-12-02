@@ -21,6 +21,16 @@ terms = ["rust", "javascript", "elixir", "elm", "c", "java", "rustler", "opencl"
 related_work = ["rustler-test", "rustler_mix", "streamflow"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

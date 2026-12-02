@@ -21,6 +21,16 @@ terms = ["ruby", "shell", "dockerfile", "gis", "repository", "commit", "open-sou
 related_work = ["gooddata-lcm-tool", "gooddata-ruby-examples", "gooddata_rails_app", "grache", "grache-test"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

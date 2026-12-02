@@ -21,6 +21,16 @@ terms = ["ruby", "html", "postgresql", "gli", "rspec", "open-source", "github-pa
 related_work = ["ctu-cz", "esri", "gooddata-lcm-tool", "jetel", "json2csv", "sli2dli", "streamflow", "zeman-ucet"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

@@ -21,6 +21,16 @@ terms = ["css", "elixir", "scss", "html", "eex", "zola", "tailwind-css", "phoeni
 related_work = ["korczis-com", "korczis-github-com", "korczis.github.io", "prismatic-blog", "sonic-playground"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

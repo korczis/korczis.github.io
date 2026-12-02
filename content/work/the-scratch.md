@@ -21,6 +21,16 @@ terms = ["javascript", "elixir", "elm", "rust", "html", "phoenix", "absinthe", "
 related_work = ["gauc.ex", "generator-the-scratch", "korczis-github-com", "lola", "mapoffacts", "microscratch", "microscratch-react", "rustler-test", "sandbox", "tosh", "web-spa", "zaas"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

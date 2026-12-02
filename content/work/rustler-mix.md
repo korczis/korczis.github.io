@@ -21,6 +21,16 @@ terms = ["elixir", "erlang", "rust", "rustler", "eex", "open-source", "repositor
 related_work = ["astudo", "gauc.ex", "happ", "in-rust-we-trust", "magic", "meili_rsex", "rustler-test"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

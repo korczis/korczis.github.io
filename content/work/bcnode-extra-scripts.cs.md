@@ -21,6 +21,16 @@ terms = ["shell", "dockerfile", "prometheus", "grafana", "libp2p", "homebrew", "
 related_work = ["bc-apple", "bcnode-old", "js-libp2p-umbrella", "magicbiz"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

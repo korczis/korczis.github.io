@@ -21,6 +21,16 @@ terms = ["rust", "makefile", "serde", "csv", "clap", "open-source", "repository"
 related_work = ["csv2psql", "gooddata-fs", "gooddata-ruby-examples", "streamflow", "wims"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

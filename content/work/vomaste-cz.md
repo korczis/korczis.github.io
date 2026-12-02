@@ -21,6 +21,16 @@ terms = ["javascript", "html", "shell", "css", "just", "zola", "tera", "json-sch
 related_work = ["annasabatova.cz", "astronomists", "data-atlas", "korczis.github.io", "nestravenkam", "osint-case-ratcliffe-moscow-2026", "u-tygra"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

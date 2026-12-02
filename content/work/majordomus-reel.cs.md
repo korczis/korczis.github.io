@@ -21,6 +21,16 @@ terms = ["javascript", "html", "shell", "css", "python", "nodejs", "p5-js", "apa
 related_work = ["algoglyph", "korczis.github.io", "oscilla", "prismatic-majordomus", "sonic-playground"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

@@ -21,6 +21,16 @@ terms = ["javascript", "elixir", "elm", "html", "phoenix", "ueberauth", "bootstr
 related_work = ["Test-Elixir", "mapoffacts", "microscratch", "the-scratch", "zaas"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

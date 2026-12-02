@@ -21,6 +21,16 @@ terms = ["python", "html", "javascript", "plpgsql", "just", "shell", "postgresql
 related_work = ["ares", "crisis-map", "ctu-cz", "czech-stats", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "vomaste.cz"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

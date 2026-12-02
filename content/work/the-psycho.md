@@ -21,6 +21,16 @@ terms = ["elixir", "eex", "javascript", "css", "phoenix", "ecto", "postgresql", 
 related_work = ["bubbler", "catharsis-as-a-service", "kompendium-epistemicke-anihilace", "prism", "prismatic-flipperzero", "sig"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

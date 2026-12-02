@@ -21,6 +21,16 @@ terms = ["elixir", "nx", "axon", "kuzudb", "meilisearch", "open-source", "reposi
 related_work = ["kompendium-epistemicke-anihilace", "kuzu-ex", "past", "sig", "the-psycho", "tinder-nomics"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

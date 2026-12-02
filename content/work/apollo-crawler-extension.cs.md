@@ -21,6 +21,16 @@ terms = ["javascript", "html", "jquery", "gis", "repository", "commit", "open-so
 related_work = ["ApolloCrawler-github-io", "apollo-crawler", "dispatcher", "hydra", "microcrawler-browser", "microcrawler-js"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

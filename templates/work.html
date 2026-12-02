@@ -150,6 +150,10 @@
     </ul>
     {%- endif %}
   {% </card> %}
+  {#- Its architecture, right under it: the first visual of the front matter, declared by
+      build-work.mjs only when the dossier exists (work.architecture); the rest come below. #}
+  {%- set viz_from = 1 %}{% set viz_to = 1 %}
+  {%- include "partials/viz-grid.html" %}
   {%- endif %}
 
   {#- The README, live: the repository's own README as its forge serves it now, rendered in the browser
@@ -165,8 +169,12 @@
     <div x-ref="body" x-cloak x-show="state === 'ready'" class="format format-blue max-w-none dark:format-invert"></div>
   {% </card> %}
 
-  {#- The project's pulse, declared in its front matter ([[extra.viz]], written by build-work). #}
+  {#- The project's pulse, declared in its front matter ([[extra.viz]], written by build-work), after
+      the architecture when there is one. #}
+  {%- if ds %}{% set viz_from = 2 %}{% else %}{% set viz_from = 1 %}{% endif %}{% set viz_to = 99 %}
+  {%- if page.extra.viz is defined and page.extra.viz | length >= viz_from %}
   {%- include "partials/viz-grid.html" %}
+  {%- endif %}
 
   {#- Neighbours: the work before and after in time, and the same category (derived). #}
   {%- if page.lower %}{% set lo = page.lower %}{% else %}{% set lo = {"permalink": "", "title": "", "description": ""} %}{% endif %}

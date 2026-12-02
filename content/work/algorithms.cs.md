@@ -21,6 +21,16 @@ terms = ["cpp", "c", "cmake", "google-test", "travis-ci", "data-visualisation", 
 related_work = ["Rocnikac4", "algorithms-ruby", "korczis-github-com", "maze", "maze-rs", "skull-c", "skull-cpp", "skull-java"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

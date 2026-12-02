@@ -11,6 +11,7 @@
 // usage: node scripts/build-work.mjs           write them (and remove stale ones)
 //        node scripts/build-work.mjs --check   exit 1 if any is missing, stale or orphaned, or an
 //                                              original repository of data/index.json has no page
+import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import {
   ROOT, cadence, clip, identity, isDefault, languages, limits, local, ogPrefix, q, readJson, readToml, report, slug, suffix, t, writeOrCheck,
@@ -329,7 +330,9 @@ schema = "project"
 keywords = [${keywords(r, lang).map(q).join(', ')}]
 terms = [${termsForRepo(glossary, r, curated, DOSSIER_STACKS.get(r.name) ?? []).map(q).join(', ')}]
 related_work = [${dossierRelated(r.name).map(q).join(', ')}]
-${r.commits.length ? vizBlock({
+${existsSync(join(ROOT, 'data/dossiers', `${r.name}.json`)) ? vizBlock({
+    id: 'architecture', kind: 'flow', source: 'work.architecture', title: 'viz_flow_title', lead: 'viz_flow_lead', height: 'lg',
+  }) : ''}${r.commits.length ? vizBlock({
     kind: 'pulse', source: 'work.commits', title: 'viz_commits_title', lead: r.hosts.github ? 'viz_commits_lead_live' : 'viz_commits_lead_snapshot',
     vars: r.hosts.github ? null : { cadence: cadenceIn(lang) },
   }) : ''}+++

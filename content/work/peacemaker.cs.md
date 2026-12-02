@@ -21,6 +21,16 @@ terms = ["cpp", "c", "libpcap", "boost", "cmake", "google-test", "travis-ci", "o
 related_work = ["charon", "inspectors", "korczis-github-com", "ratnet", "skull-cpp"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

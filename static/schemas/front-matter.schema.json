@@ -110,7 +110,10 @@
         },
         "related_work": {
           "type": "array",
-          "items": { "type": "string", "minLength": 1 },
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
           "uniqueItems": true,
           "description": "Work pages only: the repositories its dossier relates it to and those whose dossiers relate them to it (data/dossiers related, inferred, both ways), by name; the sidebar links their work pages."
         },
@@ -133,6 +136,7 @@
                   "atlas",
                   "constellation",
                   "experience",
+                  "flow",
                   "graph",
                   "languages",
                   "pack",
@@ -147,6 +151,7 @@
               },
               "source": {
                 "enum": [
+                  "work.architecture",
                   "github.contributions",
                   "github.languages",
                   "index.languages",

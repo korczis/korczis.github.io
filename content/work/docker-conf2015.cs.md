@@ -21,6 +21,16 @@ terms = ["javascript", "dockerfile", "nodejs", "express", "repository", "commit"
 related_work = ["apollon", "rest-hello-world-benchmark", "server-coreos"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

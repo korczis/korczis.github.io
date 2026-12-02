@@ -8,7 +8,9 @@
 // internal page link stays in that language. While data/cv.toml [hire] available is true, the
 // home's first viewport (375x667 and 1440x900, both themes, every language) shows the h1 and a
 // /hire/ link, the topbar's Hire me is at least 24x24 px, and the proof band precedes the visuals
-// (check name home-first-viewport). Any finding exits 1.
+// (check name home-first-viewport). The architecture of a work page (check name flow, static/js/viz/
+// flow.js) lists every part of its dossier's flowchart and answers every gesture of its model. Any
+// finding exits 1.
 //
 // The pages are derived, never named: one page per template and language, read from the built
 // site's sitemap.xml, each URL's template inferred from the content front matter that renders it
@@ -26,6 +28,7 @@ import { createRequire } from 'node:module';
 import { join, relative } from 'node:path';
 import { parse } from 'smol-toml';
 import { cliArgs } from './lib/cli.mjs';
+import { neighbours, parse as parseFlowchart, trace } from './lib/flowchart.mjs';
 
 // Flags first: --help or a typo must answer before a browser is looked for.
 const opts = cliArgs({ '--json': '<file>', '--shots': '<dir>', '--only': '<regexp>', '--pages': true });
@@ -786,6 +789,176 @@ async function checkFrames(browser) {
   return { findings, visuals };
 }
 
+// The architecture of a work page (static/js/viz/flow.js, rule project.dossiers-inferred), in every
+// language, on the work page PAGES samples (or, when that one has no dossier, the first work page of
+// the sitemap that has one, named in the result): the flow mounts; its caption is the dossier's,
+// labelled inferred; its list twin holds every part the island's flowchart has (parsed here with
+// scripts/lib/flowchart.mjs, the module the browser bundles), each with the parts flowing in and out;
+// and the model answers the visitor: hover shows a part and an edge, a click on a part traces
+// downstream from it (the lit parts are exactly the module's trace), a drag is not a click, a click
+// on the empty canvas lets the trace go, a click on an edge traces from its source, a second click
+// on the traced part opens its page (the list twin's link), the direction turns the drawing, edge
+// labels hide, Ctrl + wheel zooms (and stops at the limit), the theme event redraws, and the reset
+// action clears the address.
+async function checkFlow(browser) {
+  const findings = [];
+  const checked = [];
+  const workPages = DERIVED.pages.filter(([, , template]) => template === 'work.html');
+  const sitemap = [...readFileSync(join(SITE_DIR, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)]
+    .map(([, loc]) => decodeURIComponent(new URL(loc).pathname).replace(/^\//, ''));
+  const html = (rel) => { try { return readFileSync(join(SITE_DIR, rel, 'index.html'), 'utf8'); } catch { return ''; } };
+  const hasFlow = (rel) => html(rel).includes('data-viz="flow"');
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
+  const page = await context.newPage();
+  page.on('pageerror', (e) => findings.push(`page error: ${e.message}`));
+  for (const [, sampled, , lang] of workPages) {
+    const prefix = lang === DEFAULT_LANG ? 'work/' : `${lang}/work/`;
+    const rel = hasFlow(sampled) ? sampled : sitemap.find((r) => r.startsWith(prefix) && r !== prefix && hasFlow(r));
+    if (!rel) { findings.push(`no ${lang} work page has an architecture: no dossier is drawn`); continue; }
+    if (rel !== sampled) findings.push(`/${sampled}: the sampled work page has no architecture; checked /${rel} instead`);
+    checked.push(`/${rel}`);
+    const where = `/${rel}`;
+    const island = JSON.parse(html(rel).match(/<script type="application\/json" id="architecture-data">([\s\S]*?)<\/script>/)[1]);
+    const graph = parseFlowchart(island.mermaid);
+    const near = neighbours(graph);
+    const dossier = JSON.parse(readFileSync(join(ROOT, 'data/dossiers', `${island.repo}.json`), 'utf8'));
+    const open = async (query = '') => {
+      await page.goto(`${BASE}${rel}${query}`, { waitUntil: 'load' });
+      const box = page.locator('[data-viz="flow"]');
+      await box.scrollIntoViewIfNeeded();
+      await page.waitForFunction((el) => ['ready', 'error'].includes(el.dataset.vizState), await box.elementHandle(), { timeout: 15000 }).catch(() => {});
+      return box;
+    };
+    // The chart's own model: every node and edge as drawn, in page pixels.
+    const model = () => page.evaluate(() => {
+      const canvas = document.querySelector('[data-viz="flow"] [data-canvas]');
+      const chart = echarts.getInstanceByDom(canvas);
+      const s = chart.getOption().series[0];
+      const r = canvas.getBoundingClientRect();
+      const px = (d) => chart.convertToPixel({ seriesIndex: 0 }, [d.x, d.y]).map((v, i) => v + (i ? r.top : r.left));
+      const points = Object.fromEntries(s.data.map((d) => [d.id, px(d)]));
+      return {
+        nodes: s.data.filter((d) => d.name).map((d) => ({ id: d.id, at: points[d.id], opacity: d.itemStyle.opacity })),
+        links: s.links.map((l) => ({ index: l.index, from: points[l.source], to: points[l.target], labelled: l.label.show, curved: l.lineStyle.curveness })),
+        box: [r.left, r.top, r.width, r.height],
+      };
+    });
+    const param = (key) => new URL(page.url()).searchParams.get(`architecture.${key}`);
+
+    let box = await open();
+    if ((await box.getAttribute('data-viz-state')) !== 'ready') { findings.push(`${where}: the architecture is ${await box.getAttribute('data-viz-state')}, not ready`); continue; }
+    // The caption: the dossier's own, in this language, labelled inferred.
+    const caption = (await page.locator('[data-flow-caption]').innerText()).replace(/\s+/g, ' ');
+    const want = dossier.architecture.caption[lang === DEFAULT_LANG ? DEFAULT_LANG : lang].replace(/\s+/g, ' ');
+    if (!caption.includes(want)) findings.push(`${where}: the caption "${caption}" is not the dossier's "${want}"`);
+    // The list twin: every part, with what flows in and out of it.
+    const details = page.locator('[data-viz-frame="architecture"] + details[data-viz-list]');
+    await details.locator('summary').click();
+    await details.locator('ul a[href]').first().waitFor({ timeout: 3000 }).catch(() => {});
+    const listed = await details.locator('li').evaluateAll((lis) => lis.map((li) => ({ label: li.querySelector('a').textContent, href: li.querySelector('a').href, note: li.querySelector('span')?.textContent ?? '' })));
+    const labels = graph.nodes.map((n) => n.label).sort();
+    if (JSON.stringify(listed.map((x) => x.label).sort()) !== JSON.stringify(labels)) findings.push(`${where}: the list twin holds ${JSON.stringify(listed.map((x) => x.label))}, the flowchart ${JSON.stringify(labels)}`);
+    for (const n of graph.nodes) {
+      const item = listed.find((x) => x.label === n.label);
+      const ends = [...near.get(n.id).in.map((e) => e.from), ...near.get(n.id).out.map((e) => e.to)];
+      const missing = item ? ends.filter((id) => !item.note.includes(graph.nodes.find((x) => x.id === id).label)) : [];
+      if (missing.length) findings.push(`${where}: the list twin's ${n.label} does not name ${missing.join(', ')}`);
+    }
+    // Hover: a part and an edge each show their tooltip.
+    let m = await model();
+    const first = graph.nodes.find((n) => near.get(n.id).out.length) ?? graph.nodes[0];
+    const at = (id) => m.nodes.find((n) => n.id === id).at;
+    await page.mouse.move(...at(first.id));
+    await page.waitForTimeout(250);
+    const tip = await page.locator('[data-viz="flow"] [data-canvas] > div').last().innerText().catch(() => '');
+    if (!tip.includes(first.label)) findings.push(`${where}: hovering ${first.label} shows no tooltip naming it (${JSON.stringify(tip)})`);
+    const straight = m.links.find((l) => !l.curved);
+    if (straight) {
+      await page.mouse.move((straight.from[0] + straight.to[0]) / 2, (straight.from[1] + straight.to[1]) / 2);
+      await page.waitForTimeout(250);
+    }
+    // A drag is not a click: the view pans, nothing is traced.
+    await page.mouse.move(...at(first.id));
+    await page.mouse.down();
+    await page.mouse.move(at(first.id)[0] + 40, at(first.id)[1] + 20, { steps: 4 });
+    await page.mouse.up();
+    await page.waitForTimeout(300);
+    if (param('from')) findings.push(`${where}: a drag from ${first.label} traced from it`);
+    // A click traces downstream: the lit parts are the module's trace.
+    box = await open();
+    m = await model();
+    await page.mouse.click(...at(first.id));
+    await page.waitForTimeout(400);
+    if (param('from') !== first.id) findings.push(`${where}: a click on ${first.label} did not trace from it (from=${param('from')})`);
+    m = await model();
+    const lit = m.nodes.filter((n) => n.opacity === 1).map((n) => n.id).sort();
+    const expect = [...trace(graph, first.id, 'down').nodes].sort();
+    if (JSON.stringify(lit) !== JSON.stringify(expect)) findings.push(`${where}: traced from ${first.label}, lit ${lit.join(', ')}, the module traces ${expect.join(', ')}`);
+    // The empty canvas lets it go.
+    const [bx, by, bw, bh] = m.box;
+    await page.mouse.click(bx + bw - 30, by + bh - 10);
+    await page.waitForTimeout(400);
+    if (param('from')) findings.push(`${where}: a click on the empty canvas kept the trace from ${param('from')}`);
+    // An edge traces from its source.
+    if (straight) {
+      m = await model();
+      const link = m.links.find((l) => l.index === straight.index);
+      await page.mouse.click((link.from[0] + link.to[0]) / 2, (link.from[1] + link.to[1]) / 2);
+      await page.waitForTimeout(400);
+      const from = graph.edges[straight.index].from;
+      if (param('from') !== from) findings.push(`${where}: a click on the edge ${graph.edges[straight.index].from} → ${graph.edges[straight.index].to} did not trace from its source (from=${param('from')})`);
+    } else findings.push(`${where}: no straight edge to click`);
+    // A second click on the traced part opens its page, the list twin's link.
+    box = await open(`?architecture.from=${encodeURIComponent(first.id)}`);
+    m = await model();
+    // The address without its query: a fragment link keeps the page's own query.
+    const bare = (href) => { const u = new URL(href); return `${u.origin}${u.pathname}${u.hash}`; };
+    const target = bare(listed.find((x) => x.label === first.label).href);
+    await Promise.all([page.waitForURL((u) => bare(u.href) === target, { timeout: 5000 }).catch(() => {}), page.mouse.click(...at(first.id))]);
+    if (bare(page.url()) !== target) findings.push(`${where}: the second click on ${first.label} opened ${page.url()}, not ${target}`);
+    // The direction turns the drawing: an edge down the first layer runs along x (LR), y (TD), against x (RL).
+    const e0 = graph.edges.find((e) => e.from === first.id);
+    for (const [dir, axis, sign] of [['LR', 0, 1], ['TD', 1, 1], ['RL', 0, -1], ['BT', 1, -1]]) {
+      box = await open(`?architecture.dir=${dir}`);
+      m = await model();
+      const d = (at(e0.to)[axis] - at(e0.from)[axis]) * sign;
+      if (!(d > 0)) findings.push(`${where}: with dir=${dir}, ${e0.from} → ${e0.to} does not run along the flow`);
+    }
+    // Edge labels hide.
+    box = await open('?architecture.labels=0');
+    m = await model();
+    if (m.links.some((l) => l.labelled)) findings.push(`${where}: labels=0 still shows edge labels`);
+    // Ctrl + wheel zooms and writes the address; a plain wheel scrolls the page; at the limit it stops.
+    box = await open();
+    m = await model();
+    const centre = [m.box[0] + m.box[2] / 2, m.box[1] + m.box[3] / 2];
+    await page.mouse.move(...centre);
+    await page.mouse.wheel(0, 120);
+    await page.keyboard.down('Control');
+    await page.mouse.wheel(0, -200);
+    await page.keyboard.up('Control');
+    await page.waitForTimeout(400);
+    if (!param('zoom')) findings.push(`${where}: Ctrl + wheel did not zoom (no architecture.zoom in the address)`);
+    box = await open('?architecture.zoom=3');
+    m = await model();
+    await page.mouse.move(m.box[0] + m.box[2] / 2, m.box[1] + m.box[3] / 2);
+    await page.keyboard.down('Control');
+    await page.mouse.wheel(0, -200);
+    await page.keyboard.up('Control');
+    await page.waitForTimeout(400);
+    if (param('zoom') !== '3') findings.push(`${where}: zoom went past its limit of 3 (${param('zoom')})`);
+    // The theme event redraws; the reset action clears every parameter.
+    await page.evaluate(() => document.dispatchEvent(new Event('dark-mode')));
+    await page.locator('[data-viz-frame="architecture"] [data-viz-tool="sliders"]').click();
+    await page.locator('[data-viz-frame="architecture"] [data-viz-control="reset"]').click();
+    await page.waitForTimeout(400);
+    if ([...new URL(page.url()).searchParams.keys()].some((k) => k.startsWith('architecture.'))) findings.push(`${where}: reset left ${new URL(page.url()).search} in the address`);
+    if ((await box.getAttribute('data-viz-state')) !== 'ready') findings.push(`${where}: not ready after the theme event and reset`);
+  }
+  await context.close();
+  return { findings, checked };
+}
+
 // The home's first viewport, as a hiring manager sees it in ten seconds (rule project.hire-surfaces,
 // under project.ui-quality-gate): while data/cv.toml [hire] available is true, at 375x667 and
 // 1440x900 in both themes and in every language, the h1 and a link to the language's /hire/ are
@@ -1003,6 +1176,16 @@ try {
       for (const f of frames) console.log(`     ${f}`);
     } else {
       console.log(`ok   frames: ${visuals} visuals maximize to the viewport, redraw, restore with Escape, deep-link, and round-trip every parameter`);
+    }
+  }
+  if (!ONLY || ONLY.test('flow')) {
+    const { findings: flow, checked } = await checkFlow(browser).catch((error) => ({ findings: [`threw: ${error.message.split('\n')[0]}`], checked: [] }));
+    if (flow.length) {
+      failed += 1;
+      console.log('FAIL work page architecture (flow)');
+      for (const f of flow) console.log(`     ${f}`);
+    } else {
+      console.log(`ok   flow: the architecture on ${checked.join(', ')} mounts, lists every part with its edges, traces, opens, turns, zooms and resets`);
     }
   }
   if (!ONLY || ONLY.test('detail')) {

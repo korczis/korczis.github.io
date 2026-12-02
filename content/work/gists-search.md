@@ -21,6 +21,16 @@ terms = ["python", "javascript", "html", "just", "shell", "meilisearch", "github
 related_work = ["korczis.github.io", "llm", "meili_rsex", "osint-case-ratcliffe-moscow-2026"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

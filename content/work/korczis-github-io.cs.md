@@ -21,6 +21,16 @@ terms = ["javascript", "html", "css", "shell", "zola", "tera", "tailwind-css", "
 related_work = ["algoglyph", "astronomists", "bubbler", "catharsis-as-a-service", "gists-search", "kompendium-epistemicke-anihilace", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-blog", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site", "sonic-playground", "u-tygra", "vomaste.cz"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

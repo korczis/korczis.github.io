@@ -21,6 +21,16 @@ terms = ["html", "python", "javascript", "css", "rust", "shell", "zola", "tailwi
 related_work = ["kompendium-epistemicke-anihilace", "korczis.github.io", "prismatic-majordomus", "sonic-playground", "the-psycho"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

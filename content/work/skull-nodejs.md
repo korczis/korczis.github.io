@@ -21,6 +21,16 @@ terms = ["makefile", "nodejs", "travis-ci", "repository", "commit", "open-source
 related_work = ["skull", "skull-c", "skull-cpp", "skull-elixir", "skull-emscripten", "skull-erlang", "skull-haskell", "skull-java", "skull-ruby"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

@@ -21,6 +21,16 @@ terms = ["javascript", "html", "shell", "css", "zola", "nodejs", "apache-echarts
 related_work = ["korczis.github.io", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "prismatic", "prismatic-flipperzero", "prismatic-majordomus"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

@@ -21,6 +21,16 @@ terms = ["css", "html", "javascript", "github-pages", "static-site-generator", "
 related_work = ["algorithms", "apollon", "books", "esri", "github-extractor", "iCave", "korczis-com", "korczis.github.io", "korczis.gitlab.io", "microcrawler", "microcrawler-couchapp", "microscratch", "peacemaker", "ratnet", "skull", "the-scratch"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

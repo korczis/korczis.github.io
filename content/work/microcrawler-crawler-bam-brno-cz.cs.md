@@ -21,6 +21,16 @@ terms = ["javascript", "nodejs", "gis", "repository", "commit", "open-source"]
 related_work = ["mapoffacts", "microcrawler-crawler-all", "microcrawler-crawler-base", "microcrawler-crawler-sreality-cz", "microcrawler-js"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

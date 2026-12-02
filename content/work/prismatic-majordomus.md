@@ -21,6 +21,16 @@ terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", 
 related_work = ["algoglyph", "catharsis-as-a-service", "crisis-map", "kompendium-epistemicke-anihilace", "korczis.github.io", "llm", "majordomus-reel", "oscilla", "prismatic", "prismatic-flipperzero", "prismatic-site", "sonic-playground", "u-tygra"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

@@ -21,6 +21,16 @@ terms = ["shell", "nix", "ansible", "python", "repository", "commit", "open-sour
 related_work = ["server-ansible", "server-archlinux", "server-atomic", "server-coreos"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

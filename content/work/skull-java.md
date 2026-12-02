@@ -21,6 +21,16 @@ terms = ["java", "travis-ci", "repository", "commit", "open-source"]
 related_work = ["algorithms", "skull", "skull-c", "skull-cpp", "skull-erlang", "skull-haskell", "skull-nodejs", "skull-ruby"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

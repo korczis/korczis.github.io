@@ -20,6 +20,8 @@
     p5: 'js/vendor/p5.min.js',
     echarts: 'js/vendor/echarts.min.js',
     d3: 'js/vendor/d3.min.js',
+    // The dossiers' flowchart grammar and layered layout (scripts/lib/flowchart.mjs), for flow.js.
+    flowchart: 'js/vendor/flowchart.min.js',
   };
 
   const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -21,6 +21,16 @@ terms = ["cpp", "objective-c", "swift", "rust", "shell", "cmake", "c", "elixir",
 related_work = ["haskell-world", "in-rust-we-trust", "rustler-test", "rustler_mix", "skull"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

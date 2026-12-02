@@ -21,6 +21,16 @@ terms = ["dockerfile", "zola", "markdown", "github-actions", "github-pages", "de
 related_work = ["korczis.github.io", "korczis.gitlab.io", "prismatic"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

@@ -21,6 +21,16 @@ terms = ["elixir", "javascript", "css", "html", "postgis", "mcp", "phoenix", "ec
 related_work = ["czech-stats", "data-atlas", "openttd-prismatic-bridge", "prismatic-majordomus", "sig"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"

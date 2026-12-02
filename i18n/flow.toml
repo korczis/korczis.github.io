@@ -1,0 +1,122 @@
+# The architecture of a work page (static/js/viz/flow.js, source work.architecture): the parts of a
+# repository and how they connect, as its dossier infers them (rule project.dossiers-inferred).
+
+[viz_flow_title]
+en = "Architecture"
+cs = "Architektura"
+
+[viz_flow_lead]
+en = "Its parts and how they connect, inferred from its files. Pick a part to trace what it feeds; pick it again to open it."
+cs = "Jeho části a jejich propojení, odvozené z jeho souborů. Vyberte část a sledujte, co napájí; dalším výběrem ji otevřete."
+
+[flow_inferred]
+en = "Inferred"
+cs = "Odvozeno"
+
+[js_flow_dir]
+en = "Direction"
+cs = "Směr"
+
+[js_flow_dir_lr]
+en = "Left to right"
+cs = "Zleva doprava"
+
+[js_flow_dir_rl]
+en = "Right to left"
+cs = "Zprava doleva"
+
+[js_flow_dir_td]
+en = "Top down"
+cs = "Shora dolů"
+
+[js_flow_dir_bt]
+en = "Bottom up"
+cs = "Zdola nahoru"
+
+[js_flow_spacing]
+en = "Layer spacing"
+cs = "Rozestup vrstev"
+
+[js_flow_from]
+en = "Trace from"
+cs = "Sledovat od"
+
+[js_flow_from_none]
+en = "No part"
+cs = "Žádná část"
+
+[js_flow_trace]
+en = "Trace"
+cs = "Sledování"
+
+[js_flow_trace_down]
+en = "What it feeds"
+cs = "Co napájí"
+
+[js_flow_trace_up]
+en = "What feeds it"
+cs = "Co ji napájí"
+
+[js_flow_trace_both]
+en = "Both ways"
+cs = "Oběma směry"
+
+[js_flow_labels]
+en = "Edge labels"
+cs = "Popisky spojů"
+
+[js_flow_zoom]
+en = "Zoom"
+cs = "Přiblížení"
+
+[js_flow_reset]
+en = "Reset the view"
+cs = "Obnovit výchozí pohled"
+
+[js_flow_role_source]
+en = "Input"
+cs = "Vstup"
+
+[js_flow_role_step]
+en = "Step"
+cs = "Krok"
+
+[js_flow_role_decision]
+en = "Decision"
+cs = "Rozhodnutí"
+
+[js_flow_role_store]
+en = "Store"
+cs = "Úložiště"
+
+[js_flow_role_sink]
+en = "Output"
+cs = "Výstup"
+
+[js_flow_readout]
+en = "Parts: {nodes} · connections: {edges}"
+cs = "Části: {nodes} · spoje: {edges}"
+
+[js_flow_traced__one]
+en = "{n} part on the path from {name}"
+cs = "{n} část na cestě od „{name}“"
+
+[js_flow_traced__few]
+en = "{n} parts on the path from {name}"
+cs = "{n} části na cestě od „{name}“"
+
+[js_flow_traced__other]
+en = "{n} parts on the path from {name}"
+cs = "{n} částí na cestě od „{name}“"
+
+[js_flow_in]
+en = "from {list}"
+cs = "z: {list}"
+
+[js_flow_out]
+en = "to {list}"
+cs = "do: {list}"
+
+[js_flow_click]
+en = "Click to trace from it, click again to open it"
+cs = "Kliknutím sledujete cestu od ní, dalším kliknutím ji otevřete"

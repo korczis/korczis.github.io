@@ -21,6 +21,16 @@ terms = ["javascript", "nodejs", "github-api", "gis", "repository", "commit", "o
 related_work = ["gh-exec-3000", "json2csv", "korczis-github-com", "twitter-analysis"]
 
 [[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
+
+[[extra.viz]]
 kind = "pulse"
 source = "work.commits"
 title = "viz_commits_title"
