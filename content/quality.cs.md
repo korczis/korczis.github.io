@@ -12,6 +12,7 @@ og_image = "og/cs-quality.png"
 schema = "about"
 keywords = ["ráčna kvality", "quality gate", "průběžná integrace", "metriky", "JSON-LD", "Open Graph"]
 [[extra.viz]]
+id = "ratchet"
 kind = "ratchet"
 source = "quality.history"
 title = "quality_viz_title"
