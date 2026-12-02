@@ -8,7 +8,8 @@
 //              headline of data/cv.toml [hire] while available, else the i18n software_engineer),
 //              the email (data/github.json profile), the site, the avatar, the city and country of
 //              zola.toml [extra] location (the country code resolved by Intl.DisplayNames), the
-//              summary (the description of the about page in that language) and the profiles
+//              summary (the /hire/ lead sentence of scripts/lib/hire.mjs while available, else the
+//              description of the about page in that language) and the profiles
 //              (GitHub and GitLab logins, the links of data/cv.toml [links]);
 //   work       data/cv.toml roles, word for word (titles, organisations, dates, summaries; an
 //              anonymised organisation stays anonymised), in the language when a twin exists;
@@ -32,6 +33,7 @@ import {
   CHECK, ROOT, config as siteConfig, contentPages, identity, isDefault, languages, local, readJson, readToml, report, t,
 } from './lib/derive.mjs';
 import { loadGlossary } from './lib/terms.mjs';
+import { hireLead } from './lib/hire.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs({ '--check': true }, { derived: true });
@@ -111,7 +113,9 @@ function resume(lang) {
       image: `https://avatars.githubusercontent.com/${me.github}`,
       ...(github.profile?.email ? { email: github.profile.email } : {}),
       url: `${me.base}${prefix(lang)}/`,
-      ...(about?.fm?.description ? { summary: about.fm.description } : {}),
+      // While available, the first paragraph of /hire/ (scripts/lib/hire.mjs), so a sourcing tool
+      // reads the same role, stack and availability as every other surface; else the about page's.
+      ...(hireLead(lang, cv) ? { summary: hireLead(lang, cv) } : about?.fm?.description ? { summary: about.fm.description } : {}),
       location: location(),
       profiles: profiles(),
     },

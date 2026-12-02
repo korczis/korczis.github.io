@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Strukturovaná data na začátku obsahového souboru (tady TOML), která popisují stránku generátoru i strojům."
 aliases = []
 reference = { title = "Zola: page front matter", url = "https://www.getzola.org/documentation/content/page/#front-matter" }
-pages = ["_index.cs.md"]
-related = ["ai-agent", "apache-echarts", "audit-trail", "commit", "d3", "data-visualisation", "due-diligence", "elixir"]
+pages = ["_index.cs.md", "hire-machines.cs.md"]
+related = ["ai-agent", "json-ld", "open-graph", "wcag", "apache-echarts", "audit-trail", "commit", "d3"]
 og_title = "Front matter: slovník"
 og_image = "og/cs-glossary-front-matter.png"
 keywords = ["Front matter", "Koncept", "Slovník", "Tomáš Korčák"]

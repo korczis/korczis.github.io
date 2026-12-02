@@ -85,9 +85,10 @@
             "hire",
             "service",
             "skill",
-            "case"
+            "case",
+            "page"
           ],
-          "description": "Which JSON-LD page type templates/partials/seo.html emits."
+          "description": "Which JSON-LD page type templates/partials/seo.html emits. page: a plain WebPage."
         },
         "category": {
           "type": "string",

@@ -41,7 +41,48 @@
 {%- if rel_xp and rel_xp.public_work[ckey] is defined %}{% for pr in rel_xp.public_work[ckey] %}{% set_global rrepos = rrepos ~ pr ~ "|" %}{% endfor %}{% endif %}
 {%- endif %}
 {%- endfor %}
-{%- if rel_mode == "chips" %}
+{%- if rel_mode == "json" %}
+{#- The role's glossary terms as JSON-LD DefinedTerms, in the order the visible "In the glossary"
+    chips of re_mode = "hire" show them (Occupation.skills of the /hire/ JSON-LD). #}
+{%- set_global rel_json = "" %}
+{%- for gt in rel_gl.terms %}{% if ("|" ~ gt.id ~ "|") in rterms %}{% set tp = get_page(path="glossary/" ~ gt.id ~ rel_xl ~ ".md") %}
+{%- if rel_json %}{% set_global rel_json = rel_json ~ ", " %}{% endif %}{% set_global rel_json = rel_json ~ '{"@type": "DefinedTerm", "name": ' ~ (gt["term" ~ rel_sfx] | default(value=gt.term) | json_encode) ~ ', "url": ' ~ (tp.permalink | json_encode) ~ '}' %}
+{%- endif %}{% endfor %}[{{ rel_json | safe }}]
+{%- elif rel_mode == "proof" %}
+{#- The proof card of /hire/ (rule project.bot-discoverability): the public work behind the role,
+    ranked by how much of it the role names: one point per role term the page uses, one when it
+    shares a capability of the role (data/experience.json public_work), one when the repository is
+    supervised by Majordomus (data/index.json supervised: agent work under a contract), then the
+    latest commit first; at most re_limit, each with its description, its dossier
+    (data/dossiers/<repo>.json) and its live site (data/recent.json).
+    Every item carries data-proof="<repo>", which scripts/check-discoverability.mjs and the
+    browser audit find within the first characters a reader extracts. #}
+{%- set rel_rc = load_data(path="data/recent.json") %}
+{%- set_global rsup = "|" %}{% for x in rel_ix.repos %}{% if x.supervised %}{% set_global rsup = rsup ~ x.name ~ "|" %}{% endif %}{% endfor %}
+{%- set_global wn = 0 %}{% set_global wseen = "|" %}
+<ol class="space-y-3" data-proof-list>
+{%- for level in [6, 5, 4, 3, 2, 1] %}
+{%- for p in rel_wpages %}{% if wn < rel_limit and not ("|" ~ p.extra.repo ~ "|") in wseen %}
+{%- set_global wscore = 0 %}
+{%- for t in p.extra.terms | default(value=[]) %}{% if ("|" ~ t ~ "|") in rterms %}{% set_global wscore = wscore + 1 %}{% endif %}{% endfor %}
+{%- if ("|" ~ p.extra.repo ~ "|") in rrepos %}{% set_global wscore = wscore + 1 %}{% endif %}
+{%- if ("|" ~ p.extra.repo ~ "|") in rsup %}{% set_global wscore = wscore + 1 %}{% endif %}
+{%- if wscore == level or (level == 6 and wscore > 6) %}{% set_global wn = wn + 1 %}{% set_global wseen = wseen ~ p.extra.repo ~ "|" %}
+{%- set ds = load_data(path="data/dossiers/" ~ p.extra.repo ~ ".json", required=false) %}
+{%- set_global psite = "" %}{% for x in rel_rc.repos %}{% if x.name == p.extra.repo and x.site %}{% set_global psite = x.site %}{% endif %}{% endfor %}
+  <li data-proof="{{ p.extra.repo }}" class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+    <p><a class="font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ p.permalink }}">{{ p.title }}</a></p>
+    <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ p.description }}</p>
+    <p class="mt-2 flex flex-wrap items-center gap-1.5">
+      {%- if ds %}{{ <chip label={trans(key="dossier_title", lang=lang)} href={p.permalink ~ "#dossier-title"} size="xs" variant="primary" /> }} {% endif %}
+      {%- if psite %}{{ <chip label={trans(key="live_site", lang=lang)} href={psite} size="xs" /> }} {% endif %}
+      {%- for t in p.extra.terms | default(value=[]) %}{% if ("|" ~ t ~ "|") in rterms %}{% set tp = get_page(path="glossary/" ~ t ~ rel_xl ~ ".md") %}{{ <chip label={tp.title} href={tp.permalink} size="xs" /> }} {% endif %}{% endfor %}
+    </p>
+  </li>
+{%- endif %}{% endif %}{% endfor %}
+{%- endfor %}
+</ol>
+{%- elif rel_mode == "chips" %}
 <ul class="flex flex-wrap gap-1.5" aria-label="{{ trans(key="home_role_evidence", lang=lang) }}" data-role-evidence="{{ ri }}">
   {%- set_global rel_n = 0 %}
   {#- Languages first (their repositories and the years they were created in), then technologies
@@ -84,13 +125,13 @@
               {%- if pass == "terms" %}{% for t in p.extra.terms | default(value=[]) %}{% if ("|" ~ t ~ "|") in rterms %}{% set_global whit = true %}{% endif %}{% endfor %}
               {%- else %}{% set_global whit = ("|" ~ p.extra.repo ~ "|") in rrepos %}{% endif %}
               {%- if whit %}{% set_global wn = wn + 1 %}{% set_global wseen = wseen ~ p.extra.repo ~ "|" %}
-              {%- if wn == 1 %}<span class="{{ rel_muted }} ms-1">{{ trans(key="recent_work", lang=lang) }}:</span>{% endif %}
+              {% if wn == 1 %}<span class="{{ rel_muted }} ms-1">{{ trans(key="recent_work", lang=lang) }}:</span>{% endif %}
               {{ <chip label={p.title} href={p.permalink} size="xs" variant="primary" /> }}
               {%- endif %}{% endif %}{% endfor %}
               {%- endfor %}
               {%- set_global cn = 0 %}
               {%- for ckey, c in rel_xr.capabilities %}{% if ("|" ~ ckey ~ "|") in rcaps and ("|" ~ ckey ~ "|") in rel_xcaps %}{% set_global cn = cn + 1 %}
-              {%- if cn == 1 %}<span class="{{ rel_muted }} ms-1">{{ trans(key="xp_eyebrow", lang=lang) }}:</span>{% endif %}
+              {% if cn == 1 %}<span class="{{ rel_muted }} ms-1">{{ trans(key="xp_eyebrow", lang=lang) }}:</span>{% endif %}
               {{ <chip label={c["name" ~ rel_sfx] | default(value=c.name)} href={rel_base ~ "#xp-cap-" ~ ckey} size="xs" /> }}
               {%- endif %}{% endfor %}
             </p>

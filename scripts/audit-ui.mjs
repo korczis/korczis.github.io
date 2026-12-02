@@ -9,8 +9,10 @@
 // home's first viewport (375x667 and 1440x900, both themes, every language) shows the h1 and a
 // /hire/ link, the topbar's Hire me is at least 24x24 px, and the proof band precedes the visuals
 // (check name home-first-viewport). The architecture of a work page (check name flow, static/js/viz/
-// flow.js) lists every part of its dossier's flowchart and answers every gesture of its model. Any
-// finding exits 1.
+// flow.js) lists every part of its dossier's flowchart and answers every gesture of its model.
+// /hire/'s text as a reader-mode extractor keeps it leads with the h1, the lead, the availability
+// and the proof, and nothing in its <main> is unrendered (check name hire-reader). Any finding
+// exits 1.
 //
 // The pages are derived, never named: one page per template and language, read from the built
 // site's sitemap.xml, each URL's template inferred from the content front matter that renders it
@@ -34,6 +36,8 @@ import { parse } from 'smol-toml';
 import { cliArgs } from './lib/cli.mjs';
 import { neighbours, parse as parseFlowchart, trace } from './lib/flowchart.mjs';
 import { lines, paint } from './lib/v8lines.mjs';
+import { hireLead } from './lib/hire.mjs';
+import { t } from './lib/derive.mjs';
 
 // Flags first: --help or a typo must answer before a browser is looked for.
 const opts = cliArgs({ '--json': '<file>', '--shots': '<dir>', '--only': '<regexp>', '--pages': true, '--coverage': '<file>' });
@@ -84,7 +88,9 @@ function derivePages() {
     const fm = front(file);
     const section = /\/_index(\.[a-z]{2})?\.md$/.test(file);
     const stem = file.split('/').pop().replace(/(\.[a-z]{2})?\.md$/, '');
-    const kind = section ? (dir ? `${dir}/` : '') : (dir ? `${dir}/*` : `${stem}/`);
+    // A page with its own `path` (front matter) is served there, its language prefix aside.
+    const own = !section && fm.path ? fm.path.replace(new RegExp(`^${lang}/`), '').replace(/\/?$/, '/') : null;
+    const kind = own ?? (section ? (dir ? `${dir}/` : '') : (dir ? `${dir}/*` : `${stem}/`));
     const template = fm.template ?? (section ? (dir ? 'section.html' : 'index.html') : pageTemplate(lang, dir));
     const key = `${lang} ${kind}`;
     if (kinds.has(key) && kinds.get(key) !== template) findings.push(`${kind} (${lang}) is rendered by both ${kinds.get(key)} and ${template}; the audit samples one per kind`);
@@ -1195,6 +1201,69 @@ async function writeCoverage() {
   console.log(`coverage: ${Object.keys(files).length} site scripts, ${ran} of ${all} executable lines ran -> ${COVERAGE}`);
 }
 
+// /hire/ as a reader reads it, in a real browser (rule project.bot-discoverability, check name
+// hire-reader): at 375 and 1440 px, the main text is extracted the way a reader-mode extractor keeps
+// it (text in document order, without nav, footer, aside, buttons, form controls and what the page
+// does not render), and within the first data/discoverability.toml [extractor] budget characters come
+// the h1, the lead sentence (scripts/lib/hire.mjs), the availability and the first [extractor] proof
+// evidence links. And nothing is hidden: every text of <main> is rendered, except an answer inside
+// a closed disclosure (<details>) and a screen-reader label (.sr-only) of a visible control.
+async function checkHireReader(browser) {
+  const findings = [];
+  const cv = parse(readFileSync(join(ROOT, 'data/cv.toml'), 'utf8'));
+  if (cv.hire?.available !== true) return { findings, runs: 0 };
+  const conf = parse(readFileSync(join(ROOT, 'data/discoverability.toml'), 'utf8')).extractor;
+  const squash = (x) => (x ?? '').replace(/[\s\u00a0\u202f]+/g, ' ').trim();
+  let runs = 0;
+  for (const lang of LANGS) {
+    const rel = `${lang === DEFAULT_LANG ? '' : `${lang}/`}hire/`;
+    for (const width of [375, 1440]) {
+      const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
+      const page = await context.newPage();
+      await page.goto(BASE + rel, { waitUntil: 'networkidle', timeout: 90000 });
+      const r = await page.evaluate((proofN) => {
+        const SKIP = 'nav, footer, aside, script, style, noscript, template, svg, button, input, select, textarea, [hidden], [aria-hidden="true"]';
+        const BLOCK = /^(P|LI|DT|DD|H[1-6]|SUMMARY|TD|TH|BLOCKQUOTE|PRE|DIV|SECTION|ARTICLE|HEADER|UL|OL|DL|TABLE|TR|DETAILS|FIGCAPTION)$/;
+        const main = document.querySelector('main');
+        const walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
+        const parts = [];
+        const hidden = [];
+        let lastBlock = null;
+        for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+          const el = n.parentElement;
+          if (!n.nodeValue.trim() || el.closest(SKIP)) continue;
+          const rendered = el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true });
+          if (!rendered) {
+            // A responsive layout shows a text at another width (md:hidden, hidden md:table-cell):
+            // the element that hides it carries a breakpoint display variant. Anything else is hidden.
+            let hider = el;
+            while (hider !== main && getComputedStyle(hider).display !== 'none') hider = hider.parentElement;
+            const responsive = [...hider.classList].some((c) => /^(sm|md|lg|xl|2xl):(hidden|block|inline|inline-block|flex|inline-flex|grid|table|table-cell|table-row|table-header-group|contents)$/.test(c));
+            if (!responsive && !el.closest('details:not([open])') && !el.closest('.sr-only')) hidden.push(`${el.tagName.toLowerCase()} "${n.nodeValue.trim().slice(0, 40)}"`);
+            continue;
+          }
+          let b = el;
+          while (b !== main && !BLOCK.test(b.tagName)) b = b.parentElement;
+          parts.push(b !== lastBlock && parts.length ? `\n${n.nodeValue}` : n.nodeValue);
+          lastBlock = b;
+        }
+        const proof = [...document.querySelectorAll('[data-proof-list] > [data-proof] > p:first-child a')].slice(0, proofN).map((a) => a.textContent);
+        return { text: parts.join(''), h1: document.querySelector('h1')?.textContent ?? '', proof, hidden };
+      }, conf.proof);
+      const where = `/${rel} ${width}px`;
+      const first = squash(r.text).slice(0, conf.budget);
+      const wants = [['the h1', squash(r.h1)], ['the lead sentence', squash(hireLead(lang, cv))], ['the availability', squash(t('hire_status', lang))],
+        ...r.proof.map((p) => [`the proof link "${squash(p)}"`, squash(p)])];
+      for (const [what, want] of wants) if (!want || !first.includes(want)) findings.push(`${where}: ${what} is not within the first ${conf.budget} characters a reader extracts`);
+      if (r.proof.length !== conf.proof) findings.push(`${where}: ${r.proof.length} proof links, [extractor] proof asks for ${conf.proof}`);
+      for (const h of r.hidden) findings.push(`${where}: text in <main> is not rendered: ${h}`);
+      runs += 1;
+      await context.close();
+    }
+  }
+  return { findings, runs };
+}
+
 const results = [];
 let failed = 0;
 let pageFailures = 0;
@@ -1217,6 +1286,17 @@ try {
     } else {
       console.log(runs ? `ok   home first viewport: h1, a /hire/ link, a mailto:, the rate and a 24x24 Hire me in view in ${runs} runs; proof precedes the visuals; ?role= reorders and labels, never cloaks; hash targets clear the topbar (2.4.11); #faq is an accordion under md`
         : 'ok   home first viewport: not available for hire (data/cv.toml), nothing to show');
+    }
+  }
+  if (!ONLY || ONLY.test('hire-reader')) {
+    const { findings: reader, runs } = await checkHireReader(browser).catch((error) => ({ findings: [`threw: ${error.message.split('\n')[0]}`], runs: 0 }));
+    if (reader.length) {
+      failed += 1;
+      console.log('FAIL /hire/ as a reader extracts it');
+      for (const f of reader) console.log(`     ${f}`);
+    } else {
+      console.log(runs ? `ok   hire-reader: h1, lead, availability and the first proof links lead the extracted text of /hire/, nothing in <main> unrendered, in ${runs} runs`
+        : 'ok   hire-reader: not available for hire (data/cv.toml), nothing to read');
     }
   }
   if (!ONLY || ONLY.test('palette')) {

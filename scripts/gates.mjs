@@ -75,6 +75,8 @@ export const GATES = [
   { id: 'seo', name: 'SEO derived from front matter (titles, descriptions, OG, JSON-LD, sitemap)', run: ['node', 'scripts/check-seo.mjs'], ci: true, needs: 'build', rule: 'project.seo-derived' },
   { id: 'work-pages', name: 'Every original repository has its own complete page (en, cs: SEO, OG, hreflang, JSON-LD on every forge)', run: ['node', 'scripts/check-work-pages.mjs'], ci: true, needs: 'build', rule: 'project.every-repository-page' },
   { id: 'profile', name: 'One positioning from the hire headline; every page links /hire/', run: ['node', 'scripts/check-profile.mjs'], ci: true, needs: 'build', lands: 'W1A', rule: 'project.hire-surfaces' },
+  { id: 'twins', name: 'Every declared markdown twin is the page as a reader extracts it', run: ['node', 'scripts/build-twins.mjs', '--check'], ci: true, needs: 'build', rule: 'project.bot-discoverability' },
+  { id: 'discoverability', name: 'Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity', run: ['node', 'scripts/check-discoverability.mjs', '--check'], ci: true, needs: 'build', rule: 'project.bot-discoverability' },
   { id: 'mesh', name: 'The mesh declaration trusts the fleet, names its hubs and loads', run: ['node', 'scripts/check-mesh.mjs'], ci: true, rule: 'project.mesh-fleet' },
   { id: 'numerals', name: 'Every count agrees with its word (en, cs plural forms)', run: ['node', 'scripts/check-numerals.mjs'], ci: true, needs: 'build', rule: 'project.numerals-agree' },
   { id: 'nda-site', name: 'No denylisted name in the built site (NDA)', run: ['node', 'scripts/check-nda.mjs', '--site', 'public'], ci: true, needs: 'build' },
@@ -95,6 +97,7 @@ export const ONLINE = [
   { id: 'live', name: 'Every live project site answers', run: ['node', 'scripts/check-live.mjs'], where: 'pages.yml after deploy; monitor.yml daily', rule: 'project.data-measured' },
   { id: 'fresh', name: 'The measured data is younger than 24 hours', run: ['node', 'scripts/check-fresh.mjs'], where: 'monitor.yml daily', rule: 'project.data-measured' },
   { id: 'dossiers-stale', name: 'Stale dossiers stay within the re-mining budget and age', run: ['node', 'scripts/dossiers-stale.mjs', '--check'], where: 'monitor.yml daily', rule: 'project.dossiers-inferred' },
+  { id: 'crawlers-fresh', name: 'The crawler list and its note were checked against the vendors\' pages within max_age_days', run: ['node', 'scripts/check-discoverability.mjs', '--freshness'], where: 'monitor.yml daily', rule: 'project.bot-discoverability' },
   // Last, because it judges what every gate and the audit ran: their V8 coverage (COVERAGE_DIR).
   { id: 'coverage', name: 'New code is tested: every changed line of scripts/ and static/js ran under the gates or the audit', run: ['node', 'scripts/coverage.mjs'],
     where: 'npm run verify after the audit (--fast: scripts/ only); ci.yml validate after the audit', rule: 'project.new-code-tested' },

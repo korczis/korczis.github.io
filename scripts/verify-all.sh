@@ -75,6 +75,7 @@ port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1", 0)); p
 root=$(mktemp -d "${TMPDIR:-/tmp}/korczis-hub-verify.XXXXXX")
 npm run --silent assets
 zola build --base-url "http://127.0.0.1:$port" --output-dir "$root/site" >/dev/null
+node scripts/build-twins.mjs --site "$root/site" >/dev/null
 # The NDA gate also reads the build the audit serves. Its verdict is held until the audit has run,
 # so a missing denylist (CI without the secret) does not hide the audit's verdicts.
 nda=0

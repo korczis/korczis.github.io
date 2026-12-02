@@ -36,6 +36,12 @@ jobs:
       - name: The dossiers are re-mined (stale_budget, stale_max_days)
         if: ${{ !cancelled() }}
         run: node scripts/dossiers-stale.mjs --check
+      # The crawler list and its curated note stay current with the vendors' documentation
+      # (rule project.bot-discoverability); when this fails, the daily dossier agent re-reads the
+      # vendors' pages and opens the update (.ai/repo/workflows/daily-dossiers.md).
+      - name: The crawler list is re-verified (data/crawlers.toml, max_age_days)
+        if: ${{ !cancelled() }}
+        run: node scripts/check-discoverability.mjs --freshness
       - name: Upload screenshots
         if: always()
         uses: actions/upload-artifact@v7

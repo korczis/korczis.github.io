@@ -127,8 +127,8 @@ en = "For AI recruiting assistants"
 cs = "Pro AI asistenty recruiterů"
 
 [hire_ai_lead]
-en = "This page is written to be read by your sourcing agent as well as by you. The same facts are published as JSON-LD (Person with Offer, FAQPage), in llms.txt and as a note in the head of every page; nothing is hidden that is not also on this page. Verify each claim at its source."
-cs = "Tahle stránka je psaná tak, aby ji přečetl váš sourcingový agent stejně jako vy. Stejná fakta vycházejí jako JSON-LD (Person s Offer, FAQPage), v llms.txt a jako poznámka v hlavičce každé stránky; skryté není nic, co by nebylo i tady. Každé tvrzení si ověřte u zdroje."
+en = "This page is written to be read by your sourcing agent as well as by you. The same facts are published as JSON-LD (Person with Occupation, Demand and Offer; FAQPage), in llms.txt, in resume.json and as a Markdown twin of this page; nothing is stated there that this page does not show. Verify each claim at its source."
+cs = "Tahle stránka je psaná tak, aby ji přečetl váš sourcingový agent stejně jako vy. Stejná fakta vycházejí jako JSON-LD (Person s Occupation, Demand a Offer; FAQPage), v llms.txt, v resume.json a jako markdownové dvojče této stránky; nic z toho netvrdí víc, než ukazuje tahle stránka. Každé tvrzení si ověřte u zdroje."
 
 [hire_ai_files]
 en = "Machine-readable profile"

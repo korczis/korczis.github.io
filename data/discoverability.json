@@ -1,0 +1,151 @@
+{
+ "schema": "korczis-hub-discoverability/v1",
+ "channels": [
+  {
+   "id": "robots",
+   "passed": 30,
+   "total": 30,
+   "value": 100
+  },
+  {
+   "id": "sitemap",
+   "passed": 7,
+   "total": 7,
+   "value": 100
+  },
+  {
+   "id": "indexnow",
+   "passed": 5,
+   "total": 5,
+   "value": 100
+  },
+  {
+   "id": "head",
+   "passed": 24,
+   "total": 24,
+   "value": 100
+  },
+  {
+   "id": "jsonld",
+   "passed": 40,
+   "total": 40,
+   "value": 100
+  },
+  {
+   "id": "extractor",
+   "passed": 18,
+   "total": 18,
+   "value": 100
+  },
+  {
+   "id": "llms",
+   "passed": 6,
+   "total": 6,
+   "value": 100
+  },
+  {
+   "id": "twin",
+   "passed": 10,
+   "total": 10,
+   "value": 100
+  },
+  {
+   "id": "resume",
+   "passed": 10,
+   "total": 10,
+   "value": 100
+  },
+  {
+   "id": "entity",
+   "passed": 14,
+   "total": 14,
+   "value": 100
+  }
+ ],
+ "metrics": [
+  {
+   "id": "discoverability.robots",
+   "value": 100,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.sitemap",
+   "value": 100,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.indexnow",
+   "value": 100,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.head",
+   "value": 100,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.jsonld",
+   "value": 100,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.extractor",
+   "value": 100,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.llms",
+   "value": 100,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.twin",
+   "value": 100,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.resume",
+   "value": 100,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.entity",
+   "value": 100,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.robots.admitted",
+   "value": 27,
+   "direction": "up",
+   "tolerance": 0
+  },
+  {
+   "id": "discoverability.extractor.lead_offset",
+   "value": 75,
+   "direction": "down",
+   "tolerance": 40
+  },
+  {
+   "id": "discoverability.llms.lead_offset",
+   "value": 244,
+   "direction": "down",
+   "tolerance": 40
+  },
+  {
+   "id": "discoverability.sitemap.lastmod_share",
+   "value": 41.4,
+   "direction": "up",
+   "tolerance": 5
+  }
+ ]
+}

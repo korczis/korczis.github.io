@@ -1,0 +1,12 @@
+{#- The first paragraph of /hire/: role, stack and availability in one plain sentence (rule
+    project.bot-discoverability), from data/cv.toml [hire] and i18n hire_lead only. It is the
+    sentence an answer engine quotes, so /hire/ (its lead), /hire/machines/ and the JSON-LD Demand
+    render it from here, and scripts/lib/hire.mjs builds the same words for llms.txt and resume.json;
+    scripts/check-discoverability.mjs proves all of them equal on the built site. Plain text, no
+    markup: include it where the text goes. -#}
+{%- set hl_sfx = "" %}{% if lang is defined and lang != config.default_language %}{% set hl_sfx = "_" ~ lang %}{% endif -%}
+{%- set hl_cv = load_data(path="data/cv.toml") -%}{%- set hl_h = hl_cv.hire -%}
+{%- set hl_head = hl_h["headline" ~ hl_sfx] | default(value=hl_h.headline) -%}
+{%- set_global hl_eng = "" %}{% for e in hl_h.engagement %}{% set w = trans(key="hire_engagement_" ~ e | replace(from="-", to="_"), lang=lang) %}{% if loop.first %}{% set_global hl_eng = w %}{% elif loop.last %}{% set_global hl_eng = hl_eng ~ " " ~ trans(key="word_or", lang=lang) ~ " " ~ w %}{% else %}{% set_global hl_eng = hl_eng ~ ", " ~ w %}{% endif %}{% endfor -%}
+{%- set hl_start = "" %}{% if hl_h.start is defined %}{% if hl_h.start == "immediately" %}{% set hl_start = trans(key="hire_lead_now", lang=lang) %}{% else %}{% set hl_start = trans(key="hire_lead_from", lang=lang) | replace(from="{date}", to=hl_h.start) %}{% endif %}{% endif -%}
+{{- trans(key="hire_lead", lang=lang) | replace(from="{name}", to=config.extra.author) | replace(from="{headline}", to=hl_head) | replace(from="{start}", to=hl_start) | replace(from="{engagement}", to=hl_eng) | replace(from="{workplace}", to=trans(key="hire_workplace_" ~ hl_h.workplace | replace(from="-", to="_"), lang=lang)) | replace(from="{regions}", to=hl_h["regions" ~ hl_sfx] | default(value=hl_h.regions)) -}}

@@ -6,6 +6,9 @@ under; everything else is derived from Git and from what the task records.
 ```
 majordomus start "<task>" --scope <paths> [--profile <name>]
 majordomus context            # what you need to know now; run this first, every session
+npm run build && node scripts/check-discoverability.mjs --report
+                              # how machine readers find the owner: per-channel scores, the
+                              # weakest channel, the next strategy (rule project.bot-discoverability)
    ... work ...
 majordomus checkpoint         # progress, on stdin, at the profile's interval
 majordomus check              # before claiming anything is done

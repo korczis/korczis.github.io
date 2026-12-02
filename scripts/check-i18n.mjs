@@ -42,7 +42,13 @@ for (const file of walk(join(ROOT, 'templates'), '.html')) {
     }
     if (!strings[key]) findings.push(`${rel(file)}: trans key ${key} is not in i18n/*.toml`);
   }
+  // A JSON-LD fragment (partials/*-jsonld.html) is only included inside the <script
+  // type="application/ld+json"> of partials/seo.html: its literal text is schema.org vocabulary,
+  // its values come from trans() and the data, like the script it is part of.
+  if (/partials\/[^/]+-jsonld\.html$/.test(file)) continue;
+  // Literal text inside <code> is an identifier (a field name, a path), the same in every language.
   let s = raw.replace(/\{#[\s\S]*?#\}/g, '').replace(/<script\b[\s\S]*?<\/script>/g, '').replace(/<svg\b[\s\S]*?<\/svg>/g, '')
+    .replace(/(<code\b[^>]*>)[^<{]*(<\/code>)/g, '$1$2')
     .replace(/\{%[\s\S]*?%\}/g, '\u0000').replace(/\{\{[\s\S]*?\}\}/g, '\u0000');
   const texts = [];
   for (const m of s.matchAll(/(?:aria-label|placeholder|title|alt|aria-description)="([^"]*)"/g)) texts.push(m[1]);
