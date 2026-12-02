@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "cf27a73de57062a0eb77502ffed7015aad66bc2fd432270ba4daa1b677871acc",
+ "tree": "d1ba17149a58236d174a1f7d82dc6440852175f08ee5cc0a6075a4c674bb3a30",
  "counts": {
-  "objects": 155,
+  "objects": 156,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -15,14 +15,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 83,
+   "rule": 84,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 390,
+  "capabilities": 391,
   "mcp_tools": 219,
-  "mcp_resources": 213,
+  "mcp_resources": 214,
   "http_routes": 223
  },
  "objects": [
@@ -1017,6 +1017,14 @@
    "title": "Verify outcomes, not activity",
    "description": "A test that ran and passed is evidence; a sentence saying it did is not.",
    "path": ".ai/repo/rules/vendor/majordomus/rules/principle-08-verify-outcomes.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.bot-discoverability@1",
+   "kind": "rule",
+   "identity": "project.bot-discoverability@1",
+   "title": "Every channel a machine reader uses to find the owner is open, derived, in parity with the page, scored and ratcheted",
+   "description": "robots.txt admits the documented search, user and training agents by name, the sitemap carries real dates, IndexNow announces changed pages after a verified deploy, /hire/'s head, JSON-LD, extracted text, llms.txt, markdown twin and resume.json lead with the same role, stack and availability, one entity everywhere; scripts/check-discoverability.mjs scores each channel and refuses a regression.",
+   "path": ".ai/repo/rules/project/bot-discoverability.v1.md"
   },
   {
    "uri": "majordomus://rule/project.cases-derived@1",
