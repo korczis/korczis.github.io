@@ -1,0 +1,102 @@
+{
+  "schema": "fixture",
+  "generated_at": "2026-06-10T06:00:00Z",
+  "repos": [
+    {
+      "name": "alpha",
+      "pushed_at": "2026-06-03T00:00:00Z",
+      "commits": [
+        {
+          "at": "2026-06-03T00:00:00Z",
+          "message": "change a",
+          "url": "https://github.com/example/alpha/commit/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    },
+    {
+      "name": "beta",
+      "pushed_at": "2026-06-09T10:00:00Z",
+      "commits": [
+        {
+          "at": "2026-06-09T10:00:00Z",
+          "message": "change b",
+          "url": "https://github.com/example/beta/commit/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        {
+          "at": "2026-06-08T00:00:00Z",
+          "message": "change c",
+          "url": "https://github.com/example/beta/commit/cccccccccccccccccccccccccccccccccccccccc"
+        },
+        {
+          "at": "2026-06-01T00:00:00Z",
+          "message": "change d",
+          "url": "https://github.com/example/beta/commit/dddddddddddddddddddddddddddddddddddddddd"
+        }
+      ]
+    },
+    {
+      "name": "gamma",
+      "pushed_at": "2026-06-09T12:00:00Z",
+      "commits": [
+        {
+          "at": "2026-06-09T12:00:00Z",
+          "message": "change e",
+          "url": "https://github.com/example/gamma/commit/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "at": "2026-04-01T00:00:00Z",
+          "message": "change f",
+          "url": "https://github.com/example/gamma/commit/ffffffffffffffffffffffffffffffffffffffff"
+        }
+      ]
+    },
+    {
+      "name": "delta",
+      "pushed_at": "2026-06-02T00:00:00Z",
+      "commits": [
+        {
+          "at": "2026-06-02T00:00:00Z",
+          "message": "change 1",
+          "url": "https://github.com/example/delta/commit/1111111111111111111111111111111111111111"
+        }
+      ]
+    },
+    {
+      "name": "epsilon",
+      "pushed_at": "2026-06-01T00:00:00Z",
+      "commits": []
+    },
+    {
+      "name": "zeta",
+      "pushed_at": "2026-05-01T00:00:00Z"
+    },
+    {
+      "name": "eta",
+      "created_at": "2026-06-05T00:00:00Z",
+      "pushed_at": "2026-06-07T00:00:00Z",
+      "commits": [
+        {
+          "at": "2026-06-07T00:00:00Z",
+          "message": "change 2",
+          "url": "https://github.com/example/eta/commit/2222222222222222222222222222222222222222"
+        }
+      ]
+    },
+    {
+      "name": "iota",
+      "pushed_at": "2026-03-02T00:00:00Z",
+      "commits": [
+        {
+          "at": "2026-03-02T00:00:00Z",
+          "message": "change 3",
+          "url": "https://gitlab.com/example/iota/-/commit/3333333333333333333333333333333333333333"
+        },
+        {
+          "at": "2026-03-01T00:00:00Z",
+          "message": "change 4",
+          "url": "https://gitlab.com/example/iota/-/commit/4444444444444444444444444444444444444444"
+        }
+      ]
+    }
+  ]
+}

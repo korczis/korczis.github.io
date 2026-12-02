@@ -258,6 +258,23 @@
       ]
     },
     {
+      "id": "dossiers-stale",
+      "name": "Stale dossiers stay within the re-mining budget and age",
+      "rule": "project.dossiers-inferred",
+      "rule_file": ".ai/repo/rules/project/dossiers-inferred.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "categories",
       "name": "Category pages are current",
       "rule": "project.data-measured",

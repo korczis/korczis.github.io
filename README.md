@@ -119,6 +119,16 @@ Pages are front matter over data. Nothing on them is typed, so nothing needs upd
   refresh degrades, never hangs. An ownership
   share is measured again only for projects with new activity. The daily Monitor runs
   `scripts/check-fresh.mjs`, which fails when the data on master is older than 24 hours.
+- **Dossiers re-mined daily:** a Claude Code cloud scheduled agent follows
+  [`.ai/repo/workflows/daily-dossiers.md`](.ai/repo/workflows/daily-dossiers.md). It takes the
+  stale dossiers from `node scripts/dossiers-stale.mjs --json --batch`: those whose
+  `sources.commit` is not the head that `data/recent.json` measured, the most recently active
+  first, then the dossiers they name in `related`. It re-reads at most `[dossiers] per_run` of
+  them at that head through the GitHub and GitLab APIs, rewrites them in both languages, runs
+  `npm run derive` and `npm run check`, and opens a pull request on `chore/dossiers-<date>`. It
+  never merges. CI's NDA denylist judges that pull request. The `dossiers-stale` gate fails once
+  more than `stale_budget` dossiers are stale, or one has been stale for longer than
+  `stale_max_days`, so a stopped agent or an unmerged pull request turns the refresh red.
 
 ## Common tasks
 
@@ -144,6 +154,12 @@ Pages are front matter over data. Nothing on them is typed, so nothing needs upd
   `[extra] og_title`, `og_image`, `schema` and `keywords`. Run `npm run og`; the browser audit
   picks one page per template and language from the sitemap by itself. Titles, Open Graph and Twitter tags and JSON-LD are derived
   from that front matter.
+
+- **See or re-mine stale dossiers.** `node scripts/dossiers-stale.mjs` lists the dossiers behind
+  their repository's measured head and says why each one is stale; `--json` prints the same list
+  for an agent, `--batch` one run's share, and `--check` is the gate. To re-mine by hand, follow
+  `.ai/repo/workflows/daily-dossiers.md`. The policy (`per_run`, `stale_budget`, `stale_max_days`)
+  is `[dossiers]` in `data/projects.toml`.
 
 - **Change anything under `.ai/`.** Run `npm run interfaces -- --measure` (it needs `majordomus`), then
   `npm run derive`: `static/ai.json` is stamped with the tracked `.ai/` tree, and the `interfaces` gate
@@ -180,6 +196,7 @@ from it:
 | Inference, authorship and derivation behave on their fixtures | `node scripts/check-derive.mjs` | check, verify, CI | `project.data-measured` |
 | Experience data matches its schema | `node scripts/check-experience.mjs` | check, verify, CI |  |
 | Repository dossiers are inferred, sourced, bilingual and NDA-clean | `node scripts/check-dossiers.mjs` | check, verify, CI | `project.dossiers-inferred` |
+| Stale dossiers stay within the re-mining budget and age | `node scripts/dossiers-stale.mjs --check` | check, verify, CI | `project.dossiers-inferred` |
 | Category pages are current | `node scripts/build-categories.mjs --check` | check, verify, CI | `project.data-measured` |
 | Work pages are current | `node scripts/build-work.mjs --check` | check, verify, CI | `project.data-measured` |
 | Service and skill pages are current | `node scripts/build-services.mjs --check` | check, verify, CI | `project.services-derived` |

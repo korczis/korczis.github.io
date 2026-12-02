@@ -2,13 +2,18 @@
 // Unit checks of the derivation's pure rules (scripts/lib/repos.mjs, scripts/lib/derive.mjs),
 // offline, against the fixtures in scripts/fixtures/derive/: the measuring paths of fetch-index
 // (paginated contributors, an unreadable list keeping the last measurement, GitLab's language) are
-// network code that no gate can run, so their logic is proven here instead.
+// network code that no gate can run, so their logic is proven here instead. The re-mining list of
+// the dossiers (scripts/lib/dossiers.mjs, scripts/dossiers-stale.mjs) is proven on the data trees
+// in scripts/fixtures/dossiers/: every way a dossier is judged, the breadth-first related entries,
+// the batch, the policy's verdict, and each output of the script.
 //
 // usage: node scripts/check-derive.mjs     exit 0 when every assertion holds, 1 with each failure
+import { spawnSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, clip, cutAtWord, identity, languages, permalink, plural, roleNoun, slug } from './lib/derive.mjs';
 import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, ruleFindings, words } from './lib/repos.mjs';
+import { batch, judge, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs();
@@ -106,6 +111,62 @@ check('permalink', [
 check('roleNoun', [roleNoun('Staff engineer for AI agents, Rust'), roleNoun('Staff engineer pro AI agenty')], ['Staff engineer', 'Staff engineer']);
 check('Czech plural', [1, 2, 5, 0].map((n) => plural('cs', n)), ['one', 'few', 'other', 'other']);
 
+// The dossiers to re-mine: judged against the measured head, most recently active first, then
+// the current dossiers the stale ones name (depth 1), and the policy's verdict.
+check('sha of a GitHub and a GitLab commit URL', [shaOf(`https://github.com/x/y/commit/${'a'.repeat(40)}`),
+  shaOf(`https://gitlab.com/x/y/-/commit/${'b'.repeat(40)}`), shaOf('https://github.com/x/y'), shaOf(undefined)],
+  ['a'.repeat(40), 'b'.repeat(40), null, null]);
+const measuredAt = '2026-06-10T06:00:00Z';
+check('no commits, no read date: current', judge({ dossier: { sources: {} }, measured: { pushed_at: measuredAt }, measuredAt }).state, 'current');
+check('missing with neither creation nor commits: since the push', judge({ dossier: null, measured: { pushed_at: measuredAt }, measuredAt }),
+  { head: null, head_at: measuredAt, reason: 'missing', since: measuredAt });
+const listed = { commits: [{ at: '2026-06-09T00:00:00Z', url: `u/${'c'.repeat(40)}` }, { at: '2026-01-01T00:00:00Z', url: `u/${'d'.repeat(40)}` }] };
+check('unlisted without a read date: since the oldest listed commit', judge({ dossier: { sources: { commit: 'e'.repeat(40) } }, measured: listed, measuredAt }).since,
+  '2026-01-01T00:00:00Z');
+check('never pushed, never read: current', judge({ dossier: { sources: { read_at: '2026-06-01' } }, measured: {}, measuredAt }), { head: null, head_at: null, state: 'current' });
+check('undated originals without hosts: missing, ordered by name', staleDossiers({ index: { repos: [{ name: 'y' }, { name: 'x' }] },
+  recent: { generated_at: measuredAt, repos: [{ name: 'x' }, { name: 'y' }] }, dossiers: new Map() }).entries.map((e) => [e.repo, e.hosts, e.since, e.days]),
+  [['x', {}, null, null], ['y', {}, null, null]]);
+const FIXD = join(ROOT, 'scripts/fixtures/dossiers');
+const tree = (name) => {
+  const data = join(FIXD, name, 'data');
+  const dir = join(data, 'dossiers');
+  return {
+    index: JSON.parse(readFileSync(join(data, 'index.json'), 'utf8')),
+    recent: JSON.parse(readFileSync(join(data, 'recent.json'), 'utf8')),
+    dossiers: new Map(readdirSync(dir).map((f) => JSON.parse(readFileSync(join(dir, f), 'utf8'))).map((d) => [d.repo, d])),
+    hidden: ['hidden-one'],
+  };
+};
+const stale = staleDossiers(tree('pass'));
+check('stale, most recently active first, then related breadth-first', stale.entries.map((e) => [e.repo, e.reason, e.depth, e.days]), [
+  ['gamma', 'unlisted', 0, 40], ['beta', 'behind', 0, 2], ['eta', 'missing', 0, 5], ['epsilon', 'pushed-after-read', 0, 9],
+  ['iota', 'unlisted', 0, 101], ['delta', 'related', 1, null], ['alpha', 'related', 1, null], ['zeta', 'related', 1, null]]);
+check('behind counts the commits and dates the first one after the dossier', stale.entries.find((e) => e.repo === 'beta'),
+  { repo: 'beta', hosts: { github: 'https://github.com/example/beta' }, dossier_commit: 'd'.repeat(40), read_at: '2026-06-01',
+    head: 'b'.repeat(40), head_at: '2026-06-09T10:00:00Z', reason: 'behind', behind: 2, since: '2026-06-08T00:00:00Z', days: 2, depth: 0 });
+check('a GitLab head and a related entry says who named it', [stale.entries.find((e) => e.repo === 'iota').head, stale.entries.find((e) => e.repo === 'delta').via],
+  ['3'.repeat(40), 'gamma']);
+check('current, read after the measurement, unmeasured, hidden left out', [stale.current, stale.ahead, stale.unmeasured, stale.originals],
+  [['alpha', 'zeta'], ['delta'], ['theta'], 9]);
+check('a batch is the first entries', batch(stale.entries, 3).map((e) => e.repo), ['gamma', 'beta', 'eta']);
+check('within the policy', verdict(stale.entries, { stale_budget: 5, stale_max_days: 101 }), []);
+check('over the budget and the days', verdict(stale.entries, { stale_budget: 4, stale_max_days: 40 }), [
+  '5 stale dossiers, more than the budget of 4', 'iota is stale for 101 days (unlisted), more than 40']);
+const script = (...args) => spawnSync('node', ['scripts/dossiers-stale.mjs', ...args], { cwd: ROOT, encoding: 'utf8' });
+const pass = script('--root', 'scripts/fixtures/dossiers/pass', '--check');
+check('the script lists, explains and passes within the policy', [pass.status,
+  /5 stale, 2 current, 1 read after the measurement, 1 unmeasured/.test(pass.stdout), /beta: behind by 2 commit\(s\)/.test(pass.stdout),
+  /delta: named by gamma/.test(pass.stdout), /read after the measurement \(.*\): delta/.test(pass.stdout),
+  /not in data\/recent\.json .*: theta/.test(pass.stdout), /PASS/.test(pass.stdout)], [0, true, true, true, true, true, true]);
+const json = script('--root', join(FIXD, 'pass'), '--json', '--batch');
+check('the script prints one run as JSON', [json.status, JSON.parse(json.stdout).map((e) => e.repo)], [0, ['gamma', 'beta', 'eta']]);
+const over = script('--root', 'scripts/fixtures/dossiers/fail', '--check');
+check('the script fails over the policy, with no dossiers directory', [over.status, /alpha: missing/.test(over.stdout),
+  /more than the budget of 0/.test(over.stderr), /alpha is stale for 7 days/.test(over.stderr)], [1, true, true, true]);
+const invalid = script('--root', 'scripts/fixtures/dossiers/invalid');
+check('the script refuses a catalogue without its policy', [invalid.status, /stale_budget must be a whole number/.test(invalid.stderr)], [1, true]);
+
 // No identity or URL literal in the derivation: the owner's logins, names, host and Majordomus
 // URLs live in zola.toml [extra] only (audit F5). Schema ids ("korczis-hub-index/v1") are format
 // names, not claims about the owner, and stay.
@@ -129,4 +190,4 @@ if (failures.length) {
   console.error(`derive: ${failures.length} of ${passed + failures.length} assertions failed`);
   process.exit(1);
 }
-console.log(`derive: ${passed} assertions over scripts/lib/repos.mjs and derive.mjs, PASS`);
+console.log(`derive: ${passed} assertions over scripts/lib/repos.mjs, derive.mjs and dossiers.mjs, PASS`);

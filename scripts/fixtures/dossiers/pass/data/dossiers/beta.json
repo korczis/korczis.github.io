@@ -1,0 +1,17 @@
+{
+  "repo": "beta",
+  "sources": {
+    "github": "https://github.com/example/beta",
+    "commit": "dddddddddddddddddddddddddddddddddddddddd",
+    "read_at": "2026-06-01"
+  },
+  "related": [
+    "alpha",
+    "gamma",
+    "hidden-one",
+    "eta",
+    "theta",
+    "nope",
+    "alpha"
+  ]
+}

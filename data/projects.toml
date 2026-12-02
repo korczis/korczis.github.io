@@ -44,6 +44,20 @@ hidden = ["atp", "microcrawler-crawler-youjizz-com", "the-shit", "chujovinky", "
 periods = [12, 24, 48]
 commits = 30
 
+# Re-mining the repository dossiers (data/dossiers/, rule project.dossiers-inferred). A dossier is
+# stale when its sources.commit is not the head data/recent.json measured (scripts/dossiers-stale.mjs).
+#   per_run         how many dossiers one run of the daily agent re-mines, most recently active
+#                   first (.ai/repo/workflows/daily-dossiers.md)
+#   stale_budget    the gate fails when more dossiers than this are stale
+#   stale_max_days  the gate fails when a dossier is stale for longer than this (days to the
+#                   measurement): the agent stopped, or its pull requests are not merged
+# About 8 repositories move in a week and 15 in a month: a daily run of per_run keeps up, and the
+# budget and the days leave the owner a week to merge before the gate (and the refresh) turns red.
+[dossiers]
+per_run = 8
+stale_budget = 15
+stale_max_days = 10
+
 # How scripts/fetch-index.mjs infers the category of every public repository that is not curated
 # (scripts/lib/repos.mjs inferCategory). Every keyword of every category is scored against the
 # repository's name, topics and description: the field's weight times the kind of match (a whole

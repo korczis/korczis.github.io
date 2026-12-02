@@ -1,0 +1,9 @@
+{
+  "repo": "iota",
+  "sources": {
+    "github": "https://github.com/example/iota",
+    "commit": "0000000000000000000000000000000000000000",
+    "read_at": "2026-01-01"
+  },
+  "related": []
+}

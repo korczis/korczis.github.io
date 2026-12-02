@@ -1,0 +1,11 @@
+{
+  "repo": "gamma",
+  "sources": {
+    "github": "https://github.com/example/gamma",
+    "commit": "9999999999999999999999999999999999999999",
+    "read_at": "2026-05-01"
+  },
+  "related": [
+    "delta"
+  ]
+}
