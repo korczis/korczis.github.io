@@ -3,10 +3,11 @@
 # commit range, the Flowbite scanner and majordomus doctor), in order, and stops at the first
 # failure; then the browser audit. The audit builds the site into a temporary directory, serves
 # it on a free port (never one another session uses), launches the browser once and always stops
-# its server (trap), also when the audit fails or is interrupted. Last, new code is tested (rule
-# project.new-code-tested): every node process here writes V8's coverage (NODE_V8_COVERAGE), the
-# audit records the browser's, and scripts/coverage.mjs refuses any line the change adds or
-# modifies that neither ran. COVERAGE_DIR, when set, is where the readings go (CI's validate job
+# its server (trap), also when the audit fails or is interrupted; then scripts/audit-refusals.mjs
+# serves that build with defects put in and requires the audit to refuse each. Last, new code is
+# tested (rule project.new-code-tested): every node process here writes V8's coverage
+# (NODE_V8_COVERAGE), the audit records the browser's, and scripts/coverage.mjs refuses any line the
+# change adds or modifies that neither ran. COVERAGE_DIR, when set, is where the readings go (CI's validate job
 # runs the gates and the audit in separate steps, then the judgement); else a temporary directory.
 #
 # usage: npm run verify                          every gate, then the browser audit
@@ -88,6 +89,13 @@ for _ in $(seq 1 50); do curl -fs -o /dev/null "http://127.0.0.1:$port/" && brea
 cov_args=()
 if [ "$audit_only" = 0 ] || [ "$cov_own" = 0 ]; then cov_args=(--coverage "$COVERAGE_DIR/browser.json"); fi
 BASE_URL="http://127.0.0.1:$port/" SITE_DIR="$root/site" node scripts/audit-ui.mjs ${cov_args[@]+"${cov_args[@]}"} "$@"
+# The audit is proven against the build it must refuse: the same build, served with defects put in
+# at the address it was built for (the port this server lets go).
+printf '\n== %s\n' "The audit refuses a broken build (defects put into the served pages)"
+kill "$server" 2>/dev/null || true
+wait "$server" 2>/dev/null || true
+server=""
+BASE_URL="http://127.0.0.1:$port/" SITE_DIR="$root/site" node scripts/audit-refusals.mjs
 if [ "$audit_only" = 0 ]; then
   printf '\n== %s\n' "New code is tested: every changed line ran under the gates or the audit"
   node scripts/coverage.mjs

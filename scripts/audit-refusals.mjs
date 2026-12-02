@@ -1,0 +1,88 @@
+#!/usr/bin/env node
+// The browser audit is proven against the build it must refuse (rule project.new-code-tested):
+// it serves the built site (SITE_DIR) at BASE_URL, the address it was built for, with defects put
+// into the pages as they leave the server, runs scripts/audit-ui.mjs over them with --only the checks
+// those defects break, and requires exit 1 with each check failing by name. The build on disk is
+// never written; only the bytes served differ.
+//   hire-reader  every /hire/ page carries a text in <main> that is not rendered (a plain `hidden`)
+//   flow         every work page's architecture island holds a flowchart that does not parse, so the
+//                drawing never gets ready
+// scripts/verify-all.sh runs it after the audit, with the same build on the port the audit's server
+// let go, in npm run verify and in CI's audit step; under NODE_V8_COVERAGE the audit's refusal
+// branches count as run.
+//
+// usage: BASE_URL=http://127.0.0.1:<free port>/ SITE_DIR=<built site> node scripts/audit-refusals.mjs
+//        exit 0 when the audit refused every defect, 1 naming each it passed
+import { spawn } from 'node:child_process';
+import { createServer } from 'node:http';
+import { existsSync, readFileSync, statSync } from 'node:fs';
+import { extname, join, normalize, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { cliArgs } from './lib/cli.mjs';
+
+cliArgs();
+
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const SITE = resolve(process.env.SITE_DIR || join(ROOT, 'public'));
+const BASE = new URL((process.env.BASE_URL || 'http://127.0.0.1:1111/').replace(/\/?$/, '/'));
+const TYPES = {
+  '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css',
+  '.json': 'application/json', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8',
+  '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon',
+  '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json',
+};
+// The defects: the check of the audit each breaks, the failure and finding it must cause, and what
+// it does to a served page (null: left alone).
+const DEFECTS = [
+  {
+    check: 'hire-reader',
+    fails: 'FAIL /hire/ as a reader extracts it',
+    finding: 'text in <main> is not rendered: p "an unrendered text"',
+    breaks: (path, html) => (/(^|\/)hire\/index\.html$/.test(path) ? html.replace(/<main\b[^>]*>/, '$&<p class="hidden">an unrendered text</p>') : null),
+  },
+  {
+    check: 'flow',
+    fails: 'FAIL work page architecture (flow)',
+    finding: 'the architecture is error, not ready',
+    breaks: (path, html) => (html.includes('id="architecture-data"')
+      ? html.replace(/("mermaid":\s*)"(?:[^"\\]|\\.)*"/, '$1"flowchart LR\\n  a[an unclosed label --> b"') : null),
+  },
+];
+
+const broken = new Set();
+const server = createServer((req, res) => {
+  const path = decodeURIComponent(new URL(req.url, BASE).pathname).slice(BASE.pathname.length - 1);
+  let file = normalize(join(SITE, path));
+  if (!file.startsWith(SITE)) { res.writeHead(403).end(); return; }
+  if (existsSync(file) && statSync(file).isDirectory()) file = join(file, 'index.html');
+  if (!existsSync(file)) { res.writeHead(404, { 'content-type': TYPES['.html'] }).end(existsSync(join(SITE, '404.html')) ? readFileSync(join(SITE, '404.html')) : ''); return; }
+  let body = readFileSync(file);
+  if (extname(file) === '.html') {
+    for (const d of DEFECTS) {
+      const out = d.breaks(file.slice(SITE.length + 1), body.toString('utf8'));
+      if (out !== null) { body = Buffer.from(out); broken.add(d.check); }
+    }
+  }
+  res.writeHead(200, { 'content-type': TYPES[extname(file)] ?? 'application/octet-stream' }).end(body);
+});
+await new Promise((ok) => server.listen(Number(BASE.port), BASE.hostname, ok));
+const only = `^(${DEFECTS.map((d) => d.check).join('|')})$`;
+// The audit runs beside the server, in this process's event loop: never synchronously.
+const audit = spawn(process.execPath, [join(ROOT, 'scripts/audit-ui.mjs'), '--only', only], {
+  cwd: ROOT, env: { ...process.env, BASE_URL: BASE.href, SITE_DIR: SITE }, stdio: ['ignore', 'pipe', 'pipe'],
+});
+let out = '';
+audit.stdout.on('data', (b) => { out += b; });
+audit.stderr.on('data', (b) => { out += b; });
+const status = await new Promise((ok) => audit.on('close', ok));
+server.close();
+const failures = [];
+if (status !== 1) failures.push(`the audit over the broken build exited ${status}, not 1`);
+for (const d of DEFECTS) {
+  if (!broken.has(d.check)) failures.push(`${d.check}: no served page had what the defect breaks: the site changed, so must this case`);
+  else if (!out.includes(d.fails) || !out.includes(d.finding)) failures.push(`${d.check}: the audit did not refuse the defect put in (no "${d.fails}" naming "${d.finding}")`);
+  else console.log(`ok   ${d.check}: the audit refused the defect put in`);
+}
+if (failures.length) console.error(`${failures.map((f) => `✗ ${f}`).join('\n')}\n--- the audit said:\n${out}`);
+console.log(`audit refusals: ${DEFECTS.length - failures.length} of ${DEFECTS.length} defects refused, ${failures.length ? 'FAIL' : 'PASS'}`);
+process.exit(failures.length ? 1 : 0);

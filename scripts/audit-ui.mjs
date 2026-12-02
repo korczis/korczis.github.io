@@ -10,6 +10,9 @@
 // /hire/ link, the topbar's Hire me is at least 24x24 px, and the proof band precedes the visuals
 // (check name home-first-viewport). The architecture of a work page (check name flow, static/js/viz/
 // flow.js) lists every part of its dossier's flowchart and answers every gesture of its model.
+// The pointer on the charts answers (check name frames): the home graph's tooltips name a latest
+// repository and both ends of an edge, the quality ratchet's names every metric and its point opens
+// the commit it was measured on.
 // /hire/'s text as a reader-mode extractor keeps it leads with the h1, the lead, the availability
 // and the proof, and nothing in its <main> is unrendered (check name hire-reader). Any finding
 // exits 1.
@@ -590,6 +593,8 @@ async function checkPalette(browser) {
   if (!first?.includes('Oscilla')) findings.push(`first result for "oscilla" is ${first}`);
   // Enter opens the first result, whichever page that is (the work page or the catalogue detail);
   // the destination must then show Oscilla as its heading or open detail.
+  // Enter leaves the page, and Chrome drops a document's script coverage with it: read it first.
+  await takeCoverage(page);
   await Promise.all([page.waitForURL(/oscilla/i, { timeout: 15000 }), page.keyboard.press('Enter')]);
   await page.waitForTimeout(800);
   const shown = await page.evaluate(() => {
@@ -622,6 +627,7 @@ async function checkPalette(browser) {
     await page.waitForSelector('#palette-option-0', { timeout: 10000 }).catch(() => {});
     await page.waitForTimeout(300);
     const href = await page.evaluate(() => document.querySelector('#palette-option-0 a, #palette-option-0')?.closest('[id^="palette-option-"]')?.textContent?.replace(/\s+/g, ' ').trim());
+    await takeCoverage(page);
     await Promise.all([page.waitForURL((u) => u.pathname.includes('/work/'), { timeout: 15000 }), page.keyboard.press('Enter')]);
     const landed = new URL(page.url()).pathname;
     if (landed !== new URL(probe.url).pathname) findings.push(`typing the dossier term "${probe.w}" opened ${landed} (first: ${href}), not ${new URL(probe.url).pathname}`);
@@ -800,7 +806,101 @@ async function checkFrames(browser) {
   }
   if (!visuals) findings.push('no framed visual on any page: the gate would pass vacuously');
   await context.close();
+  findings.push(...await checkGestures(browser));
   return { findings, visuals };
+}
+
+// The pointer on the charts (rule project.viz-ergonomics), with the mouse a visitor moves: on the
+// home's graph of the latest activity a ringed (marked) repository's tooltip names it and says it is
+// among the latest, and an edge's names both its ends; on /quality/ the ratchet's axis tooltip names
+// every drawn metric at a measurement, and a click on that point opens the commit it was measured
+// on (data/quality.json, a new tab: an external address, answered here without the network).
+async function checkGestures(browser) {
+  const findings = [];
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
+  await context.route((url) => !url.href.startsWith(BASE), (route) => route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html><title>elsewhere</title>' }));
+  const page = await context.newPage();
+  const ready = async (box) => {
+    await box.scrollIntoViewIfNeeded();
+    await page.waitForFunction((el) => ['ready', 'error'].includes(el.dataset.vizState), await box.elementHandle(), { timeout: 15000 }).catch(() => {});
+    await page.waitForTimeout(400);
+  };
+  // ECharts puts its tooltip last into the element the chart was made on.
+  const tip = (box) => box.evaluate((el) => (el.querySelector('[data-canvas]') || el).lastElementChild?.innerText ?? '').catch(() => '');
+  const latest = t('js_graph_latest', DEFAULT_LANG);
+
+  // The graph whose nodes are ringed: every node and edge as drawn, in page pixels.
+  await page.goto(BASE, { waitUntil: 'load' });
+  const graphs = page.locator('[data-viz="graph"]');
+  let graph = null;
+  for (let i = 0; i < await graphs.count() && !graph; i += 1) {
+    const box = graphs.nth(i);
+    await ready(box);
+    const m = await box.evaluate((el) => {
+      const canvas = el.querySelector('[data-canvas]') || el;
+      const chart = echarts.getInstanceByDom(canvas);
+      const s = chart.getModel().getSeriesByIndex(0);
+      const data = s.getData();
+      const r = canvas.getBoundingClientRect();
+      const at = (i) => chart.convertToPixel({ seriesIndex: 0 }, data.getItemLayout(i)).map((v, k) => v + (k ? r.top : r.left));
+      const nodes = [];
+      for (let i = 0; i < data.count(); i += 1) nodes.push({ id: data.getId(i), name: data.getName(i), at: at(i), marked: data.getItemModel(i).get(['itemStyle', 'borderWidth']) === 2.5 });
+      const links = [];
+      s.getGraph().eachEdge((e) => links.push({ from: e.node1.id, to: e.node2.id, a: at(e.node1.dataIndex), b: at(e.node2.dataIndex) }));
+      return { nodes, links };
+    });
+    if (m.nodes.some((n) => n.marked)) graph = { box, ...m };
+  }
+  if (!graph) findings.push('the home has no graph with a ringed (latest) repository');
+  else {
+    // Nodes and labels overlap, so the pointer tries the points with the most room first: every
+    // tooltip it raises names one node, which says it is among the latest exactly when it is ringed,
+    // until a ringed one has answered; the same for an edge, whose tooltip names both its ends.
+    const room = (p, but = null) => Math.min(...graph.nodes.filter((n) => n !== but).map((n) => Math.hypot(n.at[0] - p[0], n.at[1] - p[1])));
+    const hover = async (p) => { await page.mouse.move(0, 0); await page.mouse.move(...p); await page.waitForTimeout(300); return tip(graph.box); };
+    let ringed = null;
+    for (const node of graph.nodes.filter((n) => n.marked).sort((x, y) => room(y.at, y) - room(x.at, x))) {
+      const text = await hover(node.at);
+      const shown = graph.nodes.find((n) => n.name === text.split('\n')[0]);
+      if (shown && shown.marked !== text.includes(latest)) findings.push(`/: the tooltip of ${shown.name} ${shown.marked ? 'does not say' : 'says'} "${latest}" (${JSON.stringify(text)})`);
+      if (shown?.marked) { ringed = shown; break; }
+    }
+    if (!ringed) findings.push(`/: no ringed repository of the graph answered the pointer with its tooltip`);
+    const mid = (l) => [(l.a[0] + l.b[0]) / 2, (l.a[1] + l.b[1]) / 2];
+    const label = (id) => graph.nodes.find((n) => n.id === id).name;
+    let edged = false;
+    for (const edge of graph.links.slice().sort((x, y) => room(mid(y)) - room(mid(x))).slice(0, 5)) {
+      const text = await hover(mid(edge));
+      if (text.includes(label(edge.from)) && text.includes(label(edge.to))) { edged = true; break; }
+    }
+    if (!edged) findings.push('/: no edge of the graph answered the pointer with a tooltip naming both its ends');
+  }
+
+  // The ratchet: the newest measurement, hovered, then clicked.
+  await page.goto(`${BASE}quality/`, { waitUntil: 'load' });
+  const ratchet = page.locator('[data-viz="ratchet"]').first();
+  await ready(ratchet);
+  const q = JSON.parse(readFileSync(join(ROOT, 'data/quality.json'), 'utf8'));
+  const newest = q.history.at(-1);
+  const r = await ratchet.evaluate((el) => {
+    const canvas = el.querySelector('[data-canvas]') || el;
+    const chart = echarts.getInstanceByDom(canvas);
+    const box = canvas.getBoundingClientRect();
+    const s = chart.getOption().series;
+    const i = s[0].data.length - 1;
+    return { names: s.map((x) => x.name), at: chart.convertToPixel({ seriesIndex: 0 }, [i, s[0].data[i]]).map((v, k) => v + (k ? box.top : box.left)) };
+  });
+  await page.mouse.move(...r.at);
+  await page.waitForTimeout(300);
+  const ratchetTip = await tip(ratchet);
+  const unnamed = r.names.filter((n) => !ratchetTip.includes(n));
+  if (unnamed.length) findings.push(`/quality/: the ratchet's tooltip at the newest measurement does not name ${unnamed.join(', ')} (${JSON.stringify(ratchetTip)})`);
+  const want = `${CONFIG.extra.repo_url}/commit/${newest.commit}`;
+  const [opened] = await Promise.all([context.waitForEvent('page', { timeout: 5000 }).catch(() => null), page.mouse.click(...r.at)]);
+  await opened?.waitForLoadState('load').catch(() => {});
+  if (opened?.url() !== want) findings.push(`/quality/: a click on the newest measurement opened ${opened?.url() ?? 'nothing'}, not its commit ${want}`);
+  await context.close();
+  return findings;
 }
 
 // The architecture of a work page (static/js/viz/flow.js, rule project.dossiers-inferred), in every
@@ -1145,16 +1245,34 @@ async function checkFirstViewport(browser) {
 // page loads another one, so it is taken before every navigation the audit asks for and when the
 // context closes; each script's paintings merge (executed anywhere is executed). The source painted
 // is the served file, and its hash goes with the reading so a stale reading is never judged.
+// A function this file hands to the page (page.evaluate and the like) is compiled there from its own
+// text, as a script with no URL: found once in this file (by the script's hash), its coverage paints
+// this file's lines, written as this file's browser reading (scripts/coverage.mjs counts it with
+// Node's, which never runs those functions).
 const COVERAGE = opts.coverage;
 const painted = new Map(); // static/js/<path> -> { source, state }
-const sessions = new Map(); // page -> its CDP session
+const sessions = new Map(); // page -> { cdp, parsed: scriptId -> Debugger.scriptParsed }
+const OWN = { file: 'scripts/audit-ui.mjs', source: readFileSync(new URL(import.meta.url), 'utf8'), state: null, at: new Map() };
+async function ownFunction(cdp, parsed, functions) {
+  if (!parsed || parsed.length > OWN.source.length) return;
+  if (!OWN.at.has(parsed.hash)) {
+    const text = await cdp.send('Debugger.getScriptSource', { scriptId: parsed.scriptId }).then((r) => r.scriptSource, () => '');
+    const at = text ? OWN.source.indexOf(text) : -1;
+    OWN.at.set(parsed.hash, at >= 0 && OWN.source.lastIndexOf(text) === at ? at : -1);
+  }
+  const at = OWN.at.get(parsed.hash);
+  if (at < 0) return;
+  const moved = functions.map((f) => ({ ...f, ranges: f.ranges.map((r) => ({ ...r, startOffset: r.startOffset + at, endOffset: r.endOffset + at })) }));
+  OWN.state = paint(OWN.source, moved, OWN.state);
+}
 async function takeCoverage(page, last = false) {
-  const cdp = sessions.get(page);
+  const { cdp, parsed } = sessions.get(page) ?? {};
   if (!cdp) return;
   if (last) sessions.delete(page);
   let result = [];
   try { ({ result } = await cdp.send('Profiler.takePreciseCoverage')); } catch { return; } // a page already gone
   for (const script of result) {
+    if (!script.url) await ownFunction(cdp, parsed.get(script.scriptId), script.functions);
     if (!script.url.startsWith(BASE)) continue;
     const rel = script.url.slice(BASE.length).split(/[?#]/)[0];
     if (!/^js\/(?!vendor\/).+\.js$/.test(rel) || !existsSync(join(SITE_DIR, rel))) continue;
@@ -1174,7 +1292,10 @@ function instrument(browser) {
       const cdp = await context.newCDPSession(page);
       await cdp.send('Profiler.enable');
       await cdp.send('Profiler.startPreciseCoverage', { callCount: true, detailed: true });
-      sessions.set(page, cdp);
+      const parsed = new Map();
+      cdp.on('Debugger.scriptParsed', (e) => { if (!e.url) parsed.set(e.scriptId, e); });
+      await cdp.send('Debugger.enable');
+      sessions.set(page, { cdp, parsed });
       for (const name of ['goto', 'reload', 'goBack', 'goForward']) {
         const go = page[name].bind(page);
         page[name] = async (...a) => { await takeCoverage(page); return go(...a); };
@@ -1195,6 +1316,7 @@ async function writeCoverage() {
   for (const [file, { source, state }] of [...painted].sort(([a], [b]) => a.localeCompare(b))) {
     files[file] = { sha256: createHash('sha256').update(source).digest('hex'), ...lines(source, state) };
   }
+  if (OWN.state) files[OWN.file] = { sha256: createHash('sha256').update(OWN.source).digest('hex'), ...lines(OWN.source, OWN.state) };
   writeFileSync(COVERAGE, `${JSON.stringify({ schema: 'korczis-hub-coverage-browser/v1', base: BASE, files })}\n`);
   const ran = Object.values(files).reduce((n, f) => n + f.covered.length, 0);
   const all = ran + Object.values(files).reduce((n, f) => n + f.uncovered.length, 0);
@@ -1326,7 +1448,7 @@ try {
       console.log('FAIL maximizable simulators');
       for (const f of frames) console.log(`     ${f}`);
     } else {
-      console.log(`ok   frames: ${visuals} visuals maximize to the viewport, redraw, restore with Escape, deep-link, and round-trip every parameter`);
+      console.log(`ok   frames: ${visuals} visuals maximize to the viewport, redraw, restore with Escape, deep-link, and round-trip every parameter; tooltips and clicks answer the pointer`);
     }
   }
   if (!ONLY || ONLY.test('flow')) {
