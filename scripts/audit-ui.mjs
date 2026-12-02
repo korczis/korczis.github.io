@@ -20,15 +20,20 @@
 //          [--json <file>] [--shots <dir>] [--only <regexp on the page name>]
 //        SITE_DIR=<built site> node scripts/audit-ui.mjs --pages   the derived pages and their
 //          coverage, without a browser
+//        --coverage <file>   also records V8's block coverage of the site's own scripts (static/js,
+//          not vendor/) on every page the audit opens, from before its first byte, and writes the
+//          lines that ran and never ran for scripts/coverage.mjs (rule project.new-code-tested)
 // scripts/verify-all.sh builds, serves and calls this; CI does the same. One browser launch.
+import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join, relative } from 'node:path';
 import { parse } from 'smol-toml';
 import { cliArgs } from './lib/cli.mjs';
+import { lines, paint } from './lib/v8lines.mjs';
 
 // Flags first: --help or a typo must answer before a browser is looked for.
-const opts = cliArgs({ '--json': '<file>', '--shots': '<dir>', '--only': '<regexp>', '--pages': true });
+const opts = cliArgs({ '--json': '<file>', '--shots': '<dir>', '--only': '<regexp>', '--pages': true, '--coverage': '<file>' });
 const require = createRequire(import.meta.url);
 
 const BASE = (process.env.BASE_URL || 'http://127.0.0.1:1111/').replace(/\/?$/, '/');
@@ -702,7 +707,10 @@ async function checkFrames(browser) {
         }
         return out;
       });
+      // The address follows the parameters on the visual's own schedule (a heavy simulator under
+      // the coverage recording takes longer than 400 ms): wait up to 5 s for every key.
       await page.waitForTimeout(400);
+      await page.waitForFunction((keys) => keys.every((k) => new URL(location.href).searchParams.has(k)), Object.keys(set).map((k) => `${id}.${k}`), { timeout: 5000 }).catch(() => {});
       const address = page.url();
       for (const key of Object.keys(set)) if (!new URL(address).searchParams.has(`${id}.${key}`)) findings.push(`${where}: parameter ${key} changed, but the address does not carry ${id}.${key}`);
       if (Object.keys(set).length) {
@@ -922,6 +930,68 @@ async function checkFirstViewport(browser) {
   return { findings, runs };
 }
 
+// --- coverage of the site's own scripts (rule project.new-code-tested) ---------------------------
+// With --coverage every page any check opens records V8's precise block coverage over the Chrome
+// DevTools Protocol from before it navigates. Chrome drops a document's script coverage when the
+// page loads another one, so it is taken before every navigation the audit asks for and when the
+// context closes; each script's paintings merge (executed anywhere is executed). The source painted
+// is the served file, and its hash goes with the reading so a stale reading is never judged.
+const COVERAGE = opts.coverage;
+const painted = new Map(); // static/js/<path> -> { source, state }
+const sessions = new Map(); // page -> its CDP session
+async function takeCoverage(page, last = false) {
+  const cdp = sessions.get(page);
+  if (!cdp) return;
+  if (last) sessions.delete(page);
+  let result = [];
+  try { ({ result } = await cdp.send('Profiler.takePreciseCoverage')); } catch { return; } // a page already gone
+  for (const script of result) {
+    if (!script.url.startsWith(BASE)) continue;
+    const rel = script.url.slice(BASE.length).split(/[?#]/)[0];
+    if (!/^js\/(?!vendor\/).+\.js$/.test(rel) || !existsSync(join(SITE_DIR, rel))) continue;
+    const file = `static/${rel}`;
+    const was = painted.get(file);
+    const source = was?.source ?? readFileSync(join(SITE_DIR, rel), 'utf8');
+    painted.set(file, { source, state: paint(source, script.functions, was?.state) });
+  }
+}
+function instrument(browser) {
+  const newContext = browser.newContext.bind(browser);
+  browser.newContext = async (...args) => {
+    const context = await newContext(...args);
+    const newPage = context.newPage.bind(context);
+    context.newPage = async () => {
+      const page = await newPage();
+      const cdp = await context.newCDPSession(page);
+      await cdp.send('Profiler.enable');
+      await cdp.send('Profiler.startPreciseCoverage', { callCount: true, detailed: true });
+      sessions.set(page, cdp);
+      for (const name of ['goto', 'reload', 'goBack', 'goForward']) {
+        const go = page[name].bind(page);
+        page[name] = async (...a) => { await takeCoverage(page); return go(...a); };
+      }
+      return page;
+    };
+    const close = context.close.bind(context);
+    context.close = async (...a) => {
+      for (const page of context.pages()) await takeCoverage(page, true);
+      return close(...a);
+    };
+    return context;
+  };
+}
+async function writeCoverage() {
+  for (const page of [...sessions.keys()]) await takeCoverage(page, true);
+  const files = {};
+  for (const [file, { source, state }] of [...painted].sort(([a], [b]) => a.localeCompare(b))) {
+    files[file] = { sha256: createHash('sha256').update(source).digest('hex'), ...lines(source, state) };
+  }
+  writeFileSync(COVERAGE, `${JSON.stringify({ schema: 'korczis-hub-coverage-browser/v1', base: BASE, files })}\n`);
+  const ran = Object.values(files).reduce((n, f) => n + f.covered.length, 0);
+  const all = ran + Object.values(files).reduce((n, f) => n + f.uncovered.length, 0);
+  console.log(`coverage: ${Object.keys(files).length} site scripts, ${ran} of ${all} executable lines ran -> ${COVERAGE}`);
+}
+
 const results = [];
 let failed = 0;
 let pageFailures = 0;
@@ -933,6 +1003,7 @@ if (DERIVED.findings.length) {
   console.log(`ok   pages: ${PAGES.length} pages, one per template and language (${LANGS.join(', ')}), derived from ${SITE_DIR}/sitemap.xml`);
 }
 const browser = await chromium.launch();
+if (COVERAGE) instrument(browser);
 try {
   if (!ONLY || ONLY.test('home-first-viewport')) {
     const { findings: first, runs } = await checkFirstViewport(browser).catch((error) => ({ findings: [`threw: ${error.message.split('\n')[0]}`], runs: 0 }));
@@ -1029,6 +1100,7 @@ try {
     }
   }
 } finally {
+  if (COVERAGE) await writeCoverage();
   await browser.close();
 }
 

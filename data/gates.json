@@ -224,6 +224,23 @@
       ]
     },
     {
+      "id": "coverage-self",
+      "name": "The coverage gate refuses an added line no test ran (proven on a scratch repository)",
+      "rule": "project.new-code-tested",
+      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "experience",
       "name": "Experience data matches its schema",
       "rule": null,
@@ -696,6 +713,19 @@
         {
           "kind": "online",
           "file": ".github/workflows/monitor.yml"
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "name": "New code is tested: every changed line of scripts/ and static/js ran under the gates or the audit",
+      "rule": "project.new-code-tested",
+      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
+      "ci": false,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
         }
       ]
     }

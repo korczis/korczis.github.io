@@ -150,6 +150,15 @@ Pages are front matter over data. Nothing on them is typed, so nothing needs upd
   refuses a change to `.ai/` that was not indexed again. /interfaces/ and the topbar's interfaces menu
   (tiles from `data/nav.toml [[interfaces]]`) read it, with `static/openapi.json`.
 
+- **Ship a change with its tests.** Every line a change adds or modifies in `scripts/**/*.mjs` or
+  `static/js` must run under the tests (rule `project.new-code-tested`). `npm run verify` runs the
+  gates under Node's V8 coverage and the browser audit with V8 coverage of every page it opens,
+  then `node scripts/coverage.mjs` lists, by file and line, every changed line neither ran. Cover
+  it with a gate run, a fixture (`scripts/fixtures/`) or an audit interaction; a line no test can
+  run (network, the owner's machine, a terminal) gets an entry with its reason in
+  `data/coverage-exemptions.toml`, which every run lists. `npm run verify -- --fast` judges
+  `scripts/` alone.
+
 - **Add a gate.** Add one entry to `GATES` in `scripts/gates.mjs` and run
   `node scripts/gates.mjs readme`; check, verify, CI and the refresh run it from there. A gate
   whose script another branch is still writing takes `lands: '<lane>'`: it is skipped with that
@@ -178,6 +187,7 @@ from it:
 | The index follows its rules (offline re-derivation) | `node scripts/fetch-index.mjs --derive --check` | check, verify, CI | `project.data-measured` |
 | recent.json follows the index | `node scripts/fetch-recent.mjs --derive --check` | check, verify, CI | `project.data-measured` |
 | Inference, authorship and derivation behave on their fixtures | `node scripts/check-derive.mjs` | check, verify, CI | `project.data-measured` |
+| The coverage gate refuses an added line no test ran (proven on a scratch repository) | `node scripts/coverage.mjs --self-test` | check, verify, CI | `project.new-code-tested` |
 | Experience data matches its schema | `node scripts/check-experience.mjs` | check, verify, CI |  |
 | Repository dossiers are inferred, sourced, bilingual and NDA-clean | `node scripts/check-dossiers.mjs` | check, verify, CI | `project.dossiers-inferred` |
 | Category pages are current | `node scripts/build-categories.mjs --check` | check, verify, CI | `project.data-measured` |
@@ -206,6 +216,7 @@ from it:
 | Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links | `scripts/verify-all.sh --audit-only` | npm run verify; ci.yml validate; pages.yml and monitor.yml against production | `project.ui-quality-gate` |
 | Every live project site answers | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily | `project.data-measured` |
 | The measured data is younger than 24 hours | `node scripts/check-fresh.mjs` | monitor.yml daily | `project.data-measured` |
+| New code is tested: every changed line of scripts/ and static/js ran under the gates or the audit | `node scripts/coverage.mjs` | npm run verify after the audit (--fast: scripts/ only); ci.yml validate after the audit | `project.new-code-tested` |
 <!-- gates:end -->
 
 ## Deploy
@@ -219,6 +230,12 @@ A push to `master` runs `.github/workflows/pages.yml` in three stages:
    section page, script, stylesheet and machine-readable file it serves is byte-identical to the
    artefact (the list is read from the artefact). It then runs the same browser audit against the
    public site and asks every linked live project whether it answers.
+
+In `ci`, the validate job runs every gate under `NODE_V8_COVERAGE` and the browser audit with
+`--coverage`, both into one coverage directory, then judges the change (from the pull request's
+base, or from the commit before the push) with `node scripts/coverage.mjs`: a line the change adds
+to `scripts/` or `static/js` that no gate and no page of the audit ran fails the run, so nothing
+untested reaches the deploy. The gate itself is proven in the gate list (`coverage-self`).
 
 `.github/workflows/ci.yml` runs once per pull request into `master` and as this first stage; a
 branch push does not run it a second time. A branch without a pull request is checked by its
