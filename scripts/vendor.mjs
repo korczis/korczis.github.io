@@ -5,7 +5,10 @@
 // every build, locally and in CI. ECharts is the exception: it is bundled from
 // scripts/lib/echarts-entry.mjs with only the charts and components the site draws, because the
 // full dist costs a phone 373 KB gzip. It is the site's one chart library (the owner's standard):
-// the graph and the bars that once needed Cytoscape and Chart.js are ECharts series now.
+// the graph and the bars that once needed Cytoscape and Chart.js are ECharts series now. The
+// flowchart grammar and layout (scripts/lib/flowchart.mjs) are bundled too, as the global
+// KorczisFlowchart: the work pages' architecture (static/js/viz/flow.js) parses with the very module
+// the dossier gate does.
 import { copyFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { buildSync } from 'esbuild';
 import { dirname, join } from 'node:path';
@@ -34,6 +37,13 @@ const FONTS = ['inter-latin-wght-normal.woff2', 'inter-latin-ext-wght-normal.wof
 // The SIL Open Font License travels with the font files it covers.
 const FONT_LICENCE = 'OFL.txt';
 
+// Bundled from the repository's own modules: the bundle and the global it defines (none: the entry
+// sets its own).
+const BUILT = {
+  'echarts.min.js': ['scripts/lib/echarts-entry.mjs', null],
+  'flowchart.min.js': ['scripts/lib/flowchart.mjs', 'KorczisFlowchart'],
+};
+
 mkdirSync(TARGET, { recursive: true });
 mkdirSync(FONTS_TARGET, { recursive: true });
 for (const name of readdirSync(FONTS_TARGET)) {
@@ -44,19 +54,22 @@ copyFileSync(join(ROOT, FONT_DIR, '../LICENSE'), join(FONTS_TARGET, FONT_LICENCE
 // A bundle the site no longer ships (a library dropped from BUNDLES) must not linger in a local
 // build's output: the directory holds exactly these files.
 for (const name of readdirSync(TARGET)) {
-  if (!(name in BUNDLES) && name !== 'echarts.min.js') rmSync(join(TARGET, name));
+  if (!(name in BUNDLES) && !(name in BUILT)) rmSync(join(TARGET, name));
 }
 for (const [name, source] of Object.entries(BUNDLES)) {
   copyFileSync(join(ROOT, source), join(TARGET, name));
 }
-buildSync({
-  entryPoints: [join(ROOT, 'scripts/lib/echarts-entry.mjs')],
-  outfile: join(TARGET, 'echarts.min.js'),
-  bundle: true,
-  minify: true,
-  format: 'iife',
-  target: 'es2020',
-  legalComments: 'eof',
-  logLevel: 'warning',
-});
-console.log(`vendor: ${Object.keys(BUNDLES).length + 1} bundles -> static/js/vendor/, ${FONTS.length} fonts -> static/fonts/`);
+for (const [name, [entry, globalName]] of Object.entries(BUILT)) {
+  buildSync({
+    entryPoints: [join(ROOT, entry)],
+    outfile: join(TARGET, name),
+    bundle: true,
+    minify: true,
+    format: 'iife',
+    ...(globalName ? { globalName } : {}),
+    target: 'es2020',
+    legalComments: 'eof',
+    logLevel: 'warning',
+  });
+}
+console.log(`vendor: ${Object.keys(BUNDLES).length + Object.keys(BUILT).length} bundles -> static/js/vendor/, ${FONTS.length} fonts -> static/fonts/`);
