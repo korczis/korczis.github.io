@@ -18,6 +18,7 @@ og_image = "og/cs-work-3d-print.png"
 schema = "project"
 keywords = ["3d-print", "Nástroje", "OpenSCAD", "2021", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["openscad", "open-source", "repository", "commit"]
+related_work = ["iCave", "photos"]
 
 [[extra.viz]]
 kind = "pulse"

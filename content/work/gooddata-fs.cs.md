@@ -18,6 +18,7 @@ og_image = "og/cs-work-gooddata-fs.png"
 schema = "project"
 keywords = ["gooddata-fs", "Data a GIS", "Rust", "Makefile", "Shell", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "makefile", "shell", "dockerfile", "gis", "repository", "commit", "open-source"]
+related_work = ["gdc-dumpator", "gooddata-graphql", "gooddata-proxy", "gooddata-ruby-examples", "gooddata_connectors_metadata", "sli2dli", "wims"]
 
 [[extra.viz]]
 kind = "pulse"

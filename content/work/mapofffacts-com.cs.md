@@ -18,6 +18,7 @@ og_image = "og/cs-work-mapofffacts-com.png"
 schema = "project"
 keywords = ["mapofffacts.com", "Data a GIS", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["gis", "repository", "commit", "open-source"]
+related_work = ["mapoffacts"]
 
 [[extra.viz]]
 kind = "pulse"

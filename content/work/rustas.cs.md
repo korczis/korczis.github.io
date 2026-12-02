@@ -18,6 +18,7 @@ og_image = "og/cs-work-rustas.png"
 schema = "project"
 keywords = ["rustas", "Věda a vizualizace", "Rust", "2018", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "travis-ci", "clippy", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["in-rust-we-trust", "rocksdb_indexer"]
 
 [[extra.viz]]
 kind = "pulse"

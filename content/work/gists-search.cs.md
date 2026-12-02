@@ -18,6 +18,7 @@ og_image = "og/cs-work-gists-search.png"
 schema = "project"
 keywords = ["Gists search", "gists-search", "Nástroje", "Python", "JavaScript", "HTML", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["python", "javascript", "html", "just", "shell", "meilisearch", "github-api", "github-pages", "open-source", "repository", "commit"]
+related_work = ["korczis.github.io", "llm", "meili_rsex", "osint-case-ratcliffe-moscow-2026"]
 
 [[extra.viz]]
 kind = "pulse"

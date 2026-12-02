@@ -9,6 +9,19 @@
 //     SoftwareSourceCode with a codeRepository for every forge the repository is on, its languages,
 //     its dates and its state (active or archive, as data/recent.json measured it);
 //   - it links none of its own tag pages (/tags/<tag>/, its category and languages);
+//   - for a repository with a dossier (data/dossiers/<repo>.json, rule project.dossiers-inferred):
+//     the SoftwareSourceCode's abstract is not the dossier's summary in the page's language, its
+//     keywords lack a technology of the dossier's stack, its programmingLanguage names one the
+//     repository's measured languages do not, or its subjectOf lacks the dossier as a CreativeWork
+//     (#dossier, at #dossier-title on the page) whose abstract, creativeWorkStatus (inferred),
+//     version (the commit), dateCreated (read_at), isBasedOn (the files at that commit) and about
+//     (#code) say what it is; the description or og:description carries the dossier's summary
+//     (both stay measured); without a dossier, the page has an abstract;
+//   - the command palette's index (<lang>/palette.json) does not find the page by every technology
+//     of its dossier's stack and by its summary;
+//   - its sidebar's related work ([data-related-work]) is not exactly the repositories its dossier
+//     relates it to and those whose dossiers relate them to it, each linking its work page in the
+//     page's language (under /work/, as the breadcrumb), labelled inferred;
 //   - static/llms-full.txt or static/site.json does not name the page in every language, or
 //     site.json's pages[] gives it no category.
 //
@@ -16,6 +29,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, identity, isDefault, languages, limits, readJson, report, slug, t } from './lib/derive.mjs';
+import { loadStrings } from './lib/strings.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs();
@@ -32,9 +46,21 @@ const sitePages = new Map(siteJson.pages.map((p) => [p.url, p]));
 const sitemap = existsSync(join(SITE, 'sitemap.xml')) ? readFileSync(join(SITE, 'sitemap.xml'), 'utf8') : '';
 const findings = [];
 const fail = (where, what) => findings.push(`${where}: ${what}`);
+const dossiers = new Map(readdirSync(join(ROOT, 'data/dossiers')).filter((f) => f.endsWith('.json'))
+  .map((f) => readJson(`data/dossiers/${f}`)).map((d) => [d.repo, d]));
+const strings = loadStrings();
+// The palette's index per language: work page url -> its searchable text (terms and about).
+const palettes = new Map(languages().map((lang) => {
+  const file = join(SITE, isDefault(lang) ? '' : lang, 'palette.json');
+  const items = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : [];
+  return [lang, new Map(items.map((i) => [i.url, `${i.terms ?? ''} ${i.about ?? ''}`.toLowerCase()]))];
+}));
+let withDossier = 0;
+let related = 0;
+const original = new Set(index.repos.map((x) => x.name));
 if (!sitemap) report([`${SITE}/sitemap.xml is missing; run npm run build first`]);
 
-const unescape = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+const unescape = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const meta = (html, key) => {
   const m = html.match(new RegExp(`<meta (?:name|property)="${key}" content="([^"]*)"`));
   return m ? unescape(m[1]) : null;
@@ -95,6 +121,8 @@ for (const r of index.repos) {
     if (!tagsHere) fail(rel, 'links no tag page of its own (/tags/<tag>/)');
     const state = t(detail?.period ? 'active' : 'archive', lang);
     if (code.creativeWorkStatus !== state) fail(rel, `JSON-LD creativeWorkStatus is ${code.creativeWorkStatus}, not ${state} as data/recent.json measured`);
+    checkDossier(rel, lang, url, html, code, r, detail);
+    checkRelated(rel, lang, html, r);
   }
   // Every language's page, in llms-full.txt and site.json (repositories[].pages, and pages[] with
   // the repository's category).
@@ -109,6 +137,67 @@ for (const r of index.repos) {
   if (site.get(r.name)?.page !== `${me.base}/work/${s}/`) fail('static/site.json', `does not name the page of ${r.name}`);
 }
 
+// The dossier in the page's structured data and in the palette, labelled inferred; the
+// descriptions stay measured.
+function checkDossier(rel, lang, url, html, code, r, detail) {
+  const d = dossiers.get(r.name);
+  if (!d) {
+    if (code.abstract !== undefined) fail(rel, 'JSON-LD has an abstract but the repository has no dossier');
+    return;
+  }
+  withDossier += 1;
+  const summary = d.summary[lang];
+  if (code.abstract !== summary) fail(rel, `JSON-LD abstract is not the dossier's ${lang} summary`);
+  const keywords = new Set(String(code.keywords ?? '').split(', ').map((k) => k.toLowerCase()));
+  for (const s of d.stack) if (!keywords.has(s.toLowerCase())) fail(rel, `JSON-LD keywords lack ${s} of the dossier's stack`);
+  const measured = new Set([...(detail?.languages ?? []).map((l) => l.name), detail?.language].filter(Boolean));
+  for (const l of [code.programmingLanguage ?? []].flat()) if (!measured.has(l)) fail(rel, `JSON-LD programmingLanguage ${l} is not measured`);
+  const tree = d.sources.github ? `${d.sources.github}/tree/${d.sources.commit}` : `${d.sources.gitlab}/-/tree/${d.sources.commit}`;
+  const node = [code.subjectOf ?? []].flat().find((n) => n['@id'] === `${url}#dossier`);
+  if (!node) fail(rel, `JSON-LD subjectOf has no dossier ${url}#dossier`);
+  else {
+    const want = {
+      '@type': 'CreativeWork', url: `${url}#dossier-title`, abstract: summary, creativeWorkStatus: strings.dossier_ld_status?.[lang],
+      version: d.sources.commit, dateCreated: d.sources.read_at, isBasedOn: tree,
+    };
+    for (const [k, v] of Object.entries(want)) if (node[k] !== v) fail(rel, `JSON-LD dossier ${k} is ${node[k]}, not ${v}`);
+    if (node.about?.['@id'] !== `${url}#code`) fail(rel, 'JSON-LD dossier is not about the code (#code)');
+    if (!String(node.description ?? '').includes(d.sources.commit.slice(0, 8))) fail(rel, 'JSON-LD dossier description does not disclose the commit it was read at');
+    if (!/\sid="dossier-title"/.test(html)) fail(rel, 'the dossier JSON-LD points at #dossier-title, which the page does not have');
+  }
+  // The descriptions are measured facts: no sentence of the inferred summary.
+  const first = summary.split('. ')[0];
+  for (const key of ['description', 'og:description']) if ((meta(html, key) ?? '').includes(first)) fail(rel, `${key} carries the dossier's inferred summary`);
+  // The palette finds the page by its dossier's stack and summary.
+  const hay = palettes.get(lang).get(url);
+  if (hay === undefined) fail(`${prefixOf(lang)}palette.json`, `has no entry for ${url}`);
+  else {
+    for (const s of d.stack) if (!hay.includes(s.toLowerCase())) fail(`${prefixOf(lang)}palette.json`, `${r.name} is not found by ${s} of its dossier's stack`);
+    if (!hay.includes(first.toLowerCase())) fail(`${prefixOf(lang)}palette.json`, `${r.name} is not found by its dossier's summary`);
+  }
+}
+
+// The sidebar's related work: the dossier relations of this repository, both ways.
+function checkRelated(rel, lang, html, r) {
+  const want = new Set([...(dossiers.get(r.name)?.related ?? []),
+    ...[...dossiers.values()].filter((d) => (d.related ?? []).includes(r.name)).map((d) => d.repo)]
+    .filter((n) => n !== r.name && original.has(n)));
+  const at = html.search(/<div\b[^>]*\sdata-related-work/);
+  const block = at === -1 ? '' : html.slice(at, html.indexOf('</ul>', at));
+  const shown = [...block.matchAll(/<a href="([^"]*)"[^>]*\sdata-related="([^"]*)"/g)].map((m) => [m[2], m[1]]);
+  const names = new Set(shown.map(([n]) => n));
+  if (names.size !== want.size || [...want].some((n) => !names.has(n))) {
+    fail(rel, `sidebar related work is [${[...names].join(', ')}], the dossiers relate [${[...want].join(', ')}]`);
+  }
+  for (const [n, href] of shown) {
+    const page = `${me.base}/${prefixOf(lang)}work/${slug(n)}/`;
+    if (href !== page) fail(rel, `sidebar related ${n} links ${href}, not its work page ${page}`);
+  }
+  const ws = (x) => x.replace(/\s+/g, ' ');
+  if (want.size && !ws(unescape(block)).includes(ws(strings.sidebar_related_inferred?.[lang] ?? '\0'))) fail(rel, 'sidebar related work is not labelled inferred');
+  if (want.size) related += 1;
+}
+
 // No built work page without its repository.
 const own = new Set(index.repos.map((r) => slug(r.name)));
 for (const lang of LANGS) {
@@ -119,4 +208,6 @@ for (const lang of LANGS) {
 }
 
 report(findings, `work pages: ${index.repos.length} original repositories, ${pages} pages in ${LANGS.join('/')}, each with title, ` +
-  'description, OG card, canonical in the sitemap, hreflang, SoftwareSourceCode on every forge, in llms-full.txt and site.json, PASS', 'run npm run derive && npm run build');
+  'description, OG card, canonical in the sitemap, hreflang, SoftwareSourceCode on every forge, in llms-full.txt and site.json; ' +
+  `${withDossier} with their dossier as abstract, keywords and an inferred CreativeWork, found in the palette by stack and summary; ${related} with their related work in the sidebar, PASS`,
+'run npm run derive && npm run build');

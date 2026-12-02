@@ -18,6 +18,7 @@ og_image = "og/work-algorithms-ruby.png"
 schema = "project"
 keywords = ["algorithms-ruby", "Science and visualisation", "C++", "Ruby", "Shell", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["cpp", "ruby", "shell", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algorithms", "codecademy", "kpmap-ruby", "rustler-test", "skull-cpp", "skull-ruby"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -3,8 +3,8 @@
 {#- The command palette's index, one per language (/palette.json, /cs/palette.json): Zola renders
     it as the site's only "feed" (zola.toml feed_filenames), so every page shares one cached file
     instead of carrying the index inline. static/js/components/palette.js fetches it on first open.
-    Derived: the pages of data/nav.toml, work, glossary terms, tags, categories, projects,
-    repositories. Actions (theme, language, copy link) are added by palette.js, per page. -#}
+    Derived: the pages of data/nav.toml, work (with their dossiers' stack and summary), glossary
+    terms, tags, categories, projects, repositories. Actions (theme, language, copy link) are added by palette.js, per page. -#}
 {%- set pcat = load_data(path="data/projects.toml") -%}
 {%- set pix = load_data(path="data/index.json") -%}
 [
@@ -13,8 +13,13 @@
   {"kind": {{ trans(key="kind_page", lang=lang) | json_encode | safe }}, "name": {{ trans(key=link.key, lang=lang) | json_encode | safe }}, "hint": {{ trans(key=link.hint, lang=lang) | json_encode | safe }}, "url": {{ (config.base_url ~ lp ~ link.path) | json_encode | safe }}},
   {%- endif %}{% endfor %}
   {%- if lang == config.default_language %}{% set wsec = get_section(path="work/_index.md") %}{% else %}{% set wsec = get_section(path="work/_index." ~ lang ~ ".md") %}{% endif %}
+  {#- A work page is found by its measured keywords and by what its dossier infers (data/dossiers:
+      the stack joins the terms, the summary is `about`, searched but never shown). -#}
+  {%- set pdl = lang | default(value=config.default_language) %}
   {%- for wp in wsec.pages %}
-  {"kind": {{ trans(key="kind_work", lang=lang) | json_encode | safe }}, "name": {{ wp.title | json_encode | safe }}, "hint": {{ wp.description | json_encode | safe }}, "terms": {{ wp.extra.keywords | join(sep=" ") | json_encode | safe }}, "url": {{ wp.permalink | json_encode | safe }}},
+  {%- set pds = load_data(path="data/dossiers/" ~ wp.extra.repo ~ ".json", required=false) %}
+  {%- if pds %}{% set pterms = wp.extra.keywords | join(sep=" ") ~ " " ~ pds.stack | join(sep=" ") %}{% else %}{% set pterms = wp.extra.keywords | join(sep=" ") %}{% endif %}
+  {"kind": {{ trans(key="kind_work", lang=lang) | json_encode | safe }}, "name": {{ wp.title | json_encode | safe }}, "hint": {{ wp.description | json_encode | safe }}, "terms": {{ pterms | json_encode | safe }},{% if pds %} "about": {{ pds.summary[pdl] | json_encode | safe }},{% endif %} "url": {{ wp.permalink | json_encode | safe }}},
   {%- endfor %}
   {%- set gsec = get_section(path="glossary/_index" ~ sfx | replace(from="_", to=".") ~ ".md") %}
   {%- for gp in gsec.pages %}

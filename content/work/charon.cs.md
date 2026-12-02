@@ -18,6 +18,7 @@ og_image = "og/cs-work-charon.png"
 schema = "project"
 keywords = ["charon", "Nástroje", "Rust", "Makefile", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "makefile", "libpcap", "clap", "travis-ci", "open-source", "repository", "commit"]
+related_work = ["peacemaker", "zlown"]
 
 [[extra.viz]]
 kind = "pulse"

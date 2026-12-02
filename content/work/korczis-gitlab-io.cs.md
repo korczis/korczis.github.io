@@ -18,6 +18,7 @@ og_image = "og/cs-work-korczis-gitlab-io.png"
 schema = "project"
 keywords = ["korczis.gitlab.io", "Web", "CSS", "Elixir", "SCSS", "2025", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["css", "elixir", "scss", "html", "eex", "zola", "tailwind-css", "phoenix", "sqlite", "rust", "rustler", "gitlab-ci", "gitlab-pages", "fly-io", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["korczis-com", "korczis-github-com", "korczis.github.io", "prismatic-blog", "sonic-playground"]
 
 [[extra.viz]]
 kind = "pulse"

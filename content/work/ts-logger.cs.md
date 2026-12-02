@@ -18,6 +18,7 @@ og_image = "og/cs-work-ts-logger.png"
 schema = "project"
 keywords = ["ts-logger", "Nástroje", "TypeScript", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["typescript", "open-source", "repository", "commit"]
+related_work = ["dispatcher", "job-processor"]
 
 [[extra.viz]]
 kind = "pulse"

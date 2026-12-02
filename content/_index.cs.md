@@ -15,7 +15,8 @@ schema = "home"
 keywords = ["Tomáš Korčák", "korczis", "Majordomus", "AI agenti", "vývoj softwaru", "vědecká vizualizace", "Brno"]
 # The visuals, each with its declared id (its address, ?viz=<id>, and how templates/index.html
 # places it in its chapter through viz_ids): the skills, how the repositories are counted and the
-# languages over time, the pulse of the last weeks, then the archive.
+# languages over time, the pulse of the last weeks, how the latest active repositories relate,
+# then the archive.
 [[extra.viz]]
 id = "skillset"
 kind = "skillset"
@@ -50,9 +51,18 @@ kind = "pulse"
 source = "recent.commits"
 title = "viz_pulse_title"
 lead = "viz_pulse_lead"
-span = 3
+span = 2
 height = "md"
 tone = "night"
+
+[[extra.viz]]
+id = "related"
+kind = "graph"
+source = "recent.related"
+title = "home_latest_graph_title"
+lead = "home_latest_graph_lead"
+span = 1
+height = "lg"
 
 [[extra.viz]]
 id = "galaxy"

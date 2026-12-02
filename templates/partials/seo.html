@@ -184,18 +184,39 @@
      {%- set_global wforges = "" %}{% for host, u in wr.hosts %}{% if wforges %}{% set_global wforges = wforges ~ ", " %}{% endif %}{% set_global wforges = wforges ~ (u | json_encode) %}{% endfor %}
      {%- if wr.last_commit %}{% set wlast = wr.last_commit %}{% else %}{% set wlast = wr.pushed_at %}{% endif %}
      {%- set wcat = load_data(path="data/projects.toml") %}
+     {#- The dossier (data/dossiers/<repo>.json, rule project.dossiers-inferred): its summary is the
+         code's abstract and its stack joins the measured topics as keywords; the dossier itself is a
+         CreativeWork the code is subjectOf, whose status and description say it is inferred, with
+         the commit, date and confidence it was read at. programmingLanguage and the description
+         stay measured. -#}
+     {%- set wds = load_data(path="data/dossiers/" ~ wr.name ~ ".json", required=false) %}
+     {%- set wdl = lang | default(value=config.default_language) %}
+     {%- set_global wkw = "" %}{% set_global wkl = "|" %}
+     {%- for k in wr.topics %}{% if not ("|" ~ k | lower ~ "|") in wkl %}{% set_global wkl = wkl ~ k | lower ~ "|" %}{% if wkw %}{% set_global wkw = wkw ~ ", " %}{% endif %}{% set_global wkw = wkw ~ k %}{% endif %}{% endfor %}
+     {%- if wds %}{% for k in wds.stack %}{% if not ("|" ~ k | lower ~ "|") in wkl %}{% set_global wkl = wkl ~ k | lower ~ "|" %}{% if wkw %}{% set_global wkw = wkw ~ ", " %}{% endif %}{% set_global wkw = wkw ~ k %}{% endif %}{% endfor %}{% endif %}
      "mainEntity": {"@type": "SoftwareSourceCode", "@id": {{ (url ~ "#code") | json_encode | safe }}, "name": {{ fm.title | json_encode | safe }}, "description": {{ d | json_encode | safe }},
       "codeRepository": [{{ wforges | safe }}], "sameAs": [{{ wforges | safe }}],{% if wr.site %} "url": {{ wr.site | json_encode | safe }},{% endif %}
       {#- The measured breakdown, else the index's primary language; none at all is left out. #}
       {%- if wr.languages | length > 0 %} "programmingLanguage": [{% for l in wr.languages %}{{ l.name | json_encode | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],
       {%- elif wr.language %} "programmingLanguage": [{{ wr.language | json_encode | safe }}],{% endif %}
       "genre": {{ wcat.categories[wr.category]["name" ~ sfx] | json_encode | safe }},
-      {%- if wr.topics | length > 0 %} "keywords": {{ wr.topics | join(sep=", ") | json_encode | safe }},{% endif %}
+      {%- if wkw %} "keywords": {{ wkw | json_encode | safe }},{% endif %}
+      {%- if wds %} "abstract": {{ wds.summary[wdl] | json_encode | safe }},{% endif %}
       "image": {{ img | json_encode | safe }}, "isAccessibleForFree": true,
       "creativeWorkStatus": {% if wr.period %}{{ trans(key="active", lang=lang) | json_encode | safe }}{% else %}{{ trans(key="archive", lang=lang) | json_encode | safe }}{% endif %},
       {%- if wr.stars > 0 %} "interactionStatistic": {"@type": "InteractionCounter", "interactionType": "https://schema.org/LikeAction", "userInteractionCount": {{ wr.stars }}},{% endif %}
       "dateCreated": {{ wr.created_at | json_encode | safe }}, "dateModified": {{ wlast | json_encode | safe }},
-      "author": {"@id": {{ person | json_encode | safe }}}, "subjectOf": {"@id": {{ (url ~ "#webpage") | json_encode | safe }}}},
+      "author": {"@id": {{ person | json_encode | safe }}}, "subjectOf": [{"@id": {{ (url ~ "#webpage") | json_encode | safe }}}
+      {%- if wds %}{% if wds.sources.github %}{% set wtree = wds.sources.github ~ "/tree/" ~ wds.sources.commit %}{% else %}{% set wtree = wds.sources.gitlab ~ "/-/tree/" ~ wds.sources.commit %}{% endif %},
+       {"@type": "CreativeWork", "@id": {{ (url ~ "#dossier") | json_encode | safe }}, "url": {{ (url ~ "#dossier-title") | json_encode | safe }},
+        "name": {{ trans(key="dossier_ld_name", lang=lang) | replace(from="{name}", to=fm.title) | json_encode | safe }},
+        "abstract": {{ wds.summary[wdl] | json_encode | safe }},
+        "description": {{ trans(key="dossier_ld_disclosure", lang=lang) | replace(from="{commit}", to=wds.sources.commit | truncate(length=8, end="")) | replace(from="{date}", to=wds.sources.read_at) | replace(from="{confidence}", to=trans(key="dossier_confidence_" ~ wds.confidence, lang=lang)) | json_encode | safe }},
+        "creativeWorkStatus": {{ trans(key="dossier_ld_status", lang=lang) | json_encode | safe }}, "version": {{ wds.sources.commit | json_encode | safe }},
+        "dateCreated": {{ wds.sources.read_at | json_encode | safe }}, "isBasedOn": {{ wtree | json_encode | safe }},
+        {%- if wds.stack | length > 0 %} "keywords": {{ wds.stack | join(sep=", ") | json_encode | safe }},{% endif %}
+        "inLanguage": {{ wdl | json_encode | safe }}, "about": {"@id": {{ (url ~ "#code") | json_encode | safe }}}}
+      {%- endif %}]},
      {%- endif %}
      {%- if term is defined %}
      "mainEntity": {"@type": "ItemList", "numberOfItems": {{ term.pages | length }}, "itemListElement": [

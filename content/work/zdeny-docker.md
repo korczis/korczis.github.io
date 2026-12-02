@@ -18,6 +18,7 @@ og_image = "og/work-zdeny-docker.png"
 schema = "project"
 keywords = ["zdeny-docker", "Systems and infrastructure", "Dockerfile", "Shell", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["dockerfile", "shell", "python", "git", "repository", "commit", "open-source"]
+related_work = ["aws-lambda-docker", "caregiver", "gh-exec-3000"]
 
 [[extra.viz]]
 kind = "pulse"

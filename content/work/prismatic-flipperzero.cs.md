@@ -18,6 +18,7 @@ og_image = "og/cs-work-prismatic-flipperzero.png"
 schema = "project"
 keywords = ["Prismatic Pocket", "prismatic-flipperzero", "Znalosti", "Python", "JavaScript", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["c", "python", "javascript", "shell", "html", "just", "flipper-zero", "apache-echarts", "tailwind-css", "flowbite-pro", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
+related_work = ["kompendium-epistemicke-anihilace", "korczis.github.io", "prismatic-majordomus", "prismatic-site", "the-psycho"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/work-ght.png"
 schema = "project"
 keywords = ["GHT", "Tools", "2025", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["markdown", "open-source", "repository", "commit"]
+related_work = ["comtesse"]
 
 [[extra.viz]]
 kind = "pulse"

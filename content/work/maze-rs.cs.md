@@ -18,6 +18,7 @@ og_image = "og/cs-work-maze-rs.png"
 schema = "project"
 keywords = ["maze-rs", "Věda a vizualizace", "Rust", "HTML", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "html", "clap", "serde", "javascript", "travis-ci", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
+related_work = ["algorithms", "maze", "maze-js", "reading"]
 
 [[extra.viz]]
 kind = "pulse"

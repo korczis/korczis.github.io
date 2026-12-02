@@ -18,6 +18,7 @@ og_image = "og/cs-work-catharsis-as-a-service.png"
 schema = "project"
 keywords = ["Catharsis as a Service", "catharsis-as-a-service", "Média a umění", "HTML", "Python", "JavaScript", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["html", "python", "javascript", "css", "rust", "shell", "zola", "tailwind-css", "alpine-js", "flowbite-pro", "pytest", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["kompendium-epistemicke-anihilace", "korczis.github.io", "prismatic-majordomus", "sonic-playground", "the-psycho"]
 
 [[extra.viz]]
 kind = "pulse"

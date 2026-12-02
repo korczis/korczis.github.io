@@ -18,6 +18,7 @@ og_image = "og/work-reading.png"
 schema = "project"
 keywords = ["reading", "Knowledge", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["markdown", "repository", "commit", "open-source"]
+related_work = ["MinervaEye", "books", "maze-rs"]
 
 [[extra.viz]]
 kind = "pulse"

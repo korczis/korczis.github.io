@@ -18,6 +18,7 @@ og_image = "og/work-annasabatova-cz.png"
 schema = "project"
 keywords = ["annasabatova.cz", "Web", "CSS", "JavaScript", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["css", "javascript", "nodejs", "express", "jquery", "html5-boilerplate", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["korczis-com", "nestravenkam", "vomaste.cz"]
 
 [[extra.viz]]
 kind = "pulse"

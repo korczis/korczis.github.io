@@ -8,6 +8,12 @@ points_cs = ["Jedna politika pro každý AI nástroj pro programování", "Vymez
 # landing's case study links every point to its term.
 point_terms = ["ai-agent", "orchestration", "audit-trail", "mcp"]
 
+# The landing's "Latest activity" chapter (templates/index.html #latest): how many of the most
+# recently active original repositories (data/recent.json, newest commit first) it lists; the graph
+# beside it (viz source recent.related) relates the same ones. scripts/check-landing.mjs reads it.
+[landing]
+latest = 8
+
 [stack.sections.toolkit]
 eyebrow = "Toolkit"
 eyebrow_cs = "Nástroje"

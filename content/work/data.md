@@ -18,6 +18,7 @@ og_image = "og/work-data.png"
 schema = "project"
 keywords = ["data", "Data and GIS", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["gis", "repository", "commit", "open-source"]
+related_work = ["data-playground", "datascience", "esri"]
 
 [[extra.viz]]
 kind = "pulse"

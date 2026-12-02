@@ -18,6 +18,7 @@ og_image = "og/cs-work-caregiver.png"
 schema = "project"
 keywords = ["caregiver", "Nástroje", "2022", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "open-source", "repository", "commit"]
+related_work = ["cluster-kubernetes", "server-coreos", "zdeny-docker"]
 
 [[extra.viz]]
 kind = "pulse"

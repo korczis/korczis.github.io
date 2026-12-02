@@ -18,6 +18,7 @@ og_image = "og/cs-work-gooddata-graphql.png"
 schema = "project"
 keywords = ["gooddata-graphql", "Data a GIS", "Elixir", "JavaScript", "HTML", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "javascript", "html", "css", "shell", "phoenix", "absinthe", "graphql", "httpoison", "cachex", "react", "redux", "brunch", "dockerfile", "gis", "repository", "commit", "open-source"]
+related_work = ["babel-plugin-transform-graphql", "gooddata-fs", "gooddata-proxy", "gooddata-ruby-examples", "gooddata_rails_app", "maze"]
 
 [[extra.viz]]
 kind = "pulse"

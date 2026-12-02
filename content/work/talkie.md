@@ -18,6 +18,7 @@ og_image = "og/work-talkie.png"
 schema = "project"
 keywords = ["talkie", "Media and art", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["nodejs", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["skype-adapter-client", "sonic-playground"]
 
 [[extra.viz]]
 kind = "pulse"

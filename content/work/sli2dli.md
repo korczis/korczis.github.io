@@ -18,6 +18,7 @@ og_image = "og/work-sli2dli.png"
 schema = "project"
 keywords = ["sli2dli", "Tools", "Rust", "Makefile", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "makefile", "serde", "csv", "clap", "open-source", "repository", "commit"]
+related_work = ["csv2psql", "gooddata-fs", "gooddata-ruby-examples", "streamflow", "wims"]
 
 [[extra.viz]]
 kind = "pulse"

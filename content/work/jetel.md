@@ -18,6 +18,7 @@ og_image = "og/work-jetel.png"
 schema = "project"
 keywords = ["jetel", "Data and GIS", "Ruby", "HTML", "Shell", "2015–2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "html", "shell", "postgresql", "elasticsearch", "couchbase", "gis", "repository", "commit", "open-source"]
+related_work = ["csv2psql", "graph-flow", "jetel-modules", "json2csv", "streamflow"]
 
 [[extra.viz]]
 kind = "pulse"

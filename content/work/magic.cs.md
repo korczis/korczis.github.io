@@ -18,6 +18,7 @@ og_image = "og/cs-work-magic.png"
 schema = "project"
 keywords = ["magic", "Bezpečnost a OSINT", "Rust", "JavaScript", "Elixir", "elixir-phoenix", "hackrf", "rtl", "sdr", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "javascript", "elixir", "elm", "c", "java", "rustler", "opencl", "software-defined-radio", "phoenix", "travis-ci", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["rustler-test", "rustler_mix", "streamflow"]
 
 [[extra.viz]]
 kind = "pulse"

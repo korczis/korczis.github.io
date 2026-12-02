@@ -18,6 +18,7 @@ og_image = "og/cs-work-apollocrawler-com.png"
 schema = "project"
 keywords = ["apollocrawler.com", "Data a GIS", "JavaScript", "CSS", "Shell", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "css", "shell", "nodejs", "express", "mongodb", "mongoose", "socket-io", "ember-js", "handlebars", "solr", "grunt", "mocha", "travis-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["ApolloCrawler-github-io", "apollo-crawler", "craftsmen", "generator-microscratch", "microscratch", "solr-core-minimal"]
 
 [[extra.viz]]
 kind = "pulse"

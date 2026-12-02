@@ -18,6 +18,7 @@ og_image = "og/work-big-png.png"
 schema = "project"
 keywords = ["big-png", "Science and visualisation", "Python", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["python", "png", "data-visualisation", "repository", "commit", "open-source"]
+related_work = []
 
 [[extra.viz]]
 kind = "pulse"

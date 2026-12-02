@@ -18,6 +18,7 @@ og_image = "og/cs-work-mapoffacts.png"
 schema = "project"
 keywords = ["mapoffacts", "Nástroje", "JavaScript", "Elixir", "Elm", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "elixir", "elm", "rust", "html", "phoenix", "absinthe", "graphql", "guardian", "ueberauth", "postgresql", "webpack", "open-source", "repository", "commit"]
+related_work = ["mapofffacts.com", "microcrawler", "microcrawler-crawler-bam-brno-cz", "microcrawler-crawler-sreality-cz", "the-scratch", "web-spa", "zaas"]
 
 [[extra.viz]]
 kind = "pulse"

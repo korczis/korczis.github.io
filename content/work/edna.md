@@ -18,6 +18,7 @@ og_image = "og/work-edna.png"
 schema = "project"
 keywords = ["edna", "AI engineering", "2025", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "phoenix", "postgresql", "mnesia", "erlang", "llm", "ai-agent", "repository", "commit", "open-source"]
+related_work = []
 
 [[extra.viz]]
 kind = "pulse"

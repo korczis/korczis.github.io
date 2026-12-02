@@ -18,6 +18,7 @@ og_image = "og/cs-work-haskell-world.png"
 schema = "project"
 keywords = ["haskell-world", "Věda a vizualizace", "Haskell", "Shell", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["haskell", "shell", "opengl", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["happ", "skull-haskell"]
 
 [[extra.viz]]
 kind = "pulse"

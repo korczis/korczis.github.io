@@ -18,6 +18,7 @@ og_image = "og/cs-work-data-atlas.png"
 schema = "project"
 keywords = ["Data Atlas", "data-atlas", "Data a GIS", "Python", "HTML", "JavaScript", "catalog", "czech-republic", "geodata", "geospatial", "gis", "open-data", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["python", "html", "javascript", "plpgsql", "just", "shell", "postgresql", "tailwind-css", "playwright", "github-pages", "gis", "repository", "commit", "open-source"]
+related_work = ["ares", "crisis-map", "ctu-cz", "czech-stats", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "vomaste.cz"]
 
 [[extra.viz]]
 kind = "pulse"

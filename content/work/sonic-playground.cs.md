@@ -18,6 +18,7 @@ og_image = "og/cs-work-sonic-playground.png"
 schema = "project"
 keywords = ["Sonic Playground", "sonic-playground", "Média a umění", "JavaScript", "Python", "HTML", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "python", "html", "shell", "css", "elixir", "zola", "typescript", "tailwind-css", "flowbite-pro", "p5-js", "three-js", "apache-echarts", "web-audio", "json-schema", "json-ld", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "catharsis-as-a-service", "dj-schnapps", "kompendium-epistemicke-anihilace", "korczis.github.io", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-majordomus", "talkie"]
 
 [[extra.viz]]
 kind = "pulse"

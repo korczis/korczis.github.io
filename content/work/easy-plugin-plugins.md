@@ -18,6 +18,7 @@ og_image = "og/work-easy-plugin-plugins.png"
 schema = "project"
 keywords = ["easy-plugin-plugins", "Libraries", "Rust", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "open-source", "repository", "commit"]
+related_work = []
 
 [[extra.viz]]
 kind = "pulse"

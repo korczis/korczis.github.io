@@ -18,6 +18,7 @@ og_image = "og/work-gooddata-proxy.png"
 schema = "project"
 keywords = ["gooddata-proxy", "Data and GIS", "JavaScript", "HTML", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "nodejs", "express", "react", "webpack", "babel", "gis", "repository", "commit", "open-source"]
+related_work = ["gooddata-fs", "gooddata-graphql", "gooddata_rails_app"]
 
 [[extra.viz]]
 kind = "pulse"

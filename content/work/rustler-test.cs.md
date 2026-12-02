@@ -18,6 +18,7 @@ og_image = "og/cs-work-rustler-test.png"
 schema = "project"
 keywords = ["rustler-test", "Učení a experimenty", "Elixir", "Rust", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "rust", "rustler", "erlang", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["algorithms-ruby", "astudo", "gauc.ex", "happ", "magic", "meili_rsex", "rustler_mix", "the-scratch", "zaas"]
 
 [[extra.viz]]
 kind = "pulse"

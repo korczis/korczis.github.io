@@ -18,6 +18,7 @@ og_image = "og/cs-work-skull-haskell.png"
 schema = "project"
 keywords = ["skull-haskell", "Učení a experimenty", "Haskell", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["haskell", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["haskell-world", "skull", "skull-c", "skull-cpp", "skull-elixir", "skull-java", "skull-nodejs", "skull-ruby"]
 
 [[extra.viz]]
 kind = "pulse"

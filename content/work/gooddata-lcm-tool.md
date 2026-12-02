@@ -18,6 +18,7 @@ og_image = "og/work-gooddata-lcm-tool.png"
 schema = "project"
 keywords = ["gooddata-lcm-tool", "Data and GIS", "Ruby", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "csv", "postgresql", "gis", "repository", "commit", "open-source"]
+related_work = ["csv2psql", "docker-gooddata-ruby", "gdc-dumpator", "gooddata-ruby-examples", "gooddata_connectors_metadata"]
 
 [[extra.viz]]
 kind = "pulse"

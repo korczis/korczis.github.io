@@ -18,6 +18,7 @@ og_image = "og/cs-work-craftsmen.png"
 schema = "project"
 keywords = ["craftsmen", "Web", "JavaScript", "CSS", "Shell", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "css", "shell", "nodejs", "express", "mongodb", "mongoose", "solr", "socket-io", "ember-js", "handlebars", "bootstrap", "grunt", "mocha", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["apollocrawler.com", "ares", "ares-api", "microcrawler-crawler-firmy-cz", "microscratch", "solr-core-minimal"]
 
 [[extra.viz]]
 kind = "pulse"

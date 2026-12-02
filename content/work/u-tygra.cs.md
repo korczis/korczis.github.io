@@ -18,6 +18,7 @@ og_image = "og/cs-work-u-tygra.png"
 schema = "project"
 keywords = ["U Tygra", "u-tygra", "Web", "JavaScript", "HTML", "CSS", "2024–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "html", "css", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "tera", "tailwind-css", "axe-core", "github-actions", "gitlab-ci", "github-pages", "gitlab-pages", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["astronomists", "korczis.github.io", "nestravenkam", "prismatic-majordomus", "vomaste.cz"]
 
 [[extra.viz]]
 kind = "pulse"

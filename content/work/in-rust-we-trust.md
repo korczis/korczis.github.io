@@ -18,6 +18,7 @@ og_image = "og/work-in-rust-we-trust.png"
 schema = "project"
 keywords = ["in-rust-we-trust", "Tools", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "open-source", "repository", "commit"]
+related_work = ["happ", "rocksdb_indexer", "rustas", "rustler_mix"]
 
 [[extra.viz]]
 kind = "pulse"

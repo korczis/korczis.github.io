@@ -18,6 +18,7 @@ og_image = "og/cs-work-lethe-it.png"
 schema = "project"
 keywords = ["lethe.it", "Nástroje", "JavaScript", "Shell", "CSS", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "shell", "css", "nodejs", "express", "ember-js", "mongodb", "mongoose", "socket-io", "gulp", "bootstrap", "open-source", "repository", "commit"]
+related_work = ["generator-microscratch", "microscratch", "microscratch-react"]
 
 [[extra.viz]]
 kind = "pulse"

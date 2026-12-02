@@ -18,6 +18,7 @@ og_image = "og/work-llm.png"
 schema = "project"
 keywords = ["llm", "AI engineering", "Elixir", "AI", "chatgpt", "claude", "claude-code", "gemini", "2026", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "ecto", "postgresql", "jason", "streamdata", "gitlab-ci", "ai-agent", "repository", "commit", "open-source"]
+related_work = ["cognitive-reasoning", "gists-search", "prismatic-majordomus", "sig"]
 
 [[extra.viz]]
 kind = "pulse"

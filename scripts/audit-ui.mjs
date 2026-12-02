@@ -569,6 +569,8 @@ async function checkPalette(browser) {
   if (st.visible) findings.push('Escape did not close the palette');
   await page.keyboard.press('Control+k');
   await page.keyboard.type('oscilla');
+  // The index (palette.json, with the dossiers' stacks and summaries) loads on first open.
+  await page.waitForSelector('#palette-option-0', { timeout: 10000 }).catch(() => {});
   await page.waitForTimeout(200);
   const first = await page.evaluate(() => document.querySelector('#palette-option-0')?.textContent?.replace(/\s+/g, ' ').trim());
   if (!first?.includes('Oscilla')) findings.push(`first result for "oscilla" is ${first}`);
@@ -582,6 +584,34 @@ async function checkPalette(browser) {
     return document.querySelector('h1')?.textContent?.trim();
   });
   if (shown !== 'Oscilla') findings.push(`Enter did not open Oscilla (shown: ${shown})`);
+  // A work page is found by what its dossier infers: a technology of one dossier's stack that no
+  // other entry of the built palette names, typed, ranks that work page first (data/dossiers).
+  const items = JSON.parse(readFileSync(join(SITE_DIR, 'palette.json'), 'utf8'));
+  const hay = (i) => `${i.name} ${i.hint} ${i.terms ?? ''} ${i.about ?? ''} ${i.kind}`.toLowerCase();
+  const dossiers = readdirSync(join(ROOT, 'data/dossiers')).filter((f) => f.endsWith('.json')).sort()
+    .map((f) => JSON.parse(readFileSync(join(ROOT, 'data/dossiers', f), 'utf8')));
+  let probe = null;
+  for (const d of dossiers) {
+    for (const tech of d.stack) {
+      const w = tech.toLowerCase();
+      if (!/^[a-z][a-z0-9-]{3,}$/.test(w)) continue;
+      const hits = items.filter((i) => hay(i).includes(w));
+      if (hits.length === 1 && hits[0].url.endsWith(`/work/${d.repo.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}/`)) { probe = { w, url: hits[0].url }; break; }
+    }
+    if (probe) break;
+  }
+  if (!probe) findings.push('no dossier stack term names exactly one work page in palette.json');
+  else {
+    await page.goto(`${BASE}stack/`, { waitUntil: 'networkidle' });
+    await page.keyboard.press('Control+k');
+    await page.keyboard.type(probe.w);
+    await page.waitForSelector('#palette-option-0', { timeout: 10000 }).catch(() => {});
+    await page.waitForTimeout(300);
+    const href = await page.evaluate(() => document.querySelector('#palette-option-0 a, #palette-option-0')?.closest('[id^="palette-option-"]')?.textContent?.replace(/\s+/g, ' ').trim());
+    await Promise.all([page.waitForURL((u) => u.pathname.includes('/work/'), { timeout: 15000 }), page.keyboard.press('Enter')]);
+    const landed = new URL(page.url()).pathname;
+    if (landed !== new URL(probe.url).pathname) findings.push(`typing the dossier term "${probe.w}" opened ${landed} (first: ${href}), not ${new URL(probe.url).pathname}`);
+  }
   await context.close();
   return findings;
 }
@@ -952,7 +982,7 @@ try {
       console.log('FAIL command palette');
       for (const f of palette) console.log(`     ${f}`);
     } else {
-      console.log('ok   palette: Ctrl+K opens with focus, Escape closes, search ranks, Enter opens the project');
+      console.log('ok   palette: Ctrl+K opens with focus, Escape closes, search ranks, Enter opens the project, a dossier term finds its work page');
     }
   }
   if (!ONLY || ONLY.test('lists')) {

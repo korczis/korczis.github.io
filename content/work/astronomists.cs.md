@@ -18,6 +18,7 @@ og_image = "og/cs-work-astronomists.png"
 schema = "project"
 keywords = ["astronomists", "Nástroje", "Python", "HTML", "TypeScript", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["python", "html", "typescript", "shell", "javascript", "css", "zola", "tailwind-css", "flowbite-pro", "alpine-js", "p5-js", "playwright", "github-actions", "github-pages", "open-source", "repository", "commit"]
+related_work = ["korczis.github.io", "u-tygra", "vomaste.cz"]
 
 [[extra.viz]]
 kind = "pulse"

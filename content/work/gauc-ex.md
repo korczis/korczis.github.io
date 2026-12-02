@@ -18,6 +18,7 @@ og_image = "og/work-gauc-ex.png"
 schema = "project"
 keywords = ["gauc.ex", "Libraries", "Elixir", "Rust", "2017–2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "rust", "rustler", "couchbase", "open-source", "repository", "commit"]
+related_work = ["cluster-kubernetes", "docks", "microcrawler", "microcrawler-elixir", "rustler-test", "rustler_mix", "the-scratch"]
 
 [[extra.viz]]
 kind = "pulse"

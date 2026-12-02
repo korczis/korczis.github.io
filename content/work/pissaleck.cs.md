@@ -18,6 +18,7 @@ og_image = "og/cs-work-pissaleck.png"
 schema = "project"
 keywords = ["pissaleck", "Nástroje", "2024", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = []
 
 [[extra.viz]]
 kind = "pulse"

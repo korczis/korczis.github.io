@@ -18,6 +18,7 @@ og_image = "og/work-astudo.png"
 schema = "project"
 keywords = ["astudo", "Tools", "Elixir", "CSS", "Rust", "2022", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "css", "rust", "dockerfile", "javascript", "phoenix", "rustler", "tokio", "grpc", "protobuf", "open-source", "repository", "commit"]
+related_work = ["meili_rsex", "rustler-test", "rustler_mix"]
 
 [[extra.viz]]
 kind = "pulse"

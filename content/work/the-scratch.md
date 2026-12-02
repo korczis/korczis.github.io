@@ -18,6 +18,7 @@ og_image = "og/work-the-scratch.png"
 schema = "project"
 keywords = ["the-scratch", "Web", "JavaScript", "Elixir", "Elm", "ecto", "phoenix", "phoenix-backend", "single-page-app", "2017–2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "elixir", "elm", "rust", "html", "phoenix", "absinthe", "graphql", "guardian", "ueberauth", "rustler", "couchbase", "protobuf", "webpack", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["gauc.ex", "generator-the-scratch", "korczis-github-com", "lola", "mapoffacts", "microscratch", "microscratch-react", "rustler-test", "sandbox", "tosh", "web-spa", "zaas"]
 
 [[extra.viz]]
 kind = "pulse"

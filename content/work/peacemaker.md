@@ -18,6 +18,7 @@ og_image = "og/work-peacemaker.png"
 schema = "project"
 keywords = ["peacemaker", "Security and OSINT", "C++", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["cpp", "c", "libpcap", "boost", "cmake", "google-test", "travis-ci", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["charon", "inspectors", "korczis-github-com", "ratnet", "skull-cpp"]
 
 [[extra.viz]]
 kind = "pulse"

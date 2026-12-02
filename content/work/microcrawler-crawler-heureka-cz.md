@@ -18,6 +18,7 @@ og_image = "og/work-microcrawler-crawler-heureka-cz.png"
 schema = "project"
 keywords = ["microcrawler-crawler-heureka-cz", "Data and GIS", "JavaScript", "2017", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "nodejs", "gis", "repository", "commit", "open-source"]
+related_work = ["microcrawler-crawler-all", "microcrawler-crawler-base", "microcrawler-js"]
 
 [[extra.viz]]
 kind = "pulse"

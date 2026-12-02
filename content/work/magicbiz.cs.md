@@ -18,6 +18,7 @@ og_image = "og/cs-work-magicbiz.png"
 schema = "project"
 keywords = ["magicbiz", "Nástroje", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["tor", "aws", "open-source", "repository", "commit"]
+related_work = ["bcnode-extra-scripts", "ideas", "wangsta"]
 
 [[extra.viz]]
 kind = "pulse"

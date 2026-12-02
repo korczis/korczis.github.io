@@ -18,6 +18,7 @@ og_image = "og/work-inspectors.png"
 schema = "project"
 keywords = ["inspectors", "Tools", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = ["peacemaker"]
 
 [[extra.viz]]
 kind = "pulse"

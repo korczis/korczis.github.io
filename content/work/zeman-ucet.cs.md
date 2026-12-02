@@ -18,6 +18,7 @@ og_image = "og/cs-work-zeman-ucet.png"
 schema = "project"
 keywords = ["zeman-ucet", "Nástroje", "Ruby", "Shell", "czech-republic", "nokogiri", "prezident", "transparentni-ucet", "zeman", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "r", "shell", "nokogiri", "csv", "json", "open-source", "repository", "commit"]
+related_work = ["csv2psql", "czech-stats", "json2csv", "zaas"]
 
 [[extra.viz]]
 kind = "pulse"

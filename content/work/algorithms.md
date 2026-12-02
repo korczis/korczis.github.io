@@ -18,6 +18,7 @@ og_image = "og/work-algorithms.png"
 schema = "project"
 keywords = ["algorithms", "Science and visualisation", "C++", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["cpp", "c", "cmake", "google-test", "travis-ci", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["Rocnikac4", "algorithms-ruby", "korczis-github-com", "maze", "maze-rs", "skull-c", "skull-cpp", "skull-java"]
 
 [[extra.viz]]
 kind = "pulse"

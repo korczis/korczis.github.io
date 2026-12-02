@@ -18,6 +18,7 @@ og_image = "og/cs-work-docker-datasciencetoolbox.png"
 schema = "project"
 keywords = ["docker-datasciencetoolbox", "Systémy a infrastruktura", "2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["dockerfile", "ubuntu", "python", "numpy", "pandas", "scikit-learn", "java", "go", "nodejs", "jq", "repository", "commit", "open-source"]
+related_work = ["apollo-box", "datascience", "datasciencecoursera", "docker-dstk", "json2csv"]
 
 [[extra.viz]]
 kind = "pulse"

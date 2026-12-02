@@ -18,6 +18,7 @@ og_image = "og/work-reflex.png"
 schema = "project"
 keywords = ["reflex", "Tools", "C#", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["csharp", "dotnet", "open-source", "repository", "commit"]
+related_work = ["Rocnikac4", "cs-benchmark"]
 
 [[extra.viz]]
 kind = "pulse"

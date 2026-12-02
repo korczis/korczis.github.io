@@ -18,6 +18,7 @@ og_image = "og/work-algoglyph.png"
 schema = "project"
 keywords = ["algoglyph", "Science and visualisation", "TypeScript", "Rust", "JavaScript", "algorithms", "alpinejs", "creative-coding", "data-visualization", "flowbite", "generative-art", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["typescript", "rust", "javascript", "html", "shell", "just", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "rhai", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["korczis.github.io", "majordomus-reel", "oscilla", "prismatic-majordomus", "sonic-playground"]
 
 [[extra.viz]]
 kind = "pulse"

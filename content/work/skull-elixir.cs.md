@@ -18,6 +18,7 @@ og_image = "og/cs-work-skull-elixir.png"
 schema = "project"
 keywords = ["skull-elixir", "Učení a experimenty", "Elixir", "Shell", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "shell", "exunit", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["skull", "skull-erlang", "skull-haskell", "skull-nodejs", "skull-ruby", "skull-rust"]
 
 [[extra.viz]]
 kind = "pulse"

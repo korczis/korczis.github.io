@@ -18,6 +18,7 @@ og_image = "og/cs-work-codecademy.png"
 schema = "project"
 keywords = ["codecademy", "Nástroje", "Ruby", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "open-source", "repository", "commit"]
+related_work = ["algorithms-ruby", "datasciencecoursera", "skull-ruby"]
 
 [[extra.viz]]
 kind = "pulse"

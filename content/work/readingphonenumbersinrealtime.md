@@ -18,6 +18,7 @@ og_image = "og/work-readingphonenumbersinrealtime.png"
 schema = "project"
 keywords = ["ReadingPhoneNumbersInRealTime", "Knowledge", "Swift", "2021", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["swift", "uikit", "apple-vision", "avfoundation", "xcode", "repository", "commit", "open-source"]
+related_work = ["MinervaEye"]
 
 [[extra.viz]]
 kind = "pulse"

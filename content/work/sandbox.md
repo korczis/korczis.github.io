@@ -18,6 +18,7 @@ og_image = "og/work-sandbox.png"
 schema = "project"
 keywords = ["sandbox", "Learning and experiments", "Ruby", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "postgresql", "oauth", "repository", "commit", "open-source"]
+related_work = ["the-scratch", "twitter-analysis"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/work-apollo-crawler-extension.png"
 schema = "project"
 keywords = ["apollo-crawler-extension", "Data and GIS", "JavaScript", "HTML", "2013–2016", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "jquery", "gis", "repository", "commit", "open-source"]
+related_work = ["ApolloCrawler-github-io", "apollo-crawler", "dispatcher", "hydra", "microcrawler-browser", "microcrawler-js"]
 
 [[extra.viz]]
 kind = "pulse"

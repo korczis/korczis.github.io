@@ -18,6 +18,7 @@ og_image = "og/work-home.png"
 schema = "project"
 keywords = ["home", "Tools", "Shell", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "homebrew", "ruby", "open-source", "repository", "commit"]
+related_work = ["iCave", "malina"]
 
 [[extra.viz]]
 kind = "pulse"

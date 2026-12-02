@@ -18,6 +18,7 @@ og_image = "og/work-minervaeye.png"
 schema = "project"
 keywords = ["MinervaEye", "Knowledge", "Swift", "Shell", "2020–2021", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["swift", "shell", "swiftui", "uikit", "avfoundation", "apple-vision", "core-data", "xcode", "repository", "commit", "open-source"]
+related_work = ["ReadingPhoneNumbersInRealTime", "books", "iCave", "reading"]
 
 [[extra.viz]]
 kind = "pulse"

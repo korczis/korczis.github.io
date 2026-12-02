@@ -18,6 +18,7 @@ og_image = "og/work-past.png"
 schema = "project"
 keywords = ["past", "Tools", "2025–2026", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["markdown", "llm", "open-source", "repository", "commit"]
+related_work = ["cognitive-reasoning", "prism", "tinder-nomics"]
 
 [[extra.viz]]
 kind = "pulse"

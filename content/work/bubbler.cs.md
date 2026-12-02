@@ -18,6 +18,7 @@ og_image = "og/cs-work-bubbler.png"
 schema = "project"
 keywords = ["bubbler", "Nástroje", "JavaScript", "HTML", "CSS", "2024", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "html", "css", "json", "github-pages", "open-source", "repository", "commit"]
+related_work = ["korczis.github.io", "the-psycho"]
 
 [[extra.viz]]
 kind = "pulse"

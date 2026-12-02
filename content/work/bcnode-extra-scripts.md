@@ -18,6 +18,7 @@ og_image = "og/work-bcnode-extra-scripts.png"
 schema = "project"
 keywords = ["bcnode-extra-scripts", "Tools", "Shell", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["shell", "dockerfile", "prometheus", "grafana", "libp2p", "homebrew", "open-source", "repository", "commit"]
+related_work = ["bc-apple", "bcnode-old", "js-libp2p-umbrella", "magicbiz"]
 
 [[extra.viz]]
 kind = "pulse"

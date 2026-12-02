@@ -18,6 +18,7 @@ og_image = "og/work-docks.png"
 schema = "project"
 keywords = ["docks", "Systems and infrastructure", "Dockerfile", "Shell", "PHP", "2015–2017", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["dockerfile", "shell", "php", "couchbase", "elasticsearch", "mongodb", "postgis", "rabbitmq", "nominatim", "repository", "commit", "open-source"]
+related_work = ["gauc.ex", "microcrawler", "microcrawler-elixir", "microcrawler-js", "server-coreos"]
 
 [[extra.viz]]
 kind = "pulse"

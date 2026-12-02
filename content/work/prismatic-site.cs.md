@@ -18,6 +18,7 @@ og_image = "og/cs-work-prismatic-site.png"
 schema = "project"
 keywords = ["Prismatic site", "prismatic-site", "Bezpečnost a OSINT", "JavaScript", "HTML", "Shell", "due-diligence", "echarts", "elixir", "flowbite", "majordomus", "osint", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "html", "shell", "css", "zola", "nodejs", "apache-echarts", "alpine-js", "flowbite-pro", "tera", "tailwind-css", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["korczis.github.io", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "prismatic", "prismatic-flipperzero", "prismatic-majordomus"]
 
 [[extra.viz]]
 kind = "pulse"

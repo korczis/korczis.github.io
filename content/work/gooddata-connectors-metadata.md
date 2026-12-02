@@ -18,6 +18,7 @@ og_image = "og/work-gooddata-connectors-metadata.png"
 schema = "project"
 keywords = ["gooddata_connectors_metadata", "Data and GIS", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "mongodb", "rspec", "travis-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["gooddata-fs", "gooddata-lcm-tool", "gooddata-ruby-examples", "grache"]
 
 [[extra.viz]]
 kind = "pulse"

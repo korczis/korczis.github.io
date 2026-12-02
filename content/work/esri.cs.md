@@ -18,6 +18,7 @@ og_image = "og/cs-work-esri.png"
 schema = "project"
 keywords = ["esri", "Data a GIS", "Ruby", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "gli", "postgresql", "postgis", "nokogiri", "rspec", "travis-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["csv2psql", "czech-stats", "data", "distance-calculator", "korczis-github-com", "simple_geocoder"]
 
 [[extra.viz]]
 kind = "pulse"

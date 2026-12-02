@@ -18,6 +18,7 @@ og_image = "og/work-skull-cpp.png"
 schema = "project"
 keywords = ["skull-cpp", "Learning and experiments", "CMake", "Makefile", "C++", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["cmake", "makefile", "cpp", "travis-ci", "repository", "commit", "open-source"]
+related_work = ["algorithms", "algorithms-ruby", "iCave", "peacemaker", "skull", "skull-c", "skull-emscripten", "skull-erlang", "skull-haskell", "skull-java", "skull-nodejs", "skull-ruby", "skull-rust"]
 
 [[extra.viz]]
 kind = "pulse"

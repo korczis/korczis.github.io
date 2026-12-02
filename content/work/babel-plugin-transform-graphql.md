@@ -18,6 +18,7 @@ og_image = "og/work-babel-plugin-transform-graphql.png"
 schema = "project"
 keywords = ["babel-plugin-transform-graphql", "Libraries", "JavaScript", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "babel", "graphql", "eslint", "open-source", "repository", "commit"]
+related_work = ["gooddata-graphql", "peg-loader"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -2,9 +2,10 @@
 
 {% block content %}
 {#- The landing (rule project.landing-contract): chapters in a fixed order with stable ids, for a
-    hiring team's first seconds and an engineer's first minutes. 1 hero, 2 #terms, 3 #track, 4 #path,
-    5 #roles, 6 #case-majordomus, 7 #experience, 8 #skills, 9 #body-of-work, 10 #instruments,
-    11 #proven, 12 #now, 13 #archive, 14 #faq, 15 #contact, then the article (16, partials/article.html).
+    hiring team's first seconds and an engineer's first minutes. 1 hero, 2 #case-majordomus,
+    3 #experience, 4 #terms, 5 #track, 6 #path, 7 #roles, 8 #skills, 9 #body-of-work, 10 #instruments,
+    11 #proven, 12 #latest, 13 #now, 14 #archive, 15 #faq, 16 #contact, then the article
+    (partials/article.html).
     Every figure is measured (data/, Zola), every element links to its page, owner facts come only
     from data/cv.toml (ADR 0004, ADR 0007 and its addendum), nothing is hidden, and ?role= only
     reorders and labels (static/js/components/hire-role.js). scripts/check-landing.mjs gates it. #}
@@ -377,7 +378,7 @@
       </div>
       <div class="min-w-0">
         <h3 class="mb-3 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="home_path_on_page", lang=lang) }}</h3>
-        {%- set on_page = [["case-majordomus", "home_forward_case", trans(key="home_path_note_version", lang=lang) | replace(from="{version}", to="v" ~ gh.majordomus.version)], ["experience", "xp_title", trans(key="home_path_note_engagements", lang=lang) | replace(from="{n}", to=n_xp ~ "")], ["terms", "home_terms_title", ""], ["track", "home_track_title", ""], ["roles", "home_roles_title", ""], ["skills", "skills_title", ""], ["body-of-work", "body_title", trans(key="home_path_note_original", lang=lang) | replace(from="{n}", to=ix.counts.own ~ "")], ["instruments", "instruments_title", trans(key="home_path_note_instruments", lang=lang) | replace(from="{n}", to=n_instr ~ "")], ["proven", "proven_title", trans(key="home_path_note_gates", lang=lang) | replace(from="{n}", to=gates.gates | length ~ "")], ["now", "home_now_title", ""], ["archive", "archive_title", ""]] %}
+        {%- set on_page = [["case-majordomus", "home_forward_case", trans(key="home_path_note_version", lang=lang) | replace(from="{version}", to="v" ~ gh.majordomus.version)], ["experience", "xp_title", trans(key="home_path_note_engagements", lang=lang) | replace(from="{n}", to=n_xp ~ "")], ["terms", "home_terms_title", ""], ["track", "home_track_title", ""], ["roles", "home_roles_title", ""], ["skills", "skills_title", ""], ["body-of-work", "body_title", trans(key="home_path_note_original", lang=lang) | replace(from="{n}", to=ix.counts.own ~ "")], ["instruments", "instruments_title", trans(key="home_path_note_instruments", lang=lang) | replace(from="{n}", to=n_instr ~ "")], ["proven", "proven_title", trans(key="home_path_note_gates", lang=lang) | replace(from="{n}", to=gates.gates | length ~ "")], ["latest", "home_latest_title", ""], ["now", "home_now_title", ""], ["archive", "archive_title", ""]] %}
         <ol class="divide-y divide-gray-200 dark:divide-gray-700">
 
           {%- for item in on_page %}{% if (item[0] != "experience" or n_xp > 0) and (hiring or (item[0] != "terms" and item[0] != "roles")) %}
@@ -591,35 +592,72 @@
     </ul>
   </section>
 
-  {#- 12. Shipping now: the last 12 months (data/recent.json) and the latest pushes (data/index.json),
-      Flowbite Pro compact list cards, then the pulse, the page's only live GitHub poller. #}
-  {%- set_global n12 = 0 %}{% set_global c12 = 0 %}{% for r in rc.repos %}{% if r.period == 12 %}{% set_global n12 = n12 + 1 %}{% set_global c12 = c12 + r.commits | default(value=[]) | length %}{% endif %}{% endfor %}
+  {#- 12. Latest activity: the most recently active original repositories on GitHub and GitLab
+      (data/recent.json, newest commit first; how many is data/site.toml [landing] latest), as the
+      Flowbite activity-log timeline: each opens its work page and shows its last commit verbatim,
+      the forges it is on, its period and its dossier's first sentence, labelled inferred with the
+      commit, date and confidence it was read at (rule project.dossiers-inferred). Beside it, the
+      ecosystem graph's model over the same repositories and every one their dossiers relate them
+      to, both ways (viz source recent.related). #}
+  {%- set ld = "en" %}{% if lang is defined %}{% set ld = lang %}{% endif -%}
+  {%- set lperiod = rc.periods | first %}
+  {%- set_global n_active = 0 %}{% set_global c_active = 0 %}{% for r in rc.repos %}{% if r.period == lperiod.months %}{% set_global n_active = n_active + 1 %}{% set_global c_active = c_active + r.commits | default(value=[]) | length %}{% endif %}{% endfor %}
+  {%- set latest_lead = trans(key="home_latest_lead", lang=lang) | replace(from="{n}", to=n_active ~ "") | replace(from="{months}", to=lperiod.months ~ "") | replace(from="{commits}", to=c_active ~ "") %}
+  <section id="latest" class="scroll-mt-24 space-y-4" aria-labelledby="latest-title">
+    <div class="grid grid-cols-1 gap-4 xl:grid-cols-3">
+      {% <card cls="xl:col-span-2" labelledby="latest-title" tag="div"> %}
+        {{ <card_head id="latest-title" title={trans(key="home_latest_title", lang=lang)} lead={latest_lead} action={trans(key="all_recent_work", lang=lang)} href={base ~ "work/"} /> }}
+        <ol class="relative ms-3 border-s border-gray-200 dark:border-gray-700">
+          {%- set_global lshown = 0 %}
+          {%- for r in rc.repos %}{% if r.period and lshown < site.landing.latest %}{% set_global lshown = lshown + 1 %}
+          {%- set lwp = get_page(path="work/" ~ (r.name | slugify) ~ xl ~ ".md") %}
+          {%- set ds = load_data(path="data/dossiers/" ~ r.name ~ ".json", required=false) %}
+          <li id="latest-{{ r.name | slugify }}" data-latest="{{ r.name }}" class="mb-6 ms-6 last:mb-0">
+            <span class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-primary-100 text-primary-700 ring-8 ring-white dark:bg-primary-900 dark:text-primary-300 dark:ring-gray-800">{{ <category_icon key={r.category} class="h-3.5 w-3.5" /> }}</span>
+            <div class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <h3 class="flex flex-wrap items-center gap-2 text-base font-semibold text-gray-900 dark:text-white"><a href="{{ lwp.permalink }}" class="hover:underline" data-latest-work>{{ r.name }}</a>{% if r.curated %}{{ <badge label={trans(key="featured", lang=lang)} tone="primary" /> }}{% endif %}</h3>
+                <time datetime="{{ r.last_commit }}" class="tabular shrink-0 text-xs text-gray-600 dark:text-gray-400">{{ r.last_commit | date(format=trans(key="fmt_date_short", lang=lang), locale=trans(key="date_locale", lang=lang)) }}</time>
+              </div>
+              <div class="mt-2 flex flex-wrap items-center gap-2" data-latest-forges="{% for host, u in r.hosts %}{{ host }}{% if not loop.last %} {% endif %}{% endfor %}" data-latest-period="{{ r.period }}">
+                {%- for host, u in r.hosts %}{% if host == "github" %}{{ <badge label="GitHub" href={u} /> }}{% else %}{{ <badge label="GitLab" href={u} /> }}{% endif %}{% endfor %}
+                {{ <badge label={trans(key="active_within", lang=lang) ~ " " ~ r.period ~ " " ~ trans(key="months", lang=lang)} tone="primary" href={base ~ "work/#period-" ~ r.period} /> }}
+              </div>
+              {%- if r.last_message %}
+              <p class="mt-3 text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="home_latest_commit", lang=lang) }}</p>
+              {%- if r.commits | length > 0 and r.commits[0].url %}
+              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white"><a href="{{ r.commits[0].url }}" class="hover:underline" data-latest-commit>{{ r.last_message }}</a></p>
+              {%- else %}
+              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-latest-commit>{{ r.last_message }}</p>
+              {%- endif %}
+              {%- endif %}
+              {%- if ds %}
+              {%- set s1 = ds.summary[ld] | split(pat=". ") | first %}{% if s1 is not ending_with(pat=".") %}{% set s1 = s1 ~ "." %}{% endif %}
+              {%- set dnote = trans(key="home_latest_dossier_note", lang=lang) | replace(from="{commit}", to="<code>" ~ ds.sources.commit | truncate(length=8, end="") ~ "</code>") | replace(from="{date}", to='<time datetime="' ~ ds.sources.read_at ~ '">' ~ ds.sources.read_at | date(format=trans(key="fmt_date_short", lang=lang), locale=trans(key="date_locale", lang=lang)) ~ "</time>") | replace(from="{confidence}", to=trans(key="dossier_confidence_" ~ ds.confidence, lang=lang)) %}
+              <div class="mt-3 rounded-lg bg-gray-50 p-3 dark:bg-gray-700" data-inferred data-dossier-commit="{{ ds.sources.commit }}">
+                <p class="text-sm text-gray-700 dark:text-gray-200">{{ <badge label={trans(key="home_latest_inferred", lang=lang)} tone="yellow" /> }} <span data-latest-summary>{{ s1 }}</span></p>
+                <p class="mt-1 text-xs text-gray-600 dark:text-gray-300">{{ dnote | safe }} <a href="{{ lwp.permalink }}#dossier-title" class="font-medium text-primary-700 hover:underline dark:text-primary-300" data-latest-dossier>{{ trans(key="home_latest_dossier_link", lang=lang) }}</a></p>
+              </div>
+              {%- endif %}
+            </div>
+          </li>
+          {%- endif %}{% endfor %}
+        </ol>
+      {% </card> %}
+      {#- The graph stays in view beside the long timeline from xl up (Pro sticky side panel). #}
+      <div class="min-w-0 xl:sticky xl:top-20 xl:self-start">
+        {%- set viz_ids = ["related"] %}{% set viz_bare = true %}{% include "partials/viz-grid.html" %}
+      </div>
+    </div>
+  </section>
+
+  {#- 13. Shipping now: the pulse of the last weeks (the page's only live GitHub poller) beside the
+      latest pushes across every original repository (data/index.json), Flowbite Pro compact list
+      card. #}
   <section id="now" class="scroll-mt-24 space-y-4" aria-labelledby="now-title">
     <h2 id="now-title" class="sr-only">{{ trans(key="home_now_title", lang=lang) }}</h2>
     <div class="grid grid-cols-1 gap-4 xl:grid-cols-3">
-      {% <card cls="xl:col-span-2" labelledby="work-title" tag="div"> %}
-        {{ <card_head id="work-title" title={trans(key="the_last_12_months", lang=lang)} lead={n12 ~ " " ~ trans(key="projects_with_a_commit_this_year", lang=lang) ~ " " ~ trans(key="home_recent_commits", lang=lang) | replace(from="{n}", to=c12 ~ "")} action={trans(key="all_recent_work", lang=lang)} href={base ~ "work/"} level="h3" /> }}
-        <ul class="divide-y divide-gray-200 dark:divide-gray-700">
-          {%- set_global shown = 0 %}
-          {%- for r in rc.repos %}{% if r.period == 12 and shown < 8 %}{% set_global shown = shown + 1 %}
-          {%- set slug = r.name | lower | replace(from=".", to="-") | replace(from="_", to="-") %}
-          <li>
-            <a href="{{ base }}work/{{ slug }}/" class="group -mx-2 flex items-center gap-4 rounded-lg px-2 py-3 hover:bg-gray-50 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:hover:bg-gray-700 dark:focus:ring-gray-700">
-              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <category_icon key={r.category} class="h-5 w-5" /> }}</span>
-              <span class="min-w-0 flex-1">
-                <span class="flex flex-wrap items-center gap-2 text-sm font-semibold text-gray-900 group-hover:underline dark:text-white">{{ r.name }}{% if r.curated %}{{ <badge label={trans(key="featured", lang=lang)} tone="primary" /> }}{% endif %}</span>
-                {%- set_global rline = "" %}{% if lang == "cs" and r.curated %}{% for p in cat.projects %}{% if p.repo == r.name %}{% set_global rline = p.tagline_cs %}{% endif %}{% endfor %}{% endif %}
-                <span class="block truncate text-sm text-gray-600 dark:text-gray-400">{% if rline %}{{ rline }}{% elif r.description %}{{ r.description }}{% elif r.readme %}{{ r.readme }}{% endif %}</span>
-              </span>
-              <span class="hidden shrink-0 text-right sm:block">
-                <time datetime="{{ r.last_commit }}" class="tabular block text-xs text-gray-600 dark:text-gray-400">{{ r.last_commit | date(format=trans(key="fmt_date_short", lang=lang), locale=trans(key="date_locale", lang=lang)) }}</time>
-                <span class="block text-xs text-gray-600 dark:text-gray-400">{% if r.languages | length > 0 %}{{ r.languages[0].name }}{% endif %}</span>
-              </span>
-            </a>
-          </li>
-          {%- endif %}{% endfor %}
-        </ul>
-      {% </card> %}
+      {%- set viz_ids = ["pulse"] %}{% set viz_bare = true %}{% include "partials/viz-grid.html" %}
       {#- Recently active: the latest pushes across every original repository (data/index.json);
           each opens its own work page (every original repository has one), in the page's language. #}
       {% <card labelledby="recent-title" tag="div"> %}
@@ -640,10 +678,9 @@
         </ul>
       {% </card> %}
     </div>
-    {%- set viz_ids = ["pulse"] %}{% set viz_bare = false %}{% include "partials/viz-grid.html" %}
   </section>
 
-  {#- 13. Explore the archive: the art visuals (night tone first), the categories beside the
+  {#- 14. Explore the archive: the art visuals (night tone first), the categories beside the
       ecosystem graph, and the timeline (Flowbite timeline, newest first, gh.timeline). #}
   <section id="archive" class="scroll-mt-24 space-y-4" aria-labelledby="archive-title">
     <div class="px-1">
@@ -701,7 +738,7 @@
   </section>
 
   {%- if hiring %}
-  {#- 14. Questions hiring teams ask: Flowbite Pro faq-sections/grid-layout from md, the
+  {#- 15. Questions hiring teams ask: Flowbite Pro faq-sections/grid-layout from md, the
       faq-sections/accordion under it (data-accordion="collapse", first item open), the questions
       of /hire/ from its one partial (the FAQPage structured data stays on /hire/). #}
   <section id="faq" class="{{ chapter }}" aria-labelledby="faq-title">
@@ -713,7 +750,7 @@
   </section>
   {%- endif %}
 
-  {#- 15. Contact: Flowbite Pro cta-sections/two-cards. While the owner is available: hiring for a
+  {#- 16. Contact: Flowbite Pro cta-sections/two-cards. While the owner is available: hiring for a
       role, or a contract; the one copy-email field; "Forward this"; the files for AI recruiting
       assistants (the wording of /hire/); then the profiles. Else the follow-the-work section. #}
   {%- if hiring %}

@@ -108,6 +108,12 @@
           "minLength": 1,
           "description": "Work pages only: the repository name in data/recent.json."
         },
+        "related_work": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true,
+          "description": "Work pages only: the repositories its dossier relates it to and those whose dossiers relate them to it (data/dossiers related, inferred, both ways), by name; the sidebar links their work pages."
+        },
         "viz": {
           "type": "array",
           "maxItems": 9,
@@ -147,6 +153,7 @@
                   "index.years",
                   "index.repos",
                   "recent.commits",
+                  "recent.related",
                   "work.commits",
                   "work.all",
                   "glossary.terms",

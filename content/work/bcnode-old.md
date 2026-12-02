@@ -18,6 +18,7 @@ og_image = "og/work-bcnode-old.png"
 schema = "project"
 keywords = ["bcnode-old", "Tools", "JavaScript", "Rust", "Yacc", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "rust", "shell", "makefile", "nodejs", "flow", "babel", "grpc", "protobuf", "libp2p", "rocksdb", "dockerfile", "jest", "webpack", "open-source", "repository", "commit"]
+related_work = ["bc-apple", "bcnode-extra-scripts", "js-libp2p-umbrella"]
 
 [[extra.viz]]
 kind = "pulse"

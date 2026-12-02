@@ -18,6 +18,7 @@ og_image = "og/work-microcrawler-js.png"
 schema = "project"
 keywords = ["microcrawler-js", "Data and GIS", "JavaScript", "Shell", "Dockerfile", "2016", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "shell", "dockerfile", "makefile", "nodejs", "babel", "rabbitmq", "couchbase", "elasticsearch", "kibana", "cheerio", "superagent", "gis", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "apollo-crawler-extension", "docks", "microcrawler", "microcrawler-browser", "microcrawler-couchapp", "microcrawler-crawler-all", "microcrawler-crawler-bam-brno-cz", "microcrawler-crawler-base", "microcrawler-crawler-craiglist-com", "microcrawler-crawler-firmy-cz", "microcrawler-crawler-google-com", "microcrawler-crawler-heureka-cz", "microcrawler-crawler-news-ycombinator-com", "microcrawler-crawler-sreality-cz", "microcrawler-crawler-xkcd-com", "microcrawler-crawler-yelp-com", "microcrawler-elixir", "microcrawler-ng"]
 
 [[extra.viz]]
 kind = "pulse"

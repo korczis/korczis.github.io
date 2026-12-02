@@ -18,6 +18,7 @@ og_image = "og/work-twitter-analysis.png"
 schema = "project"
 keywords = ["twitter-analysis", "Tools", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["open-source", "repository", "commit"]
+related_work = ["Test-Elixir", "github-extractor", "ratnet", "sandbox"]
 
 [[extra.viz]]
 kind = "pulse"

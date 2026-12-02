@@ -18,6 +18,7 @@ og_image = "og/work-apollon.png"
 schema = "project"
 keywords = ["apollon", "Systems and infrastructure", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "gli", "coreos", "etcd", "fleet", "kubernetes", "dockerfile", "aws", "digitalocean", "rspec", "github-pages", "repository", "commit", "open-source"]
+related_work = ["apollo-schemas", "cluster", "cluster-kubernetes", "docker-conf2015", "k8s-orbis-pictus", "korczis-github-com", "server-coreos"]
 
 [[extra.viz]]
 kind = "pulse"

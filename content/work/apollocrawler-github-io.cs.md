@@ -18,6 +18,7 @@ og_image = "og/cs-work-apollocrawler-github-io.png"
 schema = "project"
 keywords = ["ApolloCrawler-github-io", "Web", "HTML", "2016", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["html", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["apollo-crawler", "apollo-crawler-extension", "apollocrawler.com"]
 
 [[extra.viz]]
 kind = "pulse"

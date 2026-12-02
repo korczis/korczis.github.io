@@ -18,6 +18,7 @@ og_image = "og/cs-work-brepta.png"
 schema = "project"
 keywords = ["brepta", "Média a umění", "JavaScript", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "nodejs", "koa", "data-visualisation", "repository", "commit", "open-source"]
+related_work = []
 
 [[extra.viz]]
 kind = "pulse"

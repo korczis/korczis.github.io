@@ -18,6 +18,7 @@ og_image = "og/work-streamflow.png"
 schema = "project"
 keywords = ["streamflow", "Tools", "Rust", "Makefile", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["rust", "makefile", "clap", "csv", "tokio", "rayon", "crossbeam", "opencl", "open-source", "repository", "commit"]
+related_work = ["csv2psql", "graph-flow", "jetel", "magic", "sli2dli", "wims"]
 
 [[extra.viz]]
 kind = "pulse"

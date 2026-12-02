@@ -18,6 +18,7 @@ og_image = "og/work-ratnet.png"
 schema = "project"
 keywords = ["ratnet", "Security and OSINT", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["nodejs", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+related_work = ["korczis-github-com", "peacemaker", "twitter-analysis", "zlown"]
 
 [[extra.viz]]
 kind = "pulse"

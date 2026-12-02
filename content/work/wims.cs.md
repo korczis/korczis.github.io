@@ -18,6 +18,7 @@ og_image = "og/cs-work-wims.png"
 schema = "project"
 keywords = ["wims", "Nástroje", "Rust", "2017", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["rust", "clap", "serde", "env-logger", "open-source", "repository", "commit"]
+related_work = ["gooddata-fs", "sli2dli", "streamflow"]
 
 [[extra.viz]]
 kind = "pulse"

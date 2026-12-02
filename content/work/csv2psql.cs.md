@@ -18,6 +18,7 @@ og_image = "og/cs-work-csv2psql.png"
 schema = "project"
 keywords = ["csv2psql", "Nástroje", "Ruby", "HTML", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "html", "postgresql", "gli", "rspec", "open-source", "github-pages", "repository", "commit"]
+related_work = ["ctu-cz", "esri", "gooddata-lcm-tool", "jetel", "json2csv", "sli2dli", "streamflow", "zeman-ucet"]
 
 [[extra.viz]]
 kind = "pulse"

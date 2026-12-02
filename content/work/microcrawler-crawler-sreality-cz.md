@@ -18,6 +18,7 @@ og_image = "og/work-microcrawler-crawler-sreality-cz.png"
 schema = "project"
 keywords = ["microcrawler-crawler-sreality-cz", "Data and GIS", "JavaScript", "2016–2017", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "nodejs", "cheerio", "gis", "repository", "commit", "open-source"]
+related_work = ["mapoffacts", "microcrawler-crawler-all", "microcrawler-crawler-bam-brno-cz", "microcrawler-crawler-base", "microcrawler-js"]
 
 [[extra.viz]]
 kind = "pulse"

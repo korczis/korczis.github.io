@@ -18,6 +18,7 @@ og_image = "og/work-json2csv.png"
 schema = "project"
 keywords = ["json2csv", "Tools", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "open-source", "repository", "commit"]
+related_work = ["apollo-box", "csv2psql", "docker-datasciencetoolbox", "github-extractor", "jetel", "zeman-ucet"]
 
 [[extra.viz]]
 kind = "pulse"

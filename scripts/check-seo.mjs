@@ -12,6 +12,10 @@
 //   - Person.sameAs names profiles only: GitHub, GitLab and the data/cv.toml [links];
 //   - every data/cv.toml [[roles]] entry is a dated OrganizationRole (worksFor while it runs,
 //     alumniOf once it ended) with its organisation, which has a url only when cv.toml gives one;
+//   - inference is disclosed (rule project.dossiers-inferred): every JSON-LD node with an abstract is
+//     a CreativeWork whose creativeWorkStatus is the inferred status of its language, or is subjectOf
+//     such a CreativeWork with the same abstract; no page's description, og:description or
+//     twitter:description carries a sentence of a dossier's summary (they stay measured);
 //   - while cv.toml [hire] available: the /hire/ h1 names the author, the FAQPage questions and
 //     answers are exactly the visible accordion (data-faq-item) both ways, every hire role links at
 //     least one built work page of its language (data-hire-evidence; another language's links stay
@@ -21,6 +25,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, identity, isDefault, languages, limits, readToml } from './lib/derive.mjs';
+import { loadStrings } from './lib/strings.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs();
@@ -58,6 +63,25 @@ const KNOWS = (() => {
 })();
 const UNCLAIMED = GLOSSARY.filter((t) => t.claimed === false).flatMap((t) => [t.term, ...(t.aliases ?? [])]);
 const PROFILES = new Set([ME.githubUrl, ME.gitlabUrl, ...Object.values(CV.links ?? {})]);
+// The dossiers' summaries, by language, as their first sentence: inferred text no description holds.
+const INFERRED = loadStrings().dossier_ld_status ?? {};
+const SUMMARIES = readdirSync(join(ROOT, 'data/dossiers')).filter((f) => f.endsWith('.json'))
+  .map((f) => JSON.parse(readFileSync(join(ROOT, 'data/dossiers', f), 'utf8')))
+  .flatMap((d) => Object.entries(d.summary ?? {}).map(([l, x]) => ({ repo: d.repo, lang: l, first: String(x).split('. ')[0] })));
+let abstracts = 0;
+// Every node of the JSON-LD with an abstract discloses that it is inferred.
+function checkAbstracts(rel, lang, node) {
+  if (Array.isArray(node)) { node.forEach((n) => checkAbstracts(rel, lang, n)); return; }
+  if (!node || typeof node !== 'object') return;
+  if (node.abstract !== undefined) {
+    abstracts += 1;
+    const disclosed = (n) => n?.['@type'] === 'CreativeWork' && n.creativeWorkStatus === INFERRED[lang] && n.abstract === node.abstract;
+    if (!disclosed(node) && ![node.subjectOf ?? []].flat().some(disclosed)) {
+      fail(rel, `JSON-LD ${node['@type'] ?? 'node'} ${node['@id'] ?? ''} has an abstract no CreativeWork labels "${INFERRED[lang]}"`);
+    }
+  }
+  for (const v of Object.values(node)) checkAbstracts(rel, lang, v);
+}
 
 function checkPerson(rel, lang, person) {
   const knows = person.knowsAbout ?? [];
@@ -204,6 +228,12 @@ for (const file of html(SITE)) {
       fail(rel, `JSON-LD does not parse: ${error.message}`);
     }
     const lang = (text.match(/<html lang="([a-z]{2})/) || [])[1];
+    if (graph) checkAbstracts(rel, lang, graph);
+    for (const key of ['description', 'og:description', 'twitter:description']) {
+      const value = meta(text, key) ?? '';
+      const hit = SUMMARIES.find((x) => x.first.length > 20 && value.includes(x.first));
+      if (hit) fail(rel, `${key} carries the inferred summary of the ${hit.repo} dossier (${hit.lang}); descriptions stay measured`);
+    }
     const person = Array.isArray(graph) ? graph.find((n) => n['@type'] === 'Person') : null;
     // The Person is the same node on every page; check it where it is the page's subject.
     if (person && meta(text, 'og:type') === 'profile') checkPerson(rel, lang, person);
@@ -241,4 +271,5 @@ if (findings.length) {
 }
 console.log(`seo: ${pages} pages, ${titles.size} indexable with unique titles and descriptions, tags, images and JSON-LD valid, ` +
   `hreflang ${LANGS.join('/')} on every one, ${pairs / 2} pairs mutual; knowsAbout ${KNOWS.size} terms, sameAs ` +
-  `profiles only, ${(CV.roles ?? []).length} dated roles${HIRING ? `, /hire/ FAQ, evidence and times on ${hirePages} pages` : ''}, PASS`);
+  `profiles only, ${(CV.roles ?? []).length} dated roles${HIRING ? `, /hire/ FAQ, evidence and times on ${hirePages} pages` : ''}, ` +
+  `${abstracts} abstracts disclosed as inferred, no description carries one, PASS`);

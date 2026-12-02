@@ -18,6 +18,7 @@ og_image = "og/work-korczis-github-com.png"
 schema = "project"
 keywords = ["korczis-github-com", "Web", "CSS", "HTML", "JavaScript", "2014–2015", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["css", "html", "javascript", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["algorithms", "apollon", "books", "esri", "github-extractor", "iCave", "korczis-com", "korczis.github.io", "korczis.gitlab.io", "microcrawler", "microcrawler-couchapp", "microscratch", "peacemaker", "ratnet", "skull", "the-scratch"]
 
 [[extra.viz]]
 kind = "pulse"

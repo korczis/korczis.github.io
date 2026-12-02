@@ -18,6 +18,7 @@ og_image = "og/cs-work-czech-stats.png"
 schema = "project"
 keywords = ["czech-stats", "Data a GIS", "Elixir", "CSS", "JavaScript", "2020", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "css", "javascript", "html", "phoenix", "webpack", "gis", "repository", "commit", "open-source"]
+related_work = ["crisis-map", "ctu-cz", "data-atlas", "data-playground", "esri", "zeman-ucet"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/cs-work-microcrawler-elixir.png"
 schema = "project"
 keywords = ["microcrawler-elixir", "Data a GIS", "Elixir", "Shell", "Makefile", "2016", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "shell", "makefile", "erlang", "rabbitmq", "couchbase", "elasticsearch", "httpoison", "gis", "repository", "commit", "open-source"]
+related_work = ["docks", "gauc.ex", "hydra", "microcrawler", "microcrawler-js", "microcrawler-ng"]
 
 [[extra.viz]]
 kind = "pulse"

@@ -18,6 +18,7 @@ og_image = "og/cs-work-ares.png"
 schema = "project"
 keywords = ["ares", "Nástroje", "Ruby", "2012", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "rabbitmq", "mongodb", "open-source", "repository", "commit"]
+related_work = ["ares-api", "craftsmen", "data-atlas", "dispatcher", "job-processor", "microcrawler-crawler-firmy-cz", "sig"]
 
 [[extra.viz]]
 kind = "pulse"

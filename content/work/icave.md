@@ -18,6 +18,7 @@ og_image = "og/work-icave.png"
 schema = "project"
 keywords = ["iCave", "Tools", "C++", "Arduino", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["cpp", "arduino", "c", "open-source", "repository", "commit"]
+related_work = ["3d-print", "MinervaEye", "home", "korczis-github-com", "skull-cpp"]
 
 [[extra.viz]]
 kind = "pulse"

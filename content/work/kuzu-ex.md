@@ -18,6 +18,7 @@ og_image = "og/work-kuzu-ex.png"
 schema = "project"
 keywords = ["kuzu-ex", "Data and GIS", "Elixir", "Python", "2024", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "python", "kuzudb", "cypher", "tesla", "jason", "dockerfile", "credo", "gitlab-ci", "gis", "repository", "commit", "open-source"]
+related_work = ["nosqlight", "prism", "rocksdb_indexer"]
 
 [[extra.viz]]
 kind = "pulse"

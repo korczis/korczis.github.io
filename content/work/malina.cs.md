@@ -18,6 +18,7 @@ og_image = "og/cs-work-malina.png"
 schema = "project"
 keywords = ["malina", "Učení a experimenty", "Shell", "2013", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["shell", "raspberry-pi", "repository", "commit", "open-source"]
+related_work = ["home"]
 
 [[extra.viz]]
 kind = "pulse"

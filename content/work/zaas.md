@@ -18,6 +18,7 @@ og_image = "og/work-zaas.png"
 schema = "project"
 keywords = ["zaas", "Tools", "JavaScript", "Elixir", "Elm", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["javascript", "elixir", "elm", "rust", "html", "phoenix", "absinthe", "graphql", "postgresql", "rustler", "dockerfile", "open-source", "repository", "commit"]
+related_work = ["mapoffacts", "rustler-test", "the-scratch", "web-spa", "zeman-ucet"]
 
 [[extra.viz]]
 kind = "pulse"

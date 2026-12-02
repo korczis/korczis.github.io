@@ -18,6 +18,7 @@ og_image = "og/work-tosh.png"
 schema = "project"
 keywords = ["tosh", "Web", "Elixir", "JavaScript", "CSS", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "javascript", "css", "html", "dockerfile", "phoenix", "ecto", "postgresql", "webpack", "rust", "static-site-generator", "repository", "commit", "open-source"]
+related_work = ["the-scratch"]
 
 [[extra.viz]]
 kind = "pulse"

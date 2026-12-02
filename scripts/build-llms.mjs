@@ -9,14 +9,19 @@
 // and '## Skills' follows it, each skill measured in data/index.json (skills) with its evidence;
 // after the experience come '## Services' and '## Case studies', one line per page of each section.
 // With available = false the summary is the site's description and the Hire section is gone.
+// llms-full.txt lists every original repository; one with a dossier (data/dossiers/<repo>.json)
+// carries its summary, problem and solution on a line of its own, labelled inferred with the commit,
+// date and confidence it was read at (rule project.dossiers-inferred), never as a measured fact.
 //
 // usage: node scripts/build-llms.mjs           write both files
 //        node scripts/build-llms.mjs --check   exit 1 if either committed file is stale, or (while the
 //                                              owner is available) if the summary does not start with
 //                                              the name and the headline and name the /hire/ URL, if
 //                                              '## Hire' is not the first section, or if a skill line
-//                                              names no skill of data/index.json
-import { readFileSync, writeFileSync } from 'node:fs';
+//                                              names no skill of data/index.json, or if a dossier is
+//                                              missing from llms-full.txt or not labelled inferred
+//                                              with its commit and date
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CHECK, ROOT, config as siteConfig, contentPages, identity, isDefault, languages, readJson, readToml, report, slug } from './lib/derive.mjs';
 import { loadGlossary } from './lib/terms.mjs';
@@ -170,6 +175,11 @@ const datesOf = (r) => {
   const last = new Date(d.last_commit ?? d.pushed_at).getUTCFullYear();
   return `${first < last ? `${first}–${last}` : last}, ${d.period ? `active within ${d.period} months` : 'archive'}`;
 };
+// The dossiers: what an agent inferred from each repository's files, with its provenance.
+const dossiers = new Map(readdirSync(join(ROOT, 'data/dossiers')).filter((f) => f.endsWith('.json')).sort()
+  .map((f) => readJson(`data/dossiers/${f}`)).map((d) => [d.repo, d]));
+const dossierLabel = (d) => `Dossier, inferred from its files at commit ${d.sources.commit.slice(0, 8)} on ${d.sources.read_at}, confidence ${d.confidence} (not measured)`;
+const dossierLine = (d) => `  - ${dossierLabel(d)}: ${oneLine(d.summary.en)} Problem: ${oneLine(d.problem.en)} Solution: ${oneLine(d.solution.en)}`;
 const full = [text.trimEnd(), '', '## Every original repository', '',
   `> ${index.counts.own} repositories on GitHub and GitLab where the owner wrote at least half of the commits,`,
   `> derived ${index.generated_at}. Forks and mirrors (${index.counts.forks + index.counts.mirrors}) are not listed.`, ''];
@@ -181,6 +191,7 @@ for (const [key, category] of Object.entries(catalogue.categories)) {
     const links = [...(workPage.has(r.name) ? workPages(r.name) : []), r.hosts.github && `GitHub ${r.hosts.github}`, r.hosts.gitlab && `GitLab ${r.hosts.gitlab}`, r.site && `site ${r.site}`].filter(Boolean).join('; ');
     const facts = [r.language, datesOf(r), r.stars ? `${r.stars} stars` : null, r.supervised ? 'supervised by Majordomus' : null].filter(Boolean).join(', ');
     full.push(`- ${r.name}${r.description ? `: ${oneLine(r.description)}` : ''} (${facts}). ${links}`);
+    if (dossiers.has(r.name)) full.push(dossierLine(dossiers.get(r.name)));
   }
   full.push('');
 }
@@ -205,6 +216,21 @@ function promises(body) {
   return found;
 }
 
+// Every dossier of an original repository is in llms-full.txt, under its repository, labelled.
+function promisesFull(body) {
+  const found = [];
+  const lines = body.split('\n');
+  const listed = new Set(index.repos.map((r) => r.name));
+  for (const [repo, d] of dossiers) {
+    if (!listed.has(repo)) continue;
+    const at = lines.findIndex((l) => l.startsWith(`- ${repo}:`) || l.startsWith(`- ${repo} (`));
+    const line = lines[at + 1] ?? '';
+    if (at === -1 || !line.startsWith(`  - ${dossierLabel(d)}: `)) found.push(`static/llms-full.txt: ${repo} lacks its dossier labelled "${dossierLabel(d)}"`);
+    else if (!line.includes(oneLine(d.summary.en))) found.push(`static/llms-full.txt: ${repo}'s dossier line is not its summary`);
+  }
+  return found;
+}
+
 const outputs = [[TARGET, text], [TARGET_FULL, fullText]];
 if (CHECK) {
   const stale = outputs.filter(([path, content]) => {
@@ -214,8 +240,10 @@ if (CHECK) {
       return true;
     }
   });
-  const findings = [...stale.map(([path]) => `${path.slice(ROOT.length + 1)} is stale`), ...promises(readFileSync(TARGET, 'utf8')), ...promises(text)];
-  report([...new Set(findings)], `static/llms.txt and llms-full.txt are current${h ? '; the summary names the owner, the headline and /hire/, Hire is the first section, every skill is measured' : ''}`);
+  const findings = [...stale.map(([path]) => `${path.slice(ROOT.length + 1)} is stale`), ...promises(readFileSync(TARGET, 'utf8')), ...promises(text),
+    ...promisesFull(readFileSync(TARGET_FULL, 'utf8')), ...promisesFull(fullText)];
+  report([...new Set(findings)], `static/llms.txt and llms-full.txt are current${h ? '; the summary names the owner, the headline and /hire/, Hire is the first section, every skill is measured' : ''}; `
+    + `${dossiers.size} dossiers labelled inferred with commit and date`);
 } else {
   for (const [path, content] of outputs) writeFileSync(path, content);
   console.log('static/llms.txt and llms-full.txt written');

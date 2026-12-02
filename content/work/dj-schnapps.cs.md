@@ -18,6 +18,7 @@ og_image = "og/cs-work-dj-schnapps.png"
 schema = "project"
 keywords = ["dj-schnapps", "Média a umění", "Elixir", "CSS", "JavaScript", "2019", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "css", "javascript", "m4", "html", "makefile", "graphviz", "shell", "rust", "phoenix", "gitlab-ci", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["kanec", "oscilla", "sonic-playground"]
 
 [[extra.viz]]
 kind = "pulse"

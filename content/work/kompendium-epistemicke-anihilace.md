@@ -18,6 +18,7 @@ og_image = "og/work-kompendium-epistemicke-anihilace.png"
 schema = "project"
 keywords = ["Kompendium", "kompendium-epistemicke-anihilace", "Knowledge", "Elixir", "JavaScript", "Python", "czech", "epistemology", "flowbite", "majordomus", "manipulation", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["elixir", "javascript", "python", "html", "shell", "rust", "zola", "cytoscape-js", "apache-echarts", "alpine-js", "flowbite-pro", "tailwind-css", "p5-js", "webassembly", "playwright", "axe-core", "github-pages", "repository", "commit", "open-source"]
+related_work = ["catharsis-as-a-service", "korczis.github.io", "prism", "prismatic", "prismatic-flipperzero", "prismatic-majordomus", "sonic-playground", "the-psycho"]
 
 [[extra.viz]]
 kind = "pulse"
