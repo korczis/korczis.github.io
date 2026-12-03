@@ -11,25 +11,24 @@ on:
 permissions:
   contents: read
 
+# Two jobs, so that neither waits on the other: the browser audit of the whole site takes about as
+# long as the audit in pages.yml, and when it ran first in one job its timeout cancelled the data
+# checks with it (every scheduled run from 2026-11-27 to 2026-12-03 ended cancelled, unseen,
+# because a cancelled scheduled run notifies nobody).
 jobs:
-  production:
-    name: Production in the browser
+  data:
+    name: Live projects, data and dossiers
     runs-on: ${{ vars.PAGES_RUNNER || 'ubuntu-latest' }}
-    timeout-minutes: 20
-    env:
-      BASE_URL: https://korczis.github.io/
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
         with:
-          browser: 'true'
-      - name: Build the site the link check reads
-        run: npm run build
-      - name: Production in the browser (axe-core WCAG 2.2 AA, CLS, overflow, visuals, links)
-        run: SITE_DIR=public node scripts/audit-ui.mjs --shots "$RUNNER_TEMP/shots"
+          zola: 'false'
       - name: Every live project site answers
         run: node scripts/check-live.mjs
       - name: The data is fresh (the six-hourly refresh lands)
+        if: ${{ !cancelled() }}
         run: node scripts/check-fresh.mjs
       # The daily dossier agent keeps up (.ai/repo/workflows/daily-dossiers.md); judged here, never
       # in the refresh, so a late re-mining never stops the data from landing.
@@ -42,6 +41,23 @@ jobs:
       - name: The crawler list is re-verified (data/crawlers.toml, max_age_days)
         if: ${{ !cancelled() }}
         run: node scripts/check-discoverability.mjs --freshness
+
+  production:
+    name: Production in the browser
+    runs-on: ${{ vars.PAGES_RUNNER || 'ubuntu-latest' }}
+    # The audit alone takes more than 20 minutes on a hosted runner; 20 cancelled it every day.
+    timeout-minutes: 45
+    env:
+      BASE_URL: https://korczis.github.io/
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          browser: 'true'
+      - name: Build the site the link check reads
+        run: npm run build
+      - name: Production in the browser (axe-core WCAG 2.2 AA, CLS, overflow, visuals, links)
+        run: SITE_DIR=public node scripts/audit-ui.mjs --shots "$RUNNER_TEMP/shots"
       - name: Upload screenshots
         if: always()
         uses: actions/upload-artifact@v7
