@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "af9f928655604b65ee1fbfeeb0090738376653b6224d517afc2b8348ff093772",
+ "tree": "3fd6a81011d4a7c4ebd00da2b9a5971e73aa1b65d1cee7495f4998fa70c91bdd",
  "counts": {
-  "objects": 160,
+  "objects": 161,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -15,14 +15,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 88,
+   "rule": 89,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 395,
+  "capabilities": 396,
   "mcp_tools": 219,
-  "mcp_resources": 218,
+  "mcp_resources": 219,
   "http_routes": 223
  },
  "objects": [
@@ -1057,6 +1057,14 @@
    "title": "Work exists once it is merged, deployed and verified in production",
    "description": "A change counts only when it is on the trunk, deployed, and verified on production by Playwright and the tests; scripts/deployed.mjs fails the daily Monitor for any live project whose production is behind its trunk past the grace.",
    "path": ".ai/repo/rules/project/deployed-is-current.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.directories-described@1",
+   "kind": "rule",
+   "identity": "project.directories-described@1",
+   "title": "Every directory is described in Markdown, and its files by their own header comments",
+   "description": "data/directories.toml says what each directory is for; scripts/build-readmes.mjs derives one README.md per directory and the Directories table of README.md from it and from the files' header comments; the readmes gate refuses a directory nobody describes, an entry for a directory that is gone and a stale README.md.",
+   "path": ".ai/repo/rules/project/directories-described.v1.md"
   },
   {
    "uri": "majordomus://rule/project.dossiers-inferred@1",
