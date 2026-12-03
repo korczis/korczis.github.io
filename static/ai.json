@@ -3,13 +3,14 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "3fd6a81011d4a7c4ebd00da2b9a5971e73aa1b65d1cee7495f4998fa70c91bdd",
+ "tree": "283329417f573d3359fcf23cdc1dbd33a9b6196905c610b5767f120b83f07f84",
  "counts": {
-  "objects": 161,
+  "objects": 163,
   "kinds": {
    "adr": 10,
    "context": 21,
    "document": 10,
+   "intent": 2,
    "knowledge": 11,
    "mesh-declaration": 1,
    "policy": 1,
@@ -20,9 +21,9 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 396,
+  "capabilities": 398,
   "mcp_tools": 219,
-  "mcp_resources": 219,
+  "mcp_resources": 221,
   "http_routes": 223
  },
  "objects": [
@@ -353,6 +354,22 @@
    "title": "korczis.github.io",
    "description": null,
    "path": "README.md"
+  },
+  {
+   "uri": "majordomus://intent/merged-deployed-verified-enforced",
+   "kind": "intent",
+   "identity": "merged-deployed-verified-enforced",
+   "title": "Work is finished only when it is merged, deployed and verified, and finish refuses anything less",
+   "description": "Owner, 2026-12-03, verbatim: \\\"Co není integrated na main/master, deployed na web, verified using playwright a testy, tak neexistuje.\\\" In this repository majordomus finish refuses a completed outcome unless the task's head is on the trunk, served by production and verified there.",
+   "path": ".ai/repo/project/intents/merged-deployed-verified-enforced.yaml"
+  },
+  {
+   "uri": "majordomus://intent/work-through-intents-and-ui",
+   "kind": "intent",
+   "identity": "work-through-intents-and-ui",
+   "title": "Everything is handled through intents and an interactive UI, and described in .ai and Markdown",
+   "description": "Owner, 2026-12-03, verbatim: \\\"at se da vse resit pres intents + interaktivni ui, vse popsano v .ai + **/**/*.md\\\". Work on this repository can be started, followed and closed through intents and an interactive UI, and every part of the repository is described in .ai/ and in Markdown.",
+   "path": ".ai/repo/project/intents/work-through-intents-and-ui.yaml"
   },
   {
    "uri": "majordomus://knowledge/ai-readers-and-sourcing-tools",
