@@ -13,7 +13,7 @@ skill = "compliance-mapping"
 og_title = "Regulatory compliance mapping: skills"
 og_image = "og/skill-compliance-mapping.png"
 schema = "skill"
-terms = ["skill", "regulatory-compliance", "alpine-js", "apache-echarts", "axe-core", "css", "elixir", "esbuild", "flowbite-pro", "github-actions", "github-pages", "html"]
+terms = ["skill", "regulatory-compliance", "alpine-js", "apache-echarts", "axe-core", "esbuild", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "majordomus"]
 keywords = ["Regulatory compliance mapping", "Sanctions, PEP and beneficial-ownership screening", "External attack surface and cyber-exposure assessment", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ The concept behind it: [Regulatory compliance](@/glossary/regulatory-compliance.
 
 Services that draw on it: [Sanctions, PEP and beneficial-ownership screening](@/services/compliance-screening.md) and [External attack surface and cyber-exposure assessment](@/services/attack-surface.md).
 
-Practised with: [Alpine.js](@/glossary/alpine-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [axe-core](@/glossary/axe-core.md), [CSS](@/glossary/css.md), [Elixir](@/glossary/elixir.md), [esbuild](@/glossary/esbuild.md), [Flowbite Pro](@/glossary/flowbite-pro.md) and [GitHub Actions](@/glossary/github-actions.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [axe-core](@/glossary/axe-core.md), [esbuild](@/glossary/esbuild.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md) and [HTML](@/glossary/html.md).
 
-Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site).
+Public work whose own words show it: [korczis.github.io](https://github.com/korczis/korczis.github.io) and [prismatic-site](https://github.com/korczis/prismatic-site).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

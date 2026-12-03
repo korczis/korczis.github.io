@@ -17,7 +17,7 @@ definition = "Engine pro testování přístupnosti, který kontroluje vykreslen
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
 pages = ["services/compliance-screening.cs.md", "skills/compliance-mapping.cs.md", "skills/interactive-visualisation.cs.md", "skills/ownership-analysis.cs.md", "work/algoglyph.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md"]
-related = ["flowbite-pro", "html", "alpine-js", "github-pages", "javascript", "apache-echarts", "playwright", "github-actions"]
+related = ["flowbite-pro", "html", "javascript", "alpine-js", "github-pages", "apache-echarts", "playwright", "github-actions"]
 og_title = "axe-core: slovník"
 og_image = "og/cs-glossary-axe-core.png"
 keywords = ["axe-core", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ axe-core je součástí 7 mých veřejných repozitářů, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2), [Web](@/projects/web.cs.md) (2), [Znalosti](@/projects/knowledge.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.
+Naposledy: [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [korczis.github.io](@/work/korczis-github-io.cs.md); [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.
 
 6 z těchto projektů běží jako živé weby.
 

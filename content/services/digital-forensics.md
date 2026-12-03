@@ -14,7 +14,7 @@ icon = "lock"
 og_title = "Digital forensics and evidence preservation"
 og_image = "og/service-digital-forensics.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "lean", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "html", "javascript", "github-actions", "python", "shell", "flowbite-pro", "github-pages", "playwright", "tailwind-css", "alpine-js"]
+terms = ["service", "elixir", "postgresql", "lean", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "html", "javascript", "github-actions", "flowbite-pro", "github-pages", "playwright", "python", "shell", "tailwind-css", "alpine-js"]
 keywords = ["Digital forensics and evidence preservation", "Web and media forensics", "Chain of custody", "Infrastructure OSINT", "Audit trail", "Narrative and reputation analysis", "Source reliability", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,9 +34,9 @@ It draws on these skills: [Web and media forensics](@/skills/media-forensics.md)
 
 It is built with [Elixir](@/glossary/elixir.md), [PostgreSQL](@/glossary/postgresql.md) and [Lean](@/glossary/lean.md).
 
-The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [GitHub Actions](@/glossary/github-actions.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md) and [Playwright](@/glossary/playwright.md).
+The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [GitHub Actions](@/glossary/github-actions.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md) and [Shell](@/glossary/shell.md).
 
-9 public repositories show its skills (9 by their own words).
+10 public repositories show its skills (10 by their own words).
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

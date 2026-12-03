@@ -17,7 +17,7 @@ definition = "Recovering and examining digital evidence so that what it shows, a
 aliases = []
 reference = { title = "NIST: digital forensics", url = "https://www.nist.gov/digital-evidence" }
 pages = ["services/_index.md", "services/digital-forensics.md", "services/digital-investigation.md", "skills/_index.md", "skills/media-forensics.md"]
-related = ["alpine-js", "attack-surface", "dockerfile", "flowbite-pro", "github-actions", "html", "javascript", "playwright"]
+related = ["alpine-js", "attack-surface", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "python"]
 og_title = "Digital forensics: glossary"
 og_image = "og/glossary-digital-forensics.png"
 keywords = ["Digital forensics", "Concept", "Glossary", "Tomas Korcak"]

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Extrémně rychlý bundler a minifikátor JavaScriptu a CSS napsaný v Go; Phoenix s ním sestavuje své assety."
 aliases = []
 reference = { title = "esbuild documentation", url = "https://esbuild.github.io/" }
-pages = ["skills/compliance-mapping.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/prismatic-site.cs.md", "work/vomaste-cz.cs.md"]
-related = ["css", "github-pages", "html", "alpine-js", "axe-core", "commit", "flowbite-pro", "github-actions"]
+pages = ["skills/compliance-mapping.cs.md", "skills/due-diligence.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/prismatic-site.cs.md", "work/vomaste-cz.cs.md"]
+related = ["github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "playwright", "tailwind-css"]
 og_title = "esbuild: slovník"
 og_image = "og/cs-glossary-esbuild.png"
 keywords = ["esbuild", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The owner's supervisory layer for AI-assisted work: one policy for every coding agent, scoped tasks, and finishes that must be proven."
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
-pages = ["about.md", "hire.md", "interfaces.md", "quality.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/m-and-a.md", "skills/data-room.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/ownership-analysis.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
-related = ["alpine-js", "flowbite-pro", "javascript", "github-actions", "html", "apache-echarts", "claude-api", "dockerfile"]
+pages = ["about.md", "hire.md", "interfaces.md", "quality.md", "services/ai-engineering-governance.md", "services/attack-surface.md", "services/compliance-screening.md", "services/due-diligence.md", "services/m-and-a.md", "skills/compliance-mapping.md", "skills/data-room.md", "skills/due-diligence.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/ownership-analysis.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
+related = ["alpine-js", "flowbite-pro", "javascript", "github-actions", "html", "apache-echarts", "elixir", "github-pages"]
 og_title = "Majordomus: glossary"
 og_image = "og/glossary-majordomus.png"
 keywords = ["Majordomus", "Technology", "Glossary", "Tomas Korcak"]

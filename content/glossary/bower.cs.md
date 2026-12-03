@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Raný správce balíčků pro frontendové knihovny, dnes nahrazený npm a bundlery."
 aliases = []
 reference = { title = "Bower", url = "https://bower.io/" }
-pages = ["services/attack-surface.cs.md", "skills/change-monitoring.cs.md", "work/generator-microscratch.cs.md", "work/korczis-com.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md", "work/pavian-eu.cs.md", "work/web-spa.cs.md"]
-related = ["javascript", "bootstrap", "commit", "css", "open-source", "repository", "couchdb", "html"]
+pages = ["skills/change-monitoring.cs.md", "work/generator-microscratch.cs.md", "work/korczis-com.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md", "work/pavian-eu.cs.md", "work/web-spa.cs.md"]
+related = ["javascript", "bootstrap", "commit", "open-source", "repository", "css", "static-site-generator", "couchdb"]
 og_title = "Bower: slovník"
 og_image = "og/cs-glossary-bower.png"
 keywords = ["Bower", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -14,7 +14,7 @@ icon = "puzzle"
 og_title = "Podpora rozhodování a AI agenti pro analytiky"
 og_image = "og/cs-service-decision-support-ai.png"
 schema = "service"
-terms = ["service", "elixir", "mcp", "claude-api", "ollama", "phoenix", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "html", "javascript", "shell", "flowbite-pro", "tailwind-css", "github-actions", "alpine-js", "python", "playwright", "dockerfile"]
+terms = ["service", "elixir", "mcp", "claude-api", "ollama", "phoenix", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "html", "javascript", "flowbite-pro", "shell", "tailwind-css", "github-actions", "alpine-js", "python", "github-pages", "playwright"]
 keywords = ["Podpora rozhodování a AI agenti pro analytiky", "Agenti s LLM", "Podpora rozhodování", "Napadnutelná rozhodnutí", "Transformace s AI", "Orchestrace", "Vytěžování dokumentů", "Auditní stopa", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -34,9 +34,9 @@ Agenti pracují přes řízená rozhraní nástrojů; každý výstup AI čeká 
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [MCP](@/glossary/mcp.cs.md), [Claude API](@/glossary/claude-api.cs.md), [Ollama](@/glossary/ollama.cs.md) a [Phoenix](@/glossary/phoenix.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Shell](@/glossary/shell.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Python](@/glossary/python.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Python](@/glossary/python.cs.md).
 
-Její dovednosti dokládá 13 veřejných repozitářů (13 vlastními slovy).
+Její dovednosti dokládá 15 veřejných repozitářů (15 vlastními slovy).
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

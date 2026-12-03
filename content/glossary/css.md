@@ -16,8 +16,8 @@ kind = "language"
 definition = "The style language of the web: layout, colour and typography of HTML."
 aliases = []
 reference = { title = "MDN Web Docs: CSS", url = "https://developer.mozilla.org/en-US/docs/Web/CSS" }
-pages = ["projects/web.md", "services/attack-surface.md", "services/reputation-intelligence.md", "skills/change-monitoring.md", "skills/compliance-mapping.md", "skills/decision-support.md", "skills/due-diligence.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "work/annasabatova-cz.md", "work/apollocrawler-com.md", "work/astronomists.md", "work/astudo.md", "work/bubbler.md", "work/catharsis-as-a-service.md", "work/craftsmen.md", "work/crisis-map.md", "work/czech-stats.md", "work/dj-schnapps.md", "work/gooddata-graphql.md", "work/gooddata-rails-app.md", "work/hydra.md", "work/kanec.md", "work/korczis-com.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/lethe-it.md", "work/majordomus-reel.md", "work/maze.md", "work/microcrawler-couchapp.md", "work/microscratch.md", "work/nestravenkam.md", "work/oscilla.md", "work/pavian-eu.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/prismatic.md", "work/rest-hello-world-benchmark.md", "work/solr-core-minimal.md", "work/sonic-playground.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md", "work/u-tygra.md", "work/vomaste-cz.md"]
-related = ["javascript", "repository", "commit", "open-source", "html", "shell", "elixir", "tailwind-css"]
+pages = ["projects/web.md", "services/reputation-intelligence.md", "skills/change-monitoring.md", "skills/registry-intelligence.md", "work/annasabatova-cz.md", "work/apollocrawler-com.md", "work/astronomists.md", "work/astudo.md", "work/bubbler.md", "work/catharsis-as-a-service.md", "work/craftsmen.md", "work/crisis-map.md", "work/czech-stats.md", "work/dj-schnapps.md", "work/gooddata-graphql.md", "work/gooddata-rails-app.md", "work/hydra.md", "work/kanec.md", "work/korczis-com.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/lethe-it.md", "work/majordomus-reel.md", "work/maze.md", "work/microcrawler-couchapp.md", "work/microscratch.md", "work/nestravenkam.md", "work/oscilla.md", "work/pavian-eu.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/prismatic.md", "work/rest-hello-world-benchmark.md", "work/solr-core-minimal.md", "work/sonic-playground.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md", "work/u-tygra.md", "work/vomaste-cz.md"]
+related = ["javascript", "repository", "commit", "open-source", "html", "shell", "elixir", "phoenix"]
 og_title = "CSS: glossary"
 og_image = "og/glossary-css.png"
 keywords = ["CSS", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written CSS in 27 public repositories, from 2014 to 2026; in 4 of them it is the main language.
+I have written CSS in 26 public repositories, from 2014 to 2026; in 4 of them it is the main language.
 
-What it was for: [Web](@/projects/web.md) (11), [Tools](@/projects/tools.md) (6), [Data and GIS](@/projects/data.md) (5) and [Media and art](@/projects/media.md) (2).
+What it was for: [Web](@/projects/web.md) (10), [Tools](@/projects/tools.md) (6), [Data and GIS](@/projects/data.md) (5) and [Media and art](@/projects/media.md) (2).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy; [astronomists](@/work/astronomists.md).
+Most recently: [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy; [astronomists](@/work/astronomists.md); [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.
 
 6 of these projects run as live sites.
 

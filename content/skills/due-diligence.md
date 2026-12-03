@@ -13,7 +13,7 @@ skill = "due-diligence"
 og_title = "Due diligence: skills"
 og_image = "og/skill-due-diligence.png"
 schema = "skill"
-terms = ["skill", "due-diligence", "html", "javascript", "playwright", "python", "shell", "tailwind-css", "alpine-js", "claude-api", "css", "dockerfile"]
+terms = ["skill", "due-diligence", "html", "javascript", "playwright", "tailwind-css", "alpine-js", "esbuild", "flowbite-pro", "github-actions", "github-pages", "majordomus"]
 keywords = ["Due diligence", "Corporate and counterparty due diligence", "M&A pre-deal screening and analysis", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [Due diligence](@/glossary/due-diligence.md).
 
 Services that draw on it: [Corporate and counterparty due diligence](@/services/due-diligence.md) and [M&A pre-deal screening and analysis](@/services/m-and-a.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md) and [Claude API](@/glossary/claude-api.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Playwright](@/glossary/playwright.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [esbuild](@/glossary/esbuild.md), [Flowbite Pro](@/glossary/flowbite-pro.md) and [GitHub Actions](@/glossary/github-actions.md).
 
-Public work whose own words show it: [vomaste.cz](https://github.com/korczis/vomaste.cz).
+Public work whose own words show it: [vomaste.cz](https://github.com/korczis/vomaste.cz) and [korczis.github.io](https://github.com/korczis/korczis.github.io).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

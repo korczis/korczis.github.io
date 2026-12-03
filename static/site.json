@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-02T13:01:34Z",
-  "index": "2026-12-02T04:51:12Z"
+  "snapshot": "2026-12-03T05:22:26Z",
+  "index": "2026-12-03T05:30:15Z"
  },
  "pages": [
   {
@@ -7531,7 +7531,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 1. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 2. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -19484,8 +19484,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-02T02:00:48Z",
-   "last_commit": "2026-12-02T00:53:49Z",
+   "active": "2026-12-03T04:59:37Z",
+   "last_commit": "2026-12-03T04:59:34Z",
    "period": 12,
    "archive": false,
    "stars": 1,
@@ -19505,8 +19505,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/sonic-playground/",
    "created": "2026-11-12T00:48:36Z",
-   "active": "2026-12-01T23:02:33Z",
-   "last_commit": "2026-12-01T22:44:11Z",
+   "active": "2026-12-03T03:07:34Z",
+   "last_commit": "2026-12-03T02:52:21Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19526,8 +19526,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-01T07:23:55Z",
-   "last_commit": "2026-12-01T07:22:56Z",
+   "active": "2026-12-02T23:41:59Z",
+   "last_commit": "2026-12-02T23:13:02Z",
    "period": 12,
    "archive": false,
    "stars": 0,
