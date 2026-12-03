@@ -3,8 +3,8 @@ id: project.blog-bilingual
 version: 1
 kind: rule
 title: Every blog post exists in every language, dated and tagged alike, with no draft left; it is linked everywhere it belongs
-description: content/blog/ holds the blog, newest first; each post is <slug>.md plus a translation per language with the same date, the same number of tags (paired by position), the same glossary terms (blog always), template post.html, schema post and the Open Graph card og/<prefix>blog-<slug>.png; scripts/new-post.mjs starts a post and scripts/check-blog.mjs refuses a missing language, a mismatch or a leftover DRAFT.
-statement: Start a post with npm run post (scripts/new-post.mjs) or write the same front matter by hand; publish it only in every language of the site, with one date that is not ahead, equal tag counts in the same order, equal terms that include blog, template post.html, schema post and og_image og/<prefix>blog-<slug>.png; leave no DRAFT; date no page but a blog post (the Atom feeds hold every dated page); and keep the blog, front-matter, glossary, og, seo, i18n and audit gates passing.
+description: content/blog/ holds the blog, newest first; each post is <slug>.md plus a translation per language with the same date, the same number of tags (paired by position), the same glossary terms (blog always), template post.html, schema post and the Open Graph card og/<prefix>blog-<slug>.png; scripts/new-post.mjs starts a post and scripts/check-blog.mjs refuses a missing language, a mismatch a cross-language link, a leftover DRAFT: or a block that does not parse.
+statement: Start a post with npm run post (scripts/new-post.mjs) or write the same front matter by hand; publish it only in every language of the site, with one date that is not ahead, equal tag counts in the same order, equal terms that include blog, template post.html, schema post and og_image og/<prefix>blog-<slug>.png; link each translation's pages in its language; leave no DRAFT:; date no page but a blog post (the Atom feeds hold every dated page); and keep the blog, front-matter, glossary, og, seo, i18n and audit gates passing.
 status: active
 class: blocking
 depends_on: [project.i18n-everywhere@1, project.front-matter-contract@2, project.pages-are-articles@1, project.seo-derived@2, project.everything-interlinked@1, project.ui-uses-flowbite-pro@1, project.new-code-tested@1]
@@ -27,12 +27,14 @@ everything it touches, not only from /blog/.
 - **One command.** `npm run post -- --title "…" --title-cs "…" --tags "A,B"` writes the post in
   every language with today's date and the derived front matter: the slug from the English title,
   the glossary terms the tags name (by id, name or alias, `blog` always), the keywords from the tags
-  and the author, the card path from the slug. Each file carries `DRAFT` until its text is written.
+  and the author, the card path from the slug. Each file carries `DRAFT:` until its text is written.
 - **Every language, alike.** `scripts/check-blog.mjs` fails on a missing language, a slug that is
   not kebab-case, a date that is not `YYYY-MM-DD`, differs between languages or lies more than a day
   ahead, a template other than `post.html`, a schema other than `post`, a card path off the
   convention, unequal tag counts or no tags (the tag at one position is its translation; base.html
-  pairs tag pages that way), unequal terms or terms without `blog`, and any `DRAFT` left. It proves
+  pairs tag pages that way), unequal terms or terms without `blog`, a translation that links a page of another language
+  (`@/x.md` from a `.cs.md`: Zola resolves it to the default language), any `DRAFT:` left, and a
+  ```mermaid or ```viz block that does not parse. It proves
   itself on a scratch post from `new-post.mjs`: the draft is refused, and so is each defect put into
   a finished copy, by name.
 - **Only posts are dated.** Zola's feeds hold every dated page, so `date` belongs to blog posts

@@ -3,7 +3,7 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "e18c299a3f92f97ffdcbb88c5d0d87a7fe22c71c6b5168a80b862d63b37e58c2",
+ "tree": "6c2454511cdec9b1db89330557ebad4c29a0b59735f87c7d5a8c23e9ca31bbbe",
  "counts": {
   "objects": 160,
   "kinds": {
@@ -1023,7 +1023,7 @@
    "kind": "rule",
    "identity": "project.blog-bilingual@1",
    "title": "Every blog post exists in every language, dated and tagged alike, with no draft left; it is linked everywhere it belongs",
-   "description": "content/blog/ holds the blog, newest first; each post is <slug>.md plus a translation per language with the same date, the same number of tags (paired by position), the same glossary terms (blog always), template post.html, schema post and the Open Graph card og/<prefix>blog-<slug>.png; scripts/new-post.mjs starts a post and scripts/check-blog.mjs refuses a missing language, a mismatch or a leftover DRAFT.",
+   "description": "content/blog/ holds the blog, newest first; each post is <slug>.md plus a translation per language with the same date, the same number of tags (paired by position), the same glossary terms (blog always), template post.html, schema post and the Open Graph card og/<prefix>blog-<slug>.png; scripts/new-post.mjs starts a post and scripts/check-blog.mjs refuses a missing language, a mismatch a cross-language link, a leftover DRAFT: or a block that does not parse.",
    "path": ".ai/repo/rules/project/blog-bilingual.v1.md"
   },
   {
