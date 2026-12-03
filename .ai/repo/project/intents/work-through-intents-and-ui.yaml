@@ -1,0 +1,8 @@
+id: work-through-intents-and-ui
+title: "Everything is handled through intents and an interactive UI, and described in .ai and Markdown"
+statement: "Owner, 2026-12-03, verbatim: \"at se da vse resit pres intents + interaktivni ui, vse popsano v .ai + **/**/*.md\". Work on this repository can be started, followed and closed through intents and an interactive UI, and every part of the repository is described in .ai/ and in Markdown."
+invariants: []
+milestones: []
+satisfaction: []
+created_at: 2026-12-03
+updated_at: 2026-12-03
