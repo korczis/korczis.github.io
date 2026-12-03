@@ -3,7 +3,7 @@
 title = "Pravidla jako kód"
 description = "Pravidla vedená jako kód vedle toho, co řídí, kontrolovaná automaticky při každé změně místo čtení a pamatování."
 template = "term.html"
-weight = 267
+weight = 269
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]

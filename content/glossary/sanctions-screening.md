@@ -3,7 +3,7 @@
 title = "Sanctions screening"
 description = "Checking people and companies against sanctions lists and politically exposed persons before a business relationship, as anti-money-laundering rules require."
 template = "term.html"
-weight = 273
+weight = 275
 
 [taxonomies]
 tags = ["Glossary", "Concept"]

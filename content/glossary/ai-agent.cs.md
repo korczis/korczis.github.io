@@ -3,7 +3,7 @@
 title = "AI agent"
 description = "Program, který s pomocí jazykového modelu plánuje a jedná (upravuje kód, spouští příkazy) k cíli; Majordomus nutí takové agenty doložit práci."
 template = "term.html"
-weight = 235
+weight = 236
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]

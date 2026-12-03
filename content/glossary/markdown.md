@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A plain-text format whose light marks (headings, lists, links) render as HTML; READMEs and this site's pages are written in it."
 aliases = []
 reference = { title = "CommonMark", url = "https://commonmark.org/" }
-pages = ["work/books.md", "work/corvidae.md", "work/datasciencecoursera.md", "work/ght.md", "work/ideas.md", "work/marketing-ideas.md", "work/past.md", "work/prismatic-blog.md", "work/reading.md", "work/tinder-nomics.md"]
-related = ["commit", "open-source", "repository", "data-visualisation", "dev-containers", "dockerfile", "elixir", "geojson"]
+pages = ["blog/_index.md", "blog/daily-bilingual-blog.md", "work/books.md", "work/corvidae.md", "work/datasciencecoursera.md", "work/ght.md", "work/ideas.md", "work/marketing-ideas.md", "work/past.md", "work/prismatic-blog.md", "work/reading.md", "work/tinder-nomics.md"]
+related = ["commit", "open-source", "repository", "blog", "i18n", "web-feed", "zola", "data-visualisation"]
 og_title = "Markdown: glossary"
 og_image = "og/glossary-markdown.png"
 keywords = ["Markdown", "Technology", "Glossary", "Tomas Korcak"]

@@ -3,7 +3,7 @@
 title = "Řetězec úschovy"
 description = "Záznam o tom, kdo důkaz získal, kdy a jak, a čímkoli prošel, aby šlo doložit jeho neporušenost."
 template = "term.html"
-weight = 240
+weight = 242
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]

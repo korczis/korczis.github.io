@@ -3,7 +3,7 @@
 title = "Xcode"
 description = "Vývojové prostředí Applu pro stavbu, testování a vydávání aplikací pro jeho platformy."
 template = "term.html"
-weight = 230
+weight = 231
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

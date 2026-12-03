@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+
+{#- One blog post (content/blog/<slug>.md and its translation; rule project.blog-bilingual), the
+    Flowbite Pro publisher article (blog-templates/right-sidebar) inside the application shell: the
+    byline (author, dates, reading time, the post in the other language), the tags, the cover (the
+    post's Open Graph card), the body as Publisher prose; beside it the table of contents and the
+    feed. Under it the related posts (most shared tags first, then the newest; data/site.toml
+    [blog] related) and the older and newer post. The concepts card follows from
+    partials/article.html, which leaves the body to this template. #}
+{% block content %}
+{%- set lp = "" %}{% if lang is defined and lang != config.default_language %}{% set lp = "/" ~ lang %}{% endif -%}
+{%- set bs = load_data(path="data/site.toml") -%}
+{%- set blog_url = get_url(path="@/blog/_index.md", lang=lang) -%}
+{%- if lang == config.default_language %}{% set bsec = get_section(path="blog/_index.md") %}{% else %}{% set bsec = get_section(path="blog/_index." ~ lang ~ ".md") %}{% endif -%}
+{%- if lang == config.default_language %}{% set aname = config.extra.author %}{% else %}{% set aname = config.extra.author_native %}{% endif -%}
+{{ <page_header title={page.title} lead={page.description} parent={trans(key="nav_blog", lang=lang)} parent_url={blog_url} lang={lang} icon="pencil" /> }}
+
+<div class="space-y-4 px-4 pt-6">
+  <div class="grid grid-cols-1 gap-4 xl:grid-cols-[minmax(0,1fr)_18rem]">
+    <article class="min-w-0 rounded-lg bg-white p-4 shadow dark:bg-gray-800 sm:p-6 xl:p-8" aria-label="{{ page.title }}" data-post>
+      {#- The byline (publisher blog-templates: the author block), then the tags. #}
+      <header class="mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-gray-200 pb-6 dark:border-gray-700">
+        <address class="flex items-center gap-3 not-italic">
+          <span class="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary-100 text-lg font-bold text-primary-800 dark:bg-primary-900 dark:text-primary-300" aria-hidden="true">{% for w in aname | split(pat=" ") %}{{ w | truncate(length=1, end="") }}{% endfor %}</span>
+          <span class="min-w-0">
+            <span class="block text-xs text-gray-600 dark:text-gray-400">{{ trans(key="blog_by", lang=lang) }}</span>
+            <a rel="author" href="{{ get_url(path='@/about.md', lang=lang) }}" class="text-lg font-bold text-gray-900 hover:underline dark:text-white">{{ aname }}</a>
+            <span class="tabular block text-sm text-gray-600 dark:text-gray-400">{{ trans(key="blog_published", lang=lang) }} {{ <post_date date={page.date} lang={lang} /> }}{% if page.updated and page.updated != page.date %} · {{ trans(key="blog_updated", lang=lang) }} {{ <post_date date={page.updated} lang={lang} /> }}{% endif %} · {{ trans(key="blog_minutes", lang=lang) | replace(from="{n}", to=page.reading_time ~ "") }}</span>
+          </span>
+        </address>
+        {%- for tr in page.translations %}{% if tr.lang != lang %}
+        <a href="{{ tr.permalink }}" hreflang="{{ tr.lang }}" lang="{{ tr.lang }}" class="inline-flex items-center gap-2 rounded-lg border border-gray-200 px-3 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-600 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-primary-800">{{ <icon name="language" class="h-4 w-4" /> }}{{ trans(key="blog_translation_note", lang=lang) }}</a>
+        {%- endif %}{% endfor %}
+      </header>
+      {%- if page.taxonomies.tags is defined %}
+      <ul class="mb-6 flex flex-wrap gap-2" aria-label="{{ trans(key='tags', lang=lang) }}">
+        {%- for t in page.taxonomies.tags %}
+        <li>{{ <chip label={t} href={get_taxonomy_url(kind="tags", name=t, lang=lang)} size="xs" variant="primary" icon="tag" /> }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+      <img src="{{ get_url(path=page.extra.og_image) }}" alt="" width="1200" height="630" fetchpriority="high" class="mb-8 aspect-[1200/630] w-full rounded-lg bg-gray-900 object-cover">
+      <div class="format format-blue max-w-none dark:format-invert lg:format-lg">{% include "partials/post-body.html" %}</div>
+    </article>
+
+    <aside class="min-w-0 space-y-4 print:hidden" aria-label="{{ trans(key='blog_toc', lang=lang) }}">
+      <div class="space-y-4 xl:sticky xl:top-20">
+        {%- if page.toc | length > 0 %}
+        {% <card labelledby="toc-title"> %}
+          {{ <card_head id="toc-title" title={trans(key="blog_toc", lang=lang)} /> }}
+          <ol class="space-y-2 text-sm">
+            {%- for h in page.toc %}
+            <li><a href="{{ h.permalink | safe }}" class="text-gray-700 hover:text-primary-700 hover:underline dark:text-gray-300 dark:hover:text-primary-300">{{ h.title }}</a>
+              {%- if h.children | length > 0 %}
+              <ol class="mt-2 space-y-2 border-l border-gray-200 pl-3 dark:border-gray-700">
+                {%- for c in h.children %}<li><a href="{{ c.permalink | safe }}" class="text-gray-600 hover:text-primary-700 hover:underline dark:text-gray-400 dark:hover:text-primary-300">{{ c.title }}</a></li>{% endfor %}
+              </ol>
+              {%- endif %}
+            </li>
+            {%- endfor %}
+          </ol>
+        {% </card> %}
+        {%- endif %}
+        {% <card labelledby="follow-title"> %}
+          {{ <card_head id="follow-title" title={trans(key="blog_subscribe", lang=lang)} lead={trans(key="blog_subscribe_lead", lang=lang)} /> }}
+          <div class="flex flex-wrap gap-3">
+            {{ <button label={trans(key="blog_feed", lang=lang)} href={get_url(path="atom.xml", lang=lang)} icon="rss" /> }}
+            {{ <button label={trans(key="blog_all", lang=lang)} href={blog_url} variant="secondary" /> }}
+          </div>
+        {% </card> %}
+      </div>
+    </aside>
+  </div>
+
+  {#- Related posts: the most shared tags first (5 or more count as 5), newest first within a
+      count; then the newest of the rest, until data/site.toml [blog] related. #}
+  {%- set want = bs.blog.related %}
+  {%- set mine = page.taxonomies.tags | default(value=[]) %}
+  {%- set_global shown = 0 %}{% set_global picked = "|" %}
+  {%- if bsec.pages | length > 1 %}
+  <section aria-labelledby="related-title">
+    <div class="mb-3">
+      <h2 id="related-title" class="text-xl font-bold text-gray-900 dark:text-white">{{ trans(key="blog_related", lang=lang) }}</h2>
+      <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ trans(key="blog_related_lead", lang=lang) }}</p>
+    </div>
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-2 2xl:grid-cols-3">
+      {%- for k in [5, 4, 3, 2, 1, 0] %}
+      {%- for p in bsec.pages %}{% if p.permalink != page.permalink and shown < want and not ("|" ~ p.permalink ~ "|") in picked %}
+      {%- set_global ov = 0 %}{% for t in p.taxonomies.tags | default(value=[]) %}{% if t in mine %}{% set_global ov = ov + 1 %}{% endif %}{% endfor %}
+      {%- if ov > 5 %}{% set_global ov = 5 %}{% endif %}
+      {%- if ov == k %}{% set_global shown = shown + 1 %}{% set_global picked = picked ~ p.permalink ~ "|" %}
+      {{ <post_card p={p} lang={lang} /> }}
+      {%- endif %}
+      {%- endif %}{% endfor %}
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
+
+  {#- Sorted by date, Zola's lower page is the older post and its higher the newer one. #}
+  {%- if page.lower %}{% set lo = page.lower %}{% else %}{% set lo = {"permalink": "", "title": "", "description": ""} %}{% endif %}
+  {%- if page.higher %}{% set hi = page.higher %}{% else %}{% set hi = {"permalink": "", "title": "", "description": ""} %}{% endif %}
+  {{ <pager lang={lang} label={trans(key="blog_all", lang=lang)} prev_href={lo.permalink} prev_title={lo.title} prev_note={lo.description} prev_word={trans(key="blog_older", lang=lang)} next_href={hi.permalink} next_title={hi.title} next_note={hi.description} next_word={trans(key="blog_newer", lang=lang)} /> }}
+</div>
+{% endblock content %}
+
+{#- The visuals a post draws from its Markdown (partials/post-body.html): ```mermaid is the flow
+    simulator, a ```viz block names its kind; each registered kind (the front-matter schema's enum,
+    written by scripts/check-viz-layer.mjs --fix) whose block the body holds is loaded once. #}
+{% block scripts %}
+{%- set vschema = load_data(path="static/schemas/front-matter.schema.json") %}
+{%- for k in vschema.properties.extra.properties.viz.items.properties.kind.enum %}
+{%- if (k == "flow" and page.content is containing(pat='<code data-lang="mermaid">')) or page.content is containing(pat='kind = &quot;' ~ k ~ '&quot;') %}
+<script src="{{ get_url(path='js/viz/' ~ k ~ '.js', cachebust=true) }}" defer></script>
+{%- endif %}
+{%- endfor %}
+{% endblock scripts %}

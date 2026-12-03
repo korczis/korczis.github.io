@@ -3,7 +3,7 @@
 title = "Attack surface"
 description = "Everything of an organisation an attacker can reach from the internet: domains, servers, services, certificates and leaked credentials."
 template = "term.html"
-weight = 236
+weight = 237
 
 [taxonomies]
 tags = ["Glossary", "Concept"]

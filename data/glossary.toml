@@ -2404,3 +2404,21 @@ kind = "technology"
 definition = "Apple's framework for an app's object graph and its persistence, usually in SQLite."
 definition_cs = "Framework Applu pro objektový graf aplikace a jeho perzistenci, obvykle v SQLite."
 reference = { title = "Core Data documentation", url = "https://developer.apple.com/documentation/coredata" }
+
+[[terms]]
+id = "blog"
+term = "Blog"
+kind = "concept"
+definition = "A series of dated posts, newest first, each one a short article on a single subject; here every post exists in English and Czech and is tagged."
+definition_cs = "Řada datovaných článků od nejnovějšího, každý krátký text na jedno téma; tady každý článek existuje česky i anglicky a nese štítky."
+reference = { title = "Wikipedia: Blog", url = "https://en.wikipedia.org/wiki/Blog" }
+
+[[terms]]
+id = "web-feed"
+term = "Web feed (Atom)"
+term_cs = "Webový feed (Atom)"
+kind = "technology"
+aliases = ["Atom", "RSS", "Atom feed"]
+definition = "A machine-readable list of a site's newest entries that a feed reader polls, so readers follow the site without visiting it; this blog publishes one Atom feed per language."
+definition_cs = "Strojově čitelný seznam nejnovějších záznamů webu, který čtečka pravidelně stahuje, takže čtenář web sleduje, aniž by ho navštěvoval; tento blog vydává jeden Atom feed pro každý jazyk."
+reference = { title = "RFC 4287: The Atom Syndication Format", url = "https://www.rfc-editor.org/rfc/rfc4287" }

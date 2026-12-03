@@ -109,12 +109,19 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 - [Real-estate developer: LLM agents and decision support](https://korczis.github.io/cases/real-estate/): Anonymised case study, real-estate developer: architect, lead engineer, AI engineer and data engineer; LLM agents and decision support.
 - [Financial and investment group: OSINT investigation](https://korczis.github.io/cases/financial-group/): Anonymised case study, financial and investment group: investigator and advisor; OSINT investigation and due diligence.
 
+## Blog
+
+Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
+
+- [A daily bilingual blog under the site's gates](https://korczis.github.io/blog/daily-bilingual-blog/) (2026-12-03): Why this site now has a blog, how a post is started in English and Czech with a single command, and which checks a post must pass before it is published.
+
 ## Pages
 
 - [Tomas Korcak](https://korczis.github.io/): Tomas Korcak, staff engineer for AI agent infrastructure (Elixir, Rust): technical due diligence before a deal, and AI agents whose work you can check.
 - [About](https://korczis.github.io/about/): Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote roles: the CV, my languages over the years, and where to find the work.
+- [Blog](https://korczis.github.io/blog/): Short dated posts on evidence, AI agents and the tools behind this site, each in English and Czech, tagged and in one Atom feed per language.
 - [Case studies](https://korczis.github.io/cases/): Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred.
-- [Glossary](https://korczis.github.io/glossary/): The 280 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
+- [Glossary](https://korczis.github.io/glossary/): The 282 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
 - [How machines read /hire/](https://korczis.github.io/hire-machines/): What answer engines, crawlers and sourcing tools keep of the hire page: the extracted text, JSON-LD in parity, llms.txt, robots.txt and resume.json, all gated.
 - [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, MCP, Elixir and Rust: available now for remote full-time, contract or fractional work. Proof inside.
 - [Interfaces](https://korczis.github.io/interfaces/): The site for machines: its Majordomus layer with MCP resource URIs, how to connect an agent over MCP, and every published file described in OpenAPI.

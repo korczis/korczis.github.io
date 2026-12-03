@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "d014e16203ad6249e16f0458ac1657d47106f5d32ee1364e87a384e1ee336ced",
+ "tree": "6c2454511cdec9b1db89330557ebad4c29a0b59735f87c7d5a8c23e9ca31bbbe",
  "counts": {
-  "objects": 159,
+  "objects": 160,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -15,14 +15,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 87,
+   "rule": 88,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 394,
+  "capabilities": 395,
   "mcp_tools": 219,
-  "mcp_resources": 217,
+  "mcp_resources": 218,
   "http_routes": 223
  },
  "objects": [
@@ -1017,6 +1017,14 @@
    "title": "Verify outcomes, not activity",
    "description": "A test that ran and passed is evidence; a sentence saying it did is not.",
    "path": ".ai/repo/rules/vendor/majordomus/rules/principle-08-verify-outcomes.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.blog-bilingual@1",
+   "kind": "rule",
+   "identity": "project.blog-bilingual@1",
+   "title": "Every blog post exists in every language, dated and tagged alike, with no draft left; it is linked everywhere it belongs",
+   "description": "content/blog/ holds the blog, newest first; each post is <slug>.md plus a translation per language with the same date, the same number of tags (paired by position), the same glossary terms (blog always), template post.html, schema post and the Open Graph card og/<prefix>blog-<slug>.png; scripts/new-post.mjs starts a post and scripts/check-blog.mjs refuses a missing language, a mismatch a cross-language link, a leftover DRAFT: or a block that does not parse.",
+   "path": ".ai/repo/rules/project/blog-bilingual.v1.md"
   },
   {
    "uri": "majordomus://rule/project.bot-discoverability@1",

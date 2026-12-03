@@ -34,6 +34,8 @@
   <link rel="alternate" type="text/plain" title="llms.txt" href="{{ get_url(path='llms.txt') }}">
   <link rel="alternate" type="text/plain" title="llms-full.txt" href="{{ get_url(path='llms-full.txt') }}">
   <link rel="alternate" type="application/json" title="{{ trans(key="the_site_as_data", lang=lang) }}" href="{{ get_url(path='site.json') }}">
+  {#- The blog's Atom feed in this language (templates/atom.xml), discoverable from every page. #}
+  <link rel="alternate" type="application/atom+xml" title="{{ trans(key="blog_feed_title", lang=lang) | replace(from="{name}", to=config.extra.author) }}" href="{{ get_url(path='atom.xml', lang=lang) }}">
   <script>
     // Before the first paint: JavaScript is on, and the theme is the stored choice or the system's.
     (function () {

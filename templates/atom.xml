@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+{#- The blog's Atom feed, one per language (/atom.xml, /cs/atom.xml; zola.toml feed_filenames). Zola
+    hands a feed every dated page of its language, and only blog posts carry a date (rule
+    project.blog-bilingual), so this is the blog. Each entry carries the whole post, its tags as
+    categories and its translation as an alternate link. -#}
+{%- set lp = "" %}{% if lang is defined and lang != config.default_language %}{% set lp = "/" ~ lang %}{% endif -%}
+{%- set blog_url = get_url(path="@/blog/_index.md", lang=lang) -%}
+{%- if lang == config.default_language %}{% set aname = config.extra.author %}{% else %}{% set aname = config.extra.author_native %}{% endif -%}
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ lang }}">
+    <title>{{ trans(key="blog_feed_title", lang=lang) | replace(from="{name}", to=aname) }}</title>
+    <subtitle>{{ trans(key="hint_blog", lang=lang) }}</subtitle>
+    <link rel="self" type="application/atom+xml" href="{{ feed_url | safe }}"/>
+    <link rel="alternate" type="text/html" href="{{ blog_url | safe }}"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>{{ last_updated | date(format="%Y-%m-%dT%H:%M:%SZ") }}</updated>
+    <id>{{ feed_url | safe }}</id>
+    <author><name>{{ aname }}</name><uri>{{ config.base_url }}{{ lp }}/about/</uri></author>
+    <icon>{{ get_url(path="favicon.svg") }}</icon>
+    {%- for page in pages %}
+    <entry xml:lang="{{ page.lang }}">
+        <title>{{ page.title }}</title>
+        <published>{{ page.date | date(format="%Y-%m-%dT%H:%M:%SZ") }}</published>
+        {%- if page.updated %}{% set up = page.updated %}{% else %}{% set up = page.date %}{% endif %}
+        <updated>{{ up | date(format="%Y-%m-%dT%H:%M:%SZ") }}</updated>
+        <author><name>{{ aname }}</name></author>
+        <link rel="alternate" type="text/html" href="{{ page.permalink | safe }}"/>
+        {%- for tr in page.translations %}{% if tr.lang != page.lang %}
+        <link rel="alternate" type="text/html" hreflang="{{ tr.lang }}" href="{{ tr.permalink | safe }}"/>
+        {%- endif %}{% endfor %}
+        <id>{{ page.permalink | safe }}</id>
+        {%- for t in page.taxonomies.tags | default(value=[]) %}
+        <category term="{{ t }}" scheme="{{ blog_url | safe }}" label="{{ t }}"/>
+        {%- endfor %}
+        <summary type="text">{{ page.description }}</summary>
+        <content type="html" xml:base="{{ page.permalink | escape_xml | safe }}">{{ page.content }}</content>
+    </entry>
+    {%- endfor %}
+</feed>

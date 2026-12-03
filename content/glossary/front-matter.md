@@ -3,7 +3,7 @@
 title = "Front matter"
 description = "Structured data at the top of a content file (here TOML) that describes the page to the generator and to machines."
 template = "term.html"
-weight = 252
+weight = 254
 
 [taxonomies]
 tags = ["Glossary", "Concept"]
@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Structured data at the top of a content file (here TOML) that describes the page to the generator and to machines."
 aliases = []
 reference = { title = "Zola: page front matter", url = "https://www.getzola.org/documentation/content/page/#front-matter" }
-pages = ["_index.md", "hire-machines.md"]
-related = ["ai-agent", "json-ld", "open-graph", "wcag", "apache-echarts", "audit-trail", "commit", "d3"]
+pages = ["_index.md", "blog/daily-bilingual-blog.md", "hire-machines.md"]
+related = ["json-ld", "open-graph", "ai-agent", "static-site-generator", "wcag", "zola", "apache-echarts", "audit-trail"]
 og_title = "Front matter: glossary"
 og_image = "og/glossary-front-matter.png"
 keywords = ["Front matter", "Concept", "Glossary", "Tomas Korcak"]

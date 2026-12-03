@@ -3,7 +3,7 @@
 {#- The command palette's index, one per language (/palette.json, /cs/palette.json): Zola renders
     it as the site's only "feed" (zola.toml feed_filenames), so every page shares one cached file
     instead of carrying the index inline. static/js/components/palette.js fetches it on first open.
-    Derived: the pages of data/nav.toml, work (with their dossiers' stack and summary), glossary
+    Derived: the pages of data/nav.toml, work (with their dossiers' stack and summary), blog posts, glossary
     terms, tags, categories, projects, repositories. Actions (theme, language, copy link) are added by palette.js, per page. -#}
 {%- set pcat = load_data(path="data/projects.toml") -%}
 {%- set pix = load_data(path="data/index.json") -%}
@@ -20,6 +20,11 @@
   {%- set pds = load_data(path="data/dossiers/" ~ wp.extra.repo ~ ".json", required=false) %}
   {%- if pds %}{% set pterms = wp.extra.keywords | join(sep=" ") ~ " " ~ pds.stack | join(sep=" ") %}{% else %}{% set pterms = wp.extra.keywords | join(sep=" ") %}{% endif %}
   {"kind": {{ trans(key="kind_work", lang=lang) | json_encode | safe }}, "name": {{ wp.title | json_encode | safe }}, "hint": {{ wp.description | json_encode | safe }}, "terms": {{ pterms | json_encode | safe }},{% if pds %} "about": {{ pds.summary[pdl] | json_encode | safe }},{% endif %} "url": {{ wp.permalink | json_encode | safe }}},
+  {%- endfor %}
+  {#- Every blog post, found by its tags and keywords, newest first. -#}
+  {%- set bsec = get_section(path="blog/_index" ~ sfx | replace(from="_", to=".") ~ ".md") %}
+  {%- for bp in bsec.pages %}
+  {"kind": {{ trans(key="kind_post", lang=lang) | json_encode | safe }}, "name": {{ bp.title | json_encode | safe }}, "hint": {{ bp.description | json_encode | safe }}, "terms": {{ (bp.taxonomies.tags | default(value=[]) | join(sep=" ") ~ " " ~ bp.extra.keywords | join(sep=" ")) | json_encode | safe }}, "url": {{ bp.permalink | json_encode | safe }}},
   {%- endfor %}
   {%- set gsec = get_section(path="glossary/_index" ~ sfx | replace(from="_", to=".") ~ ".md") %}
   {%- for gp in gsec.pages %}

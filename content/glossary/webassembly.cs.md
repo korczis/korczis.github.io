@@ -3,7 +3,7 @@
 title = "WebAssembly"
 description = "Přenositelný binární formát instrukcí, ve kterém běží v prohlížeči kód zkompilovaný z C, C++, Rustu a dalších jazyků téměř nativní rychlostí."
 template = "term.html"
-weight = 226
+weight = 227
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

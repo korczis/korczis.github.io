@@ -34,6 +34,11 @@
       "type": "integer",
       "minimum": 1
     },
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Blog posts only (rule project.blog-bilingual): the day the post is published, the same in every language; Zola sorts the blog by it, the Atom feed and the BlogPosting carry it. scripts/new-post.mjs writes it."
+    },
     "updated": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$",
@@ -86,9 +91,11 @@
             "service",
             "skill",
             "case",
-            "page"
+            "page",
+            "blog",
+            "post"
           ],
-          "description": "Which JSON-LD page type templates/partials/seo.html emits. page: a plain WebPage."
+          "description": "Which JSON-LD page type templates/partials/seo.html emits. blog: the blog (a Blog of BlogPostings); post: one blog post (a BlogPosting). page: a plain WebPage."
         },
         "category": {
           "type": "string",
@@ -162,6 +169,7 @@
                   "recent.commits",
                   "recent.related",
                   "work.commits",
+                  "post.mermaid",
                   "work.all",
                   "glossary.terms",
                   "index.skillset",

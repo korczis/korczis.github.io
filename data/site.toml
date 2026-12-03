@@ -14,6 +14,12 @@ point_terms = ["ai-agent", "orchestration", "audit-trail", "mcp"]
 [landing]
 latest = 8
 
+# The blog (templates/blog.html, post.html): posts shown as cover cards under the featured latest
+# one (the rest form the dated archive), and how many related posts a post links.
+[blog]
+covers = 6
+related = 3
+
 [stack.sections.toolkit]
 eyebrow = "Toolkit"
 eyebrow_cs = "Nástroje"

@@ -16,7 +16,9 @@
 {%- if viz_to is defined %}{% set vto = viz_to %}{% else %}{% set vto = 99 %}{% endif -%}
 {%- if viz_bare is defined and viz_bare %}{% set vbare = true %}{% else %}{% set vbare = false %}{% endif -%}
 {%- set vfm = false -%}{%- if page is defined -%}{%- set vfm = page -%}{%- elif section is defined -%}{%- set vfm = section -%}{%- endif -%}
-{%- set vlist = [] %}{% if vfm and vfm.extra.viz is defined %}{% set vlist = vfm.extra.viz %}{% elif taxonomy is defined %}{% set vtx = load_data(path="data/site.toml") %}{% if term is defined %}{% set vlist = vtx.taxonomy.single_viz %}{% else %}{% set vlist = vtx.taxonomy.list_viz %}{% endif %}{% endif -%}
+{#- A blog post embeds visuals in its Markdown (templates/partials/post-body.html): it passes them
+    as viz_inline, each with literal = true (title and lead are its own text, not i18n keys). -#}
+{%- set vlist = [] %}{% if viz_inline is defined %}{% set vlist = viz_inline %}{% elif vfm and vfm.extra.viz is defined %}{% set vlist = vfm.extra.viz %}{% elif taxonomy is defined %}{% set vtx = load_data(path="data/site.toml") %}{% if term is defined %}{% set vlist = vtx.taxonomy.single_viz %}{% else %}{% set vlist = vtx.taxonomy.list_viz %}{% endif %}{% endif -%}
 {%- if vlist | length > 0 -%}
 {%- set vgh = load_data(path="data/github.json") -%}
 {%- set vix = load_data(path="data/index.json") -%}
@@ -31,7 +33,7 @@
   {% <card cls={sp ~ " print:hidden"} labelledby={id ~ "-title"}> %}
     {#- A derived value in the title or lead (the window, the refresh cadence) comes from the page's
         vars, written by its generator; the strings keep the {placeholder}. #}
-    {%- set_global vtitle = trans(key=v.title, lang=lang) %}{% set_global vlead = trans(key=v.lead, lang=lang) %}
+    {%- if v.literal is defined and v.literal %}{% set_global vtitle = v.title %}{% set_global vlead = v.lead %}{% else %}{% set_global vtitle = trans(key=v.title, lang=lang) %}{% set_global vlead = trans(key=v.lead, lang=lang) %}{% endif %}
     {%- if v.vars is defined %}{% for vk, vx in v.vars %}{% set_global vtitle = vtitle | replace(from="{" ~ vk ~ "}", to=vx) %}{% set_global vlead = vlead | replace(from="{" ~ vk ~ "}", to=vx) %}{% endfor %}{% endif %}
     {{ <card_head id={id ~ "-title"} title={vtitle} lead={vlead} /> }}
     <div class="viz-box {{ h }}{% if v.tone is defined and v.tone == "night" %} overflow-hidden rounded-lg bg-gray-950 ring-1 ring-gray-800{% endif %}"{% if v.tone is defined %} data-tone="{{ v.tone }}"{% endif %} data-viz="{{ v.kind }}" data-source="{{ id }}-data" role="img" aria-label="{{ vlead }}">{% if v.kind == "graph" or v.kind == "skillset" or v.kind == "provenance" or v.kind == "flow" %}<div data-canvas class="h-full w-full"></div>{% endif %}</div>
@@ -76,6 +78,8 @@
        "categories": { {%- for key, c in vcat.categories %}{{ key | json_encode | safe }}: {{ c["name" ~ vsfx] | json_encode | safe }}{% if not loop.last %}, {% endif %}{% endfor -%} }}
       {%- elif v.source == "work.commits" %}{% for x in vrc.repos %}{% if x.name == vfm.extra.repo %}{% set_global wr = x %}{% endif %}{% endfor -%}
        {"mode": "repo", "repo": {{ wr.name | json_encode | safe }}, "live": {% if wr.hosts.github is defined %}{{ ("repos/" ~ config.extra.github ~ "/" ~ wr.name ~ "/commits") | json_encode | safe }}{% else %}null{% endif %}, "beats": [{% for c in wr.commits %}{"repo": {{ wr.name | json_encode | safe }}, "at": {{ c.at | json_encode | safe }}, "message": {{ c.message | json_encode | safe }}, "url": {{ c.url | json_encode | safe }}}{% if not loop.last %}, {% endif %}{% endfor %}]}
+      {%- elif v.source == "post.mermaid" %}{#- A ```mermaid block of a blog post (templates/partials/post-body.html), drawn by static/js/viz/flow.js; a part leads to the glossary term its label names, else to the diagram's card. #}
+       {"repo": null, "mermaid": {{ v.mermaid | json_encode | safe }}, "stack": [], "anchor": {{ ("#" ~ id ~ "-title") | json_encode | safe }}}
       {%- elif v.source == "work.architecture" %}{% set vds = load_data(path="data/dossiers/" ~ vfm.extra.repo ~ ".json") %}{#- The dossier's architecture as written (data/dossiers/<repo>.json): static/js/viz/flow.js parses it with scripts/lib/flowchart.mjs; its stack names the terms a part links to, and the anchor is the dossier card on this page. #}
        {"repo": {{ vds.repo | json_encode | safe }}, "mermaid": {{ vds.architecture.mermaid | json_encode | safe }}, "stack": {{ vds.stack | json_encode | safe }}, "anchor": "#dossier-title"}
       {%- elif v.source == "work.all" %}{"mode": "all", "live": null, "groups": [{% set_global vsep = "" %}{% for r in vrc.repos %}{% if r.period %}{{ vsep }}{"repo": {{ r.name | json_encode | safe }}, "lane": {{ vcat.categories[r.category]["name" ~ vsfx] | json_encode | safe }}, "category": {{ r.category | json_encode | safe }}, "commits": {{ r.commits | json_encode | safe }}}{% set_global vsep = ", " %}{% endif %}{% endfor %}]}

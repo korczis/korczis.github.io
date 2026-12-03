@@ -3,7 +3,7 @@
 title = "Repository"
 description = "A project's folder under version control: its files and their whole history of commits."
 template = "term.html"
-weight = 270
+weight = 272
 
 [taxonomies]
 tags = ["Glossary", "Concept"]

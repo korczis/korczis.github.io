@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{#- The blog (content/blog/, rule project.blog-bilingual), Flowbite Pro publisher blocks adapted to
+    the application shell: the topics (every tag the posts carry, with its count, each to its tag
+    page), the latest post featured (blog-sections/featured-post), the next ones as cover cards
+    (blog-sections/cards-image) and the rest as a dated archive by year, so the page stays one
+    screen of covers however many posts there are. Newest first (section sort_by = "date"). The
+    feed card names the Atom feed of this language. #}
+{% block content %}
+{%- set lp = "" %}{% if lang is defined and lang != config.default_language %}{% set lp = "/" ~ lang %}{% endif -%}
+{%- set bs = load_data(path="data/site.toml") -%}
+{%- set covers = bs.blog.covers -%}
+{%- set posts = section.pages -%}
+{{ <page_header title={section.title} lead={section.description} lang={lang} icon="pencil" /> }}
+
+<div class="space-y-4 px-4 pt-6">
+  <div class="grid grid-cols-1 gap-4 xl:grid-cols-3">
+    {#- The topics: every tag of the posts, counted over the posts only, largest first. #}
+    {%- set tx = get_taxonomy(kind="tags", lang=lang) %}
+    {% <card cls="xl:col-span-2" labelledby="topics-title"> %}
+      {{ <card_head id="topics-title" title={trans(key="blog_topics", lang=lang)} lead={trans(key="blog_topics_lead", lang=lang)} action={trans(key="tags", lang=lang)} href={config.base_url ~ lp ~ "/tags/"} /> }}
+      <ul class="flex flex-wrap gap-2">
+        {%- for item in tx.items %}
+        {%- set_global nb = 0 %}{% for tp in item.pages %}{% if tp.relative_path is starting_with(pat="blog/") %}{% set_global nb = nb + 1 %}{% endif %}{% endfor %}
+        {%- if nb > 0 %}
+        <li>{{ <chip label={item.name} href={item.permalink} count={nb ~ ""} /> }}</li>
+        {%- endif %}
+        {%- endfor %}
+      </ul>
+    {% </card> %}
+
+    {#- Follow: the Atom feed of this language (templates/atom.xml). #}
+    {% <card labelledby="follow-title"> %}
+      {{ <card_head id="follow-title" title={trans(key="blog_subscribe", lang=lang)} lead={trans(key="blog_subscribe_lead", lang=lang)} /> }}
+      <p class="tabular mb-4 text-sm text-gray-600 dark:text-gray-400">{{ <count n={posts | length} key="blog_posts" lang={lang} /> }}</p>
+      {{ <button label={trans(key="blog_feed", lang=lang)} href={get_url(path="atom.xml", lang=lang)} icon="rss" /> }}
+    {% </card> %}
+  </div>
+
+  {%- if posts | length > 0 %}
+  <section aria-labelledby="latest-post-title">
+    <h2 id="latest-post-title" class="mb-3 text-sm font-semibold uppercase tracking-wide text-primary-700 dark:text-primary-300">{{ trans(key="blog_latest", lang=lang) }}</h2>
+    {{ <post_card p={posts | first} lang={lang} featured={true} /> }}
+  </section>
+  {%- endif %}
+
+  {%- if posts | length > 1 %}
+  <section aria-labelledby="recent-posts-title">
+    <h2 id="recent-posts-title" class="mb-3 text-sm font-semibold uppercase tracking-wide text-primary-700 dark:text-primary-300">{{ trans(key="blog_recent", lang=lang) }}</h2>
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-2 2xl:grid-cols-3">
+      {%- for p in posts %}{% if loop.index > 1 and loop.index <= covers + 1 %}
+      {{ <post_card p={p} lang={lang} /> }}
+      {%- endif %}{% endfor %}
+    </div>
+  </section>
+  {%- endif %}
+
+  {%- if posts | length > covers + 1 %}
+  {% <card labelledby="archive-title"> %}
+    {{ <card_head id="archive-title" title={trans(key="blog_archive", lang=lang)} /> }}
+    <ol class="divide-y divide-gray-200 dark:divide-gray-700">
+      {%- for p in posts %}{% if loop.index > covers + 1 %}
+      <li class="flex flex-col gap-1 py-3 sm:flex-row sm:items-baseline sm:gap-4">
+        <span class="tabular w-40 shrink-0 text-sm text-gray-600 dark:text-gray-400">{{ <post_date date={p.date} lang={lang} /> }}</span>
+        <a href="{{ p.permalink }}" class="font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300">{{ p.title }}</a>
+      </li>
+      {%- endif %}{% endfor %}
+    </ol>
+  {% </card> %}
+  {%- endif %}
+</div>
+{% endblock content %}
