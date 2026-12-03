@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "84cdc81df6ecdc43c49f5073bc88301b076edbe259004371ed5998a6aba75165",
+ "tree": "d014e16203ad6249e16f0458ac1657d47106f5d32ee1364e87a384e1ee336ced",
  "counts": {
-  "objects": 158,
+  "objects": 159,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -15,14 +15,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 86,
+   "rule": 87,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 393,
+  "capabilities": 394,
   "mcp_tools": 219,
-  "mcp_resources": 216,
+  "mcp_resources": 217,
   "http_routes": 223
  },
  "objects": [
@@ -1041,6 +1041,14 @@
    "title": "Every number on the site is measured, dated and derived",
    "description": "Figures come from data/github.json written by scripts/fetch-github.mjs and are shown with their date; the curated catalogue is data/projects.toml; llms.txt is derived and checked.",
    "path": ".ai/repo/rules/project/data-measured.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.deployed-is-current@1",
+   "kind": "rule",
+   "identity": "project.deployed-is-current@1",
+   "title": "Work exists once it is merged, deployed and verified in production",
+   "description": "A change counts only when it is on the trunk, deployed, and verified on production by Playwright and the tests; scripts/deployed.mjs fails the daily Monitor for any live project whose production is behind its trunk past the grace.",
+   "path": ".ai/repo/rules/project/deployed-is-current.v1.md"
   },
   {
    "uri": "majordomus://rule/project.dossiers-inferred@1",

@@ -220,6 +220,7 @@ from it:
 | recent.json follows the index | `node scripts/fetch-recent.mjs --derive --check` | check, verify, CI | `project.data-measured` |
 | Inference, authorship and derivation behave on their fixtures | `node scripts/check-derive.mjs` | check, verify, CI | `project.data-measured` |
 | The quality ratchet behaves on its fixtures, every line of scripts/quality.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/quality.mjs --test-coverage-lines=100 scripts/check-quality.mjs` | check, verify, CI | `project.quality-ratchet` |
+| The deployed-is-current check behaves on recorded GitHub answers, every line of scripts/deployed.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/deployed.mjs --test-coverage-lines=100 scripts/check-deployed.mjs` | check, verify, CI | `project.deployed-is-current` |
 | The coverage gate refuses an added line no test ran (proven on a scratch repository) | `node scripts/coverage.mjs --self-test` | check, verify, CI | `project.new-code-tested` |
 | Experience data matches its schema | `node scripts/check-experience.mjs` | check, verify, CI |  |
 | Repository dossiers are inferred, sourced, bilingual and NDA-clean | `node scripts/check-dossiers.mjs` | check, verify, CI | `project.dossiers-inferred` |
@@ -254,6 +255,7 @@ from it:
 | Majordomus supervision | `majordomus doctor` | verify; CI: supervision job |  |
 | Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links | `scripts/verify-all.sh --audit-only` | npm run verify; ci.yml validate; pages.yml and monitor.yml against production | `project.ui-quality-gate` |
 | Every live project site answers | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily | `project.data-measured` |
+| Every live project serves its trunk: production is not behind it past the grace | `node scripts/deployed.mjs` | monitor.yml daily | `project.deployed-is-current` |
 | The measured data is younger than 24 hours | `node scripts/check-fresh.mjs` | monitor.yml daily | `project.data-measured` |
 | Stale dossiers stay within the re-mining budget and age | `node scripts/dossiers-stale.mjs --check` | monitor.yml daily | `project.dossiers-inferred` |
 | The crawler list and its note were checked against the vendors' pages within max_age_days | `node scripts/check-discoverability.mjs --freshness` | monitor.yml daily | `project.bot-discoverability` |
