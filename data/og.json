@@ -7,6 +7,16 @@
    "png": "bdef071f79fc0b3d",
    "by": "pngquant 3.0.3"
   },
+  "blog": {
+   "svg": "7b4607581b16e6fd",
+   "png": "0c55bfcae19a067b",
+   "by": "pngquant 3.0.3"
+  },
+  "blog-daily-bilingual-blog": {
+   "svg": "5c2c6ebbb49b00ff",
+   "png": "25b90e88172642c5",
+   "by": "pngquant 3.0.3"
+  },
   "case-financial-group": {
    "svg": "6dd772c59911a348",
    "png": "5ab7a8ef907d0a4a",
@@ -82,6 +92,16 @@
    "png": "e5d949bcd2b19964",
    "by": "pngquant 3.0.3"
   },
+  "cs-blog": {
+   "svg": "c00d6f71bb1077ea",
+   "png": "584438fde306b8ca",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-daily-bilingual-blog": {
+   "svg": "6d447beb4df723d8",
+   "png": "e7ffdf2044b09e65",
+   "by": "pngquant 3.0.3"
+  },
   "cs-case-financial-group": {
    "svg": "999c5b87847d69bf",
    "png": "499b0d3d7f29747b",
@@ -153,8 +173,8 @@
    "by": "pngquant 4.0.3"
   },
   "cs-glossary": {
-   "svg": "24cc8d4182bc7542",
-   "png": "d6d8a0bf2d43e03d",
+   "svg": "3a163f7e370dd7e3",
+   "png": "756255f50fa5667e",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-absinthe": {
@@ -240,6 +260,11 @@
   "cs-glossary-beneficial-ownership": {
    "svg": "f806a25f88bf29c6",
    "png": "05c712f9528896f1",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-blog": {
+   "svg": "2c4a8956909ae7be",
+   "png": "9f93a268fd0ad483",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-boost": {
@@ -1500,6 +1525,11 @@
   "cs-glossary-web-audio": {
    "svg": "ba384bd6504679b1",
    "png": "baa2b52d4f82851e",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-web-feed": {
+   "svg": "3485fdecc7c9b580",
+   "png": "b8f2f11d070747e8",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-web-scraping": {
@@ -2863,8 +2893,8 @@
    "by": "pngquant 3.0.3"
   },
   "glossary": {
-   "svg": "22f355071603f643",
-   "png": "faeed7399b7fec08",
+   "svg": "13e3d5c93d7fc6fc",
+   "png": "2f4a73b357a98240",
    "by": "pngquant 3.0.3"
   },
   "glossary-absinthe": {
@@ -2950,6 +2980,11 @@
   "glossary-beneficial-ownership": {
    "svg": "c30eff8670983d70",
    "png": "b352b02b000d7133",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-blog": {
+   "svg": "94779709be35f273",
+   "png": "634e0eba9a21f00a",
    "by": "pngquant 3.0.3"
   },
   "glossary-boost": {
@@ -4210,6 +4245,11 @@
   "glossary-web-audio": {
    "svg": "05c48ca1f660498f",
    "png": "a34d40400be438a3",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-web-feed": {
+   "svg": "bee2b4c90f01e9d5",
+   "png": "3e4677a6b7526ba5",
    "by": "pngquant 3.0.3"
   },
   "glossary-web-scraping": {

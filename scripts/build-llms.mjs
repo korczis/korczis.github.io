@@ -135,13 +135,15 @@ if (cv.roles?.length) {
 // The services and the anonymised case studies (scripts/build-services.mjs, build-cases.mjs), one
 // line each from their own front matter, in their section's order: what a sourcing assistant asks
 // first after the role ("what does he deliver, and where has he done it?").
+// The blog's posts (rule project.blog-bilingual) follow, newest first, each with its date.
 const sectionPages = (dir) => contentPages()
   .filter((p) => p.fm && isDefault(p.lang) && p.rel.startsWith(`${dir}/`) && !p.rel.endsWith('_index.md'))
-  .sort((a, b) => (a.fm.weight ?? 0) - (b.fm.weight ?? 0) || a.rel.localeCompare(b.rel))
-  .map((p) => `- [${p.fm.title}](${base}/${p.rel.replace(/\.md$/, '')}/): ${oneLine(p.fm.description)}`);
+  .sort((a, b) => (b.fm.date ?? '').localeCompare(a.fm.date ?? '') || (a.fm.weight ?? 0) - (b.fm.weight ?? 0) || a.rel.localeCompare(b.rel))
+  .map((p) => `- [${p.fm.title}](${base}/${p.rel.replace(/\.md$/, '')}/)${p.fm.date ? ` (${p.fm.date})` : ''}: ${oneLine(p.fm.description)}`);
 for (const [dir, heading, note] of [
   ['services', '## Services', 'What I offer: each service with its problem, method, deliverables, skills and evidence.'],
   ['cases', '## Case studies', 'Client work under confidentiality agreements, anonymised: sector and roles declared, period and scale measured and rounded, capabilities inferred (labelled so).'],
+  ['blog', '## Blog', `Short dated posts, each in English and Czech; Atom feeds ${base}/atom.xml and ${base}/cs/atom.xml.`],
 ]) {
   const list = sectionPages(dir);
   if (list.length) lines.push(heading, '', note, '', ...list, '');

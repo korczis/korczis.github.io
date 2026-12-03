@@ -39,7 +39,7 @@
   {%- else %}
   <meta name="robots" content="noindex, follow">
   {%- endif %}
-  <meta property="og:type" content="{% if schema == 'home' or schema == 'profile' or schema == 'hire' %}profile{% else %}website{% endif %}">
+  <meta property="og:type" content="{% if schema == 'home' or schema == 'profile' or schema == 'hire' %}profile{% elif schema == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:site_name" content="{{ config.title }}">
   {%- set locales = {"en": "en_GB", "cs": "cs_CZ"} %}
   <meta property="og:locale" content="{{ locales[lang] | default(value='en_GB') }}">
@@ -52,6 +52,16 @@
   {%- endif %}
   {%- if page is defined and page.updated %}
   <meta property="article:modified_time" content="{{ page.updated }}">
+  {%- endif %}
+  {%- if schema == "post" %}
+  {#- A blog post (rule project.blog-bilingual): the Open Graph article, its date, author, section
+      and tags from front matter. #}
+  <meta property="article:published_time" content="{{ fm.date }}">
+  <meta property="article:author" content="{{ config.base_url }}{{ lp }}/about/">
+  <meta property="article:section" content="{{ trans(key='nav_blog', lang=lang) }}">
+  {%- for tg in fm.taxonomies.tags | default(value=[]) %}
+  <meta property="article:tag" content="{{ tg }}">
+  {%- endfor %}
   {%- endif %}
   {%- if twin_url and indexable %}
   {%- for pair in [[lang, url], [twin_lang, twin_url]] %}
@@ -170,7 +180,7 @@
     {"@type": "WebSite", "@id": {{ website | json_encode | safe }}, "url": {{ (config.base_url ~ lp ~ "/") | json_encode | safe }},
      "name": {{ config.title | json_encode | safe }}, "description": {{ config.description | json_encode | safe }},
      "inLanguage": {{ lang | default(value=config.default_language) | json_encode | safe }}, "author": {"@id": {{ person | json_encode | safe }}}, "publisher": {"@id": {{ person | json_encode | safe }}}},
-    {"@type": {% if term is defined or terms is defined %}"CollectionPage"{% elif schema == "project" %}"ItemPage"{% elif schema == "collection" or schema == "index" or schema == "glossary" %}"CollectionPage"{% elif schema == "about" %}"AboutPage"{% elif schema == "home" or schema == "profile" or schema == "hire" %}"ProfilePage"{% else %}"WebPage"{% endif %},
+    {"@type": {% if term is defined or terms is defined %}"CollectionPage"{% elif schema == "project" or schema == "post" %}"ItemPage"{% elif schema == "collection" or schema == "index" or schema == "glossary" or schema == "blog" %}"CollectionPage"{% elif schema == "about" %}"AboutPage"{% elif schema == "home" or schema == "profile" or schema == "hire" %}"ProfilePage"{% else %}"WebPage"{% endif %},
      "@id": {{ (url ~ "#webpage") | json_encode | safe }}, "url": {{ url | json_encode | safe }}, "name": {{ t | json_encode | safe }},
      "description": {{ d | json_encode | safe }}, "isPartOf": {"@id": {{ website | json_encode | safe }}},
      "primaryImageOfPage": {"@type": "ImageObject", "url": {{ img | json_encode | safe }}, "width": 1200, "height": 630},
@@ -218,6 +228,27 @@
         {%- if wds.stack | length > 0 %} "keywords": {{ wds.stack | join(sep=", ") | json_encode | safe }},{% endif %}
         "inLanguage": {{ wdl | json_encode | safe }}, "about": {"@id": {{ (url ~ "#code") | json_encode | safe }}}}
       {%- endif %}]},
+     {%- endif %}
+     {%- set blog_ld = get_url(path="@/blog/_index.md", lang=lang) ~ "#blog" %}
+     {%- if schema == "post" %}
+     {#- The post as a BlogPosting of the Blog (templates/post.html shows each of these facts). #}
+     "mainEntity": {"@type": "BlogPosting", "@id": {{ (url ~ "#post") | json_encode | safe }}, "url": {{ url | json_encode | safe }},
+      "headline": {{ fm.title | json_encode | safe }}, "description": {{ d | json_encode | safe }},
+      "datePublished": {{ fm.date | json_encode | safe }}, "dateModified": {% if fm.updated %}{{ fm.updated | json_encode | safe }}{% else %}{{ fm.date | json_encode | safe }}{% endif %},
+      "author": {"@id": {{ person | json_encode | safe }}}, "publisher": {"@id": {{ person | json_encode | safe }}},
+      "image": {"@type": "ImageObject", "url": {{ img | json_encode | safe }}, "width": 1200, "height": 630},
+      "inLanguage": {{ lang | default(value=config.default_language) | json_encode | safe }},
+      {%- if fm.taxonomies.tags is defined %} "keywords": {{ fm.taxonomies.tags | join(sep=", ") | json_encode | safe }},{% endif %}
+      "wordCount": {{ fm.word_count }}, "timeRequired": {{ ("PT" ~ fm.reading_time ~ "M") | json_encode | safe }},
+      {%- for tr in fm.translations %}{% if tr.lang != lang %} "workTranslation": {"@id": {{ (tr.permalink ~ "#post") | json_encode | safe }}},{% endif %}{% endfor %}
+      "mainEntityOfPage": {"@id": {{ (url ~ "#webpage") | json_encode | safe }}},
+      "isPartOf": {"@type": "Blog", "@id": {{ blog_ld | json_encode | safe }}, "url": {{ blog_ld | replace(from="#blog", to="") | json_encode | safe }}}},
+     {%- endif %}
+     {%- if schema == "blog" %}
+     "mainEntity": {"@type": "Blog", "@id": {{ blog_ld | json_encode | safe }}, "url": {{ url | json_encode | safe }}, "name": {{ t | json_encode | safe }},
+      "description": {{ d | json_encode | safe }}, "inLanguage": {{ lang | default(value=config.default_language) | json_encode | safe }},
+      "author": {"@id": {{ person | json_encode | safe }}}, "publisher": {"@id": {{ person | json_encode | safe }}}, "blogPost": [
+       {%- for bp in fm.pages %}{"@type": "BlogPosting", "@id": {{ (bp.permalink ~ "#post") | json_encode | safe }}, "url": {{ bp.permalink | json_encode | safe }}, "headline": {{ bp.title | json_encode | safe }}, "datePublished": {{ bp.date | json_encode | safe }}, "author": {"@id": {{ person | json_encode | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]},
      {%- endif %}
      {%- if term is defined %}
      "mainEntity": {"@type": "ItemList", "numberOfItems": {{ term.pages | length }}, "itemListElement": [
@@ -288,6 +319,9 @@
        {"@type": "ListItem", "position": 3, "name": {{ fm.title | json_encode | safe }}, "item": {{ url | json_encode | safe }}}
        {%- elif schema == "service" or schema == "skill" %}{% if schema == "service" %}{% set bsec = get_url(path="@/services/_index.md", lang=lang) %}{% set bname = trans(key="services_title", lang=lang) %}{% else %}{% set bsec = get_url(path="@/skills/_index.md", lang=lang) %}{% set bname = trans(key="skills_title", lang=lang) %}{% endif %},
        {"@type": "ListItem", "position": 2, "name": {{ bname | json_encode | safe }}, "item": {{ bsec | json_encode | safe }}},
+       {"@type": "ListItem", "position": 3, "name": {{ fm.title | json_encode | safe }}, "item": {{ url | json_encode | safe }}}
+       {%- elif schema == "post" %},
+       {"@type": "ListItem", "position": 2, "name": {{ trans(key="nav_blog", lang=lang) | json_encode | safe }}, "item": {{ blog_ld | replace(from="#blog", to="") | json_encode | safe }}},
        {"@type": "ListItem", "position": 3, "name": {{ fm.title | json_encode | safe }}, "item": {{ url | json_encode | safe }}}
        {%- elif schema == "term" %},
        {"@type": "ListItem", "position": 2, "name": {{ trans(key="glossary", lang=lang) | json_encode | safe }}, "item": {{ gloss | json_encode | safe }}},

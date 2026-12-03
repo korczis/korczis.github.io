@@ -6,7 +6,7 @@
 #   icon     a name templates/components.html `icon` knows
 #   badge    the count shown beside it, by source: projects (curated catalogue), repositories
 #            (original repositories in the index), work (projects with a recent commit), tags
-#            (tags in the page's language); empty for none
+#            (tags in the page's language), blog (posts in the page's language); empty for none
 #   hint     i18n key of the palette's one-line description
 #   sidebar, footer, palette   where the entry is shown
 #
@@ -31,6 +31,16 @@ badge = ""
 hint = "hint_about"
 sidebar = true
 footer = false
+palette = true
+
+[[nav]]
+key = "nav_blog"
+path = "/blog/"
+icon = "pencil"
+badge = "blog"
+hint = "hint_blog"
+sidebar = true
+footer = true
 palette = true
 
 [[nav]]

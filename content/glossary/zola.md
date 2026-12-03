@@ -3,7 +3,7 @@
 title = "Zola"
 description = "A static site generator in one Rust binary: Markdown and templates in, a whole multilingual website out."
 template = "term.html"
-weight = 234
+weight = 235
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,7 +16,7 @@ kind = "technology"
 definition = "A static site generator in one Rust binary: Markdown and templates in, a whole multilingual website out."
 aliases = []
 reference = { title = "getzola.org", url = "https://www.getzola.org/documentation/getting-started/overview/" }
-pages = ["_index.md", "projects/ai.md", "projects/knowledge.md", "projects/security.md", "projects/web.md", "services/interactive-data-products.md", "skills/policy-as-code.md", "stack.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/prismatic-blog.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md"]
+pages = ["_index.md", "blog/daily-bilingual-blog.md", "projects/ai.md", "projects/knowledge.md", "projects/security.md", "projects/web.md", "services/interactive-data-products.md", "skills/policy-as-code.md", "stack.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/prismatic-blog.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md"]
 related = ["repository", "flowbite-pro", "html", "alpine-js", "javascript", "tailwind-css", "commit", "github-pages"]
 og_title = "Zola: glossary"
 og_image = "og/glossary-zola.png"

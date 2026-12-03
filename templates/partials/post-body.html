@@ -1,0 +1,44 @@
+{#- A blog post's body (templates/post.html; rule project.blog-bilingual), its Markdown as Publisher
+    prose, with two fenced blocks drawn as the site's own visuals instead of code:
+      ```mermaid   a flowchart (the dossiers' grammar, scripts/lib/flowchart.mjs), drawn by the flow
+                   simulator; "%% title: …" and "%% lead: …" comment lines name its card;
+      ```viz       TOML naming a registered visual and a data source of partials/viz-grid.html
+                   (kind, source, title, lead, optional id and height), drawn from data/.
+    Zola renders a fenced block as <pre><code data-lang="…">; the body is cut at those, and every
+    other block is put back as it was. The Atom feed and the reader's Markdown keep the code, so the
+    text stays whole without JavaScript. scripts/check-blog.mjs parses every block before a build.
+    Every code block is focusable (tabindex 0): on a narrow screen it scrolls, and a keyboard must
+    reach what scrolls (WCAG 2.1.1, axe scrollable-region-focusable). -#}
+{%- set opener = '<pre><code data-lang="' -%}
+{%- set chunks = page.content | split(pat=opener) -%}
+{%- set_global nfig = 0 -%}
+{{ chunks | first | replace(from="<pre>", to='<pre tabindex="0">') | safe }}
+{%- for chunk in chunks %}{% if not loop.first %}
+{%- set lang_of = chunk | split(pat='"') | first %}
+{%- if lang_of == "mermaid" or lang_of == "viz" %}
+{%- set pair = chunk | split(pat="</code></pre>") %}
+{%- set_global code = "" %}{% for piece in pair | first | split(pat='">') %}{% if not loop.first %}{% if loop.index > 2 %}{% set_global code = code ~ '">' %}{% endif %}{% set_global code = code ~ piece %}{% endif %}{% endfor %}
+{%- set src = code | replace(from="&lt;", to="<") | replace(from="&gt;", to=">") | replace(from="&quot;", to='"') | replace(from="&#x27;", to="'") | replace(from="&#39;", to="'") | replace(from="&amp;", to="&") %}
+{%- set_global nfig = nfig + 1 %}
+{%- if lang_of == "mermaid" %}
+{#- The card's title and lead come from the "%% title:" and "%% lead:" lines, which leave the
+    diagram: the grammar wants its header first. -#}
+{%- set_global ftitle = "" %}{% set_global flead = "" %}{% set_global msrc = "" %}
+{%- for line in src | split(pat="\n") %}{% set l = line | trim %}
+{%- if l is starting_with(pat="%% title:") %}{% set_global ftitle = l | split(pat="%% title:") | last | trim %}
+{%- elif l is starting_with(pat="%% lead:") %}{% set_global flead = l | split(pat="%% lead:") | last | trim %}
+{%- else %}{% set_global msrc = msrc ~ line ~ "\n" %}{% endif %}
+{%- endfor %}
+{%- set viz_inline = [{"id": "diagram-" ~ nfig, "kind": "flow", "source": "post.mermaid", "title": ftitle, "lead": flead, "span": 3, "height": "lg", "literal": true, "mermaid": msrc | trim}] %}
+{%- else %}
+{%- set d = load_data(literal=src, format="toml") %}
+{%- if d.id is defined %}{% set fid = d.id %}{% else %}{% set fid = "figure-" ~ nfig %}{% endif %}
+{%- if d.height is defined %}{% set fh = d.height %}{% else %}{% set fh = "lg" %}{% endif %}
+{%- set viz_inline = [{"id": fid, "kind": d.kind, "source": d.source, "title": d.title, "lead": d.lead, "span": 3, "height": fh, "literal": true}] %}
+{%- endif %}
+<figure class="not-format my-8">{% include "partials/viz-grid.html" %}</figure>
+{% for piece in pair %}{% if not loop.first %}{% if loop.index > 2 %}</code></pre>{% endif %}{{ piece | replace(from="<pre>", to='<pre tabindex="0">') | safe }}{% endif %}{% endfor %}
+{%- else %}
+{{ (opener ~ chunk) | replace(from="<pre>", to='<pre tabindex="0">') | safe }}
+{%- endif %}
+{%- endif %}{% endfor %}

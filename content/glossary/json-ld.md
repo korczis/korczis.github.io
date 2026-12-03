@@ -3,7 +3,7 @@
 title = "JSON-LD"
 description = "Linked data in JSON embedded in a page, telling search engines and machines what the page is about (schema.org)."
 template = "term.html"
-weight = 257
+weight = 259
 
 [taxonomies]
 tags = ["Glossary", "Concept"]
@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Linked data in JSON embedded in a page, telling search engines and machines what the page is about (schema.org)."
 aliases = []
 reference = { title = "json-ld.org", url = "https://json-ld.org/" }
-pages = ["_index.md", "hire-machines.md", "interfaces.md", "quality.md", "work/sonic-playground.md", "work/vomaste-cz.md"]
-related = ["commit", "repository", "ai-agent", "apache-echarts", "github-pages", "open-graph", "zola", "css"]
+pages = ["_index.md", "blog/daily-bilingual-blog.md", "hire-machines.md", "interfaces.md", "quality.md", "work/sonic-playground.md", "work/vomaste-cz.md"]
+related = ["commit", "open-graph", "repository", "zola", "ai-agent", "apache-echarts", "front-matter", "github-pages"]
 og_title = "JSON-LD: glossary"
 og_image = "og/glossary-json-ld.png"
 keywords = ["JSON-LD", "Concept", "Glossary", "Tomas Korcak"]

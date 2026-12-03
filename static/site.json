@@ -166,6 +166,41 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/",
+   "lang": "en",
+   "title": "Blog · Tomas Korcak",
+   "description": "Short dated posts on evidence, AI agents and the tools behind this site, each in English and Czech, tagged and in one Atom feed per language.",
+   "type": "blog",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog.png",
+   "keywords": [
+    "Blog",
+    "Tomas Korcak",
+    "AI agents",
+    "Majordomus",
+    "Software engineering",
+    "Atom feed"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/daily-bilingual-blog/",
+   "lang": "en",
+   "title": "A daily bilingual blog under the site's gates · Tomas Korcak",
+   "description": "Why this site now has a blog, how a post is started in English and Czech with a single command, and which checks a post must pass before it is published.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-daily-bilingual-blog.png",
+   "keywords": [
+    "Blog",
+    "Zola",
+    "Majordomus",
+    "Bilingual blog",
+    "Atom feed",
+    "Mermaid",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cases/",
    "lang": "en",
    "title": "Case studies · Tomas Korcak",
@@ -265,6 +300,41 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/",
+   "lang": "cs",
+   "title": "Blog · Tomas Korcak",
+   "description": "Krátké datované články o důkazech, AI agentech a nástrojích za tímto webem, každý česky i anglicky, se štítky a s Atom feedem pro každý jazyk.",
+   "type": "blog",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog.png",
+   "keywords": [
+    "Blog",
+    "Tomáš Korčák",
+    "AI agenti",
+    "Majordomus",
+    "Softwarové inženýrství",
+    "Atom feed"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/daily-bilingual-blog/",
+   "lang": "cs",
+   "title": "Denní blog česky i anglicky, pod kontrolami webu · Tomas Korcak",
+   "description": "Proč má tento web blog, jak se článek jediným příkazem založí česky i anglicky a které kontroly musí projít, než se zveřejní.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-daily-bilingual-blog.png",
+   "keywords": [
+    "Blog",
+    "Zola",
+    "Majordomus",
+    "Dvojjazyčný blog",
+    "Atom feed",
+    "Mermaid",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/cases/",
    "lang": "cs",
    "title": "Případové studie · Tomas Korcak",
@@ -328,7 +398,7 @@
    "url": "https://korczis.github.io/cs/glossary/",
    "lang": "cs",
    "title": "Slovník · Tomas Korcak",
-   "description": "280 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
+   "description": "282 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary.png",
@@ -601,6 +671,21 @@
    "keywords": [
     "Skutečné vlastnictví",
     "Beneficial ownership",
+    "Koncept",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/blog/",
+   "lang": "cs",
+   "title": "Blog (koncept)",
+   "description": "Řada datovaných článků od nejnovějšího, každý krátký text na jedno téma; tady každý článek existuje česky i anglicky a nese štítky.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-blog.png",
+   "keywords": [
+    "Blog",
     "Koncept",
     "Slovník",
     "Tomáš Korčák"
@@ -4411,6 +4496,22 @@
    "og_image": "https://korczis.github.io/og/cs-glossary-web-audio.png",
    "keywords": [
     "Web Audio",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/web-feed/",
+   "lang": "cs",
+   "title": "Webový feed (Atom) (technologie)",
+   "description": "Strojově čitelný seznam nejnovějších záznamů webu, který čtečka pravidelně stahuje, takže čtenář web sleduje, aniž by ho navštěvoval; tento blog vydává jeden…",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-web-feed.png",
+   "keywords": [
+    "Webový feed (Atom)",
+    "Web feed (Atom)",
     "Technologie",
     "Slovník",
     "Tomáš Korčák"
@@ -9769,7 +9870,7 @@
    "url": "https://korczis.github.io/glossary/",
    "lang": "en",
    "title": "Glossary · Tomas Korcak",
-   "description": "The 280 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
+   "description": "The 282 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary.png",
@@ -10040,6 +10141,21 @@
    "og_image": "https://korczis.github.io/og/glossary-beneficial-ownership.png",
    "keywords": [
     "Beneficial ownership",
+    "Concept",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/blog/",
+   "lang": "en",
+   "title": "Blog (concept)",
+   "description": "A series of dated posts, newest first, each one a short article on a single subject; here every post exists in English and Czech and is tagged.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-blog.png",
+   "keywords": [
+    "Blog",
     "Concept",
     "Glossary",
     "Tomas Korcak"
@@ -13821,6 +13937,21 @@
    "og_image": "https://korczis.github.io/og/glossary-web-audio.png",
    "keywords": [
     "Web Audio",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/web-feed/",
+   "lang": "en",
+   "title": "Web feed (Atom) (technology)",
+   "description": "A machine-readable list of a site's newest entries that a feed reader polls, so readers follow the site without visiting it; this blog publishes one Atom feed…",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-web-feed.png",
+   "keywords": [
+    "Web feed (Atom)",
     "Technology",
     "Glossary",
     "Tomas Korcak"

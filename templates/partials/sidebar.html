@@ -34,7 +34,8 @@
               {%- if link.badge == "projects" %}<span data-sidebar-label class="{{ badge }}">{{ cat.projects | length }}</span>
               {%- elif link.badge == "repositories" %}<span data-sidebar-label class="{{ badge }}">{{ six.counts.own }}</span>
               {%- elif link.badge == "work" %}<span data-sidebar-label class="{{ badge }}">{{ src.repos | length }}</span>
-              {%- elif link.badge == "tags" %}<span data-sidebar-label class="{{ badge }}">{{ ntags.items | length }}</span>{% endif %}
+              {%- elif link.badge == "tags" %}<span data-sidebar-label class="{{ badge }}">{{ ntags.items | length }}</span>
+              {%- elif link.badge == "blog" %}{% if lang == config.default_language %}{% set nblog = get_section(path="blog/_index.md") %}{% else %}{% set nblog = get_section(path="blog/_index." ~ lang ~ ".md") %}{% endif %}<span data-sidebar-label class="{{ badge }}">{{ nblog.pages | length }}</span>{% endif %}
             </a>
           </li>
           {%- endif %}{% endfor %}

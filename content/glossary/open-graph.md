@@ -3,7 +3,7 @@
 title = "Open Graph"
 description = "Meta tags that tell social networks how to preview a link: title, description and image."
 template = "term.html"
-weight = 263
+weight = 265
 
 [taxonomies]
 tags = ["Glossary", "Concept"]
@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Meta tags that tell social networks how to preview a link: title, description and image."
 aliases = []
 reference = { title = "ogp.me", url = "https://ogp.me/" }
-pages = ["_index.md", "hire-machines.md", "quality.md"]
-related = ["json-ld", "ai-agent", "apache-echarts", "commit", "front-matter", "repository", "wcag", "audit-trail"]
+pages = ["_index.md", "blog/daily-bilingual-blog.md", "hire-machines.md", "quality.md"]
+related = ["json-ld", "front-matter", "ai-agent", "apache-echarts", "commit", "i18n", "majordomus", "repository"]
 og_title = "Open Graph: glossary"
 og_image = "og/glossary-open-graph.png"
 keywords = ["Open Graph", "Concept", "Glossary", "Tomas Korcak"]

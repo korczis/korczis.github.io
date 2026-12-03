@@ -1,0 +1,105 @@
+# The blog (content/blog/, templates/blog.html, post.html, atom.xml; rule project.blog-bilingual):
+# one post per day at most, every post in every language, tagged, with its Atom feed per language.
+# A new post starts from `npm run post` (scripts/new-post.mjs); counts come only through {n}.
+
+[nav_blog]
+en = "Blog"
+cs = "Blog"
+[hint_blog]
+en = "Short posts on evidence, AI agents and the tools behind this site, in English and Czech"
+cs = "Krátké články o důkazech, AI agentech a nástrojích za tímto webem, česky i anglicky"
+[kind_post]
+en = "Post"
+cs = "Článek"
+
+[blog_latest]
+en = "Latest post"
+cs = "Nejnovější článek"
+[blog_recent]
+en = "Recent posts"
+cs = "Nedávné články"
+[blog_archive]
+en = "Archive"
+cs = "Archiv"
+[blog_read]
+en = "Read the post"
+cs = "Číst článek"
+[blog_all]
+en = "All posts"
+cs = "Všechny články"
+[blog_topics]
+en = "Topics"
+cs = "Témata"
+[blog_topics_lead]
+en = "Every tag links its page, where posts stand beside the projects that carry the same tag."
+cs = "Každý štítek vede na svou stránku, kde jsou články vedle projektů se stejným štítkem."
+[blog_minutes]
+en = "{n} min read"
+cs = "{n} min čtení"
+[blog_published]
+en = "Published"
+cs = "Publikováno"
+[blog_updated]
+en = "Updated"
+cs = "Aktualizováno"
+[blog_by]
+en = "Written by"
+cs = "Napsal"
+[blog_toc]
+en = "On this page"
+cs = "Na této stránce"
+[blog_related]
+en = "Related posts"
+cs = "Související články"
+[blog_related_lead]
+en = "Posts that share the most tags with this one, newest first."
+cs = "Články, které s tímto sdílejí nejvíc štítků, od nejnovějších."
+[blog_older]
+en = "Older"
+cs = "Starší"
+[blog_newer]
+en = "Newer"
+cs = "Novější"
+[blog_translation]
+en = "Čeština"
+cs = "English"
+[blog_translation_note]
+en = "This post in Czech"
+cs = "Tento článek anglicky"
+[blog_subscribe]
+en = "Follow the blog"
+cs = "Sledovat blog"
+[blog_subscribe_lead]
+en = "Every new post reaches your feed reader through the Atom feed of its language."
+cs = "Každý nový článek dorazí do vaší čtečky přes Atom feed svého jazyka."
+[blog_feed]
+en = "Atom feed"
+cs = "Atom feed"
+[blog_feed_title]
+en = "Blog of {name}"
+cs = "Blog: {name}"
+[blog_posts__one]
+en = "{n} post"
+cs = "{n} článek"
+[blog_posts__few]
+en = "{n} posts"
+cs = "{n} články"
+[blog_posts__other]
+en = "{n} posts"
+cs = "{n} článků"
+
+[blog_gates_caption]
+en = "The site's gates by the rule each enforces"
+cs = "Kontroly webu podle pravidla, které vynucují"
+[blog_rule]
+en = "Rule"
+cs = "Pravidlo"
+[blog_gates_n]
+en = "Gates"
+cs = "Kontrol"
+[blog_gate_ids]
+en = "Gate ids"
+cs = "Identifikátory kontrol"
+[blog_no_rule]
+en = "No rule (housekeeping)"
+cs = "Bez pravidla (údržba)"

@@ -7,7 +7,9 @@
 {%- set afm = false -%}{%- if page is defined -%}{%- set afm = page -%}{%- elif section is defined -%}{%- set afm = section -%}{%- endif -%}
 {%- if afm -%}
 {%- set alp = "" %}{% if lang is defined and lang != config.default_language %}{% set alp = "." ~ lang %}{% endif -%}
-{%- set has_body = afm.content | striptags | trim | length > 0 -%}
+{#- A blog post is its body: templates/post.html renders it as the page itself, so here only its
+    concepts follow. -#}
+{%- set has_body = afm.content | striptags | trim | length > 0 and not (afm.extra.schema is defined and afm.extra.schema == "post") -%}
 {%- set has_terms = afm.extra.terms is defined and afm.extra.terms | length > 0 -%}
 {%- if has_body or has_terms %}
 <div class="space-y-4 px-4 pb-2 pt-6">
