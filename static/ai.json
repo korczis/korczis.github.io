@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "af9f928655604b65ee1fbfeeb0090738376653b6224d517afc2b8348ff093772",
+ "tree": "73c24831c263623573f4db6426a122bf62829c13e1df6bd82acea089ae72b4d1",
  "counts": {
-  "objects": 160,
+  "objects": 161,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -15,14 +15,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 88,
+   "rule": 89,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 395,
+  "capabilities": 396,
   "mcp_tools": 219,
-  "mcp_resources": 218,
+  "mcp_resources": 219,
   "http_routes": 223
  },
  "objects": [
@@ -521,6 +521,14 @@
    "title": "review",
    "description": "review the working diff against the claimed scope and the finish contract",
    "path": ".ai/repo/prompts/review.md"
+  },
+  {
+   "uri": "majordomus://rule/fleet.done-means-deployed-and-verified@1",
+   "kind": "rule",
+   "identity": "fleet.done-means-deployed-and-verified@1",
+   "title": "Work exists only once it is on the trunk, deployed and verified in production",
+   "description": "Nothing is reported done until its commit is on main or master, the repository's web target serves that commit, and the production checks (Playwright against the deployed page plus the tests) passed on it; finish asks this live through an at-finish gate, and a surface that no route, CI job or deploy serves is deleted.",
+   "path": ".ai/repo/rules/vendor/fleet/rules/done-means-deployed-and-verified.v1.md"
   },
   {
    "uri": "majordomus://rule/fleet.ui-uses-flowbite-pro@1",

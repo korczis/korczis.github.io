@@ -258,6 +258,23 @@
       ]
     },
     {
+      "id": "done-lib",
+      "name": "The done check answers not yet or could not tell unless merged, served and verified",
+      "rule": "project.deployed-is-current",
+      "rule_file": ".ai/repo/rules/project/deployed-is-current.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "coverage-self",
       "name": "The coverage gate refuses an added line no test ran (proven on a scratch repository)",
       "rule": "project.new-code-tested",
