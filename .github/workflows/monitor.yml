@@ -27,6 +27,13 @@ jobs:
           zola: 'false'
       - name: Every live project site answers
         run: node scripts/check-live.mjs
+      # Merged is not shipped: a live project whose production is behind its trunk past the grace
+      # fails here (rule project.deployed-is-current; u-tygra served a March build into December).
+      - name: Every live project serves its trunk (scripts/deployed.mjs)
+        if: ${{ !cancelled() }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/deployed.mjs
       - name: The data is fresh (the six-hourly refresh lands)
         if: ${{ !cancelled() }}
         run: node scripts/check-fresh.mjs
