@@ -15,3 +15,12 @@ validation:
 evidence_required:
   - "milestone_verified"
 created_at: "2026-12-04"
+updated_at: 2026-12-04T13:06:15Z
+evidence:
+  - covers: "milestone_verified"
+    type: ci
+    command: "node scripts/check-done.mjs"
+    result: "I0002 and I0005 done: finish accepted t-20261204110114-775f (done.mjs exit 0) and refused t-20261204130034-9cce (exit 10, head not on origin/master); 29 tests pin the gate, the policy and the browser audit"
+    artifact: "https://github.com/korczis/korczis.github.io/actions/runs/47328221003"
+    commit: 7241620db7513b598c7fda36b82509dfe87a553b
+    recorded_at: 2026-12-04T13:06:15Z

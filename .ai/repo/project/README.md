@@ -18,7 +18,9 @@ children:
 
 The canonical plan: `project.yaml` for the project itself, `milestones/` for the outcomes,
 `issues/` for the execution contracts that reach them, and the dependency edges between
-issues for the order they may be executed in. Nothing here is generated; everything
+issues for the order they may be executed in. `intents/` holds what the owner asked for, each with
+the criteria that say when it is met, and `critiques/` the independent review of each intent's
+plan with how every finding was resolved. Nothing here is generated; everything
 downstream is. The ready set, the diagrams and the projections all come from
 `majordomus plan`, which reads these files and nothing else.
 

@@ -22,4 +22,16 @@ evidence_required:
 created_at: "2026-12-04"
 started_at: 2026-12-04T09:44:30Z
 started_event: sha256:8239184b04d49983a90e94fb4b41406d3240ee7402a700cfdec406c7ef0b2288
-updated_at: 2026-12-04T09:44:30Z
+updated_at: 2026-12-04T13:02:14Z
+verified_at: 2026-12-04T13:02:13Z
+verified_event: sha256:246cd8d978dff02d45ba541c9b60a088eb5006104adb223310c80267e6112c91
+completed_at: 2026-12-04T13:02:14Z
+completed_event: sha256:22f5eed37abcba75eccfd097cb76af318957eb10f858ac341211a02133709c94
+evidence:
+  - covers: "verified"
+    type: ci
+    command: "majordomus intent validate && majordomus plan validate"
+    result: "PR #60 merged as 2b1c3354; Pages run 47316582748 deployed it and Verify production succeeded; node scripts/done.mjs --head 16aa647a exits 0"
+    artifact: "https://github.com/korczis/korczis.github.io/actions/runs/47316582748"
+    commit: 14030c26bc1c1916295f64d691e27f54a2a8c863
+    recorded_at: 2026-12-04T13:02:14Z
