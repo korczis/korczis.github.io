@@ -27,3 +27,7 @@ reason = "reads the owner's private engagement map outside the repository (NDA);
 [[exempt]]
 file = "scripts/dev.mjs"
 reason = "the interactive dev loop: two watchers that run until Ctrl-C; a person at a terminal runs it, no gate can"
+
+[[exempt]]
+file = "scripts/check-local-ui.mjs"
+reason = "drives the local majordomus server in a browser; CI has no majordomus server, so it stops at exit 12 there; the owner's machine runs it as gate local-ui (8 checks, PASS on a999308a)"

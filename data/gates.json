@@ -836,6 +836,23 @@
       ]
     },
     {
+      "id": "local-ui",
+      "name": "The local Majordomus UI shows every intent with its stage, starts the next issue and proposes an intent, in a real browser",
+      "rule": null,
+      "rule_file": null,
+      "ci": false,
+      "where": [
+        {
+          "kind": "local",
+          "file": null
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "doctor",
       "name": "Majordomus supervision",
       "rule": null,

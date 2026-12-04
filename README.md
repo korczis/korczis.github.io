@@ -290,6 +290,7 @@ from it:
 | Quality only ratchets up: no hard metric below its bar in data/quality.json, every gain written | `node scripts/quality.mjs --check` | check, verify, CI | `project.quality-ratchet` |
 | Every site gate refuses the build it must refuse: one defect put into a copy, named by the gate | `node scripts/check-refusals.mjs` | check, verify, CI | `project.new-code-tested` |
 | Flowbite Pro fidelity | `test/cases/10_fleet_flowbite_pro.sh` | verify; CI: no | `project.ui-uses-flowbite-pro` |
+| The local Majordomus UI shows every intent with its stage, starts the next issue and proposes an intent, in a real browser | `node scripts/check-local-ui.mjs` | verify; CI: no |  |
 | Majordomus supervision | `majordomus doctor` | verify; CI: supervision job |  |
 | Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links | `scripts/verify-all.sh --audit-only` | npm run verify; ci.yml validate; pages.yml and monitor.yml against production | `project.ui-quality-gate` |
 | Every live project site answers | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily | `project.data-measured` |

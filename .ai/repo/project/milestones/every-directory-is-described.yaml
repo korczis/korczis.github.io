@@ -12,3 +12,12 @@ validation:
 evidence_required:
   - "milestone_verified"
 created_at: "2026-12-04"
+updated_at: 2026-12-04T13:21:22Z
+evidence:
+  - covers: "milestone_verified"
+    type: test
+    command: "node scripts/build-readmes.mjs --check"
+    result: "I0001 and I0006 done: every directory outside .ai/ has a derived README.md or is served, and every directory under .ai/ is described; the gate readmes refuses either kind of gap"
+    artifact: "https://github.com/korczis/korczis.github.io/pull/62"
+    commit: a999308a5dad6a565b5cea479b205c7173ef2dd9
+    recorded_at: 2026-12-04T13:21:22Z
