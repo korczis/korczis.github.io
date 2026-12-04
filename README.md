@@ -257,7 +257,7 @@ from it:
 | Inference, authorship and derivation behave on their fixtures | `node scripts/check-derive.mjs` | check, verify, CI | `project.data-measured` |
 | The quality ratchet behaves on its fixtures, every line of scripts/quality.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/quality.mjs --test-coverage-lines=100 scripts/check-quality.mjs` | check, verify, CI | `project.quality-ratchet` |
 | The deployed-is-current check behaves on recorded GitHub answers, every line of scripts/deployed.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/deployed.mjs --test-coverage-lines=100 scripts/check-deployed.mjs` | check, verify, CI | `project.deployed-is-current` |
-| The done check answers not yet or could not tell unless merged, served and verified | `node --test scripts/check-done.mjs` | check, verify, CI | `project.deployed-is-current` |
+| The done check answers not yet or could not tell unless merged, served and verified, and its wiring (finish gate, policy, browser audit) is intact; every line of scripts/done.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/done.mjs --test-coverage-lines=100 scripts/check-done.mjs` | check, verify, CI | `project.deployed-is-current` |
 | The coverage gate refuses an added line no test ran (proven on a scratch repository) | `node scripts/coverage.mjs --self-test` | check, verify, CI | `project.new-code-tested` |
 | Experience data matches its schema | `node scripts/check-experience.mjs` | check, verify, CI |  |
 | Repository dossiers are inferred, sourced, bilingual and NDA-clean | `node scripts/check-dossiers.mjs` | check, verify, CI | `project.dossiers-inferred` |

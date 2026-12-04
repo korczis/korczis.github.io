@@ -22,3 +22,18 @@ validation:
 evidence_required:
   - "verified"
 created_at: "2026-12-04"
+started_at: 2026-12-04T11:01:31Z
+started_event: sha256:c7d943039704893a44d762b7ce01d37876348631f99051062128a23594e37154
+updated_at: 2026-12-04T11:01:35Z
+verified_at: 2026-12-04T11:01:32Z
+verified_event: sha256:9b1e4ded4ac0984af79db50fdb4d5406e8c58228237b869a784895374991e87d
+completed_at: 2026-12-04T11:01:35Z
+completed_event: sha256:8cf5fa865238bc804a53c71b47727e36c431d2de7bcfbcfe869b25b955ab8578
+evidence:
+  - covers: "verified"
+    type: ci
+    command: "node scripts/done.mjs --head f5f046fb"
+    result: "PR #59 merged as 11429509; Pages run 47307574719: CI, Deploy and Verify production succeeded; revision.txt served 11429509; done.mjs: f5f046fb is on master, served by 11429509 and verified there; majordomus finish of t-20261203231916-ee69 accepted through the gate done"
+    artifact: "11429509"
+    commit: 2b1c3354c6e4ec6e99b719250bc9a796381fb20e
+    recorded_at: 2026-12-04T11:01:33Z

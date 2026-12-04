@@ -8,7 +8,8 @@ import { test } from 'node:test';
 import { cliArgs } from './lib/cli.mjs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { judge, shell } from './done.mjs';
+import { block, judge, shell, wiring } from './done.mjs';
+import { readFileSync } from 'node:fs';
 
 if (!process.env.NODE_TEST_CONTEXT) cliArgs();
 
@@ -50,3 +51,28 @@ test('the script itself answers 12 when it has no git to ask', () => {
   assert.equal(r.status, 12);
   assert.match(r.stdout, /could not tell/);
 });
+
+// The wiring of the check itself (issue I0005), read from the real files, then broken one way at a
+// time: each break must be named, so the gate cannot be switched off without this test failing.
+const read = (path) => readFileSync(fileURLToPath(new URL(`../${path}`, import.meta.url)), 'utf8');
+const real = { gates: read('.ai/repo/ci/gates.yaml'), policy: read('.ai/repo/policy.yaml'), pages: read('.github/workflows/pages.yml') };
+const swap = (file, from, to) => {
+  assert.ok(real[file].includes(from), `the fixture text is in ${file}: ${from}`);
+  return { ...real, [file]: real[file].replace(from, to) };
+};
+test('the real wiring is intact', () => assert.deepEqual(wiring(real), []));
+const AUDIT = 'run: SITE_DIR=site node scripts/audit-ui.mjs';
+const breaks = [
+  ['the gate stops running at finish', swap('gates', 'at-finish: true', 'at-finish: false'), 'the gate done does not run at finish'],
+  ['the gate runs something else', swap('gates', 'runs: node scripts/done.mjs', 'runs: true'), 'the gate done does not run node scripts/done.mjs'],
+  ['the gate is gone', swap('gates', '- id: done\n', '- id: gone\n'), 'the gate done does not run at finish'],
+  ['the policy drops the requirement', swap('policy', '- publication_current', '- note_present'), 'the policy does not require publication_current'],
+  ['the job is renamed', swap('pages', 'name: Verify production', 'name: Verify later'), 'pages.yml has no job Verify production'],
+  ['the job is switched off', swap('pages', 'name: Verify production\n', 'name: Verify production\n    if: false\n'), 'Verify production has a job-level if'],
+  ['the audit is removed', swap('pages', AUDIT, 'run: echo skipped'), 'Verify production does not run the browser audit'],
+  ['the audit may fail', swap('pages', AUDIT, `continue-on-error: true\n        ${AUDIT}`), 'the browser audit step may be skipped or its failure ignored'],
+  ['the audit is skipped', swap('pages', AUDIT, `if: false\n        ${AUDIT}`), 'the browser audit step may be skipped or its failure ignored'],
+];
+for (const [name, files, problem] of breaks) test(`${name}: named`, () => assert.ok(wiring(files).includes(problem), wiring(files).join('; ')));
+test('a block that does not exist is empty', () => assert.deepEqual(block('a: 1\n', /^b:/), []));
+test('a comment does not end a block', () => assert.deepEqual(block('a:\n  b: 1\n# note\n  c: 2\nd: 3\n', /^a:/), ['a:', '  b: 1', '# note', '  c: 2']));

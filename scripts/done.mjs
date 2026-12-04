@@ -54,6 +54,63 @@ export const shell = ([cmd, ...args]) => {
   return { status: r.status, stdout: r.stdout ?? '' };
 };
 
+// The wiring that makes this check matter, read from the files themselves (issue I0005): the gate
+// done runs this script at finish, the policy requires publication_current, and Verify production
+// opens the site in a real browser. wiring() lists what is broken; an empty list means intact.
+const indentOf = (line) => line.search(/\S/);
+const meaningful = (line) => line.trim() !== '' && !line.trimStart().startsWith('#');
+
+// The lines from `from` to just before the next meaningful line indented as much or less.
+function blockAt(lines, from) {
+  const indent = indentOf(lines[from]);
+  const end = lines.findIndex((l, j) => j > from && meaningful(l) && indentOf(l) <= indent);
+  return lines.slice(from, end < 0 ? undefined : end);
+}
+
+// The block whose first line matches `start`, or [] when no line does.
+export function block(text, start) {
+  const lines = text.split('\n');
+  const at = lines.findIndex((l) => start.test(l));
+  return at < 0 ? [] : blockAt(lines, at);
+}
+
+// Where the block that encloses line `at` starts: the nearest meaningful line above it indented less.
+function parentAt(lines, at) {
+  let up = at - 1;
+  while (up >= 0 && !(meaningful(lines[up]) && indentOf(lines[up]) < indentOf(lines[at]))) up -= 1;
+  return up;
+}
+
+export function wiring({ gates, policy, pages }) {
+  const broken = [];
+  const gate = block(gates, /^\s*- id: done\s*$/);
+  if (!gate.some((l) => /^\s*at-finish: true\s*$/.test(l))) broken.push('the gate done does not run at finish');
+  if (!gate.some((l) => /^\s*runs: node scripts\/done\.mjs\s*$/.test(l))) {
+    broken.push('the gate done does not run node scripts/done.mjs');
+  }
+  const required = block(policy, /^\s*finish_requires:\s*$/);
+  if (!required.some((l) => /^\s*- publication_current\s*$/.test(l))) {
+    broken.push('the policy does not require publication_current');
+  }
+  const lines = pages.split('\n');
+  const name = lines.findIndex((l) => /^\s*name: Verify production\s*$/.test(l));
+  if (name < 0) return [...broken, 'pages.yml has no job Verify production'];
+  // The name sits under the job's key (verify:), so the job is the name's enclosing block.
+  const jobAt = parentAt(lines, name);
+  const job = blockAt(lines, jobAt);
+  const jobIndent = indentOf(lines[jobAt]);
+  if (job.some((l) => meaningful(l) && indentOf(l) === jobIndent + 2 && /^\s*if:/.test(l))) {
+    broken.push('Verify production has a job-level if');
+  }
+  const audit = job.findIndex((l) => /^\s*run:.*node scripts\/audit-ui\.mjs/.test(l));
+  if (audit < 0) return [...broken, 'Verify production does not run the browser audit'];
+  const step = blockAt(lines, parentAt(lines, jobAt + audit));
+  if (step.some((l) => /^\s*(?:- )?(?:continue-on-error: true|if:)/.test(l))) {
+    broken.push('the browser audit step may be skipped or its failure ignored');
+  }
+  return broken;
+}
+
 if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === pathToFileURL(SELF).href) {
   const opts = cliArgs({ '--head': '<commit>' });
   const { code, line } = judge(shell, opts.head ?? 'HEAD');
