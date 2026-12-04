@@ -6,7 +6,8 @@
 //             least one milestone and a stage past declared
 //   move      the move panel of one open issue makes its next move as an execution (start for a
 //             ready issue, else verify for an active one; the confirm is accepted); the execution
-//             must reach a final state, and its outcome is printed
+//             must reach a final state, and its outcome is printed. When every issue is done, the
+//             clone gets one probe issue under an intent's milestone, so there is always a move
 //   propose   the cockpit's intents.propose form writes a new intent, and /ui/idd then shows it
 // Then it measures what the UI still cannot do and prints each as a gap (not a failure); the gaps
 // are routed to Majordomus, never built here (https://github.com/korczis/prismatic-majordomus/issues/3436).
@@ -14,7 +15,7 @@
 // usage: node scripts/check-local-ui.mjs    exit 0 every check holds, 1 one fails,
 //                                           12 could not tell (no majordomus or no browser)
 import { spawn, spawnSync } from 'node:child_process';
-import { existsSync, mkdtempSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { createServer } from 'node:net';
 import { tmpdir } from 'node:os';
@@ -41,6 +42,18 @@ const clone = join(dir, 'repo');
 const head = spawnSync('git', ['rev-parse', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).stdout.trim();
 spawnSync('git', ['clone', '--quiet', '--shared', '--no-checkout', ROOT, clone]);
 spawnSync('git', ['checkout', '--quiet', head], { cwd: clone });
+// A ready issue in the clone only, under the first milestone an intent names, so the move check
+// does not depend on the real plan having open work.
+function probeIssue(milestone) {
+  return ['id: "I9999"', `milestone: ${milestone}`, 'title: "Probe issue of the local UI check"', 'slug: "local-ui-probe"',
+    'priority: "p3"', 'profile: "implementation"', 'objective: "Exists only in the scratch clone of scripts/check-local-ui.mjs."',
+    'why: "A move needs an open issue."', 'scope:', '  - "scripts"', 'depends_on: []', 'acceptance_criteria:', '  - "None."',
+    'validation:', '  - "true"', 'evidence_required:', '  - "verified"', 'created_at: "2026-12-04"', ''].join('\n');
+}
+const intentsDir = join(clone, '.ai/repo/project/intents');
+const named = existsSync(intentsDir) ? readdirSync(intentsDir).map((f) => readFileSync(join(intentsDir, f), 'utf8'))
+  .map((t) => t.match(/^milestones:\s*\n-\s*(\S+)/m)?.[1]).find(Boolean) : undefined;
+if (named) writeFileSync(join(clone, '.ai/repo/project/issues/I9999.yaml'), probeIssue(named));
 const port = await freePort();
 const base = `http://127.0.0.1:${port}`;
 const server = spawn('majordomus', ['serve', '--repo', clone, '--port', String(port), '--idle', '300', '--discovery', 'filesystem'],
@@ -127,7 +140,7 @@ try {
   check('/ui/idd shows the proposed intent', (await page.locator('main').innerText()).includes(PROBE));
 
   // gaps: what the UI cannot do yet, measured on the pages themselves.
-  await page.goto(`${base}/ui/idd?intent=${owner.id}`, { waitUntil: 'networkidle' });
+  await page.goto(`${base}/ui/idd${owner ? `?intent=${owner.id}` : ''}`, { waitUntil: 'networkidle' });
   const workspace = await page.locator('main').innerHTML();
   if (!/intents[./]propose/.test(workspace)) gaps.push('the intent workspace (/ui/idd) offers no way to propose an intent; only the cockpit form for intents.propose does');
   const underived = /NOT_DERIVABLE/i.test(await page.locator('main').innerText());
