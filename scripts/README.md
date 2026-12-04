@@ -26,6 +26,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-deployed.mjs` | Tests of the deployed-is-current check (scripts/deployed.mjs, rule project.deployed-is-current), offline |
 | `check-derive.mjs` | Unit checks of the derivation's pure rules (scripts/lib/repos.mjs, scripts/lib/derive.mjs), offline, against the fixtures in scripts/fixtures/derive/ |
 | `check-discoverability.mjs` | Discoverability gate (rule project.bot-discoverability) |
+| `check-done.mjs` | Tests of scripts/done.mjs (gate done-lib) |
 | `check-dossiers.mjs` | Gate for the repository dossiers (rule project.dossiers-inferred), offline |
 | `check-experience.mjs` | Gate for the experience section, offline |
 | `check-flowchart.mjs` | Checks the flowchart grammar and layered layout (scripts/lib/flowchart.mjs) that draw every dossier's architecture on its work page (static/js/viz/flow.js), offline |
@@ -47,6 +48,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `coverage.mjs` | New code is tested (rule project.new-code-tested) |
 | `deployed.mjs` | Is what runs in production what the trunk holds? For every live project in data/projects.toml this asks GitHub which commit its Pages site was built from and whether the trunk has moved past it |
 | `dev.mjs` | The dev loop |
+| `done.mjs` | Is this work done? Majordomus asks it when a task finishes (gate done, at-finish, .ai/repo/ci/gates.yaml |
 | `dossiers-stale.mjs` | Which repository dossiers to re-mine (rule project.dossiers-inferred), offline, derived from data/recent.json (each repository's measured head |
 | `fetch-github.mjs` | Derives data/github.json |
 | `fetch-index.mjs` | Derives data/index.json |

@@ -24,6 +24,13 @@ gates:
     job: validate
     runs: node scripts/gates.mjs run --ci --keep-going
     summary: every offline gate of scripts/gates.mjs, the build and the browser audit
+  # Asked by `majordomus finish`, not by CI: before a push there is nothing served to judge.
+  - id: done
+    job: validate
+    at-finish: true
+    network: true
+    runs: node scripts/done.mjs
+    summary: the head is on master, the build production serves contains it, and Verify production passed on that build
 classes:
   - id: everything
     paths: ['**']
