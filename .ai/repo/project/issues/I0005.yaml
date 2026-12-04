@@ -24,4 +24,14 @@ evidence_required:
 created_at: "2026-12-04"
 started_at: 2026-12-04T11:01:35Z
 started_event: sha256:557ee6aea2a15071f88918d7f7cc9fce28849799fc55c3d4a4c41f2f9a0c56a3
-updated_at: 2026-12-04T11:01:35Z
+updated_at: 2026-12-04T13:02:15Z
+verified_at: 2026-12-04T13:02:15Z
+verified_event: sha256:99549c7840b2ce532253af0681f0e390fd106752d436fecd2564ad07226f396b
+evidence:
+  - covers: "verified"
+    type: ci
+    command: "node scripts/check-done.mjs"
+    result: "PR #61 merged as 14030c26; Pages run 47328221003 deployed it and Verify production succeeded; 29 tests, done.mjs 100% lines; finish accepted t-20261204110114-775f (done gate exit 0)"
+    artifact: "https://github.com/korczis/korczis.github.io/actions/runs/47328221003"
+    commit: 14030c26bc1c1916295f64d691e27f54a2a8c863
+    recorded_at: 2026-12-04T13:02:15Z

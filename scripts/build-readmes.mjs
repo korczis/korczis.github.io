@@ -9,6 +9,11 @@
 // that is gone, or a README.md is stale. Then it proves itself on a scratch directory: each of
 // those defects must be refused by name.
 //
+// .ai/ is written by hand and by Majordomus, so nothing here writes into it; --check only asks that
+// every directory under it with tracked files is described (issue I0006): by its own README.md, by
+// its SKILL.md (a skill describes itself), or by the README.md of a directory above it that names it
+// as a path ending in "/" (`vendor/fleet/` in .ai/repo/rules/README.md covers everything below it).
+//
 // usage: node scripts/build-readmes.mjs            write the README.md files
 //        node scripts/build-readmes.mjs --check    check them, then the self-test
 import { execFileSync } from 'node:child_process';
@@ -69,6 +74,43 @@ export function judge(root, entries, files) {
   return findings;
 }
 
+const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+// Does `text` name `rel/`, as a whole path and not as the tail of a longer one?
+export const names = (text, rel) => new RegExp(`(?:^|[^\\w./-])${escape(rel)}/`, 'm').test(text);
+
+// The paths a README.md's front matter exempts from owing a contract (`children.exempt`): trees
+// installed by Majordomus rather than written here, such as .ai/repo/rules/vendor.
+export function exempted(text) {
+  const front = text.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '';
+  const list = front.match(/^\s*exempt:\s*\[(.*)\]\s*$/m)?.[1] ?? '';
+  return list.split(',').map((x) => x.trim().replace(/^["']|["']$/g, '')).filter(Boolean);
+}
+
+// The directories under .ai/ with tracked files that nothing describes, as findings. A README.md
+// above a directory describes it by naming its exact path; inside an exempted tree, naming any
+// directory on the way down is enough (`vendor/fleet/` describes vendor/fleet/rules).
+export function judgeAi(root, files) {
+  const has = (dir, name) => files.includes(`${dir}/${name}`) && existsSync(join(root, dir, name));
+  const read = (dir) => readFileSync(join(root, dir, 'README.md'), 'utf8');
+  const readmes = files.filter((f) => /^\.ai\/(.*\/)?README\.md$/.test(f) && existsSync(join(root, f)));
+  const exempt = readmes.flatMap((f) => exempted(readFileSync(join(root, f), 'utf8')));
+  const dirs = [...new Set(files.map((f) => dirname(f)))].filter((d) => /^\.ai\//.test(d));
+  const described = (dir) => {
+    if (has(dir, 'README.md') || has(dir, 'SKILL.md')) return true;
+    const installed = exempt.some((p) => dir.startsWith(`${p}/`));
+    for (let up = dirname(dir); up !== '.'; up = dirname(up)) {
+      if (!has(up, 'README.md')) continue;
+      const text = read(up);
+      const rel = dir.slice(up.length + 1).split('/');
+      const tried = installed ? rel.map((_, i) => rel.slice(0, i + 1).join('/')) : [rel.join('/')];
+      if (tried.some((r) => names(text, r))) return true;
+    }
+    return false;
+  };
+  return dirs.filter((d) => !described(d)).map((d) => `${d}/ is described nowhere: give it a README.md or name it in the README.md above it`);
+}
+
 const write = (root, entries, files) => Object.entries(render(root, entries, files)).forEach(([path, text]) => writeFileSync(join(root, path), text));
 
 function selfTest() {
@@ -94,13 +136,27 @@ function selfTest() {
   ];
   put('a/README.md', 'edited\n');
   proofs.push(['an edited README.md is refused', has(judge(root, entries, files), 'a/README.md is stale')]);
+  put('.ai/README.md', '---\nchildren:\n  exempt: [".ai/kits"]\n---\n# ai\n\n`repo/` the layer; see `kits/x/` and `repo/deep/`.\n');
+  put('.ai/repo/own/README.md', 'own\n');
+  put('.ai/repo/s/k/SKILL.md', 'skill\n');
+  for (const f of ['.ai/repo/a.yaml', '.ai/repo/deep/x/b.yaml', '.ai/repo/own/c.yaml', '.ai/repo/s/k/d.md', '.ai/kits/x/e.yaml', '.ai/kits/x/y/f.yaml', '.ai/morekits/x/g.yaml', '.ai/nope/h.yaml']) put(f, 'x\n');
+  const ai = ['.ai/README.md', '.ai/repo/own/README.md', '.ai/repo/s/k/SKILL.md', '.ai/repo/a.yaml', '.ai/repo/own/c.yaml', '.ai/repo/s/k/d.md', '.ai/kits/x/e.yaml', '.ai/kits/x/y/f.yaml'];
+  const aiFound = (extra) => judgeAi(root, [...ai, ...extra]);
+  proofs.push(
+    ['.ai/: own README.md, SKILL.md, an exact name and an exempted tree below a name pass', aiFound([]).length === 0],
+    ['.ai/: a directory nothing names is refused', has(aiFound(['.ai/nope/h.yaml']), '.ai/nope/ is described nowhere')],
+    ['.ai/: a name that only ends like the directory does not describe it', has(aiFound(['.ai/morekits/x/g.yaml']), '.ai/morekits/x/')],
+    ['.ai/: outside an exempted tree, naming the parent does not describe the child', has(aiFound(['.ai/repo/deep/x/b.yaml']), '.ai/repo/deep/x/')],
+    ['.ai/: an untracked README.md describes nothing', has(judgeAi(root, ['.ai/repo/own/c.yaml']), '.ai/repo/own/')],
+    ['.ai/: front matter without exempt exempts nothing', exempted('---\na: 1\n---\n').length === 0 && exempted('no front\n').length === 0],
+  );
   rmSync(root, { recursive: true });
   return proofs.filter(([, ok]) => !ok).map(([name]) => `self-test: ${name}: no`);
 }
 
 const entries = parse(readFileSync(join(ROOT, 'data/directories.toml'), 'utf8')).dir;
 const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter((f) => existsSync(join(ROOT, f)) && f !== 'node_modules').sort();
-const findings = opts.check ? [...judge(ROOT, entries, files), ...selfTest()] : (write(ROOT, entries, files), []);
+const findings = opts.check ? [...judge(ROOT, entries, files), ...judgeAi(ROOT, files), ...selfTest()] : (write(ROOT, entries, files), []);
 for (const f of findings) console.error(`  ${f}`);
 console.log(`readmes: ${entries.length} directories; ${opts.check ? (findings.length ? 'FAIL' : 'PASS') : 'written'}`);
 process.exit(findings.length ? 1 : 0);
