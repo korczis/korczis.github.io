@@ -90,6 +90,8 @@ export const GATES = [
   { id: 'refusals', name: 'Every site gate refuses the build it must refuse: one defect put into a copy, named by the gate', run: ['node', 'scripts/check-refusals.mjs'], ci: true, needs: 'build', rule: 'project.new-code-tested' },
   { id: 'flowbite', name: 'Flowbite Pro fidelity', run: ['test/cases/10_fleet_flowbite_pro.sh'], ci: false, needs: 'flowbite-scanner',
     why: 'the scanner lives on the owner\'s machine; in CI majordomus doctor judges the licence', rule: 'project.ui-uses-flowbite-pro' },
+  { id: 'local-ui', name: 'The local Majordomus UI shows every intent with its stage, starts the next issue and proposes an intent, in a real browser', run: ['node', 'scripts/check-local-ui.mjs'], ci: false, needs: 'majordomus',
+    why: 'it serves a scratch clone with the local majordomus and drives its UI in a browser; the CI jobs carry no majordomus server' },
   { id: 'doctor', name: 'Majordomus supervision', run: ['majordomus', 'doctor'], ci: false, needs: 'majordomus',
     job: 'supervision', why: 'the supervision job installs the pinned majordomus and runs it with the licence evidence' },
 ];
