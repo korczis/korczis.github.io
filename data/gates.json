@@ -276,7 +276,7 @@
     },
     {
       "id": "done-lib",
-      "name": "The done check answers not yet or could not tell unless merged, served and verified",
+      "name": "The done check answers not yet or could not tell unless merged, served and verified, and its wiring (finish gate, policy, browser audit) is intact; every line of scripts/done.mjs run",
       "rule": "project.deployed-is-current",
       "rule_file": ".ai/repo/rules/project/deployed-is-current.v1.md",
       "ci": true,
