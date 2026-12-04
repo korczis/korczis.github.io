@@ -1,0 +1,21 @@
+id: "I0006"
+milestone: every-directory-is-described
+title: "Describe every directory under .ai/ and check it"
+slug: "describe-the-ai-directories"
+priority: "p2"
+profile: "implementation"
+objective: "Every directory under .ai/ that holds tracked files has a README.md or is named by its parent's README, and a check refuses a new one without either. build-readmes.mjs skips .ai/ today, so this adds the .ai half of the owner's order."
+why: "The owner's order, verbatim: \"vse popsano v .ai + **/**/*.md\". The critique found that .ai/repo/rules/vendor/fleet, .ai/repo/skills/fleet-flowbite-pro and the new .ai/repo/project/* have no description and nothing checks them."
+scope:
+  - "scripts"
+  - ".ai"
+depends_on: []
+serves:
+  - "work-through-intents-and-ui#ai-is-described"
+acceptance_criteria:
+  - "The check lists every tracked directory under .ai/ and fails on one that is not described."
+validation:
+  - "node scripts/build-readmes.mjs --check"
+evidence_required:
+  - "verified"
+created_at: "2026-12-04"

@@ -2,7 +2,20 @@ id: merged-deployed-verified-enforced
 title: "Work is finished only when it is merged, deployed and verified, and finish refuses anything less"
 statement: "Owner, 2026-12-03, verbatim: \"Co není integrated na main/master, deployed na web, verified using playwright a testy, tak neexistuje.\" In this repository majordomus finish refuses a completed outcome unless the task's head is on the trunk, served by production and verified there."
 invariants: []
-milestones: []
-satisfaction: []
+milestones:
+- finish-refuses-work-that-is-not-served
+satisfaction:
+- id: done-is-tested
+  criterion: "scripts/done.mjs answers done, not yet or cannot tell, proven by its tests"
+  evidence: command
+  ref: node scripts/check-done.mjs
+- id: finish-runs-the-done-gate
+  criterion: "The gate done runs node scripts/done.mjs at finish, the policy requires publication_current, and a test fails when either changes"
+  evidence: command
+  ref: node scripts/check-done.mjs
+- id: production-is-checked-in-a-browser
+  criterion: "The job Verify production runs the Playwright browser audit, and a test fails when it stops"
+  evidence: command
+  ref: node scripts/check-done.mjs
 created_at: 2026-12-03
-updated_at: 2026-12-03
+updated_at: 2026-12-04

@@ -1,0 +1,5 @@
+# korczis.github.io plan: milestones are outcomes, issues are execution contracts; state is derived.
+schema_version: 1
+name: korczis.github.io
+repository: korczis/korczis.github.io
+default_branch: master

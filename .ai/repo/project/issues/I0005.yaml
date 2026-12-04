@@ -1,0 +1,24 @@
+id: "I0005"
+milestone: finish-refuses-work-that-is-not-served
+title: "Test that the done gate runs at finish and that production is checked in a browser"
+slug: "test-the-done-gate-wiring"
+priority: "p1"
+profile: "implementation"
+objective: "Extend scripts/check-done.mjs: read .ai/repo/ci/gates.yaml and assert that the gate done runs node scripts/done.mjs with at-finish true; read the policy and assert publication_current; read pages.yml and assert that the job Verify production runs the Playwright browser audit. Record one finish refused for an unserved head (exit 10) and one accepted, with their task ids."
+why: "The critique found that the criteria were met by a text search and that nothing pinned the Playwright step the owner asked for (\"verified using playwright a testy\")."
+scope:
+  - "scripts"
+  - ".ai/repo/project"
+depends_on:
+  - "I0002"
+serves:
+  - "merged-deployed-verified-enforced#finish-runs-the-done-gate"
+  - "merged-deployed-verified-enforced#production-is-checked-in-a-browser"
+acceptance_criteria:
+  - "node scripts/check-done.mjs fails when the done gate stops running done.mjs, loses at-finish, or when Verify production stops running the browser audit."
+  - "The evidence names one refused and one accepted finish."
+validation:
+  - "node scripts/check-done.mjs"
+evidence_required:
+  - "verified"
+created_at: "2026-12-04"

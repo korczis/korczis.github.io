@@ -1,0 +1,25 @@
+id: "I0004"
+milestone: work-starts-from-an-intent-in-the-local-ui
+title: "Prove in a real browser what the local UI does with intents, and route the gaps"
+slug: "local-ui-intents-in-a-browser"
+priority: "p2"
+profile: "implementation"
+objective: "After the plan is on master and the primary checkout is current, open the local Majordomus UI (1.5.0, not the 1.4.0 server now on port 8741) in a real browser: check that both intents show their milestones and a derived stage, and try propose (POST /api/v1/intents/propose) and start (POST /api/v1/executions/start). File one Majordomus issue for what is still missing, naming the endpoints that already exist."
+why: "The owner's order of 2026-12-03, verbatim: \"at se da vse resit pres intents + interaktivni ui\". The critique found that no criterion checked the UI half."
+scope:
+  - "scripts"
+  - "test"
+  - ".ai/repo/project"
+depends_on:
+  - "I0003"
+serves:
+  - "work-through-intents-and-ui#ui-shows-the-intents"
+acceptance_criteria:
+  - "A Playwright check opens the local UI and finds both intents with at least one milestone and a stage other than declared."
+  - "Starting work on an issue from the UI, or from its API, is tried and its result recorded."
+  - "One Majordomus issue, by URL, lists what the UI still cannot do."
+validation:
+  - "node scripts/check-local-ui.mjs"
+evidence_required:
+  - "verified"
+created_at: "2026-12-04"

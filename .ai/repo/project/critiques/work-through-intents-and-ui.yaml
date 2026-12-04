@@ -1,0 +1,76 @@
+intent: work-through-intents-and-ui
+reviewed_at: 11429509b7d
+reviewed_by: "claude-code Plan subagent (read-only, fresh context, same model family as the author), dispatched by session d32bbb44 (korczis-github-io-d8) over the staged plan in the worktree feature/plan-intents. Nothing was built. Each finding was resolved by the plan author in the same session; the resolutions changed the criteria and added I0004-I0006."
+findings:
+- id: ui-half-of-the-order-has-no-criterion
+  class: missed_requirement
+  subject: work-starts-from-an-intent-in-the-local-ui
+  finding: "No criterion of the intent mentioned the UI, and the milestone was met by filing an issue, so the intent could be satisfied while the UI still could not start work."
+  blocking: true
+  resolution:
+    state: planned
+    issue: I0004
+    because: "Criterion ui-shows-the-intents added; I0004 proves it with a Playwright check of the local UI and tries starting work from it."
+- id: intent-validate-passes-with-no-milestones
+  class: insufficient_work
+  subject: "work-through-intents-and-ui#intents-are-planned"
+  finding: "majordomus intent validate exits 0 while an intent has no milestones (a warning, not a failure), so the criterion passed while its claim was false."
+  blocking: true
+  resolution:
+    state: planned
+    issue: I0003
+    because: "The ref now fails on intent_without_milestone, intent_not_planned, plan_not_critiqued or an invalid model."
+- id: local-ui-check-has-no-validation-and-reads-another-checkout
+  class: delivery_verification
+  subject: I0004
+  finding: "The UI criteria had no command and no browser check, and the UI on port 8741 serves the primary checkout, not the worktree, so it can only be seen after a merge and a pull."
+  blocking: true
+  resolution:
+    state: planned
+    issue: I0004
+    because: "I0004 depends on the plan being on master, runs scripts/check-local-ui.mjs in a real browser and records a Majordomus issue by URL."
+- id: delivered-work-is-recorded-as-not-started
+  class: delivery_verification
+  subject: I0001
+  finding: "I0001 was merged and deployed in PR #58, but the plan showed it READY with no evidence, so the UI would show delivered work as not started."
+  blocking: true
+  resolution:
+    state: planned
+    issue: I0003
+    because: "I0003 records I0001's lifecycle and evidence (06f41790, Pages run 47237013912) through majordomus plan, never by hand."
+- id: every-directory-criterion-is-false-as-written
+  class: insufficient_work
+  subject: "work-through-intents-and-ui#every-directory-is-described"
+  finding: "The criterion said every directory has a README.md, but served directories, covered subdirectories and all of .ai/ have none by design."
+  blocking: false
+  resolution:
+    state: planned
+    issue: I0006
+    because: "The criterion now says what the check measures; I0006 adds the .ai/ half."
+- id: ai-half-of-the-order-unchecked
+  class: missed_requirement
+  subject: every-directory-is-described
+  finding: "The owner asked for everything described in .ai and in Markdown, but build-readmes.mjs skips .ai/ and no criterion checked it."
+  blocking: false
+  resolution:
+    state: planned
+    issue: I0006
+    because: "Criterion ai-is-described added; I0006 describes and checks every directory under .ai/."
+- id: ui-gap-observed-on-an-older-majordomus
+  class: unproven_assumption
+  subject: I0004
+  finding: "The UI on 8741 is Majordomus 1.4.0, while 1.5.0 is installed and already offers intents.propose and executions.start."
+  blocking: false
+  resolution:
+    state: planned
+    issue: I0004
+    because: "I0004 checks the gaps against 1.5.0 and names the endpoints that exist before filing anything."
+- id: plan-not-critiqued-blocks-execution
+  class: insufficient_work
+  subject: I0003
+  finding: "Both intents warned plan_not_critiqued, so no issue could be executed through Majordomus."
+  blocking: false
+  resolution:
+    state: planned
+    issue: I0003
+    because: "This record is that critique; I0003 commits it."

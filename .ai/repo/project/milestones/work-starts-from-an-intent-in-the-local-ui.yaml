@@ -1,0 +1,16 @@
+id: work-starts-from-an-intent-in-the-local-ui
+title: "Work starts, is followed and closes from an intent in the local UI"
+slug: "work-starts-from-an-intent-in-the-local-ui"
+order: 30
+priority: "p2"
+problem: "The local Majordomus UI shows intents but cannot create or plan one, so work still starts in a chat."
+outcome: "From the local UI the owner can see each intent with its milestones, criteria and evidence, start work on an issue and see it close; whatever the UI cannot do yet is requested from Majordomus, not built here."
+acceptance_criteria:
+  - "Every intent of this repository has milestones, is planned and is critiqued (I0003)."
+  - "A Playwright check of the local UI finds both intents with milestones and a derived stage, and starting work from it is tried (I0004)."
+  - "A Majordomus issue, by URL, records each UI gap that remains (I0004)."
+validation:
+  - "node scripts/check-local-ui.mjs"
+evidence_required:
+  - "milestone_verified"
+created_at: "2026-12-04"
