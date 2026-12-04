@@ -24,9 +24,11 @@ evidence_required:
 created_at: "2026-12-04"
 started_at: 2026-12-04T11:01:35Z
 started_event: sha256:557ee6aea2a15071f88918d7f7cc9fce28849799fc55c3d4a4c41f2f9a0c56a3
-updated_at: 2026-12-04T13:02:15Z
+updated_at: 2026-12-04T13:05:42Z
 verified_at: 2026-12-04T13:02:15Z
 verified_event: sha256:99549c7840b2ce532253af0681f0e390fd106752d436fecd2564ad07226f396b
+completed_at: 2026-12-04T13:05:42Z
+completed_event: sha256:7d50c4f6793a17032eedd443902ff76497c2bc355d78e86a7ee3901959e7db69
 evidence:
   - covers: "verified"
     type: ci
@@ -35,3 +37,10 @@ evidence:
     artifact: "https://github.com/korczis/korczis.github.io/actions/runs/47328221003"
     commit: 14030c26bc1c1916295f64d691e27f54a2a8c863
     recorded_at: 2026-12-04T13:02:15Z
+  - covers: "verified"
+    type: ci
+    command: "majordomus finish --outcome completed --verify-command 'node scripts/done.mjs'"
+    result: "finish refused task t-20261204130034-9cce at exit 10: gate done said 'not yet: e356033d is not on origin/master'; finish accepted t-20261204110114-775f when done.mjs exited 0"
+    artifact: "https://github.com/korczis/korczis.github.io/pull/61"
+    commit: e356033db2bc541b90143c9f6d34e02bae6c2681
+    recorded_at: 2026-12-04T13:05:41Z
