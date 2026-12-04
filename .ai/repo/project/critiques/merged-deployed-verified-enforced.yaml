@@ -1,0 +1,39 @@
+intent: merged-deployed-verified-enforced
+reviewed_at: 11429509b7d
+reviewed_by: "claude-code Plan subagent (read-only, fresh context, same model family as the author), dispatched by session d32bbb44 (korczis-github-io-d8) over the staged plan in the worktree feature/plan-intents. Nothing was built. Each finding was resolved by the plan author in the same session; the resolutions changed the criteria and added I0004-I0006."
+findings:
+- id: delivered-work-is-recorded-as-not-started
+  class: delivery_verification
+  subject: I0002
+  finding: "I0002 is merged (11429509) but not yet served: revision.txt still returned 728003d7 and the Pages run was in progress, yet the plan recorded nothing about its delivery."
+  blocking: true
+  resolution:
+    state: planned
+    issue: I0005
+    because: "I0002's evidence is recorded only after Verify production passes on 11429509; I0005 depends on it."
+- id: finish-refusal-proven-by-grep-only
+  class: delivery_verification
+  subject: "merged-deployed-verified-enforced#finish-runs-the-done-gate"
+  finding: "The criterion was a text search that would still pass if the gate stopped running done.mjs, and nothing showed finish refusing an unserved head."
+  blocking: true
+  resolution:
+    state: planned
+    issue: I0005
+    because: "The ref is now node scripts/check-done.mjs, which I0005 extends to read gates.yaml and the policy; the evidence names one refused and one accepted finish."
+- id: playwright-step-not-pinned
+  class: regression_risk
+  subject: "merged-deployed-verified-enforced#done-is-tested"
+  finding: "done.mjs only checks that a job named Verify production succeeded; nothing pins that this job runs the Playwright browser audit the owner asked for."
+  blocking: false
+  resolution:
+    state: planned
+    issue: I0005
+    because: "Criterion production-is-checked-in-a-browser added; I0005 makes check-done.mjs fail when Verify production stops running the audit."
+- id: criteria-not-derivable-and-fail-in-fresh-checkout
+  class: unproven_assumption
+  subject: "merged-deployed-verified-enforced#done-is-tested"
+  finding: "All criteria were not_derivable with no evidence recorded, and the node checks fail in a worktree without npm ci (smol-toml missing)."
+  blocking: false
+  resolution:
+    state: rejected
+    because: "Every gate of this repository runs after npm ci, locally and in CI, and the issue evidence is recorded by I0003 (I0001) and I0005 (I0002); a missing node_modules in a fresh worktree is not a defect of the criterion."

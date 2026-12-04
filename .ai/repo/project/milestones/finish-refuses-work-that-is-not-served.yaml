@@ -1,0 +1,17 @@
+id: finish-refuses-work-that-is-not-served
+title: "Finish refuses work that is not merged, served and verified"
+slug: "finish-refuses-work-that-is-not-served"
+order: 20
+priority: "p1"
+problem: "A task could be closed as completed while its head was not on master, not served by production or not verified there."
+outcome: "scripts/done.mjs answers done (0), not yet (10) or cannot tell (12); it is an at-finish gate, so majordomus finish --outcome completed refuses anything that is not served and verified."
+acceptance_criteria:
+  - "node scripts/check-done.mjs passes."
+  - ".ai/repo/ci/gates.yaml declares the done gate with at-finish: true and the policy requires publication_current."
+  - "A real task was finished as completed through the gate."
+validation:
+  - "node scripts/check-done.mjs"
+  - "grep -n 'at-finish: true' .ai/repo/ci/gates.yaml"
+evidence_required:
+  - "milestone_verified"
+created_at: "2026-12-04"

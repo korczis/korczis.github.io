@@ -1,0 +1,25 @@
+id: "I0003"
+milestone: work-starts-from-an-intent-in-the-local-ui
+title: "Plan both intents and record their critique"
+slug: "plan-intents-and-record-critique"
+priority: "p2"
+profile: "implementation"
+objective: "Give both intents milestones, satisfaction criteria and issues, record an independent critique and resolve every finding, so that work on them can start through Majordomus. The local UI check is I0004."
+why: "The owner's order of 2026-12-03 (intent work-through-intents-and-ui): everything can be handled through intents and an interactive UI."
+scope:
+  - ".ai/repo/project"
+depends_on: []
+serves:
+- "work-through-intents-and-ui#intents-are-planned"
+acceptance_criteria:
+  - "majordomus plan validate exits 0."
+  - "majordomus intent validate reports no intent without milestones, no unplanned intent and no missing critique."
+validation:
+  - "majordomus intent validate"
+  - "majordomus plan validate"
+evidence_required:
+  - "verified"
+created_at: "2026-12-04"
+started_at: 2026-12-04T09:44:30Z
+started_event: sha256:8239184b04d49983a90e94fb4b41406d3240ee7402a700cfdec406c7ef0b2288
+updated_at: 2026-12-04T09:44:30Z

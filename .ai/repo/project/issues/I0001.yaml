@@ -1,0 +1,38 @@
+id: "I0001"
+milestone: every-directory-is-described
+title: "Derive one README per directory from data/directories.toml"
+slug: "derive-one-readme-per-directory"
+priority: "p1"
+profile: "implementation"
+objective: "scripts/build-readmes.mjs writes a README.md for every directory that is not served and the Directories table of the root README, from data/directories.toml; gate readmes; rule project.directories-described."
+why: "The owner's order of 2026-12-03 (intent work-through-intents-and-ui): everything described in .ai and in Markdown."
+scope:
+  - "scripts"
+  - "data/directories.toml"
+  - "README.md"
+  - ".ai/repo/rules/project"
+depends_on: []
+serves:
+- "work-through-intents-and-ui#every-directory-is-described"
+acceptance_criteria:
+  - "node scripts/build-readmes.mjs --check exits 0, its self-test included."
+validation:
+  - "node scripts/build-readmes.mjs --check"
+evidence_required:
+  - "verified"
+created_at: "2026-12-04"
+started_at: 2026-12-04T09:44:17Z
+started_event: sha256:1005e193fb7eeaac67273aa4491828b25d025ed0e327f54c0b4d7720a035cbc2
+updated_at: 2026-12-04T09:44:21Z
+verified_at: 2026-12-04T09:44:18Z
+verified_event: sha256:8600c40ec81b67b51807b35a28008ead7152c392ab2738730e3e55032fa7cf78
+completed_at: 2026-12-04T09:44:21Z
+completed_event: sha256:1d5d1334c90ab71facd60ebf19facdf5a29afea887017f1d92183fb84dd3fdcc
+evidence:
+  - covers: "verified"
+    type: ci
+    command: "node scripts/build-readmes.mjs --check"
+    result: "PR #58 merged as 06f41790; Pages run 47237013912: CI, Deploy and Verify production succeeded; revision.txt served 06f41790; scripts/done.mjs: 83c1cb01 is on master, served by 06f41790 and verified there"
+    artifact: "06f41790"
+    commit: 11429509b7d31df0de20aebd97e7f37e79de5cdf
+    recorded_at: 2026-12-04T09:44:19Z

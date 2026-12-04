@@ -2,17 +2,20 @@
  "schema": "korczis-hub-ai/v1",
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
- "majordomus": "1.4.0",
- "tree": "6f152487c9bf25d22586a362da1b5d4d9d8b6ff0011f74ae8789f429bf83e176",
+ "majordomus": "1.5.0",
+ "tree": "daa46852b0dc7207abdf3568ff5df64df1935ac3d640bf4dd056dd05a499e990",
  "counts": {
-  "objects": 164,
+  "objects": 175,
   "kinds": {
    "adr": 10,
    "context": 21,
+   "critique": 2,
    "document": 10,
    "intent": 2,
+   "issue": 6,
    "knowledge": 11,
    "mesh-declaration": 1,
+   "milestone": 3,
    "policy": 1,
    "profile": 4,
    "prompt": 4,
@@ -21,10 +24,10 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 399,
-  "mcp_tools": 219,
-  "mcp_resources": 222,
-  "http_routes": 223
+  "capabilities": 415,
+  "mcp_tools": 220,
+  "mcp_resources": 233,
+  "http_routes": 224
  },
  "objects": [
   {
@@ -276,6 +279,22 @@
    "path": ".ai/repo/workflows/README.md"
   },
   {
+   "uri": "majordomus://critique/merged-deployed-verified-enforced",
+   "kind": "critique",
+   "identity": "merged-deployed-verified-enforced",
+   "title": "merged-deployed-verified-enforced",
+   "description": "11429509b7d",
+   "path": ".ai/repo/project/critiques/merged-deployed-verified-enforced.yaml"
+  },
+  {
+   "uri": "majordomus://critique/work-through-intents-and-ui",
+   "kind": "critique",
+   "identity": "work-through-intents-and-ui",
+   "title": "work-through-intents-and-ui",
+   "description": "11429509b7d",
+   "path": ".ai/repo/project/critiques/work-through-intents-and-ui.yaml"
+  },
+  {
    "uri": "majordomus://document/.ai/repo/workflows/continuity.md",
    "kind": "document",
    "identity": ".ai/repo/workflows/continuity.md",
@@ -372,6 +391,54 @@
    "path": ".ai/repo/project/intents/work-through-intents-and-ui.yaml"
   },
   {
+   "uri": "majordomus://issue/I0001",
+   "kind": "issue",
+   "identity": "I0001",
+   "title": "Derive one README per directory from data/directories.toml",
+   "description": "scripts/build-readmes.mjs writes a README.md for every directory that is not served and the Directories table of the root README, from data/directories.toml; gate readmes; rule project.directories-described.",
+   "path": ".ai/repo/project/issues/I0001.yaml"
+  },
+  {
+   "uri": "majordomus://issue/I0002",
+   "kind": "issue",
+   "identity": "I0002",
+   "title": "Gate finish on done.mjs: merged, served and verified",
+   "description": "scripts/done.mjs and its tests, gate done-lib, the at-finish gate done in .ai/repo/ci/gates.yaml, publication_current in the policy, fleet pack v2 and vendored rules 1.4.0 (PR #59).",
+   "path": ".ai/repo/project/issues/I0002.yaml"
+  },
+  {
+   "uri": "majordomus://issue/I0003",
+   "kind": "issue",
+   "identity": "I0003",
+   "title": "Plan both intents and record their critique",
+   "description": "Give both intents milestones, satisfaction criteria and issues, record an independent critique and resolve every finding, so that work on them can start through Majordomus. The local UI check is I0004.",
+   "path": ".ai/repo/project/issues/I0003.yaml"
+  },
+  {
+   "uri": "majordomus://issue/I0004",
+   "kind": "issue",
+   "identity": "I0004",
+   "title": "Prove in a real browser what the local UI does with intents, and route the gaps",
+   "description": "After the plan is on master and the primary checkout is current, open the local Majordomus UI (1.5.0, not the 1.4.0 server now on port 8741) in a real browser: check that both intents show their milestones and a derived stage, and try propose (POST /api/v1/intents/propose) and start (POST /api/v1/executions/start). File one Majordomus issue for what is still missing, naming the endpoints that already exist.",
+   "path": ".ai/repo/project/issues/I0004.yaml"
+  },
+  {
+   "uri": "majordomus://issue/I0005",
+   "kind": "issue",
+   "identity": "I0005",
+   "title": "Test that the done gate runs at finish and that production is checked in a browser",
+   "description": "Extend scripts/check-done.mjs: read .ai/repo/ci/gates.yaml and assert that the gate done runs node scripts/done.mjs with at-finish true; read the policy and assert publication_current; read pages.yml and assert that the job Verify production runs the Playwright browser audit. Record one finish refused for an unserved head (exit 10) and one accepted, with their task ids.",
+   "path": ".ai/repo/project/issues/I0005.yaml"
+  },
+  {
+   "uri": "majordomus://issue/I0006",
+   "kind": "issue",
+   "identity": "I0006",
+   "title": "Describe every directory under .ai/ and check it",
+   "description": "Every directory under .ai/ that holds tracked files has a README.md or is named by its parent's README, and a check refuses a new one without either. build-readmes.mjs skips .ai/ today, so this adds the .ai half of the owner's order.",
+   "path": ".ai/repo/project/issues/I0006.yaml"
+  },
+  {
    "uri": "majordomus://knowledge/ai-readers-and-sourcing-tools",
    "kind": "knowledge",
    "identity": "ai-readers-and-sourcing-tools",
@@ -466,6 +533,30 @@
    "title": null,
    "description": null,
    "path": ".ai/repo/mesh/mesh.yaml"
+  },
+  {
+   "uri": "majordomus://milestone/every-directory-is-described",
+   "kind": "milestone",
+   "identity": "every-directory-is-described",
+   "title": "Every directory is described in Markdown",
+   "description": "Every directory outside .ai/ that is not served has a README.md derived from data/directories.toml, or is covered by its parents; every directory under .ai/ is described too (I0006); the root README lists them, and a gate refuses a missing or stale one.",
+   "path": ".ai/repo/project/milestones/every-directory-is-described.yaml"
+  },
+  {
+   "uri": "majordomus://milestone/finish-refuses-work-that-is-not-served",
+   "kind": "milestone",
+   "identity": "finish-refuses-work-that-is-not-served",
+   "title": "Finish refuses work that is not merged, served and verified",
+   "description": "scripts/done.mjs answers done (0), not yet (10) or cannot tell (12); it is an at-finish gate, so majordomus finish --outcome completed refuses anything that is not served and verified.",
+   "path": ".ai/repo/project/milestones/finish-refuses-work-that-is-not-served.yaml"
+  },
+  {
+   "uri": "majordomus://milestone/work-starts-from-an-intent-in-the-local-ui",
+   "kind": "milestone",
+   "identity": "work-starts-from-an-intent-in-the-local-ui",
+   "title": "Work starts, is followed and closes from an intent in the local UI",
+   "description": "From the local UI the owner can see each intent with its milestones, criteria and evidence, start work on an issue and see it close; whatever the UI cannot do yet is requested from Majordomus, not built here.",
+   "path": ".ai/repo/project/milestones/work-starts-from-an-intent-in-the-local-ui.yaml"
   },
   {
    "uri": "majordomus://policy/.ai/repo/policy.yaml",
