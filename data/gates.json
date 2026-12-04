@@ -105,6 +105,23 @@
       ]
     },
     {
+      "id": "readmes",
+      "name": "Every directory is described in Markdown, its files by their own header comments",
+      "rule": "project.directories-described",
+      "rule_file": ".ai/repo/rules/project/directories-described.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "i18n-build",
       "name": "Translations are generated and complete",
       "rule": "project.i18n-everywhere",

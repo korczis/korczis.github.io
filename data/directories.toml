@@ -1,0 +1,71 @@
+# What each directory of the repository is for (rule project.directories-described): the only
+# hand-written half. scripts/build-readmes.mjs derives the rest: README.md's "Directories" table and
+# one README.md per directory, its file list read from each file's own header comment.
+#
+#   [[dir]]
+#   path = "scripts"     the directory, from the repository root
+#   what = "..."         what it is for, in one or two sentences
+#   served = true        its files are published or rendered as pages, so it holds no README.md
+#
+# A directory with tracked files and no entry here (its own or a parent's with covers = true) fails.
+
+[[dir]]
+path = ".githooks"
+what = "The git hooks every checkout runs; git finds them through core.hooksPath."
+
+[[dir]]
+path = ".github"
+what = "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list."
+covers = true
+
+[[dir]]
+path = "content"
+what = "Every page as Markdown with TOML front matter, in English (x.md) and Czech (x.cs.md). Most are generated; the blog and the top-level pages are written by hand."
+served = true
+covers = true
+
+[[dir]]
+path = "data"
+what = "The facts pages are derived from: measured snapshots (never edited by hand) and the owner's own words."
+covers = true
+
+[[dir]]
+path = "i18n"
+what = "Every interface text in every language, one file per feature. npm run i18n writes them into zola.toml."
+
+[[dir]]
+path = "scripts"
+what = "Every generator, fetcher and gate. gates.mjs is the one list of gates; every script answers --help with its own header comment."
+
+[[dir]]
+path = "scripts/fixtures"
+what = "Recorded inputs the gates are proven on, the good ones and the ones they must refuse."
+served = true
+covers = true
+
+[[dir]]
+path = "scripts/lib"
+what = "What the scripts share, so none keeps its own copy."
+
+[[dir]]
+path = "static"
+what = "Files published as they are: scripts, schemas, social cards and the files machines read."
+served = true
+covers = true
+
+[[dir]]
+path = "styles"
+what = "The stylesheet source: Tailwind 4 with the Flowbite theme. npm run css builds it."
+
+[[dir]]
+path = "templates"
+what = "The Tera 2 templates Zola renders the pages with."
+
+[[dir]]
+path = "templates/partials"
+what = "The parts several templates share."
+
+[[dir]]
+path = "test"
+what = "Shell tests that prove the Majordomus skills of this repository."
+covers = true
