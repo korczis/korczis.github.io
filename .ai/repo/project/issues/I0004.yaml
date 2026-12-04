@@ -25,4 +25,16 @@ evidence_required:
 created_at: "2026-12-04"
 started_at: 2026-12-04T13:16:36Z
 started_event: sha256:52642c122c2a88edb124ad2fe10901c39ba472ee12924fed9f2b5c69a29fa812
-updated_at: 2026-12-04T13:16:36Z
+updated_at: 2026-12-04T13:21:10Z
+verified_at: 2026-12-04T13:21:08Z
+verified_event: sha256:b975039fc4c9e43da4a45addac509ed8f710016ac1ab249f8002a0a738cba333
+completed_at: 2026-12-04T13:21:10Z
+completed_event: sha256:4eedf386d41264dcb46cc7a0974ef54e34ea978e3a220c5dfb80a99bff17966d
+evidence:
+  - covers: "verified"
+    type: test
+    command: "node scripts/check-local-ui.mjs"
+    result: "a999308a: 8 checks, 0 failed (both intents shown with stage and milestones; start I0004 succeeded as x-20261204T131657Z-36fa18c0, verify I0004 succeeded as x-20261204T132041Z-2eb3d368; a refused start showed no reason in the panel, x-20261204T130959Z-34a3b02a; propose wrote an intent the workspace shows); gaps routed to korczis/prismatic-majordomus#3436"
+    artifact: "https://github.com/korczis/prismatic-majordomus/issues/3436"
+    commit: a999308a5dad6a565b5cea479b205c7173ef2dd9
+    recorded_at: 2026-12-04T13:21:09Z

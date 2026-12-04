@@ -14,3 +14,12 @@ validation:
 evidence_required:
   - "milestone_verified"
 created_at: "2026-12-04"
+updated_at: 2026-12-04T13:21:11Z
+evidence:
+  - covers: "milestone_verified"
+    type: test
+    command: "node scripts/check-local-ui.mjs"
+    result: "I0003 and I0004 done: both intents planned and critiqued; the local UI shows them, moves an issue and proposes an intent in a browser; the remaining gaps are korczis/prismatic-majordomus#3436"
+    artifact: "https://github.com/korczis/prismatic-majordomus/issues/3436"
+    commit: a999308a5dad6a565b5cea479b205c7173ef2dd9
+    recorded_at: 2026-12-04T13:21:11Z

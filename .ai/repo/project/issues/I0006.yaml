@@ -21,4 +21,16 @@ evidence_required:
 created_at: "2026-12-04"
 started_at: 2026-12-04T13:02:07Z
 started_event: sha256:68677c748c814b93c9b9a3207a398faec1d2c5bf9694ac6545cee375550df403
-updated_at: 2026-12-04T13:02:07Z
+updated_at: 2026-12-04T13:21:22Z
+verified_at: 2026-12-04T13:21:20Z
+verified_event: sha256:9fa8c40da5a45d8e672662f74f9a1385ed649478fd44ed375a36c93df581ebc0
+completed_at: 2026-12-04T13:21:22Z
+completed_event: sha256:fb566b05fbfa8497995dce386627221e6593e06f92e38f0680d855dc89439d18
+evidence:
+  - covers: "verified"
+    type: test
+    command: "node scripts/build-readmes.mjs --check"
+    result: "e356033d: every tracked directory under .ai/ is described (own README.md, SKILL.md, or named by a README above it; vendored trees by the name of their root); the self-test refuses an unnamed directory, a look-alike name, a parent-only name and an untracked README"
+    artifact: "https://github.com/korczis/korczis.github.io/pull/62"
+    commit: a999308a5dad6a565b5cea479b205c7173ef2dd9
+    recorded_at: 2026-12-04T13:21:21Z
