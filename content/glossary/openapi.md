@@ -17,7 +17,7 @@ definition = "A standard, language-neutral description of an HTTP interface: its
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
 pages = ["interfaces.md", "services/compliance-screening.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/prismatic-majordomus.md"]
-related = ["flowbite-pro", "javascript", "mcp", "css", "elixir", "github-pages", "html", "ai-agent"]
+related = ["flowbite-pro", "github-pages", "javascript", "mcp", "css", "elixir", "html", "ai-agent"]
 og_title = "OpenAPI: glossary"
 og_image = "og/glossary-openapi.png"
 keywords = ["OpenAPI", "Technology", "Glossary", "Tomas Korcak"]

@@ -16,7 +16,7 @@ kind = "technology"
 definition = "A distributed search and analytics engine over JSON documents, with full-text search and aggregations."
 aliases = []
 reference = { title = "Elasticsearch Guide", url = "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html" }
-pages = ["skills/web-automation.md", "work/cluster-kubernetes.md", "work/docks.md", "work/happ.md", "work/jetel.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/server-ansible.md", "work/test-elixir.md"]
+pages = ["work/cluster-kubernetes.md", "work/docks.md", "work/happ.md", "work/jetel.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/server-ansible.md", "work/test-elixir.md"]
 related = ["commit", "open-source", "repository", "shell", "couchbase", "dockerfile", "kibana", "postgresql"]
 og_title = "Elasticsearch: glossary"
 og_image = "og/glossary-elasticsearch.png"

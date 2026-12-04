@@ -1000,6 +1000,47 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": true,
+          "share": 65.8,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -1011,9 +1052,9 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
-          "share": 4.2,
+          "share": 4.1,
           "via": [
             "code"
           ],
@@ -1056,9 +1097,9 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": true,
-          "share": 55.5,
+          "share": 56.1,
           "via": [
             "primary",
             "code",
@@ -1087,20 +1128,20 @@
           ]
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
           "primary": true,
-          "share": 66.1,
+          "share": 53.4,
           "via": [
             "primary",
             "code"
@@ -1109,22 +1150,22 @@
           "uses": [
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
             "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
             "Playwright",
+            "Tera",
+            "Tailwind CSS",
             "axe-core",
-            "GitHub Actions"
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -1202,44 +1243,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": true,
-          "share": 91.8,
-          "via": [
-            "primary",
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -3552,10 +3555,10 @@
       "name": "TypeScript",
       "kind": "language",
       "counts": {
-        "repos": 6,
+        "repos": 7,
         "primary": 3,
-        "sites": 2,
-        "work": 6,
+        "sites": 3,
+        "work": 7,
         "engagements": 1
       },
       "first": 2019,
@@ -3576,6 +3579,10 @@
         {
           "key": "science",
           "n": 1
+        },
+        {
+          "key": "web",
+          "n": 1
         }
       ],
       "repos": [
@@ -3591,7 +3598,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -3617,6 +3624,46 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
+          "primary": false,
+          "share": 5.5,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -4674,7 +4721,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -6533,9 +6580,9 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": true,
-          "share": 60.8,
+          "share": 61,
           "via": [
             "primary",
             "code",
@@ -7648,9 +7695,9 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
-          "share": 29.2,
+          "share": 28.9,
           "via": [
             "code",
             "files"
@@ -8341,10 +8388,10 @@
       "name": "Shell",
       "kind": "language",
       "counts": {
-        "repos": 44,
+        "repos": 45,
         "primary": 13,
-        "sites": 9,
-        "work": 44,
+        "sites": 10,
+        "work": 45,
         "engagements": 1
       },
       "first": 2013,
@@ -8389,6 +8436,10 @@
         {
           "key": "science",
           "n": 1
+        },
+        {
+          "key": "web",
+          "n": 1
         }
       ],
       "repos": [
@@ -8404,9 +8455,9 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
-          "share": 29.5,
+          "share": 29.4,
           "via": [
             "code",
             "files"
@@ -8450,7 +8501,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": 3,
           "via": [
@@ -8476,6 +8527,46 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
+          "primary": false,
+          "share": 6,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -9864,6 +9955,46 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": 32.6,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -9875,7 +10006,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": 3.7,
           "via": [
@@ -9920,9 +10051,9 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
-          "share": 11.4,
+          "share": 11.2,
           "via": [
             "code"
           ],
@@ -9949,20 +10080,20 @@
           ]
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
           "primary": false,
-          "share": 32.2,
+          "share": 31.5,
           "via": [
             "code"
           ],
@@ -9970,22 +10101,22 @@
           "uses": [
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
             "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
             "Playwright",
+            "Tera",
+            "Tailwind CSS",
             "axe-core",
-            "GitHub Actions"
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -10062,43 +10193,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": 5.9,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -11251,6 +11345,46 @@
       ],
       "repos": [
         {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
+          "primary": false,
+          "share": 2.2,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
+          ]
+        },
+        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -11324,43 +11458,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": 2.3,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -14406,6 +14503,47 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -14417,7 +14555,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -14462,7 +14600,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -14491,44 +14629,44 @@
           ]
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
-            "topic",
+            "stack",
             "files"
           ],
           "supervised": true,
           "uses": [
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
             "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
             "Playwright",
+            "Tera",
+            "Tailwind CSS",
             "axe-core",
-            "GitHub Actions"
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -14607,44 +14745,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -15013,6 +15113,47 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -15024,7 +15165,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -15069,7 +15210,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -15098,44 +15239,43 @@
           ]
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
-            "topic",
             "files"
           ],
           "supervised": true,
           "uses": [
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
             "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
             "Playwright",
+            "Tera",
+            "Tailwind CSS",
             "axe-core",
-            "GitHub Actions"
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -15212,43 +15352,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -15780,6 +15883,47 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -15791,7 +15935,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -15825,44 +15969,44 @@
           ]
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
-            "topic",
+            "stack",
             "files"
           ],
           "supervised": true,
           "uses": [
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
             "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
             "Playwright",
+            "Tera",
+            "Tailwind CSS",
             "axe-core",
-            "GitHub Actions"
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -15940,44 +16084,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -16188,6 +16294,46 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -16199,7 +16345,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -16230,46 +16376,6 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
           ]
         },
         {
@@ -16391,6 +16497,47 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -16402,7 +16549,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -16447,7 +16594,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -16473,47 +16620,6 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
           ]
         },
         {
@@ -16764,7 +16870,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -16835,6 +16941,47 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -16846,7 +16993,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -16891,7 +17038,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -16917,47 +17064,6 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
           ]
         },
         {
@@ -17194,6 +17300,47 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -17205,7 +17352,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -17251,7 +17398,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -17280,44 +17427,44 @@
           ]
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
-            "topic",
+            "stack",
             "files"
           ],
           "supervised": true,
           "uses": [
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
             "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
             "Playwright",
+            "Tera",
+            "Tailwind CSS",
             "axe-core",
-            "GitHub Actions"
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -17396,44 +17543,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -17663,7 +17772,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -17904,7 +18013,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -18010,7 +18119,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -19048,7 +19157,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -19164,6 +19273,47 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -19175,7 +19325,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -19220,7 +19370,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -19249,44 +19399,43 @@
           ]
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
-            "topic",
             "files"
           ],
           "supervised": true,
           "uses": [
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
             "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
             "Playwright",
+            "Tera",
+            "Tailwind CSS",
             "axe-core",
-            "GitHub Actions"
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -19363,43 +19512,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -19869,7 +19981,7 @@
           "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
           "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
@@ -19879,7 +19991,10 @@
           "uses": [
             "JavaScript",
             "HTML",
+            "Shell",
+            "TypeScript",
             "CSS",
+            "Makefile",
             "Zola",
             "Alpine.js",
             "Flowbite Pro",
@@ -19964,7 +20079,7 @@
           "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
           "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
@@ -19975,7 +20090,10 @@
           "uses": [
             "JavaScript",
             "HTML",
+            "Shell",
+            "TypeScript",
             "CSS",
+            "Makefile",
             "Zola",
             "Alpine.js",
             "Flowbite Pro",
@@ -20028,7 +20146,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -20167,14 +20285,14 @@
       "name": "Makefile",
       "kind": "language",
       "counts": {
-        "repos": 12,
+        "repos": 13,
         "primary": 1,
-        "sites": 0,
-        "work": 12,
+        "sites": 1,
+        "work": 13,
         "engagements": 0
       },
       "first": 2014,
-      "last": 2025,
+      "last": 2026,
       "categories": [
         {
           "key": "tools",
@@ -20191,9 +20309,53 @@
         {
           "key": "media",
           "n": 1
+        },
+        {
+          "key": "web",
+          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
+          "primary": false,
+          "share": 1.5,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
+          ]
+        },
         {
           "name": "pdf_renderer",
           "title": "pdf_renderer",
@@ -21599,7 +21761,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -22077,6 +22239,46 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "sonic-playground",
           "title": "Sonic Playground",
           "url": "https://github.com/korczis/sonic-playground",
@@ -22088,7 +22290,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -22117,43 +22319,44 @@
           ]
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
+            "stack",
             "files"
           ],
           "supervised": true,
           "uses": [
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
             "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
             "Playwright",
+            "Tera",
+            "Tailwind CSS",
             "axe-core",
-            "GitHub Actions"
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -22230,44 +22433,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -22756,6 +22921,46 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -22767,7 +22972,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -22812,7 +23017,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -22841,18 +23046,18 @@
           ]
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
@@ -22862,22 +23067,22 @@
           "uses": [
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
             "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
             "Playwright",
+            "Tera",
+            "Tailwind CSS",
             "axe-core",
-            "GitHub Actions"
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -22954,43 +23159,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -25178,7 +25346,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -27064,7 +27232,7 @@
           "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
           "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
           "created": "2024-12-27",
-          "pushed": "2026-11-30",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
@@ -27074,7 +27242,10 @@
           "uses": [
             "JavaScript",
             "HTML",
+            "Shell",
+            "TypeScript",
             "CSS",
+            "Makefile",
             "Zola",
             "Alpine.js",
             "Flowbite Pro",
@@ -34555,7 +34726,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -35338,7 +35509,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -35383,7 +35554,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -35747,6 +35918,46 @@
       ],
       "repos": [
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
+          ]
+        },
+        {
           "name": "sonic-playground",
           "title": "Sonic Playground",
           "url": "https://github.com/korczis/sonic-playground",
@@ -35758,7 +35969,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -35787,18 +35998,18 @@
           ]
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
           "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
           "primary": false,
           "share": null,
           "via": [
@@ -35808,22 +36019,22 @@
           "uses": [
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
             "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
             "Playwright",
+            "Tera",
+            "Tailwind CSS",
             "axe-core",
-            "GitHub Actions"
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -35864,43 +36075,6 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -39799,7 +39973,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -40082,7 +40256,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -41320,7 +41494,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -41578,7 +41752,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-02",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -41604,6 +41778,46 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "work": true,
+          "slug": "u-tygra",
+          "site": "https://korczis.github.io/u-tygra/",
+          "category": "web",
+          "description": null,
+          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
+          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
+          "created": "2024-12-27",
+          "pushed": "2026-12-03",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Shell",
+            "TypeScript",
+            "CSS",
+            "Makefile",
+            "Zola",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Firebase",
+            "Playwright",
+            "Tera",
+            "Tailwind CSS",
+            "axe-core",
+            "GitHub Actions",
+            "GitLab CI",
+            "GitHub Pages",
+            "GitLab Pages"
           ]
         },
         {
@@ -41644,43 +41858,6 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "work": true,
-          "slug": "u-tygra",
-          "site": "https://korczis.github.io/u-tygra/",
-          "category": "web",
-          "description": null,
-          "summary": "A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.",
-          "summary_cs": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.",
-          "created": "2024-12-27",
-          "pushed": "2026-11-30",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Zola",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Firebase",
-            "Playwright",
-            "Tera",
-            "Tailwind CSS",
-            "axe-core",
-            "GitHub Actions",
-            "GitLab CI",
-            "GitHub Pages",
-            "GitLab Pages"
           ]
         },
         {
@@ -42627,7 +42804,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -45105,7 +45282,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [
@@ -45287,7 +45464,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-03",
+          "pushed": "2026-12-04",
           "primary": false,
           "share": null,
           "via": [

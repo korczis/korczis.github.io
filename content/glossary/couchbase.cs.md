@@ -17,7 +17,7 @@ definition = "Distribuovaná dokumentová databáze s mezipamětí v operační 
 aliases = []
 reference = { title = "Couchbase documentation", url = "https://docs.couchbase.com/home/index.html" }
 pages = ["skills/web-automation.cs.md", "work/cluster-kubernetes.cs.md", "work/docks.cs.md", "work/gauc-ex.cs.md", "work/jetel.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/the-scratch.cs.md", "work/wangsta.cs.md"]
-related = ["commit", "open-source", "repository", "elasticsearch", "shell", "rabbitmq", "dockerfile", "elixir"]
+related = ["commit", "open-source", "repository", "shell", "elasticsearch", "rabbitmq", "elixir", "gis"]
 og_title = "Couchbase: slovník"
 og_image = "og/cs-glossary-couchbase.png"
 keywords = ["Couchbase", "Technologie", "Slovník", "Tomáš Korčák"]

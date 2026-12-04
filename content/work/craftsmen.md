@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 31 January 2014; its l
 
 Its source is on [GitHub](https://github.com/korczis/craftsmen) and [GitLab](https://gitlab.com/korczis/craftsmen).
 
-Related work in [Web](@/projects/web.md): [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [annasabatova.cz](@/work/annasabatova-cz.md) (2014), [microscratch](@/work/microscratch.md) (2014–2015) and [pavian.eu](@/work/pavian-eu.md) (2015).
+Related work in [Web](@/projects/web.md): [U Tygra](@/work/u-tygra.md) (2024–2026), [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [annasabatova.cz](@/work/annasabatova-cz.md) (2014) and [microscratch](@/work/microscratch.md) (2014–2015).
 
 Its dossier, inferred from its files, relates it to [apollocrawler.com](@/work/apollocrawler-com.md), [ares](@/work/ares.md), [ares-api](@/work/ares-api.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md), [microscratch](@/work/microscratch.md) and [solr-core-minimal](@/work/solr-core-minimal.md).
 

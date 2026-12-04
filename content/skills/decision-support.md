@@ -33,7 +33,7 @@ Services that draw on it: [Corporate and counterparty due diligence](@/services/
 
 Practised with: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Elixir](@/glossary/elixir.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md) and [GitHub Actions](@/glossary/github-actions.md).
 
-Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site), [openttd-prismatic-bridge](https://gitlab.com/korczis/openttd-prismatic-bridge), [crisis-map](https://github.com/korczis/crisis-map) and [sonic-playground](https://github.com/korczis/sonic-playground).
+Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site), [sonic-playground](https://github.com/korczis/sonic-playground), [openttd-prismatic-bridge](https://gitlab.com/korczis/openttd-prismatic-bridge) and [crisis-map](https://github.com/korczis/crisis-map).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

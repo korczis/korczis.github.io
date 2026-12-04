@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A JavaScript library that made DOM manipulation, events and AJAX uniform across browsers."
 aliases = []
 reference = { title = "jQuery API Documentation", url = "https://api.jquery.com/" }
-pages = ["skills/web-automation.md", "work/annasabatova-cz.md", "work/apollo-crawler-extension.md", "work/gooddata-rails-app.md", "work/korczis-com.md", "work/microcrawler-browser.md", "work/nestravenkam.md", "work/pavian-eu.md"]
-related = ["javascript", "commit", "open-source", "repository", "html", "css", "static-site-generator", "gis"]
+pages = ["work/annasabatova-cz.md", "work/apollo-crawler-extension.md", "work/gooddata-rails-app.md", "work/korczis-com.md", "work/microcrawler-browser.md", "work/nestravenkam.md", "work/pavian-eu.md"]
+related = ["commit", "javascript", "open-source", "repository", "css", "html", "static-site-generator", "gis"]
 og_title = "jQuery: glossary"
 og_image = "og/glossary-jquery.png"
 keywords = ["jQuery", "Technology", "Glossary", "Tomas Korcak"]

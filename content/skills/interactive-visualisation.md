@@ -33,6 +33,6 @@ Services that draw on it: [Interactive data products and simulators](@/services/
 
 Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [p5.js](@/glossary/p5-js.md), [Playwright](@/glossary/playwright.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Alpine.js](@/glossary/alpine-js.md).
 
-Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph), [korczis.github.io](https://github.com/korczis/korczis.github.io), [sonic-playground](https://github.com/korczis/sonic-playground) and [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace).
+Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph), [korczis.github.io](https://github.com/korczis/korczis.github.io), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace) and [gooddata-graphql](https://github.com/korczis/gooddata-graphql).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

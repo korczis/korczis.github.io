@@ -17,7 +17,7 @@ definition = "A library for drawing and analysing graphs (networks of nodes and 
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
 pages = ["projects/knowledge.md", "services/digital-investigation.md", "skills/ownership-analysis.md", "stack.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/prismatic-majordomus.md"]
-related = ["flowbite-pro", "alpine-js", "apache-echarts", "github-pages", "html", "javascript", "python", "tailwind-css"]
+related = ["flowbite-pro", "alpine-js", "apache-echarts", "github-pages", "html", "javascript", "p5-js", "python"]
 og_title = "Cytoscape.js: glossary"
 og_image = "og/glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ Cytoscape.js is part of 4 of my public repositories, from 2024 to 2026.
 
 What it was for: [AI engineering](@/projects/ai.md) (1), [Knowledge](@/projects/knowledge.md) (1), [Media and art](@/projects/media.md) (1) and [Web](@/projects/web.md) (1).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Kompendium](@/work/kompendium-epistemicke-anihilace.md): A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore.
+Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [Kompendium](@/work/kompendium-epistemicke-anihilace.md): A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore.
 
 3 of these projects run as live sites.
 

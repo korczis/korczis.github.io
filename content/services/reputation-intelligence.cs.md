@@ -14,7 +14,7 @@ icon = "globe"
 og_title = "Reputační zpravodajství a monitoring negativních zpráv"
 og_image = "og/cs-service-reputation-intelligence.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "ollama", "claude-api", "phoenix", "reputation-risk", "source-criticism", "change-detection", "osint", "decision-support-system", "javascript", "html", "python", "shell", "tailwind-css", "flowbite-pro", "github-actions", "github-pages", "playwright", "css"]
+terms = ["service", "elixir", "broadway", "ollama", "claude-api", "phoenix", "reputation-risk", "source-criticism", "change-detection", "osint", "decision-support-system", "javascript", "html", "python", "shell", "tailwind-css", "flowbite-pro", "github-actions", "github-pages", "playwright", "alpine-js"]
 keywords = ["Reputační zpravodajství a monitoring negativních zpráv", "Analýza narativů a reputace", "Spolehlivost zdrojů", "Průběžný monitoring", "OSINT šetření", "Podpora rozhodování", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -36,7 +36,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Broadway](@/glossary/broad
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md) a [GitHub Pages](@/glossary/github-pages.cs.md).
 
-Její dovednosti dokládá 11 veřejných repozitářů (11 vlastními slovy).
+Její dovednosti dokládá 12 veřejných repozitářů (12 vlastními slovy).
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

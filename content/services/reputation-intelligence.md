@@ -14,7 +14,7 @@ icon = "globe"
 og_title = "Reputation intelligence and adverse-media monitoring"
 og_image = "og/service-reputation-intelligence.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "ollama", "claude-api", "phoenix", "reputation-risk", "source-criticism", "change-detection", "osint", "decision-support-system", "javascript", "html", "python", "shell", "tailwind-css", "flowbite-pro", "github-actions", "github-pages", "playwright", "css"]
+terms = ["service", "elixir", "broadway", "ollama", "claude-api", "phoenix", "reputation-risk", "source-criticism", "change-detection", "osint", "decision-support-system", "javascript", "html", "python", "shell", "tailwind-css", "flowbite-pro", "github-actions", "github-pages", "playwright", "alpine-js"]
 keywords = ["Reputation intelligence and adverse-media monitoring", "Narrative and reputation analysis", "Source reliability", "Continuous monitoring", "OSINT investigation", "Decision support", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -36,7 +36,7 @@ It is built with [Elixir](@/glossary/elixir.md), [Broadway](@/glossary/broadway.
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md) and [GitHub Pages](@/glossary/github-pages.md).
 
-11 public repositories show its skills (11 by their own words).
+12 public repositories show its skills (12 by their own words).
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

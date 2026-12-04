@@ -17,7 +17,7 @@ definition = "A JavaScript compiler that rewrites modern syntax into code older 
 aliases = []
 reference = { title = "Babel documentation", url = "https://babeljs.io/docs/" }
 pages = ["skills/chain-of-custody.md", "skills/web-automation.md", "work/babel-plugin-transform-graphql.md", "work/bcnode-old.md", "work/gooddata-proxy.md", "work/microcrawler-browser.md", "work/microcrawler-js.md", "work/microcrawler-ng.md", "work/peg-parser.md"]
-related = ["javascript", "commit", "open-source", "repository", "nodejs", "dockerfile", "gis", "html"]
+related = ["javascript", "commit", "open-source", "repository", "nodejs", "gis", "html", "webpack"]
 og_title = "Babel: glossary"
 og_image = "og/glossary-babel.png"
 keywords = ["Babel", "Technology", "Glossary", "Tomas Korcak"]

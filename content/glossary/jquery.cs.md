@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Knihovna JavaScriptu, která sjednotila práci s DOM, událostmi a AJAXem napříč prohlížeči."
 aliases = []
 reference = { title = "jQuery API Documentation", url = "https://api.jquery.com/" }
-pages = ["skills/web-automation.cs.md", "work/annasabatova-cz.cs.md", "work/apollo-crawler-extension.cs.md", "work/gooddata-rails-app.cs.md", "work/korczis-com.cs.md", "work/microcrawler-browser.cs.md", "work/nestravenkam.cs.md", "work/pavian-eu.cs.md"]
-related = ["javascript", "commit", "open-source", "repository", "html", "css", "static-site-generator", "gis"]
+pages = ["work/annasabatova-cz.cs.md", "work/apollo-crawler-extension.cs.md", "work/gooddata-rails-app.cs.md", "work/korczis-com.cs.md", "work/microcrawler-browser.cs.md", "work/nestravenkam.cs.md", "work/pavian-eu.cs.md"]
+related = ["commit", "javascript", "open-source", "repository", "css", "html", "static-site-generator", "gis"]
 og_title = "jQuery: slovník"
 og_image = "og/cs-glossary-jquery.png"
 keywords = ["jQuery", "Technologie", "Slovník", "Tomáš Korčák"]

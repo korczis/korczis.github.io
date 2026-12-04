@@ -17,7 +17,7 @@ definition = "A fast HTML parser for Node.js with a jQuery-like API, used to ext
 aliases = []
 reference = { title = "Cheerio", url = "https://cheerio.js.org/" }
 pages = ["services/attack-surface.md", "skills/data-integration.md", "skills/web-automation.md", "work/microcrawler-crawler-sreality-cz.md", "work/microcrawler-crawler-xkcd-com.md", "work/microcrawler-crawler-yelp-com.md", "work/microcrawler-js.md", "work/microcrawler-ng.md"]
-related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "dockerfile"]
+related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "html"]
 og_title = "Cheerio: glossary"
 og_image = "og/glossary-cheerio.png"
 keywords = ["Cheerio", "Technology", "Glossary", "Tomas Korcak"]

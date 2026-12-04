@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Distribuovaný vyhledávací a analytický engine nad dokumenty v JSON, s fulltextovým vyhledáváním a agregacemi."
 aliases = []
 reference = { title = "Elasticsearch Guide", url = "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html" }
-pages = ["skills/web-automation.cs.md", "work/cluster-kubernetes.cs.md", "work/docks.cs.md", "work/happ.cs.md", "work/jetel.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/server-ansible.cs.md", "work/test-elixir.cs.md"]
+pages = ["work/cluster-kubernetes.cs.md", "work/docks.cs.md", "work/happ.cs.md", "work/jetel.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/server-ansible.cs.md", "work/test-elixir.cs.md"]
 related = ["commit", "open-source", "repository", "shell", "couchbase", "dockerfile", "kibana", "postgresql"]
 og_title = "Elasticsearch: slovník"
 og_image = "og/cs-glossary-elasticsearch.png"

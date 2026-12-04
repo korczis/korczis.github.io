@@ -3,7 +3,7 @@
 title = "Prismatic site"
 description = "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a…"
 template = "work.html"
-weight = 4
+weight = 5
 updated = "2026-12-01T03:07:41Z"
 
 [taxonomies]

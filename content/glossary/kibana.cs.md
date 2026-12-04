@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Rozhraní pro dashboardy a průzkum dat v sadě Elastic, nad daty uloženými v Elasticsearch."
 aliases = []
 reference = { title = "Kibana Guide", url = "https://www.elastic.co/guide/en/kibana/current/index.html" }
-pages = ["skills/web-automation.cs.md", "work/cluster-kubernetes.cs.md", "work/happ.cs.md", "work/microcrawler-js.cs.md", "work/server-ansible.cs.md", "work/test-elixir.cs.md"]
-related = ["elasticsearch", "commit", "dockerfile", "open-source", "repository", "postgresql", "shell", "couchbase"]
+pages = ["work/cluster-kubernetes.cs.md", "work/happ.cs.md", "work/microcrawler-js.cs.md", "work/server-ansible.cs.md", "work/test-elixir.cs.md"]
+related = ["commit", "elasticsearch", "open-source", "repository", "dockerfile", "postgresql", "shell", "couchbase"]
 og_title = "Kibana: slovník"
 og_image = "og/cs-glossary-kibana.png"
 keywords = ["Kibana", "Technologie", "Slovník", "Tomáš Korčák"]

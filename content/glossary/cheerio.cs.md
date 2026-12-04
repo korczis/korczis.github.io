@@ -17,7 +17,7 @@ definition = "Rychlý parser HTML pro Node.js s API podobným jQuery, používan
 aliases = []
 reference = { title = "Cheerio", url = "https://cheerio.js.org/" }
 pages = ["services/attack-surface.cs.md", "skills/data-integration.cs.md", "skills/web-automation.cs.md", "work/microcrawler-crawler-sreality-cz.cs.md", "work/microcrawler-crawler-xkcd-com.cs.md", "work/microcrawler-crawler-yelp-com.cs.md", "work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md"]
-related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "dockerfile"]
+related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "html"]
 og_title = "Cheerio: slovník"
 og_image = "og/cs-glossary-cheerio.png"
 keywords = ["Cheerio", "Technologie", "Slovník", "Tomáš Korčák"]

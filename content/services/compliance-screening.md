@@ -14,7 +14,7 @@ icon = "check"
 og_title = "Sanctions, PEP and beneficial-ownership screening"
 og_image = "og/service-compliance-screening.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "majordomus", "playwright", "github-actions", "python", "apache-echarts", "axe-core"]
+terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "majordomus", "playwright", "apache-echarts", "axe-core", "github-actions", "github-pages"]
 keywords = ["Sanctions, PEP and beneficial-ownership screening", "Sanctions and PEP screening", "Ownership and link analysis", "Entity resolution", "Risk scoring", "Contestable decisions", "Regulatory compliance mapping", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [Sanctions and PEP screening](@/skills/sanctions-scree
 
 It is built with [Elixir](@/glossary/elixir.md), [PostgreSQL](@/glossary/postgresql.md) and [OpenAPI](@/glossary/openapi.md).
 
-The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Majordomus](@/glossary/majordomus.md), [Playwright](@/glossary/playwright.md), [GitHub Actions](@/glossary/github-actions.md) and [Python](@/glossary/python.md).
+The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Majordomus](@/glossary/majordomus.md), [Playwright](@/glossary/playwright.md), [Apache ECharts](@/glossary/apache-echarts.md) and [axe-core](@/glossary/axe-core.md).
 
 3 public repositories show its skills (3 by their own words).
 

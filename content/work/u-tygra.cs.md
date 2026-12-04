@@ -3,21 +3,21 @@
 title = "U Tygra"
 description = "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright…"
 template = "work.html"
-weight = 5
-updated = "2026-11-30T22:20:57Z"
+weight = 3
+updated = "2026-12-03T16:52:28Z"
 
 [taxonomies]
-tags = ["Web", "JavaScript", "HTML", "CSS"]
+tags = ["Web", "JavaScript", "HTML", "Shell"]
 
 [extra]
 repo = "u-tygra"
 seo_title = "U Tygra: Web, JavaScript, 2024–2026 · Tomáš Korčák"
 og_title = "U Tygra: Web hospody s živou nabídkou piv, TV vývěskou a administrací pro personál"
-og_description = "U Tygra: Web, JavaScript, HTML a CSS, 2024–2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub a GitLab. Živý web. Pod dohledem Majordomu."
+og_description = "U Tygra: Web, JavaScript, HTML a Shell, 2024–2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub a GitLab. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-u-tygra.png"
 schema = "project"
-keywords = ["U Tygra", "u-tygra", "Web", "JavaScript", "HTML", "CSS", "2024–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "html", "css", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "tera", "tailwind-css", "axe-core", "github-actions", "gitlab-ci", "github-pages", "gitlab-pages", "static-site-generator", "repository", "commit", "open-source"]
+keywords = ["U Tygra", "u-tygra", "Web", "JavaScript", "HTML", "Shell", "2024–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
+terms = ["javascript", "html", "shell", "typescript", "css", "makefile", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "tera", "tailwind-css", "axe-core", "github-actions", "gitlab-ci", "github-pages", "gitlab-pages", "static-site-generator", "repository", "commit", "open-source"]
 related_work = ["astronomists", "korczis.github.io", "nestravenkam", "prismatic-majordomus", "vomaste.cz"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**U Tygra** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (91,8 %), dále [HTML](@/glossary/html.cs.md) a [CSS](@/glossary/css.cs.md).
+**U Tygra** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (53,4 %), dále [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md) a [TypeScript](@/glossary/typescript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 27. prosince 2024; poslední [commit](@/glossary/commit.cs.md) je z 30. listopadu 2026. Zní „fix(ci): GitLab verify recognises access-controlled Pages“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 27. prosince 2024; poslední [commit](@/glossary/commit.cs.md) je z 3. prosince 2026. Zní „chore(merge): integrate \#1, Playwright 1.65 for the ubuntu-latest 26.04 runner“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Zola](@/glossary/zola.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Firebase](@/glossary/firebase.cs.md) a [Playwright](@/glossary/playwright.cs.md).
 

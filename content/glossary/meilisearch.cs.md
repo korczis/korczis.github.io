@@ -17,7 +17,7 @@ definition = "Rychlý open-source vyhledávač s tolerancí překlepů a filtry,
 aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
 pages = ["services/digital-investigation.cs.md", "services/due-diligence.cs.md", "work/comtesse.cs.md", "work/gists-search.cs.md", "work/meili-rsex.cs.md", "work/prism.cs.md", "work/sig.cs.md"]
-related = ["commit", "elixir", "open-source", "repository", "shell", "html", "javascript", "just"]
+related = ["commit", "elixir", "open-source", "repository", "shell", "dockerfile", "html", "javascript"]
 og_title = "Meilisearch: slovník"
 og_image = "og/cs-glossary-meilisearch.png"
 keywords = ["Meilisearch", "Technologie", "Slovník", "Tomáš Korčák"]

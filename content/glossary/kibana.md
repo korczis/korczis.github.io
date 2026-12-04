@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The dashboard and exploration interface of the Elastic stack, over data stored in Elasticsearch."
 aliases = []
 reference = { title = "Kibana Guide", url = "https://www.elastic.co/guide/en/kibana/current/index.html" }
-pages = ["skills/web-automation.md", "work/cluster-kubernetes.md", "work/happ.md", "work/microcrawler-js.md", "work/server-ansible.md", "work/test-elixir.md"]
-related = ["elasticsearch", "commit", "dockerfile", "open-source", "repository", "postgresql", "shell", "couchbase"]
+pages = ["work/cluster-kubernetes.md", "work/happ.md", "work/microcrawler-js.md", "work/server-ansible.md", "work/test-elixir.md"]
+related = ["commit", "elasticsearch", "open-source", "repository", "dockerfile", "postgresql", "shell", "couchbase"]
 og_title = "Kibana: glossary"
 og_image = "og/glossary-kibana.png"
 keywords = ["Kibana", "Technology", "Glossary", "Tomas Korcak"]

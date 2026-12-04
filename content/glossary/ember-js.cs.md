@@ -17,7 +17,7 @@ definition = "Framework JavaScriptu pro rozsáhlé jednostránkové aplikace s k
 aliases = ["Ember", "Ember Data"]
 reference = { title = "Ember.js Guides", url = "https://guides.emberjs.com/" }
 pages = ["skills/change-monitoring.cs.md", "work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/lethe-it.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md"]
-related = ["css", "javascript", "bootstrap", "commit", "handlebars", "open-source", "repository", "express"]
+related = ["javascript", "bootstrap", "commit", "css", "handlebars", "nodejs", "open-source", "repository"]
 og_title = "Ember.js: slovník"
 og_image = "og/cs-glossary-ember-js.png"
 keywords = ["Ember.js", "Technologie", "Slovník", "Tomáš Korčák"]
