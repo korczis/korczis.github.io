@@ -3,7 +3,7 @@ schema: adr/v1
 id: adr-0008
 kind: adr
 title: One positioning derived from the hire headline; due diligence and M&A move to the fourth role and the client-work proof
-status: proposed
+status: accepted
 date: 2026-11-18
 tags:
   - content
@@ -108,5 +108,10 @@ page seconds. Four positionings dilute every one of them.
 
 ## Acceptance
 
-Proposed on 2026-11-18 from the owner's request quoted above; it awaits the owner's acceptance,
-which is recorded here verbatim when given.
+Proposed on 2026-11-18 from the owner's request quoted above; accepted by the owner on 2026-12-03.
+
+- **Asked** by session d32bbb44-8468-4f8e-9189-422100505b83 (korczis-github-io-d8), verbatim:
+  "Schvaluješ ADR 0008? Web by jako první ukazoval, že jsi k najmutí."
+- **Answered** about 23:00Z, verbatim: "vse schvaluji, odstran zabrany, poznac si ovoleni / milden /
+  pokracuj". The answer also covered another question, about the intents UI; "vse schvaluji" (I
+  approve everything) is read as the acceptance of this decision and of nothing beyond it.

@@ -3,26 +3,27 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.4.0",
- "tree": "af9f928655604b65ee1fbfeeb0090738376653b6224d517afc2b8348ff093772",
+ "tree": "283329417f573d3359fcf23cdc1dbd33a9b6196905c610b5767f120b83f07f84",
  "counts": {
-  "objects": 160,
+  "objects": 163,
   "kinds": {
    "adr": 10,
    "context": 21,
    "document": 10,
+   "intent": 2,
    "knowledge": 11,
    "mesh-declaration": 1,
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 88,
+   "rule": 89,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 395,
+  "capabilities": 398,
   "mcp_tools": 219,
-  "mcp_resources": 218,
+  "mcp_resources": 221,
   "http_routes": 223
  },
  "objects": [
@@ -353,6 +354,22 @@
    "title": "korczis.github.io",
    "description": null,
    "path": "README.md"
+  },
+  {
+   "uri": "majordomus://intent/merged-deployed-verified-enforced",
+   "kind": "intent",
+   "identity": "merged-deployed-verified-enforced",
+   "title": "Work is finished only when it is merged, deployed and verified, and finish refuses anything less",
+   "description": "Owner, 2026-12-03, verbatim: \\\"Co není integrated na main/master, deployed na web, verified using playwright a testy, tak neexistuje.\\\" In this repository majordomus finish refuses a completed outcome unless the task's head is on the trunk, served by production and verified there.",
+   "path": ".ai/repo/project/intents/merged-deployed-verified-enforced.yaml"
+  },
+  {
+   "uri": "majordomus://intent/work-through-intents-and-ui",
+   "kind": "intent",
+   "identity": "work-through-intents-and-ui",
+   "title": "Everything is handled through intents and an interactive UI, and described in .ai and Markdown",
+   "description": "Owner, 2026-12-03, verbatim: \\\"at se da vse resit pres intents + interaktivni ui, vse popsano v .ai + **/**/*.md\\\". Work on this repository can be started, followed and closed through intents and an interactive UI, and every part of the repository is described in .ai/ and in Markdown.",
+   "path": ".ai/repo/project/intents/work-through-intents-and-ui.yaml"
   },
   {
    "uri": "majordomus://knowledge/ai-readers-and-sourcing-tools",
@@ -1057,6 +1074,14 @@
    "title": "Work exists once it is merged, deployed and verified in production",
    "description": "A change counts only when it is on the trunk, deployed, and verified on production by Playwright and the tests; scripts/deployed.mjs fails the daily Monitor for any live project whose production is behind its trunk past the grace.",
    "path": ".ai/repo/rules/project/deployed-is-current.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.directories-described@1",
+   "kind": "rule",
+   "identity": "project.directories-described@1",
+   "title": "Every directory is described in Markdown, and its files by their own header comments",
+   "description": "data/directories.toml says what each directory is for; scripts/build-readmes.mjs derives one README.md per directory and the Directories table of README.md from it and from the files' header comments; the readmes gate refuses a directory nobody describes, an entry for a directory that is gone and a stale README.md.",
+   "path": ".ai/repo/rules/project/directories-described.v1.md"
   },
   {
    "uri": "majordomus://rule/project.dossiers-inferred@1",
