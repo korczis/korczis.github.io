@@ -3,7 +3,7 @@
 title = "cognitive-reasoning"
 description = "cognitive-reasoning: a project in AI engineering, last commit on 25 April 2025."
 template = "work.html"
-weight = 31
+weight = 32
 updated = "2025-04-25T11:08:12Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **cognitive-reasoning** is a project in [AI engineering](@/projects/ai.md).
 
-The [repository](@/glossary/repository.md) was created on 25 April 2025; its latest [commit](@/glossary/commit.md) is from 25 April 2025. It reads “Initial commit”. That places it among the projects active in the last 24 months.
+The [repository](@/glossary/repository.md) was created on 25 April 2025; its latest [commit](@/glossary/commit.md) is from 25 April 2025. It reads “<span data-verbatim>Initial commit</span>”. That places it among the projects active in the last 24 months.
 
 Its source is on [GitHub](https://github.com/korczis/cognitive-reasoning).
 

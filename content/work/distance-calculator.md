@@ -3,7 +3,7 @@
 title = "distance-calculator"
 description = "If available in Hex, the package can be installed by adding distancecalculator to your list of dependencies in mix.exs:"
 template = "work.html"
-weight = 41
+weight = 42
 updated = "2024-04-23T20:00:08Z"
 
 [taxonomies]
@@ -42,11 +42,11 @@ vars = { cadence = "every 6 hours" }
 +++
 **distance-calculator** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 20 March 2024; its latest [commit](@/glossary/commit.md) is from 23 April 2024. It reads “logs on requests, fixed from”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 20 March 2024; its latest [commit](@/glossary/commit.md) is from 23 April 2024. It reads “<span data-verbatim>logs on requests, fixed from</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/distance-calculator).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [Oscilla](@/work/oscilla.md) (2026), [algoglyph](@/work/algoglyph.md) (2026) and [rustas](@/work/rustas.md) (2018).
+Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [Oscilla](@/work/oscilla.md) (2026), [algoglyph](@/work/algoglyph.md) (2026) and [Prismatic BoxER](@/work/prismatic-boxer.md) (2026).
 
 Its dossier, inferred from its files, relates it to [simple\_geocoder](@/work/simple-geocoder.md).
 

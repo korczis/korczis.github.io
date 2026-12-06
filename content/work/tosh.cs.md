@@ -3,7 +3,7 @@
 title = "tosh"
 description = "tosh: archivní projekt z kategorie Web, hlavní jazyk Elixir, 2019; poslední commit 20. ledna 2019."
 template = "work.html"
-weight = 73
+weight = 74
 updated = "2019-01-20T22:31:07Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **tosh** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (48,3 %), dále [JavaScript](@/glossary/javascript.cs.md), [CSS](@/glossary/css.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. ledna 2019; poslední [commit](@/glossary/commit.cs.md) je z 20. ledna 2019. Zní „Use reactstrap for navigation“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. ledna 2019; poslední [commit](@/glossary/commit.cs.md) je z 20. ledna 2019. Zní „<span data-verbatim>Use reactstrap for navigation</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/tosh) a [GitLab](https://gitlab.com/korczis/tosh).
 

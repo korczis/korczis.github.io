@@ -3,7 +3,7 @@
 title = "dispatcher"
 description = "dispatcher: projekt z kategorie Nástroje, hlavní jazyk TypeScript, poslední commit 19. října 2024."
 template = "work.html"
-weight = 34
+weight = 35
 updated = "2024-10-19T15:37:57Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **dispatcher** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [TypeScript](@/glossary/typescript.cs.md) (83 %), dále [JavaScript](@/glossary/javascript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 18. října 2024; poslední [commit](@/glossary/commit.cs.md) je z 19. října 2024. Zní „feat: update doc“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 18. října 2024; poslední [commit](@/glossary/commit.cs.md) je z 19. října 2024. Zní „<span data-verbatim>feat: update doc</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/dispatcher).
 

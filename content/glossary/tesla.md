@@ -3,7 +3,7 @@
 title = "Tesla"
 description = "An HTTP client for Elixir built from middleware, with swappable adapters."
 template = "term.html"
-weight = 210
+weight = 211
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -3,7 +3,7 @@
 title = "k8s-orbis-pictus"
 description = "Playground for learning docker, kubernetes, ansible and friends"
 template = "work.html"
-weight = 68
+weight = 69
 updated = "2019-03-14T14:08:30Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **k8s-orbis-pictus** is a project in [Systems and infrastructure](@/projects/systems.md).
 
-The [repository](@/glossary/repository.md) was created on 14 March 2019; its latest [commit](@/glossary/commit.md) is from 14 March 2019. It reads “Add some links”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 14 March 2019; its latest [commit](@/glossary/commit.md) is from 14 March 2019. It reads “<span data-verbatim>Add some links</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/k8s-orbis-pictus) and [GitLab](https://gitlab.com/korczis/k8s-orbis-pictus).
 

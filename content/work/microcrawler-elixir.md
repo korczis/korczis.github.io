@@ -3,7 +3,7 @@
 title = "microcrawler-elixir"
 description = "Microcrawler Implemented in Elixir. Archive, 2016; data and gis."
 template = "work.html"
-weight = 119
+weight = 120
 updated = "2016-09-25T00:03:39Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **microcrawler-elixir** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (95.6 %), with [Shell](@/glossary/shell.md) and [Makefile](@/glossary/makefile.md).
 
-The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 25 September 2016. It reads “Use Microcrawler.Downloader.get for testing instead of Microcrawler.Downloader.get!”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 25 September 2016. It reads “<span data-verbatim>Use Microcrawler.Downloader.get for testing instead of Microcrawler.Downloader.get!</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-elixir).
 

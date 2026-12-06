@@ -3,7 +3,7 @@
 title = "gooddata-fs"
 description = "GoodData as Filesystem (using FUSE). Archive, 2016; data and gis."
 template = "work.html"
-weight = 128
+weight = 129
 updated = "2016-07-15T15:52:20Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata-fs** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Rust](@/glossary/rust.md) (97.9 %), with [Makefile](@/glossary/makefile.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 25 May 2016; its latest [commit](@/glossary/commit.md) is from 15 July 2016. It reads “Sanitize project title”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 25 May 2016; its latest [commit](@/glossary/commit.md) is from 15 July 2016. It reads “<span data-verbatim>Sanitize project title</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/gooddata-fs) and [GitLab](https://gitlab.com/korczis/gooddata-fs).
 

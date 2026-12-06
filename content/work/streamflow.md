@@ -3,7 +3,7 @@
 title = "streamflow"
 description = "Stream Flow - Fast Stream Processing in Rust. Archive, 2017; tools."
 template = "work.html"
-weight = 93
+weight = 94
 updated = "2017-05-22T20:09:57Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **streamflow** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Rust](@/glossary/rust.md) (97.9 %), with [Makefile](@/glossary/makefile.md).
 
-The [repository](@/glossary/repository.md) was created on 15 May 2017; its latest [commit](@/glossary/commit.md) is from 22 May 2017. It reads “WIP”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 15 May 2017; its latest [commit](@/glossary/commit.md) is from 22 May 2017. It reads “<span data-verbatim>WIP</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/streamflow) and [GitLab](https://gitlab.com/korczis/streamflow).
 

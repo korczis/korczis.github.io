@@ -3,7 +3,7 @@
 title = "skull-cpp"
 description = "skull-cpp: archivní projekt z kategorie Učení a experimenty, hlavní jazyk CMake, 2014–2015; poslední commit 24. července 2015."
 template = "work.html"
-weight = 150
+weight = 151
 updated = "2015-07-24T13:54:50Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-cpp** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [CMake](@/glossary/cmake.cs.md) (67,2 %), dále [Makefile](@/glossary/makefile.cs.md) a [C++](@/glossary/cpp.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 22. července 2014; poslední [commit](@/glossary/commit.cs.md) je z 24. července 2015. Zní „Added boost“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 22. července 2014; poslední [commit](@/glossary/commit.cs.md) je z 24. července 2015. Zní „<span data-verbatim>Added boost</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-cpp) a [GitLab](https://gitlab.com/korczis/skull-cpp).
 

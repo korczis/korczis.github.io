@@ -3,7 +3,7 @@
 title = "skull-c"
 description = "skull-c: an archived project in Learning and experiments, main language C, 2014; last commit on 5 August 2014."
 template = "work.html"
-weight = 177
+weight = 178
 updated = "2014-08-05T02:31:03Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-c** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [C](@/glossary/c.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 22 July 2014; its latest [commit](@/glossary/commit.md) is from 5 August 2014. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 22 July 2014; its latest [commit](@/glossary/commit.md) is from 5 August 2014. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/skull-c) and [GitLab](https://gitlab.com/korczis/skull-c).
 

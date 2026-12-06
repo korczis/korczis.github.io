@@ -3,7 +3,7 @@
 title = "home"
 description = "home: archivní projekt z kategorie Nástroje, hlavní jazyk Shell, 2019; poslední commit 27. června 2019."
 template = "work.html"
-weight = 63
+weight = 64
 updated = "2019-06-27T01:07:02Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **home** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 27. června 2019; poslední [commit](@/glossary/commit.cs.md) je z 27. června 2019. Zní „Create .bash\_profile“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 27. června 2019; poslední [commit](@/glossary/commit.cs.md) je z 27. června 2019. Zní „<span data-verbatim>Create .bash\_profile</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/home) a [GitLab](https://gitlab.com/korczis/home).
 

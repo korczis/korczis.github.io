@@ -3,7 +3,7 @@
 title = "tap"
 description = "tap: projekt z kategorie Nástroje, poslední commit 1. října 2024."
 template = "work.html"
-weight = 35
+weight = 36
 updated = "2024-10-01T18:40:56Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **tap** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 1. října 2024; poslední [commit](@/glossary/commit.cs.md) je z 1. října 2024. Zní „first commit“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 1. října 2024; poslední [commit](@/glossary/commit.cs.md) je z 1. října 2024. Zní „<span data-verbatim>first commit</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/tap).
 

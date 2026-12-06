@@ -3,7 +3,7 @@
 title = "Web Audio"
 description = "The browser API for generating, processing and analysing sound in real time."
 template = "term.html"
-weight = 225
+weight = 226
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -3,7 +3,7 @@
 title = "magicbiz"
 description = "A Decentralized Autonomous Organization Proof of Concept"
 template = "work.html"
-weight = 153
+weight = 154
 updated = "2015-06-17T20:09:22Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **magicbiz** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 17 June 2015; its latest [commit](@/glossary/commit.md) is from 17 June 2015. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 17 June 2015; its latest [commit](@/glossary/commit.md) is from 17 June 2015. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/magicbiz) and [GitLab](https://gitlab.com/korczis/magicbiz).
 

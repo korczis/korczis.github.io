@@ -3,7 +3,7 @@
 title = "Test-Elixir"
 description = "Test-Elixir: an archived project in Learning and experiments, main language Elixir, 2017; last commit on 16 September 2017."
 template = "work.html"
-weight = 88
+weight = 89
 updated = "2017-09-16T09:55:43Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Test-Elixir** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (80.8 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 15 September 2017; its latest [commit](@/glossary/commit.md) is from 16 September 2017. It reads “Cosmetics”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 15 September 2017; its latest [commit](@/glossary/commit.md) is from 16 September 2017. It reads “<span data-verbatim>Cosmetics</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/Test-Elixir) and [GitLab](https://gitlab.com/korczis/Test-Elixir).
 

@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-craiglist-com"
 description = "microcrawler-crawler-craiglist-com: an archived project in Data and GIS, main language JavaScript, 2016; last commit on 30 August 2016."
 template = "work.html"
-weight = 127
+weight = 128
 updated = "2016-08-30T17:56:46Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **microcrawler-crawler-craiglist-com** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 30 August 2016. It reads “Add crawler section”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 30 August 2016. It reads “<span data-verbatim>Add crawler section</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-crawler-craiglist-com).
 

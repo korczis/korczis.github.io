@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Parser argumentů příkazové řádky v Rustu: podpříkazy, přepínače, validace a generovaná nápověda z typované definice."
 aliases = []
 reference = { title = "clap documentation", url = "https://docs.rs/clap/" }
-pages = ["skills/market-intelligence.cs.md", "work/charon.cs.md", "work/graph-flow.cs.md", "work/maze-rs.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/wims.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "makefile", "serde", "csv", "data-visualisation"]
+pages = ["skills/change-monitoring.cs.md", "skills/market-intelligence.cs.md", "work/charon.cs.md", "work/graph-flow.cs.md", "work/maze-rs.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/wims.cs.md"]
+related = ["rust", "commit", "open-source", "repository", "javascript", "makefile", "serde", "alpine-js"]
 og_title = "clap: slovník"
 og_image = "og/cs-glossary-clap.png"
 keywords = ["clap", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -16,8 +16,8 @@ kind = "language"
 definition = "JavaScript with static types, checked before the code runs and compiled to plain JavaScript."
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
-pages = ["projects/science.md", "projects/tools.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]
-related = ["repository", "open-source", "commit", "javascript", "shell", "flowbite-pro", "alpine-js", "elixir"]
+pages = ["projects/science.md", "projects/tools.md", "skills/llm-agents.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/prismatic-boxer.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]
+related = ["repository", "open-source", "commit", "javascript", "flowbite-pro", "shell", "alpine-js", "github-pages"]
 og_title = "TypeScript: glossary"
 og_image = "og/glossary-typescript.png"
 keywords = ["TypeScript", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written TypeScript in 7 public repositories, from 2019 to 2026; in 3 of them it is the main language.
+I have written TypeScript in 8 public repositories, from 2019 to 2026; in 4 of them it is the main language.
 
-What it was for: [Tools](@/projects/tools.md) (3), [AI engineering](@/projects/ai.md) (1), [Media and art](@/projects/media.md) (1) and [Science and visualisation](@/projects/science.md) (1).
+What it was for: [Tools](@/projects/tools.md) (3), [Science and visualisation](@/projects/science.md) (2), [AI engineering](@/projects/ai.md) (1) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production; [astronomists](@/work/astronomists.md).
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
 
-3 of these projects run as live sites.
+4 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

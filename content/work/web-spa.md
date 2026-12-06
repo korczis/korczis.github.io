@@ -3,7 +3,7 @@
 title = "web-spa"
 description = "web-spa: Single Page Application written in Elm with Elixir/Phoenix Backend. Archive, 2017; web."
 template = "work.html"
-weight = 91
+weight = 92
 updated = "2017-07-19T21:25:17Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **web-spa** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (43.4 %), with [Elixir](@/glossary/elixir.md), [Elm](@/glossary/elm.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 9 July 2017; its latest [commit](@/glossary/commit.md) is from 19 July 2017. It reads “More modularization”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 9 July 2017; its latest [commit](@/glossary/commit.md) is from 19 July 2017. It reads “<span data-verbatim>More modularization</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/web-spa) and [GitLab](https://gitlab.com/korczis/web-spa).
 

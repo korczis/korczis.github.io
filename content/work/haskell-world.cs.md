@@ -3,7 +3,7 @@
 title = "haskell-world"
 description = "haskell-world: archivní projekt z kategorie Věda a vizualizace, hlavní jazyk Haskell, 2016; poslední commit 9. dubna 2016."
 template = "work.html"
-weight = 137
+weight = 138
 updated = "2016-04-09T00:01:56Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **haskell-world** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [Haskell](@/glossary/haskell.cs.md) (99,6 %), dále [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 6. dubna 2016; poslední [commit](@/glossary/commit.cs.md) je z 9. dubna 2016. Zní „Initial implementation“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 6. dubna 2016; poslední [commit](@/glossary/commit.cs.md) je z 9. dubna 2016. Zní „<span data-verbatim>Initial implementation</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/haskell-world) a [GitLab](https://gitlab.com/korczis/haskell-world).
 

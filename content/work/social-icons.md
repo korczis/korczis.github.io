@@ -3,7 +3,7 @@
 title = "social-icons"
 description = "Social Networks icons from Devise Example. Archive, 2013; systems and infrastructure."
 template = "work.html"
-weight = 202
+weight = 203
 updated = "2013-04-14T19:59:26Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **social-icons** is a project in [Systems and infrastructure](@/projects/systems.md).
 
-The [repository](@/glossary/repository.md) was created on 14 April 2013; its latest [commit](@/glossary/commit.md) is from 14 April 2013. It reads “Updated readme”. With no commit in the last 48 months it is listed as archive: work from 2013, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 14 April 2013; its latest [commit](@/glossary/commit.md) is from 14 April 2013. It reads “<span data-verbatim>Updated readme</span>”. With no commit in the last 48 months it is listed as archive: work from 2013, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/social-icons) and [GitLab](https://gitlab.com/korczis/social-icons).
 

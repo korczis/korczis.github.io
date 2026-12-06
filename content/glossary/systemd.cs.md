@@ -3,7 +3,7 @@
 title = "systemd"
 description = "Init systém a správce služeb většiny linuxových distribucí: jednotky, závislosti, časovače, logování (journald)."
 template = "term.html"
-weight = 207
+weight = 208
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

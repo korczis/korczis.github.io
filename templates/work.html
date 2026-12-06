@@ -56,9 +56,9 @@
       <div class="mt-5 rounded-lg border border-gray-200 p-4 dark:border-gray-700">
         <p class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="latest_commit", lang=lang) | safe }}</p>
         {%- if r.commits | length > 0 and r.commits[0].url %}
-        <p class="mt-1 font-mono text-sm text-gray-900 dark:text-white"><a class="hover:underline" href="{{ r.commits[0].url }}">{{ r.last_message }}</a></p>
+        <p class="mt-1 font-mono text-sm text-gray-900 dark:text-white" data-verbatim><a class="hover:underline" href="{{ r.commits[0].url }}">{{ r.last_message }}</a></p>
         {%- else %}
-        <p class="mt-1 font-mono text-sm text-gray-900 dark:text-white">{{ r.last_message }}</p>
+        <p class="mt-1 font-mono text-sm text-gray-900 dark:text-white" data-verbatim>{{ r.last_message }}</p>
         {%- endif %}
         <p class="mt-1 text-xs text-gray-600 dark:text-gray-400"><time datetime="{{ r.last_commit }}">{{ last_text }}</time></p>
       </div>

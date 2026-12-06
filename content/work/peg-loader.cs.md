@@ -3,7 +3,7 @@
 title = "peg-loader"
 description = "peg-loader: archivní projekt z kategorie Nástroje, hlavní jazyk JavaScript, 2016; poslední commit 26. dubna 2016."
 template = "work.html"
-weight = 134
+weight = 135
 updated = "2016-04-26T19:04:37Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **peg-loader** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 26. dubna 2016; poslední [commit](@/glossary/commit.cs.md) je z 26. dubna 2016. Zní „Version 0.0.2“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 26. dubna 2016; poslední [commit](@/glossary/commit.cs.md) je z 26. dubna 2016. Zní „<span data-verbatim>Version 0.0.2</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/peg-loader) a [GitLab](https://gitlab.com/korczis/peg-loader).
 

@@ -3,7 +3,7 @@
 title = "docker-conf2015"
 description = "docker-conf2015: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk JavaScript, 2015; poslední commit 27. února 2015."
 template = "work.html"
-weight = 160
+weight = 161
 updated = "2015-02-27T10:00:49Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **docker-conf2015** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 27. února 2015; poslední [commit](@/glossary/commit.cs.md) je z 27. února 2015. Zní „Create README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 27. února 2015; poslední [commit](@/glossary/commit.cs.md) je z 27. února 2015. Zní „<span data-verbatim>Create README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/docker-conf2015) a [GitLab](https://gitlab.com/korczis/docker-conf2015).
 

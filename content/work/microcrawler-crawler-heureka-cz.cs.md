@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-heureka-cz"
 description = "microcrawler-crawler-heureka-cz: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2017; poslední commit 21. února 2017."
 template = "work.html"
-weight = 104
+weight = 105
 updated = "2017-02-21T17:50:35Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler-crawler-heureka-cz** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 21. února 2017. Zní „Fix version“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 21. února 2017. Zní „<span data-verbatim>Fix version</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-crawler-heureka-cz).
 

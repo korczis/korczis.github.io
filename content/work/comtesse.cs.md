@@ -3,7 +3,7 @@
 title = "comtesse"
 description = "comtesse: projekt z kategorie Nástroje, hlavní jazyk Just, poslední commit 28. srpna 2025."
 template = "work.html"
-weight = 27
+weight = 28
 updated = "2025-08-28T18:57:49Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **comtesse** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Just](@/glossary/just.cs.md) (36 %), dále [Shell](@/glossary/shell.cs.md), [Rust](@/glossary/rust.cs.md) a [Mermaid](@/glossary/mermaid.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 27. srpna 2025; poslední [commit](@/glossary/commit.cs.md) je z 28. srpna 2025. Zní „docs: add src/comtesse-rs specific README.md“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 27. srpna 2025; poslední [commit](@/glossary/commit.cs.md) je z 28. srpna 2025. Zní „<span data-verbatim>docs: add src/comtesse-rs specific README.md</span>“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/comtesse).
 

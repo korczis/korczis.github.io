@@ -3,7 +3,7 @@
 title = "Ollama"
 description = "A runtime that serves open language models on local hardware, so sensitive material never leaves the machine."
 template = "term.html"
-weight = 162
+weight = 163
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

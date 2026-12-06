@@ -3,7 +3,7 @@
 title = "Plug"
 description = "Elixir's specification of composable modules for web applications; Phoenix's request pipeline is built from plugs."
 template = "term.html"
-weight = 174
+weight = 175
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

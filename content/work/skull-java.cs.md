@@ -3,7 +3,7 @@
 title = "skull-java"
 description = "skull-java: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Java, 2014; poslední commit 3. srpna 2014."
 template = "work.html"
-weight = 179
+weight = 180
 updated = "2014-08-03T05:35:58Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-java** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [Java](@/glossary/java.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 22. července 2014; poslední [commit](@/glossary/commit.cs.md) je z 3. srpna 2014. Zní „Added .gitignore“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 22. července 2014; poslední [commit](@/glossary/commit.cs.md) je z 3. srpna 2014. Zní „<span data-verbatim>Added .gitignore</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-java) a [GitLab](https://gitlab.com/korczis/skull-java).
 

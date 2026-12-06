@@ -3,7 +3,7 @@
 title = "wangsta"
 description = "wangsta: archivní projekt z kategorie Nástroje, 2015; poslední commit 3. dubna 2015."
 template = "work.html"
-weight = 157
+weight = 158
 updated = "2015-04-03T00:50:55Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **wangsta** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. dubna 2015; poslední [commit](@/glossary/commit.cs.md) je z 3. dubna 2015. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. dubna 2015; poslední [commit](@/glossary/commit.cs.md) je z 3. dubna 2015. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/wangsta) a [GitLab](https://gitlab.com/korczis/wangsta).
 

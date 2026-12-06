@@ -3,7 +3,7 @@
 title = "zlown"
 description = "Rogue and Evil Access Point. Archive, 2016; security and osint."
 template = "work.html"
-weight = 138
+weight = 139
 updated = "2016-02-18T12:59:33Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **zlown** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (95.4 %), with [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 14 February 2016; its latest [commit](@/glossary/commit.md) is from 18 February 2016. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 14 February 2016; its latest [commit](@/glossary/commit.md) is from 18 February 2016. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/zlown) and [GitLab](https://gitlab.com/korczis/zlown).
 

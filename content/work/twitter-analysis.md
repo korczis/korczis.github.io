@@ -3,7 +3,7 @@
 title = "twitter-analysis"
 description = "Twitter Analysis. Archive, 2019; tools. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 65
+weight = 66
 updated = "2019-05-03T14:18:45Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **twitter-analysis** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 3 May 2019; its latest [commit](@/glossary/commit.md) is from 3 May 2019. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 3 May 2019; its latest [commit](@/glossary/commit.md) is from 3 May 2019. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/twitter-analysis) and [GitLab](https://gitlab.com/korczis/twitter-analysis).
 

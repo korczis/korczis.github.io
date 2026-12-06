@@ -3,7 +3,7 @@
 title = "nestravenkam"
 description = "nestravenkam: archivní projekt z kategorie Web, hlavní jazyk CSS, 2019; poslední commit 9. srpna 2019."
 template = "work.html"
-weight = 62
+weight = 63
 updated = "2019-08-09T02:56:27Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **nestravenkam** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [CSS](@/glossary/css.cs.md) (62,2 %), dále [HTML](@/glossary/html.cs.md) a [JavaScript](@/glossary/javascript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 9. srpna 2019; poslední [commit](@/glossary/commit.cs.md) je z 9. srpna 2019. Zní „Create CNAME“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 9. srpna 2019; poslední [commit](@/glossary/commit.cs.md) je z 9. srpna 2019. Zní „<span data-verbatim>Create CNAME</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/nestravenkam) a [GitLab](https://gitlab.com/korczis/nestravenkam).
 

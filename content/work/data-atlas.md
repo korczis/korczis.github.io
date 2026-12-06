@@ -3,7 +3,7 @@
 title = "Data Atlas"
 description = "A searchable catalogue of GIS and geodata sources (Czech)."
 template = "work.html"
-weight = 12
+weight = 13
 updated = "2026-11-16T19:15:49Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Data Atlas** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Python](@/glossary/python.md) (61.1 %), with [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md) and [PLpgSQL](@/glossary/plpgsql.md).
 
-The [repository](@/glossary/repository.md) was created on 27 August 2026; its latest [commit](@/glossary/commit.md) is from 16 November 2026. It reads “Merge pull request \#4 from korczis/feature/flowbite-pro-ui”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 27 August 2026; its latest [commit](@/glossary/commit.md) is from 16 November 2026. It reads “<span data-verbatim>Merge pull request \#4 from korczis/feature/flowbite-pro-ui</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/data-atlas/>.
 

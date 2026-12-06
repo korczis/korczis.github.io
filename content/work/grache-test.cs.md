@@ -3,7 +3,7 @@
 title = "grache-test"
 description = "grache-test: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Ruby, 2015; poslední commit 24. února 2015."
 template = "work.html"
-weight = 162
+weight = 163
 updated = "2015-02-24T15:24:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **grache-test** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (98,8 %), dále [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 10. února 2015; poslední [commit](@/glossary/commit.cs.md) je z 24. února 2015. Zní „Deleted old stubs“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 10. února 2015; poslední [commit](@/glossary/commit.cs.md) je z 24. února 2015. Zní „<span data-verbatim>Deleted old stubs</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/grache-test) a [GitLab](https://gitlab.com/korczis/grache-test).
 

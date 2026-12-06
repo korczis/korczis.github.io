@@ -17,7 +17,7 @@ definition = "A logic-less templating language that fills HTML templates from da
 aliases = []
 reference = { title = "Handlebars", url = "https://handlebarsjs.com/" }
 pages = ["skills/change-monitoring.md", "work/apollocrawler-com.md", "work/craftsmen.md", "work/microcrawler-couchapp.md", "work/microscratch.md"]
-related = ["ember-js", "javascript", "bootstrap", "commit", "css", "nodejs", "open-source", "repository"]
+related = ["ember-js", "javascript", "bootstrap", "commit", "css", "open-source", "repository", "bower"]
 og_title = "Handlebars: glossary"
 og_image = "og/glossary-handlebars.png"
 keywords = ["Handlebars", "Technology", "Glossary", "Tomas Korcak"]

@@ -3,7 +3,7 @@
 title = "rest-hello-world-benchmark"
 description = "rest-hello-world-benchmark: archivní projekt z kategorie Nástroje, hlavní jazyk Elixir, 2022; poslední commit 31. července 2022."
 template = "work.html"
-weight = 47
+weight = 48
 updated = "2022-07-31T19:00:56Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **rest-hello-world-benchmark** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (66,7 %), dále [CSS](@/glossary/css.cs.md), [HTML](@/glossary/html.cs.md) a [JavaScript](@/glossary/javascript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 31. července 2022; poslední [commit](@/glossary/commit.cs.md) je z 31. července 2022. Zní „add percentiles note“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2022, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 31. července 2022; poslední [commit](@/glossary/commit.cs.md) je z 31. července 2022. Zní „<span data-verbatim>add percentiles note</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2022, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/rest-hello-world-benchmark).
 

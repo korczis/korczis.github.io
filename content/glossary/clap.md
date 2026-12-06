@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Rust's command-line argument parser: subcommands, flags, validation and generated help from a typed definition."
 aliases = []
 reference = { title = "clap documentation", url = "https://docs.rs/clap/" }
-pages = ["skills/market-intelligence.md", "work/charon.md", "work/graph-flow.md", "work/maze-rs.md", "work/sli2dli.md", "work/streamflow.md", "work/wims.md"]
-related = ["commit", "open-source", "repository", "rust", "makefile", "serde", "csv", "data-visualisation"]
+pages = ["skills/change-monitoring.md", "skills/market-intelligence.md", "work/charon.md", "work/graph-flow.md", "work/maze-rs.md", "work/sli2dli.md", "work/streamflow.md", "work/wims.md"]
+related = ["rust", "commit", "open-source", "repository", "javascript", "makefile", "serde", "alpine-js"]
 og_title = "clap: glossary"
 og_image = "og/glossary-clap.png"
 keywords = ["clap", "Technology", "Glossary", "Tomas Korcak"]

@@ -3,7 +3,7 @@
 title = "data"
 description = "data: archivní projekt z kategorie Data a GIS, 2014–2015; poslední commit 2. listopadu 2015."
 template = "work.html"
-weight = 143
+weight = 144
 updated = "2015-11-02T18:26:50Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **data** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 28. ledna 2014; poslední [commit](@/glossary/commit.cs.md) je z 2. listopadu 2015. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 28. ledna 2014; poslední [commit](@/glossary/commit.cs.md) je z 2. listopadu 2015. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/data) a [GitLab](https://gitlab.com/korczis/data).
 

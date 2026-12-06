@@ -3,7 +3,7 @@
 title = "kanec"
 description = "kanec: an archived project in Tools, main language Elixir, 2019; last commit on 30 May 2019."
 template = "work.html"
-weight = 64
+weight = 65
 updated = "2019-05-30T01:03:52Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **kanec** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (60.6 %), with [CSS](@/glossary/css.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 30 May 2019; its latest [commit](@/glossary/commit.md) is from 30 May 2019. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 30 May 2019; its latest [commit](@/glossary/commit.md) is from 30 May 2019. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/kanec) and [GitLab](https://gitlab.com/korczis/kanec).
 

@@ -3,7 +3,7 @@
 title = "esri"
 description = "Framework for working with ESRI datasets. Archive, 2014; data and gis."
 template = "work.html"
-weight = 173
+weight = 174
 updated = "2014-08-23T08:27:14Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **esri** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 17 August 2014; its latest [commit](@/glossary/commit.md) is from 23 August 2014. It reads “Fix rubocop issues”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 17 August 2014; its latest [commit](@/glossary/commit.md) is from 23 August 2014. It reads “<span data-verbatim>Fix rubocop issues</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/esri) and [GitLab](https://gitlab.com/korczis/esri).
 

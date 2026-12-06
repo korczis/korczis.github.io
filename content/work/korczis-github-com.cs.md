@@ -3,7 +3,7 @@
 title = "korczis-github-com"
 description = "korczis-github-com: archivní projekt z kategorie Web, hlavní jazyk CSS, 2014–2015; poslední commit 18. září 2015."
 template = "work.html"
-weight = 144
+weight = 145
 updated = "2015-09-18T22:31:40Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **korczis-github-com** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [CSS](@/glossary/css.cs.md) (85,3 %), dále [HTML](@/glossary/html.cs.md) a [JavaScript](@/glossary/javascript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 18. září 2015. Zní „Update links“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 18. září 2015. Zní „<span data-verbatim>Update links</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/korczis-github-com).
 

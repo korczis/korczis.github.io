@@ -3,7 +3,7 @@
 title = "Tor"
 description = "Síť cibulového směrování, která přeposílá provoz přes dobrovolnické uzly a skrývá, kdo s kým komunikuje."
 template = "term.html"
-weight = 214
+weight = 215
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

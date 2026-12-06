@@ -3,7 +3,7 @@
 title = "gh-exec-3000"
 description = "gh-exec-3000: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Dockerfile, 2022; poslední commit 8. října 2022."
 template = "work.html"
-weight = 46
+weight = 47
 updated = "2022-10-08T11:22:54Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gh-exec-3000** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [Dockerfile](@/glossary/dockerfile.cs.md) (72,5 %), dále [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 8. října 2022; poslední [commit](@/glossary/commit.cs.md) je z 8. října 2022. Zní „version 0“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2022, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 8. října 2022; poslední [commit](@/glossary/commit.cs.md) je z 8. října 2022. Zní „<span data-verbatim>version 0</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2022, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gh-exec-3000).
 

@@ -3,7 +3,7 @@
 title = "skype-adapter-client"
 description = "skype-adapter-client: archivní projekt z kategorie Knihovny, 2013; poslední commit 1. května 2013."
 template = "work.html"
-weight = 201
+weight = 202
 updated = "2013-05-01T20:29:51Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skype-adapter-client** je projekt z kategorie [Knihovny](@/projects/libraries.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 1. května 2013; poslední [commit](@/glossary/commit.cs.md) je z 1. května 2013. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 1. května 2013; poslední [commit](@/glossary/commit.cs.md) je z 1. května 2013. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/skype-adapter-client) a [GitLab](https://gitlab.com/korczis/skype-adapter-client).
 

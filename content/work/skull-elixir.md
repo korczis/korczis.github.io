@@ -3,7 +3,7 @@
 title = "skull-elixir"
 description = "skull-elixir: Programming learning materials, examples, sources . Archive, 2016; learning and experiments."
 template = "work.html"
-weight = 109
+weight = 110
 updated = "2016-12-05T20:30:08Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-elixir** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (88.5 %), with [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 22 September 2016; its latest [commit](@/glossary/commit.md) is from 5 December 2016. It reads “Math”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 22 September 2016; its latest [commit](@/glossary/commit.md) is from 5 December 2016. It reads “<span data-verbatim>Math</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/skull-elixir) and [GitLab](https://gitlab.com/korczis/skull-elixir).
 

@@ -3,7 +3,7 @@
 title = "edna"
 description = "edna: a project in AI engineering, last commit on 2 September 2025."
 template = "work.html"
-weight = 25
+weight = 26
 updated = "2025-09-02T10:22:20Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **edna** is a project in [AI engineering](@/projects/ai.md).
 
-The [repository](@/glossary/repository.md) was created on 2 September 2025; its latest [commit](@/glossary/commit.md) is from 2 September 2025. It reads “Edit README.md”. That places it among the projects active in the last 24 months.
+The [repository](@/glossary/repository.md) was created on 2 September 2025; its latest [commit](@/glossary/commit.md) is from 2 September 2025. It reads “<span data-verbatim>Edit README.md</span>”. That places it among the projects active in the last 24 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/edna).
 

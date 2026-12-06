@@ -3,7 +3,7 @@
 title = "server-ansible"
 description = "Server Ansible. Archive, 2019; systems and infrastructure."
 template = "work.html"
-weight = 72
+weight = 73
 updated = "2019-01-29T06:47:10Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **server-ansible** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [Shell](@/glossary/shell.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 26 January 2019; its latest [commit](@/glossary/commit.md) is from 29 January 2019. It reads “Update roles”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 26 January 2019; its latest [commit](@/glossary/commit.md) is from 29 January 2019. It reads “<span data-verbatim>Update roles</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/server-ansible) and [GitLab](https://gitlab.com/korczis/server-ansible).
 

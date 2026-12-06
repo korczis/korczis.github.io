@@ -3,7 +3,7 @@
 title = "llm"
 description = "Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in…"
 template = "work.html"
-weight = 18
+weight = 19
 updated = "2026-08-21T13:01:31Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **llm** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 20 August 2026; its latest [commit](@/glossary/commit.md) is from 21 August 2026. It reads “test(conversations): add DB-integration tests for every named constraint”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 20 August 2026; its latest [commit](@/glossary/commit.md) is from 21 August 2026. It reads “<span data-verbatim>test(conversations): add DB-integration tests for every named constraint</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/llm).
 

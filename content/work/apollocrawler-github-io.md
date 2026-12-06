@@ -3,7 +3,7 @@
 title = "ApolloCrawler-github-io"
 description = "ApolloCrawler-github-io: an archived project in Web, main language HTML, 2016; last commit on 31 August 2016."
 template = "work.html"
-weight = 126
+weight = 127
 updated = "2016-08-31T11:22:03Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **ApolloCrawler-github-io** is a project in [Web](@/projects/web.md). Its code is written mainly in [HTML](@/glossary/html.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 31 August 2016. It reads “Add index.html”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 31 August 2016. It reads “<span data-verbatim>Add index.html</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/ApolloCrawler-github-io).
 

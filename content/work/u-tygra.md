@@ -3,7 +3,7 @@
 title = "U Tygra"
 description = "A pub website with live beer lists, TV signage and a staff admin panel (Czech)."
 template = "work.html"
-weight = 3
+weight = 6
 updated = "2026-12-03T16:52:28Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **U Tygra** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (53.4 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [TypeScript](@/glossary/typescript.md).
 
-The [repository](@/glossary/repository.md) was created on 27 December 2024; its latest [commit](@/glossary/commit.md) is from 3 December 2026. It reads “chore(merge): integrate \#1, Playwright 1.65 for the ubuntu-latest 26.04 runner”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 27 December 2024; its latest [commit](@/glossary/commit.md) is from 3 December 2026. It reads “<span data-verbatim>chore(merge): integrate \#1, Playwright 1.65 for the ubuntu-latest 26.04 runner</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Zola](@/glossary/zola.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Firebase](@/glossary/firebase.md) and [Playwright](@/glossary/playwright.md).
 

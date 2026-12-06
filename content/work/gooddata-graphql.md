@@ -3,7 +3,7 @@
 title = "gooddata-graphql"
 description = "GoodData Web Application Written in Elixir. Archive, 2016; data and gis."
 template = "work.html"
-weight = 108
+weight = 109
 updated = "2016-12-19T16:02:02Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata-graphql** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (71.1 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 1 December 2016; its latest [commit](@/glossary/commit.md) is from 19 December 2016. It reads “data result json”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 1 December 2016; its latest [commit](@/glossary/commit.md) is from 19 December 2016. It reads “<span data-verbatim>data result json</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/gooddata-graphql) and [GitLab](https://gitlab.com/korczis/gooddata-graphql).
 

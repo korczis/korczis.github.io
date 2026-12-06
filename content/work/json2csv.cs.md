@@ -3,7 +3,7 @@
 title = "json2csv"
 description = "Snadno použitelný převod JSON na CSV. Archiv, 2014–2015; nástroje."
 template = "work.html"
-weight = 145
+weight = 146
 updated = "2015-09-18T22:36:20Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **json2csv** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 29. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 18. září 2015. Zní „Merge pull request \#4 from melnikaite/master“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 29. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 18. září 2015. Zní „<span data-verbatim>Merge pull request \#4 from melnikaite/master</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/json2csv) a [GitLab](https://gitlab.com/korczis/json2csv).
 

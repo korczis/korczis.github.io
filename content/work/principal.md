@@ -3,7 +3,7 @@
 title = "principal"
 description = "The one who orchestrates all the folks in the circus ..."
 template = "work.html"
-weight = 186
+weight = 187
 updated = "2014-06-24T09:13:27Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **principal** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 24 June 2014; its latest [commit](@/glossary/commit.md) is from 24 June 2014. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 24 June 2014; its latest [commit](@/glossary/commit.md) is from 24 June 2014. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/principal) and [GitLab](https://gitlab.com/korczis/principal).
 

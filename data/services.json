@@ -14,13 +14,13 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 6,
+          "n": 4,
           "declared": true
         },
         {
           "id": "phoenix",
           "name": "Phoenix",
-          "n": 1,
+          "n": 3,
           "declared": true
         },
         {
@@ -38,7 +38,7 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 9,
+          "n": 8,
           "declared": true
         }
       ],
@@ -67,6 +67,19 @@
           "skill": "due-diligence"
         },
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "how": "words",
+          "score": 3,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-04",
+          "skill": "ownership-analysis"
+        },
+        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "how": "words",
@@ -77,19 +90,6 @@
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-01",
-          "skill": "decision-support"
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "how": "words",
-          "score": 2.6,
-          "slug": "sonic-playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "category": "media",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-12-04",
           "skill": "decision-support"
         },
         {
@@ -119,16 +119,16 @@
           "skill": "registry-intelligence"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
           "how": "words",
           "score": 2.3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04",
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-06",
           "skill": "ownership-analysis"
         },
         {
@@ -211,23 +211,28 @@
           "n": 10
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 9
-        },
-        {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 7
+          "n": 8
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "n": 8
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 6
+          "n": 7
         },
         {
           "id": "shell",
           "name": "Shell",
+          "n": 7
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 6
         },
         {
@@ -241,33 +246,28 @@
           "n": 5
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 5
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 4
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 4
-        },
-        {
           "id": "css",
           "name": "CSS",
           "n": 4
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 4
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 3
         },
         {
           "id": "claude-api",
           "name": "Claude API",
+          "n": 3
+        },
+        {
+          "id": "cytoscape-js",
+          "name": "Cytoscape.js",
           "n": 3
         }
       ]
@@ -277,13 +277,13 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 5,
+          "n": 3,
           "declared": true
         },
         {
           "id": "phoenix",
           "name": "Phoenix",
-          "n": 0,
+          "n": 2,
           "declared": true
         },
         {
@@ -338,6 +338,19 @@
           "skill": "market-intelligence"
         },
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "how": "words",
+          "score": 3,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-04",
+          "skill": "ownership-analysis"
+        },
+        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "how": "words",
@@ -348,19 +361,6 @@
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-01",
-          "skill": "decision-support"
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "how": "words",
-          "score": 2.6,
-          "slug": "sonic-playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "category": "media",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-12-04",
           "skill": "decision-support"
         },
         {
@@ -377,16 +377,16 @@
           "skill": "decision-support"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
           "how": "words",
           "score": 2.3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04",
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-06",
           "skill": "ownership-analysis"
         },
         {
@@ -492,18 +492,23 @@
           "n": 12
         },
         {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 10
+        },
+        {
           "id": "playwright",
           "name": "Playwright",
-          "n": 11
+          "n": 10
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 9
         },
         {
           "id": "python",
           "name": "Python",
-          "n": 10
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
           "n": 9
         },
         {
@@ -512,8 +517,8 @@
           "n": 9
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 8
         },
         {
@@ -527,14 +532,9 @@
           "n": 7
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 6
-        },
-        {
           "id": "shell",
           "name": "Shell",
-          "n": 6
+          "n": 7
         },
         {
           "id": "claude-api",
@@ -544,16 +544,16 @@
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 5
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
           "n": 4
         },
         {
-          "id": "axe-core",
-          "name": "axe-core",
+          "id": "kubernetes",
+          "name": "Kubernetes",
+          "n": 4
+        },
+        {
+          "id": "openai-api",
+          "name": "OpenAI API",
           "n": 4
         }
       ]
@@ -563,7 +563,7 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 6,
+          "n": 5,
           "declared": true
         },
         {
@@ -621,6 +621,19 @@
           "site": null,
           "pushed": "2015-01-22",
           "skill": "media-forensics"
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 3.8,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-06",
+          "skill": "change-monitoring"
         },
         {
           "name": "microcrawler-crawler-all",
@@ -686,6 +699,19 @@
           "site": null,
           "pushed": "2025-12-20",
           "skill": "web-automation"
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "how": "words",
+          "score": 3,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-04",
+          "skill": "ownership-analysis"
         },
         {
           "name": "microcrawler-crawler-google-com",
@@ -831,16 +857,16 @@
           "skill": "web-automation"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
           "how": "words",
           "score": 2.3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04",
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-06",
           "skill": "ownership-analysis"
         },
         {
@@ -986,21 +1012,41 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 13
-        },
-        {
-          "id": "nodejs",
-          "name": "Node.js",
-          "n": 11
+          "n": 14
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 10
+          "n": 12
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
+          "n": 9
+        },
+        {
+          "id": "nodejs",
+          "name": "Node.js",
+          "n": 9
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 9
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 9
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 8
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 8
         },
         {
@@ -1009,28 +1055,8 @@
           "n": 8
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 8
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
-          "n": 7
-        },
-        {
           "id": "dockerfile",
           "name": "Dockerfile",
-          "n": 6
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 6
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
           "n": 6
         },
         {
@@ -1039,8 +1065,13 @@
           "n": 5
         },
         {
-          "id": "axe-core",
-          "name": "axe-core",
+          "id": "rust",
+          "name": "Rust",
+          "n": 5
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
           "n": 4
         },
         {
@@ -1052,11 +1083,6 @@
           "id": "ecto",
           "name": "Ecto",
           "n": 4
-        },
-        {
-          "id": "fastapi",
-          "name": "FastAPI",
-          "n": 4
         }
       ]
     },
@@ -1065,13 +1091,13 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 1,
+          "n": 3,
           "declared": true
         },
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 1,
+          "n": 3,
           "declared": true
         },
         {
@@ -1102,19 +1128,6 @@
           "site": null,
           "pushed": "2015-01-22",
           "skill": "media-forensics"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04",
-          "skill": "audit-trail"
         },
         {
           "name": "gooddata-fs",
@@ -1251,31 +1264,16 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 7
+          "n": 6
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 7
+          "n": 6
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 6
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 5
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 5
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
           "n": 5
         },
         {
@@ -1289,18 +1287,28 @@
           "n": 5
         },
         {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 4
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 4
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 4
+        },
+        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 5
+          "n": 4
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 4
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
           "n": 3
         },
         {
@@ -1309,23 +1317,28 @@
           "n": 3
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 3
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
-          "n": 3
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
           "n": 2
         },
         {
           "id": "claude-code",
           "name": "Claude Code",
+          "n": 2
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 2
+        },
+        {
+          "id": "dockerfile",
+          "name": "Dockerfile",
+          "n": 2
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 2
         }
       ]
@@ -1335,7 +1348,7 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 7,
+          "n": 6,
           "declared": true
         },
         {
@@ -1359,7 +1372,7 @@
         {
           "id": "phoenix",
           "name": "Phoenix",
-          "n": 0,
+          "n": 2,
           "declared": true
         }
       ],
@@ -1371,6 +1384,19 @@
         "decision-support"
       ],
       "repos": [
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 3.8,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-06",
+          "skill": "change-monitoring"
+        },
         {
           "name": "sig",
           "title": "sig",
@@ -1395,19 +1421,6 @@
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-01",
-          "skill": "decision-support"
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "how": "words",
-          "score": 2.6,
-          "slug": "sonic-playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "category": "media",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-12-04",
           "skill": "decision-support"
         },
         {
@@ -1448,19 +1461,6 @@
           "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
           "pushed": "2026-08-26",
           "skill": "osint-investigation"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 2.3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04",
-          "skill": "change-monitoring"
         },
         {
           "name": "data-atlas",
@@ -1560,27 +1560,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 16
+          "n": 14
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 13
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 10
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
-          "n": 10
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 10
+          "n": 12
         },
         {
           "id": "flowbite-pro",
@@ -1588,18 +1573,23 @@
           "n": 9
         },
         {
+          "id": "python",
+          "name": "Python",
+          "n": 9
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 9
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 9
+        },
+        {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 7
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 6
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
           "n": 6
         },
         {
@@ -1610,6 +1600,16 @@
         {
           "id": "css",
           "name": "CSS",
+          "n": 5
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 5
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
           "n": 5
         },
         {
@@ -1628,14 +1628,14 @@
           "n": 4
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 3
+          "id": "bootstrap",
+          "name": "Bootstrap",
+          "n": 2
         },
         {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 3
+          "id": "bower",
+          "name": "Bower",
+          "n": 2
         }
       ]
     },
@@ -1680,7 +1680,7 @@
           "category": "web",
           "site": null,
           "pushed": "2026-12-04",
-          "skill": "compliance-mapping"
+          "skill": "ownership-analysis"
         },
         {
           "name": "prismatic-site",
@@ -1694,6 +1694,19 @@
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-01",
           "skill": "compliance-mapping"
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "how": "words",
+          "score": 2.3,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-06",
+          "skill": "ownership-analysis"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -1758,28 +1771,23 @@
           "n": 6
         },
         {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 5
+        },
+        {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 6
+          "n": 5
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 6
+          "n": 5
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 4
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 4
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
           "n": 4
         },
         {
@@ -1793,13 +1801,18 @@
           "n": 4
         },
         {
-          "id": "zola",
-          "name": "Zola",
-          "n": 4
+          "id": "axe-core",
+          "name": "axe-core",
+          "n": 3
         },
         {
-          "id": "esbuild",
-          "name": "esbuild",
+          "id": "cytoscape-js",
+          "name": "Cytoscape.js",
+          "n": 3
+        },
+        {
+          "id": "p5-js",
+          "name": "p5.js",
           "n": 3
         },
         {
@@ -1808,14 +1821,14 @@
           "n": 3
         },
         {
-          "id": "claude-api",
-          "name": "Claude API",
-          "n": 2
+          "id": "shell",
+          "name": "Shell",
+          "n": 3
         },
         {
-          "id": "cytoscape-js",
-          "name": "Cytoscape.js",
-          "n": 2
+          "id": "zola",
+          "name": "Zola",
+          "n": 3
         }
       ]
     },
@@ -1856,17 +1869,17 @@
       ],
       "repos": [
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
           "how": "words",
-          "score": 3,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-04",
-          "skill": "orchestration"
+          "score": 3.8,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-06",
+          "skill": "change-monitoring"
         },
         {
           "name": "crisis-map",
@@ -1882,17 +1895,17 @@
           "skill": "registry-intelligence"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
           "how": "words",
-          "score": 2.3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04",
-          "skill": "change-monitoring"
+          "score": 2,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-06",
+          "skill": "orchestration"
         },
         {
           "name": "streamflow",
@@ -1967,16 +1980,16 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 10
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 6
+          "n": 9
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 7
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
           "n": 6
         },
         {
@@ -2051,7 +2064,7 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 0,
+          "n": 1,
           "declared": true
         },
         {
@@ -2075,6 +2088,19 @@
         "web-automation"
       ],
       "repos": [
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 3.8,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-06",
+          "skill": "change-monitoring"
+        },
         {
           "name": "microcrawler-crawler-all",
           "title": "microcrawler-crawler-all",
@@ -2126,19 +2152,6 @@
           "site": null,
           "pushed": "2025-12-20",
           "skill": "web-automation"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04",
-          "skill": "compliance-mapping"
         },
         {
           "name": "microcrawler-crawler-google-com",
@@ -2316,26 +2329,16 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 17
+          "n": 15
         },
         {
           "id": "nodejs",
           "name": "Node.js",
-          "n": 13
+          "n": 10
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 5
-        },
-        {
-          "id": "html",
-          "name": "HTML",
-          "n": 5
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
           "n": 4
         },
         {
@@ -2349,18 +2352,18 @@
           "n": 4
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
+          "id": "html",
+          "name": "HTML",
           "n": 4
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 3
         },
         {
           "id": "css",
           "name": "CSS",
+          "n": 3
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 3
         },
         {
@@ -2369,14 +2372,19 @@
           "n": 3
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "shell",
+          "name": "Shell",
           "n": 3
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 3
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 2
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
+          "n": 2
         },
         {
           "id": "bootstrap",
@@ -2392,6 +2400,11 @@
           "id": "couchdb",
           "name": "CouchDB",
           "n": 2
+        },
+        {
+          "id": "dockerfile",
+          "name": "Dockerfile",
+          "n": 2
         }
       ]
     },
@@ -2400,7 +2413,7 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 6,
+          "n": 5,
           "declared": true
         },
         {
@@ -2424,7 +2437,7 @@
         {
           "id": "phoenix",
           "name": "Phoenix",
-          "n": 0,
+          "n": 2,
           "declared": true
         }
       ],
@@ -2461,21 +2474,8 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "skill": "llm-agents"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04",
-          "skill": "audit-trail"
         },
         {
           "name": "prismatic-site",
@@ -2515,19 +2515,6 @@
           "site": null,
           "pushed": "2026-08-21",
           "skill": "llm-agents"
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "how": "words",
-          "score": 2.6,
-          "slug": "sonic-playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "category": "media",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-12-04",
-          "skill": "decision-support"
         },
         {
           "name": "catharsis-as-a-service",
@@ -2608,6 +2595,19 @@
           "skill": "ai-transformation"
         },
         {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 2,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-06",
+          "skill": "llm-agents"
+        },
+        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "how": "words",
@@ -2670,32 +2670,32 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 21
+          "n": 19
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 21
+          "n": 19
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 17
+          "n": 16
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 17
+          "n": 16
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 17
+          "n": 15
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 16
+          "n": 14
         },
         {
           "id": "alpine-js",
@@ -2705,17 +2705,17 @@
         {
           "id": "python",
           "name": "Python",
-          "n": 13
+          "n": 12
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 11
+          "n": 9
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 11
+          "n": 9
         },
         {
           "id": "dockerfile",
@@ -2723,9 +2723,19 @@
           "n": 8
         },
         {
+          "id": "postgresql",
+          "name": "PostgreSQL",
+          "n": 7
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 6
+        },
+        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 6
+          "n": 5
         },
         {
           "id": "fastapi",
@@ -2733,18 +2743,8 @@
           "n": 5
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 5
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
-          "n": 5
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
+          "id": "claude-code",
+          "name": "Claude Code",
           "n": 4
         }
       ]
@@ -2772,13 +2772,13 @@
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 4,
+          "n": 3,
           "declared": true
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 19,
+          "n": 18,
           "declared": true
         }
       ],
@@ -2831,6 +2831,19 @@
           "skill": "policy-as-code"
         },
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "how": "words",
+          "score": 4,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-06",
+          "skill": "policy-as-code"
+        },
+        {
           "name": "sig",
           "title": "sig",
           "how": "words",
@@ -2870,19 +2883,6 @@
           "skill": "policy-as-code"
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "how": "words",
-          "score": 3.5,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-04",
-          "skill": "llm-agents"
-        },
-        {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
           "how": "words",
@@ -2920,6 +2920,19 @@
           "site": null,
           "pushed": "2026-08-21",
           "skill": "llm-agents"
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 2.6,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-06",
+          "skill": "policy-as-code"
         },
         {
           "name": "catharsis-as-a-service",
@@ -3046,22 +3059,17 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 24
+          "n": 23
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 24
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 22
+          "n": 23
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 21
+          "n": 22
         },
         {
           "id": "shell",
@@ -3069,19 +3077,29 @@
           "n": 21
         },
         {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 21
+        },
+        {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 19
+          "n": 20
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 17
+          "n": 18
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 15
+          "n": 14
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 12
         },
         {
           "id": "python",
@@ -3089,14 +3107,9 @@
           "n": 12
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 10
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
-          "n": 10
+          "id": "p5-js",
+          "name": "p5.js",
+          "n": 9
         },
         {
           "id": "css",
@@ -3104,9 +3117,14 @@
           "n": 8
         },
         {
+          "id": "zola",
+          "name": "Zola",
+          "n": 7
+        },
+        {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 7
+          "n": 5
         },
         {
           "id": "cytoscape-js",
@@ -3117,11 +3135,6 @@
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 5
-        },
-        {
-          "id": "p5-js",
-          "name": "p5.js",
-          "n": 5
         }
       ]
     },
@@ -3130,7 +3143,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 6,
+          "n": 3,
           "declared": true
         },
         {
@@ -3142,7 +3155,7 @@
         {
           "id": "p5-js",
           "name": "p5.js",
-          "n": 5,
+          "n": 4,
           "declared": true
         },
         {
@@ -3160,7 +3173,7 @@
         {
           "id": "zola",
           "name": "Zola",
-          "n": 4,
+          "n": 3,
           "declared": true
         }
       ],
@@ -3176,26 +3189,13 @@
           "name": "algoglyph",
           "title": "algoglyph",
           "how": "words",
-          "score": 6.2,
+          "score": 5.9,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-11-25",
-          "skill": "interactive-visualisation"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 3.9,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "skill": "interactive-visualisation"
         },
         {
@@ -3327,19 +3327,6 @@
           "site": "https://korczis.github.io/data-atlas/",
           "pushed": "2026-11-16",
           "skill": "geospatial-analysis"
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "how": "words",
-          "score": 2.6,
-          "slug": "sonic-playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "category": "media",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-12-04",
-          "skill": "decision-support"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -3485,6 +3472,19 @@
           "skill": "geospatial-analysis"
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "how": "words",
+          "score": 2,
+          "slug": "sonic-playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "category": "media",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "pushed": "2026-12-06",
+          "skill": "interactive-visualisation"
+        },
+        {
           "name": "docks",
           "title": "docks",
           "how": "words",
@@ -3543,36 +3543,31 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 28
+          "n": 26
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 15
+          "n": 13
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 13
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
           "n": 12
         },
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 11
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 11
+          "n": 10
         },
         {
           "id": "nodejs",
           "name": "Node.js",
+          "n": 10
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
           "n": 10
         },
         {
@@ -3581,33 +3576,28 @@
           "n": 9
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
           "n": 9
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 8
+          "n": 7
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 8
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 7
         },
         {
           "id": "python",
           "name": "Python",
-          "n": 8
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
           "n": 7
         },
         {
-          "id": "axe-core",
-          "name": "axe-core",
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 6
         },
         {
@@ -3616,8 +3606,18 @@
           "n": 6
         },
         {
+          "id": "typescript",
+          "name": "TypeScript",
+          "n": 5
+        },
+        {
           "id": "cheerio",
           "name": "Cheerio",
+          "n": 4
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 4
         }
       ]
@@ -4259,18 +4259,6 @@
           "pushed": "2026-12-01"
         },
         {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "how": "words",
-          "score": 2.6,
-          "slug": "sonic-playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "category": "media",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-12-04"
-        },
-        {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
           "how": "words",
@@ -4343,61 +4331,41 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 7
+          "n": 6
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 6
+          "n": 5
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 5
+          "n": 4
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 5
+          "n": 4
         },
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 4
+          "n": 3
         },
         {
           "id": "python",
           "name": "Python",
-          "n": 4
+          "n": 3
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 4
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 3
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
           "n": 3
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 2
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 2
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
           "n": 2
         },
         {
@@ -4416,8 +4384,28 @@
           "n": 2
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 2
+        },
+        {
+          "id": "leaflet",
+          "name": "Leaflet",
+          "n": 2
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 2
+        },
+        {
+          "id": "phoenix",
+          "name": "Phoenix",
+          "n": 2
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
           "n": 2
         }
       ]
@@ -5235,18 +5223,6 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04"
-        },
-        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "how": "words",
@@ -5331,41 +5307,26 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 6
+          "n": 5
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 6
+          "n": 5
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 5
+          "n": 4
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 5
+          "n": 4
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 5
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 5
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 4
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
           "n": 4
         },
         {
@@ -5379,23 +5340,23 @@
           "n": 4
         },
         {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 4
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 3
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 3
+        },
+        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 3
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 3
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
-          "n": 3
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
           "n": 2
         },
         {
@@ -5406,6 +5367,21 @@
         {
           "id": "css",
           "name": "CSS",
+          "n": 2
+        },
+        {
+          "id": "elixir",
+          "name": "Elixir",
+          "n": 2
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 2
+        },
+        {
+          "id": "postgresql",
+          "name": "PostgreSQL",
           "n": 2
         }
       ]
@@ -5562,7 +5538,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-04"
+          "pushed": "2026-12-06"
         },
         {
           "name": "osint-case-ratcliffe-moscow-2026",
@@ -5599,6 +5575,18 @@
           "category": "tools",
           "site": null,
           "pushed": "2026-11-30"
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 2,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-06"
         }
       ],
       "engagements": [
@@ -5626,8 +5614,23 @@
           "n": 5
         },
         {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 4
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 4
+        },
+        {
           "id": "github-actions",
           "name": "GitHub Actions",
+          "n": 4
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 4
         },
         {
@@ -5636,9 +5639,9 @@
           "n": 4
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 3
+          "id": "typescript",
+          "name": "TypeScript",
+          "n": 4
         },
         {
           "id": "claude-code",
@@ -5646,18 +5649,13 @@
           "n": 3
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 3
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 3
-        },
-        {
           "id": "javascript",
           "name": "JavaScript",
+          "n": 3
+        },
+        {
+          "id": "p5-js",
+          "name": "p5.js",
           "n": 3
         },
         {
@@ -5676,9 +5674,9 @@
           "n": 3
         },
         {
-          "id": "typescript",
-          "name": "TypeScript",
-          "n": 3
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 2
         },
         {
           "id": "claude-api",
@@ -5688,16 +5686,6 @@
         {
           "id": "dockerfile",
           "name": "Dockerfile",
-          "n": 2
-        },
-        {
-          "id": "ecto",
-          "name": "Ecto",
-          "n": 2
-        },
-        {
-          "id": "elixir",
-          "name": "Elixir",
           "n": 2
         }
       ]
@@ -5836,13 +5824,13 @@
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "how": "words",
-          "score": 3,
+          "score": 2,
           "slug": "prismatic-majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-04"
+          "pushed": "2026-12-06"
         }
       ],
       "engagements": [
@@ -6051,13 +6039,25 @@
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "how": "words",
-          "score": 2.3,
+          "score": 3,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
           "pushed": "2026-12-04"
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "how": "words",
+          "score": 2.3,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-06"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -6077,12 +6077,52 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 2
+          "n": 3
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 2
+          "n": 3
+        },
+        {
+          "id": "cytoscape-js",
+          "name": "Cytoscape.js",
+          "n": 3
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 3
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 3
+        },
+        {
+          "id": "html",
+          "name": "HTML",
+          "n": 3
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 3
+        },
+        {
+          "id": "p5-js",
+          "name": "p5.js",
+          "n": 3
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 3
+        },
+        {
+          "id": "zola",
+          "name": "Zola",
+          "n": 3
         },
         {
           "id": "axe-core",
@@ -6090,28 +6130,8 @@
           "n": 2
         },
         {
-          "id": "cytoscape-js",
-          "name": "Cytoscape.js",
-          "n": 2
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 2
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 2
-        },
-        {
-          "id": "html",
-          "name": "HTML",
-          "n": 2
-        },
-        {
-          "id": "javascript",
-          "name": "JavaScript",
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 2
         },
         {
@@ -6120,39 +6140,19 @@
           "n": 2
         },
         {
-          "id": "p5-js",
-          "name": "p5.js",
-          "n": 2
-        },
-        {
           "id": "playwright",
           "name": "Playwright",
           "n": 2
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
+          "id": "rust",
+          "name": "Rust",
           "n": 2
         },
         {
-          "id": "zola",
-          "name": "Zola",
+          "id": "shell",
+          "name": "Shell",
           "n": 2
-        },
-        {
-          "id": "d3",
-          "name": "D3.js",
-          "n": 1
-        },
-        {
-          "id": "elixir",
-          "name": "Elixir",
-          "n": 1
-        },
-        {
-          "id": "esbuild",
-          "name": "esbuild",
-          "n": 1
         }
       ]
     },
@@ -6519,16 +6519,16 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
           "how": "words",
-          "score": 2.3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04"
+          "score": 3.8,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-06"
         },
         {
           "name": "streamflow",
@@ -6570,11 +6570,6 @@
       "engagements": [],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 3
-        },
-        {
           "id": "bootstrap",
           "name": "Bootstrap",
           "n": 2
@@ -6600,8 +6595,13 @@
           "n": 2
         },
         {
-          "id": "nodejs",
-          "name": "Node.js",
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 2
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
           "n": 2
         },
         {
@@ -6612,11 +6612,6 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 1
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
           "n": 1
         },
         {
@@ -6640,13 +6635,18 @@
           "n": 1
         },
         {
-          "id": "cytoscape-js",
-          "name": "Cytoscape.js",
+          "id": "express",
+          "name": "Express",
           "n": 1
         },
         {
-          "id": "d3",
-          "name": "D3.js",
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 1
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 1
         }
       ]
@@ -6898,18 +6898,6 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04"
-        },
-        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "how": "words",
@@ -6927,81 +6915,81 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 2
+          "n": 1
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 2
+          "n": 1
         },
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 2
-        },
-        {
-          "id": "esbuild",
-          "name": "esbuild",
-          "n": 2
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 2
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 2
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 2
-        },
-        {
-          "id": "html",
-          "name": "HTML",
-          "n": 2
-        },
-        {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 2
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 2
-        },
-        {
-          "id": "nodejs",
-          "name": "Node.js",
-          "n": 2
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 2
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 2
-        },
-        {
-          "id": "tera",
-          "name": "Tera",
-          "n": 2
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
-          "n": 2
+          "n": 1
         },
         {
           "id": "css",
           "name": "CSS",
+          "n": 1
+        },
+        {
+          "id": "elixir",
+          "name": "Elixir",
+          "n": 1
+        },
+        {
+          "id": "esbuild",
+          "name": "esbuild",
+          "n": 1
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 1
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 1
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 1
+        },
+        {
+          "id": "html",
+          "name": "HTML",
+          "n": 1
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 1
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 1
+        },
+        {
+          "id": "nodejs",
+          "name": "Node.js",
+          "n": 1
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 1
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 1
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
           "n": 1
         }
       ]
@@ -7050,6 +7038,18 @@
           "pushed": "2026-12-04"
         },
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "how": "words",
+          "score": 4,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-06"
+        },
+        {
           "name": "u-tygra",
           "title": "U Tygra",
           "how": "words",
@@ -7074,18 +7074,6 @@
           "pushed": "2026-11-22"
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "how": "words",
-          "score": 3,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-04"
-        },
-        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "how": "words",
@@ -7096,6 +7084,18 @@
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
           "pushed": "2026-11-16"
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 2.6,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-06"
         },
         {
           "name": "oscilla",
@@ -7161,6 +7161,11 @@
       "engagements": [],
       "technologies": [
         {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 12
+        },
+        {
           "id": "javascript",
           "name": "JavaScript",
           "n": 12
@@ -7171,8 +7176,8 @@
           "n": 12
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
           "n": 11
         },
         {
@@ -7181,14 +7186,14 @@
           "n": 11
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 10
-        },
-        {
           "id": "playwright",
           "name": "Playwright",
           "n": 9
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 8
         },
         {
           "id": "shell",
@@ -7196,8 +7201,8 @@
           "n": 8
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
           "n": 7
         },
         {
@@ -7211,23 +7216,18 @@
           "n": 7
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 6
-        },
-        {
           "id": "css",
           "name": "CSS",
           "n": 6
         },
         {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 5
-        },
-        {
           "id": "p5-js",
           "name": "p5.js",
+          "n": 6
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
           "n": 5
         },
         {
@@ -7253,25 +7253,13 @@
           "name": "algoglyph",
           "title": "algoglyph",
           "how": "words",
-          "score": 6.2,
+          "score": 5.9,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-11-25"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 3.9,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-04"
+          "pushed": "2026-12-06"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -7298,18 +7286,6 @@
           "pushed": "2016-12-19"
         },
         {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "how": "words",
-          "score": 2.3,
-          "slug": "sonic-playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "category": "media",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "pushed": "2026-12-04"
-        },
-        {
           "name": "astronomists",
           "title": "astronomists",
           "how": "words",
@@ -7320,6 +7296,18 @@
           "category": "tools",
           "site": null,
           "pushed": "2026-11-30"
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "how": "words",
+          "score": 2,
+          "slug": "sonic-playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "category": "media",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "pushed": "2026-12-06"
         }
       ],
       "engagements": [],
@@ -7327,62 +7315,52 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 6
+          "n": 5
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 6
+          "n": 5
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 5
+          "n": 4
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 5
+          "n": 4
         },
         {
           "id": "p5-js",
           "name": "p5.js",
-          "n": 5
+          "n": 4
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 5
+          "n": 4
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 5
+          "n": 4
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 4
+          "n": 3
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 4
+          "n": 3
         },
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 4
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 4
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
-          "n": 4
+          "n": 3
         },
         {
           "id": "elixir",
@@ -7390,8 +7368,8 @@
           "n": 3
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 3
         },
         {
@@ -7402,6 +7380,16 @@
         {
           "id": "shell",
           "name": "Shell",
+          "n": 3
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "n": 3
+        },
+        {
+          "id": "zola",
+          "name": "Zola",
           "n": 3
         }
       ]

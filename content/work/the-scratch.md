@@ -3,7 +3,7 @@
 title = "the-scratch"
 description = "the-scratch: Single Page Application written in Elm with Elixir/Phoenix Backend. Archive, 2017–2018; web."
 template = "work.html"
-weight = 80
+weight = 81
 updated = "2018-03-10T17:01:46Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **the-scratch** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (37.1 %), with [Elixir](@/glossary/elixir.md), [Elm](@/glossary/elm.md) and [Rust](@/glossary/rust.md).
 
-The [repository](@/glossary/repository.md) was created on 21 July 2017; its latest [commit](@/glossary/commit.md) is from 10 March 2018. It reads “Upgrade dependencies”. With no commit in the last 48 months it is listed as archive: work from 2017–2018, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 21 July 2017; its latest [commit](@/glossary/commit.md) is from 10 March 2018. It reads “<span data-verbatim>Upgrade dependencies</span>”. With no commit in the last 48 months it is listed as archive: work from 2017–2018, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/the-scratch) and [GitLab](https://gitlab.com/korczis/the-scratch).
 

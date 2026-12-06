@@ -3,7 +3,7 @@
 title = "talkie"
 description = "talkie: archivní projekt z kategorie Média a umění, 2015; poslední commit 12. března 2015."
 template = "work.html"
-weight = 158
+weight = 159
 updated = "2015-03-12T15:11:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **talkie** je projekt z kategorie [Média a umění](@/projects/media.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 12. března 2015; poslední [commit](@/glossary/commit.cs.md) je z 12. března 2015. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 12. března 2015; poslední [commit](@/glossary/commit.cs.md) je z 12. března 2015. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/talkie) a [GitLab](https://gitlab.com/korczis/talkie).
 

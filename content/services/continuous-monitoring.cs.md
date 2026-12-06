@@ -14,7 +14,7 @@ icon = "clock"
 og_title = "Monitoring insolvencí, sporů a změn v rejstřících"
 og_image = "og/cs-service-continuous-monitoring.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "phoenix", "postgresql", "insolvency", "change-detection", "public-registry", "record-linkage", "orchestration", "risk-assessment", "javascript", "alpine-js", "flowbite-pro", "html", "github-actions", "claude-api", "dockerfile", "fastapi", "python", "kubernetes"]
+terms = ["service", "elixir", "broadway", "phoenix", "postgresql", "insolvency", "change-detection", "public-registry", "record-linkage", "orchestration", "risk-assessment", "javascript", "flowbite-pro", "alpine-js", "html", "github-actions", "claude-api", "dockerfile", "fastapi", "python", "kubernetes"]
 keywords = ["Monitoring insolvencí, sporů a změn v rejstřících", "Sledování insolvencí", "Průběžný monitoring", "Rejstříkové zpravodajství", "Ztotožnění subjektů", "Orchestrace", "Hodnocení rizik", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ Zdroje pravidelně sbírat znovu, otiskovat obsah, každou změnu klasifikovat a
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Broadway](@/glossary/broadway.cs.md), [Phoenix](@/glossary/phoenix.cs.md) a [PostgreSQL](@/glossary/postgresql.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [HTML](@/glossary/html.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Claude API](@/glossary/claude-api.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md) a [FastAPI](@/glossary/fastapi.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [HTML](@/glossary/html.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Claude API](@/glossary/claude-api.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md) a [FastAPI](@/glossary/fastapi.cs.md).
 
 Její dovednosti dokládá 6 veřejných repozitářů (6 vlastními slovy).
 

@@ -3,7 +3,7 @@
 title = "GHT"
 description = "GHT: projekt z kategorie Nástroje, poslední commit 28. srpna 2025."
 template = "work.html"
-weight = 26
+weight = 27
 updated = "2025-08-28T19:47:43Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **GHT** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 28. srpna 2025; poslední [commit](@/glossary/commit.cs.md) je z 28. srpna 2025. Zní „Edit README.md“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 28. srpna 2025; poslední [commit](@/glossary/commit.cs.md) je z 28. srpna 2025. Zní „<span data-verbatim>Edit README.md</span>“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/GHT).
 

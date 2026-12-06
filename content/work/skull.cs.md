@@ -3,7 +3,7 @@
 title = "skull"
 description = "skull: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Shell, 2014; poslední commit 3. srpna 2014."
 template = "work.html"
-weight = 178
+weight = 179
 updated = "2014-08-03T22:00:13Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (72,1 %), dále [Ruby](@/glossary/ruby.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 3. srpna 2014. Zní „Updated git submodule - cpp“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 3. srpna 2014. Zní „<span data-verbatim>Updated git submodule - cpp</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/skull) a [GitLab](https://gitlab.com/korczis/skull).
 

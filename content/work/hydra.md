@@ -3,7 +3,7 @@
 title = "hydra"
 description = "Modular wrapper and interface for pool of orchestrated Google Chrome instances"
 template = "work.html"
-weight = 58
+weight = 59
 updated = "2019-12-20T21:40:11Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **hydra** is a project in [Libraries](@/projects/libraries.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (72.4 %), with [CSS](@/glossary/css.md), [JavaScript](@/glossary/javascript.md) and [Dockerfile](@/glossary/dockerfile.md).
 
-The [repository](@/glossary/repository.md) was created on 13 November 2019; its latest [commit](@/glossary/commit.md) is from 20 December 2019. It reads “Merge remote-tracking branch 'gh/master'”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 13 November 2019; its latest [commit](@/glossary/commit.md) is from 20 December 2019. It reads “<span data-verbatim>Merge remote-tracking branch 'gh/master'</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/hydra).
 

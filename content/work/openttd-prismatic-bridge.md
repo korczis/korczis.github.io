@@ -3,7 +3,7 @@
 title = "openttd-prismatic-bridge"
 description = "REST/Swagger bridge onto OpenTTD's Admin Network, for prismatic-platform"
 template = "work.html"
-weight = 10
+weight = 11
 updated = "2026-11-19T00:49:27Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **openttd-prismatic-bridge** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [Python](@/glossary/python.md) (37.9 %), with [Squirrel](@/glossary/squirrel.md), [HTML](@/glossary/html.md) and [JavaScript](@/glossary/javascript.md).
 
-The [repository](@/glossary/repository.md) was created on 23 July 2026; its latest [commit](@/glossary/commit.md) is from 19 November 2026. It reads “Fix: the brand menu keeps an open submenu through its status refresh, and pages revalidate their scripts”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 23 July 2026; its latest [commit](@/glossary/commit.md) is from 19 November 2026. It reads “<span data-verbatim>Fix: the brand menu keeps an open submenu through its status refresh, and pages revalidate their scripts</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/openttd-prismatic-bridge).
 

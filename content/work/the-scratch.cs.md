@@ -3,7 +3,7 @@
 title = "the-scratch"
 description = "the-scratch: archivní projekt z kategorie Web, hlavní jazyk JavaScript, 2017–2018; poslední commit 10. března 2018."
 template = "work.html"
-weight = 80
+weight = 81
 updated = "2018-03-10T17:01:46Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **the-scratch** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (37,1 %), dále [Elixir](@/glossary/elixir.cs.md), [Elm](@/glossary/elm.cs.md) a [Rust](@/glossary/rust.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 21. července 2017; poslední [commit](@/glossary/commit.cs.md) je z 10. března 2018. Zní „Upgrade dependencies“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017–2018, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 21. července 2017; poslední [commit](@/glossary/commit.cs.md) je z 10. března 2018. Zní „<span data-verbatim>Upgrade dependencies</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017–2018, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/the-scratch) a [GitLab](https://gitlab.com/korczis/the-scratch).
 

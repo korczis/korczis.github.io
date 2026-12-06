@@ -3,7 +3,7 @@
 title = "jetel-modules"
 description = "Optional Jetel Modules. Archive, 2015; data and gis."
 template = "work.html"
-weight = 141
+weight = 142
 updated = "2015-11-07T01:37:33Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **jetel-modules** is a project in [Data and GIS](@/projects/data.md).
 
-The [repository](@/glossary/repository.md) was created on 7 November 2015; its latest [commit](@/glossary/commit.md) is from 7 November 2015. It reads “Create modules.json”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 7 November 2015; its latest [commit](@/glossary/commit.md) is from 7 November 2015. It reads “<span data-verbatim>Create modules.json</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/jetel-modules) and [GitLab](https://gitlab.com/korczis/jetel-modules).
 

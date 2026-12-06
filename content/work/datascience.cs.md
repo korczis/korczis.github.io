@@ -3,7 +3,7 @@
 title = "datascience"
 description = "datascience: archivní projekt z kategorie Data a GIS, hlavní jazyk R, 2016; poslední commit 30. dubna 2016."
 template = "work.html"
-weight = 133
+weight = 134
 updated = "2016-04-30T16:01:50Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **datascience** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [R](@/glossary/r.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 4. dubna 2016; poslední [commit](@/glossary/commit.cs.md) je z 30. dubna 2016. Zní „Added factbook“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 4. dubna 2016; poslední [commit](@/glossary/commit.cs.md) je z 30. dubna 2016. Zní „<span data-verbatim>Added factbook</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/datascience) a [GitLab](https://gitlab.com/korczis/datascience).
 

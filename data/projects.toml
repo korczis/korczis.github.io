@@ -206,6 +206,20 @@ stack = ["JavaScript", "Web Audio"]
 featured = true
 
 [[projects]]
+repo = "prismatic-boxer"
+name = "Prismatic BoxER"
+tagline = "Turn on the camera; push-ups, arm circles and punches are counted and diagnosed."
+summary = """A training diary that watches through the camera: pose recognition runs in the \
+browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per \
+training. No frame leaves the device."""
+category = "science"
+url = "https://korczis.github.io/prismatic-boxer/"
+tagline_cs = "Zapni kameru: kliky, točení rukama a údery se spočítají a zdiagnostikují."
+summary_cs = "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení."
+stack = ["TypeScript", "MediaPipe", "Rust", "WebAssembly", "p5.js", "Apache ECharts", "Alpine.js", "Flowbite Pro"]
+featured = true
+
+[[projects]]
 repo = "algoglyph"
 name = "algoglyph"
 tagline = "Algorithms and physics drawn as glyphs."

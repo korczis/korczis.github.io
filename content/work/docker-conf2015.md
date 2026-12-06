@@ -3,7 +3,7 @@
 title = "docker-conf2015"
 description = "Dockerfile for GD ConferenceDay 2015. Archive, 2015; systems and infrastructure."
 template = "work.html"
-weight = 160
+weight = 161
 updated = "2015-02-27T10:00:49Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **docker-conf2015** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 27 February 2015; its latest [commit](@/glossary/commit.md) is from 27 February 2015. It reads “Create README.md”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 27 February 2015; its latest [commit](@/glossary/commit.md) is from 27 February 2015. It reads “<span data-verbatim>Create README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/docker-conf2015) and [GitLab](https://gitlab.com/korczis/docker-conf2015).
 

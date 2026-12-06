@@ -17,7 +17,7 @@ definition = "Extrémně rychlý bundler a minifikátor JavaScriptu a CSS napsan
 aliases = []
 reference = { title = "esbuild documentation", url = "https://esbuild.github.io/" }
 pages = ["skills/compliance-mapping.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/prismatic-site.cs.md", "work/vomaste-cz.cs.md"]
-related = ["github-pages", "html", "javascript", "alpine-js", "axe-core", "commit", "css", "flowbite-pro"]
+related = ["css", "github-pages", "html", "alpine-js", "axe-core", "commit", "flowbite-pro", "github-actions"]
 og_title = "esbuild: slovník"
 og_image = "og/cs-glossary-esbuild.png"
 keywords = ["esbuild", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-base"
 description = "microcrawler-crawler-base: an archived project in Data and GIS, 2016; last commit on 3 September 2016."
 template = "work.html"
-weight = 125
+weight = 126
 updated = "2016-09-03T22:35:51Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **microcrawler-crawler-base** is a project in [Data and GIS](@/projects/data.md).
 
-The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 3 September 2016. It reads “Base for crawlers”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 3 September 2016. It reads “<span data-verbatim>Base for crawlers</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-crawler-base).
 

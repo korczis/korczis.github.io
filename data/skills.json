@@ -31,7 +31,7 @@
     {
       "id": "github-pages",
       "name": "GitHub Pages",
-      "repos": 19
+      "repos": 20
     },
     {
       "id": "tailwind-css",
@@ -39,14 +39,14 @@
       "repos": 19
     },
     {
-      "id": "github-actions",
-      "name": "GitHub Actions",
+      "id": "flowbite-pro",
+      "name": "Flowbite Pro",
       "repos": 15
     },
     {
-      "id": "flowbite-pro",
-      "name": "Flowbite Pro",
-      "repos": 14
+      "id": "github-actions",
+      "name": "GitHub Actions",
+      "repos": 15
     },
     {
       "id": "gitlab-ci",
@@ -69,13 +69,18 @@
       "repos": 11
     },
     {
+      "id": "alpine-js",
+      "name": "Alpine.js",
+      "repos": 10
+    },
+    {
       "id": "markdown",
       "name": "Markdown",
       "repos": 10
     },
     {
-      "id": "alpine-js",
-      "name": "Alpine.js",
+      "id": "apache-echarts",
+      "name": "Apache ECharts",
       "repos": 9
     },
     {
@@ -84,14 +89,14 @@
       "repos": 9
     },
     {
-      "id": "rustler",
-      "name": "Rustler",
+      "id": "p5-js",
+      "name": "p5.js",
       "repos": 9
     },
     {
-      "id": "apache-echarts",
-      "name": "Apache ECharts",
-      "repos": 8
+      "id": "rustler",
+      "name": "Rustler",
+      "repos": 9
     },
     {
       "id": "couchbase",
@@ -106,11 +111,6 @@
     {
       "id": "express",
       "name": "Express",
-      "repos": 8
-    },
-    {
-      "id": "p5-js",
-      "name": "p5.js",
       "repos": 8
     },
     {
@@ -304,6 +304,11 @@
       "repos": 4
     },
     {
+      "id": "webassembly",
+      "name": "WebAssembly",
+      "repos": 4
+    },
+    {
       "id": "dotnet",
       "name": ".NET",
       "repos": 3
@@ -416,11 +421,6 @@
     {
       "id": "vagrant",
       "name": "Vagrant",
-      "repos": 3
-    },
-    {
-      "id": "webassembly",
-      "name": "WebAssembly",
       "repos": 3
     },
     {
@@ -834,6 +834,11 @@
       "repos": 1
     },
     {
+      "id": "mediapipe",
+      "name": "MediaPipe",
+      "repos": 1
+    },
+    {
       "id": "memcached",
       "name": "Memcached",
       "repos": 1
@@ -1000,44 +1005,45 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-04",
-          "primary": true,
-          "share": 65.8,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": 2.1,
           "via": [
-            "primary",
             "code"
           ],
           "supervised": true,
           "uses": [
+            "TypeScript",
+            "Rust",
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
             "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
             "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
             "Playwright",
             "axe-core",
-            "GitHub Actions"
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -1052,7 +1058,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": 4.1,
           "via": [
@@ -1097,9 +1103,9 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": true,
-          "share": 56.1,
+          "share": 60.7,
           "via": [
             "primary",
             "code",
@@ -1125,6 +1131,47 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": true,
+          "share": 66.3,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
@@ -1276,48 +1323,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": 2,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -3555,10 +3560,10 @@
       "name": "TypeScript",
       "kind": "language",
       "counts": {
-        "repos": 7,
-        "primary": 3,
-        "sites": 3,
-        "work": 7,
+        "repos": 8,
+        "primary": 4,
+        "sites": 4,
+        "work": 8,
         "engagements": 1
       },
       "first": 2019,
@@ -3569,6 +3574,10 @@
           "n": 3
         },
         {
+          "key": "science",
+          "n": 2
+        },
+        {
           "key": "ai",
           "n": 1
         },
@@ -3577,15 +3586,91 @@
           "n": 1
         },
         {
-          "key": "science",
-          "n": 1
-        },
-        {
           "key": "web",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
+          "primary": true,
+          "share": 82.5,
+          "via": [
+            "primary",
+            "code",
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "work": true,
+          "slug": "prismatic-boxer",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "category": "science",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "summary": "A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.",
+          "summary_cs": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.",
+          "created": "2026-12-06",
+          "pushed": "2026-12-06",
+          "primary": true,
+          "share": 100,
+          "via": [
+            "primary",
+            "code",
+            "stack",
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "MediaPipe",
+            "Rust",
+            "WebAssembly",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "sonic-playground",
           "title": "Sonic Playground",
@@ -3598,7 +3683,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -3699,52 +3784,6 @@
             "Alpine.js",
             "p5.js",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": true,
-          "share": 83.8,
-          "via": [
-            "primary",
-            "code",
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -3860,6 +3899,60 @@
           ]
         }
       ]
+    },
+    "mediapipe": {
+      "name": "MediaPipe",
+      "kind": "technology",
+      "counts": {
+        "repos": 1,
+        "primary": 0,
+        "sites": 1,
+        "work": 1,
+        "engagements": 0
+      },
+      "first": 2026,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "science",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "work": true,
+          "slug": "prismatic-boxer",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "category": "science",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "summary": "A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.",
+          "summary_cs": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.",
+          "created": "2026-12-06",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "MediaPipe",
+            "Rust",
+            "WebAssembly",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "GitHub Pages"
+          ]
+        }
+      ],
+      "engagements": []
     },
     "ruby": {
       "name": "Ruby",
@@ -4721,7 +4814,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -6513,10 +6606,10 @@
       "name": "Rust",
       "kind": "language",
       "counts": {
-        "repos": 34,
+        "repos": 35,
         "primary": 12,
-        "sites": 5,
-        "work": 34,
+        "sites": 6,
+        "work": 35,
         "engagements": 0
       },
       "first": 2016,
@@ -6527,11 +6620,11 @@
           "n": 12
         },
         {
-          "key": "data",
-          "n": 4
+          "key": "science",
+          "n": 5
         },
         {
-          "key": "science",
+          "key": "data",
           "n": 4
         },
         {
@@ -6569,6 +6662,80 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": 13.8,
+          "via": [
+            "code",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "work": true,
+          "slug": "prismatic-boxer",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "category": "science",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "summary": "A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.",
+          "summary_cs": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.",
+          "created": "2026-12-06",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "MediaPipe",
+            "Rust",
+            "WebAssembly",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -6580,9 +6747,9 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": true,
-          "share": 61,
+          "share": 60.9,
           "via": [
             "primary",
             "code",
@@ -6613,49 +6780,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": 12.8,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -7695,9 +7819,9 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
-          "share": 28.9,
+          "share": 25.7,
           "via": [
             "code",
             "files"
@@ -8455,7 +8579,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": 29.4,
           "via": [
@@ -8501,9 +8625,9 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
-          "share": 3,
+          "share": 2.7,
           "via": [
             "code"
           ],
@@ -9955,43 +10079,45 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-04",
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
           "primary": false,
-          "share": 32.6,
+          "share": 1.4,
           "via": [
             "code"
           ],
           "supervised": true,
           "uses": [
+            "TypeScript",
+            "Rust",
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
             "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
             "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
             "Playwright",
             "axe-core",
-            "GitHub Actions"
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -10006,7 +10132,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": 3.7,
           "via": [
@@ -10051,9 +10177,9 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
-          "share": 11.2,
+          "share": 10.1,
           "via": [
             "code"
           ],
@@ -10077,6 +10203,46 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": 32,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
@@ -10226,48 +10392,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": 1.3,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -14459,10 +14583,10 @@
       "name": "Flowbite Pro",
       "kind": "technology",
       "counts": {
-        "repos": 14,
+        "repos": 15,
         "primary": 0,
-        "sites": 11,
-        "work": 14,
+        "sites": 12,
+        "work": 15,
         "engagements": 1
       },
       "first": 2024,
@@ -14473,11 +14597,11 @@
           "n": 4
         },
         {
-          "key": "knowledge",
-          "n": 2
+          "key": "science",
+          "n": 3
         },
         {
-          "key": "science",
+          "key": "knowledge",
           "n": 2
         },
         {
@@ -14503,44 +14627,78 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-04",
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
+            "stack",
             "topic",
             "files"
           ],
           "supervised": true,
           "uses": [
+            "TypeScript",
+            "Rust",
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
             "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
             "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
             "Playwright",
             "axe-core",
-            "GitHub Actions"
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "work": true,
+          "slug": "prismatic-boxer",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "category": "science",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "summary": "A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.",
+          "summary_cs": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.",
+          "created": "2026-12-06",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "MediaPipe",
+            "Rust",
+            "WebAssembly",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "GitHub Pages"
           ]
         },
         {
@@ -14555,7 +14713,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -14600,7 +14758,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -14626,6 +14784,47 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
@@ -14778,50 +14977,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -15113,18 +15268,18 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-04",
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -15133,24 +15288,26 @@
           ],
           "supervised": true,
           "uses": [
+            "TypeScript",
+            "Rust",
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
             "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
             "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
             "Playwright",
             "axe-core",
-            "GitHub Actions"
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -15165,7 +15322,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -15210,7 +15367,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -15236,6 +15393,47 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
@@ -15385,49 +15583,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -15843,10 +15998,10 @@
       "name": "Alpine.js",
       "kind": "technology",
       "counts": {
-        "repos": 9,
+        "repos": 10,
         "primary": 0,
-        "sites": 7,
-        "work": 9,
+        "sites": 8,
+        "work": 10,
         "engagements": 1
       },
       "first": 2024,
@@ -15854,7 +16009,7 @@
       "categories": [
         {
           "key": "science",
-          "n": 2
+          "n": 3
         },
         {
           "key": "web",
@@ -15882,6 +16037,126 @@
         }
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "work": true,
+          "slug": "prismatic-boxer",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "category": "science",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "summary": "A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.",
+          "summary_cs": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.",
+          "created": "2026-12-06",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "MediaPipe",
+            "Rust",
+            "WebAssembly",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -15921,51 +16196,6 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-04",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -16082,50 +16312,6 @@
             "Alpine.js",
             "p5.js",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16294,6 +16480,51 @@
       ],
       "repos": [
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -16331,51 +16562,6 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-04",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -16461,10 +16647,10 @@
       "name": "Apache ECharts",
       "kind": "technology",
       "counts": {
-        "repos": 8,
+        "repos": 9,
         "primary": 0,
-        "sites": 7,
-        "work": 8,
+        "sites": 8,
+        "work": 9,
         "engagements": 0
       },
       "first": 2024,
@@ -16479,11 +16665,11 @@
           "n": 2
         },
         {
-          "key": "ai",
-          "n": 1
+          "key": "science",
+          "n": 2
         },
         {
-          "key": "science",
+          "key": "ai",
           "n": 1
         },
         {
@@ -16497,44 +16683,77 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-04",
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
-            "topic",
+            "stack",
             "files"
           ],
           "supervised": true,
           "uses": [
+            "TypeScript",
+            "Rust",
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
             "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
             "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
             "Playwright",
             "axe-core",
-            "GitHub Actions"
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "work": true,
+          "slug": "prismatic-boxer",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "category": "science",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "summary": "A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.",
+          "summary_cs": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.",
+          "created": "2026-12-06",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "MediaPipe",
+            "Rust",
+            "WebAssembly",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "GitHub Pages"
           ]
         },
         {
@@ -16549,7 +16768,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -16594,7 +16813,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -16620,6 +16839,47 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
@@ -16696,49 +16956,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16905,21 +17122,21 @@
       "name": "p5.js",
       "kind": "technology",
       "counts": {
-        "repos": 8,
+        "repos": 9,
         "primary": 0,
-        "sites": 6,
-        "work": 8,
+        "sites": 7,
+        "work": 9,
         "engagements": 0
       },
       "first": 2024,
       "last": 2026,
       "categories": [
         {
-          "key": "media",
-          "n": 2
+          "key": "science",
+          "n": 3
         },
         {
-          "key": "science",
+          "key": "media",
           "n": 2
         },
         {
@@ -16941,44 +17158,78 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-04",
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
+            "stack",
             "topic",
             "files"
           ],
           "supervised": true,
           "uses": [
+            "TypeScript",
+            "Rust",
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
             "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
             "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
             "Playwright",
             "axe-core",
-            "GitHub Actions"
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "work": true,
+          "slug": "prismatic-boxer",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "category": "science",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "summary": "A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.",
+          "summary_cs": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.",
+          "created": "2026-12-06",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "MediaPipe",
+            "Rust",
+            "WebAssembly",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "GitHub Pages"
           ]
         },
         {
@@ -16993,7 +17244,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -17038,7 +17289,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -17064,6 +17315,47 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
@@ -17098,50 +17390,6 @@
             "Alpine.js",
             "p5.js",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -17300,47 +17548,6 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-04",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
-            "p5.js",
-            "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions"
-          ]
-        },
-        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -17352,7 +17559,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -17398,7 +17605,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -17424,6 +17631,47 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
@@ -17761,6 +18009,48 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -17836,48 +18126,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18013,7 +18261,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -18119,7 +18367,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -19157,7 +19405,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -19229,10 +19477,10 @@
       "name": "GitHub Pages",
       "kind": "technology",
       "counts": {
-        "repos": 19,
+        "repos": 20,
         "primary": 0,
-        "sites": 15,
-        "work": 19,
+        "sites": 16,
+        "work": 20,
         "engagements": 0
       },
       "first": 2019,
@@ -19247,15 +19495,15 @@
           "n": 4
         },
         {
+          "key": "science",
+          "n": 3
+        },
+        {
           "key": "web",
           "n": 3
         },
         {
           "key": "knowledge",
-          "n": 2
-        },
-        {
-          "key": "science",
           "n": 2
         },
         {
@@ -19273,44 +19521,76 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-04",
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
-            "topic",
             "files"
           ],
           "supervised": true,
           "uses": [
+            "TypeScript",
+            "Rust",
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
             "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
             "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
             "Playwright",
             "axe-core",
-            "GitHub Actions"
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "work": true,
+          "slug": "prismatic-boxer",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "category": "science",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "summary": "A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.",
+          "summary_cs": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.",
+          "created": "2026-12-06",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "MediaPipe",
+            "Rust",
+            "WebAssembly",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "GitHub Pages"
           ]
         },
         {
@@ -19325,7 +19605,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -19370,7 +19650,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -19396,6 +19676,47 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
@@ -19545,48 +19866,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -20135,6 +20414,48 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -20146,7 +20467,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -20175,48 +20496,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -21761,7 +22040,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -22239,6 +22518,88 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -22276,46 +22637,6 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-04",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -22466,48 +22787,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -22921,18 +23200,18 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "url": "https://github.com/korczis/korczis.github.io",
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
           "work": true,
-          "slug": "korczis-github-io",
-          "site": null,
-          "category": "web",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "summary": null,
-          "summary_cs": null,
-          "created": "2024-12-24",
-          "pushed": "2026-12-04",
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -22940,24 +23219,26 @@
           ],
           "supervised": true,
           "uses": [
+            "TypeScript",
+            "Rust",
             "JavaScript",
             "HTML",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "GitHub Pages",
-            "Majordomus",
             "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
             "Tailwind CSS",
-            "Zola",
-            "Tera",
-            "D3.js",
-            "Node.js",
-            "esbuild",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
             "Playwright",
             "axe-core",
-            "GitHub Actions"
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -22972,7 +23253,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -23017,7 +23298,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -23043,6 +23324,46 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "work": true,
+          "slug": "korczis-github-io",
+          "site": null,
+          "category": "web",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2024-12-24",
+          "pushed": "2026-12-04",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "GitHub Pages",
+            "Majordomus",
+            "p5.js",
+            "Tailwind CSS",
+            "Zola",
+            "Tera",
+            "D3.js",
+            "Node.js",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions"
           ]
         },
         {
@@ -23192,48 +23513,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -34726,7 +35005,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -35509,7 +35788,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -35554,7 +35833,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -35918,6 +36197,88 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -35955,46 +36316,6 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-04",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -36073,48 +36394,6 @@
             "esbuild",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -38481,7 +38760,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-11-25",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -39973,7 +40252,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -40245,46 +40524,6 @@
       ],
       "repos": [
         {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-04",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "algoglyph",
           "title": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
@@ -40296,7 +40535,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-11-25",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -40322,6 +40561,46 @@
             "axe-core",
             "WebAssembly",
             "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -42769,15 +43048,19 @@
       "name": "WebAssembly",
       "kind": "technology",
       "counts": {
-        "repos": 3,
+        "repos": 4,
         "primary": 0,
-        "sites": 3,
-        "work": 3,
+        "sites": 4,
+        "work": 4,
         "engagements": 0
       },
       "first": 2026,
       "last": 2026,
       "categories": [
+        {
+          "key": "science",
+          "n": 2
+        },
         {
           "key": "ai",
           "n": 1
@@ -42785,13 +43068,82 @@
         {
           "key": "knowledge",
           "n": 1
-        },
-        {
-          "key": "science",
-          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "Rhai",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "work": true,
+          "slug": "prismatic-boxer",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "category": "science",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "summary": "A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.",
+          "summary_cs": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.",
+          "created": "2026-12-06",
+          "pushed": "2026-12-06",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "MediaPipe",
+            "Rust",
+            "WebAssembly",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -42804,7 +43156,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -42833,48 +43185,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-11-25",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "Rhai",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -43549,7 +43859,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-11-25",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -43833,7 +44143,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-11-25",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -45282,7 +45592,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [
@@ -45464,7 +45774,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-04",
+          "pushed": "2026-12-06",
           "primary": false,
           "share": null,
           "via": [

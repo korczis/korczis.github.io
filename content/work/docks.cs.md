@@ -3,7 +3,7 @@
 title = "docks"
 description = "docks: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Dockerfile, 2015–2017; poslední commit 5. března 2017."
 template = "work.html"
-weight = 102
+weight = 103
 updated = "2017-03-05T12:49:03Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **docks** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [Dockerfile](@/glossary/dockerfile.cs.md) (77 %), dále [Shell](@/glossary/shell.cs.md) a [PHP](@/glossary/php.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 5. března 2017. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015–2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 5. března 2017. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015–2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/docks).
 

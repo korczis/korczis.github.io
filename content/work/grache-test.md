@@ -3,7 +3,7 @@
 title = "grache-test"
 description = "Test project for grache. Archive, 2015; learning and experiments."
 template = "work.html"
-weight = 162
+weight = 163
 updated = "2015-02-24T15:24:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **grache-test** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (98.8 %), with [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 10 February 2015; its latest [commit](@/glossary/commit.md) is from 24 February 2015. It reads “Deleted old stubs”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 10 February 2015; its latest [commit](@/glossary/commit.md) is from 24 February 2015. It reads “<span data-verbatim>Deleted old stubs</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/grache-test) and [GitLab](https://gitlab.com/korczis/grache-test).
 

@@ -3,7 +3,7 @@
 title = "peg-parser"
 description = "peg-parser: archivní projekt z kategorie Knihovny, hlavní jazyk JavaScript, 2016; poslední commit 4. května 2016."
 template = "work.html"
-weight = 132
+weight = 133
 updated = "2016-05-04T18:08:32Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **peg-parser** je projekt z kategorie [Knihovny](@/projects/libraries.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (99,9 %), dále [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 26. dubna 2016; poslední [commit](@/glossary/commit.cs.md) je z 4. května 2016. Zní „Use require instead of import“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 26. dubna 2016; poslední [commit](@/glossary/commit.cs.md) je z 4. května 2016. Zní „<span data-verbatim>Use require instead of import</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/peg-parser) a [GitLab](https://gitlab.com/korczis/peg-parser).
 

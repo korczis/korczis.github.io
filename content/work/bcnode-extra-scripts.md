@@ -3,7 +3,7 @@
 title = "bcnode-extra-scripts"
 description = "BC Extra Scripts (DX). Archive, 2018; tools. An archived project by Tomas Korcak, 2018."
 template = "work.html"
-weight = 75
+weight = 76
 updated = "2018-06-24T03:57:31Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **bcnode-extra-scripts** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Shell](@/glossary/shell.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 24 June 2018; its latest [commit](@/glossary/commit.md) is from 24 June 2018. It reads “BC Extra .scripts”. With no commit in the last 48 months it is listed as archive: work from 2018, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 24 June 2018; its latest [commit](@/glossary/commit.md) is from 24 June 2018. It reads “<span data-verbatim>BC Extra .scripts</span>”. With no commit in the last 48 months it is listed as archive: work from 2018, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/bcnode-extra-scripts) and [GitLab](https://gitlab.com/korczis/bcnode-extra-scripts).
 

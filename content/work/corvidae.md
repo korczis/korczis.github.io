@@ -3,7 +3,7 @@
 title = "corvidae"
 description = "corvidae: a project in Tools, main language TeX, last commit on 12 May 2025."
 template = "work.html"
-weight = 30
+weight = 31
 updated = "2025-05-12T01:47:02Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **corvidae** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [TeX](@/glossary/tex.md) (53.3 %), with [Elixir](@/glossary/elixir.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 12 May 2025; its latest [commit](@/glossary/commit.md) is from 12 May 2025. It reads “feat: initial commit”. That places it among the projects active in the last 24 months.
+The [repository](@/glossary/repository.md) was created on 12 May 2025; its latest [commit](@/glossary/commit.md) is from 12 May 2025. It reads “<span data-verbatim>feat: initial commit</span>”. That places it among the projects active in the last 24 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/corvidae).
 

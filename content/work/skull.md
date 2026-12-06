@@ -3,7 +3,7 @@
 title = "skull"
 description = "skull: Programming learning materials, examples, sources . Archive, 2014; learning and experiments."
 template = "work.html"
-weight = 178
+weight = 179
 updated = "2014-08-03T22:00:13Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [Shell](@/glossary/shell.md) (72.1 %), with [Ruby](@/glossary/ruby.md).
 
-The [repository](@/glossary/repository.md) was created on 20 May 2014; its latest [commit](@/glossary/commit.md) is from 3 August 2014. It reads “Updated git submodule - cpp”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 20 May 2014; its latest [commit](@/glossary/commit.md) is from 3 August 2014. It reads “<span data-verbatim>Updated git submodule - cpp</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/skull) and [GitLab](https://gitlab.com/korczis/skull).
 

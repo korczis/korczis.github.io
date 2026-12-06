@@ -3,7 +3,7 @@
 title = "in-rust-we-trust"
 description = "In Rust We Trust. Archive, 2017; tools. An archived project by Tomas Korcak, 2017."
 template = "work.html"
-weight = 85
+weight = 86
 updated = "2017-10-11T15:15:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **in-rust-we-trust** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 11 October 2017; its latest [commit](@/glossary/commit.md) is from 11 October 2017. It reads “Create README.md”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 11 October 2017; its latest [commit](@/glossary/commit.md) is from 11 October 2017. It reads “<span data-verbatim>Create README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/in-rust-we-trust) and [GitLab](https://gitlab.com/korczis/in-rust-we-trust).
 

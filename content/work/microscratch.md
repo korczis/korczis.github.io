@@ -3,7 +3,7 @@
 title = "microscratch"
 description = "Light Weight Web Framework using node.js, mongo, sockets, ember.js ..."
 template = "work.html"
-weight = 167
+weight = 168
 updated = "2015-01-01T15:12:37Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **microscratch** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (92.5 %), with [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 31 January 2014; its latest [commit](@/glossary/commit.md) is from 1 January 2015. It reads “Merge branch 'new-age'”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 31 January 2014; its latest [commit](@/glossary/commit.md) is from 1 January 2015. It reads “<span data-verbatim>Merge branch 'new-age'</span>”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/microscratch) and [GitLab](https://gitlab.com/korczis/microscratch).
 

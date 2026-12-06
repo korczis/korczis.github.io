@@ -3,7 +3,7 @@
 title = "ideas"
 description = "ideas: archivní projekt z kategorie Nástroje, 2016; poslední commit 14. listopadu 2016."
 template = "work.html"
-weight = 113
+weight = 114
 updated = "2016-11-14T19:03:37Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ideas** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 14. listopadu 2016; poslední [commit](@/glossary/commit.cs.md) je z 14. listopadu 2016. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 14. listopadu 2016; poslední [commit](@/glossary/commit.cs.md) je z 14. listopadu 2016. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/ideas) a [GitLab](https://gitlab.com/korczis/ideas).
 

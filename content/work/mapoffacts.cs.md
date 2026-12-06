@@ -3,7 +3,7 @@
 title = "mapoffacts"
 description = "mapoffacts: archivní projekt z kategorie Nástroje, hlavní jazyk JavaScript, 2017; poslední commit 22. srpna 2017."
 template = "work.html"
-weight = 90
+weight = 91
 updated = "2017-08-22T22:23:19Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **mapoffacts** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (37,5 %), dále [Elixir](@/glossary/elixir.cs.md), [Elm](@/glossary/elm.cs.md) a [Rust](@/glossary/rust.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 21. července 2017; poslední [commit](@/glossary/commit.cs.md) je z 22. srpna 2017. Zní „WIP“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 21. července 2017; poslední [commit](@/glossary/commit.cs.md) je z 22. srpna 2017. Zní „<span data-verbatim>WIP</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/mapoffacts) a [GitLab](https://gitlab.com/korczis/mapoffacts).
 

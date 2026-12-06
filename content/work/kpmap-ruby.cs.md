@@ -3,7 +3,7 @@
 title = "kpmap-ruby"
 description = "kpmap-ruby: archivní projekt z kategorie Data a GIS, 2017; poslední commit 2. února 2017."
 template = "work.html"
-weight = 105
+weight = 106
 updated = "2017-02-02T23:21:05Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **kpmap-ruby** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 2. února 2017; poslední [commit](@/glossary/commit.cs.md) je z 2. února 2017. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 2. února 2017; poslední [commit](@/glossary/commit.cs.md) je z 2. února 2017. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/kpmap-ruby) a [GitLab](https://gitlab.com/korczis/kpmap-ruby).
 

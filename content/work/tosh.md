@@ -3,7 +3,7 @@
 title = "tosh"
 description = "Yet Another Web Application Template/Framework. Archive, 2019; web."
 template = "work.html"
-weight = 73
+weight = 74
 updated = "2019-01-20T22:31:07Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **tosh** is a project in [Web](@/projects/web.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (48.3 %), with [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 20 January 2019; its latest [commit](@/glossary/commit.md) is from 20 January 2019. It reads “Use reactstrap for navigation”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 20 January 2019; its latest [commit](@/glossary/commit.md) is from 20 January 2019. It reads “<span data-verbatim>Use reactstrap for navigation</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/tosh) and [GitLab](https://gitlab.com/korczis/tosh).
 

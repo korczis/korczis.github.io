@@ -3,7 +3,7 @@
 title = "peg-parser"
 description = "Parser built using peg.js. Archive, 2016; libraries."
 template = "work.html"
-weight = 132
+weight = 133
 updated = "2016-05-04T18:08:32Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **peg-parser** is a project in [Libraries](@/projects/libraries.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (99.9 %), with [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 26 April 2016; its latest [commit](@/glossary/commit.md) is from 4 May 2016. It reads “Use require instead of import”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 26 April 2016; its latest [commit](@/glossary/commit.md) is from 4 May 2016. It reads “<span data-verbatim>Use require instead of import</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/peg-parser) and [GitLab](https://gitlab.com/korczis/peg-parser).
 

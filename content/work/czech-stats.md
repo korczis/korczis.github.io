@@ -3,7 +3,7 @@
 title = "czech-stats"
 description = "czech-stats: an archived project in Data and GIS, main language Elixir, 2020; last commit on 1 January 2020."
 template = "work.html"
-weight = 57
+weight = 58
 updated = "2020-01-01T09:35:31Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **czech-stats** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (59.3 %), with [CSS](@/glossary/css.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 1 January 2020; its latest [commit](@/glossary/commit.md) is from 1 January 2020. It reads “Ignore IntelliJ Idea”. With no commit in the last 48 months it is listed as archive: work from 2020, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 1 January 2020; its latest [commit](@/glossary/commit.md) is from 1 January 2020. It reads “<span data-verbatim>Ignore IntelliJ Idea</span>”. With no commit in the last 48 months it is listed as archive: work from 2020, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/czech-stats).
 

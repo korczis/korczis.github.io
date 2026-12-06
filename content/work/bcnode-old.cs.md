@@ -3,7 +3,7 @@
 title = "bcnode-old"
 description = "bcnode-old: archivní projekt z kategorie Nástroje, hlavní jazyk JavaScript, 2018; poslední commit 12. dubna 2018."
 template = "work.html"
-weight = 78
+weight = 79
 updated = "2018-04-12T17:34:21Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **bcnode-old** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (94,1 %), dále [Rust](@/glossary/rust.cs.md), Yacc a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 7. ledna 2018; poslední [commit](@/glossary/commit.cs.md) je z 12. dubna 2018. Zní „Add build badge“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2018, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 7. ledna 2018; poslední [commit](@/glossary/commit.cs.md) je z 12. dubna 2018. Zní „<span data-verbatim>Add build badge</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2018, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/bcnode-old) a [GitLab](https://gitlab.com/korczis/bcnode-old).
 

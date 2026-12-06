@@ -3,7 +3,7 @@
 title = "generator-the-scratch"
 description = "Yeoman Generator for The Scratch. Archive, 2013; learning and experiments."
 template = "work.html"
-weight = 199
+weight = 200
 updated = "2013-09-07T17:04:22Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **generator-the-scratch** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 31 August 2013; its latest [commit](@/glossary/commit.md) is from 7 September 2013. It reads “Sanitize path properly”. With no commit in the last 48 months it is listed as archive: work from 2013, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 31 August 2013; its latest [commit](@/glossary/commit.md) is from 7 September 2013. It reads “<span data-verbatim>Sanitize path properly</span>”. With no commit in the last 48 months it is listed as archive: work from 2013, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/generator-the-scratch) and [GitLab](https://gitlab.com/korczis/generator-the-scratch).
 

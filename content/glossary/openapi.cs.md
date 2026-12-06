@@ -3,7 +3,7 @@
 title = "OpenAPI"
 description = "Standardní, na jazyce nezávislý popis HTTP rozhraní: jeho cest, operací a dat, čitelný pro lidi i nástroje jako Swagger UI."
 template = "term.html"
-weight = 164
+weight = 165
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -17,7 +17,7 @@ definition = "Standardní, na jazyce nezávislý popis HTTP rozhraní: jeho cest
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
 pages = ["interfaces.cs.md", "services/compliance-screening.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/prismatic-majordomus.cs.md"]
-related = ["flowbite-pro", "github-pages", "javascript", "mcp", "css", "elixir", "html", "ai-agent"]
+related = ["flowbite-pro", "github-pages", "javascript", "mcp", "css", "elixir", "html", "tailwind-css"]
 og_title = "OpenAPI: slovník"
 og_image = "og/cs-glossary-openapi.png"
 keywords = ["OpenAPI", "Technologie", "Slovník", "Tomáš Korčák"]

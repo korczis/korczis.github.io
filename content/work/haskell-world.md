@@ -3,7 +3,7 @@
 title = "haskell-world"
 description = "Haskell Mathematics. Archive, 2016; science and visualisation."
 template = "work.html"
-weight = 137
+weight = 138
 updated = "2016-04-09T00:01:56Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **haskell-world** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [Haskell](@/glossary/haskell.md) (99.6 %), with [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 6 April 2016; its latest [commit](@/glossary/commit.md) is from 9 April 2016. It reads “Initial implementation”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 6 April 2016; its latest [commit](@/glossary/commit.md) is from 9 April 2016. It reads “<span data-verbatim>Initial implementation</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/haskell-world) and [GitLab](https://gitlab.com/korczis/haskell-world).
 

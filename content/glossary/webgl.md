@@ -3,7 +3,7 @@
 title = "WebGL"
 description = "The browser API for GPU-accelerated 2D and 3D graphics, based on OpenGL ES and drawn into a canvas."
 template = "term.html"
-weight = 228
+weight = 229
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

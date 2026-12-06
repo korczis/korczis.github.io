@@ -3,7 +3,7 @@
 title = "astudo"
 description = "astudo: archivní projekt z kategorie Nástroje, hlavní jazyk Elixir, 2022; poslední commit 1. května 2022."
 template = "work.html"
-weight = 49
+weight = 50
 updated = "2022-05-01T16:05:33Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **astudo** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (59,4 %), dále [CSS](@/glossary/css.cs.md), [Rust](@/glossary/rust.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 29. dubna 2022; poslední [commit](@/glossary/commit.cs.md) je z 1. května 2022. Zní „feat: first version“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2022, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 29. dubna 2022; poslední [commit](@/glossary/commit.cs.md) je z 1. května 2022. Zní „<span data-verbatim>feat: first version</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2022, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/astudo).
 

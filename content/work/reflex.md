@@ -3,7 +3,7 @@
 title = "reflex"
 description = ".NET Reflection tools. Archive, 2012; tools. An archived project by Tomas Korcak, 2012."
 template = "work.html"
-weight = 206
+weight = 207
 updated = "2012-08-19T23:40:52Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **reflex** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [C#](@/glossary/csharp.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 19 August 2012; its latest [commit](@/glossary/commit.md) is from 19 August 2012. It reads “Initial add”. With no commit in the last 48 months it is listed as archive: work from 2012, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 19 August 2012; its latest [commit](@/glossary/commit.md) is from 19 August 2012. It reads “<span data-verbatim>Initial add</span>”. With no commit in the last 48 months it is listed as archive: work from 2012, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/reflex) and [GitLab](https://gitlab.com/korczis/reflex).
 

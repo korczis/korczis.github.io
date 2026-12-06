@@ -3,7 +3,7 @@
 title = "zaas"
 description = "ZaaS - Zeman As A Service. Archive, 2017; tools. An archived project by Tomas Korcak, 2017."
 template = "work.html"
-weight = 89
+weight = 90
 updated = "2017-09-07T20:14:05Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **zaas** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (37.3 %), with [Elixir](@/glossary/elixir.md), [Elm](@/glossary/elm.md) and [Rust](@/glossary/rust.md).
 
-The [repository](@/glossary/repository.md) was created on 7 September 2017; its latest [commit](@/glossary/commit.md) is from 7 September 2017. It reads “Update”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 7 September 2017; its latest [commit](@/glossary/commit.md) is from 7 September 2017. It reads “<span data-verbatim>Update</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/zaas) and [GitLab](https://gitlab.com/korczis/zaas).
 

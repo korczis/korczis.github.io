@@ -3,7 +3,7 @@
 title = "llm"
 description = "llm: projekt z kategorie Inženýrství AI, hlavní jazyk Elixir, poslední commit 21. srpna 2026."
 template = "work.html"
-weight = 18
+weight = 19
 updated = "2026-08-21T13:01:31Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **llm** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. srpna 2026; poslední [commit](@/glossary/commit.cs.md) je z 21. srpna 2026. Zní „test(conversations): add DB-integration tests for every named constraint“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. srpna 2026; poslední [commit](@/glossary/commit.cs.md) je z 21. srpna 2026. Zní „<span data-verbatim>test(conversations): add DB-integration tests for every named constraint</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/llm).
 

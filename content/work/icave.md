@@ -3,7 +3,7 @@
 title = "iCave"
 description = "Open Home Automation Platform. Archive, 2014–2015; tools."
 template = "work.html"
-weight = 163
+weight = 164
 updated = "2015-02-22T22:23:02Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **iCave** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [C++](@/glossary/cpp.md) (86.9 %), with [Arduino](@/glossary/arduino.md) and [C](@/glossary/c.md).
 
-The [repository](@/glossary/repository.md) was created on 1 March 2014; its latest [commit](@/glossary/commit.md) is from 22 February 2015. It reads “Update display.h”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 1 March 2014; its latest [commit](@/glossary/commit.md) is from 22 February 2015. It reads “<span data-verbatim>Update display.h</span>”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/iCave) and [GitLab](https://gitlab.com/korczis/iCave).
 

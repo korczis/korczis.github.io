@@ -3,7 +3,7 @@
 title = "pavian.eu"
 description = "pavian.eu website. Archive, 2015; web. An archived project by Tomas Korcak, 2015."
 template = "work.html"
-weight = 148
+weight = 149
 updated = "2015-08-31T13:48:54Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **pavian.eu** is a project in [Web](@/projects/web.md). Its code is written mainly in [ApacheConf](@/glossary/apacheconf.md) (64 %), with [HTML](@/glossary/html.md), [CSS](@/glossary/css.md) and [JavaScript](@/glossary/javascript.md).
 
-The [repository](@/glossary/repository.md) was created on 9 August 2015; its latest [commit](@/glossary/commit.md) is from 31 August 2015. It reads “Update widget”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 9 August 2015; its latest [commit](@/glossary/commit.md) is from 31 August 2015. It reads “<span data-verbatim>Update widget</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/pavian.eu) and [GitLab](https://gitlab.com/korczis/pavian-eu).
 

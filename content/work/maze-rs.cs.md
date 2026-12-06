@@ -3,7 +3,7 @@
 title = "maze-rs"
 description = "Bludiště pro programátory, v Rustu. Archiv, 2016; věda a vizualizace."
 template = "work.html"
-weight = 112
+weight = 113
 updated = "2016-11-18T00:21:50Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **maze-rs** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (98,9 %), dále [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. listopadu 2016; poslední [commit](@/glossary/commit.cs.md) je z 18. listopadu 2016. Zní „More coments“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. listopadu 2016; poslední [commit](@/glossary/commit.cs.md) je z 18. listopadu 2016. Zní „<span data-verbatim>More coments</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/maze-rs/>.
 

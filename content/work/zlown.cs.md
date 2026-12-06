@@ -3,7 +3,7 @@
 title = "zlown"
 description = "zlown: archivní projekt z kategorie Bezpečnost a OSINT, hlavní jazyk Ruby, 2016; poslední commit 18. února 2016."
 template = "work.html"
-weight = 138
+weight = 139
 updated = "2016-02-18T12:59:33Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **zlown** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (95,4 %), dále [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 14. února 2016; poslední [commit](@/glossary/commit.cs.md) je z 18. února 2016. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 14. února 2016; poslední [commit](@/glossary/commit.cs.md) je z 18. února 2016. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/zlown) a [GitLab](https://gitlab.com/korczis/zlown).
 

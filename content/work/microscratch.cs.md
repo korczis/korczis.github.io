@@ -3,7 +3,7 @@
 title = "microscratch"
 description = "microscratch: archivní projekt z kategorie Web, hlavní jazyk JavaScript, 2014–2015; poslední commit 1. ledna 2015."
 template = "work.html"
-weight = 167
+weight = 168
 updated = "2015-01-01T15:12:37Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **microscratch** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (92,5 %), dále [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 31. ledna 2014; poslední [commit](@/glossary/commit.cs.md) je z 1. ledna 2015. Zní „Merge branch 'new-age'“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 31. ledna 2014; poslední [commit](@/glossary/commit.cs.md) je z 1. ledna 2015. Zní „<span data-verbatim>Merge branch 'new-age'</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/microscratch) a [GitLab](https://gitlab.com/korczis/microscratch).
 

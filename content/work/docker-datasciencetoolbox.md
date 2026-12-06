@@ -3,7 +3,7 @@
 title = "docker-datasciencetoolbox"
 description = "Dockerized http://datasciencetoolbox.org. Archive, 2015; systems and infrastructure."
 template = "work.html"
-weight = 155
+weight = 156
 updated = "2015-06-06T15:11:52Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **docker-datasciencetoolbox** is a project in [Systems and infrastructure](@/projects/systems.md).
 
-The [repository](@/glossary/repository.md) was created on 6 June 2015; its latest [commit](@/glossary/commit.md) is from 6 June 2015. It reads “Update Dockefile”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 6 June 2015; its latest [commit](@/glossary/commit.md) is from 6 June 2015. It reads “<span data-verbatim>Update Dockefile</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/docker-datasciencetoolbox) and [GitLab](https://gitlab.com/korczis/docker-datasciencetoolbox).
 

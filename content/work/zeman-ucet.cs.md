@@ -3,7 +3,7 @@
 title = "zeman-ucet"
 description = "zeman-ucet: archivní projekt z kategorie Nástroje, hlavní jazyk Ruby, 2017; poslední commit 7. října 2017."
 template = "work.html"
-weight = 86
+weight = 87
 updated = "2017-10-07T19:59:48Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **zeman-ucet** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (75,3 %), dále [R](@/glossary/r.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. září 2017; poslední [commit](@/glossary/commit.cs.md) je z 7. října 2017. Zní „update“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. září 2017; poslední [commit](@/glossary/commit.cs.md) je z 7. října 2017. Zní „<span data-verbatim>update</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/zeman-ucet) a [GitLab](https://gitlab.com/korczis/zeman-ucet).
 

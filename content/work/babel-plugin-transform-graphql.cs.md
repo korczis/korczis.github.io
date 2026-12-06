@@ -3,7 +3,7 @@
 title = "babel-plugin-transform-graphql"
 description = "babel-plugin-transform-graphql: archivní projekt z kategorie Knihovny, hlavní jazyk JavaScript, 2016; poslední commit 15. dubna 2016."
 template = "work.html"
-weight = 135
+weight = 136
 updated = "2016-04-15T11:56:20Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **babel-plugin-transform-graphql** je projekt z kategorie [Knihovny](@/projects/libraries.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 15. dubna 2016; poslední [commit](@/glossary/commit.cs.md) je z 15. dubna 2016. Zní „Update“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 15. dubna 2016; poslední [commit](@/glossary/commit.cs.md) je z 15. dubna 2016. Zní „<span data-verbatim>Update</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/babel-plugin-transform-graphql) a [GitLab](https://gitlab.com/korczis/babel-plugin-transform-graphql).
 

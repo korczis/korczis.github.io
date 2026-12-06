@@ -3,7 +3,7 @@
 title = "hydra"
 description = "hydra: archivní projekt z kategorie Knihovny, hlavní jazyk Elixir, 2019; poslední commit 20. prosince 2019."
 template = "work.html"
-weight = 58
+weight = 59
 updated = "2019-12-20T21:40:11Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **hydra** je projekt z kategorie [Knihovny](@/projects/libraries.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (72,4 %), dále [CSS](@/glossary/css.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. listopadu 2019; poslední [commit](@/glossary/commit.cs.md) je z 20. prosince 2019. Zní „Merge remote-tracking branch 'gh/master'“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. listopadu 2019; poslední [commit](@/glossary/commit.cs.md) je z 20. prosince 2019. Zní „<span data-verbatim>Merge remote-tracking branch 'gh/master'</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/hydra).
 

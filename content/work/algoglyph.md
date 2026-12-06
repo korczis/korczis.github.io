@@ -3,8 +3,8 @@
 title = "algoglyph"
 description = "Algorithms and physics drawn as glyphs. Active in the last 12 months; science and visualisation."
 template = "work.html"
-weight = 7
-updated = "2026-11-25T17:12:47Z"
+weight = 3
+updated = "2026-12-06T09:31:28Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "TypeScript", "Rust", "JavaScript"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (83.8 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
+**algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (82.5 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 25 November 2026. It reads “chore(merge): integrate \#6, music analysis measured in sonic-playground”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 6 December 2026. It reads “<span data-verbatim>chore(merge): integrate \#8, validate bounded at 150 min on lundra</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [p5.js](@/glossary/p5-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/algoglyph).
 
-Related work in [Science and visualisation](@/projects/science.md): [Oscilla](@/work/oscilla.md) (2026), [maze](@/work/maze.md) (2016), [maze-rs](@/work/maze-rs.md) (2016) and [rustas](@/work/rustas.md) (2018).
+Related work in [Science and visualisation](@/projects/science.md): [Oscilla](@/work/oscilla.md) (2026), [maze](@/work/maze.md) (2016), [maze-rs](@/work/maze-rs.md) (2016) and [Prismatic BoxER](@/work/prismatic-boxer.md) (2026).
 
 Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [Oscilla](@/work/oscilla.md), [Majordomus](@/work/prismatic-majordomus.md) and [Sonic Playground](@/work/sonic-playground.md).
 

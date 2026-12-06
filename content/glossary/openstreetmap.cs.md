@@ -3,7 +3,7 @@
 title = "OpenStreetMap"
 description = "Svobodná editovatelná mapa světa tvořená dobrovolníky, s otevřenými daty pro geokódování, směrování a dlaždice."
 template = "term.html"
-weight = 168
+weight = 169
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

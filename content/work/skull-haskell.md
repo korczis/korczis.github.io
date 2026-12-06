@@ -3,7 +3,7 @@
 title = "skull-haskell"
 description = "skull-haskell: an archived project in Learning and experiments, main language Haskell, 2014; last commit on 3 August 2014."
 template = "work.html"
-weight = 182
+weight = 183
 updated = "2014-08-03T04:08:31Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-haskell** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [Haskell](@/glossary/haskell.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 22 July 2014; its latest [commit](@/glossary/commit.md) is from 3 August 2014. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 22 July 2014; its latest [commit](@/glossary/commit.md) is from 3 August 2014. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/skull-haskell) and [GitLab](https://gitlab.com/korczis/skull-haskell).
 

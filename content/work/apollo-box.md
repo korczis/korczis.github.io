@@ -3,7 +3,7 @@
 title = "apollo-box"
 description = "All needed data science stuff in one box. Archive, 2014; data and gis."
 template = "work.html"
-weight = 190
+weight = 191
 updated = "2014-05-05T04:07:07Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **apollo-box** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Shell](@/glossary/shell.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 5 May 2014; its latest [commit](@/glossary/commit.md) is from 5 May 2014. It reads “Added default Vagrantfile + bootstrap script”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 5 May 2014; its latest [commit](@/glossary/commit.md) is from 5 May 2014. It reads “<span data-verbatim>Added default Vagrantfile + bootstrap script</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/apollo-box) and [GitLab](https://gitlab.com/korczis/apollo-box).
 

@@ -271,7 +271,7 @@
           {%- set ctyped = c.message is containing(pat=":") and not chead is containing(pat=" ") and chead | length < 24 %}
           <li><a href="{{ c.url }}" class="flex items-start gap-3 px-4 py-3 hover:bg-gray-50 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:hover:bg-gray-700 dark:focus:ring-gray-700">
             {%- if ctyped %}{{ <badge label={chead | split(pat="(") | first | replace(from="!", to="")} tone="primary" /> }}{% endif %}
-            <span class="min-w-0 flex-1 truncate text-sm text-gray-900 dark:text-white">{% if ctyped %}{{ c.message | replace(from=chead ~ ":", to="") | trim }}{% else %}{{ c.message }}{% endif %}</span>
+            <span class="min-w-0 flex-1 truncate text-sm text-gray-900 dark:text-white" data-verbatim>{% if ctyped %}{{ c.message | replace(from=chead ~ ":", to="") | trim }}{% else %}{{ c.message }}{% endif %}</span>
             <time datetime="{{ c.at }}" class="tabular shrink-0 text-xs text-gray-600 dark:text-gray-400">{{ c.at | date(format=trans(key="fmt_day", lang=lang), locale=trans(key="date_locale", lang=lang)) }}</time>
           </a></li>
           {%- endif %}{% endfor %}{% endif %}{% endfor %}
@@ -626,9 +626,9 @@
               {%- if r.last_message %}
               <p class="mt-3 text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="home_latest_commit", lang=lang) }}</p>
               {%- if r.commits | length > 0 and r.commits[0].url %}
-              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white"><a href="{{ r.commits[0].url }}" class="hover:underline" data-latest-commit>{{ r.last_message }}</a></p>
+              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-verbatim><a href="{{ r.commits[0].url }}" class="hover:underline" data-latest-commit>{{ r.last_message }}</a></p>
               {%- else %}
-              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-latest-commit>{{ r.last_message }}</p>
+              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-latest-commit data-verbatim>{{ r.last_message }}</p>
               {%- endif %}
               {%- endif %}
               {%- if ds %}

@@ -3,7 +3,7 @@
 title = "wims"
 description = "Where is my space?. Archive, 2017; tools. An archived project by Tomas Korcak, 2017."
 template = "work.html"
-weight = 95
+weight = 96
 updated = "2017-05-06T12:07:24Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **wims** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Rust](@/glossary/rust.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 6 May 2017; its latest [commit](@/glossary/commit.md) is from 6 May 2017. It reads “Add Makefile”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 6 May 2017; its latest [commit](@/glossary/commit.md) is from 6 May 2017. It reads “<span data-verbatim>Add Makefile</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/wims) and [GitLab](https://gitlab.com/korczis/wims).
 

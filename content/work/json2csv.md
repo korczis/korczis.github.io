@@ -3,7 +3,7 @@
 title = "json2csv"
 description = "Easy to use tool for converting JSON to CSV. Archive, 2014–2015; tools."
 template = "work.html"
-weight = 145
+weight = 146
 updated = "2015-09-18T22:36:20Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **json2csv** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 29 August 2014; its latest [commit](@/glossary/commit.md) is from 18 September 2015. It reads “Merge pull request \#4 from melnikaite/master”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 29 August 2014; its latest [commit](@/glossary/commit.md) is from 18 September 2015. It reads “<span data-verbatim>Merge pull request \#4 from melnikaite/master</span>”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/json2csv) and [GitLab](https://gitlab.com/korczis/json2csv).
 

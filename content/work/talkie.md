@@ -3,7 +3,7 @@
 title = "talkie"
 description = "node.js TTS application. Archive, 2015; media and art."
 template = "work.html"
-weight = 158
+weight = 159
 updated = "2015-03-12T15:11:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **talkie** is a project in [Media and art](@/projects/media.md).
 
-The [repository](@/glossary/repository.md) was created on 12 March 2015; its latest [commit](@/glossary/commit.md) is from 12 March 2015. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 12 March 2015; its latest [commit](@/glossary/commit.md) is from 12 March 2015. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/talkie) and [GitLab](https://gitlab.com/korczis/talkie).
 

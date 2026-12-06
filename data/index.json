@@ -1,24 +1,24 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-04T06:16:12Z",
+ "generated_at": "2026-12-06T19:22:31Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
-  "github": 452,
+  "github": 453,
   "gitlab": 417,
-  "merged": 503,
-  "own": 207,
+  "merged": 504,
+  "own": 208,
   "forks": 251,
   "mirrors": 36,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 11
+  "supervised": 12
  },
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-04T06:16:12Z",
+  "measured_at": "2026-12-06T19:22:31Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-11-25T17:12:47Z",
+   "pushed_at": "2026-12-06T09:31:32Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1664,7 +1664,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-04T00:34:08Z",
+   "pushed_at": "2026-12-04T17:32:45Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -2426,6 +2426,31 @@
    "curated": false
   },
   {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "topics": [
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "typescript"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-06T16:52:20Z",
+   "pushed_at": "2026-12-06T19:13:19Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-boxer"
+   },
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
    "name": "prismatic-flipperzero",
    "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
    "language": "C",
@@ -2470,7 +2495,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-04T05:20:02Z",
+   "pushed_at": "2026-12-06T18:39:24Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -3123,7 +3148,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-04T04:51:40Z",
+   "pushed_at": "2026-12-06T18:54:14Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4397,30 +4422,36 @@
   }
  ],
  "by_category": {
-  "ai": 5,
+  "science": 13,
   "media": 8,
+  "ai": 5,
   "web": 15,
   "security": 6,
   "tools": 62,
   "knowledge": 6,
-  "science": 12,
   "data": 49,
   "systems": 17,
   "libraries": 6,
   "learning": 21
  },
  "categories": {
-  "ai": {
-   "repos": 5,
-   "sites": 1,
-   "top_language": "Elixir",
-   "since": "2025"
+  "science": {
+   "repos": 13,
+   "sites": 4,
+   "top_language": "Rust",
+   "since": "2014"
   },
   "media": {
    "repos": 8,
    "sites": 4,
    "top_language": "JavaScript",
    "since": "2015"
+  },
+  "ai": {
+   "repos": 5,
+   "sites": 1,
+   "top_language": "Elixir",
+   "since": "2025"
   },
   "web": {
    "repos": 15,
@@ -4445,12 +4476,6 @@
    "sites": 2,
    "top_language": "Swift",
    "since": "2013"
-  },
-  "science": {
-   "repos": 12,
-   "sites": 3,
-   "top_language": "Rust",
-   "since": "2014"
   },
   "data": {
    "repos": 49,
@@ -4519,15 +4544,15 @@
    "repos": 4
   },
   {
+   "name": "TypeScript",
+   "repos": 4
+  },
+  {
    "name": "C#",
    "repos": 3
   },
   {
    "name": "Swift",
-   "repos": 3
-  },
-  {
-   "name": "TypeScript",
    "repos": 3
   },
   {
@@ -4674,11 +4699,11 @@
    "Dockerfile": 1
   },
   "2026": {
-   "Rust": 1,
+   "TypeScript": 2,
    "JavaScript": 5,
+   "Rust": 1,
    "Python": 4,
    "C": 1,
-   "TypeScript": 1,
    "HTML": 2,
    "Elixir": 3
   }
@@ -4866,6 +4891,24 @@
     ]
    },
    {
+    "name": "TypeScript",
+    "repos": 4,
+    "evidence": [
+     {
+      "name": "prismatic-boxer",
+      "url": "https://github.com/korczis/prismatic-boxer"
+     },
+     {
+      "name": "algoglyph",
+      "url": "https://github.com/korczis/algoglyph"
+     },
+     {
+      "name": "dispatcher",
+      "url": "https://gitlab.com/korczis/dispatcher"
+     }
+    ]
+   },
+   {
     "name": "C#",
     "repos": 3,
     "evidence": [
@@ -4898,24 +4941,6 @@
      {
       "name": "bc-apple",
       "url": "https://github.com/korczis/bc-apple"
-     }
-    ]
-   },
-   {
-    "name": "TypeScript",
-    "repos": 3,
-    "evidence": [
-     {
-      "name": "algoglyph",
-      "url": "https://github.com/korczis/algoglyph"
-     },
-     {
-      "name": "dispatcher",
-      "url": "https://gitlab.com/korczis/dispatcher"
-     },
-     {
-      "name": "ts-logger",
-      "url": "https://github.com/korczis/ts-logger"
      }
     ]
    },
@@ -5051,8 +5076,12 @@
   "technologies": [
    {
     "name": "Alpine.js",
-    "projects": 4,
+    "projects": 5,
     "evidence": [
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
+     },
      {
       "name": "algoglyph",
       "repo": "algoglyph"
@@ -5073,8 +5102,12 @@
    },
    {
     "name": "Apache ECharts",
-    "projects": 4,
+    "projects": 5,
     "evidence": [
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
+     },
      {
       "name": "algoglyph",
       "repo": "algoglyph"
@@ -5095,8 +5128,12 @@
    },
    {
     "name": "Flowbite Pro",
-    "projects": 4,
+    "projects": 5,
     "evidence": [
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
+     },
      {
       "name": "algoglyph",
       "repo": "algoglyph"
@@ -5152,6 +5189,20 @@
     ]
    },
    {
+    "name": "p5.js",
+    "projects": 2,
+    "evidence": [
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
+     },
+     {
+      "name": "algoglyph",
+      "repo": "algoglyph"
+     }
+    ]
+   },
+   {
     "name": "Cytoscape.js",
     "projects": 1,
     "evidence": [
@@ -5182,22 +5233,22 @@
     ]
    },
    {
+    "name": "MediaPipe",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
+     }
+    ]
+   },
+   {
     "name": "Node.js",
     "projects": 1,
     "evidence": [
      {
       "name": "Prismatic site",
       "repo": "prismatic-site"
-     }
-    ]
-   },
-   {
-    "name": "p5.js",
-    "projects": 1,
-    "evidence": [
-     {
-      "name": "algoglyph",
-      "repo": "algoglyph"
      }
     ]
    },
@@ -5240,18 +5291,29 @@
       "repo": "oscilla"
      }
     ]
+   },
+   {
+    "name": "WebAssembly",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "Prismatic BoxER",
+      "repo": "prismatic-boxer"
+     }
+    ]
    }
   ]
  },
  "recent": {
   "size": 100,
-  "from": "2018-03-31T23:07:46Z",
-  "to": "2026-12-04T05:20:02Z",
+  "from": "2018-04-12T23:39:44Z",
+  "to": "2026-12-06T19:13:19Z",
   "mix": {
-   "ai": {
-    "Rust": 1,
-    "Elixir": 2,
-    "Unspecified": 2
+   "science": {
+    "TypeScript": 2,
+    "JavaScript": 1,
+    "Elixir": 1,
+    "Rust": 1
    },
    "media": {
     "JavaScript": 2,
@@ -5259,6 +5321,11 @@
     "Python": 1,
     "Dockerfile": 1,
     "Elixir": 1
+   },
+   "ai": {
+    "Rust": 1,
+    "Elixir": 2,
+    "Unspecified": 2
    },
    "web": {
     "JavaScript": 2,
@@ -5288,12 +5355,6 @@
     "Swift": 2,
     "Unspecified": 1
    },
-   "science": {
-    "TypeScript": 1,
-    "JavaScript": 1,
-    "Elixir": 1,
-    "Rust": 1
-   },
    "data": {
     "Python": 1,
     "Elixir": 5,
@@ -5307,7 +5368,7 @@
     "Unspecified": 2
    },
    "libraries": {
-    "Elixir": 2
+    "Elixir": 1
    },
    "learning": {
     "C++": 1
@@ -5315,6 +5376,49 @@
   }
  },
  "repos": [
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "topics": [
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "typescript"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-06T16:52:20Z",
+   "pushed_at": "2026-12-06T19:13:19Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-boxer"
+   },
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "sonic-playground",
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-12T00:48:36Z",
+   "pushed_at": "2026-12-06T18:54:14Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/sonic-playground"
+   },
+   "site": "https://korczis.github.io/sonic-playground/",
+   "supervised": true,
+   "category": "media",
+   "curated": true
+  },
   {
    "name": "prismatic-majordomus",
    "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
@@ -5342,7 +5446,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-04T05:20:02Z",
+   "pushed_at": "2026-12-06T18:39:24Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5354,21 +5458,34 @@
    "curated": true
   },
   {
-   "name": "sonic-playground",
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "language": "JavaScript",
-   "topics": [],
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
    "stars": 0,
-   "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-04T04:51:40Z",
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-06T09:31:32Z",
    "archived": false,
    "share": 1,
    "hosts": {
-    "github": "https://github.com/korczis/sonic-playground"
+    "github": "https://github.com/korczis/algoglyph"
    },
-   "site": "https://korczis.github.io/sonic-playground/",
+   "site": "https://korczis.github.io/algoglyph/",
    "supervised": true,
-   "category": "media",
+   "category": "science",
    "curated": true
   },
   {
@@ -5393,7 +5510,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-04T00:34:08Z",
+   "pushed_at": "2026-12-04T17:32:45Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -5484,37 +5601,6 @@
    "site": "https://korczis.github.io/prismatic-flipperzero/",
    "supervised": true,
    "category": "knowledge",
-   "curated": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-11-25T17:12:47Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
    "curated": true
   },
   {

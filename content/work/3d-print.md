@@ -3,7 +3,7 @@
 title = "3d-print"
 description = "3D Print stuff. Archive, 2021; tools. An archived project by Tomas Korcak, 2021."
 template = "work.html"
-weight = 54
+weight = 55
 updated = "2021-03-04T02:46:59Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **3d-print** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [OpenSCAD](@/glossary/openscad.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 3 March 2021; its latest [commit](@/glossary/commit.md) is from 4 March 2021. It reads “Fix typo”. With no commit in the last 48 months it is listed as archive: work from 2021, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 3 March 2021; its latest [commit](@/glossary/commit.md) is from 4 March 2021. It reads “<span data-verbatim>Fix typo</span>”. With no commit in the last 48 months it is listed as archive: work from 2021, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/3d-print).
 

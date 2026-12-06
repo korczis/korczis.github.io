@@ -3,7 +3,7 @@
 title = "sli2dli"
 description = "sli2dli: archivní projekt z kategorie Nástroje, hlavní jazyk Rust, 2017; poslední commit 14. května 2017."
 template = "work.html"
-weight = 94
+weight = 95
 updated = "2017-05-14T16:59:44Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **sli2dli** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (98,9 %), dále [Makefile](@/glossary/makefile.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 9. května 2017; poslední [commit](@/glossary/commit.cs.md) je z 14. května 2017. Zní „Cosmetics“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 9. května 2017; poslední [commit](@/glossary/commit.cs.md) je z 14. května 2017. Zní „<span data-verbatim>Cosmetics</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/sli2dli) a [GitLab](https://gitlab.com/korczis/sli2dli).
 

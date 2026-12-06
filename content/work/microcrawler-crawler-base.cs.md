@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-base"
 description = "microcrawler-crawler-base: archivní projekt z kategorie Data a GIS, 2016; poslední commit 3. září 2016."
 template = "work.html"
-weight = 125
+weight = 126
 updated = "2016-09-03T22:35:51Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler-crawler-base** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 3. září 2016. Zní „Base for crawlers“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 3. září 2016. Zní „<span data-verbatim>Base for crawlers</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-crawler-base).
 

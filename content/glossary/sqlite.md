@@ -3,7 +3,7 @@
 title = "SQLite"
 description = "An embedded SQL database in a single file, with no server: the most widely deployed database engine."
 template = "term.html"
-weight = 203
+weight = 204
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

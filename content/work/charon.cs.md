@@ -3,7 +3,7 @@
 title = "charon"
 description = "charon: archivní projekt z kategorie Nástroje, hlavní jazyk Rust, 2016; poslední commit 10. července 2016."
 template = "work.html"
-weight = 129
+weight = 130
 updated = "2016-07-10T01:23:43Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **charon** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (75 %), dále [Makefile](@/glossary/makefile.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 1. července 2016; poslední [commit](@/glossary/commit.cs.md) je z 10. července 2016. Zní „Refactor“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 1. července 2016; poslední [commit](@/glossary/commit.cs.md) je z 10. července 2016. Zní „<span data-verbatim>Refactor</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/charon) a [GitLab](https://gitlab.com/korczis/charon).
 

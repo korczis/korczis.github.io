@@ -3,7 +3,7 @@
 title = "server-atomic"
 description = "server-atomic: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Shell, 2019; poslední commit 12. února 2019."
 template = "work.html"
-weight = 70
+weight = 71
 updated = "2019-02-12T05:51:00Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **server-atomic** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 29. ledna 2019; poslední [commit](@/glossary/commit.cs.md) je z 12. února 2019. Zní „WIP“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 29. ledna 2019; poslední [commit](@/glossary/commit.cs.md) je z 12. února 2019. Zní „<span data-verbatim>WIP</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/server-atomic) a [GitLab](https://gitlab.com/korczis/server-atomic).
 

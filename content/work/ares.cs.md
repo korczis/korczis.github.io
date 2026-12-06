@@ -3,7 +3,7 @@
 title = "ares"
 description = "ares: archivní projekt z kategorie Nástroje, hlavní jazyk Ruby, 2012; poslední commit 7. října 2012."
 template = "work.html"
-weight = 205
+weight = 206
 updated = "2012-10-07T21:50:08Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ares** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 7. října 2012; poslední [commit](@/glossary/commit.cs.md) je z 7. října 2012. Zní „Initial import“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2012, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 7. října 2012; poslední [commit](@/glossary/commit.cs.md) je z 7. října 2012. Zní „<span data-verbatim>Initial import</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2012, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/ares) a [GitLab](https://gitlab.com/korczis/ares).
 

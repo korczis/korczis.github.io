@@ -3,7 +3,7 @@
 title = "books"
 description = "List of good books. Archive, 2013; knowledge. An archived project by Tomas Korcak, 2013."
 template = "work.html"
-weight = 198
+weight = 199
 updated = "2013-12-20T18:16:19Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **books** is a project in [Knowledge](@/projects/knowledge.md).
 
-The [repository](@/glossary/repository.md) was created on 20 December 2013; its latest [commit](@/glossary/commit.md) is from 20 December 2013. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2013, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 20 December 2013; its latest [commit](@/glossary/commit.md) is from 20 December 2013. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2013, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/books) and [GitLab](https://gitlab.com/korczis/books).
 

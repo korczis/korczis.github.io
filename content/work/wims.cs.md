@@ -3,7 +3,7 @@
 title = "wims"
 description = "wims: archivní projekt z kategorie Nástroje, hlavní jazyk Rust, 2017; poslední commit 6. května 2017."
 template = "work.html"
-weight = 95
+weight = 96
 updated = "2017-05-06T12:07:24Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **wims** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 6. května 2017; poslední [commit](@/glossary/commit.cs.md) je z 6. května 2017. Zní „Add Makefile“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 6. května 2017; poslední [commit](@/glossary/commit.cs.md) je z 6. května 2017. Zní „<span data-verbatim>Add Makefile</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/wims) a [GitLab](https://gitlab.com/korczis/wims).
 

@@ -3,7 +3,7 @@
 title = "ctu-cz"
 description = "Otevrena data ceskeho telekomunikacniho uradu. Archive, 2020; data and gis."
 template = "work.html"
-weight = 55
+weight = 56
 updated = "2020-05-15T09:52:45Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ctu-cz** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (99.9 %), with [HTML](@/glossary/html.md), [Rust](@/glossary/rust.md) and [Makefile](@/glossary/makefile.md).
 
-The [repository](@/glossary/repository.md) was created on 24 April 2020; its latest [commit](@/glossary/commit.md) is from 15 May 2020. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2020, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 24 April 2020; its latest [commit](@/glossary/commit.md) is from 15 May 2020. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2020, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/ctu-cz).
 

@@ -3,7 +3,7 @@
 title = "wangsta"
 description = "Wanna be Gangsta. Archive, 2015; tools. An archived project by Tomas Korcak, 2015."
 template = "work.html"
-weight = 157
+weight = 158
 updated = "2015-04-03T00:50:55Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **wangsta** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 3 April 2015; its latest [commit](@/glossary/commit.md) is from 3 April 2015. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 3 April 2015; its latest [commit](@/glossary/commit.md) is from 3 April 2015. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/wangsta) and [GitLab](https://gitlab.com/korczis/wangsta).
 

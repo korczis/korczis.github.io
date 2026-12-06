@@ -3,7 +3,7 @@
 title = "js-libp2p-umbrella"
 description = "Umbrella repository for j2-libp2p and relavant modules"
 template = "work.html"
-weight = 77
+weight = 78
 updated = "2018-05-03T14:08:25Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **js-libp2p-umbrella** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 3 May 2018; its latest [commit](@/glossary/commit.md) is from 3 May 2018. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2018, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 3 May 2018; its latest [commit](@/glossary/commit.md) is from 3 May 2018. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2018, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/js-libp2p-umbrella) and [GitLab](https://gitlab.com/korczis/js-libp2p-umbrella).
 

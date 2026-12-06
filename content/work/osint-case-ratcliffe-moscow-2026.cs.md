@@ -3,7 +3,7 @@
 title = "osint-case-ratcliffe-moscow-2026"
 description = "osint-case-ratcliffe-moscow-2026: projekt z kategorie Bezpečnost a OSINT, hlavní jazyk HTML, poslední commit 26. srpna 2026."
 template = "work.html"
-weight = 17
+weight = 18
 updated = "2026-08-26T22:32:53Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **osint-case-ratcliffe-moscow-2026** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [HTML](@/glossary/html.cs.md) (74 %), dále [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md) a [Just](@/glossary/just.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 26. srpna 2026; poslední [commit](@/glossary/commit.cs.md) je z 26. srpna 2026. Zní „fix(site): claim pages for object-shaped findings (gdelt\_sweep)“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 26. srpna 2026; poslední [commit](@/glossary/commit.cs.md) je z 26. srpna 2026. Zní „<span data-verbatim>fix(site): claim pages for object-shaped findings (gdelt\_sweep)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/osint-case-ratcliffe-moscow-2026/>.
 

@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-xkcd-com"
 description = "microcrawler-crawler-xkcd-com: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016–2017; poslední commit 15. ledna 2017."
 template = "work.html"
-weight = 107
+weight = 108
 updated = "2017-01-15T15:24:29Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler-crawler-xkcd-com** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 15. ledna 2017. Zní „Bump version“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016–2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 15. ledna 2017. Zní „<span data-verbatim>Bump version</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016–2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-crawler-xkcd-com).
 

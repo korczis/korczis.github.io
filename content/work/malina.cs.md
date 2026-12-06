@@ -3,7 +3,7 @@
 title = "malina"
 description = "malina: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Shell, 2013; poslední commit 8. ledna 2013."
 template = "work.html"
-weight = 203
+weight = 204
 updated = "2013-01-08T20:06:33Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **malina** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 6. ledna 2013; poslední [commit](@/glossary/commit.cs.md) je z 8. ledna 2013. Zní „Basic scripts for backup/restore“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 6. ledna 2013; poslední [commit](@/glossary/commit.cs.md) je z 8. ledna 2013. Zní „<span data-verbatim>Basic scripts for backup/restore</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/malina) a [GitLab](https://gitlab.com/korczis/malina).
 

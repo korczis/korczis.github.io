@@ -3,7 +3,7 @@
 title = "p5.js"
 description = "A creative-coding library descended from Processing, for drawing and simulation in the browser."
 template = "term.html"
-weight = 169
+weight = 170
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A creative-coding library descended from Processing, for drawing and simulation in the browser."
 aliases = ["p5js"]
 reference = { title = "p5js.org", url = "https://p5js.org/" }
-pages = ["projects/science.md", "services/interactive-data-products.md", "skills/interactive-visualisation.md", "skills/ownership-analysis.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/oscilla.md", "work/prismatic-majordomus.md", "work/sonic-playground.md"]
-related = ["flowbite-pro", "javascript", "alpine-js", "apache-echarts", "github-pages", "html", "tailwind-css", "repository"]
+pages = ["projects/science.md", "services/interactive-data-products.md", "skills/interactive-visualisation.md", "skills/llm-agents.md", "skills/ownership-analysis.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sonic-playground.md"]
+related = ["flowbite-pro", "alpine-js", "github-pages", "javascript", "apache-echarts", "html", "tailwind-css", "repository"]
 og_title = "p5.js: glossary"
 og_image = "og/glossary-p5-js.png"
 keywords = ["p5.js", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-p5.js is part of 8 of my public repositories, from 2024 to 2026.
+p5.js is part of 9 of my public repositories, from 2024 to 2026.
 
-What it was for: [Media and art](@/projects/media.md) (2), [Science and visualisation](@/projects/science.md) (2), [AI engineering](@/projects/ai.md) (1) and [Knowledge](@/projects/knowledge.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (3), [Media and art](@/projects/media.md) (2), [AI engineering](@/projects/ai.md) (1) and [Knowledge](@/projects/knowledge.md) (1).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
-6 of these projects run as live sites.
+7 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses p5.js: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links p5.js to the repositories and to the other languages and technologies they use together.

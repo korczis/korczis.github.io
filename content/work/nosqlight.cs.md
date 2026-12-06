@@ -3,7 +3,7 @@
 title = "nosqlight"
 description = "nosqlight: archivní projekt z kategorie Data a GIS, 2014; poslední commit 24. dubna 2014."
 template = "work.html"
-weight = 191
+weight = 192
 updated = "2014-04-24T19:56:58Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **nosqlight** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. dubna 2014; poslední [commit](@/glossary/commit.cs.md) je z 24. dubna 2014. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. dubna 2014; poslední [commit](@/glossary/commit.cs.md) je z 24. dubna 2014. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/nosqlight) a [GitLab](https://gitlab.com/korczis/nosqlight).
 

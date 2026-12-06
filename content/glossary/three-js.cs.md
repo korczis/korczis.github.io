@@ -3,7 +3,7 @@
 title = "Three.js"
 description = "JavaScriptová 3D knihovna nad WebGL: scény, kamery, sítě, materiály a světla v prohlížeči."
 template = "term.html"
-weight = 212
+weight = 213
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -44,7 +44,7 @@ Three.js je součástí 4 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [ctu-cz](@/work/ctu-cz.cs.md).
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [ctu-cz](@/work/ctu-cz.cs.md).
 
 2 z těchto projektů běží jako živé weby.
 

@@ -3,7 +3,7 @@
 title = "zeman-ucet"
 description = "Zpravy pro prijemce ze Zemanova transparentniho uctu na predvolebni kampan"
 template = "work.html"
-weight = 86
+weight = 87
 updated = "2017-10-07T19:59:48Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **zeman-ucet** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (75.3 %), with [R](@/glossary/r.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 3 September 2017; its latest [commit](@/glossary/commit.md) is from 7 October 2017. It reads “update”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 3 September 2017; its latest [commit](@/glossary/commit.md) is from 7 October 2017. It reads “<span data-verbatim>update</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/zeman-ucet) and [GitLab](https://gitlab.com/korczis/zeman-ucet).
 

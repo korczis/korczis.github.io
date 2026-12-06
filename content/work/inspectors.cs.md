@@ -3,7 +3,7 @@
 title = "inspectors"
 description = "inspectors: archivní projekt z kategorie Nástroje, 2012; poslední commit 20. listopadu 2012."
 template = "work.html"
-weight = 204
+weight = 205
 updated = "2012-11-20T18:33:49Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **inspectors** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. listopadu 2012; poslední [commit](@/glossary/commit.cs.md) je z 20. listopadu 2012. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2012, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. listopadu 2012; poslední [commit](@/glossary/commit.cs.md) je z 20. listopadu 2012. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2012, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/inspectors) a [GitLab](https://gitlab.com/korczis/inspectors).
 

@@ -3,7 +3,7 @@
 title = "streamflow"
 description = "streamflow: archivní projekt z kategorie Nástroje, hlavní jazyk Rust, 2017; poslední commit 22. května 2017."
 template = "work.html"
-weight = 93
+weight = 94
 updated = "2017-05-22T20:09:57Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **streamflow** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (97,9 %), dále [Makefile](@/glossary/makefile.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 15. května 2017; poslední [commit](@/glossary/commit.cs.md) je z 22. května 2017. Zní „WIP“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 15. května 2017; poslední [commit](@/glossary/commit.cs.md) je z 22. května 2017. Zní „<span data-verbatim>WIP</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/streamflow) a [GitLab](https://gitlab.com/korczis/streamflow).
 

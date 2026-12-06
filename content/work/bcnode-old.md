@@ -3,7 +3,7 @@
 title = "bcnode-old"
 description = "Mining node with built-in block rover and DHT. Archive, 2018; tools."
 template = "work.html"
-weight = 78
+weight = 79
 updated = "2018-04-12T17:34:21Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **bcnode-old** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (94.1 %), with [Rust](@/glossary/rust.md), Yacc and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 7 January 2018; its latest [commit](@/glossary/commit.md) is from 12 April 2018. It reads “Add build badge”. With no commit in the last 48 months it is listed as archive: work from 2018, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 7 January 2018; its latest [commit](@/glossary/commit.md) is from 12 April 2018. It reads “<span data-verbatim>Add build badge</span>”. With no commit in the last 48 months it is listed as archive: work from 2018, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/bcnode-old) and [GitLab](https://gitlab.com/korczis/bcnode-old).
 

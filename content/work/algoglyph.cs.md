@@ -3,8 +3,8 @@
 title = "algoglyph"
 description = "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem."
 template = "work.html"
-weight = 7
-updated = "2026-11-25T17:12:47Z"
+weight = 3
+updated = "2026-12-06T09:31:28Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "TypeScript", "Rust", "JavaScript"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**algoglyph** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [TypeScript](@/glossary/typescript.cs.md) (83,8 %), dále [Rust](@/glossary/rust.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [HTML](@/glossary/html.cs.md).
+**algoglyph** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [TypeScript](@/glossary/typescript.cs.md) (82,5 %), dále [Rust](@/glossary/rust.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. listopadu 2026. Zní „chore(merge): integrate \#6, music analysis measured in sonic-playground“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 6. prosince 2026. Zní „<span data-verbatim>chore(merge): integrate \#8, validate bounded at 150 min on lundra</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [p5.js](@/glossary/p5-js.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/algoglyph).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Oscilla](@/work/oscilla.cs.md) (2026), [maze](@/work/maze.cs.md) (2016), [maze-rs](@/work/maze-rs.cs.md) (2016) a [rustas](@/work/rustas.cs.md) (2018).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Oscilla](@/work/oscilla.cs.md) (2026), [maze](@/work/maze.cs.md) (2016), [maze-rs](@/work/maze-rs.cs.md) (2016) a [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [Oscilla](@/work/oscilla.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
 

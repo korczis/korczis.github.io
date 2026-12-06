@@ -3,7 +3,7 @@
 title = "ratnet"
 description = "Educational Purposes Botnet. Archive, 2014; security and osint."
 template = "work.html"
-weight = 176
+weight = 177
 updated = "2014-08-23T06:04:10Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ratnet** is a project in [Security and OSINT](@/projects/security.md).
 
-The [repository](@/glossary/repository.md) was created on 23 August 2014; its latest [commit](@/glossary/commit.md) is from 23 August 2014. It reads “Basic readme”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 23 August 2014; its latest [commit](@/glossary/commit.md) is from 23 August 2014. It reads “<span data-verbatim>Basic readme</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/ratnet) and [GitLab](https://gitlab.com/korczis/ratnet).
 

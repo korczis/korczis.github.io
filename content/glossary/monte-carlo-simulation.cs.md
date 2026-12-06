@@ -3,7 +3,7 @@
 title = "Monte Carlo simulation"
 description = "Odhad nejistého výsledku opakovaným vzorkováním vstupů a čtením rozdělení výsledků."
 template = "term.html"
-weight = 264
+weight = 265
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]
@@ -17,7 +17,7 @@ definition = "Odhad nejistého výsledku opakovaným vzorkováním vstupů a čt
 aliases = ["Monte Carlo"]
 reference = { title = "Wikipedia: Monte Carlo method", url = "https://en.wikipedia.org/wiki/Monte_Carlo_method" }
 pages = ["services/m-and-a.cs.md"]
-related = ["alpine-js", "beneficial-ownership", "contestability", "decision-support-system", "dockerfile", "due-diligence", "elixir", "fastapi"]
+related = ["alpine-js", "beneficial-ownership", "contestability", "decision-support-system", "dockerfile", "due-diligence", "elixir", "financial-statement-analysis"]
 og_title = "Monte Carlo simulation: slovník"
 og_image = "og/cs-glossary-monte-carlo-simulation.png"
 keywords = ["Monte Carlo simulation", "Koncept", "Slovník", "Tomáš Korčák"]

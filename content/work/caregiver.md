@@ -3,7 +3,7 @@
 title = "caregiver"
 description = "Takes responsibility for your containers so you can spend more time with your"
 template = "work.html"
-weight = 48
+weight = 49
 updated = "2022-07-15T14:59:33Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **caregiver** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 15 July 2022; its latest [commit](@/glossary/commit.md) is from 15 July 2022. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2022, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 15 July 2022; its latest [commit](@/glossary/commit.md) is from 15 July 2022. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2022, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/caregiver).
 

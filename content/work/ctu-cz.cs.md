@@ -3,7 +3,7 @@
 title = "ctu-cz"
 description = "ctu-cz: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2020; poslední commit 15. května 2020."
 template = "work.html"
-weight = 55
+weight = 56
 updated = "2020-05-15T09:52:45Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ctu-cz** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (99,9 %), dále [HTML](@/glossary/html.cs.md), [Rust](@/glossary/rust.cs.md) a [Makefile](@/glossary/makefile.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. dubna 2020; poslední [commit](@/glossary/commit.cs.md) je z 15. května 2020. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2020, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. dubna 2020; poslední [commit](@/glossary/commit.cs.md) je z 15. května 2020. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2020, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/ctu-cz).
 

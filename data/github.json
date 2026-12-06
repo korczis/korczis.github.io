@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-github/v1",
-  "generated_at": "2026-12-04T06:08:42Z",
+  "generated_at": "2026-12-06T18:37:45Z",
   "profile": {
     "login": "korczis",
     "name": "Tomas Korcak",
@@ -9,41 +9,13 @@
     "email": "korczis@gmail.com",
     "hireable": true,
     "followers": 148,
-    "public_repos": 201
+    "public_repos": 202
   },
   "contributions": {
-    "total": 38597,
-    "from": "2025-11-30",
-    "to": "2026-12-04",
+    "total": 39063,
+    "from": "2025-12-07",
+    "to": "2026-12-06",
     "days": [
-      [
-        "2025-11-30",
-        56
-      ],
-      [
-        "2025-12-01",
-        36
-      ],
-      [
-        "2025-12-02",
-        108
-      ],
-      [
-        "2025-12-03",
-        148
-      ],
-      [
-        "2025-12-04",
-        56
-      ],
-      [
-        "2025-12-05",
-        56
-      ],
-      [
-        "2025-12-06",
-        96
-      ],
       [
         "2025-12-07",
         68
@@ -1466,7 +1438,7 @@
       ],
       [
         "2026-11-27",
-        75
+        88
       ],
       [
         "2026-11-28",
@@ -1474,27 +1446,35 @@
       ],
       [
         "2026-11-29",
-        129
+        157
       ],
       [
         "2026-11-30",
-        154
+        158
       ],
       [
         "2026-12-01",
-        279
+        317
       ],
       [
         "2026-12-02",
-        113
+        177
       ],
       [
         "2026-12-03",
-        104
+        137
       ],
       [
         "2026-12-04",
-        8
+        154
+      ],
+      [
+        "2026-12-05",
+        68
+      ],
+      [
+        "2026-12-06",
+        72
       ]
     ]
   },
@@ -1516,7 +1496,7 @@
     },
     {
       "name": "Elixir",
-      "color": "#6e4a7e",
+      "color": "#8847B9",
       "repos": 15
     },
     {
@@ -1552,7 +1532,7 @@
     {
       "name": "Other",
       "color": null,
-      "repos": 21
+      "repos": 22
     }
   ],
   "projects": {
@@ -1562,7 +1542,7 @@
       "language": "Rust",
       "license": "MIT",
       "created_at": "2026-09-03T20:24:57Z",
-      "pushed_at": "2026-12-04T05:20:02Z",
+      "pushed_at": "2026-12-06T18:36:33Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1586,13 +1566,28 @@
       "live": true,
       "supervised": true
     },
+    "prismatic-boxer": {
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "created_at": "2026-12-06T16:52:20Z",
+      "pushed_at": "2026-12-06T18:36:51Z",
+      "activity": "active",
+      "archived": false,
+      "fork": false,
+      "visibility": "public",
+      "live_status": 200,
+      "live": true,
+      "supervised": true
+    },
     "algoglyph": {
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
       "license": "MIT",
       "created_at": "2026-11-11T18:09:38Z",
-      "pushed_at": "2026-11-25T17:12:47Z",
+      "pushed_at": "2026-12-06T09:31:32Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1682,7 +1677,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "created_at": "2026-11-12T00:48:36Z",
-      "pushed_at": "2026-12-04T04:51:40Z",
+      "pushed_at": "2026-12-04T20:14:51Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1813,6 +1808,7 @@
     }
   },
   "timeline": [
+    "prismatic-boxer",
     "prismatic-site",
     "prismatic-flipperzero",
     "sonic-playground",
@@ -1833,11 +1829,11 @@
   ],
   "majordomus": {
     "source": "https://majordomus.dev/build.json",
-    "version": "1.4.0",
-    "tag": "v1.4.0",
-    "published_at": "2026-11-28T19:32:29Z",
-    "notes_url": "https://github.com/korczis/prismatic-majordomus/releases/tag/v1.4.0",
-    "commit": "f54835dbf4ccd4ad94241b3b52c974a1070bcd07",
-    "commit_time": "2026-12-03T14:52:09+01:00"
+    "version": "1.5.0",
+    "tag": "v1.5.0",
+    "published_at": "2026-12-04T06:15:14Z",
+    "notes_url": "https://github.com/korczis/prismatic-majordomus/releases/tag/v1.5.0",
+    "commit": "81f2771eba776d65fd1aa0adfc05dcb6397cce9c",
+    "commit_time": "2026-12-06T03:21:12+01:00"
   }
 }

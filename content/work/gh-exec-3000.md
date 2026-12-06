@@ -3,7 +3,7 @@
 title = "gh-exec-3000"
 description = "github executor 3000. Archive, 2022; systems and infrastructure."
 template = "work.html"
-weight = 46
+weight = 47
 updated = "2022-10-08T11:22:54Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gh-exec-3000** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [Dockerfile](@/glossary/dockerfile.md) (72.5 %), with [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 8 October 2022; its latest [commit](@/glossary/commit.md) is from 8 October 2022. It reads “version 0”. With no commit in the last 48 months it is listed as archive: work from 2022, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 8 October 2022; its latest [commit](@/glossary/commit.md) is from 8 October 2022. It reads “<span data-verbatim>version 0</span>”. With no commit in the last 48 months it is listed as archive: work from 2022, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/gh-exec-3000).
 

@@ -4,7 +4,8 @@
 // at 7 and wrong at 1; a text with a count either picks its plural form (key__one, key__few,
 // key__other) or is phrased so no form depends on the number ("Pages that build on it: {n}").
 //
-// What it refuses, in the visible text of every page (scripts, styles, code and attributes left out):
+// What it refuses, in the visible text of every page (scripts, styles, code, attributes and text
+// quoted verbatim, data-verbatim, such as a repository's commit subjects, left out):
 //   en  1 followed by a plural noun ("1 pages", "1 commits");
 //   cs  1 followed by a genitive or locative plural ("1 měsíců", "v 1 commitech", "1 živých");
 //       2-4 followed by a genitive plural ("3 repozitářů") unless a preposition governs the case
@@ -28,6 +29,8 @@ const decode = (s) => s.replace(/&nbsp;|&#160;|&#xa0;/gi, ' ').replace(/&quot;/g
 // (a tag cloud's "Arduino 1 | astronomers 1").
 const visible = (html) => decode(html
   .replace(/<(script|style|code|pre|svg|template)\b[\s\S]*?<\/\1>/gi, ' ')
+  // Quoted text is someone else's words (a commit subject): the site does not phrase it.
+  .replace(/<([a-z][a-z0-9]*)\b[^>]*\bdata-verbatim\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
   .replace(/<\/(a|li|td|th|tr|button|option|dd|dt)>/gi, ' ¶ ')
   .replace(/<[^>]+>/g, ' '))
   .replace(/[\s  ]+/g, ' ');

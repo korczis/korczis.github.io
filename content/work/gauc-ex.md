@@ -3,7 +3,7 @@
 title = "gauc.ex"
 description = "Elxir Wrapper for Gauc - Rust Wrapper for Couchbase"
 template = "work.html"
-weight = 79
+weight = 80
 updated = "2018-03-31T23:07:30Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gauc.ex** is a project in [Libraries](@/projects/libraries.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (59.3 %), with [Rust](@/glossary/rust.md).
 
-The [repository](@/glossary/repository.md) was created on 3 October 2017; its latest [commit](@/glossary/commit.md) is from 31 March 2018. It reads “Bump version 0.17.0 -\> 0.17.1”. With no commit in the last 48 months it is listed as archive: work from 2017–2018, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 3 October 2017; its latest [commit](@/glossary/commit.md) is from 31 March 2018. It reads “<span data-verbatim>Bump version 0.17.0 -\> 0.17.1</span>”. With no commit in the last 48 months it is listed as archive: work from 2017–2018, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/gauc.ex) and [GitLab](https://gitlab.com/korczis/gauc-ex).
 

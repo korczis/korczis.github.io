@@ -3,7 +3,7 @@
 title = "simple_geocoder"
 description = "Simple Geocoder is an Elixir library designed to facilitate geocoding and routing functionalities within your Elixir applications."
 template = "work.html"
-weight = 40
+weight = 41
 updated = "2024-04-24T20:43:37Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **simple\_geocoder** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (92.2 %), with [Shell](@/glossary/shell.md) and [HTML+EEX](@/glossary/eex.md).
 
-The [repository](@/glossary/repository.md) was created on 23 April 2024; its latest [commit](@/glossary/commit.md) is from 24 April 2024. It reads “Disable build image”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 23 April 2024; its latest [commit](@/glossary/commit.md) is from 24 April 2024. It reads “<span data-verbatim>Disable build image</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/simple_geocoder).
 

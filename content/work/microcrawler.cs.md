@@ -3,7 +3,7 @@
 title = "microcrawler"
 description = "microcrawler: archivní projekt z kategorie Data a GIS, hlavní jazyk Shell, 2016–2017; poslední commit 12. března 2017."
 template = "work.html"
-weight = 99
+weight = 100
 updated = "2017-03-12T19:28:15Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 12. března 2017. Zní „Update dependencies“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016–2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 12. března 2017. Zní „<span data-verbatim>Update dependencies</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016–2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler).
 

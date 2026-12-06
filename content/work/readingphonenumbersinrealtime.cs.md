@@ -3,7 +3,7 @@
 title = "ReadingPhoneNumbersInRealTime"
 description = "ReadingPhoneNumbersInRealTime: archivní projekt z kategorie Znalosti, hlavní jazyk Swift, 2021; poslední commit 12. srpna 2021."
 template = "work.html"
-weight = 51
+weight = 52
 updated = "2021-08-12T04:53:59Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ReadingPhoneNumbersInRealTime** je projekt z kategorie [Znalosti](@/projects/knowledge.cs.md). Jeho kód je napsaný hlavně v jazyce [Swift](@/glossary/swift.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 12. srpna 2021; poslední [commit](@/glossary/commit.cs.md) je z 12. srpna 2021. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2021, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 12. srpna 2021; poslední [commit](@/glossary/commit.cs.md) je z 12. srpna 2021. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2021, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/ReadingPhoneNumbersInRealTime).
 

@@ -3,7 +3,7 @@
 title = "corvidae"
 description = "Osobní a vědecký projekt zaměřený na pozorování, dokumentaci a vztah s volně žijící vránou šedou (Corvus cornix) jménem Šedka. Projekt klade důraz na etiku,…"
 template = "work.html"
-weight = 30
+weight = 31
 updated = "2025-05-12T01:47:02Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **corvidae** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [TeX](@/glossary/tex.cs.md) (53,3 %), dále [Elixir](@/glossary/elixir.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 12. května 2025; poslední [commit](@/glossary/commit.cs.md) je z 12. května 2025. Zní „feat: initial commit“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 12. května 2025; poslední [commit](@/glossary/commit.cs.md) je z 12. května 2025. Zní „<span data-verbatim>feat: initial commit</span>“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/corvidae).
 

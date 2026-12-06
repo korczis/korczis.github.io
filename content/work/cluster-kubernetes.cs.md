@@ -3,7 +3,7 @@
 title = "cluster-kubernetes"
 description = "cluster-kubernetes: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Shell, 2017–2018; poslední commit 30. ledna 2018."
 template = "work.html"
-weight = 82
+weight = 83
 updated = "2018-01-30T12:21:00Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **cluster-kubernetes** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (69,8 %), dále [Smarty](@/glossary/smarty.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 14. března 2017; poslední [commit](@/glossary/commit.cs.md) je z 30. ledna 2018. Zní „Add postgresql“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017–2018, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 14. března 2017; poslední [commit](@/glossary/commit.cs.md) je z 30. ledna 2018. Zní „<span data-verbatim>Add postgresql</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017–2018, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/cluster-kubernetes) a [GitLab](https://gitlab.com/korczis/cluster-kubernetes).
 

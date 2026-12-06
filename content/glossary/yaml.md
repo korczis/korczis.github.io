@@ -3,7 +3,7 @@
 title = "YAML"
 description = "A human-readable data format of indented maps and lists, used for configuration, CI pipelines and front matter."
 template = "term.html"
-weight = 233
+weight = 234
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

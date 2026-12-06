@@ -3,7 +3,7 @@
 title = "ts-logger"
 description = "ts-logger: archivní projekt z kategorie Nástroje, hlavní jazyk TypeScript, 2019; poslední commit 18. září 2019."
 template = "work.html"
-weight = 61
+weight = 62
 updated = "2019-09-18T14:19:04Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ts-logger** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [TypeScript](@/glossary/typescript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 18. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 18. září 2019. Zní „Create logger.ts“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 18. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 18. září 2019. Zní „<span data-verbatim>Create logger.ts</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/ts-logger) a [GitLab](https://gitlab.com/korczis/ts-logger).
 

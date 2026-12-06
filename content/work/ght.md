@@ -3,7 +3,7 @@
 title = "GHT"
 description = "Copyright © 2024–2025 Tomas Korcak. ALL RIGHTS RESERVED."
 template = "work.html"
-weight = 26
+weight = 27
 updated = "2025-08-28T19:47:43Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **GHT** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 28 August 2025; its latest [commit](@/glossary/commit.md) is from 28 August 2025. It reads “Edit README.md”. That places it among the projects active in the last 24 months.
+The [repository](@/glossary/repository.md) was created on 28 August 2025; its latest [commit](@/glossary/commit.md) is from 28 August 2025. It reads “<span data-verbatim>Edit README.md</span>”. That places it among the projects active in the last 24 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/GHT).
 

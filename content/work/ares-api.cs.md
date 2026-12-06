@@ -3,7 +3,7 @@
 title = "ares-api"
 description = "ares-api: archivní projekt z kategorie Nástroje, 2014; poslední commit 23. srpna 2014."
 template = "work.html"
-weight = 175
+weight = 176
 updated = "2014-08-23T07:19:02Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ares-api** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 28. ledna 2014; poslední [commit](@/glossary/commit.cs.md) je z 23. srpna 2014. Zní „Added binaries“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 28. ledna 2014; poslední [commit](@/glossary/commit.cs.md) je z 23. srpna 2014. Zní „<span data-verbatim>Added binaries</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/ares-api) a [GitLab](https://gitlab.com/korczis/ares-api).
 

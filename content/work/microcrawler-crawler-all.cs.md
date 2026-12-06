@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-all"
 description = "microcrawler-crawler-all: archivní projekt z kategorie Data a GIS, 2016–2017; poslední commit 22. března 2017."
 template = "work.html"
-weight = 97
+weight = 98
 updated = "2017-03-22T21:28:39Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler-crawler-all** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 22. března 2017. Zní „Bump version to 0.0.19“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016–2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 22. března 2017. Zní „<span data-verbatim>Bump version to 0.0.19</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016–2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-crawler-all).
 

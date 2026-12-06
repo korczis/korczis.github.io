@@ -3,7 +3,7 @@
 title = "UIKit"
 description = "Apple's framework for the user interface of iOS apps: views, controllers, events."
 template = "term.html"
-weight = 218
+weight = 219
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

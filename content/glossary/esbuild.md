@@ -17,7 +17,7 @@ definition = "An extremely fast JavaScript and CSS bundler and minifier written 
 aliases = []
 reference = { title = "esbuild documentation", url = "https://esbuild.github.io/" }
 pages = ["skills/compliance-mapping.md", "work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-site.md", "work/vomaste-cz.md"]
-related = ["github-pages", "html", "javascript", "alpine-js", "axe-core", "commit", "css", "flowbite-pro"]
+related = ["css", "github-pages", "html", "alpine-js", "axe-core", "commit", "flowbite-pro", "github-actions"]
 og_title = "esbuild: glossary"
 og_image = "og/glossary-esbuild.png"
 keywords = ["esbuild", "Technology", "Glossary", "Tomas Korcak"]

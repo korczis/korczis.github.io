@@ -3,7 +3,7 @@
 title = "astronomists"
 description = "Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy, jednáme vědecky.\" Veřejný web: astronautiste.cz."
 template = "work.html"
-weight = 19
+weight = 20
 updated = "2026-07-20T17:36:39Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **astronomists** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (41,1 %), dále [HTML](@/glossary/html.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 15. června 2026; poslední [commit](@/glossary/commit.cs.md) je z 20. července 2026. Zní „docs: correct and expand CLAUDE.md for current build pipeline“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 15. června 2026; poslední [commit](@/glossary/commit.cs.md) je z 20. července 2026. Zní „<span data-verbatim>docs: correct and expand CLAUDE.md for current build pipeline</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/astronomists).
 

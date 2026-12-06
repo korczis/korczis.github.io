@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-news-ycombinator-com"
 description = "microcrawler-crawler-news-ycombinator-com: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016; poslední commit 3. září 2016."
 template = "work.html"
-weight = 123
+weight = 124
 updated = "2016-09-03T22:50:23Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler-crawler-news-ycombinator-com** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 3. září 2016. Zní „Add microcrawler-crawler-base“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 3. září 2016. Zní „<span data-verbatim>Add microcrawler-crawler-base</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-crawler-news-ycombinator-com).
 

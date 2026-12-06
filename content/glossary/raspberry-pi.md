@@ -3,7 +3,7 @@
 title = "Raspberry Pi"
 description = "A credit-card-sized single-board Linux computer with GPIO pins, used for hardware projects and small servers."
 template = "term.html"
-weight = 187
+weight = 188
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

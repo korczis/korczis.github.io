@@ -3,7 +3,7 @@
 title = "peacemaker"
 description = "peacemaker: archivní projekt z kategorie Bezpečnost a OSINT, hlavní jazyk C++, 2014; poslední commit 23. srpna 2014."
 template = "work.html"
-weight = 172
+weight = 173
 updated = "2014-08-23T09:40:31Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **peacemaker** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [C++](@/glossary/cpp.cs.md) (92 %), dále [C](@/glossary/c.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 8. června 2014; poslední [commit](@/glossary/commit.cs.md) je z 23. srpna 2014. Zní „Update .travis.yml“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 8. června 2014; poslední [commit](@/glossary/commit.cs.md) je z 23. srpna 2014. Zní „<span data-verbatim>Update .travis.yml</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/peacemaker) a [GitLab](https://gitlab.com/korczis/peacemaker).
 

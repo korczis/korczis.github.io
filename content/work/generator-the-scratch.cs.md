@@ -3,7 +3,7 @@
 title = "generator-the-scratch"
 description = "generator-the-scratch: archivní projekt z kategorie Učení a experimenty, hlavní jazyk JavaScript, 2013; poslední commit 7. září 2013."
 template = "work.html"
-weight = 199
+weight = 200
 updated = "2013-09-07T17:04:22Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **generator-the-scratch** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 31. srpna 2013; poslední [commit](@/glossary/commit.cs.md) je z 7. září 2013. Zní „Sanitize path properly“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 31. srpna 2013; poslední [commit](@/glossary/commit.cs.md) je z 7. září 2013. Zní „<span data-verbatim>Sanitize path properly</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/generator-the-scratch) a [GitLab](https://gitlab.com/korczis/generator-the-scratch).
 

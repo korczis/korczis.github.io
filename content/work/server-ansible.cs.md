@@ -3,7 +3,7 @@
 title = "server-ansible"
 description = "server-ansible: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Shell, 2019; poslední commit 29. ledna 2019."
 template = "work.html"
-weight = 72
+weight = 73
 updated = "2019-01-29T06:47:10Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **server-ansible** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 26. ledna 2019; poslední [commit](@/glossary/commit.cs.md) je z 29. ledna 2019. Zní „Update roles“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 26. ledna 2019; poslední [commit](@/glossary/commit.cs.md) je z 29. ledna 2019. Zní „<span data-verbatim>Update roles</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/server-ansible) a [GitLab](https://gitlab.com/korczis/server-ansible).
 

@@ -3,7 +3,7 @@
 title = "distance-calculator"
 description = "distance-calculator: projekt z kategorie Věda a vizualizace, hlavní jazyk Elixir, poslední commit 23. dubna 2024."
 template = "work.html"
-weight = 41
+weight = 42
 updated = "2024-04-23T20:00:08Z"
 
 [taxonomies]
@@ -42,11 +42,11 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **distance-calculator** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. března 2024; poslední [commit](@/glossary/commit.cs.md) je z 23. dubna 2024. Zní „logs on requests, fixed from“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. března 2024; poslední [commit](@/glossary/commit.cs.md) je z 23. dubna 2024. Zní „<span data-verbatim>logs on requests, fixed from</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/distance-calculator).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [Oscilla](@/work/oscilla.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026) a [rustas](@/work/rustas.cs.md) (2018).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [Oscilla](@/work/oscilla.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026) a [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [simple\_geocoder](@/work/simple-geocoder.cs.md).
 

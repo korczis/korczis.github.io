@@ -3,7 +3,7 @@
 title = "the-psycho"
 description = "the-psycho: projekt z kategorie Nástroje, hlavní jazyk Elixir, poslední commit 4. února 2026."
 template = "work.html"
-weight = 21
+weight = 22
 updated = "2026-02-04T23:37:05Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **the-psycho** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (82,8 %), dále [HTML+EEX](@/glossary/eex.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. ledna 2025; poslední [commit](@/glossary/commit.cs.md) je z 4. února 2026. Zní „feat(aiad): inject AIAD v1.0.0 infrastructure“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. ledna 2025; poslední [commit](@/glossary/commit.cs.md) je z 4. února 2026. Zní „<span data-verbatim>feat(aiad): inject AIAD v1.0.0 infrastructure</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/the-psycho).
 

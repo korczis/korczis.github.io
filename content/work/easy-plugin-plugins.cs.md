@@ -3,7 +3,7 @@
 title = "easy-plugin-plugins"
 description = "easy-plugin-plugins: archivní projekt z kategorie Knihovny, hlavní jazyk Rust, 2016; poslední commit 15. října 2016."
 template = "work.html"
-weight = 116
+weight = 117
 updated = "2016-10-15T21:00:00Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **easy-plugin-plugins** je projekt z kategorie [Knihovny](@/projects/libraries.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 15. října 2016; poslední [commit](@/glossary/commit.cs.md) je z 15. října 2016. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 15. října 2016; poslední [commit](@/glossary/commit.cs.md) je z 15. října 2016. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/easy-plugin-plugins) a [GitLab](https://gitlab.com/korczis/easy-plugin-plugins).
 

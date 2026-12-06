@@ -3,7 +3,7 @@
 title = "U Tygra"
 description = "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright…"
 template = "work.html"
-weight = 3
+weight = 6
 updated = "2026-12-03T16:52:28Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **U Tygra** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (53,4 %), dále [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md) a [TypeScript](@/glossary/typescript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 27. prosince 2024; poslední [commit](@/glossary/commit.cs.md) je z 3. prosince 2026. Zní „chore(merge): integrate \#1, Playwright 1.65 for the ubuntu-latest 26.04 runner“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 27. prosince 2024; poslední [commit](@/glossary/commit.cs.md) je z 3. prosince 2026. Zní „<span data-verbatim>chore(merge): integrate \#1, Playwright 1.65 for the ubuntu-latest 26.04 runner</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Zola](@/glossary/zola.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Firebase](@/glossary/firebase.cs.md) a [Playwright](@/glossary/playwright.cs.md).
 

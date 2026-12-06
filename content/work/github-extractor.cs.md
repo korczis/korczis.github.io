@@ -3,7 +3,7 @@
 title = "github-extractor"
 description = "github-extractor: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2014; poslední commit 14. května 2014."
 template = "work.html"
-weight = 189
+weight = 190
 updated = "2014-05-14T06:48:18Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **github-extractor** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 14. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 14. května 2014. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 14. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 14. května 2014. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/github-extractor) a [GitLab](https://gitlab.com/korczis/github-extractor).
 

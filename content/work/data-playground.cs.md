@@ -3,7 +3,7 @@
 title = "data-playground"
 description = "data-playground: archivní projekt z kategorie Data a GIS, 2020; poslední commit 25. dubna 2020."
 template = "work.html"
-weight = 56
+weight = 57
 updated = "2020-04-25T01:53:19Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **data-playground** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. dubna 2020; poslední [commit](@/glossary/commit.cs.md) je z 25. dubna 2020. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2020, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. dubna 2020; poslední [commit](@/glossary/commit.cs.md) je z 25. dubna 2020. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2020, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/data-playground).
 

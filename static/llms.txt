@@ -27,7 +27,7 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-12-04T06:16:12Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-12-06T19:22:31Z.
 
 - [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 44 original repositories; evidence: [sonic-playground](https://github.com/korczis/sonic-playground), [korczis.github.io](https://github.com/korczis/korczis.github.io), [u-tygra](https://github.com/korczis/u-tygra)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 26 original repositories; evidence: [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [crisis-map](https://github.com/korczis/crisis-map), [the-psycho](https://gitlab.com/korczis/the-psycho)
@@ -39,9 +39,9 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [HTML](https://korczis.github.io/glossary/html/): primary language of 5 original repositories; evidence: [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026), [ApolloCrawler-github-io](https://gitlab.com/korczis/ApolloCrawler-github-io)
 - [CSS](https://korczis.github.io/glossary/css/): primary language of 4 original repositories; evidence: [korczis-github-com](https://gitlab.com/korczis/korczis-github-com), [korczis.gitlab.io](https://gitlab.com/korczis/korczis.gitlab.io), [nestravenkam](https://github.com/korczis/nestravenkam)
 - [Dockerfile](https://korczis.github.io/glossary/dockerfile/): primary language of 4 original repositories; evidence: [docks](https://gitlab.com/korczis/docks), [prismatic-blog](https://github.com/korczis/prismatic-blog), [gh-exec-3000](https://github.com/korczis/gh-exec-3000)
+- [TypeScript](https://korczis.github.io/glossary/typescript/): primary language of 4 original repositories; evidence: [prismatic-boxer](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [dispatcher](https://gitlab.com/korczis/dispatcher)
 - [C#](https://korczis.github.io/glossary/csharp/): primary language of 3 original repositories; evidence: [cs-benchmark](https://github.com/korczis/cs-benchmark), [Rocnikac4](https://github.com/korczis/Rocnikac4), [reflex](https://github.com/korczis/reflex)
 - [Swift](https://korczis.github.io/glossary/swift/): primary language of 3 original repositories; evidence: [ReadingPhoneNumbersInRealTime](https://github.com/korczis/ReadingPhoneNumbersInRealTime), [MinervaEye](https://github.com/korczis/MinervaEye), [bc-apple](https://github.com/korczis/bc-apple)
-- [TypeScript](https://korczis.github.io/glossary/typescript/): primary language of 3 original repositories; evidence: [algoglyph](https://github.com/korczis/algoglyph), [dispatcher](https://gitlab.com/korczis/dispatcher), [ts-logger](https://github.com/korczis/ts-logger)
 - [C](https://korczis.github.io/glossary/c/): primary language of 2 original repositories; evidence: [prismatic-flipperzero](https://github.com/korczis/prismatic-flipperzero), [skull-c](https://github.com/korczis/skull-c)
 - [Haskell](https://korczis.github.io/glossary/haskell/): primary language of 2 original repositories; evidence: [haskell-world](https://github.com/korczis/haskell-world), [skull-haskell](https://github.com/korczis/skull-haskell)
 - [ApacheConf](https://korczis.github.io/glossary/apacheconf/): primary language of 1 original repository; evidence: [pavian.eu](https://github.com/korczis/pavian.eu)
@@ -54,20 +54,22 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [R](https://korczis.github.io/glossary/r/): primary language of 1 original repository; evidence: [datascience](https://github.com/korczis/datascience)
 - [TeX](https://korczis.github.io/glossary/tex/): primary language of 1 original repository; evidence: [corvidae](https://gitlab.com/korczis/corvidae)
 - [XSLT](https://korczis.github.io/glossary/xslt/): primary language of 1 original repository; evidence: [solr-core-minimal](https://github.com/korczis/solr-core-minimal)
-- [Alpine.js](https://korczis.github.io/glossary/alpine-js/): in the stack of 4 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
-- [Apache ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 4 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
-- [Flowbite Pro](https://korczis.github.io/glossary/flowbite-pro/): in the stack of 4 curated projects; evidence: [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
+- [Alpine.js](https://korczis.github.io/glossary/alpine-js/): in the stack of 5 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
+- [Apache ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 5 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
+- [Flowbite Pro](https://korczis.github.io/glossary/flowbite-pro/): in the stack of 5 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
 - [Zola](https://korczis.github.io/glossary/zola/): in the stack of 4 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
 - [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 2 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Crisis map](https://github.com/korczis/crisis-map)
+- [p5.js](https://korczis.github.io/glossary/p5-js/): in the stack of 2 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph)
 - [Cytoscape.js](https://korczis.github.io/glossary/cytoscape-js/): in the stack of 1 curated project; evidence: [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
 - [Firebase](https://korczis.github.io/glossary/firebase/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [Flipper Zero](https://korczis.github.io/glossary/flipper-zero/): in the stack of 1 curated project; evidence: [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
+- [MediaPipe](https://korczis.github.io/glossary/mediapipe/): in the stack of 1 curated project; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer)
 - [Node.js](https://korczis.github.io/glossary/nodejs/): in the stack of 1 curated project; evidence: [Prismatic site](https://github.com/korczis/prismatic-site)
-- [p5.js](https://korczis.github.io/glossary/p5-js/): in the stack of 1 curated project; evidence: [algoglyph](https://github.com/korczis/algoglyph)
 - [Playwright](https://korczis.github.io/glossary/playwright/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [PostGIS](https://korczis.github.io/glossary/postgis/): in the stack of 1 curated project; evidence: [Crisis map](https://github.com/korczis/crisis-map)
 - [PostgreSQL](https://korczis.github.io/glossary/postgresql/): in the stack of 1 curated project; evidence: [csv2psql](https://github.com/korczis/csv2psql)
 - [Web Audio](https://korczis.github.io/glossary/web-audio/): in the stack of 1 curated project; evidence: [Oscilla](https://github.com/korczis/oscilla)
+- [WebAssembly](https://korczis.github.io/glossary/webassembly/): in the stack of 1 curated project; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer)
 
 ## Experience
 
@@ -121,7 +123,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 - [About](https://korczis.github.io/about/): Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote roles: the CV, my languages over the years, and where to find the work.
 - [Blog](https://korczis.github.io/blog/): Short dated posts on evidence, AI agents and the tools behind this site, each in English and Czech, tagged and in one Atom feed per language.
 - [Case studies](https://korczis.github.io/cases/): Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred.
-- [Glossary](https://korczis.github.io/glossary/): The 282 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
+- [Glossary](https://korczis.github.io/glossary/): The 283 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
 - [How machines read /hire/](https://korczis.github.io/hire-machines/): What answer engines, crawlers and sourcing tools keep of the hire page: the extracted text, JSON-LD in parity, llms.txt, robots.txt and resume.json, all gated.
 - [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, MCP, Elixir and Rust: available now for remote full-time, contract or fractional work. Proof inside.
 - [Interfaces](https://korczis.github.io/interfaces/): The site for machines: its Majordomus layer with MCP resource URIs, how to connect an agent over MCP, and every published file described in OpenAPI.
@@ -131,7 +133,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 - [Services](https://korczis.github.io/services/): Due diligence, M&A, digital investigation, forensics and reputation: the problem each service solves, its method, its skills and the evidence.
 - [Skills](https://korczis.github.io/skills/): Every skill my services draw on, defined, with the public work that shows it, the client use cases and the technologies behind it.
 - [Stack](https://korczis.github.io/stack/): The tools and practices behind every project, and how this site itself is built, checked and deployed.
-- [Work](https://korczis.github.io/work/): All 207 original repositories on GitHub and GitLab since 2012, each with its own page: 45 active in the last 48 months, the rest as dated archive.
+- [Work](https://korczis.github.io/work/): All 208 original repositories on GitHub and GitLab since 2012, each with its own page: 46 active in the last 48 months, the rest as dated archive.
 - [Tomáš Korčák (cs)](https://korczis.github.io/cs/): Software, který svou práci dokládá: AI agenti, kteří prokazují výsledky, poctivé přístroje v prohlížeči, ověřitelné znalosti.
 
 ## AI engineering
@@ -145,6 +147,7 @@ Supervision for AI coding agents: one policy for every tool, scoped tasks, and w
 Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured. https://korczis.github.io/projects/science/
 
 - [Oscilla](https://github.com/korczis/oscilla): A zero-install acoustic laboratory in the browser. Live: https://korczis.github.io/oscilla/
+- [Prismatic BoxER](https://github.com/korczis/prismatic-boxer): Turn on the camera; push-ups, arm circles and punches are counted and diagnosed. Live: https://korczis.github.io/prismatic-boxer/
 - [algoglyph](https://github.com/korczis/algoglyph): Algorithms and physics drawn as glyphs. Live: https://korczis.github.io/algoglyph/
 - [maze-rs](https://github.com/korczis/maze-rs): Mazes for Programmers, in Rust. Live: https://korczis.github.io/maze-rs/
 - [big-png](https://github.com/korczis/big-png): The biggest image in the smallest space.

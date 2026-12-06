@@ -3,7 +3,7 @@
 title = "Puppeteer"
 description = "A Node.js library that drives Chrome over the DevTools protocol: screenshots, PDFs, scraping and recorded browser sessions."
 template = "term.html"
-weight = 182
+weight = 183
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

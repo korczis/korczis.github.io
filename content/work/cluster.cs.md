@@ -3,7 +3,7 @@
 title = "cluster"
 description = "cluster: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Ruby, 2017; poslední commit 7. března 2017."
 template = "work.html"
-weight = 101
+weight = 102
 updated = "2017-03-07T13:25:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **cluster** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 6. března 2017; poslední [commit](@/glossary/commit.cs.md) je z 7. března 2017. Zní „aws command“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 6. března 2017; poslední [commit](@/glossary/commit.cs.md) je z 7. března 2017. Zní „<span data-verbatim>aws command</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/cluster) a [GitLab](https://gitlab.com/korczis/cluster).
 

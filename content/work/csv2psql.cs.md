@@ -3,7 +3,7 @@
 title = "csv2psql"
 description = "Převádí CSV na příkazy insert nebo update pro PostgreSQL."
 template = "work.html"
-weight = 142
+weight = 143
 updated = "2015-11-06T23:39:29Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **csv2psql** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (98,4 %), dále [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 31. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 6. listopadu 2015. Zní „Bump version to 0.0.19“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 31. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 6. listopadu 2015. Zní „<span data-verbatim>Bump version to 0.0.19</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
 
 Je postavený na [PostgreSQL](@/glossary/postgresql.cs.md).
 

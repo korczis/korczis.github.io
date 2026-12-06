@@ -3,7 +3,7 @@
 title = "gauc.ex"
 description = "gauc.ex: archivní projekt z kategorie Knihovny, hlavní jazyk Elixir, 2017–2018; poslední commit 31. března 2018."
 template = "work.html"
-weight = 79
+weight = 80
 updated = "2018-03-31T23:07:30Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gauc.ex** je projekt z kategorie [Knihovny](@/projects/libraries.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (59,3 %), dále [Rust](@/glossary/rust.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. října 2017; poslední [commit](@/glossary/commit.cs.md) je z 31. března 2018. Zní „Bump version 0.17.0 -\> 0.17.1“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017–2018, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. října 2017; poslední [commit](@/glossary/commit.cs.md) je z 31. března 2018. Zní „<span data-verbatim>Bump version 0.17.0 -\> 0.17.1</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017–2018, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gauc.ex) a [GitLab](https://gitlab.com/korczis/gauc-ex).
 

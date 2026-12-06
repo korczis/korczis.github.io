@@ -3,7 +3,7 @@
 title = "bc-apple"
 description = "bc-apple: archivní projekt z kategorie Nástroje, hlavní jazyk Swift, 2018; poslední commit 3. června 2018."
 template = "work.html"
-weight = 76
+weight = 77
 updated = "2018-06-03T22:30:26Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **bc-apple** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Swift](@/glossary/swift.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. června 2018; poslední [commit](@/glossary/commit.cs.md) je z 3. června 2018. Zní „Add iOS App“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2018, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. června 2018; poslední [commit](@/glossary/commit.cs.md) je z 3. června 2018. Zní „<span data-verbatim>Add iOS App</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2018, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/bc-apple) a [GitLab](https://gitlab.com/korczis/bc-apple).
 

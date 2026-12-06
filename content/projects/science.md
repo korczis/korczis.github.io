@@ -4,18 +4,18 @@ title = "Science and visualisation"
 description = "Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured."
 template = "category.html"
 weight = 2
-updated = "2026-11-25T17:12:47Z"
+updated = "2026-12-06T19:13:19Z"
 
 [taxonomies]
-tags = ["Science and visualisation", "Oscilla", "algoglyph", "maze-rs", "big-png"]
+tags = ["Science and visualisation", "Oscilla", "Prismatic BoxER", "algoglyph", "maze-rs"]
 
 [extra]
 category = "science"
-og_title = "Science and visualisation: 12 repositories."
+og_title = "Science and visualisation: 13 repositories."
 og_image = "og/category-science.png"
 schema = "collection"
-terms = ["data-visualisation", "rust", "cpp", "javascript", "elixir", "haskell", "python", "typescript", "web-audio", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
-keywords = ["Science and visualisation", "Oscilla", "algoglyph", "maze-rs", "big-png", "distance-calculator", "rustas", "graph-flow", "maze", "maze-js", "haskell-world", "Tomas Korcak"]
+terms = ["data-visualisation", "rust", "cpp", "javascript", "typescript", "elixir", "haskell", "python", "web-audio", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
+keywords = ["Science and visualisation", "Oscilla", "Prismatic BoxER", "algoglyph", "maze-rs", "big-png", "distance-calculator", "rustas", "graph-flow", "maze", "maze-js", "haskell-world", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
 
-The category holds 12 original repositories, written most often in [Rust](@/glossary/rust.md), [C++](@/glossary/cpp.md), [JavaScript](@/glossary/javascript.md), [Elixir](@/glossary/elixir.md) and [Haskell](@/glossary/haskell.md). Featured: **Oscilla**, **algoglyph**, **maze-rs** and **big-png**.
+The category holds 13 original repositories, written most often in [Rust](@/glossary/rust.md), [C++](@/glossary/cpp.md), [JavaScript](@/glossary/javascript.md), [TypeScript](@/glossary/typescript.md) and [Elixir](@/glossary/elixir.md). Featured: **Oscilla**, **Prismatic BoxER**, **algoglyph**, **maze-rs** and **big-png**.
 
 Key concept: [Data visualisation](@/glossary/data-visualisation.md).
 

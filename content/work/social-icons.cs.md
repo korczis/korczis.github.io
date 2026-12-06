@@ -3,7 +3,7 @@
 title = "social-icons"
 description = "social-icons: archivní projekt z kategorie Systémy a infrastruktura, 2013; poslední commit 14. dubna 2013."
 template = "work.html"
-weight = 202
+weight = 203
 updated = "2013-04-14T19:59:26Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **social-icons** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 14. dubna 2013; poslední [commit](@/glossary/commit.cs.md) je z 14. dubna 2013. Zní „Updated readme“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 14. dubna 2013; poslední [commit](@/glossary/commit.cs.md) je z 14. dubna 2013. Zní „<span data-verbatim>Updated readme</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/social-icons) a [GitLab](https://gitlab.com/korczis/social-icons).
 

@@ -3,7 +3,7 @@
 title = "grache"
 description = "Cache for ruby gems. Archive, 2015; tools. An archived project by Tomas Korcak, 2015."
 template = "work.html"
-weight = 164
+weight = 165
 updated = "2015-02-11T17:33:55Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **grache** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 9 February 2015; its latest [commit](@/glossary/commit.md) is from 11 February 2015. It reads “Do not include cli in grache.rb”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 9 February 2015; its latest [commit](@/glossary/commit.md) is from 11 February 2015. It reads “<span data-verbatim>Do not include cli in grache.rb</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/grache) and [GitLab](https://gitlab.com/korczis/grache).
 

@@ -3,7 +3,7 @@
 title = "ApolloCrawler-github-io"
 description = "ApolloCrawler-github-io: archivní projekt z kategorie Web, hlavní jazyk HTML, 2016; poslední commit 31. srpna 2016."
 template = "work.html"
-weight = 126
+weight = 127
 updated = "2016-08-31T11:22:03Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **ApolloCrawler-github-io** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [HTML](@/glossary/html.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 31. srpna 2016. Zní „Add index.html“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 31. srpna 2016. Zní „<span data-verbatim>Add index.html</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/ApolloCrawler-github-io).
 

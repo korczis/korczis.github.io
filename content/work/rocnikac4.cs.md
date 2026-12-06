@@ -3,7 +3,7 @@
 title = "Rocnikac4"
 description = "Rocnikac4: archivní projekt z kategorie Učení a experimenty, hlavní jazyk C#, 2013; poslední commit 28. srpna 2013."
 template = "work.html"
-weight = 200
+weight = 201
 updated = "2013-08-28T23:34:50Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Rocnikac4** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [C#](@/glossary/csharp.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 28. srpna 2013; poslední [commit](@/glossary/commit.cs.md) je z 28. srpna 2013. Zní „Merge branch 'master' of https://github.com/korczis/Rocnikac4“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 28. srpna 2013; poslední [commit](@/glossary/commit.cs.md) je z 28. srpna 2013. Zní „<span data-verbatim>Merge branch 'master' of https://github.com/korczis/Rocnikac4</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/Rocnikac4) a [GitLab](https://gitlab.com/korczis/Rocnikac4).
 

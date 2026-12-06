@@ -3,7 +3,7 @@
 title = "MongoDB"
 description = "Dokumentová databáze, která ukládá záznamy jako dokumenty podobné JSON bez pevného schématu."
 template = "term.html"
-weight = 153
+weight = 154
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

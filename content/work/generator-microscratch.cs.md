@@ -3,7 +3,7 @@
 title = "generator-microscratch"
 description = "generator-microscratch: archivní projekt z kategorie Nástroje, hlavní jazyk JavaScript, 2014; poslední commit 2. února 2014."
 template = "work.html"
-weight = 195
+weight = 196
 updated = "2014-02-02T22:16:59Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **generator-microscratch** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 2. února 2014; poslední [commit](@/glossary/commit.cs.md) je z 2. února 2014. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 2. února 2014; poslední [commit](@/glossary/commit.cs.md) je z 2. února 2014. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/generator-microscratch) a [GitLab](https://gitlab.com/korczis/generator-microscratch).
 

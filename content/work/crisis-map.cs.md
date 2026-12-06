@@ -3,7 +3,7 @@
 title = "Crisis map"
 description = "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI."
 template = "work.html"
-weight = 13
+weight = 14
 updated = "2026-11-16T19:15:44Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Crisis map** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (96,9 %), dále [JavaScript](@/glossary/javascript.cs.md), [CSS](@/glossary/css.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 8. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. listopadu 2026. Zní „Merge pull request \#1 from korczis/feature/flowbite-pro-ui“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 8. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. listopadu 2026. Zní „<span data-verbatim>Merge pull request \#1 from korczis/feature/flowbite-pro-ui</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [PostGIS](@/glossary/postgis.cs.md) a [MCP](@/glossary/mcp.cs.md).
 

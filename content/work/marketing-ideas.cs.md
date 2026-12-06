@@ -3,7 +3,7 @@
 title = "marketing-ideas"
 description = "marketing-ideas: projekt z kategorie Nástroje, poslední commit 17. dubna 2024."
 template = "work.html"
-weight = 42
+weight = 43
 updated = "2024-04-17T15:33:10Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **marketing-ideas** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 17. dubna 2024; poslední [commit](@/glossary/commit.cs.md) je z 17. dubna 2024. Zní „Update README.md“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 17. dubna 2024; poslední [commit](@/glossary/commit.cs.md) je z 17. dubna 2024. Zní „<span data-verbatim>Update README.md</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/marketing-ideas).
 

@@ -3,7 +3,7 @@
 title = "Prismatic site"
 description = "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a…"
 template = "work.html"
-weight = 5
+weight = 7
 updated = "2026-12-01T03:07:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Prismatic site** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (68,3 %), dále [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 29. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 1. prosince 2026. Zní „fix(gates): the live audit opens closed tabs and samples every kind of page“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 29. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 1. prosince 2026. Zní „<span data-verbatim>fix(gates): the live audit opens closed tabs and samples every kind of page</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Zola](@/glossary/zola.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 

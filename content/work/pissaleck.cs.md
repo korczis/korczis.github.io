@@ -3,7 +3,7 @@
 title = "pissaleck"
 description = "pissaleck: projekt z kategorie Nástroje, poslední commit 27. dubna 2024."
 template = "work.html"
-weight = 39
+weight = 40
 updated = "2024-04-27T13:20:36Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **pissaleck** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 27. dubna 2024; poslední [commit](@/glossary/commit.cs.md) je z 27. dubna 2024. Zní „Initial commit“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 27. dubna 2024; poslední [commit](@/glossary/commit.cs.md) je z 27. dubna 2024. Zní „<span data-verbatim>Initial commit</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/pissaleck).
 

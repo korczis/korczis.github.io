@@ -3,7 +3,7 @@
 title = "docker-gooddata-ruby"
 description = "docker-gooddata-ruby: archivní projekt z kategorie Data a GIS, hlavní jazyk Ruby, 2015; poslední commit 21. července 2015."
 template = "work.html"
-weight = 151
+weight = 152
 updated = "2015-07-21T15:51:46Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **docker-gooddata-ruby** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (84,8 %), dále [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 19. června 2015; poslední [commit](@/glossary/commit.cs.md) je z 21. července 2015. Zní „WIP“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 19. června 2015; poslední [commit](@/glossary/commit.cs.md) je z 21. července 2015. Zní „<span data-verbatim>WIP</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/docker-gooddata-ruby) a [GitLab](https://gitlab.com/korczis/docker-gooddata-ruby).
 

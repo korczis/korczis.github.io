@@ -3,7 +3,7 @@
 title = "gdc-dumpator"
 description = "gdc-dumpator: an archived project in Tools, main language Ruby, 2017; last commit on 10 November 2017."
 template = "work.html"
-weight = 84
+weight = 85
 updated = "2017-11-10T14:53:00Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gdc-dumpator** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 8 November 2017; its latest [commit](@/glossary/commit.md) is from 10 November 2017. It reads “More hacks”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 8 November 2017; its latest [commit](@/glossary/commit.md) is from 10 November 2017. It reads “<span data-verbatim>More hacks</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/gdc-dumpator) and [GitLab](https://gitlab.com/korczis/gdc-dumpator).
 

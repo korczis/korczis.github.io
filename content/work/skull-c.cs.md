@@ -3,7 +3,7 @@
 title = "skull-c"
 description = "skull-c: archivní projekt z kategorie Učení a experimenty, hlavní jazyk C, 2014; poslední commit 5. srpna 2014."
 template = "work.html"
-weight = 177
+weight = 178
 updated = "2014-08-05T02:31:03Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-c** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [C](@/glossary/c.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 22. července 2014; poslední [commit](@/glossary/commit.cs.md) je z 5. srpna 2014. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 22. července 2014; poslední [commit](@/glossary/commit.cs.md) je z 5. srpna 2014. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-c) a [GitLab](https://gitlab.com/korczis/skull-c).
 

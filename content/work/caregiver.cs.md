@@ -3,7 +3,7 @@
 title = "caregiver"
 description = "caregiver: archivní projekt z kategorie Nástroje, 2022; poslední commit 15. července 2022."
 template = "work.html"
-weight = 48
+weight = 49
 updated = "2022-07-15T14:59:33Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **caregiver** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 15. července 2022; poslední [commit](@/glossary/commit.cs.md) je z 15. července 2022. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2022, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 15. července 2022; poslední [commit](@/glossary/commit.cs.md) je z 15. července 2022. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2022, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/caregiver).
 

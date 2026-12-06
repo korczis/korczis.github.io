@@ -3,7 +3,7 @@
 title = "gooddata-graphql"
 description = "gooddata-graphql: archivní projekt z kategorie Data a GIS, hlavní jazyk Elixir, 2016; poslední commit 19. prosince 2016."
 template = "work.html"
-weight = 108
+weight = 109
 updated = "2016-12-19T16:02:02Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata-graphql** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (71,1 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 1. prosince 2016; poslední [commit](@/glossary/commit.cs.md) je z 19. prosince 2016. Zní „data result json“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 1. prosince 2016; poslední [commit](@/glossary/commit.cs.md) je z 19. prosince 2016. Zní „<span data-verbatim>data result json</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gooddata-graphql) a [GitLab](https://gitlab.com/korczis/gooddata-graphql).
 

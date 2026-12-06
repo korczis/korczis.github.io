@@ -3,7 +3,7 @@
 title = "maze"
 description = "maze: archivní projekt z kategorie Věda a vizualizace, hlavní jazyk JavaScript, 2016; poslední commit 20. listopadu 2016."
 template = "work.html"
-weight = 110
+weight = 111
 updated = "2016-11-20T16:22:24Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **maze** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (54,6 %), dále [Elixir](@/glossary/elixir.cs.md), [HTML](@/glossary/html.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 18. listopadu 2016; poslední [commit](@/glossary/commit.cs.md) je z 20. listopadu 2016. Zní „WIP“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 18. listopadu 2016; poslední [commit](@/glossary/commit.cs.md) je z 20. listopadu 2016. Zní „<span data-verbatim>WIP</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/maze) a [GitLab](https://gitlab.com/korczis/maze).
 

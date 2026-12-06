@@ -3,7 +3,7 @@
 title = "MinervaEye"
 description = "MinervaEye: archivní projekt z kategorie Znalosti, hlavní jazyk Swift, 2020–2021; poslední commit 8. května 2021."
 template = "work.html"
-weight = 53
+weight = 54
 updated = "2021-05-08T22:40:45Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **MinervaEye** je projekt z kategorie [Znalosti](@/projects/knowledge.cs.md). Jeho kód je napsaný hlavně v jazyce [Swift](@/glossary/swift.cs.md) (99,2 %), dále [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 26. dubna 2020; poslední [commit](@/glossary/commit.cs.md) je z 8. května 2021. Zní „Fix loding covers“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2020–2021, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 26. dubna 2020; poslední [commit](@/glossary/commit.cs.md) je z 8. května 2021. Zní „<span data-verbatim>Fix loding covers</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2020–2021, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/MinervaEye).
 

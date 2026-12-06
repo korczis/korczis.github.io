@@ -3,7 +3,7 @@
 title = "meili_rsex"
 description = "meili_rsex: projekt z kategorie Data a GIS, hlavní jazyk Elixir, poslední commit 3. června 2024."
 template = "work.html"
-weight = 38
+weight = 39
 updated = "2024-06-03T20:20:06Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **meili\_rsex** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (95,8 %), dále [Rust](@/glossary/rust.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. června 2024; poslední [commit](@/glossary/commit.cs.md) je z 3. června 2024. Zní „fix: install required asdf plugins - elixir, erlang, rust“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. června 2024; poslední [commit](@/glossary/commit.cs.md) je z 3. června 2024. Zní „<span data-verbatim>fix: install required asdf plugins - elixir, erlang, rust</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/meili_rsex).
 

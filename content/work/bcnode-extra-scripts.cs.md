@@ -3,7 +3,7 @@
 title = "bcnode-extra-scripts"
 description = "bcnode-extra-scripts: archivní projekt z kategorie Nástroje, hlavní jazyk Shell, 2018; poslední commit 24. června 2018."
 template = "work.html"
-weight = 75
+weight = 76
 updated = "2018-06-24T03:57:31Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **bcnode-extra-scripts** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. června 2018; poslední [commit](@/glossary/commit.cs.md) je z 24. června 2018. Zní „BC Extra .scripts“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2018, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. června 2018; poslední [commit](@/glossary/commit.cs.md) je z 24. června 2018. Zní „<span data-verbatim>BC Extra .scripts</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2018, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/bcnode-extra-scripts) a [GitLab](https://gitlab.com/korczis/bcnode-extra-scripts).
 

@@ -3,7 +3,7 @@
 title = "big-png"
 description = "The biggest image in the smallest space. Archive, 2015; science and visualisation."
 template = "work.html"
-weight = 147
+weight = 148
 updated = "2015-09-02T21:47:37Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **big-png** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [Python](@/glossary/python.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 2 September 2015; its latest [commit](@/glossary/commit.md) is from 2 September 2015. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 2 September 2015; its latest [commit](@/glossary/commit.md) is from 2 September 2015. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/big-png) and [GitLab](https://gitlab.com/korczis/big-png).
 

@@ -3,7 +3,7 @@
 title = "magicbiz"
 description = "magicbiz: archivní projekt z kategorie Nástroje, 2015; poslední commit 17. června 2015."
 template = "work.html"
-weight = 153
+weight = 154
 updated = "2015-06-17T20:09:22Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **magicbiz** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 17. června 2015; poslední [commit](@/glossary/commit.cs.md) je z 17. června 2015. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 17. června 2015; poslední [commit](@/glossary/commit.cs.md) je z 17. června 2015. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/magicbiz) a [GitLab](https://gitlab.com/korczis/magicbiz).
 

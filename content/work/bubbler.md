@@ -3,7 +3,7 @@
 title = "bubbler"
 description = "Bubbler is a simple JavaScript application that generates a speech bubble with dynamic text over an image of a boy. The text is passed through a URL query…"
 template = "work.html"
-weight = 36
+weight = 37
 updated = "2024-09-16T14:30:54Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **bubbler** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (64.5 %), with [HTML](@/glossary/html.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 15 September 2024; its latest [commit](@/glossary/commit.md) is from 16 September 2024. It reads “feat: add OG tags”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 15 September 2024; its latest [commit](@/glossary/commit.md) is from 16 September 2024. It reads “<span data-verbatim>feat: add OG tags</span>”. That places it among the projects active in the last 48 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/bubbler/>.
 

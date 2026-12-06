@@ -3,7 +3,7 @@
 title = "gooddata_connectors_metadata"
 description = "The gem for accessing metadata for gooddata connector infrastructure"
 template = "work.html"
-weight = 165
+weight = 166
 updated = "2015-01-21T09:43:32Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata\_connectors\_metadata** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 22 January 2015; its latest [commit](@/glossary/commit.md) is from 21 January 2015. It reads “Removed credentials leak”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 22 January 2015; its latest [commit](@/glossary/commit.md) is from 21 January 2015. It reads “<span data-verbatim>Removed credentials leak</span>”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/gooddata_connectors_metadata) and [GitLab](https://gitlab.com/korczis/gooddata_connectors_metadata).
 

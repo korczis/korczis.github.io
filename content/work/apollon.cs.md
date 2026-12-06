@@ -3,7 +3,7 @@
 title = "apollon"
 description = "apollon: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Ruby, 2014–2015; poslední commit 25. února 2015."
 template = "work.html"
-weight = 161
+weight = 162
 updated = "2015-02-25T17:37:45Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **apollon** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 5. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 25. února 2015. Zní „Update and rename config/coreos/conf2015 to config/coreos/conf2015/worker.yml“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 5. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 25. února 2015. Zní „<span data-verbatim>Update and rename config/coreos/conf2015 to config/coreos/conf2015/worker.yml</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/apollon/>.
 

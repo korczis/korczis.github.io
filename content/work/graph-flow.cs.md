@@ -3,7 +3,7 @@
 title = "graph-flow"
 description = "graph-flow: archivní projekt z kategorie Věda a vizualizace, hlavní jazyk Rust, 2017; poslední commit 16. dubna 2017."
 template = "work.html"
-weight = 96
+weight = 97
 updated = "2017-04-16T23:02:47Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **graph-flow** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. dubna 2017; poslední [commit](@/glossary/commit.cs.md) je z 16. dubna 2017. Zní „WIP“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. dubna 2017; poslední [commit](@/glossary/commit.cs.md) je z 16. dubna 2017. Zní „<span data-verbatim>WIP</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/graph-flow) a [GitLab](https://gitlab.com/korczis/graph-flow).
 

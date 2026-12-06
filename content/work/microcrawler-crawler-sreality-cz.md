@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-sreality-cz"
 description = "microcrawler-crawler-sreality-cz: an archived project in Data and GIS, main language JavaScript, 2016–2017; last commit on 22 March 2017."
 template = "work.html"
-weight = 98
+weight = 99
 updated = "2017-03-22T21:27:08Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **microcrawler-crawler-sreality-cz** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 22 March 2017. It reads “Fix sreality.cz/listing crawler”. With no commit in the last 48 months it is listed as archive: work from 2016–2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 22 March 2017. It reads “<span data-verbatim>Fix sreality.cz/listing crawler</span>”. With no commit in the last 48 months it is listed as archive: work from 2016–2017, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-crawler-sreality-cz).
 

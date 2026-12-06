@@ -3,7 +3,7 @@
 title = "simple_geocoder"
 description = "simple_geocoder: projekt z kategorie Nástroje, hlavní jazyk Elixir, poslední commit 24. dubna 2024."
 template = "work.html"
-weight = 40
+weight = 41
 updated = "2024-04-24T20:43:37Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **simple\_geocoder** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (92,2 %), dále [Shell](@/glossary/shell.cs.md) a [HTML+EEX](@/glossary/eex.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 23. dubna 2024; poslední [commit](@/glossary/commit.cs.md) je z 24. dubna 2024. Zní „Disable build image“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 23. dubna 2024; poslední [commit](@/glossary/commit.cs.md) je z 24. dubna 2024. Zní „<span data-verbatim>Disable build image</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/simple_geocoder).
 

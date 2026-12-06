@@ -3,7 +3,7 @@
 title = "magic"
 description = "All the magic happens here. Archive, 2017; security and osint."
 template = "work.html"
-weight = 92
+weight = 93
 updated = "2017-07-08T19:01:38Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **magic** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (39 %), with [JavaScript](@/glossary/javascript.md), [Elixir](@/glossary/elixir.md) and [Elm](@/glossary/elm.md).
 
-The [repository](@/glossary/repository.md) was created on 29 May 2017; its latest [commit](@/glossary/commit.md) is from 8 July 2017. It reads “WIP”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 29 May 2017; its latest [commit](@/glossary/commit.md) is from 8 July 2017. It reads “<span data-verbatim>WIP</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/magic) and [GitLab](https://gitlab.com/korczis/magic).
 

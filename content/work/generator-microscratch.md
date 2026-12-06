@@ -3,7 +3,7 @@
 title = "generator-microscratch"
 description = "Yeoman generator of microscratch based projects. Archive, 2014; tools."
 template = "work.html"
-weight = 195
+weight = 196
 updated = "2014-02-02T22:16:59Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **generator-microscratch** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md).
 
-The [repository](@/glossary/repository.md) was created on 2 February 2014; its latest [commit](@/glossary/commit.md) is from 2 February 2014. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 2 February 2014; its latest [commit](@/glossary/commit.md) is from 2 February 2014. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/generator-microscratch) and [GitLab](https://gitlab.com/korczis/generator-microscratch).
 

@@ -3,7 +3,7 @@
 title = "job-processor"
 description = "This is a simple web service built with Elixir, Plug, and Cowboy that processes job tasks with dependencies and generates execution order and bash scripts."
 template = "work.html"
-weight = 37
+weight = 38
 updated = "2024-08-01T11:50:56Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **job-processor** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 1 August 2024; its latest [commit](@/glossary/commit.md) is from 1 August 2024. It reads “initial version”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 1 August 2024; its latest [commit](@/glossary/commit.md) is from 1 August 2024. It reads “<span data-verbatim>initial version</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/job-processor).
 

@@ -3,7 +3,7 @@
 title = "Memcached"
 description = "A distributed in-memory key-value cache that takes load off databases."
 template = "term.html"
-weight = 150
+weight = 151
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
