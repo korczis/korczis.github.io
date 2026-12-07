@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Engine pro testování přístupnosti, který kontroluje vykreslené stránky podle pravidel WCAG; spouští ho browser audit tohoto webu."
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
-pages = ["services/attack-surface.cs.md", "services/compliance-screening.cs.md", "skills/change-monitoring.cs.md", "skills/compliance-mapping.cs.md", "skills/interactive-visualisation.cs.md", "skills/ownership-analysis.cs.md", "skills/web-automation.cs.md", "work/algoglyph.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md"]
-related = ["javascript", "alpine-js", "html", "flowbite-pro", "apache-echarts", "github-pages", "github-actions", "playwright"]
+pages = ["skills/compliance-mapping.cs.md", "skills/interactive-visualisation.cs.md", "skills/web-automation.cs.md", "work/algoglyph.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md"]
+related = ["html", "alpine-js", "flowbite-pro", "github-pages", "javascript", "playwright", "shell", "tailwind-css"]
 og_title = "axe-core: slovník"
 og_image = "og/cs-glossary-axe-core.png"
 keywords = ["axe-core", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ axe-core je součástí 7 mých veřejných repozitářů, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2), [Web](@/projects/web.cs.md) (2), [Znalosti](@/projects/knowledge.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [U Tygra](@/work/u-tygra.cs.md): Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [korczis.github.io](@/work/korczis-github-io.cs.md).
 
 6 z těchto projektů běží jako živé weby.
 

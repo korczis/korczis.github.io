@@ -3,7 +3,7 @@
 title = "js-libp2p-umbrella"
 description = "js-libp2p-umbrella: archivní projekt z kategorie Nástroje, 2018; poslední commit 3. května 2018."
 template = "work.html"
-weight = 77
+weight = 78
 updated = "2018-05-03T14:08:25Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **js-libp2p-umbrella** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. května 2018; poslední [commit](@/glossary/commit.cs.md) je z 3. května 2018. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2018, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. května 2018; poslední [commit](@/glossary/commit.cs.md) je z 3. května 2018. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2018, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/js-libp2p-umbrella) a [GitLab](https://gitlab.com/korczis/js-libp2p-umbrella).
 

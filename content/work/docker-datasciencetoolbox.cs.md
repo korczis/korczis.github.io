@@ -3,7 +3,7 @@
 title = "docker-datasciencetoolbox"
 description = "docker-datasciencetoolbox: archivní projekt z kategorie Systémy a infrastruktura, 2015; poslední commit 6. června 2015."
 template = "work.html"
-weight = 155
+weight = 156
 updated = "2015-06-06T15:11:52Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **docker-datasciencetoolbox** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 6. června 2015; poslední [commit](@/glossary/commit.cs.md) je z 6. června 2015. Zní „Update Dockefile“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 6. června 2015; poslední [commit](@/glossary/commit.cs.md) je z 6. června 2015. Zní „<span data-verbatim>Update Dockefile</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/docker-datasciencetoolbox) a [GitLab](https://gitlab.com/korczis/docker-datasciencetoolbox).
 

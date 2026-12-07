@@ -3,7 +3,7 @@
 title = "superagent"
 description = "Malý HTTP klient pro Node.js a prohlížeče se zřetězitelným API pro požadavky, hlavičky a odpovědi."
 template = "term.html"
-weight = 205
+weight = 206
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

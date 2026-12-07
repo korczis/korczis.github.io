@@ -3,7 +3,7 @@
 title = "skull-rust"
 description = "skull-rust: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Rust, 2016; poslední commit 24. května 2016."
 template = "work.html"
-weight = 130
+weight = 131
 updated = "2016-05-24T18:29:31Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-rust** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. května 2016; poslední [commit](@/glossary/commit.cs.md) je z 24. května 2016. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. května 2016; poslední [commit](@/glossary/commit.cs.md) je z 24. května 2016. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-rust) a [GitLab](https://gitlab.com/korczis/skull-rust).
 

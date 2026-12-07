@@ -3,7 +3,7 @@
 title = "algorithms-ruby"
 description = "algorithms-ruby: archivní projekt z kategorie Věda a vizualizace, hlavní jazyk C++, 2015; poslední commit 2. března 2015."
 template = "work.html"
-weight = 159
+weight = 160
 updated = "2015-03-02T02:08:04Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **algorithms-ruby** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [C++](@/glossary/cpp.cs.md) (55,6 %), dále [Ruby](@/glossary/ruby.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 2. března 2015; poslední [commit](@/glossary/commit.cs.md) je z 2. března 2015. Zní „Added FFI gem“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 2. března 2015; poslední [commit](@/glossary/commit.cs.md) je z 2. března 2015. Zní „<span data-verbatim>Added FFI gem</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/algorithms-ruby) a [GitLab](https://gitlab.com/korczis/algorithms-ruby).
 

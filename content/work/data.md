@@ -3,7 +3,7 @@
 title = "data"
 description = "Various data. Archive, 2014–2015; data and gis. An archived project by Tomas Korcak, 2014–2015."
 template = "work.html"
-weight = 143
+weight = 144
 updated = "2015-11-02T18:26:50Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **data** is a project in [Data and GIS](@/projects/data.md).
 
-The [repository](@/glossary/repository.md) was created on 28 January 2014; its latest [commit](@/glossary/commit.md) is from 2 November 2015. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 28 January 2014; its latest [commit](@/glossary/commit.md) is from 2 November 2015. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/data) and [GitLab](https://gitlab.com/korczis/data).
 

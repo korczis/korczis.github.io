@@ -3,7 +3,7 @@
 title = "skull-emscripten"
 description = "skull-emscripten: archivní projekt z kategorie Učení a experimenty, hlavní jazyk C++, 2014; poslední commit 3. listopadu 2014."
 template = "work.html"
-weight = 168
+weight = 169
 updated = "2014-11-03T17:47:56Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-emscripten** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [C++](@/glossary/cpp.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. listopadu 2014; poslední [commit](@/glossary/commit.cs.md) je z 3. listopadu 2014. Zní „Simple emscripten hello world“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. listopadu 2014; poslední [commit](@/glossary/commit.cs.md) je z 3. listopadu 2014. Zní „<span data-verbatim>Simple emscripten hello world</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-emscripten) a [GitLab](https://gitlab.com/korczis/skull-emscripten).
 

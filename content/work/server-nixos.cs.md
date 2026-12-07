@@ -3,7 +3,7 @@
 title = "server-nixos"
 description = "server-nixos: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Shell, 2019; poslední commit 6. února 2019."
 template = "work.html"
-weight = 71
+weight = 72
 updated = "2019-02-06T06:42:06Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **server-nixos** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. února 2019; poslední [commit](@/glossary/commit.cs.md) je z 6. února 2019. Zní „WiP“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. února 2019; poslední [commit](@/glossary/commit.cs.md) je z 6. února 2019. Zní „<span data-verbatim>WiP</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/server-nixos) a [GitLab](https://gitlab.com/korczis/server-nixos).
 

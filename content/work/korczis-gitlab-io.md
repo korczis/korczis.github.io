@@ -3,7 +3,7 @@
 title = "korczis.gitlab.io"
 description = "Kita is a clean, elegant and simple blog theme for Zola."
 template = "work.html"
-weight = 28
+weight = 29
 updated = "2025-08-22T20:21:57Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **korczis.gitlab.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [CSS](@/glossary/css.md) (32.5 %), with [Elixir](@/glossary/elixir.md), [SCSS](@/glossary/scss.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 22 August 2025; its latest [commit](@/glossary/commit.md) is from 22 August 2025. It reads “Merge branch 'master' of gitlab.com:korczis/korczis.gitlab.io”. That places it among the projects active in the last 24 months.
+The [repository](@/glossary/repository.md) was created on 22 August 2025; its latest [commit](@/glossary/commit.md) is from 22 August 2025. It reads “<span data-verbatim>Merge branch 'master' of gitlab.com:korczis/korczis.gitlab.io</span>”. That places it among the projects active in the last 24 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/korczis.gitlab.io).
 

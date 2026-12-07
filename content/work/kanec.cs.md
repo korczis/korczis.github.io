@@ -3,7 +3,7 @@
 title = "kanec"
 description = "kanec: archivní projekt z kategorie Nástroje, hlavní jazyk Elixir, 2019; poslední commit 30. května 2019."
 template = "work.html"
-weight = 64
+weight = 65
 updated = "2019-05-30T01:03:52Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **kanec** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (60,6 %), dále [CSS](@/glossary/css.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 30. května 2019; poslední [commit](@/glossary/commit.cs.md) je z 30. května 2019. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 30. května 2019; poslední [commit](@/glossary/commit.cs.md) je z 30. května 2019. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/kanec) a [GitLab](https://gitlab.com/korczis/kanec).
 

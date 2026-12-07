@@ -3,7 +3,7 @@
 title = "rocksdb_indexer"
 description = "rocksdb_indexer: archivní projekt z kategorie Data a GIS, 2022; poslední commit 11. března 2022."
 template = "work.html"
-weight = 50
+weight = 51
 updated = "2022-03-11T11:43:21Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **rocksdb\_indexer** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. března 2022; poslední [commit](@/glossary/commit.cs.md) je z 11. března 2022. Zní „feat: first implementation“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2022, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. března 2022; poslední [commit](@/glossary/commit.cs.md) je z 11. března 2022. Zní „<span data-verbatim>feat: first implementation</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2022, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/rocksdb_indexer).
 

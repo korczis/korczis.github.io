@@ -3,7 +3,7 @@
 title = "lethe.it"
 description = "lethe.it: lethe.it - your personal smart links archive, organizer, classifier and much more. Archive, 2014–2015; tools."
 template = "work.html"
-weight = 166
+weight = 167
 updated = "2015-01-17T00:45:58Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **lethe.it** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (99.9 %), with [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 20 December 2014; its latest [commit](@/glossary/commit.md) is from 17 January 2015. It reads “Split deps”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 20 December 2014; its latest [commit](@/glossary/commit.md) is from 17 January 2015. It reads “<span data-verbatim>Split deps</span>”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/lethe.it) and [GitLab](https://gitlab.com/korczis/lethe-it).
 

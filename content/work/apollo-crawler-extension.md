@@ -3,7 +3,7 @@
 title = "apollo-crawler-extension"
 description = "Apollo Platform Chrome Extension. Archive, 2013–2016; data and gis."
 template = "work.html"
-weight = 120
+weight = 121
 updated = "2016-09-20T14:56:16Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **apollo-crawler-extension** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (97.6 %), with [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 20 September 2016. It reads “Cosmetics”. With no commit in the last 48 months it is listed as archive: work from 2013–2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 20 September 2016. It reads “<span data-verbatim>Cosmetics</span>”. With no commit in the last 48 months it is listed as archive: work from 2013–2016, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/apollo-crawler-extension).
 

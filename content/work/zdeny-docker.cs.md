@@ -3,7 +3,7 @@
 title = "zdeny-docker"
 description = "zdeny-docker: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Dockerfile, 2019; poslední commit 26. března 2019."
 template = "work.html"
-weight = 67
+weight = 68
 updated = "2019-03-26T20:48:19Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **zdeny-docker** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [Dockerfile](@/glossary/dockerfile.cs.md) (61,3 %), dále [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. března 2019; poslední [commit](@/glossary/commit.cs.md) je z 26. března 2019. Zní „Add .editorconfig“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. března 2019; poslední [commit](@/glossary/commit.cs.md) je z 26. března 2019. Zní „<span data-verbatim>Add .editorconfig</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/zdeny-docker) a [GitLab](https://gitlab.com/korczis/zdeny-docker).
 

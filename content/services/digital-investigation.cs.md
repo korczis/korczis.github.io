@@ -14,7 +14,7 @@ icon = "search"
 og_title = "Digitální vyšetřování a OSINT dossier"
 og_image = "og/cs-service-digital-investigation.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "playwright", "postgresql", "meilisearch", "cytoscape-js", "osint", "public-registry", "record-linkage", "beneficial-ownership", "attack-surface", "digital-forensics", "knowledge-graph", "web-scraping", "change-detection", "javascript", "html", "nodejs", "flowbite-pro", "alpine-js", "python", "tailwind-css", "shell", "dockerfile", "github-actions"]
+terms = ["service", "elixir", "broadway", "playwright", "postgresql", "meilisearch", "cytoscape-js", "osint", "public-registry", "record-linkage", "beneficial-ownership", "attack-surface", "digital-forensics", "knowledge-graph", "web-scraping", "change-detection", "javascript", "html", "flowbite-pro", "alpine-js", "nodejs", "shell", "tailwind-css", "github-actions", "github-pages", "python"]
 keywords = ["Digitální vyšetřování a OSINT dossier", "OSINT šetření", "Rejstříkové zpravodajství", "Ztotožnění subjektů", "Analýza vlastnictví a vazeb", "Infrastrukturní OSINT", "Forenzní analýza webu a médií", "Znalostní graf", "Webová automatizace a crawling", "Průběžný monitoring", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -34,9 +34,9 @@ Mnoho nezávislých sběračů (rejstříky, web, síťová infrastruktura, soci
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Broadway](@/glossary/broadway.cs.md), [Playwright](@/glossary/playwright.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md), [Meilisearch](@/glossary/meilisearch.cs.md) a [Cytoscape.js](@/glossary/cytoscape-js.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Python](@/glossary/python.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Shell](@/glossary/shell.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [GitHub Actions](@/glossary/github-actions.cs.md).
 
-Její dovednosti dokládá 26 veřejných repozitářů (26 vlastními slovy).
+Její dovednosti dokládá 28 veřejných repozitářů (28 vlastními slovy).
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

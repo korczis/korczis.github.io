@@ -3,7 +3,7 @@
 title = "dispatcher"
 description = "1. Introduction 2. Motivation 3. How It Started 4. Architecture 5. Features 6. Usage 7. File Structure 8. API Reference 9. Examples 10. Contributing 11. License"
 template = "work.html"
-weight = 34
+weight = 35
 updated = "2024-10-19T15:37:57Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **dispatcher** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (83 %), with [JavaScript](@/glossary/javascript.md).
 
-The [repository](@/glossary/repository.md) was created on 18 October 2024; its latest [commit](@/glossary/commit.md) is from 19 October 2024. It reads “feat: update doc”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 18 October 2024; its latest [commit](@/glossary/commit.md) is from 19 October 2024. It reads “<span data-verbatim>feat: update doc</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/dispatcher).
 

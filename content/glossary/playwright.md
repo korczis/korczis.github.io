@@ -3,7 +3,7 @@
 title = "Playwright"
 description = "A browser automation library that drives Chromium, Firefox and WebKit for end-to-end tests and audits."
 template = "term.html"
-weight = 173
+weight = 174
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A browser automation library that drives Chromium, Firefox and WebKit for end-to-end tests and audits."
 aliases = []
 reference = { title = "Playwright documentation", url = "https://playwright.dev/docs/intro" }
-pages = ["projects/web.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/audit-trail.md", "skills/decision-support.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/interactive-visualisation.md", "skills/policy-as-code.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/data-atlas.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-flipperzero.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "_index.md"]
-related = ["html", "javascript", "tailwind-css", "alpine-js", "flowbite-pro", "shell", "github-actions", "github-pages"]
+pages = ["projects/web.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "skills/_index.md", "skills/audit-trail.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/interactive-visualisation.md", "skills/policy-as-code.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/data-atlas.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-flipperzero.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "_index.md"]
+related = ["html", "javascript", "tailwind-css", "alpine-js", "flowbite-pro", "shell", "github-pages", "github-actions"]
 og_title = "Playwright: glossary"
 og_image = "og/glossary-playwright.png"
 keywords = ["Playwright", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ Playwright is part of 12 of my public repositories, from 2024 to 2026.
 
 What it was for: [Knowledge](@/projects/knowledge.md) (2), [Media and art](@/projects/media.md) (2), [Science and visualisation](@/projects/science.md) (2) and [Tools](@/projects/tools.md) (2).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.
 
 9 of these projects run as live sites.
 

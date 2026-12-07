@@ -3,7 +3,7 @@
 title = "craftsmen"
 description = "craftsmen: archivní projekt z kategorie Web, hlavní jazyk JavaScript, 2014; poslední commit 24. února 2014."
 template = "work.html"
-weight = 193
+weight = 194
 updated = "2014-02-24T01:38:24Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **craftsmen** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (96,9 %), dále [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 31. ledna 2014; poslední [commit](@/glossary/commit.cs.md) je z 24. února 2014. Zní „Merge remote-tracking branch 'micro/master'“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 31. ledna 2014; poslední [commit](@/glossary/commit.cs.md) je z 24. února 2014. Zní „<span data-verbatim>Merge remote-tracking branch 'micro/master'</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/craftsmen) a [GitLab](https://gitlab.com/korczis/craftsmen).
 

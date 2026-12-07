@@ -3,7 +3,7 @@
 title = "ares"
 description = "Simple (AMQP Based) Monitoring framework. Archive, 2012; tools."
 template = "work.html"
-weight = 205
+weight = 206
 updated = "2012-10-07T21:50:08Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ares** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 7 October 2012; its latest [commit](@/glossary/commit.md) is from 7 October 2012. It reads “Initial import”. With no commit in the last 48 months it is listed as archive: work from 2012, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 7 October 2012; its latest [commit](@/glossary/commit.md) is from 7 October 2012. It reads “<span data-verbatim>Initial import</span>”. With no commit in the last 48 months it is listed as archive: work from 2012, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/ares) and [GitLab](https://gitlab.com/korczis/ares).
 

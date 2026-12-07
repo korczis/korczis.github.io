@@ -3,7 +3,7 @@
 title = "sli2dli"
 description = "SLI to DLI implementation written in rust. Nothing more, nothing less."
 template = "work.html"
-weight = 94
+weight = 95
 updated = "2017-05-14T16:59:44Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **sli2dli** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Rust](@/glossary/rust.md) (98.9 %), with [Makefile](@/glossary/makefile.md).
 
-The [repository](@/glossary/repository.md) was created on 9 May 2017; its latest [commit](@/glossary/commit.md) is from 14 May 2017. It reads “Cosmetics”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 9 May 2017; its latest [commit](@/glossary/commit.md) is from 14 May 2017. It reads “<span data-verbatim>Cosmetics</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/sli2dli) and [GitLab](https://gitlab.com/korczis/sli2dli).
 

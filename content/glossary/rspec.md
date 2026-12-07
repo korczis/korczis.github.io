@@ -3,7 +3,7 @@
 title = "RSpec"
 description = "A behaviour-driven testing framework for Ruby, with specs that read close to plain English."
 template = "term.html"
-weight = 195
+weight = 196
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

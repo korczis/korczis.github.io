@@ -16,8 +16,8 @@ kind = "language"
 definition = "JavaScript se statickými typy, kontrolovanými před spuštěním a kompilovanými do běžného JavaScriptu."
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
-pages = ["projects/science.cs.md", "projects/tools.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/dispatcher.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/ts-logger.cs.md", "work/u-tygra.cs.md", "_index.cs.md"]
-related = ["repository", "open-source", "commit", "javascript", "shell", "flowbite-pro", "alpine-js", "elixir"]
+pages = ["projects/science.cs.md", "projects/tools.cs.md", "skills/llm-agents.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/dispatcher.cs.md", "work/prismatic-boxer.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/ts-logger.cs.md", "work/u-tygra.cs.md", "_index.cs.md"]
+related = ["repository", "open-source", "commit", "javascript", "flowbite-pro", "shell", "alpine-js", "github-pages"]
 og_title = "TypeScript: slovník"
 og_image = "og/cs-glossary-typescript.png"
 keywords = ["TypeScript", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-TypeScript jsem psal v 7 veřejných repozitářích, od roku 2019 do 2026; ve 3 z nich je hlavním jazykem.
+TypeScript jsem psal v 8 veřejných repozitářích, od roku 2019 do 2026; ve 4 z nich je hlavním jazykem.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (1), [Média a umění](@/projects/media.cs.md) (1) a [Věda a vizualizace](@/projects/science.cs.md) (1).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [U Tygra](@/work/u-tygra.cs.md): Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci; [astronomists](@/work/astronomists.cs.md).
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Prismatic BoxER](@/work/prismatic-boxer.cs.md): Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.
 
-3 z těchto projektů běží jako živé weby.
+4 z těchto projektů běží jako živé weby.
 
 Používal jsem ho také v klientské práci pod dohodami o mlčenlivosti. Role: Architekt, Vedoucí inženýr, Inženýr AI a Datový inženýr. Co se řešilo: Agenti s LLM, Podpora rozhodování, Transformace s AI a Auditní stopa. Případy užití níže popisují princip a záměr této práce; žádný klient, osoba, datum ani číslo nejsou uvedeny.
 

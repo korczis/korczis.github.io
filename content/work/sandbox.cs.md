@@ -3,7 +3,7 @@
 title = "sandbox"
 description = "sandbox: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Ruby, 2012; poslední commit 2. ledna 2012."
 template = "work.html"
-weight = 207
+weight = 208
 updated = "2012-01-02T01:13:21Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **sandbox** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 1. ledna 2012; poslední [commit](@/glossary/commit.cs.md) je z 2. ledna 2012. Zní „DBC & COC changes in program options of TweetStream app“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2012, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 1. ledna 2012; poslední [commit](@/glossary/commit.cs.md) je z 2. ledna 2012. Zní „<span data-verbatim>DBC & COC changes in program options of TweetStream app</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2012, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/sandbox) a [GitLab](https://gitlab.com/korczis/sandbox).
 

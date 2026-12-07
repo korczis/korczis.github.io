@@ -3,7 +3,7 @@
 title = "maze-js"
 description = "maze-js: archivní projekt z kategorie Věda a vizualizace, 2016; poslední commit 18. listopadu 2016."
 template = "work.html"
-weight = 111
+weight = 112
 updated = "2016-11-18T15:50:18Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **maze-js** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 18. listopadu 2016; poslední [commit](@/glossary/commit.cs.md) je z 18. listopadu 2016. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 18. listopadu 2016; poslední [commit](@/glossary/commit.cs.md) je z 18. listopadu 2016. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/maze-js) a [GitLab](https://gitlab.com/korczis/maze-js).
 

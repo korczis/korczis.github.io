@@ -3,7 +3,7 @@
 title = "pdf_renderer"
 description = "pdf_renderer: projekt z kategorie Nástroje, hlavní jazyk Python, poslední commit 25. března 2024."
 template = "work.html"
-weight = 43
+weight = 44
 updated = "2024-03-25T16:33:15Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **pdf\_renderer** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (94,2 %), dále [Dockerfile](@/glossary/dockerfile.cs.md) a [Makefile](@/glossary/makefile.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. března 2024; poslední [commit](@/glossary/commit.cs.md) je z 25. března 2024. Zní „Initial commit“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. března 2024; poslední [commit](@/glossary/commit.cs.md) je z 25. března 2024. Zní „<span data-verbatim>Initial commit</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/pdf_renderer).
 

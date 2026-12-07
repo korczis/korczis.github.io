@@ -3,7 +3,7 @@
 title = "jetel"
 description = "jetel: archivní projekt z kategorie Data a GIS, hlavní jazyk Ruby, 2015–2016; poslední commit 28. září 2016."
 template = "work.html"
-weight = 118
+weight = 119
 updated = "2016-09-28T12:41:43Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **jetel** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (93,5 %), dále [HTML](@/glossary/html.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 2. listopadu 2015; poslední [commit](@/glossary/commit.cs.md) je z 28. září 2016. Zní „Fix Travis“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015–2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 2. listopadu 2015; poslední [commit](@/glossary/commit.cs.md) je z 28. září 2016. Zní „<span data-verbatim>Fix Travis</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015–2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/jetel) a [GitLab](https://gitlab.com/korczis/jetel).
 

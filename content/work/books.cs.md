@@ -3,7 +3,7 @@
 title = "books"
 description = "books: archivní projekt z kategorie Znalosti, 2013; poslední commit 20. prosince 2013."
 template = "work.html"
-weight = 198
+weight = 199
 updated = "2013-12-20T18:16:19Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **books** je projekt z kategorie [Znalosti](@/projects/knowledge.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. prosince 2013; poslední [commit](@/glossary/commit.cs.md) je z 20. prosince 2013. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. prosince 2013; poslední [commit](@/glossary/commit.cs.md) je z 20. prosince 2013. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/books) a [GitLab](https://gitlab.com/korczis/books).
 

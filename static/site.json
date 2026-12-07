@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-04T06:08:42Z",
-  "index": "2026-12-04T06:16:12Z"
+  "snapshot": "2026-12-06T18:37:45Z",
+  "index": "2026-12-06T19:22:31Z"
  },
  "pages": [
   {
@@ -398,7 +398,7 @@
    "url": "https://korczis.github.io/cs/glossary/",
    "lang": "cs",
    "title": "Slovník · Tomas Korcak",
-   "description": "282 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
+   "description": "283 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary.png",
@@ -2762,6 +2762,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/glossary/mediapipe/",
+   "lang": "cs",
+   "title": "MediaPipe (technologie)",
+   "description": "Strojové učení od Googlu, které běží přímo v zařízení; jeho Pose Landmarker najde v obrazu z kamery 33 bodů těla, v prohlížeči přes WebAssembly a GPU.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-mediapipe.png",
+   "keywords": [
+    "MediaPipe",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/glossary/meilisearch/",
    "lang": "cs",
    "title": "Meilisearch (technologie)",
@@ -4895,6 +4910,7 @@
    "keywords": [
     "Věda a vizualizace",
     "Oscilla",
+    "Prismatic BoxER",
     "algoglyph",
     "maze-rs",
     "big-png",
@@ -5795,22 +5811,22 @@
   {
    "url": "https://korczis.github.io/cs/work/",
    "lang": "cs",
-   "title": "Práce: 207 projektů od roku 2012 · Tomáš Korčák",
-   "description": "207 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 45 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
+   "title": "Práce: 208 projektů od roku 2012 · Tomáš Korčák",
+   "description": "208 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 46 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-work.png",
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
+    "prismatic-boxer",
+    "prismatic-majordomus",
+    "algoglyph",
     "sonic-playground",
     "korczis.github.io",
     "u-tygra",
-    "prismatic-majordomus",
     "prismatic-site",
-    "prismatic-flipperzero",
-    "algoglyph",
-    "oscilla"
+    "prismatic-flipperzero"
    ]
   },
   {
@@ -8734,6 +8750,30 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/work/prismatic-boxer/",
+   "lang": "cs",
+   "title": "Prismatic BoxER: Věda a vizualizace, TypeScript, 2026 · Tomáš Korčák",
+   "description": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku…",
+   "type": "project",
+   "category": "science",
+   "og_image": "https://korczis.github.io/og/cs-work-prismatic-boxer.png",
+   "keywords": [
+    "Prismatic BoxER",
+    "prismatic-boxer",
+    "Věda a vizualizace",
+    "TypeScript",
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "2026",
+    "GitHub",
+    "Tomáš Korčák",
+    "korczis"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/work/prismatic-flipperzero/",
    "lang": "cs",
    "title": "Prismatic Pocket: Znalosti, C, 2026 · Tomáš Korčák",
@@ -9870,7 +9910,7 @@
    "url": "https://korczis.github.io/glossary/",
    "lang": "en",
    "title": "Glossary · Tomas Korcak",
-   "description": "The 282 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
+   "description": "The 283 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary.png",
@@ -12218,6 +12258,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/glossary/mediapipe/",
+   "lang": "en",
+   "title": "MediaPipe (technology)",
+   "description": "Google's on-device machine-learning pipelines; its Pose Landmarker finds 33 body landmarks in a camera frame, in the browser through WebAssembly and the GPU.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-mediapipe.png",
+   "keywords": [
+    "MediaPipe",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/glossary/meilisearch/",
    "lang": "en",
    "title": "Meilisearch (technology)",
@@ -14335,6 +14390,7 @@
    "keywords": [
     "Science and visualisation",
     "Oscilla",
+    "Prismatic BoxER",
     "algoglyph",
     "maze-rs",
     "big-png",
@@ -15235,22 +15291,22 @@
   {
    "url": "https://korczis.github.io/work/",
    "lang": "en",
-   "title": "Work: 207 projects since 2012 · Tomas Korcak",
-   "description": "All 207 original repositories on GitHub and GitLab since 2012, each with its own page: 45 active in the last 48 months, the rest as dated archive.",
+   "title": "Work: 208 projects since 2012 · Tomas Korcak",
+   "description": "All 208 original repositories on GitHub and GitLab since 2012, each with its own page: 46 active in the last 48 months, the rest as dated archive.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/work.png",
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
+    "prismatic-boxer",
+    "prismatic-majordomus",
+    "algoglyph",
     "sonic-playground",
     "korczis.github.io",
     "u-tygra",
-    "prismatic-majordomus",
     "prismatic-site",
-    "prismatic-flipperzero",
-    "algoglyph",
-    "oscilla"
+    "prismatic-flipperzero"
    ]
   },
   {
@@ -18174,6 +18230,30 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/work/prismatic-boxer/",
+   "lang": "en",
+   "title": "Prismatic BoxER: Science and visualisation, 2026 · Tomas Korcak",
+   "description": "Turn on the camera; push-ups, arm circles and punches are counted and diagnosed.",
+   "type": "project",
+   "category": "science",
+   "og_image": "https://korczis.github.io/og/work-prismatic-boxer.png",
+   "keywords": [
+    "Prismatic BoxER",
+    "prismatic-boxer",
+    "Science and visualisation",
+    "TypeScript",
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "2026",
+    "GitHub",
+    "Tomas Korcak",
+    "korczis"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/work/prismatic-flipperzero/",
    "lang": "en",
    "title": "Prismatic Pocket: Knowledge in C, 2026 · Tomas Korcak",
@@ -19320,7 +19400,7 @@
    "name": "Science and visualisation",
    "description": "Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.",
    "url": "https://korczis.github.io/projects/science/",
-   "repositories": 12
+   "repositories": 13
   },
   {
    "key": "knowledge",
@@ -19410,6 +19490,24 @@
    "stack": [
     "JavaScript",
     "Web Audio"
+   ]
+  },
+  {
+   "name": "Prismatic BoxER",
+   "repo": "https://github.com/korczis/prismatic-boxer",
+   "url": "https://korczis.github.io/projects/?project=prismatic-boxer",
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "category": "science",
+   "tagline": "Turn on the camera; push-ups, arm circles and punches are counted and diagnosed.",
+   "stack": [
+    "TypeScript",
+    "MediaPipe",
+    "Rust",
+    "WebAssembly",
+    "p5.js",
+    "Apache ECharts",
+    "Alpine.js",
+    "Flowbite Pro"
    ]
   },
   {
@@ -19602,24 +19700,24 @@
  ],
  "repositories": [
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/prismatic-boxer/",
    "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    "en": "https://korczis.github.io/work/prismatic-boxer/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
    },
-   "github": "https://github.com/korczis/prismatic-majordomus",
+   "github": "https://github.com/korczis/prismatic-boxer",
    "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-04T05:20:02Z",
-   "last_commit": "2026-12-03T13:52:09Z",
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "created": "2026-12-06T16:52:20Z",
+   "active": "2026-12-06T19:13:19Z",
+   "last_commit": "2026-12-06T18:36:29Z",
    "period": 12,
    "archive": false,
-   "stars": 1,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -19636,8 +19734,50 @@
    "gitlab": null,
    "site": "https://korczis.github.io/sonic-playground/",
    "created": "2026-11-12T00:48:36Z",
-   "active": "2026-12-04T04:51:40Z",
-   "last_commit": "2026-12-04T04:22:13Z",
+   "active": "2026-12-06T18:54:14Z",
+   "last_commit": "2026-12-04T19:55:36Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+   },
+   "github": "https://github.com/korczis/prismatic-majordomus",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-06T18:39:24Z",
+   "last_commit": "2026-12-06T17:21:06Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-06T09:31:32Z",
+   "last_commit": "2026-12-06T09:31:28Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19657,8 +19797,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-04T00:34:08Z",
-   "last_commit": "2026-12-04T00:30:14Z",
+   "active": "2026-12-04T17:32:45Z",
+   "last_commit": "2026-12-04T17:32:42Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19743,27 +19883,6 @@
    "created": "2026-11-25T03:06:03Z",
    "active": "2026-11-28T20:29:14Z",
    "last_commit": "2026-11-28T20:28:40Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-11-25T17:12:47Z",
-   "last_commit": "2026-11-25T17:12:47Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -23950,16 +24069,16 @@
   }
  ],
  "counts": {
-  "github": 452,
+  "github": 453,
   "gitlab": 417,
-  "merged": 503,
-  "own": 207,
+  "merged": 504,
+  "own": 208,
   "forks": 251,
   "mirrors": 36,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 11
+  "supervised": 12
  }
 }

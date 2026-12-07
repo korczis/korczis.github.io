@@ -3,7 +3,7 @@
 title = "Prismatic site"
 description = "The public site of an OSINT platform, every page mined from its own source."
 template = "work.html"
-weight = 5
+weight = 7
 updated = "2026-12-01T03:07:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Prismatic site** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (68.3 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 29 November 2026; its latest [commit](@/glossary/commit.md) is from 1 December 2026. It reads “fix(gates): the live audit opens closed tabs and samples every kind of page”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 29 November 2026; its latest [commit](@/glossary/commit.md) is from 1 December 2026. It reads “<span data-verbatim>fix(gates): the live audit opens closed tabs and samples every kind of page</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Zola](@/glossary/zola.md), [Node.js](@/glossary/nodejs.md), [Apache ECharts](@/glossary/apache-echarts.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

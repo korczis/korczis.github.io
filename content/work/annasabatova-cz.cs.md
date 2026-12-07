@@ -3,7 +3,7 @@
 title = "annasabatova.cz"
 description = "annasabatova.cz: archivní projekt z kategorie Web, hlavní jazyk CSS, 2014; poslední commit 6. října 2014."
 template = "work.html"
-weight = 170
+weight = 171
 updated = "2014-10-06T23:15:13Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **annasabatova.cz** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [CSS](@/glossary/css.cs.md) (67 %), dále [JavaScript](@/glossary/javascript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 6. října 2014; poslední [commit](@/glossary/commit.cs.md) je z 6. října 2014. Zní „Add favicon“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 6. října 2014; poslední [commit](@/glossary/commit.cs.md) je z 6. října 2014. Zní „<span data-verbatim>Add favicon</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/annasabatova.cz) a [GitLab](https://gitlab.com/korczis/annasabatova-cz).
 

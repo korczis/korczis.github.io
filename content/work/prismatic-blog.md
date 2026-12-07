@@ -3,7 +3,7 @@
 title = "prismatic-blog"
 description = "Book Template is a starter template of [Zola][zola] with [book][book] theme, including automatic publishing feature to [GitHub Pages][github-pages]. Contains…"
 template = "work.html"
-weight = 32
+weight = 33
 updated = "2025-03-14T02:08:36Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **prismatic-blog** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [Dockerfile](@/glossary/dockerfile.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 14 March 2025; its latest [commit](@/glossary/commit.md) is from 14 March 2025. It reads “Initial commit”. That places it among the projects active in the last 24 months.
+The [repository](@/glossary/repository.md) was created on 14 March 2025; its latest [commit](@/glossary/commit.md) is from 14 March 2025. It reads “<span data-verbatim>Initial commit</span>”. That places it among the projects active in the last 24 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/prismatic-blog/>.
 

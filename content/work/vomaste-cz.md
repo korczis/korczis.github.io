@@ -3,7 +3,7 @@
 title = "vomaste.cz"
 description = "vomaste.cz: a project in Tools, main language JavaScript, last commit on 8 November 2026."
 template = "work.html"
-weight = 15
+weight = 16
 updated = "2026-11-08T20:48:37Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **vomaste.cz** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (81 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 21 July 2026; its latest [commit](@/glossary/commit.md) is from 8 November 2026. It reads “feat(validate): chyby tvaru záznamu říkají, co opravit”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 21 July 2026; its latest [commit](@/glossary/commit.md) is from 8 November 2026. It reads “<span data-verbatim>feat(validate): chyby tvaru záznamu říkají, co opravit</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitHub](https://github.com/korczis/vomaste.cz).
 

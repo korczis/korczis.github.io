@@ -3,7 +3,7 @@
 title = "docker-dstk"
 description = "Dockerized http://www.datasciencetoolkit.org. Archive, 2015; systems and infrastructure."
 template = "work.html"
-weight = 154
+weight = 155
 updated = "2015-06-07T10:39:46Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **docker-dstk** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [Shell](@/glossary/shell.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 6 June 2015; its latest [commit](@/glossary/commit.md) is from 7 June 2015. It reads “Working one”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 6 June 2015; its latest [commit](@/glossary/commit.md) is from 7 June 2015. It reads “<span data-verbatim>Working one</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/docker-dstk) and [GitLab](https://gitlab.com/korczis/docker-dstk).
 

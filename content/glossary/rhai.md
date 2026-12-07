@@ -3,7 +3,7 @@
 title = "Rhai"
 description = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling."
 template = "term.html"
-weight = 192
+weight = 193
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -44,7 +44,7 @@ Rhai is part of 2 of my public repositories, from 2026 to 2026.
 
 What it was for: [AI engineering](@/projects/ai.md) (1) and [Science and visualisation](@/projects/science.md) (1).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
 2 of these projects run as live sites.
 

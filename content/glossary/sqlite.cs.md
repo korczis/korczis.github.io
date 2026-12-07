@@ -3,7 +3,7 @@
 title = "SQLite"
 description = "Vestavěná SQL databáze v jediném souboru, bez serveru: nejrozšířenější databázový engine."
 template = "term.html"
-weight = 203
+weight = 204
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

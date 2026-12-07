@@ -3,7 +3,7 @@
 title = "skype-adapter-client"
 description = "Ruby client application for korczis/skype-adapter. Archive, 2013; libraries."
 template = "work.html"
-weight = 201
+weight = 202
 updated = "2013-05-01T20:29:51Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skype-adapter-client** is a project in [Libraries](@/projects/libraries.md).
 
-The [repository](@/glossary/repository.md) was created on 1 May 2013; its latest [commit](@/glossary/commit.md) is from 1 May 2013. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2013, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 1 May 2013; its latest [commit](@/glossary/commit.md) is from 1 May 2013. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2013, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/skype-adapter-client) and [GitLab](https://gitlab.com/korczis/skype-adapter-client).
 

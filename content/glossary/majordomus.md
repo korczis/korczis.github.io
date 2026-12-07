@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The owner's supervisory layer for AI-assisted work: one policy for every coding agent, scoped tasks, and finishes that must be proven."
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
-pages = ["about.md", "blog/daily-bilingual-blog.md", "hire.md", "interfaces.md", "quality.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "skills/compliance-mapping.md", "skills/data-room.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/ownership-analysis.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
-related = ["alpine-js", "flowbite-pro", "javascript", "github-actions", "html", "apache-echarts", "github-pages", "skill"]
+pages = ["about.md", "blog/daily-bilingual-blog.md", "hire.md", "interfaces.md", "quality.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/due-diligence.md", "services/m-and-a.md", "skills/data-room.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "javascript", "html", "dockerfile", "claude-api", "elixir"]
 og_title = "Majordomus: glossary"
 og_image = "og/glossary-majordomus.png"
 keywords = ["Majordomus", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ Majordomus is part of 5 of my public repositories, from 2024 to 2026.
 
 What it was for: [Knowledge](@/projects/knowledge.md) (1), [Media and art](@/projects/media.md) (1), [Science and visualisation](@/projects/science.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.
 
 4 of these projects run as live sites.
 

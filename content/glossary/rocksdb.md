@@ -3,7 +3,7 @@
 title = "RocksDB"
 description = "An embedded key-value store on a log-structured merge tree, tuned for fast storage and heavy write loads."
 template = "term.html"
-weight = 193
+weight = 194
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -3,7 +3,7 @@
 title = "rest-hello-world-benchmark"
 description = "Benchmark of Hello World REST Endpoint in various languages / frameworks"
 template = "work.html"
-weight = 47
+weight = 48
 updated = "2022-07-31T19:00:56Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **rest-hello-world-benchmark** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (66.7 %), with [CSS](@/glossary/css.md), [HTML](@/glossary/html.md) and [JavaScript](@/glossary/javascript.md).
 
-The [repository](@/glossary/repository.md) was created on 31 July 2022; its latest [commit](@/glossary/commit.md) is from 31 July 2022. It reads “add percentiles note”. With no commit in the last 48 months it is listed as archive: work from 2022, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 31 July 2022; its latest [commit](@/glossary/commit.md) is from 31 July 2022. It reads “<span data-verbatim>add percentiles note</span>”. With no commit in the last 48 months it is listed as archive: work from 2022, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/rest-hello-world-benchmark).
 

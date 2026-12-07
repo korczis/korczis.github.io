@@ -3,7 +3,7 @@
 title = "3d-print"
 description = "3d-print: archivní projekt z kategorie Nástroje, hlavní jazyk OpenSCAD, 2021; poslední commit 4. března 2021."
 template = "work.html"
-weight = 54
+weight = 55
 updated = "2021-03-04T02:46:59Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **3d-print** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [OpenSCAD](@/glossary/openscad.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. března 2021; poslední [commit](@/glossary/commit.cs.md) je z 4. března 2021. Zní „Fix typo“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2021, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. března 2021; poslední [commit](@/glossary/commit.cs.md) je z 4. března 2021. Zní „<span data-verbatim>Fix typo</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2021, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/3d-print).
 

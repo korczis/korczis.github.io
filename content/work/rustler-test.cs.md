@@ -3,7 +3,7 @@
 title = "rustler-test"
 description = "rustler-test: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Elixir, 2017; poslední commit 19. září 2017."
 template = "work.html"
-weight = 87
+weight = 88
 updated = "2017-09-19T19:26:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **rustler-test** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (74,4 %), dále [Rust](@/glossary/rust.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 18. června 2017; poslední [commit](@/glossary/commit.cs.md) je z 19. září 2017. Zní „Update to work with Erlang/OTP 20“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 18. června 2017; poslední [commit](@/glossary/commit.cs.md) je z 19. září 2017. Zní „<span data-verbatim>Update to work with Erlang/OTP 20</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/rustler-test) a [GitLab](https://gitlab.com/korczis/rustler-test).
 

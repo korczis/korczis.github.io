@@ -3,7 +3,7 @@
 title = "k8s-orbis-pictus"
 description = "k8s-orbis-pictus: archivní projekt z kategorie Systémy a infrastruktura, 2019; poslední commit 14. března 2019."
 template = "work.html"
-weight = 68
+weight = 69
 updated = "2019-03-14T14:08:30Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **k8s-orbis-pictus** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 14. března 2019; poslední [commit](@/glossary/commit.cs.md) je z 14. března 2019. Zní „Add some links“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 14. března 2019; poslední [commit](@/glossary/commit.cs.md) je z 14. března 2019. Zní „<span data-verbatim>Add some links</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/k8s-orbis-pictus) a [GitLab](https://gitlab.com/korczis/k8s-orbis-pictus).
 

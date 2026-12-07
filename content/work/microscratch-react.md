@@ -3,7 +3,7 @@
 title = "microscratch-react"
 description = "Rect version of microscratch. Archive, 2015; web. An archived project by Tomas Korcak, 2015."
 template = "work.html"
-weight = 152
+weight = 153
 updated = "2015-07-18T12:35:26Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **microscratch-react** is a project in [Web](@/projects/web.md).
 
-The [repository](@/glossary/repository.md) was created on 18 July 2015; its latest [commit](@/glossary/commit.md) is from 18 July 2015. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 18 July 2015; its latest [commit](@/glossary/commit.md) is from 18 July 2015. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/microscratch-react) and [GitLab](https://gitlab.com/korczis/microscratch-react).
 

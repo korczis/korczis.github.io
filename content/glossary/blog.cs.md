@@ -3,7 +3,7 @@
 title = "Blog"
 description = "Řada datovaných článků od nejnovějšího, každý krátký text na jedno téma; tady každý článek existuje česky i anglicky a nese štítky."
 template = "term.html"
-weight = 240
+weight = 241
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]

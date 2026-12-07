@@ -3,7 +3,7 @@
 title = "lola"
 description = "Loader & Launcher of Modular NodeJS Apps. Archive, 2013–2014; tools."
 template = "work.html"
-weight = 197
+weight = 198
 updated = "2014-01-03T14:43:03Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **lola** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 31 December 2013; its latest [commit](@/glossary/commit.md) is from 3 January 2014. It reads “Updated tests”. With no commit in the last 48 months it is listed as archive: work from 2013–2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 31 December 2013; its latest [commit](@/glossary/commit.md) is from 3 January 2014. It reads “<span data-verbatim>Updated tests</span>”. With no commit in the last 48 months it is listed as archive: work from 2013–2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/lola) and [GitLab](https://gitlab.com/korczis/lola).
 

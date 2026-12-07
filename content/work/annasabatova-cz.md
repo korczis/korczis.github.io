@@ -3,7 +3,7 @@
 title = "annasabatova.cz"
 description = "Petice za odvolani annysabatove.cz. Archive, 2014; web."
 template = "work.html"
-weight = 170
+weight = 171
 updated = "2014-10-06T23:15:13Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **annasabatova.cz** is a project in [Web](@/projects/web.md). Its code is written mainly in [CSS](@/glossary/css.md) (67 %), with [JavaScript](@/glossary/javascript.md).
 
-The [repository](@/glossary/repository.md) was created on 6 October 2014; its latest [commit](@/glossary/commit.md) is from 6 October 2014. It reads “Add favicon”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 6 October 2014; its latest [commit](@/glossary/commit.md) is from 6 October 2014. It reads “<span data-verbatim>Add favicon</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/annasabatova.cz) and [GitLab](https://gitlab.com/korczis/annasabatova-cz).
 

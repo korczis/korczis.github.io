@@ -3,7 +3,7 @@
 title = "nestravenkam"
 description = "Stravenky. Archive, 2019; web. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 62
+weight = 63
 updated = "2019-08-09T02:56:27Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **nestravenkam** is a project in [Web](@/projects/web.md). Its code is written mainly in [CSS](@/glossary/css.md) (62.2 %), with [HTML](@/glossary/html.md) and [JavaScript](@/glossary/javascript.md).
 
-The [repository](@/glossary/repository.md) was created on 9 August 2019; its latest [commit](@/glossary/commit.md) is from 9 August 2019. It reads “Create CNAME”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 9 August 2019; its latest [commit](@/glossary/commit.md) is from 9 August 2019. It reads “<span data-verbatim>Create CNAME</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/nestravenkam) and [GitLab](https://gitlab.com/korczis/nestravenkam).
 

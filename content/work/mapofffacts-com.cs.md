@@ -3,7 +3,7 @@
 title = "mapofffacts.com"
 description = "mapofffacts.com: archivní projekt z kategorie Data a GIS, 2015; poslední commit 14. listopadu 2015."
 template = "work.html"
-weight = 140
+weight = 141
 updated = "2015-11-14T22:01:23Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **mapofffacts.com** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 14. listopadu 2015; poslední [commit](@/glossary/commit.cs.md) je z 14. listopadu 2015. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 14. listopadu 2015; poslední [commit](@/glossary/commit.cs.md) je z 14. listopadu 2015. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/mapofffacts.com) a [GitLab](https://gitlab.com/korczis/mapofffacts-com).
 

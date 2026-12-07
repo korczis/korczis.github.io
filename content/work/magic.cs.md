@@ -3,7 +3,7 @@
 title = "magic"
 description = "magic: archivní projekt z kategorie Bezpečnost a OSINT, hlavní jazyk Rust, 2017; poslední commit 8. července 2017."
 template = "work.html"
-weight = 92
+weight = 93
 updated = "2017-07-08T19:01:38Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **magic** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (39 %), dále [JavaScript](@/glossary/javascript.cs.md), [Elixir](@/glossary/elixir.cs.md) a [Elm](@/glossary/elm.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 29. května 2017; poslední [commit](@/glossary/commit.cs.md) je z 8. července 2017. Zní „WIP“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 29. května 2017; poslední [commit](@/glossary/commit.cs.md) je z 8. července 2017. Zní „<span data-verbatim>WIP</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/magic) a [GitLab](https://gitlab.com/korczis/magic).
 

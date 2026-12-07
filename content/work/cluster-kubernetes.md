@@ -3,7 +3,7 @@
 title = "cluster-kubernetes"
 description = "Kubernetes Cluster. Archive, 2017–2018; systems and infrastructure."
 template = "work.html"
-weight = 82
+weight = 83
 updated = "2018-01-30T12:21:00Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **cluster-kubernetes** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [Shell](@/glossary/shell.md) (69.8 %), with [Smarty](@/glossary/smarty.md).
 
-The [repository](@/glossary/repository.md) was created on 14 March 2017; its latest [commit](@/glossary/commit.md) is from 30 January 2018. It reads “Add postgresql”. With no commit in the last 48 months it is listed as archive: work from 2017–2018, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 14 March 2017; its latest [commit](@/glossary/commit.md) is from 30 January 2018. It reads “<span data-verbatim>Add postgresql</span>”. With no commit in the last 48 months it is listed as archive: work from 2017–2018, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/cluster-kubernetes) and [GitLab](https://gitlab.com/korczis/cluster-kubernetes).
 

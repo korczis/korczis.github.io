@@ -3,7 +3,7 @@
 title = "WebSocket"
 description = "A protocol for a persistent, two-way connection between browser and server over a single TCP socket."
 template = "term.html"
-weight = 230
+weight = 231
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

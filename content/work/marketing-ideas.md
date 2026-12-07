@@ -3,7 +3,7 @@
 title = "marketing-ideas"
 description = "marketing-ideas: a project in Tools, last commit on 17 April 2024."
 template = "work.html"
-weight = 42
+weight = 43
 updated = "2024-04-17T15:33:10Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **marketing-ideas** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 17 April 2024; its latest [commit](@/glossary/commit.md) is from 17 April 2024. It reads “Update README.md”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 17 April 2024; its latest [commit](@/glossary/commit.md) is from 17 April 2024. It reads “<span data-verbatim>Update README.md</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/marketing-ideas).
 

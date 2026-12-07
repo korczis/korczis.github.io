@@ -134,8 +134,8 @@ en = ", with {list}"
 cs = ", dále {list}"
 
 [derive_work_message]
-en = " It reads “{message}”."
-cs = " Zní „{message}“."
+en = " It reads “<span data-verbatim>{message}</span>”."
+cs = " Zní „<span data-verbatim>{message}</span>“."
 
 [derive_work_history]
 en = "The [[repository|repository]] was created on {created}; its latest [[commit|commit]] is from {last}.{message} That places it among the projects active in the last {period} months."

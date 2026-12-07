@@ -3,7 +3,7 @@
 title = "server-nixos"
 description = "NixOS Configuration. Archive, 2019; systems and infrastructure."
 template = "work.html"
-weight = 71
+weight = 72
 updated = "2019-02-06T06:42:06Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **server-nixos** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [Shell](@/glossary/shell.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 3 February 2019; its latest [commit](@/glossary/commit.md) is from 6 February 2019. It reads “WiP”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 3 February 2019; its latest [commit](@/glossary/commit.md) is from 6 February 2019. It reads “<span data-verbatim>WiP</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/server-nixos) and [GitLab](https://gitlab.com/korczis/server-nixos).
 

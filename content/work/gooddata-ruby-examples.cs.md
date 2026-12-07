@@ -3,7 +3,7 @@
 title = "gooddata-ruby-examples"
 description = "gooddata-ruby-examples: archivní projekt z kategorie Data a GIS, hlavní jazyk HTML, 2014–2015; poslední commit 30. července 2015."
 template = "work.html"
-weight = 149
+weight = 150
 updated = "2015-07-30T11:35:40Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata-ruby-examples** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [HTML](@/glossary/html.cs.md) (86,3 %), dále [Ruby](@/glossary/ruby.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 19. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 30. července 2015. Zní „Single sign on documentation“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 19. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 30. července 2015. Zní „<span data-verbatim>Single sign on documentation</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gooddata-ruby-examples) a [GitLab](https://gitlab.com/korczis/gooddata-ruby-examples).
 

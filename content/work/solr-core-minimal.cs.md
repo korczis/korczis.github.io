@@ -3,7 +3,7 @@
 title = "solr-core-minimal"
 description = "solr-core-minimal: archivní projekt z kategorie Data a GIS, hlavní jazyk XSLT, 2014; poslední commit 5. února 2014."
 template = "work.html"
-weight = 194
+weight = 195
 updated = "2014-02-05T18:40:20Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **solr-core-minimal** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [XSLT](@/glossary/xslt.cs.md) (49,8 %), dále [JavaScript](@/glossary/javascript.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 5. února 2014; poslední [commit](@/glossary/commit.cs.md) je z 5. února 2014. Zní „Removed uncessary stuff“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 5. února 2014; poslední [commit](@/glossary/commit.cs.md) je z 5. února 2014. Zní „<span data-verbatim>Removed uncessary stuff</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/solr-core-minimal) a [GitLab](https://gitlab.com/korczis/solr-core-minimal).
 

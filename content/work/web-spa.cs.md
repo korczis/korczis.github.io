@@ -3,7 +3,7 @@
 title = "web-spa"
 description = "web-spa: archivní projekt z kategorie Web, hlavní jazyk JavaScript, 2017; poslední commit 19. července 2017."
 template = "work.html"
-weight = 91
+weight = 92
 updated = "2017-07-19T21:25:17Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **web-spa** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (43,4 %), dále [Elixir](@/glossary/elixir.cs.md), [Elm](@/glossary/elm.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 9. července 2017; poslední [commit](@/glossary/commit.cs.md) je z 19. července 2017. Zní „More modularization“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 9. července 2017; poslední [commit](@/glossary/commit.cs.md) je z 19. července 2017. Zní „<span data-verbatim>More modularization</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/web-spa) a [GitLab](https://gitlab.com/korczis/web-spa).
 

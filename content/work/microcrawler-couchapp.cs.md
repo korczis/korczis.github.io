@@ -3,7 +3,7 @@
 title = "microcrawler-couchapp"
 description = "microcrawler-couchapp: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2014; poslední commit 22. června 2014."
 template = "work.html"
-weight = 187
+weight = 188
 updated = "2014-06-22T01:04:23Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **microcrawler-couchapp** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %), dále [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 22. června 2014. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 22. června 2014. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/microcrawler-couchapp) a [GitLab](https://gitlab.com/korczis/microcrawler-couchapp).
 

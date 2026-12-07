@@ -3,7 +3,7 @@
 title = "in-rust-we-trust"
 description = "in-rust-we-trust: archivní projekt z kategorie Nástroje, 2017; poslední commit 11. října 2017."
 template = "work.html"
-weight = 85
+weight = 86
 updated = "2017-10-11T15:15:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **in-rust-we-trust** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. října 2017; poslední [commit](@/glossary/commit.cs.md) je z 11. října 2017. Zní „Create README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. října 2017; poslední [commit](@/glossary/commit.cs.md) je z 11. října 2017. Zní „<span data-verbatim>Create README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/in-rust-we-trust) a [GitLab](https://gitlab.com/korczis/in-rust-we-trust).
 

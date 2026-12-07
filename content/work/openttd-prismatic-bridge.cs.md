@@ -3,7 +3,7 @@
 title = "openttd-prismatic-bridge"
 description = "openttd-prismatic-bridge: projekt z kategorie Média a umění, hlavní jazyk Python, poslední commit 19. listopadu 2026."
 template = "work.html"
-weight = 10
+weight = 11
 updated = "2026-11-19T00:49:27Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **openttd-prismatic-bridge** je projekt z kategorie [Média a umění](@/projects/media.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (37,9 %), dále [Squirrel](@/glossary/squirrel.cs.md), [HTML](@/glossary/html.cs.md) a [JavaScript](@/glossary/javascript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 23. července 2026; poslední [commit](@/glossary/commit.cs.md) je z 19. listopadu 2026. Zní „Fix: the brand menu keeps an open submenu through its status refresh, and pages revalidate their scripts“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 23. července 2026; poslední [commit](@/glossary/commit.cs.md) je z 19. listopadu 2026. Zní „<span data-verbatim>Fix: the brand menu keeps an open submenu through its status refresh, and pages revalidate their scripts</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/openttd-prismatic-bridge).
 

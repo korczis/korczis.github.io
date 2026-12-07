@@ -3,7 +3,7 @@
 title = "gdc-dumpator"
 description = "gdc-dumpator: archivní projekt z kategorie Nástroje, hlavní jazyk Ruby, 2017; poslední commit 10. listopadu 2017."
 template = "work.html"
-weight = 84
+weight = 85
 updated = "2017-11-10T14:53:00Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gdc-dumpator** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 8. listopadu 2017; poslední [commit](@/glossary/commit.cs.md) je z 10. listopadu 2017. Zní „More hacks“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 8. listopadu 2017; poslední [commit](@/glossary/commit.cs.md) je z 10. listopadu 2017. Zní „<span data-verbatim>More hacks</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gdc-dumpator) a [GitLab](https://gitlab.com/korczis/gdc-dumpator).
 

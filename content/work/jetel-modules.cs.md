@@ -3,7 +3,7 @@
 title = "jetel-modules"
 description = "jetel-modules: archivní projekt z kategorie Data a GIS, 2015; poslední commit 7. listopadu 2015."
 template = "work.html"
-weight = 141
+weight = 142
 updated = "2015-11-07T01:37:33Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **jetel-modules** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 7. listopadu 2015; poslední [commit](@/glossary/commit.cs.md) je z 7. listopadu 2015. Zní „Create modules.json“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 7. listopadu 2015; poslední [commit](@/glossary/commit.cs.md) je z 7. listopadu 2015. Zní „<span data-verbatim>Create modules.json</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/jetel-modules) a [GitLab](https://gitlab.com/korczis/jetel-modules).
 

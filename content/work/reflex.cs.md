@@ -3,7 +3,7 @@
 title = "reflex"
 description = "reflex: archivní projekt z kategorie Nástroje, hlavní jazyk C#, 2012; poslední commit 19. srpna 2012."
 template = "work.html"
-weight = 206
+weight = 207
 updated = "2012-08-19T23:40:52Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **reflex** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [C#](@/glossary/csharp.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 19. srpna 2012; poslední [commit](@/glossary/commit.cs.md) je z 19. srpna 2012. Zní „Initial add“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2012, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 19. srpna 2012; poslední [commit](@/glossary/commit.cs.md) je z 19. srpna 2012. Zní „<span data-verbatim>Initial add</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2012, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/reflex) a [GitLab](https://gitlab.com/korczis/reflex).
 

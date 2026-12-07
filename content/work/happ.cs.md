@@ -3,7 +3,7 @@
 title = "happ"
 description = "happ: archivní projekt z kategorie Učení a experimenty, hlavní jazyk C++, 2021; poslední commit 3. června 2021."
 template = "work.html"
-weight = 52
+weight = 53
 updated = "2021-06-03T20:11:52Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **happ** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [C++](@/glossary/cpp.cs.md) (62,7 %), dále [Objective-C](@/glossary/objective-c.cs.md), [Swift](@/glossary/swift.cs.md) a [Rust](@/glossary/rust.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 23. dubna 2021; poslední [commit](@/glossary/commit.cs.md) je z 3. června 2021. Zní „Improve Charts“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2021, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 23. dubna 2021; poslední [commit](@/glossary/commit.cs.md) je z 3. června 2021. Zní „<span data-verbatim>Improve Charts</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2021, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/happ) a [GitLab](https://gitlab.com/korczis/happ).
 

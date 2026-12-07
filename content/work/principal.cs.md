@@ -3,7 +3,7 @@
 title = "principal"
 description = "principal: archivní projekt z kategorie Nástroje, 2014; poslední commit 24. června 2014."
 template = "work.html"
-weight = 186
+weight = 187
 updated = "2014-06-24T09:13:27Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **principal** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. června 2014; poslední [commit](@/glossary/commit.cs.md) je z 24. června 2014. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. června 2014; poslední [commit](@/glossary/commit.cs.md) je z 24. června 2014. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/principal) a [GitLab](https://gitlab.com/korczis/principal).
 

@@ -3,7 +3,7 @@
 title = "tinder-nomics"
 description = "tinder-nomics: projekt z kategorie Nástroje, poslední commit 4. února 2026."
 template = "work.html"
-weight = 20
+weight = 21
 updated = "2026-02-04T23:37:13Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **tinder-nomics** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. srpna 2025; poslední [commit](@/glossary/commit.cs.md) je z 4. února 2026. Zní „feat(aiad): inject AIAD v1.0.0 infrastructure“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. srpna 2025; poslední [commit](@/glossary/commit.cs.md) je z 4. února 2026. Zní „<span data-verbatim>feat(aiad): inject AIAD v1.0.0 infrastructure</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/tinder-nomics).
 

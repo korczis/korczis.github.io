@@ -3,7 +3,7 @@
 title = "zdeny-docker"
 description = "zdeny-docker: an archived project in Systems and infrastructure, main language Dockerfile, 2019; last commit on 26 March 2019."
 template = "work.html"
-weight = 67
+weight = 68
 updated = "2019-03-26T20:48:19Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **zdeny-docker** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [Dockerfile](@/glossary/dockerfile.md) (61.3 %), with [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 24 March 2019; its latest [commit](@/glossary/commit.md) is from 26 March 2019. It reads “Add .editorconfig”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 24 March 2019; its latest [commit](@/glossary/commit.md) is from 26 March 2019. It reads “<span data-verbatim>Add .editorconfig</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/zdeny-docker) and [GitLab](https://gitlab.com/korczis/zdeny-docker).
 

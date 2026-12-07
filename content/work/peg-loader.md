@@ -3,7 +3,7 @@
 title = "peg-loader"
 description = "Peg.js grammar loader. Archive, 2016; tools. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 134
+weight = 135
 updated = "2016-04-26T19:04:37Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **peg-loader** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 26 April 2016; its latest [commit](@/glossary/commit.md) is from 26 April 2016. It reads “Version 0.0.2”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 26 April 2016; its latest [commit](@/glossary/commit.md) is from 26 April 2016. It reads “<span data-verbatim>Version 0.0.2</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/peg-loader) and [GitLab](https://gitlab.com/korczis/peg-loader).
 

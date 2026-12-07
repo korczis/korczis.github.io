@@ -3,7 +3,7 @@
 title = "big-png"
 description = "Kompresní kuriozita: obrovské PNG v malém souboru."
 template = "work.html"
-weight = 147
+weight = 148
 updated = "2015-09-02T21:47:37Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **big-png** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 2. září 2015; poslední [commit](@/glossary/commit.cs.md) je z 2. září 2015. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 2. září 2015; poslední [commit](@/glossary/commit.cs.md) je z 2. září 2015. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/big-png) a [GitLab](https://gitlab.com/korczis/big-png).
 

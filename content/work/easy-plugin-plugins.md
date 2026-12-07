@@ -3,7 +3,7 @@
 title = "easy-plugin-plugins"
 description = "easy-plugin-plugins: an archived project in Libraries, main language Rust, 2016; last commit on 15 October 2016."
 template = "work.html"
-weight = 116
+weight = 117
 updated = "2016-10-15T21:00:00Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **easy-plugin-plugins** is a project in [Libraries](@/projects/libraries.md). Its code is written mainly in [Rust](@/glossary/rust.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 15 October 2016; its latest [commit](@/glossary/commit.md) is from 15 October 2016. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 15 October 2016; its latest [commit](@/glossary/commit.md) is from 15 October 2016. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/easy-plugin-plugins) and [GitLab](https://gitlab.com/korczis/easy-plugin-plugins).
 

@@ -3,7 +3,7 @@
 title = "mapoffacts"
 description = "mapoffacts: an archived project in Tools, main language JavaScript, 2017; last commit on 22 August 2017."
 template = "work.html"
-weight = 90
+weight = 91
 updated = "2017-08-22T22:23:19Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **mapoffacts** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (37.5 %), with [Elixir](@/glossary/elixir.md), [Elm](@/glossary/elm.md) and [Rust](@/glossary/rust.md).
 
-The [repository](@/glossary/repository.md) was created on 21 July 2017; its latest [commit](@/glossary/commit.md) is from 22 August 2017. It reads “WIP”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 21 July 2017; its latest [commit](@/glossary/commit.md) is from 22 August 2017. It reads “<span data-verbatim>WIP</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/mapoffacts) and [GitLab](https://gitlab.com/korczis/mapoffacts).
 

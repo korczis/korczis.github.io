@@ -3,7 +3,7 @@
 title = "ReadingPhoneNumbersInRealTime"
 description = "Analyze and filter phone numbers from text recognized in live capture, building evidence over time."
 template = "work.html"
-weight = 51
+weight = 52
 updated = "2021-08-12T04:53:59Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ReadingPhoneNumbersInRealTime** is a project in [Knowledge](@/projects/knowledge.md). Its code is written mainly in [Swift](@/glossary/swift.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 12 August 2021; its latest [commit](@/glossary/commit.md) is from 12 August 2021. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2021, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 12 August 2021; its latest [commit](@/glossary/commit.md) is from 12 August 2021. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2021, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/ReadingPhoneNumbersInRealTime).
 

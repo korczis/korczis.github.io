@@ -3,7 +3,7 @@
 title = "MinervaEye"
 description = "iOS application for book management. Archive, 2020–2021; knowledge."
 template = "work.html"
-weight = 53
+weight = 54
 updated = "2021-05-08T22:40:45Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **MinervaEye** is a project in [Knowledge](@/projects/knowledge.md). Its code is written mainly in [Swift](@/glossary/swift.md) (99.2 %), with [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 26 April 2020; its latest [commit](@/glossary/commit.md) is from 8 May 2021. It reads “Fix loding covers”. With no commit in the last 48 months it is listed as archive: work from 2020–2021, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 26 April 2020; its latest [commit](@/glossary/commit.md) is from 8 May 2021. It reads “<span data-verbatim>Fix loding covers</span>”. With no commit in the last 48 months it is listed as archive: work from 2020–2021, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/MinervaEye).
 

@@ -3,7 +3,7 @@
 title = "MindScape"
 description = "MindScape: projekt z kategorie Nástroje, poslední commit 18. února 2023."
 template = "work.html"
-weight = 44
+weight = 45
 updated = "2023-02-18T16:21:16Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **MindScape** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 18. února 2023; poslední [commit](@/glossary/commit.cs.md) je z 18. února 2023. Zní „Add README.md“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 18. února 2023; poslední [commit](@/glossary/commit.cs.md) je z 18. února 2023. Zní „<span data-verbatim>Add README.md</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/MindScape).
 

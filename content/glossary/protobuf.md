@@ -3,7 +3,7 @@
 title = "Protocol Buffers"
 description = "Google's language-neutral binary serialisation format, with schemas in .proto files compiled to code."
 template = "term.html"
-weight = 181
+weight = 182
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

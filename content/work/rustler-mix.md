@@ -3,7 +3,7 @@
 title = "rustler_mix"
 description = "Rustler Mix. Archive, 2016; tools. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 115
+weight = 116
 updated = "2016-10-18T14:12:22Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **rustler\_mix** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (76.9 %), with [Erlang](@/glossary/erlang.md) and [Rust](@/glossary/rust.md).
 
-The [repository](@/glossary/repository.md) was created on 17 October 2016; its latest [commit](@/glossary/commit.md) is from 18 October 2016. It reads “New version of rustler\_mix”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 17 October 2016; its latest [commit](@/glossary/commit.md) is from 18 October 2016. It reads “<span data-verbatim>New version of rustler\_mix</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/rustler_mix) and [GitLab](https://gitlab.com/korczis/rustler_mix).
 

@@ -3,7 +3,7 @@
 title = "el-magico-cache"
 description = "Elixir Cache. Active in the last 48 months; tools."
 template = "work.html"
-weight = 45
+weight = 46
 updated = "2023-01-27T17:10:03Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **el-magico-cache** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (82.5 %), with [Shell](@/glossary/shell.md), [Makefile](@/glossary/makefile.md) and [Nix](@/glossary/nix.md).
 
-The [repository](@/glossary/repository.md) was created on 26 January 2023; its latest [commit](@/glossary/commit.md) is from 27 January 2023. It reads “simple cache”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 26 January 2023; its latest [commit](@/glossary/commit.md) is from 27 January 2023. It reads “<span data-verbatim>simple cache</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitHub](https://github.com/korczis/el-magico-cache).
 

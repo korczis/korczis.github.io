@@ -3,7 +3,7 @@
 title = "edna"
 description = "Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům…"
 template = "work.html"
-weight = 25
+weight = 26
 updated = "2025-09-02T10:22:20Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **edna** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 2. září 2025; poslední [commit](@/glossary/commit.cs.md) je z 2. září 2025. Zní „Edit README.md“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 2. září 2025; poslední [commit](@/glossary/commit.cs.md) je z 2. září 2025. Zní „<span data-verbatim>Edit README.md</span>“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/edna).
 

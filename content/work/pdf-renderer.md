@@ -3,7 +3,7 @@
 title = "pdf_renderer"
 description = "Create a service that accepts PDF files containing one or more pages. These pages should be rendered to “normalized png” files: they should fit into a 1200x1600…"
 template = "work.html"
-weight = 43
+weight = 44
 updated = "2024-03-25T16:33:15Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **pdf\_renderer** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Python](@/glossary/python.md) (94.2 %), with [Dockerfile](@/glossary/dockerfile.md) and [Makefile](@/glossary/makefile.md).
 
-The [repository](@/glossary/repository.md) was created on 24 March 2024; its latest [commit](@/glossary/commit.md) is from 25 March 2024. It reads “Initial commit”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 24 March 2024; its latest [commit](@/glossary/commit.md) is from 25 March 2024. It reads “<span data-verbatim>Initial commit</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/pdf_renderer).
 

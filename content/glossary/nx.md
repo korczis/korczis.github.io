@@ -3,7 +3,7 @@
 title = "Nx"
 description = "Numerical Elixir: multi-dimensional tensors with compilers to CPU and GPU, the base of machine learning on the BEAM."
 template = "term.html"
-weight = 159
+weight = 160
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

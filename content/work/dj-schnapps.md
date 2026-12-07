@@ -3,7 +3,7 @@
 title = "dj-schnapps"
 description = "Dj Schnapps. Archive, 2019; media and art. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 59
+weight = 60
 updated = "2019-11-26T22:13:03Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **dj-schnapps** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (59.9 %), with [CSS](@/glossary/css.md), [JavaScript](@/glossary/javascript.md) and [M4](@/glossary/m4.md).
 
-The [repository](@/glossary/repository.md) was created on 26 October 2019; its latest [commit](@/glossary/commit.md) is from 26 November 2019. It reads “First example project (Ableton Live)”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 26 October 2019; its latest [commit](@/glossary/commit.md) is from 26 November 2019. It reads “<span data-verbatim>First example project (Ableton Live)</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/dj-schnapps) and [GitLab](https://gitlab.com/korczis/dj-schnapps).
 

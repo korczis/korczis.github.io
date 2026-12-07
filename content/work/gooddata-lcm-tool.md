@@ -3,7 +3,7 @@
 title = "gooddata-lcm-tool"
 description = "gooddata-lcm-tool: an archived project in Data and GIS, main language Ruby, 2016; last commit on 21 October 2016."
 template = "work.html"
-weight = 114
+weight = 115
 updated = "2016-10-21T15:49:15Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata-lcm-tool** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 19 August 2016; its latest [commit](@/glossary/commit.md) is from 21 October 2016. It reads “Merge branch 'master' of github.com:korczis/gooddata-lcm-tool”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 19 August 2016; its latest [commit](@/glossary/commit.md) is from 21 October 2016. It reads “<span data-verbatim>Merge branch 'master' of github.com:korczis/gooddata-lcm-tool</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/gooddata-lcm-tool) and [GitLab](https://gitlab.com/korczis/gooddata-lcm-tool).
 

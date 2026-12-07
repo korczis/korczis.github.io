@@ -3,7 +3,7 @@
 title = "microcrawler-js"
 description = "microcrawler-js: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016; poslední commit 3. září 2016."
 template = "work.html"
-weight = 121
+weight = 122
 updated = "2016-09-03T23:05:17Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler-js** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (96,1 %), dále [Shell](@/glossary/shell.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md) a [Makefile](@/glossary/makefile.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 3. září 2016. Zní „Merge branch 'master' of github.com:ApolloCrawler/microcrawler“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 3. září 2016. Zní „<span data-verbatim>Merge branch 'master' of github.com:ApolloCrawler/microcrawler</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-js).
 

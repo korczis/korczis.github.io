@@ -3,7 +3,7 @@
 title = "prismatic"
 description = "prismatic: projekt z kategorie Nástroje, hlavní jazyk Elixir, poslední commit 4. srpna 2025."
 template = "work.html"
-weight = 29
+weight = 30
 updated = "2025-08-04T17:45:57Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **prismatic** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (78,4 %), dále [JavaScript](@/glossary/javascript.cs.md), [Python](@/glossary/python.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. července 2025; poslední [commit](@/glossary/commit.cs.md) je z 4. srpna 2025. Zní „chore: updates“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. července 2025; poslední [commit](@/glossary/commit.cs.md) je z 4. srpna 2025. Zní „<span data-verbatim>chore: updates</span>“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic).
 

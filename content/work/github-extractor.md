@@ -3,7 +3,7 @@
 title = "github-extractor"
 description = "Extracts Data From Github. Archive, 2014; data and gis."
 template = "work.html"
-weight = 189
+weight = 190
 updated = "2014-05-14T06:48:18Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **github-extractor** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 14 May 2014; its latest [commit](@/glossary/commit.md) is from 14 May 2014. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 14 May 2014; its latest [commit](@/glossary/commit.md) is from 14 May 2014. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/github-extractor) and [GitLab](https://gitlab.com/korczis/github-extractor).
 

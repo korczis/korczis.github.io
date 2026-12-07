@@ -3,7 +3,7 @@
 title = "Vagrant"
 description = "Nástroj, který podle souboru Vagrantfile staví reprodukovatelné vývojové virtuální stroje."
 template = "term.html"
-weight = 220
+weight = 221
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

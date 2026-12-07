@@ -3,7 +3,7 @@
 title = "Test-Elixir"
 description = "Test-Elixir: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Elixir, 2017; poslední commit 16. září 2017."
 template = "work.html"
-weight = 88
+weight = 89
 updated = "2017-09-16T09:55:43Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Test-Elixir** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (80,8 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 15. září 2017; poslední [commit](@/glossary/commit.cs.md) je z 16. září 2017. Zní „Cosmetics“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 15. září 2017; poslední [commit](@/glossary/commit.cs.md) je z 16. září 2017. Zní „<span data-verbatim>Cosmetics</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/Test-Elixir) a [GitLab](https://gitlab.com/korczis/Test-Elixir).
 

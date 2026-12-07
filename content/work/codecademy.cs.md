@@ -3,7 +3,7 @@
 title = "codecademy"
 description = "codecademy: archivní projekt z kategorie Nástroje, hlavní jazyk Ruby, 2014; poslední commit 20. května 2014."
 template = "work.html"
-weight = 188
+weight = 189
 updated = "2014-05-20T05:53:58Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **codecademy** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 20. května 2014. Zní „Update 01\_Hladovec.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 20. května 2014. Zní „<span data-verbatim>Update 01\_Hladovec.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/codecademy) a [GitLab](https://gitlab.com/korczis/codecademy).
 

@@ -3,7 +3,7 @@
 title = "astudo"
 description = "astudo: an archived project in Tools, main language Elixir, 2022; last commit on 1 May 2022."
 template = "work.html"
-weight = 49
+weight = 50
 updated = "2022-05-01T16:05:33Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **astudo** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (59.4 %), with [CSS](@/glossary/css.md), [Rust](@/glossary/rust.md) and [Dockerfile](@/glossary/dockerfile.md).
 
-The [repository](@/glossary/repository.md) was created on 29 April 2022; its latest [commit](@/glossary/commit.md) is from 1 May 2022. It reads “feat: first version”. With no commit in the last 48 months it is listed as archive: work from 2022, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 29 April 2022; its latest [commit](@/glossary/commit.md) is from 1 May 2022. It reads “<span data-verbatim>feat: first version</span>”. With no commit in the last 48 months it is listed as archive: work from 2022, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/astudo).
 

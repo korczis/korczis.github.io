@@ -3,7 +3,7 @@
 title = "lethe.it"
 description = "lethe.it: archivní projekt z kategorie Nástroje, hlavní jazyk JavaScript, 2014–2015; poslední commit 17. ledna 2015."
 template = "work.html"
-weight = 166
+weight = 167
 updated = "2015-01-17T00:45:58Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **lethe.it** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (99,9 %), dále [Shell](@/glossary/shell.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. prosince 2014; poslední [commit](@/glossary/commit.cs.md) je z 17. ledna 2015. Zní „Split deps“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. prosince 2014; poslední [commit](@/glossary/commit.cs.md) je z 17. ledna 2015. Zní „<span data-verbatim>Split deps</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/lethe.it) a [GitLab](https://gitlab.com/korczis/lethe-it).
 

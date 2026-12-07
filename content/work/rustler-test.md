@@ -3,7 +3,7 @@
 title = "rustler-test"
 description = "Working Example of Rustler - Safe Rust bridge for creating Erlang NIF functions"
 template = "work.html"
-weight = 87
+weight = 88
 updated = "2017-09-19T19:26:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **rustler-test** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (74.4 %), with [Rust](@/glossary/rust.md).
 
-The [repository](@/glossary/repository.md) was created on 18 June 2017; its latest [commit](@/glossary/commit.md) is from 19 September 2017. It reads “Update to work with Erlang/OTP 20”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 18 June 2017; its latest [commit](@/glossary/commit.md) is from 19 September 2017. It reads “<span data-verbatim>Update to work with Erlang/OTP 20</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/rustler-test) and [GitLab](https://gitlab.com/korczis/rustler-test).
 

@@ -3,7 +3,7 @@
 title = "kuzu-ex"
 description = "kuzu-ex: projekt z kategorie Data a GIS, hlavní jazyk Elixir, poslední commit 29. listopadu 2024."
 template = "work.html"
-weight = 33
+weight = 34
 updated = "2024-11-29T05:06:28Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **kuzu-ex** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (97,6 %), dále [Python](@/glossary/python.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. října 2024; poslední [commit](@/glossary/commit.cs.md) je z 29. listopadu 2024. Zní „feat: tweak loading url“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. října 2024; poslední [commit](@/glossary/commit.cs.md) je z 29. listopadu 2024. Zní „<span data-verbatim>feat: tweak loading url</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/kuzu-ex).
 

@@ -3,7 +3,7 @@
 title = "skull-cpp"
 description = "C++ Skull. Archive, 2014–2015; learning and experiments."
 template = "work.html"
-weight = 150
+weight = 151
 updated = "2015-07-24T13:54:50Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-cpp** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [CMake](@/glossary/cmake.md) (67.2 %), with [Makefile](@/glossary/makefile.md) and [C++](@/glossary/cpp.md).
 
-The [repository](@/glossary/repository.md) was created on 22 July 2014; its latest [commit](@/glossary/commit.md) is from 24 July 2015. It reads “Added boost”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 22 July 2014; its latest [commit](@/glossary/commit.md) is from 24 July 2015. It reads “<span data-verbatim>Added boost</span>”. With no commit in the last 48 months it is listed as archive: work from 2014–2015, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/skull-cpp) and [GitLab](https://gitlab.com/korczis/skull-cpp).
 

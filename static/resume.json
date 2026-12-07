@@ -207,6 +207,15 @@
    ]
   },
   {
+   "name": "TypeScript",
+   "url": "https://korczis.github.io/glossary/typescript/",
+   "keywords": [
+    "prismatic-boxer",
+    "algoglyph",
+    "dispatcher"
+   ]
+  },
+  {
    "name": "C#",
    "url": "https://korczis.github.io/glossary/csharp/",
    "keywords": [
@@ -222,15 +231,6 @@
     "ReadingPhoneNumbersInRealTime",
     "MinervaEye",
     "bc-apple"
-   ]
-  },
-  {
-   "name": "TypeScript",
-   "url": "https://korczis.github.io/glossary/typescript/",
-   "keywords": [
-    "algoglyph",
-    "dispatcher",
-    "ts-logger"
    ]
   },
   {
@@ -323,6 +323,7 @@
    "name": "Alpine.js",
    "url": "https://korczis.github.io/glossary/alpine-js/",
    "keywords": [
+    "Prismatic BoxER",
     "algoglyph",
     "Kompendium",
     "Prismatic site",
@@ -333,6 +334,7 @@
    "name": "Apache ECharts",
    "url": "https://korczis.github.io/glossary/apache-echarts/",
    "keywords": [
+    "Prismatic BoxER",
     "algoglyph",
     "Kompendium",
     "Prismatic site",
@@ -343,6 +345,7 @@
    "name": "Flowbite Pro",
    "url": "https://korczis.github.io/glossary/flowbite-pro/",
    "keywords": [
+    "Prismatic BoxER",
     "algoglyph",
     "Kompendium",
     "Prismatic site",
@@ -368,6 +371,14 @@
    ]
   },
   {
+   "name": "p5.js",
+   "url": "https://korczis.github.io/glossary/p5-js/",
+   "keywords": [
+    "Prismatic BoxER",
+    "algoglyph"
+   ]
+  },
+  {
    "name": "Cytoscape.js",
    "url": "https://korczis.github.io/glossary/cytoscape-js/",
    "keywords": [
@@ -389,17 +400,17 @@
    ]
   },
   {
+   "name": "MediaPipe",
+   "url": "https://korczis.github.io/glossary/mediapipe/",
+   "keywords": [
+    "Prismatic BoxER"
+   ]
+  },
+  {
    "name": "Node.js",
    "url": "https://korczis.github.io/glossary/nodejs/",
    "keywords": [
     "Prismatic site"
-   ]
-  },
-  {
-   "name": "p5.js",
-   "url": "https://korczis.github.io/glossary/p5-js/",
-   "keywords": [
-    "algoglyph"
    ]
   },
   {
@@ -428,6 +439,13 @@
    "url": "https://korczis.github.io/glossary/web-audio/",
    "keywords": [
     "Oscilla"
+   ]
+  },
+  {
+   "name": "WebAssembly",
+   "url": "https://korczis.github.io/glossary/webassembly/",
+   "keywords": [
+    "Prismatic BoxER"
    ]
   }
  ],
@@ -463,6 +481,21 @@
    "keywords": [
     "JavaScript",
     "Web Audio"
+   ]
+  },
+  {
+   "name": "Prismatic BoxER",
+   "description": "A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.",
+   "url": "https://korczis.github.io/prismatic-boxer/",
+   "keywords": [
+    "TypeScript",
+    "MediaPipe",
+    "Rust",
+    "WebAssembly",
+    "p5.js",
+    "Apache ECharts",
+    "Alpine.js",
+    "Flowbite Pro"
    ]
   },
   {
@@ -611,6 +644,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-04T06:16:12Z"
+  "lastModified": "2026-12-06T19:22:31Z"
  }
 }

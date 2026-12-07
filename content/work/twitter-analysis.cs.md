@@ -3,7 +3,7 @@
 title = "twitter-analysis"
 description = "twitter-analysis: archivní projekt z kategorie Nástroje, 2019; poslední commit 3. května 2019."
 template = "work.html"
-weight = 65
+weight = 66
 updated = "2019-05-03T14:18:45Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **twitter-analysis** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. května 2019; poslední [commit](@/glossary/commit.cs.md) je z 3. května 2019. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. května 2019; poslední [commit](@/glossary/commit.cs.md) je z 3. května 2019. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/twitter-analysis) a [GitLab](https://gitlab.com/korczis/twitter-analysis).
 

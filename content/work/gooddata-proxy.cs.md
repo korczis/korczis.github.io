@@ -3,7 +3,7 @@
 title = "gooddata-proxy"
 description = "gooddata-proxy: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016; poslední commit 17. května 2016."
 template = "work.html"
-weight = 131
+weight = 132
 updated = "2016-05-17T11:29:42Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata-proxy** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (96,8 %), dále [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 17. května 2016; poslední [commit](@/glossary/commit.cs.md) je z 17. května 2016. Zní „Merge branch 'master' of github.com:korczis/gooddata-proxy“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 17. května 2016; poslední [commit](@/glossary/commit.cs.md) je z 17. května 2016. Zní „<span data-verbatim>Merge branch 'master' of github.com:korczis/gooddata-proxy</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gooddata-proxy) a [GitLab](https://gitlab.com/korczis/gooddata-proxy).
 

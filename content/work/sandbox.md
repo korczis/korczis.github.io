@@ -3,7 +3,7 @@
 title = "sandbox"
 description = "Something just for fun. This is place where I play with new techs..."
 template = "work.html"
-weight = 207
+weight = 208
 updated = "2012-01-02T01:13:21Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **sandbox** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [Ruby](@/glossary/ruby.md).
 
-The [repository](@/glossary/repository.md) was created on 1 January 2012; its latest [commit](@/glossary/commit.md) is from 2 January 2012. It reads “DBC & COC changes in program options of TweetStream app”. With no commit in the last 48 months it is listed as archive: work from 2012, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 1 January 2012; its latest [commit](@/glossary/commit.md) is from 2 January 2012. It reads “<span data-verbatim>DBC & COC changes in program options of TweetStream app</span>”. With no commit in the last 48 months it is listed as archive: work from 2012, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/sandbox) and [GitLab](https://gitlab.com/korczis/sandbox).
 

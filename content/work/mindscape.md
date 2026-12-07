@@ -3,7 +3,7 @@
 title = "MindScape"
 description = "MindScape is an AI-powered platform for mental health diagnosis and treatment. It uses machine learning algorithms and virtual reality technology to create…"
 template = "work.html"
-weight = 44
+weight = 45
 updated = "2023-02-18T16:21:16Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **MindScape** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 18 February 2023; its latest [commit](@/glossary/commit.md) is from 18 February 2023. It reads “Add README.md”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 18 February 2023; its latest [commit](@/glossary/commit.md) is from 18 February 2023. It reads “<span data-verbatim>Add README.md</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitHub](https://github.com/korczis/MindScape).
 

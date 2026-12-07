@@ -3,7 +3,7 @@
 title = "OSINT"
 description = "Open-source intelligence: knowledge built from publicly available sources, with every claim traceable to its source."
 template = "term.html"
-weight = 268
+weight = 269
 
 [taxonomies]
 tags = ["Glossary", "Concept"]

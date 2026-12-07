@@ -3,7 +3,7 @@
 title = "OpenAPI"
 description = "A standard, language-neutral description of an HTTP interface: its paths, operations and data, readable by people and tools such as Swagger UI."
 template = "term.html"
-weight = 164
+weight = 165
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -17,7 +17,7 @@ definition = "A standard, language-neutral description of an HTTP interface: its
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
 pages = ["interfaces.md", "services/compliance-screening.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/prismatic-majordomus.md"]
-related = ["flowbite-pro", "github-pages", "javascript", "mcp", "css", "elixir", "html", "ai-agent"]
+related = ["flowbite-pro", "github-pages", "javascript", "mcp", "css", "elixir", "html", "tailwind-css"]
 og_title = "OpenAPI: glossary"
 og_image = "og/glossary-openapi.png"
 keywords = ["OpenAPI", "Technology", "Glossary", "Tomas Korcak"]

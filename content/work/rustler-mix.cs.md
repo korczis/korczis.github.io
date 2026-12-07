@@ -3,7 +3,7 @@
 title = "rustler_mix"
 description = "rustler_mix: archivní projekt z kategorie Nástroje, hlavní jazyk Elixir, 2016; poslední commit 18. října 2016."
 template = "work.html"
-weight = 115
+weight = 116
 updated = "2016-10-18T14:12:22Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **rustler\_mix** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (76,9 %), dále [Erlang](@/glossary/erlang.cs.md) a [Rust](@/glossary/rust.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 17. října 2016; poslední [commit](@/glossary/commit.cs.md) je z 18. října 2016. Zní „New version of rustler\_mix“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 17. října 2016; poslední [commit](@/glossary/commit.cs.md) je z 18. října 2016. Zní „<span data-verbatim>New version of rustler\_mix</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/rustler_mix) a [GitLab](https://gitlab.com/korczis/rustler_mix).
 

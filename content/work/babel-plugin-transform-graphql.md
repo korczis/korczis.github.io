@@ -3,7 +3,7 @@
 title = "babel-plugin-transform-graphql"
 description = "Babel Plugin for Transforming GraphQL. Archive, 2016; libraries."
 template = "work.html"
-weight = 135
+weight = 136
 updated = "2016-04-15T11:56:20Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **babel-plugin-transform-graphql** is a project in [Libraries](@/projects/libraries.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 15 April 2016; its latest [commit](@/glossary/commit.md) is from 15 April 2016. It reads “Update”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 15 April 2016; its latest [commit](@/glossary/commit.md) is from 15 April 2016. It reads “<span data-verbatim>Update</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/babel-plugin-transform-graphql) and [GitLab](https://gitlab.com/korczis/babel-plugin-transform-graphql).
 

@@ -3,7 +3,7 @@
 title = "czech-stats"
 description = "czech-stats: archivní projekt z kategorie Data a GIS, hlavní jazyk Elixir, 2020; poslední commit 1. ledna 2020."
 template = "work.html"
-weight = 57
+weight = 58
 updated = "2020-01-01T09:35:31Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **czech-stats** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (59,3 %), dále [CSS](@/glossary/css.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 1. ledna 2020; poslední [commit](@/glossary/commit.cs.md) je z 1. ledna 2020. Zní „Ignore IntelliJ Idea“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2020, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 1. ledna 2020; poslední [commit](@/glossary/commit.cs.md) je z 1. ledna 2020. Zní „<span data-verbatim>Ignore IntelliJ Idea</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2020, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/czech-stats).
 

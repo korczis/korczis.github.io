@@ -3,7 +3,7 @@
 title = "microcrawler-elixir"
 description = "microcrawler-elixir: archivní projekt z kategorie Data a GIS, hlavní jazyk Elixir, 2016; poslední commit 25. září 2016."
 template = "work.html"
-weight = 119
+weight = 120
 updated = "2016-09-25T00:03:39Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler-elixir** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (95,6 %), dále [Shell](@/glossary/shell.cs.md) a [Makefile](@/glossary/makefile.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 25. září 2016. Zní „Use Microcrawler.Downloader.get for testing instead of Microcrawler.Downloader.get!“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 25. září 2016. Zní „<span data-verbatim>Use Microcrawler.Downloader.get for testing instead of Microcrawler.Downloader.get!</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-elixir).
 

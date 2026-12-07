@@ -3,7 +3,7 @@
 title = "lola"
 description = "lola: archivní projekt z kategorie Nástroje, hlavní jazyk JavaScript, 2013–2014; poslední commit 3. ledna 2014."
 template = "work.html"
-weight = 197
+weight = 198
 updated = "2014-01-03T14:43:03Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **lola** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 31. prosince 2013; poslední [commit](@/glossary/commit.cs.md) je z 3. ledna 2014. Zní „Updated tests“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013–2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 31. prosince 2013; poslední [commit](@/glossary/commit.cs.md) je z 3. ledna 2014. Zní „<span data-verbatim>Updated tests</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013–2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/lola) a [GitLab](https://gitlab.com/korczis/lola).
 

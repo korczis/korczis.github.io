@@ -3,7 +3,7 @@
 title = "ts-logger"
 description = "ts-logger: an archived project in Tools, main language TypeScript, 2019; last commit on 18 September 2019."
 template = "work.html"
-weight = 61
+weight = 62
 updated = "2019-09-18T14:19:04Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ts-logger** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 18 September 2019; its latest [commit](@/glossary/commit.md) is from 18 September 2019. It reads “Create logger.ts”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 18 September 2019; its latest [commit](@/glossary/commit.md) is from 18 September 2019. It reads “<span data-verbatim>Create logger.ts</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/ts-logger) and [GitLab](https://gitlab.com/korczis/ts-logger).
 

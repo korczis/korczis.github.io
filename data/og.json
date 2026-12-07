@@ -63,8 +63,8 @@
    "by": "pngquant 3.0.3"
   },
   "category-science": {
-   "svg": "035e77cc49f750e4",
-   "png": "7744a5268892c0a3",
+   "svg": "e9f01694a72d5d84",
+   "png": "31d81aff9d8b04ba",
    "by": "pngquant 3.0.3"
   },
   "category-security": {
@@ -148,8 +148,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-science": {
-   "svg": "27ff68b26d8ed98e",
-   "png": "22189a030f4431fe",
+   "svg": "d9f8bdf3e5468b17",
+   "png": "8d13c3811122cbc5",
    "by": "pngquant 3.0.3"
   },
   "cs-category-security": {
@@ -173,8 +173,8 @@
    "by": "pngquant 4.0.3"
   },
   "cs-glossary": {
-   "svg": "3a163f7e370dd7e3",
-   "png": "756255f50fa5667e",
+   "svg": "31a011e9995e92d7",
+   "png": "9292978226c26c86",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-absinthe": {
@@ -950,6 +950,11 @@
   "cs-glossary-mcp": {
    "svg": "bdb903f814532872",
    "png": "57f8df79e0059d4c",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-mediapipe": {
+   "svg": "8f4ab9ddf13f974c",
+   "png": "4b16c62326341c9b",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-meilisearch": {
@@ -1853,9 +1858,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work": {
-   "svg": "3699cee6c12d4cfd",
-   "png": "3258a9042ca09966",
-   "by": "pngquant 4.0.3"
+   "svg": "fd17a4515420187d",
+   "png": "bc42626839e12173",
+   "by": "pngquant 3.0.3"
   },
   "cs-work-3d-print": {
    "svg": "15063489d59d1cb9",
@@ -2612,6 +2617,11 @@
    "png": "f03b78eab9617b5e",
    "by": "pngquant 3.0.3"
   },
+  "cs-work-prismatic-boxer": {
+   "svg": "c3685384db984c4b",
+   "png": "a97a67121a2b42bb",
+   "by": "pngquant 3.0.3"
+  },
   "cs-work-prismatic-flipperzero": {
    "svg": "dc6cbda807439d17",
    "png": "3d753e53cd2ce718",
@@ -2893,8 +2903,8 @@
    "by": "pngquant 3.0.3"
   },
   "glossary": {
-   "svg": "13e3d5c93d7fc6fc",
-   "png": "2f4a73b357a98240",
+   "svg": "b9f31c0a7929422c",
+   "png": "c951fa82cf61834e",
    "by": "pngquant 3.0.3"
   },
   "glossary-absinthe": {
@@ -3670,6 +3680,11 @@
   "glossary-mcp": {
    "svg": "e38c0acbe8937dec",
    "png": "f32773490ba6cb57",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-mediapipe": {
+   "svg": "304f8e87f426795c",
+   "png": "cca17ba640f3ae2b",
    "by": "pngquant 3.0.3"
   },
   "glossary-meilisearch": {
@@ -4573,9 +4588,9 @@
    "by": "pngquant 3.0.3"
   },
   "work": {
-   "svg": "1a954789b634ed10",
-   "png": "fdc9a54fa161644f",
-   "by": "pngquant 4.0.3"
+   "svg": "2078f867b6c12f18",
+   "png": "542ded72cad2919f",
+   "by": "pngquant 3.0.3"
   },
   "work-3d-print": {
    "svg": "eb55b01ff07f6f6c",
@@ -5330,6 +5345,11 @@
   "work-prismatic-blog": {
    "svg": "758da442d03cbbcf",
    "png": "0ac1e93f5c433088",
+   "by": "pngquant 3.0.3"
+  },
+  "work-prismatic-boxer": {
+   "svg": "31424a07a02b3e3b",
+   "png": "3bef730d16b6f6cf",
    "by": "pngquant 3.0.3"
   },
   "work-prismatic-flipperzero": {

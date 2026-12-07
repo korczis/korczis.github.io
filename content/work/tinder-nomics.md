@@ -3,7 +3,7 @@
 title = "tinder-nomics"
 description = "tinder-nomics: a project in Tools, last commit on 4 February 2026."
 template = "work.html"
-weight = 20
+weight = 21
 updated = "2026-02-04T23:37:13Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **tinder-nomics** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 25 August 2025; its latest [commit](@/glossary/commit.md) is from 4 February 2026. It reads “feat(aiad): inject AIAD v1.0.0 infrastructure”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 August 2025; its latest [commit](@/glossary/commit.md) is from 4 February 2026. It reads “<span data-verbatim>feat(aiad): inject AIAD v1.0.0 infrastructure</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/tinder-nomics).
 

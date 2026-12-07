@@ -3,7 +3,7 @@
 title = "nosqlight"
 description = "Document Oriented SQLite like Database. Archive, 2014; data and gis."
 template = "work.html"
-weight = 191
+weight = 192
 updated = "2014-04-24T19:56:58Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **nosqlight** is a project in [Data and GIS](@/projects/data.md).
 
-The [repository](@/glossary/repository.md) was created on 24 April 2014; its latest [commit](@/glossary/commit.md) is from 24 April 2014. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 24 April 2014; its latest [commit](@/glossary/commit.md) is from 24 April 2014. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/nosqlight) and [GitLab](https://gitlab.com/korczis/nosqlight).
 

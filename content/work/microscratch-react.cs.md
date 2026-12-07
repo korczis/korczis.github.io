@@ -3,7 +3,7 @@
 title = "microscratch-react"
 description = "microscratch-react: archivní projekt z kategorie Web, 2015; poslední commit 18. července 2015."
 template = "work.html"
-weight = 152
+weight = 153
 updated = "2015-07-18T12:35:26Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **microscratch-react** je projekt z kategorie [Web](@/projects/web.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 18. července 2015; poslední [commit](@/glossary/commit.cs.md) je z 18. července 2015. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 18. července 2015; poslední [commit](@/glossary/commit.cs.md) je z 18. července 2015. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/microscratch-react) a [GitLab](https://gitlab.com/korczis/microscratch-react).
 

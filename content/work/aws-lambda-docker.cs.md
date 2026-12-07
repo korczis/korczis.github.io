@@ -3,7 +3,7 @@
 title = "aws-lambda-docker"
 description = "aws-lambda-docker: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Shell, 2018; poslední commit 4. prosince 2018."
 template = "work.html"
-weight = 74
+weight = 75
 updated = "2018-12-04T11:45:37Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **aws-lambda-docker** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (62 %), dále [Dockerfile](@/glossary/dockerfile.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 4. prosince 2018; poslední [commit](@/glossary/commit.cs.md) je z 4. prosince 2018. Zní „Add helper docker scripts“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2018, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 4. prosince 2018; poslední [commit](@/glossary/commit.cs.md) je z 4. prosince 2018. Zní „<span data-verbatim>Add helper docker scripts</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2018, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/aws-lambda-docker) a [GitLab](https://gitlab.com/korczis/aws-lambda-docker).
 

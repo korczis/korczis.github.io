@@ -3,7 +3,7 @@
 title = "algorithms"
 description = "Algorithms implementation. Archive, 2014; science and visualisation."
 template = "work.html"
-weight = 174
+weight = 175
 updated = "2014-08-23T08:22:39Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **algorithms** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [C++](@/glossary/cpp.md) (75.9 %), with [C](@/glossary/c.md).
 
-The [repository](@/glossary/repository.md) was created on 18 July 2014; its latest [commit](@/glossary/commit.md) is from 23 August 2014. It reads “Update README.md”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 18 July 2014; its latest [commit](@/glossary/commit.md) is from 23 August 2014. It reads “<span data-verbatim>Update README.md</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/algorithms) and [GitLab](https://gitlab.com/korczis/algorithms).
 

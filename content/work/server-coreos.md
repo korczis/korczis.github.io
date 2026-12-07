@@ -3,7 +3,7 @@
 title = "server-coreos"
 description = "CoreOS based immutable server. Archive, 2019; systems and infrastructure."
 template = "work.html"
-weight = 69
+weight = 70
 updated = "2019-02-17T00:18:18Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **server-coreos** is a project in [Systems and infrastructure](@/projects/systems.md).
 
-The [repository](@/glossary/repository.md) was created on 17 February 2019; its latest [commit](@/glossary/commit.md) is from 17 February 2019. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 17 February 2019; its latest [commit](@/glossary/commit.md) is from 17 February 2019. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/server-coreos) and [GitLab](https://gitlab.com/korczis/server-coreos).
 

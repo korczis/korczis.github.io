@@ -3,7 +3,7 @@
 title = "microcrawler-browser"
 description = "Proof-of-Concept: Microcrawler in your Browser. Archive, 2016; data and gis."
 template = "work.html"
-weight = 117
+weight = 118
 updated = "2016-10-01T23:23:52Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **microcrawler-browser** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (91.2 %), with [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 1 October 2016. It reads “Cosmetics in package.json”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 1 October 2016. It reads “<span data-verbatim>Cosmetics in package.json</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-browser).
 

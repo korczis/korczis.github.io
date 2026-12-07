@@ -3,7 +3,7 @@
 title = "dj-schnapps"
 description = "dj-schnapps: archivní projekt z kategorie Média a umění, hlavní jazyk Elixir, 2019; poslední commit 26. listopadu 2019."
 template = "work.html"
-weight = 59
+weight = 60
 updated = "2019-11-26T22:13:03Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **dj-schnapps** je projekt z kategorie [Média a umění](@/projects/media.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (59,9 %), dále [CSS](@/glossary/css.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [M4](@/glossary/m4.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 26. října 2019; poslední [commit](@/glossary/commit.cs.md) je z 26. listopadu 2019. Zní „First example project (Ableton Live)“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 26. října 2019; poslední [commit](@/glossary/commit.cs.md) je z 26. listopadu 2019. Zní „<span data-verbatim>First example project (Ableton Live)</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/dj-schnapps) a [GitLab](https://gitlab.com/korczis/dj-schnapps).
 

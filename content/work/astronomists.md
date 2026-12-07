@@ -3,7 +3,7 @@
 title = "astronomists"
 description = "astronomists: a project in Tools, main language Python, last commit on 20 July 2026."
 template = "work.html"
-weight = 19
+weight = 20
 updated = "2026-07-20T17:36:39Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **astronomists** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Python](@/glossary/python.md) (41.1 %), with [HTML](@/glossary/html.md), [TypeScript](@/glossary/typescript.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 15 June 2026; its latest [commit](@/glossary/commit.md) is from 20 July 2026. It reads “docs: correct and expand CLAUDE.md for current build pipeline”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 15 June 2026; its latest [commit](@/glossary/commit.md) is from 20 July 2026. It reads “<span data-verbatim>docs: correct and expand CLAUDE.md for current build pipeline</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitHub](https://github.com/korczis/astronomists).
 

@@ -3,7 +3,7 @@
 title = "Ruby on Rails"
 description = "The Ruby web framework of convention over configuration: Active Record, routing, migrations and generators."
 template = "term.html"
-weight = 196
+weight = 197
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

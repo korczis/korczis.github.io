@@ -3,7 +3,7 @@
 title = "reading"
 description = "reading: archivní projekt z kategorie Znalosti, 2019; poslední commit 16. října 2019."
 template = "work.html"
-weight = 60
+weight = 61
 updated = "2019-10-16T20:25:14Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **reading** je projekt z kategorie [Znalosti](@/projects/knowledge.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. října 2019; poslední [commit](@/glossary/commit.cs.md) je z 16. října 2019. Zní „Raw list“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. října 2019; poslední [commit](@/glossary/commit.cs.md) je z 16. října 2019. Zní „<span data-verbatim>Raw list</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2019, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/reading) a [GitLab](https://gitlab.com/korczis/reading).
 

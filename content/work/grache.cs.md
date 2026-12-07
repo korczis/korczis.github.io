@@ -3,7 +3,7 @@
 title = "grache"
 description = "grache: archivní projekt z kategorie Nástroje, hlavní jazyk Ruby, 2015; poslední commit 11. února 2015."
 template = "work.html"
-weight = 164
+weight = 165
 updated = "2015-02-11T17:33:55Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **grache** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 9. února 2015; poslední [commit](@/glossary/commit.cs.md) je z 11. února 2015. Zní „Do not include cli in grache.rb“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 9. února 2015; poslední [commit](@/glossary/commit.cs.md) je z 11. února 2015. Zní „<span data-verbatim>Do not include cli in grache.rb</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/grache) a [GitLab](https://gitlab.com/korczis/grache).
 

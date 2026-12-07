@@ -3,7 +3,7 @@
 title = "apollocrawler.com"
 description = "apollocrawler.com: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2014; poslední commit 24. února 2014."
 template = "work.html"
-weight = 192
+weight = 193
 updated = "2014-02-24T01:42:46Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **apollocrawler.com** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (97,7 %), dále [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 31. ledna 2014; poslední [commit](@/glossary/commit.cs.md) je z 24. února 2014. Zní „Merge remote-tracking branch 'micro/master'“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 31. ledna 2014; poslední [commit](@/glossary/commit.cs.md) je z 24. února 2014. Zní „<span data-verbatim>Merge remote-tracking branch 'micro/master'</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/apollocrawler.com) a [GitLab](https://gitlab.com/korczis/apollocrawler-com).
 

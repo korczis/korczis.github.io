@@ -3,7 +3,7 @@
 title = "microcrawler-browser"
 description = "microcrawler-browser: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016; poslední commit 1. října 2016."
 template = "work.html"
-weight = 117
+weight = 118
 updated = "2016-10-01T23:23:52Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler-browser** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (91,2 %), dále [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 1. října 2016. Zní „Cosmetics in package.json“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 1. října 2016. Zní „<span data-verbatim>Cosmetics in package.json</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-browser).
 

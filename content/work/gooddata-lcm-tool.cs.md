@@ -3,7 +3,7 @@
 title = "gooddata-lcm-tool"
 description = "gooddata-lcm-tool: archivní projekt z kategorie Data a GIS, hlavní jazyk Ruby, 2016; poslední commit 21. října 2016."
 template = "work.html"
-weight = 114
+weight = 115
 updated = "2016-10-21T15:49:15Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata-lcm-tool** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 19. srpna 2016; poslední [commit](@/glossary/commit.cs.md) je z 21. října 2016. Zní „Merge branch 'master' of github.com:korczis/gooddata-lcm-tool“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 19. srpna 2016; poslední [commit](@/glossary/commit.cs.md) je z 21. října 2016. Zní „<span data-verbatim>Merge branch 'master' of github.com:korczis/gooddata-lcm-tool</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gooddata-lcm-tool) a [GitLab](https://gitlab.com/korczis/gooddata-lcm-tool).
 

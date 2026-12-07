@@ -3,7 +3,7 @@
 title = "osint-case-ratcliffe-moscow-2026"
 description = "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit"
 template = "work.html"
-weight = 17
+weight = 18
 updated = "2026-08-26T22:32:53Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **osint-case-ratcliffe-moscow-2026** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [HTML](@/glossary/html.md) (74 %), with [Python](@/glossary/python.md), [Shell](@/glossary/shell.md) and [Just](@/glossary/just.md).
 
-The [repository](@/glossary/repository.md) was created on 26 August 2026; its latest [commit](@/glossary/commit.md) is from 26 August 2026. It reads “fix(site): claim pages for object-shaped findings (gdelt\_sweep)”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 26 August 2026; its latest [commit](@/glossary/commit.md) is from 26 August 2026. It reads “<span data-verbatim>fix(site): claim pages for object-shaped findings (gdelt\_sweep)</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/osint-case-ratcliffe-moscow-2026/>.
 

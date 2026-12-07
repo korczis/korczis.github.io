@@ -3,7 +3,7 @@
 title = "apollo-crawler"
 description = "apollo-crawler: archivní projekt z kategorie Data a GIS, hlavní jazyk Ruby, 2014; poslední commit 30. srpna 2014."
 template = "work.html"
-weight = 171
+weight = 172
 updated = "2014-08-30T22:29:45Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **apollo-crawler** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 30. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 30. srpna 2014. Zní „Create README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 30. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 30. srpna 2014. Zní „<span data-verbatim>Create README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/apollo-crawler) a [GitLab](https://gitlab.com/korczis/apollo-crawler).
 

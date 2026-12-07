@@ -3,7 +3,7 @@
 title = "ares-api"
 description = "Mirror of https://code.google.com/p/ares-api/. Archive, 2014; tools."
 template = "work.html"
-weight = 175
+weight = 176
 updated = "2014-08-23T07:19:02Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **ares-api** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 28 January 2014; its latest [commit](@/glossary/commit.md) is from 23 August 2014. It reads “Added binaries”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 28 January 2014; its latest [commit](@/glossary/commit.md) is from 23 August 2014. It reads “<span data-verbatim>Added binaries</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/ares-api) and [GitLab](https://gitlab.com/korczis/ares-api).
 

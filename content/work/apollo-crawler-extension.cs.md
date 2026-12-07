@@ -3,7 +3,7 @@
 title = "apollo-crawler-extension"
 description = "apollo-crawler-extension: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2013–2016; poslední commit 20. září 2016."
 template = "work.html"
-weight = 120
+weight = 121
 updated = "2016-09-20T14:56:16Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **apollo-crawler-extension** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (97,6 %), dále [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 20. září 2016. Zní „Cosmetics“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013–2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 20. září 2016. Zní „<span data-verbatim>Cosmetics</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2013–2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/apollo-crawler-extension).
 

@@ -3,7 +3,7 @@
 title = "skull-elixir"
 description = "skull-elixir: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Elixir, 2016; poslední commit 5. prosince 2016."
 template = "work.html"
-weight = 109
+weight = 110
 updated = "2016-12-05T20:30:08Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-elixir** je projekt z kategorie [Učení a experimenty](@/projects/learning.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (88,5 %), dále [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 22. září 2016; poslední [commit](@/glossary/commit.cs.md) je z 5. prosince 2016. Zní „Math“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 22. září 2016; poslední [commit](@/glossary/commit.cs.md) je z 5. prosince 2016. Zní „<span data-verbatim>Math</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/skull-elixir) a [GitLab](https://gitlab.com/korczis/skull-elixir).
 

@@ -3,7 +3,7 @@
 title = "sig"
 description = "distributed cognitive framework in Elixir/OTP. Active in the last 12 months; ai engineering."
 template = "work.html"
-weight = 24
+weight = 25
 updated = "2026-02-04T23:36:59Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **sig** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (95.6 %), with [HTML+EEX](@/glossary/eex.md), [Shell](@/glossary/shell.md) and [TypeScript](@/glossary/typescript.md).
 
-The [repository](@/glossary/repository.md) was created on 23 August 2025; its latest [commit](@/glossary/commit.md) is from 4 February 2026. It reads “feat(aiad): inject AIAD v1.0.0 infrastructure”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 23 August 2025; its latest [commit](@/glossary/commit.md) is from 4 February 2026. It reads “<span data-verbatim>feat(aiad): inject AIAD v1.0.0 infrastructure</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/sig).
 

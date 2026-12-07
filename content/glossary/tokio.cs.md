@@ -3,7 +3,7 @@
 title = "Tokio"
 description = "Asynchronní runtime pro Rust: smyčka událostí, úlohy, časovače a neblokující I/O pro síťové služby."
 template = "term.html"
-weight = 213
+weight = 214
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

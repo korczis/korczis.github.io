@@ -3,7 +3,7 @@
 title = "maze-js"
 description = "Maze. Archive, 2016; science and visualisation. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 111
+weight = 112
 updated = "2016-11-18T15:50:18Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **maze-js** is a project in [Science and visualisation](@/projects/science.md).
 
-The [repository](@/glossary/repository.md) was created on 18 November 2016; its latest [commit](@/glossary/commit.md) is from 18 November 2016. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 18 November 2016; its latest [commit](@/glossary/commit.md) is from 18 November 2016. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/maze-js) and [GitLab](https://gitlab.com/korczis/maze-js).
 

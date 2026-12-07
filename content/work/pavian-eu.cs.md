@@ -3,7 +3,7 @@
 title = "pavian.eu"
 description = "pavian.eu: archivní projekt z kategorie Web, hlavní jazyk ApacheConf, 2015; poslední commit 31. srpna 2015."
 template = "work.html"
-weight = 148
+weight = 149
 updated = "2015-08-31T13:48:54Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **pavian.eu** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [ApacheConf](@/glossary/apacheconf.cs.md) (64 %), dále [HTML](@/glossary/html.cs.md), [CSS](@/glossary/css.cs.md) a [JavaScript](@/glossary/javascript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 9. srpna 2015; poslední [commit](@/glossary/commit.cs.md) je z 31. srpna 2015. Zní „Update widget“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 9. srpna 2015; poslední [commit](@/glossary/commit.cs.md) je z 31. srpna 2015. Zní „<span data-verbatim>Update widget</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/pavian.eu) a [GitLab](https://gitlab.com/korczis/pavian-eu).
 

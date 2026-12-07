@@ -3,7 +3,7 @@
 title = "apollo-schemas"
 description = "NoSql Schemas for Apollo. Archive, 2014; data and gis."
 template = "work.html"
-weight = 184
+weight = 185
 updated = "2014-07-10T04:33:45Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **apollo-schemas** is a project in [Data and GIS](@/projects/data.md).
 
-The [repository](@/glossary/repository.md) was created on 10 July 2014; its latest [commit](@/glossary/commit.md) is from 10 July 2014. It reads “Formatting”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 10 July 2014; its latest [commit](@/glossary/commit.md) is from 10 July 2014. It reads “<span data-verbatim>Formatting</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/apollo-schemas) and [GitLab](https://gitlab.com/korczis/apollo-schemas).
 

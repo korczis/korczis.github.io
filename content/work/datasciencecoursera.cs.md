@@ -3,7 +3,7 @@
 title = "datasciencecoursera"
 description = "datasciencecoursera: archivní projekt z kategorie Data a GIS, 2015; poslední commit 8. května 2015."
 template = "work.html"
-weight = 156
+weight = 157
 updated = "2015-05-08T16:30:19Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **datasciencecoursera** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 8. května 2015; poslední [commit](@/glossary/commit.cs.md) je z 8. května 2015. Zní „Create HelloWorld.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 8. května 2015; poslední [commit](@/glossary/commit.cs.md) je z 8. května 2015. Zní „<span data-verbatim>Create HelloWorld.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/datasciencecoursera) a [GitLab](https://gitlab.com/korczis/datasciencecoursera).
 

@@ -17,7 +17,7 @@ definition = "Šablonovací jazyk bez logiky, který plní HTML šablony daty po
 aliases = []
 reference = { title = "Handlebars", url = "https://handlebarsjs.com/" }
 pages = ["skills/change-monitoring.cs.md", "work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md"]
-related = ["ember-js", "javascript", "bootstrap", "commit", "css", "nodejs", "open-source", "repository"]
+related = ["ember-js", "javascript", "bootstrap", "commit", "css", "open-source", "repository", "bower"]
 og_title = "Handlebars: slovník"
 og_image = "og/cs-glossary-handlebars.png"
 keywords = ["Handlebars", "Technologie", "Slovník", "Tomáš Korčák"]

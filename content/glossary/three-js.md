@@ -3,7 +3,7 @@
 title = "Three.js"
 description = "A JavaScript 3D library over WebGL: scenes, cameras, meshes, materials and lights in the browser."
 template = "term.html"
-weight = 212
+weight = 213
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -44,7 +44,7 @@ Three.js is part of 4 of my public repositories, from 2016 to 2026.
 
 What it was for: [Science and visualisation](@/projects/science.md) (2), [Data and GIS](@/projects/data.md) (1) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [ctu-cz](@/work/ctu-cz.md): Otevrena data ceskeho telekomunikacniho uradu.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [ctu-cz](@/work/ctu-cz.md): Otevrena data ceskeho telekomunikacniho uradu.
 
 2 of these projects run as live sites.
 

@@ -3,7 +3,7 @@
 title = "pissaleck"
 description = "Anything about everything and vice versa. Active in the last 48 months; tools."
 template = "work.html"
-weight = 39
+weight = 40
 updated = "2024-04-27T13:20:36Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **pissaleck** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 27 April 2024; its latest [commit](@/glossary/commit.md) is from 27 April 2024. It reads “Initial commit”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 27 April 2024; its latest [commit](@/glossary/commit.md) is from 27 April 2024. It reads “<span data-verbatim>Initial commit</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitHub](https://github.com/korczis/pissaleck).
 

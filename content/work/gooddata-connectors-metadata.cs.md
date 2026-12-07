@@ -3,7 +3,7 @@
 title = "gooddata_connectors_metadata"
 description = "gooddata_connectors_metadata: archivní projekt z kategorie Data a GIS, hlavní jazyk Ruby, 2014–2015; poslední commit 21. ledna 2015."
 template = "work.html"
-weight = 165
+weight = 166
 updated = "2015-01-21T09:43:32Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata\_connectors\_metadata** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 22. ledna 2015; poslední [commit](@/glossary/commit.cs.md) je z 21. ledna 2015. Zní „Removed credentials leak“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 22. ledna 2015; poslední [commit](@/glossary/commit.cs.md) je z 21. ledna 2015. Zní „<span data-verbatim>Removed credentials leak</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gooddata_connectors_metadata) a [GitLab](https://gitlab.com/korczis/gooddata_connectors_metadata).
 

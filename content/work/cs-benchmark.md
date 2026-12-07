@@ -3,7 +3,7 @@
 title = "cs-benchmark"
 description = "Simple C# Benchmark. Archive, 2014; learning and experiments."
 template = "work.html"
-weight = 196
+weight = 197
 updated = "2014-01-07T10:43:26Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **cs-benchmark** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [C#](@/glossary/csharp.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 6 January 2014; its latest [commit](@/glossary/commit.md) is from 7 January 2014. It reads “Rounds”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 6 January 2014; its latest [commit](@/glossary/commit.md) is from 7 January 2014. It reads “<span data-verbatim>Rounds</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/cs-benchmark) and [GitLab](https://gitlab.com/korczis/cs-benchmark).
 

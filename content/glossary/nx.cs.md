@@ -3,7 +3,7 @@
 title = "Nx"
 description = "Numerický Elixir: vícerozměrné tenzory s kompilátory pro CPU a GPU, základ strojového učení na BEAM."
 template = "term.html"
-weight = 159
+weight = 160
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

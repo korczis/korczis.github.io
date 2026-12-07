@@ -3,7 +3,7 @@
 title = "zaas"
 description = "zaas: archivní projekt z kategorie Nástroje, hlavní jazyk JavaScript, 2017; poslední commit 7. září 2017."
 template = "work.html"
-weight = 89
+weight = 90
 updated = "2017-09-07T20:14:05Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **zaas** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (37,3 %), dále [Elixir](@/glossary/elixir.cs.md), [Elm](@/glossary/elm.cs.md) a [Rust](@/glossary/rust.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 7. září 2017; poslední [commit](@/glossary/commit.cs.md) je z 7. září 2017. Zní „Update“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 7. září 2017; poslední [commit](@/glossary/commit.cs.md) je z 7. září 2017. Zní „<span data-verbatim>Update</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/zaas) a [GitLab](https://gitlab.com/korczis/zaas).
 

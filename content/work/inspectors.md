@@ -3,7 +3,7 @@
 title = "inspectors"
 description = "Tools used for various kind of inspections . Archive, 2012; tools."
 template = "work.html"
-weight = 204
+weight = 205
 updated = "2012-11-20T18:33:49Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **inspectors** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 20 November 2012; its latest [commit](@/glossary/commit.md) is from 20 November 2012. It reads “Initial commit”. With no commit in the last 48 months it is listed as archive: work from 2012, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 20 November 2012; its latest [commit](@/glossary/commit.md) is from 20 November 2012. It reads “<span data-verbatim>Initial commit</span>”. With no commit in the last 48 months it is listed as archive: work from 2012, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/inspectors) and [GitLab](https://gitlab.com/korczis/inspectors).
 

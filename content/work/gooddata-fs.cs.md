@@ -3,7 +3,7 @@
 title = "gooddata-fs"
 description = "gooddata-fs: archivní projekt z kategorie Data a GIS, hlavní jazyk Rust, 2016; poslední commit 15. července 2016."
 template = "work.html"
-weight = 128
+weight = 129
 updated = "2016-07-15T15:52:20Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata-fs** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (97,9 %), dále [Makefile](@/glossary/makefile.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. května 2016; poslední [commit](@/glossary/commit.cs.md) je z 15. července 2016. Zní „Sanitize project title“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. května 2016; poslední [commit](@/glossary/commit.cs.md) je z 15. července 2016. Zní „<span data-verbatim>Sanitize project title</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gooddata-fs) a [GitLab](https://gitlab.com/korczis/gooddata-fs).
 

@@ -3,7 +3,7 @@
 title = "photos"
 description = "photos: archivní projekt z kategorie Nástroje, 2014; poslední commit 4. července 2014."
 template = "work.html"
-weight = 185
+weight = 186
 updated = "2014-07-04T05:15:44Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **photos** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 4. července 2014; poslední [commit](@/glossary/commit.cs.md) je z 4. července 2014. Zní „Example panorama“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 4. července 2014; poslední [commit](@/glossary/commit.cs.md) je z 4. července 2014. Zní „<span data-verbatim>Example panorama</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/photos) a [GitLab](https://gitlab.com/korczis/photos).
 

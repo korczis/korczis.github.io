@@ -3,7 +3,7 @@
 title = "gooddata_rails_app"
 description = "gooddata_rails_app: archivní projekt z kategorie Data a GIS, hlavní jazyk Ruby, 2014; poslední commit 31. října 2014."
 template = "work.html"
-weight = 169
+weight = 170
 updated = "2014-10-31T14:45:35Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **gooddata\_rails\_app** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (87,5 %), dále [CSS](@/glossary/css.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [CoffeeScript](@/glossary/coffeescript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 31. října 2014; poslední [commit](@/glossary/commit.cs.md) je z 31. října 2014. Zní „Update README.md“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 31. října 2014; poslední [commit](@/glossary/commit.cs.md) je z 31. října 2014. Zní „<span data-verbatim>Update README.md</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gooddata_rails_app) a [GitLab](https://gitlab.com/korczis/gooddata_rails_app).
 

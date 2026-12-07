@@ -3,7 +3,7 @@
 title = "meili_rsex"
 description = "Minimal \"steps-to-reproduce\" project to demonstrate fucked-up integration of meilisearch (rust) with elixir using rustler"
 template = "work.html"
-weight = 38
+weight = 39
 updated = "2024-06-03T20:20:06Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **meili\_rsex** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (95.8 %), with [Rust](@/glossary/rust.md).
 
-The [repository](@/glossary/repository.md) was created on 3 June 2024; its latest [commit](@/glossary/commit.md) is from 3 June 2024. It reads “fix: install required asdf plugins - elixir, erlang, rust”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 3 June 2024; its latest [commit](@/glossary/commit.md) is from 3 June 2024. It reads “<span data-verbatim>fix: install required asdf plugins - elixir, erlang, rust</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/meili_rsex).
 

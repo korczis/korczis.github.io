@@ -3,7 +3,7 @@
 title = "Gists search"
 description = "Catalogue, enrichment and search over a mirror of my gists."
 template = "work.html"
-weight = 16
+weight = 17
 updated = "2026-08-27T20:26:10Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Gists search** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Python](@/glossary/python.md) (58.5 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Just](@/glossary/just.md).
 
-The [repository](@/glossary/repository.md) was created on 27 August 2026; its latest [commit](@/glossary/commit.md) is from 27 August 2026. It reads “docs(gists): add README, architecture doc and deploy recipe”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 27 August 2026; its latest [commit](@/glossary/commit.md) is from 27 August 2026. It reads “<span data-verbatim>docs(gists): add README, architecture doc and deploy recipe</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/gists-search/>.
 

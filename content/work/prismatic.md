@@ -3,7 +3,7 @@
 title = "prismatic"
 description = "Advanced AI Agent Framework with Enterprise-Grade BEAM VM Introspection and Consolidation Tools"
 template = "work.html"
-weight = 29
+weight = 30
 updated = "2025-08-04T17:45:57Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **prismatic** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (78.4 %), with [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 24 July 2025; its latest [commit](@/glossary/commit.md) is from 4 August 2025. It reads “chore: updates”. That places it among the projects active in the last 24 months.
+The [repository](@/glossary/repository.md) was created on 24 July 2025; its latest [commit](@/glossary/commit.md) is from 4 August 2025. It reads “<span data-verbatim>chore: updates</span>”. That places it among the projects active in the last 24 months.
 
 Its source is on [GitHub](https://github.com/korczis/prismatic).
 

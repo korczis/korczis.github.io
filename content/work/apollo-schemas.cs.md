@@ -3,7 +3,7 @@
 title = "apollo-schemas"
 description = "apollo-schemas: archivní projekt z kategorie Data a GIS, 2014; poslední commit 10. července 2014."
 template = "work.html"
-weight = 184
+weight = 185
 updated = "2014-07-10T04:33:45Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **apollo-schemas** je projekt z kategorie [Data a GIS](@/projects/data.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 10. července 2014; poslední [commit](@/glossary/commit.cs.md) je z 10. července 2014. Zní „Formatting“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 10. července 2014; poslední [commit](@/glossary/commit.cs.md) je z 10. července 2014. Zní „<span data-verbatim>Formatting</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/apollo-schemas) a [GitLab](https://gitlab.com/korczis/apollo-schemas).
 

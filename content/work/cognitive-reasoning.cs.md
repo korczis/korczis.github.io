@@ -3,7 +3,7 @@
 title = "cognitive-reasoning"
 description = "cognitive-reasoning: projekt z kategorie Inženýrství AI, poslední commit 25. dubna 2025."
 template = "work.html"
-weight = 31
+weight = 32
 updated = "2025-04-25T11:08:12Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **cognitive-reasoning** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. dubna 2025; poslední [commit](@/glossary/commit.cs.md) je z 25. dubna 2025. Zní „Initial commit“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. dubna 2025; poslední [commit](@/glossary/commit.cs.md) je z 25. dubna 2025. Zní „<span data-verbatim>Initial commit</span>“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/cognitive-reasoning).
 

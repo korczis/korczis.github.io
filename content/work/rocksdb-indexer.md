@@ -3,7 +3,7 @@
 title = "rocksdb_indexer"
 description = "rocksdb_indexer: an archived project in Data and GIS, 2022; last commit on 11 March 2022."
 template = "work.html"
-weight = 50
+weight = 51
 updated = "2022-03-11T11:43:21Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **rocksdb\_indexer** is a project in [Data and GIS](@/projects/data.md).
 
-The [repository](@/glossary/repository.md) was created on 11 March 2022; its latest [commit](@/glossary/commit.md) is from 11 March 2022. It reads “feat: first implementation”. With no commit in the last 48 months it is listed as archive: work from 2022, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 11 March 2022; its latest [commit](@/glossary/commit.md) is from 11 March 2022. It reads “<span data-verbatim>feat: first implementation</span>”. With no commit in the last 48 months it is listed as archive: work from 2022, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/rocksdb_indexer).
 

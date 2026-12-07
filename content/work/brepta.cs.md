@@ -3,7 +3,7 @@
 title = "brepta"
 description = "brepta: archivní projekt z kategorie Média a umění, hlavní jazyk JavaScript, 2017; poslední commit 20. ledna 2017."
 template = "work.html"
-weight = 106
+weight = 107
 updated = "2017-01-20T13:48:44Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **brepta** je projekt z kategorie [Média a umění](@/projects/media.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. ledna 2017; poslední [commit](@/glossary/commit.cs.md) je z 20. ledna 2017. Zní „Fix“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. ledna 2017; poslední [commit](@/glossary/commit.cs.md) je z 20. ledna 2017. Zní „<span data-verbatim>Fix</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/brepta) a [GitLab](https://gitlab.com/korczis/brepta).
 

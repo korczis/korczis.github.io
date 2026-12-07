@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-bam-brno-cz"
 description = "microcrawler-crawler-bam-brno-cz: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2017; poslední commit 12. března 2017."
 template = "work.html"
-weight = 100
+weight = 101
 updated = "2017-03-12T19:04:40Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler-crawler-bam-brno-cz** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 12. března 2017. Zní „Bump version to 0.0.2“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 12. března 2017. Zní „<span data-verbatim>Bump version to 0.0.2</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-crawler-bam-brno-cz).
 

@@ -3,7 +3,7 @@
 title = "comtesse"
 description = "Mission: Improve accuracy and consistency of per-commit assessments while keeping context minimal and traceability maximal."
 template = "work.html"
-weight = 27
+weight = 28
 updated = "2025-08-28T18:57:49Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **comtesse** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Just](@/glossary/just.md) (36 %), with [Shell](@/glossary/shell.md), [Rust](@/glossary/rust.md) and [Mermaid](@/glossary/mermaid.md).
 
-The [repository](@/glossary/repository.md) was created on 27 August 2025; its latest [commit](@/glossary/commit.md) is from 28 August 2025. It reads “docs: add src/comtesse-rs specific README.md”. That places it among the projects active in the last 24 months.
+The [repository](@/glossary/repository.md) was created on 27 August 2025; its latest [commit](@/glossary/commit.md) is from 28 August 2025. It reads “<span data-verbatim>docs: add src/comtesse-rs specific README.md</span>”. That places it among the projects active in the last 24 months.
 
 Its source is on [GitLab](https://gitlab.com/korczis/comtesse).
 

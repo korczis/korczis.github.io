@@ -3,7 +3,7 @@
 title = "peacemaker"
 description = "Packet sniffing and processing engine. Archive, 2014; security and osint."
 template = "work.html"
-weight = 172
+weight = 173
 updated = "2014-08-23T09:40:31Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **peacemaker** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [C++](@/glossary/cpp.md) (92 %), with [C](@/glossary/c.md).
 
-The [repository](@/glossary/repository.md) was created on 8 June 2014; its latest [commit](@/glossary/commit.md) is from 23 August 2014. It reads “Update .travis.yml”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 8 June 2014; its latest [commit](@/glossary/commit.md) is from 23 August 2014. It reads “<span data-verbatim>Update .travis.yml</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/peacemaker) and [GitLab](https://gitlab.com/korczis/peacemaker).
 

@@ -3,7 +3,7 @@
 title = "happ"
 description = "Playground App created during my Hospital Stay. Archive, 2021; learning and experiments."
 template = "work.html"
-weight = 52
+weight = 53
 updated = "2021-06-03T20:11:52Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **happ** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [C++](@/glossary/cpp.md) (62.7 %), with [Objective-C](@/glossary/objective-c.md), [Swift](@/glossary/swift.md) and [Rust](@/glossary/rust.md).
 
-The [repository](@/glossary/repository.md) was created on 23 April 2021; its latest [commit](@/glossary/commit.md) is from 3 June 2021. It reads “Improve Charts”. With no commit in the last 48 months it is listed as archive: work from 2021, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 23 April 2021; its latest [commit](@/glossary/commit.md) is from 3 June 2021. It reads “<span data-verbatim>Improve Charts</span>”. With no commit in the last 48 months it is listed as archive: work from 2021, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/happ) and [GitLab](https://gitlab.com/korczis/happ).
 

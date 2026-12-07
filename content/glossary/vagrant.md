@@ -3,7 +3,7 @@
 title = "Vagrant"
 description = "A tool that builds reproducible development virtual machines from a Vagrantfile."
 template = "term.html"
-weight = 220
+weight = 221
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

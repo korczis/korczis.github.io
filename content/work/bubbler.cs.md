@@ -3,7 +3,7 @@
 title = "bubbler"
 description = "bubbler: projekt z kategorie Nástroje, hlavní jazyk JavaScript, poslední commit 16. září 2024."
 template = "work.html"
-weight = 36
+weight = 37
 updated = "2024-09-16T14:30:54Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **bubbler** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (64,5 %), dále [HTML](@/glossary/html.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 15. září 2024; poslední [commit](@/glossary/commit.cs.md) je z 16. září 2024. Zní „feat: add OG tags“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 15. září 2024; poslední [commit](@/glossary/commit.cs.md) je z 16. září 2024. Zní „<span data-verbatim>feat: add OG tags</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/bubbler/>.
 

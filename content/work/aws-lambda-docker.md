@@ -3,7 +3,7 @@
 title = "aws-lambda-docker"
 description = "Example how to run Docker image using AWS Lambda. Archive, 2018; systems and infrastructure."
 template = "work.html"
-weight = 74
+weight = 75
 updated = "2018-12-04T11:45:37Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **aws-lambda-docker** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [Shell](@/glossary/shell.md) (62 %), with [Dockerfile](@/glossary/dockerfile.md).
 
-The [repository](@/glossary/repository.md) was created on 4 December 2018; its latest [commit](@/glossary/commit.md) is from 4 December 2018. It reads “Add helper docker scripts”. With no commit in the last 48 months it is listed as archive: work from 2018, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 4 December 2018; its latest [commit](@/glossary/commit.md) is from 4 December 2018. It reads “<span data-verbatim>Add helper docker scripts</span>”. With no commit in the last 48 months it is listed as archive: work from 2018, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/aws-lambda-docker) and [GitLab](https://gitlab.com/korczis/aws-lambda-docker).
 

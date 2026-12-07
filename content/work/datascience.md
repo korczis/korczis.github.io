@@ -3,7 +3,7 @@
 title = "datascience"
 description = "Various datascience toy projects. Nothing serious. Mostly."
 template = "work.html"
-weight = 133
+weight = 134
 updated = "2016-04-30T16:01:50Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **datascience** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [R](@/glossary/r.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 4 April 2016; its latest [commit](@/glossary/commit.md) is from 30 April 2016. It reads “Added factbook”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 4 April 2016; its latest [commit](@/glossary/commit.md) is from 30 April 2016. It reads “<span data-verbatim>Added factbook</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/datascience) and [GitLab](https://gitlab.com/korczis/datascience).
 

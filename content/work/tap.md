@@ -3,7 +3,7 @@
 title = "tap"
 description = "tap: a project in Tools, last commit on 1 October 2024."
 template = "work.html"
-weight = 35
+weight = 36
 updated = "2024-10-01T18:40:56Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **tap** is a project in [Tools](@/projects/tools.md).
 
-The [repository](@/glossary/repository.md) was created on 1 October 2024; its latest [commit](@/glossary/commit.md) is from 1 October 2024. It reads “first commit”. That places it among the projects active in the last 48 months.
+The [repository](@/glossary/repository.md) was created on 1 October 2024; its latest [commit](@/glossary/commit.md) is from 1 October 2024. It reads “<span data-verbatim>first commit</span>”. That places it among the projects active in the last 48 months.
 
 Its source is on [GitHub](https://github.com/korczis/tap).
 

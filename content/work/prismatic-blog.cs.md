@@ -3,7 +3,7 @@
 title = "prismatic-blog"
 description = "prismatic-blog: projekt z kategorie Média a umění, hlavní jazyk Dockerfile, poslední commit 14. března 2025."
 template = "work.html"
-weight = 32
+weight = 33
 updated = "2025-03-14T02:08:36Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **prismatic-blog** je projekt z kategorie [Média a umění](@/projects/media.cs.md). Jeho kód je napsaný hlavně v jazyce [Dockerfile](@/glossary/dockerfile.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 14. března 2025; poslední [commit](@/glossary/commit.cs.md) je z 14. března 2025. Zní „Initial commit“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 14. března 2025; poslední [commit](@/glossary/commit.cs.md) je z 14. března 2025. Zní „<span data-verbatim>Initial commit</span>“. Patří tak mezi projekty aktivní za posledních 24 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/prismatic-blog/>.
 

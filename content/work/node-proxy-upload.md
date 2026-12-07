@@ -3,7 +3,7 @@
 title = "node-proxy-upload"
 description = "Simple example how to upload multipart files via node http proxy"
 template = "work.html"
-weight = 136
+weight = 137
 updated = "2016-04-13T16:09:59Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **node-proxy-upload** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 13 April 2016; its latest [commit](@/glossary/commit.md) is from 13 April 2016. It reads “Initial update”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 13 April 2016; its latest [commit](@/glossary/commit.md) is from 13 April 2016. It reads “<span data-verbatim>Initial update</span>”. With no commit in the last 48 months it is listed as archive: work from 2016, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/node-proxy-upload) and [GitLab](https://gitlab.com/korczis/node-proxy-upload).
 

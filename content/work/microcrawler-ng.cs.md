@@ -3,7 +3,7 @@
 title = "microcrawler-ng"
 description = "microcrawler-ng: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016; poslední commit 20. ledna 2016."
 template = "work.html"
-weight = 139
+weight = 140
 updated = "2016-01-20T18:40:03Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **microcrawler-ng** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. ledna 2016; poslední [commit](@/glossary/commit.cs.md) je z 20. ledna 2016. Zní „Update To Do“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. ledna 2016; poslední [commit](@/glossary/commit.cs.md) je z 20. ledna 2016. Zní „<span data-verbatim>Update To Do</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/microcrawler-ng) a [GitLab](https://gitlab.com/korczis/microcrawler-ng).
 

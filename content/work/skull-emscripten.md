@@ -3,7 +3,7 @@
 title = "skull-emscripten"
 description = "Emscripten Skull. Archive, 2014; learning and experiments."
 template = "work.html"
-weight = 168
+weight = 169
 updated = "2014-11-03T17:47:56Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **skull-emscripten** is a project in [Learning and experiments](@/projects/learning.md). Its code is written mainly in [C++](@/glossary/cpp.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 3 November 2014; its latest [commit](@/glossary/commit.md) is from 3 November 2014. It reads “Simple emscripten hello world”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 3 November 2014; its latest [commit](@/glossary/commit.md) is from 3 November 2014. It reads “<span data-verbatim>Simple emscripten hello world</span>”. With no commit in the last 48 months it is listed as archive: work from 2014, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/skull-emscripten) and [GitLab](https://gitlab.com/korczis/skull-emscripten).
 

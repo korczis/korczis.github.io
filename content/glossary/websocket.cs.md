@@ -3,7 +3,7 @@
 title = "WebSocket"
 description = "Protokol pro trvalé obousměrné spojení mezi prohlížečem a serverem přes jeden TCP socket."
 template = "term.html"
-weight = 230
+weight = 231
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

@@ -3,7 +3,7 @@
 title = "Xcode"
 description = "Apple's development environment for building, testing and shipping apps for its platforms."
 template = "term.html"
-weight = 231
+weight = 232
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

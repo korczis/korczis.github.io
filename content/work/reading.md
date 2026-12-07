@@ -3,7 +3,7 @@
 title = "reading"
 description = "Reading list. Archive, 2019; knowledge. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 60
+weight = 61
 updated = "2019-10-16T20:25:14Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **reading** is a project in [Knowledge](@/projects/knowledge.md).
 
-The [repository](@/glossary/repository.md) was created on 16 October 2019; its latest [commit](@/glossary/commit.md) is from 16 October 2019. It reads “Raw list”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 16 October 2019; its latest [commit](@/glossary/commit.md) is from 16 October 2019. It reads “<span data-verbatim>Raw list</span>”. With no commit in the last 48 months it is listed as archive: work from 2019, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/reading) and [GitLab](https://gitlab.com/korczis/reading).
 

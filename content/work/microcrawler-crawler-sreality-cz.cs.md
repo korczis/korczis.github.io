@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-sreality-cz"
 description = "microcrawler-crawler-sreality-cz: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016–2017; poslední commit 22. března 2017."
 template = "work.html"
-weight = 98
+weight = 99
 updated = "2017-03-22T21:27:08Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **microcrawler-crawler-sreality-cz** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 22. března 2017. Zní „Fix sreality.cz/listing crawler“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016–2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 16. září 2019; poslední [commit](@/glossary/commit.cs.md) je z 22. března 2017. Zní „<span data-verbatim>Fix sreality.cz/listing crawler</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2016–2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/microcrawler-crawler-sreality-cz).
 

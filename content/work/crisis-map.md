@@ -3,7 +3,7 @@
 title = "Crisis map"
 description = "Incident reports, normalised, geocoded and mapped."
 template = "work.html"
-weight = 13
+weight = 14
 updated = "2026-11-16T19:15:44Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Crisis map** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (96.9 %), with [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 8 September 2026; its latest [commit](@/glossary/commit.md) is from 16 November 2026. It reads “Merge pull request \#1 from korczis/feature/flowbite-pro-ui”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 8 September 2026; its latest [commit](@/glossary/commit.md) is from 16 November 2026. It reads “<span data-verbatim>Merge pull request \#1 from korczis/feature/flowbite-pro-ui</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [PostGIS](@/glossary/postgis.md) and [MCP](@/glossary/mcp.md).
 

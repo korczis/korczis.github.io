@@ -3,7 +3,7 @@
 title = "cluster"
 description = "Run your own CoreOS/Kubernetes cluster. Archive, 2017; systems and infrastructure."
 template = "work.html"
-weight = 101
+weight = 102
 updated = "2017-03-07T13:25:41Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **cluster** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 6 March 2017; its latest [commit](@/glossary/commit.md) is from 7 March 2017. It reads “aws command”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 6 March 2017; its latest [commit](@/glossary/commit.md) is from 7 March 2017. It reads “<span data-verbatim>aws command</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitHub](https://github.com/korczis/cluster) and [GitLab](https://gitlab.com/korczis/cluster).
 

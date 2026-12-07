@@ -3,7 +3,7 @@
 title = "apollo-box"
 description = "apollo-box: archivní projekt z kategorie Data a GIS, hlavní jazyk Shell, 2014; poslední commit 5. května 2014."
 template = "work.html"
-weight = 190
+weight = 191
 updated = "2014-05-05T04:07:07Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **apollo-box** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Shell](@/glossary/shell.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 5. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 5. května 2014. Zní „Added default Vagrantfile + bootstrap script“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 5. května 2014; poslední [commit](@/glossary/commit.cs.md) je z 5. května 2014. Zní „<span data-verbatim>Added default Vagrantfile + bootstrap script</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/apollo-box) a [GitLab](https://gitlab.com/korczis/apollo-box).
 

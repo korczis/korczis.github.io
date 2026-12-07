@@ -3,7 +3,7 @@
 title = "models"
 description = "models: archivní projekt z kategorie Nástroje, 2017; poslední commit 20. listopadu 2017."
 template = "work.html"
-weight = 83
+weight = 84
 updated = "2017-11-20T03:35:48Z"
 
 [taxonomies]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **models** je projekt z kategorie [Nástroje](@/projects/tools.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 20. listopadu 2017; poslední [commit](@/glossary/commit.cs.md) je z 20. listopadu 2017. Zní „Initial commit“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 20. listopadu 2017; poslední [commit](@/glossary/commit.cs.md) je z 20. listopadu 2017. Zní „<span data-verbatim>Initial commit</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2017, ponechaná pro záznam a datovaná podle měření.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/models) a [GitLab](https://gitlab.com/korczis/models).
 

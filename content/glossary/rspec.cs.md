@@ -3,7 +3,7 @@
 title = "RSpec"
 description = "Testovací framework pro Ruby ve stylu BDD, se specifikacemi, které se čtou skoro jako běžná angličtina."
 template = "term.html"
-weight = 195
+weight = 196
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-xkcd-com"
 description = "microcrawler-crawler-xkcd-com: an archived project in Data and GIS, main language JavaScript, 2016–2017; last commit on 15 January 2017."
 template = "work.html"
-weight = 107
+weight = 108
 updated = "2017-01-15T15:24:29Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **microcrawler-crawler-xkcd-com** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 15 January 2017. It reads “Bump version”. With no commit in the last 48 months it is listed as archive: work from 2016–2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 15 January 2017. It reads “<span data-verbatim>Bump version</span>”. With no commit in the last 48 months it is listed as archive: work from 2016–2017, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-crawler-xkcd-com).
 

@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-bam-brno-cz"
 description = "microcrawler-crawler-bam-brno-cz: an archived project in Data and GIS, main language JavaScript, 2017; last commit on 12 March 2017."
 template = "work.html"
-weight = 100
+weight = 101
 updated = "2017-03-12T19:04:40Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "every 6 hours" }
 +++
 **microcrawler-crawler-bam-brno-cz** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (100 %).
 
-The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 12 March 2017. It reads “Bump version to 0.0.2”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
+The [repository](@/glossary/repository.md) was created on 16 September 2019; its latest [commit](@/glossary/commit.md) is from 12 March 2017. It reads “<span data-verbatim>Bump version to 0.0.2</span>”. With no commit in the last 48 months it is listed as archive: work from 2017, kept for the record and dated as measured.
 
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-crawler-bam-brno-cz).
 

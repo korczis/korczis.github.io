@@ -3,7 +3,7 @@
 title = "job-processor"
 description = "job-processor: projekt z kategorie Nástroje, hlavní jazyk Elixir, poslední commit 1. srpna 2024."
 template = "work.html"
-weight = 37
+weight = 38
 updated = "2024-08-01T11:50:56Z"
 
 [taxonomies]
@@ -42,7 +42,7 @@ vars = { cadence = "každých 6 hodin" }
 +++
 **job-processor** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (100 %).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 1. srpna 2024; poslední [commit](@/glossary/commit.cs.md) je z 1. srpna 2024. Zní „initial version“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 1. srpna 2024; poslední [commit](@/glossary/commit.cs.md) je z 1. srpna 2024. Zní „<span data-verbatim>initial version</span>“. Patří tak mezi projekty aktivní za posledních 48 měsíců.
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/job-processor).
 
