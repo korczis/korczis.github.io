@@ -311,7 +311,11 @@ A push to `master` runs `.github/workflows/pages.yml` in three stages:
 3. `verify`: checks that production serves `revision.txt` equal to the commit and that every
    section page, script, stylesheet and machine-readable file it serves is byte-identical to the
    artefact (the list is read from the artefact). It then runs the same browser audit against the
-   public site and asks every linked live project whether it answers.
+   public site and, in the browser, follows every live project's link from its work page to the
+   live site (`scripts/check-live.mjs`), printing for each site that serves `revision.txt` the
+   commit it serves against its trunk. The daily Monitor runs the same walk with `--commits`, so a
+   stale served commit fails it, beside `scripts/deployed.mjs`, which reads that commit from
+   `revision.txt` first and from GitHub's Pages records only for a site without one.
 
 In `ci`, the validate job runs every gate under `NODE_V8_COVERAGE` and the browser audit with
 `--coverage`, both into one coverage directory, then judges the change (from the pull request's
