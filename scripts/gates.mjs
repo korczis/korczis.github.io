@@ -90,7 +90,7 @@ export const GATES = [
   { id: 'refusals', name: 'Every site gate refuses the build it must refuse: one defect put into a copy, named by the gate', run: ['node', 'scripts/check-refusals.mjs'], ci: true, needs: 'build', rule: 'project.new-code-tested' },
   { id: 'flowbite', name: 'Flowbite Pro fidelity', run: ['test/cases/10_fleet_flowbite_pro.sh'], ci: false, needs: 'flowbite-scanner',
     why: 'the scanner lives on the owner\'s machine; in CI majordomus doctor judges the licence', rule: 'project.ui-uses-flowbite-pro' },
-  { id: 'local-ui', name: 'The local Majordomus UI shows every intent with its stage, starts the next issue and proposes an intent, in a real browser', run: ['node', 'scripts/check-local-ui.mjs'], ci: false, needs: 'majordomus',
+  { id: 'local-ui', name: 'The local Majordomus UI shows every intent with its stage, starts the next issue and proposes an intent, in a real browser', run: ['node', 'scripts/check-local-ui.mjs'], ci: false, needs: 'majordomus', owner: true,
     why: 'it serves a scratch clone with the local majordomus and drives its UI in a browser; the CI jobs carry no majordomus server' },
   { id: 'doctor', name: 'Majordomus supervision', run: ['majordomus', 'doctor'], ci: false, needs: 'majordomus',
     job: 'supervision', why: 'the supervision job installs the pinned majordomus and runs it with the licence evidence' },
@@ -157,6 +157,10 @@ const has = (tool) => spawnSync('sh', ['-c', `command -v ${tool}`], { stdio: 'ig
 function missing(gate) {
   if (gate.lands && !existsSync(join(ROOT, scriptOf(gate.run)))) return `${scriptOf(gate.run)} has not landed yet (${gate.lands} lane)`;
   if (gate.needs === 'majordomus' && !has('majordomus')) return 'majordomus is not on PATH (https://majordomus.dev)';
+  // A gate of the owner's machine never runs in a workflow, even one that installs majordomus: the
+  // refresh's push ran local-ui through the pre-push hook, could not tell (exit 12) and was refused,
+  // so no measured data landed on master from 2026-12-06 to 2026-12-11.
+  if (gate.owner && process.env.CI === 'true') return `the owner's machine only (${gate.why})`;
   // The skill's behavioural case (test/cases/10_fleet_flowbite_pro.sh) runs the owner's scanner.
   if (gate.needs === 'flowbite-scanner' && !existsSync(expand(FLOWBITE_SCANNER))) return `no scanner at ${FLOWBITE_SCANNER}; majordomus doctor judges the licence here`;
   return null;
