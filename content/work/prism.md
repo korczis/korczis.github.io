@@ -3,7 +3,7 @@
 title = "prism"
 description = "PRISM is an advanced system for behavioral analysis, pattern recognition, and social modeling using cutting-edge artificial intelligence and machine learning…"
 template = "work.html"
-weight = 23
+weight = 25
 updated = "2026-02-04T23:37:02Z"
 
 [taxonomies]
@@ -48,8 +48,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/prism).
 
 Related work in [Tools](@/projects/tools.md): [past](@/work/past.md) (2025–2026), [the-psycho](@/work/the-psycho.md) (2025–2026), [tinder-nomics](@/work/tinder-nomics.md) (2025–2026) and [GHT](@/work/ght.md) (2025).
 
-Its dossier, inferred from its files, relates it to [kuzu-ex](@/work/kuzu-ex.md), [past](@/work/past.md), [sig](@/work/sig.md) and [the-psycho](@/work/the-psycho.md).
+Its dossier, inferred from its files, relates it to [kuzu-ex](@/work/kuzu-ex.md), [past](@/work/past.md), [SIG](@/work/sig.md) and [the-psycho](@/work/the-psycho.md).
 
-The dossiers of [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [past](@/work/past.md), [sig](@/work/sig.md), [the-psycho](@/work/the-psycho.md) and [tinder-nomics](@/work/tinder-nomics.md) name it as related.
+The dossiers of [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [past](@/work/past.md), [SIG](@/work/sig.md), [the-psycho](@/work/the-psycho.md) and [tinder-nomics](@/work/tinder-nomics.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

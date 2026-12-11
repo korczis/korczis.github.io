@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Agentní nástroj Anthropicu pro programování: čte repozitář, upravuje soubory a spouští příkazy z terminálu nebo IDE."
 aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
-pages = ["skills/llm-agents.cs.md", "skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "skills/orchestration.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
-related = ["github-actions", "html", "shell", "skill", "github-pages", "alpine-js", "claude-api", "flowbite-pro"]
+pages = ["skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
+related = ["github-actions", "github-pages", "html", "jq", "just", "python", "shell", "skill"]
 og_title = "Claude Code: slovník"
 og_image = "og/cs-glossary-claude-code.png"
 keywords = ["Claude Code", "Technologie", "Slovník", "Tomáš Korčák"]

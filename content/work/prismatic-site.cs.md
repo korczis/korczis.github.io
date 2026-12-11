@@ -3,7 +3,7 @@
 title = "Prismatic site"
 description = "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a…"
 template = "work.html"
-weight = 7
+weight = 10
 updated = "2026-12-01T03:07:41Z"
 
 [taxonomies]
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-site).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [magic](@/work/magic.cs.md) (2017), [zlown](@/work/zlown.cs.md) (2016) a [peacemaker](@/work/peacemaker.cs.md) (2014).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [SIG](@/work/sig.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [magic](@/work/magic.cs.md) (2017) a [zlown](@/work/zlown.cs.md) (2016).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md), [prismatic](@/work/prismatic.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 

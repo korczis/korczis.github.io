@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling."
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
-pages = ["work/algoglyph.md", "work/prismatic-majordomus.md"]
-related = ["alpine-js", "apache-echarts", "commit", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
+pages = ["projects/security.md", "skills/orchestration.md", "work/algoglyph.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md"]
+related = ["html", "rust", "alpine-js", "flowbite-pro", "javascript", "repository", "webassembly", "apache-echarts"]
 og_title = "Rhai: glossary"
 og_image = "og/glossary-rhai.png"
 keywords = ["Rhai", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Rhai is part of 2 of my public repositories, from 2026 to 2026.
+Rhai is part of 3 of my public repositories, from 2026 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (1) and [Science and visualisation](@/projects/science.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (1), [Science and visualisation](@/projects/science.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.
 
 2 of these projects run as live sites.
 

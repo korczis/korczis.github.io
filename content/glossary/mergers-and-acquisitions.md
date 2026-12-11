@@ -16,7 +16,7 @@ kind = "concept"
 definition = "Transactions in which companies combine or one buys another; each is prepared by screening the target, its parties and its financing."
 aliases = ["M&A"]
 reference = { title = "Mergers and acquisitions (Wikipedia)", url = "https://en.wikipedia.org/wiki/Mergers_and_acquisitions" }
-pages = ["cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "hire.md", "projects/security.md", "services/_index.md", "services/m-and-a.md", "skills/_index.md", "skills/m-and-a-screening.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]
+pages = ["cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "hire.md", "projects/security.md", "services/_index.md", "services/m-and-a.md", "skills/_index.md", "skills/m-and-a-screening.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/sig.md", "work/zlown.md"]
 related = ["due-diligence", "decision-support-system", "osint", "audit-trail", "market-intelligence", "record-linkage", "risk-assessment", "virtual-data-room"]
 og_title = "Mergers and acquisitions: glossary"
 og_image = "og/glossary-mergers-and-acquisitions.png"

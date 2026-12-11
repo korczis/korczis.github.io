@@ -3,7 +3,7 @@
 title = "U Tygra"
 description = "A pub website with live beer lists, TV signage and a staff admin panel (Czech)."
 template = "work.html"
-weight = 6
+weight = 9
 updated = "2026-12-03T16:52:28Z"
 
 [taxonomies]

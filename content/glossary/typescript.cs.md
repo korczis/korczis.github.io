@@ -16,8 +16,8 @@ kind = "language"
 definition = "JavaScript se statickými typy, kontrolovanými před spuštěním a kompilovanými do běžného JavaScriptu."
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
-pages = ["projects/science.cs.md", "projects/tools.cs.md", "skills/llm-agents.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/dispatcher.cs.md", "work/prismatic-boxer.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/ts-logger.cs.md", "work/u-tygra.cs.md", "_index.cs.md"]
-related = ["repository", "open-source", "commit", "javascript", "flowbite-pro", "shell", "alpine-js", "github-pages"]
+pages = ["projects/science.cs.md", "projects/tools.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/dispatcher.cs.md", "work/prismatic-boxer.cs.md", "work/sonic-playground.cs.md", "work/ts-logger.cs.md", "work/u-tygra.cs.md", "_index.cs.md"]
+related = ["repository", "javascript", "open-source", "commit", "flowbite-pro", "alpine-js", "github-pages", "html"]
 og_title = "TypeScript: slovník"
 og_image = "og/cs-glossary-typescript.png"
 keywords = ["TypeScript", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -40,9 +40,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-TypeScript jsem psal v 8 veřejných repozitářích, od roku 2019 do 2026; ve 4 z nich je hlavním jazykem.
+TypeScript jsem psal v 7 veřejných repozitářích, od roku 2019 do 2026; ve 4 z nich je hlavním jazykem.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (2), [Média a umění](@/projects/media.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 
 Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Prismatic BoxER](@/work/prismatic-boxer.cs.md): Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.
 

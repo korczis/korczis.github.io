@@ -3,7 +3,7 @@
 title = "haskell-world"
 description = "Haskell Mathematics. Archive, 2016; science and visualisation."
 template = "work.html"
-weight = 138
+weight = 139
 updated = "2016-04-09T00:01:56Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 6 April 2016; its late
 
 Its source is on [GitHub](https://github.com/korczis/haskell-world) and [GitLab](https://gitlab.com/korczis/haskell-world).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.md) (2015), [Oscilla](@/work/oscilla.md) (2026) and [algoglyph](@/work/algoglyph.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.md) (2015), [Oscilla](@/work/oscilla.md) (2026) and [big-png](@/work/big-png.md) (2015).
 
 The dossiers of [happ](@/work/happ.md) and [skull-haskell](@/work/skull-haskell.md) name it as related.
 

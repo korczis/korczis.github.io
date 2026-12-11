@@ -3,7 +3,7 @@
 title = "prism"
 description = "prism: projekt z kategorie Nástroje, poslední commit 4. února 2026."
 template = "work.html"
-weight = 23
+weight = 25
 updated = "2026-02-04T23:37:02Z"
 
 [taxonomies]
@@ -48,8 +48,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/prism).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [past](@/work/past.cs.md) (2025–2026), [the-psycho](@/work/the-psycho.cs.md) (2025–2026), [tinder-nomics](@/work/tinder-nomics.cs.md) (2025–2026) a [GHT](@/work/ght.cs.md) (2025).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [kuzu-ex](@/work/kuzu-ex.cs.md), [past](@/work/past.cs.md), [sig](@/work/sig.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [kuzu-ex](@/work/kuzu-ex.cs.md), [past](@/work/past.cs.md), [SIG](@/work/sig.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 
-Za související ho označují dossiery projektů [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [past](@/work/past.cs.md), [sig](@/work/sig.cs.md), [the-psycho](@/work/the-psycho.cs.md) a [tinder-nomics](@/work/tinder-nomics.cs.md).
+Za související ho označují dossiery projektů [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [past](@/work/past.cs.md), [SIG](@/work/sig.cs.md), [the-psycho](@/work/the-psycho.cs.md) a [tinder-nomics](@/work/tinder-nomics.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

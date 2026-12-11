@@ -40,10 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Erlang jsem psal v 12 veřejných repozitářích, od roku 2014 do 2026; v 1 z nich je hlavním jazykem.
+Erlang jsem psal v 11 veřejných repozitářích, od roku 2014 do 2025; v 1 z nich je hlavním jazykem.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (4), [Inženýrství AI](@/projects/ai.cs.md) (2), [Učení a experimenty](@/projects/learning.cs.md) (2) a [Věda a vizualizace](@/projects/science.cs.md) (2).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (4), [Učení a experimenty](@/projects/learning.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (2) a [Inženýrství AI](@/projects/ai.cs.md) (1).
 
-Naposledy: [sig](@/work/sig.cs.md); [distance-calculator](@/work/distance-calculator.cs.md); [edna](@/work/edna.cs.md).
+Naposledy: [distance-calculator](@/work/distance-calculator.cs.md); [edna](@/work/edna.cs.md); [hydra](@/work/hydra.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Erlang používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Erlang s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

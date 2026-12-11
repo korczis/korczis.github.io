@@ -17,7 +17,7 @@ definition = "Elixir's database toolkit: schemas, changesets that validate data,
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
 pages = ["skills/data-integration.md", "skills/media-forensics.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/kanec.md", "work/llm.md", "work/prismatic.md", "work/sig.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md"]
-related = ["elixir", "postgresql", "commit", "javascript", "open-source", "phoenix", "repository", "css"]
+related = ["elixir", "postgresql", "commit", "css", "javascript", "open-source", "phoenix", "repository"]
 og_title = "Ecto: glossary"
 og_image = "og/glossary-ecto.png"
 keywords = ["Ecto", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,9 +42,9 @@ tone = "night"
 +++
 Ecto is part of 9 of my public repositories, from 2017 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (3), [AI engineering](@/projects/ai.md) (2), [Web](@/projects/web.md) (2) and [Data and GIS](@/projects/data.md) (1).
+What it was for: [Tools](@/projects/tools.md) (3), [Web](@/projects/web.md) (2), [AI engineering](@/projects/ai.md) (1) and [Data and GIS](@/projects/data.md) (1).
 
-Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [the-psycho](@/work/the-psycho.md); [llm](@/work/llm.md): Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in Elixir/Ecto.
+Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [the-psycho](@/work/the-psycho.md).
 
 1 of these projects runs as a live site.
 

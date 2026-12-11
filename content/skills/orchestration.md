@@ -13,7 +13,7 @@ skill = "orchestration"
 og_title = "Orchestration: skills"
 og_image = "og/skill-orchestration.png"
 schema = "skill"
-terms = ["skill", "orchestration", "alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "shell", "tailwind-css", "apache-echarts", "claude-api", "claude-code"]
+terms = ["skill", "orchestration", "html", "shell", "alpine-js", "dockerfile", "flowbite-pro", "github-actions", "javascript", "postgresql", "rhai", "rust"]
 keywords = ["Orchestration", "Insolvency, litigation and register change monitoring", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [Orchestration](@/glossary/orchestration.md).
 
 Services that draw on it: [Insolvency, litigation and register change monitoring](@/services/continuous-monitoring.md), [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Apache ECharts](@/glossary/apache-echarts.md).
+Practised with: [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md), [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [JavaScript](@/glossary/javascript.md) and [PostgreSQL](@/glossary/postgresql.md).
 
-Public work whose own words show it: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
+Public work whose own words show it: [sig](https://github.com/korczis/sig) and [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
 
 It was applied in client work in Real-estate developer; the use cases below give the principle and the intent, without names or numbers.
 

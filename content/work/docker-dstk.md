@@ -3,7 +3,7 @@
 title = "docker-dstk"
 description = "Dockerized http://www.datasciencetoolkit.org. Archive, 2015; systems and infrastructure."
 template = "work.html"
-weight = 155
+weight = 156
 updated = "2015-06-07T10:39:46Z"
 
 [taxonomies]

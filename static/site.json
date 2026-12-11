@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-06T18:37:45Z",
-  "index": "2026-12-06T19:22:31Z"
+  "snapshot": "2026-12-11T15:35:14Z",
+  "index": "2026-12-11T15:43:16Z"
  },
  "pages": [
   {
@@ -4793,8 +4793,8 @@
    "keywords": [
     "Inženýrství AI",
     "Majordomus",
+    "znojemska-trzni-ochrana",
     "llm",
-    "sig",
     "edna",
     "cognitive-reasoning",
     "Tomáš Korčák"
@@ -4934,6 +4934,7 @@
    "keywords": [
     "Bezpečnost a OSINT",
     "Prismatic site",
+    "SIG",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -5811,22 +5812,22 @@
   {
    "url": "https://korczis.github.io/cs/work/",
    "lang": "cs",
-   "title": "Práce: 208 projektů od roku 2012 · Tomáš Korčák",
-   "description": "208 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 46 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
+   "title": "Práce: 209 projektů od roku 2012 · Tomáš Korčák",
+   "description": "209 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 47 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-work.png",
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "prismatic-boxer",
-    "prismatic-majordomus",
+    "sig",
     "algoglyph",
+    "znojemska-trzni-ochrana",
+    "data-atlas",
     "sonic-playground",
-    "korczis.github.io",
-    "u-tygra",
-    "prismatic-site",
-    "prismatic-flipperzero"
+    "prismatic-majordomus",
+    "prismatic-boxer",
+    "korczis.github.io"
    ]
   },
   {
@@ -7648,7 +7649,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 4. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 7. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -8762,6 +8763,8 @@
     "prismatic-boxer",
     "Věda a vizualizace",
     "TypeScript",
+    "JavaScript",
+    "Rust",
     "boxing",
     "fitness",
     "github-pages",
@@ -9172,24 +9175,24 @@
   {
    "url": "https://korczis.github.io/cs/work/sig/",
    "lang": "cs",
-   "title": "sig: Inženýrství AI, Elixir, 2025–2026 · Tomáš Korčák",
-   "description": "sig: projekt z kategorie Inženýrství AI, hlavní jazyk Elixir, poslední commit 4. února 2026.",
+   "title": "SIG: Bezpečnost a OSINT, Elixir, 2026 · Tomáš Korčák",
+   "description": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z…",
    "type": "project",
-   "category": "ai",
+   "category": "security",
    "og_image": "https://korczis.github.io/og/cs-work-sig.png",
    "keywords": [
-    "sig",
-    "Inženýrství AI",
+    "SIG",
+    "Bezpečnost a OSINT",
     "Elixir",
-    "HTML+EEX",
+    "Rust",
     "Shell",
-    "AI",
-    "Knowledge representation and reasoning",
-    "LLMs",
-    "cognitive-science",
-    "multi-agent-systems",
-    "2025–2026",
-    "GitLab",
+    "blackboard",
+    "czech",
+    "multi-agent",
+    "osint",
+    "phoenix-liveview",
+    "2026",
+    "GitHub",
     "Tomáš Korčák",
     "korczis"
    ]
@@ -9902,6 +9905,26 @@
     "2016",
     "GitHub",
     "GitLab",
+    "Tomáš Korčák",
+    "korczis"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/",
+   "lang": "cs",
+   "title": "znojemska-trzni-ochrana: Inženýrství AI, 2026 · Tomáš Korčák",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "type": "project",
+   "category": "ai",
+   "og_image": "https://korczis.github.io/og/cs-work-znojemska-trzni-ochrana.png",
+   "keywords": [
+    "znojemska-trzni-ochrana",
+    "Inženýrství AI",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "2026",
+    "GitHub",
     "Tomáš Korčák",
     "korczis"
    ]
@@ -14273,8 +14296,8 @@
    "keywords": [
     "AI engineering",
     "Majordomus",
+    "znojemska-trzni-ochrana",
     "llm",
-    "sig",
     "edna",
     "cognitive-reasoning",
     "Tomas Korcak"
@@ -14414,6 +14437,7 @@
    "keywords": [
     "Security and OSINT",
     "Prismatic site",
+    "SIG",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -15291,22 +15315,22 @@
   {
    "url": "https://korczis.github.io/work/",
    "lang": "en",
-   "title": "Work: 208 projects since 2012 · Tomas Korcak",
-   "description": "All 208 original repositories on GitHub and GitLab since 2012, each with its own page: 46 active in the last 48 months, the rest as dated archive.",
+   "title": "Work: 209 projects since 2012 · Tomas Korcak",
+   "description": "All 209 original repositories on GitHub and GitLab since 2012, each with its own page: 47 active in the last 48 months, the rest as dated archive.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/work.png",
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "prismatic-boxer",
-    "prismatic-majordomus",
+    "sig",
     "algoglyph",
+    "znojemska-trzni-ochrana",
+    "data-atlas",
     "sonic-playground",
-    "korczis.github.io",
-    "u-tygra",
-    "prismatic-site",
-    "prismatic-flipperzero"
+    "prismatic-majordomus",
+    "prismatic-boxer",
+    "korczis.github.io"
    ]
   },
   {
@@ -18242,6 +18266,8 @@
     "prismatic-boxer",
     "Science and visualisation",
     "TypeScript",
+    "JavaScript",
+    "Rust",
     "boxing",
     "fitness",
     "github-pages",
@@ -18652,24 +18678,24 @@
   {
    "url": "https://korczis.github.io/work/sig/",
    "lang": "en",
-   "title": "sig: AI engineering in Elixir, 2025–2026 · Tomas Korcak",
-   "description": "distributed cognitive framework in Elixir/OTP. Active in the last 12 months; ai engineering.",
+   "title": "SIG: Security and OSINT in Elixir, 2026 · Tomas Korcak",
+   "description": "OSINT over Czech public registries, and an agent that runs as WebAssembly.",
    "type": "project",
-   "category": "ai",
+   "category": "security",
    "og_image": "https://korczis.github.io/og/work-sig.png",
    "keywords": [
-    "sig",
-    "AI engineering",
+    "SIG",
+    "Security and OSINT",
     "Elixir",
-    "HTML+EEX",
+    "Rust",
     "Shell",
-    "AI",
-    "Knowledge representation and reasoning",
-    "LLMs",
-    "cognitive-science",
-    "multi-agent-systems",
-    "2025–2026",
-    "GitLab",
+    "blackboard",
+    "czech",
+    "multi-agent",
+    "osint",
+    "phoenix-liveview",
+    "2026",
+    "GitHub",
     "Tomas Korcak",
     "korczis"
    ]
@@ -19385,6 +19411,26 @@
     "Tomas Korcak",
     "korczis"
    ]
+  },
+  {
+   "url": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+   "lang": "en",
+   "title": "znojemska-trzni-ochrana: AI engineering, 2026 · Tomas Korcak",
+   "description": "znojemska-trzni-ochrana: a project in AI engineering, main language JavaScript, last commit on 11 December 2026.",
+   "type": "project",
+   "category": "ai",
+   "og_image": "https://korczis.github.io/og/work-znojemska-trzni-ochrana.png",
+   "keywords": [
+    "znojemska-trzni-ochrana",
+    "AI engineering",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "2026",
+    "GitHub",
+    "Tomas Korcak",
+    "korczis"
+   ]
   }
  ],
  "categories": [
@@ -19428,7 +19474,7 @@
    "name": "Security and OSINT",
    "description": "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.",
    "url": "https://korczis.github.io/projects/security/",
-   "repositories": 6
+   "repositories": 7
   },
   {
    "key": "systems",
@@ -19613,6 +19659,21 @@
    ]
   },
   {
+   "name": "SIG",
+   "repo": "https://github.com/korczis/sig",
+   "url": "https://korczis.github.io/projects/?project=sig",
+   "site": "https://korczis.github.io/sig/",
+   "category": "security",
+   "tagline": "OSINT over Czech public registries, and an agent that runs as WebAssembly.",
+   "stack": [
+    "Rust",
+    "WebAssembly",
+    "Rhai",
+    "Elixir",
+    "Phoenix"
+   ]
+  },
+  {
    "name": "Prismatic Pocket",
    "repo": "https://github.com/korczis/prismatic-flipperzero",
    "url": "https://korczis.github.io/projects/?project=prismatic-flipperzero",
@@ -19700,42 +19761,63 @@
  ],
  "repositories": [
   {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
    "language": "TypeScript",
    "category": "science",
-   "page": "https://korczis.github.io/work/prismatic-boxer/",
+   "page": "https://korczis.github.io/work/algoglyph/",
    "pages": {
-    "en": "https://korczis.github.io/work/prismatic-boxer/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
    },
-   "github": "https://github.com/korczis/prismatic-boxer",
+   "github": "https://github.com/korczis/algoglyph",
    "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "created": "2026-12-06T16:52:20Z",
-   "active": "2026-12-06T19:13:19Z",
-   "last_commit": "2026-12-06T18:36:29Z",
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-11T15:34:24Z",
+   "last_commit": "2026-12-11T15:34:23Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
   },
   {
-   "name": "sonic-playground",
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "language": "JavaScript",
-   "category": "media",
-   "page": "https://korczis.github.io/work/sonic-playground/",
+   "name": "sig",
+   "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
+   "language": "Elixir",
+   "category": "security",
+   "page": "https://korczis.github.io/work/sig/",
    "pages": {
-    "en": "https://korczis.github.io/work/sonic-playground/",
-    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
+    "en": "https://korczis.github.io/work/sig/",
+    "cs": "https://korczis.github.io/cs/work/sig/"
    },
-   "github": "https://github.com/korczis/sonic-playground",
+   "github": "https://github.com/korczis/sig",
    "gitlab": null,
-   "site": "https://korczis.github.io/sonic-playground/",
-   "created": "2026-11-12T00:48:36Z",
-   "active": "2026-12-06T18:54:14Z",
-   "last_commit": "2026-12-04T19:55:36Z",
+   "site": null,
+   "created": "2026-12-11T14:26:51Z",
+   "active": "2026-12-11T15:28:52Z",
+   "last_commit": "2026-12-11T15:40:55Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "znojemska-trzni-ochrana",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "language": "JavaScript",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+   "pages": {
+    "en": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+    "cs": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/"
+   },
+   "github": "https://github.com/korczis/znojemska-trzni-ochrana",
+   "gitlab": null,
+   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+   "created": "2026-12-10T21:46:41Z",
+   "active": "2026-12-11T15:03:39Z",
+   "last_commit": "2026-12-11T15:02:57Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19755,29 +19837,71 @@
    "gitlab": null,
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-06T18:39:24Z",
-   "last_commit": "2026-12-06T17:21:06Z",
+   "active": "2026-12-11T08:57:12Z",
+   "last_commit": "2026-12-10T13:20:52Z",
    "period": 12,
    "archive": false,
    "stars": 1,
    "supervised": true
   },
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "name": "data-atlas",
+   "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
+   "language": "Python",
+   "category": "data",
+   "page": "https://korczis.github.io/work/data-atlas/",
+   "pages": {
+    "en": "https://korczis.github.io/work/data-atlas/",
+    "cs": "https://korczis.github.io/cs/work/data-atlas/"
+   },
+   "github": "https://github.com/korczis/data-atlas",
+   "gitlab": null,
+   "site": "https://korczis.github.io/data-atlas/",
+   "created": "2026-08-27T17:47:05Z",
+   "active": "2026-12-11T00:36:04Z",
+   "last_commit": "2026-12-11T00:36:03Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "sonic-playground",
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "language": "JavaScript",
+   "category": "media",
+   "page": "https://korczis.github.io/work/sonic-playground/",
+   "pages": {
+    "en": "https://korczis.github.io/work/sonic-playground/",
+    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
+   },
+   "github": "https://github.com/korczis/sonic-playground",
+   "gitlab": null,
+   "site": "https://korczis.github.io/sonic-playground/",
+   "created": "2026-11-12T00:48:36Z",
+   "active": "2026-12-10T16:19:31Z",
+   "last_commit": "2026-12-10T15:59:06Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
    "language": "TypeScript",
    "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
+   "page": "https://korczis.github.io/work/prismatic-boxer/",
    "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+    "en": "https://korczis.github.io/work/prismatic-boxer/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
    },
-   "github": "https://github.com/korczis/algoglyph",
+   "github": "https://github.com/korczis/prismatic-boxer",
    "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-06T09:31:32Z",
-   "last_commit": "2026-12-06T09:31:28Z",
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "created": "2026-12-06T16:52:20Z",
+   "active": "2026-12-10T09:50:59Z",
+   "last_commit": "2026-12-10T07:53:46Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19797,11 +19921,32 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-04T17:32:45Z",
-   "last_commit": "2026-12-04T17:32:42Z",
+   "active": "2026-12-10T06:45:59Z",
+   "last_commit": "2026-12-07T06:10:58Z",
    "period": 12,
    "archive": false,
    "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "oscilla",
+   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/oscilla/",
+   "pages": {
+    "en": "https://korczis.github.io/work/oscilla/",
+    "cs": "https://korczis.github.io/cs/work/oscilla/"
+   },
+   "github": "https://github.com/korczis/oscilla",
+   "gitlab": null,
+   "site": "https://korczis.github.io/oscilla/",
+   "created": "2026-10-01T21:05:33Z",
+   "active": "2026-12-08T17:42:56Z",
+   "last_commit": "2026-11-25T14:59:09Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -19818,8 +19963,113 @@
    "gitlab": "https://gitlab.com/korczis/u-tygra",
    "site": "https://korczis.github.io/u-tygra/",
    "created": "2024-12-27T03:22:04Z",
-   "active": "2026-12-03T16:52:31Z",
+   "active": "2026-12-08T17:08:38Z",
    "last_commit": "2026-12-03T16:52:28Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-flipperzero",
+   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+   "language": "C",
+   "category": "knowledge",
+   "page": "https://korczis.github.io/work/prismatic-flipperzero/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-flipperzero/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-flipperzero/"
+   },
+   "github": "https://github.com/korczis/prismatic-flipperzero",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-flipperzero/",
+   "created": "2026-11-25T03:06:03Z",
+   "active": "2026-12-08T17:08:10Z",
+   "last_commit": "2026-11-28T20:28:40Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "majordomus-reel",
+   "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
+   "language": "JavaScript",
+   "category": "media",
+   "page": "https://korczis.github.io/work/majordomus-reel/",
+   "pages": {
+    "en": "https://korczis.github.io/work/majordomus-reel/",
+    "cs": "https://korczis.github.io/cs/work/majordomus-reel/"
+   },
+   "github": "https://github.com/korczis/majordomus-reel",
+   "gitlab": null,
+   "site": "https://korczis.github.io/majordomus-reel/",
+   "created": "2026-10-23T00:51:59Z",
+   "active": "2026-12-08T17:07:56Z",
+   "last_commit": "2026-11-18T06:51:33Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "kompendium-epistemicke-anihilace",
+   "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
+   "language": "Elixir",
+   "category": "knowledge",
+   "page": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
+   "pages": {
+    "en": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
+    "cs": "https://korczis.github.io/cs/work/kompendium-epistemicke-anihilace/"
+   },
+   "github": "https://github.com/korczis/kompendium-epistemicke-anihilace",
+   "gitlab": null,
+   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+   "created": "2026-11-09T22:04:50Z",
+   "active": "2026-12-08T17:07:40Z",
+   "last_commit": "2026-11-22T14:19:49Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "astronomists",
+   "description": null,
+   "language": "Python",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/astronomists/",
+   "pages": {
+    "en": "https://korczis.github.io/work/astronomists/",
+    "cs": "https://korczis.github.io/cs/work/astronomists/"
+   },
+   "github": "https://github.com/korczis/astronomists",
+   "gitlab": null,
+   "site": null,
+   "created": "2026-06-15T09:04:31Z",
+   "active": "2026-12-07T19:45:46Z",
+   "last_commit": "2026-07-20T17:36:39Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "catharsis-as-a-service",
+   "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
+   "language": "HTML",
+   "category": "media",
+   "page": "https://korczis.github.io/work/catharsis-as-a-service/",
+   "pages": {
+    "en": "https://korczis.github.io/work/catharsis-as-a-service/",
+    "cs": "https://korczis.github.io/cs/work/catharsis-as-a-service/"
+   },
+   "github": "https://github.com/korczis/catharsis-as-a-service",
+   "gitlab": null,
+   "site": "https://korczis.github.io/catharsis-as-a-service/",
+   "created": "2026-09-14T09:54:06Z",
+   "active": "2026-12-07T19:34:55Z",
+   "last_commit": "2026-11-16T19:15:38Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19847,111 +20097,6 @@
    "supervised": true
   },
   {
-   "name": "astronomists",
-   "description": null,
-   "language": "Python",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/astronomists/",
-   "pages": {
-    "en": "https://korczis.github.io/work/astronomists/",
-    "cs": "https://korczis.github.io/cs/work/astronomists/"
-   },
-   "github": "https://github.com/korczis/astronomists",
-   "gitlab": null,
-   "site": null,
-   "created": "2026-06-15T09:04:31Z",
-   "active": "2026-11-30T19:36:55Z",
-   "last_commit": "2026-07-20T17:36:39Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "prismatic-flipperzero",
-   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-   "language": "C",
-   "category": "knowledge",
-   "page": "https://korczis.github.io/work/prismatic-flipperzero/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-flipperzero/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-flipperzero/"
-   },
-   "github": "https://github.com/korczis/prismatic-flipperzero",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-flipperzero/",
-   "created": "2026-11-25T03:06:03Z",
-   "active": "2026-11-28T20:29:14Z",
-   "last_commit": "2026-11-28T20:28:40Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "oscilla",
-   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/oscilla/",
-   "pages": {
-    "en": "https://korczis.github.io/work/oscilla/",
-    "cs": "https://korczis.github.io/cs/work/oscilla/"
-   },
-   "github": "https://github.com/korczis/oscilla",
-   "gitlab": null,
-   "site": "https://korczis.github.io/oscilla/",
-   "created": "2026-10-01T21:05:33Z",
-   "active": "2026-11-25T16:22:21Z",
-   "last_commit": "2026-11-25T14:59:09Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "catharsis-as-a-service",
-   "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
-   "language": "HTML",
-   "category": "media",
-   "page": "https://korczis.github.io/work/catharsis-as-a-service/",
-   "pages": {
-    "en": "https://korczis.github.io/work/catharsis-as-a-service/",
-    "cs": "https://korczis.github.io/cs/work/catharsis-as-a-service/"
-   },
-   "github": "https://github.com/korczis/catharsis-as-a-service",
-   "gitlab": null,
-   "site": "https://korczis.github.io/catharsis-as-a-service/",
-   "created": "2026-09-14T09:54:06Z",
-   "active": "2026-11-23T19:36:26Z",
-   "last_commit": "2026-11-16T19:15:38Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "kompendium-epistemicke-anihilace",
-   "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
-   "language": "Elixir",
-   "category": "knowledge",
-   "page": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
-   "pages": {
-    "en": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
-    "cs": "https://korczis.github.io/cs/work/kompendium-epistemicke-anihilace/"
-   },
-   "github": "https://github.com/korczis/kompendium-epistemicke-anihilace",
-   "gitlab": null,
-   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-   "created": "2026-11-09T22:04:50Z",
-   "active": "2026-11-22T16:57:08Z",
-   "last_commit": "2026-11-22T14:19:49Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "openttd-prismatic-bridge",
    "description": "REST/Swagger bridge onto OpenTTD's Admin Network, for prismatic-platform",
    "language": "Python",
@@ -19967,48 +20112,6 @@
    "created": "2026-07-23T22:00:54.776Z",
    "active": "2026-11-19T19:32:27.585Z",
    "last_commit": "2026-11-19T01:49:27.000+01:00",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "majordomus-reel",
-   "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
-   "language": "JavaScript",
-   "category": "media",
-   "page": "https://korczis.github.io/work/majordomus-reel/",
-   "pages": {
-    "en": "https://korczis.github.io/work/majordomus-reel/",
-    "cs": "https://korczis.github.io/cs/work/majordomus-reel/"
-   },
-   "github": "https://github.com/korczis/majordomus-reel",
-   "gitlab": null,
-   "site": "https://korczis.github.io/majordomus-reel/",
-   "created": "2026-10-23T00:51:59Z",
-   "active": "2026-11-19T10:35:13Z",
-   "last_commit": "2026-11-18T06:51:33Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "data-atlas",
-   "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
-   "language": "Python",
-   "category": "data",
-   "page": "https://korczis.github.io/work/data-atlas/",
-   "pages": {
-    "en": "https://korczis.github.io/work/data-atlas/",
-    "cs": "https://korczis.github.io/cs/work/data-atlas/"
-   },
-   "github": "https://github.com/korczis/data-atlas",
-   "gitlab": null,
-   "site": "https://korczis.github.io/data-atlas/",
-   "created": "2026-08-27T17:47:05Z",
-   "active": "2026-11-16T19:15:49Z",
-   "last_commit": "2026-11-16T19:15:49Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -20198,27 +20301,6 @@
    "created": "2025-04-28T15:26:38.855Z",
    "active": "2026-02-04T23:37:03.848Z",
    "last_commit": "2026-02-05T00:37:01.000+01:00",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "sig",
-   "description": "distributed cognitive framework in Elixir/OTP.",
-   "language": "Elixir",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/sig/",
-   "pages": {
-    "en": "https://korczis.github.io/work/sig/",
-    "cs": "https://korczis.github.io/cs/work/sig/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/sig",
-   "site": null,
-   "created": "2025-08-23T21:07:58.962Z",
-   "active": "2026-02-04T23:37:01.451Z",
-   "last_commit": "2026-02-05T00:36:59.000+01:00",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -24069,16 +24151,16 @@
   }
  ],
  "counts": {
-  "github": 453,
-  "gitlab": 417,
-  "merged": 504,
-  "own": 208,
+  "github": 455,
+  "gitlab": 416,
+  "merged": 505,
+  "own": 209,
   "forks": 251,
   "mirrors": 36,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 12
+  "supervised": 15
  }
 }

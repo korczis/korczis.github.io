@@ -3,7 +3,7 @@
 title = "streamflow"
 description = "streamflow: archivní projekt z kategorie Nástroje, hlavní jazyk Rust, 2017; poslední commit 22. května 2017."
 template = "work.html"
-weight = 94
+weight = 95
 updated = "2017-05-22T20:09:57Z"
 
 [taxonomies]

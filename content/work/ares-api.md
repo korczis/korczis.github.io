@@ -3,7 +3,7 @@
 title = "ares-api"
 description = "Mirror of https://code.google.com/p/ares-api/. Archive, 2014; tools."
 template = "work.html"
-weight = 176
+weight = 177
 updated = "2014-08-23T07:19:02Z"
 
 [taxonomies]
@@ -49,6 +49,6 @@ Related work in [Tools](@/projects/tools.md): [photos](@/work/photos.md) (2014),
 
 Its dossier, inferred from its files, relates it to [ares](@/work/ares.md), [craftsmen](@/work/craftsmen.md) and [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md).
 
-The dossiers of [craftsmen](@/work/craftsmen.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) and [sig](@/work/sig.md) name it as related.
+The dossiers of [craftsmen](@/work/craftsmen.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) and [SIG](@/work/sig.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 3 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

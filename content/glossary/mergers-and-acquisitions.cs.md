@@ -16,7 +16,7 @@ kind = "concept"
 definition = "Transakce, při kterých se firmy spojují nebo jedna kupuje druhou; každou připravuje prověrka cíle, jeho stran a financování."
 aliases = ["M&A"]
 reference = { title = "Mergers and acquisitions (Wikipedia)", url = "https://en.wikipedia.org/wiki/Mergers_and_acquisitions" }
-pages = ["cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "hire.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/m-and-a-screening.cs.md", "work/magic.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]
+pages = ["cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "hire.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/m-and-a-screening.cs.md", "work/magic.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/sig.cs.md", "work/zlown.cs.md"]
 related = ["due-diligence", "decision-support-system", "osint", "audit-trail", "market-intelligence", "record-linkage", "risk-assessment", "virtual-data-room"]
 og_title = "Fúze a akvizice: slovník"
 og_image = "og/cs-glossary-mergers-and-acquisitions.png"

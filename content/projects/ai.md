@@ -4,18 +4,18 @@ title = "AI engineering"
 description = "Supervision for AI coding agents: one policy for every tool, scoped tasks, and work that lands only when it is proven."
 template = "category.html"
 weight = 1
-updated = "2026-12-06T18:39:24Z"
+updated = "2026-12-11T15:03:39Z"
 
 [taxonomies]
-tags = ["AI engineering", "Majordomus", "llm", "sig", "edna"]
+tags = ["AI engineering", "Majordomus", "znojemska-trzni-ochrana", "llm", "edna"]
 
 [extra]
 category = "ai"
 og_title = "AI engineering: 5 repositories."
 og_image = "og/category-ai.png"
 schema = "collection"
-terms = ["ai-agent", "elixir", "rust", "mcp", "zola", "repository"]
-keywords = ["AI engineering", "Majordomus", "llm", "sig", "edna", "cognitive-reasoning", "Tomas Korcak"]
+terms = ["ai-agent", "elixir", "javascript", "rust", "mcp", "zola", "repository"]
+keywords = ["AI engineering", "Majordomus", "znojemska-trzni-ochrana", "llm", "edna", "cognitive-reasoning", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Supervision for AI coding agents: one policy for every tool, scoped tasks, and work that lands only when it is proven.
 
-The category holds 5 original repositories, written most often in [Elixir](@/glossary/elixir.md) and [Rust](@/glossary/rust.md). Featured: **Majordomus**.
+The category holds 5 original repositories, written most often in [Elixir](@/glossary/elixir.md), [JavaScript](@/glossary/javascript.md) and [Rust](@/glossary/rust.md). Featured: **Majordomus**.
 
 Key concept: [AI agent](@/glossary/ai-agent.md).
 

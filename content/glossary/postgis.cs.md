@@ -44,7 +44,7 @@ PostGIS je součástí 4 mých veřejných repozitářů, od roku 2014 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (3) a [Systémy a infrastruktura](@/projects/systems.cs.md) (1).
 
-Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce; [docks](@/work/docks.cs.md).
+Naposledy: [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce; [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [docks](@/work/docks.cs.md).
 
 2 z těchto projektů běží jako živé weby.
 

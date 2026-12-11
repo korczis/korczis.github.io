@@ -3,7 +3,7 @@
 title = "Prismatic Pocket"
 description = "A book on epistemic self-defence, compiled into a Flipper Zero app."
 template = "work.html"
-weight = 8
+weight = 11
 updated = "2026-11-28T20:28:40Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Knowledge", "Python", "JavaScript"]
 repo = "prismatic-flipperzero"
 seo_title = "Prismatic Pocket: Knowledge in C, 2026 · Tomas Korcak"
 og_title = "Prismatic Pocket: A book on epistemic self-defence, compiled into a Flipper Zero app"
-og_description = "Prismatic Pocket: Knowledge in C, Python and JavaScript, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
+og_description = "Prismatic Pocket: Knowledge in C, Python and JavaScript, 2026, active in the last 12 months. Source on GitHub. 1 star. Live site. Supervised by Majordomus."
 og_image = "og/work-prismatic-flipperzero.png"
 schema = "project"
 keywords = ["Prismatic Pocket", "prismatic-flipperzero", "Knowledge", "Python", "JavaScript", "2026", "GitHub", "Tomas Korcak", "korczis"]

@@ -40,10 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Erlang in 12 public repositories, from 2014 to 2026; in 1 of them it is the main language.
+I have written Erlang in 11 public repositories, from 2014 to 2025; in 1 of them it is the main language.
 
-What it was for: [Tools](@/projects/tools.md) (4), [AI engineering](@/projects/ai.md) (2), [Learning and experiments](@/projects/learning.md) (2) and [Science and visualisation](@/projects/science.md) (2).
+What it was for: [Tools](@/projects/tools.md) (4), [Learning and experiments](@/projects/learning.md) (2), [Science and visualisation](@/projects/science.md) (2) and [AI engineering](@/projects/ai.md) (1).
 
-Most recently: [sig](@/work/sig.md): distributed cognitive framework in Elixir/OTP; [distance-calculator](@/work/distance-calculator.md); [edna](@/work/edna.md): Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům přinášel denní horoskopy, výklady karet, životní vhledy a psychologické reflexe.
+Most recently: [distance-calculator](@/work/distance-calculator.md); [edna](@/work/edna.md): Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům přinášel denní horoskopy, výklady karet, životní vhledy a psychologické reflexe; [hydra](@/work/hydra.md): Modular wrapper and interface for pool of orchestrated Google Chrome instances.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Erlang: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Erlang to the repositories and to the other languages and technologies they use together.

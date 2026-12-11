@@ -3,7 +3,7 @@
 title = "haskell-world"
 description = "haskell-world: archivní projekt z kategorie Věda a vizualizace, hlavní jazyk Haskell, 2016; poslední commit 9. dubna 2016."
 template = "work.html"
-weight = 138
+weight = 139
 updated = "2016-04-09T00:01:56Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/haskell-world) a [GitLab](https://gitlab.com/korczis/haskell-world).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.cs.md) (2015), [Oscilla](@/work/oscilla.cs.md) (2026) a [algoglyph](@/work/algoglyph.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.cs.md) (2015), [Oscilla](@/work/oscilla.cs.md) (2026) a [big-png](@/work/big-png.cs.md) (2015).
 
 Za související ho označují dossiery projektů [happ](@/work/happ.cs.md) a [skull-haskell](@/work/skull-haskell.cs.md).
 

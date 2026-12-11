@@ -3,7 +3,7 @@
 title = "iCave"
 description = "Open Home Automation Platform. Archive, 2014–2015; tools."
 template = "work.html"
-weight = 164
+weight = 165
 updated = "2015-02-22T22:23:02Z"
 
 [taxonomies]

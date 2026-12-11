@@ -3,7 +3,7 @@
 title = "edna"
 description = "edna: a project in AI engineering, last commit on 2 September 2025."
 template = "work.html"
-weight = 26
+weight = 27
 updated = "2025-09-02T10:22:20Z"
 
 [taxonomies]
@@ -46,6 +46,6 @@ The [repository](@/glossary/repository.md) was created on 2 September 2025; its 
 
 Its source is on [GitLab](https://gitlab.com/korczis/edna).
 
-Related work in [AI engineering](@/projects/ai.md): [cognitive-reasoning](@/work/cognitive-reasoning.md) (2025), [sig](@/work/sig.md) (2025–2026), [llm](@/work/llm.md) (2026) and [Majordomus](@/work/prismatic-majordomus.md) (2026).
+Related work in [AI engineering](@/projects/ai.md): [cognitive-reasoning](@/work/cognitive-reasoning.md) (2025), [llm](@/work/llm.md) (2026), [Majordomus](@/work/prismatic-majordomus.md) (2026) and [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "graph-flow"
 description = "graph-flow: an archived project in Science and visualisation, main language Rust, 2017; last commit on 16 April 2017."
 template = "work.html"
-weight = 97
+weight = 98
 updated = "2017-04-16T23:02:47Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 16 April 2017; its lat
 
 Its source is on [GitHub](https://github.com/korczis/graph-flow) and [GitLab](https://gitlab.com/korczis/graph-flow).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze-rs](@/work/maze-rs.md) (2016), [rustas](@/work/rustas.md) (2018), [algoglyph](@/work/algoglyph.md) (2026) and [maze](@/work/maze.md) (2016).
+Related work in [Science and visualisation](@/projects/science.md): [maze-rs](@/work/maze-rs.md) (2016), [rustas](@/work/rustas.md) (2018), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [algoglyph](@/work/algoglyph.md) (2026).
 
 Its dossier, inferred from its files, relates it to [jetel](@/work/jetel.md) and [streamflow](@/work/streamflow.md).
 

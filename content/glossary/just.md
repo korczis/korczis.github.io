@@ -16,8 +16,8 @@ kind = "language"
 definition = "A command runner: named recipes in a justfile, like make without the build semantics; the entry point of most of these repositories."
 aliases = ["justfile"]
 reference = { title = "just manual", url = "https://just.systems/man/en/" }
-pages = ["projects/tools.md", "skills/narrative-analysis.md", "work/algoglyph.md", "work/comtesse.md", "work/data-atlas.md", "work/gists-search.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/vomaste-cz.md"]
-related = ["shell", "open-source", "repository", "commit", "github-pages", "html", "javascript", "python"]
+pages = ["projects/tools.md", "skills/narrative-analysis.md", "work/comtesse.md", "work/data-atlas.md", "work/gists-search.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]
+related = ["shell", "open-source", "repository", "commit", "html", "github-pages", "javascript", "python"]
 og_title = "Just: glossary"
 og_image = "og/glossary-just.png"
 keywords = ["Just", "Programming language", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ I have written Just in 6 public repositories, from 2025 to 2026; in 1 of them it
 
 What it was for: [Tools](@/projects/tools.md) (3), [Data and GIS](@/projects/data.md) (1), [Knowledge](@/projects/knowledge.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [Prismatic Pocket](@/work/prismatic-flipperzero.md): Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache; [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [vomaste.cz](@/work/vomaste-cz.md).
+Most recently: [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [Prismatic Pocket](@/work/prismatic-flipperzero.md): Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache; [vomaste.cz](@/work/vomaste-cz.md).
 
 4 of these projects run as live sites.
 

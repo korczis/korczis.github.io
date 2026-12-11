@@ -16,8 +16,8 @@ kind = "language"
 definition = "Spouštěč příkazů: pojmenované recepty v souboru justfile, jako make bez buildovací logiky; vstupní bod většiny těchto repozitářů."
 aliases = ["justfile"]
 reference = { title = "just manual", url = "https://just.systems/man/en/" }
-pages = ["projects/tools.cs.md", "skills/narrative-analysis.cs.md", "work/algoglyph.cs.md", "work/comtesse.cs.md", "work/data-atlas.cs.md", "work/gists-search.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-flipperzero.cs.md", "work/sig.cs.md", "work/vomaste-cz.cs.md"]
-related = ["shell", "open-source", "repository", "commit", "github-pages", "html", "javascript", "python"]
+pages = ["projects/tools.cs.md", "skills/narrative-analysis.cs.md", "work/comtesse.cs.md", "work/data-atlas.cs.md", "work/gists-search.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-flipperzero.cs.md", "work/sig.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["shell", "open-source", "repository", "commit", "html", "github-pages", "javascript", "python"]
 og_title = "Just: slovník"
 og_image = "og/cs-glossary-just.png"
 keywords = ["Just", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ Just jsem psal v 6 veřejných repozitářích, od roku 2025 do 2026; v 1 z nich
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (1), [Znalosti](@/projects/knowledge.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md): Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache; [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce; [vomaste.cz](@/work/vomaste-cz.cs.md).
+Naposledy: [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce; [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md): Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache; [vomaste.cz](@/work/vomaste-cz.cs.md).
 
 4 z těchto projektů běží jako živé weby.
 

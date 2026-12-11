@@ -17,7 +17,7 @@ definition = "A platform that runs applications as micro-VMs close to their user
 aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
 pages = ["work/el-magico-cache.md", "work/korczis-gitlab-io.md", "work/sig.md"]
-related = ["commit", "elixir", "open-source", "repository", "dockerfile", "eex", "html", "open-api-spex"]
+related = ["commit", "elixir", "html", "open-source", "repository", "css", "dockerfile", "open-api-spex"]
 og_title = "Fly.io: glossary"
 og_image = "og/glossary-fly-io.png"
 keywords = ["Fly.io", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,8 +42,8 @@ tone = "night"
 +++
 Fly.io is part of 3 of my public repositories, from 2023 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (1), [Tools](@/projects/tools.md) (1) and [Web](@/projects/web.md) (1).
+What it was for: [Security and OSINT](@/projects/security.md) (1), [Tools](@/projects/tools.md) (1) and [Web](@/projects/web.md) (1).
 
-Most recently: [sig](@/work/sig.md): distributed cognitive framework in Elixir/OTP; [korczis.gitlab.io](@/work/korczis-gitlab-io.md); [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
+Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [korczis.gitlab.io](@/work/korczis-gitlab-io.md); [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Fly.io: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Fly.io to the repositories and to the other languages and technologies they use together.

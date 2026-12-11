@@ -3,7 +3,7 @@
 title = "maze-rs"
 description = "Bludiště pro programátory, v Rustu. Archiv, 2016; věda a vizualizace."
 template = "work.html"
-weight = 113
+weight = 114
 updated = "2016-11-18T00:21:50Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/maze-rs) a [GitLab](https://gitlab.com/korczis/maze-rs).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [maze](@/work/maze.cs.md) (2016), [graph-flow](@/work/graph-flow.cs.md) (2017) a [rustas](@/work/rustas.cs.md) (2018).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026), [maze](@/work/maze.cs.md) (2016) a [graph-flow](@/work/graph-flow.cs.md) (2017).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms](@/work/algorithms.cs.md), [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
 

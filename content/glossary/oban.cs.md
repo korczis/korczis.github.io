@@ -17,7 +17,7 @@ definition = "Knihovna pro úlohy na pozadí v Elixiru nad PostgreSQL: fronty, o
 aliases = []
 reference = { title = "Oban on HexDocs", url = "https://hexdocs.pm/oban/Oban.html" }
 pages = ["work/sig.cs.md"]
-related = ["ai-agent", "commit", "dockerfile", "ecto", "eex", "elixir", "fly-io", "just"]
+related = ["audit-trail", "commit", "css", "data-integration", "decision-support-system", "dockerfile", "due-diligence", "ecto"]
 og_title = "Oban: slovník"
 og_image = "og/cs-glossary-oban.png"
 keywords = ["Oban", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,10 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Oban je součástí 1 mého veřejného repozitáře, od roku 2025 do 2026.
+Oban je součástí 1 mého veřejného repozitáře, od roku 2026 do 2026.
 
-K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1).
+K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [sig](@/work/sig.cs.md).
+Naposledy: [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Oban používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Oban s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

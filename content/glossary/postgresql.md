@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An open-source relational database known for correctness and extensions."
 aliases = ["postgres"]
 reference = { title = "postgresql.org", url = "https://www.postgresql.org/about/" }
-pages = ["hire.md", "projects/tools.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "skills/data-integration.md", "skills/document-extraction.md", "skills/geospatial-analysis.md", "skills/osint-investigation.md", "work/cluster-kubernetes.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/docker-dstk.md", "work/edna.md", "work/esri.md", "work/gooddata-lcm-tool.md", "work/happ.md", "work/jetel.md", "work/kanec.md", "work/llm.md", "work/mapoffacts.md", "work/pdf-renderer.md", "work/prismatic.md", "work/sandbox.md", "work/server-ansible.md", "work/sig.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md", "work/wangsta.md", "work/zaas.md", "_index.md"]
-related = ["open-source", "elixir", "repository", "commit", "javascript", "html", "shell", "phoenix"]
+pages = ["hire.md", "projects/tools.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "skills/data-integration.md", "skills/document-extraction.md", "skills/geospatial-analysis.md", "skills/orchestration.md", "skills/osint-investigation.md", "work/cluster-kubernetes.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/docker-dstk.md", "work/edna.md", "work/esri.md", "work/gooddata-lcm-tool.md", "work/happ.md", "work/jetel.md", "work/kanec.md", "work/llm.md", "work/mapoffacts.md", "work/pdf-renderer.md", "work/prismatic.md", "work/sandbox.md", "work/server-ansible.md", "work/sig.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md", "work/wangsta.md", "work/zaas.md", "_index.md"]
+related = ["open-source", "elixir", "repository", "commit", "html", "javascript", "shell", "dockerfile"]
 og_title = "PostgreSQL: glossary"
 og_image = "og/glossary-postgresql.png"
 keywords = ["PostgreSQL", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,9 +42,9 @@ tone = "night"
 +++
 PostgreSQL is part of 23 of my public repositories, from 2012 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (8), [Data and GIS](@/projects/data.md) (5), [AI engineering](@/projects/ai.md) (3) and [Learning and experiments](@/projects/learning.md) (3).
+What it was for: [Tools](@/projects/tools.md) (8), [Data and GIS](@/projects/data.md) (5), [Learning and experiments](@/projects/learning.md) (3) and [Systems and infrastructure](@/projects/systems.md) (3).
 
-Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [the-psycho](@/work/the-psycho.md).
+Most recently: [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
 
 3 of these projects run as live sites.
 

@@ -42,9 +42,9 @@ tone = "night"
 +++
 Meilisearch is part of 5 of my public repositories, from 2024 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (3), [AI engineering](@/projects/ai.md) (1) and [Data and GIS](@/projects/data.md) (1).
+What it was for: [Tools](@/projects/tools.md) (3), [Data and GIS](@/projects/data.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists; [prism](@/work/prism.md); [sig](@/work/sig.md): distributed cognitive framework in Elixir/OTP.
+Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists; [prism](@/work/prism.md).
 
 1 of these projects runs as a live site.
 

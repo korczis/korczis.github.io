@@ -3,21 +3,21 @@
 title = "Prismatic BoxER"
 description = "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku…"
 template = "work.html"
-weight = 1
-updated = "2026-12-06T18:36:29Z"
+weight = 7
+updated = "2026-12-10T07:53:46Z"
 
 [taxonomies]
-tags = ["Věda a vizualizace", "TypeScript"]
+tags = ["Věda a vizualizace", "TypeScript", "JavaScript", "Rust"]
 
 [extra]
 repo = "prismatic-boxer"
 seo_title = "Prismatic BoxER: Věda a vizualizace, TypeScript, 2026 · Tomáš Korčák"
 og_title = "Prismatic BoxER: Zapni kameru: kliky, točení rukama a údery se spočítají a zdiagnostikují"
-og_description = "Prismatic BoxER: Věda a vizualizace, TypeScript, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
+og_description = "Prismatic BoxER: Věda a vizualizace, TypeScript, JavaScript a Rust, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-prismatic-boxer.png"
 schema = "project"
-keywords = ["Prismatic BoxER", "prismatic-boxer", "Věda a vizualizace", "TypeScript", "boxing", "fitness", "github-pages", "mediapipe", "pose-estimation", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["typescript", "mediapipe", "rust", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
+keywords = ["Prismatic BoxER", "prismatic-boxer", "Věda a vizualizace", "TypeScript", "JavaScript", "Rust", "boxing", "fitness", "github-pages", "mediapipe", "pose-estimation", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+terms = ["typescript", "javascript", "rust", "rhai", "html", "css", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,16 +29,16 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Prismatic BoxER** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [TypeScript](@/glossary/typescript.cs.md) (100 %).
+**Prismatic BoxER** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [TypeScript](@/glossary/typescript.cs.md) (85 %), dále [JavaScript](@/glossary/javascript.cs.md), [Rust](@/glossary/rust.cs.md) a [Rhai](@/glossary/rhai.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 6. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 6. prosince 2026. Zní „<span data-verbatim>fix(ui): counted words agree with the number (2 kliky, not 2 kliků)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 6. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 10. prosince 2026. Zní „<span data-verbatim>Merge pull request \#141 from korczis/integrate/train-13</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
-Je postavený na [MediaPipe](@/glossary/mediapipe.cs.md), [Rust](@/glossary/rust.cs.md), [WebAssembly](@/glossary/webassembly.cs.md), [p5.js](@/glossary/p5-js.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
+Je postavený na [MediaPipe](@/glossary/mediapipe.cs.md), [WebAssembly](@/glossary/webassembly.cs.md), [p5.js](@/glossary/p5-js.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/prismatic-boxer/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-boxer).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [Oscilla](@/work/oscilla.cs.md) (2026), [distance-calculator](@/work/distance-calculator.cs.md) (2024) a [rustas](@/work/rustas.cs.md) (2018).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [Oscilla](@/work/oscilla.cs.md) (2026), [maze](@/work/maze.cs.md) (2016) a [maze-rs](@/work/maze-rs.cs.md) (2016).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

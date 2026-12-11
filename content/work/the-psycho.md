@@ -3,7 +3,7 @@
 title = "the-psycho"
 description = "Advanced research framework analyzing psychological manipulation patterns, dark psychology, and defense strategies. Integrating comprehensive behavioral analysis…"
 template = "work.html"
-weight = 22
+weight = 24
 updated = "2026-02-04T23:37:05Z"
 
 [taxonomies]
@@ -48,8 +48,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/the-psycho).
 
 Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [astudo](@/work/astudo.md) (2022) and [kanec](@/work/kanec.md) (2019).
 
-Its dossier, inferred from its files, relates it to [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [prism](@/work/prism.md) and [sig](@/work/sig.md).
+Its dossier, inferred from its files, relates it to [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [prism](@/work/prism.md) and [SIG](@/work/sig.md).
 
-The dossiers of [bubbler](@/work/bubbler.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [prism](@/work/prism.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md) and [sig](@/work/sig.md) name it as related.
+The dossiers of [bubbler](@/work/bubbler.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [prism](@/work/prism.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md) and [SIG](@/work/sig.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

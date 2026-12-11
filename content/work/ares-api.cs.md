@@ -3,7 +3,7 @@
 title = "ares-api"
 description = "ares-api: archivní projekt z kategorie Nástroje, 2014; poslední commit 23. srpna 2014."
 template = "work.html"
-weight = 176
+weight = 177
 updated = "2014-08-23T07:19:02Z"
 
 [taxonomies]
@@ -49,6 +49,6 @@ Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [photos](@
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ares](@/work/ares.cs.md), [craftsmen](@/work/craftsmen.cs.md) a [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md).
 
-Za související ho označují dossiery projektů [craftsmen](@/work/craftsmen.cs.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md) a [sig](@/work/sig.cs.md).
+Za související ho označují dossiery projektů [craftsmen](@/work/craftsmen.cs.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md) a [SIG](@/work/sig.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

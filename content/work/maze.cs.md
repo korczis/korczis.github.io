@@ -3,7 +3,7 @@
 title = "maze"
 description = "maze: archivní projekt z kategorie Věda a vizualizace, hlavní jazyk JavaScript, 2016; poslední commit 20. listopadu 2016."
 template = "work.html"
-weight = 111
+weight = 112
 updated = "2016-11-20T16:22:24Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/maze) a [GitLab](https://gitlab.com/korczis/maze).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Oscilla](@/work/oscilla.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016) a [haskell-world](@/work/haskell-world.cs.md) (2016).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Oscilla](@/work/oscilla.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026) a [maze-rs](@/work/maze-rs.cs.md) (2016).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gooddata-graphql](@/work/gooddata-graphql.cs.md), [maze-js](@/work/maze-js.cs.md) a [maze-rs](@/work/maze-rs.cs.md).
 

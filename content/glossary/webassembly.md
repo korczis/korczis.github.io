@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A portable binary instruction format that runs compiled code from C, C++, Rust and others in the browser at near-native speed."
 aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
-pages = ["projects/science.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md"]
-related = ["alpine-js", "apache-echarts", "flowbite-pro", "p5-js", "repository", "rust", "commit", "github-pages"]
+pages = ["projects/science.md", "projects/security.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md"]
+related = ["repository", "rust", "alpine-js", "apache-echarts", "flowbite-pro", "html", "javascript", "commit"]
 og_title = "WebAssembly: glossary"
 og_image = "og/glossary-webassembly.png"
 keywords = ["WebAssembly", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-WebAssembly is part of 4 of my public repositories, from 2026 to 2026.
+WebAssembly is part of 5 of my public repositories, from 2026 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (2), [AI engineering](@/projects/ai.md) (1) and [Knowledge](@/projects/knowledge.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (2), [AI engineering](@/projects/ai.md) (1), [Knowledge](@/projects/knowledge.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.
 
 4 of these projects run as live sites.
 
