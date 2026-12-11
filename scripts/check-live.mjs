@@ -3,9 +3,11 @@
 // project in data/projects.toml the hub's own work page of it (content/work/<slug>.md, by its
 // `repo`) is opened on BASE_URL (production unless set), the link to the live site is found among
 // the links a reader sees and clicked, and the site must answer 2xx/3xx and, as HTML, render a
-// body. Where it serves revision.txt (40 hex digits), that commit is judged against the project's
-// trunk on GitHub by scripts/deployed.mjs and printed: current, deploying (within its grace), stale
-// or unknown. The Majordomus build, which has no work page, is opened directly. The snapshot
+// body. Where it serves revision.txt (40 hex digits), that commit is compared with the head of the
+// project's default branch, read with `git ls-remote` (the git protocol, no GitHub API quota):
+// equal is current. Only a commit that differs is judged by scripts/deployed.mjs over GitHub's API
+// (deploying within its grace, stale or unknown), so a run where every site serves its trunk makes
+// no API call. The Majordomus build, which has no work page, is opened directly. The snapshot
 // records the status at refresh time; this is the check that it still holds.
 //
 // usage: node scripts/check-live.mjs           exit 1 when a live project is unreachable from the
@@ -15,10 +17,13 @@
 //        node scripts/check-live.mjs --commits also exit 1 when a served commit is stale or
 //                                              unknown (monitor.yml, daily, beside deployed.mjs)
 // BASE_URL   the hub to start from (default: zola.toml base_url, production)
-// GITHUB_TOKEN or GH_TOKEN, when set, authenticates the GitHub API calls of the commit judgement.
+// GITHUB_TOKEN or GH_TOKEN, when set, authenticates the API calls of a commit that differs; it is
+// never sent to a live site and never stored.
+import { execFile } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
+import { promisify } from 'node:util';
 import { parse } from 'smol-toml';
 import { ROOT, identity } from './lib/derive.mjs';
 import { cliArgs } from './lib/cli.mjs';
@@ -39,6 +44,16 @@ const workDir = join(ROOT, 'content/work');
 const pageOf = new Map(readdirSync(workDir).filter((f) => /^[^.]+\.md$/.test(f) && f !== '_index.md')
   .map((f) => [readFileSync(join(workDir, f), 'utf8').match(/^repo = "([^"]+)"/m)?.[1], f.replace(/\.md$/, '')])
   .filter(([repo]) => repo));
+
+// The head of a repository's default branch over the git protocol (HEAD), or null.
+async function trunkHead(repo) {
+  try {
+    const { stdout } = await promisify(execFile)('git', ['ls-remote', `${me.githubUrl}/${repo}`, 'HEAD'], { timeout: 30000 });
+    return stdout.match(/^([0-9a-f]{40})\tHEAD$/m)?.[1] ?? null;
+  } catch {
+    return null;
+  }
+}
 
 const bare = (url) => url.replace(/\/$/, '');
 const short = (text) => (text.length > 60 ? `${text.slice(0, 57)}...` : text);
@@ -67,6 +82,8 @@ async function judgeSite(page, response, p) {
   };
   const served = await servedSha(viaBrowser, p.url, new Date().toISOString());
   if (!served) return { ok: true, detail: `${parts.join(', ')}, no revision.txt` };
+  const head = await trunkHead(p.repo);
+  if (head === served) return { ok: true, detail: `${parts.join(', ')}, current: serves ${served.slice(0, 8)} (revision.txt), the trunk's head (git ls-remote)` };
   try {
     const now = new Date().toISOString();
     const verdict = await inspect((path) => api(fetch, token, path), me.github, p.repo, now, served);
