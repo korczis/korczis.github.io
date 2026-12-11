@@ -35,7 +35,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-glossary.mjs` | Every page is also an article (rule project.pages-are-articles) |
 | `check-i18n.mjs` | Gate for rule project.i18n-everywhere |
 | `check-landing.mjs` | Gate for rule project.landing-contract over the built landing (public/index.html and every language's twin, or SITE_DIR) |
-| `check-live.mjs` | Asks every live URL in data/projects.toml, now, and fails on any that does not answer 2xx/3xx |
+| `check-live.mjs` | Every live project, reached as a reader reaches it, in a real browser (Playwright) |
 | `check-local-ui.mjs` | Proves in a real browser what the local Majordomus UI does with this repository's intents (issue I0004) |
 | `check-mesh.mjs` | The mesh declaration opens this repository's servers to the owner's fleet |
 | `check-nda.mjs` | NDA gate |

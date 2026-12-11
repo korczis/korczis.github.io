@@ -3,7 +3,7 @@
 title = "Prismatic Pocket"
 description = "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví…"
 template = "work.html"
-weight = 8
+weight = 11
 updated = "2026-11-28T20:28:40Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Znalosti", "Python", "JavaScript"]
 repo = "prismatic-flipperzero"
 seo_title = "Prismatic Pocket: Znalosti, C, 2026 · Tomáš Korčák"
 og_title = "Prismatic Pocket: Kniha o epistemické sebeobraně zkompilovaná do aplikace pro Flipper Zero"
-og_description = "Prismatic Pocket: Znalosti, C, Python a JavaScript, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
+og_description = "Prismatic Pocket: Znalosti, C, Python a JavaScript, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. 1 hvězda. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-prismatic-flipperzero.png"
 schema = "project"
 keywords = ["Prismatic Pocket", "prismatic-flipperzero", "Znalosti", "Python", "JavaScript", "2026", "GitHub", "Tomáš Korčák", "korczis"]

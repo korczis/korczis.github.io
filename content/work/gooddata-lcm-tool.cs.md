@@ -3,7 +3,7 @@
 title = "gooddata-lcm-tool"
 description = "gooddata-lcm-tool: archivní projekt z kategorie Data a GIS, hlavní jazyk Ruby, 2016; poslední commit 21. října 2016."
 template = "work.html"
-weight = 115
+weight = 116
 updated = "2016-10-21T15:49:15Z"
 
 [taxonomies]

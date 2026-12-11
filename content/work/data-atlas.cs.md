@@ -3,8 +3,8 @@
 title = "Data Atlas"
 description = "Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce."
 template = "work.html"
-weight = 13
-updated = "2026-11-16T19:15:49Z"
+weight = 4
+updated = "2026-12-11T00:36:03Z"
 
 [taxonomies]
 tags = ["Data a GIS", "Python", "HTML", "JavaScript"]
@@ -13,7 +13,7 @@ tags = ["Data a GIS", "Python", "HTML", "JavaScript"]
 repo = "data-atlas"
 seo_title = "Data Atlas: Data a GIS, Python, 2026 · Tomáš Korčák"
 og_title = "Data Atlas: Prohledávatelný katalog zdrojů GIS a geodat"
-og_description = "Data Atlas: Data a GIS, Python, HTML a JavaScript, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web."
+og_description = "Data Atlas: Data a GIS, Python, HTML a JavaScript, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-data-atlas.png"
 schema = "project"
 keywords = ["Data Atlas", "data-atlas", "Data a GIS", "Python", "HTML", "JavaScript", "catalog", "czech-republic", "geodata", "geospatial", "gis", "open-data", "2026", "GitHub", "Tomáš Korčák", "korczis"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Data Atlas** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (61,1 %), dále [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [PLpgSQL](@/glossary/plpgsql.cs.md).
+**Data Atlas** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (62,2 %), dále [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [PLpgSQL](@/glossary/plpgsql.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 27. srpna 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. listopadu 2026. Zní „<span data-verbatim>Merge pull request \#4 from korczis/feature/flowbite-pro-ui</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 27. srpna 2026; poslední [commit](@/glossary/commit.cs.md) je z 11. prosince 2026. Zní „<span data-verbatim>Merge pull request \#8 from korczis/feature/feature-registry</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/data-atlas/>.
 

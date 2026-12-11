@@ -16,7 +16,7 @@ kind = "concept"
 definition = "Open-source intelligence: knowledge built from publicly available sources, with every claim traceable to its source."
 aliases = []
 reference = { title = "OSINT (Wikipedia)", url = "https://en.wikipedia.org/wiki/Open-source_intelligence" }
-pages = ["_index.md", "about.md", "cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "hire.md", "projects/_index.md", "projects/security.md", "services/_index.md", "services/digital-investigation.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/osint-investigation.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]
+pages = ["_index.md", "about.md", "cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "hire.md", "projects/_index.md", "projects/security.md", "services/_index.md", "services/digital-investigation.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/osint-investigation.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/sig.md", "work/zlown.md"]
 related = ["due-diligence", "audit-trail", "decision-support-system", "mergers-and-acquisitions", "record-linkage", "knowledge-graph", "orchestration", "data-integration"]
 og_title = "OSINT: glossary"
 og_image = "og/glossary-osint.png"

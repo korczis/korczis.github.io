@@ -3,7 +3,7 @@
 title = "Oscilla"
 description = "A zero-install acoustic laboratory in the browser."
 template = "work.html"
-weight = 9
+weight = 12
 updated = "2026-11-25T14:59:09Z"
 
 [taxonomies]
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/oscilla).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [algoglyph](@/work/algoglyph.md) (2026), [maze-rs](@/work/maze-rs.md) (2016) and [haskell-world](@/work/haskell-world.md) (2016).
+Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [algoglyph](@/work/algoglyph.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md) and [Sonic Playground](@/work/sonic-playground.md).
 

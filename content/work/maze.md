@@ -3,7 +3,7 @@
 title = "maze"
 description = "Maze Web Application. Archive, 2016; science and visualisation."
 template = "work.html"
-weight = 111
+weight = 112
 updated = "2016-11-20T16:22:24Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 18 November 2016; its 
 
 Its source is on [GitHub](https://github.com/korczis/maze) and [GitLab](https://gitlab.com/korczis/maze).
 
-Related work in [Science and visualisation](@/projects/science.md): [Oscilla](@/work/oscilla.md) (2026), [algoglyph](@/work/algoglyph.md) (2026), [maze-rs](@/work/maze-rs.md) (2016) and [haskell-world](@/work/haskell-world.md) (2016).
+Related work in [Science and visualisation](@/projects/science.md): [Oscilla](@/work/oscilla.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [algoglyph](@/work/algoglyph.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016).
 
 Its dossier, inferred from its files, relates it to [gooddata-graphql](@/work/gooddata-graphql.md), [maze-js](@/work/maze-js.md) and [maze-rs](@/work/maze-rs.md).
 

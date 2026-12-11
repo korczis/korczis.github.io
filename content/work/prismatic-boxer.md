@@ -3,21 +3,21 @@
 title = "Prismatic BoxER"
 description = "Turn on the camera; push-ups, arm circles and punches are counted and diagnosed."
 template = "work.html"
-weight = 1
-updated = "2026-12-06T18:36:29Z"
+weight = 7
+updated = "2026-12-10T07:53:46Z"
 
 [taxonomies]
-tags = ["Science and visualisation", "TypeScript"]
+tags = ["Science and visualisation", "TypeScript", "JavaScript", "Rust"]
 
 [extra]
 repo = "prismatic-boxer"
 seo_title = "Prismatic BoxER: Science and visualisation, 2026 · Tomas Korcak"
 og_title = "Prismatic BoxER: Turn on the camera; push-ups, arm circles and punches are counted and…"
-og_description = "Prismatic BoxER: Science and visualisation in TypeScript, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
+og_description = "Prismatic BoxER: Science and visualisation in TypeScript, JavaScript and Rust, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by…"
 og_image = "og/work-prismatic-boxer.png"
 schema = "project"
-keywords = ["Prismatic BoxER", "prismatic-boxer", "Science and visualisation", "TypeScript", "boxing", "fitness", "github-pages", "mediapipe", "pose-estimation", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["typescript", "mediapipe", "rust", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
+keywords = ["Prismatic BoxER", "prismatic-boxer", "Science and visualisation", "TypeScript", "JavaScript", "Rust", "boxing", "fitness", "github-pages", "mediapipe", "pose-estimation", "2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["typescript", "javascript", "rust", "rhai", "html", "css", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,16 +29,16 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Prismatic BoxER** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (100 %).
+**Prismatic BoxER** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (85 %), with [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md) and [Rhai](@/glossary/rhai.md).
 
-The [repository](@/glossary/repository.md) was created on 6 December 2026; its latest [commit](@/glossary/commit.md) is from 6 December 2026. It reads “<span data-verbatim>fix(ui): counted words agree with the number (2 kliky, not 2 kliků)</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 6 December 2026; its latest [commit](@/glossary/commit.md) is from 10 December 2026. It reads “<span data-verbatim>Merge pull request \#141 from korczis/integrate/train-13</span>”. That places it among the projects active in the last 12 months.
 
-It is built with [MediaPipe](@/glossary/mediapipe.md), [Rust](@/glossary/rust.md), [WebAssembly](@/glossary/webassembly.md), [p5.js](@/glossary/p5-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
+It is built with [MediaPipe](@/glossary/mediapipe.md), [WebAssembly](@/glossary/webassembly.md), [p5.js](@/glossary/p5-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/prismatic-boxer/>.
 
 Its source is on [GitHub](https://github.com/korczis/prismatic-boxer).
 
-Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [Oscilla](@/work/oscilla.md) (2026), [distance-calculator](@/work/distance-calculator.md) (2024) and [rustas](@/work/rustas.md) (2018).
+Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [Oscilla](@/work/oscilla.md) (2026), [maze](@/work/maze.md) (2016) and [maze-rs](@/work/maze-rs.md) (2016).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

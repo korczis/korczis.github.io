@@ -293,7 +293,7 @@ from it:
 | The local Majordomus UI shows every intent with its stage, starts the next issue and proposes an intent, in a real browser | `node scripts/check-local-ui.mjs` | verify; CI: no |  |
 | Majordomus supervision | `majordomus doctor` | verify; CI: supervision job |  |
 | Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links | `scripts/verify-all.sh --audit-only` | npm run verify; ci.yml validate; pages.yml and monitor.yml against production | `project.ui-quality-gate` |
-| Every live project site answers | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily | `project.data-measured` |
+| Every live project is reached from its work page in a browser; its served revision.txt is judged against its trunk | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily with --commits | `project.data-measured` |
 | Every live project serves its trunk: production is not behind it past the grace | `node scripts/deployed.mjs` | monitor.yml daily | `project.deployed-is-current` |
 | The measured data is younger than 24 hours | `node scripts/check-fresh.mjs` | monitor.yml daily | `project.data-measured` |
 | Stale dossiers stay within the re-mining budget and age | `node scripts/dossiers-stale.mjs --check` | monitor.yml daily | `project.dossiers-inferred` |
@@ -311,7 +311,11 @@ A push to `master` runs `.github/workflows/pages.yml` in three stages:
 3. `verify`: checks that production serves `revision.txt` equal to the commit and that every
    section page, script, stylesheet and machine-readable file it serves is byte-identical to the
    artefact (the list is read from the artefact). It then runs the same browser audit against the
-   public site and asks every linked live project whether it answers.
+   public site and, in the browser, follows every live project's link from its work page to the
+   live site (`scripts/check-live.mjs`), printing for each site that serves `revision.txt` the
+   commit it serves against its trunk. The daily Monitor runs the same walk with `--commits`, so a
+   stale served commit fails it, beside `scripts/deployed.mjs`, which reads that commit from
+   `revision.txt` first and from GitHub's Pages records only for a site without one.
 
 In `ci`, the validate job runs every gate under `NODE_V8_COVERAGE` and the browser audit with
 `--coverage`, both into one coverage directory, then judges the change (from the pull request's

@@ -4,7 +4,7 @@ title = "Web"
 description = "Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends."
 template = "category.html"
 weight = 8
-updated = "2026-12-04T17:32:45Z"
+updated = "2026-12-10T06:45:59Z"
 
 [taxonomies]
 tags = ["Web", "U Tygra", "korczis.github.io", "ApolloCrawler-github-io", "korczis-com"]

@@ -3,7 +3,7 @@
 title = "ares"
 description = "Simple (AMQP Based) Monitoring framework. Archive, 2012; tools."
 template = "work.html"
-weight = 206
+weight = 207
 updated = "2012-10-07T21:50:08Z"
 
 [taxonomies]
@@ -49,6 +49,6 @@ Related work in [Tools](@/projects/tools.md): [codecademy](@/work/codecademy.md)
 
 Its dossier, inferred from its files, relates it to [dispatcher](@/work/dispatcher.md) and [job-processor](@/work/job-processor.md).
 
-The dossiers of [ares-api](@/work/ares-api.md), [craftsmen](@/work/craftsmen.md), [Data Atlas](@/work/data-atlas.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) and [sig](@/work/sig.md) name it as related.
+The dossiers of [ares-api](@/work/ares-api.md), [craftsmen](@/work/craftsmen.md), [Data Atlas](@/work/data-atlas.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) and [SIG](@/work/sig.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

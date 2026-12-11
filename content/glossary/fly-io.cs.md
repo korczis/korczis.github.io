@@ -17,7 +17,7 @@ definition = "Platforma, která spouští aplikace jako mikro-VM blízko uživat
 aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
 pages = ["work/el-magico-cache.cs.md", "work/korczis-gitlab-io.cs.md", "work/sig.cs.md"]
-related = ["commit", "elixir", "open-source", "repository", "dockerfile", "eex", "html", "open-api-spex"]
+related = ["commit", "elixir", "html", "open-source", "repository", "css", "dockerfile", "open-api-spex"]
 og_title = "Fly.io: slovník"
 og_image = "og/cs-glossary-fly-io.png"
 keywords = ["Fly.io", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -42,8 +42,10 @@ tone = "night"
 +++
 Fly.io je součástí 3 mých veřejných repozitářů, od roku 2023 do 2026.
 
-K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1), [Nástroje](@/projects/tools.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
+K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (1), [Nástroje](@/projects/tools.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 
-Naposledy: [sig](@/work/sig.cs.md); [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [el-magico-cache](@/work/el-magico-cache.cs.md).
+Naposledy: [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai; [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [el-magico-cache](@/work/el-magico-cache.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Fly.io používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Fly.io s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

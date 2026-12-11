@@ -3,7 +3,7 @@
 title = "osint-case-ratcliffe-moscow-2026"
 description = "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit"
 template = "work.html"
-weight = 18
+weight = 20
 updated = "2026-08-26T22:32:53Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
-Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [zlown](@/work/zlown.md) (2016), [magic](@/work/magic.md) (2017) and [peacemaker](@/work/peacemaker.md) (2014).
+Related work in [Security and OSINT](@/projects/security.md): [SIG](@/work/sig.md) (2026), [Prismatic site](@/work/prismatic-site.md) (2026), [zlown](@/work/zlown.md) (2016) and [magic](@/work/magic.md) (2017).
 
 Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [Gists search](@/work/gists-search.md) and [vomaste.cz](@/work/vomaste-cz.md).
 

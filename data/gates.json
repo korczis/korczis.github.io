@@ -892,7 +892,7 @@
     },
     {
       "id": "live",
-      "name": "Every live project site answers",
+      "name": "Every live project is reached from its work page in a browser; its served revision.txt is judged against its trunk",
       "rule": "project.data-measured",
       "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
       "ci": false,

@@ -3,7 +3,7 @@
 title = "rustas"
 description = "Rust - Assembler, Mathematics, GPU and many others"
 template = "work.html"
-weight = 82
+weight = 83
 updated = "2018-03-08T21:01:44Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 8 March 2018; its late
 
 Its source is on [GitHub](https://github.com/korczis/rustas) and [GitLab](https://gitlab.com/korczis/rustas).
 
-Related work in [Science and visualisation](@/projects/science.md): [graph-flow](@/work/graph-flow.md) (2017), [maze-rs](@/work/maze-rs.md) (2016), [algoglyph](@/work/algoglyph.md) (2026) and [maze](@/work/maze.md) (2016).
+Related work in [Science and visualisation](@/projects/science.md): [graph-flow](@/work/graph-flow.md) (2017), [maze-rs](@/work/maze-rs.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [algoglyph](@/work/algoglyph.md) (2026).
 
 Its dossier, inferred from its files, relates it to [in-rust-we-trust](@/work/in-rust-we-trust.md).
 

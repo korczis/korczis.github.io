@@ -44,7 +44,7 @@ I have written Python in 20 public repositories, from 2014 to 2026; in 6 of them
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (5), [Media and art](@/projects/media.md) (4), [Tools](@/projects/tools.md) (4) and [Data and GIS](@/projects/data.md) (3).
 
-Most recently: [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [astronomists](@/work/astronomists.md); [Prismatic Pocket](@/work/prismatic-flipperzero.md): Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.
+Most recently: [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [Kompendium](@/work/kompendium-epistemicke-anihilace.md): A book, a website and a wiki: mechanisms, detection signatures, defence and recovery, cross-linked into a graph you can explore.
 
 8 of these projects run as live sites.
 

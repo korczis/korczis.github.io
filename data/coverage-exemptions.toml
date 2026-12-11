@@ -18,7 +18,7 @@ reason = "measures GitHub through the authenticated gh CLI and probes every live
 
 [[exempt]]
 file = "scripts/check-live.mjs"
-reason = "asks every live project site over the network; pages.yml runs it after each deploy and monitor.yml daily, never the offline gates"
+reason = "walks production in a browser from each work page to its live site and asks GitHub about the commit it serves; pages.yml runs it after each deploy and monitor.yml daily, never the offline gates (the commit judgement it calls, scripts/deployed.mjs, is tested at 100 % by deployed-lib)"
 
 [[exempt]]
 file = "scripts/mine-experience.mjs"

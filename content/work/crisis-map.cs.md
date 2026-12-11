@@ -3,7 +3,7 @@
 title = "Crisis map"
 description = "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI."
 template = "work.html"
-weight = 14
+weight = 16
 updated = "2026-11-16T19:15:44Z"
 
 [taxonomies]
@@ -51,8 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/crisis-map).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [czech-stats](@/work/czech-stats.cs.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [Data Atlas](@/work/data-atlas.cs.md) (2026) a [ctu-cz](@/work/ctu-cz.cs.md) (2020).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [sig](@/work/sig.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [SIG](@/work/sig.cs.md).
 
-Za související ho označují dossiery projektů [czech-stats](@/work/czech-stats.cs.md), [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) a [sig](@/work/sig.cs.md).
+Za související ho označují dossiery projektů [czech-stats](@/work/czech-stats.cs.md), [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) a [SIG](@/work/sig.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 8 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -3,8 +3,8 @@
 title = "Data Atlas"
 description = "A searchable catalogue of GIS and geodata sources (Czech)."
 template = "work.html"
-weight = 13
-updated = "2026-11-16T19:15:49Z"
+weight = 4
+updated = "2026-12-11T00:36:03Z"
 
 [taxonomies]
 tags = ["Data and GIS", "Python", "HTML", "JavaScript"]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "Python", "HTML", "JavaScript"]
 repo = "data-atlas"
 seo_title = "Data Atlas: Data and GIS in Python, 2026 · Tomas Korcak"
 og_title = "Data Atlas: A searchable catalogue of GIS and geodata sources (Czech)"
-og_description = "Data Atlas: Data and GIS in Python, HTML and JavaScript, 2026, active in the last 12 months. Source on GitHub. Live site."
+og_description = "Data Atlas: Data and GIS in Python, HTML and JavaScript, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
 og_image = "og/work-data-atlas.png"
 schema = "project"
 keywords = ["Data Atlas", "data-atlas", "Data and GIS", "Python", "HTML", "JavaScript", "catalog", "czech-republic", "geodata", "geospatial", "gis", "open-data", "2026", "GitHub", "Tomas Korcak", "korczis"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Data Atlas** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Python](@/glossary/python.md) (61.1 %), with [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md) and [PLpgSQL](@/glossary/plpgsql.md).
+**Data Atlas** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Python](@/glossary/python.md) (62.2 %), with [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md) and [PLpgSQL](@/glossary/plpgsql.md).
 
-The [repository](@/glossary/repository.md) was created on 27 August 2026; its latest [commit](@/glossary/commit.md) is from 16 November 2026. It reads “<span data-verbatim>Merge pull request \#4 from korczis/feature/flowbite-pro-ui</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 27 August 2026; its latest [commit](@/glossary/commit.md) is from 11 December 2026. It reads “<span data-verbatim>Merge pull request \#8 from korczis/feature/feature-registry</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/data-atlas/>.
 

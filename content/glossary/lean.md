@@ -16,11 +16,20 @@ kind = "language"
 definition = "A functional language and proof assistant: programs and the mathematical proofs that they are correct, checked by the machine."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["services/digital-forensics.md"]
-related = ["alpine-js", "attack-surface", "audit-trail", "chain-of-custody", "digital-forensics", "elixir", "flowbite-pro", "github-actions"]
+pages = ["services/digital-forensics.md", "work/algoglyph.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "tailwind-css"]
 og_title = "Lean: glossary"
 og_image = "og/glossary-lean.png"
 keywords = ["Lean", "Programming language", "Glossary", "Tomas Korcak"]
+
+[[extra.viz]]
+kind = "graph"
+source = "term.evidence"
+title = "viz_skill_graph_title"
+lead = "viz_skill_graph_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "atlas"
@@ -31,4 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-No public repository or client engagement of mine uses Lean as the data measures it; this page explains the term where the site uses it.
+I have written Lean in 1 public repository, from 2026 to 2026.
+
+What it was for: [Science and visualisation](@/projects/science.md) (1).
+
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.
+
+1 of these projects runs as a live site.
+
+How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Lean: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Lean to the repositories and to the other languages and technologies they use together.

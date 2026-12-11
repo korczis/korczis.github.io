@@ -17,7 +17,7 @@ definition = "A background-job library for Elixir backed by PostgreSQL: queues, 
 aliases = []
 reference = { title = "Oban on HexDocs", url = "https://hexdocs.pm/oban/Oban.html" }
 pages = ["work/sig.md"]
-related = ["ai-agent", "commit", "dockerfile", "ecto", "eex", "elixir", "fly-io", "just"]
+related = ["audit-trail", "commit", "css", "data-integration", "decision-support-system", "dockerfile", "due-diligence", "ecto"]
 og_title = "Oban: glossary"
 og_image = "og/glossary-oban.png"
 keywords = ["Oban", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Oban is part of 1 of my public repositories, from 2025 to 2026.
+Oban is part of 1 of my public repositories, from 2026 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (1).
+What it was for: [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [sig](@/work/sig.md): distributed cognitive framework in Elixir/OTP.
+Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Oban: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Oban to the repositories and to the other languages and technologies they use together.

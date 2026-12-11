@@ -3,7 +3,7 @@
 title = "the-psycho"
 description = "the-psycho: projekt z kategorie Nástroje, hlavní jazyk Elixir, poslední commit 4. února 2026."
 template = "work.html"
-weight = 22
+weight = 24
 updated = "2026-02-04T23:37:05Z"
 
 [taxonomies]
@@ -48,8 +48,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/the-psycho).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [astudo](@/work/astudo.cs.md) (2022) a [kanec](@/work/kanec.cs.md) (2019).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [prism](@/work/prism.cs.md) a [sig](@/work/sig.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [prism](@/work/prism.cs.md) a [SIG](@/work/sig.cs.md).
 
-Za související ho označují dossiery projektů [bubbler](@/work/bubbler.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [prism](@/work/prism.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) a [sig](@/work/sig.cs.md).
+Za související ho označují dossiery projektů [bubbler](@/work/bubbler.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [prism](@/work/prism.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) a [SIG](@/work/sig.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

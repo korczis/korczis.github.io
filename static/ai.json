@@ -3,7 +3,7 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "dede4f10f0bf5b6d5cf484bc162d3133e6c4c8ee470bfcea00f85a37269a268f",
+ "tree": "ef2eb98f9cd1d4e9bc43d80a1eec89c30dc3f224a7f0853be07092665e299538",
  "counts": {
   "objects": 175,
   "kinds": {

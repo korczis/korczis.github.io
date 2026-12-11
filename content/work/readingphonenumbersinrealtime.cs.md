@@ -3,7 +3,7 @@
 title = "ReadingPhoneNumbersInRealTime"
 description = "ReadingPhoneNumbersInRealTime: archivní projekt z kategorie Znalosti, hlavní jazyk Swift, 2021; poslední commit 12. srpna 2021."
 template = "work.html"
-weight = 52
+weight = 53
 updated = "2021-08-12T04:53:59Z"
 
 [taxonomies]

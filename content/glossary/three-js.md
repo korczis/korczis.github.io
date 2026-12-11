@@ -17,7 +17,7 @@ definition = "A JavaScript 3D library over WebGL: scenes, cameras, meshes, mater
 aliases = ["three.js"]
 reference = { title = "three.js manual", url = "https://threejs.org/manual/" }
 pages = ["work/algoglyph.md", "work/ctu-cz.md", "work/maze.md", "work/sonic-playground.md"]
-related = ["commit", "html", "javascript", "open-source", "repository", "data-visualisation", "shell", "apache-echarts"]
+related = ["commit", "html", "javascript", "open-source", "repository", "data-visualisation", "apache-echarts", "axe-core"]
 og_title = "Three.js: glossary"
 og_image = "og/glossary-three-js.png"
 keywords = ["Three.js", "Technology", "Glossary", "Tomas Korcak"]

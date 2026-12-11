@@ -44,7 +44,7 @@ PostGIS is part of 4 of my public repositories, from 2014 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (3) and [Systems and infrastructure](@/projects/systems.md) (1).
 
-Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [docks](@/work/docks.md): Repository containing useful Dockerfile(s).
+Most recently: [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [docks](@/work/docks.md): Repository containing useful Dockerfile(s).
 
 2 of these projects run as live sites.
 

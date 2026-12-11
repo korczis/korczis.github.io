@@ -3,7 +3,7 @@
 title = "rustas"
 description = "rustas: archivní projekt z kategorie Věda a vizualizace, hlavní jazyk Rust, 2018; poslední commit 8. března 2018."
 template = "work.html"
-weight = 82
+weight = 83
 updated = "2018-03-08T21:01:44Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/rustas) a [GitLab](https://gitlab.com/korczis/rustas).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [graph-flow](@/work/graph-flow.cs.md) (2017), [maze-rs](@/work/maze-rs.cs.md) (2016), [algoglyph](@/work/algoglyph.cs.md) (2026) a [maze](@/work/maze.cs.md) (2016).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [graph-flow](@/work/graph-flow.cs.md) (2017), [maze-rs](@/work/maze-rs.cs.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [algoglyph](@/work/algoglyph.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [in-rust-we-trust](@/work/in-rust-we-trust.cs.md).
 

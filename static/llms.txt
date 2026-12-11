@@ -27,19 +27,19 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-12-06T19:22:31Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-12-11T16:17:46Z.
 
-- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 44 original repositories; evidence: [sonic-playground](https://github.com/korczis/sonic-playground), [korczis.github.io](https://github.com/korczis/korczis.github.io), [u-tygra](https://github.com/korczis/u-tygra)
-- [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 26 original repositories; evidence: [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [crisis-map](https://github.com/korczis/crisis-map), [the-psycho](https://gitlab.com/korczis/the-psycho)
+- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 45 original repositories; evidence: [znojemska-trzni-ochrana](https://github.com/korczis/znojemska-trzni-ochrana), [sonic-playground](https://github.com/korczis/sonic-playground), [korczis.github.io](https://github.com/korczis/korczis.github.io)
+- [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 26 original repositories; evidence: [sig](https://github.com/korczis/sig), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [crisis-map](https://github.com/korczis/crisis-map)
 - [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 20 original repositories; evidence: [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet), [cluster](https://github.com/korczis/cluster)
 - [Shell](https://korczis.github.io/glossary/shell/): primary language of 13 original repositories; evidence: [microcrawler](https://gitlab.com/korczis/microcrawler), [home](https://github.com/korczis/home), [server-archlinux](https://github.com/korczis/server-archlinux)
 - [Rust](https://korczis.github.io/glossary/rust/): primary language of 12 original repositories; evidence: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [maze-rs](https://github.com/korczis/maze-rs), [rustas](https://github.com/korczis/rustas)
 - [C++](https://korczis.github.io/glossary/cpp/): primary language of 6 original repositories; evidence: [happ](https://github.com/korczis/happ), [algorithms-ruby](https://github.com/korczis/algorithms-ruby), [iCave](https://github.com/korczis/iCave)
-- [Python](https://korczis.github.io/glossary/python/): primary language of 6 original repositories; evidence: [astronomists](https://github.com/korczis/astronomists), [openttd-prismatic-bridge](https://gitlab.com/korczis/openttd-prismatic-bridge), [data-atlas](https://github.com/korczis/data-atlas)
+- [Python](https://korczis.github.io/glossary/python/): primary language of 6 original repositories; evidence: [data-atlas](https://github.com/korczis/data-atlas), [astronomists](https://github.com/korczis/astronomists), [openttd-prismatic-bridge](https://gitlab.com/korczis/openttd-prismatic-bridge)
 - [HTML](https://korczis.github.io/glossary/html/): primary language of 5 original repositories; evidence: [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026), [ApolloCrawler-github-io](https://gitlab.com/korczis/ApolloCrawler-github-io)
 - [CSS](https://korczis.github.io/glossary/css/): primary language of 4 original repositories; evidence: [korczis-github-com](https://gitlab.com/korczis/korczis-github-com), [korczis.gitlab.io](https://gitlab.com/korczis/korczis.gitlab.io), [nestravenkam](https://github.com/korczis/nestravenkam)
 - [Dockerfile](https://korczis.github.io/glossary/dockerfile/): primary language of 4 original repositories; evidence: [docks](https://gitlab.com/korczis/docks), [prismatic-blog](https://github.com/korczis/prismatic-blog), [gh-exec-3000](https://github.com/korczis/gh-exec-3000)
-- [TypeScript](https://korczis.github.io/glossary/typescript/): primary language of 4 original repositories; evidence: [prismatic-boxer](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [dispatcher](https://gitlab.com/korczis/dispatcher)
+- [TypeScript](https://korczis.github.io/glossary/typescript/): primary language of 4 original repositories; evidence: [algoglyph](https://github.com/korczis/algoglyph), [prismatic-boxer](https://github.com/korczis/prismatic-boxer), [dispatcher](https://gitlab.com/korczis/dispatcher)
 - [C#](https://korczis.github.io/glossary/csharp/): primary language of 3 original repositories; evidence: [cs-benchmark](https://github.com/korczis/cs-benchmark), [Rocnikac4](https://github.com/korczis/Rocnikac4), [reflex](https://github.com/korczis/reflex)
 - [Swift](https://korczis.github.io/glossary/swift/): primary language of 3 original repositories; evidence: [ReadingPhoneNumbersInRealTime](https://github.com/korczis/ReadingPhoneNumbersInRealTime), [MinervaEye](https://github.com/korczis/MinervaEye), [bc-apple](https://github.com/korczis/bc-apple)
 - [C](https://korczis.github.io/glossary/c/): primary language of 2 original repositories; evidence: [prismatic-flipperzero](https://github.com/korczis/prismatic-flipperzero), [skull-c](https://github.com/korczis/skull-c)
@@ -60,16 +60,18 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [Zola](https://korczis.github.io/glossary/zola/): in the stack of 4 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
 - [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 2 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Crisis map](https://github.com/korczis/crisis-map)
 - [p5.js](https://korczis.github.io/glossary/p5-js/): in the stack of 2 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph)
+- [WebAssembly](https://korczis.github.io/glossary/webassembly/): in the stack of 2 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [SIG](https://github.com/korczis/sig)
 - [Cytoscape.js](https://korczis.github.io/glossary/cytoscape-js/): in the stack of 1 curated project; evidence: [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
 - [Firebase](https://korczis.github.io/glossary/firebase/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [Flipper Zero](https://korczis.github.io/glossary/flipper-zero/): in the stack of 1 curated project; evidence: [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
 - [MediaPipe](https://korczis.github.io/glossary/mediapipe/): in the stack of 1 curated project; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer)
 - [Node.js](https://korczis.github.io/glossary/nodejs/): in the stack of 1 curated project; evidence: [Prismatic site](https://github.com/korczis/prismatic-site)
+- [Phoenix](https://korczis.github.io/glossary/phoenix/): in the stack of 1 curated project; evidence: [SIG](https://github.com/korczis/sig)
 - [Playwright](https://korczis.github.io/glossary/playwright/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [PostGIS](https://korczis.github.io/glossary/postgis/): in the stack of 1 curated project; evidence: [Crisis map](https://github.com/korczis/crisis-map)
 - [PostgreSQL](https://korczis.github.io/glossary/postgresql/): in the stack of 1 curated project; evidence: [csv2psql](https://github.com/korczis/csv2psql)
+- [Rhai](https://korczis.github.io/glossary/rhai/): in the stack of 1 curated project; evidence: [SIG](https://github.com/korczis/sig)
 - [Web Audio](https://korczis.github.io/glossary/web-audio/): in the stack of 1 curated project; evidence: [Oscilla](https://github.com/korczis/oscilla)
-- [WebAssembly](https://korczis.github.io/glossary/webassembly/): in the stack of 1 curated project; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer)
 
 ## Experience
 
@@ -133,7 +135,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 - [Services](https://korczis.github.io/services/): Due diligence, M&A, digital investigation, forensics and reputation: the problem each service solves, its method, its skills and the evidence.
 - [Skills](https://korczis.github.io/skills/): Every skill my services draw on, defined, with the public work that shows it, the client use cases and the technologies behind it.
 - [Stack](https://korczis.github.io/stack/): The tools and practices behind every project, and how this site itself is built, checked and deployed.
-- [Work](https://korczis.github.io/work/): All 208 original repositories on GitHub and GitLab since 2012, each with its own page: 46 active in the last 48 months, the rest as dated archive.
+- [Work](https://korczis.github.io/work/): All 209 original repositories on GitHub and GitLab since 2012, each with its own page: 47 active in the last 48 months, the rest as dated archive.
 - [Tomáš Korčák (cs)](https://korczis.github.io/cs/): Software, který svou práci dokládá: AI agenti, kteří prokazují výsledky, poctivé přístroje v prohlížeči, ověřitelné znalosti.
 
 ## AI engineering
@@ -179,6 +181,7 @@ Work made from code: a promo reel rendered end to end, a music blog, and a digit
 Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them. https://korczis.github.io/projects/security/
 
 - [Prismatic site](https://github.com/korczis/prismatic-site): The public site of an OSINT platform, every page mined from its own source. Live: https://korczis.github.io/prismatic-site/
+- [SIG](https://github.com/korczis/sig): OSINT over Czech public registries, and an agent that runs as WebAssembly. Live: https://korczis.github.io/sig/
 
 ## Web
 

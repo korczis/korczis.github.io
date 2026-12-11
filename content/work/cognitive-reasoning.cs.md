@@ -3,7 +3,7 @@
 title = "cognitive-reasoning"
 description = "cognitive-reasoning: projekt z kategorie Inženýrství AI, poslední commit 25. dubna 2025."
 template = "work.html"
-weight = 32
+weight = 33
 updated = "2025-04-25T11:08:12Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/cognitive-reasoning).
 
-Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [edna](@/work/edna.cs.md) (2025), [sig](@/work/sig.cs.md) (2025–2026), [llm](@/work/llm.cs.md) (2026) a [Majordomus](@/work/prismatic-majordomus.cs.md) (2026).
+Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [edna](@/work/edna.cs.md) (2025), [llm](@/work/llm.cs.md) (2026), [Majordomus](@/work/prismatic-majordomus.cs.md) (2026) a [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [llm](@/work/llm.cs.md) a [prismatic](@/work/prismatic.cs.md).
 

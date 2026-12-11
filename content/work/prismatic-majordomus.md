@@ -3,8 +3,8 @@
 title = "Majordomus"
 description = "AI agents say the work is done; Majordomus makes them prove it."
 template = "work.html"
-weight = 2
-updated = "2026-12-06T17:21:06Z"
+weight = 6
+updated = "2026-12-10T13:20:52Z"
 
 [taxonomies]
 tags = ["AI engineering", "Rust", "Shell", "JavaScript"]
@@ -18,7 +18,7 @@ og_image = "og/work-prismatic-majordomus.png"
 schema = "project"
 keywords = ["Majordomus", "prismatic-majordomus", "AI engineering", "Rust", "Shell", "JavaScript", "agentic-ai", "ai", "ai-agents", "ai-governance", "claude-code", "cli", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "webassembly", "git", "yaml", "json-schema", "openapi", "rhai", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "mermaid", "p5-js", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "catharsis-as-a-service", "crisis-map", "kompendium-epistemicke-anihilace", "korczis.github.io", "llm", "majordomus-reel", "oscilla", "prismatic", "prismatic-flipperzero", "prismatic-site", "sonic-playground", "u-tygra"]
+related_work = ["algoglyph", "catharsis-as-a-service", "crisis-map", "kompendium-epistemicke-anihilace", "korczis.github.io", "llm", "majordomus-reel", "oscilla", "prismatic", "prismatic-flipperzero", "prismatic-site", "sig", "sonic-playground", "u-tygra"]
 
 [[extra.viz]]
 id = "architecture"
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Majordomus** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Rust](@/glossary/rust.md) (60.9 %), with [Shell](@/glossary/shell.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
+**Majordomus** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Rust](@/glossary/rust.md) (60.8 %), with [Shell](@/glossary/shell.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 3 September 2026; its latest [commit](@/glossary/commit.md) is from 6 December 2026. It reads “<span data-verbatim>Merge pull request \#3509 from korczis/chore/owner-accepts-adr-0202-0204</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 3 September 2026; its latest [commit](@/glossary/commit.md) is from 10 December 2026. It reads “<span data-verbatim>Merge pull request \#3583 from korczis/plan/mesh-throughput-contract-20261210</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [MCP](@/glossary/mcp.md) and [Zola](@/glossary/zola.md).
 
@@ -49,10 +49,10 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/prismatic-majordomus).
 
-Related work in [AI engineering](@/projects/ai.md): [sig](@/work/sig.md) (2025–2026), [llm](@/work/llm.md) (2026), [edna](@/work/edna.md) (2025) and [cognitive-reasoning](@/work/cognitive-reasoning.md) (2025).
+Related work in [AI engineering](@/projects/ai.md): [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026), [llm](@/work/llm.md) (2026), [edna](@/work/edna.md) (2025) and [cognitive-reasoning](@/work/cognitive-reasoning.md) (2025).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Prismatic site](@/work/prismatic-site.md), [Sonic Playground](@/work/sonic-playground.md) and [U Tygra](@/work/u-tygra.md).
 
-The dossiers of [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Crisis map](@/work/crisis-map.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [llm](@/work/llm.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [prismatic](@/work/prismatic.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Prismatic site](@/work/prismatic-site.md), [Sonic Playground](@/work/sonic-playground.md) and [U Tygra](@/work/u-tygra.md) name it as related.
+The dossiers of [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Crisis map](@/work/crisis-map.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [llm](@/work/llm.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [prismatic](@/work/prismatic.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md) and [U Tygra](@/work/u-tygra.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

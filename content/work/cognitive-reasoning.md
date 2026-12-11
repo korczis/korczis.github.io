@@ -3,7 +3,7 @@
 title = "cognitive-reasoning"
 description = "cognitive-reasoning: a project in AI engineering, last commit on 25 April 2025."
 template = "work.html"
-weight = 32
+weight = 33
 updated = "2025-04-25T11:08:12Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 25 April 2025; its lat
 
 Its source is on [GitHub](https://github.com/korczis/cognitive-reasoning).
 
-Related work in [AI engineering](@/projects/ai.md): [edna](@/work/edna.md) (2025), [sig](@/work/sig.md) (2025–2026), [llm](@/work/llm.md) (2026) and [Majordomus](@/work/prismatic-majordomus.md) (2026).
+Related work in [AI engineering](@/projects/ai.md): [edna](@/work/edna.md) (2025), [llm](@/work/llm.md) (2026), [Majordomus](@/work/prismatic-majordomus.md) (2026) and [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026).
 
 Its dossier, inferred from its files, relates it to [llm](@/work/llm.md) and [prismatic](@/work/prismatic.md).
 

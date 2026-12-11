@@ -159,7 +159,11 @@ jobs:
       # The public site, in a real browser: the same audit as CI, against production.
       - name: Production in the browser (axe-core WCAG 2.2 AA, CLS, overflow, visuals, links)
         run: SITE_DIR=site node scripts/audit-ui.mjs --shots "$RUNNER_TEMP/shots"
-      - name: Every live project site answers
+      # In a browser, from each project's work page just deployed to its live site; the commit each
+      # serves (revision.txt) is judged and printed, and judged as a failure only by the Monitor.
+      - name: Every live project is reached from the hub in a browser
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/check-live.mjs
       # Search-index discovery (rule project.bot-discoverability): the changed pages go to IndexNow
       # (Bing, which ChatGPT search and Copilot draw on, Seznam, Yandex, Naver) only once production

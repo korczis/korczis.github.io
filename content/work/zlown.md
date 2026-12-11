@@ -3,7 +3,7 @@
 title = "zlown"
 description = "Rogue and Evil Access Point. Archive, 2016; security and osint."
 template = "work.html"
-weight = 139
+weight = 140
 updated = "2016-02-18T12:59:33Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 14 February 2016; its 
 
 Its source is on [GitHub](https://github.com/korczis/zlown) and [GitLab](https://gitlab.com/korczis/zlown).
 
-Related work in [Security and OSINT](@/projects/security.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026), [Prismatic site](@/work/prismatic-site.md) (2026), [magic](@/work/magic.md) (2017) and [peacemaker](@/work/peacemaker.md) (2014).
+Related work in [Security and OSINT](@/projects/security.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026), [Prismatic site](@/work/prismatic-site.md) (2026), [SIG](@/work/sig.md) (2026) and [magic](@/work/magic.md) (2017).
 
 Its dossier, inferred from its files, relates it to [charon](@/work/charon.md).
 

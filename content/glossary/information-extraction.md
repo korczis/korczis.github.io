@@ -16,7 +16,7 @@ kind = "concept"
 definition = "Turning documents (scans, PDFs, free text) into structured fields such as names, dates and amounts, with OCR and language or vision models."
 aliases = []
 reference = { title = "Information extraction (Wikipedia)", url = "https://en.wikipedia.org/wiki/Information_extraction" }
-pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/decision-support-ai.md", "skills/_index.md", "skills/document-extraction.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]
+pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/decision-support-ai.md", "skills/_index.md", "skills/document-extraction.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/sig.md", "work/zlown.md"]
 related = ["audit-trail", "decision-support-system", "orchestration", "data-integration", "due-diligence", "insolvency", "knowledge-graph", "market-intelligence"]
 og_title = "Information extraction: glossary"
 og_image = "og/glossary-information-extraction.png"

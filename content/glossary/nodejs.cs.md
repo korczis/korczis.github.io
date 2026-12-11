@@ -44,7 +44,7 @@ Node.js je součástí 39 mých veřejných repozitářů, od roku 2013 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (17), [Nástroje](@/projects/tools.cs.md) (6), [Učení a experimenty](@/projects/learning.cs.md) (4) a [Web](@/projects/web.cs.md) (4).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami; [Majordomus reel](@/work/majordomus-reel.cs.md): Hlas, snímky, hudba i zvuk, vše generované a verzované jako software.
+Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Majordomus reel](@/work/majordomus-reel.cs.md): Hlas, snímky, hudba i zvuk, vše generované a verzované jako software; [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.
 
 2 z těchto projektů běží jako živé weby.
 

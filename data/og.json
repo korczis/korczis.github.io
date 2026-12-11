@@ -68,8 +68,8 @@
    "by": "pngquant 3.0.3"
   },
   "category-security": {
-   "svg": "2bdac28512a3eb73",
-   "png": "8b3b6341a225bce4",
+   "svg": "80c85e1a41aa3f5d",
+   "png": "b12110eb0f27287f",
    "by": "pngquant 3.0.3"
   },
   "category-systems": {
@@ -153,8 +153,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-security": {
-   "svg": "6862e41d7b30314b",
-   "png": "8db7991519bbe623",
+   "svg": "71b47b42e28bddda",
+   "png": "1228f89dc6a09cd8",
    "by": "pngquant 3.0.3"
   },
   "cs-category-systems": {
@@ -1858,8 +1858,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work": {
-   "svg": "fd17a4515420187d",
-   "png": "bc42626839e12173",
+   "svg": "450eddc353ea9329",
+   "png": "8852cc2e82ba7a3e",
    "by": "pngquant 3.0.3"
   },
   "cs-work-3d-print": {
@@ -2068,8 +2068,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-data-atlas": {
-   "svg": "4c517fce7b933029",
-   "png": "378616ea4615b33f",
+   "svg": "d415ed9f4a6fd595",
+   "png": "5c841d6dcbad3f26",
    "by": "pngquant 3.0.3"
   },
   "cs-work-data-playground": {
@@ -2618,8 +2618,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-prismatic-boxer": {
-   "svg": "c3685384db984c4b",
-   "png": "a97a67121a2b42bb",
+   "svg": "c0b472dd31f50a89",
+   "png": "4870833b8e41fff4",
    "by": "pngquant 3.0.3"
   },
   "cs-work-prismatic-flipperzero": {
@@ -2718,8 +2718,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-sig": {
-   "svg": "b33da13b9be89647",
-   "png": "6eeb559c2f74ebd9",
+   "svg": "711a7b8384c2f60c",
+   "png": "ed40162e1b420bf2",
    "by": "pngquant 3.0.3"
   },
   "cs-work-simple-geocoder": {
@@ -2900,6 +2900,11 @@
   "cs-work-zlown": {
    "svg": "3471485f1416aadb",
    "png": "dc8e6ff9a226f86f",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-work-znojemska-trzni-ochrana": {
+   "svg": "5414b8bfdff0c70e",
+   "png": "20f56ab190bf3923",
    "by": "pngquant 3.0.3"
   },
   "glossary": {
@@ -4588,8 +4593,8 @@
    "by": "pngquant 3.0.3"
   },
   "work": {
-   "svg": "2078f867b6c12f18",
-   "png": "542ded72cad2919f",
+   "svg": "0c2f2e62cd04b17b",
+   "png": "a13cfdd86c372ef5",
    "by": "pngquant 3.0.3"
   },
   "work-3d-print": {
@@ -4798,8 +4803,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-data-atlas": {
-   "svg": "57edf53b45f04219",
-   "png": "ffa21f42217f698c",
+   "svg": "e0834a2ef04e7682",
+   "png": "849570e02f58f274",
    "by": "pngquant 3.0.3"
   },
   "work-data-playground": {
@@ -5348,8 +5353,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-prismatic-boxer": {
-   "svg": "31424a07a02b3e3b",
-   "png": "3bef730d16b6f6cf",
+   "svg": "acf1f8562e3cfbf9",
+   "png": "6c6d5bbfd0e84b34",
    "by": "pngquant 3.0.3"
   },
   "work-prismatic-flipperzero": {
@@ -5448,8 +5453,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-sig": {
-   "svg": "708b8a616f281a9a",
-   "png": "2bb33517e1bd0909",
+   "svg": "a7153df87877909e",
+   "png": "761743daa08daa6c",
    "by": "pngquant 3.0.3"
   },
   "work-simple-geocoder": {
@@ -5630,6 +5635,11 @@
   "work-zlown": {
    "svg": "068d7dd9cf549720",
    "png": "80f7cc270235894e",
+   "by": "pngquant 3.0.3"
+  },
+  "work-znojemska-trzni-ochrana": {
+   "svg": "ab0c39f974ffffe9",
+   "png": "1973aaf271690d1f",
    "by": "pngquant 3.0.3"
   }
  }

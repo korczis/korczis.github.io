@@ -120,18 +120,18 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
+    "znojemska-trzni-ochrana",
     "sonic-playground",
-    "korczis.github.io",
-    "u-tygra"
+    "korczis.github.io"
    ]
   },
   {
    "name": "Elixir",
    "url": "https://korczis.github.io/cs/glossary/elixir/",
    "keywords": [
+    "sig",
     "kompendium-epistemicke-anihilace",
-    "crisis-map",
-    "the-psycho"
+    "crisis-map"
    ]
   },
   {
@@ -174,9 +174,9 @@
    "name": "Python",
    "url": "https://korczis.github.io/cs/glossary/python/",
    "keywords": [
+    "data-atlas",
     "astronomists",
-    "openttd-prismatic-bridge",
-    "data-atlas"
+    "openttd-prismatic-bridge"
    ]
   },
   {
@@ -210,8 +210,8 @@
    "name": "TypeScript",
    "url": "https://korczis.github.io/cs/glossary/typescript/",
    "keywords": [
-    "prismatic-boxer",
     "algoglyph",
+    "prismatic-boxer",
     "dispatcher"
    ]
   },
@@ -379,6 +379,14 @@
    ]
   },
   {
+   "name": "WebAssembly",
+   "url": "https://korczis.github.io/cs/glossary/webassembly/",
+   "keywords": [
+    "Prismatic BoxER",
+    "SIG"
+   ]
+  },
+  {
    "name": "Cytoscape.js",
    "url": "https://korczis.github.io/cs/glossary/cytoscape-js/",
    "keywords": [
@@ -414,6 +422,13 @@
    ]
   },
   {
+   "name": "Phoenix",
+   "url": "https://korczis.github.io/cs/glossary/phoenix/",
+   "keywords": [
+    "SIG"
+   ]
+  },
+  {
    "name": "Playwright",
    "url": "https://korczis.github.io/cs/glossary/playwright/",
    "keywords": [
@@ -435,17 +450,17 @@
    ]
   },
   {
+   "name": "Rhai",
+   "url": "https://korczis.github.io/cs/glossary/rhai/",
+   "keywords": [
+    "SIG"
+   ]
+  },
+  {
    "name": "Web Audio",
    "url": "https://korczis.github.io/cs/glossary/web-audio/",
    "keywords": [
     "Oscilla"
-   ]
-  },
-  {
-   "name": "WebAssembly",
-   "url": "https://korczis.github.io/cs/glossary/webassembly/",
-   "keywords": [
-    "Prismatic BoxER"
    ]
   }
  ],
@@ -577,6 +592,18 @@
    ]
   },
   {
+   "name": "SIG",
+   "description": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+   "url": "https://korczis.github.io/sig/",
+   "keywords": [
+    "Rust",
+    "WebAssembly",
+    "Rhai",
+    "Elixir",
+    "Phoenix"
+   ]
+  },
+  {
    "name": "Prismatic Pocket",
    "description": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
    "url": "https://korczis.github.io/prismatic-flipperzero/",
@@ -644,6 +671,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-06T19:22:31Z"
+  "lastModified": "2026-12-11T16:17:46Z"
  }
 }

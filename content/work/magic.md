@@ -3,7 +3,7 @@
 title = "magic"
 description = "All the magic happens here. Archive, 2017; security and osint."
 template = "work.html"
-weight = 93
+weight = 94
 updated = "2017-07-08T19:01:38Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 29 May 2017; its lates
 
 Its source is on [GitHub](https://github.com/korczis/magic) and [GitLab](https://gitlab.com/korczis/magic).
 
-Related work in [Security and OSINT](@/projects/security.md): [peacemaker](@/work/peacemaker.md) (2014), [Prismatic site](@/work/prismatic-site.md) (2026), [zlown](@/work/zlown.md) (2016) and [ratnet](@/work/ratnet.md) (2014).
+Related work in [Security and OSINT](@/projects/security.md): [SIG](@/work/sig.md) (2026), [peacemaker](@/work/peacemaker.md) (2014), [Prismatic site](@/work/prismatic-site.md) (2026) and [zlown](@/work/zlown.md) (2016).
 
 Its dossier, inferred from its files, relates it to [rustler-test](@/work/rustler-test.md), [rustler\_mix](@/work/rustler-mix.md) and [streamflow](@/work/streamflow.md).
 

@@ -3,7 +3,7 @@
 title = "distance-calculator"
 description = "If available in Hex, the package can be installed by adding distancecalculator to your list of dependencies in mix.exs:"
 template = "work.html"
-weight = 42
+weight = 43
 updated = "2024-04-23T20:00:08Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 20 March 2024; its lat
 
 Its source is on [GitLab](https://gitlab.com/korczis/distance-calculator).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [Oscilla](@/work/oscilla.md) (2026), [algoglyph](@/work/algoglyph.md) (2026) and [Prismatic BoxER](@/work/prismatic-boxer.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [Oscilla](@/work/oscilla.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [algoglyph](@/work/algoglyph.md) (2026).
 
 Its dossier, inferred from its files, relates it to [simple\_geocoder](@/work/simple-geocoder.md).
 

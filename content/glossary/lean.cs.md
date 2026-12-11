@@ -16,11 +16,20 @@ kind = "language"
 definition = "Funkcionální jazyk a asistent důkazů: programy i matematické důkazy jejich správnosti, ověřené strojem."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["services/digital-forensics.cs.md"]
-related = ["alpine-js", "attack-surface", "audit-trail", "chain-of-custody", "digital-forensics", "elixir", "flowbite-pro", "github-actions"]
+pages = ["services/digital-forensics.cs.md", "work/algoglyph.cs.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "tailwind-css"]
 og_title = "Lean: slovník"
 og_image = "og/cs-glossary-lean.png"
 keywords = ["Lean", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
+
+[[extra.viz]]
+kind = "graph"
+source = "term.evidence"
+title = "viz_skill_graph_title"
+lead = "viz_skill_graph_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "atlas"
@@ -31,4 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Žádný můj veřejný repozitář ani klientská zakázka Lean podle měřených dat nepoužívá; tato stránka pojem vysvětluje tam, kde ho web používá.
+Lean jsem psal v 1 veřejném repozitáři, od roku 2026 do 2026.
+
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1).
+
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.
+
+1 z těchto projektů běží jako živý web.
+
+Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Lean používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Lean s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

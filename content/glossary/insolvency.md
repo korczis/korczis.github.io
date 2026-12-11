@@ -16,7 +16,7 @@ kind = "concept"
 definition = "The state of a debtor who cannot pay their debts; insolvency proceedings and the creditors' claims in them are recorded in public registers."
 aliases = []
 reference = { title = "Insolvency (Wikipedia)", url = "https://en.wikipedia.org/wiki/Insolvency" }
-pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/continuous-monitoring.md", "skills/_index.md", "skills/insolvency-monitoring.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]
+pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/continuous-monitoring.md", "skills/_index.md", "skills/insolvency-monitoring.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/sig.md", "work/zlown.md"]
 related = ["orchestration", "record-linkage", "risk-assessment", "audit-trail", "data-integration", "decision-support-system", "due-diligence", "information-extraction"]
 og_title = "Insolvency: glossary"
 og_image = "og/glossary-insolvency.png"

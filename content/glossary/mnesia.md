@@ -17,7 +17,7 @@ definition = "The distributed database built into Erlang/OTP: tables of Erlang t
 aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
 pages = ["work/edna.md", "work/sig.md"]
-related = ["ai-agent", "commit", "elixir", "open-source", "phoenix", "postgresql", "repository", "dockerfile"]
+related = ["commit", "elixir", "open-source", "phoenix", "postgresql", "repository", "ai-agent", "audit-trail"]
 og_title = "Mnesia: glossary"
 og_image = "og/glossary-mnesia.png"
 keywords = ["Mnesia", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,8 +42,10 @@ tone = "night"
 +++
 Mnesia is part of 2 of my public repositories, from 2025 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (2).
+What it was for: [AI engineering](@/projects/ai.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [sig](@/work/sig.md): distributed cognitive framework in Elixir/OTP; [edna](@/work/edna.md): Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům přinášel denní horoskopy, výklady karet, životní vhledy a psychologické reflexe.
+Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [edna](@/work/edna.md): Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům přinášel denní horoskopy, výklady karet, životní vhledy a psychologické reflexe.
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Mnesia: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Mnesia to the repositories and to the other languages and technologies they use together.
