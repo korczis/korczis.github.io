@@ -46,6 +46,6 @@ What it was for: [Tools](@/projects/tools.md) (9), [Web](@/projects/web.md) (4),
 
 Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [the-psycho](@/work/the-psycho.md).
 
-1 of these projects runs as a live site.
+2 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Phoenix: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Phoenix to the repositories and to the other languages and technologies they use together.

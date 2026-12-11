@@ -46,6 +46,6 @@ K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (15), [Data a GIS](@/p
 
 Naposledy: [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md): Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat.
 
-4 z těchto projektů běží jako živé weby.
+5 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Elixir používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Elixir s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

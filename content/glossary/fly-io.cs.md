@@ -46,4 +46,6 @@ K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (1), [Ná
 
 Naposledy: [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai; [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [el-magico-cache](@/work/el-magico-cache.cs.md).
 
+1 z těchto projektů běží jako živý web.
+
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Fly.io používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Fly.io s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

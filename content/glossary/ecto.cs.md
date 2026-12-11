@@ -46,6 +46,6 @@ K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Web](@/projects/
 
 Naposledy: [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai; [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [the-psycho](@/work/the-psycho.cs.md).
 
-1 z těchto projektů běží jako živý web.
+2 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Ecto používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Ecto s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

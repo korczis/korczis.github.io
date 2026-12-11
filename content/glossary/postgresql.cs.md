@@ -46,7 +46,7 @@ K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (8), [Data a GIS](@/pr
 
 Naposledy: [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce; [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai; [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.
 
-3 z těchto projektů běží jako živé weby.
+4 z těchto projektů běží jako živé weby.
 
 Používal jsem ho také v klientské práci pod dohodami o mlčenlivosti. Role: Architekt, Vedoucí inženýr, Inženýr AI a Datový inženýr. Co se řešilo: Agenti s LLM, Podpora rozhodování, Transformace s AI a Auditní stopa. Případy užití níže popisují princip a záměr této práce; žádný klient, osoba, datum ani číslo nejsou uvedeny.
 

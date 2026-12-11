@@ -17,7 +17,7 @@ definition = "A command runner: named recipes in a justfile, like make without t
 aliases = ["justfile"]
 reference = { title = "just manual", url = "https://just.systems/man/en/" }
 pages = ["projects/tools.md", "skills/narrative-analysis.md", "work/comtesse.md", "work/data-atlas.md", "work/gists-search.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]
-related = ["shell", "open-source", "repository", "commit", "html", "github-pages", "javascript", "python"]
+related = ["shell", "open-source", "repository", "commit", "github-pages", "html", "javascript", "python"]
 og_title = "Just: glossary"
 og_image = "og/glossary-just.png"
 keywords = ["Just", "Programming language", "Glossary", "Tomas Korcak"]

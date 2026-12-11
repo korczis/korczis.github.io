@@ -4772,7 +4772,7 @@
       "counts": {
         "repos": 42,
         "primary": 26,
-        "sites": 4,
+        "sites": 5,
         "work": 42,
         "engagements": 0
       },
@@ -4831,7 +4831,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -6597,7 +6597,7 @@
       "counts": {
         "repos": 36,
         "primary": 12,
-        "sites": 6,
+        "sites": 7,
         "work": 36,
         "engagements": 0
       },
@@ -6749,7 +6749,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -8546,7 +8546,7 @@
       "counts": {
         "repos": 46,
         "primary": 13,
-        "sites": 11,
+        "sites": 12,
         "work": 46,
         "engagements": 1
       },
@@ -8651,7 +8651,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -10092,7 +10092,7 @@
       "counts": {
         "repos": 42,
         "primary": 5,
-        "sites": 17,
+        "sites": 18,
         "work": 42,
         "engagements": 2
       },
@@ -10264,7 +10264,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -13597,7 +13597,7 @@
       "counts": {
         "repos": 32,
         "primary": 4,
-        "sites": 2,
+        "sites": 3,
         "work": 32,
         "engagements": 1
       },
@@ -13644,7 +13644,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -18611,7 +18611,7 @@
       "counts": {
         "repos": 23,
         "primary": 0,
-        "sites": 3,
+        "sites": 4,
         "work": 23,
         "engagements": 1
       },
@@ -18687,7 +18687,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -20567,7 +20567,7 @@
       "counts": {
         "repos": 3,
         "primary": 0,
-        "sites": 2,
+        "sites": 3,
         "work": 3,
         "engagements": 0
       },
@@ -20683,7 +20683,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -24118,7 +24118,7 @@
       "counts": {
         "repos": 24,
         "primary": 0,
-        "sites": 1,
+        "sites": 2,
         "work": 24,
         "engagements": 0
       },
@@ -24169,7 +24169,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -25012,7 +25012,7 @@
       "counts": {
         "repos": 5,
         "primary": 0,
-        "sites": 1,
+        "sites": 2,
         "work": 5,
         "engagements": 0
       },
@@ -25039,7 +25039,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -29741,7 +29741,7 @@
       "counts": {
         "repos": 9,
         "primary": 0,
-        "sites": 1,
+        "sites": 2,
         "work": 9,
         "engagements": 0
       },
@@ -29780,7 +29780,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -37931,7 +37931,7 @@
       "counts": {
         "repos": 3,
         "primary": 0,
-        "sites": 0,
+        "sites": 1,
         "work": 3,
         "engagements": 0
       },
@@ -37958,7 +37958,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -41268,7 +41268,7 @@
       "counts": {
         "repos": 2,
         "primary": 0,
-        "sites": 0,
+        "sites": 1,
         "work": 2,
         "engagements": 0
       },
@@ -41291,7 +41291,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -41451,7 +41451,7 @@
       "counts": {
         "repos": 2,
         "primary": 0,
-        "sites": 0,
+        "sites": 1,
         "work": 2,
         "engagements": 0
       },
@@ -41474,7 +41474,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -43237,7 +43237,7 @@
       "counts": {
         "repos": 1,
         "primary": 0,
-        "sites": 0,
+        "sites": 1,
         "work": 1,
         "engagements": 0
       },
@@ -43256,7 +43256,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
@@ -43296,7 +43296,7 @@
       "counts": {
         "repos": 5,
         "primary": 0,
-        "sites": 4,
+        "sites": 5,
         "work": 5,
         "engagements": 0
       },
@@ -43415,7 +43415,7 @@
           "url": "https://github.com/korczis/sig",
           "work": true,
           "slug": "sig",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "category": "security",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",

@@ -46,7 +46,7 @@ What it was for: [Tools](@/projects/tools.md) (8), [Data and GIS](@/projects/dat
 
 Most recently: [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
 
-3 of these projects run as live sites.
+4 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

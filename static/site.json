@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-11T15:35:14Z",
-  "index": "2026-12-11T15:43:16Z"
+  "snapshot": "2026-12-11T16:10:57Z",
+  "index": "2026-12-11T16:17:46Z"
  },
  "pages": [
   {
@@ -19761,21 +19761,21 @@
  ],
  "repositories": [
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
+   "name": "znojemska-trzni-ochrana",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "language": "JavaScript",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
    "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+    "en": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+    "cs": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/"
    },
-   "github": "https://github.com/korczis/algoglyph",
+   "github": "https://github.com/korczis/znojemska-trzni-ochrana",
    "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-11T15:34:24Z",
-   "last_commit": "2026-12-11T15:34:23Z",
+   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+   "created": "2026-12-10T21:46:41Z",
+   "active": "2026-12-11T16:06:28Z",
+   "last_commit": "2026-12-11T15:02:57Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19793,9 +19793,9 @@
    },
    "github": "https://github.com/korczis/sig",
    "gitlab": null,
-   "site": null,
+   "site": "https://korczis.github.io/sig/",
    "created": "2026-12-11T14:26:51Z",
-   "active": "2026-12-11T15:28:52Z",
+   "active": "2026-12-11T16:05:25Z",
    "last_commit": "2026-12-11T15:40:55Z",
    "period": 12,
    "archive": false,
@@ -19803,21 +19803,21 @@
    "supervised": true
   },
   {
-   "name": "znojemska-trzni-ochrana",
-   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
-   "language": "JavaScript",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
    "pages": {
-    "en": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
-    "cs": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/"
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
    },
-   "github": "https://github.com/korczis/znojemska-trzni-ochrana",
+   "github": "https://github.com/korczis/algoglyph",
    "gitlab": null,
-   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
-   "created": "2026-12-10T21:46:41Z",
-   "active": "2026-12-11T15:03:39Z",
-   "last_commit": "2026-12-11T15:02:57Z",
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-11T15:47:23Z",
+   "last_commit": "2026-12-11T15:34:23Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19837,7 +19837,7 @@
    "gitlab": null,
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-11T08:57:12Z",
+   "active": "2026-12-11T15:38:15Z",
    "last_commit": "2026-12-10T13:20:52Z",
    "period": 12,
    "archive": false,

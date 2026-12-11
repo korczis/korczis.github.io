@@ -13,11 +13,11 @@ tags = ["Security and OSINT", "Elixir", "Rust", "Shell"]
 repo = "sig"
 seo_title = "SIG: Security and OSINT in Elixir, 2026 · Tomas Korcak"
 og_title = "SIG: OSINT over Czech public registries, and an agent that runs as WebAssembly"
-og_description = "SIG: Security and OSINT in Elixir, Rust and Shell, 2026, active in the last 12 months. Source on GitHub. Supervised by Majordomus."
+og_description = "SIG: Security and OSINT in Elixir, Rust and Shell, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
 og_image = "og/work-sig.png"
 schema = "project"
 keywords = ["SIG", "Security and OSINT", "Elixir", "Rust", "Shell", "blackboard", "czech", "multi-agent", "osint", "phoenix-liveview", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["elixir", "rust", "shell", "html", "just", "css", "webassembly", "rhai", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+terms = ["elixir", "rust", "shell", "html", "just", "css", "webassembly", "rhai", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "ares", "ares-api", "crisis-map", "llm", "prism", "prismatic-majordomus", "the-psycho"]
 
 [[extra.viz]]
@@ -44,6 +44,8 @@ tone = "night"
 The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 11 December 2026. It reads “<span data-verbatim>fix(docs): link the idea documents by their real, lower-case file names</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [WebAssembly](@/glossary/webassembly.md), [Rhai](@/glossary/rhai.md) and [Phoenix](@/glossary/phoenix.md).
+
+It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/sig/>.
 
 Its source is on [GitHub](https://github.com/korczis/sig).
 

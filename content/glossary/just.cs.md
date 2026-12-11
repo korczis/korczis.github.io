@@ -17,7 +17,7 @@ definition = "Spouštěč příkazů: pojmenované recepty v souboru justfile, j
 aliases = ["justfile"]
 reference = { title = "just manual", url = "https://just.systems/man/en/" }
 pages = ["projects/tools.cs.md", "skills/narrative-analysis.cs.md", "work/comtesse.cs.md", "work/data-atlas.cs.md", "work/gists-search.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-flipperzero.cs.md", "work/sig.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["shell", "open-source", "repository", "commit", "html", "github-pages", "javascript", "python"]
+related = ["shell", "open-source", "repository", "commit", "github-pages", "html", "javascript", "python"]
 og_title = "Just: slovník"
 og_image = "og/cs-glossary-just.png"
 keywords = ["Just", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

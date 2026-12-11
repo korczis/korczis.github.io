@@ -46,4 +46,6 @@ What it was for: [AI engineering](@/projects/ai.md) (1) and [Security and OSINT]
 
 Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [edna](@/work/edna.md): Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům přinášel denní horoskopy, výklady karet, životní vhledy a psychologické reflexe.
 
+1 of these projects runs as a live site.
+
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Mnesia: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Mnesia to the repositories and to the other languages and technologies they use together.

@@ -46,4 +46,6 @@ What it was for: [Security and OSINT](@/projects/security.md) (1), [Tools](@/pro
 
 Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [korczis.gitlab.io](@/work/korczis-gitlab-io.md); [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
 
+1 of these projects runs as a live site.
+
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Fly.io: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Fly.io to the repositories and to the other languages and technologies they use together.

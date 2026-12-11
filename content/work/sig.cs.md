@@ -13,11 +13,11 @@ tags = ["Bezpečnost a OSINT", "Elixir", "Rust", "Shell"]
 repo = "sig"
 seo_title = "SIG: Bezpečnost a OSINT, Elixir, 2026 · Tomáš Korčák"
 og_title = "SIG: OSINT nad českými veřejnými registry a agent, který běží jako WebAssembly"
-og_description = "SIG: Bezpečnost a OSINT, Elixir, Rust a Shell, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Pod dohledem Majordomu."
+og_description = "SIG: Bezpečnost a OSINT, Elixir, Rust a Shell, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-sig.png"
 schema = "project"
 keywords = ["SIG", "Bezpečnost a OSINT", "Elixir", "Rust", "Shell", "blackboard", "czech", "multi-agent", "osint", "phoenix-liveview", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["elixir", "rust", "shell", "html", "just", "css", "webassembly", "rhai", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+terms = ["elixir", "rust", "shell", "html", "just", "css", "webassembly", "rhai", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "ares", "ares-api", "crisis-map", "llm", "prism", "prismatic-majordomus", "the-psycho"]
 
 [[extra.viz]]
@@ -44,6 +44,8 @@ tone = "night"
 [Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 11. prosince 2026. Zní „<span data-verbatim>fix(docs): link the idea documents by their real, lower-case file names</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [WebAssembly](@/glossary/webassembly.cs.md), [Rhai](@/glossary/rhai.cs.md) a [Phoenix](@/glossary/phoenix.cs.md).
+
+Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/sig/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/sig).
 

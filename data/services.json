@@ -761,7 +761,7 @@
           "url": "https://github.com/korczis/sig",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-11",
           "skill": "osint-investigation"
         },
@@ -1406,7 +1406,7 @@
           "url": "https://github.com/korczis/sig",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-11",
           "skill": "osint-investigation"
         },
@@ -1851,7 +1851,7 @@
           "url": "https://github.com/korczis/sig",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-11",
           "skill": "orchestration"
         },
@@ -2434,7 +2434,7 @@
           "url": "https://github.com/korczis/sig",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-11",
           "skill": "orchestration"
         },
@@ -2852,7 +2852,7 @@
           "url": "https://github.com/korczis/sig",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-11",
           "skill": "orchestration"
         },
@@ -3480,7 +3480,7 @@
           "url": "https://github.com/korczis/sig",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-11",
           "skill": "data-integration"
         }
@@ -4413,7 +4413,7 @@
           "url": "https://github.com/korczis/sig",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-11"
         },
         {
@@ -5082,7 +5082,7 @@
           "url": "https://github.com/korczis/sig",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-11"
         }
       ],
@@ -5559,7 +5559,7 @@
           "url": "https://github.com/korczis/sig",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-11"
         },
         {
@@ -5827,7 +5827,7 @@
           "url": "https://github.com/korczis/sig",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-11"
         },
         {

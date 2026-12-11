@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-11T15:43:16Z",
+ "generated_at": "2026-12-11T16:17:46Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
   "github": 455,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-11T15:43:16Z",
+  "measured_at": "2026-12-11T16:17:46Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-11T15:34:24Z",
+   "pushed_at": "2026-12-11T15:47:23Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2495,7 +2495,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-11T08:57:12Z",
+   "pushed_at": "2026-12-11T15:38:15Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -2873,13 +2873,13 @@
    ],
    "stars": 0,
    "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-11T15:28:52Z",
+   "pushed_at": "2026-12-11T16:05:25Z",
    "archived": false,
    "share": 1,
    "hosts": {
     "github": "https://github.com/korczis/sig"
    },
-   "site": null,
+   "site": "https://korczis.github.io/sig/",
    "supervised": true,
    "category": "security",
    "curated": true
@@ -3614,7 +3614,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-10T21:46:41Z",
-   "pushed_at": "2026-12-11T15:03:39Z",
+   "pushed_at": "2026-12-11T16:06:28Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4441,9 +4441,9 @@
   }
  ],
  "by_category": {
-  "science": 13,
-  "security": 7,
   "ai": 5,
+  "security": 7,
+  "science": 13,
   "data": 49,
   "media": 8,
   "web": 15,
@@ -4454,23 +4454,23 @@
   "learning": 21
  },
  "categories": {
-  "science": {
-   "repos": 13,
-   "sites": 4,
-   "top_language": "Rust",
-   "since": "2014"
-  },
-  "security": {
-   "repos": 7,
-   "sites": 2,
-   "top_language": "C++",
-   "since": "2014"
-  },
   "ai": {
    "repos": 5,
    "sites": 2,
    "top_language": "Elixir",
    "since": "2025"
+  },
+  "security": {
+   "repos": 7,
+   "sites": 3,
+   "top_language": "C++",
+   "since": "2014"
+  },
+  "science": {
+   "repos": 13,
+   "sites": 4,
+   "top_language": "Rust",
+   "since": "2014"
   },
   "data": {
    "repos": 49,
@@ -4718,9 +4718,9 @@
    "Dockerfile": 1
   },
   "2026": {
-   "TypeScript": 2,
-   "Elixir": 4,
    "JavaScript": 6,
+   "Elixir": 4,
+   "TypeScript": 2,
    "Rust": 1,
    "Python": 4,
    "C": 1,
@@ -5350,24 +5350,24 @@
  "recent": {
   "size": 100,
   "from": "2018-05-03T14:08:25Z",
-  "to": "2026-12-11T15:34:24Z",
+  "to": "2026-12-11T16:06:28Z",
   "mix": {
-   "science": {
-    "TypeScript": 2,
+   "ai": {
     "JavaScript": 1,
+    "Rust": 1,
     "Elixir": 1,
-    "Rust": 1
+    "Unspecified": 2
    },
    "security": {
     "Elixir": 1,
     "JavaScript": 1,
     "HTML": 1
    },
-   "ai": {
+   "science": {
+    "TypeScript": 2,
     "JavaScript": 1,
-    "Rust": 1,
     "Elixir": 1,
-    "Unspecified": 2
+    "Rust": 1
    },
    "data": {
     "Python": 1,
@@ -5422,6 +5422,52 @@
  },
  "repos": [
   {
+   "name": "znojemska-trzni-ochrana",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-10T21:46:41Z",
+   "pushed_at": "2026-12-11T16:06:28Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/znojemska-trzni-ochrana"
+   },
+   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+   "supervised": true,
+   "category": "ai",
+   "curated": false
+  },
+  {
+   "name": "sig",
+   "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
+   "language": "Elixir",
+   "topics": [
+    "blackboard",
+    "czech",
+    "elixir",
+    "multi-agent",
+    "osint",
+    "phoenix-liveview",
+    "rhai",
+    "rust",
+    "webassembly"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-11T14:26:51Z",
+   "pushed_at": "2026-12-11T16:05:25Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/sig"
+   },
+   "site": "https://korczis.github.io/sig/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
    "name": "algoglyph",
    "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
    "language": "TypeScript",
@@ -5441,7 +5487,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-11T15:34:24Z",
+   "pushed_at": "2026-12-11T15:47:23Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5451,52 +5497,6 @@
    "supervised": true,
    "category": "science",
    "curated": true
-  },
-  {
-   "name": "sig",
-   "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-   "language": "Elixir",
-   "topics": [
-    "blackboard",
-    "czech",
-    "elixir",
-    "multi-agent",
-    "osint",
-    "phoenix-liveview",
-    "rhai",
-    "rust",
-    "webassembly"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-11T15:28:52Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/sig"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "security",
-   "curated": true
-  },
-  {
-   "name": "znojemska-trzni-ochrana",
-   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-10T21:46:41Z",
-   "pushed_at": "2026-12-11T15:03:39Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/znojemska-trzni-ochrana"
-   },
-   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
-   "supervised": true,
-   "category": "ai",
-   "curated": false
   },
   {
    "name": "prismatic-majordomus",
@@ -5525,7 +5525,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-11T08:57:12Z",
+   "pushed_at": "2026-12-11T15:38:15Z",
    "archived": false,
    "share": 0.99,
    "hosts": {

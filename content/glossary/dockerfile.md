@@ -46,7 +46,7 @@ What it was for: [Systems and infrastructure](@/projects/systems.md) (12), [Tool
 
 Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [astudo](@/work/astudo.md); [docks](@/work/docks.md): Repository containing useful Dockerfile(s).
 
-2 of these projects run as live sites.
+3 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 
