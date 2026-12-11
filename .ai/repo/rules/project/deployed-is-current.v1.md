@@ -39,9 +39,12 @@ In both cases every local gate was green, and the reader still saw something els
   - production serves it (`revision.txt`, or the Pages deployment's sha);
   - the production checks passed on it: this repository's Verify production job, or the
     project's own production Playwright suite.
-- `scripts/deployed.mjs` asks GitHub, for every live project in `data/projects.toml`, which
-  commit production was built from:
-  - for a workflow-built site, the latest github-pages deployment;
+- `scripts/deployed.mjs` asks, for every live project in `data/projects.toml`, which commit
+  production was built from:
+  - first production itself: the commit its `revision.txt` serves (40 hex digits). It outranks
+    GitHub's records: on 2026-12-11 algoglyph's latest github-pages deployment named a commit 273
+    behind the one its `revision.txt` served, and the check called a current site stale;
+  - for a workflow-built site without one, the latest github-pages deployment;
   - for a branch-built site, the trunk commit named by the deploy branch's head ("deploy: site
     from <sha>").
   It compares that commit with the trunk. A trunk ahead past `GRACE_HOURS` fails, counted from
@@ -51,14 +54,18 @@ In both cases every local gate was green, and the reader still saw something els
   judged" in every run, with that reason. It is never silently passed.
 - The Monitor runs the check daily, in a job of its own, so that no other check's timeout can
   cancel it. A failure is fixed by deploying, never by widening the grace.
+- `scripts/check-live.mjs` reaches every live project as a reader does, in a real browser: from
+  its work page on production it clicks the link to the live site, and judges the served
+  `revision.txt` with the same verdict. After a deploy (`pages.yml`) the verdict is printed; in
+  the Monitor (`--commits`) a stale or unknown one fails.
 
 # Enforcement
 
 - `deployed-lib` (offline, `scripts/gates.mjs`) runs `scripts/check-deployed.mjs` under
   `node --test` at 100 % line coverage of `scripts/deployed.mjs`. The answers are recorded, and
-  every verdict is reached. Three planted defects each fail the tests: dating undeployed work by
-  the branch's oldest commit, a stale verdict that never fires, and counting every change as
-  documentation.
+  every verdict is reached. Four planted defects each fail the tests: dating undeployed work by
+  the branch's oldest commit, a stale verdict that never fires, counting every change as
+  documentation, and preferring GitHub's deployment record to the commit `revision.txt` serves.
 - `deployed` (online) runs in `monitor.yml`. Its first run, on 2026-12-03, failed on u-tygra
   only (18 commits, undeployed since 2026-03-22). Ten projects were current, two were deploying
   and two were published by hand.

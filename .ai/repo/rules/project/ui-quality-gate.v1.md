@@ -40,7 +40,7 @@ attention to UI, UX and consistency.
   parameter round-trips through its address (`checkFrames`, rule project.viz-ergonomics); every
   list twin's link resolves; a Czech page links only into the Czech tree.
 - The public site is audited the same way after every deployment (`pages.yml` job `verify`) and
-  daily (`monitor.yml`), with `scripts/check-live.mjs` asking every linked live project.
+  daily (`monitor.yml`), with `scripts/check-live.mjs` reaching every linked live project from its work page in a browser.
 
 # Failure behaviour
 

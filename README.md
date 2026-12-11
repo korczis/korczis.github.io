@@ -293,7 +293,7 @@ from it:
 | The local Majordomus UI shows every intent with its stage, starts the next issue and proposes an intent, in a real browser | `node scripts/check-local-ui.mjs` | verify; CI: no |  |
 | Majordomus supervision | `majordomus doctor` | verify; CI: supervision job |  |
 | Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links | `scripts/verify-all.sh --audit-only` | npm run verify; ci.yml validate; pages.yml and monitor.yml against production | `project.ui-quality-gate` |
-| Every live project site answers | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily | `project.data-measured` |
+| Every live project is reached from its work page in a browser; its served revision.txt is judged against its trunk | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily with --commits | `project.data-measured` |
 | Every live project serves its trunk: production is not behind it past the grace | `node scripts/deployed.mjs` | monitor.yml daily | `project.deployed-is-current` |
 | The measured data is younger than 24 hours | `node scripts/check-fresh.mjs` | monitor.yml daily | `project.data-measured` |
 | Stale dossiers stay within the re-mining budget and age | `node scripts/dossiers-stale.mjs --check` | monitor.yml daily | `project.dossiers-inferred` |
