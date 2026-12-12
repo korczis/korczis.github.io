@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A Python web framework for HTTP APIs, typed with Pydantic models that validate requests and generate the OpenAPI description."
 aliases = []
 reference = { title = "FastAPI documentation", url = "https://fastapi.tiangolo.com/" }
-pages = ["services/continuous-monitoring.md", "skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/risk-scoring.md", "work/openttd-prismatic-bridge.md", "_index.md"]
-related = ["alpine-js", "claude-api", "dockerfile", "flowbite-pro", "html", "javascript", "skill", "github-actions"]
+pages = ["services/continuous-monitoring.md", "services/due-diligence.md", "skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/risk-scoring.md", "work/openttd-prismatic-bridge.md", "_index.md"]
+related = ["alpine-js", "dockerfile", "flowbite-pro", "html", "javascript", "claude-api", "github-actions", "skill"]
 og_title = "FastAPI: glossary"
 og_image = "og/glossary-fastapi.png"
 keywords = ["FastAPI", "Technology", "Glossary", "Tomas Korcak"]

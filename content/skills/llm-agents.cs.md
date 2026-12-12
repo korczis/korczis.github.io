@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "Agenti s LLM: dovednosti"
 og_image = "og/cs-skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "html", "github-pages", "javascript", "alpine-js", "flowbite-pro", "github-actions", "shell", "tailwind-css", "p5-js", "playwright"]
+terms = ["skill", "ai-agent", "github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "shell", "tailwind-css", "p5-js", "playwright"]
 keywords = ["Agenti s LLM", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ Pojem, na kterém stojí: [AI agent](@/glossary/ai-agent.cs.md).
 
 Služby, které z ní čerpají: [Podpora rozhodování a AI agenti pro analytiky](@/services/decision-support-ai.cs.md) a [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [HTML](@/glossary/html.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Shell](@/glossary/shell.cs.md) a [Tailwind CSS](@/glossary/tailwind-css.cs.md).
+Praktikovaná s: [GitHub Pages](@/glossary/github-pages.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Shell](@/glossary/shell.cs.md) a [Tailwind CSS](@/glossary/tailwind-css.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [prismatic-boxer](https://github.com/korczis/prismatic-boxer), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) a [algoglyph](https://github.com/korczis/algoglyph).
+Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [algoglyph](https://github.com/korczis/algoglyph) a [prismatic-boxer](https://github.com/korczis/prismatic-boxer).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

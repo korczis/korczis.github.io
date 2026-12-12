@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [SIG](@/work/sig.cs.md) (2026), [Prismatic site](@/work/prismatic-site.cs.md) (2026), [zlown](@/work/zlown.cs.md) (2016) a [magic](@/work/magic.cs.md) (2017).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Prismatic site](@/work/prismatic-site.cs.md) (2026), [SIG](@/work/sig.cs.md) (2026), [zlown](@/work/zlown.cs.md) (2016) a [magic](@/work/magic.cs.md) (2017).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [Gists search](@/work/gists-search.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 

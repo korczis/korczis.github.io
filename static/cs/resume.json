@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
+    "korczis.github.io",
     "znojemska-trzni-ochrana",
-    "sonic-playground",
-    "korczis.github.io"
+    "sonic-playground"
    ]
   },
   {
@@ -671,6 +671,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-11T16:17:46Z"
+  "lastModified": "2026-12-12T09:18:13Z"
  }
 }

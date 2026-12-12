@@ -17,7 +17,7 @@ definition = "Malý skriptovací jazyk vkládaný do programů v Rustu, ve vých
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
 pages = ["projects/security.cs.md", "skills/orchestration.cs.md", "work/algoglyph.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md"]
-related = ["html", "rust", "alpine-js", "flowbite-pro", "javascript", "repository", "webassembly", "apache-echarts"]
+related = ["html", "javascript", "rust", "alpine-js", "flowbite-pro", "repository", "webassembly", "apache-echarts"]
 og_title = "Rhai: slovník"
 og_image = "og/cs-glossary-rhai.png"
 keywords = ["Rhai", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ Rhai je součástí 3 mých veřejných repozitářů, od roku 2026 do 2026.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1), [Věda a vizualizace](@/projects/science.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.
+Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.
 
 3 z těchto projektů běží jako živé weby.
 

@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-11T15:43:16Z",
+ "generated_at": "2026-12-12T09:18:13Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,93 +18,8 @@
  ],
  "archive": 162,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 15,
+ "asked": 5,
  "repos": [
-  {
-   "name": "sig",
-   "period": 12,
-   "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-   "category": "security",
-   "language": "Elixir",
-   "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-11T16:05:25Z",
-   "last_commit": "2026-12-11T15:40:55Z",
-   "last_message": "fix(docs): link the idea documents by their real, lower-case file names",
-   "commits": [
-    {
-     "at": "2026-12-11T15:40:55Z",
-     "message": "fix(docs): link the idea documents by their real, lower-case file names",
-     "url": "https://github.com/korczis/sig/commit/67daa423eb4a78b3cd7c8181f63ee346ed28e7d2"
-    },
-    {
-     "at": "2026-12-11T15:28:38Z",
-     "message": "test(e2e): verify production on GitHub Pages with Playwright",
-     "url": "https://github.com/korczis/sig/commit/ba6bcd6872dc2d7cf370b0d830be36a21c76e006"
-    },
-    {
-     "at": "2026-12-11T15:28:28Z",
-     "message": "feat(site): the static GitHub Pages site and its deploy workflow",
-     "url": "https://github.com/korczis/sig/commit/07482b85ff6456546108ec72f65fe8512f2727f3"
-    },
-    {
-     "at": "2026-12-11T15:28:05Z",
-     "message": "ci: move CI from GitLab to GitHub Actions; fix what the new CI would refuse",
-     "url": "https://github.com/korczis/sig/commit/22f997a85ab25e385fb2457c910d6829489a2cde"
-    },
-    {
-     "at": "2026-12-11T14:26:31Z",
-     "message": "chore: import SIG into GitHub with a fresh history",
-     "url": "https://github.com/korczis/sig/commit/ca11f63f5c1ef3ae123e473edbc617fe0dffdc07"
-    }
-   ],
-   "languages": [
-    {
-     "name": "Elixir",
-     "share": 95.4
-    },
-    {
-     "name": "Rust",
-     "share": 1.7
-    },
-    {
-     "name": "Shell",
-     "share": 1.3
-    },
-    {
-     "name": "HTML",
-     "share": 1.1
-    },
-    {
-     "name": "Just",
-     "share": 0.2
-    },
-    {
-     "name": "CSS",
-     "share": 0.2
-    }
-   ],
-   "readme": "Sig is a comprehensive Elixir-based platform that combines advanced Open Source Intelligence (OSINT) capabilities, AI agent societies, real-time collaboration systems, and interactive demonstration laboratories. The platform specializes in Czech public and commercial registries while providing a cutting-edge foundation for intelligence gathering, multi-agent coordination, and collaborative decision-making.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "blackboard",
-    "czech",
-    "elixir",
-    "multi-agent",
-    "osint",
-    "phoenix-liveview",
-    "rhai",
-    "rust",
-    "webassembly"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/sig"
-   },
-   "site": "https://korczis.github.io/sig/",
-   "curated": true,
-   "stars": 0,
-   "supervised": true
-  },
   {
    "name": "algoglyph",
    "period": 12,
@@ -112,14 +27,64 @@
    "category": "science",
    "language": "TypeScript",
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-11T15:47:23Z",
-   "last_commit": "2026-12-11T15:34:23Z",
-   "last_message": "Merge pull request #99 from korczis/fix/pages-fast-supersede",
+   "pushed_at": "2026-12-11T18:39:27Z",
+   "last_commit": "2026-12-11T18:30:48Z",
+   "last_message": "Merge pull request #106 from korczis/feature/mcp-facet",
    "commits": [
+    {
+     "at": "2026-12-11T18:30:48Z",
+     "message": "Merge pull request #106 from korczis/feature/mcp-facet",
+     "url": "https://github.com/korczis/algoglyph/commit/92c672eb75faaee751cd349f833977c82b080cb7"
+    },
+    {
+     "at": "2026-12-11T17:41:59Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/mcp-facet",
+     "url": "https://github.com/korczis/algoglyph/commit/97af06f125e019ad297a5b28c40a976c5d721558"
+    },
+    {
+     "at": "2026-12-11T17:41:14Z",
+     "message": "Merge pull request #95 from korczis/feature/json-views",
+     "url": "https://github.com/korczis/algoglyph/commit/8b5f66bb228c63415ec09fbda849410b626a82a2"
+    },
+    {
+     "at": "2026-12-11T16:52:33Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/json-views",
+     "url": "https://github.com/korczis/algoglyph/commit/f30ebff0ebb71814c7ec2e4093be122f0ed689a8"
+    },
+    {
+     "at": "2026-12-11T16:50:46Z",
+     "message": "fix(a11y): the MCP chip is named by its own text, not an aria-label",
+     "url": "https://github.com/korczis/algoglyph/commit/200ca98d130f3ec9e2e955b5cad4c1dfcbc76dfd"
+    },
+    {
+     "at": "2026-12-11T16:35:34Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/mcp-facet",
+     "url": "https://github.com/korczis/algoglyph/commit/1e5b187017de7574dcc30ae4ae87fa1cac6b5bcd"
+    },
+    {
+     "at": "2026-12-11T16:35:23Z",
+     "message": "Merge pull request #111 from korczis/feature/landing-hero-live",
+     "url": "https://github.com/korczis/algoglyph/commit/3d0654d8cdd56b1ccb4b4f8dd737256d62ff404b"
+    },
+    {
+     "at": "2026-12-11T15:45:55Z",
+     "message": "chore(coverage): re-derive the matrix after main's #109 and #99",
+     "url": "https://github.com/korczis/algoglyph/commit/c8f7facea45fcb9497d313093fb4e39229e65421"
+    },
+    {
+     "at": "2026-12-11T15:44:36Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/landing-hero-live",
+     "url": "https://github.com/korczis/algoglyph/commit/e0a1c17df378771c906620cbaac0882705b93c91"
+    },
     {
      "at": "2026-12-11T15:34:23Z",
      "message": "Merge pull request #99 from korczis/fix/pages-fast-supersede",
      "url": "https://github.com/korczis/algoglyph/commit/a534765f5c46b21089c679d5d7d8097f3f2c0d1f"
+    },
+    {
+     "at": "2026-12-11T15:04:22Z",
+     "message": "feat(landing): the hero shows a live plate the reader runs, from the fullest wings",
+     "url": "https://github.com/korczis/algoglyph/commit/7b42f74978c377ac68b80d519490bc6b85b568db"
     },
     {
      "at": "2026-12-11T14:28:06Z",
@@ -152,6 +117,16 @@
      "url": "https://github.com/korczis/algoglyph/commit/309837031ab2be9966730a9313bd10a21d4fabb1"
     },
     {
+     "at": "2026-12-11T00:14:40Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/json-views",
+     "url": "https://github.com/korczis/algoglyph/commit/4e88b7f120104b09fb18503042ac6d5495350239"
+    },
+    {
+     "at": "2026-12-11T00:10:05Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/mcp-facet",
+     "url": "https://github.com/korczis/algoglyph/commit/9518c919742fc9d096e86cb4986ba3791838aa18"
+    },
+    {
      "at": "2026-12-11T00:07:52Z",
      "message": "Merge pull request #100 from korczis/feature/algo-folders-batch-01",
      "url": "https://github.com/korczis/algoglyph/commit/58e55fc701c2b02fbc6d63dd494d4332ce2478c6"
@@ -177,6 +152,16 @@
      "url": "https://github.com/korczis/algoglyph/commit/db0b52346f2b64e7807f52b53c363c41d5b8dc07"
     },
     {
+     "at": "2026-12-10T22:15:28Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/mcp-facet",
+     "url": "https://github.com/korczis/algoglyph/commit/232cc8fbed6c26724da43fcf657f1863a073dc67"
+    },
+    {
+     "at": "2026-12-10T22:02:00Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/json-views",
+     "url": "https://github.com/korczis/algoglyph/commit/a8dd6cc2fe2400522bb92b83af85d1324836043a"
+    },
+    {
      "at": "2026-12-10T21:59:49Z",
      "message": "Merge remote-tracking branch 'origin/main' into feature/algo-folders-batch-01",
      "url": "https://github.com/korczis/algoglyph/commit/91a2656b272cc6820f75d220f2aaa6b5a3e603c8"
@@ -195,97 +180,27 @@
      "at": "2026-12-10T20:19:05Z",
      "message": "chore(algorithms): merge main (#94) and give the ten moved folders their MCP reasons",
      "url": "https://github.com/korczis/algoglyph/commit/219c826c6991c63417c0842b35cc3182fe050fc3"
-    },
-    {
-     "at": "2026-12-10T20:13:31Z",
-     "message": "chore(coverage): merge main (#94) and give the four new tools their folders",
-     "url": "https://github.com/korczis/algoglyph/commit/b14c65e48d3b157f2ecb43ae0d02414457bc5e3e"
-    },
-    {
-     "at": "2026-12-10T20:10:27Z",
-     "message": "Merge pull request #94 from korczis/feature/mcp-per-algorithm",
-     "url": "https://github.com/korczis/algoglyph/commit/58d171013ed9b25d86eb67b71392fb4e2b3ab58e"
-    },
-    {
-     "at": "2026-12-10T19:25:51Z",
-     "message": "ci(pages): the fast deploy cancels a superseded build",
-     "url": "https://github.com/korczis/algoglyph/commit/783e3a62972d6561af708495fe2e9c13b3c9ba26"
-    },
-    {
-     "at": "2026-12-10T18:47:09Z",
-     "message": "refactor(algorithms): move ten algorithms into their own folders (batch 1)",
-     "url": "https://github.com/korczis/algoglyph/commit/14f09855e0d9af5f5476a41f525a57490d2af0bf"
-    },
-    {
-     "at": "2026-12-10T18:19:00Z",
-     "message": "chore(coverage): merge main (#76's matrix); perf counts what ships, landing names #98",
-     "url": "https://github.com/korczis/algoglyph/commit/53207e1cc9f88647aad849faa0987d70422e0c2f"
-    },
-    {
-     "at": "2026-12-10T18:09:23Z",
-     "message": "test(flow): an entry a package node names stays declared when its engine gains an adapter",
-     "url": "https://github.com/korczis/algoglyph/commit/f66a916a6f70f6a330984a6e89a41f025f09f28a"
-    },
-    {
-     "at": "2026-12-10T17:55:27Z",
-     "message": "chore(coverage): regenerate the matrix after merging main",
-     "url": "https://github.com/korczis/algoglyph/commit/7e7c31f2608feb44acc6337f30129c9e1aa3b3c6"
-    },
-    {
-     "at": "2026-12-10T17:54:28Z",
-     "message": "Merge remote-tracking branch 'origin/main' into feature/mcp-per-algorithm",
-     "url": "https://github.com/korczis/algoglyph/commit/20cb37e82a74824b1d16251fbea2d675444594ed"
-    },
-    {
-     "at": "2026-12-10T17:54:04Z",
-     "message": "Merge pull request #76 from korczis/chore/deep-review-enforcement",
-     "url": "https://github.com/korczis/algoglyph/commit/fe33e41d0475d2c7c2478df509ca5d784f639f12"
-    },
-    {
-     "at": "2026-12-10T17:23:08Z",
-     "message": "Merge pull request #89 from korczis/feature/euclid-gcd-contract-slice",
-     "url": "https://github.com/korczis/algoglyph/commit/e826d64360b9d8fb523addeec3894ff195f7c8ea"
-    },
-    {
-     "at": "2026-12-10T17:17:52Z",
-     "message": "Merge pull request #93 from korczis/docs/shell-rule-four-mounts",
-     "url": "https://github.com/korczis/algoglyph/commit/ff89377fafd4f607c489b122a05b6d228157ab06"
-    },
-    {
-     "at": "2026-12-10T16:31:36Z",
-     "message": "chore(coverage): merge #76's branch again; matrix regenerated",
-     "url": "https://github.com/korczis/algoglyph/commit/c3310e61a57a0b44e3ce92cfd67954db72580862"
-    },
-    {
-     "at": "2026-12-10T16:12:52Z",
-     "message": "Merge origin/main (#84) into feature/four-algorithms-mcp",
-     "url": "https://github.com/korczis/algoglyph/commit/22487e67bb06e61c1dec853364d629a42a94bde7"
-    },
-    {
-     "at": "2026-12-10T16:12:01Z",
-     "message": "Merge remote-tracking branch 'origin/main' into chore/deep-review-enforcement",
-     "url": "https://github.com/korczis/algoglyph/commit/8efe7f6e0a588f7e12f5aa46d7c5d5dc4ae171ba"
     }
    ],
    "languages": [
     {
      "name": "TypeScript",
-     "share": 75.6
+     "share": 75.4
     },
     {
      "name": "Rust",
-     "share": 12
+     "share": 11.9
     },
     {
      "name": "JavaScript",
-     "share": 7.9
-    },
-    {
-     "name": "Rhai",
-     "share": 1.5
+     "share": 8.2
     },
     {
      "name": "HTML",
+     "share": 1.5
+    },
+    {
+     "name": "Rhai",
      "share": 1.5
     },
     {
@@ -319,60 +234,607 @@
    "supervised": true
   },
   {
+   "name": "sig",
+   "period": 12,
+   "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
+   "category": "security",
+   "language": "Elixir",
+   "created_at": "2026-12-11T14:26:51Z",
+   "pushed_at": "2026-12-11T21:51:48Z",
+   "last_commit": "2026-12-11T17:58:38Z",
+   "last_message": "test(e2e): compare the ledger's done percent as a number on the quality page",
+   "commits": [
+    {
+     "at": "2026-12-11T17:58:38Z",
+     "message": "test(e2e): compare the ledger's done percent as a number on the quality page",
+     "url": "https://github.com/korczis/sig/commit/d76fcddf199df11e60d112683da19c62a6c504f9"
+    },
+    {
+     "at": "2026-12-11T17:55:17Z",
+     "message": "test(e2e): drive every new page in a real browser",
+     "url": "https://github.com/korczis/sig/commit/46b1089e49f5f6027979ef2a88fec3a91b75497d"
+    },
+    {
+     "at": "2026-12-11T17:55:17Z",
+     "message": "docs(port): say what each wave-3 page area carried over and what it dropped",
+     "url": "https://github.com/korczis/sig/commit/0e9796ca5a0f398ce7a2a9378760cb43b0078c4d"
+    },
+    {
+     "at": "2026-12-11T17:55:17Z",
+     "message": "ci(pages): hand the build the coverage report of the same run",
+     "url": "https://github.com/korczis/sig/commit/cfcafd97189978755effca5271de11d220bda9f8"
+    },
+    {
+     "at": "2026-12-11T17:55:17Z",
+     "message": "feat(site): the Phoenix page areas as static pages on sig_core.wasm",
+     "url": "https://github.com/korczis/sig/commit/9db586ed55d06e95549bee1c536ea2e91a122e44"
+    },
+    {
+     "at": "2026-12-11T17:55:12Z",
+     "message": "fix(site): link api/osint/providers.json and stop writing api/providers.json",
+     "url": "https://github.com/korczis/sig/commit/4fa67ad12e3ee340a03a4be15c83871c28af9da3"
+    },
+    {
+     "at": "2026-12-11T17:34:59Z",
+     "message": "feat(mcp): chat_message's schemas claim the chat controller's OpenApiSpex schemas",
+     "url": "https://github.com/korczis/sig/commit/1182d373bbd2fc0479a24394d87e4d84d5bc9cc7"
+    },
+    {
+     "at": "2026-12-11T17:33:14Z",
+     "message": "feat(cli): sig chat and the LLM, chat, agent and prompt tools of sig mcp",
+     "url": "https://github.com/korczis/sig/commit/e8187db89ef2fded602faa6f469c72f648328e04"
+    },
+    {
+     "at": "2026-12-11T17:33:09Z",
+     "message": "feat(agents): a chat's LLM request may name its model",
+     "url": "https://github.com/korczis/sig/commit/73b135a8d452d9390a673c8a33ab7d74f3e792a9"
+    },
+    {
+     "at": "2026-12-11T17:31:07Z",
+     "message": "test(e2e): production serves its commit in api/health.json and every OpenAPI path as a file",
+     "url": "https://github.com/korczis/sig/commit/867a371c2c3a5e7958641082bf2ace3a710e11ab"
+    },
+    {
+     "at": "2026-12-11T17:31:07Z",
+     "message": "feat(port): the read API, its Swagger page and the Blackboard API service are ported",
+     "url": "https://github.com/korczis/sig/commit/6df8ebc050fbf096cef54d24d58b51d939633b9c"
+    },
+    {
+     "at": "2026-12-11T17:30:56Z",
+     "message": "feat(site): sig site build publishes the static JSON API that sig api build generates",
+     "url": "https://github.com/korczis/sig/commit/e3efc055e957c59148529f9c2be6c5d85d756264"
+    },
+    {
+     "at": "2026-12-11T17:30:56Z",
+     "message": "feat(bb): sig bb stats counts documents per ns:topic and their average size",
+     "url": "https://github.com/korczis/sig/commit/09dcd8184b6b5919dc49b97f234f2bb86204b0db"
+    },
+    {
+     "at": "2026-12-11T17:12:04Z",
+     "message": "docs(cli): fence the sig llm usage block in crates/README.md",
+     "url": "https://github.com/korczis/sig/commit/5c5d15dffd7649e58c8b3c839adfd00505fae5f8"
+    },
+    {
+     "at": "2026-12-11T17:10:04Z",
+     "message": "feat(cli): sig agents society and osint, searching through sig osint",
+     "url": "https://github.com/korczis/sig/commit/9f10a987764fbd5419a62b67dfe35fd649dedfed"
+    },
+    {
+     "at": "2026-12-11T17:09:54Z",
+     "message": "feat(agents): agent societies and OSINT agents on the Blackboard",
+     "url": "https://github.com/korczis/sig/commit/b60c4040f8c1df459e0f23366526d6be9085fc74"
+    },
+    {
+     "at": "2026-12-11T17:09:37Z",
+     "message": "feat(agents): the prompt library as data, with golden parity",
+     "url": "https://github.com/korczis/sig/commit/719504884c66371e434a9e34ff024d48f70aa9d2"
+    },
+    {
+     "at": "2026-12-11T17:09:37Z",
+     "message": "feat(cli): sig agents, coordinations on the Blackboard WAL",
+     "url": "https://github.com/korczis/sig/commit/2a9bb2d791bbe294273624557bceb1d4151bd263"
+    },
+    {
+     "at": "2026-12-11T17:09:26Z",
+     "message": "feat(cli): sig prompts list and show over prompts/",
+     "url": "https://github.com/korczis/sig/commit/a20d1b9333525a4deaf80b7db103feba60ec6982"
+    },
+    {
+     "at": "2026-12-11T17:09:15Z",
+     "message": "feat(agents): sig-agents, traits, coordination engine, lifecycle, chat",
+     "url": "https://github.com/korczis/sig/commit/c13c71e200467353dc57920d9e93d815770f46b0"
+    },
+    {
+     "at": "2026-12-11T17:08:51Z",
+     "message": "fix(llm): import Error only where bounded calls build",
+     "url": "https://github.com/korczis/sig/commit/b01ffdfc1164b3877e06fcde4d78ca4813067502"
+    },
+    {
+     "at": "2026-12-11T17:08:51Z",
+     "message": "feat(cli): sig llm, the LLM host with keys read at send time",
+     "url": "https://github.com/korczis/sig/commit/9bf9c5fb73c23e73402da251864de8f3155d7942"
+    },
+    {
+     "at": "2026-12-11T17:08:27Z",
+     "message": "feat(llm): sig-llm, LLM access with backends as data and breakers",
+     "url": "https://github.com/korczis/sig/commit/a60b8e6709f4386b100a6125c1678e4a5c106bfe"
+    },
+    {
+     "at": "2026-12-11T17:02:55Z",
+     "message": "test(e2e): retry a 5xx or network failure in the crawler, and list each retry",
+     "url": "https://github.com/korczis/sig/commit/77b859b91a5ee143b4556d7b35fd581f02698e6d"
+    },
+    {
+     "at": "2026-12-11T17:00:32Z",
+     "message": "fix(test): compare the port percentage in the form each output prints it",
+     "url": "https://github.com/korczis/sig/commit/e255465d8f110a2470679f7efc57d9943aa4e739"
+    },
+    {
+     "at": "2026-12-11T16:58:08Z",
+     "message": "feat(osint): ares_business example queries as data",
+     "url": "https://github.com/korczis/sig/commit/11a58605fb059dee42dba81f3bbef4c22b49c827"
+    },
+    {
+     "at": "2026-12-11T16:58:08Z",
+     "message": "feat(mcp): OSINT tools on the coordinated host, with report, health, stats and validate",
+     "url": "https://github.com/korczis/sig/commit/fbd4bc821905c329e9a71effb567d5a1b0674bf3"
+    },
+    {
+     "at": "2026-12-11T16:58:08Z",
+     "message": "test(mcp): prove answers are redacted (tokens, the home directory)",
+     "url": "https://github.com/korczis/sig/commit/c564d692431e42e37f7dab82ab6463b199ac8acf"
+    },
+    {
+     "at": "2026-12-11T16:58:08Z",
+     "message": "feat(api): sig api build, the static JSON API with its OpenAPI 3.1 document",
+     "url": "https://github.com/korczis/sig/commit/75a756419d93357d809b08c8287ac44264865105"
+    },
+    {
+     "at": "2026-12-11T16:57:56Z",
+     "message": "feat(mcp): Blackboard tools, the port of the blackboard controller and SSE",
+     "url": "https://github.com/korczis/sig/commit/42f84108a83935b99aabc02fcb06e983f59058f9"
+    }
+   ],
+   "languages": [
+    {
+     "name": "Elixir",
+     "share": 84.2
+    },
+    {
+     "name": "Rust",
+     "share": 11.2
+    },
+    {
+     "name": "Shell",
+     "share": 1
+    },
+    {
+     "name": "HTML",
+     "share": 0.9
+    },
+    {
+     "name": "Jinja",
+     "share": 0.8
+    },
+    {
+     "name": "JavaScript",
+     "share": 0.7
+    }
+   ],
+   "readme": "Sig is a comprehensive Elixir-based platform that combines advanced Open Source Intelligence (OSINT) capabilities, AI agent societies, real-time collaboration systems, and interactive demonstration laboratories. The platform specializes in Czech public and commercial registries while providing a cutting-edge foundation for intelligence gathering, multi-agent coordination, and collaborative decision-making.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "blackboard",
+    "czech",
+    "elixir",
+    "multi-agent",
+    "osint",
+    "phoenix-liveview",
+    "rhai",
+    "rust",
+    "webassembly"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/sig"
+   },
+   "site": "https://korczis.github.io/sig/",
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "period": 12,
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-11T17:46:35Z",
+   "last_commit": "2026-12-11T17:46:32Z",
+   "last_message": "Merge pull request #68 from korczis/feature/sig-live",
+   "commits": [
+    {
+     "at": "2026-12-11T17:46:32Z",
+     "message": "Merge pull request #68 from korczis/feature/sig-live",
+     "url": "https://github.com/korczis/korczis.github.io/commit/91eca8fba490d7d5ca684a5f2f6a02b1d74b6155"
+    },
+    {
+     "at": "2026-12-11T17:04:23Z",
+     "message": "fix(gates): never run the owner's local-ui gate in a workflow; the refresh lands again",
+     "url": "https://github.com/korczis/korczis.github.io/commit/58b730c0d0c0f9ebf9b5053d377470dae080a6a9"
+    },
+    {
+     "at": "2026-12-11T16:18:01Z",
+     "message": "chore(data): measure SIG's live site, now served; pages re-derived",
+     "url": "https://github.com/korczis/korczis.github.io/commit/21c70594c2b8e969ecdb0b74cdcf640c04826711"
+    },
+    {
+     "at": "2026-12-11T15:47:28Z",
+     "message": "perf(live): read each trunk head with git ls-remote; ask the API only for a commit that differs",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7106c00b66cf98d91ba3c3121a3bdf33232df32c"
+    },
+    {
+     "at": "2026-12-11T15:46:32Z",
+     "message": "feat(projects): add SIG as a live project; its dossier re-mined at its GitHub head",
+     "url": "https://github.com/korczis/korczis.github.io/commit/50d3a821a1d17a374b52d7373e83dc9b94c08825"
+    },
+    {
+     "at": "2026-12-11T15:34:51Z",
+     "message": "docs(readme): the deploy's verify follows every live link in a browser and reads revision.txt",
+     "url": "https://github.com/korczis/korczis.github.io/commit/e2908290c722e86d73fc849a926bdad3ab1f7dd7"
+    },
+    {
+     "at": "2026-12-11T15:34:08Z",
+     "message": "feat(live): read the commit production serves; reach every live site from the hub in a browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f2b1e6f5f2e48fad80b203736dc1a98aef7a4f7b"
+    },
+    {
+     "at": "2026-12-07T06:10:58Z",
+     "message": "Merge pull request #65 from korczis/feature/prismatic-boxer",
+     "url": "https://github.com/korczis/korczis.github.io/commit/def90a83e0aa656149d2ae499d0c81ca0b215d19"
+    },
+    {
+     "at": "2026-12-06T20:01:59Z",
+     "message": "feat(projects): add Prismatic BoxER; numerals gate skips quoted commit subjects",
+     "url": "https://github.com/korczis/korczis.github.io/commit/dcc27e2834965b26888e794f0b31933c5fabeed7"
+    },
+    {
+     "at": "2026-12-04T17:32:42Z",
+     "message": "chore(merge): integrate #64, the local UI check works when every issue is done",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8a5b47be5a0cf34e4d457e149706eaa256202832"
+    },
+    {
+     "at": "2026-12-04T16:49:38Z",
+     "message": "fix(local-ui): keep the check working when every issue is done",
+     "url": "https://github.com/korczis/korczis.github.io/commit/d4039aa45be358e45b808fada9bd398c6da46d0f"
+    },
+    {
+     "at": "2026-12-04T15:13:53Z",
+     "message": "chore(merge): integrate #63, the local UI is proven in a browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/537e0565f0348dac3d3419b301f8b1bd6cee8058"
+    },
+    {
+     "at": "2026-12-04T14:34:50Z",
+     "message": "test(coverage): exempt the local UI check, which needs the owner's majordomus server",
+     "url": "https://github.com/korczis/korczis.github.io/commit/6443ff65be6a48a5e3f485a173fb22b1f8b165fb"
+    },
+    {
+     "at": "2026-12-04T13:48:44Z",
+     "message": "chore(merge): integrate #62, every directory under .ai/ is described",
+     "url": "https://github.com/korczis/korczis.github.io/commit/2ea02d479cd8c4002fc80675de9f5266d5ed0ba5"
+    },
+    {
+     "at": "2026-12-04T13:21:28Z",
+     "message": "chore(plan): record I0004 and I0006 done and every milestone verified",
+     "url": "https://github.com/korczis/korczis.github.io/commit/e6a814b4b9196d47067cd470831e70c150a26da5"
+    },
+    {
+     "at": "2026-12-04T13:19:46Z",
+     "message": "test(local-ui): prove in a browser what the local Majordomus UI does with intents",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a999308a5dad6a565b5cea479b205c7173ef2dd9"
+    },
+    {
+     "at": "2026-12-04T13:06:21Z",
+     "message": "chore(plan): record the milestone that finish refuses unserved work",
+     "url": "https://github.com/korczis/korczis.github.io/commit/74f2c52dcd035f5d2e305327ba69bbdc7f3bcf8f"
+    },
+    {
+     "at": "2026-12-04T13:05:44Z",
+     "message": "chore(plan): record I0005 done, with a refused and an accepted finish",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7241620db7513b598c7fda36b82509dfe87a553b"
+    },
+    {
+     "at": "2026-12-04T13:04:44Z",
+     "message": "feat(readmes): refuse a directory under .ai/ that nothing describes",
+     "url": "https://github.com/korczis/korczis.github.io/commit/e356033db2bc541b90143c9f6d34e02bae6c2681"
+    },
+    {
+     "at": "2026-12-04T11:45:07Z",
+     "message": "chore(merge): integrate #61, the done gate's wiring is tested",
+     "url": "https://github.com/korczis/korczis.github.io/commit/14030c26bc1c1916295f64d691e27f54a2a8c863"
+    },
+    {
+     "at": "2026-12-04T11:03:25Z",
+     "message": "test(done): fail when the done gate, its policy or the browser audit is switched off",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a161956d45d91433d0102d542a09a4bc4b344bc5"
+    },
+    {
+     "at": "2026-12-04T10:28:28Z",
+     "message": "chore(merge): integrate #60, the owner's two intents planned and critiqued",
+     "url": "https://github.com/korczis/korczis.github.io/commit/2b1c3354c6e4ec6e99b719250bc9a796381fb20e"
+    },
+    {
+     "at": "2026-12-04T09:45:02Z",
+     "message": "docs(ai): plan the owner's two intents, with an independent critique",
+     "url": "https://github.com/korczis/korczis.github.io/commit/16aa647a2d0e37e6b89fe2826bd1c3a711f84860"
+    },
+    {
+     "at": "2026-12-04T09:29:51Z",
+     "message": "chore(merge): integrate #59, finish refuses work that is not merged, served and verified",
+     "url": "https://github.com/korczis/korczis.github.io/commit/11429509b7d31df0de20aebd97e7f37e79de5cdf"
+    },
+    {
+     "at": "2026-12-04T06:17:28Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/728003d7259ac29bc169074aebe97e084046c6f4"
+    },
+    {
+     "at": "2026-12-04T00:33:40Z",
+     "message": "chore(merge): bring master's described directories onto the done gate",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f5f046fbf852b456d2bc0886d9e8ae3c448da8c2"
+    },
+    {
+     "at": "2026-12-04T00:30:14Z",
+     "message": "chore(merge): integrate #58, directories described, the owner's intents, ADR 0008 accepted",
+     "url": "https://github.com/korczis/korczis.github.io/commit/06f41790b9782da925ca66e7bf6cbdedfcd08186"
+    },
+    {
+     "at": "2026-12-03T23:22:09Z",
+     "message": "feat(ci): ask at finish whether the work is merged, served and verified",
+     "url": "https://github.com/korczis/korczis.github.io/commit/2f2defbb465491dda4c2415af7f1710e3b094256"
+    },
+    {
+     "at": "2026-12-03T22:59:27Z",
+     "message": "docs(adr): accept ADR 0008 in the owner's words",
+     "url": "https://github.com/korczis/korczis.github.io/commit/83c1cb013bdd8fe22e098d138816bd7beff26ff3"
+    },
+    {
+     "at": "2026-12-03T22:59:13Z",
+     "message": "chore(merge): bring the owner's intents onto the directory descriptions",
+     "url": "https://github.com/korczis/korczis.github.io/commit/912b143b3dd7ac4aaeb04622df7f1c36a43b68a3"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 66.6
+    },
+    {
+     "name": "HTML",
+     "share": 31.8
+    },
+    {
+     "name": "CSS",
+     "share": 0.8
+    },
+    {
+     "name": "Shell",
+     "share": 0.8
+    }
+   ],
+   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "curated": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "znojemska-trzni-ochrana",
    "period": 12,
    "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
    "category": "ai",
    "language": "JavaScript",
    "created_at": "2026-12-10T21:46:41Z",
-   "pushed_at": "2026-12-11T16:06:28Z",
-   "last_commit": "2026-12-11T15:02:57Z",
-   "last_message": "chore(ai): adopt Majordomus supervision with an at-finish deployed gate",
+   "pushed_at": "2026-12-11T17:03:27Z",
+   "last_commit": "2026-12-11T17:02:37Z",
+   "last_message": "docs(texty): name the inquiry panel by its new title in every text",
    "commits": [
+    {
+     "at": "2026-12-11T17:02:37Z",
+     "message": "docs(texty): name the inquiry panel by its new title in every text",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/4b9a928d0dcec3ac43ca2b17e8b34ea808873963"
+    },
+    {
+     "at": "2026-12-11T16:59:40Z",
+     "message": "feat(site): street theatre for hire, performed for the customer's own stall",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/155729783a2c75be9682392966406088f19c22de"
+    },
+    {
+     "at": "2026-12-11T16:53:30Z",
+     "message": "Merge branch 'feature/service-texts' into feature/site-v2",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/a63fb1ea546787c4d1f5ef8f6f33faa35002defd"
+    },
+    {
+     "at": "2026-12-11T16:53:10Z",
+     "message": "fix(technologie): fix the technologie review findings",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/963821a40aaea0613c68a970273bba07d1f55c7a"
+    },
+    {
+     "at": "2026-12-11T16:49:58Z",
+     "message": "fix(landing): fix the landing review defects",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/323309295d6037bd78d981dbb6708b803c59c49f"
+    },
+    {
+     "at": "2026-12-11T16:46:35Z",
+     "message": "fix(sluzby): fix the service-pages review findings",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/8dd05ba616891866c992508da6f33a711f2afe31"
+    },
+    {
+     "at": "2026-12-11T16:36:59Z",
+     "message": "docs(texty): rewrite every service text as street theatre at the customer's own stall",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/910d6688ec46dc31ee1176c599783125ff4a90a3"
+    },
+    {
+     "at": "2026-12-11T16:36:56Z",
+     "message": "fix(site): integrate the merged sections and fix the showcase review findings",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/1cd97df20877c0db9531c9729b63d9e96dba0ff1"
+    },
+    {
+     "at": "2026-12-11T16:32:08Z",
+     "message": "Merge branch 'feature/technologie' into feature/site-v2",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/7845f64546fac971d64916739329d35e6de3a07f"
+    },
+    {
+     "at": "2026-12-11T16:31:32Z",
+     "message": "Merge branch 'feature/showcase' into feature/site-v2",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/e2110bf013a647806e416de3ac9b69bfdee905b3"
+    },
+    {
+     "at": "2026-12-11T16:29:10Z",
+     "message": "Merge branch 'feature/landing' into feature/site-v2",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/89e649b2cb67c7aad96c4784891126016d5f56c2"
+    },
+    {
+     "at": "2026-12-11T16:29:08Z",
+     "message": "Merge branch 'feature/service-pages' into feature/site-v2",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/0306b28044187cdd8431354fa21e2f04d4c979b6"
+    },
+    {
+     "at": "2026-12-11T16:29:08Z",
+     "message": "Merge branch 'feature/service-texts' into feature/site-v2",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/61df53439d78dc50dea9699b6b540fb3773b67d3"
+    },
+    {
+     "at": "2026-12-11T16:27:16Z",
+     "message": "docs(adr): street theatre for hire, performed for the customer's own stall",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/c0cc2cd43dfa1cb299677fb72808583811bdb82d"
+    },
+    {
+     "at": "2026-12-11T16:26:48Z",
+     "message": "feat(technologie): pages on the roles of Majordomus, Algoglyph and Prismatic",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/009f4ee2c71172390c1fdbfa55ee8e8a833efe8c"
+    },
+    {
+     "at": "2026-12-11T16:17:34Z",
+     "message": "feat(sluzby): a page per service, its index and groups, social tags and fat footer",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/01aaf497b4b56fb2e5087142762f170acbd5ad15"
+    },
+    {
+     "at": "2026-12-11T16:13:47Z",
+     "message": "feat(vitrina): showcase page derived from the repository at build time",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/ba7abf56926258f61816f85d027acf2cbd1e16f0"
+    },
+    {
+     "at": "2026-12-11T16:09:12Z",
+     "message": "Merge branch 'main' into feature/service-pages",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/c6d95e00ef1f60362811b4c4ed48c90e0ec139ce"
+    },
+    {
+     "at": "2026-12-11T16:06:47Z",
+     "message": "Merge branch 'main' into feature/landing",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/b813289a8b059369ee48ff6d69bad152f215d063"
+    },
+    {
+     "at": "2026-12-11T16:06:17Z",
+     "message": "fix(e2e): one local port per checkout so parallel worktrees can run the suite",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/54b5e9695eb8395514e9370d89da17b021ad7f48"
+    },
+    {
+     "at": "2026-12-11T16:05:59Z",
+     "message": "feat(landing): mirrored product page with tour, bento, references and CTAs",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/9d0cb25235546037475f87fd64014613702b7bbf"
+    },
+    {
+     "at": "2026-12-11T16:05:03Z",
+     "message": "feat(texty): long-form copy for every service and the bundle, with a length gate",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/fa836f0ca2b1d1f6acad51d01dd2012671711b7a"
+    },
+    {
+     "at": "2026-12-11T16:03:12Z",
+     "message": "Merge branch 'main' into feature/service-pages",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/5b3d0b97404212cc7fb0f2f91c8ab2c7f7aa6273"
+    },
+    {
+     "at": "2026-12-11T16:02:19Z",
+     "message": "Merge branch 'main' into feature/landing",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/ff63a23870f77b502f32ebdffd236fbe60cc3f3a"
+    },
+    {
+     "at": "2026-12-11T16:02:17Z",
+     "message": "wip(sluzby): service page generator, illustrations and social cards",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/95b009e707ba70f9cd213928d3112bcced9bba91"
+    },
+    {
+     "at": "2026-12-11T16:02:07Z",
+     "message": "wip(landing): mirrored hero, bento, carousel, references, FAQ, CTAs",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/06518aedd0273770dc99c5e691a189955b807ce1"
+    },
+    {
+     "at": "2026-12-11T16:01:16Z",
+     "message": "feat(nabidka): rename Zapal stánek to Rozsvícení s pompou; the old address redirects",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/4f21da7bb77bb231866a8baff8c2f8767441001d"
+    },
+    {
+     "at": "2026-12-11T15:56:53Z",
+     "message": "fix(matice): no history entry for an unchanged filter; docs link on the hand-written line",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/901f65b1371f77c2e920fd0869f0b7aea3ca42dd"
+    },
+    {
+     "at": "2026-12-11T15:51:49Z",
+     "message": "feat(matice): filterable existence matrix with its state in the URL and linked evidence",
+     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/4129f727e9fca56b15a7877fa4167ac4cada3df3"
+    },
     {
      "at": "2026-12-11T15:02:57Z",
      "message": "chore(ai): adopt Majordomus supervision with an at-finish deployed gate",
      "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/a216f1ea0b20652afe286287dc5568327d608291"
-    },
-    {
-     "at": "2026-12-11T14:50:33Z",
-     "message": "docs(agents): add day-to-day commands to the shared contract",
-     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/6a369f49ad785c8b97470fc80ae24f862d5b3b6d"
-    },
-    {
-     "at": "2026-12-10T21:46:39Z",
-     "message": "test(matrix): name a gate that does not exist in the refused-gate case",
-     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/90c9cc88f42672de4d8d6e49a8448924e17425b7"
-    },
-    {
-     "at": "2026-12-10T21:45:45Z",
-     "message": "feat: Znojemská tržní ochrana, 7× bordel and 7× klid on Zola + GitHub Pages",
-     "url": "https://github.com/korczis/znojemska-trzni-ochrana/commit/d339942c8e32aa1397c416199b8ccbb4a6dd94a7"
     }
    ],
    "languages": [
     {
      "name": "JavaScript",
-     "share": 67.8
+     "share": 64.3
     },
     {
      "name": "HTML",
-     "share": 27.8
+     "share": 34.4
     },
     {
      "name": "CSS",
-     "share": 2.3
+     "share": 0.7
     },
     {
      "name": "Shell",
-     "share": 1.2
+     "share": 0.4
     },
     {
      "name": "Just",
-     "share": 0.9
+     "share": 0.2
     }
    ],
-   "readme": "Fiktivní ceník adventních služeb pro vánoční trhy: bordel, nebo klid, vždy půl na půl. Recese, ne nabídka. Platba pouze imaginární kartou.",
+   "readme": "Pouliční divadlo pro váš stánek na znojemských adventních trzích: bordel, nebo klid, vždy půl na půl. Každé vystoupení je humorná scénka, kterou si stánkař objedná pro svůj vlastní stánek a hraje se s jeho souhlasem; nikdy nemíří na sousedy, zákazníky ani kolemjdoucí (ADR 0001). Orientační ceny, nezávazná poptávka, žádná platba na webu.",
    "readme_shared": false,
    "description_shared": false,
    "topics": [],
@@ -796,7 +1258,7 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-11T15:38:15Z",
+   "pushed_at": "2026-12-12T08:31:25Z",
    "last_commit": "2026-12-10T13:20:52Z",
    "last_message": "Merge pull request #3583 from korczis/plan/mesh-throughput-contract-20261210",
    "commits": [
@@ -1213,213 +1675,6 @@
    },
    "site": "https://korczis.github.io/prismatic-boxer/",
    "curated": true,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "period": 12,
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "category": "web",
-   "language": "JavaScript",
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-10T06:45:59Z",
-   "last_commit": "2026-12-07T06:10:58Z",
-   "last_message": "Merge pull request #65 from korczis/feature/prismatic-boxer",
-   "commits": [
-    {
-     "at": "2026-12-07T06:10:58Z",
-     "message": "Merge pull request #65 from korczis/feature/prismatic-boxer",
-     "url": "https://github.com/korczis/korczis.github.io/commit/def90a83e0aa656149d2ae499d0c81ca0b215d19"
-    },
-    {
-     "at": "2026-12-06T20:01:59Z",
-     "message": "feat(projects): add Prismatic BoxER; numerals gate skips quoted commit subjects",
-     "url": "https://github.com/korczis/korczis.github.io/commit/dcc27e2834965b26888e794f0b31933c5fabeed7"
-    },
-    {
-     "at": "2026-12-04T17:32:42Z",
-     "message": "chore(merge): integrate #64, the local UI check works when every issue is done",
-     "url": "https://github.com/korczis/korczis.github.io/commit/8a5b47be5a0cf34e4d457e149706eaa256202832"
-    },
-    {
-     "at": "2026-12-04T16:49:38Z",
-     "message": "fix(local-ui): keep the check working when every issue is done",
-     "url": "https://github.com/korczis/korczis.github.io/commit/d4039aa45be358e45b808fada9bd398c6da46d0f"
-    },
-    {
-     "at": "2026-12-04T15:13:53Z",
-     "message": "chore(merge): integrate #63, the local UI is proven in a browser",
-     "url": "https://github.com/korczis/korczis.github.io/commit/537e0565f0348dac3d3419b301f8b1bd6cee8058"
-    },
-    {
-     "at": "2026-12-04T14:34:50Z",
-     "message": "test(coverage): exempt the local UI check, which needs the owner's majordomus server",
-     "url": "https://github.com/korczis/korczis.github.io/commit/6443ff65be6a48a5e3f485a173fb22b1f8b165fb"
-    },
-    {
-     "at": "2026-12-04T13:48:44Z",
-     "message": "chore(merge): integrate #62, every directory under .ai/ is described",
-     "url": "https://github.com/korczis/korczis.github.io/commit/2ea02d479cd8c4002fc80675de9f5266d5ed0ba5"
-    },
-    {
-     "at": "2026-12-04T13:21:28Z",
-     "message": "chore(plan): record I0004 and I0006 done and every milestone verified",
-     "url": "https://github.com/korczis/korczis.github.io/commit/e6a814b4b9196d47067cd470831e70c150a26da5"
-    },
-    {
-     "at": "2026-12-04T13:19:46Z",
-     "message": "test(local-ui): prove in a browser what the local Majordomus UI does with intents",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a999308a5dad6a565b5cea479b205c7173ef2dd9"
-    },
-    {
-     "at": "2026-12-04T13:06:21Z",
-     "message": "chore(plan): record the milestone that finish refuses unserved work",
-     "url": "https://github.com/korczis/korczis.github.io/commit/74f2c52dcd035f5d2e305327ba69bbdc7f3bcf8f"
-    },
-    {
-     "at": "2026-12-04T13:05:44Z",
-     "message": "chore(plan): record I0005 done, with a refused and an accepted finish",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7241620db7513b598c7fda36b82509dfe87a553b"
-    },
-    {
-     "at": "2026-12-04T13:04:44Z",
-     "message": "feat(readmes): refuse a directory under .ai/ that nothing describes",
-     "url": "https://github.com/korczis/korczis.github.io/commit/e356033db2bc541b90143c9f6d34e02bae6c2681"
-    },
-    {
-     "at": "2026-12-04T11:45:07Z",
-     "message": "chore(merge): integrate #61, the done gate's wiring is tested",
-     "url": "https://github.com/korczis/korczis.github.io/commit/14030c26bc1c1916295f64d691e27f54a2a8c863"
-    },
-    {
-     "at": "2026-12-04T11:03:25Z",
-     "message": "test(done): fail when the done gate, its policy or the browser audit is switched off",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a161956d45d91433d0102d542a09a4bc4b344bc5"
-    },
-    {
-     "at": "2026-12-04T10:28:28Z",
-     "message": "chore(merge): integrate #60, the owner's two intents planned and critiqued",
-     "url": "https://github.com/korczis/korczis.github.io/commit/2b1c3354c6e4ec6e99b719250bc9a796381fb20e"
-    },
-    {
-     "at": "2026-12-04T09:45:02Z",
-     "message": "docs(ai): plan the owner's two intents, with an independent critique",
-     "url": "https://github.com/korczis/korczis.github.io/commit/16aa647a2d0e37e6b89fe2826bd1c3a711f84860"
-    },
-    {
-     "at": "2026-12-04T09:29:51Z",
-     "message": "chore(merge): integrate #59, finish refuses work that is not merged, served and verified",
-     "url": "https://github.com/korczis/korczis.github.io/commit/11429509b7d31df0de20aebd97e7f37e79de5cdf"
-    },
-    {
-     "at": "2026-12-04T06:17:28Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/728003d7259ac29bc169074aebe97e084046c6f4"
-    },
-    {
-     "at": "2026-12-04T00:33:40Z",
-     "message": "chore(merge): bring master's described directories onto the done gate",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f5f046fbf852b456d2bc0886d9e8ae3c448da8c2"
-    },
-    {
-     "at": "2026-12-04T00:30:14Z",
-     "message": "chore(merge): integrate #58, directories described, the owner's intents, ADR 0008 accepted",
-     "url": "https://github.com/korczis/korczis.github.io/commit/06f41790b9782da925ca66e7bf6cbdedfcd08186"
-    },
-    {
-     "at": "2026-12-03T23:22:09Z",
-     "message": "feat(ci): ask at finish whether the work is merged, served and verified",
-     "url": "https://github.com/korczis/korczis.github.io/commit/2f2defbb465491dda4c2415af7f1710e3b094256"
-    },
-    {
-     "at": "2026-12-03T22:59:27Z",
-     "message": "docs(adr): accept ADR 0008 in the owner's words",
-     "url": "https://github.com/korczis/korczis.github.io/commit/83c1cb013bdd8fe22e098d138816bd7beff26ff3"
-    },
-    {
-     "at": "2026-12-03T22:59:13Z",
-     "message": "chore(merge): bring the owner's intents onto the directory descriptions",
-     "url": "https://github.com/korczis/korczis.github.io/commit/912b143b3dd7ac4aaeb04622df7f1c36a43b68a3"
-    },
-    {
-     "at": "2026-12-03T22:50:15Z",
-     "message": "feat(docs): describe every directory in Markdown, derived and gated",
-     "url": "https://github.com/korczis/korczis.github.io/commit/964f10e0c4a229b064fb072bbbee4bbde2ba8381"
-    },
-    {
-     "at": "2026-12-03T22:33:04Z",
-     "message": "docs(ai): record the owner's two orders of 2026-12-03 as intents",
-     "url": "https://github.com/korczis/korczis.github.io/commit/831731c72627dd8ccedd216bda5ce55100484328"
-    },
-    {
-     "at": "2026-12-03T21:29:49Z",
-     "message": "chore(merge): integrate #57, the Tera 2 traps of the blog session in the template note",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a1be0c08dc9762ff2df6b7f7b4c3268d04b5ddaa"
-    },
-    {
-     "at": "2026-12-03T20:43:49Z",
-     "message": "docs(knowledge): add the Tera 2 traps the blog session met to the template note",
-     "url": "https://github.com/korczis/korczis.github.io/commit/67866c751eb0328a517ac92e212b4cc94670c108"
-    },
-    {
-     "at": "2026-12-03T18:58:42Z",
-     "message": "chore(merge): integrate #56, a tagged bilingual blog with diagrams and data in Markdown",
-     "url": "https://github.com/korczis/korczis.github.io/commit/2f2bcfad1379d5cafd328dd30cfbb4a324a73f78"
-    },
-    {
-     "at": "2026-12-03T18:13:54Z",
-     "message": "docs(blog): name the DRAFT: marker, cross-language links and blocks in the rule",
-     "url": "https://github.com/korczis/korczis.github.io/commit/83cc74d3c1f1b75efd0b34d0137978cd31f276be"
-    },
-    {
-     "at": "2026-12-03T18:10:30Z",
-     "message": "feat(blog): a tagged bilingual blog with daily posts, diagrams and data in Markdown",
-     "url": "https://github.com/korczis/korczis.github.io/commit/89516cf15f4fb216a5815ddc715d354448ab1e2d"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 66.3
-    },
-    {
-     "name": "HTML",
-     "share": 32
-    },
-    {
-     "name": "CSS",
-     "share": 0.9
-    },
-    {
-     "name": "Shell",
-     "share": 0.8
-    }
-   ],
-   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "curated": false,
    "stars": 0,
    "supervised": true
   },

@@ -3,8 +3,8 @@
 title = "znojemska-trzni-ochrana"
 description = "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright."
 template = "work.html"
-weight = 3
-updated = "2026-12-11T15:02:57Z"
+weight = 4
+updated = "2026-12-11T17:02:37Z"
 
 [taxonomies]
 tags = ["Inženýrství AI", "JavaScript", "HTML", "CSS"]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**znojemska-trzni-ochrana** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (67,8 %), dále [HTML](@/glossary/html.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
+**znojemska-trzni-ochrana** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (64,3 %), dále [HTML](@/glossary/html.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 10. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 11. prosince 2026. Zní „<span data-verbatim>chore(ai): adopt Majordomus supervision with an at-finish deployed gate</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 10. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 11. prosince 2026. Zní „<span data-verbatim>docs(texty): name the inquiry panel by its new title in every text</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/znojemska-trzni-ochrana/>.
 
@@ -39,4 +39,4 @@ Zdrojový kód: [GitHub](https://github.com/korczis/znojemska-trzni-ochrana).
 
 Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [llm](@/work/llm.cs.md) (2026), [edna](@/work/edna.cs.md) (2025) a [cognitive-reasoning](@/work/cognitive-reasoning.cs.md) (2025).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

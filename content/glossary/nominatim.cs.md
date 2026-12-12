@@ -17,7 +17,7 @@ definition = "Geokodér OpenStreetMap: převádí adresy na souřadnice a souřa
 aliases = []
 reference = { title = "Nominatim documentation", url = "https://nominatim.org/release-docs/latest/" }
 pages = ["skills/geospatial-analysis.cs.md", "skills/registry-intelligence.cs.md", "work/cluster-kubernetes.cs.md", "work/crisis-map.cs.md", "work/docks.cs.md", "work/simple-geocoder.cs.md"]
-related = ["commit", "elixir", "open-source", "repository", "shell", "dockerfile", "javascript", "postgis"]
+related = ["commit", "elixir", "open-source", "repository", "shell", "dockerfile", "ecto", "javascript"]
 og_title = "Nominatim: slovník"
 og_image = "og/cs-glossary-nominatim.png"
 keywords = ["Nominatim", "Technologie", "Slovník", "Tomáš Korčák"]

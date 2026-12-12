@@ -3,7 +3,7 @@
 title = "Prismatic BoxER"
 description = "Turn on the camera; push-ups, arm circles and punches are counted and diagnosed."
 template = "work.html"
-weight = 7
+weight = 8
 updated = "2026-12-10T07:53:46Z"
 
 [taxonomies]

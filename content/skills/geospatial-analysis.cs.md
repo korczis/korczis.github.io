@@ -13,7 +13,7 @@ skill = "geospatial-analysis"
 og_title = "Geoprostorová analýza: dovednosti"
 og_image = "og/cs-skill-geospatial-analysis.png"
 schema = "skill"
-terms = ["skill", "gis", "dockerfile", "nominatim", "postgis", "shell", "elixir", "javascript", "openstreetmap", "postgresql", "tailwind-css", "cachex"]
+terms = ["skill", "gis", "dockerfile", "shell", "elixir", "nominatim", "postgis", "postgresql", "ecto", "javascript", "openstreetmap", "phoenix"]
 keywords = ["Geoprostorová analýza", "Interaktivní datové produkty a simulátory", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ Pojem, na kterém stojí: [GIS](@/glossary/gis.cs.md).
 
 Služby, které z ní čerpají: [Interaktivní datové produkty a simulátory](@/services/interactive-data-products.cs.md).
 
-Praktikovaná s: [Dockerfile](@/glossary/dockerfile.cs.md), [Nominatim](@/glossary/nominatim.cs.md), [PostGIS](@/glossary/postgis.cs.md), [Shell](@/glossary/shell.cs.md), [Elixir](@/glossary/elixir.cs.md), [JavaScript](@/glossary/javascript.cs.md), [OpenStreetMap](@/glossary/openstreetmap.cs.md) a [PostgreSQL](@/glossary/postgresql.cs.md).
+Praktikovaná s: [Dockerfile](@/glossary/dockerfile.cs.md), [Shell](@/glossary/shell.cs.md), [Elixir](@/glossary/elixir.cs.md), [Nominatim](@/glossary/nominatim.cs.md), [PostGIS](@/glossary/postgis.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md), [Ecto](@/glossary/ecto.cs.md) a [JavaScript](@/glossary/javascript.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [crisis-map](https://github.com/korczis/crisis-map), [data-atlas](https://github.com/korczis/data-atlas), [simple\_geocoder](https://gitlab.com/korczis/simple_geocoder) a [microcrawler](https://gitlab.com/korczis/microcrawler).
+Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig), [crisis-map](https://github.com/korczis/crisis-map), [data-atlas](https://github.com/korczis/data-atlas) a [simple\_geocoder](https://gitlab.com/korczis/simple_geocoder).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

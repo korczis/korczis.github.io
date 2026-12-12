@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "LLM agents: skills"
 og_image = "og/skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "html", "github-pages", "javascript", "alpine-js", "flowbite-pro", "github-actions", "shell", "tailwind-css", "p5-js", "playwright"]
+terms = ["skill", "ai-agent", "github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "shell", "tailwind-css", "p5-js", "playwright"]
 keywords = ["LLM agents", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [AI agent](@/glossary/ai-agent.md).
 
 Services that draw on it: [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [HTML](@/glossary/html.md), [GitHub Pages](@/glossary/github-pages.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Shell](@/glossary/shell.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
+Practised with: [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Shell](@/glossary/shell.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
 
-Public work whose own words show it: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [prismatic-boxer](https://github.com/korczis/prismatic-boxer), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) and [algoglyph](https://github.com/korczis/algoglyph).
+Public work whose own words show it: [sig](https://github.com/korczis/sig), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [algoglyph](https://github.com/korczis/algoglyph) and [prismatic-boxer](https://github.com/korczis/prismatic-boxer).
 
 It was applied in client work in Real-estate developer; the use cases below give the principle and the intent, without names or numbers.
 

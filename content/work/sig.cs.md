@@ -3,8 +3,8 @@
 title = "SIG"
 description = "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z…"
 template = "work.html"
-weight = 1
-updated = "2026-12-11T15:40:55Z"
+weight = 2
+updated = "2026-12-11T17:58:38Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "Elixir", "Rust", "Shell"]
@@ -17,7 +17,7 @@ og_description = "SIG: Bezpečnost a OSINT, Elixir, Rust a Shell, 2026, aktivní
 og_image = "og/cs-work-sig.png"
 schema = "project"
 keywords = ["SIG", "Bezpečnost a OSINT", "Elixir", "Rust", "Shell", "blackboard", "czech", "multi-agent", "osint", "phoenix-liveview", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["elixir", "rust", "shell", "html", "just", "css", "webassembly", "rhai", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
+terms = ["elixir", "rust", "shell", "html", "javascript", "webassembly", "rhai", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "ares", "ares-api", "crisis-map", "llm", "prism", "prismatic-majordomus", "the-psycho"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**SIG** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (95,4 %), dále [Rust](@/glossary/rust.cs.md), [Shell](@/glossary/shell.cs.md) a [HTML](@/glossary/html.cs.md).
+**SIG** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (84,2 %), dále [Rust](@/glossary/rust.cs.md), [Shell](@/glossary/shell.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 11. prosince 2026. Zní „<span data-verbatim>fix(docs): link the idea documents by their real, lower-case file names</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 11. prosince 2026. Zní „<span data-verbatim>test(e2e): compare the ledger's done percent as a number on the quality page</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [WebAssembly](@/glossary/webassembly.cs.md), [Rhai](@/glossary/rhai.cs.md) a [Phoenix](@/glossary/phoenix.cs.md).
 
@@ -49,10 +49,10 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/sig).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Prismatic site](@/work/prismatic-site.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [magic](@/work/magic.cs.md) (2017) a [zlown](@/work/zlown.cs.md) (2016).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Prismatic site](@/work/prismatic-site.cs.md) (2026), [magic](@/work/magic.cs.md) (2017), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [zlown](@/work/zlown.cs.md) (2016).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [ares](@/work/ares.cs.md), [ares-api](@/work/ares-api.cs.md), [Crisis map](@/work/crisis-map.cs.md), [llm](@/work/llm.cs.md), [prism](@/work/prism.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 
 Za související ho označují dossiery projektů [Crisis map](@/work/crisis-map.cs.md), [llm](@/work/llm.cs.md), [prism](@/work/prism.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

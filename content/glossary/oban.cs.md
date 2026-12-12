@@ -17,7 +17,7 @@ definition = "Knihovna pro úlohy na pozadí v Elixiru nad PostgreSQL: fronty, o
 aliases = []
 reference = { title = "Oban on HexDocs", url = "https://hexdocs.pm/oban/Oban.html" }
 pages = ["work/sig.cs.md"]
-related = ["audit-trail", "commit", "css", "data-integration", "decision-support-system", "dockerfile", "due-diligence", "ecto"]
+related = ["audit-trail", "commit", "data-integration", "decision-support-system", "dockerfile", "due-diligence", "ecto", "elixir"]
 og_title = "Oban: slovník"
 og_image = "og/cs-glossary-oban.png"
 keywords = ["Oban", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -17,7 +17,7 @@ definition = "A background-job library for Elixir backed by PostgreSQL: queues, 
 aliases = []
 reference = { title = "Oban on HexDocs", url = "https://hexdocs.pm/oban/Oban.html" }
 pages = ["work/sig.md"]
-related = ["audit-trail", "commit", "css", "data-integration", "decision-support-system", "dockerfile", "due-diligence", "ecto"]
+related = ["audit-trail", "commit", "data-integration", "decision-support-system", "dockerfile", "due-diligence", "ecto", "elixir"]
 og_title = "Oban: glossary"
 og_image = "og/glossary-oban.png"
 keywords = ["Oban", "Technology", "Glossary", "Tomas Korcak"]

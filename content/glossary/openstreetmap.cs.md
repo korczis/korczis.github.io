@@ -17,7 +17,7 @@ definition = "Svobodná editovatelná mapa světa tvořená dobrovolníky, s ote
 aliases = []
 reference = { title = "OpenStreetMap wiki", url = "https://wiki.openstreetmap.org/" }
 pages = ["skills/geospatial-analysis.cs.md", "work/simple-geocoder.cs.md"]
-related = ["cachex", "dockerfile", "elixir", "nominatim", "shell", "commit", "csv", "eex"]
+related = ["dockerfile", "elixir", "nominatim", "shell", "cachex", "commit", "csv", "ecto"]
 og_title = "OpenStreetMap: slovník"
 og_image = "og/cs-glossary-openstreetmap.png"
 keywords = ["OpenStreetMap", "Technologie", "Slovník", "Tomáš Korčák"]

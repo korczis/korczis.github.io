@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-11T16:17:46Z",
+ "generated_at": "2026-12-12T09:18:13Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
   "github": 455,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-11T16:17:46Z",
+  "measured_at": "2026-12-12T09:18:13Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-11T15:47:23Z",
+   "pushed_at": "2026-12-11T18:39:27Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1664,7 +1664,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-10T06:45:59Z",
+   "pushed_at": "2026-12-11T17:46:35Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -2495,7 +2495,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-11T15:38:15Z",
+   "pushed_at": "2026-12-12T08:31:25Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -2873,7 +2873,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-11T16:05:25Z",
+   "pushed_at": "2026-12-11T21:51:48Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3614,7 +3614,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-10T21:46:41Z",
-   "pushed_at": "2026-12-11T16:06:28Z",
+   "pushed_at": "2026-12-11T17:03:27Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4444,9 +4444,9 @@
   "ai": 5,
   "security": 7,
   "science": 13,
+  "web": 15,
   "data": 49,
   "media": 8,
-  "web": 15,
   "knowledge": 6,
   "tools": 62,
   "systems": 17,
@@ -4472,6 +4472,12 @@
    "top_language": "Rust",
    "since": "2014"
   },
+  "web": {
+   "repos": 15,
+   "sites": 1,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
   "data": {
    "repos": 49,
    "sites": 2,
@@ -4483,12 +4489,6 @@
    "sites": 4,
    "top_language": "JavaScript",
    "since": "2015"
-  },
-  "web": {
-   "repos": 15,
-   "sites": 1,
-   "top_language": "JavaScript",
-   "since": "2014"
   },
   "knowledge": {
    "repos": 6,
@@ -4718,10 +4718,10 @@
    "Dockerfile": 1
   },
   "2026": {
-   "JavaScript": 6,
+   "Rust": 1,
    "Elixir": 4,
    "TypeScript": 2,
-   "Rust": 1,
+   "JavaScript": 6,
    "Python": 4,
    "C": 1,
    "HTML": 2
@@ -4734,16 +4734,16 @@
     "repos": 45,
     "evidence": [
      {
+      "name": "korczis.github.io",
+      "url": "https://github.com/korczis/korczis.github.io"
+     },
+     {
       "name": "znojemska-trzni-ochrana",
       "url": "https://github.com/korczis/znojemska-trzni-ochrana"
      },
      {
       "name": "sonic-playground",
       "url": "https://github.com/korczis/sonic-playground"
-     },
-     {
-      "name": "korczis.github.io",
-      "url": "https://github.com/korczis/korczis.github.io"
      }
     ]
    },
@@ -5350,11 +5350,11 @@
  "recent": {
   "size": 100,
   "from": "2018-05-03T14:08:25Z",
-  "to": "2026-12-11T16:06:28Z",
+  "to": "2026-12-12T08:31:25Z",
   "mix": {
    "ai": {
-    "JavaScript": 1,
     "Rust": 1,
+    "JavaScript": 1,
     "Elixir": 1,
     "Unspecified": 2
    },
@@ -5369,6 +5369,12 @@
     "Elixir": 1,
     "Rust": 1
    },
+   "web": {
+    "JavaScript": 2,
+    "HTML": 2,
+    "CSS": 3,
+    "Elixir": 1
+   },
    "data": {
     "Python": 1,
     "Elixir": 5,
@@ -5381,12 +5387,6 @@
     "HTML": 1,
     "Python": 1,
     "Dockerfile": 1,
-    "Elixir": 1
-   },
-   "web": {
-    "JavaScript": 2,
-    "HTML": 2,
-    "CSS": 3,
     "Elixir": 1
    },
    "knowledge": {
@@ -5422,22 +5422,42 @@
  },
  "repos": [
   {
-   "name": "znojemska-trzni-ochrana",
-   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-10T21:46:41Z",
-   "pushed_at": "2026-12-11T16:06:28Z",
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "stars": 1,
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-12T08:31:25Z",
    "archived": false,
-   "share": 1,
+   "share": 0.99,
    "hosts": {
-    "github": "https://github.com/korczis/znojemska-trzni-ochrana"
+    "github": "https://github.com/korczis/prismatic-majordomus"
    },
-   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+   "site": "https://korczis.github.io/prismatic-majordomus/",
    "supervised": true,
    "category": "ai",
-   "curated": false
+   "curated": true
   },
   {
    "name": "sig",
@@ -5456,7 +5476,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-11T16:05:25Z",
+   "pushed_at": "2026-12-11T21:51:48Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5487,7 +5507,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-11T15:47:23Z",
+   "pushed_at": "2026-12-11T18:39:27Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5499,42 +5519,55 @@
    "curated": true
   },
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
    "topics": [
-    "agentic-ai",
-    "ai",
+    "accessibility",
     "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
    ],
-   "stars": 1,
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-11T15:38:15Z",
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-11T17:46:35Z",
    "archived": false,
-   "share": 0.99,
+   "share": 0.87,
    "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
+    "github": "https://github.com/korczis/korczis.github.io"
    },
-   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
+  },
+  {
+   "name": "znojemska-trzni-ochrana",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-10T21:46:41Z",
+   "pushed_at": "2026-12-11T17:03:27Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/znojemska-trzni-ochrana"
+   },
+   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
    "supervised": true,
    "category": "ai",
-   "curated": true
+   "curated": false
   },
   {
    "name": "data-atlas",
@@ -5605,39 +5638,6 @@
    "supervised": true,
    "category": "science",
    "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-10T06:45:59Z",
-   "archived": false,
-   "share": 0.87,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
   },
   {
    "name": "oscilla",

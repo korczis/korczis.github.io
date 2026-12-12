@@ -14,7 +14,7 @@ icon = "puzzle"
 og_title = "Decision support and AI agents for analysts"
 og_image = "og/service-decision-support-ai.png"
 schema = "service"
-terms = ["service", "elixir", "mcp", "claude-api", "ollama", "phoenix", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "html", "javascript", "flowbite-pro", "shell", "tailwind-css", "github-actions", "alpine-js", "playwright", "python", "github-pages"]
+terms = ["service", "elixir", "mcp", "claude-api", "ollama", "phoenix", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "javascript", "html", "shell", "flowbite-pro", "tailwind-css", "github-actions", "alpine-js", "postgresql", "python", "playwright"]
 keywords = ["Decision support and AI agents for analysts", "LLM agents", "Decision support", "Contestable decisions", "AI transformation", "Orchestration", "Document extraction", "Audit trail", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [LLM agents](@/skills/llm-agents.md), [Decision suppor
 
 It is built with [Elixir](@/glossary/elixir.md), [MCP](@/glossary/mcp.md), [Claude API](@/glossary/claude-api.md), [Ollama](@/glossary/ollama.md) and [Phoenix](@/glossary/phoenix.md).
 
-The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md), [GitHub Actions](@/glossary/github-actions.md), [Alpine.js](@/glossary/alpine-js.md) and [Playwright](@/glossary/playwright.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [GitHub Actions](@/glossary/github-actions.md), [Alpine.js](@/glossary/alpine-js.md) and [PostgreSQL](@/glossary/postgresql.md).
 
 15 public repositories show its skills (15 by their own words).
 

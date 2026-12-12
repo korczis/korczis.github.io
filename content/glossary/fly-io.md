@@ -17,7 +17,7 @@ definition = "A platform that runs applications as micro-VMs close to their user
 aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
 pages = ["work/el-magico-cache.md", "work/korczis-gitlab-io.md", "work/sig.md"]
-related = ["commit", "elixir", "html", "open-source", "repository", "css", "dockerfile", "open-api-spex"]
+related = ["commit", "elixir", "html", "open-source", "repository", "dockerfile", "open-api-spex", "phoenix"]
 og_title = "Fly.io: glossary"
 og_image = "og/glossary-fly-io.png"
 keywords = ["Fly.io", "Technology", "Glossary", "Tomas Korcak"]

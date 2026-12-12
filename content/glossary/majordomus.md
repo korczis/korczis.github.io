@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The owner's supervisory layer for AI-assisted work: one policy for every coding agent, scoped tasks, and finishes that must be proven."
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
-pages = ["about.md", "blog/daily-bilingual-blog.md", "hire.md", "interfaces.md", "quality.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/due-diligence.md", "services/m-and-a.md", "skills/data-room.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "javascript", "html", "dockerfile", "claude-api", "elixir"]
+pages = ["about.md", "blog/daily-bilingual-blog.md", "hire.md", "interfaces.md", "quality.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "skills/data-room.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "javascript", "html", "claude-api", "ai-agent", "apache-echarts"]
 og_title = "Majordomus: glossary"
 og_image = "og/glossary-majordomus.png"
 keywords = ["Majordomus", "Technology", "Glossary", "Tomas Korcak"]

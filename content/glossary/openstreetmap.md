@@ -17,7 +17,7 @@ definition = "The free, editable map of the world built by volunteers, with open
 aliases = []
 reference = { title = "OpenStreetMap wiki", url = "https://wiki.openstreetmap.org/" }
 pages = ["skills/geospatial-analysis.md", "work/simple-geocoder.md"]
-related = ["cachex", "dockerfile", "elixir", "nominatim", "shell", "commit", "csv", "eex"]
+related = ["dockerfile", "elixir", "nominatim", "shell", "cachex", "commit", "csv", "ecto"]
 og_title = "OpenStreetMap: glossary"
 og_image = "og/glossary-openstreetmap.png"
 keywords = ["OpenStreetMap", "Technology", "Glossary", "Tomas Korcak"]

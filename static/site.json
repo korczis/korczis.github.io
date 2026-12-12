@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-11T16:10:57Z",
-  "index": "2026-12-11T16:17:46Z"
+  "snapshot": "2026-12-12T09:10:36Z",
+  "index": "2026-12-12T09:18:13Z"
  },
  "pages": [
   {
@@ -5820,14 +5820,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "sig",
     "algoglyph",
+    "sig",
+    "korczis.github.io",
     "znojemska-trzni-ochrana",
     "data-atlas",
     "sonic-playground",
     "prismatic-majordomus",
-    "prismatic-boxer",
-    "korczis.github.io"
+    "prismatic-boxer"
    ]
   },
   {
@@ -7649,7 +7649,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 7. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 11. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -15323,14 +15323,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "sig",
     "algoglyph",
+    "sig",
+    "korczis.github.io",
     "znojemska-trzni-ochrana",
     "data-atlas",
     "sonic-playground",
     "prismatic-majordomus",
-    "prismatic-boxer",
-    "korczis.github.io"
+    "prismatic-boxer"
    ]
   },
   {
@@ -19761,24 +19761,24 @@
  ],
  "repositories": [
   {
-   "name": "znojemska-trzni-ochrana",
-   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
-   "language": "JavaScript",
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
    "category": "ai",
-   "page": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
    "pages": {
-    "en": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
-    "cs": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/"
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
    },
-   "github": "https://github.com/korczis/znojemska-trzni-ochrana",
+   "github": "https://github.com/korczis/prismatic-majordomus",
    "gitlab": null,
-   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
-   "created": "2026-12-10T21:46:41Z",
-   "active": "2026-12-11T16:06:28Z",
-   "last_commit": "2026-12-11T15:02:57Z",
+   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-12T08:31:25Z",
+   "last_commit": "2026-12-10T13:20:52Z",
    "period": 12,
    "archive": false,
-   "stars": 0,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -19795,8 +19795,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/sig/",
    "created": "2026-12-11T14:26:51Z",
-   "active": "2026-12-11T16:05:25Z",
-   "last_commit": "2026-12-11T15:40:55Z",
+   "active": "2026-12-11T21:51:48Z",
+   "last_commit": "2026-12-11T17:58:38Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19816,32 +19816,53 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-11T15:47:23Z",
-   "last_commit": "2026-12-11T15:34:23Z",
+   "active": "2026-12-11T18:39:27Z",
+   "last_commit": "2026-12-11T18:30:48Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
   },
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
    "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
    },
-   "github": "https://github.com/korczis/prismatic-majordomus",
+   "github": "https://github.com/korczis/korczis.github.io",
    "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-11T15:38:15Z",
-   "last_commit": "2026-12-10T13:20:52Z",
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-11T17:46:35Z",
+   "last_commit": "2026-12-11T17:46:32Z",
    "period": 12,
    "archive": false,
-   "stars": 1,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "znojemska-trzni-ochrana",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "language": "JavaScript",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+   "pages": {
+    "en": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+    "cs": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/"
+   },
+   "github": "https://github.com/korczis/znojemska-trzni-ochrana",
+   "gitlab": null,
+   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+   "created": "2026-12-10T21:46:41Z",
+   "active": "2026-12-11T17:03:27Z",
+   "last_commit": "2026-12-11T17:02:37Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -19902,27 +19923,6 @@
    "created": "2026-12-06T16:52:20Z",
    "active": "2026-12-10T09:50:59Z",
    "last_commit": "2026-12-10T07:53:46Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-10T06:45:59Z",
-   "last_commit": "2026-12-07T06:10:58Z",
    "period": 12,
    "archive": false,
    "stars": 0,

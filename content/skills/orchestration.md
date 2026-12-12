@@ -13,7 +13,7 @@ skill = "orchestration"
 og_title = "Orchestration: skills"
 og_image = "og/skill-orchestration.png"
 schema = "skill"
-terms = ["skill", "orchestration", "html", "shell", "alpine-js", "dockerfile", "flowbite-pro", "github-actions", "javascript", "postgresql", "rhai", "rust"]
+terms = ["skill", "orchestration", "shell", "alpine-js", "dockerfile", "flowbite-pro", "github-actions", "html", "javascript", "postgresql", "rhai", "rust"]
 keywords = ["Orchestration", "Insolvency, litigation and register change monitoring", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Orchestration](@/glossary/orchestration.md).
 
 Services that draw on it: [Insolvency, litigation and register change monitoring](@/services/continuous-monitoring.md), [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md), [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [JavaScript](@/glossary/javascript.md) and [PostgreSQL](@/glossary/postgresql.md).
+Practised with: [Shell](@/glossary/shell.md), [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md) and [PostgreSQL](@/glossary/postgresql.md).
 
 Public work whose own words show it: [sig](https://github.com/korczis/sig) and [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
 

@@ -17,7 +17,7 @@ definition = "Platforma, která spouští aplikace jako mikro-VM blízko uživat
 aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
 pages = ["work/el-magico-cache.cs.md", "work/korczis-gitlab-io.cs.md", "work/sig.cs.md"]
-related = ["commit", "elixir", "html", "open-source", "repository", "css", "dockerfile", "open-api-spex"]
+related = ["commit", "elixir", "html", "open-source", "repository", "dockerfile", "open-api-spex", "phoenix"]
 og_title = "Fly.io: slovník"
 og_image = "og/cs-glossary-fly-io.png"
 keywords = ["Fly.io", "Technologie", "Slovník", "Tomáš Korčák"]

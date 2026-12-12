@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
-Related work in [Security and OSINT](@/projects/security.md): [SIG](@/work/sig.md) (2026), [Prismatic site](@/work/prismatic-site.md) (2026), [zlown](@/work/zlown.md) (2016) and [magic](@/work/magic.md) (2017).
+Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [SIG](@/work/sig.md) (2026), [zlown](@/work/zlown.md) (2016) and [magic](@/work/magic.md) (2017).
 
 Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [Gists search](@/work/gists-search.md) and [vomaste.cz](@/work/vomaste-cz.md).
 

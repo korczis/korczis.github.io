@@ -3,8 +3,8 @@
 title = "algoglyph"
 description = "Algorithms and physics drawn as glyphs. Active in the last 12 months; science and visualisation."
 template = "work.html"
-weight = 2
-updated = "2026-12-11T15:34:23Z"
+weight = 1
+updated = "2026-12-11T18:30:48Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "TypeScript", "Rust", "JavaScript"]
@@ -17,7 +17,7 @@ og_description = "algoglyph: Science and visualisation in TypeScript, Rust and J
 og_image = "og/work-algoglyph.png"
 schema = "project"
 keywords = ["algoglyph", "Science and visualisation", "TypeScript", "Rust", "JavaScript", "algorithms", "alpinejs", "creative-coding", "data-visualization", "flowbite", "generative-art", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["typescript", "rust", "javascript", "rhai", "html", "lean", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["typescript", "rust", "javascript", "html", "rhai", "lean", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["korczis.github.io", "majordomus-reel", "oscilla", "prismatic-majordomus", "sig", "sonic-playground"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (75.6 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [Rhai](@/glossary/rhai.md).
+**algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (75.4 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 11 December 2026. It reads “<span data-verbatim>Merge pull request \#99 from korczis/fix/pages-fast-supersede</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 11 December 2026. It reads “<span data-verbatim>Merge pull request \#106 from korczis/feature/mcp-facet</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [p5.js](@/glossary/p5-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

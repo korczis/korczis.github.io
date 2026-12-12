@@ -3,8 +3,8 @@
 title = "SIG"
 description = "OSINT over Czech public registries, and an agent that runs as WebAssembly."
 template = "work.html"
-weight = 1
-updated = "2026-12-11T15:40:55Z"
+weight = 2
+updated = "2026-12-11T17:58:38Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Elixir", "Rust", "Shell"]
@@ -17,7 +17,7 @@ og_description = "SIG: Security and OSINT in Elixir, Rust and Shell, 2026, activ
 og_image = "og/work-sig.png"
 schema = "project"
 keywords = ["SIG", "Security and OSINT", "Elixir", "Rust", "Shell", "blackboard", "czech", "multi-agent", "osint", "phoenix-liveview", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["elixir", "rust", "shell", "html", "just", "css", "webassembly", "rhai", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
+terms = ["elixir", "rust", "shell", "html", "javascript", "webassembly", "rhai", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "ares", "ares-api", "crisis-map", "llm", "prism", "prismatic-majordomus", "the-psycho"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**SIG** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (95.4 %), with [Rust](@/glossary/rust.md), [Shell](@/glossary/shell.md) and [HTML](@/glossary/html.md).
+**SIG** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (84.2 %), with [Rust](@/glossary/rust.md), [Shell](@/glossary/shell.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 11 December 2026. It reads “<span data-verbatim>fix(docs): link the idea documents by their real, lower-case file names</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 11 December 2026. It reads “<span data-verbatim>test(e2e): compare the ledger's done percent as a number on the quality page</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [WebAssembly](@/glossary/webassembly.md), [Rhai](@/glossary/rhai.md) and [Phoenix](@/glossary/phoenix.md).
 
@@ -49,10 +49,10 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/sig).
 
-Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026), [magic](@/work/magic.md) (2017) and [zlown](@/work/zlown.md) (2016).
+Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [magic](@/work/magic.md) (2017), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [zlown](@/work/zlown.md) (2016).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [ares](@/work/ares.md), [ares-api](@/work/ares-api.md), [Crisis map](@/work/crisis-map.md), [llm](@/work/llm.md), [prism](@/work/prism.md), [Majordomus](@/work/prismatic-majordomus.md) and [the-psycho](@/work/the-psycho.md).
 
 The dossiers of [Crisis map](@/work/crisis-map.md), [llm](@/work/llm.md), [prism](@/work/prism.md) and [the-psycho](@/work/the-psycho.md) name it as related.
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

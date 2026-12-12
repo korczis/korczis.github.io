@@ -33,7 +33,7 @@ Services that draw on it: [Digital investigation and OSINT dossiers](@/services/
 
 Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [PostgreSQL](@/glossary/postgresql.md) and [Elixir](@/glossary/elixir.md).
 
-Public work whose own words show it: [data-atlas](https://github.com/korczis/data-atlas), [sig](https://github.com/korczis/sig), [crisis-map](https://github.com/korczis/crisis-map) and [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
+Public work whose own words show it: [sig](https://github.com/korczis/sig), [data-atlas](https://github.com/korczis/data-atlas), [crisis-map](https://github.com/korczis/crisis-map) and [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

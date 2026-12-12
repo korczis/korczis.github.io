@@ -3,8 +3,8 @@
 title = "znojemska-trzni-ochrana"
 description = "znojemska-trzni-ochrana: a project in AI engineering, main language JavaScript, last commit on 11 December 2026."
 template = "work.html"
-weight = 3
-updated = "2026-12-11T15:02:57Z"
+weight = 4
+updated = "2026-12-11T17:02:37Z"
 
 [taxonomies]
 tags = ["AI engineering", "JavaScript", "HTML", "CSS"]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**znojemska-trzni-ochrana** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (67.8 %), with [HTML](@/glossary/html.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
+**znojemska-trzni-ochrana** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (64.3 %), with [HTML](@/glossary/html.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 10 December 2026; its latest [commit](@/glossary/commit.md) is from 11 December 2026. It reads “<span data-verbatim>chore(ai): adopt Majordomus supervision with an at-finish deployed gate</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 10 December 2026; its latest [commit](@/glossary/commit.md) is from 11 December 2026. It reads “<span data-verbatim>docs(texty): name the inquiry panel by its new title in every text</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/znojemska-trzni-ochrana/>.
 
@@ -39,4 +39,4 @@ Its source is on [GitHub](https://github.com/korczis/znojemska-trzni-ochrana).
 
 Related work in [AI engineering](@/projects/ai.md): [Majordomus](@/work/prismatic-majordomus.md) (2026), [llm](@/work/llm.md) (2026), [edna](@/work/edna.md) (2025) and [cognitive-reasoning](@/work/cognitive-reasoning.md) (2025).
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 4 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

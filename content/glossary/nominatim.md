@@ -17,7 +17,7 @@ definition = "The geocoder of OpenStreetMap: it turns addresses into coordinates
 aliases = []
 reference = { title = "Nominatim documentation", url = "https://nominatim.org/release-docs/latest/" }
 pages = ["skills/geospatial-analysis.md", "skills/registry-intelligence.md", "work/cluster-kubernetes.md", "work/crisis-map.md", "work/docks.md", "work/simple-geocoder.md"]
-related = ["commit", "elixir", "open-source", "repository", "shell", "dockerfile", "javascript", "postgis"]
+related = ["commit", "elixir", "open-source", "repository", "shell", "dockerfile", "ecto", "javascript"]
 og_title = "Nominatim: glossary"
 og_image = "og/glossary-nominatim.png"
 keywords = ["Nominatim", "Technology", "Glossary", "Tomas Korcak"]
