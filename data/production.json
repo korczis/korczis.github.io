@@ -1,7 +1,7 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-13T22:26:42.672Z",
-  "max_gaps": 4,
+  "measured_at": "2026-12-13T22:31:49.095Z",
+  "max_gaps": 2,
   "totals": {
     "live": 17,
     "deploy": {
@@ -13,9 +13,9 @@
       "unknown": 0
     },
     "verify": {
-      "verified": 11,
+      "verified": 13,
       "verifying": 0,
-      "gap": 4,
+      "gap": 2,
       "failed": 2,
       "unrun": 0,
       "undeclared": 0
@@ -330,10 +330,10 @@
         "failing": false
       },
       "verify": {
-        "state": "gap",
-        "detail": "no production browser check: published from a gh-pages branch with no workflow",
-        "job": null,
-        "run": null,
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49170320558) on the served e6004f5e",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/gists-search/actions/runs/49170320558",
         "failing": false
       }
     },
@@ -372,10 +372,10 @@
         "failing": false
       },
       "verify": {
-        "state": "gap",
-        "detail": "no production browser check: published by hand from gh-pages",
-        "job": null,
-        "run": null,
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49170338432) on the served 2885e013",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/csv2psql/actions/runs/49170338432",
         "failing": false
       }
     }
