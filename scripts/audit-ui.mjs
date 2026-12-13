@@ -1499,13 +1499,12 @@ try {
   }
   if (!ONLY || ONLY.test('production')) {
     const { findings: prod, rows } = await checkProduction(browser).catch((error) => ({ findings: [`threw: ${error.message.split('\n')[0]}`], rows: 0 }));
-    if (prod.length || !rows) {
-      failed += 1;
-      console.log('FAIL /production/ shows what data/production.json measured');
-      for (const f of prod.length ? prod : ['no row checked: the gate would pass vacuously']) console.log(`     ${f}`);
-    } else {
-      console.log(`ok   production: ${rows} rows in ${LANGS.length} languages carry both verdicts under their labels, link the served commit, and a check's run opens on a click`);
-    }
+    // One path for both verdicts, so every line runs on a pass too; the findings decide the words.
+    const bad = rows ? prod : [...prod, 'no row checked: the gate would pass vacuously'];
+    failed += bad.length ? 1 : 0;
+    console.log(bad.length ? 'FAIL /production/ shows what data/production.json measured'
+      : `ok   production: ${rows} rows in ${LANGS.length} languages carry both verdicts under their labels, link the served commit, and a check's run opens on a click`);
+    for (const f of bad) console.log(`     ${f}`);
   }
   if (!ONLY || ONLY.test('palette')) {
     const palette = await checkPalette(browser).catch((error) => [`threw: ${error.message.split('\n')[0]}`]);
