@@ -13,6 +13,9 @@
 // The pointer on the charts answers (check name frames): the home graph's tooltips name a latest
 // repository and both ends of an edge, the quality ratchet's names every metric and its point opens
 // the commit it was measured on.
+// /production/ in every language holds one row per live project of data/production.json, each with
+// both verdicts under their translated labels, and a click on a check that ran opens its run (check
+// name production).
 // /hire/'s text as a reader-mode extractor keeps it leads with the h1, the lead, the availability
 // and the proof, and nothing in its <main> is unrendered (check name hire-reader). Any finding
 // exits 1.
@@ -928,6 +931,54 @@ async function checkGestures(browser) {
   return findings;
 }
 
+// /production/ (templates/production.html, rule project.deployed-is-current) as a visitor reads it, in
+// every language: one row per live project of data/production.json in its order, each row's two
+// verdicts as data and as the badge label in that language, the served commit linked to its source,
+// and the verified count in its KPI; a click on the first check that ran opens that run (an external
+// address, answered here without the network).
+async function checkProduction(browser) {
+  const findings = [];
+  const d = JSON.parse(readFileSync(join(ROOT, 'data/production.json'), 'utf8'));
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  await context.route((url) => !url.href.startsWith(BASE), (route) => route.fulfill({ status: 200, contentType: 'text/html', body: '<!doctype html><title>elsewhere</title>' }));
+  const page = await context.newPage();
+  let rows = 0;
+  for (const lang of LANGS) {
+    const at = `${BASE}${lang === DEFAULT_LANG ? '' : `${lang}/`}production/`;
+    await page.goto(at, { waitUntil: 'load' });
+    const where = `/${lang === DEFAULT_LANG ? '' : `${lang}/`}production/`;
+    const ids = await page.locator('tr[data-deploy]').evaluateAll((trs) => trs.map((tr) => tr.id));
+    const want = d.projects.map((p) => `p-${p.repo}`);
+    if (JSON.stringify(ids) !== JSON.stringify(want)) findings.push(`${where}: rows ${ids.join(',')} are not the projects of data/production.json in order (${want.join(',')})`);
+    for (const p of d.projects) {
+      const row = page.locator(`tr#p-${p.repo}`);
+      if (!await row.count()) continue;
+      rows += 1;
+      const got = await row.evaluate((tr) => ({
+        deploy: tr.dataset.deploy,
+        verify: tr.dataset.verify,
+        badges: [...tr.querySelectorAll('td')].slice(0, 2).map((td) => td.querySelector('span, a')?.innerText.trim()),
+        served: tr.querySelector('td a[href*="/commit/"]')?.getAttribute('href') ?? null,
+      }));
+      const labels = [t(`prod_deploy_${p.deploy.state}`, lang), t(`prod_verify_${p.verify.state}`, lang)];
+      if (got.deploy !== p.deploy.state || got.verify !== p.verify.state) findings.push(`${where} ${p.repo}: the row says ${got.deploy}/${got.verify}, the data ${p.deploy.state}/${p.verify.state}`);
+      if (JSON.stringify(got.badges) !== JSON.stringify(labels)) findings.push(`${where} ${p.repo}: badges ${JSON.stringify(got.badges)}, expected ${JSON.stringify(labels)}`);
+      const commit = p.served ? `${p.source}/commit/${p.served}` : null;
+      if (got.served !== commit) findings.push(`${where} ${p.repo}: the served commit links ${got.served}, not ${commit}`);
+    }
+    const kpi = `${d.totals.verify.verified} / ${d.totals.live}`;
+    if (!(await page.locator('main').innerText()).includes(kpi)) findings.push(`${where}: no KPI reads ${kpi} verified`);
+  }
+  const ran = d.projects.find((p) => p.verify.run);
+  if (ran) {
+    await page.goto(`${BASE}production/`, { waitUntil: 'load' });
+    await Promise.all([page.waitForURL(ran.verify.run, { timeout: 5000 }).catch(() => {}), page.locator(`tr#p-${ran.repo} td`).nth(1).getByRole('link', { name: ran.verify.job }).click()]);
+    if (page.url() !== ran.verify.run) findings.push(`/production/: a click on ${ran.repo}'s ${ran.verify.job} opened ${page.url()}, not its run ${ran.verify.run}`);
+  }
+  await context.close();
+  return { findings, rows };
+}
+
 // The architecture of a work page (static/js/viz/flow.js, rule project.dossiers-inferred), in every
 // language, on the work page PAGES samples (or, when that one has no dossier, the first work page of
 // the sitemap that has one, named in the result): the flow mounts; its caption is the dossier's,
@@ -1444,6 +1495,16 @@ try {
     } else {
       console.log(runs ? `ok   hire-reader: h1, lead, availability and the first proof links lead the extracted text of /hire/, nothing in <main> unrendered, in ${runs} runs`
         : 'ok   hire-reader: not available for hire (data/cv.toml), nothing to read');
+    }
+  }
+  if (!ONLY || ONLY.test('production')) {
+    const { findings: prod, rows } = await checkProduction(browser).catch((error) => ({ findings: [`threw: ${error.message.split('\n')[0]}`], rows: 0 }));
+    if (prod.length || !rows) {
+      failed += 1;
+      console.log('FAIL /production/ shows what data/production.json measured');
+      for (const f of prod.length ? prod : ['no row checked: the gate would pass vacuously']) console.log(`     ${f}`);
+    } else {
+      console.log(`ok   production: ${rows} rows in ${LANGS.length} languages carry both verdicts under their labels, link the served commit, and a check's run opens on a click`);
     }
   }
   if (!ONLY || ONLY.test('palette')) {

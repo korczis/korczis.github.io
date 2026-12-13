@@ -129,6 +129,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 - [How machines read /hire/](https://korczis.github.io/hire-machines/): What answer engines, crawlers and sourcing tools keep of the hire page: the extracted text, JSON-LD in parity, llms.txt, robots.txt and resume.json, all gated.
 - [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, MCP, Elixir and Rust: available now for remote full-time, contract or fractional work. Proof inside.
 - [Interfaces](https://korczis.github.io/interfaces/): The site for machines: its Majordomus layer with MCP resource URIs, how to connect an agent over MCP, and every published file described in OpenAPI.
+- [Production](https://korczis.github.io/production/): Every live project: the commit its production serves against its trunk, and whether a check in a real browser passed on that commit.
 - [Projects](https://korczis.github.io/projects/): Every project in the catalogue: what it is, what it is built with, whether it is live, and whether Majordomus supervises it.
 - [Quality](https://korczis.github.io/quality/): The site's quality, measured from its data and its build: every metric with the bar it may not fall below, enforced by a gate and raised by every refresh.
 - [Repositories](https://korczis.github.io/repositories/): Every original public repository on GitHub and GitLab, merged by name, with its inferred category, language and both links.

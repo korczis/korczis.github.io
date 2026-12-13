@@ -1612,6 +1612,11 @@
    "png": "bd5733317a50b06a",
    "by": "pngquant 3.0.3"
   },
+  "cs-production": {
+   "svg": "2449fc5af9a70f41",
+   "png": "de8a4d9d88748500",
+   "by": "pngquant 3.0.3"
+  },
   "cs-projects": {
    "svg": "ee8747e15b059aab",
    "png": "1f961fe0db052c89",
@@ -4345,6 +4350,11 @@
   "interfaces": {
    "svg": "a41e2e8fd0c88f61",
    "png": "5009cd5e23b92fce",
+   "by": "pngquant 3.0.3"
+  },
+  "production": {
+   "svg": "1b9372e0fd397878",
+   "png": "446c3c3f6c6fcabd",
    "by": "pngquant 3.0.3"
   },
   "projects": {
