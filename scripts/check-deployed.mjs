@@ -154,7 +154,8 @@ test('the run: a stale project fails it, every other state passes, and each is n
   assert.match(lines[4], /^FAIL unknown +Broken .*GitHub answered 500/);
   assert.match(lines[5], /^ok   gap +Stale - no production browser check: none yet$/);
   assert.match(lines[9], /^FAIL unrun +Broken - not read: the deploy could not be read$/);
-  assert.match(lines.at(-2), /^verified: 0 verified, 0 verifying, 4 without a browser check \(at most 8\), 1 failing$/);
+  assert.equal(lines.at(-2),
+    `verified: 0 verified, 0 verifying, 4 without a browser check (at most ${MAX_VERIFY_GAPS}), 1 failing`);
   assert.match(lines.at(-1), /5 live projects, 2 current, 0 deploying, 0 published by hand, 1 without Pages, 2 failing, FAIL$/);
   assert.ok(calls.every((c) => !c.headers.authorization), 'no token, no authorization header');
 });

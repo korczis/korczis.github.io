@@ -326,7 +326,7 @@ umbrella, mined at one commit through an NDA text guard and derived into pages, 
 llms.txt. Refreshed daily and gated before every deploy."""
 category = "security"
 url = "https://korczis.github.io/prismatic-site/"
-verify_gap = "its deploy only asks the live home page for its title over HTTP"
+verify = "deploy"
 tagline_cs = "Veřejný web OSINT platformy, každá stránka vytěžená z jejího vlastního zdroje."
 summary_cs = "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami."
 stack = ["Zola", "Node.js", "Apache ECharts", "Alpine.js", "Flowbite Pro"]
