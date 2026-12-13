@@ -54,6 +54,17 @@ In both cases every local gate was green, and the reader still saw something els
   judged" in every run, with that reason. It is never silently passed.
 - The Monitor runs the check daily, in a job of its own, so that no other check's timeout can
   cancel it. A failure is fixed by deploying, never by widening the grace.
+- Served is half of done. Each live project in `data/projects.toml` declares `verify`, the name
+  (a prefix, so matrix shards count) of the job that checks its production in a real browser, or
+  `verify_gap`, the reason it has none. `scripts/deployed.mjs` reads every workflow run of the
+  commit production serves and judges the newest one that ran that job: every matching job
+  green is "verified", running or queued is "verifying", and red, cancelled or never run fails,
+  as does a project that declares neither. The first live reading (2026-12-13) found U Tygra
+  "current" while the production check of the build it serves had failed ten days earlier, and
+  Sonic Playground serving a build whose shard 2 of Verify production failed.
+- Gaps are listed in every run and may not exceed `MAX_VERIFY_GAPS` (8 on 2026-12-13). A project
+  that gains a production browser check moves from `verify_gap` to `verify`, and the same change
+  lowers the bound; the offline test refuses a registry whose gap count differs from it.
 - `scripts/check-live.mjs` reaches every live project as a reader does, in a real browser: from
   its work page on production it clicks the link to the live site, and judges the served
   `revision.txt` with the same verdict. After a deploy (`pages.yml`) the verdict is printed; in

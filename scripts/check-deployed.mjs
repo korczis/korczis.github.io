@@ -14,7 +14,13 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { cliArgs } from './lib/cli.mjs';
-import { DOCS, GRACE_HOURS, judge, landedSince, main, servedSha, sourceSha } from './deployed.mjs';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { parse } from 'smol-toml';
+import { ROOT } from './lib/derive.mjs';
+import {
+  DOCS, GRACE_HOURS, MAX_VERIFY_GAPS, judge, judgeVerified, landedSince, main, runsOf, servedSha, sourceSha,
+} from './deployed.mjs';
 
 cliArgs();
 
@@ -132,11 +138,11 @@ test('the run: a stale project fails it, every other state passes, and each is n
     '/repos/o/broken': 500,
   };
   const projects = [
-    { name: 'Stale', repo: 'stale', url: 'https://x/stale/' },
-    { name: 'Reel', repo: 'reel', url: 'https://x/reel/' },
-    { name: 'Self', repo: 'self', url: 'https://x/self/' },
-    { name: 'No pages', repo: 'nopages', url: 'https://x/n/' },
-    { name: 'Broken', repo: 'broken', url: 'https://x/b/' },
+    { name: 'Stale', repo: 'stale', url: 'https://x/stale/', verify_gap: 'none yet' },
+    { name: 'Reel', repo: 'reel', url: 'https://x/reel/', verify_gap: 'none yet' },
+    { name: 'Self', repo: 'self', url: 'https://x/self/', verify_gap: 'none yet' },
+    { name: 'No pages', repo: 'nopages', url: 'https://x/n/', verify_gap: 'none yet' },
+    { name: 'Broken', repo: 'broken', url: 'https://x/b/', verify: 'Verify production' },
     { name: 'Words only', repo: 'words' },
   ];
   const { code, lines, calls } = await run(answers, projects);
@@ -146,6 +152,9 @@ test('the run: a stale project fails it, every other state passes, and each is n
   assert.match(lines[2], /^ok   current +Self/);
   assert.match(lines[3], /^ok   none +No pages/);
   assert.match(lines[4], /^FAIL unknown +Broken .*GitHub answered 500/);
+  assert.match(lines[5], /^ok   gap +Stale - no production browser check: none yet$/);
+  assert.match(lines[9], /^FAIL unrun +Broken - not read: the deploy could not be read$/);
+  assert.match(lines.at(-2), /^verified: 0 verified, 0 verifying, 4 without a browser check \(at most 8\), 1 failing$/);
   assert.match(lines.at(-1), /5 live projects, 2 current, 0 deploying, 0 published by hand, 1 without Pages, 2 failing, FAIL$/);
   assert.ok(calls.every((c) => !c.headers.authorization), 'no token, no authorization header');
 });
@@ -153,9 +162,13 @@ test('the run: a stale project fails it, every other state passes, and each is n
 test('a run with every project current passes, and a token is sent when set', async () => {
   const answers = repo('ok', { pages: { build_type: 'workflow' }, extra: {
     '/repos/o/ok/deployments?environment=github-pages&per_page=1': [{ sha: 'h'.repeat(40) }],
+    [`/repos/o/ok/actions/runs?head_sha=${'h'.repeat(40)}&per_page=20`]: { workflow_runs: [{ id: 7, created_at: NOW }] },
+    '/repos/o/ok/actions/runs/7/jobs?per_page=100': { jobs: [{ name: 'Verify production', status: 'completed', conclusion: 'success' }] },
   } });
-  const { code, lines, calls } = await run(answers, [{ name: 'Ok', repo: 'ok', url: 'https://x/ok/' }], { GH_TOKEN: 't' });
-  assert.equal(code, 0);
+  const project = { name: 'Ok', repo: 'ok', url: 'https://x/ok/', verify: 'Verify production' };
+  const { code, lines, calls } = await run(answers, [project], { GH_TOKEN: 't' });
+  assert.equal(code, 0, lines.join('\n'));
+  assert.match(lines[1], /^ok   verified +Ok - Verify production \(1 job, run 7\) on the served hhhhhhhh$/);
   assert.match(lines.at(-1), /1 current.*0 failing, PASS$/);
   const api = calls.filter((c) => c.path.startsWith('/repos/'));
   assert.ok(api.length && api.every((c) => c.headers.authorization === 'Bearer t'));
@@ -181,12 +194,66 @@ test('the commit revision.txt serves outranks the deployment GitHub recorded', a
     } }),
   };
   const projects = [
-    { name: 'algoglyph', repo: 'glyph', url: 'https://x/glyph/' },
-    { name: 'SIG', repo: 'sig', url: 'https://x/sig/' },
+    { name: 'algoglyph', repo: 'glyph', url: 'https://x/glyph/', verify_gap: 'none yet' },
+    { name: 'SIG', repo: 'sig', url: 'https://x/sig/', verify_gap: 'none yet' },
   ];
   const { code, lines, calls } = await run(answers, projects);
   assert.equal(code, 0, lines.join('\n'));
   assert.match(lines[0], /^ok   current +algoglyph .*production cccccccc \(revision\.txt\), trunk main cccccccc$/);
   assert.match(lines[1], /^ok   deploying +SIG .*production dddddddd \(revision\.txt\).*1 commit\(s\) ahead/);
   assert.ok(!calls.some((c) => c.path.includes('/deployments')), 'a served commit needs no deployment record');
+});
+
+test('the production check of the served commit: each verdict, from the jobs alone', () => {
+  const served = 'd'.repeat(40);
+  const p = { verify: 'Verify production' };
+  const job = (name, conclusion, status = 'completed') => ({ name, status, conclusion });
+  const shards = [job('Verify production (shard 1 of 2)', 'success'), job('Verify production (shard 2 of 2)', 'success')];
+  assert.equal(judgeVerified({ verify_gap: 'a static mirror' }, served, []).state, 'gap');
+  assert.equal(judgeVerified({}, served, []).state, 'undeclared');
+  assert.match(judgeVerified(p, null, []).detail, /no commit for Verify production/);
+  assert.equal(judgeVerified(p, served, [{ id: 1, jobs: [job('Build', 'success')] }]).state, 'unrun');
+  const ok = judgeVerified(p, served, [{ id: 2, jobs: [job('Build', 'success'), ...shards] }]);
+  assert.deepEqual(ok, { state: 'verified', detail: 'Verify production (2 jobs, run 2) on the served dddddddd' });
+  assert.equal(judgeVerified(p, served, [{ id: 3, jobs: [job('Verify production', null, 'queued')] }]).state, 'verifying');
+  const red = judgeVerified(p, served, [{ id: 4, jobs: [shards[0], job('Verify production (shard 2 of 2)', 'cancelled')] }]);
+  assert.equal(red.state, 'failed');
+  assert.match(red.detail, /shard 2 of 2\) cancelled$/);
+  // the newest run that ran the check decides; an older green run does not answer a newer red one
+  const runs = [{ id: 9, jobs: [job('Verify production', 'failure')] }, { id: 8, jobs: [job('Verify production', 'success')] }];
+  assert.equal(judgeVerified(p, served, runs).state, 'failed');
+});
+
+test('the runs of a commit come newest first, and a missing answer reads as none', async () => {
+  const answers = {
+    '/repos/o/r/actions/runs?head_sha=s&per_page=20': { workflow_runs: [
+      { id: 1, created_at: '2026-12-01T00:00:00Z' }, { id: 2, created_at: '2026-12-02T00:00:00Z' },
+    ] },
+    '/repos/o/r/actions/runs/2/jobs?per_page=100': { jobs: [{ name: 'a' }] },
+  };
+  const get = async (path) => answers[path] ?? null;
+  assert.deepEqual(await runsOf(get, 'o', 'r', 's'), [{ id: 2, jobs: [{ name: 'a' }] }, { id: 1, jobs: [] }]);
+  assert.deepEqual(await runsOf(get, 'o', 'r', 'none'), []);
+});
+
+test('more projects without a browser check than allowed fail the run, and so does an undeclared one', async () => {
+  const answers = repo('a', { pages: { build_type: 'legacy', source: { branch: 'main' } } });
+  const gap = [{ name: 'A', repo: 'a', url: 'https://x/a/', verify_gap: 'none yet' }];
+  const { fetch } = github(answers);
+  const lines = [];
+  const code = await main([], { fetch, env: {}, now: () => NOW, out: (l) => lines.push(l), projects: gap, owner: 'o', maxGaps: 0 });
+  assert.equal(code, 1);
+  assert.ok(lines.includes('FAIL 1 live projects have no production browser check, more than the 0 allowed'), lines.join('\n'));
+  const undeclared = await run(answers, [{ name: 'A', repo: 'a', url: 'https://x/a/' }]);
+  assert.equal(undeclared.code, 1);
+  assert.match(undeclared.lines[1], /^FAIL undeclared +A - data\/projects\.toml declares neither verify nor verify_gap$/);
+});
+
+test('every live project in data/projects.toml declares its production check or why it has none', () => {
+  const { projects } = parse(readFileSync(join(ROOT, 'data/projects.toml'), 'utf8'));
+  const live = projects.filter((p) => p.url && p.repo);
+  for (const p of live) assert.ok(Boolean(p.verify) !== Boolean(p.verify_gap), `${p.name}: exactly one of verify, verify_gap`);
+  const gaps = live.filter((p) => p.verify_gap).length;
+  assert.ok(gaps <= MAX_VERIFY_GAPS, `${gaps} gaps, at most ${MAX_VERIFY_GAPS}`);
+  assert.equal(gaps, MAX_VERIFY_GAPS, 'a closed gap lowers MAX_VERIFY_GAPS in the same change');
 });

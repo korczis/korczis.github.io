@@ -103,7 +103,7 @@ export const ONLINE = [
     script: 'scripts/audit-ui.mjs', where: 'npm run verify; ci.yml validate; pages.yml and monitor.yml against production', rule: 'project.ui-quality-gate' },
   { id: 'live', name: 'Every live project is reached from its work page in a browser; its served revision.txt is judged against its trunk', run: ['node', 'scripts/check-live.mjs'],
     where: 'pages.yml after deploy; monitor.yml daily with --commits', rule: 'project.data-measured' },
-  { id: 'deployed', name: 'Every live project serves its trunk: production is not behind it past the grace', run: ['node', 'scripts/deployed.mjs'], where: 'monitor.yml daily', rule: 'project.deployed-is-current' },
+  { id: 'deployed', name: 'Every live project serves its trunk (not behind it past the grace) and passed the production browser check it declares, or names why it has none', run: ['node', 'scripts/deployed.mjs'], where: 'monitor.yml daily', rule: 'project.deployed-is-current' },
   { id: 'fresh', name: 'The measured data is younger than 24 hours', run: ['node', 'scripts/check-fresh.mjs'], where: 'monitor.yml daily', rule: 'project.data-measured' },
   { id: 'dossiers-stale', name: 'Stale dossiers stay within the re-mining budget and age', run: ['node', 'scripts/dossiers-stale.mjs', '--check'], where: 'monitor.yml daily', rule: 'project.dossiers-inferred' },
   { id: 'crawlers-fresh', name: 'The crawler list and its note were checked against the vendors\' pages within max_age_days', run: ['node', 'scripts/check-discoverability.mjs', '--freshness'], where: 'monitor.yml daily', rule: 'project.bot-discoverability' },
