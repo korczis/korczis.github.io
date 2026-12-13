@@ -285,7 +285,7 @@ summary = """Reports geocoded through a local Nominatim, stored as PostGIS geogr
 from one capability registry: LiveView, REST, OpenAPI, MCP and CLI."""
 category = "data"
 url = "https://korczis.github.io/crisis-map/"
-verify_gap = "its gates test the code; nothing opens the published site in a browser"
+verify = "Verify production"
 tagline_cs = "Hlášení incidentů normalizovaná, geokódovaná a zmapovaná."
 summary_cs = "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI."
 stack = ["Elixir", "PostGIS", "MCP"]
@@ -356,7 +356,7 @@ spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler 
 a bounds-checked C core reads it through a 2 KiB cache."""
 category = "knowledge"
 url = "https://korczis.github.io/prismatic-flipperzero/"
-verify_gap = "Playwright runs on the build before the deploy, never against production"
+verify = "Verify production"
 tagline_cs = "Kniha o epistemické sebeobraně zkompilovaná do aplikace pro Flipper Zero."
 summary_cs = "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache."
 stack = ["C", "Flipper Zero", "Python", "Apache ECharts"]
@@ -408,7 +408,7 @@ tagline = "Mazes for Programmers, in Rust."
 summary = "Maze generation algorithms from the book, in Rust."
 category = "science"
 url = "https://korczis.github.io/maze-rs/"
-verify_gap = "published by hand from gh-pages"
+verify = "Verify production"
 tagline_cs = "Bludiště pro programátory, v Rustu."
 summary_cs = "Algoritmy generování bludišť z knihy, v Rustu."
 stack = ["Rust"]
