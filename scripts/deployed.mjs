@@ -40,7 +40,7 @@ export const GRACE_HOURS = 24;
 export const DOCS = /^(?:[^/]+\.md|docs\/.*|\.ai\/.*|LICENSE.*)$/;
 export const FAILING = ['stale', 'unknown'];
 // Live projects with no production browser check, measured 2026-12-13; lower it as each gains one.
-export const MAX_VERIFY_GAPS = 7;
+export const MAX_VERIFY_GAPS = 4;
 export const UNVERIFIED = ['failed', 'unrun', 'undeclared'];
 
 // The trunk commit a deploy branch's head message names ("deploy: site from 6429c67", "deploy site
