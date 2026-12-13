@@ -909,7 +909,7 @@
     },
     {
       "id": "deployed",
-      "name": "Every live project serves its trunk: production is not behind it past the grace",
+      "name": "Every live project serves its trunk (not behind it past the grace) and passed the production browser check it declares, or names why it has none",
       "rule": "project.deployed-is-current",
       "rule_file": ".ai/repo/rules/project/deployed-is-current.v1.md",
       "ci": false,

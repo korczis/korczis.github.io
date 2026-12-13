@@ -187,6 +187,7 @@ many sessions and machines, and an integration queue that lands only verified wo
 never invokes a model."""
 category = "ai"
 url = "https://majordomus.dev"
+verify_gap = "its production is checked over HTTP (scripts/ci/pages-check), not in a browser"
 tagline_cs = "AI agenti tvrdí, že je hotovo; Majordomus je nutí to doložit."
 summary_cs = "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model."
 stack = ["Rust", "MCP", "Zola"]
@@ -200,6 +201,7 @@ summary = """Generate, measure and reproduce sound experiments, and know how far
 be trusted. Every readout carries its uncertainty."""
 category = "science"
 url = "https://korczis.github.io/oscilla/"
+verify = "Public smoke"
 tagline_cs = "Akustická laboratoř v prohlížeči bez instalace."
 summary_cs = "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu."
 stack = ["JavaScript", "Web Audio"]
@@ -214,6 +216,7 @@ browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps 
 training. No frame leaves the device."""
 category = "science"
 url = "https://korczis.github.io/prismatic-boxer/"
+verify = "Verify production"
 tagline_cs = "Zapni kameru: kliky, točení rukama a údery se spočítají a zdiagnostikují."
 summary_cs = "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení."
 stack = ["TypeScript", "MediaPipe", "Rust", "WebAssembly", "p5.js", "Apache ECharts", "Alpine.js", "Flowbite Pro"]
@@ -227,6 +230,7 @@ summary = """Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos,
 gravity in 2D and 3D, each with measured readouts and a tested core."""
 category = "science"
 url = "https://korczis.github.io/algoglyph/"
+verify = "Verify production"
 tagline_cs = "Algoritmy a fyzika kreslené jako glyfy."
 summary_cs = "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem."
 stack = ["TypeScript", "p5.js", "Apache ECharts", "Alpine.js", "Flowbite Pro"]
@@ -240,6 +244,7 @@ summary = """A book, a website and a wiki: mechanisms, detection signatures, def
 recovery, cross-linked into a graph you can explore."""
 category = "knowledge"
 url = "https://korczis.github.io/kompendium-epistemicke-anihilace/"
+verify = "Verify production"
 tagline_cs = "Defenzivní taxonomie epistemické a kognitivní manipulace."
 summary_cs = "Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat."
 stack = ["Zola", "Cytoscape.js", "Apache ECharts", "Alpine.js", "Flowbite Pro"]
@@ -253,6 +258,7 @@ summary = """Datasets, cadastre, transport, remote sensing and spatial analytics
 single-file, searchable page."""
 category = "data"
 url = "https://korczis.github.io/data-atlas/"
+verify = "Verify production"
 tagline_cs = "Prohledávatelný katalog zdrojů GIS a geodat."
 summary_cs = "Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce."
 stack = ["Python"]
@@ -265,6 +271,7 @@ tagline = "A promo reel rendered entirely from code."
 summary = "Voice, frames, music and sound, all generated and versioned like software."
 category = "media"
 url = "https://korczis.github.io/majordomus-reel/"
+verify_gap = "published from a gh-pages branch with no workflow that opens the live site"
 tagline_cs = "Promo video renderované celé z kódu."
 summary_cs = "Hlas, snímky, hudba i zvuk, vše generované a verzované jako software."
 stack = ["HTML"]
@@ -278,6 +285,7 @@ summary = """Reports geocoded through a local Nominatim, stored as PostGIS geogr
 from one capability registry: LiveView, REST, OpenAPI, MCP and CLI."""
 category = "data"
 url = "https://korczis.github.io/crisis-map/"
+verify_gap = "its gates test the code; nothing opens the published site in a browser"
 tagline_cs = "Hlášení incidentů normalizovaná, geokódovaná a zmapovaná."
 summary_cs = "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI."
 stack = ["Elixir", "PostGIS", "MCP"]
@@ -290,6 +298,7 @@ tagline = "An emotional state transition endpoint."
 summary = "A Sig Nihl / Prismatic digital artifact."
 category = "media"
 url = "https://korczis.github.io/catharsis-as-a-service/"
+verify = "Verify production"
 tagline_cs = "Endpoint pro přechod emočního stavu."
 summary_cs = "Digitální artefakt Sig Nihl / Prismatic."
 stack = ["HTML"]
@@ -302,6 +311,7 @@ tagline = "Music that moves you, not algorithmic noise."
 summary = "A hand-picked music blog built with Phoenix and Elixir on the Kita theme."
 category = "media"
 url = "https://korczis.github.io/sonic-playground/"
+verify = "Verify production"
 tagline_cs = "Hudba, která hýbe, ne algoritmický šum."
 summary_cs = "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita."
 stack = ["Elixir"]
@@ -316,6 +326,7 @@ umbrella, mined at one commit through an NDA text guard and derived into pages, 
 llms.txt. Refreshed daily and gated before every deploy."""
 category = "security"
 url = "https://korczis.github.io/prismatic-site/"
+verify = "deploy"
 tagline_cs = "Veřejný web OSINT platformy, každá stránka vytěžená z jejího vlastního zdroje."
 summary_cs = "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami."
 stack = ["Zola", "Node.js", "Apache ECharts", "Alpine.js", "Flowbite Pro"]
@@ -330,6 +341,7 @@ parallel, and a multi-agent system coordinated over a blackboard. Being ported f
 Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai."""
 category = "security"
 url = "https://korczis.github.io/sig/"
+verify = "Verify production"
 tagline_cs = "OSINT nad českými veřejnými registry a agent, který běží jako WebAssembly."
 summary_cs = "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai."
 stack = ["Rust", "WebAssembly", "Rhai", "Elixir", "Phoenix"]
@@ -344,6 +356,7 @@ spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler 
 a bounds-checked C core reads it through a 2 KiB cache."""
 category = "knowledge"
 url = "https://korczis.github.io/prismatic-flipperzero/"
+verify_gap = "Playwright runs on the build before the deploy, never against production"
 tagline_cs = "Kniha o epistemické sebeobraně zkompilovaná do aplikace pro Flipper Zero."
 summary_cs = "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache."
 stack = ["C", "Flipper Zero", "Python", "Apache ECharts"]
@@ -358,6 +371,7 @@ Firestore that only staff can write, a glossary of about four hundred beer terms
 Playwright gates on coverage, accessibility and production."""
 category = "web"
 url = "https://korczis.github.io/u-tygra/"
+verify = "verify"
 tagline_cs = "Web hospody s živou nabídkou piv, TV vývěskou a administrací pro personál."
 summary_cs = "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci."
 stack = ["Zola", "Alpine.js", "Flowbite Pro", "Firebase", "Playwright"]
@@ -370,6 +384,7 @@ tagline = "Catalogue, enrichment and search over a mirror of my gists."
 summary = "A searchable index over a mirror of my GitHub gists."
 category = "tools"
 url = "https://korczis.github.io/gists-search/"
+verify_gap = "published from a gh-pages branch with no workflow"
 tagline_cs = "Katalog, obohacení a hledání nad zrcadlem mých gistů."
 summary_cs = "Prohledávatelný index nad zrcadlem mých GitHub gistů."
 stack = ["Python"]
@@ -393,6 +408,7 @@ tagline = "Mazes for Programmers, in Rust."
 summary = "Maze generation algorithms from the book, in Rust."
 category = "science"
 url = "https://korczis.github.io/maze-rs/"
+verify_gap = "published by hand from gh-pages"
 tagline_cs = "Bludiště pro programátory, v Rustu."
 summary_cs = "Algoritmy generování bludišť z knihy, v Rustu."
 stack = ["Rust"]
@@ -405,6 +421,7 @@ tagline = "CSV into SQL statements for PostgreSQL."
 summary = "Turns CSV into insert or update statements for PostgreSQL."
 category = "tools"
 url = "https://korczis.github.io/csv2psql/"
+verify_gap = "published by hand from gh-pages"
 tagline_cs = "CSV do SQL příkazů pro PostgreSQL."
 summary_cs = "Převádí CSV na příkazy insert nebo update pro PostgreSQL."
 stack = ["Ruby", "PostgreSQL"]
