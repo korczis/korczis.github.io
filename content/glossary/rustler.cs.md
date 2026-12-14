@@ -40,10 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Rustler je součástí 9 mých veřejných repozitářů, od roku 2016 do 2025.
+Rustler je součástí 9 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Web](@/projects/web.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1) a [Učení a experimenty](@/projects/learning.cs.md) (1).
 
-Naposledy: [astudo](@/work/astudo.cs.md); [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [meili\_rsex](@/work/meili-rsex.cs.md).
+Naposledy: [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [astudo](@/work/astudo.cs.md); [meili\_rsex](@/work/meili-rsex.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Rustler používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Rustler s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

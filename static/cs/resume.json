@@ -120,16 +120,16 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
+    "waveglass",
     "sonic-playground",
-    "korczis.github.io",
-    "u-tygra"
+    "oscilla"
    ]
   },
   {
    "name": "Elixir",
    "url": "https://korczis.github.io/cs/glossary/elixir/",
    "keywords": [
-    "kompendium-epistemicke-anihilace",
+    "sig",
     "crisis-map",
     "the-psycho"
    ]
@@ -138,9 +138,9 @@
    "name": "Ruby",
    "url": "https://korczis.github.io/cs/glossary/ruby/",
    "keywords": [
+    "csv2psql",
     "gdc-dumpator",
-    "zeman-ucet",
-    "cluster"
+    "zeman-ucet"
    ]
   },
   {
@@ -174,9 +174,9 @@
    "name": "Python",
    "url": "https://korczis.github.io/cs/glossary/python/",
    "keywords": [
-    "astronomists",
+    "gists-search",
     "openttd-prismatic-bridge",
-    "data-atlas"
+    "pdf_renderer"
    ]
   },
   {
@@ -192,8 +192,8 @@
    "name": "CSS",
    "url": "https://korczis.github.io/cs/glossary/css/",
    "keywords": [
-    "korczis-github-com",
     "korczis.gitlab.io",
+    "korczis-github-com",
     "nestravenkam"
    ]
   },
@@ -210,8 +210,8 @@
    "name": "TypeScript",
    "url": "https://korczis.github.io/cs/glossary/typescript/",
    "keywords": [
-    "prismatic-boxer",
     "algoglyph",
+    "prismatic-boxer",
     "dispatcher"
    ]
   },
@@ -320,22 +320,12 @@
    ]
   },
   {
-   "name": "Alpine.js",
-   "url": "https://korczis.github.io/cs/glossary/alpine-js/",
-   "keywords": [
-    "Prismatic BoxER",
-    "algoglyph",
-    "Kompendium",
-    "Prismatic site",
-    "U Tygra"
-   ]
-  },
-  {
    "name": "Apache ECharts",
    "url": "https://korczis.github.io/cs/glossary/apache-echarts/",
    "keywords": [
     "Prismatic BoxER",
     "algoglyph",
+    "waveglass",
     "Kompendium",
     "Prismatic site",
     "Prismatic Pocket"
@@ -344,6 +334,18 @@
   {
    "name": "Flowbite Pro",
    "url": "https://korczis.github.io/cs/glossary/flowbite-pro/",
+   "keywords": [
+    "Prismatic BoxER",
+    "algoglyph",
+    "waveglass",
+    "Kompendium",
+    "Prismatic site",
+    "U Tygra"
+   ]
+  },
+  {
+   "name": "Alpine.js",
+   "url": "https://korczis.github.io/cs/glossary/alpine-js/",
    "keywords": [
     "Prismatic BoxER",
     "algoglyph",
@@ -367,7 +369,17 @@
    "url": "https://korczis.github.io/cs/glossary/mcp/",
    "keywords": [
     "Majordomus",
-    "Crisis map"
+    "Crisis map",
+    "SIG"
+   ]
+  },
+  {
+   "name": "WebAssembly",
+   "url": "https://korczis.github.io/cs/glossary/webassembly/",
+   "keywords": [
+    "Prismatic BoxER",
+    "waveglass",
+    "SIG"
    ]
   },
   {
@@ -435,17 +447,17 @@
    ]
   },
   {
+   "name": "Rhai",
+   "url": "https://korczis.github.io/cs/glossary/rhai/",
+   "keywords": [
+    "SIG"
+   ]
+  },
+  {
    "name": "Web Audio",
    "url": "https://korczis.github.io/cs/glossary/web-audio/",
    "keywords": [
     "Oscilla"
-   ]
-  },
-  {
-   "name": "WebAssembly",
-   "url": "https://korczis.github.io/cs/glossary/webassembly/",
-   "keywords": [
-    "Prismatic BoxER"
    ]
   }
  ],
@@ -507,6 +519,19 @@
     "p5.js",
     "Apache ECharts",
     "Alpine.js",
+    "Flowbite Pro"
+   ]
+  },
+  {
+   "name": "waveglass",
+   "description": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+   "url": "https://korczis.github.io/waveglass/",
+   "keywords": [
+    "Python",
+    "JavaScript",
+    "Rust",
+    "WebAssembly",
+    "Apache ECharts",
     "Flowbite Pro"
    ]
   },
@@ -577,6 +602,17 @@
    ]
   },
   {
+   "name": "SIG",
+   "description": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+   "url": "https://korczis.github.io/sig/",
+   "keywords": [
+    "Rust",
+    "WebAssembly",
+    "Rhai",
+    "MCP"
+   ]
+  },
+  {
    "name": "Prismatic Pocket",
    "description": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
    "url": "https://korczis.github.io/prismatic-flipperzero/",
@@ -644,6 +680,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-06T19:22:31Z"
+  "lastModified": "2026-12-14T16:15:23Z"
  }
 }

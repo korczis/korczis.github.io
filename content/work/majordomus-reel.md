@@ -3,8 +3,8 @@
 title = "Majordomus reel"
 description = "A promo reel rendered entirely from code. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 12
-updated = "2026-11-18T06:51:33Z"
+weight = 18
+updated = "2026-12-12T23:40:33Z"
 
 [taxonomies]
 tags = ["Media and art", "JavaScript", "HTML", "Shell"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Majordomus reel** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.3 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 23 October 2026; its latest [commit](@/glossary/commit.md) is from 18 November 2026. It reads “<span data-verbatim>fix(site): an explicit language route stays in its language</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 23 October 2026; its latest [commit](@/glossary/commit.md) is from 12 December 2026. It reads “<span data-verbatim>Merge pull request \#4 from korczis/fix/mesh-join</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/majordomus-reel/>.
 

@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-SQLite is part of 3 of my public repositories, from 2014 to 2025.
+SQLite is part of 3 of my public repositories, from 2014 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (2) and [Web](@/projects/web.md) (1).
 

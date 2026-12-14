@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Plug je součástí 3 mých veřejných repozitářů, od roku 2022 do 2025.
+Plug je součástí 3 mých veřejných repozitářů, od roku 2022 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3).
 

@@ -3,7 +3,7 @@
 title = "apollocrawler.com"
 description = "apollocrawler.com: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2014; poslední commit 24. února 2014."
 template = "work.html"
-weight = 193
+weight = 196
 updated = "2014-02-24T01:42:46Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/apollocrawler.com) a [GitLab](https://gitlab.com/korczis/apollocrawler-com).
 
-Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [solr-core-minimal](@/work/solr-core-minimal.cs.md) (2014) a [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md) (2014).
+Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [homenet-public](@/work/homenet-public.cs.md) (2026) a [solr-core-minimal](@/work/solr-core-minimal.cs.md) (2014).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-crawler](@/work/apollo-crawler.cs.md), [craftsmen](@/work/craftsmen.cs.md), [generator-microscratch](@/work/generator-microscratch.cs.md), [microscratch](@/work/microscratch.cs.md) a [solr-core-minimal](@/work/solr-core-minimal.cs.md).
 

@@ -4,10 +4,10 @@ title = "Web"
 description = "Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends."
 template = "category.html"
 weight = 8
-updated = "2026-12-04T17:32:45Z"
+updated = "2026-12-14T07:05:03Z"
 
 [taxonomies]
-tags = ["Web", "U Tygra", "korczis.github.io", "ApolloCrawler-github-io", "korczis-com"]
+tags = ["Web", "U Tygra", "korczis.github.io", "korczis.gitlab.io", "ApolloCrawler-github-io"]
 
 [extra]
 category = "web"
@@ -15,7 +15,7 @@ og_title = "Web: 15 repositories."
 og_image = "og/category-web.png"
 schema = "collection"
 terms = ["static-site-generator", "javascript", "css", "html", "apacheconf", "elixir", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "repository"]
-keywords = ["Web", "U Tygra", "korczis.github.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "nestravenkam", "Tomas Korcak"]
+keywords = ["Web", "U Tygra", "korczis.github.io", "korczis.gitlab.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "nestravenkam", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"

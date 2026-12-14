@@ -1,0 +1,15 @@
+id: project-words-follow-the-project
+title: "A live project's words on the hub follow what the project publishes about itself"
+slug: "project-words-follow-the-project"
+order: 40
+priority: "p2"
+problem: "data/projects.toml types every curated project's tagline, summary and stack by hand, so they drift when the project changes: SIG's entry described the OSINT application after SIG became the owner's receptionist (branch fix/sig-entry)."
+outcome: "For a live project that publishes its own description as JSON, the refresh reads it with the commit it was served from, the hub derives the entry's words from it, and a --check refuses a stale copy; data/projects.toml types only the words no project publishes (I0007)."
+acceptance_criteria:
+  - "A project that publishes its description has no typed tagline, summary or stack in data/projects.toml, and its card shows the published words in en and cs."
+  - "The derive --check fails when the snapshot of a published description and the derived pages disagree."
+validation:
+  - "node scripts/check-data.mjs"
+evidence_required:
+  - "milestone_verified"
+created_at: "2026-12-14"

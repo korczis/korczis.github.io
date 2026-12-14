@@ -44,7 +44,7 @@ GitLab Pages is part of 2 of my public repositories, from 2024 to 2026.
 
 What it was for: [Web](@/projects/web.md) (2).
 
-Most recently: [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production; [korczis.gitlab.io](@/work/korczis-gitlab-io.md).
+Most recently: [korczis.gitlab.io](@/work/korczis-gitlab-io.md); [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.
 
 1 of these projects runs as a live site.
 

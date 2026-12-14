@@ -4,7 +4,7 @@ title = "Catharsis as a Service"
 description = "An emotional state transition endpoint. Active in the last 12 months; media and art."
 template = "work.html"
 weight = 15
-updated = "2026-11-16T19:15:38Z"
+updated = "2026-12-13T00:58:25Z"
 
 [taxonomies]
 tags = ["Media and art", "HTML", "Python", "JavaScript"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Catharsis as a Service** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [HTML](@/glossary/html.md) (34.3 %), with [Python](@/glossary/python.md), [JavaScript](@/glossary/javascript.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 14 September 2026; its latest [commit](@/glossary/commit.md) is from 16 November 2026. It reads “<span data-verbatim>Merge pull request \#3 from korczis/dependabot/npm\_and\_yarn/frontend-aae4353420</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 14 September 2026; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#6 from korczis/fix/mesh-join</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/catharsis-as-a-service/>.
 
@@ -53,4 +53,4 @@ Its dossier, inferred from its files, relates it to [Kompendium](@/work/kompendi
 
 The dossiers of [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md), [Sonic Playground](@/work/sonic-playground.md) and [the-psycho](@/work/the-psycho.md) name it as related.
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 27 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

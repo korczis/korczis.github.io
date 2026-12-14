@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Databázová sada nástrojů Elixiru: schémata, changesety ověřující data, skládatelné dotazy a migrace, nejčastěji nad PostgreSQL."
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
-pages = ["skills/data-integration.cs.md", "skills/media-forensics.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/prismatic.cs.md", "work/sig.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md"]
-related = ["elixir", "postgresql", "commit", "javascript", "open-source", "phoenix", "repository", "css"]
+pages = ["skills/compliance-mapping.cs.md", "skills/data-integration.cs.md", "skills/geospatial-analysis.cs.md", "skills/media-forensics.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/prismatic.cs.md", "work/sig.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md"]
+related = ["elixir", "javascript", "postgresql", "commit", "open-source", "phoenix", "repository", "css"]
 og_title = "Ecto: slovník"
 og_image = "og/cs-glossary-ecto.png"
 keywords = ["Ecto", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,8 +44,8 @@ Ecto je součástí 9 mých veřejných repozitářů, od roku 2017 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (2), [Web](@/projects/web.cs.md) (2) a [Data a GIS](@/projects/data.cs.md) (1).
 
-Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [the-psycho](@/work/the-psycho.cs.md); [llm](@/work/llm.cs.md).
+Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [llm](@/work/llm.cs.md); [prismatic](@/work/prismatic.cs.md).
 
-1 z těchto projektů běží jako živý web.
+2 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Ecto používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Ecto s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

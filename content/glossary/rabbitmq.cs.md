@@ -40,10 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-RabbitMQ je součástí 7 mých veřejných repozitářů, od roku 2012 do 2025.
+RabbitMQ je součástí 7 mých veřejných repozitářů, od roku 2012 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (3), [Systémy a infrastruktura](@/projects/systems.cs.md) (2) a [Nástroje](@/projects/tools.cs.md) (2).
 
-Naposledy: [docks](@/work/docks.cs.md); [microcrawler-elixir](@/work/microcrawler-elixir.cs.md); [microcrawler-js](@/work/microcrawler-js.cs.md).
+Naposledy: [pdf\_renderer](@/work/pdf-renderer.cs.md); [docks](@/work/docks.cs.md); [microcrawler-elixir](@/work/microcrawler-elixir.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak RabbitMQ používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje RabbitMQ s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

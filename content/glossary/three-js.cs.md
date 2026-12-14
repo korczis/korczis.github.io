@@ -17,7 +17,7 @@ definition = "JavaScriptová 3D knihovna nad WebGL: scény, kamery, sítě, mate
 aliases = ["three.js"]
 reference = { title = "three.js manual", url = "https://threejs.org/manual/" }
 pages = ["work/algoglyph.cs.md", "work/ctu-cz.cs.md", "work/maze.cs.md", "work/sonic-playground.cs.md"]
-related = ["commit", "html", "javascript", "open-source", "repository", "data-visualisation", "shell", "apache-echarts"]
+related = ["commit", "html", "javascript", "open-source", "repository", "data-visualisation", "apache-echarts", "axe-core"]
 og_title = "Three.js: slovník"
 og_image = "og/cs-glossary-three-js.png"
 keywords = ["Three.js", "Technologie", "Slovník", "Tomáš Korčák"]

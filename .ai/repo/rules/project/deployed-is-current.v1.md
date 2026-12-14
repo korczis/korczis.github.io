@@ -39,9 +39,12 @@ In both cases every local gate was green, and the reader still saw something els
   - production serves it (`revision.txt`, or the Pages deployment's sha);
   - the production checks passed on it: this repository's Verify production job, or the
     project's own production Playwright suite.
-- `scripts/deployed.mjs` asks GitHub, for every live project in `data/projects.toml`, which
-  commit production was built from:
-  - for a workflow-built site, the latest github-pages deployment;
+- `scripts/deployed.mjs` asks, for every live project in `data/projects.toml`, which commit
+  production was built from:
+  - first production itself: the commit its `revision.txt` serves (40 hex digits). It outranks
+    GitHub's records: on 2026-12-11 algoglyph's latest github-pages deployment named a commit 273
+    behind the one its `revision.txt` served, and the check called a current site stale;
+  - for a workflow-built site without one, the latest github-pages deployment;
   - for a branch-built site, the trunk commit named by the deploy branch's head ("deploy: site
     from <sha>").
   It compares that commit with the trunk. A trunk ahead past `GRACE_HOURS` fails, counted from
@@ -51,14 +54,36 @@ In both cases every local gate was green, and the reader still saw something els
   judged" in every run, with that reason. It is never silently passed.
 - The Monitor runs the check daily, in a job of its own, so that no other check's timeout can
   cancel it. A failure is fixed by deploying, never by widening the grace.
+- Served is half of done. Each live project in `data/projects.toml` declares `verify`, the name
+  (a prefix, so matrix shards count) of the job that checks its production in a real browser, or
+  `verify_gap`, the reason it has none. `scripts/deployed.mjs` reads every workflow run of the
+  commit production serves and judges the newest one that ran that job: every matching job
+  green is "verified", running or queued is "verifying", and red, cancelled or never run fails,
+  as does a project that declares neither. The first live reading (2026-12-13) found U Tygra
+  "current" while the production check of the build it serves had failed ten days earlier, and
+  Sonic Playground serving a build whose shard 2 of Verify production failed.
+- Gaps are listed in every run and may not exceed `MAX_VERIFY_GAPS` (2 on 2026-12-13: 8 at
+  first; prismatic-site's deploy job was read again and found auditing production in Chromium,
+  and prismatic-flipperzero, crisis-map, maze-rs, gists-search and csv2psql gained a Verify
+  production job that passed on the commit they serve). A project that gains a production browser check moves from
+  `verify_gap` to `verify`, and the same change lowers the bound; the offline test refuses a
+  registry whose gap count differs from it.
+- The judgement is visible: every scheduled refresh runs `scripts/deployed.mjs --write
+  data/production.json`, and /production/ renders one row per live project with both verdicts and
+  the run that decided the second. The browser audit (`scripts/audit-ui.mjs`, check `production`)
+  reads each row back from the page in every language.
+- `scripts/check-live.mjs` reaches every live project as a reader does, in a real browser: from
+  its work page on production it clicks the link to the live site, and judges the served
+  `revision.txt` with the same verdict. After a deploy (`pages.yml`) the verdict is printed; in
+  the Monitor (`--commits`) a stale or unknown one fails.
 
 # Enforcement
 
 - `deployed-lib` (offline, `scripts/gates.mjs`) runs `scripts/check-deployed.mjs` under
   `node --test` at 100 % line coverage of `scripts/deployed.mjs`. The answers are recorded, and
-  every verdict is reached. Three planted defects each fail the tests: dating undeployed work by
-  the branch's oldest commit, a stale verdict that never fires, and counting every change as
-  documentation.
+  every verdict is reached. Four planted defects each fail the tests: dating undeployed work by
+  the branch's oldest commit, a stale verdict that never fires, counting every change as
+  documentation, and preferring GitHub's deployment record to the commit `revision.txt` serves.
 - `deployed` (online) runs in `monitor.yml`. Its first run, on 2026-12-03, failed on u-tygra
   only (18 commits, undeployed since 2026-03-22). Ten projects were current, two were deploying
   and two were published by hand.

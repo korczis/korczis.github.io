@@ -3,8 +3,8 @@
 title = "Gists search"
 description = "Prohledávatelný index nad zrcadlem mých GitHub gistů."
 template = "work.html"
-weight = 17
-updated = "2026-08-27T20:26:10Z"
+weight = 8
+updated = "2026-12-13T22:06:55Z"
 
 [taxonomies]
 tags = ["Nástroje", "Python", "JavaScript", "HTML"]
@@ -39,18 +39,18 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Gists search** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (58,5 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Just](@/glossary/just.cs.md).
+**Gists search** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (54,3 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Just](@/glossary/just.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 27. srpna 2026; poslední [commit](@/glossary/commit.cs.md) je z 27. srpna 2026. Zní „<span data-verbatim>docs(gists): add README, architecture doc and deploy recipe</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 27. srpna 2026; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#2 from korczis/fix/verify-waits-for-pages-build</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/gists-search/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gists-search).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [comtesse](@/work/comtesse.cs.md) (2025).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [astronomists](@/work/astronomists.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [csv2psql](@/work/csv2psql.cs.md) (2014–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [llm](@/work/llm.cs.md) a [meili\_rsex](@/work/meili-rsex.cs.md).
 
 Za související ho označují dossiery projektů [llm](@/work/llm.cs.md) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 6 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

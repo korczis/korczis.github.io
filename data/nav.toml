@@ -134,6 +134,16 @@ footer = true
 palette = true
 
 [[nav]]
+key = "nav_production"
+path = "/production/"
+icon = "check"
+badge = ""
+hint = "hint_production"
+sidebar = true
+footer = true
+palette = true
+
+[[nav]]
 key = "nav_quality"
 path = "/quality/"
 icon = "check"

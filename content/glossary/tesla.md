@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Tesla is part of 3 of my public repositories, from 2024 to 2025.
+Tesla is part of 3 of my public repositories, from 2024 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (1), [Science and visualisation](@/projects/science.md) (1) and [Tools](@/projects/tools.md) (1).
 

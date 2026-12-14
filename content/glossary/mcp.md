@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The Model Context Protocol: an open protocol through which AI applications reach tools and data."
 aliases = ["model-context-protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
-pages = ["_index.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/prismatic-majordomus.md"]
-related = ["ai-agent", "elixir", "flowbite-pro", "javascript", "rust", "github-pages", "html", "repository"]
+pages = ["_index.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/geospatial-analysis.md", "skills/orchestration.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/prismatic-majordomus.md", "work/sig.md"]
+related = ["javascript", "elixir", "ai-agent", "flowbite-pro", "html", "rust", "shell", "postgresql"]
 og_title = "MCP: glossary"
 og_image = "og/glossary-mcp.png"
 keywords = ["MCP", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-MCP is part of 2 of my public repositories, from 2026 to 2026.
+MCP is part of 4 of my public repositories, from 2026 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (1) and [Data and GIS](@/projects/data.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (2), [Data and GIS](@/projects/data.md) (1) and [Science and visualisation](@/projects/science.md) (1).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
 
-2 of these projects run as live sites.
+4 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses MCP: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links MCP to the repositories and to the other languages and technologies they use together.

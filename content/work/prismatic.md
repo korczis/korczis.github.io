@@ -3,7 +3,7 @@
 title = "prismatic"
 description = "Advanced AI Agent Framework with Enterprise-Grade BEAM VM Introspection and Consolidation Tools"
 template = "work.html"
-weight = 30
+weight = 35
 updated = "2025-08-04T17:45:57Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 24 July 2025; its late
 
 Its source is on [GitHub](https://github.com/korczis/prismatic).
 
-Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [Gists search](@/work/gists-search.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022).
+Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [Gists search](@/work/gists-search.md) (2026) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022).
 
 Its dossier, inferred from its files, relates it to [prismatic-blog](@/work/prismatic-blog.md) and [Majordomus](@/work/prismatic-majordomus.md).
 

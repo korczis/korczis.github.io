@@ -17,6 +17,7 @@ Every interface text in every language, one file per feature. npm run i18n write
 | `hire.toml` | Interface texts of /hire/ and of the availability signal (ADR 0007) |
 | `landing.toml` | Interface texts of the landing page (templates/index.html, rule project.landing-contract) |
 | `latest.toml` | The landing's "Latest activity" chapter (templates/index.html #latest, rule project.landing-contract) |
+| `production.toml` | The production of every live project (/production/, templates/production.html) |
 | `quality.toml` | The quality ratchet (/quality/, templates/quality.html, static/js/viz/ratchet.js) |
 | `readme.toml` | The live README card of a work page (templates/work.html, static/js/components/readme.js) |
 | `related-nav.toml` | The sidebar's "Related work" on a work page (templates/partials/sidebar.html) |

@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Cowboy je součástí 4 mých veřejných repozitářů, od roku 2019 do 2025.
+Cowboy je součástí 4 mých veřejných repozitářů, od roku 2019 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (4).
 

@@ -22,6 +22,7 @@ The Tera 2 templates Zola renders the pages with.
 | `interfaces.html` | Everything below is derived |
 | `palette.json` | The command palette's index, one per language (/palette.json, /cs/palette.json) |
 | `post.html` | One blog post (content/blog/&lt;slug>.md and its translation |
+| `production.html` | Every live project's production |
 | `projects.html` | Visuals after the summary, before the lists (one slot on every page) |
 | `quality.html` | The quality ratchet |
 | `repositories.html` |  |

@@ -17,7 +17,7 @@ definition = "Malá JavaScriptová knihovna pro interaktivní mapy: dlaždicové
 aliases = []
 reference = { title = "Leaflet documentation", url = "https://leafletjs.com/reference.html" }
 pages = ["skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/openttd-prismatic-bridge.cs.md"]
-related = ["flowbite-pro", "javascript", "commit", "css", "ecto", "elixir", "html", "mcp"]
+related = ["flowbite-pro", "javascript", "commit", "ecto", "elixir", "html", "mcp", "nominatim"]
 og_title = "Leaflet: slovník"
 og_image = "og/cs-glossary-leaflet.png"
 keywords = ["Leaflet", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ Leaflet je součástí 2 mých veřejných repozitářů, od roku 2026 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md); [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.
+Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

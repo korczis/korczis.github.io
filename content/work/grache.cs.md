@@ -3,7 +3,7 @@
 title = "grache"
 description = "grache: archivní projekt z kategorie Nástroje, hlavní jazyk Ruby, 2015; poslední commit 11. února 2015."
 template = "work.html"
-weight = 165
+weight = 168
 updated = "2015-02-11T17:33:55Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/grache) a [GitLab](https://gitlab.com/korczis/grache).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [json2csv](@/work/json2csv.cs.md) (2014–2015), [codecademy](@/work/codecademy.cs.md) (2014), [csv2psql](@/work/csv2psql.cs.md) (2014–2015) a [ares](@/work/ares.cs.md) (2012).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [json2csv](@/work/json2csv.cs.md) (2014–2015), [codecademy](@/work/codecademy.cs.md) (2014), [ares](@/work/ares.cs.md) (2012) a [zeman-ucet](@/work/zeman-ucet.cs.md) (2017).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [docker-gooddata-ruby](@/work/docker-gooddata-ruby.cs.md), [el-magico-cache](@/work/el-magico-cache.cs.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md) a [grache-test](@/work/grache-test.cs.md).
 

@@ -17,7 +17,7 @@ definition = "An Elixir library that describes a Phoenix API in OpenAPI 3, valid
 aliases = []
 reference = { title = "OpenApiSpex on HexDocs", url = "https://hexdocs.pm/open_api_spex/readme.html" }
 pages = ["work/el-magico-cache.md", "work/sig.md"]
-related = ["commit", "dockerfile", "elixir", "fly-io", "open-source", "repository", "shell", "ai-agent"]
+related = ["commit", "dockerfile", "elixir", "fly-io", "html", "open-source", "repository", "shell"]
 og_title = "OpenApiSpex: glossary"
 og_image = "og/glossary-open-api-spex.png"
 keywords = ["OpenApiSpex", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,6 +44,8 @@ OpenApiSpex is part of 2 of my public repositories, from 2023 to 2026.
 
 What it was for: [AI engineering](@/projects/ai.md) (1) and [Tools](@/projects/tools.md) (1).
 
-Most recently: [sig](@/work/sig.md): distributed cognitive framework in Elixir/OTP; [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
+Most recently: [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses OpenApiSpex: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links OpenApiSpex to the repositories and to the other languages and technologies they use together.

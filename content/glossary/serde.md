@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-serde is part of 4 of my public repositories, from 2016 to 2025.
+serde is part of 4 of my public repositories, from 2016 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (2), [Data and GIS](@/projects/data.md) (1) and [Science and visualisation](@/projects/science.md) (1).
 
-Most recently: [rocksdb\_indexer](@/work/rocksdb-indexer.md); [maze-rs](@/work/maze-rs.md): Maze generation algorithms from the book, in Rust; [sli2dli](@/work/sli2dli.md): SLI to DLI implementation written in rust. Nothing more, nothing less.
+Most recently: [maze-rs](@/work/maze-rs.md): Maze generation algorithms from the book, in Rust; [rocksdb\_indexer](@/work/rocksdb-indexer.md); [sli2dli](@/work/sli2dli.md): SLI to DLI implementation written in rust. Nothing more, nothing less.
 
 1 of these projects runs as a live site.
 

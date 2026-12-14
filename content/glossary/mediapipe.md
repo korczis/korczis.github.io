@@ -17,7 +17,7 @@ definition = "Google's on-device machine-learning pipelines; its Pose Landmarker
 aliases = ["Pose Landmarker", "BlazePose"]
 reference = { title = "MediaPipe Pose Landmarker", url = "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker" }
 pages = ["projects/science.md", "work/prismatic-boxer.md"]
-related = ["alpine-js", "apache-echarts", "data-visualisation", "flowbite-pro", "p5-js", "repository", "rust", "typescript"]
+related = ["alpine-js", "apache-echarts", "data-visualisation", "flowbite-pro", "javascript", "p5-js", "repository", "rust"]
 og_title = "MediaPipe: glossary"
 og_image = "og/glossary-mediapipe.png"
 keywords = ["MediaPipe", "Technology", "Glossary", "Tomas Korcak"]

@@ -3,7 +3,7 @@
 title = "maze-js"
 description = "Maze. Archive, 2016; science and visualisation. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 112
+weight = 117
 updated = "2016-11-18T15:50:18Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 18 November 2016; its 
 
 Its source is on [GitHub](https://github.com/korczis/maze-js) and [GitLab](https://gitlab.com/korczis/maze-js).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze-rs](@/work/maze-rs.md) (2016), [maze](@/work/maze.md) (2016), [graph-flow](@/work/graph-flow.md) (2017) and [haskell-world](@/work/haskell-world.md) (2016).
+Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [graph-flow](@/work/graph-flow.md) (2017), [haskell-world](@/work/haskell-world.md) (2016) and [big-png](@/work/big-png.md) (2015).
 
 Its dossier, inferred from its files, relates it to [maze](@/work/maze.md) and [maze-rs](@/work/maze-rs.md).
 

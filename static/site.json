@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-06T18:37:45Z",
-  "index": "2026-12-06T19:22:31Z"
+  "snapshot": "2026-12-14T16:06:42Z",
+  "index": "2026-12-14T16:15:23Z"
  },
  "pages": [
   {
@@ -4765,6 +4765,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/production/",
+   "lang": "cs",
+   "title": "Produkce · Tomas Korcak",
+   "description": "Každý živý projekt: commit, který jeho produkce servíruje, proti trunku, a zda na něm prošla kontrola ve skutečném prohlížeči.",
+   "type": "about",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-production.png",
+   "keywords": [
+    "produkce",
+    "nasazení",
+    "průběžné doručování",
+    "Playwright",
+    "GitHub Pages",
+    "end-to-end testy"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/projects/",
    "lang": "cs",
    "title": "Projekty · Tomas Korcak",
@@ -4793,8 +4810,9 @@
    "keywords": [
     "Inženýrství AI",
     "Majordomus",
+    "SIG",
     "llm",
-    "sig",
+    "znojemska-trzni-ochrana",
     "edna",
     "cognitive-reasoning",
     "Tomáš Korčák"
@@ -4812,12 +4830,12 @@
     "Data a GIS",
     "Data Atlas",
     "Crisis map",
+    "homenet-public",
+    "kuzu-ex",
     "apollo-crawler-extension",
     "microcrawler",
     "microcrawler-browser",
     "microcrawler-crawler-bam-brno-cz",
-    "microcrawler-crawler-all",
-    "microcrawler-crawler-base",
     "Tomáš Korčák"
    ]
   },
@@ -4912,6 +4930,7 @@
     "Oscilla",
     "Prismatic BoxER",
     "algoglyph",
+    "waveglass",
     "maze-rs",
     "big-png",
     "distance-calculator",
@@ -4974,12 +4993,12 @@
     "Gists search",
     "json2csv",
     "csv2psql",
-    "astronomists",
     "vomaste.cz",
     "the-psycho",
-    "tinder-nomics",
-    "prism",
-    "past",
+    "simple_geocoder",
+    "job-processor",
+    "dispatcher",
+    "pdf_renderer",
     "Tomáš Korčák"
    ]
   },
@@ -4995,10 +5014,10 @@
     "Web",
     "U Tygra",
     "korczis.github.io",
+    "korczis.gitlab.io",
     "ApolloCrawler-github-io",
     "korczis-com",
     "korczis-github-com",
-    "korczis.gitlab.io",
     "nestravenkam",
     "Tomáš Korčák"
    ]
@@ -5811,22 +5830,22 @@
   {
    "url": "https://korczis.github.io/cs/work/",
    "lang": "cs",
-   "title": "Práce: 208 projektů od roku 2012 · Tomáš Korčák",
-   "description": "208 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 46 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
+   "title": "Práce: 211 projektů od roku 2012 · Tomáš Korčák",
+   "description": "211 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 51 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-work.png",
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "prismatic-boxer",
-    "prismatic-majordomus",
-    "algoglyph",
+    "waveglass",
     "sonic-playground",
+    "oscilla",
+    "prismatic-majordomus",
     "korczis.github.io",
-    "u-tygra",
-    "prismatic-site",
-    "prismatic-flipperzero"
+    "csv2psql",
+    "maze-rs",
+    "gists-search"
    ]
   },
   {
@@ -6555,7 +6574,7 @@
   {
    "url": "https://korczis.github.io/cs/work/csv2psql/",
    "lang": "cs",
-   "title": "csv2psql: CSV do SQL příkazů pro PostgreSQL, 2014–2015 · Tomáš Korčák",
+   "title": "csv2psql: CSV do SQL příkazů pro PostgreSQL, 2014–2026 · Tomáš Korčák",
    "description": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
    "type": "project",
    "category": "tools",
@@ -6564,8 +6583,9 @@
     "csv2psql",
     "Nástroje",
     "Ruby",
-    "HTML",
-    "2014–2015",
+    "CSS",
+    "JavaScript",
+    "2014–2026",
     "GitHub",
     "GitLab",
     "Tomáš Korčák",
@@ -7352,6 +7372,26 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/work/homenet-public/",
+   "lang": "cs",
+   "title": "homenet-public: Data a GIS, JavaScript, 2026 · Tomáš Korčák",
+   "description": "homenet-public: projekt z kategorie Data a GIS, hlavní jazyk JavaScript, poslední commit 13. prosince 2026.",
+   "type": "project",
+   "category": "data",
+   "og_image": "https://korczis.github.io/og/cs-work-homenet-public.png",
+   "keywords": [
+    "homenet-public",
+    "Data a GIS",
+    "JavaScript",
+    "Shell",
+    "CSS",
+    "2026",
+    "GitHub",
+    "Tomáš Korčák",
+    "korczis"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/work/hydra/",
    "lang": "cs",
    "title": "hydra: Knihovny, Elixir, 2019 · Tomáš Korčák",
@@ -7648,7 +7688,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 4. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 14. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -7956,8 +7996,8 @@
   {
    "url": "https://korczis.github.io/cs/work/maze-rs/",
    "lang": "cs",
-   "title": "maze-rs: Bludiště pro programátory, v Rustu, 2016 · Tomáš Korčák",
-   "description": "Bludiště pro programátory, v Rustu. Archiv, 2016; věda a vizualizace.",
+   "title": "maze-rs: Bludiště pro programátory, v Rustu, 2016–2026 · Tomáš Korčák",
+   "description": "Bludiště pro programátory, v Rustu. Aktivní za posledních 12 měsíců; věda a vizualizace.",
    "type": "project",
    "category": "science",
    "og_image": "https://korczis.github.io/og/cs-work-maze-rs.png",
@@ -7965,8 +8005,9 @@
     "maze-rs",
     "Věda a vizualizace",
     "Rust",
+    "JavaScript",
     "HTML",
-    "2016",
+    "2016–2026",
     "GitHub",
     "GitLab",
     "Tomáš Korčák",
@@ -8762,6 +8803,8 @@
     "prismatic-boxer",
     "Věda a vizualizace",
     "TypeScript",
+    "JavaScript",
+    "Rust",
     "boxing",
     "fitness",
     "github-pages",
@@ -9172,24 +9215,24 @@
   {
    "url": "https://korczis.github.io/cs/work/sig/",
    "lang": "cs",
-   "title": "sig: Inženýrství AI, Elixir, 2025–2026 · Tomáš Korčák",
-   "description": "sig: projekt z kategorie Inženýrství AI, hlavní jazyk Elixir, poslední commit 4. února 2026.",
+   "title": "SIG: Inženýrství AI, Elixir, 2026 · Tomáš Korčák",
+   "description": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte…",
    "type": "project",
    "category": "ai",
    "og_image": "https://korczis.github.io/og/cs-work-sig.png",
    "keywords": [
-    "sig",
+    "SIG",
     "Inženýrství AI",
     "Elixir",
-    "HTML+EEX",
+    "Rust",
     "Shell",
-    "AI",
-    "Knowledge representation and reasoning",
-    "LLMs",
-    "cognitive-science",
-    "multi-agent-systems",
-    "2025–2026",
-    "GitLab",
+    "blackboard",
+    "czech",
+    "multi-agent",
+    "osint",
+    "phoenix-liveview",
+    "2026",
+    "GitHub",
     "Tomáš Korčák",
     "korczis"
    ]
@@ -9781,6 +9824,32 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/work/waveglass/",
+   "lang": "cs",
+   "title": "waveglass: Věda a vizualizace, JavaScript, 2026 · Tomáš Korčák",
+   "description": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API…",
+   "type": "project",
+   "category": "science",
+   "og_image": "https://korczis.github.io/og/cs-work-waveglass.png",
+   "keywords": [
+    "waveglass",
+    "Věda a vizualizace",
+    "JavaScript",
+    "Python",
+    "HTML",
+    "echarts",
+    "fm-radio",
+    "hackrf",
+    "mcp",
+    "sdr",
+    "soapysdr",
+    "2026",
+    "GitHub",
+    "Tomáš Korčák",
+    "korczis"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/work/web-spa/",
    "lang": "cs",
    "title": "web-spa: Web, JavaScript, 2017 · Tomáš Korčák",
@@ -9902,6 +9971,26 @@
     "2016",
     "GitHub",
     "GitLab",
+    "Tomáš Korčák",
+    "korczis"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/",
+   "lang": "cs",
+   "title": "znojemska-trzni-ochrana: Inženýrství AI, 2026 · Tomáš Korčák",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "type": "project",
+   "category": "ai",
+   "og_image": "https://korczis.github.io/og/cs-work-znojemska-trzni-ochrana.png",
+   "keywords": [
+    "znojemska-trzni-ochrana",
+    "Inženýrství AI",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "2026",
+    "GitHub",
     "Tomáš Korčák",
     "korczis"
    ]
@@ -14245,6 +14334,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/production/",
+   "lang": "en",
+   "title": "Production · Tomas Korcak",
+   "description": "Every live project: the commit its production serves against its trunk, and whether a check in a real browser passed on that commit.",
+   "type": "about",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/production.png",
+   "keywords": [
+    "production",
+    "deployment",
+    "continuous delivery",
+    "Playwright",
+    "GitHub Pages",
+    "end-to-end testing"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/projects/",
    "lang": "en",
    "title": "Projects · Tomas Korcak",
@@ -14273,8 +14379,9 @@
    "keywords": [
     "AI engineering",
     "Majordomus",
+    "SIG",
     "llm",
-    "sig",
+    "znojemska-trzni-ochrana",
     "edna",
     "cognitive-reasoning",
     "Tomas Korcak"
@@ -14292,12 +14399,12 @@
     "Data and GIS",
     "Data Atlas",
     "Crisis map",
+    "homenet-public",
+    "kuzu-ex",
     "apollo-crawler-extension",
     "microcrawler",
     "microcrawler-browser",
     "microcrawler-crawler-bam-brno-cz",
-    "microcrawler-crawler-all",
-    "microcrawler-crawler-base",
     "Tomas Korcak"
    ]
   },
@@ -14392,6 +14499,7 @@
     "Oscilla",
     "Prismatic BoxER",
     "algoglyph",
+    "waveglass",
     "maze-rs",
     "big-png",
     "distance-calculator",
@@ -14454,12 +14562,12 @@
     "Gists search",
     "json2csv",
     "csv2psql",
-    "astronomists",
     "vomaste.cz",
     "the-psycho",
-    "tinder-nomics",
-    "prism",
-    "past",
+    "simple_geocoder",
+    "job-processor",
+    "dispatcher",
+    "pdf_renderer",
     "Tomas Korcak"
    ]
   },
@@ -14475,10 +14583,10 @@
     "Web",
     "U Tygra",
     "korczis.github.io",
+    "korczis.gitlab.io",
     "ApolloCrawler-github-io",
     "korczis-com",
     "korczis-github-com",
-    "korczis.gitlab.io",
     "nestravenkam",
     "Tomas Korcak"
    ]
@@ -15291,22 +15399,22 @@
   {
    "url": "https://korczis.github.io/work/",
    "lang": "en",
-   "title": "Work: 208 projects since 2012 · Tomas Korcak",
-   "description": "All 208 original repositories on GitHub and GitLab since 2012, each with its own page: 46 active in the last 48 months, the rest as dated archive.",
+   "title": "Work: 211 projects since 2012 · Tomas Korcak",
+   "description": "All 211 original repositories on GitHub and GitLab since 2012, each with its own page: 51 active in the last 48 months, the rest as dated archive.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/work.png",
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "prismatic-boxer",
-    "prismatic-majordomus",
-    "algoglyph",
+    "waveglass",
     "sonic-playground",
+    "oscilla",
+    "prismatic-majordomus",
     "korczis.github.io",
-    "u-tygra",
-    "prismatic-site",
-    "prismatic-flipperzero"
+    "csv2psql",
+    "maze-rs",
+    "gists-search"
    ]
   },
   {
@@ -16035,8 +16143,8 @@
   {
    "url": "https://korczis.github.io/work/csv2psql/",
    "lang": "en",
-   "title": "csv2psql: Tools in Ruby, 2014–2015 · Tomas Korcak",
-   "description": "CSV into SQL statements for PostgreSQL. Archive, 2014–2015; tools.",
+   "title": "csv2psql: Tools in Ruby, 2014–2026 · Tomas Korcak",
+   "description": "CSV into SQL statements for PostgreSQL. Active in the last 12 months; tools.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/work-csv2psql.png",
@@ -16044,8 +16152,9 @@
     "csv2psql",
     "Tools",
     "Ruby",
-    "HTML",
-    "2014–2015",
+    "CSS",
+    "JavaScript",
+    "2014–2026",
     "GitHub",
     "GitLab",
     "Tomas Korcak",
@@ -16832,6 +16941,26 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/work/homenet-public/",
+   "lang": "en",
+   "title": "homenet-public: Data and GIS in JavaScript, 2026 · Tomas Korcak",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "type": "project",
+   "category": "data",
+   "og_image": "https://korczis.github.io/og/work-homenet-public.png",
+   "keywords": [
+    "homenet-public",
+    "Data and GIS",
+    "JavaScript",
+    "Shell",
+    "CSS",
+    "2026",
+    "GitHub",
+    "Tomas Korcak",
+    "korczis"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/work/hydra/",
    "lang": "en",
    "title": "hydra: Libraries in Elixir, 2019 · Tomas Korcak",
@@ -17436,8 +17565,8 @@
   {
    "url": "https://korczis.github.io/work/maze-rs/",
    "lang": "en",
-   "title": "maze-rs: Mazes for Programmers, in Rust, 2016 · Tomas Korcak",
-   "description": "Mazes for Programmers, in Rust. Archive, 2016; science and visualisation.",
+   "title": "maze-rs: Mazes for Programmers, in Rust, 2016–2026 · Tomas Korcak",
+   "description": "Mazes for Programmers, in Rust. Active in the last 12 months; science and visualisation.",
    "type": "project",
    "category": "science",
    "og_image": "https://korczis.github.io/og/work-maze-rs.png",
@@ -17445,8 +17574,9 @@
     "maze-rs",
     "Science and visualisation",
     "Rust",
+    "JavaScript",
     "HTML",
-    "2016",
+    "2016–2026",
     "GitHub",
     "GitLab",
     "Tomas Korcak",
@@ -18242,6 +18372,8 @@
     "prismatic-boxer",
     "Science and visualisation",
     "TypeScript",
+    "JavaScript",
+    "Rust",
     "boxing",
     "fitness",
     "github-pages",
@@ -18652,24 +18784,24 @@
   {
    "url": "https://korczis.github.io/work/sig/",
    "lang": "en",
-   "title": "sig: AI engineering in Elixir, 2025–2026 · Tomas Korcak",
-   "description": "distributed cognitive framework in Elixir/OTP. Active in the last 12 months; ai engineering.",
+   "title": "SIG: AI engineering in Elixir, 2026 · Tomas Korcak",
+   "description": "A receptionist that answers from the projects' own records, every fact with its file.",
    "type": "project",
    "category": "ai",
    "og_image": "https://korczis.github.io/og/work-sig.png",
    "keywords": [
-    "sig",
+    "SIG",
     "AI engineering",
     "Elixir",
-    "HTML+EEX",
+    "Rust",
     "Shell",
-    "AI",
-    "Knowledge representation and reasoning",
-    "LLMs",
-    "cognitive-science",
-    "multi-agent-systems",
-    "2025–2026",
-    "GitLab",
+    "blackboard",
+    "czech",
+    "multi-agent",
+    "osint",
+    "phoenix-liveview",
+    "2026",
+    "GitHub",
     "Tomas Korcak",
     "korczis"
    ]
@@ -19261,6 +19393,32 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/work/waveglass/",
+   "lang": "en",
+   "title": "waveglass: Science and visualisation, 2026 · Tomas Korcak",
+   "description": "A software-defined radio in the browser: WFM, NFM and AM you can hear.",
+   "type": "project",
+   "category": "science",
+   "og_image": "https://korczis.github.io/og/work-waveglass.png",
+   "keywords": [
+    "waveglass",
+    "Science and visualisation",
+    "JavaScript",
+    "Python",
+    "HTML",
+    "echarts",
+    "fm-radio",
+    "hackrf",
+    "mcp",
+    "sdr",
+    "soapysdr",
+    "2026",
+    "GitHub",
+    "Tomas Korcak",
+    "korczis"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/work/web-spa/",
    "lang": "en",
    "title": "web-spa: Web in JavaScript, 2017 · Tomas Korcak",
@@ -19385,6 +19543,26 @@
     "Tomas Korcak",
     "korczis"
    ]
+  },
+  {
+   "url": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+   "lang": "en",
+   "title": "znojemska-trzni-ochrana: AI engineering, 2026 · Tomas Korcak",
+   "description": "znojemska-trzni-ochrana: a project in AI engineering, main language JavaScript, last commit on 12 December 2026.",
+   "type": "project",
+   "category": "ai",
+   "og_image": "https://korczis.github.io/og/work-znojemska-trzni-ochrana.png",
+   "keywords": [
+    "znojemska-trzni-ochrana",
+    "AI engineering",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "2026",
+    "GitHub",
+    "Tomas Korcak",
+    "korczis"
+   ]
   }
  ],
  "categories": [
@@ -19393,14 +19571,14 @@
    "name": "AI engineering",
    "description": "Supervision for AI coding agents: one policy for every tool, scoped tasks, and work that lands only when it is proven.",
    "url": "https://korczis.github.io/projects/ai/",
-   "repositories": 5
+   "repositories": 6
   },
   {
    "key": "science",
    "name": "Science and visualisation",
    "description": "Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.",
    "url": "https://korczis.github.io/projects/science/",
-   "repositories": 13
+   "repositories": 14
   },
   {
    "key": "knowledge",
@@ -19414,7 +19592,7 @@
    "name": "Data and GIS",
    "description": "Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry.",
    "url": "https://korczis.github.io/projects/data/",
-   "repositories": 49
+   "repositories": 50
   },
   {
    "key": "media",
@@ -19526,6 +19704,22 @@
    ]
   },
   {
+   "name": "waveglass",
+   "repo": "https://github.com/korczis/waveglass",
+   "url": "https://korczis.github.io/projects/?project=waveglass",
+   "site": "https://korczis.github.io/waveglass/",
+   "category": "science",
+   "tagline": "A software-defined radio in the browser: WFM, NFM and AM you can hear.",
+   "stack": [
+    "Python",
+    "JavaScript",
+    "Rust",
+    "WebAssembly",
+    "Apache ECharts",
+    "Flowbite Pro"
+   ]
+  },
+  {
    "name": "Kompendium",
    "repo": "https://github.com/korczis/kompendium-epistemicke-anihilace",
    "url": "https://korczis.github.io/projects/?project=kompendium-epistemicke-anihilace",
@@ -19610,6 +19804,20 @@
     "Apache ECharts",
     "Alpine.js",
     "Flowbite Pro"
+   ]
+  },
+  {
+   "name": "SIG",
+   "repo": "https://github.com/korczis/sig",
+   "url": "https://korczis.github.io/projects/?project=sig",
+   "site": "https://korczis.github.io/sig/",
+   "category": "ai",
+   "tagline": "A receptionist that answers from the projects' own records, every fact with its file.",
+   "stack": [
+    "Rust",
+    "WebAssembly",
+    "Rhai",
+    "MCP"
    ]
   },
   {
@@ -19700,21 +19908,42 @@
  ],
  "repositories": [
   {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/prismatic-boxer/",
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
    "pages": {
-    "en": "https://korczis.github.io/work/prismatic-boxer/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
    },
-   "github": "https://github.com/korczis/prismatic-boxer",
+   "github": "https://github.com/korczis/prismatic-majordomus",
    "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "created": "2026-12-06T16:52:20Z",
-   "active": "2026-12-06T19:13:19Z",
-   "last_commit": "2026-12-06T18:36:29Z",
+   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-14T16:06:59Z",
+   "last_commit": "2026-12-14T11:03:27Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/waveglass/",
+   "pages": {
+    "en": "https://korczis.github.io/work/waveglass/",
+    "cs": "https://korczis.github.io/cs/work/waveglass/"
+   },
+   "github": "https://github.com/korczis/waveglass",
+   "gitlab": null,
+   "site": "https://korczis.github.io/waveglass/",
+   "created": "2026-12-13T20:59:22Z",
+   "active": "2026-12-14T16:04:57Z",
+   "last_commit": "2026-12-14T16:13:00Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19734,32 +19963,32 @@
    "gitlab": null,
    "site": "https://korczis.github.io/sonic-playground/",
    "created": "2026-11-12T00:48:36Z",
-   "active": "2026-12-06T18:54:14Z",
-   "last_commit": "2026-12-04T19:55:36Z",
+   "active": "2026-12-14T15:59:26Z",
+   "last_commit": "2026-12-14T15:59:26Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
   },
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "name": "oscilla",
+   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/oscilla/",
    "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    "en": "https://korczis.github.io/work/oscilla/",
+    "cs": "https://korczis.github.io/cs/work/oscilla/"
    },
-   "github": "https://github.com/korczis/prismatic-majordomus",
+   "github": "https://github.com/korczis/oscilla",
    "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-06T18:39:24Z",
-   "last_commit": "2026-12-06T17:21:06Z",
+   "site": "https://korczis.github.io/oscilla/",
+   "created": "2026-10-01T21:05:33Z",
+   "active": "2026-12-14T15:46:34Z",
+   "last_commit": "2026-12-14T15:44:22Z",
    "period": 12,
    "archive": false,
-   "stars": 1,
+   "stars": 2,
    "supervised": true
   },
   {
@@ -19776,8 +20005,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-06T09:31:32Z",
-   "last_commit": "2026-12-06T09:31:28Z",
+   "active": "2026-12-14T13:24:37Z",
+   "last_commit": "2026-12-13T06:38:21Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19797,12 +20026,75 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-04T17:32:45Z",
-   "last_commit": "2026-12-04T17:32:42Z",
+   "active": "2026-12-14T07:05:03Z",
+   "last_commit": "2026-12-14T05:32:33Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
+  },
+  {
+   "name": "maze-rs",
+   "description": "Maze for Programmers (Rust)",
+   "language": "Rust",
+   "category": "science",
+   "page": "https://korczis.github.io/work/maze-rs/",
+   "pages": {
+    "en": "https://korczis.github.io/work/maze-rs/",
+    "cs": "https://korczis.github.io/cs/work/maze-rs/"
+   },
+   "github": "https://github.com/korczis/maze-rs",
+   "gitlab": "https://gitlab.com/korczis/maze-rs",
+   "site": "https://korczis.github.io/maze-rs/",
+   "created": "2016-11-11T16:45:18Z",
+   "active": "2026-12-13T22:08:20Z",
+   "last_commit": "2026-12-13T22:06:58Z",
+   "period": 12,
+   "archive": false,
+   "stars": 8,
+   "supervised": false
+  },
+  {
+   "name": "csv2psql",
+   "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+   "language": "Ruby",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/csv2psql/",
+   "pages": {
+    "en": "https://korczis.github.io/work/csv2psql/",
+    "cs": "https://korczis.github.io/cs/work/csv2psql/"
+   },
+   "github": "https://github.com/korczis/csv2psql",
+   "gitlab": "https://gitlab.com/korczis/csv2psql",
+   "site": "https://korczis.github.io/csv2psql/",
+   "created": "2014-08-31T00:01:40Z",
+   "active": "2026-12-13T22:07:54Z",
+   "last_commit": "2026-12-13T22:07:03Z",
+   "period": 12,
+   "archive": false,
+   "stars": 5,
+   "supervised": false
+  },
+  {
+   "name": "gists-search",
+   "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
+   "language": "Python",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/gists-search/",
+   "pages": {
+    "en": "https://korczis.github.io/work/gists-search/",
+    "cs": "https://korczis.github.io/cs/work/gists-search/"
+   },
+   "github": "https://github.com/korczis/gists-search",
+   "gitlab": null,
+   "site": "https://korczis.github.io/gists-search/",
+   "created": "2026-08-27T20:23:18Z",
+   "active": "2026-12-13T22:07:45Z",
+   "last_commit": "2026-12-13T22:06:55Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
   },
   {
    "name": "u-tygra",
@@ -19818,8 +20110,491 @@
    "gitlab": "https://gitlab.com/korczis/u-tygra",
    "site": "https://korczis.github.io/u-tygra/",
    "created": "2024-12-27T03:22:04Z",
-   "active": "2026-12-03T16:52:31Z",
-   "last_commit": "2026-12-03T16:52:28Z",
+   "active": "2026-12-13T21:59:50Z",
+   "last_commit": "2026-12-13T21:59:47Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "sig",
+   "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
+   "language": "Elixir",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/sig/",
+   "pages": {
+    "en": "https://korczis.github.io/work/sig/",
+    "cs": "https://korczis.github.io/cs/work/sig/"
+   },
+   "github": "https://github.com/korczis/sig",
+   "gitlab": null,
+   "site": "https://korczis.github.io/sig/",
+   "created": "2026-12-11T14:26:51Z",
+   "active": "2026-12-13T21:10:20Z",
+   "last_commit": "2026-12-13T21:10:18Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "crisis-map",
+   "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+   "language": "Elixir",
+   "category": "data",
+   "page": "https://korczis.github.io/work/crisis-map/",
+   "pages": {
+    "en": "https://korczis.github.io/work/crisis-map/",
+    "cs": "https://korczis.github.io/cs/work/crisis-map/"
+   },
+   "github": "https://github.com/korczis/crisis-map",
+   "gitlab": null,
+   "site": "https://korczis.github.io/crisis-map/",
+   "created": "2026-09-08T00:27:41Z",
+   "active": "2026-12-13T21:03:44Z",
+   "last_commit": "2026-12-13T21:03:44Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "prismatic-flipperzero",
+   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
+   "language": "C",
+   "category": "knowledge",
+   "page": "https://korczis.github.io/work/prismatic-flipperzero/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-flipperzero/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-flipperzero/"
+   },
+   "github": "https://github.com/korczis/prismatic-flipperzero",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-flipperzero/",
+   "created": "2026-11-25T03:06:03Z",
+   "active": "2026-12-13T21:03:40Z",
+   "last_commit": "2026-12-13T21:03:40Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "category": "data",
+   "page": "https://korczis.github.io/work/homenet-public/",
+   "pages": {
+    "en": "https://korczis.github.io/work/homenet-public/",
+    "cs": "https://korczis.github.io/cs/work/homenet-public/"
+   },
+   "github": "https://github.com/korczis/homenet-public",
+   "gitlab": null,
+   "site": "https://korczis.github.io/homenet-public/",
+   "created": "2026-12-13T16:00:05Z",
+   "active": "2026-12-13T20:57:15Z",
+   "last_commit": "2026-12-13T20:57:12Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/prismatic-boxer/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-boxer/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
+   },
+   "github": "https://github.com/korczis/prismatic-boxer",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "created": "2026-12-06T16:52:20Z",
+   "active": "2026-12-13T19:23:04Z",
+   "last_commit": "2026-12-13T00:16:59Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "catharsis-as-a-service",
+   "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
+   "language": "HTML",
+   "category": "media",
+   "page": "https://korczis.github.io/work/catharsis-as-a-service/",
+   "pages": {
+    "en": "https://korczis.github.io/work/catharsis-as-a-service/",
+    "cs": "https://korczis.github.io/cs/work/catharsis-as-a-service/"
+   },
+   "github": "https://github.com/korczis/catharsis-as-a-service",
+   "gitlab": null,
+   "site": "https://korczis.github.io/catharsis-as-a-service/",
+   "created": "2026-09-14T09:54:06Z",
+   "active": "2026-12-13T05:19:00Z",
+   "last_commit": "2026-12-13T00:58:25Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.gitlab.io",
+   "description": null,
+   "language": "CSS",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-gitlab-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-gitlab-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-gitlab-io/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/korczis.gitlab.io",
+   "site": null,
+   "created": "2025-08-22T17:57:54.670Z",
+   "active": "2026-12-13T02:47:17.345Z",
+   "last_commit": "2025-08-22T22:21:57.000+02:00",
+   "period": 24,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "vomaste.cz",
+   "description": null,
+   "language": "JavaScript",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/vomaste-cz/",
+   "pages": {
+    "en": "https://korczis.github.io/work/vomaste-cz/",
+    "cs": "https://korczis.github.io/cs/work/vomaste-cz/"
+   },
+   "github": "https://github.com/korczis/vomaste.cz",
+   "gitlab": null,
+   "site": null,
+   "created": "2026-07-21T08:54:25Z",
+   "active": "2026-12-13T01:23:17Z",
+   "last_commit": "2026-11-08T20:48:37Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "the-psycho",
+   "description": null,
+   "language": "Elixir",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/the-psycho/",
+   "pages": {
+    "en": "https://korczis.github.io/work/the-psycho/",
+    "cs": "https://korczis.github.io/cs/work/the-psycho/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/the-psycho",
+   "site": null,
+   "created": "2025-01-25T02:41:53.111Z",
+   "active": "2026-12-13T01:12:43.399Z",
+   "last_commit": "2026-02-05T00:37:05.000+01:00",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "simple_geocoder",
+   "description": null,
+   "language": "Elixir",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/simple-geocoder/",
+   "pages": {
+    "en": "https://korczis.github.io/work/simple-geocoder/",
+    "cs": "https://korczis.github.io/cs/work/simple-geocoder/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/simple_geocoder",
+   "site": null,
+   "created": "2024-04-23T21:19:13.755Z",
+   "active": "2026-12-13T01:11:57.456Z",
+   "last_commit": "2024-04-24T22:43:37.000+02:00",
+   "period": 48,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "openttd-prismatic-bridge",
+   "description": "REST/Swagger bridge onto OpenTTD's Admin Network, for prismatic-platform",
+   "language": "Python",
+   "category": "media",
+   "page": "https://korczis.github.io/work/openttd-prismatic-bridge/",
+   "pages": {
+    "en": "https://korczis.github.io/work/openttd-prismatic-bridge/",
+    "cs": "https://korczis.github.io/cs/work/openttd-prismatic-bridge/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/openttd-prismatic-bridge",
+   "site": null,
+   "created": "2026-07-23T22:00:54.776Z",
+   "active": "2026-12-13T01:07:24.560Z",
+   "last_commit": "2026-11-19T01:49:27.000+01:00",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "llm",
+   "description": "Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in Elixir/Ecto.",
+   "language": "Elixir",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/llm/",
+   "pages": {
+    "en": "https://korczis.github.io/work/llm/",
+    "cs": "https://korczis.github.io/cs/work/llm/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/llm",
+   "site": null,
+   "created": "2026-08-20T20:41:22.826Z",
+   "active": "2026-12-13T01:05:48.534Z",
+   "last_commit": "2026-08-21T15:01:31.000+02:00",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "kuzu-ex",
+   "description": null,
+   "language": "Elixir",
+   "category": "data",
+   "page": "https://korczis.github.io/work/kuzu-ex/",
+   "pages": {
+    "en": "https://korczis.github.io/work/kuzu-ex/",
+    "cs": "https://korczis.github.io/cs/work/kuzu-ex/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/kuzu-ex",
+   "site": null,
+   "created": "2024-10-24T15:38:17.529Z",
+   "active": "2026-12-13T01:04:06.468Z",
+   "last_commit": "2024-11-29T06:06:28.000+01:00",
+   "period": 48,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "job-processor",
+   "description": "This is a simple web service built with Elixir, Plug, and Cowboy that processes job tasks with dependencies and generates execution order and bash scripts.",
+   "language": "Elixir",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/job-processor/",
+   "pages": {
+    "en": "https://korczis.github.io/work/job-processor/",
+    "cs": "https://korczis.github.io/cs/work/job-processor/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/job-processor",
+   "site": null,
+   "created": "2024-08-01T10:19:22.386Z",
+   "active": "2026-12-13T01:03:15.214Z",
+   "last_commit": "2024-08-01T13:50:56.000+02:00",
+   "period": 48,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "dispatcher",
+   "description": null,
+   "language": "TypeScript",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/dispatcher/",
+   "pages": {
+    "en": "https://korczis.github.io/work/dispatcher/",
+    "cs": "https://korczis.github.io/cs/work/dispatcher/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/dispatcher",
+   "site": null,
+   "created": "2024-10-18T17:45:41.560Z",
+   "active": "2026-12-13T01:02:09.742Z",
+   "last_commit": "2024-10-19T17:37:57.000+02:00",
+   "period": 48,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "distance-calculator",
+   "description": null,
+   "language": "Elixir",
+   "category": "science",
+   "page": "https://korczis.github.io/work/distance-calculator/",
+   "pages": {
+    "en": "https://korczis.github.io/work/distance-calculator/",
+    "cs": "https://korczis.github.io/cs/work/distance-calculator/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/distance-calculator",
+   "site": null,
+   "created": "2024-03-20T11:21:50.379Z",
+   "active": "2026-12-13T00:58:45.349Z",
+   "last_commit": "2024-04-23T22:00:08.000+02:00",
+   "period": 48,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "pdf_renderer",
+   "description": null,
+   "language": "Python",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/pdf-renderer/",
+   "pages": {
+    "en": "https://korczis.github.io/work/pdf-renderer/",
+    "cs": "https://korczis.github.io/cs/work/pdf-renderer/"
+   },
+   "github": null,
+   "gitlab": "https://gitlab.com/korczis/pdf_renderer",
+   "site": null,
+   "created": "2024-03-24T22:10:44.078Z",
+   "active": "2026-12-13T00:53:38.481Z",
+   "last_commit": "2024-03-25T17:33:15.000+01:00",
+   "period": 48,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "prismatic",
+   "description": null,
+   "language": "Elixir",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/prismatic/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic/",
+    "cs": "https://korczis.github.io/cs/work/prismatic/"
+   },
+   "github": "https://github.com/korczis/prismatic",
+   "gitlab": null,
+   "site": null,
+   "created": "2025-07-24T19:53:59Z",
+   "active": "2026-12-13T00:52:58Z",
+   "last_commit": "2025-08-04T17:45:57Z",
+   "period": 24,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "data-atlas",
+   "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
+   "language": "Python",
+   "category": "data",
+   "page": "https://korczis.github.io/work/data-atlas/",
+   "pages": {
+    "en": "https://korczis.github.io/work/data-atlas/",
+    "cs": "https://korczis.github.io/cs/work/data-atlas/"
+   },
+   "github": "https://github.com/korczis/data-atlas",
+   "gitlab": null,
+   "site": "https://korczis.github.io/data-atlas/",
+   "created": "2026-08-27T17:47:05Z",
+   "active": "2026-12-13T00:45:32Z",
+   "last_commit": "2026-12-11T00:36:03Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "astronomists",
+   "description": null,
+   "language": "Python",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/astronomists/",
+   "pages": {
+    "en": "https://korczis.github.io/work/astronomists/",
+    "cs": "https://korczis.github.io/cs/work/astronomists/"
+   },
+   "github": "https://github.com/korczis/astronomists",
+   "gitlab": null,
+   "site": null,
+   "created": "2026-06-15T09:04:31Z",
+   "active": "2026-12-13T00:37:24Z",
+   "last_commit": "2026-07-20T17:36:39Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "kompendium-epistemicke-anihilace",
+   "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
+   "language": "Elixir",
+   "category": "knowledge",
+   "page": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
+   "pages": {
+    "en": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
+    "cs": "https://korczis.github.io/cs/work/kompendium-epistemicke-anihilace/"
+   },
+   "github": "https://github.com/korczis/kompendium-epistemicke-anihilace",
+   "gitlab": null,
+   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+   "created": "2026-11-09T22:04:50Z",
+   "active": "2026-12-12T23:40:36Z",
+   "last_commit": "2026-12-12T23:40:36Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "majordomus-reel",
+   "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
+   "language": "JavaScript",
+   "category": "media",
+   "page": "https://korczis.github.io/work/majordomus-reel/",
+   "pages": {
+    "en": "https://korczis.github.io/work/majordomus-reel/",
+    "cs": "https://korczis.github.io/cs/work/majordomus-reel/"
+   },
+   "github": "https://github.com/korczis/majordomus-reel",
+   "gitlab": null,
+   "site": "https://korczis.github.io/majordomus-reel/",
+   "created": "2026-10-23T00:51:59Z",
+   "active": "2026-12-12T23:40:33Z",
+   "last_commit": "2026-12-12T23:40:33Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "znojemska-trzni-ochrana",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "language": "JavaScript",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+   "pages": {
+    "en": "https://korczis.github.io/work/znojemska-trzni-ochrana/",
+    "cs": "https://korczis.github.io/cs/work/znojemska-trzni-ochrana/"
+   },
+   "github": "https://github.com/korczis/znojemska-trzni-ochrana",
+   "gitlab": null,
+   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+   "created": "2026-12-10T21:46:41Z",
+   "active": "2026-12-12T23:40:27Z",
+   "last_commit": "2026-12-12T23:40:27Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19847,258 +20622,6 @@
    "supervised": true
   },
   {
-   "name": "astronomists",
-   "description": null,
-   "language": "Python",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/astronomists/",
-   "pages": {
-    "en": "https://korczis.github.io/work/astronomists/",
-    "cs": "https://korczis.github.io/cs/work/astronomists/"
-   },
-   "github": "https://github.com/korczis/astronomists",
-   "gitlab": null,
-   "site": null,
-   "created": "2026-06-15T09:04:31Z",
-   "active": "2026-11-30T19:36:55Z",
-   "last_commit": "2026-07-20T17:36:39Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "prismatic-flipperzero",
-   "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-   "language": "C",
-   "category": "knowledge",
-   "page": "https://korczis.github.io/work/prismatic-flipperzero/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-flipperzero/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-flipperzero/"
-   },
-   "github": "https://github.com/korczis/prismatic-flipperzero",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-flipperzero/",
-   "created": "2026-11-25T03:06:03Z",
-   "active": "2026-11-28T20:29:14Z",
-   "last_commit": "2026-11-28T20:28:40Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "oscilla",
-   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/oscilla/",
-   "pages": {
-    "en": "https://korczis.github.io/work/oscilla/",
-    "cs": "https://korczis.github.io/cs/work/oscilla/"
-   },
-   "github": "https://github.com/korczis/oscilla",
-   "gitlab": null,
-   "site": "https://korczis.github.io/oscilla/",
-   "created": "2026-10-01T21:05:33Z",
-   "active": "2026-11-25T16:22:21Z",
-   "last_commit": "2026-11-25T14:59:09Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "catharsis-as-a-service",
-   "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
-   "language": "HTML",
-   "category": "media",
-   "page": "https://korczis.github.io/work/catharsis-as-a-service/",
-   "pages": {
-    "en": "https://korczis.github.io/work/catharsis-as-a-service/",
-    "cs": "https://korczis.github.io/cs/work/catharsis-as-a-service/"
-   },
-   "github": "https://github.com/korczis/catharsis-as-a-service",
-   "gitlab": null,
-   "site": "https://korczis.github.io/catharsis-as-a-service/",
-   "created": "2026-09-14T09:54:06Z",
-   "active": "2026-11-23T19:36:26Z",
-   "last_commit": "2026-11-16T19:15:38Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "kompendium-epistemicke-anihilace",
-   "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
-   "language": "Elixir",
-   "category": "knowledge",
-   "page": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
-   "pages": {
-    "en": "https://korczis.github.io/work/kompendium-epistemicke-anihilace/",
-    "cs": "https://korczis.github.io/cs/work/kompendium-epistemicke-anihilace/"
-   },
-   "github": "https://github.com/korczis/kompendium-epistemicke-anihilace",
-   "gitlab": null,
-   "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-   "created": "2026-11-09T22:04:50Z",
-   "active": "2026-11-22T16:57:08Z",
-   "last_commit": "2026-11-22T14:19:49Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "openttd-prismatic-bridge",
-   "description": "REST/Swagger bridge onto OpenTTD's Admin Network, for prismatic-platform",
-   "language": "Python",
-   "category": "media",
-   "page": "https://korczis.github.io/work/openttd-prismatic-bridge/",
-   "pages": {
-    "en": "https://korczis.github.io/work/openttd-prismatic-bridge/",
-    "cs": "https://korczis.github.io/cs/work/openttd-prismatic-bridge/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/openttd-prismatic-bridge",
-   "site": null,
-   "created": "2026-07-23T22:00:54.776Z",
-   "active": "2026-11-19T19:32:27.585Z",
-   "last_commit": "2026-11-19T01:49:27.000+01:00",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "majordomus-reel",
-   "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
-   "language": "JavaScript",
-   "category": "media",
-   "page": "https://korczis.github.io/work/majordomus-reel/",
-   "pages": {
-    "en": "https://korczis.github.io/work/majordomus-reel/",
-    "cs": "https://korczis.github.io/cs/work/majordomus-reel/"
-   },
-   "github": "https://github.com/korczis/majordomus-reel",
-   "gitlab": null,
-   "site": "https://korczis.github.io/majordomus-reel/",
-   "created": "2026-10-23T00:51:59Z",
-   "active": "2026-11-19T10:35:13Z",
-   "last_commit": "2026-11-18T06:51:33Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "data-atlas",
-   "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
-   "language": "Python",
-   "category": "data",
-   "page": "https://korczis.github.io/work/data-atlas/",
-   "pages": {
-    "en": "https://korczis.github.io/work/data-atlas/",
-    "cs": "https://korczis.github.io/cs/work/data-atlas/"
-   },
-   "github": "https://github.com/korczis/data-atlas",
-   "gitlab": null,
-   "site": "https://korczis.github.io/data-atlas/",
-   "created": "2026-08-27T17:47:05Z",
-   "active": "2026-11-16T19:15:49Z",
-   "last_commit": "2026-11-16T19:15:49Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "crisis-map",
-   "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-   "language": "Elixir",
-   "category": "data",
-   "page": "https://korczis.github.io/work/crisis-map/",
-   "pages": {
-    "en": "https://korczis.github.io/work/crisis-map/",
-    "cs": "https://korczis.github.io/cs/work/crisis-map/"
-   },
-   "github": "https://github.com/korczis/crisis-map",
-   "gitlab": null,
-   "site": "https://korczis.github.io/crisis-map/",
-   "created": "2026-09-08T00:27:41Z",
-   "active": "2026-11-16T19:15:44Z",
-   "last_commit": "2026-11-16T19:15:44Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "vomaste.cz",
-   "description": null,
-   "language": "JavaScript",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/vomaste-cz/",
-   "pages": {
-    "en": "https://korczis.github.io/work/vomaste-cz/",
-    "cs": "https://korczis.github.io/cs/work/vomaste-cz/"
-   },
-   "github": "https://github.com/korczis/vomaste.cz",
-   "gitlab": null,
-   "site": null,
-   "created": "2026-07-21T08:54:25Z",
-   "active": "2026-11-08T20:49:20Z",
-   "last_commit": "2026-11-08T20:48:37Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "the-psycho",
-   "description": null,
-   "language": "Elixir",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/the-psycho/",
-   "pages": {
-    "en": "https://korczis.github.io/work/the-psycho/",
-    "cs": "https://korczis.github.io/cs/work/the-psycho/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/the-psycho",
-   "site": null,
-   "created": "2025-01-25T02:41:53.111Z",
-   "active": "2026-10-29T13:51:53.522Z",
-   "last_commit": "2026-02-05T00:37:05.000+01:00",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "gists-search",
-   "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-   "language": "Python",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/gists-search/",
-   "pages": {
-    "en": "https://korczis.github.io/work/gists-search/",
-    "cs": "https://korczis.github.io/cs/work/gists-search/"
-   },
-   "github": "https://github.com/korczis/gists-search",
-   "gitlab": null,
-   "site": "https://korczis.github.io/gists-search/",
-   "created": "2026-08-27T20:23:18Z",
-   "active": "2026-08-27T20:26:20Z",
-   "last_commit": "2026-08-27T20:26:10Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
    "name": "osint-case-ratcliffe-moscow-2026",
    "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
    "language": "HTML",
@@ -20117,27 +20640,6 @@
    "period": 12,
    "archive": false,
    "stars": 1,
-   "supervised": false
-  },
-  {
-   "name": "llm",
-   "description": "Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in Elixir/Ecto.",
-   "language": "Elixir",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/llm/",
-   "pages": {
-    "en": "https://korczis.github.io/work/llm/",
-    "cs": "https://korczis.github.io/cs/work/llm/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/llm",
-   "site": null,
-   "created": "2026-08-20T20:41:22.826Z",
-   "active": "2026-08-21T12:51:42.304Z",
-   "last_commit": "2026-08-21T15:01:31.000+02:00",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": false
   },
   {
@@ -20198,27 +20700,6 @@
    "created": "2025-04-28T15:26:38.855Z",
    "active": "2026-02-04T23:37:03.848Z",
    "last_commit": "2026-02-05T00:37:01.000+01:00",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "sig",
-   "description": "distributed cognitive framework in Elixir/OTP.",
-   "language": "Elixir",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/sig/",
-   "pages": {
-    "en": "https://korczis.github.io/work/sig/",
-    "cs": "https://korczis.github.io/cs/work/sig/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/sig",
-   "site": null,
-   "created": "2025-08-23T21:07:58.962Z",
-   "active": "2026-02-04T23:37:01.451Z",
-   "last_commit": "2026-02-05T00:36:59.000+01:00",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -20729,27 +21210,6 @@
    "supervised": false
   },
   {
-   "name": "pdf_renderer",
-   "description": null,
-   "language": "Python",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/pdf-renderer/",
-   "pages": {
-    "en": "https://korczis.github.io/work/pdf-renderer/",
-    "cs": "https://korczis.github.io/cs/work/pdf-renderer/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/pdf_renderer",
-   "site": null,
-   "created": "2024-03-24T22:10:44.078Z",
-   "active": "2025-12-20T21:25:27.753Z",
-   "last_commit": "2024-03-25T17:33:15.000+01:00",
-   "period": 48,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
    "name": "marketing-ideas",
    "description": null,
    "language": null,
@@ -20765,48 +21225,6 @@
    "created": "2024-04-17T15:17:04.884Z",
    "active": "2025-12-20T21:25:23.011Z",
    "last_commit": "2024-04-17T15:33:10.000+00:00",
-   "period": 48,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "distance-calculator",
-   "description": null,
-   "language": "Elixir",
-   "category": "science",
-   "page": "https://korczis.github.io/work/distance-calculator/",
-   "pages": {
-    "en": "https://korczis.github.io/work/distance-calculator/",
-    "cs": "https://korczis.github.io/cs/work/distance-calculator/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/distance-calculator",
-   "site": null,
-   "created": "2024-03-20T11:21:50.379Z",
-   "active": "2025-12-20T21:25:21.812Z",
-   "last_commit": "2024-04-23T22:00:08.000+02:00",
-   "period": 48,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "simple_geocoder",
-   "description": null,
-   "language": "Elixir",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/simple-geocoder/",
-   "pages": {
-    "en": "https://korczis.github.io/work/simple-geocoder/",
-    "cs": "https://korczis.github.io/cs/work/simple-geocoder/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/simple_geocoder",
-   "site": null,
-   "created": "2024-04-23T21:19:13.755Z",
-   "active": "2025-12-20T21:25:21.048Z",
-   "last_commit": "2024-04-24T22:43:37.000+02:00",
    "period": 48,
    "archive": false,
    "stars": 0,
@@ -20834,69 +21252,6 @@
    "supervised": false
   },
   {
-   "name": "job-processor",
-   "description": "This is a simple web service built with Elixir, Plug, and Cowboy that processes job tasks with dependencies and generates execution order and bash scripts.",
-   "language": "Elixir",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/job-processor/",
-   "pages": {
-    "en": "https://korczis.github.io/work/job-processor/",
-    "cs": "https://korczis.github.io/cs/work/job-processor/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/job-processor",
-   "site": null,
-   "created": "2024-08-01T10:19:22.386Z",
-   "active": "2025-12-20T21:25:15.818Z",
-   "last_commit": "2024-08-01T13:50:56.000+02:00",
-   "period": 48,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "dispatcher",
-   "description": null,
-   "language": "TypeScript",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/dispatcher/",
-   "pages": {
-    "en": "https://korczis.github.io/work/dispatcher/",
-    "cs": "https://korczis.github.io/cs/work/dispatcher/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/dispatcher",
-   "site": null,
-   "created": "2024-10-18T17:45:41.560Z",
-   "active": "2025-12-20T21:25:14.274Z",
-   "last_commit": "2024-10-19T17:37:57.000+02:00",
-   "period": 48,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "kuzu-ex",
-   "description": null,
-   "language": "Elixir",
-   "category": "data",
-   "page": "https://korczis.github.io/work/kuzu-ex/",
-   "pages": {
-    "en": "https://korczis.github.io/work/kuzu-ex/",
-    "cs": "https://korczis.github.io/cs/work/kuzu-ex/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/kuzu-ex",
-   "site": null,
-   "created": "2024-10-24T15:38:17.529Z",
-   "active": "2025-12-20T21:25:07.561Z",
-   "last_commit": "2024-11-29T06:06:28.000+01:00",
-   "period": 48,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
    "name": "corvidae",
    "description": null,
    "language": "TeX",
@@ -20912,27 +21267,6 @@
    "created": "2025-05-12T01:33:56.421Z",
    "active": "2025-12-20T21:24:52.481Z",
    "last_commit": "2025-05-12T03:47:02.000+02:00",
-   "period": 24,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "korczis.gitlab.io",
-   "description": null,
-   "language": "CSS",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-gitlab-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-gitlab-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-gitlab-io/"
-   },
-   "github": null,
-   "gitlab": "https://gitlab.com/korczis/korczis.gitlab.io",
-   "site": null,
-   "created": "2025-08-22T17:57:54.670Z",
-   "active": "2025-12-20T21:24:49.461Z",
-   "last_commit": "2025-08-22T22:21:57.000+02:00",
    "period": 24,
    "archive": false,
    "stars": 0,
@@ -20996,27 +21330,6 @@
    "created": "2025-09-02T10:20:47.749Z",
    "active": "2025-12-20T21:24:46.096Z",
    "last_commit": "2025-09-02T12:22:20.000+02:00",
-   "period": 24,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "prismatic",
-   "description": null,
-   "language": "Elixir",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/prismatic/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic/",
-    "cs": "https://korczis.github.io/cs/work/prismatic/"
-   },
-   "github": "https://github.com/korczis/prismatic",
-   "gitlab": null,
-   "site": null,
-   "created": "2025-07-24T19:53:59Z",
-   "active": "2025-08-04T17:46:00Z",
-   "last_commit": "2025-08-04T17:45:57Z",
    "period": 24,
    "archive": false,
    "stars": 0,
@@ -21251,27 +21564,6 @@
    "period": null,
    "archive": true,
    "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "maze-rs",
-   "description": "Maze for Programmers (Rust)",
-   "language": "Rust",
-   "category": "science",
-   "page": "https://korczis.github.io/work/maze-rs/",
-   "pages": {
-    "en": "https://korczis.github.io/work/maze-rs/",
-    "cs": "https://korczis.github.io/cs/work/maze-rs/"
-   },
-   "github": "https://github.com/korczis/maze-rs",
-   "gitlab": "https://gitlab.com/korczis/maze-rs",
-   "site": "https://korczis.github.io/maze-rs/",
-   "created": "2016-11-11T16:45:18Z",
-   "active": "2021-12-28T22:09:49Z",
-   "last_commit": "2016-11-18T00:21:50Z",
-   "period": null,
-   "archive": true,
-   "stars": 8,
    "supervised": false
   },
   {
@@ -22745,27 +23037,6 @@
    "supervised": false
   },
   {
-   "name": "csv2psql",
-   "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-   "language": "Ruby",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/csv2psql/",
-   "pages": {
-    "en": "https://korczis.github.io/work/csv2psql/",
-    "cs": "https://korczis.github.io/cs/work/csv2psql/"
-   },
-   "github": "https://github.com/korczis/csv2psql",
-   "gitlab": "https://gitlab.com/korczis/csv2psql",
-   "site": "https://korczis.github.io/csv2psql/",
-   "created": "2014-08-31T00:01:40Z",
-   "active": "2015-11-06T23:39:48Z",
-   "last_commit": "2015-11-06T23:39:29Z",
-   "period": null,
-   "archive": true,
-   "stars": 5,
-   "supervised": false
-  },
-  {
    "name": "data",
    "description": "Various data",
    "language": null,
@@ -24069,16 +24340,16 @@
   }
  ],
  "counts": {
-  "github": 453,
-  "gitlab": 417,
-  "merged": 504,
-  "own": 208,
+  "github": 457,
+  "gitlab": 416,
+  "merged": 507,
+  "own": 211,
   "forks": 251,
   "mirrors": 36,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 12
+  "supervised": 16
  }
 }

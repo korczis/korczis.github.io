@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Model Context Protocol: otevřený protokol, kterým AI aplikace přistupují k nástrojům a datům."
 aliases = ["model-context-protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
-pages = ["_index.cs.md", "hire.cs.md", "interfaces.cs.md", "projects/ai.cs.md", "projects/data.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/prismatic-majordomus.cs.md"]
-related = ["ai-agent", "elixir", "flowbite-pro", "javascript", "rust", "github-pages", "html", "repository"]
+pages = ["_index.cs.md", "hire.cs.md", "interfaces.cs.md", "projects/ai.cs.md", "projects/data.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/geospatial-analysis.cs.md", "skills/orchestration.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md"]
+related = ["javascript", "elixir", "ai-agent", "flowbite-pro", "html", "rust", "shell", "postgresql"]
 og_title = "MCP: slovník"
 og_image = "og/cs-glossary-mcp.png"
 keywords = ["MCP", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-MCP je součástí 2 mých veřejných repozitářů, od roku 2026 do 2026.
+MCP je součástí 4 mých veřejných repozitářů, od roku 2026 do 2026.
 
-K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1) a [Data a GIS](@/projects/data.cs.md) (1).
+K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1) a [Věda a vizualizace](@/projects/science.cs.md) (1).
 
-Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.
+Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.
 
-2 z těchto projektů běží jako živé weby.
+4 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak MCP používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje MCP s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

@@ -17,7 +17,7 @@ definition = "Knihovna pro Elixir, která popisuje API ve Phoenixu v OpenAPI 3, 
 aliases = []
 reference = { title = "OpenApiSpex on HexDocs", url = "https://hexdocs.pm/open_api_spex/readme.html" }
 pages = ["work/el-magico-cache.cs.md", "work/sig.cs.md"]
-related = ["commit", "dockerfile", "elixir", "fly-io", "open-source", "repository", "shell", "ai-agent"]
+related = ["commit", "dockerfile", "elixir", "fly-io", "html", "open-source", "repository", "shell"]
 og_title = "OpenApiSpex: slovník"
 og_image = "og/cs-glossary-open-api-spex.png"
 keywords = ["OpenApiSpex", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,6 +44,8 @@ OpenApiSpex je součástí 2 mých veřejných repozitářů, od roku 2023 do 20
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 
-Naposledy: [sig](@/work/sig.cs.md); [el-magico-cache](@/work/el-magico-cache.cs.md).
+Naposledy: [SIG](@/work/sig.cs.md): Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI; [el-magico-cache](@/work/el-magico-cache.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak OpenApiSpex používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje OpenApiSpex s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

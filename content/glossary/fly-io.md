@@ -17,7 +17,7 @@ definition = "A platform that runs applications as micro-VMs close to their user
 aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
 pages = ["work/el-magico-cache.md", "work/korczis-gitlab-io.md", "work/sig.md"]
-related = ["commit", "elixir", "open-source", "repository", "dockerfile", "eex", "html", "open-api-spex"]
+related = ["commit", "elixir", "html", "open-source", "repository", "dockerfile", "open-api-spex", "phoenix"]
 og_title = "Fly.io: glossary"
 og_image = "og/glossary-fly-io.png"
 keywords = ["Fly.io", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,6 +44,8 @@ Fly.io is part of 3 of my public repositories, from 2023 to 2026.
 
 What it was for: [AI engineering](@/projects/ai.md) (1), [Tools](@/projects/tools.md) (1) and [Web](@/projects/web.md) (1).
 
-Most recently: [sig](@/work/sig.md): distributed cognitive framework in Elixir/OTP; [korczis.gitlab.io](@/work/korczis-gitlab-io.md); [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
+Most recently: [korczis.gitlab.io](@/work/korczis-gitlab-io.md); [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Fly.io: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Fly.io to the repositories and to the other languages and technologies they use together.

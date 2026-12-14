@@ -33,14 +33,14 @@
    "by": "pngquant 3.0.3"
   },
   "category-ai": {
-   "svg": "2e2cb1ccb2ef5964",
-   "png": "f6526a693a72b3ac",
+   "svg": "baeb4b02c395cc65",
+   "png": "b478e74d2ebd1bb6",
    "by": "pngquant 3.0.3"
   },
   "category-data": {
-   "svg": "151c1aa4e6ae9616",
-   "png": "b820f7f48501560e",
-   "by": "pngquant 3.0.3"
+   "svg": "87aa1484707bda99",
+   "png": "6eb81f2f510255bb",
+   "by": "pngquant 4.0.3"
   },
   "category-knowledge": {
    "svg": "47c1350b35c87d51",
@@ -63,13 +63,13 @@
    "by": "pngquant 3.0.3"
   },
   "category-science": {
-   "svg": "e9f01694a72d5d84",
-   "png": "31d81aff9d8b04ba",
+   "svg": "8b9617020a54f9f0",
+   "png": "c4d10c2d9881c7fc",
    "by": "pngquant 3.0.3"
   },
   "category-security": {
    "svg": "2bdac28512a3eb73",
-   "png": "8b3b6341a225bce4",
+   "png": "6fd973a2daafb756",
    "by": "pngquant 3.0.3"
   },
   "category-systems": {
@@ -118,14 +118,14 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-ai": {
-   "svg": "b79d8472ab0fca3f",
-   "png": "b06d1a066690c1e3",
+   "svg": "22620af41dc73136",
+   "png": "eb3d3e1b8825671b",
    "by": "pngquant 3.0.3"
   },
   "cs-category-data": {
-   "svg": "931327ca5d52fd57",
-   "png": "a8421c34145415b8",
-   "by": "pngquant 3.0.3"
+   "svg": "fabaedc0ee475499",
+   "png": "a8015014c88cd240",
+   "by": "pngquant 4.0.3"
   },
   "cs-category-knowledge": {
    "svg": "21f986dd89bac679",
@@ -148,13 +148,13 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-science": {
-   "svg": "d9f8bdf3e5468b17",
-   "png": "8d13c3811122cbc5",
+   "svg": "ea959193a5f3186f",
+   "png": "3663b68c2d8c5f6d",
    "by": "pngquant 3.0.3"
   },
   "cs-category-security": {
    "svg": "6862e41d7b30314b",
-   "png": "8db7991519bbe623",
+   "png": "329e16be2a30ce97",
    "by": "pngquant 3.0.3"
   },
   "cs-category-systems": {
@@ -1612,6 +1612,11 @@
    "png": "bd5733317a50b06a",
    "by": "pngquant 3.0.3"
   },
+  "cs-production": {
+   "svg": "2449fc5af9a70f41",
+   "png": "de8a4d9d88748500",
+   "by": "pngquant 3.0.3"
+  },
   "cs-projects": {
    "svg": "ee8747e15b059aab",
    "png": "1f961fe0db052c89",
@@ -1858,9 +1863,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work": {
-   "svg": "fd17a4515420187d",
-   "png": "bc42626839e12173",
-   "by": "pngquant 3.0.3"
+   "svg": "0d6e1d0ee4b6ed8d",
+   "png": "fdeab2b9368bd2bb",
+   "by": "pngquant 4.0.3"
   },
   "cs-work-3d-print": {
    "svg": "15063489d59d1cb9",
@@ -2048,9 +2053,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-csv2psql": {
-   "svg": "4e79de2a44426435",
-   "png": "65c27466534cf83c",
-   "by": "pngquant 3.0.3"
+   "svg": "4d605ceebab4ea91",
+   "png": "ed08fc9193d33264",
+   "by": "pngquant 4.0.3"
   },
   "cs-work-ctu-cz": {
    "svg": "42005859107a8b3e",
@@ -2068,8 +2073,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-data-atlas": {
-   "svg": "4c517fce7b933029",
-   "png": "378616ea4615b33f",
+   "svg": "d415ed9f4a6fd595",
+   "png": "5c841d6dcbad3f26",
    "by": "pngquant 3.0.3"
   },
   "cs-work-data-playground": {
@@ -2252,6 +2257,11 @@
    "png": "67c41cb651fa52ba",
    "by": "pngquant 3.0.3"
   },
+  "cs-work-homenet-public": {
+   "svg": "1973d91ef1118009",
+   "png": "b8025144733e3ab4",
+   "by": "pngquant 4.0.3"
+  },
   "cs-work-hydra": {
    "svg": "060bfa60f5c0e8aa",
    "png": "3cab940e80446727",
@@ -2408,8 +2418,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-maze-rs": {
-   "svg": "7c59bbb905c1cfda",
-   "png": "24d240f75c64144e",
+   "svg": "3fcd8d004185bb96",
+   "png": "52714182270db902",
    "by": "pngquant 4.0.3"
   },
   "cs-work-meili-rsex": {
@@ -2618,8 +2628,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-prismatic-boxer": {
-   "svg": "c3685384db984c4b",
-   "png": "a97a67121a2b42bb",
+   "svg": "c0b472dd31f50a89",
+   "png": "4870833b8e41fff4",
    "by": "pngquant 3.0.3"
   },
   "cs-work-prismatic-flipperzero": {
@@ -2718,8 +2728,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-sig": {
-   "svg": "b33da13b9be89647",
-   "png": "6eeb559c2f74ebd9",
+   "svg": "7c4a54b60cba85b1",
+   "png": "b7cc780fda784db2",
    "by": "pngquant 3.0.3"
   },
   "cs-work-simple-geocoder": {
@@ -2872,6 +2882,11 @@
    "png": "83251b35b1b8879f",
    "by": "pngquant 3.0.3"
   },
+  "cs-work-waveglass": {
+   "svg": "0dd0f4a6aa94f325",
+   "png": "7a04fd3a415ee834",
+   "by": "pngquant 3.0.3"
+  },
   "cs-work-web-spa": {
    "svg": "b009d48a9f981813",
    "png": "4ae85eaa03154f52",
@@ -2900,6 +2915,11 @@
   "cs-work-zlown": {
    "svg": "3471485f1416aadb",
    "png": "dc8e6ff9a226f86f",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-work-znojemska-trzni-ochrana": {
+   "svg": "5414b8bfdff0c70e",
+   "png": "20f56ab190bf3923",
    "by": "pngquant 3.0.3"
   },
   "glossary": {
@@ -4342,6 +4362,11 @@
    "png": "5009cd5e23b92fce",
    "by": "pngquant 3.0.3"
   },
+  "production": {
+   "svg": "1b9372e0fd397878",
+   "png": "446c3c3f6c6fcabd",
+   "by": "pngquant 3.0.3"
+  },
   "projects": {
    "svg": "f2f0a14fd2c6a0e1",
    "png": "82e2c142abc2e1ec",
@@ -4588,9 +4613,9 @@
    "by": "pngquant 3.0.3"
   },
   "work": {
-   "svg": "2078f867b6c12f18",
-   "png": "542ded72cad2919f",
-   "by": "pngquant 3.0.3"
+   "svg": "3b2ba885436c1313",
+   "png": "2e8f49aa34e81b66",
+   "by": "pngquant 4.0.3"
   },
   "work-3d-print": {
    "svg": "eb55b01ff07f6f6c",
@@ -4778,9 +4803,9 @@
    "by": "pngquant 3.0.3"
   },
   "work-csv2psql": {
-   "svg": "c4545c2f0ab01323",
-   "png": "93ea7be0052674bf",
-   "by": "pngquant 3.0.3"
+   "svg": "d94e6594f153e6b0",
+   "png": "786d15a9af427beb",
+   "by": "pngquant 4.0.3"
   },
   "work-ctu-cz": {
    "svg": "50d03d866a1bb722",
@@ -4798,8 +4823,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-data-atlas": {
-   "svg": "57edf53b45f04219",
-   "png": "ffa21f42217f698c",
+   "svg": "e0834a2ef04e7682",
+   "png": "849570e02f58f274",
    "by": "pngquant 3.0.3"
   },
   "work-data-playground": {
@@ -4982,6 +5007,11 @@
    "png": "7d3987ab4cff6e3c",
    "by": "pngquant 3.0.3"
   },
+  "work-homenet-public": {
+   "svg": "647c2a01a4377c2b",
+   "png": "3ca5c0cf5ea5f463",
+   "by": "pngquant 4.0.3"
+  },
   "work-hydra": {
    "svg": "4495606fe794541f",
    "png": "1ad467c8cfd10ecc",
@@ -5138,8 +5168,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-maze-rs": {
-   "svg": "90d010b9cdfdab9b",
-   "png": "30d7806c56199bee",
+   "svg": "cc8299d76f60c1d5",
+   "png": "5a07cffe24c902c6",
    "by": "pngquant 4.0.3"
   },
   "work-meili-rsex": {
@@ -5348,8 +5378,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-prismatic-boxer": {
-   "svg": "31424a07a02b3e3b",
-   "png": "3bef730d16b6f6cf",
+   "svg": "acf1f8562e3cfbf9",
+   "png": "6c6d5bbfd0e84b34",
    "by": "pngquant 3.0.3"
   },
   "work-prismatic-flipperzero": {
@@ -5448,8 +5478,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-sig": {
-   "svg": "708b8a616f281a9a",
-   "png": "2bb33517e1bd0909",
+   "svg": "c7d406f13e2e35b7",
+   "png": "8417ca398c698203",
    "by": "pngquant 3.0.3"
   },
   "work-simple-geocoder": {
@@ -5602,6 +5632,11 @@
    "png": "59636266cff402ee",
    "by": "pngquant 3.0.3"
   },
+  "work-waveglass": {
+   "svg": "b35935b4b38ab345",
+   "png": "d714b6738b9be3df",
+   "by": "pngquant 3.0.3"
+  },
   "work-web-spa": {
    "svg": "85d7c1f2fd3ea3cf",
    "png": "9ebec7c0f3387d60",
@@ -5630,6 +5665,11 @@
   "work-zlown": {
    "svg": "068d7dd9cf549720",
    "png": "80f7cc270235894e",
+   "by": "pngquant 3.0.3"
+  },
+  "work-znojemska-trzni-ochrana": {
+   "svg": "ab0c39f974ffffe9",
+   "png": "1973aaf271690d1f",
    "by": "pngquant 3.0.3"
   }
  }

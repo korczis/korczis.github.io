@@ -3,21 +3,21 @@
 title = "csv2psql"
 description = "Převádí CSV na příkazy insert nebo update pro PostgreSQL."
 template = "work.html"
-weight = 143
-updated = "2015-11-06T23:39:29Z"
+weight = 6
+updated = "2026-12-13T22:07:03Z"
 
 [taxonomies]
-tags = ["Nástroje", "Ruby", "HTML"]
+tags = ["Nástroje", "Ruby", "CSS", "JavaScript"]
 
 [extra]
 repo = "csv2psql"
-seo_title = "csv2psql: CSV do SQL příkazů pro PostgreSQL, 2014–2015 · Tomáš Korčák"
-og_title = "csv2psql: CSV do SQL příkazů pro PostgreSQL (2014–2015)"
-og_description = "csv2psql: Nástroje, Ruby a HTML, 2014–2015, archiv. Zdrojový kód: GitHub a GitLab. 5 hvězd. Živý web."
+seo_title = "csv2psql: CSV do SQL příkazů pro PostgreSQL, 2014–2026 · Tomáš Korčák"
+og_title = "csv2psql: CSV do SQL příkazů pro PostgreSQL"
+og_description = "csv2psql: Nástroje, Ruby, CSS a JavaScript, 2014–2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub a GitLab. 5 hvězd. Živý web."
 og_image = "og/cs-work-csv2psql.png"
 schema = "project"
-keywords = ["csv2psql", "Nástroje", "Ruby", "HTML", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["ruby", "html", "postgresql", "gli", "rspec", "open-source", "github-pages", "repository", "commit"]
+keywords = ["csv2psql", "Nástroje", "Ruby", "CSS", "JavaScript", "2014–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
+terms = ["ruby", "css", "javascript", "html", "postgresql", "gli", "rspec", "open-source", "github-pages", "repository", "commit"]
 related_work = ["ctu-cz", "esri", "gooddata-lcm-tool", "jetel", "json2csv", "sli2dli", "streamflow", "zeman-ucet"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**csv2psql** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (98,4 %), dále [HTML](@/glossary/html.cs.md).
+**csv2psql** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (73,4 %), dále [CSS](@/glossary/css.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 31. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 6. listopadu 2015. Zní „<span data-verbatim>Bump version to 0.0.19</span>“. Bez commitu za posledních 48 měsíců je veden jako archiv: práce z období 2014–2015, ponechaná pro záznam a datovaná podle měření.
+[Repozitář](@/glossary/repository.cs.md) vznikl 31. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#2 from korczis/fix/verify-waits-for-pages-build</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [PostgreSQL](@/glossary/postgresql.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/csv2psql) a [GitLab](https://gitlab.com/korczis/csv2psql).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [json2csv](@/work/json2csv.cs.md) (2014–2015), [grache](@/work/grache.cs.md) (2015), [codecademy](@/work/codecademy.cs.md) (2014) a [mapoffacts](@/work/mapoffacts.cs.md) (2017).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [astronomists](@/work/astronomists.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [bubbler](@/work/bubbler.cs.md) (2024).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [jetel](@/work/jetel.cs.md) a [json2csv](@/work/json2csv.cs.md).
 

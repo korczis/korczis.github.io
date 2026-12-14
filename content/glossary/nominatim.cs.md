@@ -17,7 +17,7 @@ definition = "Geokodér OpenStreetMap: převádí adresy na souřadnice a souřa
 aliases = []
 reference = { title = "Nominatim documentation", url = "https://nominatim.org/release-docs/latest/" }
 pages = ["skills/geospatial-analysis.cs.md", "skills/registry-intelligence.cs.md", "work/cluster-kubernetes.cs.md", "work/crisis-map.cs.md", "work/docks.cs.md", "work/simple-geocoder.cs.md"]
-related = ["commit", "elixir", "open-source", "repository", "shell", "dockerfile", "javascript", "postgis"]
+related = ["commit", "elixir", "open-source", "postgis", "repository", "shell", "dockerfile", "ecto"]
 og_title = "Nominatim: slovník"
 og_image = "og/cs-glossary-nominatim.png"
 keywords = ["Nominatim", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ Nominatim je součástí 4 mých veřejných repozitářů, od roku 2017 do 2026
 
 K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 
-Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [docks](@/work/docks.cs.md); [simple\_geocoder](@/work/simple-geocoder.cs.md).
+Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [simple\_geocoder](@/work/simple-geocoder.cs.md); [docks](@/work/docks.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

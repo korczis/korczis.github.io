@@ -25,8 +25,13 @@ jobs:
       - uses: ./.github/actions/setup
         with:
           zola: 'false'
-      - name: Every live project site answers
-        run: node scripts/check-live.mjs
+          browser: 'true'
+      # In a browser, from each project's work page on production to its live site, as a reader
+      # goes; a served revision.txt that is stale or unknown fails here as well.
+      - name: Every live project is reached from the hub in a browser and serves its trunk
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/check-live.mjs --commits
       # Merged is not shipped: a live project whose production is behind its trunk past the grace
       # fails here (rule project.deployed-is-current; u-tygra served a March build into December).
       - name: Every live project serves its trunk (scripts/deployed.mjs)

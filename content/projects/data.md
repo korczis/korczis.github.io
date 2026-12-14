@@ -4,18 +4,18 @@ title = "Data and GIS"
 description = "Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry."
 template = "category.html"
 weight = 4
-updated = "2026-11-16T19:15:49Z"
+updated = "2026-12-13T21:03:44Z"
 
 [taxonomies]
-tags = ["Data and GIS", "Data Atlas", "Crisis map", "apollo-crawler-extension", "microcrawler"]
+tags = ["Data and GIS", "Data Atlas", "Crisis map", "homenet-public", "kuzu-ex"]
 
 [extra]
 category = "data"
-og_title = "Data and GIS: 49 repositories."
+og_title = "Data and GIS: 50 repositories."
 og_image = "og/category-data.png"
 schema = "collection"
 terms = ["gis", "javascript", "ruby", "elixir", "shell", "html", "python", "r", "rust", "xslt", "postgis", "mcp", "repository"]
-keywords = ["Data and GIS", "Data Atlas", "Crisis map", "apollo-crawler-extension", "microcrawler", "microcrawler-browser", "microcrawler-crawler-bam-brno-cz", "microcrawler-crawler-all", "microcrawler-crawler-base", "Tomas Korcak"]
+keywords = ["Data and GIS", "Data Atlas", "Crisis map", "homenet-public", "kuzu-ex", "apollo-crawler-extension", "microcrawler", "microcrawler-browser", "microcrawler-crawler-bam-brno-cz", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry.
 
-The category holds 49 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [Ruby](@/glossary/ruby.md), [Elixir](@/glossary/elixir.md), [Shell](@/glossary/shell.md) and [HTML](@/glossary/html.md). Featured: **Data Atlas** and **Crisis map**.
+The category holds 50 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [Ruby](@/glossary/ruby.md), [Elixir](@/glossary/elixir.md), [Shell](@/glossary/shell.md) and [HTML](@/glossary/html.md). Featured: **Data Atlas** and **Crisis map**.
 
 Key concept: [GIS](@/glossary/gis.md).
 

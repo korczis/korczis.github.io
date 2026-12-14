@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Tesla je součástí 3 mých veřejných repozitářů, od roku 2024 do 2025.
+Tesla je součástí 3 mých veřejných repozitářů, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1), [Věda a vizualizace](@/projects/science.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 

@@ -3,7 +3,7 @@
 title = "gdc-dumpator"
 description = "gdc-dumpator: an archived project in Tools, main language Ruby, 2017; last commit on 10 November 2017."
 template = "work.html"
-weight = 85
+weight = 90
 updated = "2017-11-10T14:53:00Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 8 November 2017; its l
 
 Its source is on [GitHub](https://github.com/korczis/gdc-dumpator) and [GitLab](https://gitlab.com/korczis/gdc-dumpator).
 
-Related work in [Tools](@/projects/tools.md): [zeman-ucet](@/work/zeman-ucet.md) (2017), [csv2psql](@/work/csv2psql.md) (2014–2015), [json2csv](@/work/json2csv.md) (2014–2015) and [grache](@/work/grache.md) (2015).
+Related work in [Tools](@/projects/tools.md): [zeman-ucet](@/work/zeman-ucet.md) (2017), [json2csv](@/work/json2csv.md) (2014–2015), [grache](@/work/grache.md) (2015) and [codecademy](@/work/codecademy.md) (2014).
 
 Its dossier, inferred from its files, relates it to [gooddata-fs](@/work/gooddata-fs.md) and [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md).
 

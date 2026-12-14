@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Req je součástí 1 mého veřejného repozitáře, od roku 2025 do 2025.
+Req je součástí 1 mého veřejného repozitáře, od roku 2025 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (1).
 

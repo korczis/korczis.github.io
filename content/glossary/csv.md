@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Comma-separated values: a table as plain text, one record per line, the common format of data exports and open data."
 aliases = ["csv"]
 reference = { title = "RFC 4180: Common Format for CSV Files", url = "https://www.rfc-editor.org/rfc/rfc4180" }
-pages = ["work/ctu-cz.md", "work/distance-calculator.md", "work/gooddata-lcm-tool.md", "work/simple-geocoder.md", "work/sli2dli.md", "work/streamflow.md", "work/zeman-ucet.md"]
-related = ["commit", "open-source", "repository", "makefile", "rust", "clap", "elixir", "erlang"]
+pages = ["skills/change-monitoring.md", "work/ctu-cz.md", "work/distance-calculator.md", "work/gooddata-lcm-tool.md", "work/simple-geocoder.md", "work/sli2dli.md", "work/streamflow.md", "work/zeman-ucet.md"]
+related = ["commit", "open-source", "repository", "clap", "makefile", "rust", "crossbeam", "elixir"]
 og_title = "CSV: glossary"
 og_image = "og/glossary-csv.png"
 keywords = ["CSV", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-CSV is part of 7 of my public repositories, from 2016 to 2025.
+CSV is part of 7 of my public repositories, from 2016 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (4), [Data and GIS](@/projects/data.md) (2) and [Science and visualisation](@/projects/science.md) (1).
 

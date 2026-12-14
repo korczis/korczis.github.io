@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Plug is part of 3 of my public repositories, from 2022 to 2025.
+Plug is part of 3 of my public repositories, from 2022 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (3).
 

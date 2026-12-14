@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An in-memory caching library for Elixir on ETS, with expiration, limits, hooks and transactions."
 aliases = []
 reference = { title = "Cachex on HexDocs", url = "https://hexdocs.pm/cachex/" }
-pages = ["skills/geospatial-analysis.md", "work/gooddata-graphql.md", "work/simple-geocoder.md"]
-related = ["dockerfile", "elixir", "shell", "commit", "gis", "javascript", "nominatim", "open-source"]
+pages = ["work/gooddata-graphql.md", "work/simple-geocoder.md"]
+related = ["commit", "dockerfile", "elixir", "open-source", "repository", "shell", "absinthe", "brunch"]
 og_title = "Cachex: glossary"
 og_image = "og/glossary-cachex.png"
 keywords = ["Cachex", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Cachex is part of 2 of my public repositories, from 2016 to 2025.
+Cachex is part of 2 of my public repositories, from 2016 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (1) and [Tools](@/projects/tools.md) (1).
 

@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-ESLint is part of 3 of my public repositories, from 2016 to 2025.
+ESLint is part of 3 of my public repositories, from 2016 to 2026.
 
 What it was for: [Libraries](@/projects/libraries.md) (2) and [Tools](@/projects/tools.md) (1).
 

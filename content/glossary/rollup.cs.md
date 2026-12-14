@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Rollup je součástí 1 mého veřejného repozitáře, od roku 2024 do 2025.
+Rollup je součástí 1 mého veřejného repozitáře, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (1).
 

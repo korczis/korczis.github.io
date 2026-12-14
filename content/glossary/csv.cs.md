@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Hodnoty oddělené čárkou: tabulka jako prostý text, jeden záznam na řádek, běžný formát datových exportů a otevřených dat."
 aliases = ["csv"]
 reference = { title = "RFC 4180: Common Format for CSV Files", url = "https://www.rfc-editor.org/rfc/rfc4180" }
-pages = ["work/ctu-cz.cs.md", "work/distance-calculator.cs.md", "work/gooddata-lcm-tool.cs.md", "work/simple-geocoder.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/zeman-ucet.cs.md"]
-related = ["commit", "open-source", "repository", "makefile", "rust", "clap", "elixir", "erlang"]
+pages = ["skills/change-monitoring.cs.md", "work/ctu-cz.cs.md", "work/distance-calculator.cs.md", "work/gooddata-lcm-tool.cs.md", "work/simple-geocoder.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/zeman-ucet.cs.md"]
+related = ["commit", "open-source", "repository", "clap", "makefile", "rust", "crossbeam", "elixir"]
 og_title = "CSV: slovník"
 og_image = "og/cs-glossary-csv.png"
 keywords = ["CSV", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-CSV je součástí 7 mých veřejných repozitářů, od roku 2016 do 2025.
+CSV je součástí 7 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (4), [Data a GIS](@/projects/data.cs.md) (2) a [Věda a vizualizace](@/projects/science.cs.md) (1).
 

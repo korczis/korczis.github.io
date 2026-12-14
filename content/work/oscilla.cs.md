@@ -3,8 +3,8 @@
 title = "Oscilla"
 description = "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu."
 template = "work.html"
-weight = 9
-updated = "2026-11-25T14:59:09Z"
+weight = 3
+updated = "2026-12-14T15:44:22Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "JavaScript", "HTML", "CSS"]
@@ -13,7 +13,7 @@ tags = ["Věda a vizualizace", "JavaScript", "HTML", "CSS"]
 repo = "oscilla"
 seo_title = "Oscilla: Věda a vizualizace, JavaScript, 2026 · Tomáš Korčák"
 og_title = "Oscilla: Akustická laboratoř v prohlížeči bez instalace"
-og_description = "Oscilla: Věda a vizualizace, JavaScript, HTML a CSS, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. 1 hvězda. Živý web. Pod dohledem Majordomu."
+og_description = "Oscilla: Věda a vizualizace, JavaScript, HTML a CSS, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. 2 hvězdy. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-oscilla.png"
 schema = "project"
 keywords = ["Oscilla", "Věda a vizualizace", "JavaScript", "HTML", "CSS", "acoustics", "audio", "dsp", "education", "signal-processing", "2026", "GitHub", "Tomáš Korčák", "korczis"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Oscilla** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (96,9 %), dále [HTML](@/glossary/html.cs.md), [CSS](@/glossary/css.cs.md) a [Swift](@/glossary/swift.cs.md).
+**Oscilla** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (97 %), dále [HTML](@/glossary/html.cs.md), [CSS](@/glossary/css.cs.md) a [Swift](@/glossary/swift.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 1. října 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. listopadu 2026. Zní „<span data-verbatim>fix(output): klávesy a MIDI hrají přes běžící sekvenci (U139) (\#660)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 1. října 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>feat(ui): jedna tabulka cílů přehrávání pro mezerník a Přehrát ve stavovém řádku (U127) (\#654)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Web Audio](@/glossary/web-audio.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/oscilla).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [algoglyph](@/work/algoglyph.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016) a [haskell-world](@/work/haskell-world.cs.md) (2016).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [waveglass](@/work/waveglass.cs.md) (2026), [maze](@/work/maze.cs.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [maze-rs](@/work/maze-rs.cs.md) (2016–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
 

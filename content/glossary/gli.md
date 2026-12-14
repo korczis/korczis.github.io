@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GLI is part of 5 of my public repositories, from 2014 to 2017.
+GLI is part of 5 of my public repositories, from 2014 to 2026.
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (2), [Tools](@/projects/tools.md) (2) and [Data and GIS](@/projects/data.md) (1).
 
-Most recently: [cluster](@/work/cluster.md): Run your own CoreOS/Kubernetes cluster; [csv2psql](@/work/csv2psql.md): Turns CSV into insert or update statements for PostgreSQL; [grache](@/work/grache.md): Cache for ruby gems.
+Most recently: [csv2psql](@/work/csv2psql.md): Turns CSV into insert or update statements for PostgreSQL; [cluster](@/work/cluster.md): Run your own CoreOS/Kubernetes cluster; [grache](@/work/grache.md): Cache for ruby gems.
 
 2 of these projects run as live sites.
 

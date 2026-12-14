@@ -4,7 +4,7 @@ title = "Catharsis as a Service"
 description = "Endpoint pro přechod emočního stavu. Aktivní za posledních 12 měsíců; média a umění."
 template = "work.html"
 weight = 15
-updated = "2026-11-16T19:15:38Z"
+updated = "2026-12-13T00:58:25Z"
 
 [taxonomies]
 tags = ["Média a umění", "HTML", "Python", "JavaScript"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Catharsis as a Service** je projekt z kategorie [Média a umění](@/projects/media.cs.md). Jeho kód je napsaný hlavně v jazyce [HTML](@/glossary/html.cs.md) (34,3 %), dále [Python](@/glossary/python.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 14. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. listopadu 2026. Zní „<span data-verbatim>Merge pull request \#3 from korczis/dependabot/npm\_and\_yarn/frontend-aae4353420</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 14. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#6 from korczis/fix/mesh-join</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/catharsis-as-a-service/>.
 
@@ -53,4 +53,4 @@ Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Kompendium](@/wo
 
 Za související ho označují dossiery projektů [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 27 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

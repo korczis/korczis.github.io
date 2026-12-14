@@ -3,7 +3,7 @@
 title = "comtesse"
 description = "comtesse: projekt z kategorie Nástroje, hlavní jazyk Just, poslední commit 28. srpna 2025."
 template = "work.html"
-weight = 28
+weight = 33
 updated = "2025-08-28T18:57:49Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/comtesse).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [Gists search](@/work/gists-search.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [bcnode-old](@/work/bcnode-old.cs.md) (2018) a [prismatic](@/work/prismatic.cs.md) (2025).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [Gists search](@/work/gists-search.cs.md) (2026), [bcnode-old](@/work/bcnode-old.cs.md) (2018) a [prismatic](@/work/prismatic.cs.md) (2025).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [GHT](@/work/ght.cs.md) a [meili\_rsex](@/work/meili-rsex.cs.md).
 

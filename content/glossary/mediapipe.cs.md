@@ -17,7 +17,7 @@ definition = "Strojové učení od Googlu, které běží přímo v zařízení;
 aliases = ["Pose Landmarker", "BlazePose"]
 reference = { title = "MediaPipe Pose Landmarker", url = "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker" }
 pages = ["projects/science.cs.md", "work/prismatic-boxer.cs.md"]
-related = ["alpine-js", "apache-echarts", "data-visualisation", "flowbite-pro", "p5-js", "repository", "rust", "typescript"]
+related = ["alpine-js", "apache-echarts", "data-visualisation", "flowbite-pro", "javascript", "p5-js", "repository", "rust"]
 og_title = "MediaPipe: slovník"
 og_image = "og/cs-glossary-mediapipe.png"
 keywords = ["MediaPipe", "Technologie", "Slovník", "Tomáš Korčák"]

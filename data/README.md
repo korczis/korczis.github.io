@@ -21,6 +21,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `index.json` |  |
 | `nav.toml` | The site's navigation, once |
 | `og.json` |  |
+| `production.json` |  |
 | `projects.toml` | Curated catalogue of the projects this hub shows |
 | `quality.json` |  |
 | `recent.json` |  |

@@ -17,7 +17,7 @@ definition = "Extrémně rychlý bundler a minifikátor JavaScriptu a CSS napsan
 aliases = []
 reference = { title = "esbuild documentation", url = "https://esbuild.github.io/" }
 pages = ["skills/compliance-mapping.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/prismatic-site.cs.md", "work/vomaste-cz.cs.md"]
-related = ["css", "github-pages", "html", "alpine-js", "axe-core", "commit", "flowbite-pro", "github-actions"]
+related = ["css", "shell", "alpine-js", "axe-core", "commit", "flowbite-pro", "github-pages", "html"]
 og_title = "esbuild: slovník"
 og_image = "og/cs-glossary-esbuild.png"
 keywords = ["esbuild", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ esbuild je součástí 4 mých veřejných repozitářů, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1), [Bezpečnost a OSINT](@/projects/security.cs.md) (1), [Nástroje](@/projects/tools.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami; [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.
+Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu; [vomaste.cz](@/work/vomaste-cz.cs.md).
 
 2 z těchto projektů běží jako živé weby.
 

@@ -3,7 +3,7 @@
 title = "ares"
 description = "Simple (AMQP Based) Monitoring framework. Archive, 2012; tools."
 template = "work.html"
-weight = 206
+weight = 209
 updated = "2012-10-07T21:50:08Z"
 
 [taxonomies]
@@ -45,10 +45,10 @@ The [repository](@/glossary/repository.md) was created on 7 October 2012; its la
 
 Its source is on [GitHub](https://github.com/korczis/ares) and [GitLab](https://gitlab.com/korczis/ares).
 
-Related work in [Tools](@/projects/tools.md): [codecademy](@/work/codecademy.md) (2014), [grache](@/work/grache.md) (2015), [json2csv](@/work/json2csv.md) (2014–2015) and [csv2psql](@/work/csv2psql.md) (2014–2015).
+Related work in [Tools](@/projects/tools.md): [codecademy](@/work/codecademy.md) (2014), [grache](@/work/grache.md) (2015), [json2csv](@/work/json2csv.md) (2014–2015) and [zeman-ucet](@/work/zeman-ucet.md) (2017).
 
 Its dossier, inferred from its files, relates it to [dispatcher](@/work/dispatcher.md) and [job-processor](@/work/job-processor.md).
 
-The dossiers of [ares-api](@/work/ares-api.md), [craftsmen](@/work/craftsmen.md), [Data Atlas](@/work/data-atlas.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) and [sig](@/work/sig.md) name it as related.
+The dossiers of [ares-api](@/work/ares-api.md), [craftsmen](@/work/craftsmen.md), [Data Atlas](@/work/data-atlas.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) and [SIG](@/work/sig.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

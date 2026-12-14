@@ -17,7 +17,7 @@ definition = "An Elixir library for concurrent, multi-stage data pipelines with 
 aliases = []
 reference = { title = "Broadway on HexDocs", url = "https://hexdocs.pm/broadway/" }
 pages = ["services/continuous-monitoring.md", "services/digital-investigation.md", "services/reputation-intelligence.md", "work/prismatic.md"]
-related = ["elixir", "github-actions", "html", "javascript", "python", "alpine-js", "change-detection", "flowbite-pro"]
+related = ["elixir", "github-actions", "html", "javascript", "postgresql", "python", "alpine-js", "change-detection"]
 og_title = "Broadway: glossary"
 og_image = "og/glossary-broadway.png"
 keywords = ["Broadway", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Broadway is part of 1 of my public repositories, from 2025 to 2025.
+Broadway is part of 1 of my public repositories, from 2025 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (1).
 

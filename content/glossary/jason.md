@@ -44,6 +44,6 @@ Jason is part of 4 of my public repositories, from 2024 to 2026.
 
 What it was for: [AI engineering](@/projects/ai.md) (1), [Data and GIS](@/projects/data.md) (1), [Science and visualisation](@/projects/science.md) (1) and [Tools](@/projects/tools.md) (1).
 
-Most recently: [llm](@/work/llm.md): Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in Elixir/Ecto; [distance-calculator](@/work/distance-calculator.md); [job-processor](@/work/job-processor.md): This is a simple web service built with Elixir, Plug, and Cowboy that processes job tasks with dependencies and generates execution order and bash scripts.
+Most recently: [distance-calculator](@/work/distance-calculator.md); [job-processor](@/work/job-processor.md): This is a simple web service built with Elixir, Plug, and Cowboy that processes job tasks with dependencies and generates execution order and bash scripts; [kuzu-ex](@/work/kuzu-ex.md).
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Jason: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Jason to the repositories and to the other languages and technologies they use together.

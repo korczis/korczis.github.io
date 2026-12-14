@@ -17,7 +17,7 @@ definition = "Programové získávání dat z webových stránek, od jednoduchý
 aliases = []
 reference = { title = "Wikipedia: web scraping", url = "https://en.wikipedia.org/wiki/Web_scraping" }
 pages = ["services/_index.cs.md", "services/attack-surface.cs.md", "services/digital-investigation.cs.md", "skills/_index.cs.md", "skills/web-automation.cs.md"]
-related = ["alpine-js", "html", "javascript", "shell", "attack-surface", "change-detection", "flowbite-pro", "github-actions"]
+related = ["alpine-js", "html", "javascript", "shell", "attack-surface", "change-detection", "dockerfile", "flowbite-pro"]
 og_title = "Web scraping: slovník"
 og_image = "og/cs-glossary-web-scraping.png"
 keywords = ["Web scraping", "Koncept", "Slovník", "Tomáš Korčák"]

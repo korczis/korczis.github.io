@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Travis CI is part of 25 of my public repositories, from 2013 to 2021.
+Travis CI is part of 25 of my public repositories, from 2013 to 2026.
 
 What it was for: [Learning and experiments](@/projects/learning.md) (11), [Data and GIS](@/projects/data.md) (4), [Tools](@/projects/tools.md) (4) and [Science and visualisation](@/projects/science.md) (3).
 

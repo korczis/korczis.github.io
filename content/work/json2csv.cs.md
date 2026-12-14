@@ -3,7 +3,7 @@
 title = "json2csv"
 description = "Snadno použitelný převod JSON na CSV. Archiv, 2014–2015; nástroje."
 template = "work.html"
-weight = 146
+weight = 149
 updated = "2015-09-18T22:36:20Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/json2csv) a [GitLab](https://gitlab.com/korczis/json2csv).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [csv2psql](@/work/csv2psql.cs.md) (2014–2015), [grache](@/work/grache.cs.md) (2015), [codecademy](@/work/codecademy.cs.md) (2014) a [zeman-ucet](@/work/zeman-ucet.cs.md) (2017).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [grache](@/work/grache.cs.md) (2015), [codecademy](@/work/codecademy.cs.md) (2014), [zeman-ucet](@/work/zeman-ucet.cs.md) (2017) a [gdc-dumpator](@/work/gdc-dumpator.cs.md) (2017).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [csv2psql](@/work/csv2psql.cs.md).
 

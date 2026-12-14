@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Knihovna pro cache v paměti pro Elixir nad ETS, s expirací, limity, hooky a transakcemi."
 aliases = []
 reference = { title = "Cachex on HexDocs", url = "https://hexdocs.pm/cachex/" }
-pages = ["skills/geospatial-analysis.cs.md", "work/gooddata-graphql.cs.md", "work/simple-geocoder.cs.md"]
-related = ["dockerfile", "elixir", "shell", "commit", "gis", "javascript", "nominatim", "open-source"]
+pages = ["work/gooddata-graphql.cs.md", "work/simple-geocoder.cs.md"]
+related = ["commit", "dockerfile", "elixir", "open-source", "repository", "shell", "absinthe", "brunch"]
 og_title = "Cachex: slovník"
 og_image = "og/cs-glossary-cachex.png"
 keywords = ["Cachex", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Cachex je součástí 2 mých veřejných repozitářů, od roku 2016 do 2025.
+Cachex je součástí 2 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 
