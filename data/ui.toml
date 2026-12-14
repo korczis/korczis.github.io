@@ -19,6 +19,28 @@ dot = "bg-green-500"
 badge = "bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-300"
 dot = "bg-yellow-500"
 
+[tones.red]
+badge = "bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300"
+dot = "bg-red-500"
+
+# The verdicts of scripts/deployed.mjs on /production/ (templates/production.html): each state's
+# tone; its label is the i18n key prod_deploy_<state> or prod_verify_<state> (i18n/production.toml).
+[production.deploy]
+current = "green"
+deploying = "yellow"
+stale = "red"
+hand = "gray"
+none = "gray"
+unknown = "red"
+
+[production.verify]
+verified = "green"
+verifying = "yellow"
+gap = "gray"
+failed = "red"
+unrun = "red"
+undeclared = "red"
+
 # A repository's activity (data/github.json `activity`): its tone and the i18n key of its label.
 [status.active]
 tone = "green"

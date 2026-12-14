@@ -1,0 +1,139 @@
+# The production of every live project (/production/, templates/production.html): what each one
+# serves against its trunk and whether its production browser check passed on that commit, as
+# scripts/deployed.mjs --write measured it at the last refresh into data/production.json (rule
+# project.deployed-is-current). Each state of either verdict has a label (prod_deploy_<state>,
+# prod_verify_<state>); data/ui.toml gives it a tone.
+
+[nav_production]
+en = "Production"
+cs = "Produkce"
+
+[hint_production]
+en = "Every live project: does production serve the trunk, and did a browser check it"
+cs = "Každý živý projekt: servíruje produkce trunk a ověřil ji prohlížeč"
+
+# --- the page ----------------------------------------------------------------------------------
+[prod_kpi_live]
+en = "Live projects"
+cs = "Živé projekty"
+
+[prod_kpi_live_note]
+en = "Each with a site in data/projects.toml"
+cs = "Každý s webem v data/projects.toml"
+
+[prod_kpi_current]
+en = "Serve their trunk"
+cs = "Servírují trunk"
+
+[prod_kpi_current_note]
+en = "Deploying: {d} · stale: {s}"
+cs = "Nasazuje se: {d} · zastaralé: {s}"
+
+[prod_kpi_verified]
+en = "Verified in a browser"
+cs = "Ověřeno v prohlížeči"
+
+[prod_kpi_verified_note]
+en = "Failing: {f} · without a check: {g} of at most {m}"
+cs = "Selhává: {f} · bez kontroly: {g} z nejvýš {m}"
+
+[prod_kpi_measured]
+en = "Measured"
+cs = "Změřeno"
+
+[prod_kpi_measured_note]
+en = "By scripts/deployed.mjs at every scheduled refresh"
+cs = "Skriptem scripts/deployed.mjs při každé plánované obnově"
+
+[prod_table_eyebrow]
+en = "Served, then verified"
+cs = "Servírováno, pak ověřeno"
+
+[prod_table_title]
+en = "Every live project"
+cs = "Každý živý projekt"
+
+[prod_table_lead]
+en = "The commit production serves (its revision.txt, else GitHub's record of the deploy) against the head of the trunk, and the production browser check that ran on that commit."
+cs = "Commit, který produkce servíruje (její revision.txt, jinak záznam GitHubu o nasazení), proti hlavě trunku, a kontrola produkce v prohlížeči, která na tom commitu proběhla."
+
+[prod_col_project]
+en = "Project"
+cs = "Projekt"
+
+[prod_col_served]
+en = "Production"
+cs = "Produkce"
+
+[prod_col_check]
+en = "Browser check"
+cs = "Kontrola v prohlížeči"
+
+[prod_col_detail]
+en = "Why"
+cs = "Proč"
+
+[prod_served_of]
+en = "trunk {trunk}"
+cs = "trunk {trunk}"
+
+[prod_none_served]
+en = "no commit named"
+cs = "žádný commit"
+
+[prod_run]
+en = "the run"
+cs = "běh"
+
+[prod_source]
+en = "source"
+cs = "zdroj"
+
+# --- the verdicts ------------------------------------------------------------------------------
+[prod_deploy_current]
+en = "current"
+cs = "aktuální"
+
+[prod_deploy_deploying]
+en = "deploying"
+cs = "nasazuje se"
+
+[prod_deploy_stale]
+en = "stale"
+cs = "zastaralé"
+
+[prod_deploy_hand]
+en = "by hand"
+cs = "ručně"
+
+[prod_deploy_none]
+en = "no Pages"
+cs = "bez Pages"
+
+[prod_deploy_unknown]
+en = "unreadable"
+cs = "nečitelné"
+
+[prod_verify_verified]
+en = "verified"
+cs = "ověřeno"
+
+[prod_verify_verifying]
+en = "verifying"
+cs = "ověřuje se"
+
+[prod_verify_gap]
+en = "no check"
+cs = "bez kontroly"
+
+[prod_verify_failed]
+en = "failed"
+cs = "selhalo"
+
+[prod_verify_unrun]
+en = "not run"
+cs = "neproběhlo"
+
+[prod_verify_undeclared]
+en = "undeclared"
+cs = "neuvedeno"

@@ -62,12 +62,16 @@ In both cases every local gate was green, and the reader still saw something els
   as does a project that declares neither. The first live reading (2026-12-13) found U Tygra
   "current" while the production check of the build it serves had failed ten days earlier, and
   Sonic Playground serving a build whose shard 2 of Verify production failed.
-- Gaps are listed in every run and may not exceed `MAX_VERIFY_GAPS` (4 on 2026-12-13: 8 at
+- Gaps are listed in every run and may not exceed `MAX_VERIFY_GAPS` (2 on 2026-12-13: 8 at
   first; prismatic-site's deploy job was read again and found auditing production in Chromium,
-  and prismatic-flipperzero, crisis-map and maze-rs gained a Verify production job that passed on
-  the commit they serve). A project that gains a production browser check moves from
+  and prismatic-flipperzero, crisis-map, maze-rs, gists-search and csv2psql gained a Verify
+  production job that passed on the commit they serve). A project that gains a production browser check moves from
   `verify_gap` to `verify`, and the same change lowers the bound; the offline test refuses a
   registry whose gap count differs from it.
+- The judgement is visible: every scheduled refresh runs `scripts/deployed.mjs --write
+  data/production.json`, and /production/ renders one row per live project with both verdicts and
+  the run that decided the second. The browser audit (`scripts/audit-ui.mjs`, check `production`)
+  reads each row back from the page in every language.
 - `scripts/check-live.mjs` reaches every live project as a reader does, in a real browser: from
   its work page on production it clicks the link to the live site, and judges the served
   `revision.txt` with the same verdict. After a deploy (`pages.yml`) the verdict is printed; in

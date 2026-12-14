@@ -14,12 +14,13 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { cliArgs } from './lib/cli.mjs';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { parse } from 'smol-toml';
 import { ROOT } from './lib/derive.mjs';
 import {
-  DOCS, GRACE_HOURS, MAX_VERIFY_GAPS, judge, judgeVerified, landedSince, main, runsOf, servedSha, sourceSha,
+  DOCS, GRACE_HOURS, MAX_VERIFY_GAPS, SCHEMA, judge, judgeVerified, landedSince, main, record, runsOf, servedSha, sourceSha,
 } from './deployed.mjs';
 
 cliArgs();
@@ -215,7 +216,7 @@ test('the production check of the served commit: each verdict, from the jobs alo
   assert.match(judgeVerified(p, null, []).detail, /no commit for Verify production/);
   assert.equal(judgeVerified(p, served, [{ id: 1, jobs: [job('Build', 'success')] }]).state, 'unrun');
   const ok = judgeVerified(p, served, [{ id: 2, jobs: [job('Build', 'success'), ...shards] }]);
-  assert.deepEqual(ok, { state: 'verified', detail: 'Verify production (2 jobs, run 2) on the served dddddddd' });
+  assert.deepEqual(ok, { state: 'verified', detail: 'Verify production (2 jobs, run 2) on the served dddddddd', run: 2 });
   assert.equal(judgeVerified(p, served, [{ id: 3, jobs: [job('Verify production', null, 'queued')] }]).state, 'verifying');
   const red = judgeVerified(p, served, [{ id: 4, jobs: [shards[0], job('Verify production (shard 2 of 2)', 'cancelled')] }]);
   assert.equal(red.state, 'failed');
@@ -257,4 +258,63 @@ test('every live project in data/projects.toml declares its production check or 
   const gaps = live.filter((p) => p.verify_gap).length;
   assert.ok(gaps <= MAX_VERIFY_GAPS, `${gaps} gaps, at most ${MAX_VERIFY_GAPS}`);
   assert.equal(gaps, MAX_VERIFY_GAPS, 'a closed gap lowers MAX_VERIFY_GAPS in the same change');
+});
+
+test('--write records the judgement for the Production page and exits 0 even when a project fails', async () => {
+  const served = 'c'.repeat(40);
+  const answers = {
+    ...repo('a', { pages: { build_type: 'workflow' }, head: served }),
+    'https://x/a/revision.txt': served,
+    [`/repos/o/a/actions/runs?head_sha=${served}&per_page=20`]: { workflow_runs: [{ id: 7, created_at: NOW }] },
+    '/repos/o/a/actions/runs/7/jobs?per_page=100': { jobs: [{ name: 'Verify production', status: 'completed', conclusion: 'success' }] },
+    '/repos/o/b': 500,
+  };
+  const projects = [
+    { name: 'A', repo: 'a', url: 'https://x/a/', verify: 'Verify production' },
+    { name: 'B', repo: 'b', url: 'https://x/b/', verify_gap: 'none yet' },
+  ];
+  const dir = mkdtempSync(join(tmpdir(), 'deployed-'));
+  const file = join(dir, 'production.json');
+  try {
+    const { fetch } = github(answers);
+    const lines = [];
+    const code = await main(['--write', file], { fetch, env: {}, now: () => NOW, out: (l) => lines.push(l), projects, owner: 'o' });
+    assert.equal(code, 0, 'the plain run fails (B cannot be read); --write still exits 0');
+    assert.equal(lines.at(-1), `wrote ${file}`);
+    const doc = JSON.parse(readFileSync(file, 'utf8'));
+    assert.equal(doc.schema, SCHEMA);
+    assert.equal(doc.measured_at, NOW);
+    assert.equal(doc.max_gaps, MAX_VERIFY_GAPS);
+    assert.equal(doc.totals.live, 2);
+    assert.deepEqual(doc.totals.deploy, { current: 1, deploying: 0, stale: 0, hand: 0, none: 0, unknown: 1 });
+    assert.deepEqual(doc.totals.verify, { verified: 1, verifying: 0, gap: 0, failed: 0, unrun: 1, undeclared: 0 });
+    const [a, b] = doc.projects;
+    assert.deepEqual(a, {
+      name: 'A', url: 'https://x/a/', repo: 'a', source: 'https://github.com/o/a', trunk: 'main', head: served, served,
+      deploy: { state: 'current', detail: `production cccccccc (revision.txt), trunk main cccccccc`, failing: false },
+      verify: {
+        state: 'verified', detail: 'Verify production (1 job, run 7) on the served cccccccc', job: 'Verify production',
+        run: 'https://github.com/o/a/actions/runs/7', failing: false,
+      },
+    });
+    assert.equal(b.deploy.state, 'unknown');
+    assert.equal(b.deploy.failing, true);
+    assert.equal(b.served, null);
+    assert.equal(b.verify.run, null);
+    assert.equal(b.verify.job, null);
+    assert.equal(b.verify.failing, true);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('record keeps registry order and names no run when the check never ran', () => {
+  const rows = [{ p: { name: 'G', repo: 'g', url: 'u', verify_gap: 'why' }, state: 'none', detail: 'd',
+    verified: { state: 'gap', detail: 'no production browser check: why' } }];
+  const doc = record(rows, { owner: 'o', now: NOW, maxGaps: 3 });
+  assert.equal(doc.projects[0].served, null);
+  assert.equal(doc.projects[0].verify.state, 'gap');
+  assert.equal(doc.projects[0].verify.failing, false);
+  assert.equal(doc.totals.verify.gap, 1);
+  assert.equal(doc.max_gaps, 3);
 });

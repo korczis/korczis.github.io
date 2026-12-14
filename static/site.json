@@ -4765,6 +4765,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/production/",
+   "lang": "cs",
+   "title": "Produkce · Tomas Korcak",
+   "description": "Každý živý projekt: commit, který jeho produkce servíruje, proti trunku, a zda na něm prošla kontrola ve skutečném prohlížeči.",
+   "type": "about",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-production.png",
+   "keywords": [
+    "produkce",
+    "nasazení",
+    "průběžné doručování",
+    "Playwright",
+    "GitHub Pages",
+    "end-to-end testy"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/projects/",
    "lang": "cs",
    "title": "Projekty · Tomas Korcak",
@@ -14265,6 +14282,23 @@
     "Majordomus",
     ".ai",
     "llms.txt"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/production/",
+   "lang": "en",
+   "title": "Production · Tomas Korcak",
+   "description": "Every live project: the commit its production serves against its trunk, and whether a check in a real browser passed on that commit.",
+   "type": "about",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/production.png",
+   "keywords": [
+    "production",
+    "deployment",
+    "continuous delivery",
+    "Playwright",
+    "GitHub Pages",
+    "end-to-end testing"
    ]
   },
   {

@@ -26,9 +26,14 @@
 // are listed in every run and may not grow past MAX_VERIFY_GAPS: the number only goes down.
 //
 // usage: node scripts/deployed.mjs           exit 1 when a live project is stale, unverified or cannot be read
+//        node scripts/deployed.mjs --write <file>
+//          the same judgement, also written as JSON (schema korczis-hub-production/v1) for the
+//          Production page (templates/production.html); exits 0 whatever it found, because the
+//          refresh that writes it must not stop on another project's red deploy (the plain run,
+//          gate `deployed` in monitor.yml, is what fails)
 // GITHUB_TOKEN or GH_TOKEN, when set, authenticates the API calls (about five per project).
 // Tests: scripts/check-deployed.mjs (gate deployed-lib) runs main() on recorded answers.
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parse } from 'smol-toml';
@@ -40,8 +45,9 @@ export const GRACE_HOURS = 24;
 export const DOCS = /^(?:[^/]+\.md|docs\/.*|\.ai\/.*|LICENSE.*)$/;
 export const FAILING = ['stale', 'unknown'];
 // Live projects with no production browser check, measured 2026-12-13; lower it as each gains one.
-export const MAX_VERIFY_GAPS = 4;
+export const MAX_VERIFY_GAPS = 2;
 export const UNVERIFIED = ['failed', 'unrun', 'undeclared'];
+export const SCHEMA = 'korczis-hub-production/v1';
 
 // The trunk commit a deploy branch's head message names ("deploy: site from 6429c67", "deploy site
 // cf564d9"), or null when it names none (a site published by hand).
@@ -132,7 +138,7 @@ export async function inspect(get, owner, repo, now, served = null) {
   const compare = deployed && deployed !== head
     ? await get(`${base}/compare/${deployed}...${head}`)
     : { status: 'identical' };
-  return { ...judge({ pages, trunk, head, deployed, compare, now, served }), deployed };
+  return { ...judge({ pages, trunk, head, deployed, compare, now, served }), deployed, trunk, head };
 }
 
 // The verdict on the production check of the commit production serves, from the jobs of the newest
@@ -146,10 +152,12 @@ export function judgeVerified(project, deployed, runs) {
   if (!run) return { state: 'unrun', detail: `no ${project.verify} job ran on the served ${at}` };
   const jobs = run.jobs.filter((j) => j.name.startsWith(project.verify));
   const what = `${project.verify} (${jobs.length} job${jobs.length === 1 ? '' : 's'}, run ${run.id}) on the served ${at}`;
-  if (jobs.some((j) => j.status !== 'completed')) return { state: 'verifying', detail: `${what}: still running` };
+  if (jobs.some((j) => j.status !== 'completed')) return { state: 'verifying', detail: `${what}: still running`, run: run.id };
   const bad = jobs.filter((j) => j.conclusion !== 'success');
-  if (bad.length) return { state: 'failed', detail: `${what}: ${bad.map((j) => `${j.name} ${j.conclusion}`).join(', ')}` };
-  return { state: 'verified', detail: what };
+  if (bad.length) {
+    return { state: 'failed', detail: `${what}: ${bad.map((j) => `${j.name} ${j.conclusion}`).join(', ')}`, run: run.id };
+  }
+  return { state: 'verified', detail: what, run: run.id };
 }
 
 // The workflow runs of one commit, newest first, each with the jobs of its latest attempt.
@@ -165,12 +173,46 @@ export async function verification(get, owner, project, deployed) {
   return judgeVerified(project, deployed, needsRuns ? await runsOf(get, owner, project.repo, deployed) : []);
 }
 
+// The judgement as the Production page reads it: one entry per live project, in registry order, with
+// what production serves against the trunk and the verdict on its production browser check.
+export function record(rows, { owner, now, maxGaps }) {
+  const projects = rows.map(({ p, state, detail, deployed = null, trunk = null, head = null, verified }) => ({
+    name: p.name,
+    url: p.url,
+    repo: p.repo,
+    source: `https://github.com/${owner}/${p.repo}`,
+    trunk,
+    head,
+    served: deployed,
+    deploy: { state, detail, failing: FAILING.includes(state) },
+    verify: {
+      state: verified.state,
+      detail: verified.detail,
+      job: p.verify ?? null,
+      run: verified.run ? `https://github.com/${owner}/${p.repo}/actions/runs/${verified.run}` : null,
+      failing: UNVERIFIED.includes(verified.state),
+    },
+  }));
+  const tally = (key, states) => Object.fromEntries(states.map((s) => [s, projects.filter((x) => x[key].state === s).length]));
+  return {
+    schema: SCHEMA,
+    measured_at: now,
+    max_gaps: maxGaps,
+    totals: {
+      live: projects.length,
+      deploy: tally('deploy', ['current', 'deploying', 'stale', 'hand', 'none', 'unknown']),
+      verify: tally('verify', ['verified', 'verifying', 'gap', 'failed', 'unrun', 'undeclared']),
+    },
+    projects,
+  };
+}
+
 export async function main(argv = process.argv.slice(2), {
   fetch = globalThis.fetch, env = process.env, now = () => new Date().toISOString(), out = console.log,
   projects = parse(readFileSync(join(ROOT, 'data/projects.toml'), 'utf8')).projects,
   owner = identity().github, maxGaps = MAX_VERIFY_GAPS,
 } = {}) {
-  cliArgs({}, { argv, file: SELF });
+  const opts = cliArgs({ '--write': '<file>' }, { argv, file: SELF });
   const token = env.GITHUB_TOKEN || env.GH_TOKEN;
   const get = (path) => api(fetch, token, path);
   const live = projects.filter((p) => p.url && p.repo);
@@ -201,6 +243,11 @@ export async function main(argv = process.argv.slice(2), {
     + `${gaps} without a browser check (at most ${maxGaps}), ${unverified} failing`);
   out(`deployed: ${live.length} live projects, ${count('current')} current, ${count('deploying')} deploying, `
     + `${count('hand')} published by hand, ${count('none')} without Pages, ${failed} failing, ${bad ? 'FAIL' : 'PASS'}`);
+  if (opts.write) {
+    writeFileSync(resolve(opts.write), `${JSON.stringify(record(rows, { owner, now: now(), maxGaps }), null, 2)}\n`);
+    out(`wrote ${opts.write}`);
+    return 0;
+  }
   return bad ? 1 : 0;
 }
 

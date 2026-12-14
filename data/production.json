@@ -1,0 +1,383 @@
+{
+  "schema": "korczis-hub-production/v1",
+  "measured_at": "2026-12-13T22:31:49.095Z",
+  "max_gaps": 2,
+  "totals": {
+    "live": 17,
+    "deploy": {
+      "current": 15,
+      "deploying": 2,
+      "stale": 0,
+      "hand": 0,
+      "none": 0,
+      "unknown": 0
+    },
+    "verify": {
+      "verified": 13,
+      "verifying": 0,
+      "gap": 2,
+      "failed": 2,
+      "unrun": 0,
+      "undeclared": 0
+    }
+  },
+  "projects": [
+    {
+      "name": "Majordomus",
+      "url": "https://majordomus.dev",
+      "repo": "prismatic-majordomus",
+      "source": "https://github.com/korczis/prismatic-majordomus",
+      "trunk": "master",
+      "head": "4d145b4ed3488c223cb44860416e4a3ecb794a36",
+      "served": "3332d7b",
+      "deploy": {
+        "state": "deploying",
+        "detail": "production 3332d7b, trunk master 4d145b4e: 4 commit(s) ahead, undeployed since 2026-12-13T20:42:38Z (1 h)",
+        "failing": false
+      },
+      "verify": {
+        "state": "gap",
+        "detail": "no production browser check: its production is checked over HTTP (scripts/ci/pages-check), not in a browser",
+        "job": null,
+        "run": null,
+        "failing": false
+      }
+    },
+    {
+      "name": "Oscilla",
+      "url": "https://korczis.github.io/oscilla/",
+      "repo": "oscilla",
+      "source": "https://github.com/korczis/oscilla",
+      "trunk": "main",
+      "head": "54a2a58c45a2d4a27bdc13bee1e96a4876ca7db4",
+      "served": "54a2a58c45a2d4a27bdc13bee1e96a4876ca7db4",
+      "deploy": {
+        "state": "current",
+        "detail": "production 54a2a58c, trunk main 54a2a58c",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Public smoke (3 jobs, run 49158181200) on the served 54a2a58c",
+        "job": "Public smoke",
+        "run": "https://github.com/korczis/oscilla/actions/runs/49158181200",
+        "failing": false
+      }
+    },
+    {
+      "name": "Prismatic BoxER",
+      "url": "https://korczis.github.io/prismatic-boxer/",
+      "repo": "prismatic-boxer",
+      "source": "https://github.com/korczis/prismatic-boxer",
+      "trunk": "main",
+      "head": "8ca3484cbb55df343a6aacc84b9c097875fdc2d9",
+      "served": "8ca3484cbb55df343a6aacc84b9c097875fdc2d9",
+      "deploy": {
+        "state": "current",
+        "detail": "production 8ca3484c (revision.txt), trunk main 8ca3484c",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49044782693) on the served 8ca3484c",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/prismatic-boxer/actions/runs/49044782693",
+        "failing": false
+      }
+    },
+    {
+      "name": "algoglyph",
+      "url": "https://korczis.github.io/algoglyph/",
+      "repo": "algoglyph",
+      "source": "https://github.com/korczis/algoglyph",
+      "trunk": "main",
+      "head": "e45ff4717d0524ebe6541e764cb3b610c948f363",
+      "served": "e45ff4717d0524ebe6541e764cb3b610c948f363",
+      "deploy": {
+        "state": "current",
+        "detail": "production e45ff471 (revision.txt), trunk main e45ff471",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49077661874) on the served e45ff471",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/algoglyph/actions/runs/49077661874",
+        "failing": false
+      }
+    },
+    {
+      "name": "Kompendium",
+      "url": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+      "repo": "kompendium-epistemicke-anihilace",
+      "source": "https://github.com/korczis/kompendium-epistemicke-anihilace",
+      "trunk": "main",
+      "head": "af1fb21313c8d3e23bf7f1f11c1b36a72f838c33",
+      "served": "af1fb21313c8d3e23bf7f1f11c1b36a72f838c33",
+      "deploy": {
+        "state": "current",
+        "detail": "production af1fb213 (revision.txt), trunk main af1fb213",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49041453678) on the served af1fb213",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/kompendium-epistemicke-anihilace/actions/runs/49041453678",
+        "failing": false
+      }
+    },
+    {
+      "name": "Data Atlas",
+      "url": "https://korczis.github.io/data-atlas/",
+      "repo": "data-atlas",
+      "source": "https://github.com/korczis/data-atlas",
+      "trunk": "main",
+      "head": "b946604e02ac39f312f064646a9eb69bff6b19e5",
+      "served": "b946604e02ac39f312f064646a9eb69bff6b19e5",
+      "deploy": {
+        "state": "current",
+        "detail": "production b946604e (revision.txt), trunk main b946604e",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 48683007618) on the served b946604e",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/data-atlas/actions/runs/48683007618",
+        "failing": false
+      }
+    },
+    {
+      "name": "Majordomus reel",
+      "url": "https://korczis.github.io/majordomus-reel/",
+      "repo": "majordomus-reel",
+      "source": "https://github.com/korczis/majordomus-reel",
+      "trunk": "main",
+      "head": "e4274d8aace08088ef00d443fa78b4cde5faf4bb",
+      "served": "6429c67",
+      "deploy": {
+        "state": "current",
+        "detail": "production 6429c67, trunk main e4274d8a: 3 commit(s) ahead change documentation only",
+        "failing": false
+      },
+      "verify": {
+        "state": "gap",
+        "detail": "no production browser check: published from a gh-pages branch with no workflow that opens the live site",
+        "job": null,
+        "run": null,
+        "failing": false
+      }
+    },
+    {
+      "name": "Crisis map",
+      "url": "https://korczis.github.io/crisis-map/",
+      "repo": "crisis-map",
+      "source": "https://github.com/korczis/crisis-map",
+      "trunk": "main",
+      "head": "4703e7d7669b454094919256f0dd2e7a85c6e500",
+      "served": "4703e7d7669b454094919256f0dd2e7a85c6e500",
+      "deploy": {
+        "state": "current",
+        "detail": "production 4703e7d7 (revision.txt), trunk main 4703e7d7",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49163556078) on the served 4703e7d7",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/crisis-map/actions/runs/49163556078",
+        "failing": false
+      }
+    },
+    {
+      "name": "Catharsis as a Service",
+      "url": "https://korczis.github.io/catharsis-as-a-service/",
+      "repo": "catharsis-as-a-service",
+      "source": "https://github.com/korczis/catharsis-as-a-service",
+      "trunk": "main",
+      "head": "67c21bb746f7ec6aa0df9747f247ff3af49505ef",
+      "served": "67c21bb746f7ec6aa0df9747f247ff3af49505ef",
+      "deploy": {
+        "state": "current",
+        "detail": "production 67c21bb7, trunk main 67c21bb7",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49048535325) on the served 67c21bb7",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/catharsis-as-a-service/actions/runs/49048535325",
+        "failing": false
+      }
+    },
+    {
+      "name": "Sonic Playground",
+      "url": "https://korczis.github.io/sonic-playground/",
+      "repo": "sonic-playground",
+      "source": "https://github.com/korczis/sonic-playground",
+      "trunk": "main",
+      "head": "9694b2150fdc80c6c3ad08bd00e2cbd521d17a57",
+      "served": "9694b2150fdc80c6c3ad08bd00e2cbd521d17a57",
+      "deploy": {
+        "state": "current",
+        "detail": "production 9694b215 (revision.txt), trunk main 9694b215",
+        "failing": false
+      },
+      "verify": {
+        "state": "failed",
+        "detail": "Verify production (6 jobs, run 49041468810) on the served 9694b215: Verify production (shard 6 of 6) failure, Verify production (shard 4 of 6) failure",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/sonic-playground/actions/runs/49041468810",
+        "failing": true
+      }
+    },
+    {
+      "name": "Prismatic site",
+      "url": "https://korczis.github.io/prismatic-site/",
+      "repo": "prismatic-site",
+      "source": "https://github.com/korczis/prismatic-site",
+      "trunk": "master",
+      "head": "31fe0e4171bd521822721e95add2f914183c2ba9",
+      "served": "31fe0e4171bd521822721e95add2f914183c2ba9",
+      "deploy": {
+        "state": "current",
+        "detail": "production 31fe0e41, trunk master 31fe0e41",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "deploy (1 job, run 46567294183) on the served 31fe0e41",
+        "job": "deploy",
+        "run": "https://github.com/korczis/prismatic-site/actions/runs/46567294183",
+        "failing": false
+      }
+    },
+    {
+      "name": "SIG",
+      "url": "https://korczis.github.io/sig/",
+      "repo": "sig",
+      "source": "https://github.com/korczis/sig",
+      "trunk": "main",
+      "head": "3fe5c7c893536544e3c84d123ce640a2d1840025",
+      "served": "3fe5c7c893536544e3c84d123ce640a2d1840025",
+      "deploy": {
+        "state": "current",
+        "detail": "production 3fe5c7c8 (revision.txt), trunk main 3fe5c7c8",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49164276670) on the served 3fe5c7c8",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/sig/actions/runs/49164276670",
+        "failing": false
+      }
+    },
+    {
+      "name": "Prismatic Pocket",
+      "url": "https://korczis.github.io/prismatic-flipperzero/",
+      "repo": "prismatic-flipperzero",
+      "source": "https://github.com/korczis/prismatic-flipperzero",
+      "trunk": "main",
+      "head": "66424decce9f43870ec343e765a50544df96be42",
+      "served": "66424decce9f43870ec343e765a50544df96be42",
+      "deploy": {
+        "state": "current",
+        "detail": "production 66424dec (revision.txt), trunk main 66424dec",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49163549965) on the served 66424dec",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/prismatic-flipperzero/actions/runs/49163549965",
+        "failing": false
+      }
+    },
+    {
+      "name": "U Tygra",
+      "url": "https://korczis.github.io/u-tygra/",
+      "repo": "u-tygra",
+      "source": "https://github.com/korczis/u-tygra",
+      "trunk": "main",
+      "head": "285ce2416f447ff25863c239da2193752a1dd73c",
+      "served": "585b3515588a7709b38b25eb1519588b6b2d75a6",
+      "deploy": {
+        "state": "deploying",
+        "detail": "production 585b3515 (revision.txt), trunk main 285ce241: 2 commit(s) ahead, undeployed since 2026-12-13T21:59:47Z (0 h)",
+        "failing": false
+      },
+      "verify": {
+        "state": "failed",
+        "detail": "verify (1 job, run 49041458323) on the served 585b3515: verify failure",
+        "job": "verify",
+        "run": "https://github.com/korczis/u-tygra/actions/runs/49041458323",
+        "failing": true
+      }
+    },
+    {
+      "name": "Gists search",
+      "url": "https://korczis.github.io/gists-search/",
+      "repo": "gists-search",
+      "source": "https://github.com/korczis/gists-search",
+      "trunk": "main",
+      "head": "e6004f5e59557965c0b1d45406c191b498b84c65",
+      "served": "e6004f5e59557965c0b1d45406c191b498b84c65",
+      "deploy": {
+        "state": "current",
+        "detail": "production e6004f5e (revision.txt), trunk main e6004f5e",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49170320558) on the served e6004f5e",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/gists-search/actions/runs/49170320558",
+        "failing": false
+      }
+    },
+    {
+      "name": "maze-rs",
+      "url": "https://korczis.github.io/maze-rs/",
+      "repo": "maze-rs",
+      "source": "https://github.com/korczis/maze-rs",
+      "trunk": "master",
+      "head": "d7e382aa5bd13174ab49eb85a734a4426bd1ded8",
+      "served": "d7e382aa5bd13174ab49eb85a734a4426bd1ded8",
+      "deploy": {
+        "state": "current",
+        "detail": "production d7e382aa (revision.txt), trunk master d7e382aa",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49170327004) on the served d7e382aa",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/maze-rs/actions/runs/49170327004",
+        "failing": false
+      }
+    },
+    {
+      "name": "csv2psql",
+      "url": "https://korczis.github.io/csv2psql/",
+      "repo": "csv2psql",
+      "source": "https://github.com/korczis/csv2psql",
+      "trunk": "master",
+      "head": "2885e013b88091e47c3c4ee845fa3cf83847bbc7",
+      "served": "2885e013b88091e47c3c4ee845fa3cf83847bbc7",
+      "deploy": {
+        "state": "current",
+        "detail": "production 2885e013 (revision.txt), trunk master 2885e013",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49170338432) on the served 2885e013",
+        "job": "Verify production",
+        "run": "https://github.com/korczis/csv2psql/actions/runs/49170338432",
+        "failing": false
+      }
+    }
+  ]
+}
