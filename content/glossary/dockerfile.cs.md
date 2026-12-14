@@ -44,7 +44,7 @@ Dockerfile jsem psal v 32 veřejných repozitářích, od roku 2014 do 2026; ve 
 
 K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (12), [Nástroje](@/projects/tools.cs.md) (7), [Data a GIS](@/projects/data.cs.md) (6) a [Učení a experimenty](@/projects/learning.cs.md) (2).
 
-Naposledy: [kuzu-ex](@/work/kuzu-ex.cs.md); [pdf\_renderer](@/work/pdf-renderer.cs.md); [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.
+Naposledy: [kuzu-ex](@/work/kuzu-ex.cs.md); [pdf\_renderer](@/work/pdf-renderer.cs.md); [SIG](@/work/sig.cs.md): Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.
 
 3 z těchto projektů běží jako živé weby.
 

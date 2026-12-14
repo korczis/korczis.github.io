@@ -17,7 +17,7 @@ definition = "Knihovna pro úlohy na pozadí v Elixiru nad PostgreSQL: fronty, o
 aliases = []
 reference = { title = "Oban on HexDocs", url = "https://hexdocs.pm/oban/Oban.html" }
 pages = ["work/sig.cs.md"]
-related = ["audit-trail", "commit", "data-integration", "decision-support-system", "dockerfile", "due-diligence", "ecto", "elixir"]
+related = ["ai-agent", "commit", "dockerfile", "ecto", "elixir", "fly-io", "github-pages", "html"]
 og_title = "Oban: slovník"
 og_image = "og/cs-glossary-oban.png"
 keywords = ["Oban", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -42,9 +42,9 @@ tone = "night"
 +++
 Oban je součástí 1 mého veřejného repozitáře, od roku 2026 do 2026.
 
-K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
+K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1).
 
-Naposledy: [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.
+Naposledy: [SIG](@/work/sig.cs.md): Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.
 
 1 z těchto projektů běží jako živý web.
 

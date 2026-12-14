@@ -1,0 +1,21 @@
+id: "I0007"
+milestone: project-words-follow-the-project
+title: "Derive a live project's tagline, summary and stack from the JSON it publishes"
+slug: "derive-project-words-from-the-project"
+priority: "p2"
+profile: "implementation"
+objective: "Let a curated project in data/projects.toml name the JSON it publishes about itself (for SIG, under https://korczis.github.io/sig/api/: health.json today, features.json and projects.json planned). npm run data reads it into data/github.json with the commit it was served from and the time; the derivation takes tagline, summary and stack (en and cs) from it instead of the typed fields, and check-data refuses an entry that both types and publishes them. SIG is the first project; the shape of its JSON is agreed with SIG's own repository, never invented here."
+why: "The owner's standing order (ADR 0005, every-change.md step 4): nothing typed that data can give. SIG's typed entry still said OSINT over Czech registries, Elixir and Phoenix after SIG's ADR 0006 made it a Rust receptionist; fix/sig-entry corrected the words by hand, and only a derivation keeps them correct."
+scope:
+  - "scripts"
+  - "data"
+depends_on: []
+acceptance_criteria:
+  - "A curated entry that names a published description shows its words on the card, the work page, llms.txt and site.json, in en and cs."
+  - "check-data fails when an entry types a tagline, summary or stack that its project publishes."
+  - "The refresh records the served commit and the time of each published description it read."
+validation:
+  - "node scripts/check-data.mjs"
+evidence_required:
+  - "verified"
+created_at: "2026-12-14"

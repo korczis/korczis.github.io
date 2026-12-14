@@ -2899,7 +2899,7 @@
    },
    "site": "https://korczis.github.io/sig/",
    "supervised": true,
-   "category": "security",
+   "category": "ai",
    "curated": true
   },
   {
@@ -4486,22 +4486,22 @@
   }
  ],
  "by_category": {
-  "ai": 5,
+  "ai": 6,
   "science": 14,
   "media": 8,
   "web": 15,
   "tools": 62,
-  "security": 7,
   "data": 50,
   "knowledge": 6,
+  "security": 6,
   "systems": 17,
   "libraries": 6,
   "learning": 21
  },
  "categories": {
   "ai": {
-   "repos": 5,
-   "sites": 2,
+   "repos": 6,
+   "sites": 3,
    "top_language": "Elixir",
    "since": "2025"
   },
@@ -4529,12 +4529,6 @@
    "top_language": "Elixir",
    "since": "2012"
   },
-  "security": {
-   "repos": 7,
-   "sites": 3,
-   "top_language": "C++",
-   "since": "2014"
-  },
   "data": {
    "repos": 50,
    "sites": 3,
@@ -4546,6 +4540,12 @@
    "sites": 2,
    "top_language": "Swift",
    "since": "2013"
+  },
+  "security": {
+   "repos": 6,
+   "sites": 2,
+   "top_language": "C++",
+   "since": "2014"
   },
   "systems": {
    "repos": 17,
@@ -5247,6 +5247,24 @@
     ]
    },
    {
+    "name": "MCP",
+    "projects": 3,
+    "evidence": [
+     {
+      "name": "Majordomus",
+      "repo": "prismatic-majordomus"
+     },
+     {
+      "name": "Crisis map",
+      "repo": "crisis-map"
+     },
+     {
+      "name": "SIG",
+      "repo": "sig"
+     }
+    ]
+   },
+   {
     "name": "WebAssembly",
     "projects": 3,
     "evidence": [
@@ -5261,20 +5279,6 @@
      {
       "name": "SIG",
       "repo": "sig"
-     }
-    ]
-   },
-   {
-    "name": "MCP",
-    "projects": 2,
-    "evidence": [
-     {
-      "name": "Majordomus",
-      "repo": "prismatic-majordomus"
-     },
-     {
-      "name": "Crisis map",
-      "repo": "crisis-map"
      }
     ]
    },
@@ -5343,16 +5347,6 @@
     ]
    },
    {
-    "name": "Phoenix",
-    "projects": 1,
-    "evidence": [
-     {
-      "name": "SIG",
-      "repo": "sig"
-     }
-    ]
-   },
-   {
     "name": "Playwright",
     "projects": 1,
     "evidence": [
@@ -5411,7 +5405,7 @@
   "mix": {
    "ai": {
     "Rust": 1,
-    "Elixir": 1,
+    "Elixir": 2,
     "JavaScript": 1,
     "Unspecified": 2
    },
@@ -5446,11 +5440,6 @@
     "OpenSCAD": 1,
     "Shell": 1
    },
-   "security": {
-    "Elixir": 1,
-    "JavaScript": 1,
-    "HTML": 1
-   },
    "data": {
     "Elixir": 5,
     "JavaScript": 14,
@@ -5463,6 +5452,10 @@
     "Elixir": 1,
     "Swift": 2,
     "Unspecified": 1
+   },
+   "security": {
+    "JavaScript": 1,
+    "HTML": 1
    },
    "systems": {
     "Dockerfile": 3,
@@ -5753,7 +5746,7 @@
    },
    "site": "https://korczis.github.io/sig/",
    "supervised": true,
-   "category": "security",
+   "category": "ai",
    "curated": true
   },
   {
