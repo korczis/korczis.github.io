@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Cowboy is part of 4 of my public repositories, from 2019 to 2025.
+Cowboy is part of 4 of my public repositories, from 2019 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (4).
 

@@ -3,7 +3,7 @@
 title = "maze-js"
 description = "maze-js: archivní projekt z kategorie Věda a vizualizace, 2016; poslední commit 18. listopadu 2016."
 template = "work.html"
-weight = 113
+weight = 117
 updated = "2016-11-18T15:50:18Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/maze-js) a [GitLab](https://gitlab.com/korczis/maze-js).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze-rs](@/work/maze-rs.cs.md) (2016), [maze](@/work/maze.cs.md) (2016), [graph-flow](@/work/graph-flow.cs.md) (2017) a [haskell-world](@/work/haskell-world.cs.md) (2016).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [graph-flow](@/work/graph-flow.cs.md) (2017), [haskell-world](@/work/haskell-world.cs.md) (2016) a [big-png](@/work/big-png.cs.md) (2015).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [maze](@/work/maze.cs.md) a [maze-rs](@/work/maze-rs.cs.md).
 

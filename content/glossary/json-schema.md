@@ -44,7 +44,7 @@ JSON Schema is part of 4 of my public repositories, from 2025 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (2), [AI engineering](@/projects/ai.md) (1) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [vomaste.cz](@/work/vomaste-cz.md).
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [vomaste.cz](@/work/vomaste-cz.md); [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
 
 2 of these projects run as live sites.
 

@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-MCP is part of 2 of my public repositories, from 2026 to 2026.
+MCP is part of 3 of my public repositories, from 2026 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (1) and [Data and GIS](@/projects/data.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (1), [Data and GIS](@/projects/data.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [waveglass](@/work/waveglass.md): A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
 
-2 of these projects run as live sites.
+3 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses MCP: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links MCP to the repositories and to the other languages and technologies they use together.

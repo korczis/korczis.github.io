@@ -17,7 +17,7 @@ definition = "Rychlý open-source vyhledávač s tolerancí překlepů a filtry,
 aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
 pages = ["services/digital-investigation.cs.md", "services/due-diligence.cs.md", "work/comtesse.cs.md", "work/gists-search.cs.md", "work/meili-rsex.cs.md", "work/prism.cs.md", "work/sig.cs.md"]
-related = ["commit", "elixir", "open-source", "repository", "shell", "html", "javascript", "github-pages"]
+related = ["commit", "elixir", "open-source", "repository", "shell", "html", "javascript", "dockerfile"]
 og_title = "Meilisearch: slovník"
 og_image = "og/cs-glossary-meilisearch.png"
 keywords = ["Meilisearch", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ Meilisearch je součástí 5 mých veřejných repozitářů, od roku 2024 do 20
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai; [Gists search](@/work/gists-search.cs.md): Prohledávatelný index nad zrcadlem mých GitHub gistů; [prism](@/work/prism.cs.md).
+Naposledy: [Gists search](@/work/gists-search.cs.md): Prohledávatelný index nad zrcadlem mých GitHub gistů; [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai; [prism](@/work/prism.cs.md).
 
 2 z těchto projektů běží jako živé weby.
 

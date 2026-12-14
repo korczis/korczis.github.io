@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-serde je součástí 4 mých veřejných repozitářů, od roku 2016 do 2025.
+serde je součástí 4 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1) a [Věda a vizualizace](@/projects/science.cs.md) (1).
 
-Naposledy: [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md); [maze-rs](@/work/maze-rs.cs.md): Algoritmy generování bludišť z knihy, v Rustu; [sli2dli](@/work/sli2dli.cs.md).
+Naposledy: [maze-rs](@/work/maze-rs.cs.md): Algoritmy generování bludišť z knihy, v Rustu; [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md); [sli2dli](@/work/sli2dli.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

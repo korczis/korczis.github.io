@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-SQLite je součástí 3 mých veřejných repozitářů, od roku 2014 do 2025.
+SQLite je součástí 3 mých veřejných repozitářů, od roku 2014 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (2) a [Web](@/projects/web.cs.md) (1).
 

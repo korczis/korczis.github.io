@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written SCSS in 3 public repositories, from 2014 to 2025.
+I have written SCSS in 3 public repositories, from 2014 to 2026.
 
 What it was for: [Web](@/projects/web.md) (2) and [Data and GIS](@/projects/data.md) (1).
 

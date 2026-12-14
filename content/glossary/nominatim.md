@@ -17,7 +17,7 @@ definition = "The geocoder of OpenStreetMap: it turns addresses into coordinates
 aliases = []
 reference = { title = "Nominatim documentation", url = "https://nominatim.org/release-docs/latest/" }
 pages = ["skills/geospatial-analysis.md", "skills/registry-intelligence.md", "work/cluster-kubernetes.md", "work/crisis-map.md", "work/docks.md", "work/simple-geocoder.md"]
-related = ["commit", "elixir", "open-source", "repository", "shell", "dockerfile", "ecto", "javascript"]
+related = ["commit", "elixir", "open-source", "postgis", "repository", "shell", "dockerfile", "ecto"]
 og_title = "Nominatim: glossary"
 og_image = "og/glossary-nominatim.png"
 keywords = ["Nominatim", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ Nominatim is part of 4 of my public repositories, from 2017 to 2026.
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (2), [Data and GIS](@/projects/data.md) (1) and [Tools](@/projects/tools.md) (1).
 
-Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [docks](@/work/docks.md): Repository containing useful Dockerfile(s); [simple\_geocoder](@/work/simple-geocoder.md).
+Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [simple\_geocoder](@/work/simple-geocoder.md); [docks](@/work/docks.md): Repository containing useful Dockerfile(s).
 
 1 of these projects runs as a live site.
 

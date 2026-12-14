@@ -44,6 +44,6 @@ KuzuDB is part of 2 of my public repositories, from 2024 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (1) and [Tools](@/projects/tools.md) (1).
 
-Most recently: [prism](@/work/prism.md); [kuzu-ex](@/work/kuzu-ex.md).
+Most recently: [kuzu-ex](@/work/kuzu-ex.md); [prism](@/work/prism.md).
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses KuzuDB: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links KuzuDB to the repositories and to the other languages and technologies they use together.

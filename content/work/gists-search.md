@@ -3,8 +3,8 @@
 title = "Gists search"
 description = "Catalogue, enrichment and search over a mirror of my gists."
 template = "work.html"
-weight = 19
-updated = "2026-08-27T20:26:10Z"
+weight = 7
+updated = "2026-12-13T22:06:55Z"
 
 [taxonomies]
 tags = ["Tools", "Python", "JavaScript", "HTML"]
@@ -39,18 +39,18 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Gists search** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Python](@/glossary/python.md) (58.5 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Just](@/glossary/just.md).
+**Gists search** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Python](@/glossary/python.md) (54.3 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Just](@/glossary/just.md).
 
-The [repository](@/glossary/repository.md) was created on 27 August 2026; its latest [commit](@/glossary/commit.md) is from 27 August 2026. It reads “<span data-verbatim>docs(gists): add README, architecture doc and deploy recipe</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 27 August 2026; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#2 from korczis/fix/verify-waits-for-pages-build</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/gists-search/>.
 
 Its source is on [GitHub](https://github.com/korczis/gists-search).
 
-Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [comtesse](@/work/comtesse.md) (2025).
+Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [csv2psql](@/work/csv2psql.md) (2014–2026).
 
 Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [llm](@/work/llm.md) and [meili\_rsex](@/work/meili-rsex.md).
 
 The dossiers of [llm](@/work/llm.md) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) name it as related.
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 6 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

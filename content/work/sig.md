@@ -3,8 +3,8 @@
 title = "SIG"
 description = "OSINT over Czech public registries, and an agent that runs as WebAssembly."
 template = "work.html"
-weight = 2
-updated = "2026-12-11T17:58:38Z"
+weight = 9
+updated = "2026-12-13T21:10:18Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Elixir", "Rust", "Shell"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **SIG** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (84.2 %), with [Rust](@/glossary/rust.md), [Shell](@/glossary/shell.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 11 December 2026. It reads “<span data-verbatim>test(e2e): compare the ledger's done percent as a number on the quality page</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#11 from korczis/fix/audit</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [WebAssembly](@/glossary/webassembly.md), [Rhai](@/glossary/rhai.md) and [Phoenix](@/glossary/phoenix.md).
 
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/sig).
 
-Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [magic](@/work/magic.md) (2017), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [zlown](@/work/zlown.md) (2016).
+Related work in [Security and OSINT](@/projects/security.md): [waveglass](@/work/waveglass.md) (2026), [Prismatic site](@/work/prismatic-site.md) (2026), [magic](@/work/magic.md) (2017) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [ares](@/work/ares.md), [ares-api](@/work/ares-api.md), [Crisis map](@/work/crisis-map.md), [llm](@/work/llm.md), [prism](@/work/prism.md), [Majordomus](@/work/prismatic-majordomus.md) and [the-psycho](@/work/the-psycho.md).
 

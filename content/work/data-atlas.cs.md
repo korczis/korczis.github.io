@@ -3,7 +3,7 @@
 title = "Data Atlas"
 description = "Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce."
 template = "work.html"
-weight = 5
+weight = 20
 updated = "2026-12-11T00:36:03Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/data-atlas).
 
-Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [Crisis map](@/work/crisis-map.cs.md) (2026), [ctu-cz](@/work/ctu-cz.cs.md) (2020) a [czech-stats](@/work/czech-stats.cs.md) (2020).
+Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [homenet-public](@/work/homenet-public.cs.md) (2026), [Crisis map](@/work/crisis-map.cs.md) (2026) a [ctu-cz](@/work/ctu-cz.cs.md) (2020).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ares](@/work/ares.cs.md), [Crisis map](@/work/crisis-map.cs.md), [czech-stats](@/work/czech-stats.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 

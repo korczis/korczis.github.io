@@ -3,7 +3,7 @@
 title = "vomaste.cz"
 description = "Otevřený, Git-native systém pro tvorbu a publikaci dohledatelných dossierů ve veřejném zájmu. Tvrzení, zdroje, entity, kauzy a vztahy jsou strukturovaná,…"
 template = "work.html"
-weight = 18
+weight = 23
 updated = "2026-11-08T20:48:37Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/vomaste.cz).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [Gists search](@/work/gists-search.cs.md) (2026), [astronomists](@/work/astronomists.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [bubbler](@/work/bubbler.cs.md) (2024).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [Gists search](@/work/gists-search.cs.md) (2026), [astronomists](@/work/astronomists.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [csv2psql](@/work/csv2psql.cs.md) (2014–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md).
 

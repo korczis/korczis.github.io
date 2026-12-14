@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-SCSS jsem psal ve 3 veřejných repozitářích, od roku 2014 do 2025.
+SCSS jsem psal ve 3 veřejných repozitářích, od roku 2014 do 2026.
 
 K čemu to sloužilo: [Web](@/projects/web.cs.md) (2) a [Data a GIS](@/projects/data.cs.md) (1).
 

@@ -4,10 +4,10 @@ title = "AI engineering"
 description = "Supervision for AI coding agents: one policy for every tool, scoped tasks, and work that lands only when it is proven."
 template = "category.html"
 weight = 1
-updated = "2026-12-12T08:31:25Z"
+updated = "2026-12-14T04:52:03Z"
 
 [taxonomies]
-tags = ["AI engineering", "Majordomus", "znojemska-trzni-ochrana", "llm", "edna"]
+tags = ["AI engineering", "Majordomus", "llm", "znojemska-trzni-ochrana", "edna"]
 
 [extra]
 category = "ai"
@@ -15,7 +15,7 @@ og_title = "AI engineering: 5 repositories."
 og_image = "og/category-ai.png"
 schema = "collection"
 terms = ["ai-agent", "elixir", "javascript", "rust", "mcp", "zola", "repository"]
-keywords = ["AI engineering", "Majordomus", "znojemska-trzni-ochrana", "llm", "edna", "cognitive-reasoning", "Tomas Korcak"]
+keywords = ["AI engineering", "Majordomus", "llm", "znojemska-trzni-ochrana", "edna", "cognitive-reasoning", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"

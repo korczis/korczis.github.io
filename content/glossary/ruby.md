@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Ruby in 27 public repositories, from 2012 to 2019; in 20 of them it is the main language.
+I have written Ruby in 27 public repositories, from 2012 to 2026; in 20 of them it is the main language.
 
 What it was for: [Data and GIS](@/projects/data.md) (9), [Tools](@/projects/tools.md) (8), [Learning and experiments](@/projects/learning.md) (4) and [Systems and infrastructure](@/projects/systems.md) (3).
 
-Most recently: [home](@/work/home.md): home directory; [gdc-dumpator](@/work/gdc-dumpator.md); [zeman-ucet](@/work/zeman-ucet.md): Zpravy pro prijemce ze Zemanova transparentniho uctu na predvolebni kampan.
+Most recently: [csv2psql](@/work/csv2psql.md): Turns CSV into insert or update statements for PostgreSQL; [home](@/work/home.md): home directory; [gdc-dumpator](@/work/gdc-dumpator.md).
 
 2 of these projects run as live sites.
 

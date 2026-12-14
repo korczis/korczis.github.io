@@ -3,7 +3,7 @@
 title = "vomaste.cz"
 description = "vomaste.cz: a project in Tools, main language JavaScript, last commit on 8 November 2026."
 template = "work.html"
-weight = 18
+weight = 23
 updated = "2026-11-08T20:48:37Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 21 July 2026; its late
 
 Its source is on [GitHub](https://github.com/korczis/vomaste.cz).
 
-Related work in [Tools](@/projects/tools.md): [Gists search](@/work/gists-search.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [bubbler](@/work/bubbler.md) (2024).
+Related work in [Tools](@/projects/tools.md): [Gists search](@/work/gists-search.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [csv2psql](@/work/csv2psql.md) (2014–2026).
 
 Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [korczis.github.io](@/work/korczis-github-io.md) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md).
 

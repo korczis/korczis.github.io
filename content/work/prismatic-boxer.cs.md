@@ -3,8 +3,8 @@
 title = "Prismatic BoxER"
 description = "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku…"
 template = "work.html"
-weight = 8
-updated = "2026-12-10T07:53:46Z"
+weight = 15
+updated = "2026-12-13T00:16:59Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "TypeScript", "JavaScript", "Rust"]
@@ -31,7 +31,7 @@ tone = "night"
 +++
 **Prismatic BoxER** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [TypeScript](@/glossary/typescript.cs.md) (85 %), dále [JavaScript](@/glossary/javascript.cs.md), [Rust](@/glossary/rust.cs.md) a [Rhai](@/glossary/rhai.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 6. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 10. prosince 2026. Zní „<span data-verbatim>Merge pull request \#141 from korczis/integrate/train-13</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 6. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#142 from korczis/fix/mesh-join</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [MediaPipe](@/glossary/mediapipe.cs.md), [WebAssembly](@/glossary/webassembly.cs.md), [p5.js](@/glossary/p5-js.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
@@ -39,6 +39,6 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-boxer).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [Oscilla](@/work/oscilla.cs.md) (2026), [maze](@/work/maze.cs.md) (2016) a [maze-rs](@/work/maze-rs.cs.md) (2016).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [Oscilla](@/work/oscilla.cs.md) (2026) a [maze](@/work/maze.cs.md) (2016).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

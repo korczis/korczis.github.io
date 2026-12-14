@@ -44,6 +44,6 @@ KuzuDB je součástí 2 mých veřejných repozitářů, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 
-Naposledy: [prism](@/work/prism.cs.md); [kuzu-ex](@/work/kuzu-ex.cs.md).
+Naposledy: [kuzu-ex](@/work/kuzu-ex.cs.md); [prism](@/work/prism.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak KuzuDB používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje KuzuDB s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

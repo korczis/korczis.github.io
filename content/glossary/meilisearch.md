@@ -17,7 +17,7 @@ definition = "A fast open-source search engine with typo tolerance and filters, 
 aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
 pages = ["services/digital-investigation.md", "services/due-diligence.md", "work/comtesse.md", "work/gists-search.md", "work/meili-rsex.md", "work/prism.md", "work/sig.md"]
-related = ["commit", "elixir", "open-source", "repository", "shell", "html", "javascript", "github-pages"]
+related = ["commit", "elixir", "open-source", "repository", "shell", "html", "javascript", "dockerfile"]
 og_title = "Meilisearch: glossary"
 og_image = "og/glossary-meilisearch.png"
 keywords = ["Meilisearch", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ Meilisearch is part of 5 of my public repositories, from 2024 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (3), [Data and GIS](@/projects/data.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists; [prism](@/work/prism.md).
+Most recently: [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists; [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [prism](@/work/prism.md).
 
 2 of these projects run as live sites.
 

@@ -17,7 +17,7 @@ definition = "Běhové prostředí a knihovny Microsoftu pro C# a další jazyky
 aliases = ["System.Reflection"]
 reference = { title = ".NET documentation", url = "https://learn.microsoft.com/en-us/dotnet/" }
 pages = ["skills/market-intelligence.cs.md", "work/cs-benchmark.cs.md", "work/reflex.cs.md", "work/rocnikac4.cs.md"]
-related = ["csharp", "commit", "open-source", "repository", "alpine-js", "clap", "claude-api", "dockerfile"]
+related = ["csharp", "commit", "open-source", "repository", "alpine-js", "claude-api", "dockerfile", "fastapi"]
 og_title = ".NET: slovník"
 og_image = "og/cs-glossary-dotnet.png"
 keywords = [".NET", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -33,6 +33,6 @@ Services that draw on it: [Interactive data products and simulators](@/services/
 
 Practised with: [Dockerfile](@/glossary/dockerfile.md), [Shell](@/glossary/shell.md), [Elixir](@/glossary/elixir.md), [Nominatim](@/glossary/nominatim.md), [PostGIS](@/glossary/postgis.md), [PostgreSQL](@/glossary/postgresql.md), [Ecto](@/glossary/ecto.md) and [JavaScript](@/glossary/javascript.md).
 
-Public work whose own words show it: [sig](https://github.com/korczis/sig), [crisis-map](https://github.com/korczis/crisis-map), [data-atlas](https://github.com/korczis/data-atlas) and [simple\_geocoder](https://gitlab.com/korczis/simple_geocoder).
+Public work whose own words show it: [crisis-map](https://github.com/korczis/crisis-map), [sig](https://github.com/korczis/sig), [data-atlas](https://github.com/korczis/data-atlas) and [simple\_geocoder](https://gitlab.com/korczis/simple_geocoder).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

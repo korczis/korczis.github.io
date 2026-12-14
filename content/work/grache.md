@@ -3,7 +3,7 @@
 title = "grache"
 description = "Cache for ruby gems. Archive, 2015; tools. An archived project by Tomas Korcak, 2015."
 template = "work.html"
-weight = 166
+weight = 168
 updated = "2015-02-11T17:33:55Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 9 February 2015; its l
 
 Its source is on [GitHub](https://github.com/korczis/grache) and [GitLab](https://gitlab.com/korczis/grache).
 
-Related work in [Tools](@/projects/tools.md): [json2csv](@/work/json2csv.md) (2014–2015), [codecademy](@/work/codecademy.md) (2014), [csv2psql](@/work/csv2psql.md) (2014–2015) and [ares](@/work/ares.md) (2012).
+Related work in [Tools](@/projects/tools.md): [json2csv](@/work/json2csv.md) (2014–2015), [codecademy](@/work/codecademy.md) (2014), [ares](@/work/ares.md) (2012) and [zeman-ucet](@/work/zeman-ucet.md) (2017).
 
 Its dossier, inferred from its files, relates it to [docker-gooddata-ruby](@/work/docker-gooddata-ruby.md), [el-magico-cache](@/work/el-magico-cache.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) and [grache-test](@/work/grache-test.md).
 

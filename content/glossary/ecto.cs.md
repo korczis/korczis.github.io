@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Databázová sada nástrojů Elixiru: schémata, changesety ověřující data, skládatelné dotazy a migrace, nejčastěji nad PostgreSQL."
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
-pages = ["skills/data-integration.cs.md", "skills/geospatial-analysis.cs.md", "skills/media-forensics.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/prismatic.cs.md", "work/sig.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md"]
+pages = ["skills/compliance-mapping.cs.md", "skills/data-integration.cs.md", "skills/geospatial-analysis.cs.md", "skills/media-forensics.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/prismatic.cs.md", "work/sig.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md"]
 related = ["elixir", "javascript", "postgresql", "phoenix", "commit", "open-source", "repository", "css"]
 og_title = "Ecto: slovník"
 og_image = "og/cs-glossary-ecto.png"
@@ -44,7 +44,7 @@ Ecto je součástí 9 mých veřejných repozitářů, od roku 2017 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Web](@/projects/web.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1) a [Data a GIS](@/projects/data.cs.md) (1).
 
-Naposledy: [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai; [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [the-psycho](@/work/the-psycho.cs.md).
+Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [llm](@/work/llm.cs.md); [prismatic](@/work/prismatic.cs.md).
 
 2 z těchto projektů běží jako živé weby.
 

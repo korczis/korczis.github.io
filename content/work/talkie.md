@@ -3,7 +3,7 @@
 title = "talkie"
 description = "node.js TTS application. Archive, 2015; media and art."
 template = "work.html"
-weight = 160
+weight = 162
 updated = "2015-03-12T15:11:41Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 12 March 2015; its lat
 
 Its source is on [GitHub](https://github.com/korczis/talkie) and [GitLab](https://gitlab.com/korczis/talkie).
 
-Related work in [Media and art](@/projects/media.md): [brepta](@/work/brepta.md) (2017), [dj-schnapps](@/work/dj-schnapps.md) (2019), [prismatic-blog](@/work/prismatic-blog.md) (2025) and [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026).
+Related work in [Media and art](@/projects/media.md): [brepta](@/work/brepta.md) (2017), [dj-schnapps](@/work/dj-schnapps.md) (2019), [prismatic-blog](@/work/prismatic-blog.md) (2025) and [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026).
 
 Its dossier, inferred from its files, relates it to [skype-adapter-client](@/work/skype-adapter-client.md) and [Sonic Playground](@/work/sonic-playground.md).
 

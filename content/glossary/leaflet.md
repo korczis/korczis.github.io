@@ -17,7 +17,7 @@ definition = "A small JavaScript library for interactive maps: tile layers, mark
 aliases = []
 reference = { title = "Leaflet documentation", url = "https://leafletjs.com/reference.html" }
 pages = ["skills/registry-intelligence.md", "work/crisis-map.md", "work/openttd-prismatic-bridge.md"]
-related = ["flowbite-pro", "javascript", "commit", "css", "ecto", "elixir", "html", "mcp"]
+related = ["flowbite-pro", "javascript", "commit", "ecto", "elixir", "html", "mcp", "nominatim"]
 og_title = "Leaflet: glossary"
 og_image = "og/glossary-leaflet.png"
 keywords = ["Leaflet", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ Leaflet is part of 2 of my public repositories, from 2026 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (1) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md): REST/Swagger bridge onto OpenTTD's Admin Network, for prismatic-platform; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
+Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md): REST/Swagger bridge onto OpenTTD's Admin Network, for prismatic-platform.
 
 1 of these projects runs as a live site.
 

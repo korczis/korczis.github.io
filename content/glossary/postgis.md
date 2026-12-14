@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The spatial extension of PostgreSQL: points, shapes and geographic queries in SQL."
 aliases = []
 reference = { title = "postgis.net", url = "https://postgis.net/" }
-pages = ["projects/data.md", "services/interactive-data-products.md", "skills/geospatial-analysis.md", "work/crisis-map.md", "work/docks.md", "work/esri.md"]
-related = ["gis", "elixir", "javascript", "postgresql", "repository", "shell", "commit", "dockerfile"]
+pages = ["projects/data.md", "services/interactive-data-products.md", "skills/geospatial-analysis.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/docks.md", "work/esri.md"]
+related = ["elixir", "gis", "javascript", "nominatim", "postgresql", "repository", "shell", "commit"]
 og_title = "PostGIS: glossary"
 og_image = "og/glossary-postgis.png"
 keywords = ["PostGIS", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ PostGIS is part of 4 of my public repositories, from 2014 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (3) and [Systems and infrastructure](@/projects/systems.md) (1).
 
-Most recently: [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [docks](@/work/docks.md): Repository containing useful Dockerfile(s).
+Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [docks](@/work/docks.md): Repository containing useful Dockerfile(s).
 
 2 of these projects run as live sites.
 

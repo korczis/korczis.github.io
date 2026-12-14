@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-RSpec je součástí 4 mých veřejných repozitářů, od roku 2014 do 2015.
+RSpec je součástí 4 mých veřejných repozitářů, od roku 2014 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (2), [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 

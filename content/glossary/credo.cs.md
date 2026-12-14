@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Credo je součástí 2 mých veřejných repozitářů, od roku 2024 do 2025.
+Credo je součástí 2 mých veřejných repozitářů, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 

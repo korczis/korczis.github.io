@@ -3,7 +3,7 @@
 title = "big-png"
 description = "The biggest image in the smallest space. Archive, 2015; science and visualisation."
 template = "work.html"
-weight = 149
+weight = 151
 updated = "2015-09-02T21:47:37Z"
 
 [taxonomies]
@@ -45,6 +45,6 @@ The [repository](@/glossary/repository.md) was created on 2 September 2015; its 
 
 Its source is on [GitHub](https://github.com/korczis/big-png) and [GitLab](https://gitlab.com/korczis/big-png).
 
-Related work in [Science and visualisation](@/projects/science.md): [algorithms-ruby](@/work/algorithms-ruby.md) (2015), [haskell-world](@/work/haskell-world.md) (2016), [algorithms](@/work/algorithms.md) (2014) and [maze-rs](@/work/maze-rs.md) (2016).
+Related work in [Science and visualisation](@/projects/science.md): [algorithms-ruby](@/work/algorithms-ruby.md) (2015), [haskell-world](@/work/haskell-world.md) (2016), [algorithms](@/work/algorithms.md) (2014) and [maze-js](@/work/maze-js.md) (2016).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 10 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

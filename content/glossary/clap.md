@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Rust's command-line argument parser: subcommands, flags, validation and generated help from a typed definition."
 aliases = []
 reference = { title = "clap documentation", url = "https://docs.rs/clap/" }
-pages = ["skills/change-monitoring.md", "skills/market-intelligence.md", "work/charon.md", "work/graph-flow.md", "work/maze-rs.md", "work/sli2dli.md", "work/streamflow.md", "work/wims.md"]
-related = ["commit", "open-source", "repository", "rust", "csv", "javascript", "makefile", "serde"]
+pages = ["skills/change-monitoring.md", "work/charon.md", "work/graph-flow.md", "work/maze-rs.md", "work/sli2dli.md", "work/streamflow.md", "work/wims.md"]
+related = ["commit", "open-source", "repository", "rust", "csv", "makefile", "serde", "crossbeam"]
 og_title = "clap: glossary"
 og_image = "og/glossary-clap.png"
 keywords = ["clap", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-clap is part of 6 of my public repositories, from 2016 to 2021.
+clap is part of 6 of my public repositories, from 2016 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (4) and [Science and visualisation](@/projects/science.md) (2).
 

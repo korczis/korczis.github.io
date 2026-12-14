@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Dialyzer is part of 1 of my public repositories, from 2024 to 2025.
+Dialyzer is part of 1 of my public repositories, from 2024 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (1).
 

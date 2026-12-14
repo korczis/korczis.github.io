@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-CSV is part of 7 of my public repositories, from 2016 to 2025.
+CSV is part of 7 of my public repositories, from 2016 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (4), [Data and GIS](@/projects/data.md) (2) and [Science and visualisation](@/projects/science.md) (1).
 

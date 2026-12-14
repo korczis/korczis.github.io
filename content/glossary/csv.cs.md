@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-CSV je součástí 7 mých veřejných repozitářů, od roku 2016 do 2025.
+CSV je součástí 7 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (4), [Data a GIS](@/projects/data.cs.md) (2) a [Věda a vizualizace](@/projects/science.cs.md) (1).
 

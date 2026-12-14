@@ -3,7 +3,7 @@
 title = "ares"
 description = "Simple (AMQP Based) Monitoring framework. Archive, 2012; tools."
 template = "work.html"
-weight = 207
+weight = 209
 updated = "2012-10-07T21:50:08Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 7 October 2012; its la
 
 Its source is on [GitHub](https://github.com/korczis/ares) and [GitLab](https://gitlab.com/korczis/ares).
 
-Related work in [Tools](@/projects/tools.md): [codecademy](@/work/codecademy.md) (2014), [grache](@/work/grache.md) (2015), [json2csv](@/work/json2csv.md) (2014–2015) and [csv2psql](@/work/csv2psql.md) (2014–2015).
+Related work in [Tools](@/projects/tools.md): [codecademy](@/work/codecademy.md) (2014), [grache](@/work/grache.md) (2015), [json2csv](@/work/json2csv.md) (2014–2015) and [zeman-ucet](@/work/zeman-ucet.md) (2017).
 
 Its dossier, inferred from its files, relates it to [dispatcher](@/work/dispatcher.md) and [job-processor](@/work/job-processor.md).
 

@@ -44,7 +44,7 @@ I have written Just in 6 public repositories, from 2025 to 2026; in 1 of them it
 
 What it was for: [Tools](@/projects/tools.md) (3), [Data and GIS](@/projects/data.md) (1), [Knowledge](@/projects/knowledge.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [Prismatic Pocket](@/work/prismatic-flipperzero.md): Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache; [vomaste.cz](@/work/vomaste-cz.md).
+Most recently: [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists; [Prismatic Pocket](@/work/prismatic-flipperzero.md): Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache.
 
 4 of these projects run as live sites.
 

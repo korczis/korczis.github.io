@@ -1,22 +1,22 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-13T22:31:49.095Z",
+  "measured_at": "2026-12-14T05:31:06.153Z",
   "max_gaps": 2,
   "totals": {
     "live": 17,
     "deploy": {
-      "current": 15,
-      "deploying": 2,
+      "current": 17,
+      "deploying": 0,
       "stale": 0,
       "hand": 0,
       "none": 0,
       "unknown": 0
     },
     "verify": {
-      "verified": 13,
-      "verifying": 0,
+      "verified": 14,
+      "verifying": 1,
       "gap": 2,
-      "failed": 2,
+      "failed": 0,
       "unrun": 0,
       "undeclared": 0
     }
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "4d145b4ed3488c223cb44860416e4a3ecb794a36",
-      "served": "3332d7b",
+      "head": "653ef6d6637d2ba08e1ea06312f93aef7a8d27fa",
+      "served": "653ef6d",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 3332d7b, trunk master 4d145b4e: 4 commit(s) ahead, undeployed since 2026-12-13T20:42:38Z (1 h)",
+        "state": "current",
+        "detail": "production 653ef6d, trunk master 653ef6d6",
         "failing": false
       },
       "verify": {
@@ -49,18 +49,18 @@
       "repo": "oscilla",
       "source": "https://github.com/korczis/oscilla",
       "trunk": "main",
-      "head": "54a2a58c45a2d4a27bdc13bee1e96a4876ca7db4",
-      "served": "54a2a58c45a2d4a27bdc13bee1e96a4876ca7db4",
+      "head": "a878c933323a0e8adc8fce6bb9f3d0dd0c56544b",
+      "served": "a878c933323a0e8adc8fce6bb9f3d0dd0c56544b",
       "deploy": {
         "state": "current",
-        "detail": "production 54a2a58c, trunk main 54a2a58c",
+        "detail": "production a878c933, trunk main a878c933",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Public smoke (3 jobs, run 49158181200) on the served 54a2a58c",
+        "detail": "Public smoke (3 jobs, run 49209933370) on the served a878c933",
         "job": "Public smoke",
-        "run": "https://github.com/korczis/oscilla/actions/runs/49158181200",
+        "run": "https://github.com/korczis/oscilla/actions/runs/49209933370",
         "failing": false
       }
     },
@@ -225,11 +225,11 @@
         "failing": false
       },
       "verify": {
-        "state": "failed",
-        "detail": "Verify production (6 jobs, run 49041468810) on the served 9694b215: Verify production (shard 6 of 6) failure, Verify production (shard 4 of 6) failure",
+        "state": "verifying",
+        "detail": "Verify production (6 jobs, run 49041468810) on the served 9694b215: still running",
         "job": "Verify production",
         "run": "https://github.com/korczis/sonic-playground/actions/runs/49041468810",
-        "failing": true
+        "failing": false
       }
     },
     {
@@ -302,18 +302,18 @@
       "source": "https://github.com/korczis/u-tygra",
       "trunk": "main",
       "head": "285ce2416f447ff25863c239da2193752a1dd73c",
-      "served": "585b3515588a7709b38b25eb1519588b6b2d75a6",
+      "served": "285ce2416f447ff25863c239da2193752a1dd73c",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 585b3515 (revision.txt), trunk main 285ce241: 2 commit(s) ahead, undeployed since 2026-12-13T21:59:47Z (0 h)",
+        "state": "current",
+        "detail": "production 285ce241 (revision.txt), trunk main 285ce241",
         "failing": false
       },
       "verify": {
-        "state": "failed",
-        "detail": "verify (1 job, run 49041458323) on the served 585b3515: verify failure",
+        "state": "verified",
+        "detail": "verify (1 job, run 49169517479) on the served 285ce241",
         "job": "verify",
-        "run": "https://github.com/korczis/u-tygra/actions/runs/49041458323",
-        "failing": true
+        "run": "https://github.com/korczis/u-tygra/actions/runs/49169517479",
+        "failing": false
       }
     },
     {

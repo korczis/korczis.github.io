@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Software-defined radio je součástí 1 mého veřejného repozitáře, od roku 2017 do 2017.
+Software-defined radio je součástí 2 mých veřejných repozitářů, od roku 2017 do 2026.
 
-K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
+K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
 
-Naposledy: [magic](@/work/magic.cs.md).
+Naposledy: [waveglass](@/work/waveglass.cs.md); [magic](@/work/magic.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Software-defined radio používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Software-defined radio s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

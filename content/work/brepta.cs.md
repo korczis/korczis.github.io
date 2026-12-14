@@ -3,7 +3,7 @@
 title = "brepta"
 description = "brepta: archivní projekt z kategorie Média a umění, hlavní jazyk JavaScript, 2017; poslední commit 20. ledna 2017."
 template = "work.html"
-weight = 108
+weight = 112
 updated = "2017-01-20T13:48:44Z"
 
 [taxonomies]
@@ -45,6 +45,6 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/brepta) a [GitLab](https://gitlab.com/korczis/brepta).
 
-Související práce v kategorii [Média a umění](@/projects/media.cs.md): [dj-schnapps](@/work/dj-schnapps.cs.md) (2019), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [Majordomus reel](@/work/majordomus-reel.cs.md) (2026) a [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026).
+Související práce v kategorii [Média a umění](@/projects/media.cs.md): [dj-schnapps](@/work/dj-schnapps.cs.md) (2019), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026), [Majordomus reel](@/work/majordomus-reel.cs.md) (2026) a [Sonic Playground](@/work/sonic-playground.cs.md) (2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

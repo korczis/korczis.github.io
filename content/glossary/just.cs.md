@@ -44,7 +44,7 @@ Just jsem psal v 6 veřejných repozitářích, od roku 2025 do 2026; v 1 z nich
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (1), [Znalosti](@/projects/knowledge.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce; [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md): Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache; [vomaste.cz](@/work/vomaste-cz.cs.md).
+Naposledy: [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce; [Gists search](@/work/gists-search.cs.md): Prohledávatelný index nad zrcadlem mých GitHub gistů; [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md): Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.
 
 4 z těchto projektů běží jako živé weby.
 

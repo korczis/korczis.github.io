@@ -3,8 +3,8 @@
 title = "Majordomus reel"
 description = "Hlas, snímky, hudba i zvuk, vše generované a verzované jako software."
 template = "work.html"
-weight = 15
-updated = "2026-11-18T06:51:33Z"
+weight = 18
+updated = "2026-12-12T23:40:33Z"
 
 [taxonomies]
 tags = ["Média a umění", "JavaScript", "HTML", "Shell"]
@@ -41,13 +41,13 @@ tone = "night"
 +++
 **Majordomus reel** je projekt z kategorie [Média a umění](@/projects/media.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (66,3 %), dále [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 23. října 2026; poslední [commit](@/glossary/commit.cs.md) je z 18. listopadu 2026. Zní „<span data-verbatim>fix(site): an explicit language route stays in its language</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 23. října 2026; poslední [commit](@/glossary/commit.cs.md) je z 12. prosince 2026. Zní „<span data-verbatim>Merge pull request \#4 from korczis/fix/mesh-join</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/majordomus-reel/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/majordomus-reel).
 
-Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [Sonic Playground](@/work/sonic-playground.cs.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026) a [dj-schnapps](@/work/dj-schnapps.cs.md) (2019).
+Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Sonic Playground](@/work/sonic-playground.cs.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026) a [dj-schnapps](@/work/dj-schnapps.cs.md) (2019).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Oscilla](@/work/oscilla.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
 

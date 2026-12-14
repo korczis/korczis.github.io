@@ -3,7 +3,7 @@
 title = "kpmap-ruby"
 description = "korczis implementation of (p)map. Archive, 2017; data and gis."
 template = "work.html"
-weight = 107
+weight = 111
 updated = "2017-02-02T23:21:05Z"
 
 [taxonomies]

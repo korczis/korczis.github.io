@@ -3,7 +3,7 @@
 title = "prismatic-blog"
 description = "prismatic-blog: projekt z kategorie Média a umění, hlavní jazyk Dockerfile, poslední commit 14. března 2025."
 template = "work.html"
-weight = 34
+weight = 38
 updated = "2025-03-14T02:08:36Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-blog).
 
-Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026) a [Sonic Playground](@/work/sonic-playground.cs.md) (2026).
+Související práce v kategorii [Média a umění](@/projects/media.cs.md): [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026), [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [Sonic Playground](@/work/sonic-playground.cs.md) (2026) a [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md) a [prismatic](@/work/prismatic.cs.md).
 

@@ -3,7 +3,7 @@
 title = "Test-Elixir"
 description = "Test-Elixir: archivní projekt z kategorie Učení a experimenty, hlavní jazyk Elixir, 2017; poslední commit 16. září 2017."
 template = "work.html"
-weight = 90
+weight = 94
 updated = "2017-09-16T09:55:43Z"
 
 [taxonomies]

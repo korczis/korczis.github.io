@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-ExDoc je součástí 2 mých veřejných repozitářů, od roku 2024 do 2025.
+ExDoc je součástí 2 mých veřejných repozitářů, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 

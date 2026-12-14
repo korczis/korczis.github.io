@@ -3,7 +3,7 @@
 title = "gdc-dumpator"
 description = "gdc-dumpator: archivní projekt z kategorie Nástroje, hlavní jazyk Ruby, 2017; poslední commit 10. listopadu 2017."
 template = "work.html"
-weight = 86
+weight = 90
 updated = "2017-11-10T14:53:00Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gdc-dumpator) a [GitLab](https://gitlab.com/korczis/gdc-dumpator).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [zeman-ucet](@/work/zeman-ucet.cs.md) (2017), [csv2psql](@/work/csv2psql.cs.md) (2014–2015), [json2csv](@/work/json2csv.cs.md) (2014–2015) a [grache](@/work/grache.cs.md) (2015).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [zeman-ucet](@/work/zeman-ucet.cs.md) (2017), [json2csv](@/work/json2csv.cs.md) (2014–2015), [grache](@/work/grache.cs.md) (2015) a [codecademy](@/work/codecademy.cs.md) (2014).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [gooddata-fs](@/work/gooddata-fs.cs.md) a [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md).
 

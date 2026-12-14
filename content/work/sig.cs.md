@@ -3,8 +3,8 @@
 title = "SIG"
 description = "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z…"
 template = "work.html"
-weight = 2
-updated = "2026-12-11T17:58:38Z"
+weight = 9
+updated = "2026-12-13T21:10:18Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "Elixir", "Rust", "Shell"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **SIG** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (84,2 %), dále [Rust](@/glossary/rust.cs.md), [Shell](@/glossary/shell.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 11. prosince 2026. Zní „<span data-verbatim>test(e2e): compare the ledger's done percent as a number on the quality page</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#11 from korczis/fix/audit</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [WebAssembly](@/glossary/webassembly.cs.md), [Rhai](@/glossary/rhai.cs.md) a [Phoenix](@/glossary/phoenix.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/sig).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Prismatic site](@/work/prismatic-site.cs.md) (2026), [magic](@/work/magic.cs.md) (2017), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [zlown](@/work/zlown.cs.md) (2016).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [waveglass](@/work/waveglass.cs.md) (2026), [Prismatic site](@/work/prismatic-site.cs.md) (2026), [magic](@/work/magic.cs.md) (2017) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [ares](@/work/ares.cs.md), [ares-api](@/work/ares-api.cs.md), [Crisis map](@/work/crisis-map.cs.md), [llm](@/work/llm.cs.md), [prism](@/work/prism.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 

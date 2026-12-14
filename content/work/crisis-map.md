@@ -3,8 +3,8 @@
 title = "Crisis map"
 description = "Incident reports, normalised, geocoded and mapped."
 template = "work.html"
-weight = 16
-updated = "2026-11-16T19:15:44Z"
+weight = 10
+updated = "2026-12-13T21:03:44Z"
 
 [taxonomies]
 tags = ["Data and GIS", "Elixir", "JavaScript", "CSS"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Crisis map** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (96.9 %), with [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md) and [HTML](@/glossary/html.md).
+**Crisis map** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (95.6 %), with [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 8 September 2026; its latest [commit](@/glossary/commit.md) is from 16 November 2026. It reads “<span data-verbatim>Merge pull request \#1 from korczis/feature/flowbite-pro-ui</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 8 September 2026; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#3 from korczis/feature/verify-production</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [PostGIS](@/glossary/postgis.md) and [MCP](@/glossary/mcp.md).
 
@@ -49,10 +49,10 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/crisis-map).
 
-Related work in [Data and GIS](@/projects/data.md): [czech-stats](@/work/czech-stats.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [Data Atlas](@/work/data-atlas.md) (2026) and [ctu-cz](@/work/ctu-cz.md) (2020).
+Related work in [Data and GIS](@/projects/data.md): [czech-stats](@/work/czech-stats.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [homenet-public](@/work/homenet-public.md) (2026) and [Data Atlas](@/work/data-atlas.md) (2026).
 
 Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md), [Majordomus](@/work/prismatic-majordomus.md) and [SIG](@/work/sig.md).
 
 The dossiers of [czech-stats](@/work/czech-stats.md), [Data Atlas](@/work/data-atlas.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) and [SIG](@/work/sig.md) name it as related.
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 8 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 10 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-ESLint je součástí 3 mých veřejných repozitářů, od roku 2016 do 2025.
+ESLint je součástí 3 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Knihovny](@/projects/libraries.cs.md) (2) a [Nástroje](@/projects/tools.cs.md) (1).
 

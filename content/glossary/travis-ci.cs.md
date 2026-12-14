@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Travis CI je součástí 25 mých veřejných repozitářů, od roku 2013 do 2021.
+Travis CI je součástí 25 mých veřejných repozitářů, od roku 2013 do 2026.
 
 K čemu to sloužilo: [Učení a experimenty](@/projects/learning.cs.md) (11), [Data a GIS](@/projects/data.cs.md) (4), [Nástroje](@/projects/tools.cs.md) (4) a [Věda a vizualizace](@/projects/science.cs.md) (3).
 

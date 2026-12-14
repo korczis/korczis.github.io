@@ -44,6 +44,6 @@ Jason je součástí 4 mých veřejných repozitářů, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1), [Data a GIS](@/projects/data.cs.md) (1), [Věda a vizualizace](@/projects/science.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 
-Naposledy: [llm](@/work/llm.cs.md); [distance-calculator](@/work/distance-calculator.cs.md); [job-processor](@/work/job-processor.cs.md).
+Naposledy: [distance-calculator](@/work/distance-calculator.cs.md); [job-processor](@/work/job-processor.cs.md); [kuzu-ex](@/work/kuzu-ex.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Jason používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Jason s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

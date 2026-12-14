@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
+    "oscilla",
     "korczis.github.io",
-    "znojemska-trzni-ochrana",
-    "sonic-playground"
+    "u-tygra"
    ]
   },
   {
@@ -130,17 +130,17 @@
    "url": "https://korczis.github.io/glossary/elixir/",
    "keywords": [
     "sig",
-    "kompendium-epistemicke-anihilace",
-    "crisis-map"
+    "crisis-map",
+    "the-psycho"
    ]
   },
   {
    "name": "Ruby",
    "url": "https://korczis.github.io/glossary/ruby/",
    "keywords": [
+    "csv2psql",
     "gdc-dumpator",
-    "zeman-ucet",
-    "cluster"
+    "zeman-ucet"
    ]
   },
   {
@@ -162,21 +162,21 @@
    ]
   },
   {
+   "name": "Python",
+   "url": "https://korczis.github.io/glossary/python/",
+   "keywords": [
+    "waveglass",
+    "gists-search",
+    "openttd-prismatic-bridge"
+   ]
+  },
+  {
    "name": "C++",
    "url": "https://korczis.github.io/glossary/cpp/",
    "keywords": [
     "happ",
     "algorithms-ruby",
     "iCave"
-   ]
-  },
-  {
-   "name": "Python",
-   "url": "https://korczis.github.io/glossary/python/",
-   "keywords": [
-    "data-atlas",
-    "astronomists",
-    "openttd-prismatic-bridge"
    ]
   },
   {
@@ -192,8 +192,8 @@
    "name": "CSS",
    "url": "https://korczis.github.io/glossary/css/",
    "keywords": [
-    "korczis-github-com",
     "korczis.gitlab.io",
+    "korczis-github-com",
     "nestravenkam"
    ]
   },
@@ -671,6 +671,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-12T09:18:13Z"
+  "lastModified": "2026-12-14T05:30:17Z"
  }
 }

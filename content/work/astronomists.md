@@ -3,7 +3,7 @@
 title = "astronomists"
 description = "astronomists: a project in Tools, main language Python, last commit on 20 July 2026."
 template = "work.html"
-weight = 22
+weight = 26
 updated = "2026-07-20T17:36:39Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 15 June 2026; its late
 
 Its source is on [GitHub](https://github.com/korczis/astronomists).
 
-Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [Gists search](@/work/gists-search.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [bubbler](@/work/bubbler.md) (2024).
+Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [vomaste.cz](@/work/vomaste-cz.md) (2026), [Gists search](@/work/gists-search.md) (2026) and [csv2psql](@/work/csv2psql.md) (2014–2026).
 
 Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md).
 

@@ -3,7 +3,7 @@
 title = "talkie"
 description = "talkie: archivní projekt z kategorie Média a umění, 2015; poslední commit 12. března 2015."
 template = "work.html"
-weight = 160
+weight = 162
 updated = "2015-03-12T15:11:41Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/talkie) a [GitLab](https://gitlab.com/korczis/talkie).
 
-Související práce v kategorii [Média a umění](@/projects/media.cs.md): [brepta](@/work/brepta.cs.md) (2017), [dj-schnapps](@/work/dj-schnapps.cs.md) (2019), [prismatic-blog](@/work/prismatic-blog.cs.md) (2025) a [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026).
+Související práce v kategorii [Média a umění](@/projects/media.cs.md): [brepta](@/work/brepta.cs.md) (2017), [dj-schnapps](@/work/dj-schnapps.cs.md) (2019), [prismatic-blog](@/work/prismatic-blog.cs.md) (2025) a [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [skype-adapter-client](@/work/skype-adapter-client.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
 

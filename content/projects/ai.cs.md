@@ -4,10 +4,10 @@ title = "Inženýrství AI"
 description = "Dohled nad AI agenty pro programování: jedna politika pro každý nástroj, vymezené úkoly a práce, která projde jen doložená."
 template = "category.html"
 weight = 1
-updated = "2026-12-12T08:31:25Z"
+updated = "2026-12-14T04:52:03Z"
 
 [taxonomies]
-tags = ["Inženýrství AI", "Majordomus", "znojemska-trzni-ochrana", "llm", "edna"]
+tags = ["Inženýrství AI", "Majordomus", "llm", "znojemska-trzni-ochrana", "edna"]
 
 [extra]
 category = "ai"
@@ -15,7 +15,7 @@ og_title = "Inženýrství AI: 5 repozitářů."
 og_image = "og/cs-category-ai.png"
 schema = "collection"
 terms = ["ai-agent", "elixir", "javascript", "rust", "mcp", "zola", "repository"]
-keywords = ["Inženýrství AI", "Majordomus", "znojemska-trzni-ochrana", "llm", "edna", "cognitive-reasoning", "Tomáš Korčák"]
+keywords = ["Inženýrství AI", "Majordomus", "llm", "znojemska-trzni-ochrana", "edna", "cognitive-reasoning", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"

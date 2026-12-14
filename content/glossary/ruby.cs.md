@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Ruby jsem psal v 27 veřejných repozitářích, od roku 2012 do 2019; v 20 z nich je hlavním jazykem.
+Ruby jsem psal v 27 veřejných repozitářích, od roku 2012 do 2026; v 20 z nich je hlavním jazykem.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (9), [Nástroje](@/projects/tools.cs.md) (8), [Učení a experimenty](@/projects/learning.cs.md) (4) a [Systémy a infrastruktura](@/projects/systems.cs.md) (3).
 
-Naposledy: [home](@/work/home.cs.md); [gdc-dumpator](@/work/gdc-dumpator.cs.md); [zeman-ucet](@/work/zeman-ucet.cs.md).
+Naposledy: [csv2psql](@/work/csv2psql.cs.md): Převádí CSV na příkazy insert nebo update pro PostgreSQL; [home](@/work/home.cs.md); [gdc-dumpator](@/work/gdc-dumpator.cs.md).
 
 2 z těchto projektů běží jako živé weby.
 

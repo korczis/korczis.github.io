@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Parser argumentů příkazové řádky v Rustu: podpříkazy, přepínače, validace a generovaná nápověda z typované definice."
 aliases = []
 reference = { title = "clap documentation", url = "https://docs.rs/clap/" }
-pages = ["skills/change-monitoring.cs.md", "skills/market-intelligence.cs.md", "work/charon.cs.md", "work/graph-flow.cs.md", "work/maze-rs.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/wims.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "csv", "javascript", "makefile", "serde"]
+pages = ["skills/change-monitoring.cs.md", "work/charon.cs.md", "work/graph-flow.cs.md", "work/maze-rs.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/wims.cs.md"]
+related = ["commit", "open-source", "repository", "rust", "csv", "makefile", "serde", "crossbeam"]
 og_title = "clap: slovník"
 og_image = "og/cs-glossary-clap.png"
 keywords = ["clap", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-clap je součástí 6 mých veřejných repozitářů, od roku 2016 do 2021.
+clap je součástí 6 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (4) a [Věda a vizualizace](@/projects/science.cs.md) (2).
 

@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Credo is part of 2 of my public repositories, from 2024 to 2025.
+Credo is part of 2 of my public repositories, from 2024 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (1) and [Tools](@/projects/tools.md) (1).
 

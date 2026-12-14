@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Cypher jsem psal v 1 veřejném repozitáři, od roku 2024 do 2025.
+Cypher jsem psal v 1 veřejném repozitáři, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1).
 

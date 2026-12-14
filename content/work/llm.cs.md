@@ -3,7 +3,7 @@
 title = "llm"
 description = "llm: projekt z kategorie Inženýrství AI, hlavní jazyk Elixir, poslední commit 21. srpna 2026."
 template = "work.html"
-weight = 21
+weight = 25
 updated = "2026-08-21T13:01:31Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/llm).
 
-Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026), [edna](@/work/edna.cs.md) (2025) a [cognitive-reasoning](@/work/cognitive-reasoning.cs.md) (2025).
+Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026), [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [edna](@/work/edna.cs.md) (2025) a [cognitive-reasoning](@/work/cognitive-reasoning.cs.md) (2025).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Gists search](@/work/gists-search.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [SIG](@/work/sig.cs.md).
 

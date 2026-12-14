@@ -3,8 +3,8 @@
 title = "znojemska-trzni-ochrana"
 description = "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright."
 template = "work.html"
-weight = 4
-updated = "2026-12-11T17:02:37Z"
+weight = 19
+updated = "2026-12-12T23:40:27Z"
 
 [taxonomies]
 tags = ["Inženýrství AI", "JavaScript", "HTML", "CSS"]
@@ -31,7 +31,7 @@ tone = "night"
 +++
 **znojemska-trzni-ochrana** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (64,3 %), dále [HTML](@/glossary/html.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 10. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 11. prosince 2026. Zní „<span data-verbatim>docs(texty): name the inquiry panel by its new title in every text</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 10. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 12. prosince 2026. Zní „<span data-verbatim>Merge pull request \#2 from korczis/fix/mesh-join</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/znojemska-trzni-ochrana/>.
 

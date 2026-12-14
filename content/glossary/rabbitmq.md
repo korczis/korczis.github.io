@@ -40,10 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-RabbitMQ is part of 7 of my public repositories, from 2012 to 2025.
+RabbitMQ is part of 7 of my public repositories, from 2012 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (3), [Systems and infrastructure](@/projects/systems.md) (2) and [Tools](@/projects/tools.md) (2).
 
-Most recently: [docks](@/work/docks.md): Repository containing useful Dockerfile(s); [microcrawler-elixir](@/work/microcrawler-elixir.md): Microcrawler Implemented in Elixir; [microcrawler-js](@/work/microcrawler-js.md): Scrapping made easy.
+Most recently: [pdf\_renderer](@/work/pdf-renderer.md); [docks](@/work/docks.md): Repository containing useful Dockerfile(s); [microcrawler-elixir](@/work/microcrawler-elixir.md): Microcrawler Implemented in Elixir.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses RabbitMQ: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links RabbitMQ to the repositories and to the other languages and technologies they use together.

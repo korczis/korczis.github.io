@@ -17,7 +17,7 @@ definition = "Microsoft's runtime and libraries for C# and other languages, acro
 aliases = ["System.Reflection"]
 reference = { title = ".NET documentation", url = "https://learn.microsoft.com/en-us/dotnet/" }
 pages = ["skills/market-intelligence.md", "work/cs-benchmark.md", "work/reflex.md", "work/rocnikac4.md"]
-related = ["csharp", "commit", "open-source", "repository", "alpine-js", "clap", "claude-api", "dockerfile"]
+related = ["csharp", "commit", "open-source", "repository", "alpine-js", "claude-api", "dockerfile", "fastapi"]
 og_title = ".NET: glossary"
 og_image = "og/glossary-dotnet.png"
 keywords = [".NET", "Technology", "Glossary", "Tomas Korcak"]

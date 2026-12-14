@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Cachex je součástí 2 mých veřejných repozitářů, od roku 2016 do 2025.
+Cachex je součástí 2 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 

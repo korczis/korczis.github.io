@@ -44,6 +44,6 @@ EEx and HEEx jsem psal ve 4 veřejných repozitářích, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3) a [Web](@/projects/web.cs.md) (1).
 
-Naposledy: [the-psycho](@/work/the-psycho.cs.md); [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [simple\_geocoder](@/work/simple-geocoder.cs.md).
+Naposledy: [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [simple\_geocoder](@/work/simple-geocoder.cs.md); [the-psycho](@/work/the-psycho.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak EEx and HEEx používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje EEx and HEEx s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

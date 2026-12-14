@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GLI je součástí 5 mých veřejných repozitářů, od roku 2014 do 2017.
+GLI je součástí 5 mých veřejných repozitářů, od roku 2014 do 2026.
 
 K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (2), [Nástroje](@/projects/tools.cs.md) (2) a [Data a GIS](@/projects/data.cs.md) (1).
 
-Naposledy: [cluster](@/work/cluster.cs.md); [csv2psql](@/work/csv2psql.cs.md): Převádí CSV na příkazy insert nebo update pro PostgreSQL; [grache](@/work/grache.cs.md).
+Naposledy: [csv2psql](@/work/csv2psql.cs.md): Převádí CSV na příkazy insert nebo update pro PostgreSQL; [cluster](@/work/cluster.cs.md); [grache](@/work/grache.cs.md).
 
 2 z těchto projektů běží jako živé weby.
 

@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Software-defined radio is part of 1 of my public repositories, from 2017 to 2017.
+Software-defined radio is part of 2 of my public repositories, from 2017 to 2026.
 
-What it was for: [Security and OSINT](@/projects/security.md) (1).
+What it was for: [Security and OSINT](@/projects/security.md) (2).
 
-Most recently: [magic](@/work/magic.md): All the magic happens here!.
+Most recently: [waveglass](@/work/waveglass.md): A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server; [magic](@/work/magic.md): All the magic happens here!.
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Software-defined radio: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Software-defined radio to the repositories and to the other languages and technologies they use together.

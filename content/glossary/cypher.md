@@ -40,7 +40,7 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Cypher in 1 public repository, from 2024 to 2025.
+I have written Cypher in 1 public repository, from 2024 to 2026.
 
 What it was for: [Data and GIS](@/projects/data.md) (1).
 

@@ -44,7 +44,7 @@ Fly.io is part of 3 of my public repositories, from 2023 to 2026.
 
 What it was for: [Security and OSINT](@/projects/security.md) (1), [Tools](@/projects/tools.md) (1) and [Web](@/projects/web.md) (1).
 
-Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [korczis.gitlab.io](@/work/korczis-gitlab-io.md); [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
+Most recently: [korczis.gitlab.io](@/work/korczis-gitlab-io.md); [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
 
 1 of these projects runs as a live site.
 
