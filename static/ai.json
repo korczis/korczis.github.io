@@ -3,19 +3,19 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "017b002ac4790e0ec7c2bdd7cb59924fdede7689f0dd0356a3e7af454924670f",
+ "tree": "4d51fcaa3ee491f19086defa052e77e1eaefa40a434e379ca29f0eb657b3afe5",
  "counts": {
-  "objects": 175,
+  "objects": 177,
   "kinds": {
    "adr": 10,
    "context": 21,
    "critique": 2,
    "document": 10,
    "intent": 2,
-   "issue": 6,
+   "issue": 7,
    "knowledge": 11,
    "mesh-declaration": 1,
-   "milestone": 3,
+   "milestone": 4,
    "policy": 1,
    "profile": 4,
    "prompt": 4,
@@ -24,9 +24,9 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 415,
+  "capabilities": 417,
   "mcp_tools": 220,
-  "mcp_resources": 233,
+  "mcp_resources": 235,
   "http_routes": 224
  },
  "objects": [
@@ -439,6 +439,14 @@
    "path": ".ai/repo/project/issues/I0006.yaml"
   },
   {
+   "uri": "majordomus://issue/I0007",
+   "kind": "issue",
+   "identity": "I0007",
+   "title": "Derive a live project's tagline, summary and stack from the JSON it publishes",
+   "description": "Let a curated project in data/projects.toml name the JSON it publishes about itself (for SIG, under https://korczis.github.io/sig/api/: health.json today, features.json and projects.json planned). npm run data reads it into data/github.json with the commit it was served from and the time; the derivation takes tagline, summary and stack (en and cs) from it instead of the typed fields, and check-data refuses an entry that both types and publishes them. SIG is the first project; the shape of its JSON is agreed with SIG's own repository, never invented here.",
+   "path": ".ai/repo/project/issues/I0007.yaml"
+  },
+  {
    "uri": "majordomus://knowledge/ai-readers-and-sourcing-tools",
    "kind": "knowledge",
    "identity": "ai-readers-and-sourcing-tools",
@@ -549,6 +557,14 @@
    "title": "Finish refuses work that is not merged, served and verified",
    "description": "scripts/done.mjs answers done (0), not yet (10) or cannot tell (12); it is an at-finish gate, so majordomus finish --outcome completed refuses anything that is not served and verified.",
    "path": ".ai/repo/project/milestones/finish-refuses-work-that-is-not-served.yaml"
+  },
+  {
+   "uri": "majordomus://milestone/project-words-follow-the-project",
+   "kind": "milestone",
+   "identity": "project-words-follow-the-project",
+   "title": "A live project's words on the hub follow what the project publishes about itself",
+   "description": "For a live project that publishes its own description as JSON, the refresh reads it with the commit it was served from, the hub derives the entry's words from it, and a --check refuses a stale copy; data/projects.toml types only the words no project publishes (I0007).",
+   "path": ".ai/repo/project/milestones/project-words-follow-the-project.yaml"
   },
   {
    "uri": "majordomus://milestone/work-starts-from-an-intent-in-the-local-ui",

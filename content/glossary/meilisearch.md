@@ -42,9 +42,9 @@ tone = "night"
 +++
 Meilisearch is part of 5 of my public repositories, from 2024 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (3), [Data and GIS](@/projects/data.md) (1) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [Tools](@/projects/tools.md) (3), [AI engineering](@/projects/ai.md) (1) and [Data and GIS](@/projects/data.md) (1).
 
-Most recently: [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists; [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [prism](@/work/prism.md).
+Most recently: [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists; [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [prism](@/work/prism.md).
 
 2 of these projects run as live sites.
 

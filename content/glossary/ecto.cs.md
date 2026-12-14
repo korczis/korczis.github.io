@@ -17,7 +17,7 @@ definition = "Databázová sada nástrojů Elixiru: schémata, changesety ověř
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
 pages = ["skills/compliance-mapping.cs.md", "skills/data-integration.cs.md", "skills/geospatial-analysis.cs.md", "skills/media-forensics.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/prismatic.cs.md", "work/sig.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md"]
-related = ["elixir", "javascript", "postgresql", "phoenix", "commit", "open-source", "repository", "css"]
+related = ["elixir", "javascript", "postgresql", "commit", "open-source", "phoenix", "repository", "css"]
 og_title = "Ecto: slovník"
 og_image = "og/cs-glossary-ecto.png"
 keywords = ["Ecto", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -42,7 +42,7 @@ tone = "night"
 +++
 Ecto je součástí 9 mých veřejných repozitářů, od roku 2017 do 2026.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Web](@/projects/web.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1) a [Data a GIS](@/projects/data.cs.md) (1).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (2), [Web](@/projects/web.cs.md) (2) a [Data a GIS](@/projects/data.cs.md) (1).
 
 Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [llm](@/work/llm.cs.md); [prismatic](@/work/prismatic.cs.md).
 

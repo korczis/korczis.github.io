@@ -42,9 +42,9 @@ tone = "night"
 +++
 OpenApiSpex is part of 2 of my public repositories, from 2023 to 2026.
 
-What it was for: [Security and OSINT](@/projects/security.md) (1) and [Tools](@/projects/tools.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (1) and [Tools](@/projects/tools.md) (1).
 
-Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
+Most recently: [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
 
 1 of these projects runs as a live site.
 

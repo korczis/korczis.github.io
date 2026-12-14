@@ -42,7 +42,7 @@ tone = "night"
 +++
 PostgreSQL is part of 23 of my public repositories, from 2012 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (8), [Data and GIS](@/projects/data.md) (5), [Learning and experiments](@/projects/learning.md) (3) and [Systems and infrastructure](@/projects/systems.md) (3).
+What it was for: [Tools](@/projects/tools.md) (8), [Data and GIS](@/projects/data.md) (5), [AI engineering](@/projects/ai.md) (3) and [Learning and experiments](@/projects/learning.md) (3).
 
 Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [csv2psql](@/work/csv2psql.md): Turns CSV into insert or update statements for PostgreSQL; [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page.
 

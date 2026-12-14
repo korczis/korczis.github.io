@@ -13,7 +13,7 @@ skill = "geospatial-analysis"
 og_title = "Geoprostorová analýza: dovednosti"
 og_image = "og/cs-skill-geospatial-analysis.png"
 schema = "skill"
-terms = ["skill", "gis", "dockerfile", "shell", "elixir", "nominatim", "postgis", "postgresql", "ecto", "javascript", "openstreetmap", "phoenix"]
+terms = ["skill", "gis", "dockerfile", "shell", "elixir", "nominatim", "postgis", "postgresql", "ecto", "javascript", "mcp", "openstreetmap"]
 keywords = ["Geoprostorová analýza", "Interaktivní datové produkty a simulátory", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -33,6 +33,6 @@ Služby, které z ní čerpají: [Interaktivní datové produkty a simulátory](
 
 Praktikovaná s: [Dockerfile](@/glossary/dockerfile.cs.md), [Shell](@/glossary/shell.cs.md), [Elixir](@/glossary/elixir.cs.md), [Nominatim](@/glossary/nominatim.cs.md), [PostGIS](@/glossary/postgis.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md), [Ecto](@/glossary/ecto.cs.md) a [JavaScript](@/glossary/javascript.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [crisis-map](https://github.com/korczis/crisis-map), [sig](https://github.com/korczis/sig), [data-atlas](https://github.com/korczis/data-atlas) a [simple\_geocoder](https://gitlab.com/korczis/simple_geocoder).
+Veřejná práce, jejíž vlastní slova ji dokládají: [crisis-map](https://github.com/korczis/crisis-map), [data-atlas](https://github.com/korczis/data-atlas), [sig](https://github.com/korczis/sig) a [simple\_geocoder](https://gitlab.com/korczis/simple_geocoder).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

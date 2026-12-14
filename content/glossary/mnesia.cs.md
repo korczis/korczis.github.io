@@ -17,7 +17,7 @@ definition = "Distribuovaná databáze vestavěná v Erlang/OTP: tabulky erlango
 aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
 pages = ["work/edna.cs.md", "work/sig.cs.md"]
-related = ["commit", "elixir", "open-source", "phoenix", "postgresql", "repository", "ai-agent", "audit-trail"]
+related = ["ai-agent", "commit", "elixir", "open-source", "phoenix", "postgresql", "repository", "dockerfile"]
 og_title = "Mnesia: slovník"
 og_image = "og/cs-glossary-mnesia.png"
 keywords = ["Mnesia", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -42,9 +42,9 @@ tone = "night"
 +++
 Mnesia je součástí 2 mých veřejných repozitářů, od roku 2025 do 2026.
 
-K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
+K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (2).
 
-Naposledy: [SIG](@/work/sig.cs.md): Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai; [edna](@/work/edna.cs.md).
+Naposledy: [SIG](@/work/sig.cs.md): Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI; [edna](@/work/edna.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

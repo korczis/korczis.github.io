@@ -274,6 +274,11 @@
       "repos": 4
     },
     {
+      "id": "mcp",
+      "name": "MCP",
+      "repos": 4
+    },
+    {
       "id": "nominatim",
       "name": "Nominatim",
       "repos": 4
@@ -371,11 +376,6 @@
     {
       "id": "libp2p",
       "name": "libp2p",
-      "repos": 3
-    },
-    {
-      "id": "mcp",
-      "name": "MCP",
       "repos": 3
     },
     {
@@ -4884,12 +4884,8 @@
           "n": 4
         },
         {
-          "key": "security",
-          "n": 3
-        },
-        {
           "key": "ai",
-          "n": 2
+          "n": 3
         },
         {
           "key": "libraries",
@@ -4901,6 +4897,10 @@
         },
         {
           "key": "science",
+          "n": 2
+        },
+        {
+          "key": "security",
           "n": 2
         },
         {
@@ -5204,10 +5204,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": true,
@@ -5215,7 +5215,6 @@
           "via": [
             "primary",
             "code",
-            "stack",
             "topic",
             "files"
           ],
@@ -5226,6 +5225,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -6711,6 +6711,10 @@
           "n": 3
         },
         {
+          "key": "ai",
+          "n": 2
+        },
+        {
           "key": "libraries",
           "n": 2
         },
@@ -6719,15 +6723,11 @@
           "n": 2
         },
         {
-          "key": "security",
-          "n": 2
-        },
-        {
-          "key": "ai",
+          "key": "knowledge",
           "n": 1
         },
         {
-          "key": "knowledge",
+          "key": "security",
           "n": 1
         },
         {
@@ -7005,10 +7005,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -7026,6 +7026,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -8725,7 +8726,11 @@
         },
         {
           "key": "security",
-          "n": 4
+          "n": 3
+        },
+        {
+          "key": "ai",
+          "n": 2
         },
         {
           "key": "knowledge",
@@ -8734,10 +8739,6 @@
         {
           "key": "science",
           "n": 2
-        },
-        {
-          "key": "ai",
-          "n": 1
         },
         {
           "key": "libraries",
@@ -9109,10 +9110,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -9127,6 +9128,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -13763,15 +13765,15 @@
           "n": 2
         },
         {
+          "key": "ai",
+          "n": 1
+        },
+        {
           "key": "libraries",
           "n": 1
         },
         {
           "key": "media",
-          "n": 1
-        },
-        {
-          "key": "security",
           "n": 1
         }
       ],
@@ -13846,10 +13848,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -13864,6 +13866,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -18699,10 +18702,10 @@
       "name": "MCP",
       "kind": "technology",
       "counts": {
-        "repos": 3,
+        "repos": 4,
         "primary": 0,
-        "sites": 3,
-        "work": 3,
+        "sites": 4,
+        "work": 4,
         "engagements": 0
       },
       "first": 2026,
@@ -18710,7 +18713,7 @@
       "categories": [
         {
           "key": "ai",
-          "n": 1
+          "n": 2
         },
         {
           "key": "data",
@@ -18835,6 +18838,43 @@
             "Flowbite Pro",
             "OpenAPI"
           ]
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-13",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "Elixir",
+            "Rust",
+            "Shell",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
+          ]
         }
       ],
       "engagements": []
@@ -18861,20 +18901,16 @@
           "n": 5
         },
         {
+          "key": "ai",
+          "n": 3
+        },
+        {
           "key": "learning",
           "n": 3
         },
         {
           "key": "systems",
           "n": 3
-        },
-        {
-          "key": "ai",
-          "n": 2
-        },
-        {
-          "key": "security",
-          "n": 1
         },
         {
           "key": "web",
@@ -19085,10 +19121,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -19103,6 +19139,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -20809,14 +20846,10 @@
       "categories": [
         {
           "key": "ai",
-          "n": 1
+          "n": 2
         },
         {
           "key": "science",
-          "n": 1
-        },
-        {
-          "key": "security",
           "n": 1
         }
       ],
@@ -20917,10 +20950,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -20937,6 +20970,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -24370,16 +24404,12 @@
           "n": 3
         },
         {
+          "key": "ai",
+          "n": 2
+        },
+        {
           "key": "learning",
           "n": 2
-        },
-        {
-          "key": "security",
-          "n": 2
-        },
-        {
-          "key": "ai",
-          "n": 1
         },
         {
           "key": "libraries",
@@ -24391,6 +24421,10 @@
         },
         {
           "key": "science",
+          "n": 1
+        },
+        {
+          "key": "security",
           "n": 1
         }
       ],
@@ -24509,16 +24543,15 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
           "share": null,
           "via": [
-            "stack",
             "files"
           ],
           "supervised": true,
@@ -24528,6 +24561,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -25254,11 +25288,11 @@
           "n": 3
         },
         {
-          "key": "data",
+          "key": "ai",
           "n": 1
         },
         {
-          "key": "security",
+          "key": "data",
           "n": 1
         }
       ],
@@ -25300,10 +25334,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -25318,6 +25352,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -29982,12 +30017,12 @@
           "n": 3
         },
         {
-          "key": "web",
+          "key": "ai",
           "n": 2
         },
         {
-          "key": "ai",
-          "n": 1
+          "key": "web",
+          "n": 2
         },
         {
           "key": "data",
@@ -29995,10 +30030,6 @@
         },
         {
           "key": "learning",
-          "n": 1
-        },
-        {
-          "key": "security",
           "n": 1
         }
       ],
@@ -30112,10 +30143,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -30130,6 +30161,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -38169,7 +38201,7 @@
       "last": 2026,
       "categories": [
         {
-          "key": "security",
+          "key": "ai",
           "n": 1
         },
         {
@@ -38225,10 +38257,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -38243,6 +38275,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -41505,11 +41538,7 @@
       "categories": [
         {
           "key": "ai",
-          "n": 1
-        },
-        {
-          "key": "security",
-          "n": 1
+          "n": 2
         }
       ],
       "repos": [
@@ -41520,10 +41549,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -41538,6 +41567,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -41686,7 +41716,7 @@
       "last": 2026,
       "categories": [
         {
-          "key": "security",
+          "key": "ai",
           "n": 1
         },
         {
@@ -41702,10 +41732,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -41720,6 +41750,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -43471,7 +43502,7 @@
       "last": 2026,
       "categories": [
         {
-          "key": "security",
+          "key": "ai",
           "n": 1
         }
       ],
@@ -43483,10 +43514,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -43501,6 +43532,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",
@@ -43534,14 +43566,10 @@
         },
         {
           "key": "ai",
-          "n": 1
+          "n": 2
         },
         {
           "key": "knowledge",
-          "n": 1
-        },
-        {
-          "key": "security",
           "n": 1
         }
       ],
@@ -43705,10 +43733,10 @@
           "work": true,
           "slug": "sig",
           "site": "https://korczis.github.io/sig/",
-          "category": "security",
+          "category": "ai",
           "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
-          "summary": "Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.",
-          "summary_cs": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z Elixiru do Rustu: jádro s výchozím zákazem, nativně i jako wasm32, a CLI sig, které spouští záměry v Rhai.",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
           "pushed": "2026-12-13",
           "primary": false,
@@ -43725,6 +43753,7 @@
             "Shell",
             "WebAssembly",
             "Rhai",
+            "MCP",
             "Phoenix",
             "Ecto",
             "PostgreSQL",

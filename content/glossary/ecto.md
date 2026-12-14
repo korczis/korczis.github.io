@@ -17,7 +17,7 @@ definition = "Elixir's database toolkit: schemas, changesets that validate data,
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
 pages = ["skills/compliance-mapping.md", "skills/data-integration.md", "skills/geospatial-analysis.md", "skills/media-forensics.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/kanec.md", "work/llm.md", "work/prismatic.md", "work/sig.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md"]
-related = ["elixir", "javascript", "postgresql", "phoenix", "commit", "open-source", "repository", "css"]
+related = ["elixir", "javascript", "postgresql", "commit", "open-source", "phoenix", "repository", "css"]
 og_title = "Ecto: glossary"
 og_image = "og/glossary-ecto.png"
 keywords = ["Ecto", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,7 +42,7 @@ tone = "night"
 +++
 Ecto is part of 9 of my public repositories, from 2017 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (3), [Web](@/projects/web.md) (2), [AI engineering](@/projects/ai.md) (1) and [Data and GIS](@/projects/data.md) (1).
+What it was for: [Tools](@/projects/tools.md) (3), [AI engineering](@/projects/ai.md) (2), [Web](@/projects/web.md) (2) and [Data and GIS](@/projects/data.md) (1).
 
 Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [llm](@/work/llm.md): Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in Elixir/Ecto; [prismatic](@/work/prismatic.md).
 
