@@ -42,7 +42,7 @@ tone = "night"
 +++
 PostgreSQL je součástí 23 mých veřejných repozitářů, od roku 2012 do 2026.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (8), [Data a GIS](@/projects/data.cs.md) (5), [Učení a experimenty](@/projects/learning.cs.md) (3) a [Systémy a infrastruktura](@/projects/systems.cs.md) (3).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (8), [Data a GIS](@/projects/data.cs.md) (5), [Inženýrství AI](@/projects/ai.cs.md) (3) a [Učení a experimenty](@/projects/learning.cs.md) (3).
 
 Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [csv2psql](@/work/csv2psql.cs.md): Převádí CSV na příkazy insert nebo update pro PostgreSQL; [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce.
 

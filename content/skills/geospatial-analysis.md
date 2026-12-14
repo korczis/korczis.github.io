@@ -13,7 +13,7 @@ skill = "geospatial-analysis"
 og_title = "Geospatial analysis: skills"
 og_image = "og/skill-geospatial-analysis.png"
 schema = "skill"
-terms = ["skill", "gis", "dockerfile", "shell", "elixir", "nominatim", "postgis", "postgresql", "ecto", "javascript", "openstreetmap", "phoenix"]
+terms = ["skill", "gis", "dockerfile", "shell", "elixir", "nominatim", "postgis", "postgresql", "ecto", "javascript", "mcp", "openstreetmap"]
 keywords = ["Geospatial analysis", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -33,6 +33,6 @@ Services that draw on it: [Interactive data products and simulators](@/services/
 
 Practised with: [Dockerfile](@/glossary/dockerfile.md), [Shell](@/glossary/shell.md), [Elixir](@/glossary/elixir.md), [Nominatim](@/glossary/nominatim.md), [PostGIS](@/glossary/postgis.md), [PostgreSQL](@/glossary/postgresql.md), [Ecto](@/glossary/ecto.md) and [JavaScript](@/glossary/javascript.md).
 
-Public work whose own words show it: [crisis-map](https://github.com/korczis/crisis-map), [sig](https://github.com/korczis/sig), [data-atlas](https://github.com/korczis/data-atlas) and [simple\_geocoder](https://gitlab.com/korczis/simple_geocoder).
+Public work whose own words show it: [crisis-map](https://github.com/korczis/crisis-map), [data-atlas](https://github.com/korczis/data-atlas), [sig](https://github.com/korczis/sig) and [simple\_geocoder](https://gitlab.com/korczis/simple_geocoder).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

@@ -4810,6 +4810,7 @@
    "keywords": [
     "Inženýrství AI",
     "Majordomus",
+    "SIG",
     "llm",
     "znojemska-trzni-ochrana",
     "edna",
@@ -4952,7 +4953,6 @@
    "keywords": [
     "Bezpečnost a OSINT",
     "Prismatic site",
-    "SIG",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -9215,14 +9215,14 @@
   {
    "url": "https://korczis.github.io/cs/work/sig/",
    "lang": "cs",
-   "title": "SIG: Bezpečnost a OSINT, Elixir, 2026 · Tomáš Korčák",
-   "description": "Poskytovatelé pro ARES, obchodní rejstřík a další české registry, prohledávané paralelně, a multiagentní systém koordinovaný přes blackboard. Přepisuje se z…",
+   "title": "SIG: Inženýrství AI, Elixir, 2026 · Tomáš Korčák",
+   "description": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte…",
    "type": "project",
-   "category": "security",
+   "category": "ai",
    "og_image": "https://korczis.github.io/og/cs-work-sig.png",
    "keywords": [
     "SIG",
-    "Bezpečnost a OSINT",
+    "Inženýrství AI",
     "Elixir",
     "Rust",
     "Shell",
@@ -14379,6 +14379,7 @@
    "keywords": [
     "AI engineering",
     "Majordomus",
+    "SIG",
     "llm",
     "znojemska-trzni-ochrana",
     "edna",
@@ -14521,7 +14522,6 @@
    "keywords": [
     "Security and OSINT",
     "Prismatic site",
-    "SIG",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -18784,14 +18784,14 @@
   {
    "url": "https://korczis.github.io/work/sig/",
    "lang": "en",
-   "title": "SIG: Security and OSINT in Elixir, 2026 · Tomas Korcak",
-   "description": "OSINT over Czech public registries, and an agent that runs as WebAssembly.",
+   "title": "SIG: AI engineering in Elixir, 2026 · Tomas Korcak",
+   "description": "A receptionist that answers from the projects' own records, every fact with its file.",
    "type": "project",
-   "category": "security",
+   "category": "ai",
    "og_image": "https://korczis.github.io/og/work-sig.png",
    "keywords": [
     "SIG",
-    "Security and OSINT",
+    "AI engineering",
     "Elixir",
     "Rust",
     "Shell",
@@ -19571,7 +19571,7 @@
    "name": "AI engineering",
    "description": "Supervision for AI coding agents: one policy for every tool, scoped tasks, and work that lands only when it is proven.",
    "url": "https://korczis.github.io/projects/ai/",
-   "repositories": 5
+   "repositories": 6
   },
   {
    "key": "science",
@@ -19606,7 +19606,7 @@
    "name": "Security and OSINT",
    "description": "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.",
    "url": "https://korczis.github.io/projects/security/",
-   "repositories": 7
+   "repositories": 6
   },
   {
    "key": "systems",
@@ -19811,14 +19811,13 @@
    "repo": "https://github.com/korczis/sig",
    "url": "https://korczis.github.io/projects/?project=sig",
    "site": "https://korczis.github.io/sig/",
-   "category": "security",
-   "tagline": "OSINT over Czech public registries, and an agent that runs as WebAssembly.",
+   "category": "ai",
+   "tagline": "A receptionist that answers from the projects' own records, every fact with its file.",
    "stack": [
     "Rust",
     "WebAssembly",
     "Rhai",
-    "Elixir",
-    "Phoenix"
+    "MCP"
    ]
   },
   {
@@ -20122,7 +20121,7 @@
    "name": "sig",
    "description": "SIG: OSINT platform for Czech public registries (Elixir/Phoenix LiveView, blackboard multi-agent system) and the Rust SIG agent (wasm32, Rhai)",
    "language": "Elixir",
-   "category": "security",
+   "category": "ai",
    "page": "https://korczis.github.io/work/sig/",
    "pages": {
     "en": "https://korczis.github.io/work/sig/",

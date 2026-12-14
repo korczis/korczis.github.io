@@ -17,7 +17,7 @@ definition = "The distributed database built into Erlang/OTP: tables of Erlang t
 aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
 pages = ["work/edna.md", "work/sig.md"]
-related = ["commit", "elixir", "open-source", "phoenix", "postgresql", "repository", "ai-agent", "audit-trail"]
+related = ["ai-agent", "commit", "elixir", "open-source", "phoenix", "postgresql", "repository", "dockerfile"]
 og_title = "Mnesia: glossary"
 og_image = "og/glossary-mnesia.png"
 keywords = ["Mnesia", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,9 +42,9 @@ tone = "night"
 +++
 Mnesia is part of 2 of my public repositories, from 2025 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (1) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (2).
 
-Most recently: [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai; [edna](@/work/edna.md): Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům přinášel denní horoskopy, výklady karet, životní vhledy a psychologické reflexe.
+Most recently: [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [edna](@/work/edna.md): Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům přinášel denní horoskopy, výklady karet, životní vhledy a psychologické reflexe.
 
 1 of these projects runs as a live site.
 

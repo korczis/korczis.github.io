@@ -13,7 +13,7 @@ skill = "orchestration"
 og_title = "Orchestrace: dovednosti"
 og_image = "og/cs-skill-orchestration.png"
 schema = "skill"
-terms = ["skill", "orchestration", "shell", "alpine-js", "dockerfile", "flowbite-pro", "github-actions", "html", "javascript", "postgresql", "rhai", "rust"]
+terms = ["skill", "orchestration", "shell", "alpine-js", "dockerfile", "flowbite-pro", "github-actions", "html", "javascript", "mcp", "postgresql", "rhai"]
 keywords = ["Orchestrace", "Monitoring insolvencí, sporů a změn v rejstřících", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ Pojem, na kterém stojí: [Orchestrace](@/glossary/orchestration.cs.md).
 
 Služby, které z ní čerpají: [Monitoring insolvencí, sporů a změn v rejstřících](@/services/continuous-monitoring.cs.md), [Podpora rozhodování a AI agenti pro analytiky](@/services/decision-support-ai.cs.md) a [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [Shell](@/glossary/shell.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [PostgreSQL](@/glossary/postgresql.cs.md).
+Praktikovaná s: [Shell](@/glossary/shell.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [MCP](@/glossary/mcp.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig) a [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
+Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus) a [sig](https://github.com/korczis/sig).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

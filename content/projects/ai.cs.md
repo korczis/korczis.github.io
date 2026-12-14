@@ -7,15 +7,15 @@ weight = 1
 updated = "2026-12-14T16:06:59Z"
 
 [taxonomies]
-tags = ["Inženýrství AI", "Majordomus", "llm", "znojemska-trzni-ochrana", "edna"]
+tags = ["Inženýrství AI", "Majordomus", "SIG", "llm", "znojemska-trzni-ochrana"]
 
 [extra]
 category = "ai"
-og_title = "Inženýrství AI: 5 repozitářů."
+og_title = "Inženýrství AI: 6 repozitářů."
 og_image = "og/cs-category-ai.png"
 schema = "collection"
-terms = ["ai-agent", "elixir", "javascript", "rust", "mcp", "zola", "repository"]
-keywords = ["Inženýrství AI", "Majordomus", "llm", "znojemska-trzni-ochrana", "edna", "cognitive-reasoning", "Tomáš Korčák"]
+terms = ["ai-agent", "elixir", "javascript", "rust", "mcp", "zola", "webassembly", "rhai", "repository"]
+keywords = ["Inženýrství AI", "Majordomus", "SIG", "llm", "znojemska-trzni-ochrana", "edna", "cognitive-reasoning", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Dohled nad AI agenty pro programování: jedna politika pro každý nástroj, vymezené úkoly a práce, která projde jen doložená.
 
-Kategorie má 5 repozitářů; nejčastějšími jazyky jsou [Elixir](@/glossary/elixir.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Rust](@/glossary/rust.cs.md). Vybrané projekty: **Majordomus**.
+Kategorie má 6 repozitářů; nejčastějšími jazyky jsou [Elixir](@/glossary/elixir.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Rust](@/glossary/rust.cs.md). Vybrané projekty: **Majordomus** a **SIG**.
 
 Klíčový pojem: [AI agent](@/glossary/ai-agent.cs.md).
 

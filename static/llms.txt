@@ -58,15 +58,14 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [Flowbite Pro](https://korczis.github.io/glossary/flowbite-pro/): in the stack of 6 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [waveglass](https://github.com/korczis/waveglass), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
 - [Alpine.js](https://korczis.github.io/glossary/alpine-js/): in the stack of 5 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
 - [Zola](https://korczis.github.io/glossary/zola/): in the stack of 4 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
+- [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 3 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Crisis map](https://github.com/korczis/crisis-map), [SIG](https://github.com/korczis/sig)
 - [WebAssembly](https://korczis.github.io/glossary/webassembly/): in the stack of 3 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [waveglass](https://github.com/korczis/waveglass), [SIG](https://github.com/korczis/sig)
-- [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 2 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Crisis map](https://github.com/korczis/crisis-map)
 - [p5.js](https://korczis.github.io/glossary/p5-js/): in the stack of 2 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph)
 - [Cytoscape.js](https://korczis.github.io/glossary/cytoscape-js/): in the stack of 1 curated project; evidence: [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
 - [Firebase](https://korczis.github.io/glossary/firebase/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [Flipper Zero](https://korczis.github.io/glossary/flipper-zero/): in the stack of 1 curated project; evidence: [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
 - [MediaPipe](https://korczis.github.io/glossary/mediapipe/): in the stack of 1 curated project; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer)
 - [Node.js](https://korczis.github.io/glossary/nodejs/): in the stack of 1 curated project; evidence: [Prismatic site](https://github.com/korczis/prismatic-site)
-- [Phoenix](https://korczis.github.io/glossary/phoenix/): in the stack of 1 curated project; evidence: [SIG](https://github.com/korczis/sig)
 - [Playwright](https://korczis.github.io/glossary/playwright/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [PostGIS](https://korczis.github.io/glossary/postgis/): in the stack of 1 curated project; evidence: [Crisis map](https://github.com/korczis/crisis-map)
 - [PostgreSQL](https://korczis.github.io/glossary/postgresql/): in the stack of 1 curated project; evidence: [csv2psql](https://github.com/korczis/csv2psql)
@@ -144,6 +143,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 Supervision for AI coding agents: one policy for every tool, scoped tasks, and work that lands only when it is proven. https://korczis.github.io/projects/ai/
 
 - [Majordomus](https://github.com/korczis/prismatic-majordomus): AI agents say the work is done; Majordomus makes them prove it. Live: https://majordomus.dev
+- [SIG](https://github.com/korczis/sig): A receptionist that answers from the projects' own records, every fact with its file. Live: https://korczis.github.io/sig/
 
 ## Science and visualisation
 
@@ -183,7 +183,6 @@ Work made from code: a promo reel rendered end to end, a music blog, and a digit
 Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them. https://korczis.github.io/projects/security/
 
 - [Prismatic site](https://github.com/korczis/prismatic-site): The public site of an OSINT platform, every page mined from its own source. Live: https://korczis.github.io/prismatic-site/
-- [SIG](https://github.com/korczis/sig): OSINT over Czech public registries, and an agent that runs as WebAssembly. Live: https://korczis.github.io/sig/
 
 ## Web
 

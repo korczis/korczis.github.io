@@ -44,7 +44,7 @@ I have written Dockerfile in 32 public repositories, from 2014 to 2026; in 4 of 
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (12), [Tools](@/projects/tools.md) (7), [Data and GIS](@/projects/data.md) (6) and [Learning and experiments](@/projects/learning.md) (2).
 
-Most recently: [kuzu-ex](@/work/kuzu-ex.md); [pdf\_renderer](@/work/pdf-renderer.md); [SIG](@/work/sig.md): Providers for ARES, the commercial register and other Czech registries, searched in parallel, and a multi-agent system coordinated over a blackboard. Being ported from Elixir to Rust: a default-deny core built natively and as wasm32, and a sig CLI running intents in Rhai.
+Most recently: [kuzu-ex](@/work/kuzu-ex.md); [pdf\_renderer](@/work/pdf-renderer.md); [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.
 
 3 of these projects run as live sites.
 
