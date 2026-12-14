@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "017b002ac4790e0ec7c2bdd7cb59924fdede7689f0dd0356a3e7af454924670f",
+ "tree": "cc532d6fcb540986a39d64122f9541fd94c636684ae648dccb261da220624c63",
  "counts": {
-  "objects": 175,
+  "objects": 178,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -19,14 +19,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 90,
+   "rule": 93,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 415,
+  "capabilities": 418,
   "mcp_tools": 220,
-  "mcp_resources": 233,
+  "mcp_resources": 236,
   "http_routes": 224
  },
  "objects": [
@@ -631,12 +631,36 @@
    "path": ".ai/repo/prompts/review.md"
   },
   {
+   "uri": "majordomus://rule/fleet.a-missing-or-cancelled-check-is-not-a-verdict@1",
+   "kind": "rule",
+   "identity": "fleet.a-missing-or-cancelled-check-is-not-a-verdict@1",
+   "title": "A missing or cancelled check is not a verdict",
+   "description": "On GitHub, a pull request is called green, red or stuck only after its run has been read by its steps for one named attempt. A pull request the forge calls CONFLICTING gets no pull_request run at all, and in a stack of pull requests the trunk enters at the bottom link only.",
+   "path": ".ai/repo/rules/vendor/fleet/rules/a-missing-or-cancelled-check-is-not-a-verdict.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/fleet.capability-exists-on-every-surface@1",
+   "kind": "rule",
+   "identity": "fleet.capability-exists-on-every-surface@1",
+   "title": "A capability exists only when it is tested, documented, deployed, explained, wired into the UI, served by an API and an MCP tool, and shown on the landing",
+   "description": "Every capability the repository's feature registry declares is judged per surface by a derived existence matrix whose gate refuses any new gap; a surface that does not apply carries a written reason, and the matrix is shown on the product's own pages.",
+   "path": ".ai/repo/rules/vendor/fleet/rules/capability-exists-on-every-surface.v1.md"
+  },
+  {
    "uri": "majordomus://rule/fleet.done-means-deployed-and-verified@1",
    "kind": "rule",
    "identity": "fleet.done-means-deployed-and-verified@1",
    "title": "Work exists only once it is on the trunk, deployed and verified in production",
    "description": "Nothing is reported done until its commit is on main or master, the repository's web target serves that commit, and the production checks (Playwright against the deployed page plus the tests) passed on it; finish asks this live through an at-finish gate, and a surface that no route, CI job or deploy serves is deleted.",
    "path": ".ai/repo/rules/vendor/fleet/rules/done-means-deployed-and-verified.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/fleet.every-entity-has-a-page@1",
+   "kind": "rule",
+   "identity": "fleet.every-entity-has-a-page@1",
+   "title": "Every entity of a product's data has its own derived, linked, indexed, explained and interactive page",
+   "description": "Every machine, hub node, fleet member, service, record and action a product's data holds gets exactly one route and page, derived from the data and composed from data-driven components, linked from every place that names it, indexed for search engines and the product's own search, served for programs (API, MCP), and as fresh as its source.",
+   "path": ".ai/repo/rules/vendor/fleet/rules/every-entity-has-a-page.v1.md"
   },
   {
    "uri": "majordomus://rule/fleet.ui-uses-flowbite-pro@1",
