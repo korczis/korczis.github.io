@@ -3,7 +3,7 @@
 title = "homenet-public"
 description = "A home network, explained from its own data: interactive site, derived README, generic leak gate"
 template = "work.html"
-weight = 12
+weight = 13
 updated = "2026-12-13T20:57:12Z"
 
 [taxonomies]

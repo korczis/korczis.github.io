@@ -3,7 +3,7 @@
 title = "Prismatic BoxER"
 description = "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku…"
 template = "work.html"
-weight = 15
+weight = 16
 updated = "2026-12-13T00:16:59Z"
 
 [taxonomies]
@@ -39,6 +39,6 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-boxer).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [Oscilla](@/work/oscilla.cs.md) (2026) a [maze](@/work/maze.cs.md) (2016).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [waveglass](@/work/waveglass.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

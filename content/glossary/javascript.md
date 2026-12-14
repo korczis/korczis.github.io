@@ -40,9 +40,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written JavaScript in 85 public repositories, from 2013 to 2026; in 46 of them it is the main language.
+I have written JavaScript in 85 public repositories, from 2013 to 2026; in 47 of them it is the main language.
 
-What it was for: [Data and GIS](@/projects/data.md) (27), [Tools](@/projects/tools.md) (19), [Web](@/projects/web.md) (12) and [Media and art](@/projects/media.md) (6).
+What it was for: [Data and GIS](@/projects/data.md) (27), [Tools](@/projects/tools.md) (19), [Web](@/projects/web.md) (12) and [Science and visualisation](@/projects/science.md) (7).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.
 

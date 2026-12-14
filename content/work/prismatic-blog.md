@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/prismatic-blog).
 
-Related work in [Media and art](@/projects/media.md): [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026), [Majordomus reel](@/work/majordomus-reel.md) (2026), [Sonic Playground](@/work/sonic-playground.md) (2026) and [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026).
+Related work in [Media and art](@/projects/media.md): [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026), [Majordomus reel](@/work/majordomus-reel.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026) and [Sonic Playground](@/work/sonic-playground.md) (2026).
 
 Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md) and [prismatic](@/work/prismatic.md).
 

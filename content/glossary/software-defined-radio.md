@@ -42,9 +42,9 @@ tone = "night"
 +++
 Software-defined radio is part of 2 of my public repositories, from 2017 to 2026.
 
-What it was for: [Security and OSINT](@/projects/security.md) (2).
+What it was for: [Science and visualisation](@/projects/science.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [waveglass](@/work/waveglass.md): A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server; [magic](@/work/magic.md): All the magic happens here!.
+Most recently: [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [magic](@/work/magic.md): All the magic happens here!.
 
 1 of these projects runs as a live site.
 

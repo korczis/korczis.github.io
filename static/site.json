@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-14T05:21:41Z",
-  "index": "2026-12-14T05:30:17Z"
+  "snapshot": "2026-12-14T16:06:42Z",
+  "index": "2026-12-14T16:15:23Z"
  },
  "pages": [
   {
@@ -4929,6 +4929,7 @@
     "Oscilla",
     "Prismatic BoxER",
     "algoglyph",
+    "waveglass",
     "maze-rs",
     "big-png",
     "distance-calculator",
@@ -4952,7 +4953,6 @@
     "Bezpečnost a OSINT",
     "Prismatic site",
     "SIG",
-    "waveglass",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -5839,13 +5839,13 @@
     "Tomáš Korčák: projekty",
     "korczis",
     "waveglass",
+    "sonic-playground",
     "oscilla",
     "prismatic-majordomus",
     "korczis.github.io",
     "csv2psql",
     "maze-rs",
-    "gists-search",
-    "u-tygra"
+    "gists-search"
    ]
   },
   {
@@ -9826,16 +9826,16 @@
   {
    "url": "https://korczis.github.io/cs/work/waveglass/",
    "lang": "cs",
-   "title": "waveglass: Bezpečnost a OSINT, Python, 2026 · Tomáš Korčák",
-   "description": "waveglass: projekt z kategorie Bezpečnost a OSINT, hlavní jazyk Python, poslední commit 14. prosince 2026.",
+   "title": "waveglass: Věda a vizualizace, JavaScript, 2026 · Tomáš Korčák",
+   "description": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API…",
    "type": "project",
-   "category": "security",
+   "category": "science",
    "og_image": "https://korczis.github.io/og/cs-work-waveglass.png",
    "keywords": [
     "waveglass",
-    "Bezpečnost a OSINT",
-    "Python",
+    "Věda a vizualizace",
     "JavaScript",
+    "Python",
     "HTML",
     "echarts",
     "fm-radio",
@@ -14498,6 +14498,7 @@
     "Oscilla",
     "Prismatic BoxER",
     "algoglyph",
+    "waveglass",
     "maze-rs",
     "big-png",
     "distance-calculator",
@@ -14521,7 +14522,6 @@
     "Security and OSINT",
     "Prismatic site",
     "SIG",
-    "waveglass",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -15408,13 +15408,13 @@
     "Tomas Korcak projects",
     "korczis",
     "waveglass",
+    "sonic-playground",
     "oscilla",
     "prismatic-majordomus",
     "korczis.github.io",
     "csv2psql",
     "maze-rs",
-    "gists-search",
-    "u-tygra"
+    "gists-search"
    ]
   },
   {
@@ -19395,16 +19395,16 @@
   {
    "url": "https://korczis.github.io/work/waveglass/",
    "lang": "en",
-   "title": "waveglass: Security and OSINT in Python, 2026 · Tomas Korcak",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "title": "waveglass: Science and visualisation, 2026 · Tomas Korcak",
+   "description": "A software-defined radio in the browser: WFM, NFM and AM you can hear.",
    "type": "project",
-   "category": "security",
+   "category": "science",
    "og_image": "https://korczis.github.io/og/work-waveglass.png",
    "keywords": [
     "waveglass",
-    "Security and OSINT",
-    "Python",
+    "Science and visualisation",
     "JavaScript",
+    "Python",
     "HTML",
     "echarts",
     "fm-radio",
@@ -19578,7 +19578,7 @@
    "name": "Science and visualisation",
    "description": "Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.",
    "url": "https://korczis.github.io/projects/science/",
-   "repositories": 13
+   "repositories": 14
   },
   {
    "key": "knowledge",
@@ -19606,7 +19606,7 @@
    "name": "Security and OSINT",
    "description": "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.",
    "url": "https://korczis.github.io/projects/security/",
-   "repositories": 8
+   "repositories": 7
   },
   {
    "key": "systems",
@@ -19700,6 +19700,22 @@
     "p5.js",
     "Apache ECharts",
     "Alpine.js",
+    "Flowbite Pro"
+   ]
+  },
+  {
+   "name": "waveglass",
+   "repo": "https://github.com/korczis/waveglass",
+   "url": "https://korczis.github.io/projects/?project=waveglass",
+   "site": "https://korczis.github.io/waveglass/",
+   "category": "science",
+   "tagline": "A software-defined radio in the browser: WFM, NFM and AM you can hear.",
+   "stack": [
+    "Python",
+    "JavaScript",
+    "Rust",
+    "WebAssembly",
+    "Apache ECharts",
     "Flowbite Pro"
    ]
   },
@@ -19893,21 +19909,63 @@
  ],
  "repositories": [
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
    "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
    },
-   "github": "https://github.com/korczis/algoglyph",
+   "github": "https://github.com/korczis/prismatic-majordomus",
    "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-14T05:21:39Z",
-   "last_commit": "2026-12-13T06:38:21Z",
+   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-14T16:06:59Z",
+   "last_commit": "2026-12-14T11:03:27Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/waveglass/",
+   "pages": {
+    "en": "https://korczis.github.io/work/waveglass/",
+    "cs": "https://korczis.github.io/cs/work/waveglass/"
+   },
+   "github": "https://github.com/korczis/waveglass",
+   "gitlab": null,
+   "site": "https://korczis.github.io/waveglass/",
+   "created": "2026-12-13T20:59:22Z",
+   "active": "2026-12-14T16:04:57Z",
+   "last_commit": "2026-12-14T16:13:00Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "sonic-playground",
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "language": "JavaScript",
+   "category": "media",
+   "page": "https://korczis.github.io/work/sonic-playground/",
+   "pages": {
+    "en": "https://korczis.github.io/work/sonic-playground/",
+    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
+   },
+   "github": "https://github.com/korczis/sonic-playground",
+   "gitlab": null,
+   "site": "https://korczis.github.io/sonic-playground/",
+   "created": "2026-11-12T00:48:36Z",
+   "active": "2026-12-14T15:59:26Z",
+   "last_commit": "2026-12-14T15:59:26Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19927,53 +19985,32 @@
    "gitlab": null,
    "site": "https://korczis.github.io/oscilla/",
    "created": "2026-10-01T21:05:33Z",
-   "active": "2026-12-14T05:21:34Z",
-   "last_commit": "2026-12-14T04:06:32Z",
+   "active": "2026-12-14T15:46:34Z",
+   "last_commit": "2026-12-14T15:44:22Z",
    "period": 12,
    "archive": false,
    "stars": 2,
    "supervised": true
   },
   {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "Python",
-   "category": "security",
-   "page": "https://korczis.github.io/work/waveglass/",
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
    "pages": {
-    "en": "https://korczis.github.io/work/waveglass/",
-    "cs": "https://korczis.github.io/cs/work/waveglass/"
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
    },
-   "github": "https://github.com/korczis/waveglass",
+   "github": "https://github.com/korczis/algoglyph",
    "gitlab": null,
-   "site": "https://korczis.github.io/waveglass/",
-   "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-14T05:05:56Z",
-   "last_commit": "2026-12-14T05:05:46Z",
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-14T13:24:37Z",
+   "last_commit": "2026-12-13T06:38:21Z",
    "period": 12,
    "archive": false,
    "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
-   },
-   "github": "https://github.com/korczis/prismatic-majordomus",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-14T04:52:03Z",
-   "last_commit": "2026-12-14T00:44:26Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
    "supervised": true
   },
   {
@@ -19990,8 +20027,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-14T00:08:49Z",
-   "last_commit": "2026-12-14T00:08:47Z",
+   "active": "2026-12-14T07:05:03Z",
+   "last_commit": "2026-12-14T05:32:33Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -20141,7 +20178,7 @@
    "last_commit": "2026-12-13T21:03:40Z",
    "period": 12,
    "archive": false,
-   "stars": 1,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -20500,27 +20537,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "sonic-playground",
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "language": "JavaScript",
-   "category": "media",
-   "page": "https://korczis.github.io/work/sonic-playground/",
-   "pages": {
-    "en": "https://korczis.github.io/work/sonic-playground/",
-    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
-   },
-   "github": "https://github.com/korczis/sonic-playground",
-   "gitlab": null,
-   "site": "https://korczis.github.io/sonic-playground/",
-   "created": "2026-11-12T00:48:36Z",
-   "active": "2026-12-12T23:40:46Z",
-   "last_commit": "2026-12-12T23:40:45Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "kompendium-epistemicke-anihilace",

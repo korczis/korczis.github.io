@@ -3,7 +3,7 @@
 title = "maze-rs"
 description = "Mazes for Programmers, in Rust. Active in the last 12 months; science and visualisation."
 template = "work.html"
-weight = 6
+weight = 7
 updated = "2026-12-13T22:06:58Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/maze-rs) and [GitLab](https://gitlab.com/korczis/maze-rs).
 
-Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [Oscilla](@/work/oscilla.md) (2026) and [maze](@/work/maze.md) (2016).
+Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [waveglass](@/work/waveglass.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [Oscilla](@/work/oscilla.md) (2026).
 
 Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md), [maze](@/work/maze.md), [maze-js](@/work/maze-js.md) and [reading](@/work/reading.md).
 

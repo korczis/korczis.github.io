@@ -42,9 +42,9 @@ tone = "night"
 +++
 MCP is part of 3 of my public repositories, from 2026 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (1), [Data and GIS](@/projects/data.md) (1) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (1), [Data and GIS](@/projects/data.md) (1) and [Science and visualisation](@/projects/science.md) (1).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [waveglass](@/work/waveglass.md): A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
 
 3 of these projects run as live sites.
 

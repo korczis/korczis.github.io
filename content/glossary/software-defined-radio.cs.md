@@ -42,9 +42,9 @@ tone = "night"
 +++
 Software-defined radio je součástí 2 mých veřejných repozitářů, od roku 2017 do 2026.
 
-K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [waveglass](@/work/waveglass.cs.md); [magic](@/work/magic.cs.md).
+Naposledy: [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [magic](@/work/magic.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

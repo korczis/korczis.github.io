@@ -40,9 +40,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-JavaScript jsem psal v 85 veřejných repozitářích, od roku 2013 do 2026; v 46 z nich je hlavním jazykem.
+JavaScript jsem psal v 85 veřejných repozitářích, od roku 2013 do 2026; v 47 z nich je hlavním jazykem.
 
-K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (27), [Nástroje](@/projects/tools.cs.md) (19), [Web](@/projects/web.cs.md) (12) a [Média a umění](@/projects/media.cs.md) (6).
+K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (27), [Nástroje](@/projects/tools.cs.md) (19), [Web](@/projects/web.cs.md) (12) a [Věda a vizualizace](@/projects/science.cs.md) (7).
 
 Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.
 

@@ -33,7 +33,7 @@ Služby, které z ní čerpají: [Monitoring insolvencí, sporů a změn v rejst
 
 Praktikovaná s: [Shell](@/glossary/shell.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [PostgreSQL](@/glossary/postgresql.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus) a [sig](https://github.com/korczis/sig).
+Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig) a [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

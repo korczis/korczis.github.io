@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/dj-schnapps) a [GitLab](https://gitlab.com/korczis/dj-schnapps).
 
-Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [Sonic Playground](@/work/sonic-playground.cs.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026) a [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026).
+Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [Sonic Playground](@/work/sonic-playground.cs.md) (2026) a [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [kanec](@/work/kanec.cs.md), [Oscilla](@/work/oscilla.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
 

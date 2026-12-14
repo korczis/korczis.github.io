@@ -237,6 +237,20 @@ stack = ["TypeScript", "p5.js", "Apache ECharts", "Alpine.js", "Flowbite Pro"]
 featured = true
 
 [[projects]]
+repo = "waveglass"
+name = "waveglass"
+tagline = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
+summary = """Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by \
+algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools."""
+category = "science"
+url = "https://korczis.github.io/waveglass/"
+verify = "Verify production"
+tagline_cs = "Softwarově definované rádio v prohlížeči: WFM, NFM a AM, které uslyšíte."
+summary_cs = "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP."
+stack = ["Python", "JavaScript", "Rust", "WebAssembly", "Apache ECharts", "Flowbite Pro"]
+featured = true
+
+[[projects]]
 repo = "kompendium-epistemicke-anihilace"
 name = "Kompendium"
 tagline = "A defensive taxonomy of epistemic and cognitive manipulation (Czech)."

@@ -3,7 +3,7 @@
 title = "homenet-public"
 description = "homenet-public: projekt z kategorie Data a GIS, hlavní jazyk JavaScript, poslední commit 13. prosince 2026."
 template = "work.html"
-weight = 12
+weight = 13
 updated = "2026-12-13T20:57:12Z"
 
 [taxonomies]

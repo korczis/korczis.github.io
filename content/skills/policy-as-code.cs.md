@@ -13,7 +13,7 @@ skill = "policy-as-code"
 og_title = "Pravidla jako kód: dovednosti"
 og_image = "og/cs-skill-policy-as-code.png"
 schema = "skill"
-terms = ["skill", "policy-as-code", "javascript", "github-pages", "tailwind-css", "flowbite-pro", "html", "playwright", "alpine-js", "shell", "apache-echarts", "github-actions"]
+terms = ["skill", "policy-as-code", "javascript", "github-pages", "tailwind-css", "flowbite-pro", "html", "playwright", "shell", "alpine-js", "apache-echarts", "zola"]
 keywords = ["Pravidla jako kód", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ Pojem, na kterém stojí: [Pravidla jako kód](@/glossary/policy-as-code.cs.md).
 
 Služby, které z ní čerpají: [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [HTML](@/glossary/html.cs.md), [Playwright](@/glossary/playwright.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Shell](@/glossary/shell.cs.md).
+Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [HTML](@/glossary/html.cs.md), [Playwright](@/glossary/playwright.cs.md), [Shell](@/glossary/shell.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [majordomus-reel](https://github.com/korczis/majordomus-reel), [prismatic-site](https://github.com/korczis/prismatic-site), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus) a [korczis.github.io](https://github.com/korczis/korczis.github.io).
+Veřejná práce, jejíž vlastní slova ji dokládají: [majordomus-reel](https://github.com/korczis/majordomus-reel), [prismatic-site](https://github.com/korczis/prismatic-site), [korczis.github.io](https://github.com/korczis/korczis.github.io) a [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

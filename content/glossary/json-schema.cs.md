@@ -44,7 +44,7 @@ JSON Schema je součástí 4 mých veřejných repozitářů, od roku 2025 do 20
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [vomaste.cz](@/work/vomaste-cz.cs.md); [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.
+Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [vomaste.cz](@/work/vomaste-cz.cs.md).
 
 2 z těchto projektů běží jako živé weby.
 

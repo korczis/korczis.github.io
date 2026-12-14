@@ -33,7 +33,7 @@ Services that draw on it: [Insolvency, litigation and register change monitoring
 
 Practised with: [Shell](@/glossary/shell.md), [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md) and [PostgreSQL](@/glossary/postgresql.md).
 
-Public work whose own words show it: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus) and [sig](https://github.com/korczis/sig).
+Public work whose own words show it: [sig](https://github.com/korczis/sig) and [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
 
 It was applied in client work in Real-estate developer; the use cases below give the principle and the intent, without names or numbers.
 

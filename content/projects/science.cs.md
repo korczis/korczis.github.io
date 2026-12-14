@@ -4,18 +4,18 @@ title = "Věda a vizualizace"
 description = "Poctivé přístroje a kreslené algoritmy v prohlížeči: akustika, fyzika, řazení, bludiště, každý údaj změřený."
 template = "category.html"
 weight = 2
-updated = "2026-12-14T05:21:39Z"
+updated = "2026-12-14T16:04:57Z"
 
 [taxonomies]
-tags = ["Věda a vizualizace", "Oscilla", "Prismatic BoxER", "algoglyph", "maze-rs"]
+tags = ["Věda a vizualizace", "Oscilla", "Prismatic BoxER", "algoglyph", "waveglass"]
 
 [extra]
 category = "science"
-og_title = "Věda a vizualizace: 13 repozitářů."
+og_title = "Věda a vizualizace: 14 repozitářů."
 og_image = "og/cs-category-science.png"
 schema = "collection"
-terms = ["data-visualisation", "rust", "cpp", "javascript", "typescript", "elixir", "haskell", "python", "web-audio", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
-keywords = ["Věda a vizualizace", "Oscilla", "Prismatic BoxER", "algoglyph", "maze-rs", "big-png", "distance-calculator", "rustas", "graph-flow", "maze", "maze-js", "haskell-world", "Tomáš Korčák"]
+terms = ["data-visualisation", "javascript", "rust", "cpp", "typescript", "elixir", "haskell", "python", "web-audio", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
+keywords = ["Věda a vizualizace", "Oscilla", "Prismatic BoxER", "algoglyph", "waveglass", "maze-rs", "big-png", "distance-calculator", "rustas", "graph-flow", "maze", "maze-js", "haskell-world", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Poctivé přístroje a kreslené algoritmy v prohlížeči: akustika, fyzika, řazení, bludiště, každý údaj změřený.
 
-Kategorie má 13 repozitářů; nejčastějšími jazyky jsou [Rust](@/glossary/rust.cs.md), [C++](@/glossary/cpp.cs.md), [JavaScript](@/glossary/javascript.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Elixir](@/glossary/elixir.cs.md). Vybrané projekty: **Oscilla**, **Prismatic BoxER**, **algoglyph**, **maze-rs** a **big-png**.
+Kategorie má 14 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [Rust](@/glossary/rust.cs.md), [C++](@/glossary/cpp.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Elixir](@/glossary/elixir.cs.md). Vybrané projekty: **Oscilla**, **Prismatic BoxER**, **algoglyph**, **waveglass**, **maze-rs** a **big-png**.
 
 Klíčový pojem: [Vizualizace dat](@/glossary/data-visualisation.cs.md).
 

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An Apache project for interactive charts: calendars, sunbursts, maps and large data sets."
 aliases = ["ECharts", "echarts"]
 reference = { title = "echarts.apache.org", url = "https://echarts.apache.org/en/index.html" }
-pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "quality.md", "services/ai-engineering-governance.md", "services/interactive-data-products.md", "skills/compliance-mapping.md", "skills/llm-agents.md", "skills/ownership-analysis.md", "skills/policy-as-code.md", "stack.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md"]
-related = ["flowbite-pro", "alpine-js", "javascript", "html", "github-pages", "repository", "tailwind-css", "shell"]
+pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "quality.md", "services/ai-engineering-governance.md", "services/interactive-data-products.md", "skills/compliance-mapping.md", "skills/ownership-analysis.md", "skills/policy-as-code.md", "stack.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/waveglass.md"]
+related = ["flowbite-pro", "javascript", "alpine-js", "html", "repository", "github-pages", "commit", "shell"]
 og_title = "Apache ECharts: glossary"
 og_image = "og/glossary-apache-echarts.png"
 keywords = ["Apache ECharts", "Technology", "Glossary", "Tomas Korcak"]
@@ -42,7 +42,7 @@ tone = "night"
 +++
 Apache ECharts is part of 10 of my public repositories, from 2024 to 2026.
 
-What it was for: [Knowledge](@/projects/knowledge.md) (2), [Media and art](@/projects/media.md) (2), [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (2).
+What it was for: [Science and visualisation](@/projects/science.md) (3), [Knowledge](@/projects/knowledge.md) (2), [Media and art](@/projects/media.md) (2) and [AI engineering](@/projects/ai.md) (1).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 

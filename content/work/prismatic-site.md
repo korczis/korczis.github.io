@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/prismatic-site).
 
-Related work in [Security and OSINT](@/projects/security.md): [waveglass](@/work/waveglass.md) (2026), [SIG](@/work/sig.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [magic](@/work/magic.md) (2017).
+Related work in [Security and OSINT](@/projects/security.md): [SIG](@/work/sig.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026), [magic](@/work/magic.md) (2017) and [zlown](@/work/zlown.md) (2016).
 
 Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md), [prismatic](@/work/prismatic.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md) and [Majordomus](@/work/prismatic-majordomus.md).
 
