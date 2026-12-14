@@ -3,8 +3,8 @@
 title = "Oscilla"
 description = "A zero-install acoustic laboratory in the browser."
 template = "work.html"
-weight = 2
-updated = "2026-12-14T04:06:32Z"
+weight = 3
+updated = "2026-12-14T15:44:22Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "JavaScript", "HTML", "CSS"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Oscilla** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (97 %), with [HTML](@/glossary/html.md), [CSS](@/glossary/css.md) and [Swift](@/glossary/swift.md).
 
-The [repository](@/glossary/repository.md) was created on 1 October 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge train 2026-12-14a: \#691, \#692 (\#693)</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 1 October 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>feat(ui): jedna tabulka cílů přehrávání pro mezerník a Přehrát ve stavovém řádku (U127) (\#654)</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Web Audio](@/glossary/web-audio.md).
 
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/oscilla).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [algoglyph](@/work/algoglyph.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [waveglass](@/work/waveglass.md) (2026), [maze](@/work/maze.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016–2026).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md) and [Sonic Playground](@/work/sonic-playground.md).
 

@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-14T05:30:18Z",
+ "generated_at": "2026-12-14T16:15:56Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,19 +18,79 @@
  ],
  "archive": 160,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 33,
+ "asked": 6,
  "repos": [
   {
    "name": "waveglass",
    "period": 12,
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "category": "security",
-   "language": "Python",
+   "category": "science",
+   "language": "JavaScript",
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-14T05:05:56Z",
-   "last_commit": "2026-12-14T05:05:46Z",
-   "last_message": "feat(ui): the radio fits one screen, and remembers stations",
+   "pushed_at": "2026-12-14T16:04:57Z",
+   "last_commit": "2026-12-14T16:13:00Z",
+   "last_message": "fix(demo): a retune builds another receiver, so no RDS is carried over",
    "commits": [
+    {
+     "at": "2026-12-14T16:13:00Z",
+     "message": "fix(demo): a retune builds another receiver, so no RDS is carried over",
+     "url": "https://github.com/korczis/waveglass/commit/48da4517fea2acfdd6578a0eedc16011df646aef"
+    },
+    {
+     "at": "2026-12-14T16:04:46Z",
+     "message": "feat(test): every changed line runs under the tests, the page's Workers included",
+     "url": "https://github.com/korczis/waveglass/commit/db97136e53db82c260d94ab261b3cde6237a7014"
+    },
+    {
+     "at": "2026-12-14T15:47:39Z",
+     "message": "fix(page): the IQ rate reads '…' until a second of it has been measured",
+     "url": "https://github.com/korczis/waveglass/commit/2dc2ce8c4ab690c71673859d10a310acb54bdfa1"
+    },
+    {
+     "at": "2026-12-14T15:44:56Z",
+     "message": "feat(receiver): the browser's receiver shows its cost and survives a broken stream",
+     "url": "https://github.com/korczis/waveglass/commit/740447c9bf8fd267f0020a029b25b3374c46c961"
+    },
+    {
+     "at": "2026-12-14T14:09:34Z",
+     "message": "feat(receiver): the live page demodulates in this browser, on request",
+     "url": "https://github.com/korczis/waveglass/commit/e582f3280116d544d7cda4207c56302e8d46e34b"
+    },
+    {
+     "at": "2026-12-14T13:26:30Z",
+     "message": "fix(page,dsp): the spectrum header fits again; RDS confirms PI and PTY",
+     "url": "https://github.com/korczis/waveglass/commit/56c49f10f9a020b7577badf494d771f66ab75d12"
+    },
+    {
+     "at": "2026-12-14T13:10:00Z",
+     "message": "feat(receiver): a new width keeps the pilot lock, the stereo and RDS",
+     "url": "https://github.com/korczis/waveglass/commit/61329836bf2df68c2ec93a9089fcece5e0392091"
+    },
+    {
+     "at": "2026-12-14T12:51:29Z",
+     "message": "feat(receiver): a channel width the listener sets, with draggable edges",
+     "url": "https://github.com/korczis/waveglass/commit/66a37126b6280f96489c941bf535674c2d79b151"
+    },
+    {
+     "at": "2026-12-14T06:17:15Z",
+     "message": "feat(sim,demo): stereo you can hear: 99.1 MHz is the left-only stereo test",
+     "url": "https://github.com/korczis/waveglass/commit/18c3e172c9dd03e062c6f4a7a900af6ffdc3801e"
+    },
+    {
+     "at": "2026-12-14T06:07:53Z",
+     "message": "perf(demo): the demo's air runs in a Web Worker",
+     "url": "https://github.com/korczis/waveglass/commit/65885302289f1f8b12250c6ccc8f4ccb8cb95eec"
+    },
+    {
+     "at": "2026-12-14T06:01:58Z",
+     "message": "fix(mcp,demo): tune takes the mode, spectrum gives the points asked; review round 3",
+     "url": "https://github.com/korczis/waveglass/commit/342e75579e276d7136930ab0432ecde89189e62c"
+    },
+    {
+     "at": "2026-12-14T05:32:01Z",
+     "message": "feat(demo,webmcp): algoglyph transmits and receives in the page; WebMCP tools",
+     "url": "https://github.com/korczis/waveglass/commit/c6638bf260faaf9c0d178a4c1efdb270b59d52ae"
+    },
     {
      "at": "2026-12-14T05:05:46Z",
      "message": "feat(ui): the radio fits one screen, and remembers stations",
@@ -89,28 +149,28 @@
    ],
    "languages": [
     {
-     "name": "Python",
-     "share": 40.4
+     "name": "JavaScript",
+     "share": 49
     },
     {
-     "name": "JavaScript",
-     "share": 39.5
+     "name": "Python",
+     "share": 35.7
     },
     {
      "name": "HTML",
-     "share": 17.5
+     "share": 13.2
     },
     {
      "name": "Shell",
-     "share": 1.7
+     "share": 1.3
     },
     {
      "name": "CSS",
-     "share": 0.9
+     "share": 0.7
     },
     {
      "name": "Rust",
-     "share": 0.1
+     "share": 0
     }
    ],
    "readme": "A software-defined radio in your browser. Spectrum, waterfall, and a WFM, NFM and AM receiver for a HackRF (or any SoapySDR device), served by one small Python process to every browser on your network, with an HTTP API and an MCP server, so people and agents tune the same radio.",
@@ -130,7 +190,203 @@
     "github": "https://github.com/korczis/waveglass"
    },
    "site": "https://korczis.github.io/waveglass/",
-   "curated": false,
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "sonic-playground",
+   "period": 12,
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "category": "media",
+   "language": "JavaScript",
+   "created_at": "2026-11-12T00:48:36Z",
+   "pushed_at": "2026-12-14T15:59:26Z",
+   "last_commit": "2026-12-14T15:59:26Z",
+   "last_message": "Merge pull request #8 from korczis/fix/flash-count-read-rate",
+   "commits": [
+    {
+     "at": "2026-12-14T15:59:26Z",
+     "message": "Merge pull request #8 from korczis/fix/flash-count-read-rate",
+     "url": "https://github.com/korczis/sonic-playground/commit/d3fa2ace5b9825d93b5488bba9af52eae0f41937"
+    },
+    {
+     "at": "2026-12-14T12:47:36Z",
+     "message": "fix(test): judge the flash governor's cut always, its flash count only on dense eye reads",
+     "url": "https://github.com/korczis/sonic-playground/commit/594af6bb6abe48d0c47743b7097cf1e98c794a20"
+    },
+    {
+     "at": "2026-12-12T23:40:45Z",
+     "message": "Merge pull request #7 from korczis/fix/mesh-rpi4",
+     "url": "https://github.com/korczis/sonic-playground/commit/9694b2150fdc80c6c3ad08bd00e2cbd521d17a57"
+    },
+    {
+     "at": "2026-12-12T22:52:50Z",
+     "message": "fix(mesh): proton joins the mesh",
+     "url": "https://github.com/korczis/sonic-playground/commit/ebbf217a1b47ad9fc39bfb81be9c2ea667992e0d"
+    },
+    {
+     "at": "2026-12-12T12:18:48Z",
+     "message": "fix(mesh): trust rpi4 and dial its hub, as the fleet list does",
+     "url": "https://github.com/korczis/sonic-playground/commit/30aad264c6cc0f161d9071b58ca493762743b84a"
+    },
+    {
+     "at": "2026-12-10T15:59:06Z",
+     "message": "chore(plan): I0014 records the key's margins before and after the cadence",
+     "url": "https://github.com/korczis/sonic-playground/commit/e028852b195521bda8285ed08969039234c71ef7"
+    },
+    {
+     "at": "2026-12-10T15:58:05Z",
+     "message": "test(viz): the key check hears C major from a I-IV-V7-I cadence (I0014)",
+     "url": "https://github.com/korczis/sonic-playground/commit/26725098cafc71a8290424b3fa0e27399a159565"
+    },
+    {
+     "at": "2026-12-10T15:36:39Z",
+     "message": "chore(plan): record I0014, the key check judges a lone C triad",
+     "url": "https://github.com/korczis/sonic-playground/commit/6b940790791df585487cf8621f38ddd1cdefb8db"
+    },
+    {
+     "at": "2026-12-10T14:11:37Z",
+     "message": "fix(ci): the Pages deploy waits out a slow sync inside its deadline",
+     "url": "https://github.com/korczis/sonic-playground/commit/1a8972129a2a469c22c3a864c9a19ff24ac1f942"
+    },
+    {
+     "at": "2026-12-10T14:08:41Z",
+     "message": "chore(plan): record I0013, the Pages deploy is cut off mid-sync",
+     "url": "https://github.com/korczis/sonic-playground/commit/6ed12611d5b12f85ea24a23e36bf5b03d6a6323d"
+    },
+    {
+     "at": "2026-12-10T13:42:41Z",
+     "message": "chore(merge): origin/main (PR #6) into main with the I0011 and I0012 records",
+     "url": "https://github.com/korczis/sonic-playground/commit/408829c3998514356de0af494f0ddce472208278"
+    },
+    {
+     "at": "2026-12-10T13:42:30Z",
+     "message": "feat(viz): meter WCAG red flashes and govern them (I0002) (#6)",
+     "url": "https://github.com/korczis/sonic-playground/commit/5c09c29faa252ff892e0a823fe3d9d8198ea92ca"
+    },
+    {
+     "at": "2026-12-10T12:14:57Z",
+     "message": "chore(plan): the owner keeps RED_LOW at 0.4 x RED; I0012 records the relative red return",
+     "url": "https://github.com/korczis/sonic-playground/commit/62055124eb359cbe8e3ca7d9bf1f6474fee63d6f"
+    },
+    {
+     "at": "2026-12-10T12:11:12Z",
+     "message": "chore(plan): record I0011, the reduced-motion kick check is judged at the detector's edge",
+     "url": "https://github.com/korczis/sonic-playground/commit/25d9347cc8168aef8fba499d1d147f330a7cb759"
+    },
+    {
+     "at": "2026-12-10T09:19:28Z",
+     "message": "chore(merge): main into feature/i0002-red-flashes for the I0010 analysis checks",
+     "url": "https://github.com/korczis/sonic-playground/commit/95408639c20af60241a4060448638b4318fa932b"
+    },
+    {
+     "at": "2026-12-10T09:06:35Z",
+     "message": "docs(knowledge): the analysis is judged by windows read and the machine's own unit",
+     "url": "https://github.com/korczis/sonic-playground/commit/b73b225a20e895b673593ea91fa718b83b506504"
+    },
+    {
+     "at": "2026-12-10T08:53:05Z",
+     "message": "chore(plan): I0010 states the fixed check's readings and the revert proof",
+     "url": "https://github.com/korczis/sonic-playground/commit/b1e91299cdc4567fd31c90d5fd39a449f8880aa5"
+    },
+    {
+     "at": "2026-12-10T08:41:33Z",
+     "message": "fix(smoke): judge the analysis's cost in windows and this machine's unit",
+     "url": "https://github.com/korczis/sonic-playground/commit/d064cae35c2a0d48531092f328811c95cf58b87b"
+    },
+    {
+     "at": "2026-12-10T08:15:58Z",
+     "message": "chore(plan): I0010 states the local readings in this machine's units and windows",
+     "url": "https://github.com/korczis/sonic-playground/commit/a9c0bbfd0c8b53f3f9ffa6acabcd490f20b99deb"
+    },
+    {
+     "at": "2026-12-10T07:53:02Z",
+     "message": "chore(plan): record I0010, the analysis cost check fails on CI's slow runners",
+     "url": "https://github.com/korczis/sonic-playground/commit/f6015e0b68c04a3ff3f7ea9b0e9eccfac4056a49"
+    },
+    {
+     "at": "2026-12-10T05:58:07Z",
+     "message": "chore(plan): I0009 states the gains read at each blend reading and the revert proof",
+     "url": "https://github.com/korczis/sonic-playground/commit/c765720b1628861e8c97428affafc0f851f4295a"
+    },
+    {
+     "at": "2026-12-10T05:57:07Z",
+     "message": "fix(smoke): the viz video blend check reads each blend at full gain",
+     "url": "https://github.com/korczis/sonic-playground/commit/e6ecf7ac0491c6df1de0e5c022c0d8fdb41c76f4"
+    },
+    {
+     "at": "2026-12-10T05:45:20Z",
+     "message": "perf(viz): pending signals that cannot count take the inline step",
+     "url": "https://github.com/korczis/sonic-playground/commit/8da0f8eb2ebc876679f717fe630f5a680e6244a3"
+    },
+    {
+     "at": "2026-12-10T05:30:06Z",
+     "message": "chore(plan): record I0009, the viz video blend check reads a picture the governor dimmed",
+     "url": "https://github.com/korczis/sonic-playground/commit/5b38bdd0f491f478211e11aa8566d87ffb7f0c47"
+    },
+    {
+     "at": "2026-12-10T05:11:37Z",
+     "message": "fix(viz): a one-frame peak does not hide a red strobe",
+     "url": "https://github.com/korczis/sonic-playground/commit/c5ad1395eca16c34f53a69591f3fda738d11410c"
+    },
+    {
+     "at": "2026-12-10T04:53:19Z",
+     "message": "fix(smoke): the club-sim settled check reports a withheld mode as a note",
+     "url": "https://github.com/korczis/sonic-playground/commit/15db07947e8a49b0fb5b2efb00ab22b791063267"
+    },
+    {
+     "at": "2026-12-10T04:45:57Z",
+     "message": "chore(plan): I0008 states the club-sim ratios after the fix and its revert proof",
+     "url": "https://github.com/korczis/sonic-playground/commit/35d97d1d78b51e924d7180ca22049638718bddca"
+    },
+    {
+     "at": "2026-12-10T04:43:24Z",
+     "message": "fix(smoke): club-sim reads its motion with the form settled in each passage",
+     "url": "https://github.com/korczis/sonic-playground/commit/5b2a93605e9fc02a5369fa5144fa568b3903bc24"
+    },
+    {
+     "at": "2026-12-10T04:14:55Z",
+     "message": "chore(plan): I0008 records the club-sim ratios measured at 60, 30 fps and on CI",
+     "url": "https://github.com/korczis/sonic-playground/commit/847125d4288100123687208eda78d1747ac2bd4a"
+    },
+    {
+     "at": "2026-12-10T03:00:00Z",
+     "message": "docs(rules): a blind meter cuts to the red floor, 0.27",
+     "url": "https://github.com/korczis/sonic-playground/commit/325b4c8b7f59e2c1fac53fec4fe9ae6ba0e11b2c"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 61.4
+    },
+    {
+     "name": "Python",
+     "share": 25.3
+    },
+    {
+     "name": "HTML",
+     "share": 9.8
+    },
+    {
+     "name": "Shell",
+     "share": 2.7
+    },
+    {
+     "name": "CSS",
+     "share": 0.8
+    }
+   ],
+   "readme": "A hand-picked music journal: one review per track, explored by genre, feeling and mood, played in a bottom-bar player that keeps going while you browse. Live at https://korczis.github.io/sonic-playground/.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [],
+   "hosts": {
+    "github": "https://github.com/korczis/sonic-playground"
+   },
+   "site": "https://korczis.github.io/sonic-playground/",
+   "curated": true,
    "stars": 0,
    "supervised": true
   },
@@ -141,159 +397,159 @@
    "category": "science",
    "language": "JavaScript",
    "created_at": "2026-10-01T21:05:33Z",
-   "pushed_at": "2026-12-14T05:21:34Z",
-   "last_commit": "2026-12-14T04:06:32Z",
-   "last_message": "Merge train 2026-12-14a: #691, #692 (#693)",
+   "pushed_at": "2026-12-14T15:46:34Z",
+   "last_commit": "2026-12-14T15:44:22Z",
+   "last_message": "feat(ui): jedna tabulka cílů přehrávání pro mezerník a Přehrát ve stavovém řádku (U127) (#654)",
    "commits": [
     {
-     "at": "2026-12-14T04:06:32Z",
-     "message": "Merge train 2026-12-14a: #691, #692 (#693)",
-     "url": "https://github.com/korczis/oscilla/commit/a878c933323a0e8adc8fce6bb9f3d0dd0c56544b"
+     "at": "2026-12-14T15:44:22Z",
+     "message": "feat(ui): jedna tabulka cílů přehrávání pro mezerník a Přehrát ve stavovém řádku (U127) (#654)",
+     "url": "https://github.com/korczis/oscilla/commit/2efcf2bfff6cc8544e6069a0b19151f439ae776a"
     },
     {
-     "at": "2026-12-14T02:32:34Z",
-     "message": "Merge origin/main (#672) into train/2026-12-14a",
-     "url": "https://github.com/korczis/oscilla/commit/ba864a70befab44804fe91ed0d314430308cc69a"
+     "at": "2026-12-14T14:30:55Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feat/one-play-target-table",
+     "url": "https://github.com/korczis/oscilla/commit/be98c390ec3ff85eeb37b2dd57878d7682752b2d"
     },
     {
-     "at": "2026-12-14T02:30:38Z",
-     "message": "fix(synth): držený Enter na XY padu přežije klik v navigaci, uživatelovu změnu místa (U149) (#672)",
-     "url": "https://github.com/korczis/oscilla/commit/8a86c10e360e6b07dc5d4d97a3be861f92477600"
+     "at": "2026-12-14T14:29:34Z",
+     "message": "chore(plan): R068, R073, R074, U144, U154 a U156 hotovo; R076 pro deploy Pages, který opakování neopraví (#701)",
+     "url": "https://github.com/korczis/oscilla/commit/d5718034e8cf21569086a225e4527f1a46e3ea57"
     },
     {
-     "at": "2026-12-14T01:44:09Z",
-     "message": "chore(review): verdict for train #693 (2026-12-14a)",
-     "url": "https://github.com/korczis/oscilla/commit/9c46d18898b00ceb20d51f73d958232292ad3364"
+     "at": "2026-12-14T14:10:56Z",
+     "message": "chore(plan): U154 and U156 done by #697; evidence names main commits only",
+     "url": "https://github.com/korczis/oscilla/commit/94410d3fc013abf766261c823a2593a8d530bdfb"
     },
     {
-     "at": "2026-12-14T01:40:24Z",
-     "message": "Merge #692 (chore/plan-661-done) into train/2026-12-14a",
-     "url": "https://github.com/korczis/oscilla/commit/40f69617bfa78abdd79183bbd5185feeb07bf066"
+     "at": "2026-12-14T13:40:47Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feat/one-play-target-table",
+     "url": "https://github.com/korczis/oscilla/commit/47b42a2db9667c7d4ef4b0088f3839fed8669daf"
     },
     {
-     "at": "2026-12-14T01:40:24Z",
-     "message": "Merge #691 (ci/apt-drop-foreign-sources) into train/2026-12-14a",
-     "url": "https://github.com/korczis/oscilla/commit/86308e1854acaf9f130c611844ae2689403bb66a"
+     "at": "2026-12-14T13:40:11Z",
+     "message": "Merge remote-tracking branch 'origin/main' into chore/plan-696-done",
+     "url": "https://github.com/korczis/oscilla/commit/2d79c5923e1e25904217b75b96968c98764aab78"
     },
     {
-     "at": "2026-12-14T00:05:38Z",
-     "message": "chore(plan): R069's evidence names the #690 verdict, as E017 requires of a verdict criterion",
-     "url": "https://github.com/korczis/oscilla/commit/a889472dbaafd5e159164c326b02a9210f0dacaa"
+     "at": "2026-12-14T13:38:41Z",
+     "message": "fix(xy-pad): držený Enter přežije jen klik, který změní místo; Enter na odkazu zůstává klikem (U154, U156) (#697)",
+     "url": "https://github.com/korczis/oscilla/commit/42349b5124ad45bf27ea4bbd6402316d3065e595"
     },
     {
-     "at": "2026-12-14T00:01:36Z",
-     "message": "chore(release): record v3.43.0; R069 and R072 done on main 000a7bb5d (#690)",
-     "url": "https://github.com/korczis/oscilla/commit/d5a5f7f30f983dbe5c1cf375c00575ce4b736ce1"
+     "at": "2026-12-14T13:14:42Z",
+     "message": "chore(plan): U144 done by #659; R076 for the Pages deploy a re-run cannot fix",
+     "url": "https://github.com/korczis/oscilla/commit/649b494e312f246f929108926e9b3fbd904097a8"
     },
     {
-     "at": "2026-12-13T23:59:02Z",
-     "message": "Merge remote-tracking branch 'origin/main' into chore/plan-661-done",
-     "url": "https://github.com/korczis/oscilla/commit/866a97e0a103429b70e86d6e841e1a8fdd540d43"
+     "at": "2026-12-14T12:23:49Z",
+     "message": "test(navigation): play-target waits for the hidden Play where a place has no target (U127)",
+     "url": "https://github.com/korczis/oscilla/commit/fc1d26667dc1be95dd96d8c048977e9a31eded55"
     },
     {
-     "at": "2026-12-13T23:20:27Z",
-     "message": "Merge remote-tracking branch 'origin/main' into fix/u142-keyed-note-survives-nav-click",
-     "url": "https://github.com/korczis/oscilla/commit/5b2b23c0c1f4d017f3563ec4cdadbbe39ac256fe"
+     "at": "2026-12-14T11:55:48Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feat/one-play-target-table",
+     "url": "https://github.com/korczis/oscilla/commit/6b9d6ba8d380321a289d0ac98ec64fcdce5986ef"
     },
     {
-     "at": "2026-12-13T23:17:22Z",
-     "message": "Merge train 2026-12-13c: #687, #688, #689 a release v3.43.0 (#690)",
-     "url": "https://github.com/korczis/oscilla/commit/000a7bb5dbf1db1cf604e1396a2bd5a188c22ff7"
+     "at": "2026-12-14T11:52:29Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/u154-xy-enter-place-change-only",
+     "url": "https://github.com/korczis/oscilla/commit/00318a9fb6cca41fc8c30461505e1e695d26fc8c"
     },
     {
-     "at": "2026-12-13T22:01:52Z",
-     "message": "chore(plan): U140 done on main 54a2a58c4 (#661); R073 from the review of #691",
-     "url": "https://github.com/korczis/oscilla/commit/2baba3654ce97072e9ff16fb8a4e2e7a4a4d8dd1"
+     "at": "2026-12-14T11:51:30Z",
+     "message": "Merge remote-tracking branch 'origin/main' into chore/plan-696-done",
+     "url": "https://github.com/korczis/oscilla/commit/b3b3910aacc3f02c75fa097dd97a3ef08b9e8eb8"
     },
     {
-     "at": "2026-12-13T21:14:17Z",
-     "message": "test(ci-install): a foreign deb822 source is set aside too; test name under 100 columns (#691 review R1, R4)",
-     "url": "https://github.com/korczis/oscilla/commit/eaade310e93b1dfa89f72086e75ccead114fe502"
+     "at": "2026-12-14T11:49:07Z",
+     "message": "fix(bus): změna místa ohlásí jen změnu, jednou (U144) (#659)",
+     "url": "https://github.com/korczis/oscilla/commit/a3b5558014534f4351cc8b57029c8af018d2e9a7"
     },
     {
-     "at": "2026-12-13T21:13:07Z",
-     "message": "chore(review): verdict for #691",
-     "url": "https://github.com/korczis/oscilla/commit/0f425e1b10b98147ed88c18ab690aa2eabd32ee5"
+     "at": "2026-12-14T09:49:59Z",
+     "message": "chore(plan): R068, R073 and R074 done by train #696; E076 seen again on #699",
+     "url": "https://github.com/korczis/oscilla/commit/5c9465b295edac55f3a0d059f86d063ad42d9c1a"
     },
     {
-     "at": "2026-12-13T20:59:39Z",
-     "message": "ci(install): set aside apt sources that are not the Ubuntu archive before the first apt run",
-     "url": "https://github.com/korczis/oscilla/commit/7b08c4c6f9c9d473a9f608ea4c232771833452f0"
+     "at": "2026-12-14T09:13:26Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/leave-announcement-on-change",
+     "url": "https://github.com/korczis/oscilla/commit/d26bca26c3b6783f5ed1a24758d8414b298937d6"
     },
     {
-     "at": "2026-12-13T20:19:02Z",
-     "message": "chore(release): v3.43.0",
-     "url": "https://github.com/korczis/oscilla/commit/a9cf813b2c91d831f9f2a5d81d0592489b4a3da5"
+     "at": "2026-12-14T09:12:09Z",
+     "message": "Merge train 2026-12-14b: #694, #695, #698, #700, #668 (#696)",
+     "url": "https://github.com/korczis/oscilla/commit/745ea8ea23395698696a54607b365d321cfa0874"
     },
     {
-     "at": "2026-12-13T20:15:38Z",
-     "message": "chore(release): the v3.43 About station, Sonda and the sound across places",
-     "url": "https://github.com/korczis/oscilla/commit/c388541abb3a901f506696fb118ca57d9ed889ea"
+     "at": "2026-12-14T07:10:55Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feat/one-play-target-table",
+     "url": "https://github.com/korczis/oscilla/commit/c7d653c96b104d454ac01def7c0b5f57f83e7271"
     },
     {
-     "at": "2026-12-13T20:14:54Z",
-     "message": "Merge remote-tracking branch 'origin/main' into train/2026-12-13c",
-     "url": "https://github.com/korczis/oscilla/commit/9d80c90ade451d34dcef0c37518b4d0b1bd4757e"
+     "at": "2026-12-14T07:06:58Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/u154-xy-enter-place-change-only",
+     "url": "https://github.com/korczis/oscilla/commit/589a05e408f5f8002fa65c0238f35acfb4b6525c"
     },
     {
-     "at": "2026-12-13T20:13:25Z",
-     "message": "fix(keys): klávesa nikdy nevloží panel Synthu do dokumentu Studia (U140) (#661)",
-     "url": "https://github.com/korczis/oscilla/commit/54a2a58c45a2d4a27bdc13bee1e96a4876ca7db4"
+     "at": "2026-12-14T07:06:58Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/leave-announcement-on-change",
+     "url": "https://github.com/korczis/oscilla/commit/eb4e092f69212241c65f7829d2afb0844add8e46"
     },
     {
-     "at": "2026-12-13T19:08:09Z",
-     "message": "Merge branch 'chore/plan-662-done' into train/2026-12-13c",
-     "url": "https://github.com/korczis/oscilla/commit/193559f7ed93eb4df476fb9666c2682bb10a32cd"
+     "at": "2026-12-14T07:05:02Z",
+     "message": "Merge remote-tracking branch 'origin/main' into train/2026-12-14b",
+     "url": "https://github.com/korczis/oscilla/commit/60bec771059a820f3b1ae6b6b93db13fb68f2363"
     },
     {
-     "at": "2026-12-13T19:07:34Z",
-     "message": "chore(plan): R067 done on main 0e30c12a4: Main checks' webkit gate passed in 45.75 min",
-     "url": "https://github.com/korczis/oscilla/commit/eae230e1b9c1fd6743405d2f1bdac378b1b81512"
+     "at": "2026-12-14T07:02:24Z",
+     "message": "fix(landing): stránka změn omezená počtem vypsaných commitů, ne jen vydání (#699)",
+     "url": "https://github.com/korczis/oscilla/commit/351dfe74a422aaf1f9ac7a7b1644bed90954d973"
     },
     {
-     "at": "2026-12-13T17:54:29Z",
-     "message": "Merge remote-tracking branch 'origin/chore/plan-662-done' into train/2026-12-13c",
-     "url": "https://github.com/korczis/oscilla/commit/ddbbea0630b25bb7d975d0d955e363e00e5255d4"
+     "at": "2026-12-14T05:18:36Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feat/one-play-target-table",
+     "url": "https://github.com/korczis/oscilla/commit/fed90e5ac7b2998ef578bbdc4d1910b22d216528"
     },
     {
-     "at": "2026-12-13T17:54:29Z",
-     "message": "Merge remote-tracking branch 'origin/ci/review-verdict-member-reason' into train/2026-12-13c",
-     "url": "https://github.com/korczis/oscilla/commit/fe2b03c6b79a0cc467880fd2e61d92099cc2430a"
+     "at": "2026-12-14T05:16:46Z",
+     "message": "chore(review): #697 re-judged at 465897c48 (R6)",
+     "url": "https://github.com/korczis/oscilla/commit/6c34cdfabd42362868df535b6ad457236337a1cf"
     },
     {
-     "at": "2026-12-13T17:52:32Z",
-     "message": "chore(plan): R031, R033 and R052 name review-verdict v4; v3 is R069's guarded bounds test (#690 review R2)",
-     "url": "https://github.com/korczis/oscilla/commit/6b55b2de6e69a30be4c65c9bda53472bae3056a2"
+     "at": "2026-12-14T05:04:36Z",
+     "message": "Merge #698 (chore/plan-672-done) into train/2026-12-14b",
+     "url": "https://github.com/korczis/oscilla/commit/c9df89b587957ffeec37be6fa78c94dbfe75a711"
     },
     {
-     "at": "2026-12-13T17:51:56Z",
-     "message": "docs(rules): review-verdict v3's statement joins its last guarded group with 'or' (#690 review R3)",
-     "url": "https://github.com/korczis/oscilla/commit/80393cf86b9b71c32dfa185e6e1bff8ae7ef3bb4"
+     "at": "2026-12-14T05:01:52Z",
+     "message": "chore(plan): R075 from the review of train #696 (R13, merge_group judging list)",
+     "url": "https://github.com/korczis/oscilla/commit/6dc12b7c6470bc89266ae2f4bf17f2fbab0507f3"
     },
     {
-     "at": "2026-12-13T17:50:20Z",
-     "message": "chore(review): verdict for train #690",
-     "url": "https://github.com/korczis/oscilla/commit/d92f8148f13eb75c55de29697997dde7e49f498e"
+     "at": "2026-12-14T04:56:45Z",
+     "message": "Merge #668 (fix/mesh-rpi4) into train/2026-12-14b",
+     "url": "https://github.com/korczis/oscilla/commit/ec66b79a0309e42a90dce727def92b8e5d20d6d4"
     },
     {
-     "at": "2026-12-13T17:43:29Z",
-     "message": "Merge remote-tracking branch 'origin/chore/plan-662-done' into train/2026-12-13c",
-     "url": "https://github.com/korczis/oscilla/commit/e386227b4c3613670deb37cd6311d4816494858f"
+     "at": "2026-12-14T04:56:17Z",
+     "message": "fix(synth): clear a nav link's Enter repeat no click read, so a keyless activation acts (U156, #697 R6)",
+     "url": "https://github.com/korczis/oscilla/commit/465897c48fea2f487392648d4148995ecdeb56e6"
     },
     {
-     "at": "2026-12-13T17:42:27Z",
-     "message": "chore(plan): U141's evidence command parses in the repository's YAML subset",
-     "url": "https://github.com/korczis/oscilla/commit/dedbbf44e67814e744616025b3b1b6cb94f32e30"
+     "at": "2026-12-14T04:52:09Z",
+     "message": "chore(review): train #696 re-judged at 060b3a459",
+     "url": "https://github.com/korczis/oscilla/commit/328d804cf8968d8f92d0baad458c32ff1ce1df78"
     },
     {
-     "at": "2026-12-13T17:38:57Z",
-     "message": "Merge remote-tracking branch 'origin/chore/plan-662-done' into train/2026-12-13c",
-     "url": "https://github.com/korczis/oscilla/commit/4d891437f4c5e6354688bfe45c430f149d120f9c"
+     "at": "2026-12-14T04:48:55Z",
+     "message": "chore(review): #697 re-judged at 61334d08b (U154, U156)",
+     "url": "https://github.com/korczis/oscilla/commit/906472e5e4df5498f01bfbf19ebe1cb57840a291"
     },
     {
-     "at": "2026-12-13T17:38:57Z",
-     "message": "Merge remote-tracking branch 'origin/ci/knowledge-comments-hosted' into train/2026-12-13c",
-     "url": "https://github.com/korczis/oscilla/commit/fe266cff55fd50810b83024d03a9554ce9b6ad21"
+     "at": "2026-12-14T04:46:24Z",
+     "message": "Merge #700 (ci/r074-base-digest) into train/2026-12-14b",
+     "url": "https://github.com/korczis/oscilla/commit/060b3a4595ce1cbb733b09cf650e8900460faf8f"
     }
    ],
    "languages": [
@@ -307,7 +563,7 @@
     },
     {
      "name": "CSS",
-     "share": 1.1
+     "share": 1
     },
     {
      "name": "Swift",
@@ -347,19 +603,64 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-14T04:52:03Z",
-   "last_commit": "2026-12-14T00:44:26Z",
-   "last_message": "Merge pull request #3628 from korczis/chore/mesh-trust-proton",
+   "pushed_at": "2026-12-14T16:06:59Z",
+   "last_commit": "2026-12-14T11:03:27Z",
+   "last_message": "Merge pull request #3659 from korczis/docs/evolve-proton-workstation-20261213",
    "commits": [
+    {
+     "at": "2026-12-14T11:03:27Z",
+     "message": "Merge pull request #3659 from korczis/docs/evolve-proton-workstation-20261213",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/fe95810418a83088edb8380767e4ab0d881d6983"
+    },
+    {
+     "at": "2026-12-14T10:20:51Z",
+     "message": "Merge pull request #3661 from korczis/chore/evolve-20261213-workstation-lessons",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/27db8e5ebfa00a4187fa6c6c8dc77fd26376e8ba"
+    },
+    {
+     "at": "2026-12-14T05:48:23Z",
+     "message": "chore(derive): refresh the registry after the fixture-path rewording",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/fe57550107c01658a8980b6698f22982029fadd6"
+    },
+    {
+     "at": "2026-12-14T05:36:24Z",
+     "message": "docs(knowledge): name the case's fixture paths by directory, not as files",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2cd37bb9bec6d88cbaeae2465d7a091e6d62b4b2"
+    },
+    {
+     "at": "2026-12-14T05:28:48Z",
+     "message": "fix(knowledge): leave the capacity lesson's promotion to #3481",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/cdc46a0c4090a0f151840b54dae76d5be4a1f647"
+    },
+    {
+     "at": "2026-12-14T02:46:57Z",
+     "message": "merge: master into chore/evolve-20261213-workstation-lessons, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/6f3b7907b2e5f22319c7deadc4b9fd90e45ec292"
+    },
+    {
+     "at": "2026-12-14T02:22:57Z",
+     "message": "Merge remote-tracking branch 'origin/master' into docs/evolve-proton-workstation-20261213",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/bd8a93f00a805b63b4183fceadd9d0cdd912ecdd"
+    },
     {
      "at": "2026-12-14T00:44:26Z",
      "message": "Merge pull request #3628 from korczis/chore/mesh-trust-proton",
      "url": "https://github.com/korczis/prismatic-majordomus/commit/653ef6d6637d2ba08e1ea06312f93aef7a8d27fa"
     },
     {
+     "at": "2026-12-13T23:48:35Z",
+     "message": "fix(mesh): the capacity remediation names an older runtime of the same node",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/748b4d856ff0463f516c63d985ac6bd69ed55673"
+    },
+    {
      "at": "2026-12-13T20:42:38Z",
      "message": "Merge pull request #3619 from korczis/fix/revoke-hosted-hub-key",
      "url": "https://github.com/korczis/prismatic-majordomus/commit/4d145b4ed3488c223cb44860416e4a3ecb794a36"
+    },
+    {
+     "at": "2026-12-13T08:38:41Z",
+     "message": "docs(knowledge): evolve 2026-12-13, workstation provisioning lessons",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/16dc6fe1e995efb6615f0c6bc869bff9a8a75f59"
     },
     {
      "at": "2026-12-13T07:51:45Z",
@@ -455,51 +756,6 @@
      "at": "2026-12-11T21:23:14Z",
      "message": "chore(derive): observe the head",
      "url": "https://github.com/korczis/prismatic-majordomus/commit/d45b73b8a9e97088eaa76996483e3b299dfd5c1d"
-    },
-    {
-     "at": "2026-12-11T20:29:48Z",
-     "message": "Merge remote-tracking branch 'origin/master' into docs/I3352-the-six-proof-tests-are-registered",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ed0fac53705e37c45be6ec3740ae5fe4f71adbd3"
-    },
-    {
-     "at": "2026-12-11T08:28:41Z",
-     "message": "chore(site): derive the delivery projection at the branch head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/6b3d0b55069054c17432176fb0bce54b2016f465"
-    },
-    {
-     "at": "2026-12-11T01:16:26Z",
-     "message": "merge: origin/master into I5010 queue janitor, with three doctrine guards",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/840ea63b9c269ddbbc85eb3d8524b1a6e628f296"
-    },
-    {
-     "at": "2026-12-10T19:19:05Z",
-     "message": "Merge remote-tracking branch 'origin/master' into feature/I5147-the-progress-report-skill",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/f03776de3b7e1902f3720fb08becc63f0c67404d"
-    },
-    {
-     "at": "2026-12-10T18:34:01Z",
-     "message": "Merge origin/master into feature/I3910-the-drain-lands-only-the-reds-carrier",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/2058bf000d896568442b92bb921019119df17f0c"
-    },
-    {
-     "at": "2026-12-10T15:11:25Z",
-     "message": "Merge master 560220456eb7 into fix/I5123-the-monitor-cache-holds-every-root",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/8db156a98f8cd2992a5746818c878716c299f2e9"
-    },
-    {
-     "at": "2026-12-10T13:20:52Z",
-     "message": "Merge pull request #3583 from korczis/plan/mesh-throughput-contract-20261210",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/560220456eb7d9c2d609f2b62f13dfc665208f6f"
-    },
-    {
-     "at": "2026-12-10T12:49:48Z",
-     "message": "feat(skills): progress-report draws the owner's report from live answers (I5147)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/8dde9d4929dcbac0b31dc905ee7ea7dab8a1970c"
-    },
-    {
-     "at": "2026-12-10T09:06:09Z",
-     "message": "fix(mesh): the jobs memo names its key type, as clippy's type-complexity asks",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/16bb809efe953c976a1319e95427037bcf43f2e5"
     }
    ],
    "languages": [
@@ -567,10 +823,15 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-14T00:08:49Z",
-   "last_commit": "2026-12-14T00:08:47Z",
-   "last_message": "Merge pull request #72 from korczis/feature/production-page",
+   "pushed_at": "2026-12-14T07:05:03Z",
+   "last_commit": "2026-12-14T05:32:33Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-12-14T05:32:33Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/23cab7cbf221193946c5a731e6d4de16851f21f2"
+    },
     {
      "at": "2026-12-14T00:08:47Z",
      "message": "Merge pull request #72 from korczis/feature/production-page",
@@ -715,11 +976,6 @@
      "at": "2026-12-04T13:21:28Z",
      "message": "chore(plan): record I0004 and I0006 done and every milestone verified",
      "url": "https://github.com/korczis/korczis.github.io/commit/e6a814b4b9196d47067cd470831e70c150a26da5"
-    },
-    {
-     "at": "2026-12-04T13:19:46Z",
-     "message": "test(local-ui): prove in a browser what the local Majordomus UI does with intents",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a999308a5dad6a565b5cea479b205c7173ef2dd9"
     }
    ],
    "languages": [
@@ -1925,7 +2181,7 @@
    },
    "site": "https://korczis.github.io/prismatic-flipperzero/",
    "curated": true,
-   "stars": 1,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -2048,7 +2304,7 @@
    "category": "science",
    "language": "TypeScript",
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-14T05:21:39Z",
+   "pushed_at": "2026-12-14T13:24:37Z",
    "last_commit": "2026-12-13T06:38:21Z",
    "last_message": "Merge pull request #113 from korczis/fix/adr-0029-supersedes-list",
    "commits": [
@@ -2657,202 +2913,6 @@
     "github": "https://github.com/korczis/prismatic-boxer"
    },
    "site": "https://korczis.github.io/prismatic-boxer/",
-   "curated": true,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "sonic-playground",
-   "period": 12,
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "category": "media",
-   "language": "JavaScript",
-   "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-12T23:40:46Z",
-   "last_commit": "2026-12-12T23:40:45Z",
-   "last_message": "Merge pull request #7 from korczis/fix/mesh-rpi4",
-   "commits": [
-    {
-     "at": "2026-12-12T23:40:45Z",
-     "message": "Merge pull request #7 from korczis/fix/mesh-rpi4",
-     "url": "https://github.com/korczis/sonic-playground/commit/9694b2150fdc80c6c3ad08bd00e2cbd521d17a57"
-    },
-    {
-     "at": "2026-12-12T22:52:50Z",
-     "message": "fix(mesh): proton joins the mesh",
-     "url": "https://github.com/korczis/sonic-playground/commit/ebbf217a1b47ad9fc39bfb81be9c2ea667992e0d"
-    },
-    {
-     "at": "2026-12-12T12:18:48Z",
-     "message": "fix(mesh): trust rpi4 and dial its hub, as the fleet list does",
-     "url": "https://github.com/korczis/sonic-playground/commit/30aad264c6cc0f161d9071b58ca493762743b84a"
-    },
-    {
-     "at": "2026-12-10T15:59:06Z",
-     "message": "chore(plan): I0014 records the key's margins before and after the cadence",
-     "url": "https://github.com/korczis/sonic-playground/commit/e028852b195521bda8285ed08969039234c71ef7"
-    },
-    {
-     "at": "2026-12-10T15:58:05Z",
-     "message": "test(viz): the key check hears C major from a I-IV-V7-I cadence (I0014)",
-     "url": "https://github.com/korczis/sonic-playground/commit/26725098cafc71a8290424b3fa0e27399a159565"
-    },
-    {
-     "at": "2026-12-10T15:36:39Z",
-     "message": "chore(plan): record I0014, the key check judges a lone C triad",
-     "url": "https://github.com/korczis/sonic-playground/commit/6b940790791df585487cf8621f38ddd1cdefb8db"
-    },
-    {
-     "at": "2026-12-10T14:11:37Z",
-     "message": "fix(ci): the Pages deploy waits out a slow sync inside its deadline",
-     "url": "https://github.com/korczis/sonic-playground/commit/1a8972129a2a469c22c3a864c9a19ff24ac1f942"
-    },
-    {
-     "at": "2026-12-10T14:08:41Z",
-     "message": "chore(plan): record I0013, the Pages deploy is cut off mid-sync",
-     "url": "https://github.com/korczis/sonic-playground/commit/6ed12611d5b12f85ea24a23e36bf5b03d6a6323d"
-    },
-    {
-     "at": "2026-12-10T13:42:41Z",
-     "message": "chore(merge): origin/main (PR #6) into main with the I0011 and I0012 records",
-     "url": "https://github.com/korczis/sonic-playground/commit/408829c3998514356de0af494f0ddce472208278"
-    },
-    {
-     "at": "2026-12-10T13:42:30Z",
-     "message": "feat(viz): meter WCAG red flashes and govern them (I0002) (#6)",
-     "url": "https://github.com/korczis/sonic-playground/commit/5c09c29faa252ff892e0a823fe3d9d8198ea92ca"
-    },
-    {
-     "at": "2026-12-10T12:14:57Z",
-     "message": "chore(plan): the owner keeps RED_LOW at 0.4 x RED; I0012 records the relative red return",
-     "url": "https://github.com/korczis/sonic-playground/commit/62055124eb359cbe8e3ca7d9bf1f6474fee63d6f"
-    },
-    {
-     "at": "2026-12-10T12:11:12Z",
-     "message": "chore(plan): record I0011, the reduced-motion kick check is judged at the detector's edge",
-     "url": "https://github.com/korczis/sonic-playground/commit/25d9347cc8168aef8fba499d1d147f330a7cb759"
-    },
-    {
-     "at": "2026-12-10T09:19:28Z",
-     "message": "chore(merge): main into feature/i0002-red-flashes for the I0010 analysis checks",
-     "url": "https://github.com/korczis/sonic-playground/commit/95408639c20af60241a4060448638b4318fa932b"
-    },
-    {
-     "at": "2026-12-10T09:06:35Z",
-     "message": "docs(knowledge): the analysis is judged by windows read and the machine's own unit",
-     "url": "https://github.com/korczis/sonic-playground/commit/b73b225a20e895b673593ea91fa718b83b506504"
-    },
-    {
-     "at": "2026-12-10T08:53:05Z",
-     "message": "chore(plan): I0010 states the fixed check's readings and the revert proof",
-     "url": "https://github.com/korczis/sonic-playground/commit/b1e91299cdc4567fd31c90d5fd39a449f8880aa5"
-    },
-    {
-     "at": "2026-12-10T08:41:33Z",
-     "message": "fix(smoke): judge the analysis's cost in windows and this machine's unit",
-     "url": "https://github.com/korczis/sonic-playground/commit/d064cae35c2a0d48531092f328811c95cf58b87b"
-    },
-    {
-     "at": "2026-12-10T08:15:58Z",
-     "message": "chore(plan): I0010 states the local readings in this machine's units and windows",
-     "url": "https://github.com/korczis/sonic-playground/commit/a9c0bbfd0c8b53f3f9ffa6acabcd490f20b99deb"
-    },
-    {
-     "at": "2026-12-10T07:53:02Z",
-     "message": "chore(plan): record I0010, the analysis cost check fails on CI's slow runners",
-     "url": "https://github.com/korczis/sonic-playground/commit/f6015e0b68c04a3ff3f7ea9b0e9eccfac4056a49"
-    },
-    {
-     "at": "2026-12-10T05:58:07Z",
-     "message": "chore(plan): I0009 states the gains read at each blend reading and the revert proof",
-     "url": "https://github.com/korczis/sonic-playground/commit/c765720b1628861e8c97428affafc0f851f4295a"
-    },
-    {
-     "at": "2026-12-10T05:57:07Z",
-     "message": "fix(smoke): the viz video blend check reads each blend at full gain",
-     "url": "https://github.com/korczis/sonic-playground/commit/e6ecf7ac0491c6df1de0e5c022c0d8fdb41c76f4"
-    },
-    {
-     "at": "2026-12-10T05:45:20Z",
-     "message": "perf(viz): pending signals that cannot count take the inline step",
-     "url": "https://github.com/korczis/sonic-playground/commit/8da0f8eb2ebc876679f717fe630f5a680e6244a3"
-    },
-    {
-     "at": "2026-12-10T05:30:06Z",
-     "message": "chore(plan): record I0009, the viz video blend check reads a picture the governor dimmed",
-     "url": "https://github.com/korczis/sonic-playground/commit/5b38bdd0f491f478211e11aa8566d87ffb7f0c47"
-    },
-    {
-     "at": "2026-12-10T05:11:37Z",
-     "message": "fix(viz): a one-frame peak does not hide a red strobe",
-     "url": "https://github.com/korczis/sonic-playground/commit/c5ad1395eca16c34f53a69591f3fda738d11410c"
-    },
-    {
-     "at": "2026-12-10T04:53:19Z",
-     "message": "fix(smoke): the club-sim settled check reports a withheld mode as a note",
-     "url": "https://github.com/korczis/sonic-playground/commit/15db07947e8a49b0fb5b2efb00ab22b791063267"
-    },
-    {
-     "at": "2026-12-10T04:45:57Z",
-     "message": "chore(plan): I0008 states the club-sim ratios after the fix and its revert proof",
-     "url": "https://github.com/korczis/sonic-playground/commit/35d97d1d78b51e924d7180ca22049638718bddca"
-    },
-    {
-     "at": "2026-12-10T04:43:24Z",
-     "message": "fix(smoke): club-sim reads its motion with the form settled in each passage",
-     "url": "https://github.com/korczis/sonic-playground/commit/5b2a93605e9fc02a5369fa5144fa568b3903bc24"
-    },
-    {
-     "at": "2026-12-10T04:14:55Z",
-     "message": "chore(plan): I0008 records the club-sim ratios measured at 60, 30 fps and on CI",
-     "url": "https://github.com/korczis/sonic-playground/commit/847125d4288100123687208eda78d1747ac2bd4a"
-    },
-    {
-     "at": "2026-12-10T03:00:00Z",
-     "message": "docs(rules): a blind meter cuts to the red floor, 0.27",
-     "url": "https://github.com/korczis/sonic-playground/commit/325b4c8b7f59e2c1fac53fec4fe9ae6ba0e11b2c"
-    },
-    {
-     "at": "2026-12-10T02:32:44Z",
-     "message": "fix(viz): red flashes fail closed",
-     "url": "https://github.com/korczis/sonic-playground/commit/65646e22d97297c7c935269aae7bfc931a0802a8"
-    },
-    {
-     "at": "2026-12-10T01:46:58Z",
-     "message": "chore(plan): record I0008, the club-sim motion check fails both times it is judged",
-     "url": "https://github.com/korczis/sonic-playground/commit/e315ad73291a2fd8b82f08163b676bd685ccb809"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 61.4
-    },
-    {
-     "name": "Python",
-     "share": 25.3
-    },
-    {
-     "name": "HTML",
-     "share": 9.8
-    },
-    {
-     "name": "Shell",
-     "share": 2.7
-    },
-    {
-     "name": "CSS",
-     "share": 0.8
-    }
-   ],
-   "readme": "A hand-picked music journal: one review per track, explored by genre, feeling and mood, played in a bottom-bar player that keeps going while you browse. Live at https://korczis.github.io/sonic-playground/.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [],
-   "hosts": {
-    "github": "https://github.com/korczis/sonic-playground"
-   },
-   "site": "https://korczis.github.io/sonic-playground/",
    "curated": true,
    "stars": 0,
    "supervised": true

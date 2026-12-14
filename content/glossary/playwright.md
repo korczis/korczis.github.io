@@ -17,7 +17,7 @@ definition = "A browser automation library that drives Chromium, Firefox and Web
 aliases = []
 reference = { title = "Playwright documentation", url = "https://playwright.dev/docs/intro" }
 pages = ["production.md", "projects/web.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/audit-trail.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/interactive-visualisation.md", "skills/policy-as-code.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/data-atlas.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-flipperzero.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "_index.md"]
-related = ["html", "javascript", "tailwind-css", "flowbite-pro", "alpine-js", "github-actions", "shell", "python"]
+related = ["html", "javascript", "tailwind-css", "flowbite-pro", "alpine-js", "shell", "github-actions", "python"]
 og_title = "Playwright: glossary"
 og_image = "og/glossary-playwright.png"
 keywords = ["Playwright", "Technology", "Glossary", "Tomas Korcak"]

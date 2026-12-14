@@ -3,7 +3,7 @@
 title = "Prismatic BoxER"
 description = "Turn on the camera; push-ups, arm circles and punches are counted and diagnosed."
 template = "work.html"
-weight = 15
+weight = 16
 updated = "2026-12-13T00:16:59Z"
 
 [taxonomies]
@@ -39,6 +39,6 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/prismatic-boxer).
 
-Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026), [Oscilla](@/work/oscilla.md) (2026) and [maze](@/work/maze.md) (2016).
+Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [waveglass](@/work/waveglass.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "Catharsis as a Service"
 description = "An emotional state transition endpoint. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 14
+weight = 15
 updated = "2026-12-13T00:58:25Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/catharsis-as-a-service).
 
-Related work in [Media and art](@/projects/media.md): [Sonic Playground](@/work/sonic-playground.md) (2026), [Majordomus reel](@/work/majordomus-reel.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026) and [dj-schnapps](@/work/dj-schnapps.md) (2019).
+Related work in [Media and art](@/projects/media.md): [Majordomus reel](@/work/majordomus-reel.md) (2026), [Sonic Playground](@/work/sonic-playground.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026) and [dj-schnapps](@/work/dj-schnapps.md) (2019).
 
 Its dossier, inferred from its files, relates it to [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md) and [the-psycho](@/work/the-psycho.md).
 

@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "oscilla",
-    "korczis.github.io",
-    "u-tygra"
+    "waveglass",
+    "sonic-playground",
+    "oscilla"
    ]
   },
   {
@@ -162,21 +162,21 @@
    ]
   },
   {
-   "name": "Python",
-   "url": "https://korczis.github.io/glossary/python/",
-   "keywords": [
-    "waveglass",
-    "gists-search",
-    "openttd-prismatic-bridge"
-   ]
-  },
-  {
    "name": "C++",
    "url": "https://korczis.github.io/glossary/cpp/",
    "keywords": [
     "happ",
     "algorithms-ruby",
     "iCave"
+   ]
+  },
+  {
+   "name": "Python",
+   "url": "https://korczis.github.io/glossary/python/",
+   "keywords": [
+    "gists-search",
+    "openttd-prismatic-bridge",
+    "pdf_renderer"
    ]
   },
   {
@@ -320,22 +320,12 @@
    ]
   },
   {
-   "name": "Alpine.js",
-   "url": "https://korczis.github.io/glossary/alpine-js/",
-   "keywords": [
-    "Prismatic BoxER",
-    "algoglyph",
-    "Kompendium",
-    "Prismatic site",
-    "U Tygra"
-   ]
-  },
-  {
    "name": "Apache ECharts",
    "url": "https://korczis.github.io/glossary/apache-echarts/",
    "keywords": [
     "Prismatic BoxER",
     "algoglyph",
+    "waveglass",
     "Kompendium",
     "Prismatic site",
     "Prismatic Pocket"
@@ -344,6 +334,18 @@
   {
    "name": "Flowbite Pro",
    "url": "https://korczis.github.io/glossary/flowbite-pro/",
+   "keywords": [
+    "Prismatic BoxER",
+    "algoglyph",
+    "waveglass",
+    "Kompendium",
+    "Prismatic site",
+    "U Tygra"
+   ]
+  },
+  {
+   "name": "Alpine.js",
+   "url": "https://korczis.github.io/glossary/alpine-js/",
    "keywords": [
     "Prismatic BoxER",
     "algoglyph",
@@ -363,6 +365,15 @@
    ]
   },
   {
+   "name": "WebAssembly",
+   "url": "https://korczis.github.io/glossary/webassembly/",
+   "keywords": [
+    "Prismatic BoxER",
+    "waveglass",
+    "SIG"
+   ]
+  },
+  {
    "name": "MCP",
    "url": "https://korczis.github.io/glossary/mcp/",
    "keywords": [
@@ -376,14 +387,6 @@
    "keywords": [
     "Prismatic BoxER",
     "algoglyph"
-   ]
-  },
-  {
-   "name": "WebAssembly",
-   "url": "https://korczis.github.io/glossary/webassembly/",
-   "keywords": [
-    "Prismatic BoxER",
-    "SIG"
    ]
   },
   {
@@ -522,6 +525,19 @@
     "p5.js",
     "Apache ECharts",
     "Alpine.js",
+    "Flowbite Pro"
+   ]
+  },
+  {
+   "name": "waveglass",
+   "description": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+   "url": "https://korczis.github.io/waveglass/",
+   "keywords": [
+    "Python",
+    "JavaScript",
+    "Rust",
+    "WebAssembly",
+    "Apache ECharts",
     "Flowbite Pro"
    ]
   },
@@ -671,6 +687,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-14T05:30:17Z"
+  "lastModified": "2026-12-14T16:15:23Z"
  }
 }

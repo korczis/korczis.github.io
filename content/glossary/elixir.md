@@ -44,7 +44,7 @@ I have written Elixir in 42 public repositories, from 2016 to 2026; in 26 of the
 
 What it was for: [Tools](@/projects/tools.md) (15), [Data and GIS](@/projects/data.md) (6), [Learning and experiments](@/projects/learning.md) (4) and [Web](@/projects/web.md) (4).
 
-Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [distance-calculator](@/work/distance-calculator.md); [job-processor](@/work/job-processor.md): This is a simple web service built with Elixir, Plug, and Cowboy that processes job tasks with dependencies and generates execution order and bash scripts.
+Most recently: [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [distance-calculator](@/work/distance-calculator.md).
 
 5 of these projects run as live sites.
 

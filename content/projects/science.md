@@ -4,18 +4,18 @@ title = "Science and visualisation"
 description = "Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured."
 template = "category.html"
 weight = 2
-updated = "2026-12-14T05:21:39Z"
+updated = "2026-12-14T16:04:57Z"
 
 [taxonomies]
-tags = ["Science and visualisation", "Oscilla", "Prismatic BoxER", "algoglyph", "maze-rs"]
+tags = ["Science and visualisation", "Oscilla", "Prismatic BoxER", "algoglyph", "waveglass"]
 
 [extra]
 category = "science"
-og_title = "Science and visualisation: 13 repositories."
+og_title = "Science and visualisation: 14 repositories."
 og_image = "og/category-science.png"
 schema = "collection"
-terms = ["data-visualisation", "rust", "cpp", "javascript", "typescript", "elixir", "haskell", "python", "web-audio", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
-keywords = ["Science and visualisation", "Oscilla", "Prismatic BoxER", "algoglyph", "maze-rs", "big-png", "distance-calculator", "rustas", "graph-flow", "maze", "maze-js", "haskell-world", "Tomas Korcak"]
+terms = ["data-visualisation", "javascript", "rust", "cpp", "typescript", "elixir", "haskell", "python", "web-audio", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
+keywords = ["Science and visualisation", "Oscilla", "Prismatic BoxER", "algoglyph", "waveglass", "maze-rs", "big-png", "distance-calculator", "rustas", "graph-flow", "maze", "maze-js", "haskell-world", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
 
-The category holds 13 original repositories, written most often in [Rust](@/glossary/rust.md), [C++](@/glossary/cpp.md), [JavaScript](@/glossary/javascript.md), [TypeScript](@/glossary/typescript.md) and [Elixir](@/glossary/elixir.md). Featured: **Oscilla**, **Prismatic BoxER**, **algoglyph**, **maze-rs** and **big-png**.
+The category holds 14 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md), [C++](@/glossary/cpp.md), [TypeScript](@/glossary/typescript.md) and [Elixir](@/glossary/elixir.md). Featured: **Oscilla**, **Prismatic BoxER**, **algoglyph**, **waveglass**, **maze-rs** and **big-png**.
 
 Key concept: [Data visualisation](@/glossary/data-visualisation.md).
 

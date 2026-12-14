@@ -41,7 +41,7 @@
     {
       "id": "flowbite-pro",
       "name": "Flowbite Pro",
-      "repos": 15
+      "repos": 16
     },
     {
       "id": "github-actions",
@@ -164,6 +164,11 @@
       "repos": 6
     },
     {
+      "id": "webassembly",
+      "name": "WebAssembly",
+      "repos": 6
+    },
+    {
       "id": "ansible",
       "name": "Ansible",
       "repos": 5
@@ -226,11 +231,6 @@
     {
       "id": "socket-io",
       "name": "Socket.IO",
-      "repos": 5
-    },
-    {
-      "id": "webassembly",
-      "name": "WebAssembly",
       "repos": 5
     },
     {
@@ -950,7 +950,7 @@
       "kind": "language",
       "counts": {
         "repos": 85,
-        "primary": 46,
+        "primary": 47,
         "sites": 20,
         "work": 85,
         "engagements": 2
@@ -971,11 +971,11 @@
           "n": 12
         },
         {
-          "key": "media",
-          "n": 6
+          "key": "science",
+          "n": 7
         },
         {
-          "key": "science",
+          "key": "media",
           "n": 6
         },
         {
@@ -987,15 +987,15 @@
           "n": 3
         },
         {
-          "key": "security",
-          "n": 3
-        },
-        {
           "key": "ai",
           "n": 2
         },
         {
           "key": "knowledge",
+          "n": 2
+        },
+        {
+          "key": "security",
           "n": 2
         },
         {
@@ -1173,30 +1173,77 @@
           ]
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": true,
+          "share": 61.4,
+          "via": [
+            "primary",
+            "code",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "url": "https://github.com/korczis/waveglass",
           "work": true,
           "slug": "waveglass",
           "site": "https://korczis.github.io/waveglass/",
-          "category": "security",
+          "category": "science",
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
           "pushed": "2026-12-14",
-          "primary": false,
-          "share": 39.5,
+          "primary": true,
+          "share": 49,
           "via": [
-            "code"
+            "primary",
+            "code",
+            "stack"
           ],
           "supervised": true,
           "uses": [
-            "Python",
             "JavaScript",
+            "Python",
             "HTML",
             "Shell",
+            "Rust",
+            "WebAssembly",
             "Apache ECharts",
+            "Flowbite Pro",
             "Software-defined radio",
             "MCP"
           ]
@@ -1806,48 +1853,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Python",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": true,
-          "share": 61.4,
-          "via": [
-            "primary",
-            "code",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -3776,6 +3781,46 @@
           ]
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "astronomists",
           "title": "astronomists",
           "url": "https://github.com/korczis/astronomists",
@@ -3916,46 +3961,6 @@
             "GitLab CI",
             "GitHub Pages",
             "GitLab Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -4909,6 +4914,46 @@
       ],
       "repos": [
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -5296,46 +5341,6 @@
             "WebAssembly",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -6676,10 +6681,10 @@
       "name": "Rust",
       "kind": "language",
       "counts": {
-        "repos": 36,
+        "repos": 37,
         "primary": 12,
-        "sites": 7,
-        "work": 36,
+        "sites": 8,
+        "work": 37,
         "engagements": 0
       },
       "first": 2016,
@@ -6691,7 +6696,7 @@
         },
         {
           "key": "science",
-          "n": 5
+          "n": 6
         },
         {
           "key": "data",
@@ -6822,6 +6827,38 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Rust",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP"
           ]
         },
         {
@@ -7881,7 +7918,7 @@
       "kind": "language",
       "counts": {
         "repos": 21,
-        "primary": 7,
+        "primary": 6,
         "sites": 9,
         "work": 21,
         "engagements": 2
@@ -7910,15 +7947,56 @@
           "n": 2
         },
         {
-          "key": "security",
+          "key": "science",
           "n": 2
         },
         {
-          "key": "science",
+          "key": "security",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": 25.3,
+          "via": [
+            "code",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "waveglass",
           "title": "waveglass",
@@ -7926,25 +8004,28 @@
           "work": true,
           "slug": "waveglass",
           "site": "https://korczis.github.io/waveglass/",
-          "category": "security",
+          "category": "science",
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
           "pushed": "2026-12-14",
-          "primary": true,
-          "share": 40.4,
+          "primary": false,
+          "share": 35.7,
           "via": [
-            "primary",
-            "code"
+            "code",
+            "stack"
           ],
           "supervised": true,
           "uses": [
-            "Python",
             "JavaScript",
+            "Python",
             "HTML",
             "Shell",
+            "Rust",
+            "WebAssembly",
             "Apache ECharts",
+            "Flowbite Pro",
             "Software-defined radio",
             "MCP"
           ]
@@ -8347,47 +8428,6 @@
           ]
         },
         {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": 25.3,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
           "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
@@ -8680,15 +8720,19 @@
           "n": 5
         },
         {
-          "key": "security",
-          "n": 5
-        },
-        {
           "key": "learning",
           "n": 4
         },
         {
+          "key": "security",
+          "n": 4
+        },
+        {
           "key": "knowledge",
+          "n": 2
+        },
+        {
+          "key": "science",
           "n": 2
         },
         {
@@ -8697,10 +8741,6 @@
         },
         {
           "key": "libraries",
-          "n": 1
-        },
-        {
-          "key": "science",
           "n": 1
         },
         {
@@ -8756,30 +8796,73 @@
           ]
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": 2.7,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "url": "https://github.com/korczis/waveglass",
           "work": true,
           "slug": "waveglass",
           "site": "https://korczis.github.io/waveglass/",
-          "category": "security",
+          "category": "science",
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
           "pushed": "2026-12-14",
           "primary": false,
-          "share": 1.7,
+          "share": 1.3,
           "via": [
             "code"
           ],
           "supervised": true,
           "uses": [
-            "Python",
             "JavaScript",
+            "Python",
             "HTML",
             "Shell",
+            "Rust",
+            "WebAssembly",
             "Apache ECharts",
+            "Flowbite Pro",
             "Software-defined radio",
             "MCP"
           ]
@@ -9235,46 +9318,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Python",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": 2.7,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -10253,11 +10296,7 @@
         },
         {
           "key": "science",
-          "n": 4
-        },
-        {
-          "key": "security",
-          "n": 3
+          "n": 5
         },
         {
           "key": "ai",
@@ -10265,6 +10304,10 @@
         },
         {
           "key": "knowledge",
+          "n": 2
+        },
+        {
+          "key": "security",
           "n": 2
         },
         {
@@ -10437,30 +10480,73 @@
           ]
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": 9.8,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "url": "https://github.com/korczis/waveglass",
           "work": true,
           "slug": "waveglass",
           "site": "https://korczis.github.io/waveglass/",
-          "category": "security",
+          "category": "science",
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
           "pushed": "2026-12-14",
           "primary": false,
-          "share": 17.5,
+          "share": 13.2,
           "via": [
             "code"
           ],
           "supervised": true,
           "uses": [
-            "Python",
             "JavaScript",
+            "Python",
             "HTML",
             "Shell",
+            "Rust",
+            "WebAssembly",
             "Apache ECharts",
+            "Flowbite Pro",
             "Software-defined radio",
             "MCP"
           ]
@@ -10914,46 +11000,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Python",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": 9.8,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -11733,7 +11779,7 @@
           "created": "2026-10-01",
           "pushed": "2026-12-14",
           "primary": false,
-          "share": 1.1,
+          "share": 1,
           "via": [
             "code"
           ],
@@ -14828,10 +14874,10 @@
       "name": "Flowbite Pro",
       "kind": "technology",
       "counts": {
-        "repos": 15,
+        "repos": 16,
         "primary": 0,
-        "sites": 12,
-        "work": 15,
+        "sites": 13,
+        "work": 16,
         "engagements": 1
       },
       "first": 2024,
@@ -14843,7 +14889,7 @@
         },
         {
           "key": "science",
-          "n": 3
+          "n": 4
         },
         {
           "key": "knowledge",
@@ -15035,6 +15081,78 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Rust",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP"
           ]
         },
         {
@@ -15365,46 +15483,6 @@
           ]
         },
         {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -15674,6 +15752,46 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16137,46 +16255,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Python",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -16905,6 +16983,10 @@
       "last": 2026,
       "categories": [
         {
+          "key": "science",
+          "n": 3
+        },
+        {
           "key": "knowledge",
           "n": 2
         },
@@ -16913,15 +16995,11 @@
           "n": 2
         },
         {
-          "key": "science",
-          "n": 2
+          "key": "ai",
+          "n": 1
         },
         {
           "key": "security",
-          "n": 2
-        },
-        {
-          "key": "ai",
           "n": 1
         },
         {
@@ -17061,30 +17139,74 @@
           ]
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "url": "https://github.com/korczis/waveglass",
           "work": true,
           "slug": "waveglass",
           "site": "https://korczis.github.io/waveglass/",
-          "category": "security",
+          "category": "science",
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
           "pushed": "2026-12-14",
           "primary": false,
           "share": null,
           "via": [
+            "stack",
             "topic"
           ],
           "supervised": true,
           "uses": [
-            "Python",
             "JavaScript",
+            "Python",
             "HTML",
             "Shell",
+            "Rust",
+            "WebAssembly",
             "Apache ECharts",
+            "Flowbite Pro",
             "Software-defined radio",
             "MCP"
           ]
@@ -17231,46 +17353,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Python",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -17603,6 +17685,46 @@
           ]
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "astronomists",
           "title": "astronomists",
           "url": "https://github.com/korczis/astronomists",
@@ -17745,46 +17867,6 @@
             "Python",
             "GitHub Pages"
           ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
         }
       ],
       "engagements": []
@@ -17911,6 +17993,46 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18138,46 +18260,6 @@
             "WebAssembly",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -18635,7 +18717,7 @@
           "n": 1
         },
         {
-          "key": "security",
+          "key": "science",
           "n": 1
         }
       ],
@@ -18694,10 +18776,10 @@
           "work": true,
           "slug": "waveglass",
           "site": "https://korczis.github.io/waveglass/",
-          "category": "security",
+          "category": "science",
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
           "pushed": "2026-12-14",
           "primary": false,
@@ -18707,11 +18789,14 @@
           ],
           "supervised": true,
           "uses": [
-            "Python",
             "JavaScript",
+            "Python",
             "HTML",
             "Shell",
+            "Rust",
+            "WebAssembly",
             "Apache ECharts",
+            "Flowbite Pro",
             "Software-defined radio",
             "MCP"
           ]
@@ -19759,7 +19844,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-12",
+          "pushed": "2026-12-14",
           "primary": false,
           "share": null,
           "via": [
@@ -19997,6 +20082,46 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -20351,46 +20476,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Python",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -22959,6 +23044,46 @@
           ]
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "astronomists",
           "title": "astronomists",
           "url": "https://github.com/korczis/astronomists",
@@ -23211,46 +23336,6 @@
             "WebAssembly",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -23687,6 +23772,46 @@
           ]
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "astronomists",
           "title": "astronomists",
           "url": "https://github.com/korczis/astronomists",
@@ -23868,46 +23993,6 @@
             "GitLab CI",
             "GitHub Pages",
             "GitLab Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -36202,6 +36287,46 @@
           ]
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "vomaste.cz",
           "title": "vomaste.cz",
           "url": "https://github.com/korczis/vomaste.cz",
@@ -36233,46 +36358,6 @@
             "esbuild",
             "Playwright",
             "Just",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -36695,6 +36780,46 @@
           ]
         },
         {
+          "name": "sonic-playground",
+          "title": "Sonic Playground",
+          "url": "https://github.com/korczis/sonic-playground",
+          "work": true,
+          "slug": "sonic-playground",
+          "site": "https://korczis.github.io/sonic-playground/",
+          "category": "media",
+          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
+          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
+          "created": "2026-11-12",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Elixir",
+            "Zola",
+            "TypeScript",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "p5.js",
+            "Three.js",
+            "Apache ECharts",
+            "Web Audio",
+            "JSON Schema",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "u-tygra",
           "title": "U Tygra",
           "url": "https://github.com/korczis/u-tygra",
@@ -36771,46 +36896,6 @@
             "WebAssembly",
             "Playwright",
             "axe-core",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sonic-playground",
-          "title": "Sonic Playground",
-          "url": "https://github.com/korczis/sonic-playground",
-          "work": true,
-          "slug": "sonic-playground",
-          "site": "https://korczis.github.io/sonic-playground/",
-          "category": "media",
-          "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-          "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
-          "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
-          "created": "2026-11-12",
-          "pushed": "2026-12-12",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Shell",
-            "Elixir",
-            "Zola",
-            "TypeScript",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "p5.js",
-            "Three.js",
-            "Apache ECharts",
-            "Web Audio",
-            "JSON Schema",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -40959,7 +41044,7 @@
           "summary": "A hand-picked music blog built with Phoenix and Elixir on the Kita theme.",
           "summary_cs": "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.",
           "created": "2026-11-12",
-          "pushed": "2026-12-12",
+          "pushed": "2026-12-14",
           "primary": false,
           "share": null,
           "via": [
@@ -43434,10 +43519,10 @@
       "name": "WebAssembly",
       "kind": "technology",
       "counts": {
-        "repos": 5,
+        "repos": 6,
         "primary": 0,
-        "sites": 5,
-        "work": 5,
+        "sites": 6,
+        "work": 6,
         "engagements": 0
       },
       "first": 2026,
@@ -43445,7 +43530,7 @@
       "categories": [
         {
           "key": "science",
-          "n": 2
+          "n": 3
         },
         {
           "key": "ai",
@@ -43547,6 +43632,38 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-14",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Shell",
+            "Rust",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP"
           ]
         },
         {
@@ -44758,8 +44875,12 @@
       "last": 2026,
       "categories": [
         {
+          "key": "science",
+          "n": 1
+        },
+        {
           "key": "security",
-          "n": 2
+          "n": 1
         }
       ],
       "repos": [
@@ -44770,10 +44891,10 @@
           "work": true,
           "slug": "waveglass",
           "site": "https://korczis.github.io/waveglass/",
-          "category": "security",
+          "category": "science",
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
           "pushed": "2026-12-14",
           "primary": false,
@@ -44783,11 +44904,14 @@
           ],
           "supervised": true,
           "uses": [
-            "Python",
             "JavaScript",
+            "Python",
             "HTML",
             "Shell",
+            "Rust",
+            "WebAssembly",
             "Apache ECharts",
+            "Flowbite Pro",
             "Software-defined radio",
             "MCP"
           ]

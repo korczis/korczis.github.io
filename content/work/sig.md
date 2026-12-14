@@ -3,7 +3,7 @@
 title = "SIG"
 description = "OSINT over Czech public registries, and an agent that runs as WebAssembly."
 template = "work.html"
-weight = 9
+weight = 10
 updated = "2026-12-13T21:10:18Z"
 
 [taxonomies]
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/sig).
 
-Related work in [Security and OSINT](@/projects/security.md): [waveglass](@/work/waveglass.md) (2026), [Prismatic site](@/work/prismatic-site.md) (2026), [magic](@/work/magic.md) (2017) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [magic](@/work/magic.md) (2017), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [zlown](@/work/zlown.md) (2016).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [ares](@/work/ares.md), [ares-api](@/work/ares-api.md), [Crisis map](@/work/crisis-map.md), [llm](@/work/llm.md), [prism](@/work/prism.md), [Majordomus](@/work/prismatic-majordomus.md) and [the-psycho](@/work/the-psycho.md).
 

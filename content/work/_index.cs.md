@@ -11,7 +11,7 @@ og_title = "211 projektů od roku 2012, 51 aktivních za poslední 4 roky."
 og_image = "og/cs-work.png"
 schema = "collection"
 terms = ["commit", "fork", "mirror", "repository", "open-source"]
-keywords = ["Tomáš Korčák: projekty", "korczis", "waveglass", "oscilla", "prismatic-majordomus", "korczis.github.io", "csv2psql", "maze-rs", "gists-search", "u-tygra"]
+keywords = ["Tomáš Korčák: projekty", "korczis", "waveglass", "sonic-playground", "oscilla", "prismatic-majordomus", "korczis.github.io", "csv2psql", "maze-rs", "gists-search"]
 
 [[extra.viz]]
 kind = "pulse"
