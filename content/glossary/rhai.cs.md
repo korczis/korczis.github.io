@@ -3,7 +3,7 @@
 title = "Rhai"
 description = "Malý skriptovací jazyk vkládaný do programů v Rustu, ve výchozím stavu v sandboxu; dovoluje dodat logiku daty nebo uživatelem bez nové kompilace."
 template = "term.html"
-weight = 193
+weight = 194
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

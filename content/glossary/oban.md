@@ -3,7 +3,7 @@
 title = "Oban"
 description = "A background-job library for Elixir backed by PostgreSQL: queues, retries, scheduling and uniqueness in the database."
 template = "term.html"
-weight = 162
+weight = 163
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

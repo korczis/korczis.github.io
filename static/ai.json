@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "0854fa4fda144fb2be7d5bdb3ed24b6a00adec17259f9bc5c3d9b346fafc4b74",
+ "tree": "1e6e63c5dae80f2e9415b32c11bd60bb629bbd0b3f20ce947267b825588b4f05",
  "counts": {
-  "objects": 180,
+  "objects": 181,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -13,7 +13,7 @@
    "document": 10,
    "intent": 2,
    "issue": 7,
-   "knowledge": 11,
+   "knowledge": 12,
    "mesh-declaration": 1,
    "milestone": 4,
    "policy": 1,
@@ -24,9 +24,9 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 420,
+  "capabilities": 421,
   "mcp_tools": 220,
-  "mcp_resources": 238,
+  "mcp_resources": 239,
   "http_routes": 224
  },
  "objects": [
@@ -445,6 +445,14 @@
    "title": "Derive a live project's tagline, summary and stack from the JSON it publishes",
    "description": "Let a curated project in data/projects.toml name the JSON it publishes about itself (for SIG, under https://korczis.github.io/sig/api/: health.json today, features.json and projects.json planned). npm run data reads it into data/github.json with the commit it was served from and the time; the derivation takes tagline, summary and stack (en and cs) from it instead of the typed fields, and check-data refuses an entry that both types and publishes them. SIG is the first project; the shape of its JSON is agreed with SIG's own repository, never invented here.",
    "path": ".ai/repo/project/issues/I0007.yaml"
+  },
+  {
+   "uri": "majordomus://knowledge/adding-a-project",
+   "kind": "knowledge",
+   "identity": "adding-a-project",
+   "title": "Adding or re-judging a project in data/projects.toml costs a CI round per gate you skipped locally",
+   "description": "Before adding a project to data/projects.toml, moving one from verify_gap to verify, or changing a gate's name, run the whole non-build gate set, not a hand-picked list.",
+   "path": ".ai/repo/knowledge/curated/adding-a-project.md"
   },
   {
    "uri": "majordomus://knowledge/ai-readers-and-sourcing-tools",

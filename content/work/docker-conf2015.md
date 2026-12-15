@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 27 February 2015; its 
 
 Its source is on [GitHub](https://github.com/korczis/docker-conf2015) and [GitLab](https://gitlab.com/korczis/docker-conf2015).
 
-Related work in [Systems and infrastructure](@/projects/systems.md): [apollon](@/work/apollon.md) (2014–2015), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md) (2015), [docker-dstk](@/work/docker-dstk.md) (2015) and [social-icons](@/work/social-icons.md) (2013).
+Related work in [Systems and infrastructure](@/projects/systems.md): [homenet](@/work/homenet-public.md) (2026), [apollon](@/work/apollon.md) (2014–2015), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md) (2015) and [docker-dstk](@/work/docker-dstk.md) (2015).
 
 Its dossier, inferred from its files, relates it to [apollon](@/work/apollon.md), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) and [server-coreos](@/work/server-coreos.md).
 

@@ -3,7 +3,7 @@
 title = "Req"
 description = "A batteries-included HTTP client for Elixir on Finch, with retries, decoding and composable steps."
 template = "term.html"
-weight = 192
+weight = 193
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

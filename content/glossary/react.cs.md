@@ -3,7 +3,7 @@
 title = "React"
 description = "JavaScriptová knihovna pro uživatelská rozhraní skládaná z komponent, které se překreslují podle stavu."
 template = "term.html"
-weight = 190
+weight = 191
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "JavaScriptová knihovna pro uživatelská rozhraní skládaná z komponent, které se překreslují podle stavu."
 aliases = ["React.js"]
 reference = { title = "react.dev", url = "https://react.dev/learn" }
-pages = ["work/gooddata-graphql.cs.md", "work/gooddata-proxy.cs.md", "work/maze.cs.md", "work/microscratch-react.cs.md", "_index.cs.md"]
-related = ["commit", "open-source", "repository", "html", "javascript", "brunch", "css", "elixir"]
+pages = ["projects/systems.cs.md", "work/gooddata-graphql.cs.md", "work/gooddata-proxy.cs.md", "work/homenet-public.cs.md", "work/maze.cs.md", "work/microscratch-react.cs.md", "_index.cs.md"]
+related = ["repository", "commit", "javascript", "open-source", "shell", "css", "html", "apache-echarts"]
 og_title = "React: slovník"
 og_image = "og/cs-glossary-react.png"
 keywords = ["React", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,11 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-React je součástí 4 mých veřejných repozitářů, od roku 2015 do 2016.
+React je součástí 5 mých veřejných repozitářů, od roku 2015 do 2026.
 
-K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
+K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (1), [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 
-Naposledy: [gooddata-graphql](@/work/gooddata-graphql.cs.md); [maze](@/work/maze.cs.md); [gooddata-proxy](@/work/gooddata-proxy.cs.md).
+Naposledy: [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP; [gooddata-graphql](@/work/gooddata-graphql.cs.md); [maze](@/work/maze.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Používal jsem ho také v klientské práci pod dohodami o mlčenlivosti. Role: Architekt, Vedoucí inženýr, Inženýr AI a Datový inženýr. Co se řešilo: Agenti s LLM, Podpora rozhodování, Transformace s AI a Auditní stopa. Případy užití níže popisují princip a záměr této práce; žádný klient, osoba, datum ani číslo nejsou uvedeny.
 

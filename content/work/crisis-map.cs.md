@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/crisis-map).
 
-Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [czech-stats](@/work/czech-stats.cs.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [Data Atlas](@/work/data-atlas.cs.md) (2026) a [homenet-public](@/work/homenet-public.cs.md) (2026).
+Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [czech-stats](@/work/czech-stats.cs.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [Data Atlas](@/work/data-atlas.cs.md) (2026) a [ctu-cz](@/work/ctu-cz.cs.md) (2020).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [SIG](@/work/sig.cs.md).
 

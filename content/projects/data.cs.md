@@ -4,18 +4,18 @@ title = "Data a GIS"
 description = "Katalogy a mapy otevřených dat: zdroje geodat, crawlery, hlášení incidentů geokódovaná a servírovaná z jednoho registru."
 template = "category.html"
 weight = 4
-updated = "2026-12-15T00:26:33Z"
+updated = "2026-12-14T20:45:59Z"
 
 [taxonomies]
-tags = ["Data a GIS", "Data Atlas", "Crisis map", "homenet-public", "kuzu-ex"]
+tags = ["Data a GIS", "Data Atlas", "Crisis map", "kuzu-ex", "apollo-crawler-extension"]
 
 [extra]
 category = "data"
-og_title = "Data a GIS: 50 repozitářů."
+og_title = "Data a GIS: 49 repozitářů."
 og_image = "og/cs-category-data.png"
 schema = "collection"
 terms = ["gis", "javascript", "ruby", "elixir", "shell", "html", "python", "r", "rust", "xslt", "postgis", "mcp", "repository"]
-keywords = ["Data a GIS", "Data Atlas", "Crisis map", "homenet-public", "kuzu-ex", "apollo-crawler-extension", "microcrawler", "microcrawler-browser", "microcrawler-crawler-bam-brno-cz", "Tomáš Korčák"]
+keywords = ["Data a GIS", "Data Atlas", "Crisis map", "kuzu-ex", "apollo-crawler-extension", "microcrawler", "microcrawler-browser", "microcrawler-crawler-bam-brno-cz", "microcrawler-crawler-all", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Katalogy a mapy otevřených dat: zdroje geodat, crawlery, hlášení incidentů geokódovaná a servírovaná z jednoho registru.
 
-Kategorie má 50 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [Ruby](@/glossary/ruby.cs.md), [Elixir](@/glossary/elixir.cs.md), [Shell](@/glossary/shell.cs.md) a [HTML](@/glossary/html.cs.md). Vybrané projekty: **Data Atlas** a **Crisis map**.
+Kategorie má 49 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [Ruby](@/glossary/ruby.cs.md), [Elixir](@/glossary/elixir.cs.md), [Shell](@/glossary/shell.cs.md) a [HTML](@/glossary/html.cs.md). Vybrané projekty: **Data Atlas** a **Crisis map**.
 
 Klíčový pojem: [GIS](@/glossary/gis.cs.md).
 

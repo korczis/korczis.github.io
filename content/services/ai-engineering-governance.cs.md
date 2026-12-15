@@ -36,7 +36,7 @@ Je postavená na: [Rust](@/glossary/rust.cs.md), [MCP](@/glossary/mcp.cs.md), [C
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Apache ECharts](@/glossary/apache-echarts.cs.md).
 
-Její dovednosti dokládá 20 veřejných repozitářů (20 vlastními slovy).
+Její dovednosti dokládá 21 veřejných repozitářů (21 vlastními slovy).
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

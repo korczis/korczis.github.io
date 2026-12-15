@@ -355,6 +355,16 @@
    ]
   },
   {
+   "name": "MCP",
+   "url": "https://korczis.github.io/cs/glossary/mcp/",
+   "keywords": [
+    "Majordomus",
+    "homenet",
+    "Crisis map",
+    "SIG"
+   ]
+  },
+  {
    "name": "Zola",
    "url": "https://korczis.github.io/cs/glossary/zola/",
    "keywords": [
@@ -362,15 +372,6 @@
     "Kompendium",
     "Prismatic site",
     "U Tygra"
-   ]
-  },
-  {
-   "name": "MCP",
-   "url": "https://korczis.github.io/cs/glossary/mcp/",
-   "keywords": [
-    "Majordomus",
-    "Crisis map",
-    "SIG"
    ]
   },
   {
@@ -398,6 +399,13 @@
    ]
   },
   {
+   "name": "ECharts",
+   "url": "https://korczis.github.io/cs/glossary/apache-echarts/",
+   "keywords": [
+    "homenet"
+   ]
+  },
+  {
    "name": "Firebase",
    "url": "https://korczis.github.io/cs/glossary/firebase/",
    "keywords": [
@@ -416,6 +424,13 @@
    "url": "https://korczis.github.io/cs/glossary/mediapipe/",
    "keywords": [
     "Prismatic BoxER"
+   ]
+  },
+  {
+   "name": "Next.js",
+   "url": "https://korczis.github.io/cs/glossary/nextjs/",
+   "keywords": [
+    "homenet"
    ]
   },
   {
@@ -444,6 +459,13 @@
    "url": "https://korczis.github.io/cs/glossary/postgresql/",
    "keywords": [
     "csv2psql"
+   ]
+  },
+  {
+   "name": "React",
+   "url": "https://korczis.github.io/cs/glossary/react/",
+   "keywords": [
+    "homenet"
    ]
   },
   {
@@ -564,6 +586,17 @@
    ]
   },
   {
+   "name": "homenet",
+   "description": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+   "url": "https://korczis.github.io/homenet-public/",
+   "keywords": [
+    "Next.js",
+    "React",
+    "ECharts",
+    "MCP"
+   ]
+  },
+  {
    "name": "Crisis map",
    "description": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
    "url": "https://korczis.github.io/crisis-map/",
@@ -680,6 +713,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-15T02:52:08Z"
+  "lastModified": "2026-12-15T13:12:45Z"
  }
 }

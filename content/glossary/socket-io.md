@@ -3,7 +3,7 @@
 title = "Socket.IO"
 description = "A library for real-time, two-way communication between browser and server, over WebSocket with fallbacks."
 template = "term.html"
-weight = 201
+weight = 202
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

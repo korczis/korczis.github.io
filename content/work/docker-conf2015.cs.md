@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/docker-conf2015) a [GitLab](https://gitlab.com/korczis/docker-conf2015).
 
-Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [apollon](@/work/apollon.cs.md) (2014–2015), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md) (2015), [docker-dstk](@/work/docker-dstk.cs.md) (2015) a [social-icons](@/work/social-icons.cs.md) (2013).
+Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [homenet](@/work/homenet-public.cs.md) (2026), [apollon](@/work/apollon.cs.md) (2014–2015), [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md) (2015) a [docker-dstk](@/work/docker-dstk.cs.md) (2015).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollon](@/work/apollon.cs.md), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) a [server-coreos](@/work/server-coreos.cs.md).
 

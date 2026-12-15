@@ -59,6 +59,11 @@
       "repos": 12
     },
     {
+      "id": "apache-echarts",
+      "name": "Apache ECharts",
+      "repos": 11
+    },
+    {
       "id": "webpack",
       "name": "webpack",
       "repos": 11
@@ -71,11 +76,6 @@
     {
       "id": "alpine-js",
       "name": "Alpine.js",
-      "repos": 10
-    },
-    {
-      "id": "apache-echarts",
-      "name": "Apache ECharts",
       "repos": 10
     },
     {
@@ -219,6 +219,11 @@
       "repos": 5
     },
     {
+      "id": "mcp",
+      "name": "MCP",
+      "repos": 5
+    },
+    {
       "id": "meilisearch",
       "name": "Meilisearch",
       "repos": 5
@@ -226,6 +231,11 @@
     {
       "id": "mocha",
       "name": "Mocha",
+      "repos": 5
+    },
+    {
+      "id": "react",
+      "name": "React",
       "repos": 5
     },
     {
@@ -274,11 +284,6 @@
       "repos": 4
     },
     {
-      "id": "mcp",
-      "name": "MCP",
-      "repos": 4
-    },
-    {
       "id": "nominatim",
       "name": "Nominatim",
       "repos": 4
@@ -286,11 +291,6 @@
     {
       "id": "postgis",
       "name": "PostGIS",
-      "repos": 4
-    },
-    {
-      "id": "react",
-      "name": "React",
       "repos": 4
     },
     {
@@ -849,6 +849,11 @@
       "repos": 1
     },
     {
+      "id": "nextjs",
+      "name": "Next.js",
+      "repos": 1
+    },
+    {
       "id": "nx",
       "name": "Nx",
       "repos": 1
@@ -960,7 +965,7 @@
       "categories": [
         {
           "key": "data",
-          "n": 27
+          "n": 26
         },
         {
           "key": "tools",
@@ -1000,7 +1005,7 @@
         },
         {
           "key": "systems",
-          "n": 1
+          "n": 2
         }
       ],
       "repos": [
@@ -1122,15 +1127,15 @@
         },
         {
           "name": "homenet-public",
-          "title": "homenet-public",
+          "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
           "work": true,
           "slug": "homenet-public",
           "site": "https://korczis.github.io/homenet-public/",
-          "category": "data",
+          "category": "systems",
           "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
           "pushed": "2026-12-15",
           "primary": true,
@@ -1142,7 +1147,11 @@
           "supervised": false,
           "uses": [
             "JavaScript",
-            "TypeScript"
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
           ]
         },
         {
@@ -3774,11 +3783,11 @@
           "n": 1
         },
         {
-          "key": "data",
+          "key": "knowledge",
           "n": 1
         },
         {
-          "key": "knowledge",
+          "key": "systems",
           "n": 1
         },
         {
@@ -3873,15 +3882,15 @@
         },
         {
           "name": "homenet-public",
-          "title": "homenet-public",
+          "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
           "work": true,
           "slug": "homenet-public",
           "site": "https://korczis.github.io/homenet-public/",
-          "category": "data",
+          "category": "systems",
           "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": null,
-          "summary_cs": null,
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
           "pushed": "2026-12-15",
           "primary": false,
@@ -3892,7 +3901,11 @@
           "supervised": false,
           "uses": [
             "JavaScript",
-            "TypeScript"
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
           ]
         },
         {
@@ -17175,10 +17188,10 @@
       "name": "Apache ECharts",
       "kind": "technology",
       "counts": {
-        "repos": 10,
+        "repos": 11,
         "primary": 0,
-        "sites": 9,
-        "work": 10,
+        "sites": 10,
+        "work": 11,
         "engagements": 0
       },
       "first": 2024,
@@ -17202,6 +17215,10 @@
         },
         {
           "key": "security",
+          "n": 1
+        },
+        {
+          "key": "systems",
           "n": 1
         },
         {
@@ -17252,6 +17269,34 @@
             "WebAssembly",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-15",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
           ]
         },
         {
@@ -18949,10 +18994,10 @@
       "name": "MCP",
       "kind": "technology",
       "counts": {
-        "repos": 4,
+        "repos": 5,
         "primary": 0,
-        "sites": 4,
-        "work": 4,
+        "sites": 5,
+        "work": 5,
         "engagements": 0
       },
       "first": 2026,
@@ -18969,9 +19014,41 @@
         {
           "key": "science",
           "n": 1
+        },
+        {
+          "key": "systems",
+          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-15",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -23017,14 +23094,14 @@
       "name": "React",
       "kind": "technology",
       "counts": {
-        "repos": 4,
+        "repos": 5,
         "primary": 0,
-        "sites": 0,
-        "work": 4,
+        "sites": 1,
+        "work": 5,
         "engagements": 1
       },
       "first": 2015,
-      "last": 2016,
+      "last": 2026,
       "categories": [
         {
           "key": "data",
@@ -23035,11 +23112,43 @@
           "n": 1
         },
         {
+          "key": "systems",
+          "n": 1
+        },
+        {
           "key": "web",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-15",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
+          ]
+        },
         {
           "name": "gooddata-graphql",
           "title": "gooddata-graphql",
@@ -23178,6 +23287,56 @@
           ]
         }
       ]
+    },
+    "nextjs": {
+      "name": "Next.js",
+      "kind": "technology",
+      "counts": {
+        "repos": 1,
+        "primary": 0,
+        "sites": 1,
+        "work": 1,
+        "engagements": 0
+      },
+      "first": 2026,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "systems",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-15",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
+          ]
+        }
+      ],
+      "engagements": []
     },
     "playwright": {
       "name": "Playwright",

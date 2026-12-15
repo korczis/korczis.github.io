@@ -42,7 +42,7 @@ tone = "night"
 +++
 I have written JavaScript in 86 public repositories, from 2013 to 2026; in 47 of them it is the main language.
 
-What it was for: [Data and GIS](@/projects/data.md) (27), [Tools](@/projects/tools.md) (19), [Web](@/projects/web.md) (12) and [Science and visualisation](@/projects/science.md) (7).
+What it was for: [Data and GIS](@/projects/data.md) (26), [Tools](@/projects/tools.md) (19), [Web](@/projects/web.md) (12) and [Science and visualisation](@/projects/science.md) (7).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [astronomists](@/work/astronomists.md); [Catharsis as a Service](@/work/catharsis-as-a-service.md): A Sig Nihl / Prismatic digital artifact.
 

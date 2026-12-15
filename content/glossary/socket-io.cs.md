@@ -3,7 +3,7 @@
 title = "Socket.IO"
 description = "Knihovna pro obousměrnou komunikaci mezi prohlížečem a serverem v reálném čase, přes WebSocket se záložními cestami."
 template = "term.html"
-weight = 201
+weight = 202
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

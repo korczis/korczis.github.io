@@ -285,11 +285,25 @@ tagline = "A promo reel rendered entirely from code."
 summary = "Voice, frames, music and sound, all generated and versioned like software."
 category = "media"
 url = "https://korczis.github.io/majordomus-reel/"
-verify_gap = "published from a gh-pages branch with no workflow that opens the live site"
+verify = "Verify production"
 tagline_cs = "Promo video renderované celé z kódu."
 summary_cs = "Hlas, snímky, hudba i zvuk, vše generované a verzované jako software."
 stack = ["HTML"]
 featured = true
+
+[[projects]]
+repo = "homenet-public"
+name = "homenet"
+tagline = "A home and lab network generated from one inventory, published pseudonymised."
+summary = """DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with \
+a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP."""
+category = "systems"
+url = "https://korczis.github.io/homenet-public/"
+verify = "Verify production"
+tagline_cs = "Domácí a laboratorní síť generovaná z jednoho inventáře, zveřejněná pseudonymizovaně."
+summary_cs = "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP."
+stack = ["Next.js", "React", "ECharts", "MCP"]
+featured = false
 
 [[projects]]
 repo = "crisis-map"

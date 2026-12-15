@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 24 May 2014; its lates
 
 Its source is on [GitHub](https://github.com/korczis/microcrawler-couchapp) and [GitLab](https://gitlab.com/korczis/microcrawler-couchapp).
 
-Related work in [Data and GIS](@/projects/data.md): [apollocrawler.com](@/work/apollocrawler-com.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [homenet-public](@/work/homenet-public.md) (2026) and [gooddata\_rails\_app](@/work/gooddata-rails-app.md) (2014).
+Related work in [Data and GIS](@/projects/data.md): [apollocrawler.com](@/work/apollocrawler-com.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [gooddata\_rails\_app](@/work/gooddata-rails-app.md) (2014) and [solr-core-minimal](@/work/solr-core-minimal.md) (2014).
 
 Its dossier, inferred from its files, relates it to [apollo-crawler](@/work/apollo-crawler.md), [apollo-schemas](@/work/apollo-schemas.md), [microcrawler](@/work/microcrawler.md), [microcrawler-browser](@/work/microcrawler-browser.md) and [microcrawler-js](@/work/microcrawler-js.md).
 
