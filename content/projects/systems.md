@@ -4,18 +4,18 @@ title = "Systems and infrastructure"
 description = "Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment."
 template = "category.html"
 weight = 7
-updated = "2025-12-20T21:31:13Z"
+updated = "2026-12-15T00:26:33Z"
 
 [taxonomies]
-tags = ["Systems and infrastructure", "docks", "gh-exec-3000", "server-archlinux", "zdeny-docker"]
+tags = ["Systems and infrastructure", "homenet", "docks", "gh-exec-3000", "server-archlinux"]
 
 [extra]
 category = "systems"
-og_title = "Systems and infrastructure: 17 repositories."
+og_title = "Systems and infrastructure: 18 repositories."
 og_image = "og/category-systems.png"
 schema = "collection"
-terms = ["shell", "dockerfile", "ruby", "javascript", "repository"]
-keywords = ["Systems and infrastructure", "docks", "gh-exec-3000", "server-archlinux", "zdeny-docker", "k8s-orbis-pictus", "server-coreos", "Tomas Korcak"]
+terms = ["shell", "dockerfile", "javascript", "ruby", "react", "apache-echarts", "mcp", "repository"]
+keywords = ["Systems and infrastructure", "homenet", "docks", "gh-exec-3000", "server-archlinux", "zdeny-docker", "k8s-orbis-pictus", "server-coreos", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,6 +28,6 @@ tone = "night"
 +++
 Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment.
 
-The category holds 17 original repositories, written most often in [Shell](@/glossary/shell.md), [Dockerfile](@/glossary/dockerfile.md), [Ruby](@/glossary/ruby.md) and [JavaScript](@/glossary/javascript.md).
+The category holds 18 original repositories, written most often in [Shell](@/glossary/shell.md), [Dockerfile](@/glossary/dockerfile.md), [JavaScript](@/glossary/javascript.md) and [Ruby](@/glossary/ruby.md). Featured: **homenet**.
 
 *How categories are made:* nobody assigns them by hand. Every keyword of every category's rule is scored against a [repository](@/glossary/repository.md)'s name, topics and description, the name counting most, and the best score wins; when no keyword fits, its primary language decides. [Forks](@/glossary/fork.md) and [mirrors](@/glossary/mirror.md) never count as the owner's work.

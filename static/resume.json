@@ -355,6 +355,16 @@
    ]
   },
   {
+   "name": "MCP",
+   "url": "https://korczis.github.io/glossary/mcp/",
+   "keywords": [
+    "Majordomus",
+    "homenet",
+    "Crisis map",
+    "SIG"
+   ]
+  },
+  {
    "name": "Zola",
    "url": "https://korczis.github.io/glossary/zola/",
    "keywords": [
@@ -362,15 +372,6 @@
     "Kompendium",
     "Prismatic site",
     "U Tygra"
-   ]
-  },
-  {
-   "name": "MCP",
-   "url": "https://korczis.github.io/glossary/mcp/",
-   "keywords": [
-    "Majordomus",
-    "Crisis map",
-    "SIG"
    ]
   },
   {
@@ -395,6 +396,13 @@
    "url": "https://korczis.github.io/glossary/cytoscape-js/",
    "keywords": [
     "Kompendium"
+   ]
+  },
+  {
+   "name": "ECharts",
+   "url": "https://korczis.github.io/glossary/apache-echarts/",
+   "keywords": [
+    "homenet"
    ]
   },
   {
@@ -444,6 +452,13 @@
    "url": "https://korczis.github.io/glossary/postgresql/",
    "keywords": [
     "csv2psql"
+   ]
+  },
+  {
+   "name": "React",
+   "url": "https://korczis.github.io/glossary/react/",
+   "keywords": [
+    "homenet"
    ]
   },
   {
@@ -564,6 +579,17 @@
    ]
   },
   {
+   "name": "homenet",
+   "description": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+   "url": "https://korczis.github.io/homenet-public/",
+   "keywords": [
+    "Next.js",
+    "React",
+    "ECharts",
+    "MCP"
+   ]
+  },
+  {
    "name": "Crisis map",
    "description": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
    "url": "https://korczis.github.io/crisis-map/",
@@ -680,6 +706,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-15T02:52:08Z"
+  "lastModified": "2026-12-15T13:12:45Z"
  }
 }

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A JavaScript library for user interfaces built from components that re-render from state."
 aliases = ["React.js"]
 reference = { title = "react.dev", url = "https://react.dev/learn" }
-pages = ["work/gooddata-graphql.md", "work/gooddata-proxy.md", "work/maze.md", "work/microscratch-react.md", "_index.md"]
-related = ["commit", "open-source", "repository", "html", "javascript", "brunch", "css", "elixir"]
+pages = ["projects/systems.md", "work/gooddata-graphql.md", "work/gooddata-proxy.md", "work/homenet-public.md", "work/maze.md", "work/microscratch-react.md", "_index.md"]
+related = ["repository", "commit", "javascript", "open-source", "shell", "css", "html", "apache-echarts"]
 og_title = "React: glossary"
 og_image = "og/glossary-react.png"
 keywords = ["React", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,11 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-React is part of 4 of my public repositories, from 2015 to 2016.
+React is part of 5 of my public repositories, from 2015 to 2026.
 
-What it was for: [Data and GIS](@/projects/data.md) (2), [Science and visualisation](@/projects/science.md) (1) and [Web](@/projects/web.md) (1).
+What it was for: [Data and GIS](@/projects/data.md) (2), [Science and visualisation](@/projects/science.md) (1), [Systems and infrastructure](@/projects/systems.md) (1) and [Web](@/projects/web.md) (1).
 
-Most recently: [gooddata-graphql](@/work/gooddata-graphql.md): GoodData Web Application Written in Elixir; [maze](@/work/maze.md): Maze Web Application; [gooddata-proxy](@/work/gooddata-proxy.md): GoodData Proxy.
+Most recently: [homenet](@/work/homenet-public.md): DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP; [gooddata-graphql](@/work/gooddata-graphql.md): GoodData Web Application Written in Elixir; [maze](@/work/maze.md): Maze Web Application.
+
+1 of these projects runs as a live site.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

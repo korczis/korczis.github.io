@@ -4,18 +4,18 @@ title = "Systémy a infrastruktura"
 description = "Servery, clustery a potrubí pod softwarem: neměnné hostitele, zpracování paketů, embedded desky a nasazování."
 template = "category.html"
 weight = 7
-updated = "2025-12-20T21:31:13Z"
+updated = "2026-12-15T00:26:33Z"
 
 [taxonomies]
-tags = ["Systémy a infrastruktura", "docks", "gh-exec-3000", "server-archlinux", "zdeny-docker"]
+tags = ["Systémy a infrastruktura", "homenet", "docks", "gh-exec-3000", "server-archlinux"]
 
 [extra]
 category = "systems"
-og_title = "Systémy a infrastruktura: 17 repozitářů."
+og_title = "Systémy a infrastruktura: 18 repozitářů."
 og_image = "og/cs-category-systems.png"
 schema = "collection"
-terms = ["shell", "dockerfile", "ruby", "javascript", "repository"]
-keywords = ["Systémy a infrastruktura", "docks", "gh-exec-3000", "server-archlinux", "zdeny-docker", "k8s-orbis-pictus", "server-coreos", "Tomáš Korčák"]
+terms = ["shell", "dockerfile", "javascript", "ruby", "react", "apache-echarts", "mcp", "repository"]
+keywords = ["Systémy a infrastruktura", "homenet", "docks", "gh-exec-3000", "server-archlinux", "zdeny-docker", "k8s-orbis-pictus", "server-coreos", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,6 +28,6 @@ tone = "night"
 +++
 Servery, clustery a potrubí pod softwarem: neměnné hostitele, zpracování paketů, embedded desky a nasazování.
 
-Kategorie má 17 repozitářů; nejčastějšími jazyky jsou [Shell](@/glossary/shell.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [Ruby](@/glossary/ruby.cs.md) a [JavaScript](@/glossary/javascript.cs.md).
+Kategorie má 18 repozitářů; nejčastějšími jazyky jsou [Shell](@/glossary/shell.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Ruby](@/glossary/ruby.cs.md). Vybrané projekty: **homenet**.
 
 *Jak kategorie vznikají:* nikdo je ručně nepřiřazuje. Každé klíčové slovo pravidel všech kategorií se poměří s názvem, tématy a popisem [repozitáře](@/glossary/repository.cs.md), nejvíc váží název, a vyhraje nejlepší skóre; když nesedí žádné slovo, rozhodne hlavní jazyk. Forky a [mirrory](@/glossary/mirror.cs.md) se nepočítají za vlastní práci.

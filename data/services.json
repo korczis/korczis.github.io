@@ -2870,6 +2870,19 @@
           "skill": "llm-agents"
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "how": "words",
+          "score": 2.6,
+          "slug": "homenet-public",
+          "url": "https://github.com/korczis/homenet-public",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "category": "systems",
+          "site": "https://korczis.github.io/homenet-public/",
+          "pushed": "2026-12-15",
+          "skill": "policy-as-code"
+        },
+        {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
           "how": "words",
@@ -2981,7 +2994,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 30
+          "n": 31
         },
         {
           "id": "html",
@@ -3016,7 +3029,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 14
+          "n": 15
         },
         {
           "id": "playwright",
@@ -3031,7 +3044,7 @@
         {
           "id": "typescript",
           "name": "TypeScript",
-          "n": 10
+          "n": 11
         },
         {
           "id": "p5-js",
@@ -7025,6 +7038,18 @@
           "pushed": "2026-12-15"
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "how": "words",
+          "score": 2.6,
+          "slug": "homenet-public",
+          "url": "https://github.com/korczis/homenet-public",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "category": "systems",
+          "site": "https://korczis.github.io/homenet-public/",
+          "pushed": "2026-12-15"
+        },
+        {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
           "how": "words",
@@ -7066,7 +7091,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 13
+          "n": 14
         },
         {
           "id": "html",
@@ -7089,6 +7114,11 @@
           "n": 10
         },
         {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 8
+        },
+        {
           "id": "shell",
           "name": "Shell",
           "n": 8
@@ -7099,11 +7129,6 @@
           "n": 7
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 7
-        },
-        {
           "id": "playwright",
           "name": "Playwright",
           "n": 7
@@ -7111,6 +7136,11 @@
         {
           "id": "github-actions",
           "name": "GitHub Actions",
+          "n": 6
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
           "n": 6
         },
         {
@@ -7136,11 +7166,6 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 5
-        },
-        {
-          "id": "typescript",
-          "name": "TypeScript",
           "n": 5
         }
       ]

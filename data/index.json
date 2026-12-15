@@ -1439,8 +1439,8 @@
    },
    "site": "https://korczis.github.io/homenet-public/",
    "supervised": false,
-   "category": "data",
-   "curated": false
+   "category": "systems",
+   "curated": true
   },
   {
    "name": "iCave",
@@ -4487,11 +4487,11 @@
   "ai": 6,
   "media": 8,
   "science": 14,
-  "data": 50,
+  "systems": 18,
   "web": 15,
   "knowledge": 6,
   "security": 6,
-  "systems": 17,
+  "data": 49,
   "libraries": 6,
   "learning": 21
  },
@@ -4520,11 +4520,11 @@
    "top_language": "JavaScript",
    "since": "2014"
   },
-  "data": {
-   "repos": 50,
-   "sites": 3,
-   "top_language": "JavaScript",
-   "since": "2014"
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
   },
   "web": {
    "repos": 15,
@@ -4544,11 +4544,11 @@
    "top_language": "C++",
    "since": "2014"
   },
-  "systems": {
-   "repos": 17,
-   "sites": 1,
-   "top_language": "Shell",
-   "since": "2013"
+  "data": {
+   "repos": 49,
+   "sites": 2,
+   "top_language": "JavaScript",
+   "since": "2014"
   },
   "libraries": {
    "repos": 6,
@@ -5222,6 +5222,28 @@
     ]
    },
    {
+    "name": "MCP",
+    "projects": 4,
+    "evidence": [
+     {
+      "name": "Majordomus",
+      "repo": "prismatic-majordomus"
+     },
+     {
+      "name": "homenet",
+      "repo": "homenet-public"
+     },
+     {
+      "name": "Crisis map",
+      "repo": "crisis-map"
+     },
+     {
+      "name": "SIG",
+      "repo": "sig"
+     }
+    ]
+   },
+   {
     "name": "Zola",
     "projects": 4,
     "evidence": [
@@ -5240,24 +5262,6 @@
      {
       "name": "U Tygra",
       "repo": "u-tygra"
-     }
-    ]
-   },
-   {
-    "name": "MCP",
-    "projects": 3,
-    "evidence": [
-     {
-      "name": "Majordomus",
-      "repo": "prismatic-majordomus"
-     },
-     {
-      "name": "Crisis map",
-      "repo": "crisis-map"
-     },
-     {
-      "name": "SIG",
-      "repo": "sig"
      }
     ]
    },
@@ -5304,6 +5308,16 @@
     ]
    },
    {
+    "name": "ECharts",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "homenet",
+      "repo": "homenet-public"
+     }
+    ]
+   },
+   {
     "name": "Firebase",
     "projects": 1,
     "evidence": [
@@ -5330,6 +5344,16 @@
      {
       "name": "Prismatic BoxER",
       "repo": "prismatic-boxer"
+     }
+    ]
+   },
+   {
+    "name": "Next.js",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "homenet",
+      "repo": "homenet-public"
      }
     ]
    },
@@ -5370,6 +5394,16 @@
      {
       "name": "csv2psql",
       "repo": "csv2psql"
+     }
+    ]
+   },
+   {
+    "name": "React",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "homenet",
+      "repo": "homenet-public"
      }
     ]
    },
@@ -5431,12 +5465,11 @@
     "Rust": 1,
     "Elixir": 1
    },
-   "data": {
-    "JavaScript": 14,
-    "Python": 1,
-    "Elixir": 5,
-    "Shell": 1,
-    "Unspecified": 4
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 5,
+    "Unspecified": 2
    },
    "web": {
     "JavaScript": 2,
@@ -5454,10 +5487,12 @@
     "JavaScript": 1,
     "HTML": 1
    },
-   "systems": {
-    "Dockerfile": 3,
-    "Shell": 5,
-    "Unspecified": 2
+   "data": {
+    "Python": 1,
+    "Elixir": 5,
+    "JavaScript": 13,
+    "Shell": 1,
+    "Unspecified": 4
    },
    "libraries": {
     "Elixir": 1
@@ -5607,8 +5642,8 @@
    },
    "site": "https://korczis.github.io/homenet-public/",
    "supervised": false,
-   "category": "data",
-   "curated": false
+   "category": "systems",
+   "curated": true
   },
   {
    "name": "prismatic-boxer",

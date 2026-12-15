@@ -122,7 +122,7 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-15T02:43:35Z",
+  "snapshot": "2026-12-15T13:12:45Z",
   "index": "2026-12-15T02:52:08Z"
  },
  "pages": [
@@ -4830,12 +4830,12 @@
     "Data a GIS",
     "Data Atlas",
     "Crisis map",
-    "homenet-public",
     "kuzu-ex",
     "apollo-crawler-extension",
     "microcrawler",
     "microcrawler-browser",
     "microcrawler-crawler-bam-brno-cz",
+    "microcrawler-crawler-all",
     "Tomáš Korčák"
    ]
   },
@@ -4971,6 +4971,7 @@
    "og_image": "https://korczis.github.io/og/cs-category-systems.png",
    "keywords": [
     "Systémy a infrastruktura",
+    "homenet",
     "docks",
     "gh-exec-3000",
     "server-archlinux",
@@ -7374,14 +7375,15 @@
   {
    "url": "https://korczis.github.io/cs/work/homenet-public/",
    "lang": "cs",
-   "title": "homenet-public: Data a GIS, JavaScript, 2026 · Tomáš Korčák",
-   "description": "homenet-public: projekt z kategorie Data a GIS, hlavní jazyk JavaScript, poslední commit 15. prosince 2026.",
+   "title": "homenet: Systémy a infrastruktura, JavaScript, 2026 · Tomáš Korčák",
+   "description": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory…",
    "type": "project",
-   "category": "data",
+   "category": "systems",
    "og_image": "https://korczis.github.io/og/cs-work-homenet-public.png",
    "keywords": [
+    "homenet",
     "homenet-public",
-    "Data a GIS",
+    "Systémy a infrastruktura",
     "JavaScript",
     "TypeScript",
     "CSS",
@@ -14399,12 +14401,12 @@
     "Data and GIS",
     "Data Atlas",
     "Crisis map",
-    "homenet-public",
     "kuzu-ex",
     "apollo-crawler-extension",
     "microcrawler",
     "microcrawler-browser",
     "microcrawler-crawler-bam-brno-cz",
+    "microcrawler-crawler-all",
     "Tomas Korcak"
    ]
   },
@@ -14540,6 +14542,7 @@
    "og_image": "https://korczis.github.io/og/category-systems.png",
    "keywords": [
     "Systems and infrastructure",
+    "homenet",
     "docks",
     "gh-exec-3000",
     "server-archlinux",
@@ -16943,14 +16946,15 @@
   {
    "url": "https://korczis.github.io/work/homenet-public/",
    "lang": "en",
-   "title": "homenet-public: Data and GIS in JavaScript, 2026 · Tomas Korcak",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "title": "homenet: Systems and infrastructure in JavaScript, 2026 · Tomas Korcak",
+   "description": "A home and lab network generated from one inventory, published pseudonymised.",
    "type": "project",
-   "category": "data",
+   "category": "systems",
    "og_image": "https://korczis.github.io/og/work-homenet-public.png",
    "keywords": [
+    "homenet",
     "homenet-public",
-    "Data and GIS",
+    "Systems and infrastructure",
     "JavaScript",
     "TypeScript",
     "CSS",
@@ -19592,7 +19596,7 @@
    "name": "Data and GIS",
    "description": "Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry.",
    "url": "https://korczis.github.io/projects/data/",
-   "repositories": 50
+   "repositories": 49
   },
   {
    "key": "media",
@@ -19613,7 +19617,7 @@
    "name": "Systems and infrastructure",
    "description": "Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment.",
    "url": "https://korczis.github.io/projects/systems/",
-   "repositories": 17
+   "repositories": 18
   },
   {
    "key": "web",
@@ -19754,6 +19758,20 @@
    "tagline": "A promo reel rendered entirely from code.",
    "stack": [
     "HTML"
+   ]
+  },
+  {
+   "name": "homenet",
+   "repo": "https://github.com/korczis/homenet-public",
+   "url": "https://korczis.github.io/projects/?project=homenet-public",
+   "site": "https://korczis.github.io/homenet-public/",
+   "category": "systems",
+   "tagline": "A home and lab network generated from one inventory, published pseudonymised.",
+   "stack": [
+    "Next.js",
+    "React",
+    "ECharts",
+    "MCP"
    ]
   },
   {
@@ -20016,7 +20034,7 @@
    "name": "homenet-public",
    "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
    "language": "JavaScript",
-   "category": "data",
+   "category": "systems",
    "page": "https://korczis.github.io/work/homenet-public/",
    "pages": {
     "en": "https://korczis.github.io/work/homenet-public/",

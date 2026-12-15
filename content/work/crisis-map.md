@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/crisis-map).
 
-Related work in [Data and GIS](@/projects/data.md): [czech-stats](@/work/czech-stats.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [Data Atlas](@/work/data-atlas.md) (2026) and [homenet-public](@/work/homenet-public.md) (2026).
+Related work in [Data and GIS](@/projects/data.md): [czech-stats](@/work/czech-stats.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [Data Atlas](@/work/data-atlas.md) (2026) and [ctu-cz](@/work/ctu-cz.md) (2020).
 
 Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md), [Majordomus](@/work/prismatic-majordomus.md) and [SIG](@/work/sig.md).
 

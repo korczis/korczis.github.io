@@ -36,7 +36,7 @@ It is built with [Rust](@/glossary/rust.md), [MCP](@/glossary/mcp.md), [Claude A
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md), [GitHub Pages](@/glossary/github-pages.md), [Alpine.js](@/glossary/alpine-js.md) and [Apache ECharts](@/glossary/apache-echarts.md).
 
-20 public repositories show its skills (20 by their own words).
+21 public repositories show its skills (21 by their own words).
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

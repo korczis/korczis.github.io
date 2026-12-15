@@ -57,11 +57,12 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [Apache ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 6 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [waveglass](https://github.com/korczis/waveglass), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
 - [Flowbite Pro](https://korczis.github.io/glossary/flowbite-pro/): in the stack of 6 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [waveglass](https://github.com/korczis/waveglass), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
 - [Alpine.js](https://korczis.github.io/glossary/alpine-js/): in the stack of 5 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
+- [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 4 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [homenet](https://github.com/korczis/homenet-public), [Crisis map](https://github.com/korczis/crisis-map), [SIG](https://github.com/korczis/sig)
 - [Zola](https://korczis.github.io/glossary/zola/): in the stack of 4 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
-- [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 3 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Crisis map](https://github.com/korczis/crisis-map), [SIG](https://github.com/korczis/sig)
 - [WebAssembly](https://korczis.github.io/glossary/webassembly/): in the stack of 3 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [waveglass](https://github.com/korczis/waveglass), [SIG](https://github.com/korczis/sig)
 - [p5.js](https://korczis.github.io/glossary/p5-js/): in the stack of 2 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph)
 - [Cytoscape.js](https://korczis.github.io/glossary/cytoscape-js/): in the stack of 1 curated project; evidence: [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
+- [ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 1 curated project; evidence: [homenet](https://github.com/korczis/homenet-public)
 - [Firebase](https://korczis.github.io/glossary/firebase/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [Flipper Zero](https://korczis.github.io/glossary/flipper-zero/): in the stack of 1 curated project; evidence: [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
 - [MediaPipe](https://korczis.github.io/glossary/mediapipe/): in the stack of 1 curated project; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer)
@@ -69,6 +70,7 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [Playwright](https://korczis.github.io/glossary/playwright/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [PostGIS](https://korczis.github.io/glossary/postgis/): in the stack of 1 curated project; evidence: [Crisis map](https://github.com/korczis/crisis-map)
 - [PostgreSQL](https://korczis.github.io/glossary/postgresql/): in the stack of 1 curated project; evidence: [csv2psql](https://github.com/korczis/csv2psql)
+- [React](https://korczis.github.io/glossary/react/): in the stack of 1 curated project; evidence: [homenet](https://github.com/korczis/homenet-public)
 - [Rhai](https://korczis.github.io/glossary/rhai/): in the stack of 1 curated project; evidence: [SIG](https://github.com/korczis/sig)
 - [Web Audio](https://korczis.github.io/glossary/web-audio/): in the stack of 1 curated project; evidence: [Oscilla](https://github.com/korczis/oscilla)
 
@@ -183,6 +185,12 @@ Work made from code: a promo reel rendered end to end, a music blog, and a digit
 Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them. https://korczis.github.io/projects/security/
 
 - [Prismatic site](https://github.com/korczis/prismatic-site): The public site of an OSINT platform, every page mined from its own source. Live: https://korczis.github.io/prismatic-site/
+
+## Systems and infrastructure
+
+Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment. https://korczis.github.io/projects/systems/
+
+- [homenet](https://github.com/korczis/homenet-public): A home and lab network generated from one inventory, published pseudonymised. Live: https://korczis.github.io/homenet-public/
 
 ## Web
 
