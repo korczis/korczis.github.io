@@ -701,7 +701,7 @@
     },
     {
       "id": "mesh",
-      "name": "The mesh declaration trusts the fleet, names its hubs and loads",
+      "name": "The mesh declaration trusts the fleet, publishes no address and loads",
       "rule": "project.mesh-fleet",
       "rule_file": ".ai/repo/rules/project/mesh-fleet.v1.md",
       "ci": true,

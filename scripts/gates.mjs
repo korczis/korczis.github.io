@@ -81,7 +81,7 @@ export const GATES = [
   { id: 'profile', name: 'One positioning from the hire headline; every page links /hire/', run: ['node', 'scripts/check-profile.mjs'], ci: true, needs: 'build', lands: 'W1A', rule: 'project.hire-surfaces' },
   { id: 'twins', name: 'Every declared markdown twin is the page as a reader extracts it', run: ['node', 'scripts/build-twins.mjs', '--check'], ci: true, needs: 'build', rule: 'project.bot-discoverability' },
   { id: 'discoverability', name: 'Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity', run: ['node', 'scripts/check-discoverability.mjs', '--check'], ci: true, needs: 'build', rule: 'project.bot-discoverability' },
-  { id: 'mesh', name: 'The mesh declaration trusts the fleet, names its hubs and loads', run: ['node', 'scripts/check-mesh.mjs'], ci: true, rule: 'project.mesh-fleet' },
+  { id: 'mesh', name: 'The mesh declaration trusts the fleet, publishes no address and loads', run: ['node', 'scripts/check-mesh.mjs'], ci: true, rule: 'project.mesh-fleet' },
   { id: 'numerals', name: 'Every count agrees with its word (en, cs plural forms)', run: ['node', 'scripts/check-numerals.mjs'], ci: true, needs: 'build', rule: 'project.numerals-agree' },
   { id: 'nda-site', name: 'No denylisted name in the built site (NDA)', run: ['node', 'scripts/check-nda.mjs', '--site', 'public'], ci: true, needs: 'build' },
   { id: 'gates-json', name: 'data/gates.json is this gate list', run: ['node', 'scripts/gates.mjs', 'json', '--check'], ci: true, rule: 'project.landing-contract' },
