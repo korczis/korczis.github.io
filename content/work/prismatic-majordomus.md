@@ -3,8 +3,8 @@
 title = "Majordomus"
 description = "AI agents say the work is done; Majordomus makes them prove it."
 template = "work.html"
-weight = 4
-updated = "2026-12-14T11:03:27Z"
+weight = 20
+updated = "2026-12-14T17:29:02Z"
 
 [taxonomies]
 tags = ["AI engineering", "Rust", "Shell", "JavaScript"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Majordomus** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Rust](@/glossary/rust.md) (60.8 %), with [Shell](@/glossary/shell.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 3 September 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#3659 from korczis/docs/evolve-proton-workstation-20261213</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 3 September 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#3660 from korczis/chore/evolve-20261214-offload-binary</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [MCP](@/glossary/mcp.md) and [Zola](@/glossary/zola.md).
 
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/prismatic-majordomus).
 
-Related work in [AI engineering](@/projects/ai.md): [SIG](@/work/sig.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026), [llm](@/work/llm.md) (2026) and [edna](@/work/edna.md) (2025).
+Related work in [AI engineering](@/projects/ai.md): [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026), [SIG](@/work/sig.md) (2026), [llm](@/work/llm.md) (2026) and [edna](@/work/edna.md) (2025).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Prismatic site](@/work/prismatic-site.md), [Sonic Playground](@/work/sonic-playground.md) and [U Tygra](@/work/u-tygra.md).
 

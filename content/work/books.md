@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 20 December 2013; its 
 
 Its source is on [GitHub](https://github.com/korczis/books) and [GitLab](https://gitlab.com/korczis/books).
 
-Related work in [Knowledge](@/projects/knowledge.md): [reading](@/work/reading.md) (2019), [MinervaEye](@/work/minervaeye.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021) and [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026).
+Related work in [Knowledge](@/projects/knowledge.md): [reading](@/work/reading.md) (2019), [MinervaEye](@/work/minervaeye.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021) and [Prismatic Pocket](@/work/prismatic-flipperzero.md) (2026).
 
 Its dossier, inferred from its files, relates it to [reading](@/work/reading.md).
 

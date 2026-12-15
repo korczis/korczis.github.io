@@ -3,7 +3,7 @@
 title = "ts-logger"
 description = "ts-logger: archivní projekt z kategorie Nástroje, hlavní jazyk TypeScript, 2019; poslední commit 18. září 2019."
 template = "work.html"
-weight = 67
+weight = 68
 updated = "2019-09-18T14:19:04Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/ts-logger) a [GitLab](https://gitlab.com/korczis/ts-logger).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [dispatcher](@/work/dispatcher.cs.md) (2024), [astronomists](@/work/astronomists.cs.md) (2026), [home](@/work/home.cs.md) (2019) a [kanec](@/work/kanec.cs.md) (2019).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [dispatcher](@/work/dispatcher.cs.md) (2024), [astronomists](@/work/astronomists.cs.md) (2026), [home](@/work/home.cs.md) (2019) a [twitter-analysis](@/work/twitter-analysis.cs.md) (2019).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [dispatcher](@/work/dispatcher.cs.md) a [job-processor](@/work/job-processor.cs.md).
 

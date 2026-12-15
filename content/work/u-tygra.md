@@ -3,21 +3,21 @@
 title = "U Tygra"
 description = "A pub website with live beer lists, TV signage and a staff admin panel (Czech)."
 template = "work.html"
-weight = 9
-updated = "2026-12-13T21:59:47Z"
+weight = 11
+updated = "2026-12-14T20:46:06Z"
 
 [taxonomies]
-tags = ["Web", "JavaScript", "HTML", "Shell"]
+tags = ["Web", "JavaScript", "HTML", "TypeScript"]
 
 [extra]
 repo = "u-tygra"
 seo_title = "U Tygra: Web in JavaScript, 2024–2026 · Tomas Korcak"
 og_title = "U Tygra: A pub website with live beer lists, TV signage and a staff admin panel (Czech)"
-og_description = "U Tygra: Web in JavaScript, HTML and Shell, 2024–2026, active in the last 12 months. Source on GitHub and GitLab. Live site. Supervised by Majordomus."
+og_description = "U Tygra: Web in JavaScript, HTML and TypeScript, 2024–2026, active in the last 12 months. Source on GitHub and GitLab. Live site. Supervised by Majordomus."
 og_image = "og/work-u-tygra.png"
 schema = "project"
-keywords = ["U Tygra", "u-tygra", "Web", "JavaScript", "HTML", "Shell", "2024–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["javascript", "html", "shell", "typescript", "css", "makefile", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "tera", "tailwind-css", "axe-core", "github-actions", "gitlab-ci", "github-pages", "gitlab-pages", "static-site-generator", "repository", "commit", "open-source"]
+keywords = ["U Tygra", "u-tygra", "Web", "JavaScript", "HTML", "TypeScript", "2024–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
+terms = ["javascript", "html", "typescript", "shell", "css", "makefile", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "tera", "tailwind-css", "axe-core", "github-actions", "gitlab-ci", "github-pages", "gitlab-pages", "static-site-generator", "repository", "commit", "open-source"]
 related_work = ["astronomists", "korczis.github.io", "nestravenkam", "prismatic-majordomus", "vomaste.cz"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**U Tygra** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (53.4 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [TypeScript](@/glossary/typescript.md).
+**U Tygra** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (52.6 %), with [HTML](@/glossary/html.md), [TypeScript](@/glossary/typescript.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 27 December 2024; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#5 from korczis/fix/production-tap-list</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 27 December 2024; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#6 from korczis/chore/majordomus-update-20261214</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Zola](@/glossary/zola.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Firebase](@/glossary/firebase.md) and [Playwright](@/glossary/playwright.md).
 

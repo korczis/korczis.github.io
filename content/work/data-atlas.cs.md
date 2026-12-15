@@ -3,8 +3,8 @@
 title = "Data Atlas"
 description = "Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce."
 template = "work.html"
-weight = 20
-updated = "2026-12-11T00:36:03Z"
+weight = 13
+updated = "2026-12-14T20:45:59Z"
 
 [taxonomies]
 tags = ["Data a GIS", "Python", "HTML", "JavaScript"]
@@ -41,13 +41,13 @@ tone = "night"
 +++
 **Data Atlas** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (62,2 %), dále [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [PLpgSQL](@/glossary/plpgsql.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 27. srpna 2026; poslední [commit](@/glossary/commit.cs.md) je z 11. prosince 2026. Zní „<span data-verbatim>Merge pull request \#8 from korczis/feature/feature-registry</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 27. srpna 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#9 from korczis/chore/refresh-projection-stamps</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/data-atlas/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/data-atlas).
 
-Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [homenet-public](@/work/homenet-public.cs.md) (2026), [Crisis map](@/work/crisis-map.cs.md) (2026) a [ctu-cz](@/work/ctu-cz.cs.md) (2020).
+Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [Crisis map](@/work/crisis-map.cs.md) (2026), [homenet-public](@/work/homenet-public.cs.md) (2026) a [ctu-cz](@/work/ctu-cz.cs.md) (2020).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ares](@/work/ares.cs.md), [Crisis map](@/work/crisis-map.cs.md), [czech-stats](@/work/czech-stats.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 

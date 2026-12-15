@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/zaas) a [GitLab](https://gitlab.com/korczis/zaas).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [mapoffacts](@/work/mapoffacts.cs.md) (2017), [kanec](@/work/kanec.cs.md) (2019), [astudo](@/work/astudo.cs.md) (2022) a [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [mapoffacts](@/work/mapoffacts.cs.md) (2017), [astudo](@/work/astudo.cs.md) (2022), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022) a [prismatic](@/work/prismatic.cs.md) (2025).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [mapoffacts](@/work/mapoffacts.cs.md), [rustler-test](@/work/rustler-test.cs.md), [the-scratch](@/work/the-scratch.cs.md) a [web-spa](@/work/web-spa.cs.md).
 

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling."
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
-pages = ["projects/ai.md", "skills/orchestration.md", "work/algoglyph.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md"]
-related = ["javascript", "html", "repository", "rust", "webassembly", "alpine-js", "commit", "flowbite-pro"]
+pages = ["projects/ai.md", "work/algoglyph.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md"]
+related = ["javascript", "repository", "rust", "webassembly", "commit", "github-pages", "html", "open-source"]
 og_title = "Rhai: glossary"
 og_image = "og/glossary-rhai.png"
 keywords = ["Rhai", "Technology", "Glossary", "Tomas Korcak"]

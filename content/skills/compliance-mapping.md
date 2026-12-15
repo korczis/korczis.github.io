@@ -13,7 +13,7 @@ skill = "compliance-mapping"
 og_title = "Regulatory compliance mapping: skills"
 og_image = "og/skill-compliance-mapping.png"
 schema = "skill"
-terms = ["skill", "regulatory-compliance", "elixir", "shell", "alpine-js", "apache-echarts", "axe-core", "css", "dockerfile", "ecto", "esbuild", "flowbite-pro"]
+terms = ["skill", "regulatory-compliance", "alpine-js", "axe-core", "css", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "shell"]
 keywords = ["Regulatory compliance mapping", "Sanctions, PEP and beneficial-ownership screening", "External attack surface and cyber-exposure assessment", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ The concept behind it: [Regulatory compliance](@/glossary/regulatory-compliance.
 
 Services that draw on it: [Sanctions, PEP and beneficial-ownership screening](@/services/compliance-screening.md) and [External attack surface and cyber-exposure assessment](@/services/attack-surface.md).
 
-Practised with: [Elixir](@/glossary/elixir.md), [Shell](@/glossary/shell.md), [Alpine.js](@/glossary/alpine-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [axe-core](@/glossary/axe-core.md), [CSS](@/glossary/css.md), [Dockerfile](@/glossary/dockerfile.md) and [Ecto](@/glossary/ecto.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [axe-core](@/glossary/axe-core.md), [CSS](@/glossary/css.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md) and [JavaScript](@/glossary/javascript.md).
 
-Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site) and [sig](https://github.com/korczis/sig).
+Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site) and [u-tygra](https://github.com/korczis/u-tygra).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

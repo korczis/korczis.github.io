@@ -3,21 +3,21 @@
 title = "SIG"
 description = "A receptionist that answers from the projects' own records, every fact with its file."
 template = "work.html"
-weight = 10
-updated = "2026-12-13T21:10:18Z"
+weight = 3
+updated = "2026-12-14T21:44:17Z"
 
 [taxonomies]
-tags = ["AI engineering", "Elixir", "Rust", "Shell"]
+tags = ["AI engineering", "Rust", "JavaScript", "Shell"]
 
 [extra]
 repo = "sig"
-seo_title = "SIG: AI engineering in Elixir, 2026 · Tomas Korcak"
+seo_title = "SIG: AI engineering in Rust, 2026 · Tomas Korcak"
 og_title = "SIG: A receptionist that answers from the projects' own records, every fact with its file"
-og_description = "SIG: AI engineering in Elixir, Rust and Shell, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
+og_description = "SIG: AI engineering in Rust, JavaScript and Shell, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
 og_image = "og/work-sig.png"
 schema = "project"
-keywords = ["SIG", "AI engineering", "Elixir", "Rust", "Shell", "blackboard", "czech", "multi-agent", "osint", "phoenix-liveview", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["elixir", "rust", "shell", "html", "javascript", "webassembly", "rhai", "mcp", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "ai-agent", "github-pages", "repository", "commit", "open-source"]
+keywords = ["SIG", "AI engineering", "Rust", "JavaScript", "Shell", "knowledge-base", "majordomus", "mcp", "rhai", "webassembly", "2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["rust", "javascript", "shell", "html", "typescript", "just", "webassembly", "rhai", "mcp", "elixir", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "ai-agent", "github-pages", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "ares", "ares-api", "crisis-map", "llm", "prism", "prismatic-majordomus", "the-psycho"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**SIG** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (84.2 %), with [Rust](@/glossary/rust.md), [Shell](@/glossary/shell.md) and [HTML](@/glossary/html.md).
+**SIG** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Rust](@/glossary/rust.md) (76.5 %), with [JavaScript](@/glossary/javascript.md), [Shell](@/glossary/shell.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#11 from korczis/fix/audit</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#14 from korczis/chore/fleet-pack-v5</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [WebAssembly](@/glossary/webassembly.md), [Rhai](@/glossary/rhai.md) and [MCP](@/glossary/mcp.md).
 
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/sig).
 
-Related work in [AI engineering](@/projects/ai.md): [Majordomus](@/work/prismatic-majordomus.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026), [llm](@/work/llm.md) (2026) and [edna](@/work/edna.md) (2025).
+Related work in [AI engineering](@/projects/ai.md): [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026), [Majordomus](@/work/prismatic-majordomus.md) (2026), [llm](@/work/llm.md) (2026) and [edna](@/work/edna.md) (2025).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [ares](@/work/ares.md), [ares-api](@/work/ares-api.md), [Crisis map](@/work/crisis-map.md), [llm](@/work/llm.md), [prism](@/work/prism.md), [Majordomus](@/work/prismatic-majordomus.md) and [the-psycho](@/work/the-psycho.md).
 

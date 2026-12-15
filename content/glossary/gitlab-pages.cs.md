@@ -44,7 +44,7 @@ GitLab Pages je součástí 2 mých veřejných repozitářů, od roku 2024 do 2
 
 K čemu to sloužilo: [Web](@/projects/web.cs.md) (2).
 
-Naposledy: [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [U Tygra](@/work/u-tygra.cs.md): Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.
+Naposledy: [U Tygra](@/work/u-tygra.cs.md): Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci; [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

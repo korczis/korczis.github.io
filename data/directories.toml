@@ -10,6 +10,11 @@
 # A directory with tracked files and no entry here (its own or a parent's with covers = true) fails.
 
 [[dir]]
+path = ".claude"
+what = "Claude Code's project settings, and the Majordomus session hooks and skills it runs so every episode ends with a handover."
+covers = true
+
+[[dir]]
 path = ".githooks"
 what = "The git hooks every checkout runs; git finds them through core.hooksPath."
 

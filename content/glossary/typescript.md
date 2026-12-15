@@ -16,8 +16,8 @@ kind = "language"
 definition = "JavaScript with static types, checked before the code runs and compiled to plain JavaScript."
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
-pages = ["projects/science.md", "projects/tools.md", "skills/interactive-visualisation.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/prismatic-boxer.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]
-related = ["javascript", "repository", "open-source", "commit", "flowbite-pro", "alpine-js", "github-pages", "html"]
+pages = ["projects/science.md", "projects/tools.md", "skills/interactive-visualisation.md", "skills/llm-agents.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/homenet-public.md", "work/majordomus-reel.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]
+related = ["javascript", "repository", "open-source", "commit", "github-pages", "flowbite-pro", "html", "shell"]
 og_title = "TypeScript: glossary"
 og_image = "og/glossary-typescript.png"
 keywords = ["TypeScript", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written TypeScript in 7 public repositories, from 2019 to 2026; in 4 of them it is the main language.
+I have written TypeScript in 11 public repositories, from 2019 to 2026; in 4 of them it is the main language.
 
-What it was for: [Tools](@/projects/tools.md) (3), [Science and visualisation](@/projects/science.md) (2), [Media and art](@/projects/media.md) (1) and [Web](@/projects/web.md) (1).
+What it was for: [Tools](@/projects/tools.md) (3), [Media and art](@/projects/media.md) (2), [Science and visualisation](@/projects/science.md) (2) and [AI engineering](@/projects/ai.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [astronomists](@/work/astronomists.md).
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [astronomists](@/work/astronomists.md); [homenet-public](@/work/homenet-public.md): A home network, explained from its own data: interactive site, derived README, generic leak gate.
 
-4 of these projects run as live sites.
+8 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

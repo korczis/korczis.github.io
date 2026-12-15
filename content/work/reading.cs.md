@@ -3,7 +3,7 @@
 title = "reading"
 description = "reading: archivní projekt z kategorie Znalosti, 2019; poslední commit 16. října 2019."
 template = "work.html"
-weight = 66
+weight = 67
 updated = "2019-10-16T20:25:14Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/reading) a [GitLab](https://gitlab.com/korczis/reading).
 
-Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021), [books](@/work/books.cs.md) (2013) a [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026).
+Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021), [books](@/work/books.cs.md) (2013) a [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [MinervaEye](@/work/minervaeye.cs.md), [books](@/work/books.cs.md) a [maze-rs](@/work/maze-rs.cs.md).
 

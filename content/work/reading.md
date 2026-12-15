@@ -3,7 +3,7 @@
 title = "reading"
 description = "Reading list. Archive, 2019; knowledge. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 66
+weight = 67
 updated = "2019-10-16T20:25:14Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 16 October 2019; its l
 
 Its source is on [GitHub](https://github.com/korczis/reading) and [GitLab](https://gitlab.com/korczis/reading).
 
-Related work in [Knowledge](@/projects/knowledge.md): [MinervaEye](@/work/minervaeye.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021), [books](@/work/books.md) (2013) and [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026).
+Related work in [Knowledge](@/projects/knowledge.md): [MinervaEye](@/work/minervaeye.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021), [books](@/work/books.md) (2013) and [Prismatic Pocket](@/work/prismatic-flipperzero.md) (2026).
 
 Its dossier, inferred from its files, relates it to [MinervaEye](@/work/minervaeye.md), [books](@/work/books.md) and [maze-rs](@/work/maze-rs.md).
 

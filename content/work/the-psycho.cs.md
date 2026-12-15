@@ -3,7 +3,7 @@
 title = "the-psycho"
 description = "the-psycho: projekt z kategorie Nástroje, hlavní jazyk Elixir, poslední commit 4. února 2026."
 template = "work.html"
-weight = 28
+weight = 29
 updated = "2026-02-04T23:37:05Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/the-psycho).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [astudo](@/work/astudo.cs.md) (2022) a [kanec](@/work/kanec.cs.md) (2019).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [kanec](@/work/kanec.cs.md) (2019–2026), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022) a [astudo](@/work/astudo.cs.md) (2022).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [prism](@/work/prism.cs.md) a [SIG](@/work/sig.cs.md).
 

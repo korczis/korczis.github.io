@@ -3,8 +3,8 @@
 title = "Majordomus reel"
 description = "Hlas, snímky, hudba i zvuk, vše generované a verzované jako software."
 template = "work.html"
-weight = 18
-updated = "2026-12-12T23:40:33Z"
+weight = 8
+updated = "2026-12-14T21:08:55Z"
 
 [taxonomies]
 tags = ["Média a umění", "JavaScript", "HTML", "Shell"]
@@ -17,7 +17,7 @@ og_description = "Majordomus reel: Média a umění, JavaScript, HTML a Shell, 2
 og_image = "og/cs-work-majordomus-reel.png"
 schema = "project"
 keywords = ["Majordomus reel", "majordomus-reel", "Média a umění", "JavaScript", "HTML", "Shell", "ai-agents", "ffmpeg", "generative", "majordomus", "puppeteer", "video", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "html", "shell", "css", "python", "nodejs", "p5-js", "apache-echarts", "cytoscape-js", "tailwind-css", "flowbite-pro", "puppeteer", "ffmpeg", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["javascript", "html", "shell", "typescript", "css", "python", "nodejs", "p5-js", "apache-echarts", "cytoscape-js", "tailwind-css", "flowbite-pro", "puppeteer", "ffmpeg", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "korczis.github.io", "oscilla", "prismatic-majordomus", "sonic-playground"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Majordomus reel** je projekt z kategorie [Média a umění](@/projects/media.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (66,3 %), dále [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md) a [CSS](@/glossary/css.cs.md).
+**Majordomus reel** je projekt z kategorie [Média a umění](@/projects/media.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (65,2 %), dále [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md) a [TypeScript](@/glossary/typescript.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 23. října 2026; poslední [commit](@/glossary/commit.cs.md) je z 12. prosince 2026. Zní „<span data-verbatim>Merge pull request \#4 from korczis/fix/mesh-join</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 23. října 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#3 from korczis/chore/session-lifecycle-hooks</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/majordomus-reel/>.
 

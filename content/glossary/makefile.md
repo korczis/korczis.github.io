@@ -44,7 +44,7 @@ I have written Makefile in 13 public repositories, from 2014 to 2026; in 1 of th
 
 What it was for: [Tools](@/projects/tools.md) (5), [Learning and experiments](@/projects/learning.md) (4), [Data and GIS](@/projects/data.md) (2) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [pdf\_renderer](@/work/pdf-renderer.md); [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production; [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
+Most recently: [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production; [pdf\_renderer](@/work/pdf-renderer.md); [el-magico-cache](@/work/el-magico-cache.md): Elixir Cache.
 
 1 of these projects runs as a live site.
 

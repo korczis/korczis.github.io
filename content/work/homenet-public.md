@@ -3,21 +3,21 @@
 title = "homenet-public"
 description = "A home network, explained from its own data: interactive site, derived README, generic leak gate"
 template = "work.html"
-weight = 13
-updated = "2026-12-13T20:57:12Z"
+weight = 1
+updated = "2026-12-15T00:26:32Z"
 
 [taxonomies]
-tags = ["Data and GIS", "JavaScript", "Shell", "CSS"]
+tags = ["Data and GIS", "JavaScript", "TypeScript", "CSS"]
 
 [extra]
 repo = "homenet-public"
 seo_title = "homenet-public: Data and GIS in JavaScript, 2026 · Tomas Korcak"
 og_title = "homenet-public: A home network, explained from its own data: interactive site, derived…"
-og_description = "homenet-public: Data and GIS in JavaScript, Shell and CSS, 2026, active in the last 12 months. Source on GitHub. Live site."
+og_description = "homenet-public: Data and GIS in JavaScript, TypeScript and CSS, 2026, active in the last 12 months. Source on GitHub. Live site."
 og_image = "og/work-homenet-public.png"
 schema = "project"
-keywords = ["homenet-public", "Data and GIS", "JavaScript", "Shell", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "shell", "css", "gis", "github-pages", "repository", "commit", "open-source"]
+keywords = ["homenet-public", "Data and GIS", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["javascript", "typescript", "css", "shell", "gis", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,14 +29,14 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**homenet-public** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (98.3 %), with [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
+**homenet-public** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (65.4 %), with [TypeScript](@/glossary/typescript.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>chore(export): publish homenet 5d6de30</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/homenet-public/>.
 
 Its source is on [GitHub](https://github.com/korczis/homenet-public).
 
-Related work in [Data and GIS](@/projects/data.md): [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [apollocrawler.com](@/work/apollocrawler-com.md) (2014) and [Crisis map](@/work/crisis-map.md) (2026).
+Related work in [Data and GIS](@/projects/data.md): [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [apollocrawler.com](@/work/apollocrawler-com.md) (2014) and [Data Atlas](@/work/data-atlas.md) (2026).
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 15 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 23 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

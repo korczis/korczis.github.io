@@ -44,7 +44,7 @@ GitLab CI je součástí 12 mých veřejných repozitářů, od roku 2019 do 202
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (2), [Web](@/projects/web.cs.md) (2) a [Inženýrství AI](@/projects/ai.cs.md) (1).
 
-Naposledy: [dispatcher](@/work/dispatcher.cs.md); [distance-calculator](@/work/distance-calculator.cs.md); [job-processor](@/work/job-processor.cs.md).
+Naposledy: [U Tygra](@/work/u-tygra.cs.md): Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci; [dispatcher](@/work/dispatcher.cs.md); [distance-calculator](@/work/distance-calculator.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

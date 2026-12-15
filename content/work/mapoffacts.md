@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 21 July 2017; its late
 
 Its source is on [GitHub](https://github.com/korczis/mapoffacts) and [GitLab](https://gitlab.com/korczis/mapoffacts).
 
-Related work in [Tools](@/projects/tools.md): [zaas](@/work/zaas.md) (2017), [kanec](@/work/kanec.md) (2019), [astudo](@/work/astudo.md) (2022) and [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022).
+Related work in [Tools](@/projects/tools.md): [zaas](@/work/zaas.md) (2017), [astudo](@/work/astudo.md) (2022), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022) and [prismatic](@/work/prismatic.md) (2025).
 
 Its dossier, inferred from its files, relates it to [mapofffacts.com](@/work/mapofffacts-com.md), [the-scratch](@/work/the-scratch.md), [web-spa](@/work/web-spa.md) and [zaas](@/work/zaas.md).
 

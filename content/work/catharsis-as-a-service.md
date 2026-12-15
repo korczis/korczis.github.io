@@ -3,8 +3,8 @@
 title = "Catharsis as a Service"
 description = "An emotional state transition endpoint. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 15
-updated = "2026-12-13T00:58:25Z"
+weight = 18
+updated = "2026-12-14T20:44:35Z"
 
 [taxonomies]
 tags = ["Media and art", "HTML", "Python", "JavaScript"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Catharsis as a Service** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [HTML](@/glossary/html.md) (34.3 %), with [Python](@/glossary/python.md), [JavaScript](@/glossary/javascript.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 14 September 2026; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#6 from korczis/fix/mesh-join</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 14 September 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#7 from korczis/fix/audit</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/catharsis-as-a-service/>.
 

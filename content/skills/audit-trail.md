@@ -13,7 +13,7 @@ skill = "audit-trail"
 og_title = "Audit trail: skills"
 og_image = "og/skill-audit-trail.png"
 schema = "skill"
-terms = ["skill", "audit-trail", "html", "javascript", "shell", "flowbite-pro", "github-actions", "playwright", "python", "tailwind-css", "alpine-js", "elixir"]
+terms = ["skill", "audit-trail", "html", "javascript", "playwright", "tailwind-css", "github-pages", "python", "shell", "flowbite-pro", "github-actions", "alpine-js"]
 keywords = ["Audit trail", "Digital forensics and evidence preservation", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [Audit trail](@/glossary/audit-trail.md).
 
 Services that draw on it: [Digital forensics and evidence preservation](@/services/digital-forensics.md), [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Shell](@/glossary/shell.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Playwright](@/glossary/playwright.md), [Tailwind CSS](@/glossary/tailwind-css.md), [GitHub Pages](@/glossary/github-pages.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
-Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site), [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service), [llm](https://gitlab.com/korczis/llm) and [sig](https://github.com/korczis/sig).
+Public work whose own words show it: [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service), [prismatic-site](https://github.com/korczis/prismatic-site), [llm](https://gitlab.com/korczis/llm) and [vomaste.cz](https://github.com/korczis/vomaste.cz).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

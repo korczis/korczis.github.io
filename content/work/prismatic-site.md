@@ -3,8 +3,8 @@
 title = "Prismatic site"
 description = "The public site of an OSINT platform, every page mined from its own source."
 template = "work.html"
-weight = 21
-updated = "2026-12-01T03:07:41Z"
+weight = 15
+updated = "2026-12-14T20:45:02Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "JavaScript", "HTML", "Shell"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Prismatic site** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (68.3 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 29 November 2026; its latest [commit](@/glossary/commit.md) is from 1 December 2026. It reads “<span data-verbatim>fix(gates): the live audit opens closed tabs and samples every kind of page</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 29 November 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge branch 'fix/mesh-no-addresses'</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Zola](@/glossary/zola.md), [Node.js](@/glossary/nodejs.md), [Apache ECharts](@/glossary/apache-echarts.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
@@ -55,4 +55,4 @@ Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/k
 
 The dossiers of [korczis.github.io](@/work/korczis-github-io.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md) and [Majordomus](@/work/prismatic-majordomus.md) name it as related.
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 22 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

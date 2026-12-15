@@ -3,7 +3,7 @@
 title = "astudo"
 description = "astudo: an archived project in Tools, main language Elixir, 2022; last commit on 1 May 2022."
 template = "work.html"
-weight = 55
+weight = 56
 updated = "2022-05-01T16:05:33Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 29 April 2022; its lat
 
 Its source is on [GitLab](https://gitlab.com/korczis/astudo).
 
-Related work in [Tools](@/projects/tools.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [kanec](@/work/kanec.md) (2019), [prismatic](@/work/prismatic.md) (2025) and [the-psycho](@/work/the-psycho.md) (2025–2026).
+Related work in [Tools](@/projects/tools.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [prismatic](@/work/prismatic.md) (2025), [the-psycho](@/work/the-psycho.md) (2025–2026) and [kanec](@/work/kanec.md) (2019–2026).
 
 Its dossier, inferred from its files, relates it to [meili\_rsex](@/work/meili-rsex.md), [rustler-test](@/work/rustler-test.md) and [rustler\_mix](@/work/rustler-mix.md).
 

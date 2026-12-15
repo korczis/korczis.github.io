@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/books) a [GitLab](https://gitlab.com/korczis/books).
 
-Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [reading](@/work/reading.cs.md) (2019), [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021) a [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026).
+Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [reading](@/work/reading.cs.md) (2019), [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021) a [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [reading](@/work/reading.cs.md).
 
