@@ -3,8 +3,8 @@
 title = "Sonic Playground"
 description = "Music that moves you, not algorithmic noise. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 2
-updated = "2026-12-14T22:04:03Z"
+weight = 4
+updated = "2026-12-15T19:27:03Z"
 
 [taxonomies]
 tags = ["Media and art", "JavaScript", "Python", "HTML"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Sonic Playground** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (61.5 %), with [Python](@/glossary/python.md), [HTML](@/glossary/html.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 12 November 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#9 from korczis/fix/flash-counts-by-gap</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 12 November 2026; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>Merge pull request \#15 from korczis/fix/chase-frame-bound</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Elixir](@/glossary/elixir.md).
 
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/sonic-playground).
 
-Related work in [Media and art](@/projects/media.md): [Majordomus reel](@/work/majordomus-reel.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026) and [dj-schnapps](@/work/dj-schnapps.md) (2019).
+Related work in [Media and art](@/projects/media.md): [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026), [Majordomus reel](@/work/majordomus-reel.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026) and [dj-schnapps](@/work/dj-schnapps.md) (2019).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Oscilla](@/work/oscilla.md) and [Majordomus](@/work/prismatic-majordomus.md).
 

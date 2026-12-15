@@ -3,8 +3,8 @@
 title = "homenet"
 description = "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory…"
 template = "work.html"
-weight = 1
-updated = "2026-12-15T00:26:32Z"
+weight = 8
+updated = "2026-12-15T17:40:52Z"
 
 [taxonomies]
 tags = ["Systémy a infrastruktura", "JavaScript", "TypeScript", "CSS"]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**homenet** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (65,4 %), dále [TypeScript](@/glossary/typescript.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
+**homenet** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (65,5 %), dále [TypeScript](@/glossary/typescript.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 15. prosince 2026. Zní „<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 15. prosince 2026. Zní „<span data-verbatim>chore(export): publish homenet ca80f37</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Next.js](@/glossary/nextjs.cs.md), [React](@/glossary/react.cs.md), [ECharts](@/glossary/apache-echarts.cs.md) a [MCP](@/glossary/mcp.cs.md).
 
@@ -41,4 +41,4 @@ Zdrojový kód: [GitHub](https://github.com/korczis/homenet-public).
 
 Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.cs.md): [gh-exec-3000](@/work/gh-exec-3000.cs.md) (2022), [server-archlinux](@/work/server-archlinux.cs.md) (2019), [zdeny-docker](@/work/zdeny-docker.cs.md) (2019) a [server-atomic](@/work/server-atomic.cs.md) (2019).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 23 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 26 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -14,7 +14,7 @@ icon = "search"
 og_title = "Digital investigation and OSINT dossiers"
 og_image = "og/service-digital-investigation.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "playwright", "postgresql", "meilisearch", "cytoscape-js", "osint", "public-registry", "record-linkage", "beneficial-ownership", "attack-surface", "digital-forensics", "knowledge-graph", "web-scraping", "change-detection", "javascript", "html", "nodejs", "flowbite-pro", "python", "dockerfile", "shell", "github-actions", "majordomus", "tailwind-css"]
+terms = ["service", "elixir", "broadway", "playwright", "postgresql", "meilisearch", "cytoscape-js", "osint", "public-registry", "record-linkage", "beneficial-ownership", "attack-surface", "digital-forensics", "knowledge-graph", "web-scraping", "change-detection", "javascript", "html", "python", "nodejs", "dockerfile", "shell", "flowbite-pro", "majordomus", "ecto", "github-actions"]
 keywords = ["Digital investigation and OSINT dossiers", "OSINT investigation", "Registry intelligence", "Entity resolution", "Ownership and link analysis", "Infrastructure OSINT", "Web and media forensics", "Knowledge graph", "Web automation and crawling", "Continuous monitoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [OSINT investigation](@/skills/osint-investigation.md)
 
 It is built with [Elixir](@/glossary/elixir.md), [Broadway](@/glossary/broadway.md), [Playwright](@/glossary/playwright.md), [PostgreSQL](@/glossary/postgresql.md), [Meilisearch](@/glossary/meilisearch.md) and [Cytoscape.js](@/glossary/cytoscape-js.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Node.js](@/glossary/nodejs.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Python](@/glossary/python.md), [Dockerfile](@/glossary/dockerfile.md), [Shell](@/glossary/shell.md) and [GitHub Actions](@/glossary/github-actions.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Python](@/glossary/python.md), [Node.js](@/glossary/nodejs.md), [Dockerfile](@/glossary/dockerfile.md), [Shell](@/glossary/shell.md), [Flowbite Pro](@/glossary/flowbite-pro.md) and [Majordomus](@/glossary/majordomus.md).
 
 24 public repositories show its skills (24 by their own words).
 

@@ -4,7 +4,7 @@ title = "Knowledge"
 description = "Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs."
 template = "category.html"
 weight = 3
-updated = "2026-12-14T21:21:30Z"
+updated = "2026-12-15T19:27:09Z"
 
 [taxonomies]
 tags = ["Knowledge", "Kompendium", "Prismatic Pocket", "ReadingPhoneNumbersInRealTime", "MinervaEye"]

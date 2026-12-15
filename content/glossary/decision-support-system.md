@@ -17,7 +17,7 @@ definition = "Software that gathers data and analysis into reports and views tha
 aliases = []
 reference = { title = "Decision support system (Wikipedia)", url = "https://en.wikipedia.org/wiki/Decision_support_system" }
 pages = ["cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/decision-support-ai.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/decision-support.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]
-related = ["due-diligence", "audit-trail", "mergers-and-acquisitions", "osint", "record-linkage", "risk-assessment", "data-integration", "html"]
+related = ["due-diligence", "audit-trail", "javascript", "mergers-and-acquisitions", "osint", "record-linkage", "risk-assessment", "data-integration"]
 og_title = "Decision support system: glossary"
 og_image = "og/glossary-decision-support-system.png"
 keywords = ["Decision support system", "Concept", "Glossary", "Tomas Korcak"]

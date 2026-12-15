@@ -13,7 +13,7 @@ skill = "entity-resolution"
 og_title = "Ztotožnění subjektů: dovednosti"
 og_image = "og/cs-skill-entity-resolution.png"
 schema = "skill"
-terms = ["skill", "record-linkage", "html", "javascript", "python", "alpine-js", "claude-api", "dockerfile", "fastapi", "flowbite-pro", "github-actions", "kubernetes"]
+terms = ["skill", "record-linkage", "html", "javascript", "python", "dockerfile", "majordomus", "postgresql", "shell", "typescript", "alpine-js", "claude-api"]
 keywords = ["Ztotožnění subjektů", "Due diligence firem a protistran", "Digitální vyšetřování a OSINT dossier", "Sankční a PEP prověrky a skuteční majitelé", "Monitoring insolvencí, sporů a změn v rejstřících", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,9 @@ Pojem, na kterém stojí: [Ztotožnění subjektů](@/glossary/record-linkage.cs
 
 Služby, které z ní čerpají: [Due diligence firem a protistran](@/services/due-diligence.cs.md), [Digitální vyšetřování a OSINT dossier](@/services/digital-investigation.cs.md), [Sankční a PEP prověrky a skuteční majitelé](@/services/compliance-screening.cs.md) a [Monitoring insolvencí, sporů a změn v rejstřících](@/services/continuous-monitoring.cs.md).
 
-Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Python](@/glossary/python.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Claude API](@/glossary/claude-api.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [FastAPI](@/glossary/fastapi.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
+Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Python](@/glossary/python.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [Majordomus](@/glossary/majordomus.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md), [Shell](@/glossary/shell.cs.md) a [TypeScript](@/glossary/typescript.cs.md).
+
+Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí a Finanční a investiční skupina; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

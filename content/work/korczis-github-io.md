@@ -3,21 +3,21 @@
 title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus."
 template = "work.html"
-weight = 17
-updated = "2026-12-14T20:44:42Z"
+weight = 5
+updated = "2026-12-15T19:17:40Z"
 
 [taxonomies]
-tags = ["Web", "JavaScript", "HTML", "CSS"]
+tags = ["Web", "JavaScript", "HTML", "Shell"]
 
 [extra]
 repo = "korczis.github.io"
 seo_title = "korczis.github.io: Web in JavaScript, 2024–2026 · Tomas Korcak"
 og_title = "korczis.github.io: Tomas Korcak (korczis): software that proves its work"
-og_description = "korczis.github.io: Web in JavaScript, HTML and CSS, 2024–2026, active in the last 12 months. Source on GitHub. Supervised by Majordomus."
+og_description = "korczis.github.io: Web in JavaScript, HTML and Shell, 2024–2026, active in the last 12 months. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-korczis-github-io.png"
 schema = "project"
-keywords = ["korczis.github.io", "Web", "JavaScript", "HTML", "CSS", "accessibility", "ai-agents", "alpinejs", "chartjs", "cytoscape", "echarts", "2024–2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "html", "css", "shell", "zola", "tera", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "d3", "p5-js", "nodejs", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
+keywords = ["korczis.github.io", "Web", "JavaScript", "HTML", "Shell", "accessibility", "ai-agents", "alpinejs", "chartjs", "cytoscape", "echarts", "2024–2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["javascript", "html", "shell", "css", "typescript", "zola", "tera", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "d3", "p5-js", "nodejs", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "astronomists", "bubbler", "catharsis-as-a-service", "gists-search", "kompendium-epistemicke-anihilace", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-blog", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site", "sonic-playground", "u-tygra", "vomaste.cz"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.7 %), with [HTML](@/glossary/html.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
+**korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.2 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#73 from korczis/dependabot/npm\_and\_yarn/site-692c646859</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>Merge pull request \#79 from korczis/fix/root-favicon-ico</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitHub](https://github.com/korczis/korczis.github.io).
 

@@ -3,8 +3,8 @@
 title = "Sonic Playground"
 description = "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita."
 template = "work.html"
-weight = 2
-updated = "2026-12-14T22:04:03Z"
+weight = 4
+updated = "2026-12-15T19:27:03Z"
 
 [taxonomies]
 tags = ["Média a umění", "JavaScript", "Python", "HTML"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Sonic Playground** je projekt z kategorie [Média a umění](@/projects/media.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (61,5 %), dále [Python](@/glossary/python.cs.md), [HTML](@/glossary/html.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 12. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#9 from korczis/fix/flash-counts-by-gap</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 12. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 15. prosince 2026. Zní „<span data-verbatim>Merge pull request \#15 from korczis/fix/chase-frame-bound</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Elixir](@/glossary/elixir.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/sonic-playground).
 
-Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026) a [dj-schnapps](@/work/dj-schnapps.cs.md) (2019).
+Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026) a [dj-schnapps](@/work/dj-schnapps.cs.md) (2019).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Oscilla](@/work/oscilla.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 

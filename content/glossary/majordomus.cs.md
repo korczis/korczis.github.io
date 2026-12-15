@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Vlastníkova dohledová vrstva pro práci s AI: jedna politika pro každého agenta, vymezené úkoly a dokončení, která musí být doložena."
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
-pages = ["about.cs.md", "blog/daily-bilingual-blog.cs.md", "hire.cs.md", "interfaces.cs.md", "production.cs.md", "quality.cs.md", "services/ai-engineering-governance.cs.md", "services/compliance-screening.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "services/reputation-intelligence.cs.md", "skills/data-room.cs.md", "skills/insolvency-monitoring.cs.md", "skills/knowledge-graph.cs.md", "skills/ownership-analysis.cs.md", "skills/risk-scoring.cs.md", "stack.cs.md", "_index.cs.md"]
-related = ["github-actions", "javascript", "flowbite-pro", "html", "alpine-js", "dockerfile", "elixir", "playwright"]
+pages = ["about.cs.md", "blog/daily-bilingual-blog.cs.md", "hire.cs.md", "interfaces.cs.md", "production.cs.md", "quality.cs.md", "services/ai-engineering-governance.cs.md", "services/compliance-screening.cs.md", "services/continuous-monitoring.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "services/reputation-intelligence.cs.md", "skills/data-room.cs.md", "skills/entity-resolution.cs.md", "skills/infrastructure-osint.cs.md", "skills/insolvency-monitoring.cs.md", "skills/knowledge-graph.cs.md", "skills/ownership-analysis.cs.md", "skills/risk-scoring.cs.md", "stack.cs.md", "_index.cs.md"]
+related = ["javascript", "html", "github-actions", "dockerfile", "flowbite-pro", "alpine-js", "elixir", "postgresql"]
 og_title = "Majordomus: slovník"
 og_image = "og/cs-glossary-majordomus.png"
 keywords = ["Majordomus", "Technologie", "Slovník", "Tomáš Korčák"]

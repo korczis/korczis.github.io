@@ -14,7 +14,7 @@ icon = "code"
 og_title = "Řízený vývoj softwaru s AI"
 og_image = "og/cs-service-ai-engineering-governance.png"
 schema = "service"
-terms = ["service", "rust", "mcp", "claude-api", "majordomus", "github-actions", "policy-as-code", "ai-agent", "audit-trail", "orchestration", "contestability", "javascript", "html", "flowbite-pro", "shell", "tailwind-css", "github-pages", "alpine-js", "apache-echarts", "playwright", "python"]
+terms = ["service", "rust", "mcp", "claude-api", "majordomus", "github-actions", "policy-as-code", "ai-agent", "audit-trail", "orchestration", "contestability", "javascript", "html", "shell", "flowbite-pro", "github-pages", "alpine-js", "python", "tailwind-css", "apache-echarts", "playwright"]
 keywords = ["Řízený vývoj softwaru s AI", "Pravidla jako kód", "Agenti s LLM", "Auditní stopa", "Orchestrace", "Transformace s AI", "Napadnutelná rozhodnutí", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -34,9 +34,9 @@ Pravidla, rozhodnutí a předávky držet v repozitáři jako kód, vynucovat je
 
 Je postavená na: [Rust](@/glossary/rust.cs.md), [MCP](@/glossary/mcp.cs.md), [Claude API](@/glossary/claude-api.cs.md), [Majordomus](@/glossary/majordomus.cs.md) a [GitHub Actions](@/glossary/github-actions.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Apache ECharts](@/glossary/apache-echarts.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Python](@/glossary/python.cs.md) a [Tailwind CSS](@/glossary/tailwind-css.cs.md).
 
-Její dovednosti dokládá 21 veřejných repozitářů (21 vlastními slovy).
+Její dovednosti dokládá 20 veřejných repozitářů (20 vlastními slovy).
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

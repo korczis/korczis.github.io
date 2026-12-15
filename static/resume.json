@@ -120,18 +120,18 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "homenet-public",
+    "znojemska-trzni-ochrana",
     "sonic-playground",
-    "oscilla"
+    "waveglass"
    ]
   },
   {
    "name": "Elixir",
    "url": "https://korczis.github.io/glossary/elixir/",
    "keywords": [
-    "kanec",
+    "crisis-map",
     "kompendium-epistemicke-anihilace",
-    "crisis-map"
+    "kanec"
    ]
   },
   {
@@ -174,8 +174,8 @@
    "name": "Python",
    "url": "https://korczis.github.io/glossary/python/",
    "keywords": [
-    "astronomists",
     "data-atlas",
+    "astronomists",
     "gists-search"
    ]
   },
@@ -183,8 +183,8 @@
    "name": "HTML",
    "url": "https://korczis.github.io/glossary/html/",
    "keywords": [
-    "catharsis-as-a-service",
     "osint-case-ratcliffe-moscow-2026",
+    "catharsis-as-a-service",
     "ApolloCrawler-github-io"
    ]
   },
@@ -210,8 +210,8 @@
    "name": "TypeScript",
    "url": "https://korczis.github.io/glossary/typescript/",
    "keywords": [
-    "algoglyph",
     "prismatic-boxer",
+    "algoglyph",
     "dispatcher"
    ]
   },
@@ -713,6 +713,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-15T13:12:45Z"
+  "lastModified": "2026-12-15T21:14:12Z"
  }
 }

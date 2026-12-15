@@ -46,7 +46,7 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/distance-calculator).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [algoglyph](@/work/algoglyph.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [Oscilla](@/work/oscilla.cs.md) (2026) a [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [simple\_geocoder](@/work/simple-geocoder.cs.md).
 

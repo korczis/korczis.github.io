@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An accessibility testing engine that checks rendered pages against WCAG rules; this site's browser audit runs it."
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
-pages = ["services/attack-surface.md", "services/compliance-screening.md", "skills/compliance-mapping.md", "skills/web-automation.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md"]
-related = ["html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "playwright", "shell", "css"]
+pages = ["services/attack-surface.md", "skills/compliance-mapping.md", "skills/web-automation.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md"]
+related = ["html", "javascript", "alpine-js", "flowbite-pro", "shell", "css", "github-actions", "github-pages"]
 og_title = "axe-core: glossary"
 og_image = "og/glossary-axe-core.png"
 keywords = ["axe-core", "Technology", "Glossary", "Tomas Korcak"]

@@ -13,7 +13,7 @@ skill = "policy-as-code"
 og_title = "Pravidla jako kód: dovednosti"
 og_image = "og/cs-skill-policy-as-code.png"
 schema = "skill"
-terms = ["skill", "policy-as-code", "javascript", "html", "flowbite-pro", "github-pages", "tailwind-css", "apache-echarts", "shell", "alpine-js", "playwright", "github-actions"]
+terms = ["skill", "policy-as-code", "javascript", "html", "flowbite-pro", "github-pages", "tailwind-css", "apache-echarts", "shell", "alpine-js", "playwright", "python"]
 keywords = ["Pravidla jako kód", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -33,6 +33,6 @@ Služby, které z ní čerpají: [Řízený vývoj softwaru s AI](@/services/ai-
 
 Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [Shell](@/glossary/shell.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [majordomus-reel](https://github.com/korczis/majordomus-reel), [prismatic-site](https://github.com/korczis/prismatic-site), [sig](https://github.com/korczis/sig) a [u-tygra](https://github.com/korczis/u-tygra).
+Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig), [majordomus-reel](https://github.com/korczis/majordomus-reel), [korczis.github.io](https://github.com/korczis/korczis.github.io) a [prismatic-site](https://github.com/korczis/prismatic-site).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

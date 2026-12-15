@@ -14,7 +14,7 @@ icon = "code"
 og_title = "Governed AI-assisted software delivery"
 og_image = "og/service-ai-engineering-governance.png"
 schema = "service"
-terms = ["service", "rust", "mcp", "claude-api", "majordomus", "github-actions", "policy-as-code", "ai-agent", "audit-trail", "orchestration", "contestability", "javascript", "html", "flowbite-pro", "shell", "tailwind-css", "github-pages", "alpine-js", "apache-echarts", "playwright", "python"]
+terms = ["service", "rust", "mcp", "claude-api", "majordomus", "github-actions", "policy-as-code", "ai-agent", "audit-trail", "orchestration", "contestability", "javascript", "html", "shell", "flowbite-pro", "github-pages", "alpine-js", "python", "tailwind-css", "apache-echarts", "playwright"]
 keywords = ["Governed AI-assisted software delivery", "Policy as code", "LLM agents", "Audit trail", "Orchestration", "AI transformation", "Contestable decisions", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,9 +34,9 @@ It draws on these skills: [Policy as code](@/skills/policy-as-code.md), [LLM age
 
 It is built with [Rust](@/glossary/rust.md), [MCP](@/glossary/mcp.md), [Claude API](@/glossary/claude-api.md), [Majordomus](@/glossary/majordomus.md) and [GitHub Actions](@/glossary/github-actions.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md), [GitHub Pages](@/glossary/github-pages.md), [Alpine.js](@/glossary/alpine-js.md) and [Apache ECharts](@/glossary/apache-echarts.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [Alpine.js](@/glossary/alpine-js.md), [Python](@/glossary/python.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
 
-21 public repositories show its skills (21 by their own words).
+20 public repositories show its skills (20 by their own words).
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

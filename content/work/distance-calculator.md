@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 20 March 2024; its lat
 
 Its source is on [GitLab](https://gitlab.com/korczis/distance-calculator).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [algoglyph](@/work/algoglyph.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Prismatic BoxER](@/work/prismatic-boxer.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [maze-rs](@/work/maze-rs.md) (2016–2026), [Oscilla](@/work/oscilla.md) (2026) and [Prismatic BoxER](@/work/prismatic-boxer.md) (2026).
 
 Its dossier, inferred from its files, relates it to [simple\_geocoder](@/work/simple-geocoder.md).
 

@@ -16,8 +16,8 @@ kind = "language"
 definition = "JavaScript with static types, checked before the code runs and compiled to plain JavaScript."
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
-pages = ["projects/science.md", "projects/tools.md", "skills/interactive-visualisation.md", "skills/llm-agents.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/homenet-public.md", "work/majordomus-reel.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]
-related = ["javascript", "repository", "open-source", "commit", "github-pages", "flowbite-pro", "html", "shell"]
+pages = ["projects/science.md", "projects/tools.md", "skills/entity-resolution.md", "skills/interactive-visualisation.md", "skills/llm-agents.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/homenet-public.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]
+related = ["javascript", "repository", "open-source", "commit", "github-pages", "html", "flowbite-pro", "shell"]
 og_title = "TypeScript: glossary"
 og_image = "og/glossary-typescript.png"
 keywords = ["TypeScript", "Programming language", "Glossary", "Tomas Korcak"]

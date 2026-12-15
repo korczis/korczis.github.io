@@ -3,7 +3,7 @@
 title = "Gists search"
 description = "Prohledávatelný index nad zrcadlem mých GitHub gistů."
 template = "work.html"
-weight = 23
+weight = 25
 updated = "2026-12-13T22:06:55Z"
 
 [taxonomies]

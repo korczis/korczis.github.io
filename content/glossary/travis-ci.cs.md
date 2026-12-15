@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Hostovaná služba průběžné integrace, která při každém pushi sestavovala a testovala open-source repozitáře; nastavuje se souborem .travis.yml."
 aliases = []
 reference = { title = "Travis CI documentation", url = "https://docs.travis-ci.com/" }
-pages = ["skills/infrastructure-osint.cs.md", "work/algorithms.cs.md", "work/apollocrawler-com.cs.md", "work/charon.cs.md", "work/esri.cs.md", "work/generator-microscratch.cs.md", "work/generator-the-scratch.cs.md", "work/gooddata-connectors-metadata.cs.md", "work/gooddata-ruby-examples.cs.md", "work/grache.cs.md", "work/lola.cs.md", "work/magic.cs.md", "work/maze-rs.cs.md", "work/peacemaker.cs.md", "work/rustas.cs.md", "work/rustler-test.cs.md", "work/skull-c.cs.md", "work/skull-cpp.cs.md", "work/skull-elixir.cs.md", "work/skull-erlang.cs.md", "work/skull-haskell.cs.md", "work/skull-java.cs.md", "work/skull-nodejs.cs.md", "work/skull-ruby.cs.md", "work/skull.cs.md", "work/web-spa.cs.md"]
-related = ["commit", "open-source", "repository", "javascript", "ruby", "c", "cmake", "nodejs"]
+pages = ["work/algorithms.cs.md", "work/apollocrawler-com.cs.md", "work/charon.cs.md", "work/esri.cs.md", "work/generator-microscratch.cs.md", "work/generator-the-scratch.cs.md", "work/gooddata-connectors-metadata.cs.md", "work/gooddata-ruby-examples.cs.md", "work/grache.cs.md", "work/lola.cs.md", "work/magic.cs.md", "work/maze-rs.cs.md", "work/peacemaker.cs.md", "work/rustas.cs.md", "work/rustler-test.cs.md", "work/skull-c.cs.md", "work/skull-cpp.cs.md", "work/skull-elixir.cs.md", "work/skull-erlang.cs.md", "work/skull-haskell.cs.md", "work/skull-java.cs.md", "work/skull-nodejs.cs.md", "work/skull-ruby.cs.md", "work/skull.cs.md", "work/web-spa.cs.md"]
+related = ["commit", "open-source", "repository", "javascript", "ruby", "nodejs", "rust", "c"]
 og_title = "Travis CI: slovník"
 og_image = "og/cs-glossary-travis-ci.png"
 keywords = ["Travis CI", "Technologie", "Slovník", "Tomáš Korčák"]

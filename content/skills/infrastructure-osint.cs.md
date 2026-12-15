@@ -13,7 +13,7 @@ skill = "infrastructure-osint"
 og_title = "Infrastrukturní OSINT: dovednosti"
 og_image = "og/cs-skill-infrastructure-osint.png"
 schema = "skill"
-terms = ["skill", "attack-surface", "c", "cmake", "travis-ci"]
+terms = ["skill", "attack-surface", "c", "cmake", "dockerfile", "ecto", "elixir", "fly-io", "html", "javascript", "majordomus", "mcp"]
 keywords = ["Infrastrukturní OSINT", "Digitální vyšetřování a OSINT dossier", "Digitální forenzní analýza a zajištění důkazů", "Hodnocení vnější útočné plochy a kybernetické expozice", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ Pojem, na kterém stojí: [Útočná plocha](@/glossary/attack-surface.cs.md).
 
 Služby, které z ní čerpají: [Digitální vyšetřování a OSINT dossier](@/services/digital-investigation.cs.md), [Digitální forenzní analýza a zajištění důkazů](@/services/digital-forensics.cs.md) a [Hodnocení vnější útočné plochy a kybernetické expozice](@/services/attack-surface.cs.md).
 
-Praktikovaná s: [C](@/glossary/c.cs.md), [CMake](@/glossary/cmake.cs.md) a [Travis CI](@/glossary/travis-ci.cs.md).
+Praktikovaná s: [C](@/glossary/c.cs.md), [CMake](@/glossary/cmake.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [Ecto](@/glossary/ecto.cs.md), [Elixir](@/glossary/elixir.cs.md), [Fly.io](@/glossary/fly-io.cs.md), [HTML](@/glossary/html.cs.md) a [JavaScript](@/glossary/javascript.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [skull-c](https://github.com/korczis/skull-c).
+Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig) a [skull-c](https://github.com/korczis/skull-c).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

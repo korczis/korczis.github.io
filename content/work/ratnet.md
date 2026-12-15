@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 23 August 2014; its la
 
 Its source is on [GitHub](https://github.com/korczis/ratnet) and [GitLab](https://gitlab.com/korczis/ratnet).
 
-Related work in [Security and OSINT](@/projects/security.md): [peacemaker](@/work/peacemaker.md) (2014), [zlown](@/work/zlown.md) (2016), [magic](@/work/magic.md) (2017) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [peacemaker](@/work/peacemaker.md) (2014), [zlown](@/work/zlown.md) (2016), [magic](@/work/magic.md) (2017) and [Prismatic site](@/work/prismatic-site.md) (2026).
 
 Its dossier, inferred from its files, relates it to [peacemaker](@/work/peacemaker.md), [twitter-analysis](@/work/twitter-analysis.md) and [zlown](@/work/zlown.md).
 

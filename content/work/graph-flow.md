@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 16 April 2017; its lat
 
 Its source is on [GitHub](https://github.com/korczis/graph-flow) and [GitLab](https://gitlab.com/korczis/graph-flow).
 
-Related work in [Science and visualisation](@/projects/science.md): [rustas](@/work/rustas.md) (2018), [algoglyph](@/work/algoglyph.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Prismatic BoxER](@/work/prismatic-boxer.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [rustas](@/work/rustas.md) (2018), [maze-rs](@/work/maze-rs.md) (2016–2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [algoglyph](@/work/algoglyph.md) (2026).
 
 Its dossier, inferred from its files, relates it to [jetel](@/work/jetel.md) and [streamflow](@/work/streamflow.md).
 

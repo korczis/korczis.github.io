@@ -17,7 +17,7 @@ definition = "Získávání a zkoumání digitálních důkazů tak, aby to, co 
 aliases = []
 reference = { title = "NIST: digital forensics", url = "https://www.nist.gov/digital-evidence" }
 pages = ["services/_index.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "skills/_index.cs.md", "skills/media-forensics.cs.md"]
-related = ["attack-surface", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "python", "service"]
+related = ["attack-surface", "dockerfile", "github-actions", "html", "javascript", "playwright", "python", "service"]
 og_title = "Digitální forenzní analýza: slovník"
 og_image = "og/cs-glossary-digital-forensics.png"
 keywords = ["Digitální forenzní analýza", "Digital forensics", "Koncept", "Slovník", "Tomáš Korčák"]

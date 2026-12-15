@@ -1,8 +1,8 @@
 {
   "schema": "korczis-hub-quality/v1",
   "about": "The quality ratchet of the site (scripts/quality.mjs, rule project.quality-ratchet): each metric's bar is the best value written; the gate fails when a hard metric falls below it. Written by node scripts/quality.mjs --write, never by hand.",
-  "measured_at": "2026-12-15T02:52:42.252Z",
-  "commit": "5fc86076ac970c4b85b1f4e4f550abb17ab53ec5",
+  "measured_at": "2026-12-15T21:14:39.792Z",
+  "commit": "e58a0c41a728af5b9e36702c7c3aa43fa5a7a292",
   "metrics": [
     {
       "id": "dossiers.count",
@@ -145,7 +145,7 @@
     "og.present": 1,
     "og.own": 0.9236,
     "i18n.parity": 1,
-    "pages.total": 1226
+    "pages.total": 1228
   },
   "history": [
     {
@@ -306,6 +306,26 @@
         "og.own": 0.9233,
         "i18n.parity": 1,
         "pages.total": 1226
+      }
+    },
+    {
+      "at": "2026-12-15T21:14:39.792Z",
+      "commit": "e58a0c41a728af5b9e36702c7c3aa43fa5a7a292",
+      "values": {
+        "dossiers.count": 207,
+        "dossiers.coverage": 0.981,
+        "dossiers.fresh": 0.8986,
+        "dossiers.high": 0.2512,
+        "links.mean": 25.39,
+        "links.min": 12,
+        "links.orphans": 0,
+        "glossary.evidenced": 0.8239,
+        "live.answering": 1,
+        "seo.jsonld": 1,
+        "og.present": 1,
+        "og.own": 0.9235,
+        "i18n.parity": 1,
+        "pages.total": 1228
       }
     }
   ]

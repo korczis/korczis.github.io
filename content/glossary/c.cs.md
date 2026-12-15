@@ -17,7 +17,7 @@ definition = "Malý, rychlý systémový jazyk pod operačními systémy i vět�
 aliases = []
 reference = { title = "C (Wikipedia)", url = "https://en.wikipedia.org/wiki/C_(programming_language)" }
 pages = ["projects/knowledge.cs.md", "projects/learning.cs.md", "skills/infrastructure-osint.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/icave.cs.md", "work/magic.cs.md", "work/nosqlight.cs.md", "work/peacemaker.cs.md", "work/prismatic-flipperzero.cs.md", "work/skull-c.cs.md"]
-related = ["repository", "commit", "open-source", "cmake", "cpp", "travis-ci", "elixir", "javascript"]
+related = ["repository", "commit", "open-source", "cmake", "cpp", "elixir", "javascript", "travis-ci"]
 og_title = "C: slovník"
 og_image = "og/cs-glossary-c.png"
 keywords = ["C (programovací jazyk)", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

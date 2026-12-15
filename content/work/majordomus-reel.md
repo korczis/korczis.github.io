@@ -3,8 +3,8 @@
 title = "Majordomus reel"
 description = "A promo reel rendered entirely from code. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 8
-updated = "2026-12-14T21:08:55Z"
+weight = 13
+updated = "2026-12-15T15:35:36Z"
 
 [taxonomies]
 tags = ["Media and art", "JavaScript", "HTML", "Shell"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Majordomus reel** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (65.2 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [TypeScript](@/glossary/typescript.md).
+**Majordomus reel** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (65.6 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [TypeScript](@/glossary/typescript.md).
 
-The [repository](@/glossary/repository.md) was created on 23 October 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#3 from korczis/chore/session-lifecycle-hooks</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 23 October 2026; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>Merge pull request \#7 from korczis/fix/mesh-no-addresses</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/majordomus-reel/>.
 
