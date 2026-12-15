@@ -3,7 +3,7 @@
 title = "OpenApiSpex"
 description = "An Elixir library that describes a Phoenix API in OpenAPI 3, validates requests against it and serves the spec and Swagger UI."
 template = "term.html"
-weight = 166
+weight = 167
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

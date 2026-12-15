@@ -3,7 +3,7 @@
 title = "Rustler"
 description = "A library for writing Erlang native functions (NIFs) in Rust, so Elixir code can call fast, memory-safe Rust."
 template = "term.html"
-weight = 198
+weight = 199
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

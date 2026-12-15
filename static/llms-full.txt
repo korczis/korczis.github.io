@@ -66,6 +66,7 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [Firebase](https://korczis.github.io/glossary/firebase/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [Flipper Zero](https://korczis.github.io/glossary/flipper-zero/): in the stack of 1 curated project; evidence: [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
 - [MediaPipe](https://korczis.github.io/glossary/mediapipe/): in the stack of 1 curated project; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer)
+- [Next.js](https://korczis.github.io/glossary/nextjs/): in the stack of 1 curated project; evidence: [homenet](https://github.com/korczis/homenet-public)
 - [Node.js](https://korczis.github.io/glossary/nodejs/): in the stack of 1 curated project; evidence: [Prismatic site](https://github.com/korczis/prismatic-site)
 - [Playwright](https://korczis.github.io/glossary/playwright/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [PostGIS](https://korczis.github.io/glossary/postgis/): in the stack of 1 curated project; evidence: [Crisis map](https://github.com/korczis/crisis-map)
@@ -126,7 +127,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 - [About](https://korczis.github.io/about/): Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote roles: the CV, my languages over the years, and where to find the work.
 - [Blog](https://korczis.github.io/blog/): Short dated posts on evidence, AI agents and the tools behind this site, each in English and Czech, tagged and in one Atom feed per language.
 - [Case studies](https://korczis.github.io/cases/): Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred.
-- [Glossary](https://korczis.github.io/glossary/): The 283 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
+- [Glossary](https://korczis.github.io/glossary/): The 284 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
 - [How machines read /hire/](https://korczis.github.io/hire-machines/): What answer engines, crawlers and sourcing tools keep of the hire page: the extracted text, JSON-LD in parity, llms.txt, robots.txt and resume.json, all gated.
 - [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, MCP, Elixir and Rust: available now for remote full-time, contract or fractional work. Proof inside.
 - [Interfaces](https://korczis.github.io/interfaces/): The site for machines: its Majordomus layer with MCP resource URIs, how to connect an agent over MCP, and every published file described in OpenAPI.

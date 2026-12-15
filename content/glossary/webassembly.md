@@ -3,7 +3,7 @@
 title = "WebAssembly"
 description = "A portable binary instruction format that runs compiled code from C, C++, Rust and others in the browser at near-native speed."
 template = "term.html"
-weight = 228
+weight = 229
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

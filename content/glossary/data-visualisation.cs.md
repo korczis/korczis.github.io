@@ -3,7 +3,7 @@
 title = "Vizualizace dat"
 description = "Převod čísel na obrazy, které lze přečíst jedním pohledem: tady spirály, bubliny, proudy a grafy, každý nakreslený ze změřených dat."
 template = "term.html"
-weight = 248
+weight = 249
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]

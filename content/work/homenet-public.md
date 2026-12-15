@@ -17,7 +17,7 @@ og_description = "homenet: Systems and infrastructure in JavaScript, TypeScript 
 og_image = "og/work-homenet-public.png"
 schema = "project"
 keywords = ["homenet", "homenet-public", "Systems and infrastructure", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "typescript", "css", "shell", "react", "apache-echarts", "mcp", "github-pages", "repository", "commit", "open-source"]
+terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -33,7 +33,7 @@ tone = "night"
 
 The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>”. That places it among the projects active in the last 12 months.
 
-It is built with [React](@/glossary/react.md), [ECharts](@/glossary/apache-echarts.md) and [MCP](@/glossary/mcp.md).
+It is built with [Next.js](@/glossary/nextjs.md), [React](@/glossary/react.md), [ECharts](@/glossary/apache-echarts.md) and [MCP](@/glossary/mcp.md).
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/homenet-public/>.
 

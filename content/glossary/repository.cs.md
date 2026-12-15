@@ -3,7 +3,7 @@
 title = "Repozitář"
 description = "Složka projektu pod správou verzí: jeho soubory a celá historie commitů."
 template = "term.html"
-weight = 273
+weight = 274
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]

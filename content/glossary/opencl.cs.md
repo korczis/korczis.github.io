@@ -3,7 +3,7 @@
 title = "OpenCL"
 description = "Otevřený standard pro paralelní výpočty na GPU, CPU a dalších akcelerátorech, s jádry psanými v dialektu C."
 template = "term.html"
-weight = 167
+weight = 168
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

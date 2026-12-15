@@ -3,7 +3,7 @@
 title = "Detekce změn"
 description = "Zachycení, že se zdroj změnil, a posouzení, zda na změně záleží, aby upozornění něco znamenalo."
 template = "term.html"
-weight = 244
+weight = 245
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]

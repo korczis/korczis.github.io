@@ -398,7 +398,7 @@
    "url": "https://korczis.github.io/cs/glossary/",
    "lang": "cs",
    "title": "Slovník · Tomas Korcak",
-   "description": "283 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
+   "description": "284 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary.png",
@@ -2923,6 +2923,21 @@
    "keywords": [
     "Monte Carlo simulation",
     "Koncept",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/nextjs/",
+   "lang": "cs",
+   "title": "Next.js (technologie)",
+   "description": "Framework pro React, který stránky renderuje předem; statický export jsou obyčejné soubory, které obslouží jakýkoli hosting bez vlastního serveru.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-nextjs.png",
+   "keywords": [
+    "Next.js",
+    "Technologie",
     "Slovník",
     "Tomáš Korčák"
    ]
@@ -10001,7 +10016,7 @@
    "url": "https://korczis.github.io/glossary/",
    "lang": "en",
    "title": "Glossary · Tomas Korcak",
-   "description": "The 283 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
+   "description": "The 284 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary.png",
@@ -12509,6 +12524,21 @@
    "keywords": [
     "Monte Carlo simulation",
     "Concept",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/nextjs/",
+   "lang": "en",
+   "title": "Next.js (technology)",
+   "description": "A React framework that renders pages ahead of time; a static export is plain files any host serves, with no server of its own.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-nextjs.png",
+   "keywords": [
+    "Next.js",
+    "Technology",
     "Glossary",
     "Tomas Korcak"
    ]

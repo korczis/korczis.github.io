@@ -764,6 +764,15 @@ definition_cs = "JavaScriptová knihovna pro uživatelská rozhraní skládaná 
 reference = { title = "react.dev", url = "https://react.dev/learn" }
 
 [[terms]]
+id = "nextjs"
+term = "Next.js"
+kind = "technology"
+aliases = ["NextJS"]
+definition = "A React framework that renders pages ahead of time; a static export is plain files any host serves, with no server of its own."
+definition_cs = "Framework pro React, který stránky renderuje předem; statický export jsou obyčejné soubory, které obslouží jakýkoli hosting bez vlastního serveru."
+reference = { title = "Next.js documentation", url = "https://nextjs.org/docs" }
+
+[[terms]]
 id = "playwright"
 term = "Playwright"
 kind = "technology"

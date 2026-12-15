@@ -3,7 +3,7 @@
 title = "YAML"
 description = "Lidsky čitelný datový formát odsazených map a seznamů, používaný pro konfiguraci, CI pipeline a front matter."
 template = "term.html"
-weight = 234
+weight = 235
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

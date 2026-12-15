@@ -3,7 +3,7 @@
 title = "Analýza účetních výkazů"
 description = "Čtení zdraví firmy z rozvahy, výsledovky a cash flow: ukazatele, trendy a to, co neříkají."
 template = "term.html"
-weight = 253
+weight = 254
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]

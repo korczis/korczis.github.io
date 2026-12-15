@@ -849,6 +849,11 @@
       "repos": 1
     },
     {
+      "id": "nextjs",
+      "name": "Next.js",
+      "repos": 1
+    },
+    {
       "id": "nx",
       "name": "Nx",
       "repos": 1
@@ -1143,6 +1148,7 @@
           "uses": [
             "JavaScript",
             "TypeScript",
+            "Next.js",
             "React",
             "Apache ECharts",
             "MCP"
@@ -3896,6 +3902,7 @@
           "uses": [
             "JavaScript",
             "TypeScript",
+            "Next.js",
             "React",
             "Apache ECharts",
             "MCP"
@@ -17286,6 +17293,7 @@
           "uses": [
             "JavaScript",
             "TypeScript",
+            "Next.js",
             "React",
             "Apache ECharts",
             "MCP"
@@ -19035,6 +19043,7 @@
           "uses": [
             "JavaScript",
             "TypeScript",
+            "Next.js",
             "React",
             "Apache ECharts",
             "MCP"
@@ -23134,6 +23143,7 @@
           "uses": [
             "JavaScript",
             "TypeScript",
+            "Next.js",
             "React",
             "Apache ECharts",
             "MCP"
@@ -23277,6 +23287,56 @@
           ]
         }
       ]
+    },
+    "nextjs": {
+      "name": "Next.js",
+      "kind": "technology",
+      "counts": {
+        "repos": 1,
+        "primary": 0,
+        "sites": 1,
+        "work": 1,
+        "engagements": 0
+      },
+      "first": 2026,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "systems",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-15",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
+          ]
+        }
+      ],
+      "engagements": []
     },
     "playwright": {
       "name": "Playwright",

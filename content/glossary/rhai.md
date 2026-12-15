@@ -3,7 +3,7 @@
 title = "Rhai"
 description = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling."
 template = "term.html"
-weight = 193
+weight = 194
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

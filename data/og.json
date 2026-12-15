@@ -173,8 +173,8 @@
    "by": "pngquant 4.0.3"
   },
   "cs-glossary": {
-   "svg": "31a011e9995e92d7",
-   "png": "9292978226c26c86",
+   "svg": "49f52c5c18672540",
+   "png": "5d185eb641a8b17d",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-absinthe": {
@@ -1005,6 +1005,11 @@
   "cs-glossary-monte-carlo-simulation": {
    "svg": "f501cddf60bd5706",
    "png": "63866802b4c96c21",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-nextjs": {
+   "svg": "f0e803cd1fef2a6e",
+   "png": "d30fa320b959f737",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-nix": {
@@ -2923,8 +2928,8 @@
    "by": "pngquant 3.0.3"
   },
   "glossary": {
-   "svg": "b9f31c0a7929422c",
-   "png": "c951fa82cf61834e",
+   "svg": "e20bd17eeea03ff2",
+   "png": "a3fe0f8fb0c36472",
    "by": "pngquant 3.0.3"
   },
   "glossary-absinthe": {
@@ -3755,6 +3760,11 @@
   "glossary-monte-carlo-simulation": {
    "svg": "31d72b22b4f2b1cc",
    "png": "bdfdbc9cc6dfc909",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-nextjs": {
+   "svg": "d88e35f6557c1a69",
+   "png": "b42b62dba2c96c12",
    "by": "pngquant 3.0.3"
   },
   "glossary-nix": {

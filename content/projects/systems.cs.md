@@ -14,7 +14,7 @@ category = "systems"
 og_title = "Systémy a infrastruktura: 18 repozitářů."
 og_image = "og/cs-category-systems.png"
 schema = "collection"
-terms = ["shell", "dockerfile", "javascript", "ruby", "react", "apache-echarts", "mcp", "repository"]
+terms = ["shell", "dockerfile", "javascript", "ruby", "nextjs", "react", "apache-echarts", "mcp", "repository"]
 keywords = ["Systémy a infrastruktura", "homenet", "docks", "gh-exec-3000", "server-archlinux", "zdeny-docker", "k8s-orbis-pictus", "server-coreos", "Tomáš Korčák"]
 
 [[extra.viz]]

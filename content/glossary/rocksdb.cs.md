@@ -3,7 +3,7 @@
 title = "RocksDB"
 description = "Vestavěné úložiště klíč–hodnota nad LSM stromem, laděné pro rychlá úložiště a velkou zátěž zápisy."
 template = "term.html"
-weight = 194
+weight = 195
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

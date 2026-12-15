@@ -17,7 +17,7 @@ og_description = "homenet: Systémy a infrastruktura, JavaScript, TypeScript a C
 og_image = "og/cs-work-homenet-public.png"
 schema = "project"
 keywords = ["homenet", "homenet-public", "Systémy a infrastruktura", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "typescript", "css", "shell", "react", "apache-echarts", "mcp", "github-pages", "repository", "commit", "open-source"]
+terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -33,7 +33,7 @@ tone = "night"
 
 [Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 15. prosince 2026. Zní „<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
-Je postavený na [React](@/glossary/react.cs.md), [ECharts](@/glossary/apache-echarts.cs.md) a [MCP](@/glossary/mcp.cs.md).
+Je postavený na [Next.js](@/glossary/nextjs.cs.md), [React](@/glossary/react.cs.md), [ECharts](@/glossary/apache-echarts.cs.md) a [MCP](@/glossary/mcp.cs.md).
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/homenet-public/>.
 
