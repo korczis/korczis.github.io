@@ -3,7 +3,7 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "e9980d9c9e3df2d8917d346be4a988c967f7ce6c692c3264c5d847d9110e0961",
+ "tree": "f224f1bdf52f861e09eac733ea37f2558978b91db4c2fa75afababc86d07cda3",
  "counts": {
   "objects": 177,
   "kinds": {
@@ -1259,7 +1259,7 @@
    "kind": "rule",
    "identity": "project.mesh-fleet@1",
    "title": "The mesh declaration trusts the owner's fleet, names its hubs and loads in Majordomus",
-   "description": ".ai/repo/mesh/mesh.yaml is enabled under deny_unknown, trusts the owner's machine keys (a key belongs to a machine, shared by every repository and worktree on it), names the fleet's rendezvous hubs, keeps the Tailscale provider on, and writes every key bare so Majordomus loads it; scripts/check-mesh.mjs refuses a declaration that would silently leave the mesh off.",
+   "description": ".ai/repo/mesh/mesh.yaml is enabled under deny_unknown, trusts the owner's machine keys (a key belongs to a machine, shared by every repository and worktree on it), publishes no address or host (no rendezvous endpoint; the Tailscale provider stays on), and writes every key bare so Majordomus loads it; scripts/check-mesh.mjs refuses a declaration that would silently leave the mesh off.",
    "path": ".ai/repo/rules/project/mesh-fleet.v1.md"
   },
   {

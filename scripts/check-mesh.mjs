@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // The mesh declaration opens this repository's servers to the owner's fleet: it must load, trust
-// the fleet's machine keys and name its hubs. Majordomus drops a declaration whose key fails its
+// the fleet's machine keys and publish no address. Majordomus drops a declaration whose key fails its
 // schema (^[0-9a-f]{64}$) and the mesh silently goes off; a quoted key followed by a comment is
 // read with its quotes (2026-11-22). So every trusted key is written bare, one per line.
 // Rule project.mesh-fleet.
@@ -34,9 +34,16 @@ for (const [n, l] of block('trust')) {
   } else if (inAllow && /^\s{2}\S/.test(l)) inAllow = false;
 }
 if (keys < MIN_KEYS) findings.push(`${PATH}: trusts ${keys} key(s); the fleet needs at least ${MIN_KEYS}`);
-const endpoints = block('rendezvous').filter(([, l]) => /^\s{4}- https?:\/\//.test(l)).length;
-if (!endpoints) findings.push(`${PATH}: no rendezvous endpoints; machines on other segments never find this one`);
+// This repository is public, so the declaration names no address and no host (owner's NDA rule,
+// 2026-12-14): other segments are reached through the Tailscale provider, which asks every online
+// tailnet peer at :8791, so it must stay on; a written rendezvous endpoint is a published address.
+const tailscale = block('tailscale').some(([, l]) => /^\s+enabled: true\s*$/.test(l));
+findings.push(...(tailscale ? [] : [`${PATH}: tailscale.enabled is not true; machines on other segments never find this one`]));
+const endpoints = block('rendezvous').filter(([, l]) => /^\s{4}- \S/.test(l)).length;
+findings.push(...(endpoints ? [`${PATH}: ${endpoints} rendezvous endpoint(s) publish an address; leave the list empty`] : []));
+const ADDRESS = /\b(?:\d{1,3}\.){3}\d{1,3}\b|\.ts\.net\b|\.local\b/;
+findings.push(...lines.flatMap((l, i) => (ADDRESS.test(l) ? [`${PATH}:${i + 1}: publishes an address or host name`] : [])));
 
 for (const f of findings) console.log(`✗ ${f}`);
-console.log(`mesh: ${keys} trusted key(s), ${endpoints} hub(s), ${findings.length ? 'FAIL' : 'PASS'}`);
+console.log(`mesh: ${keys} trusted key(s), tailscale ${tailscale ? 'on' : 'off'}, ${endpoints} published endpoint(s), ${findings.length ? 'FAIL' : 'PASS'}`);
 process.exit(findings.length ? 1 : 0);
