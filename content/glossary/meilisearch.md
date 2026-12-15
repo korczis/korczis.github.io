@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A fast open-source search engine with typo tolerance and filters, used for full-text search over collected evidence."
 aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
-pages = ["services/digital-investigation.md", "services/due-diligence.md", "work/comtesse.md", "work/gists-search.md", "work/meili-rsex.md", "work/prism.md", "work/sig.md"]
-related = ["commit", "elixir", "open-source", "repository", "shell", "html", "javascript", "dockerfile"]
+pages = ["services/digital-investigation.md", "services/due-diligence.md", "skills/ownership-analysis.md", "work/comtesse.md", "work/gists-search.md", "work/meili-rsex.md", "work/prism.md", "work/sig.md"]
+related = ["elixir", "commit", "html", "javascript", "open-source", "repository", "dockerfile", "shell"]
 og_title = "Meilisearch: glossary"
 og_image = "og/glossary-meilisearch.png"
 keywords = ["Meilisearch", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ Meilisearch is part of 5 of my public repositories, from 2024 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (3), [AI engineering](@/projects/ai.md) (1) and [Data and GIS](@/projects/data.md) (1).
 
-Most recently: [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists; [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [prism](@/work/prism.md).
+Most recently: [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists; [prism](@/work/prism.md).
 
 2 of these projects run as live sites.
 

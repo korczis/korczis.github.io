@@ -4,7 +4,7 @@ title = "Prismatic BoxER"
 description = "Turn on the camera; push-ups, arm circles and punches are counted and diagnosed."
 template = "work.html"
 weight = 16
-updated = "2026-12-13T00:16:59Z"
+updated = "2026-12-14T20:44:45Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "TypeScript", "JavaScript", "Rust"]
@@ -31,7 +31,7 @@ tone = "night"
 +++
 **Prismatic BoxER** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (85 %), with [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md) and [Rhai](@/glossary/rhai.md).
 
-The [repository](@/glossary/repository.md) was created on 6 December 2026; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#142 from korczis/fix/mesh-join</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 6 December 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#144 from korczis/chore/majordomus-update-20261214</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [MediaPipe](@/glossary/mediapipe.md), [WebAssembly](@/glossary/webassembly.md), [p5.js](@/glossary/p5-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
@@ -39,6 +39,6 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/prismatic-boxer).
 
-Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [waveglass](@/work/waveglass.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [waveglass](@/work/waveglass.md) (2026), [Oscilla](@/work/oscilla.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016–2026).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

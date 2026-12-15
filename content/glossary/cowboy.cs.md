@@ -44,6 +44,6 @@ Cowboy je součástí 4 mých veřejných repozitářů, od roku 2019 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (4).
 
-Naposledy: [job-processor](@/work/job-processor.cs.md); [el-magico-cache](@/work/el-magico-cache.cs.md); [kanec](@/work/kanec.cs.md).
+Naposledy: [kanec](@/work/kanec.cs.md); [job-processor](@/work/job-processor.cs.md); [el-magico-cache](@/work/el-magico-cache.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Cowboy používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Cowboy s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

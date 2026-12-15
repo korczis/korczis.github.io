@@ -3,7 +3,7 @@
 title = "csv2psql"
 description = "CSV into SQL statements for PostgreSQL. Active in the last 12 months; tools."
 template = "work.html"
-weight = 6
+weight = 21
 updated = "2026-12-13T22:07:03Z"
 
 [taxonomies]
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/csv2psql) and [GitLab](https://gitlab.com/korczis/csv2psql).
 
-Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [bubbler](@/work/bubbler.md) (2024).
+Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [kanec](@/work/kanec.md) (2019–2026) and [prismatic](@/work/prismatic.md) (2025).
 
 Its dossier, inferred from its files, relates it to [jetel](@/work/jetel.md) and [json2csv](@/work/json2csv.md).
 

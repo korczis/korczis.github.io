@@ -3,7 +3,7 @@
 title = "dj-schnapps"
 description = "dj-schnapps: archivní projekt z kategorie Média a umění, hlavní jazyk Elixir, 2019; poslední commit 26. listopadu 2019."
 template = "work.html"
-weight = 65
+weight = 66
 updated = "2019-11-26T22:13:03Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/dj-schnapps) a [GitLab](https://gitlab.com/korczis/dj-schnapps).
 
-Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [Sonic Playground](@/work/sonic-playground.cs.md) (2026) a [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026).
+Související práce v kategorii [Média a umění](@/projects/media.cs.md): [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md) (2026), [Majordomus reel](@/work/majordomus-reel.cs.md) (2026), [Sonic Playground](@/work/sonic-playground.cs.md) (2026) a [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [kanec](@/work/kanec.cs.md), [Oscilla](@/work/oscilla.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
 

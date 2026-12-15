@@ -3,7 +3,7 @@
 title = "dj-schnapps"
 description = "Dj Schnapps. Archive, 2019; media and art. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 65
+weight = 66
 updated = "2019-11-26T22:13:03Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 26 October 2019; its l
 
 Its source is on [GitHub](https://github.com/korczis/dj-schnapps) and [GitLab](https://gitlab.com/korczis/dj-schnapps).
 
-Related work in [Media and art](@/projects/media.md): [Majordomus reel](@/work/majordomus-reel.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026), [Sonic Playground](@/work/sonic-playground.md) (2026) and [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026).
+Related work in [Media and art](@/projects/media.md): [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026), [Majordomus reel](@/work/majordomus-reel.md) (2026), [Sonic Playground](@/work/sonic-playground.md) (2026) and [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) (2026).
 
 Its dossier, inferred from its files, relates it to [kanec](@/work/kanec.md), [Oscilla](@/work/oscilla.md) and [Sonic Playground](@/work/sonic-playground.md).
 

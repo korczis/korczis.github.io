@@ -44,7 +44,7 @@ Makefile jsem psal v 13 veřejných repozitářích, od roku 2014 do 2026; v 1 z
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (5), [Učení a experimenty](@/projects/learning.cs.md) (4), [Data a GIS](@/projects/data.cs.md) (2) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [pdf\_renderer](@/work/pdf-renderer.cs.md); [U Tygra](@/work/u-tygra.cs.md): Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci; [el-magico-cache](@/work/el-magico-cache.cs.md).
+Naposledy: [U Tygra](@/work/u-tygra.cs.md): Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci; [pdf\_renderer](@/work/pdf-renderer.cs.md); [el-magico-cache](@/work/el-magico-cache.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

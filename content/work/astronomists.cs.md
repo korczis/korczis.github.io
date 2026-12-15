@@ -3,8 +3,8 @@
 title = "astronomists"
 description = "Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy, jednáme vědecky.\" Veřejný web: astronautiste.cz."
 template = "work.html"
-weight = 26
-updated = "2026-07-20T17:36:39Z"
+weight = 10
+updated = "2026-12-14T21:08:35Z"
 
 [taxonomies]
 tags = ["Nástroje", "Python", "HTML", "TypeScript"]
@@ -39,16 +39,16 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**astronomists** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (41,1 %), dále [HTML](@/glossary/html.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Shell](@/glossary/shell.cs.md).
+**astronomists** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Python](@/glossary/python.cs.md) (40 %), dále [HTML](@/glossary/html.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 15. června 2026; poslední [commit](@/glossary/commit.cs.md) je z 20. července 2026. Zní „<span data-verbatim>docs: correct and expand CLAUDE.md for current build pipeline</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 15. června 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#3 from korczis/feature/flowbite-pro-ui</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/astronomists).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [Gists search](@/work/gists-search.cs.md) (2026) a [csv2psql](@/work/csv2psql.cs.md) (2014–2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [Gists search](@/work/gists-search.cs.md) (2026) a [kanec](@/work/kanec.cs.md) (2019–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [U Tygra](@/work/u-tygra.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 
 Za související ho označují dossiery projektů [U Tygra](@/work/u-tygra.cs.md).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 28 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

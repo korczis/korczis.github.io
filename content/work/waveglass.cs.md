@@ -3,8 +3,8 @@
 title = "waveglass"
 description = "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API…"
 template = "work.html"
-weight = 1
-updated = "2026-12-14T16:13:00Z"
+weight = 4
+updated = "2026-12-14T21:28:14Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "JavaScript", "Python", "HTML"]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (49 %), dále [Python](@/glossary/python.cs.md), [HTML](@/glossary/html.cs.md) a [Shell](@/glossary/shell.cs.md).
+**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (63,3 %), dále [Python](@/glossary/python.cs.md), [HTML](@/glossary/html.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>fix(demo): a retune builds another receiver, so no RDS is carried over</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>fix(test): the drop check reads the USB source's count, then the label</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Rust](@/glossary/rust.cs.md), [WebAssembly](@/glossary/webassembly.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
@@ -41,4 +41,4 @@ Zdrojový kód: [GitHub](https://github.com/korczis/waveglass).
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Oscilla](@/work/oscilla.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [maze](@/work/maze.cs.md) (2016) a [maze-rs](@/work/maze-rs.cs.md) (2016–2026).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 23 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -4,7 +4,7 @@ title = "Data and GIS"
 description = "Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry."
 template = "category.html"
 weight = 4
-updated = "2026-12-13T21:03:44Z"
+updated = "2026-12-15T00:26:33Z"
 
 [taxonomies]
 tags = ["Data and GIS", "Data Atlas", "Crisis map", "homenet-public", "kuzu-ex"]

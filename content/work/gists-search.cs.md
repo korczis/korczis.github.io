@@ -3,7 +3,7 @@
 title = "Gists search"
 description = "Prohledávatelný index nad zrcadlem mých GitHub gistů."
 template = "work.html"
-weight = 8
+weight = 23
 updated = "2026-12-13T22:06:55Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gists-search).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [astronomists](@/work/astronomists.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [csv2psql](@/work/csv2psql.cs.md) (2014–2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [csv2psql](@/work/csv2psql.cs.md) (2014–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [llm](@/work/llm.cs.md) a [meili\_rsex](@/work/meili-rsex.cs.md).
 

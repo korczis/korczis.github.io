@@ -3,8 +3,8 @@
 title = "Catharsis as a Service"
 description = "Endpoint pro přechod emočního stavu. Aktivní za posledních 12 měsíců; média a umění."
 template = "work.html"
-weight = 15
-updated = "2026-12-13T00:58:25Z"
+weight = 18
+updated = "2026-12-14T20:44:35Z"
 
 [taxonomies]
 tags = ["Média a umění", "HTML", "Python", "JavaScript"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Catharsis as a Service** je projekt z kategorie [Média a umění](@/projects/media.cs.md). Jeho kód je napsaný hlavně v jazyce [HTML](@/glossary/html.cs.md) (34,3 %), dále [Python](@/glossary/python.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 14. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#6 from korczis/fix/mesh-join</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 14. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#7 from korczis/fix/audit</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/catharsis-as-a-service/>.
 

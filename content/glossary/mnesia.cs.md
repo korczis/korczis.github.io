@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Distribuovaná databáze vestavěná v Erlang/OTP: tabulky erlangových termů v paměti nebo na disku, replikované mezi uzly s transakcemi."
 aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
-pages = ["work/edna.cs.md", "work/sig.cs.md"]
-related = ["ai-agent", "commit", "elixir", "open-source", "phoenix", "postgresql", "repository", "dockerfile"]
+pages = ["skills/ownership-analysis.cs.md", "work/edna.cs.md", "work/sig.cs.md"]
+related = ["elixir", "ai-agent", "commit", "dockerfile", "ecto", "fly-io", "html", "javascript"]
 og_title = "Mnesia: slovník"
 og_image = "og/cs-glossary-mnesia.png"
 keywords = ["Mnesia", "Technologie", "Slovník", "Tomáš Korčák"]

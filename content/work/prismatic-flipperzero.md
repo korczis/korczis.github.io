@@ -4,7 +4,7 @@ title = "Prismatic Pocket"
 description = "A book on epistemic self-defence, compiled into a Flipper Zero app."
 template = "work.html"
 weight = 12
-updated = "2026-12-13T21:03:40Z"
+updated = "2026-12-14T20:46:03Z"
 
 [taxonomies]
 tags = ["Knowledge", "Python", "JavaScript"]
@@ -17,7 +17,7 @@ og_description = "Prismatic Pocket: Knowledge in C, Python and JavaScript, 2026,
 og_image = "og/work-prismatic-flipperzero.png"
 schema = "project"
 keywords = ["Prismatic Pocket", "prismatic-flipperzero", "Knowledge", "Python", "JavaScript", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["c", "python", "javascript", "shell", "html", "just", "flipper-zero", "apache-echarts", "tailwind-css", "flowbite-pro", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
+terms = ["c", "python", "javascript", "shell", "typescript", "html", "flipper-zero", "apache-echarts", "just", "tailwind-css", "flowbite-pro", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
 related_work = ["kompendium-epistemicke-anihilace", "korczis.github.io", "prismatic-majordomus", "prismatic-site", "the-psycho"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Prismatic Pocket** is a project in [Knowledge](@/projects/knowledge.md). Its code is written mainly in [C](@/glossary/c.md) (42.5 %), with [Python](@/glossary/python.md), [JavaScript](@/glossary/javascript.md) and [Shell](@/glossary/shell.md).
+**Prismatic Pocket** is a project in [Knowledge](@/projects/knowledge.md). Its code is written mainly in [C](@/glossary/c.md) (41.8 %), with [Python](@/glossary/python.md), [JavaScript](@/glossary/javascript.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 25 November 2026; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#3 from korczis/feature/verify-production</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 November 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#4 from korczis/chore/majordomus-update-20261214</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Flipper Zero](@/glossary/flipper-zero.md) and [Apache ECharts](@/glossary/apache-echarts.md).
 

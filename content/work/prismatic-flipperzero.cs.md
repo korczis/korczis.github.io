@@ -4,7 +4,7 @@ title = "Prismatic Pocket"
 description = "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví…"
 template = "work.html"
 weight = 12
-updated = "2026-12-13T21:03:40Z"
+updated = "2026-12-14T20:46:03Z"
 
 [taxonomies]
 tags = ["Znalosti", "Python", "JavaScript"]
@@ -17,7 +17,7 @@ og_description = "Prismatic Pocket: Znalosti, C, Python a JavaScript, 2026, akti
 og_image = "og/cs-work-prismatic-flipperzero.png"
 schema = "project"
 keywords = ["Prismatic Pocket", "prismatic-flipperzero", "Znalosti", "Python", "JavaScript", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["c", "python", "javascript", "shell", "html", "just", "flipper-zero", "apache-echarts", "tailwind-css", "flowbite-pro", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
+terms = ["c", "python", "javascript", "shell", "typescript", "html", "flipper-zero", "apache-echarts", "just", "tailwind-css", "flowbite-pro", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
 related_work = ["kompendium-epistemicke-anihilace", "korczis.github.io", "prismatic-majordomus", "prismatic-site", "the-psycho"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Prismatic Pocket** je projekt z kategorie [Znalosti](@/projects/knowledge.cs.md). Jeho kód je napsaný hlavně v jazyce [C](@/glossary/c.cs.md) (42,5 %), dále [Python](@/glossary/python.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Shell](@/glossary/shell.cs.md).
+**Prismatic Pocket** je projekt z kategorie [Znalosti](@/projects/knowledge.cs.md). Jeho kód je napsaný hlavně v jazyce [C](@/glossary/c.cs.md) (41,8 %), dále [Python](@/glossary/python.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#3 from korczis/feature/verify-production</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#4 from korczis/chore/majordomus-update-20261214</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Flipper Zero](@/glossary/flipper-zero.cs.md) a [Apache ECharts](@/glossary/apache-echarts.cs.md).
 

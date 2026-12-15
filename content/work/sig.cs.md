@@ -3,21 +3,21 @@
 title = "SIG"
 description = "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte…"
 template = "work.html"
-weight = 10
-updated = "2026-12-13T21:10:18Z"
+weight = 3
+updated = "2026-12-14T21:44:17Z"
 
 [taxonomies]
-tags = ["Inženýrství AI", "Elixir", "Rust", "Shell"]
+tags = ["Inženýrství AI", "Rust", "JavaScript", "Shell"]
 
 [extra]
 repo = "sig"
-seo_title = "SIG: Inženýrství AI, Elixir, 2026 · Tomáš Korčák"
+seo_title = "SIG: Inženýrství AI, Rust, 2026 · Tomáš Korčák"
 og_title = "SIG: Recepční, který odpovídá z vlastních záznamů projektů, u každého faktu s jeho…"
-og_description = "SIG: Inženýrství AI, Elixir, Rust a Shell, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
+og_description = "SIG: Inženýrství AI, Rust, JavaScript a Shell, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-sig.png"
 schema = "project"
-keywords = ["SIG", "Inženýrství AI", "Elixir", "Rust", "Shell", "blackboard", "czech", "multi-agent", "osint", "phoenix-liveview", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["elixir", "rust", "shell", "html", "javascript", "webassembly", "rhai", "mcp", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "ai-agent", "github-pages", "repository", "commit", "open-source"]
+keywords = ["SIG", "Inženýrství AI", "Rust", "JavaScript", "Shell", "knowledge-base", "majordomus", "mcp", "rhai", "webassembly", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+terms = ["rust", "javascript", "shell", "html", "typescript", "just", "webassembly", "rhai", "mcp", "elixir", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "ai-agent", "github-pages", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "ares", "ares-api", "crisis-map", "llm", "prism", "prismatic-majordomus", "the-psycho"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**SIG** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (84,2 %), dále [Rust](@/glossary/rust.cs.md), [Shell](@/glossary/shell.cs.md) a [HTML](@/glossary/html.cs.md).
+**SIG** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (76,5 %), dále [JavaScript](@/glossary/javascript.cs.md), [Shell](@/glossary/shell.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#11 from korczis/fix/audit</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#14 from korczis/chore/fleet-pack-v5</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [WebAssembly](@/glossary/webassembly.cs.md), [Rhai](@/glossary/rhai.cs.md) a [MCP](@/glossary/mcp.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/sig).
 
-Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026), [llm](@/work/llm.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
+Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026), [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [llm](@/work/llm.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [ares](@/work/ares.cs.md), [ares-api](@/work/ares-api.cs.md), [Crisis map](@/work/crisis-map.cs.md), [llm](@/work/llm.cs.md), [prism](@/work/prism.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 

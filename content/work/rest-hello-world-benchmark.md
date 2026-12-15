@@ -3,7 +3,7 @@
 title = "rest-hello-world-benchmark"
 description = "Benchmark of Hello World REST Endpoint in various languages / frameworks"
 template = "work.html"
-weight = 53
+weight = 54
 updated = "2022-07-31T19:00:56Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 31 July 2022; its late
 
 Its source is on [GitHub](https://github.com/korczis/rest-hello-world-benchmark).
 
-Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [kanec](@/work/kanec.md) (2019), [astudo](@/work/astudo.md) (2022) and [el-magico-cache](@/work/el-magico-cache.md) (2023).
+Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [kanec](@/work/kanec.md) (2019–2026), [astudo](@/work/astudo.md) (2022) and [el-magico-cache](@/work/el-magico-cache.md) (2023).
 
 Its dossier, inferred from its files, relates it to [cs-benchmark](@/work/cs-benchmark.md), [el-magico-cache](@/work/el-magico-cache.md) and [kanec](@/work/kanec.md).
 

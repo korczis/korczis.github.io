@@ -3,7 +3,7 @@
 title = "the-psycho"
 description = "Advanced research framework analyzing psychological manipulation patterns, dark psychology, and defense strategies. Integrating comprehensive behavioral analysis…"
 template = "work.html"
-weight = 28
+weight = 29
 updated = "2026-02-04T23:37:05Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 25 January 2025; its l
 
 Its source is on [GitLab](https://gitlab.com/korczis/the-psycho).
 
-Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [astudo](@/work/astudo.md) (2022) and [kanec](@/work/kanec.md) (2019).
+Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [kanec](@/work/kanec.md) (2019–2026), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022) and [astudo](@/work/astudo.md) (2022).
 
 Its dossier, inferred from its files, relates it to [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [prism](@/work/prism.md) and [SIG](@/work/sig.md).
 

@@ -3,7 +3,7 @@
 title = "ts-logger"
 description = "ts-logger: an archived project in Tools, main language TypeScript, 2019; last commit on 18 September 2019."
 template = "work.html"
-weight = 67
+weight = 68
 updated = "2019-09-18T14:19:04Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 18 September 2019; its
 
 Its source is on [GitHub](https://github.com/korczis/ts-logger) and [GitLab](https://gitlab.com/korczis/ts-logger).
 
-Related work in [Tools](@/projects/tools.md): [dispatcher](@/work/dispatcher.md) (2024), [astronomists](@/work/astronomists.md) (2026), [home](@/work/home.md) (2019) and [kanec](@/work/kanec.md) (2019).
+Related work in [Tools](@/projects/tools.md): [dispatcher](@/work/dispatcher.md) (2024), [astronomists](@/work/astronomists.md) (2026), [home](@/work/home.md) (2019) and [twitter-analysis](@/work/twitter-analysis.md) (2019).
 
 Its dossier, inferred from its files, relates it to [dispatcher](@/work/dispatcher.md) and [job-processor](@/work/job-processor.md).
 

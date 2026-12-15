@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Malý skriptovací jazyk vkládaný do programů v Rustu, ve výchozím stavu v sandboxu; dovoluje dodat logiku daty nebo uživatelem bez nové kompilace."
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
-pages = ["projects/ai.cs.md", "skills/orchestration.cs.md", "work/algoglyph.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md"]
-related = ["javascript", "html", "repository", "rust", "webassembly", "alpine-js", "commit", "flowbite-pro"]
+pages = ["projects/ai.cs.md", "work/algoglyph.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md"]
+related = ["javascript", "repository", "rust", "webassembly", "commit", "github-pages", "html", "open-source"]
 og_title = "Rhai: slovník"
 og_image = "og/cs-glossary-rhai.png"
 keywords = ["Rhai", "Technologie", "Slovník", "Tomáš Korčák"]

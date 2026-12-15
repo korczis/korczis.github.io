@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/twitter-analysis) a [GitLab](https://gitlab.com/korczis/twitter-analysis).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [kanec](@/work/kanec.cs.md) (2019), [home](@/work/home.cs.md) (2019), [ts-logger](@/work/ts-logger.cs.md) (2019) a [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) (2018).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [home](@/work/home.cs.md) (2019), [ts-logger](@/work/ts-logger.cs.md) (2019), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) (2018) a [bc-apple](@/work/bc-apple.cs.md) (2018).
 
 Za související ho označují dossiery projektů [Test-Elixir](@/work/test-elixir.cs.md), [github-extractor](@/work/github-extractor.cs.md), [ratnet](@/work/ratnet.cs.md) a [sandbox](@/work/sandbox.cs.md).
 

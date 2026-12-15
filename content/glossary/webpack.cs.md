@@ -40,10 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-webpack je součástí 11 mých veřejných repozitářů, od roku 2016 do 2025.
+webpack je součástí 11 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (4), [Data a GIS](@/projects/data.cs.md) (3), [Web](@/projects/web.cs.md) (3) a [Knihovny](@/projects/libraries.cs.md) (1).
 
-Naposledy: [czech-stats](@/work/czech-stats.cs.md); [microcrawler-browser](@/work/microcrawler-browser.cs.md); [kanec](@/work/kanec.cs.md).
+Naposledy: [kanec](@/work/kanec.cs.md); [czech-stats](@/work/czech-stats.cs.md); [microcrawler-browser](@/work/microcrawler-browser.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak webpack používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje webpack s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.
