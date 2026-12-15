@@ -183,6 +183,12 @@ const pngSize = (file) => {
 };
 
 const sitemap = readFileSync(join(SITE, 'sitemap.xml'), 'utf8');
+// The domain root answers /favicon.ico for every project site under this Pages domain that declares
+// no icon of its own; without it each such page logs a 404 on its first visit (prismatic-flipperzero,
+// 2026-12-15). A missing file throws here; a file that is not an ICO is named.
+const ico = readFileSync(join(SITE, 'favicon.ico')).subarray(0, 4);
+const icoOk = ico.equals(Buffer.from([0, 0, 1, 0]));
+findings.push(...(icoOk ? [] : ['favicon.ico: not an ICO file (it must start 00 00 01 00)']));
 const titles = new Map();
 const descriptions = new Map();
 const ogDescriptions = new Map();
