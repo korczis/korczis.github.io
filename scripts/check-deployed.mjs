@@ -54,10 +54,10 @@ const repo = (name, { trunk = 'main', pages, head = 'h'.repeat(40), extra = {} }
   ...extra,
 });
 
-async function run(answers, projects, env = {}) {
+async function run(answers, projects, env = {}, { maxGaps = MAX_VERIFY_GAPS } = {}) {
   const lines = [];
   const { fetch, calls } = github(answers);
-  const code = await main([], { fetch, env, now: () => NOW, out: (l) => lines.push(l), projects, owner: 'o' });
+  const code = await main([], { fetch, env, now: () => NOW, out: (l) => lines.push(l), projects, owner: 'o', maxGaps });
   return { code, lines, calls };
 }
 
@@ -199,7 +199,8 @@ test('the commit revision.txt serves outranks the deployment GitHub recorded', a
     { name: 'algoglyph', repo: 'glyph', url: 'https://x/glyph/', verify_gap: 'none yet' },
     { name: 'SIG', repo: 'sig', url: 'https://x/sig/', verify_gap: 'none yet' },
   ];
-  const { code, lines, calls } = await run(answers, projects);
+  // two declared gaps: what this test judges is the served commit, not the gap bound
+  const { code, lines, calls } = await run(answers, projects, {}, { maxGaps: projects.length });
   assert.equal(code, 0, lines.join('\n'));
   assert.match(lines[0], /^ok   current +algoglyph .*production cccccccc \(revision\.txt\), trunk main cccccccc$/);
   assert.match(lines[1], /^ok   deploying +SIG .*production dddddddd \(revision\.txt\).*1 commit\(s\) ahead/);
