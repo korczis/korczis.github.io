@@ -120,7 +120,7 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "waveglass",
+    "homenet-public",
     "sonic-playground",
     "oscilla"
    ]
@@ -129,9 +129,9 @@
    "name": "Elixir",
    "url": "https://korczis.github.io/glossary/elixir/",
    "keywords": [
-    "sig",
-    "crisis-map",
-    "the-psycho"
+    "kanec",
+    "kompendium-epistemicke-anihilace",
+    "crisis-map"
    ]
   },
   {
@@ -144,21 +144,21 @@
    ]
   },
   {
+   "name": "Rust",
+   "url": "https://korczis.github.io/glossary/rust/",
+   "keywords": [
+    "prismatic-majordomus",
+    "sig",
+    "maze-rs"
+   ]
+  },
+  {
    "name": "Shell",
    "url": "https://korczis.github.io/glossary/shell/",
    "keywords": [
     "microcrawler",
     "home",
     "server-archlinux"
-   ]
-  },
-  {
-   "name": "Rust",
-   "url": "https://korczis.github.io/glossary/rust/",
-   "keywords": [
-    "prismatic-majordomus",
-    "maze-rs",
-    "rustas"
    ]
   },
   {
@@ -174,9 +174,9 @@
    "name": "Python",
    "url": "https://korczis.github.io/glossary/python/",
    "keywords": [
-    "gists-search",
-    "openttd-prismatic-bridge",
-    "pdf_renderer"
+    "astronomists",
+    "data-atlas",
+    "gists-search"
    ]
   },
   {
@@ -680,6 +680,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-14T16:15:23Z"
+  "lastModified": "2026-12-15T02:52:08Z"
  }
 }

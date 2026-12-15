@@ -44,7 +44,7 @@ GitLab CI is part of 12 of my public repositories, from 2019 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (3), [Data and GIS](@/projects/data.md) (2), [Web](@/projects/web.md) (2) and [AI engineering](@/projects/ai.md) (1).
 
-Most recently: [dispatcher](@/work/dispatcher.md); [distance-calculator](@/work/distance-calculator.md); [job-processor](@/work/job-processor.md): This is a simple web service built with Elixir, Plug, and Cowboy that processes job tasks with dependencies and generates execution order and bash scripts.
+Most recently: [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production; [dispatcher](@/work/dispatcher.md); [distance-calculator](@/work/distance-calculator.md).
 
 1 of these projects runs as a live site.
 

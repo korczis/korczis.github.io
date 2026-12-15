@@ -3,7 +3,7 @@
 title = "rest-hello-world-benchmark"
 description = "rest-hello-world-benchmark: archivní projekt z kategorie Nástroje, hlavní jazyk Elixir, 2022; poslední commit 31. července 2022."
 template = "work.html"
-weight = 53
+weight = 54
 updated = "2022-07-31T19:00:56Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/rest-hello-world-benchmark).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [kanec](@/work/kanec.cs.md) (2019), [astudo](@/work/astudo.cs.md) (2022) a [el-magico-cache](@/work/el-magico-cache.cs.md) (2023).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [kanec](@/work/kanec.cs.md) (2019–2026), [astudo](@/work/astudo.cs.md) (2022) a [el-magico-cache](@/work/el-magico-cache.cs.md) (2023).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [cs-benchmark](@/work/cs-benchmark.cs.md), [el-magico-cache](@/work/el-magico-cache.cs.md) a [kanec](@/work/kanec.cs.md).
 

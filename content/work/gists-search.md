@@ -3,7 +3,7 @@
 title = "Gists search"
 description = "Catalogue, enrichment and search over a mirror of my gists."
 template = "work.html"
-weight = 8
+weight = 23
 updated = "2026-12-13T22:06:55Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/gists-search).
 
-Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [csv2psql](@/work/csv2psql.md) (2014–2026).
+Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [csv2psql](@/work/csv2psql.md) (2014–2026).
 
 Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [llm](@/work/llm.md) and [meili\_rsex](@/work/meili-rsex.md).
 

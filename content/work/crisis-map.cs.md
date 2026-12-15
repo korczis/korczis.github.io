@@ -3,8 +3,8 @@
 title = "Crisis map"
 description = "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI."
 template = "work.html"
-weight = 11
-updated = "2026-12-13T21:03:44Z"
+weight = 19
+updated = "2026-12-14T20:44:30Z"
 
 [taxonomies]
 tags = ["Data a GIS", "Elixir", "JavaScript", "CSS"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Crisis map** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (95,6 %), dále [JavaScript](@/glossary/javascript.cs.md), [CSS](@/glossary/css.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 8. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#3 from korczis/feature/verify-production</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 8. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#2 from korczis/fix/audit</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [PostGIS](@/glossary/postgis.cs.md) a [MCP](@/glossary/mcp.cs.md).
 
@@ -49,10 +49,10 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/crisis-map).
 
-Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [czech-stats](@/work/czech-stats.cs.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [homenet-public](@/work/homenet-public.cs.md) (2026) a [Data Atlas](@/work/data-atlas.cs.md) (2026).
+Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [czech-stats](@/work/czech-stats.cs.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [Data Atlas](@/work/data-atlas.cs.md) (2026) a [homenet-public](@/work/homenet-public.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [SIG](@/work/sig.cs.md).
 
 Za související ho označují dossiery projektů [czech-stats](@/work/czech-stats.cs.md), [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) a [SIG](@/work/sig.cs.md).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 10 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 12 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

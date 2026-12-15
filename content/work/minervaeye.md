@@ -3,7 +3,7 @@
 title = "MinervaEye"
 description = "iOS application for book management. Archive, 2020–2021; knowledge."
 template = "work.html"
-weight = 59
+weight = 60
 updated = "2021-05-08T22:40:45Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 26 April 2020; its lat
 
 Its source is on [GitHub](https://github.com/korczis/MinervaEye).
 
-Related work in [Knowledge](@/projects/knowledge.md): [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021), [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026), [Prismatic Pocket](@/work/prismatic-flipperzero.md) (2026) and [reading](@/work/reading.md) (2019).
+Related work in [Knowledge](@/projects/knowledge.md): [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021), [Prismatic Pocket](@/work/prismatic-flipperzero.md) (2026), [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026) and [reading](@/work/reading.md) (2019).
 
 Its dossier, inferred from its files, relates it to [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md), [books](@/work/books.md) and [reading](@/work/reading.md).
 

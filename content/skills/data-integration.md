@@ -13,7 +13,7 @@ skill = "data-integration"
 og_title = "Data integration: skills"
 og_image = "og/skill-data-integration.png"
 schema = "skill"
-terms = ["skill", "data-integration", "javascript", "nodejs", "cheerio", "dockerfile", "postgresql", "shell", "claude-api", "ecto", "elixir", "html"]
+terms = ["skill", "data-integration", "javascript", "nodejs", "cheerio", "dockerfile", "html", "postgresql", "shell", "claude-api", "ecto", "elixir"]
 keywords = ["Data integration", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Data integration](@/glossary/data-integration.md).
 
 Services that draw on it: [Interactive data products and simulators](@/services/interactive-data-products.md).
 
-Practised with: [JavaScript](@/glossary/javascript.md), [Node.js](@/glossary/nodejs.md), [Cheerio](@/glossary/cheerio.md), [Dockerfile](@/glossary/dockerfile.md), [PostgreSQL](@/glossary/postgresql.md), [Shell](@/glossary/shell.md), [Claude API](@/glossary/claude-api.md) and [Ecto](@/glossary/ecto.md).
+Practised with: [JavaScript](@/glossary/javascript.md), [Node.js](@/glossary/nodejs.md), [Cheerio](@/glossary/cheerio.md), [Dockerfile](@/glossary/dockerfile.md), [HTML](@/glossary/html.md), [PostgreSQL](@/glossary/postgresql.md), [Shell](@/glossary/shell.md) and [Claude API](@/glossary/claude-api.md).
 
 Public work whose own words show it: [microcrawler-crawler-all](https://gitlab.com/korczis/microcrawler-crawler-all), [microcrawler-crawler-sreality-cz](https://gitlab.com/korczis/microcrawler-crawler-sreality-cz), [microcrawler-crawler-xkcd-com](https://gitlab.com/korczis/microcrawler-crawler-xkcd-com) and [llm](https://gitlab.com/korczis/llm).
 

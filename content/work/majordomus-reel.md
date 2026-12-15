@@ -3,8 +3,8 @@
 title = "Majordomus reel"
 description = "A promo reel rendered entirely from code. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 18
-updated = "2026-12-12T23:40:33Z"
+weight = 8
+updated = "2026-12-14T21:08:55Z"
 
 [taxonomies]
 tags = ["Media and art", "JavaScript", "HTML", "Shell"]
@@ -17,7 +17,7 @@ og_description = "Majordomus reel: Media and art in JavaScript, HTML and Shell, 
 og_image = "og/work-majordomus-reel.png"
 schema = "project"
 keywords = ["Majordomus reel", "majordomus-reel", "Media and art", "JavaScript", "HTML", "Shell", "ai-agents", "ffmpeg", "generative", "majordomus", "puppeteer", "video", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "html", "shell", "css", "python", "nodejs", "p5-js", "apache-echarts", "cytoscape-js", "tailwind-css", "flowbite-pro", "puppeteer", "ffmpeg", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["javascript", "html", "shell", "typescript", "css", "python", "nodejs", "p5-js", "apache-echarts", "cytoscape-js", "tailwind-css", "flowbite-pro", "puppeteer", "ffmpeg", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "korczis.github.io", "oscilla", "prismatic-majordomus", "sonic-playground"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Majordomus reel** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.3 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
+**Majordomus reel** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (65.2 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [TypeScript](@/glossary/typescript.md).
 
-The [repository](@/glossary/repository.md) was created on 23 October 2026; its latest [commit](@/glossary/commit.md) is from 12 December 2026. It reads “<span data-verbatim>Merge pull request \#4 from korczis/fix/mesh-join</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 23 October 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#3 from korczis/chore/session-lifecycle-hooks</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/majordomus-reel/>.
 

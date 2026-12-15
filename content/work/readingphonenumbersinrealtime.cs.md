@@ -3,7 +3,7 @@
 title = "ReadingPhoneNumbersInRealTime"
 description = "ReadingPhoneNumbersInRealTime: archivní projekt z kategorie Znalosti, hlavní jazyk Swift, 2021; poslední commit 12. srpna 2021."
 template = "work.html"
-weight = 57
+weight = 58
 updated = "2021-08-12T04:53:59Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/ReadingPhoneNumbersInRealTime).
 
-Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [reading](@/work/reading.cs.md) (2019), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026) a [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) (2026).
+Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [reading](@/work/reading.cs.md) (2019), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) (2026) a [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [MinervaEye](@/work/minervaeye.cs.md).
 

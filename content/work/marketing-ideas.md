@@ -3,7 +3,7 @@
 title = "marketing-ideas"
 description = "marketing-ideas: a project in Tools, last commit on 17 April 2024."
 template = "work.html"
-weight = 48
+weight = 49
 updated = "2024-04-17T15:33:10Z"
 
 [taxonomies]

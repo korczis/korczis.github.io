@@ -3,7 +3,7 @@
 title = "openttd-prismatic-bridge"
 description = "REST/Swagger bridge onto OpenTTD's Admin Network, for prismatic-platform"
 template = "work.html"
-weight = 22
+weight = 25
 updated = "2026-11-19T00:49:27Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 23 July 2026; its late
 
 Its source is on [GitLab](https://gitlab.com/korczis/openttd-prismatic-bridge).
 
-Related work in [Media and art](@/projects/media.md): [Majordomus reel](@/work/majordomus-reel.md) (2026), [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026), [Sonic Playground](@/work/sonic-playground.md) (2026) and [dj-schnapps](@/work/dj-schnapps.md) (2019).
+Related work in [Media and art](@/projects/media.md): [Catharsis as a Service](@/work/catharsis-as-a-service.md) (2026), [Majordomus reel](@/work/majordomus-reel.md) (2026), [Sonic Playground](@/work/sonic-playground.md) (2026) and [dj-schnapps](@/work/dj-schnapps.md) (2019).
 
 Its dossier, inferred from its files, relates it to [Crisis map](@/work/crisis-map.md), [Data Atlas](@/work/data-atlas.md) and [Prismatic site](@/work/prismatic-site.md).
 

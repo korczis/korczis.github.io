@@ -3,7 +3,7 @@
 title = "astudo"
 description = "astudo: archivní projekt z kategorie Nástroje, hlavní jazyk Elixir, 2022; poslední commit 1. května 2022."
 template = "work.html"
-weight = 55
+weight = 56
 updated = "2022-05-01T16:05:33Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/astudo).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [kanec](@/work/kanec.cs.md) (2019), [prismatic](@/work/prismatic.cs.md) (2025) a [the-psycho](@/work/the-psycho.cs.md) (2025–2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [prismatic](@/work/prismatic.cs.md) (2025), [the-psycho](@/work/the-psycho.cs.md) (2025–2026) a [kanec](@/work/kanec.cs.md) (2019–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [meili\_rsex](@/work/meili-rsex.cs.md), [rustler-test](@/work/rustler-test.cs.md) a [rustler\_mix](@/work/rustler-mix.cs.md).
 

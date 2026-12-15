@@ -3,7 +3,7 @@
 title = "MinervaEye"
 description = "MinervaEye: archivní projekt z kategorie Znalosti, hlavní jazyk Swift, 2020–2021; poslední commit 8. května 2021."
 template = "work.html"
-weight = 59
+weight = 60
 updated = "2021-05-08T22:40:45Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/MinervaEye).
 
-Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) (2026) a [reading](@/work/reading.cs.md) (2019).
+Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) (2026), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026) a [reading](@/work/reading.cs.md) (2019).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md), [books](@/work/books.cs.md) a [reading](@/work/reading.cs.md).
 

@@ -3,7 +3,7 @@
 title = "ReadingPhoneNumbersInRealTime"
 description = "Analyze and filter phone numbers from text recognized in live capture, building evidence over time."
 template = "work.html"
-weight = 57
+weight = 58
 updated = "2021-08-12T04:53:59Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 12 August 2021; its la
 
 Its source is on [GitHub](https://github.com/korczis/ReadingPhoneNumbersInRealTime).
 
-Related work in [Knowledge](@/projects/knowledge.md): [MinervaEye](@/work/minervaeye.md) (2020–2021), [reading](@/work/reading.md) (2019), [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026) and [Prismatic Pocket](@/work/prismatic-flipperzero.md) (2026).
+Related work in [Knowledge](@/projects/knowledge.md): [MinervaEye](@/work/minervaeye.md) (2020–2021), [reading](@/work/reading.md) (2019), [Prismatic Pocket](@/work/prismatic-flipperzero.md) (2026) and [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026).
 
 Its dossier, inferred from its files, relates it to [MinervaEye](@/work/minervaeye.md).
 

@@ -4,18 +4,18 @@ title = "Inženýrství AI"
 description = "Dohled nad AI agenty pro programování: jedna politika pro každý nástroj, vymezené úkoly a práce, která projde jen doložená."
 template = "category.html"
 weight = 1
-updated = "2026-12-14T16:06:59Z"
+updated = "2026-12-15T02:34:08Z"
 
 [taxonomies]
-tags = ["Inženýrství AI", "Majordomus", "SIG", "llm", "znojemska-trzni-ochrana"]
+tags = ["Inženýrství AI", "Majordomus", "SIG", "znojemska-trzni-ochrana", "llm"]
 
 [extra]
 category = "ai"
 og_title = "Inženýrství AI: 6 repozitářů."
 og_image = "og/cs-category-ai.png"
 schema = "collection"
-terms = ["ai-agent", "elixir", "javascript", "rust", "mcp", "zola", "webassembly", "rhai", "repository"]
-keywords = ["Inženýrství AI", "Majordomus", "SIG", "llm", "znojemska-trzni-ochrana", "edna", "cognitive-reasoning", "Tomáš Korčák"]
+terms = ["ai-agent", "rust", "elixir", "javascript", "mcp", "zola", "webassembly", "rhai", "repository"]
+keywords = ["Inženýrství AI", "Majordomus", "SIG", "znojemska-trzni-ochrana", "llm", "edna", "cognitive-reasoning", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Dohled nad AI agenty pro programování: jedna politika pro každý nástroj, vymezené úkoly a práce, která projde jen doložená.
 
-Kategorie má 6 repozitářů; nejčastějšími jazyky jsou [Elixir](@/glossary/elixir.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Rust](@/glossary/rust.cs.md). Vybrané projekty: **Majordomus** a **SIG**.
+Kategorie má 6 repozitářů; nejčastějšími jazyky jsou [Rust](@/glossary/rust.cs.md), [Elixir](@/glossary/elixir.cs.md) a [JavaScript](@/glossary/javascript.cs.md). Vybrané projekty: **Majordomus** a **SIG**.
 
 Klíčový pojem: [AI agent](@/glossary/ai-agent.cs.md).
 

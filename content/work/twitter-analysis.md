@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 3 May 2019; its latest
 
 Its source is on [GitHub](https://github.com/korczis/twitter-analysis) and [GitLab](https://gitlab.com/korczis/twitter-analysis).
 
-Related work in [Tools](@/projects/tools.md): [kanec](@/work/kanec.md) (2019), [home](@/work/home.md) (2019), [ts-logger](@/work/ts-logger.md) (2019) and [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018).
+Related work in [Tools](@/projects/tools.md): [home](@/work/home.md) (2019), [ts-logger](@/work/ts-logger.md) (2019), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018) and [bc-apple](@/work/bc-apple.md) (2018).
 
 The dossiers of [Test-Elixir](@/work/test-elixir.md), [github-extractor](@/work/github-extractor.md), [ratnet](@/work/ratnet.md) and [sandbox](@/work/sandbox.md) name it as related.
 

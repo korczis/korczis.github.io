@@ -3,7 +3,7 @@
 title = "kuzu-ex"
 description = "Elixir SDK for KuzuDB with graph schema DSL and query builder, designed for large-scale graph analytics and data exploration."
 template = "work.html"
-weight = 39
+weight = 40
 updated = "2024-11-29T05:06:28Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 24 October 2024; its l
 
 Its source is on [GitLab](https://gitlab.com/korczis/kuzu-ex).
 
-Related work in [Data and GIS](@/projects/data.md): [meili\_rsex](@/work/meili-rsex.md) (2024), [Data Atlas](@/work/data-atlas.md) (2026), [Crisis map](@/work/crisis-map.md) (2026) and [czech-stats](@/work/czech-stats.md) (2020).
+Related work in [Data and GIS](@/projects/data.md): [meili\_rsex](@/work/meili-rsex.md) (2024), [Crisis map](@/work/crisis-map.md) (2026), [Data Atlas](@/work/data-atlas.md) (2026) and [czech-stats](@/work/czech-stats.md) (2020).
 
 Its dossier, inferred from its files, relates it to [rocksdb\_indexer](@/work/rocksdb-indexer.md).
 

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Platforma, která spouští aplikace jako mikro-VM blízko uživatelům, nasazované z Dockerfile."
 aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
-pages = ["work/el-magico-cache.cs.md", "work/korczis-gitlab-io.cs.md", "work/sig.cs.md"]
-related = ["commit", "elixir", "html", "open-source", "repository", "dockerfile", "open-api-spex", "phoenix"]
+pages = ["skills/ownership-analysis.cs.md", "work/el-magico-cache.cs.md", "work/korczis-gitlab-io.cs.md", "work/sig.cs.md"]
+related = ["elixir", "html", "commit", "dockerfile", "open-source", "repository", "ecto", "javascript"]
 og_title = "Fly.io: slovník"
 og_image = "og/cs-glossary-fly-io.png"
 keywords = ["Fly.io", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ Fly.io je součástí 3 mých veřejných repozitářů, od roku 2023 do 2026.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1), [Nástroje](@/projects/tools.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 
-Naposledy: [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [SIG](@/work/sig.cs.md): Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI; [el-magico-cache](@/work/el-magico-cache.cs.md).
+Naposledy: [SIG](@/work/sig.cs.md): Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI; [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md); [el-magico-cache](@/work/el-magico-cache.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

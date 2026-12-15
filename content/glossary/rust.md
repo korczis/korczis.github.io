@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Rust in 37 public repositories, from 2016 to 2026; in 12 of them it is the main language.
+I have written Rust in 37 public repositories, from 2016 to 2026; in 13 of them it is the main language.
 
 What it was for: [Tools](@/projects/tools.md) (12), [Science and visualisation](@/projects/science.md) (6), [Data and GIS](@/projects/data.md) (4) and [Learning and experiments](@/projects/learning.md) (3).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Catharsis as a Service](@/work/catharsis-as-a-service.md): A Sig Nihl / Prismatic digital artifact; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
 8 of these projects run as live sites.
 

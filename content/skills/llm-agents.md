@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "LLM agents: skills"
 og_image = "og/skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "html", "javascript", "flowbite-pro", "github-pages", "shell", "alpine-js", "github-actions", "python", "rust", "tailwind-css"]
+terms = ["skill", "ai-agent", "html", "javascript", "flowbite-pro", "alpine-js", "github-actions", "github-pages", "rust", "shell", "typescript", "webassembly"]
 keywords = ["LLM agents", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [AI agent](@/glossary/ai-agent.md).
 
 Services that draw on it: [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [Shell](@/glossary/shell.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md) and [Python](@/glossary/python.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [Rust](@/glossary/rust.md) and [Shell](@/glossary/shell.md).
 
-Public work whose own words show it: [sig](https://github.com/korczis/sig), [waveglass](https://github.com/korczis/waveglass), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus) and [algoglyph](https://github.com/korczis/algoglyph).
+Public work whose own words show it: [waveglass](https://github.com/korczis/waveglass), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [algoglyph](https://github.com/korczis/algoglyph) and [sig](https://github.com/korczis/sig).
 
 It was applied in client work in Real-estate developer; the use cases below give the principle and the intent, without names or numbers.
 
