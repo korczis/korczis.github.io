@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "1e6e63c5dae80f2e9415b32c11bd60bb629bbd0b3f20ce947267b825588b4f05",
+ "tree": "9a7841ec1dfa31b62fa00167db64ed59215fa3c94dcbcdb3c1ff5926015e51cb",
  "counts": {
-  "objects": 181,
+  "objects": 185,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -19,14 +19,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 93,
+   "rule": 97,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 421,
+  "capabilities": 425,
   "mcp_tools": 220,
-  "mcp_resources": 239,
+  "mcp_resources": 243,
   "http_routes": 224
  },
  "objects": [
@@ -671,6 +671,14 @@
    "path": ".ai/repo/rules/vendor/fleet/rules/capability-exists-on-every-surface.v1.md"
   },
   {
+   "uri": "majordomus://rule/fleet.ci-runs-once-per-change@1",
+   "kind": "rule",
+   "identity": "fleet.ci-runs-once-per-change@1",
+   "title": "A change runs its CI once",
+   "description": "No GitHub workflow of the fleet triggers on pull_request and also on push to branches other than the trunk, so a pull request's head starts one run, not two.",
+   "path": ".ai/repo/rules/vendor/fleet/rules/ci-runs-once-per-change.v1.md"
+  },
+  {
    "uri": "majordomus://rule/fleet.done-means-deployed-and-verified@1",
    "kind": "rule",
    "identity": "fleet.done-means-deployed-and-verified@1",
@@ -685,6 +693,30 @@
    "title": "Every entity of a product's data has its own derived, linked, indexed, explained and interactive page",
    "description": "Every machine, hub node, fleet member, service, record and action a product's data holds gets exactly one route and page, derived from the data and composed from data-driven components, linked from every place that names it, indexed for search engines and the product's own search, served for programs (API, MCP), and as fresh as its source.",
    "path": ".ai/repo/rules/vendor/fleet/rules/every-entity-has-a-page.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/fleet.generated-document-enforces-its-ia@1",
+   "kind": "rule",
+   "identity": "fleet.generated-document-enforces-its-ia@1",
+   "title": "A generated document enforces its information architecture at build time",
+   "description": "A page or document built from data (a decision document, a report, a single-page artifact, a landing that routes readers) gives every entity one anchor, links every mention through one derived linker, derives every count and relation from the data, and refuses to build when an id does not resolve, an entity is an orphan or nothing cites it, a count is typed by hand, or an empty value leaks into the output.",
+   "path": ".ai/repo/rules/vendor/fleet/rules/generated-document-enforces-its-ia.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/fleet.landed-work-names-its-issue@1",
+   "kind": "rule",
+   "identity": "fleet.landed-work-names-its-issue@1",
+   "title": "Landed work names its plan issue, and DONE is proven by a merge Majordomus reads back",
+   "description": "Work that delivers a plan issue is merged from a branch and pull request Majordomus reads as delivering it, and an issue is DONE only when `majordomus plan delivery --at HEAD` reads it as merged, released or deployed, or a shrink-only list names it.",
+   "path": ".ai/repo/rules/vendor/fleet/rules/landed-work-names-its-issue.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/fleet.public-surfaces-stay-modern@1",
+   "kind": "rule",
+   "identity": "fleet.public-surfaces-stay-modern@1",
+   "title": "Every public surface is modernized with every change, and a gate keeps it at the owner's bar",
+   "description": "Pages, Markdown, GitHub Pages sites and landings are brought to the owner's current bar whenever a change touches the repository, and a CI gate (site-audit on the build, again on production) plus a Markdown gate refuse any regression, with a baseline that only shrinks.",
+   "path": ".ai/repo/rules/vendor/fleet/rules/public-surfaces-stay-modern.v1.md"
   },
   {
    "uri": "majordomus://rule/fleet.ui-uses-flowbite-pro@1",
