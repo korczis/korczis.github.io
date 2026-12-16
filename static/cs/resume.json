@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
-    "prismatic-site",
+    "korczis.github.io",
     "sonic-playground",
-    "oscilla"
+    "waveglass"
    ]
   },
   {
@@ -148,8 +148,8 @@
    "url": "https://korczis.github.io/cs/glossary/rust/",
    "keywords": [
     "sig",
-    "prismatic-majordomus",
-    "maze-rs"
+    "maze-rs",
+    "prismatic-majordomus"
    ]
   },
   {
@@ -713,6 +713,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-16T13:37:03Z"
+  "lastModified": "2026-12-16T21:44:16Z"
  }
 }

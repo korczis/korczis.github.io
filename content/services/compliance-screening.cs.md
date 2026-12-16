@@ -14,7 +14,7 @@ icon = "check"
 og_title = "Sankční a PEP prověrky a skuteční majitelé"
 og_image = "og/cs-service-compliance-screening.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "majordomus", "playwright", "tailwind-css", "axe-core", "github-pages"]
+terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "majordomus", "playwright", "tailwind-css", "typescript", "axe-core"]
 keywords = ["Sankční a PEP prověrky a skuteční majitelé", "Sankční a PEP prověrky", "Analýza vlastnictví a vazeb", "Ztotožnění subjektů", "Hodnocení rizik", "Napadnutelná rozhodnutí", "Mapování regulatorní shody", "Tomáš Korčák"]
 
 [[extra.viz]]

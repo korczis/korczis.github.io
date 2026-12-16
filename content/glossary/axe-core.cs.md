@@ -17,7 +17,7 @@ definition = "Engine pro testování přístupnosti, který kontroluje vykreslen
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
 pages = ["services/attack-surface.cs.md", "services/compliance-screening.cs.md", "skills/compliance-mapping.cs.md", "skills/web-automation.cs.md", "work/algoglyph.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md"]
-related = ["html", "javascript", "alpine-js", "flowbite-pro", "github-pages", "github-actions", "playwright", "tailwind-css"]
+related = ["html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "shell", "css", "github-pages"]
 og_title = "axe-core: slovník"
 og_image = "og/cs-glossary-axe-core.png"
 keywords = ["axe-core", "Technologie", "Slovník", "Tomáš Korčák"]

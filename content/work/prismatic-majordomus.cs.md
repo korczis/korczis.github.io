@@ -3,8 +3,8 @@
 title = "Majordomus"
 description = "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen…"
 template = "work.html"
-weight = 22
-updated = "2026-12-14T19:56:14Z"
+weight = 5
+updated = "2026-12-16T18:52:55Z"
 
 [taxonomies]
 tags = ["Inženýrství AI", "Rust", "Shell", "JavaScript"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Majordomus** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (60,8 %), dále [Shell](@/glossary/shell.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>chore(derive): observe the head</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. prosince 2026. Zní „<span data-verbatim>Merge pull request \#3678 from korczis/chore/records-drift-20261215</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [MCP](@/glossary/mcp.cs.md) a [Zola](@/glossary/zola.cs.md).
 

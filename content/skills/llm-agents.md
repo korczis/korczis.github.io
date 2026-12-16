@@ -33,7 +33,7 @@ Services that draw on it: [Decision support and AI agents for analysts](@/servic
 
 Practised with: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md) and [GitHub Pages](@/glossary/github-pages.md).
 
-Public work whose own words show it: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) and [llm](https://gitlab.com/korczis/llm).
+Public work whose own words show it: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026), [llm](https://gitlab.com/korczis/llm) and [prismatic-boxer](https://github.com/korczis/prismatic-boxer).
 
 It was applied in client work in Real-estate developer; the use cases below give the principle and the intent, without names or numbers.
 

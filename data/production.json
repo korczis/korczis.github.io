@@ -1,20 +1,20 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-16T13:37:09.012Z",
+  "measured_at": "2026-12-16T21:44:22.159Z",
   "max_gaps": 1,
   "totals": {
     "live": 19,
     "deploy": {
-      "current": 17,
-      "deploying": 2,
+      "current": 14,
+      "deploying": 5,
       "stale": 0,
       "hand": 0,
       "none": 0,
       "unknown": 0
     },
     "verify": {
-      "verified": 16,
-      "verifying": 0,
+      "verified": 14,
+      "verifying": 2,
       "gap": 1,
       "failed": 2,
       "unrun": 0,
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "8ded34f7e908a681d0fa43d19e4069003ff4cc35",
+      "head": "82623c4056b8dcf03607599baf3f6a1527f11acd",
       "served": "8ded34f7e908a681d0fa43d19e4069003ff4cc35",
       "deploy": {
-        "state": "current",
-        "detail": "production 8ded34f7, trunk master 8ded34f7",
+        "state": "deploying",
+        "detail": "production 8ded34f7, trunk master 82623c40: 5 commit(s) ahead, undeployed since 2026-12-16T18:52:55Z (2 h)",
         "failing": false
       },
       "verify": {
@@ -91,11 +91,11 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "1aef044b6cdfc610b58d882d185a879b653d3be4",
+      "head": "114e6c58fbd6b31a49eab487140616dbdd1b5e54",
       "served": "1aef044b6cdfc610b58d882d185a879b653d3be4",
       "deploy": {
-        "state": "current",
-        "detail": "production 1aef044b (revision.txt), trunk main 1aef044b",
+        "state": "deploying",
+        "detail": "production 1aef044b (revision.txt), trunk main 114e6c58: 28 commit(s) ahead, undeployed since 2026-12-16T19:20:42Z (2 h)",
         "failing": false
       },
       "verify": {
@@ -112,18 +112,18 @@
       "repo": "waveglass",
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
-      "head": "59aef7db938ae1e1598a79384b6e1497c3c4673f",
-      "served": "59aef7db938ae1e1598a79384b6e1497c3c4673f",
+      "head": "ba8055ceb58ba04ec42583152472c502c7e03021",
+      "served": "2972e308bc9dcddc65e512b523558283bdbffa76",
       "deploy": {
-        "state": "current",
-        "detail": "production 59aef7db (revision.txt), trunk main 59aef7db",
+        "state": "deploying",
+        "detail": "production 2972e308 (revision.txt), trunk main ba8055ce: 3 commit(s) ahead, undeployed since 2026-12-16T17:09:30Z (4 h)",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 49708455513) on the served 59aef7db",
+        "state": "verifying",
+        "detail": "Verify production (1 job, run 49811710346) on the served 2972e308: still running",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/49708455513",
+        "run": "https://github.com/korczis/waveglass/actions/runs/49811710346",
         "failing": false
       }
     },
@@ -259,18 +259,18 @@
       "repo": "sonic-playground",
       "source": "https://github.com/korczis/sonic-playground",
       "trunk": "main",
-      "head": "e3214185a9fc10b5888659b60e61fefaf1ea5eac",
-      "served": "4d0a25a6ab67b48115dd757c96ca8fa40ba0abd4",
+      "head": "2e2d571869a94f3af055631753f8dda20dc73ec9",
+      "served": "f738f93384dc51fc1d1562850cb15cc34fae22ec",
       "deploy": {
         "state": "deploying",
-        "detail": "production 4d0a25a6 (revision.txt), trunk main e3214185: 6 commit(s) ahead, undeployed since 2026-12-16T12:12:05Z (1 h)",
+        "detail": "production f738f933 (revision.txt), trunk main 2e2d5718: 8 commit(s) ahead, undeployed since 2026-12-16T12:12:28Z (9 h)",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (6 jobs, run 49627351379) on the served 4d0a25a6",
+        "state": "verifying",
+        "detail": "Verify production (6 jobs, run 49793658527) on the served f738f933: still running",
         "job": "Verify production",
-        "run": "https://github.com/korczis/sonic-playground/actions/runs/49627351379",
+        "run": "https://github.com/korczis/sonic-playground/actions/runs/49793658527",
         "failing": false
       }
     },
@@ -301,18 +301,18 @@
       "repo": "sig",
       "source": "https://github.com/korczis/sig",
       "trunk": "main",
-      "head": "eb8987ca966affecfee7e5642e0fd73b546a0943",
-      "served": "1eb0f8ae9d07dc3c5440ab87d2ebaa7575e19c84",
+      "head": "7fd1809788ad93865025dc9530ad96d3d4bf28ec",
+      "served": "7fd1809788ad93865025dc9530ad96d3d4bf28ec",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 1eb0f8ae (revision.txt), trunk main eb8987ca: 7 commit(s) ahead, undeployed since 2026-12-16T12:52:28Z (0 h)",
+        "state": "current",
+        "detail": "production 7fd18097 (revision.txt), trunk main 7fd18097",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 49788919419) on the served 1eb0f8ae",
+        "detail": "Verify production (1 job, run 49894275171) on the served 7fd18097",
         "job": "Verify production",
-        "run": "https://github.com/korczis/sig/actions/runs/49788919419",
+        "run": "https://github.com/korczis/sig/actions/runs/49894275171",
         "failing": false
       }
     },
@@ -385,11 +385,11 @@
       "repo": "maze-rs",
       "source": "https://github.com/korczis/maze-rs",
       "trunk": "master",
-      "head": "d7e382aa5bd13174ab49eb85a734a4426bd1ded8",
+      "head": "93a44a1b54ca75f047a26abdf4d6f796e068b7b4",
       "served": "d7e382aa5bd13174ab49eb85a734a4426bd1ded8",
       "deploy": {
-        "state": "current",
-        "detail": "production d7e382aa (revision.txt), trunk master d7e382aa",
+        "state": "deploying",
+        "detail": "production d7e382aa (revision.txt), trunk master 93a44a1b: 8 commit(s) ahead, undeployed since 2026-12-16T21:29:35Z (0 h)",
         "failing": false
       },
       "verify": {

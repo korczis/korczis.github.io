@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Rychlý open-source vyhledávač s tolerancí překlepů a filtry, použitý pro fulltext nad sebranými důkazy."
 aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
-pages = ["services/digital-investigation.cs.md", "services/due-diligence.cs.md", "skills/ownership-analysis.cs.md", "work/comtesse.cs.md", "work/gists-search.cs.md", "work/meili-rsex.cs.md", "work/prism.cs.md", "work/sig.cs.md"]
-related = ["elixir", "commit", "html", "javascript", "open-source", "repository", "dockerfile", "python"]
+pages = ["services/digital-investigation.cs.md", "services/due-diligence.cs.md", "work/comtesse.cs.md", "work/gists-search.cs.md", "work/meili-rsex.cs.md", "work/prism.cs.md", "work/sig.cs.md"]
+related = ["commit", "elixir", "open-source", "repository", "html", "javascript", "python", "shell"]
 og_title = "Meilisearch: slovník"
 og_image = "og/cs-glossary-meilisearch.png"
 keywords = ["Meilisearch", "Technologie", "Slovník", "Tomáš Korčák"]

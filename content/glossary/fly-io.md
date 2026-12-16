@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A platform that runs applications as micro-VMs close to their users, deployed from a Dockerfile."
 aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
-pages = ["skills/ownership-analysis.md", "work/el-magico-cache.md", "work/korczis-gitlab-io.md", "work/sig.md"]
-related = ["elixir", "html", "commit", "dockerfile", "open-source", "repository", "ecto", "javascript"]
+pages = ["work/el-magico-cache.md", "work/korczis-gitlab-io.md", "work/sig.md"]
+related = ["commit", "elixir", "html", "open-source", "repository", "dockerfile", "open-api-spex", "phoenix"]
 og_title = "Fly.io: glossary"
 og_image = "og/glossary-fly-io.png"
 keywords = ["Fly.io", "Technology", "Glossary", "Tomas Korcak"]

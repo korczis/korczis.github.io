@@ -3,7 +3,7 @@
 title = "Majordomus reel"
 description = "A promo reel rendered entirely from code. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 15
+weight = 17
 updated = "2026-12-15T15:35:36Z"
 
 [taxonomies]

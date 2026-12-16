@@ -1199,6 +1199,35 @@
           ]
         },
         {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 9.2,
+          "via": [
+            "code",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "clap",
+            "serde",
+            "Travis CI"
+          ]
+        },
+        {
           "name": "oscilla",
           "title": "Oscilla",
           "url": "https://github.com/korczis/oscilla",
@@ -1369,7 +1398,7 @@
           "created": "2026-12-11",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 32.3,
+          "share": 36.4,
           "via": [
             "code"
           ],
@@ -1453,7 +1482,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-16",
           "primary": true,
-          "share": 73.7,
+          "share": 74.1,
           "via": [
             "primary",
             "code",
@@ -1908,35 +1937,6 @@
             "Meilisearch",
             "GitHub API",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "maze-rs",
-          "title": "maze-rs",
-          "url": "https://github.com/korczis/maze-rs",
-          "work": true,
-          "slug": "maze-rs",
-          "site": "https://korczis.github.io/maze-rs/",
-          "category": "science",
-          "description": "Maze for Programmers (Rust)",
-          "summary": "Maze generation algorithms from the book, in Rust.",
-          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
-          "created": "2016-11-11",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": 9.2,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "clap",
-            "serde",
-            "Travis CI"
           ]
         },
         {
@@ -3847,7 +3847,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-16",
           "primary": true,
-          "share": 73.9,
+          "share": 73.8,
           "via": [
             "primary",
             "code",
@@ -3994,7 +3994,7 @@
           "created": "2026-12-11",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 8.5,
+          "share": 8.2,
           "via": [
             "code"
           ],
@@ -6997,7 +6997,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 13.3,
+          "share": 13.2,
           "via": [
             "code",
             "files"
@@ -7025,6 +7025,37 @@
             "WebAssembly",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-16",
+          "primary": true,
+          "share": 89.8,
+          "via": [
+            "primary",
+            "code",
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "clap",
+            "serde",
+            "Travis CI"
           ]
         },
         {
@@ -7123,7 +7154,7 @@
           "created": "2026-12-11",
           "pushed": "2026-12-16",
           "primary": true,
-          "share": 44.3,
+          "share": 39.7,
           "via": [
             "primary",
             "code",
@@ -7298,37 +7329,6 @@
             "GitLab CI",
             "GitLab Pages",
             "Fly.io"
-          ]
-        },
-        {
-          "name": "maze-rs",
-          "title": "maze-rs",
-          "url": "https://github.com/korczis/maze-rs",
-          "work": true,
-          "slug": "maze-rs",
-          "site": "https://korczis.github.io/maze-rs/",
-          "category": "science",
-          "description": "Maze for Programmers (Rust)",
-          "summary": "Maze generation algorithms from the book, in Rust.",
-          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
-          "created": "2016-11-11",
-          "pushed": "2026-12-13",
-          "primary": true,
-          "share": 89.8,
-          "via": [
-            "primary",
-            "code",
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "clap",
-            "serde",
-            "Travis CI"
           ]
         },
         {
@@ -8264,7 +8264,7 @@
           "created": "2026-12-11",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 2.5,
+          "share": 2.1,
           "via": [
             "code"
           ],
@@ -8347,7 +8347,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 16.9,
+          "share": 16.2,
           "via": [
             "code",
             "stack"
@@ -9229,7 +9229,7 @@
           "created": "2026-12-11",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 6,
+          "share": 8.2,
           "via": [
             "code"
           ],
@@ -10772,6 +10772,34 @@
           ]
         },
         {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 1,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "clap",
+            "serde",
+            "Travis CI"
+          ]
+        },
+        {
           "name": "oscilla",
           "title": "Oscilla",
           "url": "https://github.com/korczis/oscilla",
@@ -10905,7 +10933,7 @@
           "created": "2026-12-11",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 5,
+          "share": 4.2,
           "via": [
             "code"
           ],
@@ -10987,7 +11015,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 8,
+          "share": 8.5,
           "via": [
             "code"
           ],
@@ -11444,34 +11472,6 @@
             "GitLab CI",
             "GitLab Pages",
             "Fly.io"
-          ]
-        },
-        {
-          "name": "maze-rs",
-          "title": "maze-rs",
-          "url": "https://github.com/korczis/maze-rs",
-          "work": true,
-          "slug": "maze-rs",
-          "site": "https://korczis.github.io/maze-rs/",
-          "category": "science",
-          "description": "Maze for Programmers (Rust)",
-          "summary": "Maze generation algorithms from the book, in Rust.",
-          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
-          "created": "2016-11-11",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": 1,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "clap",
-            "serde",
-            "Travis CI"
           ]
         },
         {
@@ -21502,7 +21502,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 1.4,
+          "share": 1.5,
           "via": [
             "code",
             "files"
@@ -26242,7 +26242,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 1,
+          "share": 1.1,
           "via": [
             "code"
           ],
@@ -28024,7 +28024,7 @@
           "summary": "Maze generation algorithms from the book, in Rust.",
           "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
           "created": "2016-11-11",
-          "pushed": "2026-12-13",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -35216,7 +35216,7 @@
           "summary": "Maze generation algorithms from the book, in Rust.",
           "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
           "created": "2016-11-11",
-          "pushed": "2026-12-13",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -35409,7 +35409,7 @@
           "summary": "Maze generation algorithms from the book, in Rust.",
           "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
           "created": "2016-11-11",
-          "pushed": "2026-12-13",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [

@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-16T13:28:19Z",
-  "index": "2026-12-16T13:37:03Z"
+  "snapshot": "2026-12-16T21:36:11Z",
+  "index": "2026-12-16T21:44:16Z"
  },
  "pages": [
   {
@@ -5854,14 +5854,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "sig",
+    "maze-rs",
     "sonic-playground",
-    "crisis-map",
-    "korczis.github.io",
+    "sig",
     "algoglyph",
+    "prismatic-majordomus",
     "waveglass",
-    "homenet-public",
-    "znojemska-trzni-ochrana"
+    "korczis.github.io",
+    "crisis-map"
    ]
   },
   {
@@ -15440,14 +15440,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "sig",
+    "maze-rs",
     "sonic-playground",
-    "crisis-map",
-    "korczis.github.io",
+    "sig",
     "algoglyph",
+    "prismatic-majordomus",
     "waveglass",
-    "homenet-public",
-    "znojemska-trzni-ochrana"
+    "korczis.github.io",
+    "crisis-map"
    ]
   },
   {
@@ -19969,8 +19969,92 @@
    "gitlab": null,
    "site": "https://korczis.github.io/sig/",
    "created": "2026-12-11T14:26:51Z",
-   "active": "2026-12-16T13:19:02Z",
-   "last_commit": "2026-12-16T12:56:15Z",
+   "active": "2026-12-16T21:34:43Z",
+   "last_commit": "2026-12-16T20:13:58Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-16T21:32:16Z",
+   "last_commit": "2026-12-16T19:21:00Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "maze-rs",
+   "description": "Maze for Programmers (Rust)",
+   "language": "Rust",
+   "category": "science",
+   "page": "https://korczis.github.io/work/maze-rs/",
+   "pages": {
+    "en": "https://korczis.github.io/work/maze-rs/",
+    "cs": "https://korczis.github.io/cs/work/maze-rs/"
+   },
+   "github": "https://github.com/korczis/maze-rs",
+   "gitlab": "https://gitlab.com/korczis/maze-rs",
+   "site": "https://korczis.github.io/maze-rs/",
+   "created": "2016-11-11T16:45:18Z",
+   "active": "2026-12-16T21:29:35Z",
+   "last_commit": "2026-12-16T21:29:35Z",
+   "period": 12,
+   "archive": false,
+   "stars": 8,
+   "supervised": false
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-16T21:29:12Z",
+   "last_commit": "2026-12-16T13:38:15Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "sonic-playground",
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "language": "JavaScript",
+   "category": "media",
+   "page": "https://korczis.github.io/work/sonic-playground/",
+   "pages": {
+    "en": "https://korczis.github.io/work/sonic-playground/",
+    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
+   },
+   "github": "https://github.com/korczis/sonic-playground",
+   "gitlab": null,
+   "site": "https://korczis.github.io/sonic-playground/",
+   "created": "2026-11-12T00:48:36Z",
+   "active": "2026-12-16T21:28:26Z",
+   "last_commit": "2026-12-16T21:28:25Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -19990,11 +20074,53 @@
    "gitlab": null,
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-16T13:03:47Z",
-   "last_commit": "2026-12-14T19:56:14Z",
+   "active": "2026-12-16T20:38:02Z",
+   "last_commit": "2026-12-16T18:52:55Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/prismatic-boxer/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-boxer/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
+   },
+   "github": "https://github.com/korczis/prismatic-boxer",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "created": "2026-12-06T16:52:20Z",
+   "active": "2026-12-16T19:16:11Z",
+   "last_commit": "2026-12-15T18:12:56Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/waveglass/",
+   "pages": {
+    "en": "https://korczis.github.io/work/waveglass/",
+    "cs": "https://korczis.github.io/cs/work/waveglass/"
+   },
+   "github": "https://github.com/korczis/waveglass",
+   "gitlab": null,
+   "site": "https://korczis.github.io/waveglass/",
+   "created": "2026-12-13T20:59:22Z",
+   "active": "2026-12-16T17:14:09Z",
+   "last_commit": "2026-12-16T17:09:30Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -20019,48 +20145,6 @@
    "supervised": true
   },
   {
-   "name": "sonic-playground",
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "language": "JavaScript",
-   "category": "media",
-   "page": "https://korczis.github.io/work/sonic-playground/",
-   "pages": {
-    "en": "https://korczis.github.io/work/sonic-playground/",
-    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
-   },
-   "github": "https://github.com/korczis/sonic-playground",
-   "gitlab": null,
-   "site": "https://korczis.github.io/sonic-playground/",
-   "created": "2026-11-12T00:48:36Z",
-   "active": "2026-12-16T12:34:36Z",
-   "last_commit": "2026-12-16T12:12:28Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-16T12:22:49Z",
-   "last_commit": "2026-12-16T09:42:15Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "oscilla",
    "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
    "language": "JavaScript",
@@ -20079,48 +20163,6 @@
    "period": 12,
    "archive": false,
    "stars": 2,
-   "supervised": true
-  },
-  {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/waveglass/",
-   "pages": {
-    "en": "https://korczis.github.io/work/waveglass/",
-    "cs": "https://korczis.github.io/cs/work/waveglass/"
-   },
-   "github": "https://github.com/korczis/waveglass",
-   "gitlab": null,
-   "site": "https://korczis.github.io/waveglass/",
-   "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-16T12:14:17Z",
-   "last_commit": "2026-12-16T03:15:23Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/prismatic-boxer/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-boxer/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
-   },
-   "github": "https://github.com/korczis/prismatic-boxer",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "created": "2026-12-06T16:52:20Z",
-   "active": "2026-12-16T12:12:41Z",
-   "last_commit": "2026-12-15T18:12:56Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -20164,27 +20206,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-16T10:03:39Z",
-   "last_commit": "2026-12-16T10:02:24Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "homenet-public",
@@ -20416,27 +20437,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "maze-rs",
-   "description": "Maze for Programmers (Rust)",
-   "language": "Rust",
-   "category": "science",
-   "page": "https://korczis.github.io/work/maze-rs/",
-   "pages": {
-    "en": "https://korczis.github.io/work/maze-rs/",
-    "cs": "https://korczis.github.io/cs/work/maze-rs/"
-   },
-   "github": "https://github.com/korczis/maze-rs",
-   "gitlab": "https://gitlab.com/korczis/maze-rs",
-   "site": "https://korczis.github.io/maze-rs/",
-   "created": "2016-11-11T16:45:18Z",
-   "active": "2026-12-13T22:08:20Z",
-   "last_commit": "2026-12-13T22:06:58Z",
-   "period": 12,
-   "archive": false,
-   "stars": 8,
-   "supervised": false
   },
   {
    "name": "csv2psql",

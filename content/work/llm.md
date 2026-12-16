@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 20 August 2026; its la
 
 Its source is on [GitLab](https://gitlab.com/korczis/llm).
 
-Related work in [AI engineering](@/projects/ai.md): [Majordomus](@/work/prismatic-majordomus.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026), [SIG](@/work/sig.md) (2026) and [edna](@/work/edna.md) (2025).
+Related work in [AI engineering](@/projects/ai.md): [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026), [Majordomus](@/work/prismatic-majordomus.md) (2026), [SIG](@/work/sig.md) (2026) and [edna](@/work/edna.md) (2025).
 
 Its dossier, inferred from its files, relates it to [Gists search](@/work/gists-search.md), [Majordomus](@/work/prismatic-majordomus.md) and [SIG](@/work/sig.md).
 

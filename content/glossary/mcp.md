@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The Model Context Protocol: an open protocol through which AI applications reach tools and data."
 aliases = ["model-context-protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
-pages = ["_index.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "projects/systems.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/ownership-analysis.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/homenet-public.md", "work/prismatic-majordomus.md", "work/sig.md"]
-related = ["javascript", "elixir", "ai-agent", "html", "repository", "shell", "github-pages", "rust"]
+pages = ["_index.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "projects/systems.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/homenet-public.md", "work/prismatic-majordomus.md", "work/sig.md"]
+related = ["javascript", "ai-agent", "elixir", "repository", "shell", "github-pages", "html", "rust"]
 og_title = "MCP: glossary"
 og_image = "og/glossary-mcp.png"
 keywords = ["MCP", "Technology", "Glossary", "Tomas Korcak"]

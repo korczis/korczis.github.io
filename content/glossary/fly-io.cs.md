@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Platforma, která spouští aplikace jako mikro-VM blízko uživatelům, nasazované z Dockerfile."
 aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
-pages = ["skills/ownership-analysis.cs.md", "work/el-magico-cache.cs.md", "work/korczis-gitlab-io.cs.md", "work/sig.cs.md"]
-related = ["elixir", "html", "commit", "dockerfile", "open-source", "repository", "ecto", "javascript"]
+pages = ["work/el-magico-cache.cs.md", "work/korczis-gitlab-io.cs.md", "work/sig.cs.md"]
+related = ["commit", "elixir", "html", "open-source", "repository", "dockerfile", "open-api-spex", "phoenix"]
 og_title = "Fly.io: slovník"
 og_image = "og/cs-glossary-fly-io.png"
 keywords = ["Fly.io", "Technologie", "Slovník", "Tomáš Korčák"]

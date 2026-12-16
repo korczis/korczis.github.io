@@ -14,7 +14,7 @@ icon = "lock"
 og_title = "Digitální forenzní analýza a zajištění důkazů"
 og_image = "og/cs-service-digital-forensics.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "lean", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "javascript", "html", "github-pages", "playwright", "tailwind-css", "github-actions", "python", "shell", "alpine-js", "css"]
+terms = ["service", "elixir", "postgresql", "lean", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "javascript", "html", "github-pages", "playwright", "python", "shell", "tailwind-css", "github-actions", "rust", "alpine-js"]
 keywords = ["Digitální forenzní analýza a zajištění důkazů", "Forenzní analýza webu a médií", "Řetězec úschovy důkazů", "Infrastrukturní OSINT", "Auditní stopa", "Analýza narativů a reputace", "Spolehlivost zdrojů", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -34,9 +34,9 @@ Každý surový sběr zahashovat a zřetězit do úložiště jen pro zápis, ud
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Playwright](@/glossary/playwright.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Python](@/glossary/python.cs.md) a [Shell](@/glossary/shell.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [GitHub Actions](@/glossary/github-actions.cs.md).
 
-Její dovednosti dokládá 11 veřejných repozitářů (11 vlastními slovy).
+Její dovednosti dokládá 12 veřejných repozitářů (12 vlastními slovy).
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

@@ -14,7 +14,7 @@ icon = "check"
 og_title = "Sanctions, PEP and beneficial-ownership screening"
 og_image = "og/service-compliance-screening.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "majordomus", "playwright", "tailwind-css", "axe-core", "github-pages"]
+terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "majordomus", "playwright", "tailwind-css", "typescript", "axe-core"]
 keywords = ["Sanctions, PEP and beneficial-ownership screening", "Sanctions and PEP screening", "Ownership and link analysis", "Entity resolution", "Risk scoring", "Contestable decisions", "Regulatory compliance mapping", "Tomas Korcak"]
 
 [[extra.viz]]

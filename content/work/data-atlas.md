@@ -3,7 +3,7 @@
 title = "Data Atlas"
 description = "A searchable catalogue of GIS and geodata sources (Czech)."
 template = "work.html"
-weight = 12
+weight = 14
 updated = "2026-12-15T15:58:51Z"
 
 [taxonomies]

@@ -3,7 +3,7 @@
 title = "osint-case-ratcliffe-moscow-2026"
 description = "osint-case-ratcliffe-moscow-2026: projekt z kategorie Bezpečnost a OSINT, hlavní jazyk HTML, poslední commit 15. prosince 2026."
 template = "work.html"
-weight = 9
+weight = 11
 updated = "2026-12-15T19:31:47Z"
 
 [taxonomies]

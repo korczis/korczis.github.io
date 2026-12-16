@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The distributed database built into Erlang/OTP: tables of Erlang terms, in memory or on disk, replicated across nodes with transactions."
 aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
-pages = ["skills/ownership-analysis.md", "work/edna.md", "work/sig.md"]
-related = ["elixir", "ai-agent", "commit", "dockerfile", "ecto", "fly-io", "html", "javascript"]
+pages = ["work/edna.md", "work/sig.md"]
+related = ["ai-agent", "commit", "elixir", "open-source", "phoenix", "postgresql", "repository", "dockerfile"]
 og_title = "Mnesia: glossary"
 og_image = "og/glossary-mnesia.png"
 keywords = ["Mnesia", "Technology", "Glossary", "Tomas Korcak"]

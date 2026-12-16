@@ -3,7 +3,7 @@
 title = "vomaste.cz"
 description = "vomaste.cz: a project in Tools, main language JavaScript, last commit on 14 December 2026."
 template = "work.html"
-weight = 18
+weight = 20
 updated = "2026-12-14T21:08:41Z"
 
 [taxonomies]
