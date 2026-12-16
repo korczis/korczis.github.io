@@ -13,7 +13,7 @@ skill = "audit-trail"
 og_title = "Auditní stopa: dovednosti"
 og_image = "og/cs-skill-audit-trail.png"
 schema = "skill"
-terms = ["skill", "audit-trail", "html", "javascript", "playwright", "python", "shell", "tailwind-css", "github-pages", "postgresql", "alpine-js", "css"]
+terms = ["skill", "audit-trail", "html", "javascript", "playwright", "tailwind-css", "github-pages", "alpine-js", "flowbite-pro", "github-actions", "python", "shell"]
 keywords = ["Auditní stopa", "Digitální forenzní analýza a zajištění důkazů", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ Pojem, na kterém stojí: [Auditní stopa](@/glossary/audit-trail.cs.md).
 
 Služby, které z ní čerpají: [Digitální forenzní analýza a zajištění důkazů](@/services/digital-forensics.cs.md), [Podpora rozhodování a AI agenti pro analytiky](@/services/decision-support-ai.cs.md) a [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md) a [PostgreSQL](@/glossary/postgresql.cs.md).
+Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Playwright](@/glossary/playwright.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md) a [GitHub Actions](@/glossary/github-actions.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-site](https://github.com/korczis/prismatic-site), [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service), [llm](https://gitlab.com/korczis/llm) a [sig](https://github.com/korczis/sig).
+Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-site](https://github.com/korczis/prismatic-site), [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service), [llm](https://gitlab.com/korczis/llm) a [algoglyph](https://github.com/korczis/algoglyph).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí a Finanční a investiční skupina; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

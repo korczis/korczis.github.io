@@ -4,7 +4,7 @@ title = "SIG"
 description = "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte…"
 template = "work.html"
 weight = 3
-updated = "2026-12-15T22:39:47Z"
+updated = "2026-12-16T01:58:14Z"
 
 [taxonomies]
 tags = ["Inženýrství AI", "Rust", "JavaScript", "TypeScript"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**SIG** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (44,8 %), dále [JavaScript](@/glossary/javascript.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Shell](@/glossary/shell.cs.md).
+**SIG** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (44,3 %), dále [JavaScript](@/glossary/javascript.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 15. prosince 2026. Zní „<span data-verbatim>Merge pull request \#29 from korczis/records/close-i016-i017-i019-i023</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. prosince 2026. Zní „<span data-verbatim>Merge pull request \#30 from korczis/records/close-i019-i023</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [WebAssembly](@/glossary/webassembly.cs.md), [Rhai](@/glossary/rhai.cs.md) a [MCP](@/glossary/mcp.cs.md).
 

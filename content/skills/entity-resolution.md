@@ -13,7 +13,7 @@ skill = "entity-resolution"
 og_title = "Entity resolution: skills"
 og_image = "og/skill-entity-resolution.png"
 schema = "skill"
-terms = ["skill", "record-linkage", "html", "javascript", "python", "dockerfile", "majordomus", "postgresql", "shell", "typescript", "alpine-js", "claude-api"]
+terms = ["skill", "record-linkage", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "majordomus", "playwright", "python", "tailwind-css", "typescript"]
 keywords = ["Entity resolution", "Corporate and counterparty due diligence", "Digital investigation and OSINT dossiers", "Sanctions, PEP and beneficial-ownership screening", "Insolvency, litigation and register change monitoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [Entity resolution](@/glossary/record-linkage.md).
 
 Services that draw on it: [Corporate and counterparty due diligence](@/services/due-diligence.md), [Digital investigation and OSINT dossiers](@/services/digital-investigation.md), [Sanctions, PEP and beneficial-ownership screening](@/services/compliance-screening.md) and [Insolvency, litigation and register change monitoring](@/services/continuous-monitoring.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md), [Dockerfile](@/glossary/dockerfile.md), [Majordomus](@/glossary/majordomus.md), [PostgreSQL](@/glossary/postgresql.md), [Shell](@/glossary/shell.md) and [TypeScript](@/glossary/typescript.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Majordomus](@/glossary/majordomus.md), [Playwright](@/glossary/playwright.md) and [Python](@/glossary/python.md).
 
-Public work whose own words show it: [sig](https://github.com/korczis/sig).
+Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

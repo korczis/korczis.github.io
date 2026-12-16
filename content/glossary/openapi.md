@@ -17,7 +17,7 @@ definition = "A standard, language-neutral description of an HTTP interface: its
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
 pages = ["interfaces.md", "services/compliance-screening.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/prismatic-majordomus.md"]
-related = ["flowbite-pro", "html", "javascript", "mcp", "css", "elixir", "github-pages", "shell"]
+related = ["flowbite-pro", "github-pages", "html", "javascript", "mcp", "css", "elixir", "tailwind-css"]
 og_title = "OpenAPI: glossary"
 og_image = "og/glossary-openapi.png"
 keywords = ["OpenAPI", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ OpenAPI is part of 2 of my public repositories, from 2026 to 2026.
 
 What it was for: [AI engineering](@/projects/ai.md) (1) and [Data and GIS](@/projects/data.md) (1).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
+Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
 2 of these projects run as live sites.
 

@@ -44,7 +44,7 @@ Phoenix is part of 24 of my public repositories, from 2016 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (9), [Web](@/projects/web.md) (4), [Data and GIS](@/projects/data.md) (3) and [AI engineering](@/projects/ai.md) (2).
 
-Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [kanec](@/work/kanec.md); [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.
+Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [kanec](@/work/kanec.md).
 
 2 of these projects run as live sites.
 

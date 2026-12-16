@@ -3,7 +3,7 @@
 title = "Prismatic BoxER"
 description = "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku…"
 template = "work.html"
-weight = 9
+weight = 10
 updated = "2026-12-15T18:12:56Z"
 
 [taxonomies]

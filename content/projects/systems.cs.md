@@ -4,7 +4,7 @@ title = "Systémy a infrastruktura"
 description = "Servery, clustery a potrubí pod softwarem: neměnné hostitele, zpracování paketů, embedded desky a nasazování."
 template = "category.html"
 weight = 7
-updated = "2026-12-15T17:40:55Z"
+updated = "2026-12-16T01:30:49Z"
 
 [taxonomies]
 tags = ["Systémy a infrastruktura", "homenet", "docks", "gh-exec-3000", "server-archlinux"]

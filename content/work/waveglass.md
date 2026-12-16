@@ -3,8 +3,8 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 6
-updated = "2026-12-15T21:07:21Z"
+weight = 2
+updated = "2026-12-16T03:15:23Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "JavaScript", "Python", "HTML"]
@@ -17,7 +17,7 @@ og_description = "waveglass: Science and visualisation in JavaScript, Python and
 og_image = "og/work-waveglass.png"
 schema = "project"
 keywords = ["waveglass", "Science and visualisation", "JavaScript", "Python", "HTML", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "python", "html", "shell", "css", "rust", "webassembly", "apache-echarts", "flowbite-pro", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
+terms = ["javascript", "python", "html", "css", "shell", "rust", "webassembly", "apache-echarts", "flowbite-pro", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (70.4 %), with [Python](@/glossary/python.md), [HTML](@/glossary/html.md) and [Shell](@/glossary/shell.md).
+**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (73.7 %), with [Python](@/glossary/python.md), [HTML](@/glossary/html.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>Merge pull request \#16 from korczis/feature/site-bar</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>fix(test): the live IQ rate is the median of five one-second readings</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rust](@/glossary/rust.md), [WebAssembly](@/glossary/webassembly.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

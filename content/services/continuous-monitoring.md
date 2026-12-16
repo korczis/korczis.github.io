@@ -14,7 +14,7 @@ icon = "clock"
 og_title = "Insolvency, litigation and register change monitoring"
 og_image = "og/service-continuous-monitoring.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "phoenix", "postgresql", "insolvency", "change-detection", "public-registry", "record-linkage", "orchestration", "risk-assessment", "javascript", "html", "flowbite-pro", "alpine-js", "dockerfile", "github-actions", "python", "claude-api", "fastapi", "majordomus"]
+terms = ["service", "elixir", "broadway", "phoenix", "postgresql", "insolvency", "change-detection", "public-registry", "record-linkage", "orchestration", "risk-assessment", "javascript", "html", "flowbite-pro", "alpine-js", "github-actions", "tailwind-css", "claude-api", "dockerfile", "fastapi", "majordomus"]
 keywords = ["Insolvency, litigation and register change monitoring", "Insolvency monitoring", "Continuous monitoring", "Registry intelligence", "Entity resolution", "Orchestration", "Risk scoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [Insolvency monitoring](@/skills/insolvency-monitoring
 
 It is built with [Elixir](@/glossary/elixir.md), [Broadway](@/glossary/broadway.md), [Phoenix](@/glossary/phoenix.md) and [PostgreSQL](@/glossary/postgresql.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md), [GitHub Actions](@/glossary/github-actions.md), [Python](@/glossary/python.md) and [Claude API](@/glossary/claude-api.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Claude API](@/glossary/claude-api.md) and [Dockerfile](@/glossary/dockerfile.md).
 
 6 public repositories show its skills (6 by their own words).
 

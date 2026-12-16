@@ -3,8 +3,8 @@
 title = "korczis.github.io"
 description = "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 16. prosince 2026."
 template = "work.html"
-weight = 1
-updated = "2026-12-16T00:11:15Z"
+weight = 5
+updated = "2026-12-16T00:21:44Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Shell"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **korczis.github.io** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (66,2 %), dále [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. prosince 2024; poslední [commit](@/glossary/commit.cs.md) je z 16. prosince 2026. Zní „<span data-verbatim>Merge pull request \#81 from korczis/fix/deployed-full-sha</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. prosince 2024; poslední [commit](@/glossary/commit.cs.md) je z 16. prosince 2026. Zní „<span data-verbatim>chore(data): refresh the snapshot and the index</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/korczis.github.io).
 

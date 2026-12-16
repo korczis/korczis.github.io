@@ -17,7 +17,7 @@ definition = "Standardní, na jazyce nezávislý popis HTTP rozhraní: jeho cest
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
 pages = ["interfaces.cs.md", "services/compliance-screening.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/prismatic-majordomus.cs.md"]
-related = ["flowbite-pro", "html", "javascript", "mcp", "css", "elixir", "github-pages", "shell"]
+related = ["flowbite-pro", "github-pages", "html", "javascript", "mcp", "css", "elixir", "tailwind-css"]
 og_title = "OpenAPI: slovník"
 og_image = "og/cs-glossary-openapi.png"
 keywords = ["OpenAPI", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ OpenAPI je součástí 2 mých veřejných repozitářů, od roku 2026 do 2026.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1) a [Data a GIS](@/projects/data.cs.md) (1).
 
-Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.
+Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.
 
 2 z těchto projektů běží jako živé weby.
 

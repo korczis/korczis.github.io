@@ -1023,7 +1023,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 8,
+          "share": 8.4,
           "via": [
             "code"
           ],
@@ -1050,6 +1050,71 @@
             "WebAssembly",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "crisis-map",
+          "title": "Crisis map",
+          "url": "https://github.com/korczis/crisis-map",
+          "work": true,
+          "slug": "crisis-map",
+          "site": "https://korczis.github.io/crisis-map/",
+          "category": "data",
+          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
+          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
+          "created": "2026-09-08",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 30,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "PostGIS",
+            "MCP",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Nominatim",
+            "Leaflet",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "OpenAPI"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-16",
+          "primary": true,
+          "share": 65.5,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
           ]
         },
         {
@@ -1140,6 +1205,48 @@
           ]
         },
         {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 32.3,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
+          ]
+        },
+        {
           "name": "sonic-playground",
           "title": "Sonic Playground",
           "url": "https://github.com/korczis/sonic-playground",
@@ -1179,6 +1286,39 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-16",
+          "primary": true,
+          "share": 73.7,
+          "via": [
+            "primary",
+            "code",
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Rust",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP"
           ]
         },
         {
@@ -1255,42 +1395,6 @@
           ]
         },
         {
-          "name": "crisis-map",
-          "title": "Crisis map",
-          "url": "https://github.com/korczis/crisis-map",
-          "work": true,
-          "slug": "crisis-map",
-          "site": "https://korczis.github.io/crisis-map/",
-          "category": "data",
-          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
-          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
-          "created": "2026-09-08",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 30,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "JavaScript",
-            "CSS",
-            "HTML",
-            "PostGIS",
-            "MCP",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Nominatim",
-            "Leaflet",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "OpenAPI"
-          ]
-        },
-        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -1322,35 +1426,6 @@
             "Tailwind CSS",
             "Playwright",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-15",
-          "primary": true,
-          "share": 65.5,
-          "via": [
-            "primary",
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP"
           ]
         },
         {
@@ -1600,81 +1675,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 32.6,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-15",
-          "primary": true,
-          "share": 70.4,
-          "via": [
-            "primary",
-            "code",
-            "stack"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Rust",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP"
           ]
         },
         {
@@ -3847,7 +3847,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-16",
           "primary": true,
-          "share": 74,
+          "share": 73.9,
           "via": [
             "primary",
             "code",
@@ -3878,6 +3878,76 @@
             "WebAssembly",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 33.9,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
+          ]
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 8.5,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
           ]
         },
         {
@@ -3955,34 +4025,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 33.9,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP"
           ]
         },
         {
@@ -4091,48 +4133,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 8.6,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
           ]
         },
         {
@@ -5157,6 +5157,87 @@
       ],
       "repos": [
         {
+          "name": "crisis-map",
+          "title": "Crisis map",
+          "url": "https://github.com/korczis/crisis-map",
+          "work": true,
+          "slug": "crisis-map",
+          "site": "https://korczis.github.io/crisis-map/",
+          "category": "data",
+          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
+          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
+          "created": "2026-09-08",
+          "pushed": "2026-12-16",
+          "primary": true,
+          "share": 66.8,
+          "via": [
+            "primary",
+            "code",
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "PostGIS",
+            "MCP",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Nominatim",
+            "Leaflet",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "OpenAPI"
+          ]
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
+          ]
+        },
+        {
           "name": "sonic-playground",
           "title": "Sonic Playground",
           "url": "https://github.com/korczis/sonic-playground",
@@ -5194,45 +5275,6 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "crisis-map",
-          "title": "Crisis map",
-          "url": "https://github.com/korczis/crisis-map",
-          "work": true,
-          "slug": "crisis-map",
-          "site": "https://korczis.github.io/crisis-map/",
-          "category": "data",
-          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
-          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
-          "created": "2026-09-08",
-          "pushed": "2026-12-15",
-          "primary": true,
-          "share": 66.8,
-          "via": [
-            "primary",
-            "code",
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "JavaScript",
-            "CSS",
-            "HTML",
-            "PostGIS",
-            "MCP",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Nominatim",
-            "Leaflet",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "OpenAPI"
           ]
         },
         {
@@ -5308,48 +5350,6 @@
             "Playwright",
             "axe-core",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
           ]
         },
         {
@@ -6997,7 +6997,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-16",
           "primary": false,
-          "share": 13.5,
+          "share": 13.3,
           "via": [
             "code",
             "files"
@@ -7074,6 +7074,83 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": true,
+          "share": 44.3,
+          "via": [
+            "primary",
+            "code",
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Rust",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP"
           ]
         },
         {
@@ -7185,83 +7262,6 @@
             "Alpine.js",
             "Flowbite Pro",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": true,
-          "share": 44.8,
-          "via": [
-            "primary",
-            "code",
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Rust",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP"
           ]
         },
         {
@@ -8214,6 +8214,48 @@
       ],
       "repos": [
         {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 2.5,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
+          ]
+        },
+        {
           "name": "sonic-playground",
           "title": "Sonic Playground",
           "url": "https://github.com/korczis/sonic-playground",
@@ -8252,6 +8294,38 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 16.9,
+          "via": [
+            "code",
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Rust",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP"
           ]
         },
         {
@@ -8512,80 +8586,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 2.6,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 18,
-          "via": [
-            "code",
-            "stack"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Rust",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP"
           ]
         },
         {
@@ -9139,6 +9139,48 @@
           ]
         },
         {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 6,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
+          ]
+        },
+        {
           "name": "sonic-playground",
           "title": "Sonic Playground",
           "url": "https://github.com/korczis/sonic-playground",
@@ -9395,48 +9437,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 5.4,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
           ]
         },
         {
@@ -10657,6 +10657,42 @@
           ]
         },
         {
+          "name": "crisis-map",
+          "title": "Crisis map",
+          "url": "https://github.com/korczis/crisis-map",
+          "work": true,
+          "slug": "crisis-map",
+          "site": "https://korczis.github.io/crisis-map/",
+          "category": "data",
+          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
+          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
+          "created": "2026-09-08",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 1,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "PostGIS",
+            "MCP",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Nominatim",
+            "Leaflet",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "OpenAPI"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -10743,6 +10779,48 @@
           ]
         },
         {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 5,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
+          ]
+        },
+        {
           "name": "sonic-playground",
           "title": "Sonic Playground",
           "url": "https://github.com/korczis/sonic-playground",
@@ -10780,6 +10858,37 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 8,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Rust",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP"
           ]
         },
         {
@@ -10854,42 +10963,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "crisis-map",
-          "title": "Crisis map",
-          "url": "https://github.com/korczis/crisis-map",
-          "work": true,
-          "slug": "crisis-map",
-          "site": "https://korczis.github.io/crisis-map/",
-          "category": "data",
-          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
-          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
-          "created": "2026-09-08",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 1,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "JavaScript",
-            "CSS",
-            "HTML",
-            "PostGIS",
-            "MCP",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Nominatim",
-            "Leaflet",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "OpenAPI"
           ]
         },
         {
@@ -11136,79 +11209,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 5.1,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 10.6,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Rust",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP"
           ]
         },
         {
@@ -12150,6 +12150,42 @@
       ],
       "repos": [
         {
+          "name": "crisis-map",
+          "title": "Crisis map",
+          "url": "https://github.com/korczis/crisis-map",
+          "work": true,
+          "slug": "crisis-map",
+          "site": "https://korczis.github.io/crisis-map/",
+          "category": "data",
+          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
+          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
+          "created": "2026-09-08",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": 1.7,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "PostGIS",
+            "MCP",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Nominatim",
+            "Leaflet",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "OpenAPI"
+          ]
+        },
+        {
           "name": "astronomists",
           "title": "astronomists",
           "url": "https://github.com/korczis/astronomists",
@@ -12219,42 +12255,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "crisis-map",
-          "title": "Crisis map",
-          "url": "https://github.com/korczis/crisis-map",
-          "work": true,
-          "slug": "crisis-map",
-          "site": "https://korczis.github.io/crisis-map/",
-          "category": "data",
-          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
-          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
-          "created": "2026-09-08",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 1.7,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "JavaScript",
-            "CSS",
-            "HTML",
-            "PostGIS",
-            "MCP",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Nominatim",
-            "Leaflet",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "OpenAPI"
           ]
         },
         {
@@ -14266,7 +14266,7 @@
           "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
           "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -15447,6 +15447,42 @@
           ]
         },
         {
+          "name": "crisis-map",
+          "title": "Crisis map",
+          "url": "https://github.com/korczis/crisis-map",
+          "work": true,
+          "slug": "crisis-map",
+          "site": "https://korczis.github.io/crisis-map/",
+          "category": "data",
+          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
+          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
+          "created": "2026-09-08",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "PostGIS",
+            "MCP",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Nominatim",
+            "Leaflet",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "OpenAPI"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -15574,6 +15610,37 @@
           ]
         },
         {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Rust",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP"
+          ]
+        },
+        {
           "name": "astronomists",
           "title": "astronomists",
           "url": "https://github.com/korczis/astronomists",
@@ -15643,42 +15710,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "crisis-map",
-          "title": "Crisis map",
-          "url": "https://github.com/korczis/crisis-map",
-          "work": true,
-          "slug": "crisis-map",
-          "site": "https://korczis.github.io/crisis-map/",
-          "category": "data",
-          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
-          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
-          "created": "2026-09-08",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "JavaScript",
-            "CSS",
-            "HTML",
-            "PostGIS",
-            "MCP",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Nominatim",
-            "Leaflet",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "OpenAPI"
           ]
         },
         {
@@ -15861,37 +15892,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Rust",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP"
           ]
         },
         {
@@ -16124,6 +16124,42 @@
           ]
         },
         {
+          "name": "crisis-map",
+          "title": "Crisis map",
+          "url": "https://github.com/korczis/crisis-map",
+          "work": true,
+          "slug": "crisis-map",
+          "site": "https://korczis.github.io/crisis-map/",
+          "category": "data",
+          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
+          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
+          "created": "2026-09-08",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "PostGIS",
+            "MCP",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Nominatim",
+            "Leaflet",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "OpenAPI"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -16320,42 +16356,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "crisis-map",
-          "title": "Crisis map",
-          "url": "https://github.com/korczis/crisis-map",
-          "work": true,
-          "slug": "crisis-map",
-          "site": "https://korczis.github.io/crisis-map/",
-          "category": "data",
-          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
-          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
-          "created": "2026-09-08",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "JavaScript",
-            "CSS",
-            "HTML",
-            "PostGIS",
-            "MCP",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Nominatim",
-            "Leaflet",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "OpenAPI"
           ]
         },
         {
@@ -17553,6 +17553,34 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -17680,30 +17708,34 @@
           ]
         },
         {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
           "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "topic"
           ],
-          "supervised": false,
+          "supervised": true,
           "uses": [
             "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
+            "Python",
+            "HTML",
+            "Rust",
+            "WebAssembly",
             "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
             "MCP"
           ]
         },
@@ -17852,38 +17884,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Rust",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP"
           ]
         },
         {
@@ -18994,6 +18994,48 @@
           ]
         },
         {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
+          ]
+        },
+        {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
           "url": "https://github.com/korczis/kompendium-epistemicke-anihilace",
@@ -19068,48 +19110,6 @@
             "Flowbite Pro",
             "Python",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
           ]
         },
         {
@@ -19196,6 +19196,42 @@
       ],
       "repos": [
         {
+          "name": "crisis-map",
+          "title": "Crisis map",
+          "url": "https://github.com/korczis/crisis-map",
+          "work": true,
+          "slug": "crisis-map",
+          "site": "https://korczis.github.io/crisis-map/",
+          "category": "data",
+          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
+          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
+          "created": "2026-09-08",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "PostGIS",
+            "MCP",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Nominatim",
+            "Leaflet",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "OpenAPI"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -19239,42 +19275,6 @@
             "GitHub Actions",
             "GitHub Pages"
           ]
-        },
-        {
-          "name": "crisis-map",
-          "title": "Crisis map",
-          "url": "https://github.com/korczis/crisis-map",
-          "work": true,
-          "slug": "crisis-map",
-          "site": "https://korczis.github.io/crisis-map/",
-          "category": "data",
-          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
-          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
-          "created": "2026-09-08",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "JavaScript",
-            "CSS",
-            "HTML",
-            "PostGIS",
-            "MCP",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Nominatim",
-            "Leaflet",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "OpenAPI"
-          ]
         }
       ],
       "engagements": []
@@ -19310,6 +19310,71 @@
         }
       ],
       "repos": [
+        {
+          "name": "crisis-map",
+          "title": "Crisis map",
+          "url": "https://github.com/korczis/crisis-map",
+          "work": true,
+          "slug": "crisis-map",
+          "site": "https://korczis.github.io/crisis-map/",
+          "category": "data",
+          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
+          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
+          "created": "2026-09-08",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "JavaScript",
+            "CSS",
+            "HTML",
+            "PostGIS",
+            "MCP",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Nominatim",
+            "Leaflet",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "OpenAPI"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -19358,71 +19423,6 @@
           ]
         },
         {
-          "name": "crisis-map",
-          "title": "Crisis map",
-          "url": "https://github.com/korczis/crisis-map",
-          "work": true,
-          "slug": "crisis-map",
-          "site": "https://korczis.github.io/crisis-map/",
-          "category": "data",
-          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-          "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
-          "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
-          "created": "2026-09-08",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "JavaScript",
-            "CSS",
-            "HTML",
-            "PostGIS",
-            "MCP",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Nominatim",
-            "Leaflet",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "OpenAPI"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP"
-          ]
-        },
-        {
           "name": "sig",
           "title": "SIG",
           "url": "https://github.com/korczis/sig",
@@ -19434,7 +19434,7 @@
           "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
           "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -19477,7 +19477,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -19550,7 +19550,7 @@
           "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
           "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
           "created": "2026-09-08",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -19572,6 +19572,48 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "OpenAPI"
+          ]
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
           ]
         },
         {
@@ -19636,48 +19678,6 @@
             "PostgreSQL",
             "Cowboy",
             "webpack"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
           ]
         },
         {
@@ -20317,7 +20317,7 @@
           "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
           "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
           "created": "2026-09-08",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -21589,7 +21589,7 @@
           "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
           "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -23436,7 +23436,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -23622,7 +23622,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -25172,7 +25172,7 @@
           "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
           "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
           "created": "2026-09-08",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -25194,6 +25194,48 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "OpenAPI"
+          ]
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
           ]
         },
         {
@@ -25225,48 +25267,6 @@
             "PostgreSQL",
             "Cowboy",
             "webpack"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
           ]
         },
         {
@@ -26047,7 +26047,7 @@
           "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
           "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -30791,7 +30791,7 @@
           "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
           "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
           "created": "2026-09-08",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -30813,6 +30813,48 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "OpenAPI"
+          ]
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
           ]
         },
         {
@@ -30844,48 +30886,6 @@
             "PostgreSQL",
             "Cowboy",
             "webpack"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
           ]
         },
         {
@@ -35844,7 +35844,7 @@
           "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
           "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
           "created": "2026-09-08",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -38983,7 +38983,7 @@
           "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
           "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -41697,7 +41697,7 @@
           "summary": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
           "summary_cs": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
           "created": "2026-09-08",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -42318,7 +42318,7 @@
           "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
           "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -42506,7 +42506,7 @@
           "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
           "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -44295,7 +44295,7 @@
           "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
           "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
           "created": "2026-12-11",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [
@@ -44444,6 +44444,81 @@
           ]
         },
         {
+          "name": "sig",
+          "title": "SIG",
+          "url": "https://github.com/korczis/sig",
+          "work": true,
+          "slug": "sig",
+          "site": "https://korczis.github.io/sig/",
+          "category": "ai",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
+          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
+          "created": "2026-12-11",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "TypeScript",
+            "Shell",
+            "HTML",
+            "Python",
+            "WebAssembly",
+            "Rhai",
+            "MCP",
+            "Majordomus",
+            "Elixir",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Oban",
+            "OpenApiSpex",
+            "Mnesia",
+            "Meilisearch",
+            "Dockerfile",
+            "Fly.io"
+          ]
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "work": true,
+          "slug": "waveglass",
+          "site": "https://korczis.github.io/waveglass/",
+          "category": "science",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
+          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-16",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "Python",
+            "HTML",
+            "Rust",
+            "WebAssembly",
+            "Apache ECharts",
+            "Flowbite Pro",
+            "Software-defined radio",
+            "MCP"
+          ]
+        },
+        {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
           "url": "https://github.com/korczis/kompendium-epistemicke-anihilace",
@@ -44513,81 +44588,6 @@
             "Alpine.js",
             "Flowbite Pro",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "url": "https://github.com/korczis/sig",
-          "work": true,
-          "slug": "sig",
-          "site": "https://korczis.github.io/sig/",
-          "category": "ai",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "summary": "Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.",
-          "summary_cs": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.",
-          "created": "2026-12-11",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "TypeScript",
-            "Shell",
-            "HTML",
-            "Python",
-            "WebAssembly",
-            "Rhai",
-            "MCP",
-            "Majordomus",
-            "Elixir",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Oban",
-            "OpenApiSpex",
-            "Mnesia",
-            "Meilisearch",
-            "Dockerfile",
-            "Fly.io"
-          ]
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "work": true,
-          "slug": "waveglass",
-          "site": "https://korczis.github.io/waveglass/",
-          "category": "science",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
-          "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "Python",
-            "HTML",
-            "Rust",
-            "WebAssembly",
-            "Apache ECharts",
-            "Flowbite Pro",
-            "Software-defined radio",
-            "MCP"
           ]
         }
       ],
@@ -45712,7 +45712,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "primary": false,
           "share": null,
           "via": [

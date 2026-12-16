@@ -13,7 +13,7 @@ skill = "policy-as-code"
 og_title = "Policy as code: skills"
 og_image = "og/skill-policy-as-code.png"
 schema = "skill"
-terms = ["skill", "policy-as-code", "javascript", "html", "flowbite-pro", "github-pages", "tailwind-css", "apache-echarts", "shell", "alpine-js", "playwright", "python"]
+terms = ["skill", "policy-as-code", "javascript", "html", "flowbite-pro", "github-pages", "tailwind-css", "apache-echarts", "shell", "alpine-js", "playwright", "github-actions"]
 keywords = ["Policy as code", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]

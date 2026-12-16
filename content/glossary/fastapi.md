@@ -17,7 +17,7 @@ definition = "A Python web framework for HTTP APIs, typed with Pydantic models t
 aliases = []
 reference = { title = "FastAPI documentation", url = "https://fastapi.tiangolo.com/" }
 pages = ["services/continuous-monitoring.md", "services/due-diligence.md", "services/m-and-a.md", "skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/risk-scoring.md", "work/openttd-prismatic-bridge.md", "_index.md"]
-related = ["alpine-js", "dockerfile", "flowbite-pro", "html", "javascript", "claude-api", "github-actions", "skill"]
+related = ["alpine-js", "dockerfile", "flowbite-pro", "html", "javascript", "github-actions", "claude-api", "skill"]
 og_title = "FastAPI: glossary"
 og_image = "og/glossary-fastapi.png"
 keywords = ["FastAPI", "Technology", "Glossary", "Tomas Korcak"]

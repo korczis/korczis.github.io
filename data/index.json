@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-16T00:20:16Z",
+ "generated_at": "2026-12-16T10:01:12Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-16T00:20:16Z",
+  "measured_at": "2026-12-16T10:01:12Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-16T00:11:53Z",
+   "pushed_at": "2026-12-16T09:42:15Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -641,7 +641,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-09-08T00:27:41Z",
-   "pushed_at": "2026-12-15T21:35:03Z",
+   "pushed_at": "2026-12-16T02:45:23Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1431,9 +1431,9 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-15T17:40:55Z",
+   "pushed_at": "2026-12-16T01:30:49Z",
    "archived": false,
-   "share": 0.96,
+   "share": 0.93,
    "hosts": {
     "github": "https://github.com/korczis/homenet-public"
    },
@@ -1682,9 +1682,9 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-16T00:11:18Z",
+   "pushed_at": "2026-12-16T00:23:13Z",
    "archived": false,
-   "share": 0.88,
+   "share": 0.87,
    "hosts": {
     "github": "https://github.com/korczis/korczis.github.io"
    },
@@ -2513,7 +2513,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-16T00:03:24Z",
+   "pushed_at": "2026-12-16T09:12:52Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -2888,7 +2888,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-15T23:39:44Z",
+   "pushed_at": "2026-12-16T09:22:02Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3191,7 +3191,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-16T00:12:41Z",
+   "pushed_at": "2026-12-16T00:25:45Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3517,7 +3517,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-15T21:07:21Z",
+   "pushed_at": "2026-12-16T03:15:25Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4483,34 +4483,22 @@
   }
  ],
  "by_category": {
-  "media": 8,
   "science": 14,
-  "web": 15,
   "ai": 6,
   "data": 49,
+  "systems": 18,
+  "media": 8,
+  "web": 15,
   "security": 6,
   "knowledge": 6,
-  "systems": 18,
   "tools": 62,
   "libraries": 6,
   "learning": 21
  },
  "categories": {
-  "media": {
-   "repos": 8,
-   "sites": 4,
-   "top_language": "JavaScript",
-   "since": "2015"
-  },
   "science": {
    "repos": 14,
    "sites": 5,
-   "top_language": "JavaScript",
-   "since": "2014"
-  },
-  "web": {
-   "repos": 15,
-   "sites": 1,
    "top_language": "JavaScript",
    "since": "2014"
   },
@@ -4526,6 +4514,24 @@
    "top_language": "JavaScript",
    "since": "2014"
   },
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
+  },
+  "media": {
+   "repos": 8,
+   "sites": 4,
+   "top_language": "JavaScript",
+   "since": "2015"
+  },
+  "web": {
+   "repos": 15,
+   "sites": 1,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
   "security": {
    "repos": 6,
    "sites": 2,
@@ -4536,12 +4542,6 @@
    "repos": 6,
    "sites": 2,
    "top_language": "Swift",
-   "since": "2013"
-  },
-  "systems": {
-   "repos": 18,
-   "sites": 2,
-   "top_language": "Shell",
    "since": "2013"
   },
   "tools": {
@@ -4760,9 +4760,9 @@
    "Dockerfile": 1
   },
   "2026": {
-   "JavaScript": 8,
    "TypeScript": 2,
    "Rust": 2,
+   "JavaScript": 8,
    "Elixir": 3,
    "HTML": 2,
    "C": 1,
@@ -4776,16 +4776,16 @@
     "repos": 47,
     "evidence": [
      {
+      "name": "waveglass",
+      "url": "https://github.com/korczis/waveglass"
+     },
+     {
+      "name": "homenet-public",
+      "url": "https://github.com/korczis/homenet-public"
+     },
+     {
       "name": "sonic-playground",
       "url": "https://github.com/korczis/sonic-playground"
-     },
-     {
-      "name": "korczis.github.io",
-      "url": "https://github.com/korczis/korczis.github.io"
-     },
-     {
-      "name": "znojemska-trzni-ochrana",
-      "url": "https://github.com/korczis/znojemska-trzni-ochrana"
      }
     ]
    },
@@ -4830,12 +4830,12 @@
     "repos": 13,
     "evidence": [
      {
-      "name": "prismatic-majordomus",
-      "url": "https://github.com/korczis/prismatic-majordomus"
-     },
-     {
       "name": "sig",
       "url": "https://github.com/korczis/sig"
+     },
+     {
+      "name": "prismatic-majordomus",
+      "url": "https://github.com/korczis/prismatic-majordomus"
      },
      {
       "name": "maze-rs",
@@ -5432,25 +5432,12 @@
  "recent": {
   "size": 100,
   "from": "2018-12-04T11:45:51Z",
-  "to": "2026-12-16T00:12:41Z",
+  "to": "2026-12-16T09:42:15Z",
   "mix": {
-   "media": {
-    "JavaScript": 2,
-    "HTML": 1,
-    "Python": 1,
-    "Dockerfile": 1,
-    "Elixir": 1
-   },
    "science": {
     "TypeScript": 2,
     "JavaScript": 2,
     "Rust": 1,
-    "Elixir": 1
-   },
-   "web": {
-    "JavaScript": 2,
-    "CSS": 3,
-    "HTML": 2,
     "Elixir": 1
    },
    "ai": {
@@ -5466,6 +5453,25 @@
     "Shell": 1,
     "Unspecified": 4
    },
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 5,
+    "Unspecified": 2
+   },
+   "media": {
+    "JavaScript": 2,
+    "HTML": 1,
+    "Python": 1,
+    "Dockerfile": 1,
+    "Elixir": 1
+   },
+   "web": {
+    "JavaScript": 2,
+    "CSS": 3,
+    "HTML": 2,
+    "Elixir": 1
+   },
    "security": {
     "HTML": 1,
     "JavaScript": 1
@@ -5475,12 +5481,6 @@
     "C": 1,
     "Swift": 2,
     "Unspecified": 1
-   },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 5,
-    "Unspecified": 2
    },
    "tools": {
     "Elixir": 8,
@@ -5504,24 +5504,6 @@
  },
  "repos": [
   {
-   "name": "sonic-playground",
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-16T00:12:41Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/sonic-playground"
-   },
-   "site": "https://korczis.github.io/sonic-playground/",
-   "supervised": true,
-   "category": "media",
-   "curated": true
-  },
-  {
    "name": "algoglyph",
    "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
    "language": "TypeScript",
@@ -5541,7 +5523,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-16T00:11:53Z",
+   "pushed_at": "2026-12-16T09:42:15Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5553,37 +5535,29 @@
    "curated": true
   },
   {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
+   "name": "sig",
+   "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+   "language": "Rust",
    "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
+    "knowledge-base",
     "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
+    "mcp",
+    "rhai",
+    "rust",
+    "webassembly"
    ],
    "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-16T00:11:18Z",
+   "created_at": "2026-12-11T14:26:51Z",
+   "pushed_at": "2026-12-16T09:22:02Z",
    "archived": false,
-   "share": 0.88,
+   "share": 1,
    "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
+    "github": "https://github.com/korczis/sig"
    },
-   "site": null,
+   "site": "https://korczis.github.io/sig/",
    "supervised": true,
-   "category": "web",
-   "curated": false
+   "category": "ai",
+   "curated": true
   },
   {
    "name": "prismatic-majordomus",
@@ -5612,7 +5586,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-16T00:03:24Z",
+   "pushed_at": "2026-12-16T09:12:52Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5621,67 +5595,6 @@
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "supervised": true,
    "category": "ai",
-   "curated": true
-  },
-  {
-   "name": "sig",
-   "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-   "language": "Rust",
-   "topics": [
-    "knowledge-base",
-    "majordomus",
-    "mcp",
-    "rhai",
-    "rust",
-    "webassembly"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-15T23:39:44Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/sig"
-   },
-   "site": "https://korczis.github.io/sig/",
-   "supervised": true,
-   "category": "ai",
-   "curated": true
-  },
-  {
-   "name": "znojemska-trzni-ochrana",
-   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-10T21:46:41Z",
-   "pushed_at": "2026-12-15T21:40:57Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/znojemska-trzni-ochrana"
-   },
-   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
-   "supervised": true,
-   "category": "ai",
-   "curated": false
-  },
-  {
-   "name": "crisis-map",
-   "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-   "language": "Elixir",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-09-08T00:27:41Z",
-   "pushed_at": "2026-12-15T21:35:03Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/crisis-map"
-   },
-   "site": "https://korczis.github.io/crisis-map/",
-   "supervised": false,
-   "category": "data",
    "curated": true
   },
   {
@@ -5700,7 +5613,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-15T21:07:21Z",
+   "pushed_at": "2026-12-16T03:15:25Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5710,6 +5623,111 @@
    "supervised": true,
    "category": "science",
    "curated": true
+  },
+  {
+   "name": "crisis-map",
+   "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+   "language": "Elixir",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-09-08T00:27:41Z",
+   "pushed_at": "2026-12-16T02:45:23Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/crisis-map"
+   },
+   "site": "https://korczis.github.io/crisis-map/",
+   "supervised": false,
+   "category": "data",
+   "curated": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-16T01:30:49Z",
+   "archived": false,
+   "share": 0.93,
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
+   "curated": true
+  },
+  {
+   "name": "sonic-playground",
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-12T00:48:36Z",
+   "pushed_at": "2026-12-16T00:25:45Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/sonic-playground"
+   },
+   "site": "https://korczis.github.io/sonic-playground/",
+   "supervised": true,
+   "category": "media",
+   "curated": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-16T00:23:13Z",
+   "archived": false,
+   "share": 0.87,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
+  },
+  {
+   "name": "znojemska-trzni-ochrana",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-10T21:46:41Z",
+   "pushed_at": "2026-12-15T21:40:57Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/znojemska-trzni-ochrana"
+   },
+   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+   "supervised": true,
+   "category": "ai",
+   "curated": false
   },
   {
    "name": "osint-case-ratcliffe-moscow-2026",
@@ -5849,24 +5867,6 @@
    "site": "https://korczis.github.io/catharsis-as-a-service/",
    "supervised": true,
    "category": "media",
-   "curated": true
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-15T17:40:55Z",
-   "archived": false,
-   "share": 0.96,
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
    "curated": true
   },
   {

@@ -17,7 +17,7 @@ definition = "Webový framework v Pythonu pro HTTP API, typovaný modely Pydanti
 aliases = []
 reference = { title = "FastAPI documentation", url = "https://fastapi.tiangolo.com/" }
 pages = ["services/continuous-monitoring.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/ai-transformation.cs.md", "skills/data-room.cs.md", "skills/document-extraction.cs.md", "skills/insolvency-monitoring.cs.md", "skills/knowledge-graph.cs.md", "skills/m-and-a-screening.cs.md", "skills/market-intelligence.cs.md", "skills/risk-scoring.cs.md", "work/openttd-prismatic-bridge.cs.md", "_index.cs.md"]
-related = ["alpine-js", "dockerfile", "flowbite-pro", "html", "javascript", "claude-api", "github-actions", "skill"]
+related = ["alpine-js", "dockerfile", "flowbite-pro", "html", "javascript", "github-actions", "claude-api", "skill"]
 og_title = "FastAPI: slovník"
 og_image = "og/cs-glossary-fastapi.png"
 keywords = ["FastAPI", "Technologie", "Slovník", "Tomáš Korčák"]

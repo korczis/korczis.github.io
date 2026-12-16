@@ -3,7 +3,7 @@
 title = "Crisis map"
 description = "Incident reports, normalised, geocoded and mapped."
 template = "work.html"
-weight = 5
+weight = 7
 updated = "2026-12-15T21:35:03Z"
 
 [taxonomies]

@@ -17,7 +17,7 @@ definition = "Běhové prostředí, které servíruje otevřené jazykové model
 aliases = []
 reference = { title = "Ollama", url = "https://ollama.com/" }
 pages = ["services/decision-support-ai.cs.md", "services/reputation-intelligence.cs.md"]
-related = ["claude-api", "decision-support-system", "elixir", "flowbite-pro", "github-actions", "html", "javascript", "majordomus"]
+related = ["claude-api", "decision-support-system", "elixir", "flowbite-pro", "github-actions", "html", "javascript", "phoenix"]
 og_title = "Ollama: slovník"
 og_image = "og/cs-glossary-ollama.png"
 keywords = ["Ollama", "Technologie", "Slovník", "Tomáš Korčák"]

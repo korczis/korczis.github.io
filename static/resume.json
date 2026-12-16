@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "sonic-playground",
-    "korczis.github.io",
-    "znojemska-trzni-ochrana"
+    "waveglass",
+    "homenet-public",
+    "sonic-playground"
    ]
   },
   {
@@ -147,8 +147,8 @@
    "name": "Rust",
    "url": "https://korczis.github.io/glossary/rust/",
    "keywords": [
-    "prismatic-majordomus",
     "sig",
+    "prismatic-majordomus",
     "maze-rs"
    ]
   },
@@ -713,6 +713,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-16T00:20:16Z"
+  "lastModified": "2026-12-16T10:01:12Z"
  }
 }

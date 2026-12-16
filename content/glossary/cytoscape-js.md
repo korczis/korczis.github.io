@@ -17,7 +17,7 @@ definition = "A library for drawing and analysing graphs (networks of nodes and 
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
 pages = ["projects/knowledge.md", "services/digital-investigation.md", "stack.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/prismatic-majordomus.md"]
-related = ["flowbite-pro", "apache-echarts", "python", "alpine-js", "github-pages", "html", "javascript", "p5-js"]
+related = ["flowbite-pro", "apache-echarts", "python", "tailwind-css", "alpine-js", "github-pages", "html", "javascript"]
 og_title = "Cytoscape.js: glossary"
 og_image = "og/glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technology", "Glossary", "Tomas Korcak"]
