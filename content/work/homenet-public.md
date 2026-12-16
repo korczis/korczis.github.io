@@ -3,8 +3,8 @@
 title = "homenet"
 description = "A home and lab network generated from one inventory, published pseudonymised."
 template = "work.html"
-weight = 1
-updated = "2026-12-15T00:26:32Z"
+weight = 7
+updated = "2026-12-16T01:30:49Z"
 
 [taxonomies]
 tags = ["Systems and infrastructure", "JavaScript", "TypeScript", "CSS"]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**homenet** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (65.4 %), with [TypeScript](@/glossary/typescript.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
+**homenet** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (65.5 %), with [TypeScript](@/glossary/typescript.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Next.js](@/glossary/nextjs.md), [React](@/glossary/react.md), [ECharts](@/glossary/apache-echarts.md) and [MCP](@/glossary/mcp.md).
 
@@ -41,4 +41,4 @@ Its source is on [GitHub](https://github.com/korczis/homenet-public).
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [gh-exec-3000](@/work/gh-exec-3000.md) (2022), [server-archlinux](@/work/server-archlinux.md) (2019), [zdeny-docker](@/work/zdeny-docker.md) (2019) and [server-atomic](@/work/server-atomic.md) (2019).
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 23 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 27 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

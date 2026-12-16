@@ -3,7 +3,7 @@
 title = "csv2psql"
 description = "Převádí CSV na příkazy insert nebo update pro PostgreSQL."
 template = "work.html"
-weight = 21
+weight = 23
 updated = "2026-12-13T22:07:03Z"
 
 [taxonomies]

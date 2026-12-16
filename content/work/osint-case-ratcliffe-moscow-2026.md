@@ -3,21 +3,21 @@
 title = "osint-case-ratcliffe-moscow-2026"
 description = "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit"
 template = "work.html"
-weight = 26
-updated = "2026-08-26T22:32:53Z"
+weight = 9
+updated = "2026-12-15T19:31:47Z"
 
 [taxonomies]
-tags = ["Security and OSINT", "HTML", "Python", "Shell"]
+tags = ["Security and OSINT", "HTML", "JavaScript", "Python"]
 
 [extra]
 repo = "osint-case-ratcliffe-moscow-2026"
 seo_title = "osint-case-ratcliffe-moscow-2026, 2026 · Tomas Korcak"
 og_title = "osint-case-ratcliffe-moscow-2026: Open-source intelligence assessment of the CIA…"
-og_description = "osint-case-ratcliffe-moscow-2026: Security and OSINT in HTML, Python and Shell, 2026, active in the last 12 months. Source on GitHub. 1 star. Live site."
+og_description = "osint-case-ratcliffe-moscow-2026: Security and OSINT in HTML, JavaScript and Python, 2026, active in the last 12 months. Source on GitHub. 1 star. Live site."
 og_image = "og/work-osint-case-ratcliffe-moscow-2026.png"
 schema = "project"
-keywords = ["osint-case-ratcliffe-moscow-2026", "Security and OSINT", "HTML", "Python", "Shell", "claude-code", "intelligence-analysis", "open-source-intelligence", "osint", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["html", "python", "shell", "just", "claude-code", "jq", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+keywords = ["osint-case-ratcliffe-moscow-2026", "Security and OSINT", "HTML", "JavaScript", "Python", "claude-code", "intelligence-analysis", "open-source-intelligence", "osint", "2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["html", "javascript", "python", "css", "shell", "just", "claude-code", "jq", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["data-atlas", "gists-search", "prismatic-site", "vomaste.cz"]
 
 [[extra.viz]]
@@ -39,18 +39,18 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**osint-case-ratcliffe-moscow-2026** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [HTML](@/glossary/html.md) (74 %), with [Python](@/glossary/python.md), [Shell](@/glossary/shell.md) and [Just](@/glossary/just.md).
+**osint-case-ratcliffe-moscow-2026** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [HTML](@/glossary/html.md) (48.2 %), with [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 26 August 2026; its latest [commit](@/glossary/commit.md) is from 26 August 2026. It reads “<span data-verbatim>fix(site): claim pages for object-shaped findings (gdelt\_sweep)</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 26 August 2026; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>Merge pull request \#1 from korczis/feature/site-bar</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/osint-case-ratcliffe-moscow-2026/>.
 
 Its source is on [GitHub](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
-Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [zlown](@/work/zlown.md) (2016), [magic](@/work/magic.md) (2017) and [peacemaker](@/work/peacemaker.md) (2014).
+Related work in [Security and OSINT](@/projects/security.md): [Prismatic site](@/work/prismatic-site.md) (2026), [magic](@/work/magic.md) (2017), [zlown](@/work/zlown.md) (2016) and [peacemaker](@/work/peacemaker.md) (2014).
 
 Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [Gists search](@/work/gists-search.md) and [vomaste.cz](@/work/vomaste-cz.md).
 
 The dossiers of [Prismatic site](@/work/prismatic-site.md) and [vomaste.cz](@/work/vomaste-cz.md) name it as related.
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 10 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 15 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

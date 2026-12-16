@@ -14,7 +14,7 @@ icon = "puzzle"
 og_title = "Decision support and AI agents for analysts"
 og_image = "og/service-decision-support-ai.png"
 schema = "service"
-terms = ["service", "elixir", "mcp", "claude-api", "ollama", "phoenix", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "javascript", "html", "flowbite-pro", "tailwind-css", "shell", "github-actions", "alpine-js", "python", "github-pages", "playwright"]
+terms = ["service", "elixir", "mcp", "claude-api", "ollama", "phoenix", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "javascript", "html", "flowbite-pro", "shell", "alpine-js", "github-actions", "python", "tailwind-css", "github-pages", "playwright"]
 keywords = ["Decision support and AI agents for analysts", "LLM agents", "Decision support", "Contestable decisions", "AI transformation", "Orchestration", "Document extraction", "Audit trail", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,9 +34,9 @@ It draws on these skills: [LLM agents](@/skills/llm-agents.md), [Decision suppor
 
 It is built with [Elixir](@/glossary/elixir.md), [MCP](@/glossary/mcp.md), [Claude API](@/glossary/claude-api.md), [Ollama](@/glossary/ollama.md) and [Phoenix](@/glossary/phoenix.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Shell](@/glossary/shell.md), [GitHub Actions](@/glossary/github-actions.md), [Alpine.js](@/glossary/alpine-js.md) and [Python](@/glossary/python.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Shell](@/glossary/shell.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Python](@/glossary/python.md) and [Tailwind CSS](@/glossary/tailwind-css.md).
 
-17 public repositories show its skills (17 by their own words).
+16 public repositories show its skills (16 by their own words).
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

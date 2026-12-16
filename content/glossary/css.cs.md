@@ -16,8 +16,8 @@ kind = "language"
 definition = "Stylový jazyk webu: rozvržení, barvy a typografie HTML."
 aliases = []
 reference = { title = "MDN Web Docs: CSS", url = "https://developer.mozilla.org/en-US/docs/Web/CSS" }
-pages = ["projects/web.cs.md", "services/attack-surface.cs.md", "skills/change-monitoring.cs.md", "skills/compliance-mapping.cs.md", "skills/due-diligence.cs.md", "skills/web-automation.cs.md", "work/annasabatova-cz.cs.md", "work/apollocrawler-com.cs.md", "work/astronomists.cs.md", "work/astudo.cs.md", "work/bubbler.cs.md", "work/catharsis-as-a-service.cs.md", "work/craftsmen.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/czech-stats.cs.md", "work/dj-schnapps.cs.md", "work/gooddata-graphql.cs.md", "work/gooddata-rails-app.cs.md", "work/homenet-public.cs.md", "work/hydra.cs.md", "work/kanec.cs.md", "work/korczis-com.cs.md", "work/korczis-github-com.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/lethe-it.cs.md", "work/majordomus-reel.cs.md", "work/maze.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md", "work/nestravenkam.cs.md", "work/oscilla.cs.md", "work/pavian-eu.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/prismatic.cs.md", "work/rest-hello-world-benchmark.cs.md", "work/solr-core-minimal.cs.md", "work/sonic-playground.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["javascript", "repository", "commit", "open-source", "html", "shell", "github-pages", "elixir"]
+pages = ["projects/web.cs.md", "services/attack-surface.cs.md", "services/digital-forensics.cs.md", "services/reputation-intelligence.cs.md", "skills/change-monitoring.cs.md", "skills/decision-support.cs.md", "skills/due-diligence.cs.md", "skills/narrative-analysis.cs.md", "skills/osint-investigation.cs.md", "skills/registry-intelligence.cs.md", "skills/web-automation.cs.md", "work/annasabatova-cz.cs.md", "work/apollocrawler-com.cs.md", "work/astronomists.cs.md", "work/astudo.cs.md", "work/bubbler.cs.md", "work/catharsis-as-a-service.cs.md", "work/craftsmen.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/czech-stats.cs.md", "work/dj-schnapps.cs.md", "work/gooddata-graphql.cs.md", "work/gooddata-rails-app.cs.md", "work/homenet-public.cs.md", "work/hydra.cs.md", "work/kanec.cs.md", "work/korczis-com.cs.md", "work/korczis-github-com.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/lethe-it.cs.md", "work/majordomus-reel.cs.md", "work/maze.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md", "work/nestravenkam.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/pavian-eu.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/prismatic.cs.md", "work/rest-hello-world-benchmark.cs.md", "work/solr-core-minimal.cs.md", "work/sonic-playground.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["javascript", "repository", "commit", "open-source", "html", "shell", "elixir", "github-pages"]
 og_title = "CSS: slovník"
 og_image = "og/cs-glossary-css.png"
 keywords = ["CSS", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-CSS jsem psal v 26 veřejných repozitářích, od roku 2014 do 2026; ve 4 z nich je hlavním jazykem.
+CSS jsem psal v 29 veřejných repozitářích, od roku 2014 do 2026; ve 4 z nich je hlavním jazykem.
 
-K čemu to sloužilo: [Web](@/projects/web.cs.md) (10), [Nástroje](@/projects/tools.cs.md) (7), [Data a GIS](@/projects/data.cs.md) (4) a [Média a umění](@/projects/media.cs.md) (2).
+K čemu to sloužilo: [Web](@/projects/web.cs.md) (10), [Nástroje](@/projects/tools.cs.md) (7), [Data a GIS](@/projects/data.cs.md) (5) a [Média a umění](@/projects/media.cs.md) (2).
 
-Naposledy: [astronomists](@/work/astronomists.cs.md); [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md): Digitální artefakt Sig Nihl / Prismatic; [kanec](@/work/kanec.cs.md).
+Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu; [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.
 
-6 z těchto projektů běží jako živé weby.
+9 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak CSS používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje CSS s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

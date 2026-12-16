@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "Agenti s LLM: dovednosti"
 og_image = "og/cs-skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "html", "javascript", "flowbite-pro", "alpine-js", "github-actions", "github-pages", "rust", "shell", "typescript", "webassembly"]
+terms = ["skill", "ai-agent", "javascript", "html", "flowbite-pro", "python", "shell", "alpine-js", "github-actions", "github-pages", "rust", "typescript"]
 keywords = ["Agenti s LLM", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ Pojem, na kterém stojí: [AI agent](@/glossary/ai-agent.cs.md).
 
 Služby, které z ní čerpají: [Podpora rozhodování a AI agenti pro analytiky](@/services/decision-support-ai.cs.md) a [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Rust](@/glossary/rust.cs.md) a [Shell](@/glossary/shell.cs.md).
+Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md) a [GitHub Pages](@/glossary/github-pages.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [waveglass](https://github.com/korczis/waveglass), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [algoglyph](https://github.com/korczis/algoglyph) a [sig](https://github.com/korczis/sig).
+Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) a [llm](https://gitlab.com/korczis/llm).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

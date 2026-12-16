@@ -134,6 +134,10 @@ export async function inspect(get, owner, repo, now, served = null) {
   } else if (!served && pages) {
     const branch = pages.source.branch;
     deployed = branch === trunk ? head : sourceSha((await get(`${base}/commits/${branch}`)).commit.message);
+    // A deploy commit may name its source abbreviated ("deploy: site from 83aa4e8"), and the runs of a
+    // commit are listed by its full sha only, so the verify run was never found (majordomus-reel,
+    // 2026-12-15). Ask the forge for the full sha of an abbreviated one.
+    deployed = /^[0-9a-f]{7,39}$/.test(deployed ?? '') ? (await get(`${base}/commits/${deployed}`)).sha : deployed;
   }
   const compare = deployed && deployed !== head
     ? await get(`${base}/compare/${deployed}...${head}`)

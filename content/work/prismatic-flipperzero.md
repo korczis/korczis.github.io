@@ -3,8 +3,8 @@
 title = "Prismatic Pocket"
 description = "A book on epistemic self-defence, compiled into a Flipper Zero app."
 template = "work.html"
-weight = 12
-updated = "2026-12-14T20:46:03Z"
+weight = 14
+updated = "2026-12-15T15:35:42Z"
 
 [taxonomies]
 tags = ["Knowledge", "Python", "JavaScript"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Prismatic Pocket** is a project in [Knowledge](@/projects/knowledge.md). Its code is written mainly in [C](@/glossary/c.md) (41.8 %), with [Python](@/glossary/python.md), [JavaScript](@/glossary/javascript.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 25 November 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#4 from korczis/chore/majordomus-update-20261214</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 November 2026; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>Merge pull request \#5 from korczis/fix/mesh-no-addresses</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Flipper Zero](@/glossary/flipper-zero.md) and [Apache ECharts](@/glossary/apache-echarts.md).
 

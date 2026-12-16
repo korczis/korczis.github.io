@@ -3,8 +3,8 @@
 title = "Data Atlas"
 description = "A searchable catalogue of GIS and geodata sources (Czech)."
 template = "work.html"
-weight = 13
-updated = "2026-12-14T20:45:59Z"
+weight = 12
+updated = "2026-12-15T15:58:51Z"
 
 [taxonomies]
 tags = ["Data and GIS", "Python", "HTML", "JavaScript"]
@@ -39,15 +39,15 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Data Atlas** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Python](@/glossary/python.md) (62.2 %), with [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md) and [PLpgSQL](@/glossary/plpgsql.md).
+**Data Atlas** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Python](@/glossary/python.md) (62.6 %), with [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md) and [PLpgSQL](@/glossary/plpgsql.md).
 
-The [repository](@/glossary/repository.md) was created on 27 August 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#9 from korczis/chore/refresh-projection-stamps</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 27 August 2026; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>Merge pull request \#11 from korczis/fix/nda-source</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/data-atlas/>.
 
 Its source is on [GitHub](https://github.com/korczis/data-atlas).
 
-Related work in [Data and GIS](@/projects/data.md): [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [Crisis map](@/work/crisis-map.md) (2026), [ctu-cz](@/work/ctu-cz.md) (2020) and [czech-stats](@/work/czech-stats.md) (2020).
+Related work in [Data and GIS](@/projects/data.md): [Crisis map](@/work/crisis-map.md) (2026), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [ctu-cz](@/work/ctu-cz.md) (2020) and [czech-stats](@/work/czech-stats.md) (2020).
 
 Its dossier, inferred from its files, relates it to [ares](@/work/ares.md), [Crisis map](@/work/crisis-map.md), [czech-stats](@/work/czech-stats.md) and [vomaste.cz](@/work/vomaste-cz.md).
 

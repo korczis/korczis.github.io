@@ -3,8 +3,8 @@
 title = "waveglass"
 description = "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API…"
 template = "work.html"
-weight = 4
-updated = "2026-12-14T21:28:14Z"
+weight = 6
+updated = "2026-12-16T03:15:23Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "JavaScript", "Python", "HTML"]
@@ -17,7 +17,7 @@ og_description = "waveglass: Věda a vizualizace, JavaScript, Python a HTML, 202
 og_image = "og/cs-work-waveglass.png"
 schema = "project"
 keywords = ["waveglass", "Věda a vizualizace", "JavaScript", "Python", "HTML", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "python", "html", "shell", "css", "rust", "webassembly", "apache-echarts", "flowbite-pro", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
+terms = ["javascript", "python", "html", "css", "shell", "rust", "webassembly", "apache-echarts", "flowbite-pro", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (63,3 %), dále [Python](@/glossary/python.cs.md), [HTML](@/glossary/html.cs.md) a [Shell](@/glossary/shell.cs.md).
+**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (73,7 %), dále [Python](@/glossary/python.cs.md), [HTML](@/glossary/html.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>fix(test): the drop check reads the USB source's count, then the label</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. prosince 2026. Zní „<span data-verbatim>fix(test): the live IQ rate is the median of five one-second readings</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Rust](@/glossary/rust.cs.md), [WebAssembly](@/glossary/webassembly.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
@@ -39,6 +39,6 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/waveglass).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Oscilla](@/work/oscilla.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [maze](@/work/maze.cs.md) (2016) a [maze-rs](@/work/maze-rs.cs.md) (2016–2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [Oscilla](@/work/oscilla.cs.md) (2026), [maze](@/work/maze.cs.md) (2016) a [algoglyph](@/work/algoglyph.cs.md) (2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

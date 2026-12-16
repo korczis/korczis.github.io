@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 31 January 2014; its l
 
 Its source is on [GitHub](https://github.com/korczis/apollocrawler.com) and [GitLab](https://gitlab.com/korczis/apollocrawler-com).
 
-Related work in [Data and GIS](@/projects/data.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [solr-core-minimal](@/work/solr-core-minimal.md) (2014) and [gooddata\_rails\_app](@/work/gooddata-rails-app.md) (2014).
+Related work in [Data and GIS](@/projects/data.md): [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [Crisis map](@/work/crisis-map.md) (2026) and [solr-core-minimal](@/work/solr-core-minimal.md) (2014).
 
 Its dossier, inferred from its files, relates it to [apollo-crawler](@/work/apollo-crawler.md), [craftsmen](@/work/craftsmen.md), [generator-microscratch](@/work/generator-microscratch.md), [microscratch](@/work/microscratch.md) and [solr-core-minimal](@/work/solr-core-minimal.md).
 

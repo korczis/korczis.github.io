@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 16 September 2019; its
 
 Its source is on [GitLab](https://gitlab.com/korczis/microcrawler-elixir).
 
-Related work in [Data and GIS](@/projects/data.md): [microcrawler-js](@/work/microcrawler-js.md) (2016), [gooddata-fs](@/work/gooddata-fs.md) (2016), [gooddata-graphql](@/work/gooddata-graphql.md) (2016) and [jetel](@/work/jetel.md) (2015–2016).
+Related work in [Data and GIS](@/projects/data.md): [microcrawler-js](@/work/microcrawler-js.md) (2016), [gooddata-fs](@/work/gooddata-fs.md) (2016), [gooddata-graphql](@/work/gooddata-graphql.md) (2016) and [Crisis map](@/work/crisis-map.md) (2026).
 
 Its dossier, inferred from its files, relates it to [docks](@/work/docks.md), [gauc.ex](@/work/gauc-ex.md), [microcrawler](@/work/microcrawler.md), [microcrawler-js](@/work/microcrawler-js.md) and [microcrawler-ng](@/work/microcrawler-ng.md).
 

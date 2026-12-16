@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/gooddata-graphql) a [GitLab](https://gitlab.com/korczis/gooddata-graphql).
 
-Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [czech-stats](@/work/czech-stats.cs.md) (2020), [Crisis map](@/work/crisis-map.cs.md) (2026), [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014) a [apollocrawler.com](@/work/apollocrawler-com.cs.md) (2014).
+Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [Crisis map](@/work/crisis-map.cs.md) (2026), [czech-stats](@/work/czech-stats.cs.md) (2020), [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014) a [apollocrawler.com](@/work/apollocrawler-com.cs.md) (2014).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.cs.md), [gooddata-fs](@/work/gooddata-fs.cs.md), [gooddata-proxy](@/work/gooddata-proxy.cs.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.cs.md) a [maze](@/work/maze.cs.md).
 

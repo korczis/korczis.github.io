@@ -13,7 +13,7 @@ skill = "osint-investigation"
 og_title = "OSINT investigation: skills"
 og_image = "og/skill-osint-investigation.png"
 schema = "skill"
-terms = ["skill", "osint", "html", "javascript", "python", "shell", "tailwind-css", "flowbite-pro", "postgresql", "elixir", "github-actions", "github-pages"]
+terms = ["skill", "osint", "html", "javascript", "python", "shell", "tailwind-css", "flowbite-pro", "postgresql", "css", "elixir", "github-actions"]
 keywords = ["OSINT investigation", "Digital investigation and OSINT dossiers", "Reputation intelligence and adverse-media monitoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [OSINT](@/glossary/osint.md).
 
 Services that draw on it: [Digital investigation and OSINT dossiers](@/services/digital-investigation.md) and [Reputation intelligence and adverse-media monitoring](@/services/reputation-intelligence.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [PostgreSQL](@/glossary/postgresql.md) and [Elixir](@/glossary/elixir.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [PostgreSQL](@/glossary/postgresql.md) and [CSS](@/glossary/css.md).
 
-Public work whose own words show it: [data-atlas](https://github.com/korczis/data-atlas), [crisis-map](https://github.com/korczis/crisis-map), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) and [sig](https://github.com/korczis/sig).
+Public work whose own words show it: [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026), [data-atlas](https://github.com/korczis/data-atlas), [crisis-map](https://github.com/korczis/crisis-map) and [prismatic-site](https://github.com/korczis/prismatic-site).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

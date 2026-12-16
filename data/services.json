@@ -26,7 +26,7 @@
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 6,
+          "n": 3,
           "declared": true
         },
         {
@@ -38,7 +38,7 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 6,
+          "n": 7,
           "declared": true
         }
       ],
@@ -67,6 +67,19 @@
           "skill": "due-diligence"
         },
         {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3.2,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16",
+          "skill": "ownership-analysis"
+        },
+        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "how": "words",
@@ -76,7 +89,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
         },
         {
@@ -89,21 +102,8 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "registry-intelligence"
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 2.6,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14",
-          "skill": "ownership-analysis"
         },
         {
           "name": "openttd-prismatic-bridge",
@@ -117,6 +117,19 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "decision-support"
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "how": "words",
+          "score": 2,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16",
+          "skill": "entity-resolution"
         },
         {
           "name": "gooddata-graphql",
@@ -165,29 +178,34 @@
       ],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 14
-        },
-        {
           "id": "html",
           "name": "HTML",
-          "n": 12
+          "n": 15
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 15
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 8
+          "n": 9
         },
         {
           "id": "python",
           "name": "Python",
-          "n": 8
+          "n": 9
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 7
+          "n": 9
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 6
         },
         {
           "id": "dockerfile",
@@ -195,9 +213,14 @@
           "n": 6
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 5
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 6
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 6
         },
         {
           "id": "fastapi",
@@ -205,19 +228,14 @@
           "n": 5
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 5
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 5
-        },
-        {
           "id": "shell",
           "name": "Shell",
           "n": 5
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 4
         },
         {
           "id": "claude-api",
@@ -235,13 +253,8 @@
           "n": 2
         },
         {
-          "id": "kubernetes",
-          "name": "Kubernetes",
-          "n": 2
-        },
-        {
-          "id": "mcp",
-          "name": "MCP",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 2
         }
       ]
@@ -263,7 +276,7 @@
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 7,
+          "n": 5,
           "declared": true
         },
         {
@@ -299,6 +312,19 @@
           "skill": "due-diligence"
         },
         {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3.2,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16",
+          "skill": "ownership-analysis"
+        },
+        {
           "name": "cs-benchmark",
           "title": "cs-benchmark",
           "how": "words",
@@ -321,21 +347,8 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 2.6,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14",
-          "skill": "ownership-analysis"
         },
         {
           "name": "openttd-prismatic-bridge",
@@ -360,7 +373,7 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
         },
         {
@@ -412,23 +425,23 @@
       ],
       "technologies": [
         {
+          "id": "html",
+          "name": "HTML",
+          "n": 15
+        },
+        {
           "id": "javascript",
           "name": "JavaScript",
           "n": 15
         },
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 14
+          "id": "python",
+          "name": "Python",
+          "n": 10
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 9
-        },
-        {
-          "id": "python",
-          "name": "Python",
           "n": 9
         },
         {
@@ -510,13 +523,13 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 5,
+          "n": 6,
           "declared": true
         },
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 9,
+          "n": 8,
           "declared": true
         },
         {
@@ -571,6 +584,19 @@
           "skill": "web-automation"
         },
         {
+          "name": "osint-case-ratcliffe-moscow-2026",
+          "title": "osint-case-ratcliffe-moscow-2026",
+          "how": "words",
+          "score": 3.6,
+          "slug": "osint-case-ratcliffe-moscow-2026",
+          "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
+          "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
+          "category": "security",
+          "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
+          "pushed": "2026-12-15",
+          "skill": "osint-investigation"
+        },
+        {
           "name": "microcrawler-crawler-sreality-cz",
           "title": "microcrawler-crawler-sreality-cz",
           "how": "words",
@@ -610,6 +636,19 @@
           "skill": "web-automation"
         },
         {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3.2,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16",
+          "skill": "ownership-analysis"
+        },
+        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "how": "words",
@@ -619,7 +658,7 @@
           "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-15",
           "skill": "osint-investigation"
         },
         {
@@ -684,21 +723,8 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "osint-investigation"
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 2.6,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14",
-          "skill": "ownership-analysis"
         },
         {
           "name": "u-tygra",
@@ -725,19 +751,6 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "media-forensics"
-        },
-        {
-          "name": "osint-case-ratcliffe-moscow-2026",
-          "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
-          "score": 2.6,
-          "slug": "osint-case-ratcliffe-moscow-2026",
-          "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
-          "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
-          "category": "security",
-          "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-          "pushed": "2026-08-26",
-          "skill": "osint-investigation"
         },
         {
           "name": "apollo-crawler-extension",
@@ -788,8 +801,21 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "osint-investigation"
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "how": "words",
+          "score": 2,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16",
+          "skill": "entity-resolution"
         },
         {
           "name": "streamflow",
@@ -890,12 +916,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 25
+          "n": 27
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 13
+          "n": 16
         },
         {
           "id": "nodejs",
@@ -903,13 +929,18 @@
           "n": 10
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 8
-        },
-        {
           "id": "python",
           "name": "Python",
+          "n": 10
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 9
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
           "n": 8
         },
         {
@@ -918,29 +949,29 @@
           "n": 7
         },
         {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 7
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 7
+        },
+        {
           "id": "shell",
           "name": "Shell",
           "n": 7
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 6
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 6
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 6
-        },
-        {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 5
+          "n": 6
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 6
         },
         {
           "id": "ecto",
@@ -948,18 +979,13 @@
           "n": 5
         },
         {
-          "id": "cheerio",
-          "name": "Cheerio",
-          "n": 4
-        },
-        {
-          "id": "fastapi",
-          "name": "FastAPI",
-          "n": 4
-        },
-        {
           "id": "github-pages",
           "name": "GitHub Pages",
+          "n": 5
+        },
+        {
+          "id": "cheerio",
+          "name": "Cheerio",
           "n": 4
         },
         {
@@ -1013,19 +1039,6 @@
           "skill": "media-forensics"
         },
         {
-          "name": "catharsis-as-a-service",
-          "title": "Catharsis as a Service",
-          "how": "words",
-          "score": 3,
-          "slug": "catharsis-as-a-service",
-          "url": "https://github.com/korczis/catharsis-as-a-service",
-          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
-          "category": "media",
-          "site": "https://korczis.github.io/catharsis-as-a-service/",
-          "pushed": "2026-12-15",
-          "skill": "audit-trail"
-        },
-        {
           "name": "gooddata-fs",
           "title": "gooddata-fs",
           "how": "words",
@@ -1048,7 +1061,20 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
+          "skill": "audit-trail"
+        },
+        {
+          "name": "catharsis-as-a-service",
+          "title": "Catharsis as a Service",
+          "how": "words",
+          "score": 2.6,
+          "slug": "catharsis-as-a-service",
+          "url": "https://github.com/korczis/catharsis-as-a-service",
+          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
+          "category": "media",
+          "site": "https://korczis.github.io/catharsis-as-a-service/",
+          "pushed": "2026-12-15",
           "skill": "audit-trail"
         },
         {
@@ -1065,29 +1091,16 @@
           "skill": "media-forensics"
         },
         {
-          "name": "vomaste.cz",
-          "title": "vomaste.cz",
+          "name": "algoglyph",
+          "title": "algoglyph",
           "how": "words",
           "score": 2,
-          "slug": "vomaste-cz",
-          "url": "https://github.com/korczis/vomaste.cz",
-          "description": null,
-          "category": "tools",
-          "site": null,
-          "pushed": "2026-12-14",
-          "skill": "audit-trail"
-        },
-        {
-          "name": "prismatic-flipperzero",
-          "title": "Prismatic Pocket",
-          "how": "words",
-          "score": 2,
-          "slug": "prismatic-flipperzero",
-          "url": "https://github.com/korczis/prismatic-flipperzero",
-          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-          "category": "knowledge",
-          "site": "https://korczis.github.io/prismatic-flipperzero/",
-          "pushed": "2026-12-14",
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16",
           "skill": "audit-trail"
         },
         {
@@ -1100,7 +1113,7 @@
           "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-15",
           "skill": "audit-trail"
         },
         {
@@ -1113,8 +1126,21 @@
           "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
           "category": "security",
           "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-          "pushed": "2026-08-26",
+          "pushed": "2026-12-15",
           "skill": "narrative-analysis"
+        },
+        {
+          "name": "vomaste.cz",
+          "title": "vomaste.cz",
+          "how": "words",
+          "score": 2,
+          "slug": "vomaste-cz",
+          "url": "https://github.com/korczis/vomaste.cz",
+          "description": null,
+          "category": "tools",
+          "site": null,
+          "pushed": "2026-12-14",
+          "skill": "audit-trail"
         },
         {
           "name": "bcnode-old",
@@ -1171,13 +1197,13 @@
       ],
       "technologies": [
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 8
-        },
-        {
           "id": "javascript",
           "name": "JavaScript",
+          "n": 9
+        },
+        {
+          "id": "html",
+          "name": "HTML",
           "n": 8
         },
         {
@@ -1191,16 +1217,6 @@
           "n": 6
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 6
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
-          "n": 6
-        },
-        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
           "n": 6
@@ -1211,28 +1227,33 @@
           "n": 5
         },
         {
+          "id": "python",
+          "name": "Python",
+          "n": 5
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 5
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 4
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 4
+        },
+        {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
           "n": 4
         },
         {
-          "id": "just",
-          "name": "Just",
-          "n": 4
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 3
-        },
-        {
-          "id": "claude-api",
-          "name": "Claude API",
-          "n": 3
-        },
-        {
-          "id": "css",
-          "name": "CSS",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 3
         },
         {
@@ -1243,6 +1264,11 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
+          "n": 2
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
           "n": 2
         },
         {
@@ -1294,16 +1320,16 @@
       ],
       "repos": [
         {
-          "name": "data-atlas",
-          "title": "Data Atlas",
+          "name": "osint-case-ratcliffe-moscow-2026",
+          "title": "osint-case-ratcliffe-moscow-2026",
           "how": "words",
-          "score": 3,
-          "slug": "data-atlas",
-          "url": "https://github.com/korczis/data-atlas",
-          "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
-          "category": "data",
-          "site": "https://korczis.github.io/data-atlas/",
-          "pushed": "2026-12-14",
+          "score": 3.6,
+          "slug": "osint-case-ratcliffe-moscow-2026",
+          "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
+          "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
+          "category": "security",
+          "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
+          "pushed": "2026-12-15",
           "skill": "osint-investigation"
         },
         {
@@ -1316,8 +1342,21 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
+        },
+        {
+          "name": "data-atlas",
+          "title": "Data Atlas",
+          "how": "words",
+          "score": 3,
+          "slug": "data-atlas",
+          "url": "https://github.com/korczis/data-atlas",
+          "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
+          "category": "data",
+          "site": "https://korczis.github.io/data-atlas/",
+          "pushed": "2026-12-15",
+          "skill": "osint-investigation"
         },
         {
           "name": "crisis-map",
@@ -1329,7 +1368,7 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "osint-investigation"
         },
         {
@@ -1344,32 +1383,6 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "decision-support"
-        },
-        {
-          "name": "osint-case-ratcliffe-moscow-2026",
-          "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
-          "score": 2.6,
-          "slug": "osint-case-ratcliffe-moscow-2026",
-          "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
-          "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
-          "category": "security",
-          "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-          "pushed": "2026-08-26",
-          "skill": "osint-investigation"
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 2.3,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14",
-          "skill": "osint-investigation"
         },
         {
           "name": "streamflow",
@@ -1422,6 +1435,19 @@
           "site": null,
           "pushed": "2014-06-22",
           "skill": "change-monitoring"
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 0,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16",
+          "skill": "osint-investigation"
         }
       ],
       "engagements": [
@@ -1456,17 +1482,17 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 15
+          "n": 17
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 13
+          "n": 15
         },
         {
           "id": "python",
           "name": "Python",
-          "n": 9
+          "n": 10
         },
         {
           "id": "shell",
@@ -1484,13 +1510,13 @@
           "n": 8
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 6
+          "id": "css",
+          "name": "CSS",
+          "n": 7
         },
         {
-          "id": "postgresql",
-          "name": "PostgreSQL",
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 6
         },
         {
@@ -1514,13 +1540,13 @@
           "n": 4
         },
         {
-          "id": "fastapi",
-          "name": "FastAPI",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 4
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
+          "id": "postgresql",
+          "name": "PostgreSQL",
           "n": 4
         },
         {
@@ -1540,13 +1566,13 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 2,
+          "n": 1,
           "declared": true
         },
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 3,
+          "n": 2,
           "declared": true
         },
         {
@@ -1566,6 +1592,19 @@
       ],
       "repos": [
         {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3.2,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16",
+          "skill": "ownership-analysis"
+        },
+        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "how": "words",
@@ -1575,21 +1614,21 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "compliance-mapping"
         },
         {
-          "name": "sig",
-          "title": "SIG",
+          "name": "algoglyph",
+          "title": "algoglyph",
           "how": "words",
-          "score": 2.6,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14",
-          "skill": "ownership-analysis"
+          "score": 2,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16",
+          "skill": "entity-resolution"
         },
         {
           "name": "u-tygra",
@@ -1636,52 +1675,72 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 6
+          "n": 8
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 6
+          "n": 8
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 4
+          "n": 6
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 4
+          "n": 6
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 4
+          "n": 6
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 6
         },
         {
           "id": "playwright",
           "name": "Playwright",
+          "n": 6
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 5
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
           "n": 4
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 4
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "n": 4
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "n": 4
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 3
         },
         {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 3
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 3
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 3
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 2
         },
         {
           "id": "claude-api",
@@ -1691,26 +1750,6 @@
         {
           "id": "css",
           "name": "CSS",
-          "n": 2
-        },
-        {
-          "id": "fastapi",
-          "name": "FastAPI",
-          "n": 2
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 2
-        },
-        {
-          "id": "kubernetes",
-          "name": "Kubernetes",
-          "n": 2
-        },
-        {
-          "id": "openai-api",
-          "name": "OpenAI API",
           "n": 2
         }
       ]
@@ -1738,7 +1777,7 @@
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 4,
+          "n": 3,
           "declared": true
         }
       ],
@@ -1761,8 +1800,21 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "registry-intelligence"
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "how": "words",
+          "score": 2,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16",
+          "skill": "entity-resolution"
         },
         {
           "name": "prismatic-majordomus",
@@ -1774,7 +1826,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "skill": "orchestration"
         },
         {
@@ -1850,26 +1902,31 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 9
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 6
+          "n": 10
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 6
+          "n": 8
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 7
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 5
+          "n": 6
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
+          "n": 6
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
           "n": 5
         },
         {
@@ -1888,44 +1945,39 @@
           "n": 4
         },
         {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 4
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 4
+        },
+        {
           "id": "python",
           "name": "Python",
           "n": 4
         },
         {
-          "id": "kubernetes",
-          "name": "Kubernetes",
-          "n": 3
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 2
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 3
+          "id": "bootstrap",
+          "name": "Bootstrap",
+          "n": 2
         },
         {
-          "id": "openai-api",
-          "name": "OpenAI API",
-          "n": 3
+          "id": "bower",
+          "name": "Bower",
+          "n": 2
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 3
-        },
-        {
-          "id": "pydantic",
-          "name": "Pydantic",
-          "n": 3
-        },
-        {
-          "id": "react",
-          "name": "React",
-          "n": 3
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 3
+          "id": "couchdb",
+          "name": "CouchDB",
+          "n": 2
         }
       ]
     },
@@ -1934,7 +1986,7 @@
         {
           "id": "elixir",
           "name": "Elixir",
-          "n": 1,
+          "n": 0,
           "declared": true
         },
         {
@@ -2059,7 +2111,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "compliance-mapping"
         },
         {
@@ -2113,6 +2165,19 @@
           "site": null,
           "pushed": "2025-12-20",
           "skill": "web-automation"
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "how": "words",
+          "score": 2,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16",
+          "skill": "compliance-mapping"
         },
         {
           "name": "streamflow",
@@ -2186,7 +2251,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 16
+          "n": 17
         },
         {
           "id": "nodejs",
@@ -2196,11 +2261,26 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 5
+          "n": 6
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
+          "n": 5
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 5
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 5
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
           "n": 4
         },
         {
@@ -2214,13 +2294,13 @@
           "n": 4
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 4
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
+          "id": "playwright",
+          "name": "Playwright",
           "n": 4
         },
         {
@@ -2229,38 +2309,23 @@
           "n": 4
         },
         {
-          "id": "axe-core",
-          "name": "axe-core",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 3
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
           "n": 3
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 3
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 2
         },
         {
           "id": "bootstrap",
           "name": "Bootstrap",
-          "n": 2
-        },
-        {
-          "id": "bower",
-          "name": "Bower",
-          "n": 2
-        },
-        {
-          "id": "couchdb",
-          "name": "CouchDB",
-          "n": 2
-        },
-        {
-          "id": "dockerfile",
-          "name": "Dockerfile",
           "n": 2
         }
       ]
@@ -2276,13 +2341,13 @@
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 0,
+          "n": 3,
           "declared": true
         },
         {
           "id": "claude-api",
           "name": "Claude API",
-          "n": 5,
+          "n": 3,
           "declared": true
         },
         {
@@ -2309,19 +2374,6 @@
       ],
       "repos": [
         {
-          "name": "waveglass",
-          "title": "waveglass",
-          "how": "words",
-          "score": 3.9,
-          "slug": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "category": "science",
-          "site": "https://korczis.github.io/waveglass/",
-          "pushed": "2026-12-14",
-          "skill": "llm-agents"
-        },
-        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "how": "words",
@@ -2331,34 +2383,8 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "skill": "llm-agents"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "how": "words",
-          "score": 3.2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-15",
-          "skill": "llm-agents"
-        },
-        {
-          "name": "catharsis-as-a-service",
-          "title": "Catharsis as a Service",
-          "how": "words",
-          "score": 3,
-          "slug": "catharsis-as-a-service",
-          "url": "https://github.com/korczis/catharsis-as-a-service",
-          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
-          "category": "media",
-          "site": "https://korczis.github.io/catharsis-as-a-service/",
-          "pushed": "2026-12-15",
-          "skill": "audit-trail"
         },
         {
           "name": "sig",
@@ -2370,7 +2396,7 @@
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
           "category": "ai",
           "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "llm-agents"
         },
         {
@@ -2383,7 +2409,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
         },
         {
@@ -2396,7 +2422,7 @@
           "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
           "category": "security",
           "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-          "pushed": "2026-08-26",
+          "pushed": "2026-12-15",
           "skill": "llm-agents"
         },
         {
@@ -2413,17 +2439,17 @@
           "skill": "llm-agents"
         },
         {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
+          "name": "catharsis-as-a-service",
+          "title": "Catharsis as a Service",
           "how": "words",
           "score": 2.6,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-          "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-14",
-          "skill": "llm-agents"
+          "slug": "catharsis-as-a-service",
+          "url": "https://github.com/korczis/catharsis-as-a-service",
+          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
+          "category": "media",
+          "site": "https://korczis.github.io/catharsis-as-a-service/",
+          "pushed": "2026-12-15",
+          "skill": "audit-trail"
         },
         {
           "name": "openttd-prismatic-bridge",
@@ -2436,6 +2462,45 @@
           "category": "media",
           "site": null,
           "pushed": "2026-12-13",
+          "skill": "decision-support"
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "how": "words",
+          "score": 2.3,
+          "slug": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "category": "science",
+          "site": "https://korczis.github.io/waveglass/",
+          "pushed": "2026-12-16",
+          "skill": "llm-agents"
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 2.3,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-16",
+          "skill": "llm-agents"
+        },
+        {
+          "name": "crisis-map",
+          "title": "Crisis map",
+          "how": "words",
+          "score": 2.3,
+          "slug": "crisis-map",
+          "url": "https://github.com/korczis/crisis-map",
+          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+          "category": "data",
+          "site": "https://korczis.github.io/crisis-map/",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
         },
         {
@@ -2452,19 +2517,6 @@
           "skill": "llm-agents"
         },
         {
-          "name": "crisis-map",
-          "title": "Crisis map",
-          "how": "words",
-          "score": 2.3,
-          "slug": "crisis-map",
-          "url": "https://github.com/korczis/crisis-map",
-          "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-          "category": "data",
-          "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14",
-          "skill": "decision-support"
-        },
-        {
           "name": "server-archlinux",
           "title": "server-archlinux",
           "how": "words",
@@ -2478,6 +2530,19 @@
           "skill": "ai-transformation"
         },
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "how": "words",
+          "score": 2,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16",
+          "skill": "audit-trail"
+        },
+        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "how": "words",
@@ -2487,7 +2552,7 @@
           "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-15",
           "skill": "audit-trail"
         },
         {
@@ -2500,19 +2565,6 @@
           "description": null,
           "category": "tools",
           "site": null,
-          "pushed": "2026-12-14",
-          "skill": "audit-trail"
-        },
-        {
-          "name": "prismatic-flipperzero",
-          "title": "Prismatic Pocket",
-          "how": "words",
-          "score": 2,
-          "slug": "prismatic-flipperzero",
-          "url": "https://github.com/korczis/prismatic-flipperzero",
-          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-          "category": "knowledge",
-          "site": "https://korczis.github.io/prismatic-flipperzero/",
           "pushed": "2026-12-14",
           "skill": "audit-trail"
         },
@@ -2576,26 +2628,21 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 18
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 18
+          "n": 17
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 17
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 15
+          "n": 16
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
+          "n": 14
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 14
         },
         {
@@ -2604,9 +2651,14 @@
           "n": 14
         },
         {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 14
+        },
+        {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 12
+          "n": 11
         },
         {
           "id": "playwright",
@@ -2614,9 +2666,9 @@
           "n": 11
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 7
+          "id": "postgresql",
+          "name": "PostgreSQL",
+          "n": 8
         },
         {
           "id": "majordomus",
@@ -2624,9 +2676,9 @@
           "n": 7
         },
         {
-          "id": "postgresql",
-          "name": "PostgreSQL",
-          "n": 7
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 6
         },
         {
           "id": "dockerfile",
@@ -2634,13 +2686,13 @@
           "n": 6
         },
         {
-          "id": "fastapi",
-          "name": "FastAPI",
+          "id": "css",
+          "name": "CSS",
           "n": 5
         },
         {
-          "id": "rust",
-          "name": "Rust",
+          "id": "fastapi",
+          "name": "FastAPI",
           "n": 5
         }
       ]
@@ -2650,25 +2702,25 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 10,
+          "n": 11,
           "declared": true
         },
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 0,
+          "n": 3,
           "declared": true
         },
         {
           "id": "claude-api",
           "name": "Claude API",
-          "n": 4,
+          "n": 2,
           "declared": true
         },
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 9,
+          "n": 10,
           "declared": true
         },
         {
@@ -2691,13 +2743,13 @@
           "name": "majordomus-reel",
           "title": "Majordomus reel",
           "how": "words",
-          "score": 5.6,
+          "score": 5.3,
           "slug": "majordomus-reel",
           "url": "https://github.com/korczis/majordomus-reel",
           "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
           "category": "media",
           "site": "https://korczis.github.io/majordomus-reel/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
         {
@@ -2710,20 +2762,20 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
         {
-          "name": "sig",
-          "title": "SIG",
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
           "how": "words",
-          "score": 4.3,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14",
+          "score": 5,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
         {
@@ -2749,34 +2801,21 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
+          "name": "sig",
+          "title": "SIG",
           "how": "words",
-          "score": 4,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-14",
+          "score": 3.6,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16",
           "skill": "policy-as-code"
-        },
-        {
-          "name": "waveglass",
-          "title": "waveglass",
-          "how": "words",
-          "score": 3.9,
-          "slug": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "category": "science",
-          "site": "https://korczis.github.io/waveglass/",
-          "pushed": "2026-12-14",
-          "skill": "llm-agents"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -2788,34 +2827,8 @@
           "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
           "category": "knowledge",
           "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-15",
           "skill": "policy-as-code"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "how": "words",
-          "score": 3.2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-15",
-          "skill": "llm-agents"
-        },
-        {
-          "name": "catharsis-as-a-service",
-          "title": "Catharsis as a Service",
-          "how": "words",
-          "score": 3,
-          "slug": "catharsis-as-a-service",
-          "url": "https://github.com/korczis/catharsis-as-a-service",
-          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
-          "category": "media",
-          "site": "https://korczis.github.io/catharsis-as-a-service/",
-          "pushed": "2026-12-15",
-          "skill": "audit-trail"
         },
         {
           "name": "data-atlas",
@@ -2827,7 +2840,7 @@
           "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-15",
           "skill": "policy-as-code"
         },
         {
@@ -2840,7 +2853,7 @@
           "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
           "category": "security",
           "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-          "pushed": "2026-08-26",
+          "pushed": "2026-12-15",
           "skill": "llm-agents"
         },
         {
@@ -2853,7 +2866,7 @@
           "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
           "category": "knowledge",
           "site": "https://korczis.github.io/prismatic-flipperzero/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-15",
           "skill": "policy-as-code"
         },
         {
@@ -2870,6 +2883,19 @@
           "skill": "llm-agents"
         },
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "how": "words",
+          "score": 2.6,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16",
+          "skill": "policy-as-code"
+        },
+        {
           "name": "homenet-public",
           "title": "homenet",
           "how": "words",
@@ -2879,20 +2905,46 @@
           "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
           "category": "systems",
           "site": "https://korczis.github.io/homenet-public/",
+          "pushed": "2026-12-16",
+          "skill": "policy-as-code"
+        },
+        {
+          "name": "catharsis-as-a-service",
+          "title": "Catharsis as a Service",
+          "how": "words",
+          "score": 2.6,
+          "slug": "catharsis-as-a-service",
+          "url": "https://github.com/korczis/catharsis-as-a-service",
+          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
+          "category": "media",
+          "site": "https://korczis.github.io/catharsis-as-a-service/",
           "pushed": "2026-12-15",
+          "skill": "audit-trail"
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "how": "words",
+          "score": 2.3,
+          "slug": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "category": "science",
+          "site": "https://korczis.github.io/waveglass/",
+          "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
         {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
           "how": "words",
-          "score": 2.6,
+          "score": 2.3,
           "slug": "prismatic-boxer",
           "url": "https://github.com/korczis/prismatic-boxer",
           "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
           "category": "science",
           "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "llm-agents"
         },
         {
@@ -2922,19 +2974,6 @@
           "skill": "ai-transformation"
         },
         {
-          "name": "znojemska-trzni-ochrana",
-          "title": "znojemska-trzni-ochrana",
-          "how": "words",
-          "score": 2,
-          "slug": "znojemska-trzni-ochrana",
-          "url": "https://github.com/korczis/znojemska-trzni-ochrana",
-          "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
-          "category": "ai",
-          "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
-          "pushed": "2026-12-14",
-          "skill": "policy-as-code"
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "how": "words",
@@ -2944,7 +2983,20 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
+          "skill": "policy-as-code"
+        },
+        {
+          "name": "znojemska-trzni-ochrana",
+          "title": "znojemska-trzni-ochrana",
+          "how": "words",
+          "score": 2,
+          "slug": "znojemska-trzni-ochrana",
+          "url": "https://github.com/korczis/znojemska-trzni-ochrana",
+          "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+          "category": "ai",
+          "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+          "pushed": "2026-12-15",
           "skill": "policy-as-code"
         },
         {
@@ -2994,26 +3046,21 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 31
+          "n": 33
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 28
+          "n": 30
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 23
+          "n": 24
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 22
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
           "n": 22
         },
         {
@@ -3024,22 +3071,27 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 18
+          "n": 19
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 19
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 15
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 14
+          "n": 16
         },
         {
           "id": "python",
           "name": "Python",
-          "n": 14
+          "n": 16
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 15
         },
         {
           "id": "typescript",
@@ -3047,19 +3099,19 @@
           "n": 11
         },
         {
+          "id": "webassembly",
+          "name": "WebAssembly",
+          "n": 10
+        },
+        {
           "id": "p5-js",
           "name": "p5.js",
           "n": 9
         },
         {
-          "id": "zola",
-          "name": "Zola",
-          "n": 9
-        },
-        {
-          "id": "webassembly",
-          "name": "WebAssembly",
-          "n": 5
+          "id": "postgresql",
+          "name": "PostgreSQL",
+          "n": 6
         },
         {
           "id": "claude-code",
@@ -3143,7 +3195,7 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "geospatial-analysis"
         },
         {
@@ -3195,7 +3247,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
         },
         {
@@ -3247,7 +3299,7 @@
           "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-15",
           "skill": "geospatial-analysis"
         },
         {
@@ -3260,7 +3312,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "skill": "interactive-visualisation"
         },
         {
@@ -3416,7 +3468,7 @@
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
           "category": "ai",
           "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "data-integration"
         }
       ],
@@ -3457,7 +3509,7 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 12
+          "n": 15
         },
         {
           "id": "nodejs",
@@ -3473,11 +3525,6 @@
           "id": "shell",
           "name": "Shell",
           "n": 9
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
-          "n": 8
         },
         {
           "id": "tailwind-css",
@@ -3497,6 +3544,16 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
+          "n": 6
+        },
+        {
+          "id": "postgresql",
+          "name": "PostgreSQL",
+          "n": 6
+        },
+        {
+          "id": "python",
+          "name": "Python",
           "n": 6
         },
         {
@@ -3520,13 +3577,8 @@
           "n": 4
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 4
-        },
-        {
-          "id": "typescript",
-          "name": "TypeScript",
+          "id": "css",
+          "name": "CSS",
           "n": 4
         }
       ]
@@ -4153,7 +4205,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "openttd-prismatic-bridge",
@@ -4177,7 +4229,7 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "gooddata-graphql",
@@ -4226,14 +4278,14 @@
       ],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
+          "id": "html",
+          "name": "HTML",
           "n": 6
         },
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 5
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 6
         },
         {
           "id": "flowbite-pro",
@@ -4263,6 +4315,11 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
+          "n": 2
+        },
+        {
+          "id": "css",
+          "name": "CSS",
           "n": 2
         },
         {
@@ -4299,11 +4356,6 @@
           "id": "playwright",
           "name": "Playwright",
           "n": 2
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
-          "n": 2
         }
       ]
     },
@@ -4316,6 +4368,18 @@
       ],
       "repos": [
         {
+          "name": "osint-case-ratcliffe-moscow-2026",
+          "title": "osint-case-ratcliffe-moscow-2026",
+          "how": "words",
+          "score": 3.6,
+          "slug": "osint-case-ratcliffe-moscow-2026",
+          "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
+          "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
+          "category": "security",
+          "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
+          "pushed": "2026-12-15"
+        },
+        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "how": "words",
@@ -4325,7 +4389,7 @@
           "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-15"
         },
         {
           "name": "crisis-map",
@@ -4337,31 +4401,7 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14"
-        },
-        {
-          "name": "osint-case-ratcliffe-moscow-2026",
-          "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
-          "score": 2.6,
-          "slug": "osint-case-ratcliffe-moscow-2026",
-          "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
-          "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
-          "category": "security",
-          "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-          "pushed": "2026-08-26"
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 2.3,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "prismatic-site",
@@ -4373,7 +4413,19 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 0,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16"
         },
         {
           "name": "openttd-prismatic-bridge",
@@ -4424,17 +4476,17 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 7
+          "n": 8
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 7
+          "n": 8
         },
         {
           "id": "python",
           "name": "Python",
-          "n": 5
+          "n": 6
         },
         {
           "id": "shell",
@@ -4455,6 +4507,11 @@
           "id": "postgresql",
           "name": "PostgreSQL",
           "n": 4
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 3
         },
         {
           "id": "elixir",
@@ -4494,11 +4551,6 @@
         {
           "id": "ecto",
           "name": "Ecto",
-          "n": 2
-        },
-        {
-          "id": "fastapi",
-          "name": "FastAPI",
           "n": 2
         }
       ]
@@ -4620,7 +4672,20 @@
         "compliance-screening",
         "continuous-monitoring"
       ],
-      "repos": [],
+      "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "how": "words",
+          "score": 2,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16"
+        }
+      ],
       "engagements": [
         {
           "id": "e2",
@@ -4657,11 +4722,36 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 2
+          "n": 3
         },
         {
           "id": "javascript",
           "name": "JavaScript",
+          "n": 3
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 2
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 2
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 2
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 2
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
           "n": 2
         },
         {
@@ -4670,8 +4760,23 @@
           "n": 2
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 2
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "n": 2
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 1
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
           "n": 1
         },
         {
@@ -4690,48 +4795,8 @@
           "n": 1
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 1
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 1
-        },
-        {
-          "id": "kubernetes",
-          "name": "Kubernetes",
-          "n": 1
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 1
-        },
-        {
-          "id": "openai-api",
-          "name": "OpenAI API",
-          "n": 1
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 1
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
-          "n": 1
-        },
-        {
-          "id": "pydantic",
-          "name": "Pydantic",
-          "n": 1
-        },
-        {
-          "id": "react",
-          "name": "React",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 1
         }
       ]
@@ -5006,7 +5071,7 @@
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
           "category": "ai",
           "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         }
       ],
       "engagements": [
@@ -5084,6 +5149,11 @@
           "n": 2
         },
         {
+          "id": "python",
+          "name": "Python",
+          "n": 2
+        },
+        {
           "id": "typescript",
           "name": "TypeScript",
           "n": 2
@@ -5102,11 +5172,6 @@
           "id": "bootstrap",
           "name": "Bootstrap",
           "n": 1
-        },
-        {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "n": 1
         }
       ]
     },
@@ -5120,18 +5185,6 @@
       ],
       "repos": [
         {
-          "name": "catharsis-as-a-service",
-          "title": "Catharsis as a Service",
-          "how": "words",
-          "score": 3,
-          "slug": "catharsis-as-a-service",
-          "url": "https://github.com/korczis/catharsis-as-a-service",
-          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
-          "category": "media",
-          "site": "https://korczis.github.io/catharsis-as-a-service/",
-          "pushed": "2026-12-15"
-        },
-        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "how": "words",
@@ -5141,7 +5194,19 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
+        },
+        {
+          "name": "catharsis-as-a-service",
+          "title": "Catharsis as a Service",
+          "how": "words",
+          "score": 2.6,
+          "slug": "catharsis-as-a-service",
+          "url": "https://github.com/korczis/catharsis-as-a-service",
+          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
+          "category": "media",
+          "site": "https://korczis.github.io/catharsis-as-a-service/",
+          "pushed": "2026-12-15"
         },
         {
           "name": "llm",
@@ -5156,28 +5221,16 @@
           "pushed": "2026-12-13"
         },
         {
-          "name": "vomaste.cz",
-          "title": "vomaste.cz",
+          "name": "algoglyph",
+          "title": "algoglyph",
           "how": "words",
           "score": 2,
-          "slug": "vomaste-cz",
-          "url": "https://github.com/korczis/vomaste.cz",
-          "description": null,
-          "category": "tools",
-          "site": null,
-          "pushed": "2026-12-14"
-        },
-        {
-          "name": "prismatic-flipperzero",
-          "title": "Prismatic Pocket",
-          "how": "words",
-          "score": 2,
-          "slug": "prismatic-flipperzero",
-          "url": "https://github.com/korczis/prismatic-flipperzero",
-          "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
-          "category": "knowledge",
-          "site": "https://korczis.github.io/prismatic-flipperzero/",
-          "pushed": "2026-12-14"
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16"
         },
         {
           "name": "data-atlas",
@@ -5189,6 +5242,18 @@
           "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
+          "pushed": "2026-12-15"
+        },
+        {
+          "name": "vomaste.cz",
+          "title": "vomaste.cz",
+          "how": "words",
+          "score": 2,
+          "slug": "vomaste-cz",
+          "url": "https://github.com/korczis/vomaste.cz",
+          "description": null,
+          "category": "tools",
+          "site": null,
           "pushed": "2026-12-14"
         }
       ],
@@ -5251,14 +5316,9 @@
           "n": 5
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 5
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
-          "n": 5
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 4
         },
         {
           "id": "flowbite-pro",
@@ -5271,9 +5331,14 @@
           "n": 4
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 3
+          "id": "python",
+          "name": "Python",
+          "n": 4
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 4
         },
         {
           "id": "css",
@@ -5281,8 +5346,8 @@
           "n": 3
         },
         {
-          "id": "just",
-          "name": "Just",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 3
         },
         {
@@ -5301,8 +5366,8 @@
           "n": 2
         },
         {
-          "id": "claude-api",
-          "name": "Claude API",
+          "id": "axe-core",
+          "name": "axe-core",
           "n": 2
         }
       ]
@@ -5438,18 +5503,6 @@
       ],
       "repos": [
         {
-          "name": "waveglass",
-          "title": "waveglass",
-          "how": "words",
-          "score": 3.9,
-          "slug": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "category": "science",
-          "site": "https://korczis.github.io/waveglass/",
-          "pushed": "2026-12-14"
-        },
-        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "how": "words",
@@ -5459,19 +5512,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "how": "words",
-          "score": 3.2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-16"
         },
         {
           "name": "sig",
@@ -5483,7 +5524,7 @@
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
           "category": "ai",
           "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "osint-case-ratcliffe-moscow-2026",
@@ -5495,7 +5536,7 @@
           "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
           "category": "security",
           "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-          "pushed": "2026-08-26"
+          "pushed": "2026-12-15"
         },
         {
           "name": "llm",
@@ -5510,16 +5551,28 @@
           "pushed": "2026-12-13"
         },
         {
+          "name": "waveglass",
+          "title": "waveglass",
+          "how": "words",
+          "score": 2.3,
+          "slug": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "category": "science",
+          "site": "https://korczis.github.io/waveglass/",
+          "pushed": "2026-12-16"
+        },
+        {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
           "how": "words",
-          "score": 2.6,
+          "score": 2.3,
           "slug": "prismatic-boxer",
           "url": "https://github.com/korczis/prismatic-boxer",
           "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
           "category": "science",
           "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "astronomists",
@@ -5554,38 +5607,23 @@
       ],
       "technologies": [
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 7
-        },
-        {
           "id": "javascript",
           "name": "JavaScript",
           "n": 7
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
+          "id": "html",
+          "name": "HTML",
           "n": 6
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
           "n": 5
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 5
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 5
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
+          "id": "python",
+          "name": "Python",
           "n": 5
         },
         {
@@ -5594,34 +5632,39 @@
           "n": 5
         },
         {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 4
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 4
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 4
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
+          "n": 4
+        },
+        {
           "id": "typescript",
           "name": "TypeScript",
-          "n": 5
+          "n": 4
         },
         {
           "id": "webassembly",
           "name": "WebAssembly",
-          "n": 5
+          "n": 4
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 4
-        },
-        {
-          "id": "p5-js",
-          "name": "p5.js",
-          "n": 4
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 4
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 4
+          "n": 3
         },
         {
           "id": "claude-code",
@@ -5629,8 +5672,18 @@
           "n": 3
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "mcp",
+          "name": "MCP",
+          "n": 3
+        },
+        {
+          "id": "p5-js",
+          "name": "p5.js",
+          "n": 3
+        },
+        {
+          "id": "postgresql",
+          "name": "PostgreSQL",
           "n": 3
         }
       ]
@@ -5652,7 +5705,7 @@
           "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-15"
         }
       ],
       "engagements": [
@@ -5775,7 +5828,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-16"
         }
       ],
       "engagements": [
@@ -5898,11 +5951,16 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         }
       ],
       "engagements": [],
       "technologies": [
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 1
+        },
         {
           "id": "ecto",
           "name": "Ecto",
@@ -5916,6 +5974,11 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 1
+        },
+        {
+          "id": "html",
+          "name": "HTML",
           "n": 1
         },
         {
@@ -5979,13 +6042,13 @@
           "name": "sig",
           "title": "SIG",
           "how": "words",
-          "score": 2.6,
+          "score": 3.2,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
           "category": "ai",
           "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         }
       ],
       "engagements": [],
@@ -6061,13 +6124,13 @@
           "n": 1
         },
         {
-          "id": "rhai",
-          "name": "Rhai",
+          "id": "python",
+          "name": "Python",
           "n": 1
         },
         {
-          "id": "rust",
-          "name": "Rust",
+          "id": "rhai",
+          "name": "Rhai",
           "n": 1
         }
       ]
@@ -6377,7 +6440,7 @@
           "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
           "category": "security",
           "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-          "pushed": "2026-08-26"
+          "pushed": "2026-12-15"
         }
       ],
       "engagements": [],
@@ -6385,6 +6448,11 @@
         {
           "id": "claude-code",
           "name": "Claude Code",
+          "n": 1
+        },
+        {
+          "id": "css",
+          "name": "CSS",
           "n": 1
         },
         {
@@ -6400,6 +6468,11 @@
         {
           "id": "html",
           "name": "HTML",
+          "n": 1
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
           "n": 1
         },
         {
@@ -6811,7 +6884,19 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "how": "words",
+          "score": 2,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16"
         },
         {
           "name": "u-tygra",
@@ -6831,11 +6916,51 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 2
+          "n": 3
         },
         {
           "id": "axe-core",
           "name": "axe-core",
+          "n": 3
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 3
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 3
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 3
+        },
+        {
+          "id": "html",
+          "name": "HTML",
+          "n": 3
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 3
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 3
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 3
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
           "n": 2
         },
         {
@@ -6844,33 +6969,8 @@
           "n": 2
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 2
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 2
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 2
-        },
-        {
-          "id": "html",
-          "name": "HTML",
-          "n": 2
-        },
-        {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 2
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 2
         },
         {
@@ -6879,34 +6979,19 @@
           "n": 2
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
+          "id": "tera",
+          "name": "Tera",
           "n": 2
         },
         {
-          "id": "tera",
-          "name": "Tera",
+          "id": "typescript",
+          "name": "TypeScript",
           "n": 2
         },
         {
           "id": "zola",
           "name": "Zola",
           "n": 2
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 1
-        },
-        {
-          "id": "elixir",
-          "name": "Elixir",
-          "n": 1
-        },
-        {
-          "id": "esbuild",
-          "name": "esbuild",
-          "n": 1
         }
       ]
     },
@@ -6921,13 +7006,13 @@
           "name": "majordomus-reel",
           "title": "Majordomus reel",
           "how": "words",
-          "score": 5.6,
+          "score": 5.3,
           "slug": "majordomus-reel",
           "url": "https://github.com/korczis/majordomus-reel",
           "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
           "category": "media",
           "site": "https://korczis.github.io/majordomus-reel/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "prismatic-site",
@@ -6939,19 +7024,19 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
-          "name": "sig",
-          "title": "SIG",
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
           "how": "words",
-          "score": 4.3,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-14"
+          "score": 5,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-16"
         },
         {
           "name": "u-tygra",
@@ -6975,19 +7060,19 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-16"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
+          "name": "sig",
+          "title": "SIG",
           "how": "words",
-          "score": 4,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-14"
+          "score": 3.6,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -6999,7 +7084,7 @@
           "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
           "category": "knowledge",
           "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-15"
         },
         {
           "name": "data-atlas",
@@ -7011,7 +7096,7 @@
           "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-15"
         },
         {
           "name": "prismatic-flipperzero",
@@ -7023,19 +7108,19 @@
           "description": "Prismatic Pocket for Flipper Zero: an offline, data-driven knowledge engine with live assessments, scorecards, crisis simulations and a Bayes calculator; a deterministic pack compiler and a portable C core",
           "category": "knowledge",
           "site": "https://korczis.github.io/prismatic-flipperzero/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-15"
         },
         {
-          "name": "catharsis-as-a-service",
-          "title": "Catharsis as a Service",
+          "name": "algoglyph",
+          "title": "algoglyph",
           "how": "words",
           "score": 2.6,
-          "slug": "catharsis-as-a-service",
-          "url": "https://github.com/korczis/catharsis-as-a-service",
-          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
-          "category": "media",
-          "site": "https://korczis.github.io/catharsis-as-a-service/",
-          "pushed": "2026-12-15"
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16"
         },
         {
           "name": "homenet-public",
@@ -7047,31 +7132,43 @@
           "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
           "category": "systems",
           "site": "https://korczis.github.io/homenet-public/",
+          "pushed": "2026-12-16"
+        },
+        {
+          "name": "waveglass",
+          "title": "waveglass",
+          "how": "words",
+          "score": 2.3,
+          "slug": "waveglass",
+          "url": "https://github.com/korczis/waveglass",
+          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+          "category": "science",
+          "site": "https://korczis.github.io/waveglass/",
+          "pushed": "2026-12-16"
+        },
+        {
+          "name": "catharsis-as-a-service",
+          "title": "Catharsis as a Service",
+          "how": "words",
+          "score": 2.3,
+          "slug": "catharsis-as-a-service",
+          "url": "https://github.com/korczis/catharsis-as-a-service",
+          "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
+          "category": "media",
+          "site": "https://korczis.github.io/catharsis-as-a-service/",
           "pushed": "2026-12-15"
         },
         {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
           "how": "words",
-          "score": 2.3,
+          "score": 2,
           "slug": "prismatic-boxer",
           "url": "https://github.com/korczis/prismatic-boxer",
           "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
           "category": "science",
           "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-14"
-        },
-        {
-          "name": "znojemska-trzni-ochrana",
-          "title": "znojemska-trzni-ochrana",
-          "how": "words",
-          "score": 2,
-          "slug": "znojemska-trzni-ochrana",
-          "url": "https://github.com/korczis/znojemska-trzni-ochrana",
-          "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
-          "category": "ai",
-          "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "crisis-map",
@@ -7083,7 +7180,19 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
+        },
+        {
+          "name": "znojemska-trzni-ochrana",
+          "title": "znojemska-trzni-ochrana",
+          "how": "words",
+          "score": 2,
+          "slug": "znojemska-trzni-ochrana",
+          "url": "https://github.com/korczis/znojemska-trzni-ochrana",
+          "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+          "category": "ai",
+          "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+          "pushed": "2026-12-15"
         }
       ],
       "engagements": [],
@@ -7091,82 +7200,82 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 14
+          "n": 16
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 11
+          "n": 14
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 10
+          "n": 12
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 10
+          "n": 11
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 10
+          "n": 11
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 8
+          "n": 10
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 8
+          "n": 9
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 7
+          "n": 8
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 7
+          "n": 8
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 6
-        },
-        {
-          "id": "typescript",
-          "name": "TypeScript",
-          "n": 6
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
-          "n": 6
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 5
-        },
-        {
-          "id": "p5-js",
-          "name": "p5.js",
-          "n": 5
+          "n": 7
         },
         {
           "id": "python",
           "name": "Python",
-          "n": 5
+          "n": 7
         },
         {
           "id": "rust",
           "name": "Rust",
-          "n": 5
+          "n": 7
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "n": 7
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 6
+        },
+        {
+          "id": "p5-js",
+          "name": "p5.js",
+          "n": 6
+        },
+        {
+          "id": "webassembly",
+          "name": "WebAssembly",
+          "n": 6
         }
       ]
     },
@@ -7187,7 +7296,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-16"
         },
         {
           "name": "gooddata-graphql",
@@ -7315,7 +7424,7 @@
           "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "data-atlas",
@@ -7327,7 +7436,7 @@
           "description": "Katalog GIS a geodatových zdrojů — datasety, katastr, doprava, remote sensing, prostorová analytika. Jednosouborová prohledávatelná stránka.",
           "category": "data",
           "site": "https://korczis.github.io/data-atlas/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-15"
         },
         {
           "name": "simple_geocoder",
@@ -7394,6 +7503,11 @@
           "n": 2
         },
         {
+          "id": "html",
+          "name": "HTML",
+          "n": 2
+        },
+        {
           "id": "javascript",
           "name": "JavaScript",
           "n": 2
@@ -7429,6 +7543,11 @@
           "n": 1
         },
         {
+          "id": "css",
+          "name": "CSS",
+          "n": 1
+        },
+        {
           "id": "csv",
           "name": "CSV",
           "n": 1
@@ -7436,16 +7555,6 @@
         {
           "id": "ecto",
           "name": "Ecto",
-          "n": 1
-        },
-        {
-          "id": "eex",
-          "name": "EEx and HEEx",
-          "n": 1
-        },
-        {
-          "id": "elasticsearch",
-          "name": "Elasticsearch",
           "n": 1
         }
       ]

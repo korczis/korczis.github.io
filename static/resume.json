@@ -120,7 +120,7 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "homenet-public",
+    "prismatic-site",
     "sonic-playground",
     "oscilla"
    ]
@@ -129,9 +129,9 @@
    "name": "Elixir",
    "url": "https://korczis.github.io/glossary/elixir/",
    "keywords": [
-    "kanec",
+    "crisis-map",
     "kompendium-epistemicke-anihilace",
-    "crisis-map"
+    "kanec"
    ]
   },
   {
@@ -147,8 +147,8 @@
    "name": "Rust",
    "url": "https://korczis.github.io/glossary/rust/",
    "keywords": [
-    "prismatic-majordomus",
     "sig",
+    "prismatic-majordomus",
     "maze-rs"
    ]
   },
@@ -174,8 +174,8 @@
    "name": "Python",
    "url": "https://korczis.github.io/glossary/python/",
    "keywords": [
-    "astronomists",
     "data-atlas",
+    "astronomists",
     "gists-search"
    ]
   },
@@ -183,8 +183,8 @@
    "name": "HTML",
    "url": "https://korczis.github.io/glossary/html/",
    "keywords": [
-    "catharsis-as-a-service",
     "osint-case-ratcliffe-moscow-2026",
+    "catharsis-as-a-service",
     "ApolloCrawler-github-io"
    ]
   },
@@ -713,6 +713,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-15T13:12:45Z"
+  "lastModified": "2026-12-16T13:37:03Z"
  }
 }

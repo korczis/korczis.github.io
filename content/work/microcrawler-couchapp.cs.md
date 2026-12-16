@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/microcrawler-couchapp) a [GitLab](https://gitlab.com/korczis/microcrawler-couchapp).
 
-Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [apollocrawler.com](@/work/apollocrawler-com.cs.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md) (2014) a [solr-core-minimal](@/work/solr-core-minimal.cs.md) (2014).
+Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [apollocrawler.com](@/work/apollocrawler-com.cs.md) (2014), [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [Crisis map](@/work/crisis-map.cs.md) (2026) a [gooddata\_rails\_app](@/work/gooddata-rails-app.cs.md) (2014).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [apollo-crawler](@/work/apollo-crawler.cs.md), [apollo-schemas](@/work/apollo-schemas.cs.md), [microcrawler](@/work/microcrawler.cs.md), [microcrawler-browser](@/work/microcrawler-browser.cs.md) a [microcrawler-js](@/work/microcrawler-js.cs.md).
 
