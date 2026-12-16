@@ -44,7 +44,7 @@ CSS jsem psal v 29 veřejných repozitářích, od roku 2014 do 2026; ve 4 z nic
 
 K čemu to sloužilo: [Web](@/projects/web.cs.md) (10), [Nástroje](@/projects/tools.cs.md) (7), [Data a GIS](@/projects/data.cs.md) (5) a [Média a umění](@/projects/media.cs.md) (2).
 
-Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [astronomists](@/work/astronomists.cs.md); [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md): Digitální artefakt Sig Nihl / Prismatic.
+Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu; [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.
 
 9 z těchto projektů běží jako živé weby.
 

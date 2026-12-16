@@ -44,7 +44,7 @@ Majordomus is part of 6 of my public repositories, from 2024 to 2026.
 
 What it was for: [AI engineering](@/projects/ai.md) (1), [Knowledge](@/projects/knowledge.md) (1), [Media and art](@/projects/media.md) (1) and [Science and visualisation](@/projects/science.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Majordomus reel](@/work/majordomus-reel.md): Voice, frames, music and sound, all generated and versioned like software.
 
 5 of these projects run as live sites.
 

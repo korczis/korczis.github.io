@@ -44,7 +44,7 @@ Web Audio is part of 2 of my public repositories, from 2026 to 2026.
 
 What it was for: [Media and art](@/projects/media.md) (1) and [Science and visualisation](@/projects/science.md) (1).
 
-Most recently: [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.
+Most recently: [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
 
 2 of these projects run as live sites.
 

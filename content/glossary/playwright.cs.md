@@ -44,7 +44,7 @@ Playwright je součástí 12 mých veřejných repozitářů, od roku 2024 do 20
 
 K čemu to sloužilo: [Znalosti](@/projects/knowledge.cs.md) (2), [Média a umění](@/projects/media.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (2) a [Nástroje](@/projects/tools.cs.md) (2).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.
 
 9 z těchto projektů běží jako živé weby.
 

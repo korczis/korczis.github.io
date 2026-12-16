@@ -44,7 +44,7 @@ Majordomus je součástí 6 mých veřejných repozitářů, od roku 2024 do 202
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1), [Znalosti](@/projects/knowledge.cs.md) (1), [Média a umění](@/projects/media.cs.md) (1) a [Věda a vizualizace](@/projects/science.cs.md) (1).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [SIG](@/work/sig.cs.md): Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [Majordomus reel](@/work/majordomus-reel.cs.md): Hlas, snímky, hudba i zvuk, vše generované a verzované jako software.
 
 5 z těchto projektů běží jako živé weby.
 

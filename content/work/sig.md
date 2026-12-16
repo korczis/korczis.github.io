@@ -3,8 +3,8 @@
 title = "SIG"
 description = "A receptionist that answers from the projects' own records, every fact with its file."
 template = "work.html"
-weight = 3
-updated = "2026-12-16T01:58:14Z"
+weight = 1
+updated = "2026-12-16T12:56:15Z"
 
 [taxonomies]
 tags = ["AI engineering", "Rust", "JavaScript", "TypeScript"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **SIG** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Rust](@/glossary/rust.md) (44.3 %), with [JavaScript](@/glossary/javascript.md), [TypeScript](@/glossary/typescript.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>Merge pull request \#30 from korczis/records/close-i019-i023</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>Merge pull request \#31 from korczis/feature/sig-ci-runner-on-arm64</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [WebAssembly](@/glossary/webassembly.md), [Rhai](@/glossary/rhai.md) and [MCP](@/glossary/mcp.md).
 

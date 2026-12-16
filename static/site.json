@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-16T09:54:03Z",
-  "index": "2026-12-16T10:01:12Z"
+  "snapshot": "2026-12-16T13:28:19Z",
+  "index": "2026-12-16T13:37:03Z"
  },
  "pages": [
   {
@@ -5854,14 +5854,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
+    "sig",
+    "sonic-playground",
+    "crisis-map",
+    "korczis.github.io",
     "algoglyph",
     "waveglass",
-    "sig",
     "homenet-public",
-    "korczis.github.io",
-    "znojemska-trzni-ochrana",
-    "crisis-map",
-    "osint-case-ratcliffe-moscow-2026"
+    "znojemska-trzni-ochrana"
    ]
   },
   {
@@ -15440,14 +15440,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
+    "sig",
+    "sonic-playground",
+    "crisis-map",
+    "korczis.github.io",
     "algoglyph",
     "waveglass",
-    "sig",
     "homenet-public",
-    "korczis.github.io",
-    "znojemska-trzni-ochrana",
-    "crisis-map",
-    "osint-case-ratcliffe-moscow-2026"
+    "znojemska-trzni-ochrana"
    ]
   },
   {
@@ -19956,27 +19956,6 @@
  ],
  "repositories": [
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-16T09:42:15Z",
-   "last_commit": "2026-12-16T09:42:15Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "sig",
    "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
    "language": "Rust",
@@ -19990,8 +19969,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/sig/",
    "created": "2026-12-11T14:26:51Z",
-   "active": "2026-12-16T09:22:02Z",
-   "last_commit": "2026-12-16T01:58:14Z",
+   "active": "2026-12-16T13:19:02Z",
+   "last_commit": "2026-12-16T12:56:15Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -20011,11 +19990,95 @@
    "gitlab": null,
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-16T09:12:52Z",
+   "active": "2026-12-16T13:03:47Z",
    "last_commit": "2026-12-14T19:56:14Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-site",
+   "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+   "language": "JavaScript",
+   "category": "security",
+   "page": "https://korczis.github.io/work/prismatic-site/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-site/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-site/"
+   },
+   "github": "https://github.com/korczis/prismatic-site",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-site/",
+   "created": "2026-11-29T09:53:42Z",
+   "active": "2026-12-16T12:49:31Z",
+   "last_commit": "2026-12-14T20:45:02Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "sonic-playground",
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "language": "JavaScript",
+   "category": "media",
+   "page": "https://korczis.github.io/work/sonic-playground/",
+   "pages": {
+    "en": "https://korczis.github.io/work/sonic-playground/",
+    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
+   },
+   "github": "https://github.com/korczis/sonic-playground",
+   "gitlab": null,
+   "site": "https://korczis.github.io/sonic-playground/",
+   "created": "2026-11-12T00:48:36Z",
+   "active": "2026-12-16T12:34:36Z",
+   "last_commit": "2026-12-16T12:12:28Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-16T12:22:49Z",
+   "last_commit": "2026-12-16T09:42:15Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "oscilla",
+   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/oscilla/",
+   "pages": {
+    "en": "https://korczis.github.io/work/oscilla/",
+    "cs": "https://korczis.github.io/cs/work/oscilla/"
+   },
+   "github": "https://github.com/korczis/oscilla",
+   "gitlab": null,
+   "site": "https://korczis.github.io/oscilla/",
+   "created": "2026-10-01T21:05:33Z",
+   "active": "2026-12-16T12:15:25Z",
+   "last_commit": "2026-12-15T14:29:26Z",
+   "period": 12,
+   "archive": false,
+   "stars": 2,
    "supervised": true
   },
   {
@@ -20032,8 +20095,50 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-16T03:15:25Z",
+   "active": "2026-12-16T12:14:17Z",
    "last_commit": "2026-12-16T03:15:23Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/prismatic-boxer/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-boxer/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
+   },
+   "github": "https://github.com/korczis/prismatic-boxer",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "created": "2026-12-06T16:52:20Z",
+   "active": "2026-12-16T12:12:41Z",
+   "last_commit": "2026-12-15T18:12:56Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "majordomus-reel",
+   "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
+   "language": "JavaScript",
+   "category": "media",
+   "page": "https://korczis.github.io/work/majordomus-reel/",
+   "pages": {
+    "en": "https://korczis.github.io/work/majordomus-reel/",
+    "cs": "https://korczis.github.io/cs/work/majordomus-reel/"
+   },
+   "github": "https://github.com/korczis/majordomus-reel",
+   "gitlab": null,
+   "site": "https://korczis.github.io/majordomus-reel/",
+   "created": "2026-10-23T00:51:59Z",
+   "active": "2026-12-16T12:11:53Z",
+   "last_commit": "2026-12-15T15:35:36Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -20053,12 +20158,33 @@
    "gitlab": null,
    "site": "https://korczis.github.io/crisis-map/",
    "created": "2026-09-08T00:27:41Z",
-   "active": "2026-12-16T02:45:23Z",
-   "last_commit": "2026-12-15T21:35:03Z",
+   "active": "2026-12-16T12:11:42Z",
+   "last_commit": "2026-12-16T12:11:42Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": false
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-16T10:03:39Z",
+   "last_commit": "2026-12-16T10:02:24Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
   },
   {
    "name": "homenet-public",
@@ -20080,48 +20206,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "sonic-playground",
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "language": "JavaScript",
-   "category": "media",
-   "page": "https://korczis.github.io/work/sonic-playground/",
-   "pages": {
-    "en": "https://korczis.github.io/work/sonic-playground/",
-    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
-   },
-   "github": "https://github.com/korczis/sonic-playground",
-   "gitlab": null,
-   "site": "https://korczis.github.io/sonic-playground/",
-   "created": "2026-11-12T00:48:36Z",
-   "active": "2026-12-16T00:25:45Z",
-   "last_commit": "2026-12-15T19:27:03Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-16T00:23:13Z",
-   "last_commit": "2026-12-16T00:21:44Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "znojemska-trzni-ochrana",
@@ -20166,27 +20250,6 @@
    "supervised": false
   },
   {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/prismatic-boxer/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-boxer/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
-   },
-   "github": "https://github.com/korczis/prismatic-boxer",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "created": "2026-12-06T16:52:20Z",
-   "active": "2026-12-15T20:25:56Z",
-   "last_commit": "2026-12-15T18:12:56Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "kompendium-epistemicke-anihilace",
    "description": "Kompendium epistemické a kognitivní anihilace: defenzivní taxonomie epistemické a kognitivní manipulace (CZ). Kniha, web na GitHub Pages, wiki.",
    "language": "Elixir",
@@ -20229,27 +20292,6 @@
    "supervised": true
   },
   {
-   "name": "oscilla",
-   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/oscilla/",
-   "pages": {
-    "en": "https://korczis.github.io/work/oscilla/",
-    "cs": "https://korczis.github.io/cs/work/oscilla/"
-   },
-   "github": "https://github.com/korczis/oscilla",
-   "gitlab": null,
-   "site": "https://korczis.github.io/oscilla/",
-   "created": "2026-10-01T21:05:33Z",
-   "active": "2026-12-15T18:45:24Z",
-   "last_commit": "2026-12-15T14:29:26Z",
-   "period": 12,
-   "archive": false,
-   "stars": 2,
-   "supervised": true
-  },
-  {
    "name": "catharsis-as-a-service",
    "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
    "language": "HTML",
@@ -20286,27 +20328,6 @@
    "created": "2026-08-27T17:47:05Z",
    "active": "2026-12-15T15:58:51Z",
    "last_commit": "2026-12-15T15:58:51Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "majordomus-reel",
-   "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
-   "language": "JavaScript",
-   "category": "media",
-   "page": "https://korczis.github.io/work/majordomus-reel/",
-   "pages": {
-    "en": "https://korczis.github.io/work/majordomus-reel/",
-    "cs": "https://korczis.github.io/cs/work/majordomus-reel/"
-   },
-   "github": "https://github.com/korczis/majordomus-reel",
-   "gitlab": null,
-   "site": "https://korczis.github.io/majordomus-reel/",
-   "created": "2026-10-23T00:51:59Z",
-   "active": "2026-12-15T15:35:36Z",
-   "last_commit": "2026-12-15T15:35:36Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -20374,27 +20395,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "prismatic-site",
-   "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-   "language": "JavaScript",
-   "category": "security",
-   "page": "https://korczis.github.io/work/prismatic-site/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-site/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-site/"
-   },
-   "github": "https://github.com/korczis/prismatic-site",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-site/",
-   "created": "2026-11-29T09:53:42Z",
-   "active": "2026-12-14T20:55:07Z",
-   "last_commit": "2026-12-14T20:45:02Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "u-tygra",

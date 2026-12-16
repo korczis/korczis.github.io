@@ -54,19 +54,6 @@
       ],
       "repos": [
         {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 3.6,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-16",
-          "skill": "ownership-analysis"
-        },
-        {
           "name": "vomaste.cz",
           "title": "vomaste.cz",
           "how": "words",
@@ -80,6 +67,19 @@
           "skill": "due-diligence"
         },
         {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3.2,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16",
+          "skill": "ownership-analysis"
+        },
+        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "how": "words",
@@ -89,7 +89,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
         },
         {
@@ -299,19 +299,6 @@
       ],
       "repos": [
         {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 3.6,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-16",
-          "skill": "ownership-analysis"
-        },
-        {
           "name": "vomaste.cz",
           "title": "vomaste.cz",
           "how": "words",
@@ -323,6 +310,19 @@
           "site": null,
           "pushed": "2026-12-14",
           "skill": "due-diligence"
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3.2,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16",
+          "skill": "ownership-analysis"
         },
         {
           "name": "cs-benchmark",
@@ -347,7 +347,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
         },
         {
@@ -584,19 +584,6 @@
           "skill": "web-automation"
         },
         {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 3.6,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-16",
-          "skill": "ownership-analysis"
-        },
-        {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
           "how": "words",
@@ -647,6 +634,19 @@
           "site": null,
           "pushed": "2025-12-20",
           "skill": "web-automation"
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3.2,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16",
+          "skill": "ownership-analysis"
         },
         {
           "name": "data-atlas",
@@ -801,7 +801,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "osint-investigation"
         },
         {
@@ -1061,7 +1061,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "audit-trail"
         },
         {
@@ -1333,6 +1333,19 @@
           "skill": "osint-investigation"
         },
         {
+          "name": "prismatic-site",
+          "title": "Prismatic site",
+          "how": "words",
+          "score": 3,
+          "slug": "prismatic-site",
+          "url": "https://github.com/korczis/prismatic-site",
+          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+          "category": "security",
+          "site": "https://korczis.github.io/prismatic-site/",
+          "pushed": "2026-12-16",
+          "skill": "decision-support"
+        },
+        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "how": "words",
@@ -1344,19 +1357,6 @@
           "site": "https://korczis.github.io/data-atlas/",
           "pushed": "2026-12-15",
           "skill": "osint-investigation"
-        },
-        {
-          "name": "prismatic-site",
-          "title": "Prismatic site",
-          "how": "words",
-          "score": 3,
-          "slug": "prismatic-site",
-          "url": "https://github.com/korczis/prismatic-site",
-          "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-          "category": "security",
-          "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
-          "skill": "decision-support"
         },
         {
           "name": "crisis-map",
@@ -1595,7 +1595,7 @@
           "name": "sig",
           "title": "SIG",
           "how": "words",
-          "score": 3.6,
+          "score": 3.2,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
@@ -1614,7 +1614,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "compliance-mapping"
         },
         {
@@ -2111,7 +2111,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "compliance-mapping"
         },
         {
@@ -2374,19 +2374,6 @@
       ],
       "repos": [
         {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 4,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-16",
-          "skill": "llm-agents"
-        },
-        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "how": "words",
@@ -2400,16 +2387,16 @@
           "skill": "llm-agents"
         },
         {
-          "name": "osint-case-ratcliffe-moscow-2026",
-          "title": "osint-case-ratcliffe-moscow-2026",
+          "name": "sig",
+          "title": "SIG",
           "how": "words",
           "score": 3,
-          "slug": "osint-case-ratcliffe-moscow-2026",
-          "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
-          "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
-          "category": "security",
-          "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-          "pushed": "2026-12-15",
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-16",
           "skill": "llm-agents"
         },
         {
@@ -2422,8 +2409,21 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
+        },
+        {
+          "name": "osint-case-ratcliffe-moscow-2026",
+          "title": "osint-case-ratcliffe-moscow-2026",
+          "how": "words",
+          "score": 3,
+          "slug": "osint-case-ratcliffe-moscow-2026",
+          "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
+          "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
+          "category": "security",
+          "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
+          "pushed": "2026-12-15",
+          "skill": "llm-agents"
         },
         {
           "name": "llm",
@@ -2478,6 +2478,19 @@
           "skill": "llm-agents"
         },
         {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 2.3,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-16",
+          "skill": "llm-agents"
+        },
+        {
           "name": "crisis-map",
           "title": "Crisis map",
           "how": "words",
@@ -2489,19 +2502,6 @@
           "site": "https://korczis.github.io/crisis-map/",
           "pushed": "2026-12-16",
           "skill": "decision-support"
-        },
-        {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
-          "how": "words",
-          "score": 2.3,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-          "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-15",
-          "skill": "llm-agents"
         },
         {
           "name": "astronomists",
@@ -2749,19 +2749,6 @@
           "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
           "category": "media",
           "site": "https://korczis.github.io/majordomus-reel/",
-          "pushed": "2026-12-15",
-          "skill": "policy-as-code"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 5.2,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
           "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
@@ -2775,19 +2762,19 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
         {
-          "name": "sig",
-          "title": "SIG",
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
           "how": "words",
-          "score": 4.6,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
+          "score": 5,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
           "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
@@ -2814,6 +2801,19 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-16",
+          "skill": "policy-as-code"
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3.6,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
@@ -2944,7 +2944,7 @@
           "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
           "category": "science",
           "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "skill": "llm-agents"
         },
         {
@@ -3247,7 +3247,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14",
+          "pushed": "2026-12-16",
           "skill": "decision-support"
         },
         {
@@ -4205,7 +4205,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "openttd-prismatic-bridge",
@@ -4413,7 +4413,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "sig",
@@ -5194,7 +5194,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "catharsis-as-a-service",
@@ -5503,18 +5503,6 @@
       ],
       "repos": [
         {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 4,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-16"
-        },
-        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "how": "words",
@@ -5524,6 +5512,18 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-16"
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-16"
         },
         {
@@ -5572,7 +5572,7 @@
           "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
           "category": "science",
           "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-16"
         },
         {
           "name": "astronomists",
@@ -6042,7 +6042,7 @@
           "name": "sig",
           "title": "SIG",
           "how": "words",
-          "score": 3.6,
+          "score": 3.2,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
@@ -6884,7 +6884,7 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
           "name": "algoglyph",
@@ -7012,18 +7012,6 @@
           "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
           "category": "media",
           "site": "https://korczis.github.io/majordomus-reel/",
-          "pushed": "2026-12-15"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 5.2,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
           "pushed": "2026-12-16"
         },
         {
@@ -7036,18 +7024,18 @@
           "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
-          "pushed": "2026-12-14"
+          "pushed": "2026-12-16"
         },
         {
-          "name": "sig",
-          "title": "SIG",
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
           "how": "words",
-          "score": 4.6,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
+          "score": 5,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
           "pushed": "2026-12-16"
         },
         {
@@ -7072,6 +7060,18 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
+          "pushed": "2026-12-16"
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3.6,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-16"
         },
         {
@@ -7159,6 +7159,18 @@
           "pushed": "2026-12-15"
         },
         {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 2,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-16"
+        },
+        {
           "name": "crisis-map",
           "title": "Crisis map",
           "how": "words",
@@ -7180,18 +7192,6 @@
           "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
           "category": "ai",
           "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
-          "pushed": "2026-12-15"
-        },
-        {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
-          "how": "words",
-          "score": 2,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-          "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
           "pushed": "2026-12-15"
         }
       ],

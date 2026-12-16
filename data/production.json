@@ -1,22 +1,22 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-16T10:01:23.501Z",
+  "measured_at": "2026-12-16T13:37:09.012Z",
   "max_gaps": 1,
   "totals": {
     "live": 19,
     "deploy": {
-      "current": 19,
-      "deploying": 0,
+      "current": 17,
+      "deploying": 2,
       "stale": 0,
       "hand": 0,
       "none": 0,
       "unknown": 0
     },
     "verify": {
-      "verified": 14,
+      "verified": 16,
       "verifying": 0,
       "gap": 1,
-      "failed": 4,
+      "failed": 2,
       "unrun": 0,
       "undeclared": 0
     }
@@ -217,19 +217,19 @@
       "repo": "crisis-map",
       "source": "https://github.com/korczis/crisis-map",
       "trunk": "main",
-      "head": "abb1f615ca4771e237c0fda7282c03bbb67685c1",
-      "served": "abb1f615ca4771e237c0fda7282c03bbb67685c1",
+      "head": "ae47eb39dff9ff2895113f386f69fe81a278ff6e",
+      "served": "ae47eb39dff9ff2895113f386f69fe81a278ff6e",
       "deploy": {
         "state": "current",
-        "detail": "production abb1f615 (revision.txt), trunk main abb1f615",
+        "detail": "production ae47eb39 (revision.txt), trunk main ae47eb39",
         "failing": false
       },
       "verify": {
-        "state": "failed",
-        "detail": "Verify production (1 job, run 49653129442) on the served abb1f615: Verify production failure",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49793586449) on the served ae47eb39",
         "job": "Verify production",
-        "run": "https://github.com/korczis/crisis-map/actions/runs/49653129442",
-        "failing": true
+        "run": "https://github.com/korczis/crisis-map/actions/runs/49793586449",
+        "failing": false
       }
     },
     {
@@ -259,11 +259,11 @@
       "repo": "sonic-playground",
       "source": "https://github.com/korczis/sonic-playground",
       "trunk": "main",
-      "head": "4d0a25a6ab67b48115dd757c96ca8fa40ba0abd4",
+      "head": "e3214185a9fc10b5888659b60e61fefaf1ea5eac",
       "served": "4d0a25a6ab67b48115dd757c96ca8fa40ba0abd4",
       "deploy": {
-        "state": "current",
-        "detail": "production 4d0a25a6 (revision.txt), trunk main 4d0a25a6",
+        "state": "deploying",
+        "detail": "production 4d0a25a6 (revision.txt), trunk main e3214185: 6 commit(s) ahead, undeployed since 2026-12-16T12:12:05Z (1 h)",
         "failing": false
       },
       "verify": {
@@ -301,19 +301,19 @@
       "repo": "sig",
       "source": "https://github.com/korczis/sig",
       "trunk": "main",
-      "head": "c21234f2f7e2cb2884ccbe6f6ef70f7d9f96935e",
-      "served": "4534551390c0d5e26cf3c6195a25afce4da76bac",
+      "head": "eb8987ca966affecfee7e5642e0fd73b546a0943",
+      "served": "1eb0f8ae9d07dc3c5440ab87d2ebaa7575e19c84",
       "deploy": {
-        "state": "current",
-        "detail": "production 45345513 (revision.txt), trunk main c21234f2: 3 commit(s) ahead change documentation only",
+        "state": "deploying",
+        "detail": "production 1eb0f8ae (revision.txt), trunk main eb8987ca: 7 commit(s) ahead, undeployed since 2026-12-16T12:52:28Z (0 h)",
         "failing": false
       },
       "verify": {
-        "state": "failed",
-        "detail": "Verify production (1 job, run 49688717274) on the served 45345513: Verify production / Verify production failure",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49788919419) on the served 1eb0f8ae",
         "job": "Verify production",
-        "run": "https://github.com/korczis/sig/actions/runs/49688717274",
-        "failing": true
+        "run": "https://github.com/korczis/sig/actions/runs/49788919419",
+        "failing": false
       }
     },
     {

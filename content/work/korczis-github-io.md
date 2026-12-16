@@ -3,8 +3,8 @@
 title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus."
 template = "work.html"
-weight = 5
-updated = "2026-12-16T00:21:44Z"
+weight = 4
+updated = "2026-12-16T10:02:24Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Shell"]

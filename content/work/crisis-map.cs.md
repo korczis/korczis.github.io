@@ -3,8 +3,8 @@
 title = "Crisis map"
 description = "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI."
 template = "work.html"
-weight = 7
-updated = "2026-12-15T21:35:03Z"
+weight = 3
+updated = "2026-12-16T12:11:42Z"
 
 [taxonomies]
 tags = ["Data a GIS", "Elixir", "JavaScript", "CSS"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Crisis map** je projekt z kategorie [Data a GIS](@/projects/data.cs.md). Jeho kód je napsaný hlavně v jazyce [Elixir](@/glossary/elixir.cs.md) (66,8 %), dále [JavaScript](@/glossary/javascript.cs.md), [CSS](@/glossary/css.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 8. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 15. prosince 2026. Zní „<span data-verbatim>Merge pull request \#4 from korczis/feature/site-bar</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 8. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. prosince 2026. Zní „<span data-verbatim>Merge pull request \#5 from korczis/fix/crawler-machine-files</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [PostGIS](@/glossary/postgis.cs.md) a [MCP](@/glossary/mcp.cs.md).
 
@@ -55,4 +55,4 @@ Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/wo
 
 Za související ho označují dossiery projektů [czech-stats](@/work/czech-stats.cs.md), [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) a [SIG](@/work/sig.cs.md).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 15 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 17 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

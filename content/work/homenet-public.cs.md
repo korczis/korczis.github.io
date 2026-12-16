@@ -3,7 +3,7 @@
 title = "homenet"
 description = "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory…"
 template = "work.html"
-weight = 4
+weight = 7
 updated = "2026-12-16T01:30:49Z"
 
 [taxonomies]

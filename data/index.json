@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-16T10:01:12Z",
+ "generated_at": "2026-12-16T13:37:03Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-16T10:01:12Z",
+  "measured_at": "2026-12-16T13:37:03Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-16T09:42:15Z",
+   "pushed_at": "2026-12-16T12:22:49Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -641,7 +641,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-09-08T00:27:41Z",
-   "pushed_at": "2026-12-16T02:45:23Z",
+   "pushed_at": "2026-12-16T12:11:42Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1682,7 +1682,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-16T00:23:13Z",
+   "pushed_at": "2026-12-16T10:03:39Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -1860,7 +1860,7 @@
    ],
    "stars": 0,
    "created_at": "2026-10-23T00:51:59Z",
-   "pushed_at": "2026-12-15T15:35:36Z",
+   "pushed_at": "2026-12-16T12:11:53Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2207,7 +2207,7 @@
    ],
    "stars": 2,
    "created_at": "2026-10-01T21:05:33Z",
-   "pushed_at": "2026-12-15T18:45:24Z",
+   "pushed_at": "2026-12-16T12:15:25Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2457,7 +2457,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-15T20:25:56Z",
+   "pushed_at": "2026-12-16T12:12:41Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2513,7 +2513,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-16T09:12:52Z",
+   "pushed_at": "2026-12-16T13:03:47Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -2563,7 +2563,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-29T09:53:42Z",
-   "pushed_at": "2026-12-14T20:55:07Z",
+   "pushed_at": "2026-12-16T12:49:31Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2888,7 +2888,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-16T09:22:02Z",
+   "pushed_at": "2026-12-16T13:19:02Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3191,7 +3191,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-16T00:25:45Z",
+   "pushed_at": "2026-12-16T12:34:36Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3517,7 +3517,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-16T03:15:25Z",
+   "pushed_at": "2026-12-16T12:14:17Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4483,34 +4483,52 @@
   }
  ],
  "by_category": {
-  "science": 14,
   "ai": 6,
-  "data": 49,
-  "systems": 18,
-  "media": 8,
-  "web": 15,
   "security": 6,
+  "media": 8,
+  "science": 14,
+  "data": 49,
+  "web": 15,
+  "systems": 18,
   "knowledge": 6,
   "tools": 62,
   "libraries": 6,
   "learning": 21
  },
  "categories": {
-  "science": {
-   "repos": 14,
-   "sites": 5,
-   "top_language": "JavaScript",
-   "since": "2014"
-  },
   "ai": {
    "repos": 6,
    "sites": 3,
    "top_language": "Rust",
    "since": "2025"
   },
+  "security": {
+   "repos": 6,
+   "sites": 2,
+   "top_language": "C++",
+   "since": "2014"
+  },
+  "media": {
+   "repos": 8,
+   "sites": 4,
+   "top_language": "JavaScript",
+   "since": "2015"
+  },
+  "science": {
+   "repos": 14,
+   "sites": 5,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
   "data": {
    "repos": 49,
    "sites": 2,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "web": {
+   "repos": 15,
+   "sites": 1,
    "top_language": "JavaScript",
    "since": "2014"
   },
@@ -4519,24 +4537,6 @@
    "sites": 2,
    "top_language": "Shell",
    "since": "2013"
-  },
-  "media": {
-   "repos": 8,
-   "sites": 4,
-   "top_language": "JavaScript",
-   "since": "2015"
-  },
-  "web": {
-   "repos": 15,
-   "sites": 1,
-   "top_language": "JavaScript",
-   "since": "2014"
-  },
-  "security": {
-   "repos": 6,
-   "sites": 2,
-   "top_language": "C++",
-   "since": "2014"
   },
   "knowledge": {
    "repos": 6,
@@ -4760,9 +4760,9 @@
    "Dockerfile": 1
   },
   "2026": {
-   "TypeScript": 2,
    "Rust": 2,
    "JavaScript": 8,
+   "TypeScript": 2,
    "Elixir": 3,
    "HTML": 2,
    "C": 1,
@@ -4776,16 +4776,16 @@
     "repos": 47,
     "evidence": [
      {
-      "name": "waveglass",
-      "url": "https://github.com/korczis/waveglass"
-     },
-     {
-      "name": "homenet-public",
-      "url": "https://github.com/korczis/homenet-public"
+      "name": "prismatic-site",
+      "url": "https://github.com/korczis/prismatic-site"
      },
      {
       "name": "sonic-playground",
       "url": "https://github.com/korczis/sonic-playground"
+     },
+     {
+      "name": "oscilla",
+      "url": "https://github.com/korczis/oscilla"
      }
     ]
    },
@@ -5432,32 +5432,17 @@
  "recent": {
   "size": 100,
   "from": "2018-12-04T11:45:51Z",
-  "to": "2026-12-16T09:42:15Z",
+  "to": "2026-12-16T13:19:02Z",
   "mix": {
-   "science": {
-    "TypeScript": 2,
-    "JavaScript": 2,
-    "Rust": 1,
-    "Elixir": 1
-   },
    "ai": {
     "Rust": 2,
     "JavaScript": 1,
     "Elixir": 1,
     "Unspecified": 2
    },
-   "data": {
-    "Elixir": 5,
-    "Python": 1,
-    "JavaScript": 13,
-    "Shell": 1,
-    "Unspecified": 4
-   },
-   "systems": {
+   "security": {
     "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 5,
-    "Unspecified": 2
+    "HTML": 1
    },
    "media": {
     "JavaScript": 2,
@@ -5466,15 +5451,30 @@
     "Dockerfile": 1,
     "Elixir": 1
    },
+   "science": {
+    "TypeScript": 2,
+    "JavaScript": 2,
+    "Rust": 1,
+    "Elixir": 1
+   },
+   "data": {
+    "Elixir": 5,
+    "Python": 1,
+    "JavaScript": 13,
+    "Shell": 1,
+    "Unspecified": 4
+   },
    "web": {
     "JavaScript": 2,
     "CSS": 3,
     "HTML": 2,
     "Elixir": 1
    },
-   "security": {
-    "HTML": 1,
-    "JavaScript": 1
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 5,
+    "Unspecified": 2
    },
    "knowledge": {
     "Elixir": 1,
@@ -5504,37 +5504,6 @@
  },
  "repos": [
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-16T09:42:15Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
    "name": "sig",
    "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
    "language": "Rust",
@@ -5548,7 +5517,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-16T09:22:02Z",
+   "pushed_at": "2026-12-16T13:19:02Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5586,7 +5555,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-16T09:12:52Z",
+   "pushed_at": "2026-12-16T13:03:47Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5595,6 +5564,110 @@
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "supervised": true,
    "category": "ai",
+   "curated": true
+  },
+  {
+   "name": "prismatic-site",
+   "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
+   "language": "JavaScript",
+   "topics": [
+    "due-diligence",
+    "echarts",
+    "elixir",
+    "flowbite",
+    "majordomus",
+    "osint",
+    "phoenix-liveview",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-29T09:53:42Z",
+   "pushed_at": "2026-12-16T12:49:31Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-site"
+   },
+   "site": "https://korczis.github.io/prismatic-site/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
+   "name": "sonic-playground",
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-12T00:48:36Z",
+   "pushed_at": "2026-12-16T12:34:36Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/sonic-playground"
+   },
+   "site": "https://korczis.github.io/sonic-playground/",
+   "supervised": true,
+   "category": "media",
+   "curated": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-16T12:22:49Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "oscilla",
+   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "language": "JavaScript",
+   "topics": [
+    "acoustics",
+    "audio",
+    "dsp",
+    "education",
+    "javascript",
+    "signal-processing",
+    "spectrogram",
+    "synthesizer",
+    "web-audio"
+   ],
+   "stars": 2,
+   "created_at": "2026-10-01T21:05:33Z",
+   "pushed_at": "2026-12-16T12:15:25Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/oscilla"
+   },
+   "site": "https://korczis.github.io/oscilla/",
+   "supervised": true,
+   "category": "science",
    "curated": true
   },
   {
@@ -5613,7 +5686,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-16T03:15:25Z",
+   "pushed_at": "2026-12-16T12:14:17Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5625,13 +5698,63 @@
    "curated": true
   },
   {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "topics": [
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "typescript"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-06T16:52:20Z",
+   "pushed_at": "2026-12-16T12:12:41Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-boxer"
+   },
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "majordomus-reel",
+   "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
+   "language": "JavaScript",
+   "topics": [
+    "ai-agents",
+    "ffmpeg",
+    "generative",
+    "majordomus",
+    "puppeteer",
+    "video"
+   ],
+   "stars": 0,
+   "created_at": "2026-10-23T00:51:59Z",
+   "pushed_at": "2026-12-16T12:11:53Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/majordomus-reel"
+   },
+   "site": "https://korczis.github.io/majordomus-reel/",
+   "supervised": true,
+   "category": "media",
+   "curated": true
+  },
+  {
    "name": "crisis-map",
    "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
    "language": "Elixir",
    "topics": [],
    "stars": 0,
    "created_at": "2026-09-08T00:27:41Z",
-   "pushed_at": "2026-12-16T02:45:23Z",
+   "pushed_at": "2026-12-16T12:11:42Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5640,42 +5763,6 @@
    "site": "https://korczis.github.io/crisis-map/",
    "supervised": false,
    "category": "data",
-   "curated": true
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-16T01:30:49Z",
-   "archived": false,
-   "share": 0.93,
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
-   "curated": true
-  },
-  {
-   "name": "sonic-playground",
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-16T00:25:45Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/sonic-playground"
-   },
-   "site": "https://korczis.github.io/sonic-playground/",
-   "supervised": true,
-   "category": "media",
    "curated": true
   },
   {
@@ -5700,7 +5787,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-16T00:23:13Z",
+   "pushed_at": "2026-12-16T10:03:39Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -5710,6 +5797,24 @@
    "supervised": true,
    "category": "web",
    "curated": false
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-16T01:30:49Z",
+   "archived": false,
+   "share": 0.93,
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
+   "curated": true
   },
   {
    "name": "znojemska-trzni-ochrana",
@@ -5751,31 +5856,6 @@
    "supervised": false,
    "category": "security",
    "curated": false
-  },
-  {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "topics": [
-    "boxing",
-    "fitness",
-    "github-pages",
-    "mediapipe",
-    "pose-estimation",
-    "typescript"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-15T20:25:56Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-boxer"
-   },
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
   },
   {
    "name": "kompendium-epistemicke-anihilace",
@@ -5824,34 +5904,6 @@
    "curated": true
   },
   {
-   "name": "oscilla",
-   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "language": "JavaScript",
-   "topics": [
-    "acoustics",
-    "audio",
-    "dsp",
-    "education",
-    "javascript",
-    "signal-processing",
-    "spectrogram",
-    "synthesizer",
-    "web-audio"
-   ],
-   "stars": 2,
-   "created_at": "2026-10-01T21:05:33Z",
-   "pushed_at": "2026-12-15T18:45:24Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/oscilla"
-   },
-   "site": "https://korczis.github.io/oscilla/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
    "name": "catharsis-as-a-service",
    "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
    "language": "HTML",
@@ -5894,31 +5946,6 @@
    "site": "https://korczis.github.io/data-atlas/",
    "supervised": true,
    "category": "data",
-   "curated": true
-  },
-  {
-   "name": "majordomus-reel",
-   "description": "A promo reel for Majordomus rendered entirely from code: voice, frames, music and sound",
-   "language": "JavaScript",
-   "topics": [
-    "ai-agents",
-    "ffmpeg",
-    "generative",
-    "majordomus",
-    "puppeteer",
-    "video"
-   ],
-   "stars": 0,
-   "created_at": "2026-10-23T00:51:59Z",
-   "pushed_at": "2026-12-15T15:35:36Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/majordomus-reel"
-   },
-   "site": "https://korczis.github.io/majordomus-reel/",
-   "supervised": true,
-   "category": "media",
    "curated": true
   },
   {
@@ -5975,33 +6002,6 @@
    "supervised": false,
    "category": "tools",
    "curated": false
-  },
-  {
-   "name": "prismatic-site",
-   "description": "The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository.",
-   "language": "JavaScript",
-   "topics": [
-    "due-diligence",
-    "echarts",
-    "elixir",
-    "flowbite",
-    "majordomus",
-    "osint",
-    "phoenix-liveview",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-29T09:53:42Z",
-   "pushed_at": "2026-12-14T20:55:07Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-site"
-   },
-   "site": "https://korczis.github.io/prismatic-site/",
-   "supervised": true,
-   "category": "security",
-   "curated": true
   },
   {
    "name": "u-tygra",

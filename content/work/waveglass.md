@@ -3,7 +3,7 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 2
+weight = 6
 updated = "2026-12-16T03:15:23Z"
 
 [taxonomies]
