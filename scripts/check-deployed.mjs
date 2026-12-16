@@ -20,7 +20,8 @@ import { join } from 'node:path';
 import { parse } from 'smol-toml';
 import { ROOT } from './lib/derive.mjs';
 import {
-  DOCS, GRACE_HOURS, MAX_VERIFY_GAPS, SCHEMA, judge, judgeVerified, landedSince, main, record, runsOf, servedSha, sourceSha,
+  DOCS, GRACE_HOURS, MAX_VERIFY_GAPS, SCHEMA, inspect, judge, judgeVerified, landedSince, main, record, runsOf, servedSha,
+  sourceSha, verification,
 } from './deployed.mjs';
 
 cliArgs();
@@ -133,6 +134,7 @@ test('the run: a stale project fails it, every other state passes, and each is n
     } }),
     ...repo('reel', { pages: { build_type: 'legacy', source: { branch: 'gh-pages' } }, head: '6429c672aa', extra: {
       '/repos/o/reel/commits/gh-pages': { commit: { message: 'deploy: site from 6429c672aa' } },
+      '/repos/o/reel/commits/6429c672aa': { sha: '6429c672aa' },
     } }),
     ...repo('self', { pages: { build_type: 'legacy', source: { branch: 'main' } } }),
     ...repo('nopages', {}),
@@ -318,4 +320,26 @@ test('record keeps registry order and names no run when the check never ran', ()
   assert.equal(doc.projects[0].verify.failing, false);
   assert.equal(doc.totals.verify.gap, 1);
   assert.equal(doc.max_gaps, 3);
+});
+
+test('a deploy branch that names its source abbreviated is judged by the full sha, so its verify run is found', async () => {
+  // majordomus-reel on 2026-12-15: gh-pages said "deploy: site from 83aa4e8", Verify production had passed
+  // on 83aa4e85..., and the Production page still read "unrun" because runs are listed by full sha only.
+  const full = '83aa4e85' + 'e'.repeat(32);
+  const runs = `/repos/o/reel/actions/runs?head_sha=${full}&per_page=20`;
+  const answers = {
+    ...repo('reel', { pages: { build_type: 'legacy', source: { branch: 'gh-pages' } }, head: full, extra: {
+      '/repos/o/reel/commits/gh-pages': { commit: { message: 'deploy: site from 83aa4e8' } },
+      '/repos/o/reel/commits/83aa4e8': { sha: full },
+      [runs]: { workflow_runs: [{ id: 7, created_at: '2026-12-15T12:00:00Z' }] },
+      '/repos/o/reel/actions/runs/7/jobs?per_page=100': { jobs: [{ name: 'Verify production', status: 'completed', conclusion: 'success' }] },
+    } }),
+  };
+  const { fetch } = github(answers);
+  const get = async (path) => { const r = await fetch(`https://api.github.com${path}`); if (!r.ok) throw new Error(`${r.status} ${path}`); return r.json(); };
+  const seen = await inspect(get, 'o', 'reel', NOW);
+  assert.equal(seen.deployed, full);
+  assert.equal(seen.state, 'current');
+  const verdict = await verification(get, 'o', { repo: 'reel', verify: 'Verify production' }, seen.deployed);
+  assert.equal(verdict.state, 'verified');
 });
