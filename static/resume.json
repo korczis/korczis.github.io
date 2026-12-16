@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "znojemska-trzni-ochrana",
     "sonic-playground",
-    "waveglass"
+    "korczis.github.io",
+    "znojemska-trzni-ochrana"
    ]
   },
   {
@@ -210,8 +210,8 @@
    "name": "TypeScript",
    "url": "https://korczis.github.io/glossary/typescript/",
    "keywords": [
-    "prismatic-boxer",
     "algoglyph",
+    "prismatic-boxer",
     "dispatcher"
    ]
   },
@@ -713,6 +713,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-15T21:14:12Z"
+  "lastModified": "2026-12-16T00:20:16Z"
  }
 }

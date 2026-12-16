@@ -17,7 +17,7 @@ definition = "Malá JavaScriptová knihovna pro interaktivní mapy: dlaždicové
 aliases = []
 reference = { title = "Leaflet documentation", url = "https://leafletjs.com/reference.html" }
 pages = ["skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/openttd-prismatic-bridge.cs.md"]
-related = ["flowbite-pro", "javascript", "commit", "ecto", "elixir", "html", "mcp", "nominatim"]
+related = ["flowbite-pro", "html", "javascript", "commit", "css", "ecto", "elixir", "mcp"]
 og_title = "Leaflet: slovník"
 og_image = "og/cs-glossary-leaflet.png"
 keywords = ["Leaflet", "Technologie", "Slovník", "Tomáš Korčák"]

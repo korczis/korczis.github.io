@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An in-memory caching library for Elixir on ETS, with expiration, limits, hooks and transactions."
 aliases = []
 reference = { title = "Cachex on HexDocs", url = "https://hexdocs.pm/cachex/" }
-pages = ["skills/geospatial-analysis.md", "work/gooddata-graphql.md", "work/simple-geocoder.md"]
-related = ["dockerfile", "elixir", "shell", "commit", "gis", "javascript", "nominatim", "open-source"]
+pages = ["work/gooddata-graphql.md", "work/simple-geocoder.md"]
+related = ["commit", "dockerfile", "elixir", "open-source", "repository", "shell", "absinthe", "brunch"]
 og_title = "Cachex: glossary"
 og_image = "og/glossary-cachex.png"
 keywords = ["Cachex", "Technology", "Glossary", "Tomas Korcak"]

@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/rustas) a [GitLab](https://gitlab.com/korczis/rustas).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [graph-flow](@/work/graph-flow.cs.md) (2017), [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [algoglyph](@/work/algoglyph.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [graph-flow](@/work/graph-flow.cs.md) (2017), [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [waveglass](@/work/waveglass.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [in-rust-we-trust](@/work/in-rust-we-trust.cs.md).
 

@@ -44,7 +44,7 @@ Claude Code je součástí 3 mých veřejných repozitářů, od roku 2026 do 20
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md); [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [llm](@/work/llm.cs.md).
+Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md); [llm](@/work/llm.cs.md).
 
 2 z těchto projektů běží jako živé weby.
 

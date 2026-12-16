@@ -3,7 +3,7 @@
 title = "Prismatic Pocket"
 description = "A book on epistemic self-defence, compiled into a Flipper Zero app."
 template = "work.html"
-weight = 12
+weight = 14
 updated = "2026-12-15T15:35:42Z"
 
 [taxonomies]

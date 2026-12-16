@@ -3,8 +3,8 @@
 title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus."
 template = "work.html"
-weight = 5
-updated = "2026-12-15T19:17:40Z"
+weight = 1
+updated = "2026-12-16T00:11:15Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Shell"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.2 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>Merge pull request \#79 from korczis/fix/root-favicon-ico</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>Merge pull request \#81 from korczis/fix/deployed-full-sha</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitHub](https://github.com/korczis/korczis.github.io).
 

@@ -3,8 +3,8 @@
 title = "Crisis map"
 description = "Incident reports, normalised, geocoded and mapped."
 template = "work.html"
-weight = 21
-updated = "2026-12-14T20:44:30Z"
+weight = 5
+updated = "2026-12-15T21:35:03Z"
 
 [taxonomies]
 tags = ["Data and GIS", "Elixir", "JavaScript", "CSS"]
@@ -17,7 +17,7 @@ og_description = "Crisis map: Data and GIS in Elixir, JavaScript and CSS, 2026, 
 og_image = "og/work-crisis-map.png"
 schema = "project"
 keywords = ["Crisis map", "crisis-map", "Data and GIS", "Elixir", "JavaScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["elixir", "javascript", "css", "html", "postgis", "mcp", "phoenix", "ecto", "postgresql", "nominatim", "leaflet", "tailwind-css", "flowbite-pro", "openapi", "gis", "github-pages", "repository", "commit", "open-source"]
+terms = ["elixir", "javascript", "css", "html", "shell", "postgis", "mcp", "phoenix", "ecto", "postgresql", "nominatim", "leaflet", "tailwind-css", "flowbite-pro", "openapi", "gis", "github-pages", "repository", "commit", "open-source"]
 related_work = ["czech-stats", "data-atlas", "openttd-prismatic-bridge", "prismatic-majordomus", "sig"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Crisis map** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (95.6 %), with [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md) and [HTML](@/glossary/html.md).
+**Crisis map** is a project in [Data and GIS](@/projects/data.md). Its code is written mainly in [Elixir](@/glossary/elixir.md) (66.8 %), with [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 8 September 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#2 from korczis/fix/audit</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 8 September 2026; its latest [commit](@/glossary/commit.md) is from 15 December 2026. It reads “<span data-verbatim>Merge pull request \#4 from korczis/feature/site-bar</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [PostGIS](@/glossary/postgis.md) and [MCP](@/glossary/mcp.md).
 
@@ -49,10 +49,10 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/crisis-map).
 
-Related work in [Data and GIS](@/projects/data.md): [czech-stats](@/work/czech-stats.md) (2020), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [Data Atlas](@/work/data-atlas.md) (2026) and [ctu-cz](@/work/ctu-cz.md) (2020).
+Related work in [Data and GIS](@/projects/data.md): [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [czech-stats](@/work/czech-stats.md) (2020), [Data Atlas](@/work/data-atlas.md) (2026) and [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014).
 
 Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md), [Majordomus](@/work/prismatic-majordomus.md) and [SIG](@/work/sig.md).
 
 The dossiers of [czech-stats](@/work/czech-stats.md), [Data Atlas](@/work/data-atlas.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) and [SIG](@/work/sig.md) name it as related.
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 12 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 15 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

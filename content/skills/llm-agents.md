@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "LLM agents: skills"
 og_image = "og/skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "javascript", "html", "flowbite-pro", "python", "shell", "alpine-js", "github-actions", "github-pages", "rust", "typescript"]
+terms = ["skill", "ai-agent", "javascript", "html", "flowbite-pro", "alpine-js", "github-actions", "github-pages", "python", "rust", "shell", "typescript"]
 keywords = ["LLM agents", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [AI agent](@/glossary/ai-agent.md).
 
 Services that draw on it: [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md) and [GitHub Pages](@/glossary/github-pages.md).
+Practised with: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [Python](@/glossary/python.md) and [Rust](@/glossary/rust.md).
 
 Public work whose own words show it: [sig](https://github.com/korczis/sig), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) and [llm](https://gitlab.com/korczis/llm).
 

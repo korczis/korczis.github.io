@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/maze-rs) and [GitLab](https://gitlab.com/korczis/maze-rs).
 
-Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [algoglyph](@/work/algoglyph.md) (2026), [waveglass](@/work/waveglass.md) (2026) and [Oscilla](@/work/oscilla.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [waveglass](@/work/waveglass.md) (2026), [algoglyph](@/work/algoglyph.md) (2026) and [Oscilla](@/work/oscilla.md) (2026).
 
 Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md), [maze](@/work/maze.md), [maze-js](@/work/maze-js.md) and [reading](@/work/reading.md).
 

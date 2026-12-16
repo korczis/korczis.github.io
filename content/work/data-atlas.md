@@ -3,7 +3,7 @@
 title = "Data Atlas"
 description = "A searchable catalogue of GIS and geodata sources (Czech)."
 template = "work.html"
-weight = 10
+weight = 12
 updated = "2026-12-15T15:58:51Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/data-atlas).
 
-Related work in [Data and GIS](@/projects/data.md): [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [Crisis map](@/work/crisis-map.md) (2026), [ctu-cz](@/work/ctu-cz.md) (2020) and [czech-stats](@/work/czech-stats.md) (2020).
+Related work in [Data and GIS](@/projects/data.md): [Crisis map](@/work/crisis-map.md) (2026), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [ctu-cz](@/work/ctu-cz.md) (2020) and [czech-stats](@/work/czech-stats.md) (2020).
 
 Its dossier, inferred from its files, relates it to [ares](@/work/ares.md), [Crisis map](@/work/crisis-map.md), [czech-stats](@/work/czech-stats.md) and [vomaste.cz](@/work/vomaste-cz.md).
 

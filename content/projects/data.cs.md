@@ -4,7 +4,7 @@ title = "Data a GIS"
 description = "Katalogy a mapy otevřených dat: zdroje geodat, crawlery, hlášení incidentů geokódovaná a servírovaná z jednoho registru."
 template = "category.html"
 weight = 4
-updated = "2026-12-15T20:31:35Z"
+updated = "2026-12-15T21:35:03Z"
 
 [taxonomies]
 tags = ["Data a GIS", "Data Atlas", "Crisis map", "kuzu-ex", "apollo-crawler-extension"]

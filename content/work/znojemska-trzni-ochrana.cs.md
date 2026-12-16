@@ -3,8 +3,8 @@
 title = "znojemska-trzni-ochrana"
 description = "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright."
 template = "work.html"
-weight = 19
-updated = "2026-12-14T20:45:05Z"
+weight = 4
+updated = "2026-12-15T21:40:56Z"
 
 [taxonomies]
 tags = ["Inženýrství AI", "JavaScript", "HTML", "CSS"]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**znojemska-trzni-ochrana** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (64,3 %), dále [HTML](@/glossary/html.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
+**znojemska-trzni-ochrana** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (66,1 %), dále [HTML](@/glossary/html.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 10. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#3 from korczis/chore/majordomus-update-20261214</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 10. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 15. prosince 2026. Zní „<span data-verbatim>Merge pull request \#4 from korczis/feature/site-bar</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/znojemska-trzni-ochrana/>.
 

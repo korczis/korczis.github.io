@@ -3,7 +3,7 @@
 title = "Kompendium"
 description = "Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat."
 template = "work.html"
-weight = 11
+weight = 13
 updated = "2026-12-15T15:35:48Z"
 
 [taxonomies]

@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 1 December 2016; its l
 
 Its source is on [GitHub](https://github.com/korczis/gooddata-graphql) and [GitLab](https://gitlab.com/korczis/gooddata-graphql).
 
-Related work in [Data and GIS](@/projects/data.md): [czech-stats](@/work/czech-stats.md) (2020), [Crisis map](@/work/crisis-map.md) (2026), [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014) and [apollocrawler.com](@/work/apollocrawler-com.md) (2014).
+Related work in [Data and GIS](@/projects/data.md): [Crisis map](@/work/crisis-map.md) (2026), [czech-stats](@/work/czech-stats.md) (2020), [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014) and [apollocrawler.com](@/work/apollocrawler-com.md) (2014).
 
 Its dossier, inferred from its files, relates it to [babel-plugin-transform-graphql](@/work/babel-plugin-transform-graphql.md), [gooddata-fs](@/work/gooddata-fs.md), [gooddata-proxy](@/work/gooddata-proxy.md), [gooddata-ruby-examples](@/work/gooddata-ruby-examples.md) and [maze](@/work/maze.md).
 

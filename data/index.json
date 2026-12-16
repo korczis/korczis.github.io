@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-15T21:14:12Z",
+ "generated_at": "2026-12-16T00:20:16Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-15T21:14:12Z",
+  "measured_at": "2026-12-16T00:20:16Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-15T20:15:27Z",
+   "pushed_at": "2026-12-16T00:11:53Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -641,7 +641,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-09-08T00:27:41Z",
-   "pushed_at": "2026-12-15T20:31:35Z",
+   "pushed_at": "2026-12-15T21:35:03Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1682,7 +1682,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-15T19:28:05Z",
+   "pushed_at": "2026-12-16T00:11:18Z",
    "archived": false,
    "share": 0.88,
    "hosts": {
@@ -2513,7 +2513,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-15T20:55:48Z",
+   "pushed_at": "2026-12-16T00:03:24Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -2888,7 +2888,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-15T19:49:58Z",
+   "pushed_at": "2026-12-15T23:39:44Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3191,7 +3191,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-15T20:19:46Z",
+   "pushed_at": "2026-12-16T00:12:41Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3517,7 +3517,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-15T19:58:45Z",
+   "pushed_at": "2026-12-15T21:07:21Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3656,7 +3656,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-10T21:46:41Z",
-   "pushed_at": "2026-12-15T20:35:39Z",
+   "pushed_at": "2026-12-15T21:40:57Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4483,12 +4483,12 @@
   }
  ],
  "by_category": {
-  "ai": 6,
-  "security": 6,
-  "data": 49,
-  "science": 14,
   "media": 8,
+  "science": 14,
   "web": 15,
+  "ai": 6,
+  "data": 49,
+  "security": 6,
   "knowledge": 6,
   "systems": 18,
   "tools": 62,
@@ -4496,23 +4496,11 @@
   "learning": 21
  },
  "categories": {
-  "ai": {
-   "repos": 6,
-   "sites": 3,
-   "top_language": "Rust",
-   "since": "2025"
-  },
-  "security": {
-   "repos": 6,
-   "sites": 2,
-   "top_language": "C++",
-   "since": "2014"
-  },
-  "data": {
-   "repos": 49,
-   "sites": 2,
+  "media": {
+   "repos": 8,
+   "sites": 4,
    "top_language": "JavaScript",
-   "since": "2014"
+   "since": "2015"
   },
   "science": {
    "repos": 14,
@@ -4520,16 +4508,28 @@
    "top_language": "JavaScript",
    "since": "2014"
   },
-  "media": {
-   "repos": 8,
-   "sites": 4,
-   "top_language": "JavaScript",
-   "since": "2015"
-  },
   "web": {
    "repos": 15,
    "sites": 1,
    "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "ai": {
+   "repos": 6,
+   "sites": 3,
+   "top_language": "Rust",
+   "since": "2025"
+  },
+  "data": {
+   "repos": 49,
+   "sites": 2,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "security": {
+   "repos": 6,
+   "sites": 2,
+   "top_language": "C++",
    "since": "2014"
   },
   "knowledge": {
@@ -4760,11 +4760,11 @@
    "Dockerfile": 1
   },
   "2026": {
-   "Rust": 2,
-   "HTML": 2,
    "JavaScript": 8,
-   "Elixir": 3,
    "TypeScript": 2,
+   "Rust": 2,
+   "Elixir": 3,
+   "HTML": 2,
    "C": 1,
    "Python": 4
   }
@@ -4776,16 +4776,16 @@
     "repos": 47,
     "evidence": [
      {
-      "name": "znojemska-trzni-ochrana",
-      "url": "https://github.com/korczis/znojemska-trzni-ochrana"
-     },
-     {
       "name": "sonic-playground",
       "url": "https://github.com/korczis/sonic-playground"
      },
      {
-      "name": "waveglass",
-      "url": "https://github.com/korczis/waveglass"
+      "name": "korczis.github.io",
+      "url": "https://github.com/korczis/korczis.github.io"
+     },
+     {
+      "name": "znojemska-trzni-ochrana",
+      "url": "https://github.com/korczis/znojemska-trzni-ochrana"
      }
     ]
    },
@@ -4956,12 +4956,12 @@
     "repos": 4,
     "evidence": [
      {
-      "name": "prismatic-boxer",
-      "url": "https://github.com/korczis/prismatic-boxer"
-     },
-     {
       "name": "algoglyph",
       "url": "https://github.com/korczis/algoglyph"
+     },
+     {
+      "name": "prismatic-boxer",
+      "url": "https://github.com/korczis/prismatic-boxer"
      },
      {
       "name": "dispatcher",
@@ -5432,17 +5432,32 @@
  "recent": {
   "size": 100,
   "from": "2018-12-04T11:45:51Z",
-  "to": "2026-12-15T20:55:48Z",
+  "to": "2026-12-16T00:12:41Z",
   "mix": {
+   "media": {
+    "JavaScript": 2,
+    "HTML": 1,
+    "Python": 1,
+    "Dockerfile": 1,
+    "Elixir": 1
+   },
+   "science": {
+    "TypeScript": 2,
+    "JavaScript": 2,
+    "Rust": 1,
+    "Elixir": 1
+   },
+   "web": {
+    "JavaScript": 2,
+    "CSS": 3,
+    "HTML": 2,
+    "Elixir": 1
+   },
    "ai": {
     "Rust": 2,
     "JavaScript": 1,
     "Elixir": 1,
     "Unspecified": 2
-   },
-   "security": {
-    "HTML": 1,
-    "JavaScript": 1
    },
    "data": {
     "Elixir": 5,
@@ -5451,24 +5466,9 @@
     "Shell": 1,
     "Unspecified": 4
    },
-   "science": {
-    "TypeScript": 2,
-    "JavaScript": 2,
-    "Rust": 1,
-    "Elixir": 1
-   },
-   "media": {
-    "JavaScript": 2,
+   "security": {
     "HTML": 1,
-    "Python": 1,
-    "Dockerfile": 1,
-    "Elixir": 1
-   },
-   "web": {
-    "JavaScript": 2,
-    "CSS": 3,
-    "HTML": 2,
-    "Elixir": 1
+    "JavaScript": 1
    },
    "knowledge": {
     "Elixir": 1,
@@ -5504,135 +5504,13 @@
  },
  "repos": [
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "stars": 1,
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-15T20:55:48Z",
-   "archived": false,
-   "share": 0.99,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "supervised": true,
-   "category": "ai",
-   "curated": true
-  },
-  {
-   "name": "osint-case-ratcliffe-moscow-2026",
-   "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
-   "language": "HTML",
-   "topics": [
-    "claude-code",
-    "intelligence-analysis",
-    "open-source-intelligence",
-    "osint"
-   ],
-   "stars": 1,
-   "created_at": "2026-08-26T21:24:36Z",
-   "pushed_at": "2026-12-15T20:53:50Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026"
-   },
-   "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
-   "supervised": false,
-   "category": "security",
-   "curated": false
-  },
-  {
-   "name": "znojemska-trzni-ochrana",
-   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-10T21:46:41Z",
-   "pushed_at": "2026-12-15T20:35:39Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/znojemska-trzni-ochrana"
-   },
-   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
-   "supervised": true,
-   "category": "ai",
-   "curated": false
-  },
-  {
-   "name": "crisis-map",
-   "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
-   "language": "Elixir",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-09-08T00:27:41Z",
-   "pushed_at": "2026-12-15T20:31:35Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/crisis-map"
-   },
-   "site": "https://korczis.github.io/crisis-map/",
-   "supervised": false,
-   "category": "data",
-   "curated": true
-  },
-  {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "topics": [
-    "boxing",
-    "fitness",
-    "github-pages",
-    "mediapipe",
-    "pose-estimation",
-    "typescript"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-15T20:25:56Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-boxer"
-   },
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
    "name": "sonic-playground",
    "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
    "language": "JavaScript",
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-15T20:19:46Z",
+   "pushed_at": "2026-12-16T00:12:41Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5663,7 +5541,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-15T20:15:27Z",
+   "pushed_at": "2026-12-16T00:11:53Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5672,58 +5550,6 @@
    "site": "https://korczis.github.io/algoglyph/",
    "supervised": true,
    "category": "science",
-   "curated": true
-  },
-  {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "topics": [
-    "echarts",
-    "fm-radio",
-    "hackrf",
-    "mcp",
-    "sdr",
-    "soapysdr",
-    "software-defined-radio",
-    "webaudio"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-15T19:58:45Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/waveglass"
-   },
-   "site": "https://korczis.github.io/waveglass/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
-   "name": "sig",
-   "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-   "language": "Rust",
-   "topics": [
-    "knowledge-base",
-    "majordomus",
-    "mcp",
-    "rhai",
-    "rust",
-    "webassembly"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-15T19:49:58Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/sig"
-   },
-   "site": "https://korczis.github.io/sig/",
-   "supervised": true,
-   "category": "ai",
    "curated": true
   },
   {
@@ -5748,7 +5574,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-15T19:28:05Z",
+   "pushed_at": "2026-12-16T00:11:18Z",
    "archived": false,
    "share": 0.88,
    "hosts": {
@@ -5758,6 +5584,180 @@
    "supervised": true,
    "category": "web",
    "curated": false
+  },
+  {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "stars": 1,
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-16T00:03:24Z",
+   "archived": false,
+   "share": 0.99,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "supervised": true,
+   "category": "ai",
+   "curated": true
+  },
+  {
+   "name": "sig",
+   "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+   "language": "Rust",
+   "topics": [
+    "knowledge-base",
+    "majordomus",
+    "mcp",
+    "rhai",
+    "rust",
+    "webassembly"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-11T14:26:51Z",
+   "pushed_at": "2026-12-15T23:39:44Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/sig"
+   },
+   "site": "https://korczis.github.io/sig/",
+   "supervised": true,
+   "category": "ai",
+   "curated": true
+  },
+  {
+   "name": "znojemska-trzni-ochrana",
+   "description": "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright.",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-10T21:46:41Z",
+   "pushed_at": "2026-12-15T21:40:57Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/znojemska-trzni-ochrana"
+   },
+   "site": "https://korczis.github.io/znojemska-trzni-ochrana/",
+   "supervised": true,
+   "category": "ai",
+   "curated": false
+  },
+  {
+   "name": "crisis-map",
+   "description": "Mini crisis map: incident reports normalised, geocoded via local Nominatim, stored as PostGIS geography, served from one capability registry (LiveView, REST, OpenAPI, MCP, CLI)",
+   "language": "Elixir",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-09-08T00:27:41Z",
+   "pushed_at": "2026-12-15T21:35:03Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/crisis-map"
+   },
+   "site": "https://korczis.github.io/crisis-map/",
+   "supervised": false,
+   "category": "data",
+   "curated": true
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "topics": [
+    "echarts",
+    "fm-radio",
+    "hackrf",
+    "mcp",
+    "sdr",
+    "soapysdr",
+    "software-defined-radio",
+    "webaudio"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-13T20:59:22Z",
+   "pushed_at": "2026-12-15T21:07:21Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/waveglass"
+   },
+   "site": "https://korczis.github.io/waveglass/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "osint-case-ratcliffe-moscow-2026",
+   "description": "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit",
+   "language": "HTML",
+   "topics": [
+    "claude-code",
+    "intelligence-analysis",
+    "open-source-intelligence",
+    "osint"
+   ],
+   "stars": 1,
+   "created_at": "2026-08-26T21:24:36Z",
+   "pushed_at": "2026-12-15T20:53:50Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026"
+   },
+   "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
+   "supervised": false,
+   "category": "security",
+   "curated": false
+  },
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "topics": [
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "typescript"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-06T16:52:20Z",
+   "pushed_at": "2026-12-15T20:25:56Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-boxer"
+   },
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
   },
   {
    "name": "kompendium-epistemicke-anihilace",

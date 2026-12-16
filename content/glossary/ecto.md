@@ -17,7 +17,7 @@ definition = "Elixir's database toolkit: schemas, changesets that validate data,
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
 pages = ["services/digital-investigation.md", "skills/data-integration.md", "skills/infrastructure-osint.md", "skills/media-forensics.md", "skills/ownership-analysis.md", "skills/registry-intelligence.md", "work/crisis-map.md", "work/kanec.md", "work/llm.md", "work/prismatic.md", "work/sig.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md"]
-related = ["elixir", "javascript", "html", "postgresql", "commit", "dockerfile", "open-source", "phoenix"]
+related = ["elixir", "javascript", "html", "postgresql", "commit", "css", "dockerfile", "open-source"]
 og_title = "Ecto: glossary"
 og_image = "og/glossary-ecto.png"
 keywords = ["Ecto", "Technology", "Glossary", "Tomas Korcak"]

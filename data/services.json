@@ -26,7 +26,7 @@
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 7,
+          "n": 5,
           "declared": true
         },
         {
@@ -57,7 +57,7 @@
           "name": "sig",
           "title": "SIG",
           "how": "words",
-          "score": 3.6,
+          "score": 3.9,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
@@ -165,14 +165,14 @@
       ],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
+          "id": "html",
+          "name": "HTML",
           "n": 15
         },
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 13
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 15
         },
         {
           "id": "python",
@@ -220,6 +220,11 @@
           "n": 5
         },
         {
+          "id": "css",
+          "name": "CSS",
+          "n": 4
+        },
+        {
           "id": "claude-api",
           "name": "Claude API",
           "n": 3
@@ -237,11 +242,6 @@
         {
           "id": "fly-io",
           "name": "Fly.io",
-          "n": 2
-        },
-        {
-          "id": "mcp",
-          "name": "MCP",
           "n": 2
         }
       ]
@@ -263,7 +263,7 @@
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 7,
+          "n": 5,
           "declared": true
         },
         {
@@ -289,7 +289,7 @@
           "name": "sig",
           "title": "SIG",
           "how": "words",
-          "score": 3.6,
+          "score": 3.9,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
@@ -412,14 +412,14 @@
       ],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
+          "id": "html",
+          "name": "HTML",
           "n": 15
         },
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 14
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 15
         },
         {
           "id": "python",
@@ -545,6 +545,19 @@
       ],
       "repos": [
         {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 3.9,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-15",
+          "skill": "ownership-analysis"
+        },
+        {
           "name": "gooddata_connectors_metadata",
           "title": "gooddata_connectors_metadata",
           "how": "words",
@@ -582,19 +595,6 @@
           "site": "https://korczis.github.io/osint-case-ratcliffe-moscow-2026/",
           "pushed": "2026-12-15",
           "skill": "osint-investigation"
-        },
-        {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 3.6,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-15",
-          "skill": "ownership-analysis"
         },
         {
           "name": "microcrawler-crawler-sreality-cz",
@@ -895,7 +895,7 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 15
+          "n": 17
         },
         {
           "id": "python",
@@ -933,6 +933,11 @@
           "n": 7
         },
         {
+          "id": "css",
+          "name": "CSS",
+          "n": 6
+        },
+        {
           "id": "github-actions",
           "name": "GitHub Actions",
           "n": 6
@@ -950,11 +955,6 @@
         {
           "id": "cheerio",
           "name": "Cheerio",
-          "n": 4
-        },
-        {
-          "id": "css",
-          "name": "CSS",
           "n": 4
         },
         {
@@ -1461,7 +1461,7 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 13
+          "n": 15
         },
         {
           "id": "python",
@@ -1484,13 +1484,13 @@
           "n": 8
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 6
+          "id": "css",
+          "name": "CSS",
+          "n": 7
         },
         {
-          "id": "postgresql",
-          "name": "PostgreSQL",
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 6
         },
         {
@@ -1509,11 +1509,6 @@
           "n": 4
         },
         {
-          "id": "css",
-          "name": "CSS",
-          "n": 4
-        },
-        {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 4
@@ -1521,6 +1516,11 @@
         {
           "id": "github-pages",
           "name": "GitHub Pages",
+          "n": 4
+        },
+        {
+          "id": "postgresql",
+          "name": "PostgreSQL",
           "n": 4
         },
         {
@@ -1569,7 +1569,7 @@
           "name": "sig",
           "title": "SIG",
           "how": "words",
-          "score": 3.6,
+          "score": 3.9,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
@@ -1787,7 +1787,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "skill": "orchestration"
         },
         {
@@ -1868,7 +1868,7 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 7
+          "n": 8
         },
         {
           "id": "flowbite-pro",
@@ -1936,8 +1936,8 @@
           "n": 2
         },
         {
-          "id": "ecto",
-          "name": "Ecto",
+          "id": "css",
+          "name": "CSS",
           "n": 2
         }
       ]
@@ -2302,7 +2302,7 @@
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 3,
+          "n": 0,
           "declared": true
         },
         {
@@ -2357,7 +2357,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "skill": "llm-agents"
         },
         {
@@ -2400,6 +2400,19 @@
           "skill": "llm-agents"
         },
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "how": "words",
+          "score": 2.6,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16",
+          "skill": "llm-agents"
+        },
+        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "how": "words",
@@ -2426,19 +2439,6 @@
           "skill": "decision-support"
         },
         {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
-          "how": "words",
-          "score": 2.3,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-          "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-15",
-          "skill": "llm-agents"
-        },
-        {
           "name": "waveglass",
           "title": "waveglass",
           "how": "words",
@@ -2448,6 +2448,19 @@
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
+          "pushed": "2026-12-15",
+          "skill": "llm-agents"
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 2.3,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
           "pushed": "2026-12-15",
           "skill": "llm-agents"
         },
@@ -2566,12 +2579,17 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 25
+          "n": 26
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 23
+          "n": 25
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 17
         },
         {
           "id": "shell",
@@ -2579,9 +2597,9 @@
           "n": 17
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 16
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 17
         },
         {
           "id": "python",
@@ -2591,26 +2609,21 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 13
+          "n": 14
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 13
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 13
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
-          "n": 11
+          "n": 14
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
+          "n": 11
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 10
         },
         {
@@ -2619,29 +2632,29 @@
           "n": 10
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 7
-        },
-        {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 6
         },
         {
-          "id": "fastapi",
-          "name": "FastAPI",
-          "n": 5
+          "id": "postgresql",
+          "name": "PostgreSQL",
+          "n": 6
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 4
+          "n": 5
         },
         {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "n": 4
+          "id": "css",
+          "name": "CSS",
+          "n": 5
+        },
+        {
+          "id": "fastapi",
+          "name": "FastAPI",
+          "n": 5
         }
       ]
     },
@@ -2650,13 +2663,13 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 10,
+          "n": 11,
           "declared": true
         },
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 8,
+          "n": 0,
           "declared": true
         },
         {
@@ -2668,13 +2681,13 @@
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 9,
+          "n": 12,
           "declared": true
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 16,
+          "n": 17,
           "declared": true
         }
       ],
@@ -2687,19 +2700,6 @@
         "contestable-decisions"
       ],
       "repos": [
-        {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 5.5,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-15",
-          "skill": "policy-as-code"
-        },
         {
           "name": "majordomus-reel",
           "title": "Majordomus reel",
@@ -2723,7 +2723,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
         {
@@ -2737,6 +2737,19 @@
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-14",
+          "skill": "policy-as-code"
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 5,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-15",
           "skill": "policy-as-code"
         },
         {
@@ -2762,7 +2775,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "skill": "policy-as-code"
         },
         {
@@ -2828,6 +2841,19 @@
           "category": "ai",
           "site": null,
           "pushed": "2026-12-13",
+          "skill": "llm-agents"
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "how": "words",
+          "score": 2.6,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16",
           "skill": "llm-agents"
         },
         {
@@ -2981,12 +3007,17 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 32
+          "n": 33
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 28
+          "n": 30
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 23
         },
         {
           "id": "shell",
@@ -2994,19 +3025,19 @@
           "n": 23
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 22
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 21
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 19
+          "n": 20
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 17
+          "n": 18
         },
         {
           "id": "python",
@@ -3014,14 +3045,9 @@
           "n": 17
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 17
-        },
-        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 13
+          "n": 14
         },
         {
           "id": "playwright",
@@ -3031,7 +3057,7 @@
         {
           "id": "typescript",
           "name": "TypeScript",
-          "n": 10
+          "n": 11
         },
         {
           "id": "zola",
@@ -3039,9 +3065,14 @@
           "n": 9
         },
         {
-          "id": "postgresql",
-          "name": "PostgreSQL",
-          "n": 7
+          "id": "css",
+          "name": "CSS",
+          "n": 8
+        },
+        {
+          "id": "webassembly",
+          "name": "WebAssembly",
+          "n": 5
         },
         {
           "id": "claude-code",
@@ -3049,14 +3080,9 @@
           "n": 4
         },
         {
-          "id": "webassembly",
-          "name": "WebAssembly",
+          "id": "p5-js",
+          "name": "p5.js",
           "n": 4
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 3
         }
       ]
     },
@@ -3247,7 +3273,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-16",
           "skill": "interactive-visualisation"
         },
         {
@@ -3444,7 +3470,7 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 12
+          "n": 15
         },
         {
           "id": "nodejs",
@@ -3460,11 +3486,6 @@
           "id": "shell",
           "name": "Shell",
           "n": 9
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
-          "n": 8
         },
         {
           "id": "tailwind-css",
@@ -3484,6 +3505,11 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
+          "n": 6
+        },
+        {
+          "id": "postgresql",
+          "name": "PostgreSQL",
           "n": 6
         },
         {
@@ -3512,8 +3538,8 @@
           "n": 4
         },
         {
-          "id": "typescript",
-          "name": "TypeScript",
+          "id": "css",
+          "name": "CSS",
           "n": 4
         }
       ]
@@ -4213,14 +4239,14 @@
       ],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
+          "id": "html",
+          "name": "HTML",
           "n": 6
         },
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 5
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 6
         },
         {
           "id": "flowbite-pro",
@@ -4250,6 +4276,11 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
+          "n": 2
+        },
+        {
+          "id": "css",
+          "name": "CSS",
           "n": 2
         },
         {
@@ -4285,11 +4316,6 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 2
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
           "n": 2
         }
       ]
@@ -4409,14 +4435,14 @@
       ],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
+          "id": "html",
+          "name": "HTML",
           "n": 8
         },
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 7
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 8
         },
         {
           "id": "python",
@@ -4442,6 +4468,11 @@
           "id": "postgresql",
           "name": "PostgreSQL",
           "n": 4
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 3
         },
         {
           "id": "elixir",
@@ -4471,11 +4502,6 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 2
-        },
-        {
-          "id": "css",
-          "name": "CSS",
           "n": 2
         },
         {
@@ -5459,7 +5485,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-16"
         },
         {
           "name": "osint-case-ratcliffe-moscow-2026",
@@ -5486,16 +5512,16 @@
           "pushed": "2026-12-13"
         },
         {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
+          "name": "algoglyph",
+          "title": "algoglyph",
           "how": "words",
-          "score": 2.3,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "score": 2.6,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-15"
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-16"
         },
         {
           "name": "waveglass",
@@ -5507,6 +5533,18 @@
           "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
+          "pushed": "2026-12-15"
+        },
+        {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "how": "words",
+          "score": 2.3,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
           "pushed": "2026-12-15"
         },
         {
@@ -5544,16 +5582,31 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 7
+          "n": 8
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 6
+          "n": 7
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 6
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 5
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 5
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 5
         },
         {
@@ -5562,44 +5615,39 @@
           "n": 5
         },
         {
+          "id": "rust",
+          "name": "Rust",
+          "n": 5
+        },
+        {
           "id": "shell",
           "name": "Shell",
           "n": 5
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 4
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 4
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 4
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
-          "n": 4
-        },
-        {
           "id": "typescript",
           "name": "TypeScript",
-          "n": 4
+          "n": 5
         },
         {
           "id": "webassembly",
           "name": "WebAssembly",
-          "n": 4
+          "n": 5
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 3
+          "n": 4
+        },
+        {
+          "id": "p5-js",
+          "name": "p5.js",
+          "n": 4
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 4
         },
         {
           "id": "claude-code",
@@ -5607,18 +5655,8 @@
           "n": 3
         },
         {
-          "id": "mcp",
-          "name": "MCP",
-          "n": 3
-        },
-        {
-          "id": "p5-js",
-          "name": "p5.js",
-          "n": 3
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 3
         }
       ]
@@ -5763,7 +5801,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-16"
         }
       ],
       "engagements": [
@@ -5892,6 +5930,11 @@
       "engagements": [],
       "technologies": [
         {
+          "id": "css",
+          "name": "CSS",
+          "n": 1
+        },
+        {
           "id": "ecto",
           "name": "Ecto",
           "n": 1
@@ -5904,6 +5947,11 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 1
+        },
+        {
+          "id": "html",
+          "name": "HTML",
           "n": 1
         },
         {
@@ -5967,7 +6015,7 @@
           "name": "sig",
           "title": "SIG",
           "how": "words",
-          "score": 3.6,
+          "score": 3.9,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
           "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
@@ -6993,18 +7041,6 @@
       ],
       "repos": [
         {
-          "name": "sig",
-          "title": "SIG",
-          "how": "words",
-          "score": 5.5,
-          "slug": "sig",
-          "url": "https://github.com/korczis/sig",
-          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-          "category": "ai",
-          "site": "https://korczis.github.io/sig/",
-          "pushed": "2026-12-15"
-        },
-        {
           "name": "majordomus-reel",
           "title": "Majordomus reel",
           "how": "words",
@@ -7026,7 +7062,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-16"
         },
         {
           "name": "prismatic-site",
@@ -7039,6 +7075,18 @@
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-14"
+        },
+        {
+          "name": "sig",
+          "title": "SIG",
+          "how": "words",
+          "score": 5,
+          "slug": "sig",
+          "url": "https://github.com/korczis/sig",
+          "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+          "category": "ai",
+          "site": "https://korczis.github.io/sig/",
+          "pushed": "2026-12-15"
         },
         {
           "name": "u-tygra",
@@ -7062,7 +7110,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://korczis.github.io/prismatic-majordomus/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-16"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -7183,7 +7231,7 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 12
+          "n": 13
         },
         {
           "id": "flowbite-pro",
@@ -7246,13 +7294,13 @@
           "n": 6
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "css",
+          "name": "CSS",
           "n": 5
         },
         {
-          "id": "mcp",
-          "name": "MCP",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 5
         }
       ]
@@ -7274,7 +7322,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-16"
         },
         {
           "name": "gooddata-graphql",
@@ -7481,6 +7529,11 @@
           "n": 2
         },
         {
+          "id": "html",
+          "name": "HTML",
+          "n": 2
+        },
+        {
           "id": "javascript",
           "name": "JavaScript",
           "n": 2
@@ -7516,6 +7569,11 @@
           "n": 1
         },
         {
+          "id": "css",
+          "name": "CSS",
+          "n": 1
+        },
+        {
           "id": "csv",
           "name": "CSV",
           "n": 1
@@ -7523,16 +7581,6 @@
         {
           "id": "ecto",
           "name": "Ecto",
-          "n": 1
-        },
-        {
-          "id": "eex",
-          "name": "EEx and HEEx",
-          "n": 1
-        },
-        {
-          "id": "elasticsearch",
-          "name": "Elasticsearch",
           "n": 1
         }
       ]

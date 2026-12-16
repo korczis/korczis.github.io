@@ -17,7 +17,7 @@ definition = "Databázová sada nástrojů Elixiru: schémata, changesety ověř
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
 pages = ["services/digital-investigation.cs.md", "skills/data-integration.cs.md", "skills/infrastructure-osint.cs.md", "skills/media-forensics.cs.md", "skills/ownership-analysis.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/prismatic.cs.md", "work/sig.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md"]
-related = ["elixir", "javascript", "html", "postgresql", "commit", "dockerfile", "open-source", "phoenix"]
+related = ["elixir", "javascript", "html", "postgresql", "commit", "css", "dockerfile", "open-source"]
 og_title = "Ecto: slovník"
 og_image = "og/cs-glossary-ecto.png"
 keywords = ["Ecto", "Technologie", "Slovník", "Tomáš Korčák"]

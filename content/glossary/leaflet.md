@@ -17,7 +17,7 @@ definition = "A small JavaScript library for interactive maps: tile layers, mark
 aliases = []
 reference = { title = "Leaflet documentation", url = "https://leafletjs.com/reference.html" }
 pages = ["skills/registry-intelligence.md", "work/crisis-map.md", "work/openttd-prismatic-bridge.md"]
-related = ["flowbite-pro", "javascript", "commit", "ecto", "elixir", "html", "mcp", "nominatim"]
+related = ["flowbite-pro", "html", "javascript", "commit", "css", "ecto", "elixir", "mcp"]
 og_title = "Leaflet: glossary"
 og_image = "og/glossary-leaflet.png"
 keywords = ["Leaflet", "Technology", "Glossary", "Tomas Korcak"]

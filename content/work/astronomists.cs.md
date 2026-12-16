@@ -3,7 +3,7 @@
 title = "astronomists"
 description = "Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy, jednáme vědecky.\" Veřejný web: astronautiste.cz."
 template = "work.html"
-weight = 17
+weight = 19
 updated = "2026-12-14T21:08:35Z"
 
 [taxonomies]

@@ -1,23 +1,23 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-15T21:14:24.606Z",
+  "measured_at": "2026-12-16T00:20:26.220Z",
   "max_gaps": 1,
   "totals": {
     "live": 19,
     "deploy": {
-      "current": 16,
-      "deploying": 3,
+      "current": 17,
+      "deploying": 2,
       "stale": 0,
       "hand": 0,
       "none": 0,
       "unknown": 0
     },
     "verify": {
-      "verified": 13,
-      "verifying": 2,
+      "verified": 15,
+      "verifying": 1,
       "gap": 1,
       "failed": 2,
-      "unrun": 1,
+      "unrun": 0,
       "undeclared": 0
     }
   },
@@ -29,10 +29,10 @@
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
       "head": "8ded34f7e908a681d0fa43d19e4069003ff4cc35",
-      "served": "8ded34f",
+      "served": "8ded34f7e908a681d0fa43d19e4069003ff4cc35",
       "deploy": {
         "state": "current",
-        "detail": "production 8ded34f, trunk master 8ded34f7",
+        "detail": "production 8ded34f7, trunk master 8ded34f7",
         "failing": false
       },
       "verify": {
@@ -91,18 +91,18 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "e594defc2b03832b793a849a86800a68f7d13bd1",
-      "served": "e594defc2b03832b793a849a86800a68f7d13bd1",
+      "head": "3d300b45ac58a455dd212cd5e9d29ab933f2549c",
+      "served": "2b5a662fb2e98268d540f3ccc86b55e22bd7d230",
       "deploy": {
-        "state": "current",
-        "detail": "production e594defc (revision.txt), trunk main e594defc",
+        "state": "deploying",
+        "detail": "production 2b5a662f (revision.txt), trunk main 3d300b45: 2 commit(s) ahead, undeployed since 2026-12-16T00:03:37Z (0 h)",
         "failing": false
       },
       "verify": {
-        "state": "verifying",
-        "detail": "Verify production (1 job, run 49621713942) on the served e594defc: still running",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49661499718) on the served 2b5a662f",
         "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/49621713942",
+        "run": "https://github.com/korczis/algoglyph/actions/runs/49661499718",
         "failing": false
       }
     },
@@ -113,17 +113,17 @@
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
       "head": "beea38f23fed1c576236ee73482f84178a23ad5b",
-      "served": "9485f45b847b6aafd16a1dc179b28d7d9bbc628f",
+      "served": "beea38f23fed1c576236ee73482f84178a23ad5b",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 9485f45b (revision.txt), trunk main beea38f2: 6 commit(s) ahead, undeployed since 2026-12-15T19:17:39Z (1 h)",
+        "state": "current",
+        "detail": "production beea38f2 (revision.txt), trunk main beea38f2",
         "failing": false
       },
       "verify": {
-        "state": "verifying",
-        "detail": "Verify production (1 job, run 49620744060) on the served 9485f45b: still running",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49647608013) on the served beea38f2",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/49620744060",
+        "run": "https://github.com/korczis/waveglass/actions/runs/49647608013",
         "failing": false
       }
     },
@@ -176,18 +176,18 @@
       "source": "https://github.com/korczis/majordomus-reel",
       "trunk": "main",
       "head": "c5540446f4c69c86831acd8bfbc97b8f669221de",
-      "served": "83aa4e8",
+      "served": "83aa4e850342f2374eb26d7c20e2ff659527ef3c",
       "deploy": {
         "state": "current",
-        "detail": "production 83aa4e8, trunk main c5540446: 2 commit(s) ahead change documentation only",
+        "detail": "production 83aa4e85, trunk main c5540446: 2 commit(s) ahead change documentation only",
         "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "no Verify production job ran on the served 83aa4e8",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49527098743) on the served 83aa4e85",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/majordomus-reel/actions/runs/49527098743",
+        "failing": false
       }
     },
     {
@@ -217,19 +217,19 @@
       "repo": "crisis-map",
       "source": "https://github.com/korczis/crisis-map",
       "trunk": "main",
-      "head": "2e88f69cd5f051c3a833fbb8ef820d03f1582812",
-      "served": "2e88f69cd5f051c3a833fbb8ef820d03f1582812",
+      "head": "abb1f615ca4771e237c0fda7282c03bbb67685c1",
+      "served": "abb1f615ca4771e237c0fda7282c03bbb67685c1",
       "deploy": {
         "state": "current",
-        "detail": "production 2e88f69c (revision.txt), trunk main 2e88f69c",
+        "detail": "production abb1f615 (revision.txt), trunk main abb1f615",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 49388418953) on the served 2e88f69c",
+        "state": "failed",
+        "detail": "Verify production (1 job, run 49653129442) on the served abb1f615: Verify production failure",
         "job": "Verify production",
-        "run": "https://github.com/korczis/crisis-map/actions/runs/49388418953",
-        "failing": false
+        "run": "https://github.com/korczis/crisis-map/actions/runs/49653129442",
+        "failing": true
       }
     },
     {
@@ -260,18 +260,18 @@
       "source": "https://github.com/korczis/sonic-playground",
       "trunk": "main",
       "head": "4d0a25a6ab67b48115dd757c96ca8fa40ba0abd4",
-      "served": "15ea1e638b3c3601a91d4e4cf121f854016b086e",
+      "served": "4d0a25a6ab67b48115dd757c96ca8fa40ba0abd4",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 15ea1e63 (revision.txt), trunk main 4d0a25a6: 10 commit(s) ahead, undeployed since 2026-12-15T10:18:29Z (10 h)",
+        "state": "current",
+        "detail": "production 4d0a25a6 (revision.txt), trunk main 4d0a25a6",
         "failing": false
       },
       "verify": {
-        "state": "failed",
-        "detail": "Verify production (6 jobs, run 49509209615) on the served 15ea1e63: Verify production (shard 4 of 6) failure",
+        "state": "verifying",
+        "detail": "Verify production (6 jobs, run 49627351379) on the served 4d0a25a6: still running",
         "job": "Verify production",
-        "run": "https://github.com/korczis/sonic-playground/actions/runs/49509209615",
-        "failing": true
+        "run": "https://github.com/korczis/sonic-playground/actions/runs/49627351379",
+        "failing": false
       }
     },
     {
@@ -301,18 +301,18 @@
       "repo": "sig",
       "source": "https://github.com/korczis/sig",
       "trunk": "main",
-      "head": "d8109236f02b51ce81a5e19b899db0552e63194c",
-      "served": "2978649477c0632911b3d98fa33ee50406b6c4be",
+      "head": "937812283074a9415453f3b7cc500d6733caabd0",
+      "served": "d8109236f02b51ce81a5e19b899db0552e63194c",
       "deploy": {
         "state": "deploying",
-        "detail": "production 29786494 (revision.txt), trunk main d8109236: 19 commit(s) ahead, undeployed since 2026-12-15T18:07:04Z (3 h)",
+        "detail": "production d8109236 (revision.txt), trunk main 93781228: 7 commit(s) ahead, undeployed since 2026-12-15T21:23:26Z (2 h)",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 49607867928) on the served 29786494",
+        "detail": "Verify production (1 job, run 49631104092) on the served d8109236",
         "job": "Verify production",
-        "run": "https://github.com/korczis/sig/actions/runs/49607867928",
+        "run": "https://github.com/korczis/sig/actions/runs/49631104092",
         "failing": false
       }
     },
