@@ -4,27 +4,33 @@
   "sources": {
     "github": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
     "gitlab": null,
-    "commit": "93ded3fc47300ef0836794e3b170687a1f84dbb6",
-    "read_at": "2026-11-18",
+    "commit": "b3088678bd6098a2250f1e13a236d1b189363525",
+    "read_at": "2026-12-17",
     "read": [
+      "compare 93ded3f...b308867",
       "README.md",
-      "top-level tree",
-      "repository languages"
+      "CLAUDE.md",
+      "justfile",
+      ".github/workflows/pages.yml",
+      "scripts/build-site.sh",
+      "site/package.json",
+      "site/site-kit.json",
+      "top-level tree"
     ]
   },
   "provenance": "inferred",
   "kind": "docs",
   "summary": {
-    "en": "A living open-source intelligence assessment of a reported 2026 visit by a senior intelligence official, maintained with Claude Code skills and shell scripts. It is published as English and Czech briefs, PDFs and a full report, with a structured JSON mirror of the Markdown source. Apart from the case content, the repository is a reusable toolkit for running such assessments.",
-    "cs": "Živé OSINT hodnocení zprávy o návštěvě vysokého zpravodajského představitele v roce 2026, udržované pomocí skillů Claude Code a shellových skriptů. Vychází jako anglický a český brief, PDF a plná zpráva, se strukturovaným JSON zrcadlem markdownového zdroje. Kromě obsahu případu je repozitář znovupoužitelný nástroj pro podobná hodnocení."
+    "en": "A living open-source intelligence assessment of a reported 2026 visit by a senior intelligence official, maintained with Claude Code skills and shell scripts. It is published as English and Czech briefs, PDFs, a full report and a data-driven site with one cross-linked page per judgment, hypothesis, indicator, timeline event, source and finding, with a structured JSON mirror of the Markdown source. Apart from the case content, the repository is a reusable toolkit for running such assessments.",
+    "cs": "Živé OSINT hodnocení zprávy o návštěvě vysokého zpravodajského představitele v roce 2026, udržované pomocí skillů Claude Code a shellových skriptů. Vychází jako anglický a český brief, PDF, plná zpráva a webu řízený daty s jednou propojenou stránkou pro každý úsudek, hypotézu, indikátor, událost časové osy, zdroj a zjištění, se strukturovaným JSON zrcadlem markdownového zdroje. Kromě obsahu případu je repozitář znovupoužitelný nástroj pro podobná hodnocení."
   },
   "problem": {
     "en": "Open-source assessments of fast-moving events mix commentary with evidence, rarely grade their sources and drift as new reports arrive. Keeping briefs, PDFs and structured data in sync by hand is error-prone.",
     "cs": "OSINT hodnocení rychle se vyvíjejících událostí míchají komentáře s důkazy, málokdy hodnotí své zdroje a s každou novou zprávou se rozjíždějí. Ruční udržování briefů, PDF a strukturovaných dat v souladu je náchylné k chybám."
   },
   "solution": {
-    "en": "One update skill checks status, sweeps every open indicator through web search, GDELT and the Wayback Machine, traces sources to primaries, red-teams proposed changes and writes a new report section mirrored into JSON and HTML artifacts. Sources are graded on the Admiralty scale, judgments carry confidence with a reason, competing hypotheses are scored by inconsistencies, and negative results are logged. Hooks keep the data directory append-only and forbid history rewrites and reconnaissance tooling, and CI renders PDFs with WeasyPrint and deploys GitHub Pages.",
-    "cs": "Jeden update skill zkontroluje stav, projde každý otevřený indikátor přes webové hledání, GDELT a Wayback Machine, dohledá primární zdroje, nechá navržené změny projít red teamem a zapíše novou sekci zprávy zrcadlenou do JSON a HTML artefaktů. Zdroje se hodnotí na stupnici Admiralty, úsudky mají jistotu s odůvodněním, konkurenční hypotézy se bodují podle nesouladů a negativní výsledky se zapisují. Hooky drží adresář data jen pro připisování a zakazují přepis historie i průzkumné nástroje; CI renderuje PDF přes WeasyPrint a nasazuje GitHub Pages."
+    "en": "One update skill checks status, sweeps every open indicator through web search, GDELT and the Wayback Machine, traces sources to primaries, red-teams proposed changes and writes a new report section mirrored into JSON and HTML artifacts. Sources are graded on the Admiralty scale, judgments carry confidence with a reason, competing hypotheses are scored by inconsistencies, and negative results are logged. Hooks keep the data directory append-only and forbid history rewrites and reconnaissance tooling. Python generators build every page on one shared shell (a Flowbite Pro navbar, breadcrumbs, a sitemap footer and an Alpine.js dark-mode toggle, on Tailwind CSS and Flowbite semantic tokens), then an SEO step writes canonical addresses, Open Graph cards, JSON-LD, a sitemap, robots.txt and llms.txt, and a link gate fails the build on a broken link, a missing tag or an orphan page. CI renders the PDFs with WeasyPrint, requires every line of the page generators to run, tests every page with Playwright at phone and desktop width in light and dark mode with axe-core, and deploys exactly that build to GitHub Pages; a pull request runs everything but the deploy.",
+    "cs": "Jeden update skill zkontroluje stav, projde každý otevřený indikátor přes webové hledání, GDELT a Wayback Machine, dohledá primární zdroje, nechá navržené změny projít red teamem a zapíše novou sekci zprávy zrcadlenou do JSON a HTML artefaktů. Zdroje se hodnotí na stupnici Admiralty, úsudky mají jistotu s odůvodněním, konkurenční hypotézy se bodují podle nesouladů a negativní výsledky se zapisují. Hooky drží adresář data jen pro připisování a zakazují přepis historie i průzkumné nástroje. Generátory v Pythonu staví každou stránku na jednom sdíleném rámci (navigační lišta Flowbite Pro, drobečková navigace, patička s mapou webu a přepínač tmavého režimu v Alpine.js, na Tailwind CSS a sémantických tokenech Flowbite), poté krok SEO zapíše kanonické adresy, karty Open Graph, JSON-LD, sitemap, robots.txt a llms.txt a kontrola odkazů zastaví sestavení při rozbitém odkazu, chybějící značce nebo osiřelé stránce. CI renderuje PDF přes WeasyPrint, vyžaduje, aby proběhl každý řádek generátorů stránek, testuje každou stránku v Playwrightu v šířce telefonu i desktopu ve světlém i tmavém režimu s axe-core a nasadí na GitHub Pages přesně toto sestavení; pull request projde vším kromě nasazení."
   },
   "highlights": [
     {
@@ -42,6 +48,14 @@
     {
       "en": "Scaffold skill to start a new case with the same layout.",
       "cs": "Skill pro založení nového případu se stejnou strukturou."
+    },
+    {
+      "en": "One page per judgment, hypothesis, indicator, timeline event, source and finding, each with its history from the git history of the data.",
+      "cs": "Jedna stránka pro každý úsudek, hypotézu, indikátor, událost časové osy, zdroj a zjištění, každá s historií z gitové historie dat."
+    },
+    {
+      "en": "The tested build is the deployed build: link gate, full line coverage of the page generators and Playwright with axe-core before every deploy.",
+      "cs": "Testované sestavení je nasazené sestavení: kontrola odkazů, úplné řádkové pokrytí generátorů stránek a Playwright s axe-core před každým nasazením."
     }
   ],
   "stack": [
@@ -54,14 +68,20 @@
     "WeasyPrint",
     "GDELT",
     "Wayback Machine",
+    "Node.js",
+    "Tailwind CSS",
+    "Flowbite Pro",
+    "Alpine.js",
+    "Playwright",
+    "axe-core",
     "GitHub Actions",
     "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Status[Case status] --> Sweep[Indicator sweep]\n  Sweep --> Trace[Source tracing]\n  Trace --> Red[Red team review]\n  Red --> Report[report.md section]\n  Report --> Json[data.json mirror]\n  Report --> Html[HTML artifacts]\n  Html --> Pdf[WeasyPrint PDFs]\n  Pdf --> Pages[GitHub Pages]",
+    "mermaid": "flowchart LR\n  Status[Case status] --> Sweep[Indicator sweep]\n  Sweep --> Trace[Source tracing]\n  Trace --> Red[Red team review]\n  Red --> Report[report.md section]\n  Report --> Json[data.json mirror]\n  Json --> Gen[Page generators]\n  Report --> Pdf[WeasyPrint PDFs]\n  Gen --> Seo[SEO step and link gate]\n  Seo --> Tests[Playwright and axe tests]\n  Pdf --> Pages[GitHub Pages]\n  Tests --> Pages",
     "caption": {
-      "en": "One update cycle: sweep indicators, trace and challenge evidence, then sync the report into every published format.",
-      "cs": "Jeden cyklus aktualizace: projít indikátory, dohledat a zpochybnit důkazy a pak synchronizovat zprávu do všech publikovaných formátů."
+      "en": "One update cycle sweeps indicators, traces and challenges evidence and writes the report; generators then turn it into a page per entity, and the build deploys only after its link gate and browser tests pass.",
+      "cs": "Jeden cyklus aktualizace projde indikátory, dohledá a zpochybní důkazy a zapíše zprávu; generátory z ní pak udělají stránku pro každou entitu a sestavení se nasadí, až když projde kontrolou odkazů a testy v prohlížeči."
     }
   },
   "related": [

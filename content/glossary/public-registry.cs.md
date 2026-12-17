@@ -3,7 +3,7 @@
 title = "Veřejný rejstřík"
 description = "Úřední rejstřík, který stát vede veřejně: firmy, insolvence, nemovitosti, skuteční majitelé; primární zdroj každé due diligence."
 template = "term.html"
-weight = 272
+weight = 274
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]
@@ -17,7 +17,7 @@ definition = "Úřední rejstřík, který stát vede veřejně: firmy, insolven
 aliases = []
 reference = { title = "Open Ownership: registers", url = "https://www.openownership.org/en/topics/beneficial-ownership-registers/" }
 pages = ["services/_index.cs.md", "services/continuous-monitoring.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "skills/_index.cs.md", "skills/registry-intelligence.cs.md"]
-related = ["flowbite-pro", "html", "javascript", "github-actions", "record-linkage", "service", "tailwind-css", "alpine-js"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "github-pages", "playwright", "record-linkage"]
 og_title = "Veřejný rejstřík: slovník"
 og_image = "og/cs-glossary-public-registry.png"
 keywords = ["Veřejný rejstřík", "Public registry", "Koncept", "Slovník", "Tomáš Korčák"]

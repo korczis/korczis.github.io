@@ -122,14 +122,14 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-16T13:28:19Z",
-  "index": "2026-12-16T13:37:03Z"
+  "snapshot": "2026-12-17T16:35:39Z",
+  "index": "2026-12-17T16:44:03Z"
  },
  "pages": [
   {
    "url": "https://korczis.github.io/",
    "lang": "en",
-   "title": "Tomas Korcak · Staff engineer, AI agent infrastructure (Elixir, Rust)",
+   "title": "Tomas Korcak · Staff engineer: AI agents, Elixir, Rust",
    "description": "Tomas Korcak, staff engineer for AI agent infrastructure (Elixir, Rust): technical due diligence before a deal, and AI agents whose work you can check.",
    "type": "home",
    "category": null,
@@ -218,7 +218,7 @@
   {
    "url": "https://korczis.github.io/cases/financial-group/",
    "lang": "en",
-   "title": "Financial and investment group: OSINT investigation · Tomas Korcak",
+   "title": "Investment group: OSINT investigation · Tomas Korcak",
    "description": "Anonymised case study, financial and investment group: investigator and advisor; OSINT investigation and due diligence.",
    "type": "case",
    "category": null,
@@ -240,7 +240,7 @@
   {
    "url": "https://korczis.github.io/cases/real-estate/",
    "lang": "en",
-   "title": "Real-estate developer: LLM agents and decision support · Tomas Korcak",
+   "title": "Real-estate developer: LLM agents · Tomas Korcak",
    "description": "Anonymised case study, real-estate developer: architect, lead engineer, AI engineer and data engineer; LLM agents and decision support.",
    "type": "case",
    "category": null,
@@ -263,7 +263,7 @@
   {
    "url": "https://korczis.github.io/cs/",
    "lang": "cs",
-   "title": "Tomáš Korčák · Staff engineer, infrastruktura AI agentů (Elixir, Rust)",
+   "title": "Tomáš Korčák · Staff engineer: AI agenti, Elixir, Rust",
    "description": "Tomáš Korčák, staff engineer pro infrastrukturu AI agentů (Elixir, Rust): technická due diligence před transakcí a AI agenti, jejichž práci lze ověřit.",
    "type": "home",
    "category": null,
@@ -398,7 +398,7 @@
    "url": "https://korczis.github.io/cs/glossary/",
    "lang": "cs",
    "title": "Slovník · Tomas Korcak",
-   "description": "284 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
+   "description": "286 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary.png",
@@ -3048,21 +3048,6 @@
    ]
   },
   {
-   "url": "https://korczis.github.io/cs/glossary/oban/",
-   "lang": "cs",
-   "title": "Oban (technologie)",
-   "description": "Knihovna pro úlohy na pozadí v Elixiru nad PostgreSQL: fronty, opakování, plánování a unikátnost přímo v databázi.",
-   "type": "term",
-   "category": null,
-   "og_image": "https://korczis.github.io/og/cs-glossary-oban.png",
-   "keywords": [
-    "Oban",
-    "Technologie",
-    "Slovník",
-    "Tomáš Korčák"
-   ]
-  },
-  {
    "url": "https://korczis.github.io/cs/glossary/objective-c/",
    "lang": "cs",
    "title": "Objective-C (programovací jazyk)",
@@ -3630,6 +3615,21 @@
    "og_image": "https://korczis.github.io/og/cs-glossary-rabbitmq.png",
    "keywords": [
     "RabbitMQ",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/rand/",
+   "lang": "cs",
+   "title": "rand (technologie)",
+   "description": "Standardní crate Rustu pro náhodná čísla: generátory, rozdělení a generátory s volitelným seedem, například ChaCha, takže stejný seed dá vždy stejnou posloupnost.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-rand.png",
+   "keywords": [
+    "rand",
     "Technologie",
     "Slovník",
     "Tomáš Korčák"
@@ -4563,6 +4563,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/glossary/web-workers/",
+   "lang": "cs",
+   "title": "Web Workers (technologie)",
+   "description": "Vlákna prohlížeče, která spouštějí JavaScript nebo WebAssembly mimo hlavní vlákno stránky, takže náročný výpočet nezamrazí rozhraní.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-web-workers.png",
+   "keywords": [
+    "Web Workers",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/glossary/webassembly/",
    "lang": "cs",
    "title": "WebAssembly (technologie)",
@@ -4587,6 +4602,21 @@
    "og_image": "https://korczis.github.io/og/cs-glossary-webgl.png",
    "keywords": [
     "WebGL",
+    "Technologie",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/webmcp/",
+   "lang": "cs",
+   "title": "WebMCP (technologie)",
+   "description": "Navrhované rozhraní prohlížeče, kterým webová stránka zaregistruje vlastní nástroje, takže je AI agent v prohlížeči může volat přímo ve stránce místo čtení…",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-webmcp.png",
+   "keywords": [
+    "WebMCP",
     "Technologie",
     "Slovník",
     "Tomáš Korčák"
@@ -4715,7 +4745,7 @@
   {
    "url": "https://korczis.github.io/cs/hire/",
    "lang": "cs",
-   "title": "Tomáš Korčák · Staff engineer, AI agenti, MCP · Remote, k dispozici",
+   "title": "Tomáš Korčák · Staff engineer, AI agenti · Remote, k dispozici",
    "description": "Tomáš Korčák, staff engineer pro infrastrukturu AI agentů, MCP, Elixir a Rust: k dispozici ihned pro remote práci, úvazek i kontrakt. Důkazy uvnitř.",
    "type": "hire",
    "category": null,
@@ -5120,7 +5150,7 @@
   {
    "url": "https://korczis.github.io/cs/services/attack-surface/",
    "lang": "cs",
-   "title": "Hodnocení vnější útočné plochy a kybernetické expozice · Tomas Korcak",
+   "title": "Hodnocení vnější útočné plochy · Tomáš Korčák",
    "description": "Uvidíte svou organizaci, nebo cíl akvizice, očima útočníka.",
    "type": "service",
    "category": null,
@@ -5298,7 +5328,7 @@
   {
    "url": "https://korczis.github.io/cs/services/reputation-intelligence/",
    "lang": "cs",
-   "title": "Reputační zpravodajství a monitoring negativních zpráv · Tomas Korcak",
+   "title": "Reputační zpravodajství a negativní zprávy · Tomáš Korčák",
    "description": "Vězte, co se říká, jak je to věrohodné a kdy se narativ mění.",
    "type": "service",
    "category": null,
@@ -5854,14 +5884,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "sig",
-    "sonic-playground",
-    "crisis-map",
+    "prismatic-majordomus",
     "korczis.github.io",
     "algoglyph",
+    "maze-rs",
+    "sonic-playground",
+    "sig",
     "waveglass",
-    "homenet-public",
-    "znojemska-trzni-ochrana"
+    "crisis-map"
    ]
   },
   {
@@ -5885,7 +5915,7 @@
   {
    "url": "https://korczis.github.io/cs/work/algoglyph/",
    "lang": "cs",
-   "title": "algoglyph: Algoritmy a fyzika kreslené jako glyfy, 2026 · Tomáš Korčák",
+   "title": "algoglyph: Věda a vizualizace, TypeScript, 2026 · Tomáš Korčák",
    "description": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
    "type": "project",
    "category": "science",
@@ -6279,7 +6309,7 @@
   {
    "url": "https://korczis.github.io/cs/work/big-png/",
    "lang": "cs",
-   "title": "big-png: Největší obrázek v co nejmenším prostoru, 2015 · Tomáš Korčák",
+   "title": "big-png: Věda a vizualizace, Python, 2015 · Tomáš Korčák",
    "description": "Kompresní kuriozita: obrovské PNG v malém souboru.",
    "type": "project",
    "category": "science",
@@ -6413,7 +6443,7 @@
   {
    "url": "https://korczis.github.io/cs/work/cluster-kubernetes/",
    "lang": "cs",
-   "title": "cluster-kubernetes: Systémy a infrastruktura, 2017–2018 · Tomáš Korčák",
+   "title": "cluster-kubernetes, 2017–2018 · Tomáš Korčák",
    "description": "cluster-kubernetes: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Shell, 2017–2018; poslední commit 30. ledna 2018.",
    "type": "project",
    "category": "systems",
@@ -6590,7 +6620,7 @@
   {
    "url": "https://korczis.github.io/cs/work/csv2psql/",
    "lang": "cs",
-   "title": "csv2psql: CSV do SQL příkazů pro PostgreSQL, 2014–2026 · Tomáš Korčák",
+   "title": "csv2psql: Nástroje, Ruby, 2014–2026 · Tomáš Korčák",
    "description": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
    "type": "project",
    "category": "tools",
@@ -6768,7 +6798,7 @@
   {
    "url": "https://korczis.github.io/cs/work/distance-calculator/",
    "lang": "cs",
-   "title": "distance-calculator: Věda a vizualizace, Elixir, 2024 · Tomáš Korčák",
+   "title": "distance-calculator: Věda a vizualizace, 2024 · Tomáš Korčák",
    "description": "distance-calculator: projekt z kategorie Věda a vizualizace, hlavní jazyk Elixir, poslední commit 23. dubna 2024.",
    "type": "project",
    "category": "science",
@@ -6883,7 +6913,7 @@
   {
    "url": "https://korczis.github.io/cs/work/docks/",
    "lang": "cs",
-   "title": "docks: Systémy a infrastruktura, Dockerfile, 2015–2017 · Tomáš Korčák",
+   "title": "docks: Systémy a infrastruktura, 2015–2017 · Tomáš Korčák",
    "description": "docks: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Dockerfile, 2015–2017; poslední commit 5. března 2017.",
    "type": "project",
    "category": "systems",
@@ -7131,7 +7161,7 @@
   {
    "url": "https://korczis.github.io/cs/work/gooddata-connectors-metadata/",
    "lang": "cs",
-   "title": "gooddata_connectors_metadata: Data a GIS, 2014–2015 · Tomáš Korčák",
+   "title": "gooddata_connectors_metadata, 2014–2015 · Tomáš Korčák",
    "description": "gooddata_connectors_metadata: archivní projekt z kategorie Data a GIS, hlavní jazyk Ruby, 2014–2015; poslední commit 21. ledna 2015.",
    "type": "project",
    "category": "data",
@@ -7252,7 +7282,7 @@
   {
    "url": "https://korczis.github.io/cs/work/gooddata-ruby-examples/",
    "lang": "cs",
-   "title": "gooddata-ruby-examples: Data a GIS, HTML, 2014–2015 · Tomáš Korčák",
+   "title": "gooddata-ruby-examples: Data a GIS, 2014–2015 · Tomáš Korčák",
    "description": "gooddata-ruby-examples: archivní projekt z kategorie Data a GIS, hlavní jazyk HTML, 2014–2015; poslední commit 30. července 2015.",
    "type": "project",
    "category": "data",
@@ -7390,7 +7420,7 @@
   {
    "url": "https://korczis.github.io/cs/work/homenet-public/",
    "lang": "cs",
-   "title": "homenet: Systémy a infrastruktura, JavaScript, 2026 · Tomáš Korčák",
+   "title": "homenet: Systémy a infrastruktura, 2026 · Tomáš Korčák",
    "description": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory…",
    "type": "project",
    "category": "systems",
@@ -7705,7 +7735,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 16. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 17. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -8013,7 +8043,7 @@
   {
    "url": "https://korczis.github.io/cs/work/maze-rs/",
    "lang": "cs",
-   "title": "maze-rs: Bludiště pro programátory, v Rustu, 2016–2026 · Tomáš Korčák",
+   "title": "maze-rs: Věda a vizualizace, Rust, 2016–2026 · Tomáš Korčák",
    "description": "Bludiště pro programátory, v Rustu. Aktivní za posledních 12 měsíců; věda a vizualizace.",
    "type": "project",
    "category": "science",
@@ -8093,7 +8123,7 @@
   {
    "url": "https://korczis.github.io/cs/work/microcrawler-couchapp/",
    "lang": "cs",
-   "title": "microcrawler-couchapp: Data a GIS, JavaScript, 2014 · Tomáš Korčák",
+   "title": "microcrawler-couchapp: Data a GIS, 2014 · Tomáš Korčák",
    "description": "microcrawler-couchapp: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2014; poslední commit 22. června 2014.",
    "type": "project",
    "category": "data",
@@ -8166,7 +8196,7 @@
   {
    "url": "https://korczis.github.io/cs/work/microcrawler-crawler-craiglist-com/",
    "lang": "cs",
-   "title": "microcrawler-crawler-craiglist-com: Data a GIS, 2016 · Tomáš Korčák",
+   "title": "microcrawler-crawler-craiglist-com, 2016 · Tomáš Korčák",
    "description": "microcrawler-crawler-craiglist-com: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016; poslední commit 30. srpna 2016.",
    "type": "project",
    "category": "data",
@@ -8184,7 +8214,7 @@
   {
    "url": "https://korczis.github.io/cs/work/microcrawler-crawler-firmy-cz/",
    "lang": "cs",
-   "title": "microcrawler-crawler-firmy-cz: Data a GIS, 2016–2017 · Tomáš Korčák",
+   "title": "microcrawler-crawler-firmy-cz, 2016–2017 · Tomáš Korčák",
    "description": "microcrawler-crawler-firmy-cz: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016–2017; poslední commit 2. března 2017.",
    "type": "project",
    "category": "data",
@@ -8256,7 +8286,7 @@
   {
    "url": "https://korczis.github.io/cs/work/microcrawler-crawler-sreality-cz/",
    "lang": "cs",
-   "title": "microcrawler-crawler-sreality-cz: Data a GIS, 2016–2017 · Tomáš Korčák",
+   "title": "microcrawler-crawler-sreality-cz, 2016–2017 · Tomáš Korčák",
    "description": "microcrawler-crawler-sreality-cz: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016–2017; poslední commit 22. března 2017.",
    "type": "project",
    "category": "data",
@@ -8274,7 +8304,7 @@
   {
    "url": "https://korczis.github.io/cs/work/microcrawler-crawler-xkcd-com/",
    "lang": "cs",
-   "title": "microcrawler-crawler-xkcd-com: Data a GIS, 2016–2017 · Tomáš Korčák",
+   "title": "microcrawler-crawler-xkcd-com, 2016–2017 · Tomáš Korčák",
    "description": "microcrawler-crawler-xkcd-com: archivní projekt z kategorie Data a GIS, hlavní jazyk JavaScript, 2016–2017; poslední commit 15. ledna 2017.",
    "type": "project",
    "category": "data",
@@ -8537,7 +8567,7 @@
   {
    "url": "https://korczis.github.io/cs/work/openttd-prismatic-bridge/",
    "lang": "cs",
-   "title": "openttd-prismatic-bridge: Média a umění, Python, 2026 · Tomáš Korčák",
+   "title": "openttd-prismatic-bridge: Média a umění, 2026 · Tomáš Korčák",
    "description": "openttd-prismatic-bridge: projekt z kategorie Média a umění, hlavní jazyk Python, poslední commit 19. listopadu 2026.",
    "type": "project",
    "category": "media",
@@ -8810,7 +8840,7 @@
   {
    "url": "https://korczis.github.io/cs/work/prismatic-boxer/",
    "lang": "cs",
-   "title": "Prismatic BoxER: Věda a vizualizace, TypeScript, 2026 · Tomáš Korčák",
+   "title": "Prismatic BoxER: Věda a vizualizace, 2026 · Tomáš Korčák",
    "description": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku…",
    "type": "project",
    "category": "science",
@@ -8883,7 +8913,7 @@
   {
    "url": "https://korczis.github.io/cs/work/prismatic-site/",
    "lang": "cs",
-   "title": "Prismatic site: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák",
+   "title": "Prismatic site: Bezpečnost a OSINT, 2026 · Tomáš Korčák",
    "description": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a…",
    "type": "project",
    "category": "security",
@@ -8966,7 +8996,7 @@
   {
    "url": "https://korczis.github.io/cs/work/readingphonenumbersinrealtime/",
    "lang": "cs",
-   "title": "ReadingPhoneNumbersInRealTime: Znalosti, Swift, 2021 · Tomáš Korčák",
+   "title": "ReadingPhoneNumbersInRealTime: Znalosti, 2021 · Tomáš Korčák",
    "description": "ReadingPhoneNumbersInRealTime: archivní projekt z kategorie Znalosti, hlavní jazyk Swift, 2021; poslední commit 12. srpna 2021.",
    "type": "project",
    "category": "knowledge",
@@ -9138,7 +9168,7 @@
   {
    "url": "https://korczis.github.io/cs/work/server-ansible/",
    "lang": "cs",
-   "title": "server-ansible: Systémy a infrastruktura, Shell, 2019 · Tomáš Korčák",
+   "title": "server-ansible: Systémy a infrastruktura, 2019 · Tomáš Korčák",
    "description": "server-ansible: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Shell, 2019; poslední commit 29. ledna 2019.",
    "type": "project",
    "category": "systems",
@@ -9157,7 +9187,7 @@
   {
    "url": "https://korczis.github.io/cs/work/server-archlinux/",
    "lang": "cs",
-   "title": "server-archlinux: Systémy a infrastruktura, Shell, 2019 · Tomáš Korčák",
+   "title": "server-archlinux: Systémy a infrastruktura, 2019 · Tomáš Korčák",
    "description": "server-archlinux: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Shell, 2019; poslední commit 4. dubna 2019.",
    "type": "project",
    "category": "systems",
@@ -9176,7 +9206,7 @@
   {
    "url": "https://korczis.github.io/cs/work/server-atomic/",
    "lang": "cs",
-   "title": "server-atomic: Systémy a infrastruktura, Shell, 2019 · Tomáš Korčák",
+   "title": "server-atomic: Systémy a infrastruktura, 2019 · Tomáš Korčák",
    "description": "server-atomic: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Shell, 2019; poslední commit 12. února 2019.",
    "type": "project",
    "category": "systems",
@@ -9213,7 +9243,7 @@
   {
    "url": "https://korczis.github.io/cs/work/server-nixos/",
    "lang": "cs",
-   "title": "server-nixos: Systémy a infrastruktura, Shell, 2019 · Tomáš Korčák",
+   "title": "server-nixos: Systémy a infrastruktura, 2019 · Tomáš Korčák",
    "description": "server-nixos: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Shell, 2019; poslední commit 6. února 2019.",
    "type": "project",
    "category": "systems",
@@ -10016,7 +10046,7 @@
    "url": "https://korczis.github.io/glossary/",
    "lang": "en",
    "title": "Glossary · Tomas Korcak",
-   "description": "The 284 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
+   "description": "The 286 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary.png",
@@ -12649,21 +12679,6 @@
    ]
   },
   {
-   "url": "https://korczis.github.io/glossary/oban/",
-   "lang": "en",
-   "title": "Oban (technology)",
-   "description": "A background-job library for Elixir backed by PostgreSQL: queues, retries, scheduling and uniqueness in the database.",
-   "type": "term",
-   "category": null,
-   "og_image": "https://korczis.github.io/og/glossary-oban.png",
-   "keywords": [
-    "Oban",
-    "Technology",
-    "Glossary",
-    "Tomas Korcak"
-   ]
-  },
-  {
    "url": "https://korczis.github.io/glossary/objective-c/",
    "lang": "en",
    "title": "Objective-C (programming language)",
@@ -13228,6 +13243,21 @@
    "og_image": "https://korczis.github.io/og/glossary-rabbitmq.png",
    "keywords": [
     "RabbitMQ",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/rand/",
+   "lang": "en",
+   "title": "rand (technology)",
+   "description": "Rust's standard crate for random numbers: generators, distributions and seedable generators such as ChaCha, so that a seed always gives the same sequence.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-rand.png",
+   "keywords": [
+    "rand",
     "Technology",
     "Glossary",
     "Tomas Korcak"
@@ -14149,6 +14179,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/glossary/web-workers/",
+   "lang": "en",
+   "title": "Web Workers (technology)",
+   "description": "Browser threads that run JavaScript or WebAssembly off the page's main thread, so heavy computation does not freeze the interface.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-web-workers.png",
+   "keywords": [
+    "Web Workers",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/glossary/webassembly/",
    "lang": "en",
    "title": "WebAssembly (technology)",
@@ -14173,6 +14218,21 @@
    "og_image": "https://korczis.github.io/og/glossary-webgl.png",
    "keywords": [
     "WebGL",
+    "Technology",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/webmcp/",
+   "lang": "en",
+   "title": "WebMCP (technology)",
+   "description": "A proposed browser API through which a web page registers its own tools, so that an AI agent in the browser can call them in the page instead of reading the screen.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-webmcp.png",
+   "keywords": [
+    "WebMCP",
     "Technology",
     "Glossary",
     "Tomas Korcak"
@@ -14301,7 +14361,7 @@
   {
    "url": "https://korczis.github.io/hire/",
    "lang": "en",
-   "title": "Tomas Korcak · Staff engineer, AI agents, MCP · Remote, available now",
+   "title": "Tomas Korcak · Staff engineer, AI agents · Remote, available now",
    "description": "Tomas Korcak, staff engineer for AI agent infrastructure, MCP, Elixir and Rust: available now for remote full-time, contract or fractional work. Proof inside.",
    "type": "hire",
    "category": null,
@@ -14706,7 +14766,7 @@
   {
    "url": "https://korczis.github.io/services/attack-surface/",
    "lang": "en",
-   "title": "External attack surface and cyber-exposure assessment · Tomas Korcak",
+   "title": "External attack surface assessment · Tomas Korcak",
    "description": "See your organisation, or an acquisition target, the way an attacker sees it.",
    "type": "service",
    "category": null,
@@ -14743,7 +14803,7 @@
   {
    "url": "https://korczis.github.io/services/continuous-monitoring/",
    "lang": "en",
-   "title": "Insolvency, litigation and register change monitoring · Tomas Korcak",
+   "title": "Insolvency, litigation and register monitoring · Tomas Korcak",
    "description": "Learn about trouble at a counterparty the day it becomes public, not at the next annual review.",
    "type": "service",
    "category": null,
@@ -14884,7 +14944,7 @@
   {
    "url": "https://korczis.github.io/services/reputation-intelligence/",
    "lang": "en",
-   "title": "Reputation intelligence and adverse-media monitoring · Tomas Korcak",
+   "title": "Reputation and adverse-media monitoring · Tomas Korcak",
    "description": "Know what is being said, how credible it is, and when the narrative shifts.",
    "type": "service",
    "category": null,
@@ -15440,14 +15500,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "sig",
-    "sonic-playground",
-    "crisis-map",
+    "prismatic-majordomus",
     "korczis.github.io",
     "algoglyph",
+    "maze-rs",
+    "sonic-playground",
+    "sig",
     "waveglass",
-    "homenet-public",
-    "znojemska-trzni-ochrana"
+    "crisis-map"
    ]
   },
   {
@@ -15471,7 +15531,7 @@
   {
    "url": "https://korczis.github.io/work/algoglyph/",
    "lang": "en",
-   "title": "algoglyph: Algorithms and physics drawn as glyphs, 2026 · Tomas Korcak",
+   "title": "algoglyph: Science and visualisation, 2026 · Tomas Korcak",
    "description": "Algorithms and physics drawn as glyphs. Active in the last 12 months; science and visualisation.",
    "type": "project",
    "category": "science",
@@ -15497,7 +15557,7 @@
   {
    "url": "https://korczis.github.io/work/algorithms-ruby/",
    "lang": "en",
-   "title": "algorithms-ruby: Fundamental algorithms in ruby, 2015 · Tomas Korcak",
+   "title": "algorithms-ruby: Science and visualisation, 2015 · Tomas Korcak",
    "description": "Fundamental algorithms in ruby. Archive, 2015; science and visualisation.",
    "type": "project",
    "category": "science",
@@ -15632,7 +15692,7 @@
   {
    "url": "https://korczis.github.io/work/apollocrawler-com/",
    "lang": "en",
-   "title": "apollocrawler.com: Website for apollocrawler.com , 2014 · Tomas Korcak",
+   "title": "apollocrawler.com: Data and GIS, 2014 · Tomas Korcak",
    "description": "Website for apollocrawler.com . Archive, 2014; data and gis.",
    "type": "project",
    "category": "data",
@@ -15671,7 +15731,7 @@
   {
    "url": "https://korczis.github.io/work/apollon/",
    "lang": "en",
-   "title": "apollon: Systems and infrastructure in Ruby, 2014–2015 · Tomas Korcak",
+   "title": "apollon: Systems and infrastructure, 2014–2015 · Tomas Korcak",
    "description": "Your own personal cluster built on top of the cloud.",
    "type": "project",
    "category": "systems",
@@ -15708,7 +15768,7 @@
   {
    "url": "https://korczis.github.io/work/ares/",
    "lang": "en",
-   "title": "ares: Simple (AMQP Based) Monitoring framework, 2012 · Tomas Korcak",
+   "title": "ares: Tools in Ruby, 2012 · Tomas Korcak",
    "description": "Simple (AMQP Based) Monitoring framework. Archive, 2012; tools.",
    "type": "project",
    "category": "tools",
@@ -15767,7 +15827,7 @@
   {
    "url": "https://korczis.github.io/work/aws-lambda-docker/",
    "lang": "en",
-   "title": "aws-lambda-docker: Systems and infrastructure, 2018 · Tomas Korcak",
+   "title": "aws-lambda-docker, 2018 · Tomas Korcak",
    "description": "Example how to run Docker image using AWS Lambda. Archive, 2018; systems and infrastructure.",
    "type": "project",
    "category": "systems",
@@ -15865,7 +15925,7 @@
   {
    "url": "https://korczis.github.io/work/big-png/",
    "lang": "en",
-   "title": "big-png: The biggest image in the smallest space, 2015 · Tomas Korcak",
+   "title": "big-png: Science and visualisation in Python, 2015 · Tomas Korcak",
    "description": "The biggest image in the smallest space. Archive, 2015; science and visualisation.",
    "type": "project",
    "category": "science",
@@ -15958,7 +16018,7 @@
   {
    "url": "https://korczis.github.io/work/catharsis-as-a-service/",
    "lang": "en",
-   "title": "Catharsis as a Service: Media and art in HTML, 2026 · Tomas Korcak",
+   "title": "Catharsis as a Service: Media and art, 2026 · Tomas Korcak",
    "description": "An emotional state transition endpoint. Active in the last 12 months; media and art.",
    "type": "project",
    "category": "media",
@@ -16020,7 +16080,7 @@
   {
    "url": "https://korczis.github.io/work/cluster/",
    "lang": "en",
-   "title": "cluster: Run your own CoreOS/Kubernetes cluster, 2017 · Tomas Korcak",
+   "title": "cluster: Systems and infrastructure in Ruby, 2017 · Tomas Korcak",
    "description": "Run your own CoreOS/Kubernetes cluster. Archive, 2017; systems and infrastructure.",
    "type": "project",
    "category": "systems",
@@ -16115,7 +16175,7 @@
   {
    "url": "https://korczis.github.io/work/craftsmen/",
    "lang": "en",
-   "title": "craftsmen: Web UI for listing of czech companies, 2014 · Tomas Korcak",
+   "title": "craftsmen: Web in JavaScript, 2014 · Tomas Korcak",
    "description": "Web UI for listing of czech companies. Archive, 2014; web.",
    "type": "project",
    "category": "web",
@@ -16264,7 +16324,7 @@
   {
    "url": "https://korczis.github.io/work/data-playground/",
    "lang": "en",
-   "title": "data-playground: Playground for toying with data, 2020 · Tomas Korcak",
+   "title": "data-playground: Data and GIS, 2020 · Tomas Korcak",
    "description": "Playground for toying with data. Archive, 2020; data and gis.",
    "type": "project",
    "category": "data",
@@ -16299,7 +16359,7 @@
   {
    "url": "https://korczis.github.io/work/datascience/",
    "lang": "en",
-   "title": "datascience: Various datascience toy projects, 2016 · Tomas Korcak",
+   "title": "datascience: Data and GIS in R, 2016 · Tomas Korcak",
    "description": "Various datascience toy projects. Nothing serious. Mostly.",
    "type": "project",
    "category": "data",
@@ -16354,7 +16414,7 @@
   {
    "url": "https://korczis.github.io/work/distance-calculator/",
    "lang": "en",
-   "title": "distance-calculator: Science and visualisation, 2024 · Tomas Korcak",
+   "title": "distance-calculator, 2024 · Tomas Korcak",
    "description": "If available in Hex, the package can be installed by adding distancecalculator to your list of dependencies in mix.exs:",
    "type": "project",
    "category": "science",
@@ -16430,7 +16490,7 @@
   {
    "url": "https://korczis.github.io/work/docker-dstk/",
    "lang": "en",
-   "title": "docker-dstk: Systems and infrastructure in Shell, 2015 · Tomas Korcak",
+   "title": "docker-dstk: Systems and infrastructure, 2015 · Tomas Korcak",
    "description": "Dockerized http://www.datasciencetoolkit.org. Archive, 2015; systems and infrastructure.",
    "type": "project",
    "category": "systems",
@@ -16449,7 +16509,7 @@
   {
    "url": "https://korczis.github.io/work/docker-gooddata-ruby/",
    "lang": "en",
-   "title": "docker-gooddata-ruby: Dockerized GoodData Ruby, 2015 · Tomas Korcak",
+   "title": "docker-gooddata-ruby: Data and GIS in Ruby, 2015 · Tomas Korcak",
    "description": "Dockerized GoodData Ruby. Archive, 2015; data and gis.",
    "type": "project",
    "category": "data",
@@ -16545,7 +16605,7 @@
   {
    "url": "https://korczis.github.io/work/esri/",
    "lang": "en",
-   "title": "esri: Framework for working with ESRI datasets, 2014 · Tomas Korcak",
+   "title": "esri: Data and GIS in Ruby, 2014 · Tomas Korcak",
    "description": "Framework for working with ESRI datasets. Archive, 2014; data and gis.",
    "type": "project",
    "category": "data",
@@ -16622,7 +16682,7 @@
   {
    "url": "https://korczis.github.io/work/generator-the-scratch/",
    "lang": "en",
-   "title": "generator-the-scratch: Learning and experiments, 2013 · Tomas Korcak",
+   "title": "generator-the-scratch, 2013 · Tomas Korcak",
    "description": "Yeoman Generator for The Scratch. Archive, 2013; learning and experiments.",
    "type": "project",
    "category": "learning",
@@ -16717,7 +16777,7 @@
   {
    "url": "https://korczis.github.io/work/gooddata-connectors-metadata/",
    "lang": "en",
-   "title": "gooddata_connectors_metadata: Data and GIS, 2014–2015 · Tomas Korcak",
+   "title": "gooddata_connectors_metadata, 2014–2015 · Tomas Korcak",
    "description": "The gem for accessing metadata for gooddata connector infrastructure",
    "type": "project",
    "category": "data",
@@ -16736,7 +16796,7 @@
   {
    "url": "https://korczis.github.io/work/gooddata-fs/",
    "lang": "en",
-   "title": "gooddata-fs: GoodData as Filesystem (using FUSE), 2016 · Tomas Korcak",
+   "title": "gooddata-fs: Data and GIS in Rust, 2016 · Tomas Korcak",
    "description": "GoodData as Filesystem (using FUSE). Archive, 2016; data and gis.",
    "type": "project",
    "category": "data",
@@ -16817,7 +16877,7 @@
   {
    "url": "https://korczis.github.io/work/gooddata-rails-app/",
    "lang": "en",
-   "title": "gooddata_rails_app: GoodData as Rails Application, 2014 · Tomas Korcak",
+   "title": "gooddata_rails_app: Data and GIS in Ruby, 2014 · Tomas Korcak",
    "description": "GoodData as Rails Application. Archive, 2014; data and gis.",
    "type": "project",
    "category": "data",
@@ -16838,7 +16898,7 @@
   {
    "url": "https://korczis.github.io/work/gooddata-ruby-examples/",
    "lang": "en",
-   "title": "gooddata-ruby-examples: Data and GIS in HTML, 2014–2015 · Tomas Korcak",
+   "title": "gooddata-ruby-examples: Data and GIS, 2014–2015 · Tomas Korcak",
    "description": "gooddata-ruby-examples. Archive, 2014–2015; data and gis.",
    "type": "project",
    "category": "data",
@@ -16897,7 +16957,7 @@
   {
    "url": "https://korczis.github.io/work/graph-flow/",
    "lang": "en",
-   "title": "graph-flow: Science and visualisation in Rust, 2017 · Tomas Korcak",
+   "title": "graph-flow: Science and visualisation, 2017 · Tomas Korcak",
    "description": "graph-flow: an archived project in Science and visualisation, main language Rust, 2017; last commit on 16 April 2017.",
    "type": "project",
    "category": "science",
@@ -16976,7 +17036,7 @@
   {
    "url": "https://korczis.github.io/work/homenet-public/",
    "lang": "en",
-   "title": "homenet: Systems and infrastructure in JavaScript, 2026 · Tomas Korcak",
+   "title": "homenet: Systems and infrastructure, 2026 · Tomas Korcak",
    "description": "A home and lab network generated from one inventory, published pseudonymised.",
    "type": "project",
    "category": "systems",
@@ -17660,7 +17720,7 @@
   {
    "url": "https://korczis.github.io/work/microcrawler-browser/",
    "lang": "en",
-   "title": "microcrawler-browser: Data and GIS in JavaScript, 2016 · Tomas Korcak",
+   "title": "microcrawler-browser: Data and GIS, 2016 · Tomas Korcak",
    "description": "Proof-of-Concept: Microcrawler in your Browser. Archive, 2016; data and gis.",
    "type": "project",
    "category": "data",
@@ -17679,7 +17739,7 @@
   {
    "url": "https://korczis.github.io/work/microcrawler-couchapp/",
    "lang": "en",
-   "title": "microcrawler-couchapp: Data and GIS in JavaScript, 2014 · Tomas Korcak",
+   "title": "microcrawler-couchapp: Data and GIS, 2014 · Tomas Korcak",
    "description": "Microcrawler Web UI for browsing results (couchapp) ...",
    "type": "project",
    "category": "data",
@@ -17717,7 +17777,7 @@
   {
    "url": "https://korczis.github.io/work/microcrawler-crawler-bam-brno-cz/",
    "lang": "en",
-   "title": "microcrawler-crawler-bam-brno-cz: Data and GIS, 2017 · Tomas Korcak",
+   "title": "microcrawler-crawler-bam-brno-cz, 2017 · Tomas Korcak",
    "description": "microcrawler-crawler-bam-brno-cz: an archived project in Data and GIS, main language JavaScript, 2017; last commit on 12 March 2017.",
    "type": "project",
    "category": "data",
@@ -17752,7 +17812,7 @@
   {
    "url": "https://korczis.github.io/work/microcrawler-crawler-craiglist-com/",
    "lang": "en",
-   "title": "microcrawler-crawler-craiglist-com: Data and GIS, 2016 · Tomas Korcak",
+   "title": "microcrawler-crawler-craiglist-com, 2016 · Tomas Korcak",
    "description": "microcrawler-crawler-craiglist-com: an archived project in Data and GIS, main language JavaScript, 2016; last commit on 30 August 2016.",
    "type": "project",
    "category": "data",
@@ -17770,7 +17830,7 @@
   {
    "url": "https://korczis.github.io/work/microcrawler-crawler-firmy-cz/",
    "lang": "en",
-   "title": "microcrawler-crawler-firmy-cz: Data and GIS, 2016–2017 · Tomas Korcak",
+   "title": "microcrawler-crawler-firmy-cz, 2016–2017 · Tomas Korcak",
    "description": "microcrawler-crawler-firmy-cz: an archived project in Data and GIS, main language JavaScript, 2016–2017; last commit on 2 March 2017.",
    "type": "project",
    "category": "data",
@@ -17788,7 +17848,7 @@
   {
    "url": "https://korczis.github.io/work/microcrawler-crawler-google-com/",
    "lang": "en",
-   "title": "microcrawler-crawler-google-com: Data and GIS, 2016 · Tomas Korcak",
+   "title": "microcrawler-crawler-google-com, 2016 · Tomas Korcak",
    "description": "microcrawler-crawler-google-com: an archived project in Data and GIS, main language JavaScript, 2016; last commit on 3 September 2016.",
    "type": "project",
    "category": "data",
@@ -17806,7 +17866,7 @@
   {
    "url": "https://korczis.github.io/work/microcrawler-crawler-heureka-cz/",
    "lang": "en",
-   "title": "microcrawler-crawler-heureka-cz: Heureka Crawler, 2017 · Tomas Korcak",
+   "title": "microcrawler-crawler-heureka-cz, 2017 · Tomas Korcak",
    "description": "Heureka Crawler. Archive, 2017; data and gis. An archived project by Tomas Korcak, 2017.",
    "type": "project",
    "category": "data",
@@ -17860,7 +17920,7 @@
   {
    "url": "https://korczis.github.io/work/microcrawler-crawler-xkcd-com/",
    "lang": "en",
-   "title": "microcrawler-crawler-xkcd-com: Data and GIS, 2016–2017 · Tomas Korcak",
+   "title": "microcrawler-crawler-xkcd-com, 2016–2017 · Tomas Korcak",
    "description": "microcrawler-crawler-xkcd-com: an archived project in Data and GIS, main language JavaScript, 2016–2017; last commit on 15 January 2017.",
    "type": "project",
    "category": "data",
@@ -17973,7 +18033,7 @@
   {
    "url": "https://korczis.github.io/work/microscratch-react/",
    "lang": "en",
-   "title": "microscratch-react: Rect version of microscratch, 2015 · Tomas Korcak",
+   "title": "microscratch-react: Web, 2015 · Tomas Korcak",
    "description": "Rect version of microscratch. Archive, 2015; web. An archived project by Tomas Korcak, 2015.",
    "type": "project",
    "category": "web",
@@ -18105,7 +18165,7 @@
   {
    "url": "https://korczis.github.io/work/nosqlight/",
    "lang": "en",
-   "title": "nosqlight: Document Oriented SQLite like Database, 2014 · Tomas Korcak",
+   "title": "nosqlight: Data and GIS, 2014 · Tomas Korcak",
    "description": "Document Oriented SQLite like Database. Archive, 2014; data and gis.",
    "type": "project",
    "category": "data",
@@ -18123,7 +18183,7 @@
   {
    "url": "https://korczis.github.io/work/openttd-prismatic-bridge/",
    "lang": "en",
-   "title": "openttd-prismatic-bridge: Media and art in Python, 2026 · Tomas Korcak",
+   "title": "openttd-prismatic-bridge: Media and art, 2026 · Tomas Korcak",
    "description": "REST/Swagger bridge onto OpenTTD's Admin Network, for prismatic-platform",
    "type": "project",
    "category": "media",
@@ -18143,7 +18203,7 @@
   {
    "url": "https://korczis.github.io/work/oscilla/",
    "lang": "en",
-   "title": "Oscilla: Science and visualisation in JavaScript, 2026 · Tomas Korcak",
+   "title": "Oscilla: Science and visualisation, 2026 · Tomas Korcak",
    "description": "A zero-install acoustic laboratory in the browser.",
    "type": "project",
    "category": "science",
@@ -18250,7 +18310,7 @@
   {
    "url": "https://korczis.github.io/work/peacemaker/",
    "lang": "en",
-   "title": "peacemaker: Packet sniffing and processing engine, 2014 · Tomas Korcak",
+   "title": "peacemaker: Security and OSINT in C++, 2014 · Tomas Korcak",
    "description": "Packet sniffing and processing engine. Archive, 2014; security and osint.",
    "type": "project",
    "category": "security",
@@ -18469,7 +18529,7 @@
   {
    "url": "https://korczis.github.io/work/prismatic-site/",
    "lang": "en",
-   "title": "Prismatic site: Security and OSINT in JavaScript, 2026 · Tomas Korcak",
+   "title": "Prismatic site: Security and OSINT, 2026 · Tomas Korcak",
    "description": "The public site of an OSINT platform, every page mined from its own source.",
    "type": "project",
    "category": "security",
@@ -18552,7 +18612,7 @@
   {
    "url": "https://korczis.github.io/work/readingphonenumbersinrealtime/",
    "lang": "en",
-   "title": "ReadingPhoneNumbersInRealTime: Knowledge in Swift, 2021 · Tomas Korcak",
+   "title": "ReadingPhoneNumbersInRealTime: Knowledge, 2021 · Tomas Korcak",
    "description": "Analyze and filter phone numbers from text recognized in live capture, building evidence over time.",
    "type": "project",
    "category": "knowledge",
@@ -18685,7 +18745,7 @@
   {
    "url": "https://korczis.github.io/work/rustler-test/",
    "lang": "en",
-   "title": "rustler-test: Learning and experiments in Elixir, 2017 · Tomas Korcak",
+   "title": "rustler-test: Learning and experiments, 2017 · Tomas Korcak",
    "description": "Working Example of Rustler - Safe Rust bridge for creating Erlang NIF functions",
    "type": "project",
    "category": "learning",
@@ -18762,7 +18822,7 @@
   {
    "url": "https://korczis.github.io/work/server-atomic/",
    "lang": "en",
-   "title": "server-atomic: Server powered by Project Atomic, 2019 · Tomas Korcak",
+   "title": "server-atomic: Systems and infrastructure, 2019 · Tomas Korcak",
    "description": "Server powered by Project Atomic. Archive, 2019; systems and infrastructure.",
    "type": "project",
    "category": "systems",
@@ -18902,7 +18962,7 @@
   {
    "url": "https://korczis.github.io/work/skull-elixir/",
    "lang": "en",
-   "title": "skull-elixir: Learning and experiments in Elixir, 2016 · Tomas Korcak",
+   "title": "skull-elixir: Learning and experiments, 2016 · Tomas Korcak",
    "description": "skull-elixir: Programming learning materials, examples, sources . Archive, 2016; learning and experiments.",
    "type": "project",
    "category": "learning",
@@ -18941,7 +19001,7 @@
   {
    "url": "https://korczis.github.io/work/skull-erlang/",
    "lang": "en",
-   "title": "skull-erlang: Learning and experiments in Erlang, 2014 · Tomas Korcak",
+   "title": "skull-erlang: Learning and experiments, 2014 · Tomas Korcak",
    "description": "skull-erlang: Programming learning materials, examples, sources . Archive, 2014; learning and experiments.",
    "type": "project",
    "category": "learning",
@@ -19131,7 +19191,7 @@
   {
    "url": "https://korczis.github.io/work/solr-core-minimal/",
    "lang": "en",
-   "title": "solr-core-minimal: Minimal config core for solr, 2014 · Tomas Korcak",
+   "title": "solr-core-minimal: Data and GIS in XSLT, 2014 · Tomas Korcak",
    "description": "Minimal config core for solr. Archive, 2014; data and gis.",
    "type": "project",
    "category": "data",
@@ -19152,7 +19212,7 @@
   {
    "url": "https://korczis.github.io/work/sonic-playground/",
    "lang": "en",
-   "title": "Sonic Playground: Media and art in JavaScript, 2026 · Tomas Korcak",
+   "title": "Sonic Playground: Media and art, 2026 · Tomas Korcak",
    "description": "Music that moves you, not algorithmic noise. Active in the last 12 months; media and art.",
    "type": "project",
    "category": "media",
@@ -19228,7 +19288,7 @@
   {
    "url": "https://korczis.github.io/work/test-elixir/",
    "lang": "en",
-   "title": "Test-Elixir: Learning and experiments in Elixir, 2017 · Tomas Korcak",
+   "title": "Test-Elixir: Learning and experiments, 2017 · Tomas Korcak",
    "description": "Test-Elixir: an archived project in Learning and experiments, main language Elixir, 2017; last commit on 16 September 2017.",
    "type": "project",
    "category": "learning",
@@ -19956,27 +20016,6 @@
  ],
  "repositories": [
   {
-   "name": "sig",
-   "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/sig/",
-   "pages": {
-    "en": "https://korczis.github.io/work/sig/",
-    "cs": "https://korczis.github.io/cs/work/sig/"
-   },
-   "github": "https://github.com/korczis/sig",
-   "gitlab": null,
-   "site": "https://korczis.github.io/sig/",
-   "created": "2026-12-11T14:26:51Z",
-   "active": "2026-12-16T13:19:02Z",
-   "last_commit": "2026-12-16T12:56:15Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "prismatic-majordomus",
    "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "language": "Rust",
@@ -19990,11 +20029,158 @@
    "gitlab": null,
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-16T13:03:47Z",
-   "last_commit": "2026-12-14T19:56:14Z",
+   "active": "2026-12-17T16:16:46Z",
+   "last_commit": "2026-12-17T15:22:48Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-17T03:58:33Z",
+   "last_commit": "2026-12-17T03:57:18Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-16T23:35:40Z",
+   "last_commit": "2026-12-16T23:20:24Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "sig",
+   "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/sig/",
+   "pages": {
+    "en": "https://korczis.github.io/work/sig/",
+    "cs": "https://korczis.github.io/cs/work/sig/"
+   },
+   "github": "https://github.com/korczis/sig",
+   "gitlab": null,
+   "site": "https://korczis.github.io/sig/",
+   "created": "2026-12-11T14:26:51Z",
+   "active": "2026-12-16T21:50:21Z",
+   "last_commit": "2026-12-16T20:13:58Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "sonic-playground",
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "language": "JavaScript",
+   "category": "media",
+   "page": "https://korczis.github.io/work/sonic-playground/",
+   "pages": {
+    "en": "https://korczis.github.io/work/sonic-playground/",
+    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
+   },
+   "github": "https://github.com/korczis/sonic-playground",
+   "gitlab": null,
+   "site": "https://korczis.github.io/sonic-playground/",
+   "created": "2026-11-12T00:48:36Z",
+   "active": "2026-12-16T21:43:06Z",
+   "last_commit": "2026-12-16T21:28:25Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "maze-rs",
+   "description": "Maze for Programmers (Rust)",
+   "language": "Rust",
+   "category": "science",
+   "page": "https://korczis.github.io/work/maze-rs/",
+   "pages": {
+    "en": "https://korczis.github.io/work/maze-rs/",
+    "cs": "https://korczis.github.io/cs/work/maze-rs/"
+   },
+   "github": "https://github.com/korczis/maze-rs",
+   "gitlab": "https://gitlab.com/korczis/maze-rs",
+   "site": "https://korczis.github.io/maze-rs/",
+   "created": "2016-11-11T16:45:18Z",
+   "active": "2026-12-16T21:41:23Z",
+   "last_commit": "2026-12-16T21:29:35Z",
+   "period": 12,
+   "archive": false,
+   "stars": 8,
+   "supervised": false
+  },
+  {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/prismatic-boxer/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-boxer/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
+   },
+   "github": "https://github.com/korczis/prismatic-boxer",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "created": "2026-12-06T16:52:20Z",
+   "active": "2026-12-16T19:16:11Z",
+   "last_commit": "2026-12-15T18:12:56Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/waveglass/",
+   "pages": {
+    "en": "https://korczis.github.io/work/waveglass/",
+    "cs": "https://korczis.github.io/cs/work/waveglass/"
+   },
+   "github": "https://github.com/korczis/waveglass",
+   "gitlab": null,
+   "site": "https://korczis.github.io/waveglass/",
+   "created": "2026-12-13T20:59:22Z",
+   "active": "2026-12-16T17:14:09Z",
+   "last_commit": "2026-12-16T17:09:30Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -20019,48 +20205,6 @@
    "supervised": true
   },
   {
-   "name": "sonic-playground",
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "language": "JavaScript",
-   "category": "media",
-   "page": "https://korczis.github.io/work/sonic-playground/",
-   "pages": {
-    "en": "https://korczis.github.io/work/sonic-playground/",
-    "cs": "https://korczis.github.io/cs/work/sonic-playground/"
-   },
-   "github": "https://github.com/korczis/sonic-playground",
-   "gitlab": null,
-   "site": "https://korczis.github.io/sonic-playground/",
-   "created": "2026-11-12T00:48:36Z",
-   "active": "2026-12-16T12:34:36Z",
-   "last_commit": "2026-12-16T12:12:28Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-16T12:22:49Z",
-   "last_commit": "2026-12-16T09:42:15Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "oscilla",
    "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
    "language": "JavaScript",
@@ -20079,48 +20223,6 @@
    "period": 12,
    "archive": false,
    "stars": 2,
-   "supervised": true
-  },
-  {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/waveglass/",
-   "pages": {
-    "en": "https://korczis.github.io/work/waveglass/",
-    "cs": "https://korczis.github.io/cs/work/waveglass/"
-   },
-   "github": "https://github.com/korczis/waveglass",
-   "gitlab": null,
-   "site": "https://korczis.github.io/waveglass/",
-   "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-16T12:14:17Z",
-   "last_commit": "2026-12-16T03:15:23Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/prismatic-boxer/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-boxer/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-boxer/"
-   },
-   "github": "https://github.com/korczis/prismatic-boxer",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "created": "2026-12-06T16:52:20Z",
-   "active": "2026-12-16T12:12:41Z",
-   "last_commit": "2026-12-15T18:12:56Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -20164,27 +20266,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-16T10:03:39Z",
-   "last_commit": "2026-12-16T10:02:24Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "homenet-public",
@@ -20416,27 +20497,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "maze-rs",
-   "description": "Maze for Programmers (Rust)",
-   "language": "Rust",
-   "category": "science",
-   "page": "https://korczis.github.io/work/maze-rs/",
-   "pages": {
-    "en": "https://korczis.github.io/work/maze-rs/",
-    "cs": "https://korczis.github.io/cs/work/maze-rs/"
-   },
-   "github": "https://github.com/korczis/maze-rs",
-   "gitlab": "https://gitlab.com/korczis/maze-rs",
-   "site": "https://korczis.github.io/maze-rs/",
-   "created": "2016-11-11T16:45:18Z",
-   "active": "2026-12-13T22:08:20Z",
-   "last_commit": "2026-12-13T22:06:58Z",
-   "period": 12,
-   "archive": false,
-   "stars": 8,
-   "supervised": false
   },
   {
    "name": "csv2psql",

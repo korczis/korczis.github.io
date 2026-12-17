@@ -11,7 +11,7 @@ tags = ["Learning and experiments", "JavaScript"]
 
 [extra]
 repo = "generator-the-scratch"
-seo_title = "generator-the-scratch: Learning and experiments, 2013 · Tomas Korcak"
+seo_title = "generator-the-scratch, 2013 · Tomas Korcak"
 og_title = "generator-the-scratch: Yeoman Generator for The Scratch (2013)"
 og_description = "generator-the-scratch: Learning and experiments in JavaScript, 2013, archive. Source on GitHub and GitLab."
 og_image = "og/work-generator-the-scratch.png"

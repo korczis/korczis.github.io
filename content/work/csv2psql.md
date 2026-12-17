@@ -3,7 +3,7 @@
 title = "csv2psql"
 description = "CSV into SQL statements for PostgreSQL. Active in the last 12 months; tools."
 template = "work.html"
-weight = 23
+weight = 24
 updated = "2026-12-13T22:07:03Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "csv2psql: Tools in Ruby, CSS and JavaScript, 2014–2026, acti
 og_image = "og/work-csv2psql.png"
 schema = "project"
 keywords = ["csv2psql", "Tools", "Ruby", "CSS", "JavaScript", "2014–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["ruby", "css", "javascript", "html", "postgresql", "gli", "rspec", "open-source", "github-pages", "repository", "commit"]
+terms = ["ruby", "css", "javascript", "html", "postgresql", "gli", "rspec", "github-actions", "github-pages", "playwright", "open-source", "repository", "commit"]
 related_work = ["ctu-cz", "esri", "gooddata-lcm-tool", "jetel", "json2csv", "sli2dli", "streamflow", "zeman-ucet"]
 
 [[extra.viz]]

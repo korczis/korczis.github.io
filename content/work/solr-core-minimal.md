@@ -11,7 +11,7 @@ tags = ["Data and GIS", "XSLT", "JavaScript", "CSS"]
 
 [extra]
 repo = "solr-core-minimal"
-seo_title = "solr-core-minimal: Minimal config core for solr, 2014 · Tomas Korcak"
+seo_title = "solr-core-minimal: Data and GIS in XSLT, 2014 · Tomas Korcak"
 og_title = "solr-core-minimal: Minimal config core for solr (2014)"
 og_description = "solr-core-minimal: Data and GIS in XSLT, JavaScript and CSS, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-solr-core-minimal.png"

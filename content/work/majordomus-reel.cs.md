@@ -3,7 +3,7 @@
 title = "Majordomus reel"
 description = "Hlas, snímky, hudba i zvuk, vše generované a verzované jako software."
 template = "work.html"
-weight = 15
+weight = 17
 updated = "2026-12-15T15:35:36Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "Majordomus reel: Média a umění, JavaScript, HTML a Shell, 2
 og_image = "og/cs-work-majordomus-reel.png"
 schema = "project"
 keywords = ["Majordomus reel", "majordomus-reel", "Média a umění", "JavaScript", "HTML", "Shell", "ai-agents", "ffmpeg", "generative", "majordomus", "puppeteer", "video", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "html", "shell", "typescript", "css", "python", "nodejs", "p5-js", "apache-echarts", "cytoscape-js", "tailwind-css", "flowbite-pro", "puppeteer", "ffmpeg", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["javascript", "html", "shell", "typescript", "css", "python", "nodejs", "p5-js", "apache-echarts", "cytoscape-js", "tailwind-css", "flowbite-pro", "puppeteer", "ffmpeg", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "korczis.github.io", "oscilla", "prismatic-majordomus", "sonic-playground"]
 
 [[extra.viz]]

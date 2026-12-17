@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The init system and service manager of most Linux distributions: units, dependencies, timers, logging (journald)."
 aliases = []
 reference = { title = "systemd", url = "https://systemd.io/" }
-pages = ["work/microcrawler.md", "work/zlown.md"]
-related = ["commit", "open-source", "repository", "shell", "audit-trail", "coreos", "data-integration", "decision-support-system"]
+pages = ["work/microcrawler.md", "work/waveglass.md", "work/zlown.md"]
+related = ["commit", "open-source", "repository", "shell", "alpine-js", "apache-echarts", "audit-trail", "axe-core"]
 og_title = "systemd: glossary"
 og_image = "og/glossary-systemd.png"
 keywords = ["systemd", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-systemd is part of 2 of my public repositories, from 2016 to 2025.
+systemd is part of 3 of my public repositories, from 2016 to 2026.
 
-What it was for: [Data and GIS](@/projects/data.md) (1) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [Data and GIS](@/projects/data.md) (1), [Science and visualisation](@/projects/science.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [microcrawler](@/work/microcrawler.md); [zlown](@/work/zlown.md): Rogue and Evil Access Point.
+Most recently: [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [microcrawler](@/work/microcrawler.md); [zlown](@/work/zlown.md): Rogue and Evil Access Point.
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses systemd: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links systemd to the repositories and to the other languages and technologies they use together.

@@ -30,7 +30,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
-      MAJORDOMUS_VERSION: v1.0.1
+      MAJORDOMUS_VERSION: v1.5.0
       REFRESH_HOURS: 6
     steps:
       # Full history: the commit hooks run majordomus doctor, whose clone checks read it.

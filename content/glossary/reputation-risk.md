@@ -3,7 +3,7 @@
 title = "Reputation risk"
 description = "The risk that what is said about an organisation or a person, true or not, costs it trust, customers or value; monitored through adverse media."
 template = "term.html"
-weight = 275
+weight = 277
 
 [taxonomies]
 tags = ["Glossary", "Concept"]
@@ -17,7 +17,7 @@ definition = "The risk that what is said about an organisation or a person, true
 aliases = []
 reference = { title = "Wikipedia: reputational risk", url = "https://en.wikipedia.org/wiki/Reputational_risk" }
 pages = ["services/_index.md", "services/digital-forensics.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/narrative-analysis.md"]
-related = ["github-actions", "html", "javascript", "python", "shell", "github-pages", "playwright", "service"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "python"]
 og_title = "Reputation risk: glossary"
 og_image = "og/glossary-reputation-risk.png"
 keywords = ["Reputation risk", "Concept", "Glossary", "Tomas Korcak"]

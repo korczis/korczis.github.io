@@ -46,6 +46,6 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/edna).
 
-Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [cognitive-reasoning](@/work/cognitive-reasoning.cs.md) (2025), [llm](@/work/llm.cs.md) (2026), [Majordomus](@/work/prismatic-majordomus.cs.md) (2026) a [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026).
+Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [cognitive-reasoning](@/work/cognitive-reasoning.cs.md) (2025), [llm](@/work/llm.cs.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026) a [SIG](@/work/sig.cs.md) (2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

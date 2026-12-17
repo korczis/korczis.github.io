@@ -3,8 +3,8 @@
 title = "Majordomus"
 description = "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen…"
 template = "work.html"
-weight = 22
-updated = "2026-12-14T19:56:14Z"
+weight = 1
+updated = "2026-12-17T15:22:48Z"
 
 [taxonomies]
 tags = ["Inženýrství AI", "Rust", "Shell", "JavaScript"]
@@ -18,7 +18,7 @@ og_image = "og/cs-work-prismatic-majordomus.png"
 schema = "project"
 keywords = ["Majordomus", "prismatic-majordomus", "Inženýrství AI", "Rust", "Shell", "JavaScript", "agentic-ai", "ai", "ai-agents", "ai-governance", "claude-code", "cli", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "webassembly", "git", "yaml", "json-schema", "openapi", "rhai", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "mermaid", "p5-js", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "catharsis-as-a-service", "crisis-map", "kompendium-epistemicke-anihilace", "korczis.github.io", "llm", "majordomus-reel", "oscilla", "prismatic", "prismatic-flipperzero", "prismatic-site", "sig", "sonic-playground", "u-tygra"]
+related_work = ["algoglyph", "catharsis-as-a-service", "crisis-map", "data-atlas", "homenet-public", "kompendium-epistemicke-anihilace", "korczis.github.io", "llm", "majordomus-reel", "oscilla", "prismatic", "prismatic-boxer", "prismatic-flipperzero", "prismatic-site", "sig", "sonic-playground", "u-tygra", "waveglass", "znojemska-trzni-ochrana"]
 
 [[extra.viz]]
 id = "architecture"
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Majordomus** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (60,8 %), dále [Shell](@/glossary/shell.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 3. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>chore(derive): observe the head</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 3. září 2026; poslední [commit](@/glossary/commit.cs.md) je z 17. prosince 2026. Zní „<span data-verbatim>Merge pull request \#3710 from korczis/plan/records-supersede-20261217</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [MCP](@/glossary/mcp.cs.md) a [Zola](@/glossary/zola.cs.md).
 
@@ -51,8 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-majordomus).
 
 Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [SIG](@/work/sig.cs.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026), [llm](@/work/llm.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Prismatic site](@/work/prismatic-site.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [U Tygra](@/work/u-tygra.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Data Atlas](@/work/data-atlas.cs.md), [homenet](@/work/homenet-public.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Prismatic site](@/work/prismatic-site.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md), [U Tygra](@/work/u-tygra.cs.md), [waveglass](@/work/waveglass.cs.md) a [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md).
 
-Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Crisis map](@/work/crisis-map.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [llm](@/work/llm.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [prismatic](@/work/prismatic.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Prismatic site](@/work/prismatic-site.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [U Tygra](@/work/u-tygra.cs.md).
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Crisis map](@/work/crisis-map.cs.md), [Data Atlas](@/work/data-atlas.cs.md), [homenet](@/work/homenet-public.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [llm](@/work/llm.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [prismatic](@/work/prismatic.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Prismatic site](@/work/prismatic-site.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md), [U Tygra](@/work/u-tygra.cs.md), [waveglass](@/work/waveglass.cs.md) a [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

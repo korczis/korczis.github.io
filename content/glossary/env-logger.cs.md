@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Logger pro Rust nastavovaný proměnnou prostředí RUST_LOG."
 aliases = []
 reference = { title = "env_logger documentation", url = "https://docs.rs/env_logger/" }
-pages = ["work/graph-flow.cs.md", "work/rocksdb-indexer.cs.md", "work/wims.cs.md"]
+pages = ["work/graph-flow.cs.md", "work/maze-rs.cs.md", "work/rocksdb-indexer.cs.md", "work/wims.cs.md"]
 related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "gis"]
 og_title = "env_logger: slovník"
 og_image = "og/cs-glossary-env-logger.png"
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-env_logger je součástí 3 mých veřejných repozitářů, od roku 2017 do 2025.
+env_logger je součástí 4 mých veřejných repozitářů, od roku 2016 do 2026.
 
-K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1), [Věda a vizualizace](@/projects/science.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 
-Naposledy: [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md); [wims](@/work/wims.cs.md); [graph-flow](@/work/graph-flow.cs.md).
+Naposledy: [maze-rs](@/work/maze-rs.cs.md): Algoritmy generování bludišť z knihy, v Rustu; [rocksdb\_indexer](@/work/rocksdb-indexer.cs.md); [wims](@/work/wims.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak env_logger používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje env_logger s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

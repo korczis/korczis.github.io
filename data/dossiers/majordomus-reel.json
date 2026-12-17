@@ -4,18 +4,16 @@
   "sources": {
     "github": "https://github.com/korczis/majordomus-reel",
     "gitlab": null,
-    "commit": "6429c67267499b149e25e5bf0562136333e7ca02",
-    "read_at": "2026-12-02",
+    "commit": "c5540446f4c69c86831acd8bfbc97b8f669221de",
+    "read_at": "2026-12-17",
     "read": [
       "README.md",
       "package.json",
-      "top-level tree",
-      "site/",
-      "quality.mjs",
-      "quality.json",
-      ".ai/repo/rules/project/",
-      ".ai/repo/rules/project/ui-uses-flowbite-pro.v1.md",
-      "commit history since 8af6a9a9b75b3fb74acd725eb8884c17132f0c72"
+      "commit history since 6429c67267499b149e25e5bf0562136333e7ca02",
+      ".github/workflows/verify-production.yml",
+      ".github/workflows/unit.yml",
+      "site/deploy.sh",
+      "site/await-production.sh"
     ]
   },
   "provenance": "inferred",
@@ -42,6 +40,10 @@
       "cs": "Fakta odvozená z release; střih vyrenderovaný před vznikem tagu se publikuje až poté, co z tagu vyjdou stejná fakta."
     },
     {
+      "en": "Commands the narration names are marked as code in every language: spoken plainly, set as code on screen, and never translated; text the page composes in the language already is translated only once.",
+      "cs": "Příkazy, které komentář jmenuje, jsou ve všech jazycích označené jako kód: hlas je řekne normálně, na obrazovce jsou vysázené jako kód a nikdy se nepřekládají; text, který stránka skládá už v cílovém jazyce, se překládá jen jednou."
+    },
+    {
       "en": "Czech renders of every cut and format, with Czech number words and grammatical agreement for counts.",
       "cs": "České rendery každého střihu a formátu s českými číslovkami a správným tvarem podstatného jména podle počtu."
     },
@@ -54,8 +56,8 @@
       "cs": "Dvojjazyčný web na Tailwindu 4 a Flowbite: carousel příběhů, prohlížeč a přehrávač se stavem v URL, hreflang, JSON-LD VideoObject a video sitemap."
     },
     {
-      "en": "Deploy force-pushes one orphan commit to gh-pages so videos never accumulate in history; a live check refuses a film older than the latest release.",
-      "cs": "Nasazení force-pushne jeden osiřelý commit do gh-pages, takže se videa nehromadí v historii; živá kontrola odmítne film starší než poslední release."
+      "en": "Deploy force-pushes one orphan commit to gh-pages so videos never accumulate in history; a Verify production workflow then waits until Pages serves that trunk commit and checks the live site over HTTP and in Chrome, refusing a film older than the latest release and voiding the run if production moves during it.",
+      "cs": "Nasazení force-pushne jeden osiřelý commit do gh-pages, takže se videa nehromadí v historii; workflow Verify production pak počká, až Pages servíruje daný commit z trunku, a zkontroluje živý web přes HTTP i v Chromu, odmítne film starší než poslední release a běh zneplatní, pokud se produkce mezitím změní."
     }
   ],
   "stack": [
@@ -71,6 +73,7 @@
     "Edge TTS",
     "Python",
     "ffmpeg",
+    "GitHub Actions",
     "GitHub Pages"
   ],
   "architecture": {

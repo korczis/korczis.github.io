@@ -3,21 +3,21 @@
 title = "Sonic Playground"
 description = "Music that moves you, not algorithmic noise. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 2
-updated = "2026-12-16T12:12:28Z"
+weight = 5
+updated = "2026-12-16T21:28:25Z"
 
 [taxonomies]
 tags = ["Media and art", "JavaScript", "Python", "HTML"]
 
 [extra]
 repo = "sonic-playground"
-seo_title = "Sonic Playground: Media and art in JavaScript, 2026 · Tomas Korcak"
+seo_title = "Sonic Playground: Media and art, 2026 · Tomas Korcak"
 og_title = "Sonic Playground: Music that moves you, not algorithmic noise"
 og_description = "Sonic Playground: Media and art in JavaScript, Python and HTML, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
 og_image = "og/work-sonic-playground.png"
 schema = "project"
 keywords = ["Sonic Playground", "sonic-playground", "Media and art", "JavaScript", "Python", "HTML", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "python", "html", "shell", "css", "elixir", "zola", "typescript", "tailwind-css", "flowbite-pro", "p5-js", "three-js", "apache-echarts", "web-audio", "json-schema", "json-ld", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["javascript", "python", "html", "shell", "css", "elixir", "zola", "typescript", "tailwind-css", "flowbite-pro", "p5-js", "three-js", "webgl", "apache-echarts", "web-audio", "json-schema", "json-ld", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "catharsis-as-a-service", "dj-schnapps", "kompendium-epistemicke-anihilace", "korczis.github.io", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-majordomus", "talkie"]
 
 [[extra.viz]]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Sonic Playground** is a project in [Media and art](@/projects/media.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (61.7 %), with [Python](@/glossary/python.md), [HTML](@/glossary/html.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 12 November 2026; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>Merge pull request \#20 from korczis/fix/overlay-end-by-time</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 12 November 2026; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>Merge pull request \#17 from korczis/fix/inferno-governor-share</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Elixir](@/glossary/elixir.md).
 

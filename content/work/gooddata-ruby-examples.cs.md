@@ -11,7 +11,7 @@ tags = ["Data a GIS", "HTML", "Ruby"]
 
 [extra]
 repo = "gooddata-ruby-examples"
-seo_title = "gooddata-ruby-examples: Data a GIS, HTML, 2014–2015 · Tomáš Korčák"
+seo_title = "gooddata-ruby-examples: Data a GIS, 2014–2015 · Tomáš Korčák"
 og_title = "gooddata-ruby-examples: Data a GIS, HTML (2014–2015)"
 og_description = "gooddata-ruby-examples: Data a GIS, HTML a Ruby, 2014–2015, archiv. Zdrojový kód: GitHub a GitLab."
 og_image = "og/cs-work-gooddata-ruby-examples.png"

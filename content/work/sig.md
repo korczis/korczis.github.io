@@ -3,8 +3,8 @@
 title = "SIG"
 description = "A receptionist that answers from the projects' own records, every fact with its file."
 template = "work.html"
-weight = 1
-updated = "2026-12-16T12:56:15Z"
+weight = 6
+updated = "2026-12-16T20:13:58Z"
 
 [taxonomies]
 tags = ["AI engineering", "Rust", "JavaScript", "TypeScript"]
@@ -17,8 +17,8 @@ og_description = "SIG: AI engineering in Rust, JavaScript and TypeScript, 2026, 
 og_image = "og/work-sig.png"
 schema = "project"
 keywords = ["SIG", "AI engineering", "Rust", "JavaScript", "TypeScript", "knowledge-base", "majordomus", "mcp", "rhai", "webassembly", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["rust", "javascript", "typescript", "shell", "html", "python", "webassembly", "rhai", "mcp", "elixir", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "ai-agent", "github-pages", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "ares", "ares-api", "crisis-map", "llm", "prism", "prismatic-majordomus", "the-psycho"]
+terms = ["rust", "javascript", "typescript", "shell", "html", "python", "webassembly", "rhai", "mcp", "openapi", "nodejs", "flowbite-pro", "alpine-js", "apache-echarts", "playwright", "axe-core", "github-actions", "github-pages", "dockerfile", "ai-agent", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "korczis.github.io", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**SIG** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Rust](@/glossary/rust.md) (44.3 %), with [JavaScript](@/glossary/javascript.md), [TypeScript](@/glossary/typescript.md) and [Shell](@/glossary/shell.md).
+**SIG** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Rust](@/glossary/rust.md) (39.7 %), with [JavaScript](@/glossary/javascript.md), [TypeScript](@/glossary/typescript.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>Merge pull request \#31 from korczis/feature/sig-ci-runner-on-arm64</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 December 2026; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>Merge pull request \#43 from korczis/feature/pull-request-ci-runs-the-surface-gates</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [WebAssembly](@/glossary/webassembly.md), [Rhai](@/glossary/rhai.md) and [MCP](@/glossary/mcp.md).
 
@@ -51,8 +51,8 @@ Its source is on [GitHub](https://github.com/korczis/sig).
 
 Related work in [AI engineering](@/projects/ai.md): [Majordomus](@/work/prismatic-majordomus.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026), [llm](@/work/llm.md) (2026) and [edna](@/work/edna.md) (2025).
 
-Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [ares](@/work/ares.md), [ares-api](@/work/ares-api.md), [Crisis map](@/work/crisis-map.md), [llm](@/work/llm.md), [prism](@/work/prism.md), [Majordomus](@/work/prismatic-majordomus.md) and [the-psycho](@/work/the-psycho.md).
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md) and [Majordomus](@/work/prismatic-majordomus.md).
 
-The dossiers of [Crisis map](@/work/crisis-map.md), [llm](@/work/llm.md), [prism](@/work/prism.md) and [the-psycho](@/work/the-psycho.md) name it as related.
+The dossiers of [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md) and [Majordomus](@/work/prismatic-majordomus.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

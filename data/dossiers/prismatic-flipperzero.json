@@ -4,20 +4,12 @@
   "sources": {
     "github": "https://github.com/korczis/prismatic-flipperzero",
     "gitlab": null,
-    "commit": "06ff1c2ddf0614131cbc1e74a0ef23e013c2fdc7",
-    "read_at": "2026-12-02",
+    "commit": "3af19a01fafab1c38435cf1db129dcad244e0a8f",
+    "read_at": "2026-12-17",
     "read": [
       "README.md",
-      "top-level tree",
-      "VERSION",
-      "justfile",
-      "app/",
-      "app/core/bayes.c",
-      "tools/",
-      "tools/prismatic_import.py",
-      "tests/",
-      "site/package.json",
-      "site/src/viz.js"
+      ".github/workflows/pages.yml",
+      "site/playwright.config.mjs"
     ]
   },
   "provenance": "inferred",
@@ -56,8 +48,8 @@
       "cs": "Hostitelský most přes USB RPC instaluje balíček s kontrolou kontrolních součtů a stahuje uložené relace detektoru a postup v kvízech jako JSON."
     },
     {
-      "en": "Line-coverage gates for the Python tools and the C core, a deterministic double compile in CI, and versioned releases with SHA256SUMS for official and Momentum firmware.",
-      "cs": "Brány pokrytí řádků pro nástroje v Pythonu i jádro v C, deterministická dvojí kompilace v CI a verzovaná vydání se SHA256SUMS pro oficiální firmware i Momentum."
+      "en": "Line-coverage gates for the Python tools and the C core, a deterministic double compile in CI, versioned releases with SHA256SUMS for official and Momentum firmware, and the explorer's browser suite run again against production once Pages serves the new commit.",
+      "cs": "Brány pokrytí řádků pro nástroje v Pythonu i jádro v C, deterministická dvojí kompilace v CI, verzovaná vydání se SHA256SUMS pro oficiální firmware i Momentum a prohlížečová sada průzkumníku spuštěná znovu proti produkci, jakmile Pages servíruje nový commit."
     }
   ],
   "stack": [
@@ -86,7 +78,8 @@
     "prismatic-site",
     "prismatic-majordomus",
     "the-psycho",
-    "korczis.github.io"
+    "korczis.github.io",
+    "prismatic-boxer"
   ],
   "confidence": "high"
 }

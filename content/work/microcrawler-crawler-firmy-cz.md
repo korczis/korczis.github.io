@@ -11,7 +11,7 @@ tags = ["Data and GIS", "JavaScript"]
 
 [extra]
 repo = "microcrawler-crawler-firmy-cz"
-seo_title = "microcrawler-crawler-firmy-cz: Data and GIS, 2016–2017 · Tomas Korcak"
+seo_title = "microcrawler-crawler-firmy-cz, 2016–2017 · Tomas Korcak"
 og_title = "microcrawler-crawler-firmy-cz: Data and GIS in JavaScript (2016–2017)"
 og_description = "microcrawler-crawler-firmy-cz: Data and GIS in JavaScript, 2016–2017, archive. Source on GitLab."
 og_image = "og/work-microcrawler-crawler-firmy-cz.png"

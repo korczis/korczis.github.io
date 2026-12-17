@@ -3,7 +3,7 @@
 title = "Qt"
 description = "Multiplatformní framework pro grafické aplikace v C++: widgety, QML, signály a sloty."
 template = "term.html"
-weight = 187
+weight = 186
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

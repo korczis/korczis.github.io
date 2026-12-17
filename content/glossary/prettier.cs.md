@@ -3,7 +3,7 @@
 title = "Prettier"
 description = "Formátovač kódu s pevným názorem pro JavaScript, CSS, Markdown a další: jeden styl, žádné debaty."
 template = "term.html"
-weight = 181
+weight = 180
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Formátovač kódu s pevným názorem pro JavaScript, CSS, Markdown a další: jeden styl, žádné debaty."
 aliases = []
 reference = { title = "Prettier documentation", url = "https://prettier.io/docs/" }
-pages = ["work/dispatcher.cs.md"]
-related = ["commit", "eslint", "gitlab-ci", "javascript", "open-source", "repository", "rollup", "typescript"]
+pages = ["work/dispatcher.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["commit", "javascript", "open-source", "repository", "ai-agent", "alpine-js", "apache-echarts", "axe-core"]
 og_title = "Prettier: slovník"
 og_image = "og/cs-glossary-prettier.png"
 keywords = ["Prettier", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Prettier je součástí 1 mého veřejného repozitáře, od roku 2024 do 2026.
+Prettier je součástí 2 mých veřejných repozitářů, od roku 2024 do 2026.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (1).
+K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 
-Naposledy: [dispatcher](@/work/dispatcher.cs.md).
+Naposledy: [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md); [dispatcher](@/work/dispatcher.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Prettier používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Prettier s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

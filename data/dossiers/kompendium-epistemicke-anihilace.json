@@ -4,19 +4,11 @@
   "sources": {
     "github": "https://github.com/korczis/kompendium-epistemicke-anihilace",
     "gitlab": null,
-    "commit": "f3d8cb3e3be42148441a35f191cebd2de3de78aa",
-    "read_at": "2026-12-02",
+    "commit": "b83be7a225320e5e34e77ee791105dda0416f902",
+    "read_at": "2026-12-17",
     "read": [
-      "README.md",
-      "top-level tree",
-      "package.json",
-      "scripts/",
-      "scripts/verify-all.sh",
-      "static/js/viz/",
-      "crates/kompendium-engine/README.md",
-      "archive/README.md",
-      "repository languages",
-      "commit history"
+      "changed files since f3d8cb3e3be42148441a35f191cebd2de3de78aa",
+      "commit history since f3d8cb3e3be42148441a35f191cebd2de3de78aa"
     ]
   },
   "provenance": "inferred",

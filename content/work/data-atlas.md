@@ -3,7 +3,7 @@
 title = "Data Atlas"
 description = "A searchable catalogue of GIS and geodata sources (Czech)."
 template = "work.html"
-weight = 12
+weight = 14
 updated = "2026-12-15T15:58:51Z"
 
 [taxonomies]
@@ -17,8 +17,8 @@ og_description = "Data Atlas: Data and GIS in Python, HTML and JavaScript, 2026,
 og_image = "og/work-data-atlas.png"
 schema = "project"
 keywords = ["Data Atlas", "data-atlas", "Data and GIS", "Python", "HTML", "JavaScript", "catalog", "czech-republic", "geodata", "geospatial", "gis", "open-data", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["python", "html", "javascript", "plpgsql", "just", "shell", "postgresql", "tailwind-css", "playwright", "github-pages", "gis", "repository", "commit", "open-source"]
-related_work = ["ares", "crisis-map", "ctu-cz", "czech-stats", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "vomaste.cz"]
+terms = ["python", "html", "javascript", "plpgsql", "just", "shell", "postgresql", "mcp", "openapi", "tailwind-css", "playwright", "github-pages", "gis", "repository", "commit", "open-source"]
+related_work = ["ares", "crisis-map", "ctu-cz", "czech-stats", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "prismatic-majordomus", "vomaste.cz"]
 
 [[extra.viz]]
 id = "architecture"
@@ -49,8 +49,8 @@ Its source is on [GitHub](https://github.com/korczis/data-atlas).
 
 Related work in [Data and GIS](@/projects/data.md): [Crisis map](@/work/crisis-map.md) (2026), [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [ctu-cz](@/work/ctu-cz.md) (2020) and [czech-stats](@/work/czech-stats.md) (2020).
 
-Its dossier, inferred from its files, relates it to [ares](@/work/ares.md), [Crisis map](@/work/crisis-map.md), [czech-stats](@/work/czech-stats.md) and [vomaste.cz](@/work/vomaste-cz.md).
+Its dossier, inferred from its files, relates it to [ares](@/work/ares.md), [Crisis map](@/work/crisis-map.md), [czech-stats](@/work/czech-stats.md), [Majordomus](@/work/prismatic-majordomus.md) and [vomaste.cz](@/work/vomaste-cz.md).
 
-The dossiers of [Crisis map](@/work/crisis-map.md), [ctu-cz](@/work/ctu-cz.md), [czech-stats](@/work/czech-stats.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) and [vomaste.cz](@/work/vomaste-cz.md) name it as related.
+The dossiers of [Crisis map](@/work/crisis-map.md), [ctu-cz](@/work/ctu-cz.md), [czech-stats](@/work/czech-stats.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md), [Majordomus](@/work/prismatic-majordomus.md) and [vomaste.cz](@/work/vomaste-cz.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

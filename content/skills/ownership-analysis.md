@@ -13,7 +13,7 @@ skill = "ownership-analysis"
 og_title = "Ownership and link analysis: skills"
 og_image = "og/skill-ownership-analysis.png"
 schema = "skill"
-terms = ["skill", "beneficial-ownership", "dockerfile", "ecto", "elixir", "fly-io", "html", "javascript", "majordomus", "mcp", "meilisearch", "mnesia"]
+terms = ["skill", "beneficial-ownership"]
 keywords = ["Ownership and link analysis", "Corporate and counterparty due diligence", "M&A pre-deal screening and analysis", "Digital investigation and OSINT dossiers", "Sanctions, PEP and beneficial-ownership screening", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -30,9 +30,5 @@ Tracing control and hidden relationships: ownership chains walked to the ultimat
 The concept behind it: [Beneficial ownership](@/glossary/beneficial-ownership.md).
 
 Services that draw on it: [Corporate and counterparty due diligence](@/services/due-diligence.md), [M&A pre-deal screening and analysis](@/services/m-and-a.md), [Digital investigation and OSINT dossiers](@/services/digital-investigation.md) and [Sanctions, PEP and beneficial-ownership screening](@/services/compliance-screening.md).
-
-Practised with: [Dockerfile](@/glossary/dockerfile.md), [Ecto](@/glossary/ecto.md), [Elixir](@/glossary/elixir.md), [Fly.io](@/glossary/fly-io.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Majordomus](@/glossary/majordomus.md) and [MCP](@/glossary/mcp.md).
-
-Public work whose own words show it: [sig](https://github.com/korczis/sig).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

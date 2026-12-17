@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The distributed database built into Erlang/OTP: tables of Erlang terms, in memory or on disk, replicated across nodes with transactions."
 aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
-pages = ["skills/ownership-analysis.md", "work/edna.md", "work/sig.md"]
-related = ["elixir", "ai-agent", "commit", "dockerfile", "ecto", "fly-io", "html", "javascript"]
+pages = ["work/edna.md"]
+related = ["ai-agent", "commit", "elixir", "erlang", "llm", "open-source", "phoenix", "postgresql"]
 og_title = "Mnesia: glossary"
 og_image = "og/glossary-mnesia.png"
 keywords = ["Mnesia", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Mnesia is part of 2 of my public repositories, from 2025 to 2026.
+Mnesia is part of 1 of my public repositories, from 2025 to 2025.
 
-What it was for: [AI engineering](@/projects/ai.md) (2).
+What it was for: [AI engineering](@/projects/ai.md) (1).
 
-Most recently: [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [edna](@/work/edna.md): Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům přinášel denní horoskopy, výklady karet, životní vhledy a psychologické reflexe.
-
-1 of these projects runs as a live site.
+Most recently: [edna](@/work/edna.md): Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům přinášel denní horoskopy, výklady karet, životní vhledy a psychologické reflexe.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Mnesia: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Mnesia to the repositories and to the other languages and technologies they use together.

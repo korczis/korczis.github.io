@@ -4,12 +4,13 @@
   "sources": {
     "github": "https://github.com/korczis/vomaste.cz",
     "gitlab": null,
-    "commit": "443a31cf9a7f7d090ba31f87c9972e5e0002f48a",
-    "read_at": "2026-11-18",
+    "commit": "65418cf12f29f842c30670fc9cf463d5e08480d2",
+    "read_at": "2026-12-17",
     "read": [
-      "README.md",
-      "top-level tree",
-      "repository languages"
+      "package.json",
+      ".claude/rules/ui.md",
+      "templates/macros/table.html",
+      "commit history since 443a31cf9a7f7d090ba31f87c9972e5e0002f48a"
     ]
   },
   "provenance": "inferred",

@@ -11,7 +11,7 @@ tags = ["Systémy a infrastruktura", "Shell"]
 
 [extra]
 repo = "server-ansible"
-seo_title = "server-ansible: Systémy a infrastruktura, Shell, 2019 · Tomáš Korčák"
+seo_title = "server-ansible: Systémy a infrastruktura, 2019 · Tomáš Korčák"
 og_title = "server-ansible: Systémy a infrastruktura, Shell (2019)"
 og_description = "server-ansible: Systémy a infrastruktura, Shell, 2019, archiv. Zdrojový kód: GitHub a GitLab."
 og_image = "og/cs-work-server-ansible.png"

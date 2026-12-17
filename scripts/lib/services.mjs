@@ -112,3 +112,14 @@ export function serviceEvidence(g, sources, services = loadServices()) {
   }
   return { services: out, skills };
 }
+
+// <title> is "<name> · <author>" (templates/partials/seo.html). A service whose name is too long for
+// the schema's seo_title limit is titled by its short name instead (`short`, `short_cs` in
+// data/services.toml); a long name without one, or a short one still too long, is refused, never
+// cut. Returns the seo_title, or null when the name fits.
+export function shortTitle({ id, name, short, field, by, max }) {
+  if (name.length + by.length <= max) return null;
+  if (!short) throw new Error(`data/services.toml ${id}: "${name}${by}" is ${name.length + by.length} > ${max} characters; give it ${field}`);
+  if (short.length + by.length > max) throw new Error(`data/services.toml ${id}: "${short}${by}" is ${short.length + by.length} > ${max} characters; shorten ${field}`);
+  return `${short}${by}`;
+}

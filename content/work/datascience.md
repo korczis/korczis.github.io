@@ -11,7 +11,7 @@ tags = ["Data and GIS", "R"]
 
 [extra]
 repo = "datascience"
-seo_title = "datascience: Various datascience toy projects, 2016 · Tomas Korcak"
+seo_title = "datascience: Data and GIS in R, 2016 · Tomas Korcak"
 og_title = "datascience: Various datascience toy projects (2016)"
 og_description = "datascience: Data and GIS in R, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-datascience.png"

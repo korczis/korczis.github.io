@@ -3,8 +3,8 @@
 title = "maze-rs"
 description = "Mazes for Programmers, in Rust. Active in the last 12 months; science and visualisation."
 template = "work.html"
-weight = 24
-updated = "2026-12-13T22:06:58Z"
+weight = 4
+updated = "2026-12-16T21:29:35Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "Rust", "JavaScript", "HTML"]
@@ -17,7 +17,7 @@ og_description = "maze-rs: Science and visualisation in Rust, JavaScript and HTM
 og_image = "og/work-maze-rs.png"
 schema = "project"
 keywords = ["maze-rs", "Science and visualisation", "Rust", "JavaScript", "HTML", "2016–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["rust", "javascript", "html", "clap", "serde", "travis-ci", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "clap", "serde", "rand", "env-logger", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algorithms", "maze", "maze-js", "reading"]
 
 [[extra.viz]]
@@ -41,13 +41,13 @@ tone = "night"
 +++
 **maze-rs** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [Rust](@/glossary/rust.md) (89.8 %), with [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 11 November 2016; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#12 from korczis/fix/verify-waits-for-pages-build</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 November 2016; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>Merge pull request \#13 from korczis/feature/modern-rust</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/maze-rs/>.
 
 Its source is on [GitHub](https://github.com/korczis/maze-rs) and [GitLab](https://gitlab.com/korczis/maze-rs).
 
-Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [waveglass](@/work/waveglass.md) (2026), [algoglyph](@/work/algoglyph.md) (2026) and [Oscilla](@/work/oscilla.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [waveglass](@/work/waveglass.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [Oscilla](@/work/oscilla.md) (2026).
 
 Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md), [maze](@/work/maze.md), [maze-js](@/work/maze-js.md) and [reading](@/work/reading.md).
 

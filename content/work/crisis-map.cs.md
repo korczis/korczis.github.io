@@ -3,7 +3,7 @@
 title = "Crisis map"
 description = "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI."
 template = "work.html"
-weight = 3
+weight = 8
 updated = "2026-12-16T12:11:42Z"
 
 [taxonomies]
@@ -17,8 +17,8 @@ og_description = "Crisis map: Data a GIS, Elixir, JavaScript a CSS, 2026, aktivn
 og_image = "og/cs-work-crisis-map.png"
 schema = "project"
 keywords = ["Crisis map", "crisis-map", "Data a GIS", "Elixir", "JavaScript", "CSS", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["elixir", "javascript", "css", "html", "shell", "postgis", "mcp", "phoenix", "ecto", "postgresql", "nominatim", "leaflet", "tailwind-css", "flowbite-pro", "openapi", "gis", "github-pages", "repository", "commit", "open-source"]
-related_work = ["czech-stats", "data-atlas", "openttd-prismatic-bridge", "prismatic-majordomus", "sig"]
+terms = ["elixir", "javascript", "css", "html", "shell", "postgis", "mcp", "phoenix", "ecto", "postgresql", "nominatim", "leaflet", "tailwind-css", "flowbite-pro", "openapi", "alpine-js", "playwright", "axe-core", "github-actions", "github-pages", "gis", "repository", "commit", "open-source"]
+related_work = ["czech-stats", "data-atlas", "openttd-prismatic-bridge", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/crisis-map).
 
 Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [gooddata-graphql](@/work/gooddata-graphql.cs.md) (2016), [czech-stats](@/work/czech-stats.cs.md) (2020), [Data Atlas](@/work/data-atlas.cs.md) (2026) a [microcrawler-couchapp](@/work/microcrawler-couchapp.cs.md) (2014).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [SIG](@/work/sig.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
-Za související ho označují dossiery projektů [czech-stats](@/work/czech-stats.cs.md), [Data Atlas](@/work/data-atlas.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md) a [SIG](@/work/sig.cs.md).
+Za související ho označují dossiery projektů [czech-stats](@/work/czech-stats.cs.md), [Data Atlas](@/work/data-atlas.cs.md) a [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 17 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

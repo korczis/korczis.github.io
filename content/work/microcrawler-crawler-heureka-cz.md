@@ -11,7 +11,7 @@ tags = ["Data and GIS", "JavaScript"]
 
 [extra]
 repo = "microcrawler-crawler-heureka-cz"
-seo_title = "microcrawler-crawler-heureka-cz: Heureka Crawler, 2017 · Tomas Korcak"
+seo_title = "microcrawler-crawler-heureka-cz, 2017 · Tomas Korcak"
 og_title = "microcrawler-crawler-heureka-cz: Heureka Crawler (2017)"
 og_description = "microcrawler-crawler-heureka-cz: Data and GIS in JavaScript, 2017, archive. Source on GitLab."
 og_image = "og/work-microcrawler-crawler-heureka-cz.png"

@@ -13,7 +13,7 @@ skill = "ownership-analysis"
 og_title = "Analýza vlastnictví a vazeb: dovednosti"
 og_image = "og/cs-skill-ownership-analysis.png"
 schema = "skill"
-terms = ["skill", "beneficial-ownership", "dockerfile", "ecto", "elixir", "fly-io", "html", "javascript", "majordomus", "mcp", "meilisearch", "mnesia"]
+terms = ["skill", "beneficial-ownership"]
 keywords = ["Analýza vlastnictví a vazeb", "Due diligence firem a protistran", "Prověrka a analýza M&A transakcí", "Digitální vyšetřování a OSINT dossier", "Sankční a PEP prověrky a skuteční majitelé", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -30,9 +30,5 @@ Dohledání kontroly a skrytých vztahů: vlastnické řetězce až ke skutečn�
 Pojem, na kterém stojí: [Skutečné vlastnictví](@/glossary/beneficial-ownership.cs.md).
 
 Služby, které z ní čerpají: [Due diligence firem a protistran](@/services/due-diligence.cs.md), [Prověrka a analýza M&A transakcí](@/services/m-and-a.cs.md), [Digitální vyšetřování a OSINT dossier](@/services/digital-investigation.cs.md) a [Sankční a PEP prověrky a skuteční majitelé](@/services/compliance-screening.cs.md).
-
-Praktikovaná s: [Dockerfile](@/glossary/dockerfile.cs.md), [Ecto](@/glossary/ecto.cs.md), [Elixir](@/glossary/elixir.cs.md), [Fly.io](@/glossary/fly-io.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Majordomus](@/glossary/majordomus.cs.md) a [MCP](@/glossary/mcp.cs.md).
-
-Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

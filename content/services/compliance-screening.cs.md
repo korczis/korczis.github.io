@@ -14,7 +14,7 @@ icon = "check"
 og_title = "Sankční a PEP prověrky a skuteční majitelé"
 og_image = "og/cs-service-compliance-screening.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "majordomus", "playwright", "tailwind-css", "axe-core", "github-pages"]
+terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "playwright", "majordomus", "axe-core", "github-pages", "tailwind-css"]
 keywords = ["Sankční a PEP prověrky a skuteční majitelé", "Sankční a PEP prověrky", "Analýza vlastnictví a vazeb", "Ztotožnění subjektů", "Hodnocení rizik", "Napadnutelná rozhodnutí", "Mapování regulatorní shody", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ Párovat jména ve třech pásmech: jistá shoda se hlásí, téměř shoda jde 
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md) a [OpenAPI](@/glossary/openapi.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Majordomus](@/glossary/majordomus.cs.md), [Playwright](@/glossary/playwright.cs.md) a [Tailwind CSS](@/glossary/tailwind-css.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Playwright](@/glossary/playwright.cs.md), [Majordomus](@/glossary/majordomus.cs.md) a [axe-core](@/glossary/axe-core.cs.md).
 
 Její dovednosti dokládají 4 veřejné repozitáře (4 vlastními slovy).
 

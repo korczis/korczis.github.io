@@ -11,7 +11,7 @@ tags = ["Data and GIS", "Ruby"]
 
 [extra]
 repo = "gooddata_connectors_metadata"
-seo_title = "gooddata_connectors_metadata: Data and GIS, 2014–2015 · Tomas Korcak"
+seo_title = "gooddata_connectors_metadata, 2014–2015 · Tomas Korcak"
 og_title = "gooddata_connectors_metadata: The gem for accessing metadata for gooddata… (2014–2015)"
 og_description = "gooddata_connectors_metadata: Data and GIS in Ruby, 2014–2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-gooddata-connectors-metadata.png"

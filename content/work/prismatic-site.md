@@ -3,7 +3,7 @@
 title = "Prismatic site"
 description = "The public site of an OSINT platform, every page mined from its own source."
 template = "work.html"
-weight = 21
+weight = 23
 updated = "2026-12-14T20:45:02Z"
 
 [taxonomies]
@@ -11,14 +11,14 @@ tags = ["Security and OSINT", "JavaScript", "HTML", "Shell"]
 
 [extra]
 repo = "prismatic-site"
-seo_title = "Prismatic site: Security and OSINT in JavaScript, 2026 · Tomas Korcak"
+seo_title = "Prismatic site: Security and OSINT, 2026 · Tomas Korcak"
 og_title = "Prismatic site: The public site of an OSINT platform, every page mined from its own source"
 og_description = "Prismatic site: Security and OSINT in JavaScript, HTML and Shell, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
 og_image = "og/work-prismatic-site.png"
 schema = "project"
 keywords = ["Prismatic site", "prismatic-site", "Security and OSINT", "JavaScript", "HTML", "Shell", "due-diligence", "echarts", "elixir", "flowbite", "majordomus", "osint", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "shell", "css", "zola", "nodejs", "apache-echarts", "alpine-js", "flowbite-pro", "tera", "tailwind-css", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
-related_work = ["korczis.github.io", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "prismatic", "prismatic-flipperzero", "prismatic-majordomus"]
+related_work = ["korczis.github.io", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "prismatic", "prismatic-boxer", "prismatic-flipperzero", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Its source is on [GitHub](https://github.com/korczis/prismatic-site).
 
 Related work in [Security and OSINT](@/projects/security.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026), [magic](@/work/magic.md) (2017), [zlown](@/work/zlown.md) (2016) and [peacemaker](@/work/peacemaker.md) (2014).
 
-Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md), [prismatic](@/work/prismatic.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md) and [Majordomus](@/work/prismatic-majordomus.md).
+Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md), [prismatic](@/work/prismatic.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md) and [Majordomus](@/work/prismatic-majordomus.md).
 
-The dossiers of [korczis.github.io](@/work/korczis-github-io.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md) and [Majordomus](@/work/prismatic-majordomus.md) name it as related.
+The dossiers of [korczis.github.io](@/work/korczis-github-io.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md) and [Majordomus](@/work/prismatic-majordomus.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

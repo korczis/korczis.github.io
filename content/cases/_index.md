@@ -13,7 +13,7 @@ schema = "collection"
 terms = ["case-study", "ai-agent", "decision-support-system", "audit-trail", "data-integration", "orchestration", "osint", "insolvency", "mergers-and-acquisitions", "due-diligence", "market-intelligence", "risk-assessment", "record-linkage", "information-extraction", "knowledge-graph", "virtual-data-room"]
 keywords = ["Case studies", "Real-estate developer", "Financial and investment group", "Tomas Korcak"]
 +++
-Anonymised engagements with measurable sources (2): [Real-estate developer: LLM agents and decision support](@/cases/real-estate.md) and [Financial and investment group: OSINT investigation](@/cases/financial-group.md).
+Anonymised engagements with measurable sources (2): [Real-estate developer: LLM agents](@/cases/real-estate.md) and [Investment group: OSINT investigation](@/cases/financial-group.md).
 
 Engagements without git sources to measure (2) are counted on the landing page but have no case study: there is nothing on them that could be shown honestly.
 

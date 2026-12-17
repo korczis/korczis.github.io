@@ -3,7 +3,7 @@
 title = "WebAssembly"
 description = "A portable binary instruction format that runs compiled code from C, C++, Rust and others in the browser at near-native speed."
 template = "term.html"
-weight = 229
+weight = 230
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -17,7 +17,7 @@ definition = "A portable binary instruction format that runs compiled code from 
 aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
 pages = ["projects/ai.md", "projects/science.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md"]
-related = ["javascript", "repository", "rust", "apache-echarts", "commit", "flowbite-pro", "github-pages", "html"]
+related = ["javascript", "repository", "rust", "alpine-js", "apache-echarts", "flowbite-pro", "commit", "github-pages"]
 og_title = "WebAssembly: glossary"
 og_image = "og/glossary-webassembly.png"
 keywords = ["WebAssembly", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ WebAssembly is part of 6 of my public repositories, from 2026 to 2026.
 
 What it was for: [Science and visualisation](@/projects/science.md) (3), [AI engineering](@/projects/ai.md) (2) and [Knowledge](@/projects/knowledge.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.
 
 6 of these projects run as live sites.
 

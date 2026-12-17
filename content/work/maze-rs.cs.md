@@ -3,21 +3,21 @@
 title = "maze-rs"
 description = "Bludiště pro programátory, v Rustu. Aktivní za posledních 12 měsíců; věda a vizualizace."
 template = "work.html"
-weight = 24
-updated = "2026-12-13T22:06:58Z"
+weight = 4
+updated = "2026-12-16T21:29:35Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "Rust", "JavaScript", "HTML"]
 
 [extra]
 repo = "maze-rs"
-seo_title = "maze-rs: Bludiště pro programátory, v Rustu, 2016–2026 · Tomáš Korčák"
+seo_title = "maze-rs: Věda a vizualizace, Rust, 2016–2026 · Tomáš Korčák"
 og_title = "maze-rs: Bludiště pro programátory, v Rustu"
 og_description = "maze-rs: Věda a vizualizace, Rust, JavaScript a HTML, 2016–2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub a GitLab. 8 hvězd. Živý web."
 og_image = "og/cs-work-maze-rs.png"
 schema = "project"
 keywords = ["maze-rs", "Věda a vizualizace", "Rust", "JavaScript", "HTML", "2016–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["rust", "javascript", "html", "clap", "serde", "travis-ci", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "clap", "serde", "rand", "env-logger", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algorithms", "maze", "maze-js", "reading"]
 
 [[extra.viz]]
@@ -41,13 +41,13 @@ tone = "night"
 +++
 **maze-rs** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (89,8 %), dále [JavaScript](@/glossary/javascript.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. listopadu 2016; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#12 from korczis/fix/verify-waits-for-pages-build</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. listopadu 2016; poslední [commit](@/glossary/commit.cs.md) je z 16. prosince 2026. Zní „<span data-verbatim>Merge pull request \#13 from korczis/feature/modern-rust</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/maze-rs/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/maze-rs) a [GitLab](https://gitlab.com/korczis/maze-rs).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [waveglass](@/work/waveglass.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [waveglass](@/work/waveglass.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms](@/work/algorithms.cs.md), [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
 

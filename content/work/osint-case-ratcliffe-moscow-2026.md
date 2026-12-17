@@ -3,7 +3,7 @@
 title = "osint-case-ratcliffe-moscow-2026"
 description = "Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit"
 template = "work.html"
-weight = 9
+weight = 11
 updated = "2026-12-15T19:31:47Z"
 
 [taxonomies]
@@ -17,7 +17,7 @@ og_description = "osint-case-ratcliffe-moscow-2026: Security and OSINT in HTML, 
 og_image = "og/work-osint-case-ratcliffe-moscow-2026.png"
 schema = "project"
 keywords = ["osint-case-ratcliffe-moscow-2026", "Security and OSINT", "HTML", "JavaScript", "Python", "claude-code", "intelligence-analysis", "open-source-intelligence", "osint", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["html", "javascript", "python", "css", "shell", "just", "claude-code", "jq", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+terms = ["html", "javascript", "python", "css", "shell", "just", "claude-code", "jq", "nodejs", "tailwind-css", "flowbite-pro", "alpine-js", "playwright", "axe-core", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["data-atlas", "gists-search", "prismatic-site", "vomaste.cz"]
 
 [[extra.viz]]

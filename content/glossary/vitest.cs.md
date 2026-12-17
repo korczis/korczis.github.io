@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Rychlý spouštěč testů pro JavaScript a TypeScript postavený na Vite, s API kompatibilním s Jestem."
 aliases = []
 reference = { title = "Vitest guide", url = "https://vitest.dev/guide/" }
-pages = ["work/algoglyph.cs.md", "work/dispatcher.cs.md"]
-related = ["commit", "javascript", "open-source", "repository", "typescript", "alpine-js", "apache-echarts", "axe-core"]
+pages = ["work/algoglyph.cs.md", "work/dispatcher.cs.md", "work/homenet-public.cs.md", "work/prismatic-boxer.cs.md"]
+related = ["commit", "javascript", "open-source", "repository", "typescript", "apache-echarts", "flowbite-pro", "github-actions"]
 og_title = "Vitest: slovník"
 og_image = "og/cs-glossary-vitest.png"
 keywords = ["Vitest", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Vitest je součástí 2 mých veřejných repozitářů, od roku 2024 do 2026.
+Vitest je součástí 4 mých veřejných repozitářů, od roku 2024 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2), [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [dispatcher](@/work/dispatcher.cs.md).
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP; [Prismatic BoxER](@/work/prismatic-boxer.cs.md): Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.
 
-1 z těchto projektů běží jako živý web.
+3 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Vitest používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Vitest s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

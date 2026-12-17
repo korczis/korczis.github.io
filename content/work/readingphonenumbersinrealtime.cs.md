@@ -11,7 +11,7 @@ tags = ["Znalosti", "Swift"]
 
 [extra]
 repo = "ReadingPhoneNumbersInRealTime"
-seo_title = "ReadingPhoneNumbersInRealTime: Znalosti, Swift, 2021 · Tomáš Korčák"
+seo_title = "ReadingPhoneNumbersInRealTime: Znalosti, 2021 · Tomáš Korčák"
 og_title = "ReadingPhoneNumbersInRealTime: Znalosti, Swift (2021)"
 og_description = "ReadingPhoneNumbersInRealTime: Znalosti, Swift, 2021, archiv. Zdrojový kód: GitHub."
 og_image = "og/cs-work-readingphonenumbersinrealtime.png"

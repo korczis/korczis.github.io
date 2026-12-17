@@ -11,7 +11,7 @@ tags = ["Science and visualisation", "Python"]
 
 [extra]
 repo = "big-png"
-seo_title = "big-png: The biggest image in the smallest space, 2015 · Tomas Korcak"
+seo_title = "big-png: Science and visualisation in Python, 2015 · Tomas Korcak"
 og_title = "big-png: The biggest image in the smallest space (2015)"
 og_description = "big-png: Science and visualisation in Python, 2015, archive. Source on GitHub and GitLab. 9 stars."
 og_image = "og/work-big-png.png"

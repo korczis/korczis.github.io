@@ -3,7 +3,7 @@
 title = "PostgreSQL"
 description = "Open-source relační databáze známá svou korektností a rozšířeními."
 template = "term.html"
-weight = 180
+weight = 179
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Open-source relační databáze známá svou korektností a rozšířeními."
 aliases = ["postgres"]
 reference = { title = "postgresql.org", url = "https://www.postgresql.org/about/" }
-pages = ["hire.cs.md", "projects/tools.cs.md", "services/attack-surface.cs.md", "services/compliance-screening.cs.md", "services/continuous-monitoring.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "services/interactive-data-products.cs.md", "services/m-and-a.cs.md", "skills/data-integration.cs.md", "skills/document-extraction.cs.md", "skills/geospatial-analysis.cs.md", "skills/osint-investigation.cs.md", "work/cluster-kubernetes.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/data-atlas.cs.md", "work/docker-dstk.cs.md", "work/edna.cs.md", "work/esri.cs.md", "work/gooddata-lcm-tool.cs.md", "work/happ.cs.md", "work/jetel.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/mapoffacts.cs.md", "work/pdf-renderer.cs.md", "work/prismatic.cs.md", "work/sandbox.cs.md", "work/server-ansible.cs.md", "work/sig.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md", "work/wangsta.cs.md", "work/zaas.cs.md", "_index.cs.md"]
-related = ["elixir", "open-source", "javascript", "repository", "commit", "html", "dockerfile", "shell"]
+pages = ["hire.cs.md", "projects/tools.cs.md", "services/attack-surface.cs.md", "services/compliance-screening.cs.md", "services/continuous-monitoring.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/document-extraction.cs.md", "work/cluster-kubernetes.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/data-atlas.cs.md", "work/docker-dstk.cs.md", "work/edna.cs.md", "work/esri.cs.md", "work/gooddata-lcm-tool.cs.md", "work/happ.cs.md", "work/jetel.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/mapoffacts.cs.md", "work/pdf-renderer.cs.md", "work/prismatic.cs.md", "work/sandbox.cs.md", "work/server-ansible.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md", "work/wangsta.cs.md", "work/zaas.cs.md", "_index.cs.md"]
+related = ["open-source", "repository", "commit", "elixir", "javascript", "html", "phoenix", "dockerfile"]
 og_title = "PostgreSQL: slovník"
 og_image = "og/cs-glossary-postgresql.png"
 keywords = ["PostgreSQL", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-PostgreSQL je součástí 23 mých veřejných repozitářů, od roku 2012 do 2026.
+PostgreSQL je součástí 22 mých veřejných repozitářů, od roku 2012 do 2026.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (8), [Data a GIS](@/projects/data.cs.md) (5), [Inženýrství AI](@/projects/ai.cs.md) (3) a [Učení a experimenty](@/projects/learning.cs.md) (3).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (8), [Data a GIS](@/projects/data.cs.md) (5), [Učení a experimenty](@/projects/learning.cs.md) (3) a [Systémy a infrastruktura](@/projects/systems.cs.md) (3).
 
-Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [SIG](@/work/sig.cs.md): Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI; [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce.
+Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce; [kanec](@/work/kanec.cs.md).
 
-4 z těchto projektů běží jako živé weby.
+3 z těchto projektů běží jako živé weby.
 
 Používal jsem ho také v klientské práci pod dohodami o mlčenlivosti. Role: Architekt, Vedoucí inženýr, Inženýr AI a Datový inženýr. Co se řešilo: Agenti s LLM, Podpora rozhodování, Transformace s AI a Auditní stopa. Případy užití níže popisují princip a záměr této práce; žádný klient, osoba, datum ani číslo nejsou uvedeny.
 

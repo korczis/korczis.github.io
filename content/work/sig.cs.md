@@ -3,8 +3,8 @@
 title = "SIG"
 description = "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte…"
 template = "work.html"
-weight = 1
-updated = "2026-12-16T12:56:15Z"
+weight = 6
+updated = "2026-12-16T20:13:58Z"
 
 [taxonomies]
 tags = ["Inženýrství AI", "Rust", "JavaScript", "TypeScript"]
@@ -17,8 +17,8 @@ og_description = "SIG: Inženýrství AI, Rust, JavaScript a TypeScript, 2026, a
 og_image = "og/cs-work-sig.png"
 schema = "project"
 keywords = ["SIG", "Inženýrství AI", "Rust", "JavaScript", "TypeScript", "knowledge-base", "majordomus", "mcp", "rhai", "webassembly", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["rust", "javascript", "typescript", "shell", "html", "python", "webassembly", "rhai", "mcp", "elixir", "phoenix", "ecto", "postgresql", "oban", "open-api-spex", "mnesia", "meilisearch", "dockerfile", "fly-io", "ai-agent", "github-pages", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "ares", "ares-api", "crisis-map", "llm", "prism", "prismatic-majordomus", "the-psycho"]
+terms = ["rust", "javascript", "typescript", "shell", "html", "python", "webassembly", "rhai", "mcp", "openapi", "nodejs", "flowbite-pro", "alpine-js", "apache-echarts", "playwright", "axe-core", "github-actions", "github-pages", "dockerfile", "ai-agent", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "korczis.github.io", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**SIG** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (44,3 %), dále [JavaScript](@/glossary/javascript.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Shell](@/glossary/shell.cs.md).
+**SIG** je projekt z kategorie [Inženýrství AI](@/projects/ai.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (39,7 %), dále [JavaScript](@/glossary/javascript.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. prosince 2026. Zní „<span data-verbatim>Merge pull request \#31 from korczis/feature/sig-ci-runner-on-arm64</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. prosince 2026. Zní „<span data-verbatim>Merge pull request \#43 from korczis/feature/pull-request-ci-runs-the-surface-gates</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [WebAssembly](@/glossary/webassembly.cs.md), [Rhai](@/glossary/rhai.cs.md) a [MCP](@/glossary/mcp.cs.md).
 
@@ -51,8 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/sig).
 
 Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026), [llm](@/work/llm.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [ares](@/work/ares.cs.md), [ares-api](@/work/ares-api.cs.md), [Crisis map](@/work/crisis-map.cs.md), [llm](@/work/llm.cs.md), [prism](@/work/prism.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
-Za související ho označují dossiery projektů [Crisis map](@/work/crisis-map.cs.md), [llm](@/work/llm.cs.md), [prism](@/work/prism.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

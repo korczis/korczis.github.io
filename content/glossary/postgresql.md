@@ -3,7 +3,7 @@
 title = "PostgreSQL"
 description = "An open-source relational database known for correctness and extensions."
 template = "term.html"
-weight = 180
+weight = 179
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An open-source relational database known for correctness and extensions."
 aliases = ["postgres"]
 reference = { title = "postgresql.org", url = "https://www.postgresql.org/about/" }
-pages = ["hire.md", "projects/tools.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "skills/data-integration.md", "skills/document-extraction.md", "skills/geospatial-analysis.md", "skills/osint-investigation.md", "work/cluster-kubernetes.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/docker-dstk.md", "work/edna.md", "work/esri.md", "work/gooddata-lcm-tool.md", "work/happ.md", "work/jetel.md", "work/kanec.md", "work/llm.md", "work/mapoffacts.md", "work/pdf-renderer.md", "work/prismatic.md", "work/sandbox.md", "work/server-ansible.md", "work/sig.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md", "work/wangsta.md", "work/zaas.md", "_index.md"]
-related = ["elixir", "open-source", "javascript", "repository", "commit", "html", "dockerfile", "shell"]
+pages = ["hire.md", "projects/tools.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "skills/document-extraction.md", "work/cluster-kubernetes.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/docker-dstk.md", "work/edna.md", "work/esri.md", "work/gooddata-lcm-tool.md", "work/happ.md", "work/jetel.md", "work/kanec.md", "work/llm.md", "work/mapoffacts.md", "work/pdf-renderer.md", "work/prismatic.md", "work/sandbox.md", "work/server-ansible.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md", "work/wangsta.md", "work/zaas.md", "_index.md"]
+related = ["open-source", "repository", "commit", "elixir", "javascript", "html", "phoenix", "dockerfile"]
 og_title = "PostgreSQL: glossary"
 og_image = "og/glossary-postgresql.png"
 keywords = ["PostgreSQL", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-PostgreSQL is part of 23 of my public repositories, from 2012 to 2026.
+PostgreSQL is part of 22 of my public repositories, from 2012 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (8), [Data and GIS](@/projects/data.md) (5), [AI engineering](@/projects/ai.md) (3) and [Learning and experiments](@/projects/learning.md) (3).
+What it was for: [Tools](@/projects/tools.md) (8), [Data and GIS](@/projects/data.md) (5), [Learning and experiments](@/projects/learning.md) (3) and [Systems and infrastructure](@/projects/systems.md) (3).
 
-Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page.
+Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [kanec](@/work/kanec.md).
 
-4 of these projects run as live sites.
+3 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

@@ -3,7 +3,7 @@
 title = "Catharsis as a Service"
 description = "An emotional state transition endpoint. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 11
+weight = 13
 updated = "2026-12-15T17:08:51Z"
 
 [taxonomies]
@@ -11,7 +11,7 @@ tags = ["Media and art", "HTML", "Python", "JavaScript"]
 
 [extra]
 repo = "catharsis-as-a-service"
-seo_title = "Catharsis as a Service: Media and art in HTML, 2026 · Tomas Korcak"
+seo_title = "Catharsis as a Service: Media and art, 2026 · Tomas Korcak"
 og_title = "Catharsis as a Service: An emotional state transition endpoint"
 og_description = "Catharsis as a Service: Media and art in HTML, Python and JavaScript, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
 og_image = "og/work-catharsis-as-a-service.png"

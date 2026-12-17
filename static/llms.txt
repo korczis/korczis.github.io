@@ -27,12 +27,12 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-12-16T13:37:03Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-12-17T16:44:03Z.
 
-- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 47 original repositories; evidence: [prismatic-site](https://github.com/korczis/prismatic-site), [sonic-playground](https://github.com/korczis/sonic-playground), [oscilla](https://github.com/korczis/oscilla)
+- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 47 original repositories; evidence: [korczis.github.io](https://github.com/korczis/korczis.github.io), [sonic-playground](https://github.com/korczis/sonic-playground), [waveglass](https://github.com/korczis/waveglass)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 25 original repositories; evidence: [crisis-map](https://github.com/korczis/crisis-map), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [kanec](https://github.com/korczis/kanec)
 - [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 20 original repositories; evidence: [csv2psql](https://github.com/korczis/csv2psql), [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet)
-- [Rust](https://korczis.github.io/glossary/rust/): primary language of 13 original repositories; evidence: [sig](https://github.com/korczis/sig), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [maze-rs](https://github.com/korczis/maze-rs)
+- [Rust](https://korczis.github.io/glossary/rust/): primary language of 13 original repositories; evidence: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig), [maze-rs](https://github.com/korczis/maze-rs)
 - [Shell](https://korczis.github.io/glossary/shell/): primary language of 13 original repositories; evidence: [microcrawler](https://gitlab.com/korczis/microcrawler), [home](https://github.com/korczis/home), [server-archlinux](https://github.com/korczis/server-archlinux)
 - [C++](https://korczis.github.io/glossary/cpp/): primary language of 6 original repositories; evidence: [happ](https://github.com/korczis/happ), [algorithms-ruby](https://github.com/korczis/algorithms-ruby), [iCave](https://github.com/korczis/iCave)
 - [Python](https://korczis.github.io/glossary/python/): primary language of 6 original repositories; evidence: [data-atlas](https://github.com/korczis/data-atlas), [astronomists](https://github.com/korczis/astronomists), [gists-search](https://github.com/korczis/gists-search)
@@ -112,8 +112,8 @@ What I offer: each service with its problem, method, deliverables, skills and ev
 
 Client work under confidentiality agreements, anonymised: sector and roles declared, period and scale measured and rounded, capabilities inferred (labelled so).
 
-- [Real-estate developer: LLM agents and decision support](https://korczis.github.io/cases/real-estate/): Anonymised case study, real-estate developer: architect, lead engineer, AI engineer and data engineer; LLM agents and decision support.
-- [Financial and investment group: OSINT investigation](https://korczis.github.io/cases/financial-group/): Anonymised case study, financial and investment group: investigator and advisor; OSINT investigation and due diligence.
+- [Real-estate developer: LLM agents](https://korczis.github.io/cases/real-estate/): Anonymised case study, real-estate developer: architect, lead engineer, AI engineer and data engineer; LLM agents and decision support.
+- [Investment group: OSINT investigation](https://korczis.github.io/cases/financial-group/): Anonymised case study, financial and investment group: investigator and advisor; OSINT investigation and due diligence.
 
 ## Blog
 
@@ -127,7 +127,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 - [About](https://korczis.github.io/about/): Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote roles: the CV, my languages over the years, and where to find the work.
 - [Blog](https://korczis.github.io/blog/): Short dated posts on evidence, AI agents and the tools behind this site, each in English and Czech, tagged and in one Atom feed per language.
 - [Case studies](https://korczis.github.io/cases/): Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred.
-- [Glossary](https://korczis.github.io/glossary/): The 284 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
+- [Glossary](https://korczis.github.io/glossary/): The 286 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.
 - [How machines read /hire/](https://korczis.github.io/hire-machines/): What answer engines, crawlers and sourcing tools keep of the hire page: the extracted text, JSON-LD in parity, llms.txt, robots.txt and resume.json, all gated.
 - [Hire me](https://korczis.github.io/hire/): Tomas Korcak, staff engineer for AI agent infrastructure, MCP, Elixir and Rust: available now for remote full-time, contract or fractional work. Proof inside.
 - [Interfaces](https://korczis.github.io/interfaces/): The site for machines: its Majordomus layer with MCP resource URIs, how to connect an agent over MCP, and every published file described in OpenAPI.

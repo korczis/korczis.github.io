@@ -25,6 +25,7 @@ import { homedir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { cliArgs, header } from './lib/cli.mjs';
+import { majordomusPin } from './lib/pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -117,10 +118,11 @@ const TOOLS = () => {
   const pkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8'));
   const zola = readFileSync(join(ROOT, '.zola-version'), 'utf8').trim();
   const playwright = JSON.parse(readFileSync(join(ROOT, 'package-lock.json'), 'utf8')).packages?.['node_modules/playwright-core']?.version;
+  const majordomus = majordomusPin(ROOT);
   return [
     ['Node.js', `${pkg.engines.node} (CI: 22)`, 'every script; `npm ci` installs the pinned tools'],
     ['Zola', `${zola} (\`.zola-version\`)`, '`npm run dev`, the build gate'],
-    ['majordomus', 'v1.0.1 (as CI)', 'the git hooks and the doctor gate (<https://majordomus.dev>)'],
+    ['majordomus', `${majordomus} (as CI)`, 'the git hooks and the doctor gate (<https://majordomus.dev>)'],
     ['python3', 'any 3.x', '`npm run verify`: a free port and the static server for the browser audit'],
     ['rsvg-convert', 'librsvg', '`npm run og` / `npm run derive`: renders the Open Graph PNGs'],
     ['pngquant', '2.x (Ubuntu, the refresh) or 3.x', '`npm run og` / `npm run derive`: quantises the Open Graph PNGs (32 colours; the version is recorded per card in `data/og.json`)'],

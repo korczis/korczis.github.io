@@ -11,7 +11,7 @@ tags = ["Systémy a infrastruktura", "Dockerfile", "Shell", "PHP"]
 
 [extra]
 repo = "docks"
-seo_title = "docks: Systémy a infrastruktura, Dockerfile, 2015–2017 · Tomáš Korčák"
+seo_title = "docks: Systémy a infrastruktura, 2015–2017 · Tomáš Korčák"
 og_title = "docks: Systémy a infrastruktura, Dockerfile (2015–2017)"
 og_description = "docks: Systémy a infrastruktura, Dockerfile, Shell a PHP, 2015–2017, archiv. Zdrojový kód: GitLab."
 og_image = "og/cs-work-docks.png"

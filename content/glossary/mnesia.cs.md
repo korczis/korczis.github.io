@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Distribuovaná databáze vestavěná v Erlang/OTP: tabulky erlangových termů v paměti nebo na disku, replikované mezi uzly s transakcemi."
 aliases = []
 reference = { title = "Erlang/OTP: Mnesia user's guide", url = "https://www.erlang.org/doc/apps/mnesia/mnesia_overview.html" }
-pages = ["skills/ownership-analysis.cs.md", "work/edna.cs.md", "work/sig.cs.md"]
-related = ["elixir", "ai-agent", "commit", "dockerfile", "ecto", "fly-io", "html", "javascript"]
+pages = ["work/edna.cs.md"]
+related = ["ai-agent", "commit", "elixir", "erlang", "llm", "open-source", "phoenix", "postgresql"]
 og_title = "Mnesia: slovník"
 og_image = "og/cs-glossary-mnesia.png"
 keywords = ["Mnesia", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Mnesia je součástí 2 mých veřejných repozitářů, od roku 2025 do 2026.
+Mnesia je součástí 1 mého veřejného repozitáře, od roku 2025 do 2025.
 
-K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (2).
+K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1).
 
-Naposledy: [SIG](@/work/sig.cs.md): Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte se jen to, co tazatel smí vidět, a odpověď je koncept, který autor odešle sám. Jádro v Rustu řadí záznamy podle BM25 nativně i jako wasm32, za ním stojí CLI sig se serverem MCP a záměry v Rhai. Stránka odpovídá na otázky z jeho veřejných záznamů přímo v prohlížeči a servíruje je jako JSON API s OpenAPI; [edna](@/work/edna.cs.md).
-
-1 z těchto projektů běží jako živý web.
+Naposledy: [edna](@/work/edna.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Mnesia používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Mnesia s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

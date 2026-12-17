@@ -4,35 +4,34 @@
   "sources": {
     "github": "https://github.com/korczis/algoglyph",
     "gitlab": null,
-    "commit": "2e2457be208fe9f27a5a36d8c97efea77d01e44e",
-    "read_at": "2026-12-02",
+    "commit": "bc0e3f06808d50fde423e8cbd1f7764503b0ffb8",
+    "read_at": "2026-12-17",
     "read": [
       "README.md",
       "top-level tree",
-      "docs/ARCHITECTURE.md",
       "package.json",
       "Cargo.toml",
-      "crates/algoglyph-cli/Cargo.toml",
-      "crates/algoglyph-kernels/Cargo.toml",
-      "catalogue/labs.yaml",
-      "catalogue/entries/",
-      "src/engines/",
-      "src/flow/"
+      "crates/",
+      "lakefile.lean",
+      "algorithms/",
+      "catalogue/",
+      "src/",
+      "docs/CAPABILITY-COVERAGE.md"
     ]
   },
   "provenance": "inferred",
   "kind": "site",
   "summary": {
-    "en": "algoglyph is a static gallery of seeded, interactive simulations of algorithms and physical systems, each called a plate, drawn with p5.js in 2D or three.js in 3D. The catalogue holds 415 live plates in 12 wings, from union-find and 140 sorting plates to physics and distributed systems, plus 21 comparison labs that run several algorithms on one input and measure how their work grows. Every number a plate shows is computed from the running state.",
-    "cs": "algoglyph je statická galerie seedovaných interaktivních simulací algoritmů a fyzikálních systémů, kterým se říká plates; kreslí se v p5.js ve 2D nebo v three.js ve 3D. Katalog má 415 živých plates ve 12 křídlech, od union-find a 140 plates řazení po fyziku a distribuované systémy, a k tomu 21 srovnávacích laboratoří, které pouštějí několik algoritmů na jeden vstup a měří, jak roste jejich práce. Každé číslo, které plate ukazuje, se počítá z běžícího stavu."
+    "en": "algoglyph is a static gallery of seeded, interactive simulations of algorithms and physical systems, each called a plate, drawn with p5.js in 2D or three.js in 3D. The catalogue holds 449 live plates in 14 wings, from 140 sorting plates to physics, signals and human motion, plus 21 comparison labs, and every number a plate shows is computed from the running state. The same computations are served as an MCP server of 55 tools: a Rust workspace compiled to WebAssembly answers them in the page, over WebMCP and from a one-line install for Claude Code.",
+    "cs": "algoglyph je statická galerie seedovaných interaktivních simulací algoritmů a fyzikálních systémů, kterým se říká plates; kreslí se v p5.js ve 2D nebo v three.js ve 3D. Katalog má 449 živých plates ve 14 křídlech, od 140 plates řazení po fyziku, signály a lidský pohyb, a k tomu 21 srovnávacích laboratoří; každé číslo, které plate ukazuje, se počítá z běžícího stavu. Stejné výpočty slouží jako MCP server s 55 nástroji: rustový workspace zkompilovaný do WebAssembly je zodpoví přímo na stránce, přes WebMCP i po instalaci jedním řádkem do Claude Code."
   },
   "problem": {
     "en": "Algorithm visualisations are often decorative: the picture does not match what the code does, displayed numbers are constants or estimates, and a shared link rarely reproduces the exact picture someone saw. A collection of hundreds of such pieces also drifts unless its description, its code and its tests come from one place.",
     "cs": "Vizualizace algoritmů bývají jen ozdobné: obrázek neodpovídá tomu, co kód dělá, zobrazená čísla jsou konstanty nebo odhady a sdílený odkaz málokdy ukáže přesně ten obrázek, který viděl autor. Sbírka stovek takových kusů se navíc rozjede, pokud její popis, kód a testy nevycházejí z jednoho místa."
   },
   "solution": {
-    "en": "One Markdown catalogue with a taxonomy is the only description of the collection; a single parser feeds the site, the generated README, the plan and the browser gate from it. Engines own a family's input, drawing and measurement, while kernels implement one algorithm through counted operations whose trace the plate replays, so readouts and charts are counted rather than asserted. A seeded generator and the parameters in the URL make every picture reproducible, heavy kernels are written in Rust and shipped as WebAssembly, and a typed flow editor composes engines as nodes.",
-    "cs": "Jediným popisem sbírky je katalog Markdown záznamů s taxonomií; jeden parser z něj krmí web, generované README, plán i prohlížečovou bránu. Enginy obstarávají vstup, kreslení a měření jedné rodiny, kernely implementují jeden algoritmus přes počítané operace, jejichž stopu plate přehrává, takže hodnoty a grafy jsou napočítané, ne tvrzené. Seedovaný generátor a parametry v URL dělají každý obrázek reprodukovatelným, náročné kernely jsou napsané v Rustu a do prohlížeče jdou jako WebAssembly a typovaný flow editor skládá enginy jako uzly."
+    "en": "Each algorithm lives in its own folder with its catalogue entry, a derived manifest, a Rhai package, an optional Lean 4 proof, its plate, Rust code and tests; one parser feeds the site, the generated README, the coverage matrix and the gates from the catalogue. Engines own a family's input, drawing and measurement, while kernels implement one algorithm through counted operations whose trace the plate replays, so readouts are counted rather than asserted. A seeded generator and the parameters in the URL make every picture reproducible. One capability registry with typed contracts derives the WebAssembly modules, the MCP server card and per-tool files on Pages, WebMCP tools and a service worker that answers MCP requests in the browser; certified tools return answers that a short checker verifies.",
+    "cs": "Každý algoritmus má vlastní složku se záznamem katalogu, odvozeným manifestem, Rhai balíčkem, volitelným důkazem v Lean 4, svou plate, kódem v Rustu a testy; jeden parser z katalogu krmí web, generované README, matici pokrytí i brány. Enginy obstarávají vstup, kreslení a měření jedné rodiny, kernely implementují jeden algoritmus přes počítané operace, jejichž stopu plate přehrává, takže hodnoty jsou napočítané, ne tvrzené. Seedovaný generátor a parametry v URL dělají každý obrázek reprodukovatelným. Jeden registr schopností s typovanými kontrakty odvozuje moduly WebAssembly, kartu MCP serveru a soubory jednotlivých nástrojů na Pages, nástroje WebMCP i service worker, který zodpoví MCP požadavky v prohlížeči; certifikované nástroje vracejí odpovědi, které ověří krátký kontrolor."
   },
   "highlights": [
     {
@@ -48,16 +47,20 @@
       "cs": "Srovnávací laboratoře dávají několika algoritmům jeden seedovaný vstup a stejný rozpočet operací na snímek a fitují, jak práce každého roste s n."
     },
     {
-      "en": "Measured claims in catalogue entries and figures of cited textbooks are executed as tests against the running plate.",
-      "cs": "Měřená tvrzení v záznamech katalogu i obrázky z citovaných učebnic se spouštějí jako testy proti běžící plate."
+      "en": "An MCP server of 55 tools derived from one registry: native in Rust, as WebAssembly in the page, as WebMCP tools in Chrome and as files on GitHub Pages, installed into Claude Code by one checked line.",
+      "cs": "MCP server s 55 nástroji odvozený z jednoho registru: nativně v Rustu, jako WebAssembly na stránce, jako nástroje WebMCP v Chrome i jako soubory na GitHub Pages, do Claude Code instalovaný jedním ověřeným řádkem."
     },
     {
-      "en": "Rust workspace: compute kernels compiled to WebAssembly and a CLI whose fact checks are Rhai scripts.",
-      "cs": "Rustový workspace: výpočetní kernely kompilované do WebAssembly a CLI, jehož kontroly faktů jsou Rhai skripty."
+      "en": "Answers that carry their proof: certified tools are checked by a certificate on every commit and forged answers are refused; 195 Lean 4 theorems in 25 proof files are checked under a pinned compiler with no sorry or extra axiom.",
+      "cs": "Odpovědi, které nesou svůj důkaz: certifikované nástroje se při každém commitu kontrolují certifikátem a podvržené odpovědi se odmítají; 195 vět v Lean 4 ve 25 souborech důkazů se ověřuje připnutým překladačem bez sorry a bez axiomů navíc."
     },
     {
-      "en": "Browser gate in headless Chrome at two widths and both themes: axe-core WCAG 2.2 AA, console errors, overflow, and that every plate mounts and reports.",
-      "cs": "Prohlížečová brána v headless Chrome ve dvou šířkách a obou tématech: axe-core WCAG 2.2 AA, chyby v konzoli, přetečení a to, že každá plate naběhne a hlásí hodnoty."
+      "en": "Livebooks of computing cells, a workflow page that turns a sentence into a plan DAG and runs it, an IDE over each plate's real sources, an offline service worker and plates that take a pointer, a microphone or a camera as input.",
+      "cs": "Livebooky s počítajícími buňkami, stránka workflow, která z věty odvodí DAG plánu a spustí ho, IDE nad skutečnými zdroji každé plate, offline service worker a plates, které berou jako vstup ukazatel, mikrofon nebo kameru."
+    },
+    {
+      "en": "Browser gate in headless Chrome at 390 and 1440 px in both themes: axe-core WCAG 2.2 AA, console errors, overflow, an offline reload, every plate mounting and reporting, and V8 coverage that refuses any changed line no page ran.",
+      "cs": "Prohlížečová brána v headless Chrome na 390 a 1440 px v obou tématech: axe-core WCAG 2.2 AA, chyby v konzoli, přetečení, reload bez sítě, to, že každá plate naběhne a hlásí hodnoty, a V8 pokrytí, které odmítne každý změněný řádek, který žádná stránka nespustila."
     }
   ],
   "stack": [
@@ -65,6 +68,8 @@
     "p5.js",
     "three.js",
     "Apache ECharts",
+    "Mermaid",
+    "CodeMirror",
     "Vite",
     "Alpine.js",
     "Tailwind CSS",
@@ -75,21 +80,29 @@
     "Rust",
     "WebAssembly",
     "Rhai",
+    "Lean 4",
+    "Model Context Protocol",
+    "WebMCP",
     "GitHub Actions",
     "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Cat[Catalogue entries and taxonomy] --> Parser[Catalogue parser]\n  Parser --> Reg[Plate registry]\n  Parser --> Tests\n  Eng[Engines] --> Reg\n  Ker[Kernels and Rust wasm] --> Eng\n  Reg --> Stage[Stage]\n  URL[Route with seed] --> Stage\n  Stage --> Read[Measured readouts and charts]\n  Reg --> Labs[Comparison labs]\n  Reg --> Flow[Flow editor]\n  Tests[Reference tests and browser gate] --> Site[Static site]\n  Stage --> Site",
+    "mermaid": "flowchart LR\n  Alg[Algorithm folders and catalogue] --> Parser[Catalogue parser]\n  Parser --> Reg[Plate registry]\n  Ker[Rust kernels and Rhai packages] --> Wasm[WebAssembly modules]\n  Wasm --> Cap[Capability registry]\n  Wasm --> Stage[Stage with seeded route]\n  Reg --> Stage\n  Stage --> Read[Measured readouts and charts]\n  Cap --> MCP[MCP server, WebMCP and Pages files]\n  Lean[Lean 4 proofs] --> Gates[Tests, proofs and browser gate]\n  Gates --> Site[Static site]\n  Stage --> Site\n  MCP --> Site",
     "caption": {
-      "en": "The catalogue is parsed once into the registry, the README and the gates; kernels run inside engines, and every plate runs through the shared stage seeded by its route.",
-      "cs": "Katalog se jednou rozparsuje do registru, README i bran; kernely běží uvnitř enginů a každá plate běží přes sdílenou stage se seedem z routy."
+      "en": "The algorithm folders feed the plate registry; Rust kernels and Rhai packages compile to WebAssembly, which drives the plates and the capability registry behind every MCP surface, and the gates guard what ships.",
+      "cs": "Složky algoritmů krmí registr plates; rustové kernely a Rhai balíčky se kompilují do WebAssembly, které pohání plates i registr schopností za každým MCP rozhraním, a brány hlídají, co se nasadí."
     }
   },
   "related": [
     "oscilla",
     "sonic-playground",
     "korczis.github.io",
-    "prismatic-majordomus"
+    "prismatic-majordomus",
+    "znojemska-trzni-ochrana",
+    "homenet-public",
+    "prismatic-boxer",
+    "waveglass",
+    "sig"
   ],
   "confidence": "high"
 }

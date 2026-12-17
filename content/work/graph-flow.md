@@ -11,7 +11,7 @@ tags = ["Science and visualisation", "Rust"]
 
 [extra]
 repo = "graph-flow"
-seo_title = "graph-flow: Science and visualisation in Rust, 2017 · Tomas Korcak"
+seo_title = "graph-flow: Science and visualisation, 2017 · Tomas Korcak"
 og_title = "graph-flow: Science and visualisation in Rust (2017)"
 og_description = "graph-flow: Science and visualisation in Rust, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-graph-flow.png"
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 16 April 2017; its lat
 
 Its source is on [GitHub](https://github.com/korczis/graph-flow) and [GitLab](https://gitlab.com/korczis/graph-flow).
 
-Related work in [Science and visualisation](@/projects/science.md): [rustas](@/work/rustas.md) (2018), [maze-rs](@/work/maze-rs.md) (2016–2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [waveglass](@/work/waveglass.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [rustas](@/work/rustas.md) (2018), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [waveglass](@/work/waveglass.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016–2026).
 
 Its dossier, inferred from its files, relates it to [jetel](@/work/jetel.md) and [streamflow](@/work/streamflow.md).
 

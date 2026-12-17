@@ -88,29 +88,23 @@ jobs:
         with:
           path: site
           include-hidden-files: true
-      # deploy-pages fails now and then with "Fetching artifact metadata failed" right after the
-      # upload (the artifact is not yet visible to the Pages API). One fresh upload under a new name
-      # and a second deploy get past it; any other failure fails the second deploy as well.
+      # deploy-pages fails now and then with "No artifacts named github-pages were found" right after
+      # the upload: the artifact list lags the upload. Run 49810031423 (2026-12-16) listed 3 artifacts
+      # one second after the upload, and a retry that uploaded a fresh "github-pages-retry" and
+      # deployed it one second later failed the same way, while the first artifact was listed by then.
+      # So the second attempt waits and deploys the artifact already uploaded; any other failure fails
+      # it as well.
       - name: Deploy
         id: deployment
         continue-on-error: true
         uses: actions/deploy-pages@v5
-      - name: Wait before the second attempt
+      - name: Wait until the uploaded artifact is listed
         if: steps.deployment.outcome == 'failure'
-        run: sleep 20
-      - name: Upload Pages artifact again
-        if: steps.deployment.outcome == 'failure'
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: site
-          include-hidden-files: true
-          name: github-pages-retry
+        run: sleep 30
       - name: Deploy again
         id: redeploy
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
-        with:
-          artifact_name: github-pages-retry
 
   verify:
     name: Verify production

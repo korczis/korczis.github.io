@@ -18,7 +18,7 @@ og_image = "og/cs-work-ares.png"
 schema = "project"
 keywords = ["ares", "Nástroje", "Ruby", "2012", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["ruby", "rabbitmq", "mongodb", "open-source", "repository", "commit"]
-related_work = ["ares-api", "craftsmen", "data-atlas", "dispatcher", "job-processor", "microcrawler-crawler-firmy-cz", "sig"]
+related_work = ["ares-api", "craftsmen", "data-atlas", "dispatcher", "job-processor", "microcrawler-crawler-firmy-cz"]
 
 [[extra.viz]]
 id = "architecture"
@@ -49,6 +49,6 @@ Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [codecadem
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [dispatcher](@/work/dispatcher.cs.md) a [job-processor](@/work/job-processor.cs.md).
 
-Za související ho označují dossiery projektů [ares-api](@/work/ares-api.cs.md), [craftsmen](@/work/craftsmen.cs.md), [Data Atlas](@/work/data-atlas.cs.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md) a [SIG](@/work/sig.cs.md).
+Za související ho označují dossiery projektů [ares-api](@/work/ares-api.cs.md), [craftsmen](@/work/craftsmen.cs.md), [Data Atlas](@/work/data-atlas.cs.md) a [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 2 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

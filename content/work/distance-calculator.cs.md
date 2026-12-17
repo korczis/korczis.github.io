@@ -11,7 +11,7 @@ tags = ["Věda a vizualizace", "Elixir"]
 
 [extra]
 repo = "distance-calculator"
-seo_title = "distance-calculator: Věda a vizualizace, Elixir, 2024 · Tomáš Korčák"
+seo_title = "distance-calculator: Věda a vizualizace, 2024 · Tomáš Korčák"
 og_title = "distance-calculator: Věda a vizualizace, Elixir"
 og_description = "distance-calculator: Věda a vizualizace, Elixir, 2024, aktivní za posledních 48 měsíců. Zdrojový kód: GitLab."
 og_image = "og/cs-work-distance-calculator.png"
@@ -46,7 +46,7 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/distance-calculator).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [Oscilla](@/work/oscilla.cs.md) (2026) a [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [Oscilla](@/work/oscilla.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [waveglass](@/work/waveglass.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [simple\_geocoder](@/work/simple-geocoder.cs.md).
 

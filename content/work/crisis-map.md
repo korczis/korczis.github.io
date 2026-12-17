@@ -3,7 +3,7 @@
 title = "Crisis map"
 description = "Incident reports, normalised, geocoded and mapped."
 template = "work.html"
-weight = 3
+weight = 8
 updated = "2026-12-16T12:11:42Z"
 
 [taxonomies]
@@ -17,8 +17,8 @@ og_description = "Crisis map: Data and GIS in Elixir, JavaScript and CSS, 2026, 
 og_image = "og/work-crisis-map.png"
 schema = "project"
 keywords = ["Crisis map", "crisis-map", "Data and GIS", "Elixir", "JavaScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["elixir", "javascript", "css", "html", "shell", "postgis", "mcp", "phoenix", "ecto", "postgresql", "nominatim", "leaflet", "tailwind-css", "flowbite-pro", "openapi", "gis", "github-pages", "repository", "commit", "open-source"]
-related_work = ["czech-stats", "data-atlas", "openttd-prismatic-bridge", "prismatic-majordomus", "sig"]
+terms = ["elixir", "javascript", "css", "html", "shell", "postgis", "mcp", "phoenix", "ecto", "postgresql", "nominatim", "leaflet", "tailwind-css", "flowbite-pro", "openapi", "alpine-js", "playwright", "axe-core", "github-actions", "github-pages", "gis", "repository", "commit", "open-source"]
+related_work = ["czech-stats", "data-atlas", "openttd-prismatic-bridge", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Its source is on [GitHub](https://github.com/korczis/crisis-map).
 
 Related work in [Data and GIS](@/projects/data.md): [gooddata-graphql](@/work/gooddata-graphql.md) (2016), [czech-stats](@/work/czech-stats.md) (2020), [Data Atlas](@/work/data-atlas.md) (2026) and [microcrawler-couchapp](@/work/microcrawler-couchapp.md) (2014).
 
-Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md), [Majordomus](@/work/prismatic-majordomus.md) and [SIG](@/work/sig.md).
+Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) and [Majordomus](@/work/prismatic-majordomus.md).
 
-The dossiers of [czech-stats](@/work/czech-stats.md), [Data Atlas](@/work/data-atlas.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) and [SIG](@/work/sig.md) name it as related.
+The dossiers of [czech-stats](@/work/czech-stats.md), [Data Atlas](@/work/data-atlas.md) and [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 17 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

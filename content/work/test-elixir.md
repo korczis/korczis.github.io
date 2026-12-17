@@ -11,7 +11,7 @@ tags = ["Learning and experiments", "Elixir", "JavaScript", "HTML"]
 
 [extra]
 repo = "Test-Elixir"
-seo_title = "Test-Elixir: Learning and experiments in Elixir, 2017 · Tomas Korcak"
+seo_title = "Test-Elixir: Learning and experiments, 2017 · Tomas Korcak"
 og_title = "Test-Elixir: Learning and experiments in Elixir (2017)"
 og_description = "Test-Elixir: Learning and experiments in Elixir, JavaScript and HTML, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-test-elixir.png"

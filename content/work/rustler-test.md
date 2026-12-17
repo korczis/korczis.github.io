@@ -11,7 +11,7 @@ tags = ["Learning and experiments", "Elixir", "Rust"]
 
 [extra]
 repo = "rustler-test"
-seo_title = "rustler-test: Learning and experiments in Elixir, 2017 · Tomas Korcak"
+seo_title = "rustler-test: Learning and experiments, 2017 · Tomas Korcak"
 og_title = "rustler-test: Working Example of Rustler - Safe Rust bridge for creating Erlang… (2017)"
 og_description = "rustler-test: Learning and experiments in Elixir and Rust, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-rustler-test.png"
