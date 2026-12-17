@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "1e6e63c5dae80f2e9415b32c11bd60bb629bbd0b3f20ce947267b825588b4f05",
+ "tree": "589baaf1b3c2733307b872dce7c4d435ae9b329c6c8f12cb6c6617f50c4d120b",
  "counts": {
-  "objects": 181,
+  "objects": 182,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -13,7 +13,7 @@
    "document": 10,
    "intent": 2,
    "issue": 7,
-   "knowledge": 12,
+   "knowledge": 13,
    "mesh-declaration": 1,
    "milestone": 4,
    "policy": 1,
@@ -24,9 +24,9 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 421,
+  "capabilities": 422,
   "mcp_tools": 220,
-  "mcp_resources": 239,
+  "mcp_resources": 240,
   "http_routes": 224
  },
  "objects": [
@@ -517,6 +517,14 @@
    "title": "p5 2.x sets up asynchronously and then sets touch-action: none on every canvas of the page",
    "description": "When a p5 sketch is resized, recoloured or shares a page with other canvases.",
    "path": ".ai/repo/knowledge/curated/p5-async-setup.md"
+  },
+  {
+   "uri": "majordomus://knowledge/refresh-since-a-release",
+   "kind": "knowledge",
+   "identity": "refresh-since-a-release",
+   "title": "Reflecting everything that moved since the hub's last release: the stale-dossier list is the work list, the pins are read from the workflows, and the owner's site-audit bar sets the limits",
+   "description": "Before an 'update the hub with everything since the last release' pass: derive what moved from scripts/dossiers-stale.mjs, re-mine in parallel with one file per agent, fix only the related links the change introduced, build with the pinned Zola, and run site-audit on production first.",
+   "path": ".ai/repo/knowledge/curated/refresh-since-a-release.md"
   },
   {
    "uri": "majordomus://knowledge/svg-text-contrast",
