@@ -33,7 +33,11 @@
 //        --coverage <file>   also records V8's block coverage of the site's own scripts (static/js,
 //          not vendor/) on every page the audit opens, from before its first byte, and writes the
 //          lines that ran and never ran for scripts/coverage.mjs (rule project.new-code-tested)
+//        AUDIT_POOL=<n>   page walks (the list, frame and per-page checks) run on n workers at once,
+//          each in its own context, reported in page order (default 3, 1 = sequential;
+//          scripts/lib/pool.mjs): sequential, they took 36 of the audit's 38 minutes in CI
 // scripts/verify-all.sh builds, serves and calls this; CI does the same. One browser launch.
+import { pooled as poolRun, poolSize } from './lib/pool.mjs';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -146,6 +150,10 @@ function derivePages() {
 
 const DERIVED = derivePages();
 const PAGES = DERIVED.pages.map(([name, rel]) => [name, rel]);
+// Workers per page walk (AUDIT_POOL, 1 = sequential; scripts/lib/pool.mjs). Each worker has its
+// own context, so storage and the address never cross between workers.
+const POOL = poolSize();
+const pooled = (items, fn, open) => poolRun(items, (item, held) => fn(item, held.page), { size: POOL, open });
 if (opts.pages) {
   for (const [name, rel, template, lang] of DERIVED.pages) console.log(`${name.padEnd(28)} ${lang.padEnd(3)} ${template.padEnd(22)} /${rel}`);
   for (const f of DERIVED.findings) console.log(`FAIL ${f}`);
@@ -652,16 +660,16 @@ async function checkPalette(browser) {
 // first of them, and every link resolves (V4: the addresses a visual builds in JS are checked here,
 // against the built files, and stay in the page's language).
 async function checkLists(browser) {
-  const findings = [];
-  let pages = 0;
-  let links = 0;
-  const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
-  const page = await context.newPage();
-  for (const [, rel] of PAGES) {
+  const open = async () => {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
+    return { context, page: await context.newPage() };
+  };
+  const walked = await pooled(PAGES, async ([, rel], page) => {
+    const findings = [];
+    let links = 0;
     await page.goto(`${BASE}${rel}`, { waitUntil: 'networkidle' });
     const boxes = await page.locator('[data-viz]:not([aria-hidden="true"])').count();
-    if (!boxes) continue;
-    pages += 1;
+    if (!boxes) return { findings, pages: 0, links };
     const count = await page.locator('details[data-viz-list]').count();
     if (count < boxes) findings.push(`/${rel}: ${boxes} visual(s) but ${count} list twin(s)`);
     for (let i = 0; i < count; i += 1) {
@@ -689,9 +697,12 @@ async function checkLists(browser) {
         if (wrongLanguage) findings.push(`${wrongLanguage} (the ${kind} list)`);
       }
     }
-  }
+    return { findings, pages: 1, links };
+  }, open);
+  const findings = walked.flatMap((w) => w.findings);
+  const pages = walked.reduce((n, w) => n + w.pages, 0);
+  const links = walked.reduce((n, w) => n + w.links, 0);
   if (!pages) findings.push('no page of PAGES has a visual: the list check would pass vacuously');
-  await context.close();
   return { findings, pages, links };
 }
 
@@ -703,12 +714,16 @@ async function checkLists(browser) {
 //  - it declares at least one parameter, and every parameter round-trips: set it, the address
 //    carries it, reload that address, the control holds the value.
 async function checkFrames(browser) {
-  const findings = [];
-  const context = await browser.newContext({ viewport: { width: 1280, height: 860 }, reducedMotion: 'reduce' });
-  const page = await context.newPage();
-  page.on('pageerror', (e) => findings.push(`page error: ${e.message}`));
-  let visuals = 0;
-  for (const [, rel] of PAGES) {
+  const errors = [];
+  const open = async () => {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 860 }, reducedMotion: 'reduce' });
+    const page = await context.newPage();
+    page.on('pageerror', (e) => errors.push(`page error: ${e.message}`));
+    return { context, page };
+  };
+  const walked = await pooled(PAGES, async ([, rel], page) => {
+    const findings = [];
+    let visuals = 0;
     await page.goto(`${BASE}${rel}`, { waitUntil: 'networkidle' });
     const ids = await page.$$eval('[data-viz-frame]', (els) => els.map((e) => e.dataset.vizFrame));
     const statics = await page.$$eval('[data-viz]', (els) => els.filter((b) => !b.closest('[data-viz-frame]') && !b.matches('[aria-hidden="true"]')).map((b) => b.dataset.viz));
@@ -814,9 +829,11 @@ async function checkFrames(browser) {
       if ((await sidebarInert()) === true) findings.push(`${where}: restored at desktop width, the sidebar stays inert`);
       await page.goto(`${BASE}${rel}`, { waitUntil: 'networkidle' });
     }
-  }
+    return { findings, visuals };
+  }, open);
+  const findings = walked.flatMap((w) => w.findings).concat(errors);
+  const visuals = walked.reduce((n, w) => n + w.visuals, 0);
   if (!visuals) findings.push('no framed visual on any page: the gate would pass vacuously');
-  await context.close();
   findings.push(...await checkGestures(browser));
   return { findings, visuals };
 }
@@ -1576,10 +1593,12 @@ try {
       console.log('ok   collapse: icons only, labels named, hover and focus widen, held across reloads, toggle state follows');
     }
   }
-  for (const [name, rel] of PAGES.filter(([n]) => !ONLY || ONLY.test(n))) {
-    const runs = FULL_RUNS.map(([w, s]) => [w, s, true]).concat(LAYOUT_WIDTHS.map((w) => [w, 'light', false]));
-    for (const [width, scheme, full] of runs) {
-      const r = await measure(browser, name, rel, width, scheme, full);
+  const runs = FULL_RUNS.map(([w, s]) => [w, s, true]).concat(LAYOUT_WIDTHS.map((w) => [w, 'light', false]));
+  const jobs = PAGES.filter(([n]) => !ONLY || ONLY.test(n)).flatMap(([name, rel]) => runs.map((run) => [name, rel, ...run]));
+  const measured = await pooled(jobs, ([name, rel, width, scheme, full]) => measure(browser, name, rel, width, scheme, full));
+  for (const [i, [name, rel, width, scheme, full]] of jobs.entries()) {
+    {
+      const r = measured[i];
       collect(r);
       delete r.hrefs;
       results.push(r);

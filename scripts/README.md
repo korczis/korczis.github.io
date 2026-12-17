@@ -40,6 +40,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-mesh.mjs` | The mesh declaration opens this repository's servers to the owner's fleet |
 | `check-nda.mjs` | NDA gate |
 | `check-numerals.mjs` | Number agreement over the built site (rule project.numerals-agree) |
+| `check-pool.mjs` | Tests of the worker pool the browser audit walks its pages with (scripts/lib/pool.mjs) |
 | `check-profile.mjs` | Profile gate over the built site (rule project.hire-surfaces) |
 | `check-quality.mjs` | Tests of the quality ratchet (scripts/quality.mjs, rule project.quality-ratchet), offline, on the fixtures in scripts/fixtures/quality/ (a data/ tree and a built site) |
 | `check-refusals.mjs` | Every gate is proven against the build it must refuse (rule project.new-code-tested) |
