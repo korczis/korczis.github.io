@@ -3,19 +3,19 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "589baaf1b3c2733307b872dce7c4d435ae9b329c6c8f12cb6c6617f50c4d120b",
+ "tree": "110f2cf3c19ad8061890758da1fa36d2c6e15a44eaf9a8731d17524411189ac3",
  "counts": {
-  "objects": 182,
+  "objects": 185,
   "kinds": {
    "adr": 10,
    "context": 21,
    "critique": 2,
    "document": 10,
    "intent": 2,
-   "issue": 7,
+   "issue": 9,
    "knowledge": 13,
    "mesh-declaration": 1,
-   "milestone": 4,
+   "milestone": 5,
    "policy": 1,
    "profile": 4,
    "prompt": 4,
@@ -24,9 +24,9 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 422,
+  "capabilities": 425,
   "mcp_tools": 220,
-  "mcp_resources": 240,
+  "mcp_resources": 243,
   "http_routes": 224
  },
  "objects": [
@@ -447,6 +447,22 @@
    "path": ".ai/repo/project/issues/I0007.yaml"
   },
   {
+   "uri": "majordomus://issue/I0008",
+   "kind": "issue",
+   "identity": "I0008",
+   "title": "Walk the audit's pages on a pool of workers",
+   "description": "The list walk, the frame walk and the per-page runs of scripts/audit-ui.mjs each run on AUDIT_POOL workers (default 3). Each worker has its own browser context, and results are reported in page order. The pool is scripts/lib/pool.mjs, and the gate pool-lib runs all of its lines. CI, the Pages validation and Verify production run the same audit, so all three get shorter.",
+   "path": ".ai/repo/project/issues/I0008.yaml"
+  },
+  {
+   "uri": "majordomus://issue/I0009",
+   "kind": "issue",
+   "identity": "I0009",
+   "title": "Deploy the site a green pull request already validated when the merge commit holds the same tree",
+   "description": "When the tree of the master commit equals the tree of a pull request head whose CI run succeeded, pages.yml deploys that run's validated site artifact and skips rebuilding and re-auditing it. In every other case, and whenever the artifact cannot be found, it falls back to the full CI. The deploy names the run it took the site from, and Verify production still runs on what is served.",
+   "path": ".ai/repo/project/issues/I0009.yaml"
+  },
+  {
    "uri": "majordomus://knowledge/adding-a-project",
    "kind": "knowledge",
    "identity": "adding-a-project",
@@ -557,6 +573,14 @@
    "title": null,
    "description": null,
    "path": ".ai/repo/mesh/mesh.yaml"
+  },
+  {
+   "uri": "majordomus://milestone/deliveries-land-sooner",
+   "kind": "milestone",
+   "identity": "deliveries-land-sooner",
+   "title": "A small change lands, deploys and is verified in production within the hour",
+   "description": "CI validates a change in under 20 minutes, and a merge reaches a verified production in under 60 minutes of runner time. Both are read from the runs on the trunk, not typed.",
+   "path": ".ai/repo/project/milestones/deliveries-land-sooner.yaml"
   },
   {
    "uri": "majordomus://milestone/every-directory-is-described",
