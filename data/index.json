@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-16T21:44:16Z",
+ "generated_at": "2026-12-17T03:56:02Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-16T21:44:16Z",
+  "measured_at": "2026-12-17T03:56:02Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-16T21:32:16Z",
+   "pushed_at": "2026-12-16T23:35:40Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1682,7 +1682,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-16T21:29:12Z",
+   "pushed_at": "2026-12-16T21:47:03Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -1973,7 +1973,7 @@
    "topics": [],
    "stars": 8,
    "created_at": "2016-11-11T16:45:18Z",
-   "pushed_at": "2026-12-16T21:29:35Z",
+   "pushed_at": "2026-12-16T21:41:23Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2513,7 +2513,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-16T20:38:02Z",
+   "pushed_at": "2026-12-17T03:06:25Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -2888,7 +2888,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-16T21:34:43Z",
+   "pushed_at": "2026-12-16T21:50:21Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3191,7 +3191,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-16T21:28:26Z",
+   "pushed_at": "2026-12-16T21:43:06Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4830,16 +4830,16 @@
     "repos": 13,
     "evidence": [
      {
+      "name": "prismatic-majordomus",
+      "url": "https://github.com/korczis/prismatic-majordomus"
+     },
+     {
       "name": "sig",
       "url": "https://github.com/korczis/sig"
      },
      {
       "name": "maze-rs",
       "url": "https://github.com/korczis/maze-rs"
-     },
-     {
-      "name": "prismatic-majordomus",
-      "url": "https://github.com/korczis/prismatic-majordomus"
      }
     ]
    },
@@ -5432,7 +5432,7 @@
  "recent": {
   "size": 100,
   "from": "2018-12-04T11:45:51Z",
-  "to": "2026-12-16T21:34:43Z",
+  "to": "2026-12-17T03:06:25Z",
   "mix": {
    "ai": {
     "Rust": 2,
@@ -5504,132 +5504,6 @@
  },
  "repos": [
   {
-   "name": "sig",
-   "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
-   "language": "Rust",
-   "topics": [
-    "knowledge-base",
-    "majordomus",
-    "mcp",
-    "rhai",
-    "rust",
-    "webassembly"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-11T14:26:51Z",
-   "pushed_at": "2026-12-16T21:34:43Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/sig"
-   },
-   "site": "https://korczis.github.io/sig/",
-   "supervised": true,
-   "category": "ai",
-   "curated": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-16T21:32:16Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
-   "name": "maze-rs",
-   "description": "Maze for Programmers (Rust)",
-   "language": "Rust",
-   "topics": [],
-   "stars": 8,
-   "created_at": "2016-11-11T16:45:18Z",
-   "pushed_at": "2026-12-16T21:29:35Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/maze-rs",
-    "gitlab": "https://gitlab.com/korczis/maze-rs"
-   },
-   "site": "https://korczis.github.io/maze-rs/",
-   "supervised": false,
-   "category": "science",
-   "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-16T21:29:12Z",
-   "archived": false,
-   "share": 0.87,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
-  },
-  {
-   "name": "sonic-playground",
-   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-11-12T00:48:36Z",
-   "pushed_at": "2026-12-16T21:28:26Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/sonic-playground"
-   },
-   "site": "https://korczis.github.io/sonic-playground/",
-   "supervised": true,
-   "category": "media",
-   "curated": true
-  },
-  {
    "name": "prismatic-majordomus",
    "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "language": "Rust",
@@ -5656,7 +5530,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-16T20:38:02Z",
+   "pushed_at": "2026-12-17T03:06:25Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5665,6 +5539,132 @@
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "supervised": true,
    "category": "ai",
+   "curated": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-16T23:35:40Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "sig",
+   "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+   "language": "Rust",
+   "topics": [
+    "knowledge-base",
+    "majordomus",
+    "mcp",
+    "rhai",
+    "rust",
+    "webassembly"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-11T14:26:51Z",
+   "pushed_at": "2026-12-16T21:50:21Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/sig"
+   },
+   "site": "https://korczis.github.io/sig/",
+   "supervised": true,
+   "category": "ai",
+   "curated": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-16T21:47:03Z",
+   "archived": false,
+   "share": 0.87,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
+  },
+  {
+   "name": "sonic-playground",
+   "description": "Sonic Playground - Phoenix/Elixir music blog built on the Kita theme",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-11-12T00:48:36Z",
+   "pushed_at": "2026-12-16T21:43:06Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/sonic-playground"
+   },
+   "site": "https://korczis.github.io/sonic-playground/",
+   "supervised": true,
+   "category": "media",
+   "curated": true
+  },
+  {
+   "name": "maze-rs",
+   "description": "Maze for Programmers (Rust)",
+   "language": "Rust",
+   "topics": [],
+   "stars": 8,
+   "created_at": "2016-11-11T16:45:18Z",
+   "pushed_at": "2026-12-16T21:41:23Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/maze-rs",
+    "gitlab": "https://gitlab.com/korczis/maze-rs"
+   },
+   "site": "https://korczis.github.io/maze-rs/",
+   "supervised": false,
+   "category": "science",
    "curated": true
   },
   {

@@ -3,7 +3,7 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 6
+weight = 7
 updated = "2026-12-16T17:09:30Z"
 
 [taxonomies]
@@ -39,6 +39,6 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/waveglass).
 
-Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [Oscilla](@/work/oscilla.md) (2026), [maze](@/work/maze.md) (2016) and [algoglyph](@/work/algoglyph.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [Oscilla](@/work/oscilla.md) (2026), [maze](@/work/maze.md) (2016) and [maze-rs](@/work/maze-rs.md) (2016–2026).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

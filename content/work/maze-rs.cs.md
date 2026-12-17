@@ -3,7 +3,7 @@
 title = "maze-rs"
 description = "Bludiště pro programátory, v Rustu. Aktivní za posledních 12 měsíců; věda a vizualizace."
 template = "work.html"
-weight = 1
+weight = 3
 updated = "2026-12-16T21:29:35Z"
 
 [taxonomies]

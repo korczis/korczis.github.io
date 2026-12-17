@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/graph-flow) a [GitLab](https://gitlab.com/korczis/graph-flow).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [rustas](@/work/rustas.cs.md) (2018), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [waveglass](@/work/waveglass.cs.md) (2026) a [algoglyph](@/work/algoglyph.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [rustas](@/work/rustas.cs.md) (2018), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [waveglass](@/work/waveglass.cs.md) (2026) a [maze-rs](@/work/maze-rs.cs.md) (2016–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [jetel](@/work/jetel.cs.md) a [streamflow](@/work/streamflow.cs.md).
 

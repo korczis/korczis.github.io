@@ -147,9 +147,9 @@
    "name": "Rust",
    "url": "https://korczis.github.io/glossary/rust/",
    "keywords": [
+    "prismatic-majordomus",
     "sig",
-    "maze-rs",
-    "prismatic-majordomus"
+    "maze-rs"
    ]
   },
   {
@@ -713,6 +713,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-16T21:44:16Z"
+  "lastModified": "2026-12-17T03:56:02Z"
  }
 }

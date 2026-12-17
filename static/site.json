@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-16T21:36:11Z",
-  "index": "2026-12-16T21:44:16Z"
+  "snapshot": "2026-12-17T03:48:09Z",
+  "index": "2026-12-17T03:56:02Z"
  },
  "pages": [
   {
@@ -5854,13 +5854,13 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
+    "algoglyph",
+    "korczis.github.io",
     "maze-rs",
     "sonic-playground",
     "sig",
-    "algoglyph",
     "prismatic-majordomus",
     "waveglass",
-    "korczis.github.io",
     "crisis-map"
    ]
   },
@@ -15440,13 +15440,13 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
+    "algoglyph",
+    "korczis.github.io",
     "maze-rs",
     "sonic-playground",
     "sig",
-    "algoglyph",
     "prismatic-majordomus",
     "waveglass",
-    "korczis.github.io",
     "crisis-map"
    ]
   },
@@ -19956,24 +19956,24 @@
  ],
  "repositories": [
   {
-   "name": "sig",
-   "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "language": "Rust",
    "category": "ai",
-   "page": "https://korczis.github.io/work/sig/",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
    "pages": {
-    "en": "https://korczis.github.io/work/sig/",
-    "cs": "https://korczis.github.io/cs/work/sig/"
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
    },
-   "github": "https://github.com/korczis/sig",
+   "github": "https://github.com/korczis/prismatic-majordomus",
    "gitlab": null,
-   "site": "https://korczis.github.io/sig/",
-   "created": "2026-12-11T14:26:51Z",
-   "active": "2026-12-16T21:34:43Z",
-   "last_commit": "2026-12-16T20:13:58Z",
+   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-17T03:06:25Z",
+   "last_commit": "2026-12-16T18:52:55Z",
    "period": 12,
    "archive": false,
-   "stars": 0,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -19990,33 +19990,33 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-16T21:32:16Z",
-   "last_commit": "2026-12-16T19:21:00Z",
+   "active": "2026-12-16T23:35:40Z",
+   "last_commit": "2026-12-16T23:20:24Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
   },
   {
-   "name": "maze-rs",
-   "description": "Maze for Programmers (Rust)",
+   "name": "sig",
+   "description": "SIG: a receptionist that answers from the projects' own records, every fact with its file (Rust, wasm32 in the browser, Rhai intents, MCP, static JSON API)",
    "language": "Rust",
-   "category": "science",
-   "page": "https://korczis.github.io/work/maze-rs/",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/sig/",
    "pages": {
-    "en": "https://korczis.github.io/work/maze-rs/",
-    "cs": "https://korczis.github.io/cs/work/maze-rs/"
+    "en": "https://korczis.github.io/work/sig/",
+    "cs": "https://korczis.github.io/cs/work/sig/"
    },
-   "github": "https://github.com/korczis/maze-rs",
-   "gitlab": "https://gitlab.com/korczis/maze-rs",
-   "site": "https://korczis.github.io/maze-rs/",
-   "created": "2016-11-11T16:45:18Z",
-   "active": "2026-12-16T21:29:35Z",
-   "last_commit": "2026-12-16T21:29:35Z",
+   "github": "https://github.com/korczis/sig",
+   "gitlab": null,
+   "site": "https://korczis.github.io/sig/",
+   "created": "2026-12-11T14:26:51Z",
+   "active": "2026-12-16T21:50:21Z",
+   "last_commit": "2026-12-16T20:13:58Z",
    "period": 12,
    "archive": false,
-   "stars": 8,
-   "supervised": false
+   "stars": 0,
+   "supervised": true
   },
   {
    "name": "korczis.github.io",
@@ -20032,8 +20032,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-16T21:29:12Z",
-   "last_commit": "2026-12-16T13:38:15Z",
+   "active": "2026-12-16T21:47:03Z",
+   "last_commit": "2026-12-16T21:45:35Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -20053,7 +20053,7 @@
    "gitlab": null,
    "site": "https://korczis.github.io/sonic-playground/",
    "created": "2026-11-12T00:48:36Z",
-   "active": "2026-12-16T21:28:26Z",
+   "active": "2026-12-16T21:43:06Z",
    "last_commit": "2026-12-16T21:28:25Z",
    "period": 12,
    "archive": false,
@@ -20061,25 +20061,25 @@
    "supervised": true
   },
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "name": "maze-rs",
+   "description": "Maze for Programmers (Rust)",
    "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "category": "science",
+   "page": "https://korczis.github.io/work/maze-rs/",
    "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    "en": "https://korczis.github.io/work/maze-rs/",
+    "cs": "https://korczis.github.io/cs/work/maze-rs/"
    },
-   "github": "https://github.com/korczis/prismatic-majordomus",
-   "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-16T20:38:02Z",
-   "last_commit": "2026-12-16T18:52:55Z",
+   "github": "https://github.com/korczis/maze-rs",
+   "gitlab": "https://gitlab.com/korczis/maze-rs",
+   "site": "https://korczis.github.io/maze-rs/",
+   "created": "2016-11-11T16:45:18Z",
+   "active": "2026-12-16T21:41:23Z",
+   "last_commit": "2026-12-16T21:29:35Z",
    "period": 12,
    "archive": false,
-   "stars": 1,
-   "supervised": true
+   "stars": 8,
+   "supervised": false
   },
   {
    "name": "prismatic-boxer",
