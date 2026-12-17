@@ -18,13 +18,13 @@
    "by": "pngquant 3.0.3"
   },
   "case-financial-group": {
-   "svg": "6dd772c59911a348",
-   "png": "5ab7a8ef907d0a4a",
+   "svg": "03f284cf88b3e95b",
+   "png": "17aff8a3142a3c0f",
    "by": "pngquant 3.0.3"
   },
   "case-real-estate": {
-   "svg": "f606ad5a9342bad6",
-   "png": "75a7ecb1f361bd09",
+   "svg": "a51cdf8bcd99e47b",
+   "png": "fbff24eb95b8a00c",
    "by": "pngquant 3.0.3"
   },
   "cases": {
@@ -173,8 +173,8 @@
    "by": "pngquant 4.0.3"
   },
   "cs-glossary": {
-   "svg": "49f52c5c18672540",
-   "png": "5d185eb641a8b17d",
+   "svg": "737a1638519d9af8",
+   "png": "b0fcabbf5ac14d5b",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-absinthe": {
@@ -1047,11 +1047,6 @@
    "png": "d12392f197565476",
    "by": "pngquant 3.0.3"
   },
-  "cs-glossary-oban": {
-   "svg": "c0a1f1fb8886bd61",
-   "png": "65a36642de97ff69",
-   "by": "pngquant 3.0.3"
-  },
   "cs-glossary-objective-c": {
    "svg": "34faa16fcd5c254d",
    "png": "b42c20d8a8eab37f",
@@ -1240,6 +1235,11 @@
   "cs-glossary-rabbitmq": {
    "svg": "d8786606a395e0d9",
    "png": "90ce646ea2cdbf12",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-rand": {
+   "svg": "7869af2ac1360c57",
+   "png": "27180e1b4f4a3471",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-raspberry-pi": {
@@ -1547,6 +1547,11 @@
    "png": "b94803dad504fe22",
    "by": "pngquant 3.0.3"
   },
+  "cs-glossary-web-workers": {
+   "svg": "198caf5ae03803eb",
+   "png": "9e54a0142354dbf1",
+   "by": "pngquant 3.0.3"
+  },
   "cs-glossary-webassembly": {
    "svg": "f9045b7c7af3bafc",
    "png": "aa5cb6a459e43c1d",
@@ -1555,6 +1560,11 @@
   "cs-glossary-webgl": {
    "svg": "6ca34d3b760a0d4f",
    "png": "0c5e186618c39f6d",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-glossary-webmcp": {
+   "svg": "787d9e0c79353b35",
+   "png": "d3a9a679dc565073",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-webpack": {
@@ -2928,8 +2938,8 @@
    "by": "pngquant 3.0.3"
   },
   "glossary": {
-   "svg": "e20bd17eeea03ff2",
-   "png": "a3fe0f8fb0c36472",
+   "svg": "6086024637535aac",
+   "png": "a8f2709661690f95",
    "by": "pngquant 3.0.3"
   },
   "glossary-absinthe": {
@@ -3802,11 +3812,6 @@
    "png": "714ead48d25be98c",
    "by": "pngquant 3.0.3"
   },
-  "glossary-oban": {
-   "svg": "ef130d95b6711b4e",
-   "png": "cd79a1573a47e971",
-   "by": "pngquant 3.0.3"
-  },
   "glossary-objective-c": {
    "svg": "9659da6188e51d86",
    "png": "982a9f35ebb3a761",
@@ -3995,6 +4000,11 @@
   "glossary-rabbitmq": {
    "svg": "5dd1bb27a87826da",
    "png": "840f05ab930ff9df",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-rand": {
+   "svg": "a5ac8954ce0f7482",
+   "png": "b76a60e68d9a14be",
    "by": "pngquant 3.0.3"
   },
   "glossary-raspberry-pi": {
@@ -4302,6 +4312,11 @@
    "png": "30497b76fe5f4a76",
    "by": "pngquant 3.0.3"
   },
+  "glossary-web-workers": {
+   "svg": "fd2a693bde5ef0b8",
+   "png": "aab67f115fa4b798",
+   "by": "pngquant 3.0.3"
+  },
   "glossary-webassembly": {
    "svg": "44fb1a779766c01c",
    "png": "0e5dc1d73d09a5dc",
@@ -4310,6 +4325,11 @@
   "glossary-webgl": {
    "svg": "6eade2ca29b5b4a4",
    "png": "f034634bedf49a53",
+   "by": "pngquant 3.0.3"
+  },
+  "glossary-webmcp": {
+   "svg": "0602d937acf26e7f",
+   "png": "d7023f61796b51fd",
    "by": "pngquant 3.0.3"
   },
   "glossary-webpack": {

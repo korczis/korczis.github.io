@@ -16,8 +16,8 @@ kind = "language"
 definition = "A text language for diagrams (flowcharts, sequences, state machines) rendered from Markdown-like source."
 aliases = []
 reference = { title = "Mermaid documentation", url = "https://mermaid.js.org/intro/" }
-pages = ["blog/daily-bilingual-blog.md", "work/comtesse.md", "work/prismatic-majordomus.md"]
-related = ["commit", "json-schema", "open-source", "repository", "rust", "shell", "zola", "ai-agent"]
+pages = ["blog/daily-bilingual-blog.md", "work/algoglyph.md", "work/comtesse.md", "work/homenet-public.md", "work/prismatic-majordomus.md"]
+related = ["commit", "open-source", "repository", "apache-echarts", "flowbite-pro", "github-actions", "github-pages", "javascript"]
 og_title = "Mermaid: glossary"
 og_image = "og/glossary-mermaid.png"
 keywords = ["Mermaid", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Mermaid in 2 public repositories, from 2025 to 2026.
+I have written Mermaid in 4 public repositories, from 2025 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (1) and [Tools](@/projects/tools.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (1), [Science and visualisation](@/projects/science.md) (1), [Systems and infrastructure](@/projects/systems.md) (1) and [Tools](@/projects/tools.md) (1).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [comtesse](@/work/comtesse.md).
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [homenet](@/work/homenet-public.md): DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.
 
-1 of these projects runs as a live site.
+3 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Mermaid: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Mermaid to the repositories and to the other languages and technologies they use together.

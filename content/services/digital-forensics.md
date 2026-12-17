@@ -14,7 +14,7 @@ icon = "lock"
 og_title = "Digital forensics and evidence preservation"
 og_image = "og/service-digital-forensics.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "lean", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "javascript", "html", "github-pages", "playwright", "python", "shell", "tailwind-css", "github-actions", "rust", "alpine-js"]
+terms = ["service", "elixir", "postgresql", "lean", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "javascript", "html", "playwright", "github-pages", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions", "python", "shell"]
 keywords = ["Digital forensics and evidence preservation", "Web and media forensics", "Chain of custody", "Infrastructure OSINT", "Audit trail", "Narrative and reputation analysis", "Source reliability", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [Web and media forensics](@/skills/media-forensics.md)
 
 It is built with [Elixir](@/glossary/elixir.md), [PostgreSQL](@/glossary/postgresql.md) and [Lean](@/glossary/lean.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [GitHub Pages](@/glossary/github-pages.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [GitHub Actions](@/glossary/github-actions.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Playwright](@/glossary/playwright.md), [GitHub Pages](@/glossary/github-pages.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md) and [GitHub Actions](@/glossary/github-actions.md).
 
 12 public repositories show its skills (12 by their own words).
 

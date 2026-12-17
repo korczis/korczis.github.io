@@ -17,8 +17,18 @@ og_description = "znojemska-trzni-ochrana: Inženýrství AI, JavaScript, HTML a
 og_image = "og/cs-work-znojemska-trzni-ochrana.png"
 schema = "project"
 keywords = ["znojemska-trzni-ochrana", "Inženýrství AI", "JavaScript", "HTML", "CSS", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "html", "css", "shell", "just", "ai-agent", "github-pages", "repository", "commit", "open-source"]
-related_work = []
+terms = ["javascript", "html", "css", "shell", "just", "zola", "nodejs", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "mcp", "openapi", "playwright", "axe-core", "prettier", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "prismatic-majordomus"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -38,5 +48,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/znojemska-trzni-ochrana).
 
 Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [SIG](@/work/sig.cs.md) (2026), [llm](@/work/llm.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

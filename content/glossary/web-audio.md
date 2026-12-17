@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The browser API for generating, processing and analysing sound in real time."
 aliases = ["Web Audio API"]
 reference = { title = "MDN Web Docs: Web Audio API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" }
-pages = ["projects/science.md", "services/interactive-data-products.md", "work/oscilla.md", "work/sonic-playground.md"]
-related = ["data-visualisation", "flowbite-pro", "javascript", "p5-js", "alpine-js", "apache-echarts", "elixir", "html"]
+pages = ["projects/science.md", "services/interactive-data-products.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/sonic-playground.md", "work/waveglass.md"]
+related = ["data-visualisation", "flowbite-pro", "javascript", "alpine-js", "apache-echarts", "github-actions", "html", "p5-js"]
 og_title = "Web Audio: glossary"
 og_image = "og/glossary-web-audio.png"
 keywords = ["Web Audio", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Web Audio is part of 2 of my public repositories, from 2026 to 2026.
+Web Audio is part of 4 of my public repositories, from 2026 to 2026.
 
-What it was for: [Media and art](@/projects/media.md) (1) and [Science and visualisation](@/projects/science.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (3) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
+Most recently: [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme.
 
-2 of these projects run as live sites.
+4 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Web Audio: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Web Audio to the repositories and to the other languages and technologies they use together.

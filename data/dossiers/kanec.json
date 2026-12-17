@@ -4,12 +4,13 @@
   "sources": {
     "github": "https://github.com/korczis/kanec",
     "gitlab": "https://gitlab.com/korczis/kanec",
-    "commit": "7b96f4c4246ef0885055102a4b6bb2a1a8d5e18a",
-    "read_at": "2026-11-18",
+    "commit": "bf46d10cf1837bb4855fcac4075679d0b62050a2",
+    "read_at": "2026-12-17",
     "read": [
       "README.md",
       "mix.exs",
-      "tree"
+      "tree",
+      "compare 7b96f4c...bf46d10 (assets/package-lock.json only)"
     ]
   },
   "provenance": "inferred",

@@ -11,14 +11,24 @@ tags = ["Věda a vizualizace", "TypeScript", "JavaScript", "Rust"]
 
 [extra]
 repo = "prismatic-boxer"
-seo_title = "Prismatic BoxER: Věda a vizualizace, TypeScript, 2026 · Tomáš Korčák"
+seo_title = "Prismatic BoxER: Věda a vizualizace, 2026 · Tomáš Korčák"
 og_title = "Prismatic BoxER: Zapni kameru: kliky, točení rukama a údery se spočítají a zdiagnostikují"
 og_description = "Prismatic BoxER: Věda a vizualizace, TypeScript, JavaScript a Rust, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-prismatic-boxer.png"
 schema = "project"
 keywords = ["Prismatic BoxER", "prismatic-boxer", "Věda a vizualizace", "TypeScript", "JavaScript", "Rust", "boxing", "fitness", "github-pages", "mediapipe", "pose-estimation", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["typescript", "javascript", "rust", "rhai", "html", "css", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
-related_work = []
+terms = ["typescript", "javascript", "rust", "rhai", "html", "css", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "vite", "tailwind-css", "three-js", "web-audio", "vitest", "playwright", "axe-core", "openapi", "mcp", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -40,5 +50,9 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-boxer).
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [waveglass](@/work/waveglass.cs.md) (2026), [Oscilla](@/work/oscilla.cs.md) (2026) a [maze-rs](@/work/maze-rs.cs.md) (2016–2026).
+
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [Prismatic site](@/work/prismatic-site.cs.md).
+
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [Prismatic site](@/work/prismatic-site.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Init systém a správce služeb většiny linuxových distribucí: jednotky, závislosti, časovače, logování (journald)."
 aliases = []
 reference = { title = "systemd", url = "https://systemd.io/" }
-pages = ["work/microcrawler.cs.md", "work/zlown.cs.md"]
-related = ["commit", "open-source", "repository", "shell", "audit-trail", "coreos", "data-integration", "decision-support-system"]
+pages = ["work/microcrawler.cs.md", "work/waveglass.cs.md", "work/zlown.cs.md"]
+related = ["commit", "open-source", "repository", "shell", "alpine-js", "apache-echarts", "audit-trail", "axe-core"]
 og_title = "systemd: slovník"
 og_image = "og/cs-glossary-systemd.png"
 keywords = ["systemd", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-systemd je součástí 2 mých veřejných repozitářů, od roku 2016 do 2025.
+systemd je součástí 3 mých veřejných repozitářů, od roku 2016 do 2026.
 
-K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
+K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1), [Věda a vizualizace](@/projects/science.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [microcrawler](@/work/microcrawler.cs.md); [zlown](@/work/zlown.cs.md).
+Naposledy: [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [microcrawler](@/work/microcrawler.cs.md); [zlown](@/work/zlown.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak systemd používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje systemd s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

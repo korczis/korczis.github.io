@@ -11,14 +11,14 @@ tags = ["Tools", "Ruby"]
 
 [extra]
 repo = "ares"
-seo_title = "ares: Simple (AMQP Based) Monitoring framework, 2012 · Tomas Korcak"
+seo_title = "ares: Tools in Ruby, 2012 · Tomas Korcak"
 og_title = "ares: Simple (AMQP Based) Monitoring framework (2012)"
 og_description = "ares: Tools in Ruby, 2012, archive. Source on GitHub and GitLab."
 og_image = "og/work-ares.png"
 schema = "project"
 keywords = ["ares", "Tools", "Ruby", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["ruby", "rabbitmq", "mongodb", "open-source", "repository", "commit"]
-related_work = ["ares-api", "craftsmen", "data-atlas", "dispatcher", "job-processor", "microcrawler-crawler-firmy-cz", "sig"]
+related_work = ["ares-api", "craftsmen", "data-atlas", "dispatcher", "job-processor", "microcrawler-crawler-firmy-cz"]
 
 [[extra.viz]]
 id = "architecture"
@@ -49,6 +49,6 @@ Related work in [Tools](@/projects/tools.md): [codecademy](@/work/codecademy.md)
 
 Its dossier, inferred from its files, relates it to [dispatcher](@/work/dispatcher.md) and [job-processor](@/work/job-processor.md).
 
-The dossiers of [ares-api](@/work/ares-api.md), [craftsmen](@/work/craftsmen.md), [Data Atlas](@/work/data-atlas.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) and [SIG](@/work/sig.md) name it as related.
+The dossiers of [ares-api](@/work/ares-api.md), [craftsmen](@/work/craftsmen.md), [Data Atlas](@/work/data-atlas.md) and [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 2 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

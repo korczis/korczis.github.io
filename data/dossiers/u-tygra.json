@@ -4,19 +4,13 @@
   "sources": {
     "github": "https://github.com/korczis/u-tygra",
     "gitlab": "https://gitlab.com/korczis/u-tygra",
-    "commit": "72b23c71d7131d39966ee64b35bcef2bf81fb959",
-    "read_at": "2026-12-02",
+    "commit": "059a1a5ce07c4ec699f1db7e51db742440910330",
+    "read_at": "2026-12-17",
     "read": [
-      "README.md",
-      "top-level tree",
+      "commit history since 72b23c71d7131d39966ee64b35bcef2bf81fb959",
       "package.json",
-      "firestore.rules",
-      ".github/workflows/pages.yml",
-      "content/",
-      "content/glosar/",
-      "templates/",
-      "static/js/",
-      "tests/"
+      "tests/production/production.spec.ts",
+      ".ai/repo/rules/vendor/fleet/MANIFEST"
     ]
   },
   "provenance": "inferred",

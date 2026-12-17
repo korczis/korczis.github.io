@@ -4,17 +4,14 @@
   "sources": {
     "github": "https://github.com/korczis/oscilla",
     "gitlab": null,
-    "commit": "5858f42c64dc0f9e465b9e856c560625059b19a0",
-    "read_at": "2026-12-02",
+    "commit": "bb9d275a81a4cb8ca30c7101624db715df0e995f",
+    "read_at": "2026-12-17",
     "read": [
+      "compare 5858f42...bb9d275",
       "README.md",
       "package.json",
-      "top-level tree",
-      "src/js/",
-      "src/js/core/output-bus.js",
-      "docs/CLAIMS.yaml",
-      "scripts/landing.mjs",
-      ".github/workflows/"
+      "src/",
+      "top-level tree"
     ]
   },
   "provenance": "inferred",
@@ -86,7 +83,8 @@
     "algoglyph",
     "sonic-playground",
     "korczis.github.io",
-    "prismatic-majordomus"
+    "prismatic-majordomus",
+    "waveglass"
   ],
   "confidence": "high"
 }

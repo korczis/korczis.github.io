@@ -11,7 +11,7 @@ tags = ["Systémy a infrastruktura", "Shell"]
 
 [extra]
 repo = "server-archlinux"
-seo_title = "server-archlinux: Systémy a infrastruktura, Shell, 2019 · Tomáš Korčák"
+seo_title = "server-archlinux: Systémy a infrastruktura, 2019 · Tomáš Korčák"
 og_title = "server-archlinux: Systémy a infrastruktura, Shell (2019)"
 og_description = "server-archlinux: Systémy a infrastruktura, Shell, 2019, archiv. Zdrojový kód: GitHub a GitLab."
 og_image = "og/cs-work-server-archlinux.png"

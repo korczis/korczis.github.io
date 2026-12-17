@@ -13,7 +13,7 @@ skill = "registry-intelligence"
 og_title = "Registry intelligence: skills"
 og_image = "og/skill-registry-intelligence.png"
 schema = "skill"
-terms = ["skill", "public-registry", "css", "ecto", "elixir", "flowbite-pro", "html", "javascript", "leaflet", "mcp", "nominatim", "openapi"]
+terms = ["skill", "public-registry", "alpine-js", "axe-core", "css", "ecto", "elixir", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
 keywords = ["Registry intelligence", "Corporate and counterparty due diligence", "Digital investigation and OSINT dossiers", "Insolvency, litigation and register change monitoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Public registry](@/glossary/public-registry.md).
 
 Services that draw on it: [Corporate and counterparty due diligence](@/services/due-diligence.md), [Digital investigation and OSINT dossiers](@/services/digital-investigation.md) and [Insolvency, litigation and register change monitoring](@/services/continuous-monitoring.md).
 
-Practised with: [CSS](@/glossary/css.md), [Ecto](@/glossary/ecto.md), [Elixir](@/glossary/elixir.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Leaflet](@/glossary/leaflet.md) and [MCP](@/glossary/mcp.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [axe-core](@/glossary/axe-core.md), [CSS](@/glossary/css.md), [Ecto](@/glossary/ecto.md), [Elixir](@/glossary/elixir.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md) and [GitHub Pages](@/glossary/github-pages.md).
 
 Public work whose own words show it: [crisis-map](https://github.com/korczis/crisis-map).
 

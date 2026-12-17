@@ -4,20 +4,14 @@
   "sources": {
     "github": "https://github.com/korczis/prismatic-site",
     "gitlab": null,
-    "commit": "31fe0e4171bd521822721e95add2f914183c2ba9",
-    "read_at": "2026-12-02",
+    "commit": "e1af50f9a2653cf9afd0056f8a2804b75ccc3ca0",
+    "read_at": "2026-12-17",
     "read": [
-      "README.md",
+      "compare 31fe0e4...e1af50f",
       "top-level tree",
-      "package.json",
       "zola.toml",
-      "data/gates.toml",
-      "scripts/mine.mjs",
-      "scripts/lib/guard.mjs",
-      ".github/workflows/pages.yml",
-      ".github/workflows/refresh.yml",
-      "static/js/viz/",
-      "content/"
+      ".github/workflows/",
+      "data/"
     ]
   },
   "provenance": "inferred",
@@ -86,7 +80,8 @@
     "prismatic-majordomus",
     "prismatic",
     "korczis.github.io",
-    "osint-case-ratcliffe-moscow-2026"
+    "osint-case-ratcliffe-moscow-2026",
+    "prismatic-boxer"
   ],
   "confidence": "high"
 }

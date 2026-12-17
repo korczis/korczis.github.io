@@ -16,7 +16,7 @@ kind = "technology"
 definition = "A front-end build tool with a dev server on native ES modules and production bundles from Rollup."
 aliases = []
 reference = { title = "Vite guide", url = "https://vite.dev/guide/" }
-pages = ["work/algoglyph.md"]
+pages = ["work/algoglyph.md", "work/prismatic-boxer.md"]
 related = ["alpine-js", "apache-echarts", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "Vite: glossary"
 og_image = "og/glossary-vite.png"
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Vite is part of 1 of my public repositories, from 2026 to 2026.
+Vite is part of 2 of my public repositories, from 2026 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (2).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.
 
-1 of these projects runs as a live site.
+2 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Vite: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Vite to the repositories and to the other languages and technologies they use together.

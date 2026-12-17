@@ -11,7 +11,7 @@ tags = ["Systems and infrastructure", "Ruby"]
 
 [extra]
 repo = "cluster"
-seo_title = "cluster: Run your own CoreOS/Kubernetes cluster, 2017 · Tomas Korcak"
+seo_title = "cluster: Systems and infrastructure in Ruby, 2017 · Tomas Korcak"
 og_title = "cluster: Run your own CoreOS/Kubernetes cluster (2017)"
 og_description = "cluster: Systems and infrastructure in Ruby, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-cluster.png"

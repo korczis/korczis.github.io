@@ -1,0 +1,104 @@
+{
+  "schema": "korczis-hub-dossier/v1",
+  "repo": "waveglass",
+  "sources": {
+    "github": "https://github.com/korczis/waveglass",
+    "gitlab": null,
+    "commit": "ba8055ceb58ba04ec42583152472c502c7e03021",
+    "read_at": "2026-12-17",
+    "read": [
+      "README.md",
+      "package.json",
+      "native/Cargo.toml",
+      "top-level tree",
+      "server/",
+      "src/",
+      "scripts/",
+      ".github/workflows/ci.yml",
+      "GitHub repository metadata"
+    ]
+  },
+  "provenance": "inferred",
+  "kind": "app",
+  "summary": {
+    "en": "Waveglass is a software-defined radio in the browser: a live spectrum, a waterfall and a receiver for wideband FM with stereo and RDS, narrowband FM and AM. One small Python process serves a HackRF or any SoapySDR device to every browser, script and agent on the network over HTTP and MCP; the public page runs the same receiver as WebAssembly against a seeded simulator, or drives a HackRF plugged into the computer over WebUSB. It is receive only.",
+    "cs": "Waveglass je softwarově definované rádio v prohlížeči: živé spektrum, vodopád a přijímač pro širokopásmové FM se sterem a RDS, úzkopásmové FM a AM. Jeden malý proces v Pythonu zpřístupní HackRF nebo libovolné zařízení SoapySDR každému prohlížeči, skriptu i agentovi v síti přes HTTP a MCP; veřejná stránka spouští tentýž přijímač jako WebAssembly nad simulátorem se semínkem, nebo přes WebUSB ovládá HackRF připojený k počítači. Pouze přijímá."
+  },
+  "problem": {
+    "en": "A radio dongle usually belongs to one desktop program on one machine, so a second listener, a script or an AI agent cannot tune the same receiver, and a demo of the signal chain needs hardware nobody visiting a web page has.",
+    "cs": "Rádiový přijímač obvykle patří jednomu desktopovému programu na jednom stroji, takže druhý posluchač, skript ani AI agent nemůže ladit tentýž přijímač, a ukázka signálového řetězce potřebuje hardware, který návštěvník webové stránky nemá."
+  },
+  "solution": {
+    "en": "A Python server opens the device when the first viewer arrives and releases it after the last one leaves, streams FFT frames over Server-Sent Events, 48 kHz stereo PCM and the listened channel as 16-bit IQ, and describes its API in OpenAPI. The DSP is algoglyph's Rust kernels, pinned by revision and built twice: a native library the server loads through ctypes and a wasm module the page runs in a Web Worker, so the receiver can run in the server or in the browser. An MCP server over stdio and WebMCP in the page expose the same tools, and the landing, every entity page and an existence matrix are derived from the repository and gated in CI before Pages deploys and production is verified.",
+    "cs": "Server v Pythonu otevře zařízení s prvním divákem a uvolní ho po odchodu posledního, streamuje snímky FFT přes Server-Sent Events, stereo PCM 48 kHz i poslouchaný kanál jako 16bitové IQ a své API popisuje v OpenAPI. DSP tvoří Rust kernely z algoglyphu, připnuté na revizi a sestavené dvakrát: jako nativní knihovna, kterou server načte přes ctypes, a jako wasm modul, který stránka pouští ve Web Workeru, takže přijímač může běžet na serveru i v prohlížeči. Stejné nástroje nabízí MCP server přes stdio i WebMCP ve stránce a landing, stránka každé entity i matice existence se odvozují z repozitáře a CI je hlídá dřív, než se nasadí Pages a ověří produkce."
+  },
+  "highlights": [
+    {
+      "en": "WFM receiver with a 19 kHz pilot PLL, stereo mixed in only as far as the audio SNR allows, RDS decoding with burst-error correction, and a high blend that cuts treble on weak stations.",
+      "cs": "Přijímač WFM s PLL na pilotu 19 kHz, sterem přimíchaným jen do míry, kterou dovolí SNR zvuku, dekódováním RDS s opravou shlukových chyb a high blendem, který slabým stanicím ořízne výšky."
+    },
+    {
+      "en": "One DSP implementation behind a C ABI, built as a native library for the server and as WebAssembly for the page.",
+      "cs": "Jedna implementace DSP za C ABI, sestavená jako nativní knihovna pro server a jako WebAssembly pro stránku."
+    },
+    {
+      "en": "The public demo has no recording: a transmitter in a Web Worker puts invented stations on the air as IQ and the same receiver demodulates them.",
+      "cs": "Veřejná ukázka nepouští nahrávku: vysílač ve Web Workeru vysílá vymyšlené stanice jako IQ a stejný přijímač je demoduluje."
+    },
+    {
+      "en": "A HackRF One on the visitor's computer is driven from the page over WebUSB with libhackrf's own vendor requests, receive only.",
+      "cs": "HackRF One na počítači návštěvníka se ovládá přímo ze stránky přes WebUSB vlastními vendor requesty libhackrf, pouze pro příjem."
+    },
+    {
+      "en": "HTTP API with OpenAPI, a stdio MCP server and WebMCP tools share one definition file, so agents tune, read RDS and listen.",
+      "cs": "HTTP API s OpenAPI, stdio MCP server a nástroje WebMCP sdílejí jeden definiční soubor, takže agenti ladí, čtou RDS a poslouchají."
+    },
+    {
+      "en": "Every station, band, mode, DSP stage, feature, MCP tool and API operation has its own derived page, and the landing's existence matrix is gated against a shrink-only baseline.",
+      "cs": "Každá stanice, pásmo, režim, stupeň DSP, funkce, MCP nástroj i operace API má vlastní odvozenou stránku a matice existence na landingu je hlídaná proti baseline, která se smí jen zmenšovat."
+    },
+    {
+      "en": "A coverage gate refuses any changed line that the unit, browser and Worker tests did not run.",
+      "cs": "Brána pokrytí odmítne každý změněný řádek, který nespustily unit testy, testy v prohlížeči ani ve Workeru."
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "Python",
+    "NumPy",
+    "SciPy",
+    "SoapySDR",
+    "HackRF",
+    "Rust",
+    "WebAssembly",
+    "Web Audio API",
+    "Web Workers",
+    "WebUSB",
+    "Server-Sent Events",
+    "MCP",
+    "WebMCP",
+    "OpenAPI",
+    "Apache ECharts",
+    "Tailwind CSS",
+    "Flowbite",
+    "Alpine.js",
+    "Playwright",
+    "axe-core",
+    "systemd",
+    "GitHub Actions",
+    "GitHub Pages"
+  ],
+  "architecture": {
+    "mermaid": "flowchart LR\n  Dev[HackRF or SoapySDR device] --> Radio[Radio worker]\n  Radio --> Stream[Spectrum frames over SSE]\n  Radio --> Demod[Receiver in the server]\n  Radio --> Iq[Channel as IQ]\n  Demod --> Audio[48 kHz audio]\n  Iq --> Worker[Receiver as wasm in a Worker]\n  Usb[HackRF over WebUSB] --> Worker\n  Stream --> Page[Browser page]\n  Audio --> Page\n  Worker --> Page\n  Mcp[MCP and WebMCP tools] --> Radio",
+    "caption": {
+      "en": "One radio serves every client; the same receiver runs in the server or, fed by IQ or WebUSB, in a Web Worker of the page.",
+      "cs": "Jedno rádio obsluhuje všechny klienty; tentýž přijímač běží na serveru, nebo ve Web Workeru stránky, kam IQ přichází ze serveru či přes WebUSB."
+    }
+  },
+  "related": [
+    "algoglyph",
+    "oscilla",
+    "prismatic-majordomus"
+  ],
+  "confidence": "high"
+}

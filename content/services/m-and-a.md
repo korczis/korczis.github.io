@@ -14,7 +14,7 @@ icon = "briefcase"
 og_title = "M&A pre-deal screening and analysis"
 og_image = "og/service-m-and-a.png"
 schema = "service"
-terms = ["service", "elixir", "phoenix", "postgresql", "monte-carlo-simulation", "mergers-and-acquisitions", "due-diligence", "financial-statement-analysis", "beneficial-ownership", "market-intelligence", "contestability", "risk-assessment", "virtual-data-room", "decision-support-system", "html", "javascript", "flowbite-pro", "python", "playwright", "alpine-js", "dockerfile", "fastapi", "github-actions", "majordomus"]
+terms = ["service", "elixir", "phoenix", "postgresql", "monte-carlo-simulation", "mergers-and-acquisitions", "due-diligence", "financial-statement-analysis", "beneficial-ownership", "market-intelligence", "contestability", "risk-assessment", "virtual-data-room", "decision-support-system", "html", "javascript", "flowbite-pro", "playwright", "python", "alpine-js", "github-actions", "dockerfile", "fastapi", "tailwind-css"]
 keywords = ["M&A pre-deal screening and analysis", "M&A screening", "Due diligence", "Financial statement analysis", "Ownership and link analysis", "Market intelligence", "Contestable decisions", "Risk scoring", "Data room", "Decision support", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [M&A screening](@/skills/m-and-a-screening.md), [Due d
 
 It is built with [Elixir](@/glossary/elixir.md), [Phoenix](@/glossary/phoenix.md), [PostgreSQL](@/glossary/postgresql.md) and [Monte Carlo simulation](@/glossary/monte-carlo-simulation.md).
 
-The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Python](@/glossary/python.md), [Playwright](@/glossary/playwright.md), [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md) and [FastAPI](@/glossary/fastapi.md).
+The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md) and [Dockerfile](@/glossary/dockerfile.md).
 
 6 public repositories show its skills (6 by their own words).
 

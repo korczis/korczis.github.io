@@ -11,13 +11,13 @@ tags = ["Media and art", "JavaScript", "Python", "HTML"]
 
 [extra]
 repo = "sonic-playground"
-seo_title = "Sonic Playground: Media and art in JavaScript, 2026 · Tomas Korcak"
+seo_title = "Sonic Playground: Media and art, 2026 · Tomas Korcak"
 og_title = "Sonic Playground: Music that moves you, not algorithmic noise"
 og_description = "Sonic Playground: Media and art in JavaScript, Python and HTML, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
 og_image = "og/work-sonic-playground.png"
 schema = "project"
 keywords = ["Sonic Playground", "sonic-playground", "Media and art", "JavaScript", "Python", "HTML", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "python", "html", "shell", "css", "elixir", "zola", "typescript", "tailwind-css", "flowbite-pro", "p5-js", "three-js", "apache-echarts", "web-audio", "json-schema", "json-ld", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["javascript", "python", "html", "shell", "css", "elixir", "zola", "typescript", "tailwind-css", "flowbite-pro", "p5-js", "three-js", "webgl", "apache-echarts", "web-audio", "json-schema", "json-ld", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "catharsis-as-a-service", "dj-schnapps", "kompendium-epistemicke-anihilace", "korczis.github.io", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-majordomus", "talkie"]
 
 [[extra.viz]]

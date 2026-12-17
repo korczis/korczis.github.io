@@ -17,7 +17,7 @@ definition = "Nástroje příkazové řádky a knihovny pro nahrávání, převo
 aliases = ["ffmpeg"]
 reference = { title = "FFmpeg documentation", url = "https://ffmpeg.org/documentation.html" }
 pages = ["work/majordomus-reel.cs.md"]
-related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "flowbite-pro", "github-pages", "html"]
+related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "FFmpeg: slovník"
 og_image = "og/cs-glossary-ffmpeg.png"
 keywords = ["FFmpeg", "Technologie", "Slovník", "Tomáš Korčák"]

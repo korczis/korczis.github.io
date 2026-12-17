@@ -17,7 +17,7 @@ definition = "GitHub's REST and GraphQL APIs for repositories, issues, pull requ
 aliases = []
 reference = { title = "GitHub REST API documentation", url = "https://docs.github.com/en/rest" }
 pages = ["work/gists-search.md", "work/github-extractor.md"]
-related = ["commit", "javascript", "open-source", "repository", "gis", "github-pages", "html", "just"]
+related = ["commit", "javascript", "open-source", "repository", "gis", "github-actions", "github-pages", "html"]
 og_title = "GitHub API: glossary"
 og_image = "og/glossary-github-api.png"
 keywords = ["GitHub API", "Technology", "Glossary", "Tomas Korcak"]

@@ -11,7 +11,7 @@ tags = ["Systems and infrastructure", "Shell"]
 
 [extra]
 repo = "docker-dstk"
-seo_title = "docker-dstk: Systems and infrastructure in Shell, 2015 · Tomas Korcak"
+seo_title = "docker-dstk: Systems and infrastructure, 2015 · Tomas Korcak"
 og_title = "docker-dstk: Dockerized http://www.datasciencetoolkit.org (2015)"
 og_description = "docker-dstk: Systems and infrastructure in Shell, 2015, archive. Source on GitHub and GitLab. 5 stars."
 og_image = "og/work-docker-dstk.png"

@@ -14,7 +14,7 @@ icon = "clock"
 og_title = "Monitoring insolvencí, sporů a změn v rejstřících"
 og_image = "og/cs-service-continuous-monitoring.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "phoenix", "postgresql", "insolvency", "change-detection", "public-registry", "record-linkage", "orchestration", "risk-assessment", "javascript", "html", "flowbite-pro", "alpine-js", "github-actions", "tailwind-css", "claude-api", "dockerfile", "fastapi", "majordomus"]
+terms = ["service", "elixir", "broadway", "phoenix", "postgresql", "insolvency", "change-detection", "public-registry", "record-linkage", "orchestration", "risk-assessment", "javascript", "html", "alpine-js", "flowbite-pro", "github-actions", "playwright", "claude-api", "dockerfile", "fastapi", "majordomus"]
 keywords = ["Monitoring insolvencí, sporů a změn v rejstřících", "Sledování insolvencí", "Průběžný monitoring", "Rejstříkové zpravodajství", "Ztotožnění subjektů", "Orchestrace", "Hodnocení rizik", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ Zdroje pravidelně sbírat znovu, otiskovat obsah, každou změnu klasifikovat a
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Broadway](@/glossary/broadway.cs.md), [Phoenix](@/glossary/phoenix.cs.md) a [PostgreSQL](@/glossary/postgresql.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Claude API](@/glossary/claude-api.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Playwright](@/glossary/playwright.cs.md), [Claude API](@/glossary/claude-api.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
 
 Její dovednosti dokládá 6 veřejných repozitářů (6 vlastními slovy).
 

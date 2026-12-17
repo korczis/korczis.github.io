@@ -11,7 +11,7 @@ tags = ["Data and GIS", "JavaScript", "CSS", "Shell"]
 
 [extra]
 repo = "microcrawler-couchapp"
-seo_title = "microcrawler-couchapp: Data and GIS in JavaScript, 2014 · Tomas Korcak"
+seo_title = "microcrawler-couchapp: Data and GIS, 2014 · Tomas Korcak"
 og_title = "microcrawler-couchapp: Microcrawler Web UI for browsing results (couchapp)  (2014)"
 og_description = "microcrawler-couchapp: Data and GIS in JavaScript, CSS and Shell, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-microcrawler-couchapp.png"

@@ -11,7 +11,7 @@ tags = ["Systems and infrastructure", "Ruby"]
 
 [extra]
 repo = "apollon"
-seo_title = "apollon: Systems and infrastructure in Ruby, 2014–2015 · Tomas Korcak"
+seo_title = "apollon: Systems and infrastructure, 2014–2015 · Tomas Korcak"
 og_title = "apollon: Your own personal cluster built on top of the cloud (2014–2015)"
 og_description = "apollon: Systems and infrastructure in Ruby, 2014–2015, archive. Source on GitHub and GitLab. 4 stars. Live site."
 og_image = "og/work-apollon.png"

@@ -11,7 +11,7 @@ tags = ["Věda a vizualizace", "Elixir"]
 
 [extra]
 repo = "distance-calculator"
-seo_title = "distance-calculator: Věda a vizualizace, Elixir, 2024 · Tomáš Korčák"
+seo_title = "distance-calculator: Věda a vizualizace, 2024 · Tomáš Korčák"
 og_title = "distance-calculator: Věda a vizualizace, Elixir"
 og_description = "distance-calculator: Věda a vizualizace, Elixir, 2024, aktivní za posledních 48 měsíců. Zdrojový kód: GitLab."
 og_image = "og/cs-work-distance-calculator.png"

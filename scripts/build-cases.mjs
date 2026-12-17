@@ -69,12 +69,16 @@ const termIdsOf = (e) => uniq([
   ...capsOf(e).map((k) => rules.capabilities[k]?.term),
   ...e.technologies.map((name) => g.byName.get(String(name).toLowerCase())),
 ]).filter((id) => g.byId.has(id));
-// The sector and its two strongest capabilities, or the strongest alone when that is too long.
+// The sector and its two strongest capabilities, or the strongest alone when that is too long, or
+// with the sector's short name (short, short_cs in data/experience-rules.toml) when even that is;
+// check-seo refuses a title that is still too long.
 const titleOf = (e, lang) => {
-  const of = (n) => t('derive_case_title', lang, { sector: sectorName(e.sector, lang), skills: listing(capsOf(e).slice(0, n).map((k, i) => (i ? lc(capName(k, lang)) : capName(k, lang))), lang) });
+  const of = (n, sector = sectorName(e.sector, lang)) => t('derive_case_title', lang, { sector, skills: listing(capsOf(e).slice(0, n).map((k, i) => (i ? lc(capName(k, lang)) : capName(k, lang))), lang) });
   // The page title also carries " · <author>" in <title> (templates/partials/seo.html).
   const max = Math.min(TITLE_MAX, LIMITS.title.max - me.nameIn(lang).length - 3);
-  return of(2).length <= max ? of(2) : of(1);
+  const short = local(rules.sectors?.[e.sector], 'short', lang);
+  const tries = [of(2), of(1), short && of(1, short)].filter(Boolean);
+  return tries.find((title) => title.length <= max) ?? tries.at(-1);
 };
 const describe = (e, lang) => clip(t('derive_case_description', lang, {
   sector: lc(sectorName(e.sector, lang)),

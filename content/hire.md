@@ -7,7 +7,7 @@ path = "hire"
 [extra]
 article_title = "What a hire buys"
 terms = ["ai-agent", "majordomus", "mcp", "elixir", "rust", "postgresql", "osint", "due-diligence", "mergers-and-acquisitions", "open-source"]
-seo_title = "Tomas Korcak · Staff engineer, AI agents, MCP · Remote, available now"
+seo_title = "Tomas Korcak · Staff engineer, AI agents · Remote, available now"
 og_title = "Available now: Tomas Korcak, staff engineer for AI agent infrastructure."
 og_description = "Remote, full-time or contract: AI agent infrastructure, MCP, Elixir and Rust backends, technical due diligence. Every claim linked to its evidence."
 og_image = "og/hire.png"

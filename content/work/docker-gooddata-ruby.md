@@ -11,7 +11,7 @@ tags = ["Data and GIS", "Ruby", "Shell"]
 
 [extra]
 repo = "docker-gooddata-ruby"
-seo_title = "docker-gooddata-ruby: Dockerized GoodData Ruby, 2015 · Tomas Korcak"
+seo_title = "docker-gooddata-ruby: Data and GIS in Ruby, 2015 · Tomas Korcak"
 og_title = "docker-gooddata-ruby: Dockerized GoodData Ruby (2015)"
 og_description = "docker-gooddata-ruby: Data and GIS in Ruby and Shell, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-docker-gooddata-ruby.png"

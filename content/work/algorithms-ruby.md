@@ -11,7 +11,7 @@ tags = ["Science and visualisation", "Ruby", "Shell"]
 
 [extra]
 repo = "algorithms-ruby"
-seo_title = "algorithms-ruby: Fundamental algorithms in ruby, 2015 · Tomas Korcak"
+seo_title = "algorithms-ruby: Science and visualisation, 2015 · Tomas Korcak"
 og_title = "algorithms-ruby: Fundamental algorithms in ruby (2015)"
 og_description = "algorithms-ruby: Science and visualisation in C++, Ruby and Shell, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-algorithms-ruby.png"

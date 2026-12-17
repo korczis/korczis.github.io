@@ -17,8 +17,18 @@ og_description = "znojemska-trzni-ochrana: AI engineering in JavaScript, HTML an
 og_image = "og/work-znojemska-trzni-ochrana.png"
 schema = "project"
 keywords = ["znojemska-trzni-ochrana", "AI engineering", "JavaScript", "HTML", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "html", "css", "shell", "just", "ai-agent", "github-pages", "repository", "commit", "open-source"]
-related_work = []
+terms = ["javascript", "html", "css", "shell", "just", "zola", "nodejs", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "mcp", "openapi", "playwright", "axe-core", "prettier", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "prismatic-majordomus"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -38,5 +48,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/znojemska-trzni-ochrana).
 
 Related work in [AI engineering](@/projects/ai.md): [Majordomus](@/work/prismatic-majordomus.md) (2026), [SIG](@/work/sig.md) (2026), [llm](@/work/llm.md) (2026) and [edna](@/work/edna.md) (2025).
+
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md) and [Majordomus](@/work/prismatic-majordomus.md).
+
+The dossiers of [algoglyph](@/work/algoglyph.md) and [Majordomus](@/work/prismatic-majordomus.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

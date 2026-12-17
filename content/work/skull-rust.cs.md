@@ -17,7 +17,7 @@ og_description = "skull-rust: Učení a experimenty, Rust, 2016, archiv. Zdrojov
 og_image = "og/cs-work-skull-rust.png"
 schema = "project"
 keywords = ["skull-rust", "Učení a experimenty", "Rust", "2016", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["rust", "repository", "commit", "open-source"]
+terms = ["rust", "rand", "repository", "commit", "open-source"]
 related_work = ["skull", "skull-cpp", "skull-elixir", "skull-emscripten"]
 
 [[extra.viz]]

@@ -11,7 +11,7 @@ tags = ["Security and OSINT"]
 
 [extra]
 repo = "peacemaker"
-seo_title = "peacemaker: Packet sniffing and processing engine, 2014 · Tomas Korcak"
+seo_title = "peacemaker: Security and OSINT in C++, 2014 · Tomas Korcak"
 og_title = "peacemaker: Packet sniffing and processing engine (2014)"
 og_description = "peacemaker: Security and OSINT in C++ and C, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-peacemaker.png"

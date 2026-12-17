@@ -32,7 +32,7 @@ Prerequisites (generated from the files that pin them):
 | --- | --- | --- |
 | Node.js | >=22 (CI: 22) | every script; `npm ci` installs the pinned tools |
 | Zola | 0.23.4 (`.zola-version`) | `npm run dev`, the build gate |
-| majordomus | v1.0.1 (as CI) | the git hooks and the doctor gate (<https://majordomus.dev>) |
+| majordomus | v1.5.0 (as CI) | the git hooks and the doctor gate (<https://majordomus.dev>) |
 | python3 | any 3.x | `npm run verify`: a free port and the static server for the browser audit |
 | rsvg-convert | librsvg | `npm run og` / `npm run derive`: renders the Open Graph PNGs |
 | pngquant | 2.x (Ubuntu, the refresh) or 3.x | `npm run og` / `npm run derive`: quantises the Open Graph PNGs (32 colours; the version is recorded per card in `data/og.json`) |

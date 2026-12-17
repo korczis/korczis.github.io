@@ -3,7 +3,7 @@
 title = "Puppeteer"
 description = "A Node.js library that drives Chrome over the DevTools protocol: screenshots, PDFs, scraping and recorded browser sessions."
 template = "term.html"
-weight = 184
+weight = 183
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -17,7 +17,7 @@ definition = "A Node.js library that drives Chrome over the DevTools protocol: s
 aliases = []
 reference = { title = "Puppeteer documentation", url = "https://pptr.dev/" }
 pages = ["work/majordomus-reel.md"]
-related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "ffmpeg", "flowbite-pro", "github-pages"]
+related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "ffmpeg", "flowbite-pro", "github-actions"]
 og_title = "Puppeteer: glossary"
 og_image = "og/glossary-puppeteer.png"
 keywords = ["Puppeteer", "Technology", "Glossary", "Tomas Korcak"]

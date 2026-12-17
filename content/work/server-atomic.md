@@ -11,7 +11,7 @@ tags = ["Systems and infrastructure", "Shell"]
 
 [extra]
 repo = "server-atomic"
-seo_title = "server-atomic: Server powered by Project Atomic, 2019 · Tomas Korcak"
+seo_title = "server-atomic: Systems and infrastructure, 2019 · Tomas Korcak"
 og_title = "server-atomic: Server powered by Project Atomic (2019)"
 og_description = "server-atomic: Systems and infrastructure in Shell, 2019, archive. Source on GitHub and GitLab."
 og_image = "og/work-server-atomic.png"

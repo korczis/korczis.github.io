@@ -4,8 +4,8 @@
   "sources": {
     "github": "https://github.com/korczis/prismatic-majordomus",
     "gitlab": null,
-    "commit": "2e99e676e5efaf3de0b8ff14ebd6df540ca80877",
-    "read_at": "2026-12-02",
+    "commit": "ced305d06185cf747629baddc3242ca62c9f2498",
+    "read_at": "2026-12-17",
     "read": [
       "README.md",
       "top-level tree",
@@ -13,15 +13,17 @@
       "apps/majordomus-cli/Cargo.toml",
       "apps/majordomus-core/Cargo.toml",
       "docs/",
-      ".ai/repo/adrs/0199-a-hub-is-a-declared-host-service-a-working-checkout-s-server-sta.md",
-      "commit history since 5bc2ddb10ccc5f2e5528e03c08b0af8ed4e26a9e"
+      "docs/MESH.md",
+      "docs/CI.md",
+      "release notes v1.5.0",
+      "commit history since 2e99e676e5efaf3de0b8ff14ebd6df540ca80877"
     ]
   },
   "provenance": "inferred",
   "kind": "cli",
   "summary": {
-    "en": "Prismatic Majordomus is a supervisory control layer for AI coding agents working in a git repository. It keeps one canonical policy in a portable .ai/ layer, generates the instruction file each AI tool reads, records tasks, scopes and handovers in the repository, and refuses to call work finished until a declared contract is met. A portable shell tool answers the task cycle and a Rust executable, released as 1.4.0, serves everything else; it never invokes a model.",
-    "cs": "Prismatic Majordomus je dohledová vrstva pro AI agenty, kteří pracují v git repozitáři. Drží jednu kanonickou politiku v přenositelné vrstvě .ai/, generuje z ní instrukční soubor pro každý AI nástroj, zapisuje úkoly, rozsahy a předávky přímo do repozitáře a odmítne označit práci za hotovou, dokud není splněný deklarovaný kontrakt. Životní cyklus úkolu obslouží přenositelný shellový nástroj, vše ostatní Rust binárka vydaná jako 1.4.0; sám žádný model nevolá."
+    "en": "Prismatic Majordomus is a supervisory control layer for AI coding agents working in a git repository. It keeps one canonical policy in a portable .ai/ layer, generates the instruction file each AI tool reads, records tasks, scopes and handovers in the repository, and refuses to call work finished until a declared contract is met. A portable shell tool answers the task cycle and a Rust executable, released as 1.5.0, serves everything else; it never invokes a model.",
+    "cs": "Prismatic Majordomus je dohledová vrstva pro AI agenty, kteří pracují v git repozitáři. Drží jednu kanonickou politiku v přenositelné vrstvě .ai/, generuje z ní instrukční soubor pro každý AI nástroj, zapisuje úkoly, rozsahy a předávky přímo do repozitáře a odmítne označit práci za hotovou, dokud není splněný deklarovaný kontrakt. Životní cyklus úkolu obslouží přenositelný shellový nástroj, vše ostatní Rust binárka vydaná jako 1.5.0; sám žádný model nevolá."
   },
   "problem": {
     "en": "Instruction files for different AI tools in the same repository drift apart, checks documented as blocking are often not wired, and an agent can declare a task done without proof. State that should be durable ends up in conversation transcripts, parallel workers on one or several machines collide on the same files, and merged work is not the same as delivered work.",
@@ -57,8 +59,16 @@
       "cs": "Plán odvozený z grafu závislostí milníků a issues; od verze 1.4 může kritérium záměru odkazovat na vlastní kontrolu repozitáře."
     },
     {
-      "en": "Releases 1.2 to 1.4 add a host inventory of every runtime of the user, bounded subprocesses that end with everything they started, and worktree sweeps gated by one fail-closed liveness check.",
-      "cs": "Verze 1.2 až 1.4 přidávají přehled všech běžících instancí uživatele na hostiteli, ohraničené podprocesy, které skončí se vším, co spustily, a úklid worktree podmíněný jednou kontrolou živosti, která při pochybnosti odmítne."
+      "en": "Releases 1.2 to 1.5 add a host inventory of every runtime of the user, bounded subprocesses that end with everything they started, and worktree sweeps gated by one fail-closed liveness check.",
+      "cs": "Verze 1.2 až 1.5 přidávají přehled všech běžících instancí uživatele na hostiteli, ohraničené podprocesy, které skončí se vším, co spustily, a úklid worktree podmíněný jednou kontrolou živosti, která při pochybnosti odmítne."
+    },
+    {
+      "en": "Since 1.5 it keeps itself current: self update verifies every archive before it swaps anything, and a server of an enrolled machine follows the stable release forward only; a machine the committed mesh declaration lists is a mesh node with no command run by hand.",
+      "cs": "Od verze 1.5 se sám udržuje aktuální: self update ověří každý archiv dřív, než cokoli vymění, a server zapsaného stroje sleduje stabilní vydání jen dopředu; stroj, který uvádí commitnutá deklarace meshe, je uzlem meshe bez jediného ručně spuštěného příkazu."
+    },
+    {
+      "en": "A CI queue janitor cancels idle runs that decide nothing, and while master is red the integration drain lands only the change named to fix it.",
+      "cs": "Správce fronty CI ruší nečinné běhy, které nic nerozhodují, a dokud je master červený, integrační odtok začlení jen změnu určenou k jeho opravě."
     },
     {
       "en": "A portable core crate computes canonical JSON and its digest identically natively and in the browser's WebAssembly.",
@@ -104,7 +114,13 @@
     "prismatic-flipperzero",
     "catharsis-as-a-service",
     "kompendium-epistemicke-anihilace",
-    "u-tygra"
+    "u-tygra",
+    "waveglass",
+    "data-atlas",
+    "homenet-public",
+    "prismatic-boxer",
+    "sig",
+    "znojemska-trzni-ochrana"
   ],
   "confidence": "high"
 }

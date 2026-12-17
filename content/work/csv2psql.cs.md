@@ -11,13 +11,13 @@ tags = ["Nástroje", "Ruby", "CSS", "JavaScript"]
 
 [extra]
 repo = "csv2psql"
-seo_title = "csv2psql: CSV do SQL příkazů pro PostgreSQL, 2014–2026 · Tomáš Korčák"
+seo_title = "csv2psql: Nástroje, Ruby, 2014–2026 · Tomáš Korčák"
 og_title = "csv2psql: CSV do SQL příkazů pro PostgreSQL"
 og_description = "csv2psql: Nástroje, Ruby, CSS a JavaScript, 2014–2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub a GitLab. 5 hvězd. Živý web."
 og_image = "og/cs-work-csv2psql.png"
 schema = "project"
 keywords = ["csv2psql", "Nástroje", "Ruby", "CSS", "JavaScript", "2014–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["ruby", "css", "javascript", "html", "postgresql", "gli", "rspec", "open-source", "github-pages", "repository", "commit"]
+terms = ["ruby", "css", "javascript", "html", "postgresql", "gli", "rspec", "github-actions", "github-pages", "playwright", "open-source", "repository", "commit"]
 related_work = ["ctu-cz", "esri", "gooddata-lcm-tool", "jetel", "json2csv", "sli2dli", "streamflow", "zeman-ucet"]
 
 [[extra.viz]]

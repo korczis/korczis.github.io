@@ -11,14 +11,14 @@ tags = ["Bezpečnost a OSINT", "JavaScript", "HTML", "Shell"]
 
 [extra]
 repo = "prismatic-site"
-seo_title = "Prismatic site: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák"
+seo_title = "Prismatic site: Bezpečnost a OSINT, 2026 · Tomáš Korčák"
 og_title = "Prismatic site: Veřejný web OSINT platformy, každá stránka vytěžená z jejího vlastního…"
 og_description = "Prismatic site: Bezpečnost a OSINT, JavaScript, HTML a Shell, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-prismatic-site.png"
 schema = "project"
 keywords = ["Prismatic site", "prismatic-site", "Bezpečnost a OSINT", "JavaScript", "HTML", "Shell", "due-diligence", "echarts", "elixir", "flowbite", "majordomus", "osint", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "html", "shell", "css", "zola", "nodejs", "apache-echarts", "alpine-js", "flowbite-pro", "tera", "tailwind-css", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
-related_work = ["korczis.github.io", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "prismatic", "prismatic-flipperzero", "prismatic-majordomus"]
+related_work = ["korczis.github.io", "openttd-prismatic-bridge", "osint-case-ratcliffe-moscow-2026", "prismatic", "prismatic-boxer", "prismatic-flipperzero", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-site).
 
 Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [magic](@/work/magic.cs.md) (2017), [zlown](@/work/zlown.cs.md) (2016) a [peacemaker](@/work/peacemaker.cs.md) (2014).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md), [prismatic](@/work/prismatic.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md), [prismatic](@/work/prismatic.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
-Za související ho označují dossiery projektů [korczis.github.io](@/work/korczis-github-io.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+Za související ho označují dossiery projektů [korczis.github.io](@/work/korczis-github-io.cs.md), [openttd-prismatic-bridge](@/work/openttd-prismatic-bridge.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -11,14 +11,24 @@ tags = ["Systems and infrastructure", "JavaScript", "TypeScript", "CSS"]
 
 [extra]
 repo = "homenet-public"
-seo_title = "homenet: Systems and infrastructure in JavaScript, 2026 · Tomas Korcak"
+seo_title = "homenet: Systems and infrastructure, 2026 · Tomas Korcak"
 og_title = "homenet: A home and lab network generated from one inventory, published pseudonymised"
 og_description = "homenet: Systems and infrastructure in JavaScript, TypeScript and CSS, 2026, active in the last 12 months. Source on GitHub. Live site."
 og_image = "og/work-homenet-public.png"
 schema = "project"
 keywords = ["homenet", "homenet-public", "Systems and infrastructure", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "github-pages", "repository", "commit", "open-source"]
-related_work = []
+terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "korczis.github.io", "prismatic-majordomus"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -40,5 +50,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/homenet-public).
 
 Related work in [Systems and infrastructure](@/projects/systems.md): [gh-exec-3000](@/work/gh-exec-3000.md) (2022), [server-archlinux](@/work/server-archlinux.md) (2019), [zdeny-docker](@/work/zdeny-docker.md) (2019) and [server-atomic](@/work/server-atomic.md) (2019).
+
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md) and [Majordomus](@/work/prismatic-majordomus.md).
+
+The dossiers of [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md) and [Majordomus](@/work/prismatic-majordomus.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 27 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

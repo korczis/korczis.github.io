@@ -11,7 +11,7 @@ tags = ["Learning and experiments", "Erlang"]
 
 [extra]
 repo = "skull-erlang"
-seo_title = "skull-erlang: Learning and experiments in Erlang, 2014 · Tomas Korcak"
+seo_title = "skull-erlang: Learning and experiments, 2014 · Tomas Korcak"
 og_title = "skull-erlang: Programming learning materials, examples, sources  (2014)"
 og_description = "skull-erlang: Learning and experiments in Erlang, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-skull-erlang.png"

@@ -17,7 +17,7 @@ definition = "Parser argumentů příkazové řádky v Rustu: podpříkazy, pře
 aliases = []
 reference = { title = "clap documentation", url = "https://docs.rs/clap/" }
 pages = ["skills/change-monitoring.cs.md", "work/charon.cs.md", "work/graph-flow.cs.md", "work/maze-rs.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/wims.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "csv", "makefile", "serde", "crossbeam"]
+related = ["commit", "open-source", "repository", "rust", "csv", "env-logger", "makefile", "serde"]
 og_title = "clap: slovník"
 og_image = "og/cs-glossary-clap.png"
 keywords = ["clap", "Technologie", "Slovník", "Tomáš Korčák"]

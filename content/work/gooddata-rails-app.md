@@ -11,7 +11,7 @@ tags = ["Data and GIS", "Ruby", "CSS", "JavaScript"]
 
 [extra]
 repo = "gooddata_rails_app"
-seo_title = "gooddata_rails_app: GoodData as Rails Application, 2014 · Tomas Korcak"
+seo_title = "gooddata_rails_app: Data and GIS in Ruby, 2014 · Tomas Korcak"
 og_title = "gooddata_rails_app: GoodData as Rails Application (2014)"
 og_description = "gooddata_rails_app: Data and GIS in Ruby, CSS and JavaScript, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-gooddata-rails-app.png"

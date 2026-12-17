@@ -3,7 +3,7 @@
 title = "OpenStreetMap"
 description = "The free, editable map of the world built by volunteers, with open data for geocoding, routing and tiles."
 template = "term.html"
-weight = 170
+weight = 169
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The free, editable map of the world built by volunteers, with open data for geocoding, routing and tiles."
 aliases = []
 reference = { title = "OpenStreetMap wiki", url = "https://wiki.openstreetmap.org/" }
-pages = ["skills/geospatial-analysis.md", "work/simple-geocoder.md"]
-related = ["dockerfile", "elixir", "nominatim", "shell", "cachex", "commit", "csv", "eex"]
+pages = ["work/simple-geocoder.md"]
+related = ["cachex", "commit", "csv", "dockerfile", "eex", "elixir", "erlang", "nominatim"]
 og_title = "OpenStreetMap: glossary"
 og_image = "og/glossary-openstreetmap.png"
 keywords = ["OpenStreetMap", "Technology", "Glossary", "Tomas Korcak"]

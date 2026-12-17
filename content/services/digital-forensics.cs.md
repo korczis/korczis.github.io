@@ -14,7 +14,7 @@ icon = "lock"
 og_title = "Digitální forenzní analýza a zajištění důkazů"
 og_image = "og/cs-service-digital-forensics.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "lean", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "javascript", "html", "github-pages", "playwright", "python", "shell", "tailwind-css", "github-actions", "rust", "alpine-js"]
+terms = ["service", "elixir", "postgresql", "lean", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "javascript", "html", "playwright", "github-pages", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions", "python", "shell"]
 keywords = ["Digitální forenzní analýza a zajištění důkazů", "Forenzní analýza webu a médií", "Řetězec úschovy důkazů", "Infrastrukturní OSINT", "Auditní stopa", "Analýza narativů a reputace", "Spolehlivost zdrojů", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ Každý surový sběr zahashovat a zřetězit do úložiště jen pro zápis, ud
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [GitHub Actions](@/glossary/github-actions.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Playwright](@/glossary/playwright.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md) a [GitHub Actions](@/glossary/github-actions.cs.md).
 
 Její dovednosti dokládá 12 veřejných repozitářů (12 vlastními slovy).
 

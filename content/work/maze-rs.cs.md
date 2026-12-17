@@ -11,13 +11,13 @@ tags = ["Věda a vizualizace", "Rust", "JavaScript", "HTML"]
 
 [extra]
 repo = "maze-rs"
-seo_title = "maze-rs: Bludiště pro programátory, v Rustu, 2016–2026 · Tomáš Korčák"
+seo_title = "maze-rs: Věda a vizualizace, Rust, 2016–2026 · Tomáš Korčák"
 og_title = "maze-rs: Bludiště pro programátory, v Rustu"
 og_description = "maze-rs: Věda a vizualizace, Rust, JavaScript a HTML, 2016–2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub a GitLab. 8 hvězd. Živý web."
 og_image = "og/cs-work-maze-rs.png"
 schema = "project"
 keywords = ["maze-rs", "Věda a vizualizace", "Rust", "JavaScript", "HTML", "2016–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["rust", "javascript", "html", "clap", "serde", "travis-ci", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "clap", "serde", "rand", "env-logger", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algorithms", "maze", "maze-js", "reading"]
 
 [[extra.viz]]

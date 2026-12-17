@@ -4,19 +4,13 @@
   "sources": {
     "github": "https://github.com/korczis/catharsis-as-a-service",
     "gitlab": null,
-    "commit": "cb59f5ff1a2cca85174104757283e3b753ef999a",
-    "read_at": "2026-12-02",
+    "commit": "f4a0a91034524ceef3d07bade070cba32ab2399f",
+    "read_at": "2026-12-17",
     "read": [
-      "README.md",
-      "top-level tree",
-      "Cargo.toml",
+      "compare cb59f5f...f4a0a91",
       "package.json",
-      "content/",
-      "content/detection-sandbox/index.md",
-      "content/artifacts/closure-as-a-service/index.md",
-      "crates/",
-      "commit history",
-      "repository branches"
+      ".github/workflows/ci.yml",
+      "top-level tree"
     ]
   },
   "provenance": "inferred",

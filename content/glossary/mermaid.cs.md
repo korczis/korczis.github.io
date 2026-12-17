@@ -16,8 +16,8 @@ kind = "language"
 definition = "Textový jazyk pro diagramy (vývojové diagramy, sekvence, stavové automaty) vykreslované ze zdroje podobného Markdownu."
 aliases = []
 reference = { title = "Mermaid documentation", url = "https://mermaid.js.org/intro/" }
-pages = ["blog/daily-bilingual-blog.cs.md", "work/comtesse.cs.md", "work/prismatic-majordomus.cs.md"]
-related = ["commit", "json-schema", "open-source", "repository", "rust", "shell", "zola", "ai-agent"]
+pages = ["blog/daily-bilingual-blog.cs.md", "work/algoglyph.cs.md", "work/comtesse.cs.md", "work/homenet-public.cs.md", "work/prismatic-majordomus.cs.md"]
+related = ["commit", "open-source", "repository", "apache-echarts", "flowbite-pro", "github-actions", "github-pages", "javascript"]
 og_title = "Mermaid: slovník"
 og_image = "og/cs-glossary-mermaid.png"
 keywords = ["Mermaid", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Mermaid jsem psal ve 2 veřejných repozitářích, od roku 2025 do 2026.
+Mermaid jsem psal ve 4 veřejných repozitářích, od roku 2025 do 2026.
 
-K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
+K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1), [Věda a vizualizace](@/projects/science.cs.md) (1), [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 
-Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [comtesse](@/work/comtesse.cs.md).
+Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.
 
-1 z těchto projektů běží jako živý web.
+3 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Mermaid používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Mermaid s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

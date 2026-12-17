@@ -11,7 +11,7 @@ tags = ["Data and GIS"]
 
 [extra]
 repo = "nosqlight"
-seo_title = "nosqlight: Document Oriented SQLite like Database, 2014 · Tomas Korcak"
+seo_title = "nosqlight: Data and GIS, 2014 · Tomas Korcak"
 og_title = "nosqlight: Document Oriented SQLite like Database (2014)"
 og_description = "nosqlight: Data and GIS, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-nosqlight.png"

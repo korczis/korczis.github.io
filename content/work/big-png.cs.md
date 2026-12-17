@@ -11,7 +11,7 @@ tags = ["Věda a vizualizace", "Python"]
 
 [extra]
 repo = "big-png"
-seo_title = "big-png: Největší obrázek v co nejmenším prostoru, 2015 · Tomáš Korčák"
+seo_title = "big-png: Věda a vizualizace, Python, 2015 · Tomáš Korčák"
 og_title = "big-png: Největší obrázek v co nejmenším prostoru (2015)"
 og_description = "big-png: Věda a vizualizace, Python, 2015, archiv. Zdrojový kód: GitHub a GitLab. 9 hvězd."
 og_image = "og/cs-work-big-png.png"

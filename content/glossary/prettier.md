@@ -3,7 +3,7 @@
 title = "Prettier"
 description = "An opinionated code formatter for JavaScript, CSS, Markdown and more: one style, no debate."
 template = "term.html"
-weight = 181
+weight = 180
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An opinionated code formatter for JavaScript, CSS, Markdown and more: one style, no debate."
 aliases = []
 reference = { title = "Prettier documentation", url = "https://prettier.io/docs/" }
-pages = ["work/dispatcher.md"]
-related = ["commit", "eslint", "gitlab-ci", "javascript", "open-source", "repository", "rollup", "typescript"]
+pages = ["work/dispatcher.md", "work/znojemska-trzni-ochrana.md"]
+related = ["commit", "javascript", "open-source", "repository", "ai-agent", "alpine-js", "apache-echarts", "axe-core"]
 og_title = "Prettier: glossary"
 og_image = "og/glossary-prettier.png"
 keywords = ["Prettier", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Prettier is part of 1 of my public repositories, from 2024 to 2026.
+Prettier is part of 2 of my public repositories, from 2024 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (1) and [Tools](@/projects/tools.md) (1).
 
-Most recently: [dispatcher](@/work/dispatcher.md).
+Most recently: [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md): Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright; [dispatcher](@/work/dispatcher.md).
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Prettier: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Prettier to the repositories and to the other languages and technologies they use together.

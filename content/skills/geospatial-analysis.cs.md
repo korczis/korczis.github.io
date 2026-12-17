@@ -13,7 +13,7 @@ skill = "geospatial-analysis"
 og_title = "Geoprostorová analýza: dovednosti"
 og_image = "og/cs-skill-geospatial-analysis.png"
 schema = "skill"
-terms = ["skill", "gis", "dockerfile", "nominatim", "postgis", "shell", "elixir", "html", "javascript", "openstreetmap", "postgresql", "tailwind-css"]
+terms = ["skill", "gis", "dockerfile", "nominatim", "postgis", "shell", "elixir", "github-pages", "html", "javascript", "mcp", "openapi"]
 keywords = ["Geoprostorová analýza", "Interaktivní datové produkty a simulátory", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [GIS](@/glossary/gis.cs.md).
 
 Služby, které z ní čerpají: [Interaktivní datové produkty a simulátory](@/services/interactive-data-products.cs.md).
 
-Praktikovaná s: [Dockerfile](@/glossary/dockerfile.cs.md), [Nominatim](@/glossary/nominatim.cs.md), [PostGIS](@/glossary/postgis.cs.md), [Shell](@/glossary/shell.cs.md), [Elixir](@/glossary/elixir.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [OpenStreetMap](@/glossary/openstreetmap.cs.md).
+Praktikovaná s: [Dockerfile](@/glossary/dockerfile.cs.md), [Nominatim](@/glossary/nominatim.cs.md), [PostGIS](@/glossary/postgis.cs.md), [Shell](@/glossary/shell.cs.md), [Elixir](@/glossary/elixir.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [HTML](@/glossary/html.cs.md) a [JavaScript](@/glossary/javascript.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [crisis-map](https://github.com/korczis/crisis-map), [data-atlas](https://github.com/korczis/data-atlas), [simple\_geocoder](https://gitlab.com/korczis/simple_geocoder) a [microcrawler](https://gitlab.com/korczis/microcrawler).
 

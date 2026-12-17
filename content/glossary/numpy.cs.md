@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Knihovna polí pod vědeckým Pythonem: n-rozměrná pole a vektorizovaná matematika, která běží jako kompilovaný kód."
 aliases = []
 reference = { title = "NumPy documentation", url = "https://numpy.org/doc/stable/" }
-pages = ["work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md"]
-related = ["commit", "go", "jq", "nodejs", "open-source", "pandas", "python", "repository"]
+pages = ["work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/waveglass.cs.md"]
+related = ["commit", "open-source", "python", "repository", "go", "jq", "nodejs", "pandas"]
 og_title = "NumPy: slovník"
 og_image = "og/cs-glossary-numpy.png"
 keywords = ["NumPy", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-NumPy je součástí 2 mých veřejných repozitářů, od roku 2014 do 2015.
+NumPy je součástí 3 mých veřejných repozitářů, od roku 2014 do 2026.
 
-K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1) a [Systémy a infrastruktura](@/projects/systems.cs.md) (1).
+K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1), [Věda a vizualizace](@/projects/science.cs.md) (1) a [Systémy a infrastruktura](@/projects/systems.cs.md) (1).
 
-Naposledy: [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md); [apollo-box](@/work/apollo-box.cs.md).
+Naposledy: [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.cs.md); [apollo-box](@/work/apollo-box.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak NumPy používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje NumPy s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

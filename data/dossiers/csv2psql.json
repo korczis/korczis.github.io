@@ -4,13 +4,17 @@
   "sources": {
     "github": "https://github.com/korczis/csv2psql",
     "gitlab": "https://gitlab.com/korczis/csv2psql",
-    "commit": "dd1751516524b8218da229cd0587c4046e248133",
-    "read_at": "2026-11-18",
+    "commit": "2885e013b88091e47c3c4ee845fa3cf83847bbc7",
+    "read_at": "2026-12-17",
     "read": [
       "README.md",
       "csv2psql.gemspec (tree)",
       "lib (tree)",
-      "templates (ERB)"
+      "templates (ERB)",
+      ".gemspec",
+      ".github/workflows/pages.yml",
+      "test/production/site.mjs",
+      "site/index.html"
     ]
   },
   "provenance": "inferred",
@@ -39,6 +43,10 @@
     {
       "en": "Writes SQL to stdout, ready to pipe into psql.",
       "cs": "Zapisuje SQL na standardní výstup, připravené k poslání rourou do psql."
+    },
+    {
+      "en": "Every push to master publishes the project page with the commit it serves, and a Verify production job then opens every page it links to in Chromium; the gem itself leaves the page and its check out.",
+      "cs": "Každý push do masteru zveřejní stránku projektu i s commitem, který servíruje, a job Verify production pak v Chromiu otevře každou stránku, na kterou odkazuje; samotný gem stránku ani její kontrolu nenese."
     }
   ],
   "stack": [
@@ -47,7 +55,10 @@
     "GLI",
     "ERB",
     "RSpec",
-    "PostgreSQL"
+    "PostgreSQL",
+    "GitHub Actions",
+    "GitHub Pages",
+    "Playwright"
   ],
   "architecture": {
     "mermaid": "flowchart LR\n  A[CSV file] --> Ana[Type analyzers]\n  Ana --> Sch[schema command]\n  A --> Conv[convert command]\n  Sch --> Erb[ERB DDL templates]\n  Conv --> Erb\n  Conv --> Ins[INSERT statements]\n  Erb --> Out[SQL on stdout]\n  Ins --> Out\n  Out --> Psql[psql]",

@@ -3,7 +3,7 @@
 title = "WebAssembly"
 description = "A portable binary instruction format that runs compiled code from C, C++, Rust and others in the browser at near-native speed."
 template = "term.html"
-weight = 229
+weight = 230
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -17,7 +17,7 @@ definition = "A portable binary instruction format that runs compiled code from 
 aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
 pages = ["projects/ai.md", "projects/science.md", "work/algoglyph.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md"]
-related = ["javascript", "repository", "rust", "apache-echarts", "commit", "flowbite-pro", "github-pages", "html"]
+related = ["javascript", "repository", "rust", "alpine-js", "apache-echarts", "flowbite-pro", "commit", "github-pages"]
 og_title = "WebAssembly: glossary"
 og_image = "og/glossary-webassembly.png"
 keywords = ["WebAssembly", "Technology", "Glossary", "Tomas Korcak"]

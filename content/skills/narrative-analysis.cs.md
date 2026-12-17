@@ -13,7 +13,7 @@ skill = "narrative-analysis"
 og_title = "Analýza narativů a reputace: dovednosti"
 og_image = "og/cs-skill-narrative-analysis.png"
 schema = "skill"
-terms = ["skill", "reputation-risk", "claude-code", "css", "github-actions", "github-pages", "html", "javascript", "jq", "just", "python", "shell"]
+terms = ["skill", "reputation-risk", "alpine-js", "axe-core", "claude-code", "css", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "jq"]
 keywords = ["Analýza narativů a reputace", "Digitální forenzní analýza a zajištění důkazů", "Reputační zpravodajství a monitoring negativních zpráv", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [Reputační riziko](@/glossary/reputation-risk.cs.md)
 
 Služby, které z ní čerpají: [Digitální forenzní analýza a zajištění důkazů](@/services/digital-forensics.cs.md) a [Reputační zpravodajství a monitoring negativních zpráv](@/services/reputation-intelligence.cs.md).
 
-Praktikovaná s: [Claude Code](@/glossary/claude-code.cs.md), [CSS](@/glossary/css.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [jq](@/glossary/jq.cs.md) a [Just](@/glossary/just.cs.md).
+Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [axe-core](@/glossary/axe-core.cs.md), [Claude Code](@/glossary/claude-code.cs.md), [CSS](@/glossary/css.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md) a [HTML](@/glossary/html.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 

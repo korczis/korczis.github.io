@@ -18,7 +18,7 @@ og_image = "og/cs-work-ares-api.png"
 schema = "project"
 keywords = ["ares-api", "Nástroje", "2014", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["java", "open-source", "repository", "commit"]
-related_work = ["ares", "craftsmen", "microcrawler-crawler-firmy-cz", "sig"]
+related_work = ["ares", "craftsmen", "microcrawler-crawler-firmy-cz"]
 
 [[extra.viz]]
 id = "architecture"
@@ -49,6 +49,6 @@ Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [photos](@
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [ares](@/work/ares.cs.md), [craftsmen](@/work/craftsmen.cs.md) a [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md).
 
-Za související ho označují dossiery projektů [craftsmen](@/work/craftsmen.cs.md), [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md) a [SIG](@/work/sig.cs.md).
+Za související ho označují dossiery projektů [craftsmen](@/work/craftsmen.cs.md) a [microcrawler-crawler-firmy-cz](@/work/microcrawler-crawler-firmy-cz.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu. Puls ukazuje poslední 3 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -11,7 +11,7 @@ tags = ["Data a GIS", "Ruby"]
 
 [extra]
 repo = "gooddata_connectors_metadata"
-seo_title = "gooddata_connectors_metadata: Data a GIS, 2014–2015 · Tomáš Korčák"
+seo_title = "gooddata_connectors_metadata, 2014–2015 · Tomáš Korčák"
 og_title = "gooddata_connectors_metadata: Data a GIS, Ruby (2014–2015)"
 og_description = "gooddata_connectors_metadata: Data a GIS, Ruby, 2014–2015, archiv. Zdrojový kód: GitHub a GitLab."
 og_image = "og/cs-work-gooddata-connectors-metadata.png"

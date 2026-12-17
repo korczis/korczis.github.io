@@ -4,19 +4,23 @@
   "sources": {
     "github": "https://github.com/korczis/crisis-map",
     "gitlab": null,
-    "commit": "e3fc9d93e447f99a0c8263df16eef2e81146b2f1",
-    "read_at": "2026-11-18",
+    "commit": "ae47eb39dff9ff2895113f386f69fe81a278ff6e",
+    "read_at": "2026-12-17",
     "read": [
       "README.md",
-      "top-level tree",
-      "repository languages"
+      "commit history since e3fc9d93e447f99a0c8263df16eef2e81146b2f1",
+      "lib/crisis_map/site.ex",
+      "pages/build.sh",
+      "pages/package.json",
+      "pages/site-kit.json",
+      ".github/workflows/gates.yml"
     ]
   },
   "provenance": "inferred",
   "kind": "app",
   "summary": {
-    "en": "Crisis Map is a small vertical slice in Elixir and Phoenix: incident reports come in and appear as points on a map. Records are normalised, persisted, geocoded through a local Nominatim and stored in PostGIS, then shown in a LiveView with a list, detail panel and filters. One registry of operations is projected onto a cockpit, Swagger, MCP and mix tasks.",
-    "cs": "Crisis Map je malý vertikální řez v Elixiru a Phoenixu: dovnitř jdou hlášení o událostech, ven body na mapě. Záznamy se normalizují, uloží, geokódují přes lokální Nominatim a uloží do PostGIS, pak je LiveView ukáže se seznamem, detailem a filtry. Jeden registr operací se promítá do cockpitu, Swaggeru, MCP i mix tasků."
+    "en": "Crisis Map is a small vertical slice in Elixir and Phoenix: incident reports come in and appear as points on a map. Records are normalised, persisted, geocoded through a local Nominatim and stored in PostGIS, then shown in a LiveView with a list, detail panel and filters. One registry of operations is projected onto a cockpit, Swagger, MCP and mix tasks. A Flowbite 4 site generated from the same registry is published on GitHub Pages with a page per capability and catalog entry.",
+    "cs": "Crisis Map je malý vertikální řez v Elixiru a Phoenixu: dovnitř jdou hlášení o událostech, ven body na mapě. Záznamy se normalizují, uloží, geokódují přes lokální Nominatim a uloží do PostGIS, pak je LiveView ukáže se seznamem, detailem a filtry. Jeden registr operací se promítá do cockpitu, Swaggeru, MCP i mix tasků. Z téhož registru se generuje web ve Flowbite 4 publikovaný na GitHub Pages se stránkou pro každou schopnost a položku katalogu."
   },
   "problem": {
     "en": "Incident data arrives with unstable titles and times, and the same file may be imported repeatedly. Operator interfaces, APIs and documentation tend to drift from what the system can actually do, and an external geocoder can fail at any time.",
@@ -42,6 +46,10 @@
     {
       "en": "Built-in benchmark and docs generation for every capability.",
       "cs": "Vestavěný benchmark a generování dokumentace pro každou schopnost."
+    },
+    {
+      "en": "Published site rendered from the registry and catalog: a page per capability, event type, geocoding status and reference point, with derived canonical URLs, OpenGraph cards, JSON-LD, sitemap and llms.txt, a link gate, Playwright and axe checks at phone and desktop width, and a production check after each deploy.",
+      "cs": "Publikovaný web vyrenderovaný z registru a katalogu: stránka pro každou schopnost, typ události, stav geokódování a referenční bod, s odvozenými kanonickými URL, kartami OpenGraph, JSON-LD, sitemapou a llms.txt, kontrolou odkazů, testy v Playwrightu a axe na šířce telefonu i desktopu a kontrolou produkce po každém nasazení."
     }
   ],
   "stack": [
@@ -57,18 +65,22 @@
     "Flowbite",
     "OpenAPI",
     "Swagger UI",
-    "MCP"
+    "MCP",
+    "Alpine.js",
+    "Playwright",
+    "axe-core",
+    "GitHub Actions",
+    "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  Src[Source records] --> Norm[Normalise]\n  Norm --> Persist[Upsert by external id]\n  Persist --> Geo[Geocode]\n  Geo --> Pg[PostGIS]\n  Pg --> LV[LiveView map]\n  Cap[Capability registry] --> Cockpit[Cockpit]\n  Cap --> Api[OpenAPI and MCP]\n  Cap --> Mix[mix tasks]",
+    "mermaid": "flowchart LR\n  Src[Source records] --> Norm[Normalise]\n  Norm --> Persist[Upsert by external id]\n  Persist --> Geo[Geocode]\n  Geo --> Pg[PostGIS]\n  Pg --> LV[LiveView map]\n  Cap[Capability registry] --> Cockpit[Cockpit]\n  Cap --> Api[OpenAPI and MCP]\n  Cap --> Mix[mix tasks]\n  Cap --> Site[Generated Pages site]",
     "caption": {
-      "en": "The data path from source record to operator, beside one capability registry projected onto every surface.",
-      "cs": "Datová cesta od zdrojového záznamu k operátorovi vedle jednoho registru schopností promítnutého do všech rozhraní."
+      "en": "The data path from source record to operator, beside one capability registry projected onto every surface, the published site included.",
+      "cs": "Datová cesta od zdrojového záznamu k operátorovi vedle jednoho registru schopností promítnutého do všech rozhraní včetně publikovaného webu."
     }
   },
   "related": [
     "data-atlas",
-    "sig",
     "openttd-prismatic-bridge",
     "prismatic-majordomus"
   ],

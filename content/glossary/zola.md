@@ -3,7 +3,7 @@
 title = "Zola"
 description = "A static site generator in one Rust binary: Markdown and templates in, a whole multilingual website out."
 template = "term.html"
-weight = 237
+weight = 239
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,7 +16,7 @@ kind = "technology"
 definition = "A static site generator in one Rust binary: Markdown and templates in, a whole multilingual website out."
 aliases = []
 reference = { title = "getzola.org", url = "https://www.getzola.org/documentation/getting-started/overview/" }
-pages = ["_index.md", "blog/daily-bilingual-blog.md", "projects/ai.md", "projects/knowledge.md", "projects/security.md", "projects/web.md", "services/interactive-data-products.md", "stack.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/prismatic-blog.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md"]
+pages = ["_index.md", "blog/daily-bilingual-blog.md", "projects/ai.md", "projects/knowledge.md", "projects/security.md", "projects/web.md", "services/interactive-data-products.md", "stack.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/prismatic-blog.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]
 related = ["repository", "flowbite-pro", "html", "javascript", "alpine-js", "commit", "tailwind-css", "github-pages"]
 og_title = "Zola: glossary"
 og_image = "og/glossary-zola.png"
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Zola is part of 11 of my public repositories, from 2024 to 2026.
+Zola is part of 12 of my public repositories, from 2024 to 2026.
 
-What it was for: [Media and art](@/projects/media.md) (3), [Web](@/projects/web.md) (3), [Tools](@/projects/tools.md) (2) and [AI engineering](@/projects/ai.md) (1).
+What it was for: [Media and art](@/projects/media.md) (3), [Web](@/projects/web.md) (3), [AI engineering](@/projects/ai.md) (2) and [Tools](@/projects/tools.md) (2).
 
 Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy.
 
-7 of these projects run as live sites.
+8 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Zola: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Zola to the repositories and to the other languages and technologies they use together.

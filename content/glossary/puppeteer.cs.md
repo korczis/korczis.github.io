@@ -3,7 +3,7 @@
 title = "Puppeteer"
 description = "Knihovna pro Node.js, která ovládá Chrome přes protokol DevTools: snímky obrazovky, PDF, scraping a nahrávané relace prohlížeče."
 template = "term.html"
-weight = 184
+weight = 183
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -17,7 +17,7 @@ definition = "Knihovna pro Node.js, která ovládá Chrome přes protokol DevToo
 aliases = []
 reference = { title = "Puppeteer documentation", url = "https://pptr.dev/" }
 pages = ["work/majordomus-reel.cs.md"]
-related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "ffmpeg", "flowbite-pro", "github-pages"]
+related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "ffmpeg", "flowbite-pro", "github-actions"]
 og_title = "Puppeteer: slovník"
 og_image = "og/cs-glossary-puppeteer.png"
 keywords = ["Puppeteer", "Technologie", "Slovník", "Tomáš Korčák"]
