@@ -71,7 +71,7 @@ jobs:
     runs-on: ${{ inputs.runner || 'ubuntu-latest' }}
     timeout-minutes: 10
     env:
-      MAJORDOMUS_VERSION: v1.0.1
+      MAJORDOMUS_VERSION: v1.5.0
     steps:
       - uses: actions/checkout@v7
         with:

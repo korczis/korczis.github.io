@@ -1,0 +1,4 @@
+jobs:
+  data:
+    env:
+      MAJORDOMUS_VERSION: v1.5.0

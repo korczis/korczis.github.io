@@ -6,6 +6,7 @@
 // the dossiers (scripts/lib/dossiers.mjs, scripts/dossiers-stale.mjs) is proven on the data trees
 // in scripts/fixtures/dossiers/: every way a dossier is judged, the breadth-first related entries,
 // the batch, the policy's verdict, and each output of the script.
+// The majordomus pin the workflows share (scripts/lib/pins.mjs) is proven on scripts/fixtures/pins/.
 //
 // usage: node scripts/check-derive.mjs     exit 0 when every assertion holds, 1 with each failure
 import { spawnSync } from 'node:child_process';
@@ -15,6 +16,7 @@ import { ROOT, clip, cutAtWord, identity, languages, permalink, plural, readToml
 import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, ruleFindings, words } from './lib/repos.mjs';
 import { batch, judge, refreshSubjects, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
 import { hireLead } from './lib/hire.mjs';
+import { majordomusPin } from './lib/pins.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs();
@@ -197,6 +199,16 @@ for (const lang of languages()) {
   check(`hire lead (${lang}) while not available`, hireLead(lang, { ...cv, hire: { ...cv.hire, available: false } }), null);
 }
 
+// The majordomus pin (scripts/lib/pins.mjs): one version read from both workflows, refused when
+// they differ or one pins none; the real tree agrees with itself.
+const PINS = join(ROOT, 'scripts/fixtures/pins');
+const pinOf = (dir) => { try { return majordomusPin(join(PINS, dir)); } catch (e) { return e.message; } };
+check('the workflows agree on the pin', pinOf('same'), 'v1.5.0');
+check('a differing pin is refused', pinOf('differ'),
+  'MAJORDOMUS_VERSION differs: .github/workflows/ci.yml v1.5.0, .github/workflows/refresh.yml v1.0.1');
+check('a workflow without a pin is refused', pinOf('missing'), '.github/workflows/refresh.yml: no MAJORDOMUS_VERSION pin');
+check('this tree pins one majordomus', /^v\d+\.\d+\.\d+$/.test(majordomusPin(ROOT)), true);
+
 // No identity or URL literal in the derivation: the owner's logins, names, host and Majordomus
 // URLs live in zola.toml [extra] only (audit F5). Schema ids ("korczis-hub-index/v1") are format
 // names, not claims about the owner, and stay.
@@ -220,4 +232,4 @@ if (failures.length) {
   console.error(`derive: ${failures.length} of ${passed + failures.length} assertions failed`);
   process.exit(1);
 }
-console.log(`derive: ${passed} assertions over scripts/lib/repos.mjs, derive.mjs and dossiers.mjs, PASS`);
+console.log(`derive: ${passed} assertions over scripts/lib/repos.mjs, derive.mjs, dossiers.mjs and pins.mjs, PASS`);
