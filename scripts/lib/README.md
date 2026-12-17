@@ -20,6 +20,7 @@ What the scripts share, so none keeps its own copy.
 | `nda.mjs` | The NDA denylist as a library (scripts/check-nda.mjs, scripts/mine-experience.mjs --check) |
 | `pins.mjs` | The majordomus every workflow installs |
 | `plain.mjs` | Text measured from a host is shown as text |
+| `pool.mjs` | Runs one function over many items on a fixed number of workers, for the browser audit's page walks (scripts/audit-ui.mjs) |
 | `repos.mjs` | Rules over repository records, pure and offline so the gates and unit checks can run them |
 | `services.mjs` | What the owner offers (data/services.toml |
 | `skills.mjs` | The evidence behind every language and technology the site names |
