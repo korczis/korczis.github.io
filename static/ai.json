@@ -3,16 +3,16 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "110f2cf3c19ad8061890758da1fa36d2c6e15a44eaf9a8731d17524411189ac3",
+ "tree": "365dba05d23c414c8fc10d66074bac690c6325ad2b040e57f7a1ef1533832dd7",
  "counts": {
-  "objects": 185,
+  "objects": 186,
   "kinds": {
    "adr": 10,
    "context": 21,
    "critique": 2,
    "document": 10,
    "intent": 2,
-   "issue": 9,
+   "issue": 10,
    "knowledge": 13,
    "mesh-declaration": 1,
    "milestone": 5,
@@ -24,9 +24,9 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 425,
+  "capabilities": 426,
   "mcp_tools": 220,
-  "mcp_resources": 243,
+  "mcp_resources": 244,
   "http_routes": 224
  },
  "objects": [
@@ -461,6 +461,14 @@
    "title": "Deploy the site a green pull request already validated when the merge commit holds the same tree",
    "description": "When the tree of the master commit equals the tree of a pull request head whose CI run succeeded, pages.yml deploys that run's validated site artifact and skips rebuilding and re-auditing it. In every other case, and whenever the artifact cannot be found, it falls back to the full CI. The deploy names the run it took the site from, and Verify production still runs on what is served.",
    "path": ".ai/repo/project/issues/I0009.yaml"
+  },
+  {
+   "uri": "majordomus://issue/I0010",
+   "kind": "issue",
+   "identity": "I0010",
+   "title": "Run CI on a measured self-hosted runner when the hosted queue stalls",
+   "description": "Register a Linux x86_64 runner on a host measured first (load, memory, free disk and co-tenants; the owner's workstation can run one under colima with Rosetta). Register it under a trial label, prove it with one real CI run of this repository, then route the pull request CI and pages.yml to it through vars.PAGES_RUNNER and the ci.yml runner input, with GitHub-hosted runners as the fallback. Its routing is removed when its host falls under its floor.",
+   "path": ".ai/repo/project/issues/I0010.yaml"
   },
   {
    "uri": "majordomus://knowledge/adding-a-project",
