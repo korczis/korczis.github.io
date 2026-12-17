@@ -4,27 +4,22 @@
   "sources": {
     "github": "https://github.com/korczis/astronomists",
     "gitlab": null,
-    "commit": "73f3a872355d48a19ffc04a76cc8c1988206f03b",
-    "read_at": "2026-12-02",
+    "commit": "c853f0f8c6209e77edfd4f70848a5f2de8aaf7ec",
+    "read_at": "2026-12-17",
     "read": [
       "README.md",
-      "top-level tree",
       "package.json",
-      "scripts/build.sh",
-      "scripts/generate-og.py",
-      "scripts/generate-astronautiste-series-25.py",
-      ".github/workflows/deploy.yml",
-      "static/js/starfield.js",
-      "content/",
-      "templates/",
-      "tests/"
+      "tailwind.config.js",
+      "templates/hub.html",
+      "templates/partials/nav.html",
+      "templates/partials/breadcrumb.html"
     ]
   },
   "provenance": "inferred",
   "kind": "site",
   "summary": {
-    "en": "Brand and website for a Czech movement built around a science-first motto. The repository holds the static site with a campaign hub of 25 detail pages, a poster gallery and sections on the manifesto, motifs and how to join, next to a brand book, design system, messaging guides and a motif library. It is built with Zola, Tailwind CSS 3, Flowbite 2 and Alpine.js, with a p5.js starfield, and tested end to end with Playwright.",
-    "cs": "Brand a web pro české hnutí postavené na motu o vědeckém přístupu. Repozitář obsahuje statický web s kampaňovým rozcestníkem o 25 detailních stránkách, galerií plakátů a sekcemi o manifestu, motivech a zapojení, a vedle něj brand book, design systém, příručky messagingu a knihovnu motivů. Staví se Zolou, Tailwindem 3, Flowbitem 2 a Alpine.js s hvězdným pozadím v p5.js a end-to-end se testuje Playwrightem."
+    "en": "Brand and website for a Czech movement built around a science-first motto. The repository holds the static site with a campaign hub of 25 detail pages, a poster gallery and sections on the manifesto, motifs and how to join, next to a brand book, design system, messaging guides and a motif library. It is built with Zola, Tailwind CSS 3, Flowbite 2 and Alpine.js, its navbar, sitemap footer and breadcrumb adapted from Flowbite Pro marketing blocks, with a p5.js starfield, and tested end to end with Playwright.",
+    "cs": "Brand a web pro české hnutí postavené na motu o vědeckém přístupu. Repozitář obsahuje statický web s kampaňovým rozcestníkem o 25 detailních stránkách, galerií plakátů a sekcemi o manifestu, motivech a zapojení, a vedle něj brand book, design systém, příručky messagingu a knihovnu motivů. Staví se Zolou, Tailwindem 3, Flowbitem 2 a Alpine.js, navigace, patička s mapou webu a drobečková navigace jsou převzaté z marketingových bloků Flowbite Pro, s hvězdným pozadím v p5.js a end-to-end se testuje Playwrightem."
   },
   "problem": {
     "en": "Several AI coding tools work on the same repository, and generated code tends to mix incompatible Tailwind and Flowbite major versions. Policies written in one tool's file drift from the others, and a campaign of many pages needs consistent visuals and social previews.",
@@ -52,6 +47,10 @@
       "cs": "Brand book, design systém, messaging a knihovna motivů uložené vedle webu."
     },
     {
+      "en": "Shared shell from Flowbite Pro marketing blocks: a collapsing header, a sitemap footer and one breadcrumb partial, with the Pro primary colour role mapped onto the brand's gold scale.",
+      "cs": "Sdílený rámec z marketingových bloků Flowbite Pro: sbalitelná hlavička, patička s mapou webu a jeden společný partial drobečkové navigace, přičemž primární barevná role Pro je namapovaná na zlatou škálu značky."
+    },
+    {
       "en": "p5.js starfield and Alpine reveals as a progressive enhancement that respects reduced motion.",
       "cs": "Hvězdné pozadí v p5.js a odhalování přes Alpine jako progresivní vylepšení, které respektuje omezení pohybu."
     },
@@ -64,6 +63,7 @@
     "Zola",
     "Tailwind CSS",
     "Flowbite",
+    "Flowbite Pro",
     "Alpine.js",
     "p5.js",
     "Playwright",

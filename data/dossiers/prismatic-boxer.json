@@ -1,0 +1,98 @@
+{
+  "schema": "korczis-hub-dossier/v1",
+  "repo": "prismatic-boxer",
+  "sources": {
+    "github": "https://github.com/korczis/prismatic-boxer",
+    "gitlab": null,
+    "commit": "6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb",
+    "read_at": "2026-12-17",
+    "read": [
+      "README.md",
+      "package.json",
+      "top-level tree",
+      "src/",
+      "crates/",
+      "scripts/",
+      ".ai/repo/adrs/",
+      "docs/api.md",
+      "docs/privacy.md"
+    ]
+  },
+  "provenance": "inferred",
+  "kind": "app",
+  "summary": {
+    "en": "Prismatic BoxER is a training app that watches you through the camera and runs entirely in the browser. MediaPipe Pose Landmarker finds 33 body landmarks per frame, a Rust kernel compiled to WebAssembly smooths them and measures joint angles, and per-exercise analysers recognise, count and diagnose push-ups, squats, lunges, arm circles, jumping jacks, a plank and shadowboxing while the set is still running. A guided routine with sound cues, a local journal with analyses, AR pads and a 3D skeleton are served as a static, bilingual Czech and English site on GitHub Pages.",
+    "cs": "Prismatic BoxER je tréninková aplikace, která vás sleduje kamerou a běží celá v prohlížeči. MediaPipe Pose Landmarker najde v každém snímku 33 bodů těla, jádro v Rustu zkompilované do WebAssembly je vyhladí a změří úhly kloubů a analyzátory jednotlivých cviků rozpoznají, spočítají a diagnostikují kliky, dřepy, výpady, kroužení pažemi, skákací panáky, plank i stínový box ještě během série. Vedená rutina se zvukovými pokyny, lokální deník s analýzami, AR lapy a 3D kostra jsou na GitHub Pages jako statický dvojjazyčný web v češtině a angličtině."
+  },
+  "problem": {
+    "en": "Home training gives no feedback on form, and counting reps by hand while wearing gloves is impractical. Camera-based coaching usually means uploading video to a server, an account and telemetry, and thresholds tuned on a model may not hold for a real person, camera angle and light.",
+    "cs": "Domácí trénink nedává žádnou zpětnou vazbu k technice a ruční počítání opakování v rukavicích je nepraktické. Trenér nad kamerou obvykle znamená nahrávání videa na server, účet a telemetrii, a prahy vyladěné na modelu nemusí platit pro skutečného člověka, úhel kamery a světlo."
+  },
+  "solution": {
+    "en": "Each frame travels one way through six stations: camera, landmarks, kernel, analysers, coach and journal. The kernel runs a One Euro filter and angle measurements and holds equal to its TypeScript twin, which serves as fallback and test oracle; exercise logic lives in Rhai scripts the kernel runs, with one file per threshold. A coach accepts an exercise once its evidence holds and closes the session when it stops, and the routine saves one journal record per training under the run's id in localStorage. No frame leaves the device: the content security policy of every page blocks script requests to other sites, MediaPipe's usage report is refused and a browser test watches for any outgoing request. The registries are also published as a versioned static JSON API with an OpenAPI document and as MCP tools, and the README's figures and tables are derived from the code and refused when stale.",
+    "cs": "Každý snímek projde jedním směrem šesti stanicemi: kamera, body těla, jádro, analyzátory, trenér a deník. Jádro počítá One Euro filtr a úhly a drží se shodné se svým dvojčetem v TypeScriptu, které slouží jako záloha a testovací orákulum; logika cviků je ve skriptech Rhai, které jádro spouští, a každý práh má vlastní soubor. Trenér přijme cvik, jakmile jeho důkazy vydrží, a ukončí sezení, když přestanou, a rutina uloží do localStorage jeden záznam deníku na trénink pod id běhu. Žádný snímek neopustí zařízení: bezpečnostní politika obsahu každé stránky blokuje skriptům požadavky na jiné weby, hlášení o používání MediaPipe je odmítnuto a prohlížečový test hlídá každý odchozí požadavek. Registry jsou zveřejněné i jako verzované statické JSON API s dokumentem OpenAPI a jako nástroje MCP a obrázky i tabulky v README se odvozují z kódu a zastaralé jsou odmítnuty."
+  },
+  "highlights": [
+    {
+      "en": "Pose recognition fully in the browser: MediaPipe in WebAssembly with GPU first, no server, no account, no telemetry.",
+      "cs": "Rozpoznávání pózy celé v prohlížeči: MediaPipe ve WebAssembly s přednostním GPU, bez serveru, účtu a telemetrie."
+    },
+    {
+      "en": "A dependency-free Rust WebAssembly kernel for smoothing, joint angles and biomechanics, held equal to a TypeScript oracle by a test, running exercise logic written as Rhai scripts.",
+      "cs": "Jádro v Rustu pro WebAssembly bez závislostí pro vyhlazování, úhly kloubů a biomechaniku, které test drží shodné s orákulem v TypeScriptu a které spouští logiku cviků psanou jako skripty Rhai."
+    },
+    {
+      "en": "Named form faults while the set runs: shallow reps, sagging or piked hips, a caving knee, bent arms, a dropped guard and more, each a rule with its own threshold file.",
+      "cs": "Pojmenované chyby techniky už během série: mělká opakování, prohnutá nebo zvednutá pánev, padající koleno, pokrčené paže, spadlý kryt a další, každá jako pravidlo s vlastním souborem prahu."
+    },
+    {
+      "en": "A kinematic demo athlete feeds the same pipeline as the camera, so every station is testable and the demo works without a camera.",
+      "cs": "Kinematický demo sportovec krmí stejnou cestu jako kamera, takže každá stanice je testovatelná a ukázka funguje i bez kamery."
+    },
+    {
+      "en": "AR pads over the picture, a turnable three.js skeleton per technique with an embeddable web component, and a 3D laboratory with optional WebXR.",
+      "cs": "AR lapy přes obraz, otočná 3D kostra v three.js pro každou techniku s vložitelnou webovou komponentou a 3D laboratoř s volitelným WebXR."
+    },
+    {
+      "en": "Static JSON API with OpenAPI and an MCP server from the same registries, an existence matrix per feature, and releases tagged only on a commit verified in production.",
+      "cs": "Statické JSON API s OpenAPI a MCP server ze stejných registrů, matice existence pro každou funkci a release označený tagem jen na commitu ověřeném v produkci."
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "Rust",
+    "WebAssembly",
+    "Rhai",
+    "MediaPipe Pose Landmarker",
+    "Vite",
+    "Tailwind CSS",
+    "Flowbite Pro",
+    "Alpine.js",
+    "Apache ECharts",
+    "three.js",
+    "WebXR",
+    "p5.js",
+    "Web Audio API",
+    "Vitest",
+    "Playwright",
+    "axe-core",
+    "OpenAPI",
+    "MCP",
+    "GitHub Actions",
+    "GitHub Pages"
+  ],
+  "architecture": {
+    "mermaid": "flowchart LR\n  Cam[Camera] --> Pose[MediaPipe pose model]\n  Demo[Demo athlete] --> Lm[33 landmarks]\n  Pose --> Lm\n  Lm --> Kernel[Rust WebAssembly kernel]\n  Scripts[Rhai exercise scripts] --> Kernel\n  Kernel --> Coach[Analysers and coach]\n  Coach --> Runner[Routine with sound cues]\n  Runner --> Journal[Journal in localStorage]\n  Journal --> Charts[Analyses and history]\n  Kernel --> Viz[AR pads and 3D skeleton]",
+    "caption": {
+      "en": "Camera frames or the demo athlete become landmarks that the WebAssembly kernel smooths and measures; analysers and the coach count and diagnose, and the routine writes one journal record per training, all inside the browser.",
+      "cs": "Snímky z kamery nebo demo sportovec se mění na body těla, které jádro ve WebAssembly vyhladí a změří; analyzátory a trenér počítají a diagnostikují a rutina zapíše jeden záznam deníku na trénink, vše uvnitř prohlížeče."
+    }
+  },
+  "related": [
+    "algoglyph",
+    "prismatic-majordomus",
+    "prismatic-flipperzero",
+    "prismatic-site"
+  ],
+  "confidence": "high"
+}

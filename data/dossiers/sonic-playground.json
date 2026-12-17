@@ -4,33 +4,32 @@
   "sources": {
     "github": "https://github.com/korczis/sonic-playground",
     "gitlab": null,
-    "commit": "661a21880a3c3e28f572247f41ee299aca2b15c1",
-    "read_at": "2026-12-02",
+    "commit": "2e2d571869a94f3af055631753f8dda20dc73ec9",
+    "read_at": "2026-12-17",
     "read": [
       "README.md",
-      "package.json",
-      "top-level tree",
+      "commit history since 661a21880a3c3e28f572247f41ee299aca2b15c1",
       "content/",
-      "data/",
+      "content/visualizations/",
       "data/visualizer.json",
-      "static/js/",
-      ".ai/repo/adrs/",
-      ".github/workflows/"
+      "docs/visualizer.md",
+      "static/js/viz-video.js",
+      "templates/"
     ]
   },
   "provenance": "inferred",
   "kind": "site",
   "summary": {
-    "en": "Sonic Playground is a bilingual static music journal with one review per track, about 1,330 of them, browsable by genre, feeling, mood, concept and yearbook. A persistent bottom-bar player keeps playing while the visitor navigates, a music visualiser draws reactive 2D and WebGL pictures, and each review shows its connections to other tracks on an annotated map. Every page exists in English and Czech and has its own social card.",
-    "cs": "Sonic Playground je dvojjazyčný statický hudební deník s jednou recenzí na skladbu, kterých je zhruba 1 330, a s procházením podle žánru, pocitu, nálady, pojmu a ročenky. Přehrávač ve spodní liště hraje dál, i když návštěvník přechází mezi stránkami, hudební vizualizér kreslí reaktivní 2D a WebGL obrazy a každá recenze ukazuje své vazby na další skladby na popsané mapě. Každá stránka existuje anglicky i česky a má vlastní sociální kartu."
+    "en": "Sonic Playground is a bilingual static music journal with one review per track, about 1,330 of them, browsable by genre, feeling, mood, concept and yearbook. A persistent bottom-bar player keeps playing while the visitor navigates, a music visualiser of 50 modes draws reactive 2D and WebGL pictures, each mode with its own page, and each review shows its connections to other tracks on an annotated map. Every page exists in English and Czech and has its own social card.",
+    "cs": "Sonic Playground je dvojjazyčný statický hudební deník s jednou recenzí na skladbu, kterých je zhruba 1 330, a s procházením podle žánru, pocitu, nálady, pojmu a ročenky. Přehrávač ve spodní liště hraje dál, i když návštěvník přechází mezi stránkami, hudební vizualizér s 50 režimy kreslí reaktivní 2D a WebGL obrazy a každý režim má vlastní stránku, a každá recenze ukazuje své vazby na další skladby na popsané mapě. Každá stránka existuje anglicky i česky a má vlastní sociální kartu."
   },
   "problem": {
     "en": "A hand-written music journal of this size accumulates facets, related tracks, versions, translations and media that are tedious and error-prone to maintain by hand. A static host cannot run server-side search or a player that survives navigation, and an audio-reactive visualiser can produce flashes that exceed photosensitivity limits.",
     "cs": "Ručně psaný hudební deník této velikosti nabírá fasety, související skladby, verze, překlady a média, jejichž ruční údržba je otravná a náchylná k chybám. Statický hosting neumí serverové vyhledávání ani přehrávač, který přežije navigaci, a vizualizér reagující na zvuk může vytvářet záblesky nad limity pro fotosenzitivitu."
   },
   "solution": {
-    "en": "Articles carry front matter validated against a JSON schema, and Python scripts derive the catalogue, search indexes, a compact player feed, the glossary, yearbooks, JSON-LD, responsive images and a typed graph of connections with provenance from them. A song's versions are data that the player can play, Zola builds the pages, a client-side router swaps content under the persistent player, and Czech translations sit beside each page with checks for staleness and structure. The visualiser's modes are declared in one file; a flash meter reading in linear light and a governor keep the picture within WCAG's three flashes a second, and modes measured over the limit are withheld.",
-    "cs": "Články mají front matter validovaný JSON schématem a Python skripty z nich odvozují katalog, vyhledávací indexy, kompaktní data pro přehrávač, glosář, ročenky, JSON-LD, responzivní obrázky a typovaný graf vazeb s původem každé hrany. Verze skladby jsou data, která umí přehrát přehrávač, stránky staví Zola, klientský router vyměňuje obsah pod stálým přehrávačem a české překlady leží vedle každé stránky s kontrolou zastaralosti a struktury. Režimy vizualizéru jsou deklarované v jednom souboru; měřič záblesků počítající v lineárním světle spolu s regulátorem drží obraz v mezích WCAG, tedy nejvýš tři záblesky za sekundu, a režimy naměřené nad limitem se nenabízejí."
+    "en": "Articles carry front matter validated against a JSON schema, and Python scripts derive the catalogue, search indexes, a compact player feed, the glossary, yearbooks, JSON-LD, responsive images and a typed graph of connections with provenance from them. A song's versions are data that the player can play, Zola builds the pages, a client-side router swaps content under the persistent player, and Czech translations sit beside each page with checks for staleness and structure. The visualiser's modes, parameters, keys, overlays and sets are declared in one file, from which its documentation and a page per mode are generated; a flash meter reading in linear light and a governor keep the picture within WCAG's three flashes a second, and modes measured over the limit are withheld.",
+    "cs": "Články mají front matter validovaný JSON schématem a Python skripty z nich odvozují katalog, vyhledávací indexy, kompaktní data pro přehrávač, glosář, ročenky, JSON-LD, responzivní obrázky a typovaný graf vazeb s původem každé hrany. Verze skladby jsou data, která umí přehrát přehrávač, stránky staví Zola, klientský router vyměňuje obsah pod stálým přehrávačem a české překlady leží vedle každé stránky s kontrolou zastaralosti a struktury. Režimy, parametry, klávesy, překryvy a sady vizualizéru jsou deklarované v jednom souboru, ze kterého se generuje jeho dokumentace i stránka pro každý režim; měřič záblesků počítající v lineárním světle spolu s regulátorem drží obraz v mezích WCAG, tedy nejvýš tři záblesky za sekundu, a režimy naměřené nad limitem se nenabízejí."
   },
   "highlights": [
     {
@@ -42,8 +41,12 @@
       "cs": "Stálý přehrávač napříč klientským přepínáním stránek; URL nese hranou skladbu i čas a stránka skladby přehrává její verze."
     },
     {
-      "en": "Visualiser with p5 and three.js modes, beat tracking and loudness analysis, photosensitivity measured per mode in the browser tests.",
-      "cs": "Vizualizér s režimy v p5 a three.js, sledováním beatu a analýzou hlasitosti; fotosenzitivita každého režimu se měří v prohlížečových testech."
+      "en": "Visualiser of 50 modes in p5 and three.js across plugin, preset, club and demoscene groups, with beat tracking and loudness analysis; photosensitivity is measured per mode in the browser tests and the 35 modes measured over the limit are withheld behind a safe fallback.",
+      "cs": "Vizualizér s 50 režimy v p5 a three.js ve skupinách pluginů, presetů, klubových a demoscénických obrazů, se sledováním beatu a analýzou hlasitosti; fotosenzitivita každého režimu se měří v prohlížečových testech a 35 režimů naměřených nad limitem je nahrazeno bezpečnou zálohou."
+    },
+    {
+      "en": "The reader's own video in the picture: local clips, a camera or a shared screen blended into the WebGL picture at a rate-limited amount, with audience overlays and a projector window that follows the controller.",
+      "cs": "Vlastní video čtenáře v obraze: lokální klipy, kamera nebo sdílená obrazovka smíchané do WebGL obrazu v míře s omezenou rychlostí změny, s překryvy pro publikum a projekčním oknem, které následuje ovládací okno."
     },
     {
       "en": "Full English and Czech parity with CLDR plural rules and refused stale translations.",
@@ -67,6 +70,7 @@
     "Flowbite Pro",
     "p5.js",
     "three.js",
+    "WebGL",
     "Apache ECharts",
     "Web Audio API",
     "JSON Schema",
@@ -79,10 +83,10 @@
     "GitHub Pages"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  MD[Track articles] --> Cat[Catalogue scripts]\n  Sch[Track schema] --> Cat\n  MB[MusicBrainz and Spotify] --> MD\n  I18n[Czech translations] --> Cat\n  Cat --> Data[Catalogue, search and graph JSON]\n  Data --> Zola[Zola build]\n  Zola --> Site[Static pages and cards]\n  Site --> Player[Persistent player]\n  Player --> Viz[Visualiser]\n  Gate[Smoke and flash gates] --> Site",
+    "mermaid": "flowchart LR\n  MD[Track articles] --> Cat[Catalogue scripts]\n  Sch[Track schema] --> Cat\n  MB[MusicBrainz and Spotify] --> MD\n  I18n[Czech translations] --> Cat\n  Cat --> Data[Catalogue, search and graph JSON]\n  Data --> Zola[Zola build]\n  VReg[Visualiser registry] --> Zola\n  VReg --> Viz\n  Zola --> Site[Static pages and cards]\n  Site --> Player[Persistent player]\n  Player --> Viz[Visualiser]\n  Gate[Smoke and flash gates] --> Site",
     "caption": {
-      "en": "Written articles are the only source; scripts derive every catalogue, index and graph file the static site, player and visualiser read.",
-      "cs": "Jediným zdrojem jsou napsané články; skripty z nich odvodí všechny katalogy, indexy i graf, které čte statický web, přehrávač a vizualizér."
+      "en": "Written articles and the visualiser registry are the sources; scripts derive every catalogue, index, graph and mode page the static site, player and visualiser read.",
+      "cs": "Zdrojem jsou napsané články a registr vizualizéru; skripty z nich odvodí všechny katalogy, indexy, graf i stránky režimů, které čte statický web, přehrávač a vizualizér."
     }
   },
   "related": [

@@ -1,0 +1,91 @@
+{
+  "schema": "korczis-hub-dossier/v1",
+  "repo": "znojemska-trzni-ochrana",
+  "sources": {
+    "github": "https://github.com/korczis/znojemska-trzni-ochrana",
+    "gitlab": null,
+    "commit": "d0c507f0eee7a9c64c3008b8c607374a48bc8dcd",
+    "read_at": "2026-12-17",
+    "read": [
+      "README.md",
+      "top-level tree",
+      "package.json",
+      ".zola-version",
+      ".github/workflows/pages.yml",
+      "mcp/server.mjs",
+      "mcp/tools.mjs",
+      ".ai/repo/adrs/0001-street-theatre-for-hire.md",
+      "tests/"
+    ]
+  },
+  "provenance": "inferred",
+  "kind": "site",
+  "summary": {
+    "en": "A Czech product site for a humorous street-theatre act at the Znojmo Advent markets: a stall holder orders a short performance for their own stall, either chaos or calm, from a price list kept exactly half and half, with indicative prices and a non-binding inquiry instead of payment. It is a static Zola site on GitHub Pages with a page for every service, an interactive order calculator, a JSON API with OpenAPI, a stdio MCP server and an existence matrix that shows every feature against its tests, docs, gates, pages, API and MCP.",
+    "cs": "Český produktový web humorného pouličního divadla pro znojemské adventní trhy: stánkař si objedná krátké vystoupení pro svůj vlastní stánek, bordel, nebo klid, z ceníku drženého přesně půl na půl, s orientačními cenami a nezávaznou poptávkou místo platby. Je to statický web v Zole na GitHub Pages se stránkou pro každou službu, interaktivní kalkulačkou poptávky, JSON API s OpenAPI, stdio MCP serverem a maticí existence, která ukazuje každou funkci proti testům, dokumentaci, branám, stránkám, API a MCP."
+  },
+  "problem": {
+    "en": "A small, seasonal offer still needs what a real product site needs: a clear price list, a page per service that shares well, an order a visitor can build and send, search-engine and phone friendliness, and numbers that stay consistent between the site, its README and any machine client. Written by hand, those copies drift, and a joke offer read as a real one must never target anyone without consent.",
+    "cs": "I malá sezónní nabídka potřebuje to, co skutečný produktový web: přehledný ceník, stránku pro každou službu, která se dobře sdílí, poptávku, kterou si návštěvník sestaví a pošle, přívětivost k vyhledávačům a mobilům a čísla, která se shodují mezi webem, README i strojovým klientem. Ručně psané kopie se rozjedou a vtipná nabídka čtená jako skutečná nesmí mířit na nikoho bez jeho souhlasu."
+  },
+  "solution": {
+    "en": "Everything is derived from two data files and the long texts beside them. A prebuild step generates each service page with a linocut-style illustration from a motif library, a 1200 by 630 social card rendered with resvg and a bundled font, JSON-LD and breadcrumbs, and writes the static JSON API, OpenAPI, the existence matrix and the technology section's lists. One quote module computes prices, package discounts and the 50:50 balancing for the browser, the MCP server and the build, and the build refuses a price list that is not half and half. The order and every view state live in the URL. Pages deploys only the build that passed lint, unit and Playwright tests and a coverage gate, then reruns the browser suite and an outside-link check against production.",
+    "cs": "Všechno je odvozené ze dvou datových souborů a dlouhých textů vedle nich. Krok prebuild vygeneruje stránku každé služby s ilustrací ve stylu linorytu z knihovny motivů, sociální kartou 1200 na 630 vykreslenou přes resvg s přibaleným písmem, JSON-LD a drobečkovou navigací a zapíše statické JSON API, OpenAPI, matici existence i seznamy sekce o technologiích. Jeden modul kalkulace počítá ceny, slevy balíčků i dorovnání 50:50 pro prohlížeč, MCP server i build a build odmítne ceník, který není půl na půl. Poptávka i každý stav pohledu žijí v adrese. Pages nasadí jen build, který prošel lintem, unit a Playwright testy a bránou pokrytí, a pak znovu pustí prohlížečovou sadu a kontrolu vnějších odkazů proti produkci."
+  },
+  "highlights": [
+    {
+      "en": "A price list held at exactly half chaos and half calm by the build, with a balancing button that tops up the weaker side until an order is 50 percent within 5 points.",
+      "cs": "Ceník, který build drží přesně napůl bordel a napůl klid, s tlačítkem dorovnání, které doplní slabší stranu, až je poptávka na 50 procentech s tolerancí 5 bodů."
+    },
+    {
+      "en": "Every service and package has its own generated page with an illustration, a rendered social card, JSON-LD, a price chart, a calculator and a shareable order link.",
+      "cs": "Každá služba i balíček má vlastní generovanou stránku s ilustrací, vykreslenou sociální kartou, JSON-LD, cenovým grafem, kalkulačkou a sdílitelným odkazem na poptávku."
+    },
+    {
+      "en": "An ECharts tug of war between the two sides, by price list or by the current order, maximizable with its state in the URL.",
+      "cs": "Přetahovaná obou stran v ECharts podle ceníku nebo aktuální poptávky, maximalizovatelná a se stavem v adrese."
+    },
+    {
+      "en": "A static JSON API with OpenAPI on GitHub Pages and a stdio MCP server whose eight tools cover the price list, quotes, balancing, the matrix, service pages, the showcase, routes and the technology section.",
+      "cs": "Statické JSON API s OpenAPI na GitHub Pages a stdio MCP server, jehož osm nástrojů pokrývá ceník, kalkulaci, dorovnání, matici, stránky služeb, výkladní skříň, cesty a sekci o technologiích."
+    },
+    {
+      "en": "An existence matrix of every feature against tests, docs, gate, page, production, explanation, interactivity, API and MCP, each cell linking to its evidence, and a showcase derived from the repository's own templates and libraries.",
+      "cs": "Matice existence každé funkce proti testům, dokumentaci, bráně, stránce, produkci, vysvětlení, interaktivitě, API a MCP, kde každá buňka odkazuje na svůj důkaz, a výkladní skříň odvozená ze šablon a knihoven samotného repozitáře."
+    },
+    {
+      "en": "One route layer for titles, descriptions, canonical URLs, OpenGraph, JSON-LD and llms.txt; Flowbite 4 semantic tokens and Alpine.js; a Playwright suite that checks every linked page for 44 px targets, a 16 px base at 390 px and axe WCAG 2.2 AA in both themes.",
+      "cs": "Jedna vrstva cest pro titulky, popisy, kanonické adresy, OpenGraph, JSON-LD a llms.txt; sémantické tokeny Flowbite 4 a Alpine.js; sada Playwright, která na každé odkazované stránce hlídá cíle 44 px, základní písmo 16 px na 390 px a axe WCAG 2.2 AA v obou motivech."
+    }
+  ],
+  "stack": [
+    "Zola",
+    "JavaScript",
+    "Node.js",
+    "Tailwind CSS",
+    "Flowbite",
+    "Alpine.js",
+    "Apache ECharts",
+    "resvg",
+    "Model Context Protocol",
+    "OpenAPI",
+    "Playwright",
+    "axe-core",
+    "node:test",
+    "Prettier",
+    "GitHub Actions",
+    "GitHub Pages"
+  ],
+  "architecture": {
+    "mermaid": "flowchart LR\n  Data[Price list and features data] --> Pre[Prebuild]\n  Texts[Service texts] --> Pre\n  Pre --> Pages[Service pages and social cards]\n  Pre --> API[JSON API and OpenAPI]\n  Pre --> Matrix[Existence matrix]\n  Quote[Quote module] --> Site\n  Quote --> MCP[stdio MCP server]\n  Pages --> Zola[Zola build]\n  API --> Zola\n  Matrix --> Zola\n  Zola --> Site[GitHub Pages site]\n  Site --> Verify[Verify production]",
+    "caption": {
+      "en": "The data files feed a prebuild that writes the service pages, the API and the matrix for Zola; one quote module serves the site and the MCP server, and production is verified after each deploy.",
+      "cs": "Datové soubory krmí prebuild, který pro Zolu zapíše stránky služeb, API i matici; jeden modul kalkulace slouží webu i MCP serveru a produkce se ověří po každém nasazení."
+    }
+  },
+  "related": [
+    "algoglyph",
+    "prismatic-majordomus"
+  ],
+  "confidence": "high"
+}

@@ -4,94 +4,86 @@
   "sources": {
     "github": "https://github.com/korczis/sig",
     "gitlab": null,
-    "commit": "67daa423eb4a78b3cd7c8181f63ee346ed28e7d2",
-    "read_at": "2026-12-11",
+    "commit": "7fd1809788ad93865025dc9530ad96d3d4bf28ec",
+    "read_at": "2026-12-17",
     "read": [
+      "compare 67daa42...7fd1809",
+      "recursive tree",
       "README.md",
       "Cargo.toml",
-      "crates/sig-core/Cargo.toml",
-      "crates/sig-core/src/lib.rs",
-      "crates/sig-cli/Cargo.toml",
-      "crates/sig-cli/src/main.rs",
-      ".github/workflows/pages.yml",
-      "recursive tree",
-      "project description",
-      "mix.exs",
-      "lib/sig/application.ex",
-      "lib/sig/osint/coordinator.ex",
-      "lib/sig/osint/behaviour.ex",
-      "lib/blackboard/storage/mnesia.ex",
-      "lib/sig_web/router.ex"
+      ".ai/repo/adrs/0006-sig-is-the-owner-s-receptionist-answering-from-the-ai-layers.md",
+      "share/intents/receptionist.answer.yaml",
+      "site/package.json",
+      ".github/workflows"
     ]
   },
   "provenance": "inferred",
   "kind": "app",
   "summary": {
-    "en": "Sig is an Elixir and Phoenix platform combining OSINT over Czech public and commercial registries, multi-agent AI experiments, a blackboard for shared state and interactive demonstration labs, now being ported to Rust. The Rust workspace holds sig-core, a portable core with no I/O built natively and as wasm32, and the sig host CLI, whose intents are data plus Rhai scripts. Production is a static GitHub Pages site with the documentation, the OpenAPI specification and the wasm32 module, stamped with the commit it was built from.",
-    "cs": "Sig je platforma v Elixiru a Phoenixu, která spojuje OSINT nad českými veřejnými a komerčními registry, multiagentní AI experimenty, blackboard pro sdílený stav a interaktivní demonstrační laboratoře, a nyní se přepisuje do Rustu. Rustový workspace obsahuje sig-core, přenositelné jádro bez I/O sestavované nativně i jako wasm32, a hostitelské CLI sig, jehož záměry jsou data a skripty v Rhai. Produkce je statický web na GitHub Pages s dokumentací, specifikací OpenAPI a modulem wasm32, označený commitem, ze kterého vznikl."
+    "en": "SIG is the owner's private receptionist: it answers the people who ask about the owner and the owner's projects (visitors, enquiries, calls) from what the owner's repositories document about themselves in their Majordomus .ai layers, and every fact it gives names the file it comes from. It keeps public, personal and client domains apart and only drafts; the owner sends. A portable Rust core, identical natively and as wasm32, sits behind the sig host CLI, with intents written as data plus Rhai and an MCP server over stdio. Its GitHub Pages site answers public questions in the browser with the same wasm32 core, offers them to the browser's AI agent as WebMCP tools and serves a static JSON API with OpenAPI.",
+    "cs": "SIG je soukromý recepční autora: odpovídá lidem, kteří se ptají na autora a jeho projekty (návštěvníkům, poptávkám, hovorům), z toho, co repozitáře autora samy o sobě zapsaly ve svých vrstvách .ai pro Majordomus, a u každého faktu uvádí soubor, ze kterého pochází. Drží od sebe veřejnou, osobní a klientskou doménu a odpovědi jen připravuje jako koncepty; odesílá je autor. Přenositelné jádro v Rustu, stejné nativně i jako wasm32, stojí za hostitelským CLI sig se záměry zapsanými jako data a Rhai a se serverem MCP přes stdio. Jeho web na GitHub Pages odpovídá na veřejné otázky přímo v prohlížeči stejným jádrem ve wasm32, nabízí je AI agentovi prohlížeče jako nástroje WebMCP a servíruje statické JSON API s OpenAPI."
   },
   "problem": {
-    "en": "Lookups across many registries are slow when done one by one and return conflicting entity data. Experiments with cooperating AI agents need a shared coordination space rather than ad hoc messaging.",
-    "cs": "Dotazy do mnoha registrů jsou po jednom pomalé a vracejí si odporující data o entitách. Experimenty se spolupracujícími AI agenty potřebují sdílený koordinační prostor místo nahodilého posílání zpráv."
+    "en": "People ask about the owner and the owner's projects through many channels, and an answer improvised by a language model can invent facts or leak what one audience may not see. The knowledge that should answer them already exists, spread over the records each repository keeps about itself.",
+    "cs": "Lidé se na autora a jeho projekty ptají mnoha kanály a odpověď improvizovaná jazykovým modelem může fakta vymyslet nebo prozradit, co daný tazatel vidět nesmí. Znalosti, které by měly odpovídat, už existují, jen rozptýlené v záznamech, které si každý repozitář vede sám o sobě."
   },
   "solution": {
-    "en": "Registry providers follow one behaviour (search, get_by_id, metadata) and a coordinator queries them in parallel with Task.async_stream, then merges the results and deduplicates them by id or IČO; deeper normalisation, entity resolution and result storage are still stubs in the code. A blackboard server provides the shared coordination hub on ETS storage, with a Mnesia backend via Memento present but not started. The app uses Phoenix LiveView, Ecto with PostgreSQL, Oban for background jobs, OpenApiSpex with a Swagger UI for the API and Credo, Sobelow, Dialyzer and mix_audit for quality, and ships Dockerfiles and a Fly.io configuration. The Rust core decides by default deny: a read is allowed only for a domain the intent requests and the owner grants, a fact flows only to the domains it lists, drafts are composed from cleared facts, recorded text is redacted, and a plan's step order is verified independently.",
-    "cs": "Poskytovatelé registrů implementují jedno behaviour (search, get_by_id, metadata) a koordinátor se jich dotazuje paralelně přes Task.async_stream, výsledky spojí a odstraní duplicity podle id nebo IČO; hlubší normalizace, rozpoznávání entit a ukládání výsledků jsou v kódu zatím jen náznaky. Blackboard server poskytuje sdílené koordinační centrum nad úložištěm v ETS; backend v Mnesii přes Memento existuje, ale nespouští se. Aplikace používá Phoenix LiveView, Ecto s PostgreSQL, Oban na úlohy na pozadí, OpenApiSpex se Swagger UI pro API a Credo, Sobelow, Dialyzer a mix_audit pro kvalitu; obsahuje Dockerfile a konfiguraci pro Fly.io. Rustové jádro rozhoduje s výchozím zákazem: čtení je povolené jen pro doménu, kterou záměr žádá a vlastník povolí, fakt smí téct jen do domén, které uvádí, koncepty se skládají z prověřených faktů, zaznamenaný text se anonymizuje a pořadí kroků plánu se ověřuje nezávisle."
+    "en": "sig know scan reads only the files git tracks under each repository's .ai/repo layer (context, ADRs, rules, curated notes, milestones, issues) into a private, deterministic index with its SHA-256, each layer in one domain chosen by ordered globs; a configuration that would let a client's repository count as public is refused before anything is read. sig ask ranks the records with BM25 in the core and returns the top facts with their files, reading only layers whose domain may flow to the audience and reporting every refused domain, a foreign client only by its class. The intent receptionist.answer drafts the reply from those facts under a Majordomus task, with AlgoGlyph ordering its steps over MCP and the core verifying that order, and writes it unapproved to an outbox; every decision is a redacted evidence line. sig mcp serves the same answers and SIG's own records read-only to an MCP client, and a read-only Dev Federation (sig dev) inventories the development tree without ever executing an .envrc or printing a value.",
+    "cs": "sig know scan načte jen soubory, které git sleduje ve vrstvě .ai/repo každého repozitáře (kontext, ADR, pravidla, kurátorské poznámky, milníky, issues), do soukromého deterministického indexu s jeho SHA-256, každou vrstvu do jedné domény zvolené uspořádanými globy; konfigurace, podle které by repozitář klienta mohl platit za veřejný, se odmítne dřív, než se cokoli přečte. sig ask v jádře seřadí záznamy podle BM25 a vrátí nejlepší fakta s jejich soubory, přičemž čte jen vrstvy, jejichž doména smí téct k tazateli, a každou odmítnutou doménu vykáže, cizího klienta jen jeho třídou. Záměr receptionist.answer z těchto faktů připraví odpověď v rámci úlohy Majordomu, AlgoGlyph přes MCP seřadí jeho kroky a jádro to pořadí ověří; koncept se zapíše neschválený do výstupní složky a každé rozhodnutí je anonymizovaný řádek důkazů. sig mcp poskytuje stejné odpovědi i vlastní záznamy SIG jen ke čtení klientovi MCP a Dev Federation (sig dev) jen pro čtení inventarizuje vývojový strom, aniž by kdy spustila .envrc nebo vypsala hodnotu."
   },
   "highlights": [
     {
-      "en": "Behaviour-based provider architecture for parallel registry queries.",
-      "cs": "Architektura poskytovatelů na behaviours pro paralelní dotazy do registrů."
+      "en": "Answers only from the repositories' own .ai records, every fact with its file, bounded by the audience it may flow to.",
+      "cs": "Odpovídá jen ze záznamů .ai samotných repozitářů, každý fakt se svým souborem, omezeně na to, co smí téct k tazateli."
     },
     {
-      "en": "Blackboard module for multi-agent coordination on ETS, with an optional Mnesia backend.",
-      "cs": "Modul blackboard pro koordinaci více agentů nad ETS s volitelným backendem v Mnesii."
+      "en": "Drafts and never sends: a reply waits in the outbox, unapproved, until the owner sends it.",
+      "cs": "Připravuje koncepty a nikdy neodesílá: odpověď čeká neschválená ve výstupní složce, dokud ji autor neodešle."
     },
     {
-      "en": "OpenAPI description with Swagger UI, background jobs on Oban.",
-      "cs": "Popis OpenAPI se Swagger UI, úlohy na pozadí v Oban."
+      "en": "One Rust core with no I/O (policy, flow, draft composition, plan verification, BM25 search), identical natively and in wasm32.",
+      "cs": "Jedno jádro v Rustu bez I/O (politika, toky, skládání konceptů, ověření plánu, vyhledávání BM25), stejné nativně i ve wasm32."
     },
     {
-      "en": "Static analysis and security tooling wired in: Credo, Sobelow, Dialyzer, mix_audit.",
-      "cs": "Zapojená statická analýza a bezpečnostní nástroje: Credo, Sobelow, Dialyzer, mix_audit."
+      "en": "Intents as YAML plus Rhai, run under a Majordomus task with the step order from AlgoGlyph checked independently.",
+      "cs": "Záměry jako YAML a Rhai, spouštěné v úloze Majordomu s pořadím kroků od AlgoGlyphu, které se nezávisle ověřuje."
     },
     {
-      "en": "A Rust core with no I/O, identical natively and in wasm32, behind a host CLI that runs intents written as data plus Rhai.",
-      "cs": "Rustové jádro bez I/O, stejné nativně i ve wasm32, za hostitelským CLI, které spouští záměry zapsané jako data a Rhai."
+      "en": "Read-only MCP server over stdio, WebMCP tools on the page and a static JSON API with OpenAPI.",
+      "cs": "Server MCP jen pro čtení přes stdio, nástroje WebMCP na stránce a statické JSON API s OpenAPI."
+    },
+    {
+      "en": "Every gate modelled in .ai with a self-test that plants its defect: coverage floors, a gitleaks privacy scan, site-audit on the build and on production, and a publication gate at finish.",
+      "cs": "Každá brána je popsaná v .ai se samotestem, který zasadí vadu, jíž má odmítnout: minima pokrytí, kontrola soukromí přes gitleaks, site-audit na sestavení i na produkci a brána publikace při dokončení."
     }
   ],
   "stack": [
-    "Elixir",
-    "Phoenix",
-    "Phoenix LiveView",
-    "Ecto",
-    "PostgreSQL",
-    "Oban",
-    "OpenApiSpex",
-    "Mnesia",
-    "Meilisearch",
-    "Docker",
-    "Fly.io",
     "Rust",
     "WebAssembly",
-    "Rhai"
+    "Rhai",
+    "MCP",
+    "OpenAPI",
+    "Node.js",
+    "Flowbite",
+    "Alpine.js",
+    "Apache ECharts",
+    "Playwright",
+    "axe-core",
+    "GitHub Actions",
+    "GitHub Pages",
+    "Docker"
   ],
   "architecture": {
-    "mermaid": "flowchart LR\n  User[Analyst] --> LV[LiveView UI]\n  LV --> Osint[OSINT coordinator]\n  Api[OpenAPI endpoints] --> Osint\n  Osint --> Prov[Registry providers]\n  LV --> BB[Blackboard]\n  Agents[AI agents] --> BB\n  BB --> Ets[ETS store]\n  Cli[sig CLI] --> Intents[Rhai intents]\n  Cli --> Core[sig-core policy]\n  Core --> Wasm[wasm32 module]",
+    "mermaid": "flowchart LR\n  People[Visitors and enquiries] --> Cli[sig CLI]\n  People --> Page[Pages site]\n  Layers[.ai layers of the repositories] --> Know[sig know index]\n  Know --> Cli\n  Intents[Intents in YAML and Rhai] --> Cli\n  Cli --> Core[sig-core: policy, flow, BM25]\n  Cli --> Majordomus[Majordomus task]\n  Cli --> AlgoGlyph[AlgoGlyph step order]\n  Cli --> Mcp[MCP server]\n  Cli --> Outbox[Unapproved draft]\n  Core --> Wasm[wasm32 core]\n  Wasm --> Page",
     "caption": {
-      "en": "Registry search and agent coordination share one Phoenix application, with the blackboard as the agents' common state; the Rust port adds a host CLI over a portable core that also ships as wasm32.",
-      "cs": "Vyhledávání v registrech a koordinace agentů sdílejí jednu Phoenix aplikaci, blackboard je společný stav agentů; rustový přepis přidává hostitelské CLI nad přenositelným jádrem, které vychází i jako wasm32."
+      "en": "The host reads the repositories' .ai layers into a private index and answers through the core, bounded by the audience; a reply is a draft under a Majordomus task, and the same core runs as wasm32 on the public page.",
+      "cs": "Hostitel načte vrstvy .ai repozitářů do soukromého indexu a odpovídá přes jádro, omezeně na tazatele; odpověď je koncept v úloze Majordomu a stejné jádro běží jako wasm32 na veřejné stránce."
     }
   },
   "related": [
-    "crisis-map",
-    "ares",
-    "ares-api",
-    "the-psycho",
-    "prism",
-    "llm",
     "prismatic-majordomus",
-    "algoglyph"
+    "algoglyph",
+    "korczis.github.io"
   ],
-  "confidence": "medium"
+  "confidence": "high"
 }
