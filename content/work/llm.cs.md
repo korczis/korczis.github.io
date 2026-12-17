@@ -46,7 +46,7 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/llm).
 
-Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026), [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [SIG](@/work/sig.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
+Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026), [SIG](@/work/sig.cs.md) (2026), [Majordomus](@/work/prismatic-majordomus.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Gists search](@/work/gists-search.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [SIG](@/work/sig.cs.md).
 

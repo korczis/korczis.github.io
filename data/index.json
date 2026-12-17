@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-17T03:56:02Z",
+ "generated_at": "2026-12-17T16:44:03Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-17T03:56:02Z",
+  "measured_at": "2026-12-17T16:44:03Z",
   "kept": 0
  },
  "all_repos": [
@@ -1682,7 +1682,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-16T21:47:03Z",
+   "pushed_at": "2026-12-17T03:58:33Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -2513,7 +2513,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-17T03:06:25Z",
+   "pushed_at": "2026-12-17T16:16:46Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -4484,8 +4484,8 @@
  ],
  "by_category": {
   "ai": 6,
-  "science": 14,
   "web": 15,
+  "science": 14,
   "media": 8,
   "security": 6,
   "data": 49,
@@ -4502,15 +4502,15 @@
    "top_language": "Rust",
    "since": "2025"
   },
-  "science": {
-   "repos": 14,
-   "sites": 5,
-   "top_language": "JavaScript",
-   "since": "2014"
-  },
   "web": {
    "repos": 15,
    "sites": 1,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "science": {
+   "repos": 14,
+   "sites": 5,
    "top_language": "JavaScript",
    "since": "2014"
   },
@@ -5432,7 +5432,7 @@
  "recent": {
   "size": 100,
   "from": "2018-12-04T11:45:51Z",
-  "to": "2026-12-17T03:06:25Z",
+  "to": "2026-12-17T16:16:46Z",
   "mix": {
    "ai": {
     "Rust": 2,
@@ -5440,16 +5440,16 @@
     "Elixir": 1,
     "Unspecified": 2
    },
-   "science": {
-    "TypeScript": 2,
-    "Rust": 1,
-    "JavaScript": 2,
-    "Elixir": 1
-   },
    "web": {
     "JavaScript": 2,
     "CSS": 3,
     "HTML": 2,
+    "Elixir": 1
+   },
+   "science": {
+    "TypeScript": 2,
+    "Rust": 1,
+    "JavaScript": 2,
     "Elixir": 1
    },
    "media": {
@@ -5530,7 +5530,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-17T03:06:25Z",
+   "pushed_at": "2026-12-17T16:16:46Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5540,6 +5540,39 @@
    "supervised": true,
    "category": "ai",
    "curated": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-17T03:58:33Z",
+   "archived": false,
+   "share": 0.87,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
   },
   {
    "name": "algoglyph",
@@ -5596,39 +5629,6 @@
    "supervised": true,
    "category": "ai",
    "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-16T21:47:03Z",
-   "archived": false,
-   "share": 0.87,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
   },
   {
    "name": "sonic-playground",

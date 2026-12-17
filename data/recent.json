@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-17T03:56:02Z",
+ "generated_at": "2026-12-17T16:44:04Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,8 +18,439 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 4,
+ "asked": 2,
  "repos": [
+  {
+   "name": "prismatic-majordomus",
+   "period": 12,
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "category": "ai",
+   "language": "Rust",
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-17T16:16:46Z",
+   "last_commit": "2026-12-17T15:22:48Z",
+   "last_message": "Merge pull request #3710 from korczis/plan/records-supersede-20261217",
+   "commits": [
+    {
+     "at": "2026-12-17T15:22:48Z",
+     "message": "Merge pull request #3710 from korczis/plan/records-supersede-20261217",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/ced305d06185cf747629baddc3242ca62c9f2498"
+    },
+    {
+     "at": "2026-12-17T00:33:25Z",
+     "message": "chore(plan): record seven merged issues DONE (I4652 I4848 I4851 I4966 I5053 I5079 I5147)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/705b3115bba9efea3a2b8d25a06bd9289786b376"
+    },
+    {
+     "at": "2026-12-16T18:52:55Z",
+     "message": "Merge pull request #3678 from korczis/chore/records-drift-20261215",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/82623c4056b8dcf03607599baf3f6a1527f11acd"
+    },
+    {
+     "at": "2026-12-15T21:18:05Z",
+     "message": "chore(plan): leave seven issues open whose delivering merge never touched their scope",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/b0ffb8a1559777c946375f86c17a24fb538a529a"
+    },
+    {
+     "at": "2026-12-15T18:04:21Z",
+     "message": "chore(plan): leave I4337 open, its intent has a blocking critique finding",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/80d00667e04e597495f233a0364753cba97fe804"
+    },
+    {
+     "at": "2026-12-15T14:22:10Z",
+     "message": "merge: master 8ded34f into records-drift-20261215, derived",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/e2b50447ab5d129cdcd79c6fbbc1f15ca4c421a9"
+    },
+    {
+     "at": "2026-12-15T13:08:28Z",
+     "message": "chore(plan): record 28 delivered issues done, each re-proved on master",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/90c3b2bab588c7b7f1024abf00d602f052307f15"
+    },
+    {
+     "at": "2026-12-14T19:56:14Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/8ded34f7e908a681d0fa43d19e4069003ff4cc35"
+    },
+    {
+     "at": "2026-12-14T19:53:25Z",
+     "message": "chore(offload): proton is listed last until the probe honours a load ceiling",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/278bfe46e7e58c4e5feecd354f36084f441f013d"
+    },
+    {
+     "at": "2026-12-14T19:21:46Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a5d225e67489e397c386a5b709dc94fa216f2776"
+    },
+    {
+     "at": "2026-12-14T19:18:16Z",
+     "message": "chore(offload): proton is the first derive offload host",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/29a3381916cdba38e5e9c12277d0fd4e08094e3a"
+    },
+    {
+     "at": "2026-12-14T17:29:02Z",
+     "message": "Merge pull request #3660 from korczis/chore/evolve-20261214-offload-binary",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/82fe48b341dac8f0a1bd5f1c7e05e3f64c3713f6"
+    },
+    {
+     "at": "2026-12-14T11:03:27Z",
+     "message": "Merge pull request #3659 from korczis/docs/evolve-proton-workstation-20261213",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/fe95810418a83088edb8380767e4ab0d881d6983"
+    },
+    {
+     "at": "2026-12-14T10:58:06Z",
+     "message": "merge: master 27db8e5 into the evolve, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/90cfe4c4436359b99739ad679a463c3e68e93b5c"
+    },
+    {
+     "at": "2026-12-14T10:20:51Z",
+     "message": "Merge pull request #3661 from korczis/chore/evolve-20261213-workstation-lessons",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/27db8e5ebfa00a4187fa6c6c8dc77fd26376e8ba"
+    },
+    {
+     "at": "2026-12-14T05:48:23Z",
+     "message": "chore(derive): refresh the registry after the fixture-path rewording",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/fe57550107c01658a8980b6698f22982029fadd6"
+    },
+    {
+     "at": "2026-12-14T05:36:24Z",
+     "message": "docs(knowledge): name the case's fixture paths by directory, not as files",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2cd37bb9bec6d88cbaeae2465d7a091e6d62b4b2"
+    },
+    {
+     "at": "2026-12-14T05:32:53Z",
+     "message": "fix(knowledge): the promoted lessons cite only what resolves on master",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/249596ae13ef9e0666c89c30b2aceef308cb705d"
+    },
+    {
+     "at": "2026-12-14T05:28:48Z",
+     "message": "fix(knowledge): leave the capacity lesson's promotion to #3481",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/cdc46a0c4090a0f151840b54dae76d5be4a1f647"
+    },
+    {
+     "at": "2026-12-14T02:46:57Z",
+     "message": "merge: master into chore/evolve-20261213-workstation-lessons, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/6f3b7907b2e5f22319c7deadc4b9fd90e45ec292"
+    },
+    {
+     "at": "2026-12-14T02:26:04Z",
+     "message": "merge: master 653ef6d into the evolve, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/61033899e417ffdca25defb3288dc5f118edb48c"
+    },
+    {
+     "at": "2026-12-14T02:22:57Z",
+     "message": "Merge remote-tracking branch 'origin/master' into docs/evolve-proton-workstation-20261213",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/bd8a93f00a805b63b4183fceadd9d0cdd912ecdd"
+    },
+    {
+     "at": "2026-12-14T00:44:26Z",
+     "message": "Merge pull request #3628 from korczis/chore/mesh-trust-proton",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/653ef6d6637d2ba08e1ea06312f93aef7a8d27fa"
+    },
+    {
+     "at": "2026-12-13T23:48:35Z",
+     "message": "fix(mesh): the capacity remediation names an older runtime of the same node",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/748b4d856ff0463f516c63d985ac6bd69ed55673"
+    },
+    {
+     "at": "2026-12-13T23:46:05Z",
+     "message": "chore(evolve): an offload keeps its executable and outlives its SSH session (I5193, I5194)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/f449b1614e0f446fc61312b2e9ceb6242440d5e9"
+    },
+    {
+     "at": "2026-12-13T20:42:38Z",
+     "message": "Merge pull request #3619 from korczis/fix/revoke-hosted-hub-key",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/4d145b4ed3488c223cb44860416e4a3ecb794a36"
+    },
+    {
+     "at": "2026-12-13T08:38:41Z",
+     "message": "docs(knowledge): evolve 2026-12-13, workstation provisioning lessons",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/16dc6fe1e995efb6615f0c6bc869bff9a8a75f59"
+    },
+    {
+     "at": "2026-12-13T07:51:45Z",
+     "message": "merge: #3619's head 08062ac into chore/mesh-trust-proton (case 491 lint fix)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2c74fa357e136ac2cc8d109e117b11ce3bf0f2d3"
+    },
+    {
+     "at": "2026-12-13T06:49:26Z",
+     "message": "test(mesh): case 491 names the revoked key without a one-item loop",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/08062ac436207537bba6f2c5b332c1638efe8da1"
+    },
+    {
+     "at": "2026-12-13T00:56:14Z",
+     "message": "merge: master into fix/revoke-hosted-hub-key, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/c3b7c82292e4a1febf08691906d16adfc1661149"
+    }
+   ],
+   "languages": [
+    {
+     "name": "Rust",
+     "share": 60.8
+    },
+    {
+     "name": "Shell",
+     "share": 29.6
+    },
+    {
+     "name": "JavaScript",
+     "share": 4.1
+    },
+    {
+     "name": "HTML",
+     "share": 3.7
+    },
+    {
+     "name": "CSS",
+     "share": 0.6
+    },
+    {
+     "name": "Python",
+     "share": 0.4
+    }
+   ],
+   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "curated": true,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "period": 12,
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-17T03:58:33Z",
+   "last_commit": "2026-12-17T03:57:18Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
+   "commits": [
+    {
+     "at": "2026-12-17T03:57:18Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8fbc0023f6bd75c08c220c1b7c944a362cb20ea2"
+    },
+    {
+     "at": "2026-12-16T21:45:35Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a402291e45289968957b305438e19b783b1af265"
+    },
+    {
+     "at": "2026-12-16T13:38:15Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/67f9f7a8f79805d820dda4afdb4d5902277642ce"
+    },
+    {
+     "at": "2026-12-16T10:02:24Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/0364d18d142c20fe4e38d2e013c0667433247064"
+    },
+    {
+     "at": "2026-12-16T00:21:44Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/dc882d24d49faea8f63a029c6c2d77c4a4489675"
+    },
+    {
+     "at": "2026-12-16T00:11:15Z",
+     "message": "Merge pull request #81 from korczis/fix/deployed-full-sha",
+     "url": "https://github.com/korczis/korczis.github.io/commit/cf5257d8f0aa8e4d07f834ef04f8d251cf8c594f"
+    },
+    {
+     "at": "2026-12-15T22:35:13Z",
+     "message": "fix(deployed): judge a gh-pages deploy by the full sha of the source it names",
+     "url": "https://github.com/korczis/korczis.github.io/commit/0d1f1905a08f94bdadf9af62a44321d6652bf063"
+    },
+    {
+     "at": "2026-12-15T21:15:24Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/fa7fe497f4964e0b12dcff2786e8ff32656c08c0"
+    },
+    {
+     "at": "2026-12-15T19:17:40Z",
+     "message": "Merge pull request #79 from korczis/fix/root-favicon-ico",
+     "url": "https://github.com/korczis/korczis.github.io/commit/e58a0c41a728af5b9e36702c7c3aa43fa5a7a292"
+    },
+    {
+     "at": "2026-12-15T18:25:32Z",
+     "message": "fix(site): serve /favicon.ico at the domain root, and the SEO gate requires it",
+     "url": "https://github.com/korczis/korczis.github.io/commit/95f099286397ca11f3e2fcb749fff4c48a71a15b"
+    },
+    {
+     "at": "2026-12-15T17:44:28Z",
+     "message": "Merge pull request #78 from korczis/feature/reel-verified",
+     "url": "https://github.com/korczis/korczis.github.io/commit/6f5a6b7f2c7ace3e0f1749fb33525e9f18a06143"
+    },
+    {
+     "at": "2026-12-15T15:53:01Z",
+     "message": "Merge remote-tracking branch 'origin/master' into feature/reel-verified",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8516db0f288f696e18506ba8870595e750b84524"
+    },
+    {
+     "at": "2026-12-15T15:51:30Z",
+     "message": "Merge pull request #77 from korczis/fix/mesh-no-addresses",
+     "url": "https://github.com/korczis/korczis.github.io/commit/cbd64bf28b9539ae25746aa7042c588309df9496"
+    },
+    {
+     "at": "2026-12-15T15:01:21Z",
+     "message": "docs(knowledge): what adding or re-judging a project costs, and the local run that saves it",
+     "url": "https://github.com/korczis/korczis.github.io/commit/235ab032c8393948247bac5c6f7e48d0839f3b14"
+    },
+    {
+     "at": "2026-12-15T14:47:04Z",
+     "message": "docs(readme): regenerate the gate table for the renamed mesh gate",
+     "url": "https://github.com/korczis/korczis.github.io/commit/bb95f6fd68515a8a6bb7f2769bc03ffc20fa436f"
+    },
+    {
+     "at": "2026-12-15T14:28:39Z",
+     "message": "feat(glossary): Next.js, a term for homenet's stack",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7e59a981075e2cbb8e13b5762360e2315fe97dd0"
+    },
+    {
+     "at": "2026-12-15T13:35:27Z",
+     "message": "Merge remote-tracking branch 'origin/master' into fix/mesh-no-addresses",
+     "url": "https://github.com/korczis/korczis.github.io/commit/60812677b59b45b00617501b911dcf1503463bbd"
+    },
+    {
+     "at": "2026-12-15T13:13:44Z",
+     "message": "feat(projects): list homenet, judged by its Verify production job",
+     "url": "https://github.com/korczis/korczis.github.io/commit/aabde5a4c5e5e40af0a217897b1ded55f269a151"
+    },
+    {
+     "at": "2026-12-15T13:02:45Z",
+     "message": "fix(mesh): the mesh gate refuses a published address instead of requiring one",
+     "url": "https://github.com/korczis/korczis.github.io/commit/cf41dd9a4a296736f1fe98ce23d12019b89fdd20"
+    },
+    {
+     "at": "2026-12-15T12:53:16Z",
+     "message": "feat(deployed): judge majordomus-reel by its Verify production job",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ce6b52361ce43357b849d5b6966c7dec8fd2bb1c"
+    },
+    {
+     "at": "2026-12-15T10:08:07Z",
+     "message": "Merge pull request #75 from korczis/chore/majordomus-update-20261214",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c2bcb5c3b8fbae03882d3b511716b445b57f10e6"
+    },
+    {
+     "at": "2026-12-15T09:51:04Z",
+     "message": "chore(derive): re-measure static/ai.json after the mesh declaration change",
+     "url": "https://github.com/korczis/korczis.github.io/commit/18ac51322e837ef0c777903662c447f3c7c61ab0"
+    },
+    {
+     "at": "2026-12-15T09:50:52Z",
+     "message": "Merge remote-tracking branch 'origin/master' into fix/mesh-no-addresses",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ae3611d729c88567b79d4bf95e0f728754fd06ed"
+    },
+    {
+     "at": "2026-12-15T09:28:01Z",
+     "message": "Merge remote-tracking branch 'origin/master' into chore/majordomus-update-20261214",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f193c93dd0ce8065fa3617a5da8c8e2213dd6dd2"
+    },
+    {
+     "at": "2026-12-15T09:25:29Z",
+     "message": "Merge pull request #67 from korczis/chore/session-lifecycle-hooks",
+     "url": "https://github.com/korczis/korczis.github.io/commit/867ccd0f7ffd4f882fbc3f6139ca0dd93bc2b5d0"
+    },
+    {
+     "at": "2026-12-15T02:53:55Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/aa540398a7374492e5d6dd5a419f20624d631651"
+    },
+    {
+     "at": "2026-12-14T21:37:22Z",
+     "message": "Merge origin/master into chore/majordomus-update-20261214",
+     "url": "https://github.com/korczis/korczis.github.io/commit/310ecc127d15ea0190e11e5e5922681994ce2e7e"
+    },
+    {
+     "at": "2026-12-14T21:31:12Z",
+     "message": "docs(readmes): describe .claude/, which the session hooks add",
+     "url": "https://github.com/korczis/korczis.github.io/commit/0a6423de5d77ba8ee451f0bb429c9a6060df8a95"
+    },
+    {
+     "at": "2026-12-14T21:00:30Z",
+     "message": "fix(mesh): publish no address in the mesh declaration",
+     "url": "https://github.com/korczis/korczis.github.io/commit/3354472a806ff8c7fc0c6ee681cb0b695229e437"
+    },
+    {
+     "at": "2026-12-14T20:56:30Z",
+     "message": "Merge remote-tracking branch 'origin/master' into chore/session-lifecycle-hooks",
+     "url": "https://github.com/korczis/korczis.github.io/commit/84c5d6f62d68ebcd1271eafae01ac8dda6bed8cd"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 66.2
+    },
+    {
+     "name": "HTML",
+     "share": 31.4
+    },
+    {
+     "name": "Shell",
+     "share": 1
+    },
+    {
+     "name": "CSS",
+     "share": 0.8
+    },
+    {
+     "name": "TypeScript",
+     "share": 0.6
+    }
+   ],
+   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "curated": false,
+   "stars": 0,
+   "supervised": true
+  },
   {
    "name": "algoglyph",
    "period": 12,
@@ -230,217 +661,6 @@
    },
    "site": "https://korczis.github.io/algoglyph/",
    "curated": true,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "period": 12,
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "category": "web",
-   "language": "JavaScript",
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-16T21:47:03Z",
-   "last_commit": "2026-12-16T21:45:35Z",
-   "last_message": "chore(data): refresh the snapshot and the index",
-   "commits": [
-    {
-     "at": "2026-12-16T21:45:35Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a402291e45289968957b305438e19b783b1af265"
-    },
-    {
-     "at": "2026-12-16T13:38:15Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/67f9f7a8f79805d820dda4afdb4d5902277642ce"
-    },
-    {
-     "at": "2026-12-16T10:02:24Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/0364d18d142c20fe4e38d2e013c0667433247064"
-    },
-    {
-     "at": "2026-12-16T00:21:44Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/dc882d24d49faea8f63a029c6c2d77c4a4489675"
-    },
-    {
-     "at": "2026-12-16T00:11:15Z",
-     "message": "Merge pull request #81 from korczis/fix/deployed-full-sha",
-     "url": "https://github.com/korczis/korczis.github.io/commit/cf5257d8f0aa8e4d07f834ef04f8d251cf8c594f"
-    },
-    {
-     "at": "2026-12-15T22:35:13Z",
-     "message": "fix(deployed): judge a gh-pages deploy by the full sha of the source it names",
-     "url": "https://github.com/korczis/korczis.github.io/commit/0d1f1905a08f94bdadf9af62a44321d6652bf063"
-    },
-    {
-     "at": "2026-12-15T21:15:24Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/fa7fe497f4964e0b12dcff2786e8ff32656c08c0"
-    },
-    {
-     "at": "2026-12-15T19:17:40Z",
-     "message": "Merge pull request #79 from korczis/fix/root-favicon-ico",
-     "url": "https://github.com/korczis/korczis.github.io/commit/e58a0c41a728af5b9e36702c7c3aa43fa5a7a292"
-    },
-    {
-     "at": "2026-12-15T18:25:32Z",
-     "message": "fix(site): serve /favicon.ico at the domain root, and the SEO gate requires it",
-     "url": "https://github.com/korczis/korczis.github.io/commit/95f099286397ca11f3e2fcb749fff4c48a71a15b"
-    },
-    {
-     "at": "2026-12-15T17:44:28Z",
-     "message": "Merge pull request #78 from korczis/feature/reel-verified",
-     "url": "https://github.com/korczis/korczis.github.io/commit/6f5a6b7f2c7ace3e0f1749fb33525e9f18a06143"
-    },
-    {
-     "at": "2026-12-15T15:53:01Z",
-     "message": "Merge remote-tracking branch 'origin/master' into feature/reel-verified",
-     "url": "https://github.com/korczis/korczis.github.io/commit/8516db0f288f696e18506ba8870595e750b84524"
-    },
-    {
-     "at": "2026-12-15T15:51:30Z",
-     "message": "Merge pull request #77 from korczis/fix/mesh-no-addresses",
-     "url": "https://github.com/korczis/korczis.github.io/commit/cbd64bf28b9539ae25746aa7042c588309df9496"
-    },
-    {
-     "at": "2026-12-15T15:01:21Z",
-     "message": "docs(knowledge): what adding or re-judging a project costs, and the local run that saves it",
-     "url": "https://github.com/korczis/korczis.github.io/commit/235ab032c8393948247bac5c6f7e48d0839f3b14"
-    },
-    {
-     "at": "2026-12-15T14:47:04Z",
-     "message": "docs(readme): regenerate the gate table for the renamed mesh gate",
-     "url": "https://github.com/korczis/korczis.github.io/commit/bb95f6fd68515a8a6bb7f2769bc03ffc20fa436f"
-    },
-    {
-     "at": "2026-12-15T14:28:39Z",
-     "message": "feat(glossary): Next.js, a term for homenet's stack",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7e59a981075e2cbb8e13b5762360e2315fe97dd0"
-    },
-    {
-     "at": "2026-12-15T13:35:27Z",
-     "message": "Merge remote-tracking branch 'origin/master' into fix/mesh-no-addresses",
-     "url": "https://github.com/korczis/korczis.github.io/commit/60812677b59b45b00617501b911dcf1503463bbd"
-    },
-    {
-     "at": "2026-12-15T13:13:44Z",
-     "message": "feat(projects): list homenet, judged by its Verify production job",
-     "url": "https://github.com/korczis/korczis.github.io/commit/aabde5a4c5e5e40af0a217897b1ded55f269a151"
-    },
-    {
-     "at": "2026-12-15T13:02:45Z",
-     "message": "fix(mesh): the mesh gate refuses a published address instead of requiring one",
-     "url": "https://github.com/korczis/korczis.github.io/commit/cf41dd9a4a296736f1fe98ce23d12019b89fdd20"
-    },
-    {
-     "at": "2026-12-15T12:53:16Z",
-     "message": "feat(deployed): judge majordomus-reel by its Verify production job",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ce6b52361ce43357b849d5b6966c7dec8fd2bb1c"
-    },
-    {
-     "at": "2026-12-15T10:08:07Z",
-     "message": "Merge pull request #75 from korczis/chore/majordomus-update-20261214",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c2bcb5c3b8fbae03882d3b511716b445b57f10e6"
-    },
-    {
-     "at": "2026-12-15T09:51:04Z",
-     "message": "chore(derive): re-measure static/ai.json after the mesh declaration change",
-     "url": "https://github.com/korczis/korczis.github.io/commit/18ac51322e837ef0c777903662c447f3c7c61ab0"
-    },
-    {
-     "at": "2026-12-15T09:50:52Z",
-     "message": "Merge remote-tracking branch 'origin/master' into fix/mesh-no-addresses",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ae3611d729c88567b79d4bf95e0f728754fd06ed"
-    },
-    {
-     "at": "2026-12-15T09:28:01Z",
-     "message": "Merge remote-tracking branch 'origin/master' into chore/majordomus-update-20261214",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f193c93dd0ce8065fa3617a5da8c8e2213dd6dd2"
-    },
-    {
-     "at": "2026-12-15T09:25:29Z",
-     "message": "Merge pull request #67 from korczis/chore/session-lifecycle-hooks",
-     "url": "https://github.com/korczis/korczis.github.io/commit/867ccd0f7ffd4f882fbc3f6139ca0dd93bc2b5d0"
-    },
-    {
-     "at": "2026-12-15T02:53:55Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/aa540398a7374492e5d6dd5a419f20624d631651"
-    },
-    {
-     "at": "2026-12-14T21:37:22Z",
-     "message": "Merge origin/master into chore/majordomus-update-20261214",
-     "url": "https://github.com/korczis/korczis.github.io/commit/310ecc127d15ea0190e11e5e5922681994ce2e7e"
-    },
-    {
-     "at": "2026-12-14T21:31:12Z",
-     "message": "docs(readmes): describe .claude/, which the session hooks add",
-     "url": "https://github.com/korczis/korczis.github.io/commit/0a6423de5d77ba8ee451f0bb429c9a6060df8a95"
-    },
-    {
-     "at": "2026-12-14T21:00:30Z",
-     "message": "fix(mesh): publish no address in the mesh declaration",
-     "url": "https://github.com/korczis/korczis.github.io/commit/3354472a806ff8c7fc0c6ee681cb0b695229e437"
-    },
-    {
-     "at": "2026-12-14T20:56:30Z",
-     "message": "Merge remote-tracking branch 'origin/master' into chore/session-lifecycle-hooks",
-     "url": "https://github.com/korczis/korczis.github.io/commit/84c5d6f62d68ebcd1271eafae01ac8dda6bed8cd"
-    },
-    {
-     "at": "2026-12-14T20:44:42Z",
-     "message": "Merge pull request #73 from korczis/dependabot/npm_and_yarn/site-692c646859",
-     "url": "https://github.com/korczis/korczis.github.io/commit/5fc86076ac970c4b85b1f4e4f550abb17ab53ec5"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 66.2
-    },
-    {
-     "name": "HTML",
-     "share": 31.4
-    },
-    {
-     "name": "Shell",
-     "share": 1
-    },
-    {
-     "name": "CSS",
-     "share": 0.8
-    },
-    {
-     "name": "TypeScript",
-     "share": 0.6
-    }
-   ],
-   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "curated": false,
    "stars": 0,
    "supervised": true
   },
@@ -1034,226 +1254,6 @@
    "site": "https://korczis.github.io/sig/",
    "curated": true,
    "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "period": 12,
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "category": "ai",
-   "language": "Rust",
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-17T03:06:25Z",
-   "last_commit": "2026-12-16T18:52:55Z",
-   "last_message": "Merge pull request #3678 from korczis/chore/records-drift-20261215",
-   "commits": [
-    {
-     "at": "2026-12-16T18:52:55Z",
-     "message": "Merge pull request #3678 from korczis/chore/records-drift-20261215",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/82623c4056b8dcf03607599baf3f6a1527f11acd"
-    },
-    {
-     "at": "2026-12-15T21:18:05Z",
-     "message": "chore(plan): leave seven issues open whose delivering merge never touched their scope",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/b0ffb8a1559777c946375f86c17a24fb538a529a"
-    },
-    {
-     "at": "2026-12-15T18:04:21Z",
-     "message": "chore(plan): leave I4337 open, its intent has a blocking critique finding",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/80d00667e04e597495f233a0364753cba97fe804"
-    },
-    {
-     "at": "2026-12-15T14:22:10Z",
-     "message": "merge: master 8ded34f into records-drift-20261215, derived",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/e2b50447ab5d129cdcd79c6fbbc1f15ca4c421a9"
-    },
-    {
-     "at": "2026-12-15T13:08:28Z",
-     "message": "chore(plan): record 28 delivered issues done, each re-proved on master",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/90c3b2bab588c7b7f1024abf00d602f052307f15"
-    },
-    {
-     "at": "2026-12-14T19:56:14Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/8ded34f7e908a681d0fa43d19e4069003ff4cc35"
-    },
-    {
-     "at": "2026-12-14T19:53:25Z",
-     "message": "chore(offload): proton is listed last until the probe honours a load ceiling",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/278bfe46e7e58c4e5feecd354f36084f441f013d"
-    },
-    {
-     "at": "2026-12-14T19:21:46Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a5d225e67489e397c386a5b709dc94fa216f2776"
-    },
-    {
-     "at": "2026-12-14T19:18:16Z",
-     "message": "chore(offload): proton is the first derive offload host",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/29a3381916cdba38e5e9c12277d0fd4e08094e3a"
-    },
-    {
-     "at": "2026-12-14T17:29:02Z",
-     "message": "Merge pull request #3660 from korczis/chore/evolve-20261214-offload-binary",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/82fe48b341dac8f0a1bd5f1c7e05e3f64c3713f6"
-    },
-    {
-     "at": "2026-12-14T11:03:27Z",
-     "message": "Merge pull request #3659 from korczis/docs/evolve-proton-workstation-20261213",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/fe95810418a83088edb8380767e4ab0d881d6983"
-    },
-    {
-     "at": "2026-12-14T10:58:06Z",
-     "message": "merge: master 27db8e5 into the evolve, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/90cfe4c4436359b99739ad679a463c3e68e93b5c"
-    },
-    {
-     "at": "2026-12-14T10:20:51Z",
-     "message": "Merge pull request #3661 from korczis/chore/evolve-20261213-workstation-lessons",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/27db8e5ebfa00a4187fa6c6c8dc77fd26376e8ba"
-    },
-    {
-     "at": "2026-12-14T05:48:23Z",
-     "message": "chore(derive): refresh the registry after the fixture-path rewording",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/fe57550107c01658a8980b6698f22982029fadd6"
-    },
-    {
-     "at": "2026-12-14T05:36:24Z",
-     "message": "docs(knowledge): name the case's fixture paths by directory, not as files",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/2cd37bb9bec6d88cbaeae2465d7a091e6d62b4b2"
-    },
-    {
-     "at": "2026-12-14T05:32:53Z",
-     "message": "fix(knowledge): the promoted lessons cite only what resolves on master",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/249596ae13ef9e0666c89c30b2aceef308cb705d"
-    },
-    {
-     "at": "2026-12-14T05:28:48Z",
-     "message": "fix(knowledge): leave the capacity lesson's promotion to #3481",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/cdc46a0c4090a0f151840b54dae76d5be4a1f647"
-    },
-    {
-     "at": "2026-12-14T02:46:57Z",
-     "message": "merge: master into chore/evolve-20261213-workstation-lessons, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/6f3b7907b2e5f22319c7deadc4b9fd90e45ec292"
-    },
-    {
-     "at": "2026-12-14T02:26:04Z",
-     "message": "merge: master 653ef6d into the evolve, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/61033899e417ffdca25defb3288dc5f118edb48c"
-    },
-    {
-     "at": "2026-12-14T02:22:57Z",
-     "message": "Merge remote-tracking branch 'origin/master' into docs/evolve-proton-workstation-20261213",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/bd8a93f00a805b63b4183fceadd9d0cdd912ecdd"
-    },
-    {
-     "at": "2026-12-14T00:44:26Z",
-     "message": "Merge pull request #3628 from korczis/chore/mesh-trust-proton",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/653ef6d6637d2ba08e1ea06312f93aef7a8d27fa"
-    },
-    {
-     "at": "2026-12-13T23:48:35Z",
-     "message": "fix(mesh): the capacity remediation names an older runtime of the same node",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/748b4d856ff0463f516c63d985ac6bd69ed55673"
-    },
-    {
-     "at": "2026-12-13T23:46:05Z",
-     "message": "chore(evolve): an offload keeps its executable and outlives its SSH session (I5193, I5194)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/f449b1614e0f446fc61312b2e9ceb6242440d5e9"
-    },
-    {
-     "at": "2026-12-13T20:42:38Z",
-     "message": "Merge pull request #3619 from korczis/fix/revoke-hosted-hub-key",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/4d145b4ed3488c223cb44860416e4a3ecb794a36"
-    },
-    {
-     "at": "2026-12-13T08:38:41Z",
-     "message": "docs(knowledge): evolve 2026-12-13, workstation provisioning lessons",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/16dc6fe1e995efb6615f0c6bc869bff9a8a75f59"
-    },
-    {
-     "at": "2026-12-13T07:51:45Z",
-     "message": "merge: #3619's head 08062ac into chore/mesh-trust-proton (case 491 lint fix)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/2c74fa357e136ac2cc8d109e117b11ce3bf0f2d3"
-    },
-    {
-     "at": "2026-12-13T06:49:26Z",
-     "message": "test(mesh): case 491 names the revoked key without a one-item loop",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/08062ac436207537bba6f2c5b332c1638efe8da1"
-    },
-    {
-     "at": "2026-12-13T00:56:14Z",
-     "message": "merge: master into fix/revoke-hosted-hub-key, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/c3b7c82292e4a1febf08691906d16adfc1661149"
-    },
-    {
-     "at": "2026-12-12T23:51:30Z",
-     "message": "merge: master into chore/mesh-trust-proton, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/40e1804aa0a1898e6e2caae87b68b08ed11897c4"
-    },
-    {
-     "at": "2026-12-12T23:01:56Z",
-     "message": "Merge pull request #3620 from korczis/integration/top-20261212-ready",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/3332d7b19e361e687160bc7dbbf47134c9de7dec"
-    }
-   ],
-   "languages": [
-    {
-     "name": "Rust",
-     "share": 60.8
-    },
-    {
-     "name": "Shell",
-     "share": 29.6
-    },
-    {
-     "name": "JavaScript",
-     "share": 4.1
-    },
-    {
-     "name": "HTML",
-     "share": 3.7
-    },
-    {
-     "name": "CSS",
-     "share": 0.6
-    },
-    {
-     "name": "Python",
-     "share": 0.4
-    }
-   ],
-   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "curated": true,
-   "stars": 1,
    "supervised": true
   },
   {

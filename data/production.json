@@ -1,22 +1,22 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-17T03:56:11.988Z",
+  "measured_at": "2026-12-17T16:44:12.416Z",
   "max_gaps": 1,
   "totals": {
     "live": 19,
     "deploy": {
-      "current": 17,
-      "deploying": 2,
+      "current": 18,
+      "deploying": 1,
       "stale": 0,
       "hand": 0,
       "none": 0,
       "unknown": 0
     },
     "verify": {
-      "verified": 15,
+      "verified": 16,
       "verifying": 0,
       "gap": 1,
-      "failed": 3,
+      "failed": 2,
       "unrun": 0,
       "undeclared": 0
     }
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "82623c4056b8dcf03607599baf3f6a1527f11acd",
-      "served": "8ded34f7e908a681d0fa43d19e4069003ff4cc35",
+      "head": "ced305d06185cf747629baddc3242ca62c9f2498",
+      "served": "82623c4056b8dcf03607599baf3f6a1527f11acd",
       "deploy": {
         "state": "deploying",
-        "detail": "production 8ded34f7, trunk master 82623c40: 5 commit(s) ahead, undeployed since 2026-12-16T18:52:55Z (9 h)",
+        "detail": "production 82623c40, trunk master ced305d0: 2 commit(s) ahead, undeployed since 2026-12-17T15:22:48Z (1 h)",
         "failing": false
       },
       "verify": {
@@ -260,18 +260,18 @@
       "source": "https://github.com/korczis/sonic-playground",
       "trunk": "main",
       "head": "2e2d571869a94f3af055631753f8dda20dc73ec9",
-      "served": "f738f93384dc51fc1d1562850cb15cc34fae22ec",
+      "served": "2e2d571869a94f3af055631753f8dda20dc73ec9",
       "deploy": {
-        "state": "deploying",
-        "detail": "production f738f933 (revision.txt), trunk main 2e2d5718: 8 commit(s) ahead, undeployed since 2026-12-16T12:12:28Z (15 h)",
+        "state": "current",
+        "detail": "production 2e2d5718 (revision.txt), trunk main 2e2d5718",
         "failing": false
       },
       "verify": {
-        "state": "failed",
-        "detail": "Verify production (6 jobs, run 49793658527) on the served f738f933: Verify production (shard 2 of 6) failure, Verify production (shard 6 of 6) failure",
+        "state": "verified",
+        "detail": "Verify production (6 jobs, run 49909297326) on the served 2e2d5718",
         "job": "Verify production",
-        "run": "https://github.com/korczis/sonic-playground/actions/runs/49793658527",
-        "failing": true
+        "run": "https://github.com/korczis/sonic-playground/actions/runs/49909297326",
+        "failing": false
       }
     },
     {
