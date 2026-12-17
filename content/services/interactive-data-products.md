@@ -14,7 +14,7 @@ icon = "graph"
 og_title = "Interactive data products and simulators"
 og_image = "og/service-interactive-data-products.png"
 schema = "service"
-terms = ["service", "apache-echarts", "d3", "p5-js", "web-audio", "postgis", "zola", "data-visualisation", "gis", "data-integration", "knowledge-graph", "decision-support-system", "javascript", "html", "nodejs", "playwright", "alpine-js", "dockerfile", "flowbite-pro", "shell", "github-actions", "tailwind-css"]
+terms = ["service", "apache-echarts", "d3", "p5-js", "web-audio", "postgis", "zola", "data-visualisation", "gis", "data-integration", "knowledge-graph", "decision-support-system", "javascript", "html", "nodejs", "shell", "playwright", "alpine-js", "dockerfile", "flowbite-pro", "github-actions", "tailwind-css"]
 keywords = ["Interactive data products and simulators", "Interactive visualisation", "Geospatial analysis", "Data integration", "Knowledge graph", "Decision support", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,9 +34,9 @@ It draws on these skills: [Interactive visualisation](@/skills/interactive-visua
 
 It is built with [Apache ECharts](@/glossary/apache-echarts.md), [D3.js](@/glossary/d3.md), [p5.js](@/glossary/p5-js.md), [Web Audio](@/glossary/web-audio.md), [PostGIS](@/glossary/postgis.md) and [Zola](@/glossary/zola.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Node.js](@/glossary/nodejs.md), [Playwright](@/glossary/playwright.md), [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md), [Flowbite Pro](@/glossary/flowbite-pro.md) and [Shell](@/glossary/shell.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Node.js](@/glossary/nodejs.md), [Shell](@/glossary/shell.md), [Playwright](@/glossary/playwright.md), [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
-23 public repositories show its skills (23 by their own words).
+24 public repositories show its skills (24 by their own words).
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

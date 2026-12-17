@@ -44,7 +44,7 @@ Mermaid jsem psal ve 4 veřejných repozitářích, od roku 2025 do 2026.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (1), [Věda a vizualizace](@/projects/science.cs.md) (1), [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
 
-Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.
 
 3 z těchto projektů běží jako živé weby.
 

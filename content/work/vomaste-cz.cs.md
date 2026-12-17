@@ -3,7 +3,7 @@
 title = "vomaste.cz"
 description = "Otevřený, Git-native systém pro tvorbu a publikaci dohledatelných dossierů ve veřejném zájmu. Tvrzení, zdroje, entity, kauzy a vztahy jsou strukturovaná,…"
 template = "work.html"
-weight = 20
+weight = 21
 updated = "2026-12-14T21:08:41Z"
 
 [taxonomies]

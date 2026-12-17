@@ -3,7 +3,7 @@
 title = "big-png"
 description = "Kompresní kuriozita: obrovské PNG v malém souboru."
 template = "work.html"
-weight = 151
+weight = 152
 updated = "2015-09-02T21:47:37Z"
 
 [taxonomies]

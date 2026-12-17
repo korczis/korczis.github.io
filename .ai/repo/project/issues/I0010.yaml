@@ -1,0 +1,22 @@
+id: "I0010"
+milestone: deliveries-land-sooner
+title: "Run CI on a measured self-hosted runner when the hosted queue stalls"
+slug: "runner-when-hosted-queue-stalls"
+priority: "p1"
+profile: "implementation"
+objective: "Register a Linux x86_64 runner on a host measured first (load, memory, free disk and co-tenants; the owner's workstation can run one under colima with Rosetta). Register it under a trial label, prove it with one real CI run of this repository, then route the pull request CI and pages.yml to it through vars.PAGES_RUNNER and the ci.yml runner input, with GitHub-hosted runners as the fallback. Its routing is removed when its host falls under its floor."
+why: "On 2026-12-17, between 20:59 and 21:15 UTC, no hosted job started anywhere on the account while only four were running. Three pull requests and two Pages runs waited 15 to 40 minutes before their first step. A queue that cannot be shortened by any change to the audit is the largest cost of landing small parts."
+scope:
+  - ".github/workflows"
+  - "scripts"
+  - ".ai/repo/adrs"
+depends_on: []
+acceptance_criteria:
+  - "A pull request's CI and a Pages run on master each complete on the self-hosted runner, green, with the runner name in the job record."
+  - "The host's load, memory and free disk at registration and during the proving run are recorded in the ADR that routes work to it."
+  - "With the runner offline, CI falls back to GitHub-hosted runners without a change to the workflows."
+validation:
+  - "gh api repos/korczis/korczis.github.io/actions/runners"
+evidence_required:
+  - "verified"
+created_at: "2026-12-17"

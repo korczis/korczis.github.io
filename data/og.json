@@ -68,8 +68,8 @@
    "by": "pngquant 3.0.3"
   },
   "category-security": {
-   "svg": "2bdac28512a3eb73",
-   "png": "6fd973a2daafb756",
+   "svg": "80c85e1a41aa3f5d",
+   "png": "b12110eb0f27287f",
    "by": "pngquant 3.0.3"
   },
   "category-systems": {
@@ -153,8 +153,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-security": {
-   "svg": "6862e41d7b30314b",
-   "png": "329e16be2a30ce97",
+   "svg": "71b47b42e28bddda",
+   "png": "1228f89dc6a09cd8",
    "by": "pngquant 3.0.3"
   },
   "cs-category-systems": {
@@ -1878,9 +1878,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work": {
-   "svg": "3f88aa36ea1fe4c7",
-   "png": "babe4ba105abf4d9",
-   "by": "pngquant 4.0.3"
+   "svg": "6452a1cca1e91844",
+   "png": "90ca51edbdf359c1",
+   "by": "pngquant 3.0.3"
   },
   "cs-work-3d-print": {
    "svg": "15063489d59d1cb9",
@@ -2250,6 +2250,11 @@
   "cs-work-grache-test": {
    "svg": "e98964177a756230",
    "png": "0f880a8f801db084",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-work-grand-finale": {
+   "svg": "b39917c6bae0f14b",
+   "png": "ce6a84356e922939",
    "by": "pngquant 3.0.3"
   },
   "cs-work-graph-flow": {
@@ -4643,9 +4648,9 @@
    "by": "pngquant 3.0.3"
   },
   "work": {
-   "svg": "078417fadd69a39c",
-   "png": "7d995a20833f3b67",
-   "by": "pngquant 4.0.3"
+   "svg": "6c56af3deb1270ff",
+   "png": "a065340d464c298d",
+   "by": "pngquant 3.0.3"
   },
   "work-3d-print": {
    "svg": "eb55b01ff07f6f6c",
@@ -5015,6 +5020,11 @@
   "work-grache-test": {
    "svg": "262f01ed66f606e6",
    "png": "a9b1d5319cdf49ee",
+   "by": "pngquant 3.0.3"
+  },
+  "work-grand-finale": {
+   "svg": "5ead48e4e0cec9ab",
+   "png": "6a7ae8061bc0f145",
    "by": "pngquant 3.0.3"
   },
   "work-graph-flow": {

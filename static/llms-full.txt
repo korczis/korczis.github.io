@@ -27,9 +27,9 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-12-17T16:44:03Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-12-17T22:27:53Z.
 
-- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 47 original repositories; evidence: [korczis.github.io](https://github.com/korczis/korczis.github.io), [sonic-playground](https://github.com/korczis/sonic-playground), [waveglass](https://github.com/korczis/waveglass)
+- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 48 original repositories; evidence: [grand-finale](https://github.com/korczis/grand-finale), [korczis.github.io](https://github.com/korczis/korczis.github.io), [homenet-public](https://github.com/korczis/homenet-public)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 25 original repositories; evidence: [crisis-map](https://github.com/korczis/crisis-map), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [kanec](https://github.com/korczis/kanec)
 - [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 20 original repositories; evidence: [csv2psql](https://github.com/korczis/csv2psql), [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet)
 - [Rust](https://korczis.github.io/glossary/rust/): primary language of 13 original repositories; evidence: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig), [maze-rs](https://github.com/korczis/maze-rs)
@@ -57,10 +57,11 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [Apache ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 6 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [waveglass](https://github.com/korczis/waveglass), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
 - [Flowbite Pro](https://korczis.github.io/glossary/flowbite-pro/): in the stack of 6 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [waveglass](https://github.com/korczis/waveglass), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
 - [Alpine.js](https://korczis.github.io/glossary/alpine-js/): in the stack of 5 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
+- [Zola](https://korczis.github.io/glossary/zola/): in the stack of 5 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [Grand Finale](https://github.com/korczis/grand-finale), [U Tygra](https://github.com/korczis/u-tygra)
 - [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 4 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [homenet](https://github.com/korczis/homenet-public), [Crisis map](https://github.com/korczis/crisis-map), [SIG](https://github.com/korczis/sig)
-- [Zola](https://korczis.github.io/glossary/zola/): in the stack of 4 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
-- [WebAssembly](https://korczis.github.io/glossary/webassembly/): in the stack of 3 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [waveglass](https://github.com/korczis/waveglass), [SIG](https://github.com/korczis/sig)
+- [WebAssembly](https://korczis.github.io/glossary/webassembly/): in the stack of 4 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [waveglass](https://github.com/korczis/waveglass), [SIG](https://github.com/korczis/sig), [Grand Finale](https://github.com/korczis/grand-finale)
 - [p5.js](https://korczis.github.io/glossary/p5-js/): in the stack of 2 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph)
+- [Rhai](https://korczis.github.io/glossary/rhai/): in the stack of 2 curated projects; evidence: [SIG](https://github.com/korczis/sig), [Grand Finale](https://github.com/korczis/grand-finale)
 - [Cytoscape.js](https://korczis.github.io/glossary/cytoscape-js/): in the stack of 1 curated project; evidence: [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace)
 - [ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 1 curated project; evidence: [homenet](https://github.com/korczis/homenet-public)
 - [Firebase](https://korczis.github.io/glossary/firebase/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
@@ -72,7 +73,6 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [PostGIS](https://korczis.github.io/glossary/postgis/): in the stack of 1 curated project; evidence: [Crisis map](https://github.com/korczis/crisis-map)
 - [PostgreSQL](https://korczis.github.io/glossary/postgresql/): in the stack of 1 curated project; evidence: [csv2psql](https://github.com/korczis/csv2psql)
 - [React](https://korczis.github.io/glossary/react/): in the stack of 1 curated project; evidence: [homenet](https://github.com/korczis/homenet-public)
-- [Rhai](https://korczis.github.io/glossary/rhai/): in the stack of 1 curated project; evidence: [SIG](https://github.com/korczis/sig)
 - [Web Audio](https://korczis.github.io/glossary/web-audio/): in the stack of 1 curated project; evidence: [Oscilla](https://github.com/korczis/oscilla)
 
 ## Experience
@@ -138,7 +138,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 - [Services](https://korczis.github.io/services/): Due diligence, M&A, digital investigation, forensics and reputation: the problem each service solves, its method, its skills and the evidence.
 - [Skills](https://korczis.github.io/skills/): Every skill my services draw on, defined, with the public work that shows it, the client use cases and the technologies behind it.
 - [Stack](https://korczis.github.io/stack/): The tools and practices behind every project, and how this site itself is built, checked and deployed.
-- [Work](https://korczis.github.io/work/): All 211 original repositories on GitHub and GitLab since 2012, each with its own page: 52 active in the last 48 months, the rest as dated archive.
+- [Work](https://korczis.github.io/work/): All 212 original repositories on GitHub and GitLab since 2012, each with its own page: 53 active in the last 48 months, the rest as dated archive.
 - [Tomáš Korčák (cs)](https://korczis.github.io/cs/): Software, který svou práci dokládá: AI agenti, kteří prokazují výsledky, poctivé přístroje v prohlížeči, ověřitelné znalosti.
 
 ## AI engineering
@@ -186,6 +186,7 @@ Work made from code: a promo reel rendered end to end, a music blog, and a digit
 Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them. https://korczis.github.io/projects/security/
 
 - [Prismatic site](https://github.com/korczis/prismatic-site): The public site of an OSINT platform, every page mined from its own source. Live: https://korczis.github.io/prismatic-site/
+- [Grand Finale](https://github.com/korczis/grand-finale): Actions you authorize in advance, run after loss of contact, simulated end to end.
 
 ## Systems and infrastructure
 
@@ -216,8 +217,8 @@ Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist s
 
 ## Every original repository
 
-> 211 repositories on GitHub and GitLab where the owner wrote at least half of the commits,
-> derived 2026-12-17T16:44:03Z. Forks and mirrors (287) are not listed.
+> 212 repositories on GitHub and GitLab where the owner wrote at least half of the commits,
+> derived 2026-12-17T22:27:53Z. Forks and mirrors (287) are not listed.
 
 ### AI engineering (6)
 
@@ -400,8 +401,9 @@ Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist s
 - talkie: node.js TTS application (2015, archive). page https://korczis.github.io/work/talkie/; cs page https://korczis.github.io/cs/work/talkie/; GitHub https://github.com/korczis/talkie; GitLab https://gitlab.com/korczis/talkie
   - Dossier, inferred from its files at commit 522244bc on 2026-11-18, confidence low (not measured): A repository described as a Node.js text-to-speech application. The default branch contains only a .gitignore and a license. Problem: The description points to speech synthesis from text in Node.js; nothing else about the intended use is recorded. Solution: No code was committed, so the approach is unclear.
 
-### Security and OSINT (6)
+### Security and OSINT (7)
 
+- grand-finale: A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end. (JavaScript, 2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/grand-finale/; cs page https://korczis.github.io/cs/work/grand-finale/; GitHub https://github.com/korczis/grand-finale
 - prismatic-site: The public site of Prismatic, a decision-support and OSINT workspace: architecture, applications, decisions, doctrine and governance, mined from the platform's repository. (JavaScript, 2026, active within 12 months, supervised by Majordomus). page https://korczis.github.io/work/prismatic-site/; cs page https://korczis.github.io/cs/work/prismatic-site/; GitHub https://github.com/korczis/prismatic-site; site https://korczis.github.io/prismatic-site/
   - Dossier, inferred from its files at commit e1af50f9 on 2026-12-17, confidence high (not measured): prismatic-site is the public site of Prismatic, a decision-support and OSINT workspace for due diligence, investigation and M&A analysis built as one Elixir umbrella. Every page is derived from facts mined from the platform's scrubbed public mirror at one named commit: its applications and the dependencies between them, its domains, architecture decisions, engineering doctrine, governance rules and activity. Each domain and application has its own detail page with ECharts visuals, Markdown and JSON copies for language models, and a share card. Problem: A platform whose history and prose were written for insiders, and which touches client work, needs a public face that is accurate and current without leaking a single client or subject name. A hand-written site would drift from the code and could repeat a name copied from an internal document. Solution: A miner reads one commit through git plumbing, never a working tree, skips case and data directories, and passes every sentence through a guard that drops a field whole when it carries a denylisted name, an e-mail, an IP address, an eight-digit company id, a local path or a private host. A deriver turns the mined JSON into every page, view, search index, llms.txt and Open Graph card, and a gate refuses hand edits. A daily workflow mines the public mirror, derives, commits only on change, and the push runs every gate before GitHub Pages deploys the tested build and a live audit checks production.
 - osint-case-ratcliffe-moscow-2026: Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit (HTML, 2026, active within 12 months, 1 stars). page https://korczis.github.io/work/osint-case-ratcliffe-moscow-2026/; cs page https://korczis.github.io/cs/work/osint-case-ratcliffe-moscow-2026/; GitHub https://github.com/korczis/osint-case-ratcliffe-moscow-2026; site https://korczis.github.io/osint-case-ratcliffe-moscow-2026/

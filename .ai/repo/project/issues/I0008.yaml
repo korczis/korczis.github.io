@@ -1,0 +1,22 @@
+id: "I0008"
+milestone: deliveries-land-sooner
+title: "Walk the audit's pages on a pool of workers"
+slug: "audit-parallel"
+priority: "p1"
+profile: "implementation"
+objective: "The list walk, the frame walk and the per-page runs of scripts/audit-ui.mjs each run on AUDIT_POOL workers (default 3). Each worker has its own browser context, and results are reported in page order. The pool is scripts/lib/pool.mjs, and the gate pool-lib runs all of its lines. CI, the Pages validation and Verify production run the same audit, so all three get shorter."
+why: "The two sequential walks took 2148 of the audit's 2316 s in CI. Every small landing pays that cost three times on its way to production."
+scope:
+  - "scripts"
+  - "data/gates.json"
+  - "README.md"
+depends_on: []
+acceptance_criteria:
+  - "Every page run, list and frame check still passes, with the same counts as the sequential audit (408 page runs, 62 visuals, 36 pages with lists)."
+  - "The audit step of the pull request's CI run takes less than half of 2316 s."
+validation:
+  - "node scripts/gates.mjs run --only pool-lib"
+  - "scripts/verify-all.sh --audit-only"
+evidence_required:
+  - "verified"
+created_at: "2026-12-17"

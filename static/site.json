@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-17T16:35:39Z",
-  "index": "2026-12-17T16:44:03Z"
+  "snapshot": "2026-12-17T22:21:48Z",
+  "index": "2026-12-17T22:27:53Z"
  },
  "pages": [
   {
@@ -4998,6 +4998,7 @@
    "keywords": [
     "Bezpečnost a OSINT",
     "Prismatic site",
+    "Grand Finale",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -5876,22 +5877,22 @@
   {
    "url": "https://korczis.github.io/cs/work/",
    "lang": "cs",
-   "title": "Práce: 211 projektů od roku 2012 · Tomáš Korčák",
-   "description": "211 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 52 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
+   "title": "Práce: 212 projektů od roku 2012 · Tomáš Korčák",
+   "description": "212 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 53 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-work.png",
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "prismatic-majordomus",
-    "korczis.github.io",
+    "homenet-public",
     "algoglyph",
+    "grand-finale",
+    "korczis.github.io",
+    "prismatic-majordomus",
     "maze-rs",
     "sonic-playground",
-    "sig",
-    "waveglass",
-    "crisis-map"
+    "sig"
    ]
   },
   {
@@ -7334,6 +7335,31 @@
     "2015",
     "GitHub",
     "GitLab",
+    "Tomáš Korčák",
+    "korczis"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/work/grand-finale/",
+   "lang": "cs",
+   "title": "Grand Finale: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák",
+   "description": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to…",
+   "type": "project",
+   "category": "security",
+   "og_image": "https://korczis.github.io/og/cs-work-grand-finale.png",
+   "keywords": [
+    "Grand Finale",
+    "grand-finale",
+    "Bezpečnost a OSINT",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola",
+    "2026",
+    "GitHub",
     "Tomáš Korčák",
     "korczis"
    ]
@@ -14614,6 +14640,7 @@
    "keywords": [
     "Security and OSINT",
     "Prismatic site",
+    "Grand Finale",
     "osint-case-ratcliffe-moscow-2026",
     "magic",
     "zlown",
@@ -15492,22 +15519,22 @@
   {
    "url": "https://korczis.github.io/work/",
    "lang": "en",
-   "title": "Work: 211 projects since 2012 · Tomas Korcak",
-   "description": "All 211 original repositories on GitHub and GitLab since 2012, each with its own page: 52 active in the last 48 months, the rest as dated archive.",
+   "title": "Work: 212 projects since 2012 · Tomas Korcak",
+   "description": "All 212 original repositories on GitHub and GitLab since 2012, each with its own page: 53 active in the last 48 months, the rest as dated archive.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/work.png",
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "prismatic-majordomus",
-    "korczis.github.io",
+    "homenet-public",
     "algoglyph",
+    "grand-finale",
+    "korczis.github.io",
+    "prismatic-majordomus",
     "maze-rs",
     "sonic-playground",
-    "sig",
-    "waveglass",
-    "crisis-map"
+    "sig"
    ]
   },
   {
@@ -16950,6 +16977,31 @@
     "2015",
     "GitHub",
     "GitLab",
+    "Tomas Korcak",
+    "korczis"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/work/grand-finale/",
+   "lang": "en",
+   "title": "Grand Finale: Security and OSINT, 2026 · Tomas Korcak",
+   "description": "Actions you authorize in advance, run after loss of contact, simulated end to end.",
+   "type": "project",
+   "category": "security",
+   "og_image": "https://korczis.github.io/og/work-grand-finale.png",
+   "keywords": [
+    "Grand Finale",
+    "grand-finale",
+    "Security and OSINT",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola",
+    "2026",
+    "GitHub",
     "Tomas Korcak",
     "korczis"
    ]
@@ -19700,7 +19752,7 @@
    "name": "Security and OSINT",
    "description": "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.",
    "url": "https://korczis.github.io/projects/security/",
-   "repositories": 6
+   "repositories": 7
   },
   {
    "key": "systems",
@@ -19929,6 +19981,20 @@
    ]
   },
   {
+   "name": "Grand Finale",
+   "repo": "https://github.com/korczis/grand-finale",
+   "url": "https://korczis.github.io/projects/?project=grand-finale",
+   "site": null,
+   "category": "security",
+   "tagline": "Actions you authorize in advance, run after loss of contact, simulated end to end.",
+   "stack": [
+    "Rust",
+    "Rhai",
+    "WebAssembly",
+    "Zola"
+   ]
+  },
+  {
    "name": "Prismatic Pocket",
    "repo": "https://github.com/korczis/prismatic-flipperzero",
    "url": "https://korczis.github.io/projects/?project=prismatic-flipperzero",
@@ -20016,24 +20082,45 @@
  ],
  "repositories": [
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
    "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
    },
-   "github": "https://github.com/korczis/prismatic-majordomus",
+   "github": "https://github.com/korczis/algoglyph",
    "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-17T16:16:46Z",
-   "last_commit": "2026-12-17T15:22:48Z",
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-17T22:15:09Z",
+   "last_commit": "2026-12-17T22:15:09Z",
    "period": 12,
    "archive": false,
-   "stars": 1,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "grand-finale",
+   "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "JavaScript",
+   "category": "security",
+   "page": "https://korczis.github.io/work/grand-finale/",
+   "pages": {
+    "en": "https://korczis.github.io/work/grand-finale/",
+    "cs": "https://korczis.github.io/cs/work/grand-finale/"
+   },
+   "github": "https://github.com/korczis/grand-finale",
+   "gitlab": null,
+   "site": null,
+   "created": "2026-12-17T21:40:03Z",
+   "active": "2026-12-17T22:13:30Z",
+   "last_commit": "2026-12-17T22:13:09Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -20050,32 +20137,53 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-17T03:58:33Z",
-   "last_commit": "2026-12-17T03:57:18Z",
+   "active": "2026-12-17T22:06:41Z",
+   "last_commit": "2026-12-17T22:06:38Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
   },
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "category": "systems",
+   "page": "https://korczis.github.io/work/homenet-public/",
    "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+    "en": "https://korczis.github.io/work/homenet-public/",
+    "cs": "https://korczis.github.io/cs/work/homenet-public/"
    },
-   "github": "https://github.com/korczis/algoglyph",
+   "github": "https://github.com/korczis/homenet-public",
    "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-16T23:35:40Z",
-   "last_commit": "2026-12-16T23:20:24Z",
+   "site": "https://korczis.github.io/homenet-public/",
+   "created": "2026-12-13T16:00:05Z",
+   "active": "2026-12-17T22:06:18Z",
+   "last_commit": "2026-12-17T22:28:36Z",
    "period": 12,
    "archive": false,
    "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+   },
+   "github": "https://github.com/korczis/prismatic-majordomus",
+   "gitlab": null,
+   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-17T21:58:43Z",
+   "last_commit": "2026-12-17T15:22:48Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -20262,27 +20370,6 @@
    "created": "2026-09-08T00:27:41Z",
    "active": "2026-12-16T12:11:42Z",
    "last_commit": "2026-12-16T12:11:42Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "category": "systems",
-   "page": "https://korczis.github.io/work/homenet-public/",
-   "pages": {
-    "en": "https://korczis.github.io/work/homenet-public/",
-    "cs": "https://korczis.github.io/cs/work/homenet-public/"
-   },
-   "github": "https://github.com/korczis/homenet-public",
-   "gitlab": null,
-   "site": "https://korczis.github.io/homenet-public/",
-   "created": "2026-12-13T16:00:05Z",
-   "active": "2026-12-16T01:30:49Z",
-   "last_commit": "2026-12-16T01:30:49Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -24448,16 +24535,16 @@
   }
  ],
  "counts": {
-  "github": 457,
+  "github": 458,
   "gitlab": 416,
-  "merged": 507,
-  "own": 211,
+  "merged": 508,
+  "own": 212,
   "forks": 251,
   "mirrors": 36,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 16
+  "supervised": 17
  }
 }
