@@ -1,0 +1,16 @@
+id: deliveries-land-sooner
+title: "A small change lands, deploys and is verified in production within the hour"
+slug: "deliveries-land-sooner"
+order: 50
+priority: "p1"
+problem: "The owner's order (2026-12-17) is to land small parts and verify each one live. Every part pays the same fixed cost, measured that day. CI's browser audit took 2316 s (run 49909474884): the frame check took 1032 s and the per-page runs took 1116 s, both walking pages one at a time. A Pages run then repeats the whole CI on the merge commit (2149 s of audit in run 49971920008) before deploying, and Verify production takes another 1556 s. With queue waits, a merge took between 1.5 and 3.5 hours to reach a verified production."
+outcome: "CI validates a change in under 20 minutes, and a merge reaches a verified production in under 60 minutes of runner time. Both are read from the runs on the trunk, not typed."
+acceptance_criteria:
+  - "The Validate job of the last three CI runs on pull requests took under 20 minutes each (gh run view, job started_at to completed_at)."
+  - "The last three Pages runs on master went from their first job's start to the end of Verify production in under 60 minutes each."
+validation:
+  - "gh run list --workflow ci.yml --limit 3 --json databaseId"
+  - "gh run list --workflow pages.yml --limit 3 --json databaseId"
+evidence_required:
+  - "milestone_verified"
+created_at: "2026-12-17"

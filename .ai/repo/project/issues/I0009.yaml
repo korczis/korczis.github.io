@@ -1,0 +1,21 @@
+id: "I0009"
+milestone: deliveries-land-sooner
+title: "Deploy the site a green pull request already validated when the merge commit holds the same tree"
+slug: "pages-reuses-validated-tree"
+priority: "p2"
+profile: "implementation"
+objective: "When the tree of the master commit equals the tree of a pull request head whose CI run succeeded, pages.yml deploys that run's validated site artifact and skips rebuilding and re-auditing it. In every other case, and whenever the artifact cannot be found, it falls back to the full CI. The deploy names the run it took the site from, and Verify production still runs on what is served."
+why: "A merge of an up-to-date branch produces the tree its pull request already validated. Validating it again costs the whole CI (36 minutes of audit in run 49971920008) plus a second wait in the queue, and buys no new evidence: the tested build is the deployed build because the tree is the same and the toolchain is pinned."
+scope:
+  - ".github/workflows"
+  - "scripts"
+depends_on: ["I0008"]
+acceptance_criteria:
+  - "A merge whose tree equals a green head deploys without a second Validate job, and the deploy log names the source run and its tree."
+  - "A merge whose tree differs, or whose source artifact is missing or expired, runs the full CI before it deploys. A fixture test covers each branch."
+  - "Verify production passes on the served commit after both kinds of deploy."
+validation:
+  - "gh run view <pages run> --json jobs"
+evidence_required:
+  - "verified"
+created_at: "2026-12-17"
