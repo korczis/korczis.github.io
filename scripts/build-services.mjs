@@ -12,7 +12,7 @@ import { join } from 'node:path';
 import { ROOT, clip, identity, languages, limits, local, ogPrefix, q, readToml, suffix, t, writeOrCheck } from './lib/derive.mjs';
 import { listing, loadGlossary, mdEscape, termLink, tl } from './lib/terms.mjs';
 import { loadSources } from './lib/skills.mjs';
-import { loadServices, serviceEvidence } from './lib/services.mjs';
+import { loadServices, serviceEvidence, shortTitle } from './lib/services.mjs';
 import { vizBlock } from './lib/viz.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
@@ -28,6 +28,7 @@ const rules = readToml('data/experience-rules.toml');
 const ev = serviceEvidence(g, sources, services);
 const LANGS = languages();
 const LIMITS = limits();
+
 // A description within the schema's limits (the full text stays on the page), padded when short.
 const describe = (text, lang) => clip(text, LIMITS.description.max, { min: LIMITS.description.min, pad: t('derive_service_pad', lang, { author: me.nameIn(lang) }) });
 
@@ -113,6 +114,8 @@ ${[t('derive_services_intro', lang, { n, list: listing(services.services.map((s)
 `);
   services.services.forEach((s, i) => {
     const e = ev.services[s.id];
+    const seo = shortTitle({ id: s.id, name: local(s, 'name', lang), short: local(s, 'short', lang),
+      field: `short${suffix(lang).replace('.', '_')}`, by: ` · ${me.nameIn(lang)}`, max: LIMITS.title.max });
     files.services.set(`${s.id}${sfx}.md`, `+++
 ${MARK_SERVICES}
 title = ${q(local(s, 'name', lang))}
@@ -126,7 +129,7 @@ tags = [${[t('services_title', lang), ...e.skills.slice(0, 3).map((k) => capName
 [extra]
 service = ${q(s.id)}
 icon = ${q(s.icon)}
-og_title = ${q(local(s, 'name', lang))}
+${seo ? `seo_title = ${q(seo)}\n` : ''}og_title = ${q(local(s, 'name', lang))}
 og_image = ${q(`og/${ogPrefix(lang)}service-${s.id}.png`)}
 schema = "service"
 terms = [${uniq(['service', ...e.stack.map((x) => x.id), ...termsOf(e.skills, e.technologies)]).map(q).join(', ')}]

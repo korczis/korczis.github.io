@@ -11,7 +11,7 @@ tags = ["Data and GIS", "JavaScript", "HTML"]
 
 [extra]
 repo = "microcrawler-browser"
-seo_title = "microcrawler-browser: Data and GIS in JavaScript, 2016 · Tomas Korcak"
+seo_title = "microcrawler-browser: Data and GIS, 2016 · Tomas Korcak"
 og_title = "microcrawler-browser: Proof-of-Concept: Microcrawler in your Browser (2016)"
 og_description = "microcrawler-browser: Data and GIS in JavaScript and HTML, 2016, archive. Source on GitLab."
 og_image = "og/work-microcrawler-browser.png"

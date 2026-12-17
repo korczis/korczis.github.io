@@ -11,6 +11,7 @@
 #                   relative * the engagement's best score, and at least min_items items matched);
 #                   the matched text itself is never kept
 #   [sectors.*]     generic industries a client belongs to (declared by the owner, never inferred)
+#                   short, short_cs: a shorter name for a case title that would exceed the limit
 #   [domains.*]     the three areas the capabilities group into: words, an icon of templates/components.html,
 #                   and the catalogue category and glossary term each links to
 #   [capabilities.*] name, description (EN + CS), domain, the glossary term it links to, the
@@ -45,6 +46,8 @@ solved = 4
 [sectors.financial-group]
 name = "Financial and investment group"
 name_cs = "Finanční a investiční skupina"
+short = "Investment group"
+short_cs = "Investiční skupina"
 
 [sectors.insurance]
 name = "Insurance group"

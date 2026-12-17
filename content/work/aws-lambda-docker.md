@@ -11,7 +11,7 @@ tags = ["Systems and infrastructure", "Shell", "Dockerfile"]
 
 [extra]
 repo = "aws-lambda-docker"
-seo_title = "aws-lambda-docker: Systems and infrastructure, 2018 · Tomas Korcak"
+seo_title = "aws-lambda-docker, 2018 · Tomas Korcak"
 og_title = "aws-lambda-docker: Example how to run Docker image using AWS Lambda (2018)"
 og_description = "aws-lambda-docker: Systems and infrastructure in Shell and Dockerfile, 2018, archive. Source on GitHub and GitLab."
 og_image = "og/work-aws-lambda-docker.png"

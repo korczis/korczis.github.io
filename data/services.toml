@@ -11,6 +11,8 @@
 #   id            the page slug
 #   icon          a name templates/components.html `icon` knows
 #   name, promise, problem, principle    one line each (the promise is the page description)
+#   short         a shorter name for <title>, required only where "<name> · <author>" exceeds the
+#                 schema's seo_title limit (scripts/lib/services.mjs shortTitle refuses it otherwise)
 #   method        the steps, in order; deliverables  what the client receives
 #   skills        capability keys of data/experience-rules.toml, the strongest first
 #   sources       public sources and techniques it uses (proper nouns)
@@ -162,6 +164,8 @@ id = "reputation-intelligence"
 icon = "globe"
 name = "Reputation intelligence and adverse-media monitoring"
 name_cs = "Reputační zpravodajství a monitoring negativních zpráv"
+short = "Reputation and adverse-media monitoring"
+short_cs = "Reputační zpravodajství a negativní zprávy"
 promise = "Know what is being said, how credible it is, and when the narrative shifts."
 promise_cs = "Vězte, co se říká, jak je to věrohodné a kdy se narativ mění."
 problem = "Organisations and executives learn about their reputational exposure too late and cannot tell a real signal from noise or a coordinated campaign."
@@ -232,6 +236,8 @@ id = "continuous-monitoring"
 icon = "clock"
 name = "Insolvency, litigation and register change monitoring"
 name_cs = "Monitoring insolvencí, sporů a změn v rejstřících"
+short = "Insolvency, litigation and register monitoring"
+short_cs = "Monitoring insolvencí, sporů a rejstříků"
 promise = "Learn about trouble at a counterparty the day it becomes public, not at the next annual review."
 promise_cs = "Dozvíte se o problému protistrany v den, kdy se stane veřejným, ne při příští roční revizi."
 problem = "A portfolio of counterparties changes all the time: insolvency filings, court actions, new directors or owners."
@@ -267,6 +273,8 @@ id = "attack-surface"
 icon = "server"
 name = "External attack surface and cyber-exposure assessment"
 name_cs = "Hodnocení vnější útočné plochy a kybernetické expozice"
+short = "External attack surface assessment"
+short_cs = "Hodnocení vnější útočné plochy"
 promise = "See your organisation, or an acquisition target, the way an attacker sees it."
 promise_cs = "Uvidíte svou organizaci, nebo cíl akvizice, očima útočníka."
 problem = "Buyers and regulated entities need an outside-in view of exposed assets, leaked credentials and compliance gaps."

@@ -11,7 +11,7 @@ tags = ["Data and GIS", "Rust", "Makefile", "Shell"]
 
 [extra]
 repo = "gooddata-fs"
-seo_title = "gooddata-fs: GoodData as Filesystem (using FUSE), 2016 · Tomas Korcak"
+seo_title = "gooddata-fs: Data and GIS in Rust, 2016 · Tomas Korcak"
 og_title = "gooddata-fs: GoodData as Filesystem (using FUSE) (2016)"
 og_description = "gooddata-fs: Data and GIS in Rust, Makefile and Shell, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-gooddata-fs.png"

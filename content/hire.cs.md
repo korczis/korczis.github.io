@@ -7,7 +7,7 @@ path = "cs/hire"
 [extra]
 article_title = "Co přináší najmout mě"
 terms = ["ai-agent", "majordomus", "mcp", "elixir", "rust", "postgresql", "osint", "due-diligence", "mergers-and-acquisitions", "open-source"]
-seo_title = "Tomáš Korčák · Staff engineer, AI agenti, MCP · Remote, k dispozici"
+seo_title = "Tomáš Korčák · Staff engineer, AI agenti · Remote, k dispozici"
 og_title = "K dispozici ihned: Tomáš Korčák, staff engineer pro AI agenty."
 og_description = "Remote, plný úvazek nebo kontrakt: infrastruktura AI agentů, MCP, backendy v Elixiru a Rustu, technická due diligence. Každé tvrzení s důkazem."
 og_image = "og/cs-hire.png"

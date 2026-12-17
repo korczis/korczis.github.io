@@ -11,7 +11,7 @@ tags = ["Learning and experiments", "Elixir", "Shell"]
 
 [extra]
 repo = "skull-elixir"
-seo_title = "skull-elixir: Learning and experiments in Elixir, 2016 · Tomas Korcak"
+seo_title = "skull-elixir: Learning and experiments, 2016 · Tomas Korcak"
 og_title = "skull-elixir: Programming learning materials, examples, sources  (2016)"
 og_description = "skull-elixir: Learning and experiments in Elixir and Shell, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-skull-elixir.png"

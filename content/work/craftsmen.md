@@ -11,7 +11,7 @@ tags = ["Web", "JavaScript", "CSS", "Shell"]
 
 [extra]
 repo = "craftsmen"
-seo_title = "craftsmen: Web UI for listing of czech companies, 2014 · Tomas Korcak"
+seo_title = "craftsmen: Web in JavaScript, 2014 · Tomas Korcak"
 og_title = "craftsmen: Web UI for listing of czech companies (2014)"
 og_description = "craftsmen: Web in JavaScript, CSS and Shell, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-craftsmen.png"

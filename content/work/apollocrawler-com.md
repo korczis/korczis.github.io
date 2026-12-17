@@ -11,7 +11,7 @@ tags = ["Data and GIS", "JavaScript", "CSS", "Shell"]
 
 [extra]
 repo = "apollocrawler.com"
-seo_title = "apollocrawler.com: Website for apollocrawler.com , 2014 · Tomas Korcak"
+seo_title = "apollocrawler.com: Data and GIS, 2014 · Tomas Korcak"
 og_title = "apollocrawler.com: Website for apollocrawler.com  (2014)"
 og_description = "apollocrawler.com: Data and GIS in JavaScript, CSS and Shell, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-apollocrawler-com.png"

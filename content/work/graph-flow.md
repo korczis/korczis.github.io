@@ -11,7 +11,7 @@ tags = ["Science and visualisation", "Rust"]
 
 [extra]
 repo = "graph-flow"
-seo_title = "graph-flow: Science and visualisation in Rust, 2017 · Tomas Korcak"
+seo_title = "graph-flow: Science and visualisation, 2017 · Tomas Korcak"
 og_title = "graph-flow: Science and visualisation in Rust (2017)"
 og_description = "graph-flow: Science and visualisation in Rust, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-graph-flow.png"

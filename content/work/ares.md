@@ -11,7 +11,7 @@ tags = ["Tools", "Ruby"]
 
 [extra]
 repo = "ares"
-seo_title = "ares: Simple (AMQP Based) Monitoring framework, 2012 · Tomas Korcak"
+seo_title = "ares: Tools in Ruby, 2012 · Tomas Korcak"
 og_title = "ares: Simple (AMQP Based) Monitoring framework (2012)"
 og_description = "ares: Tools in Ruby, 2012, archive. Source on GitHub and GitLab."
 og_image = "og/work-ares.png"

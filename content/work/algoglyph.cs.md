@@ -11,7 +11,7 @@ tags = ["Věda a vizualizace", "TypeScript", "Rust", "JavaScript"]
 
 [extra]
 repo = "algoglyph"
-seo_title = "algoglyph: Algoritmy a fyzika kreslené jako glyfy, 2026 · Tomáš Korčák"
+seo_title = "algoglyph: Věda a vizualizace, TypeScript, 2026 · Tomáš Korčák"
 og_title = "algoglyph: Algoritmy a fyzika kreslené jako glyfy"
 og_description = "algoglyph: Věda a vizualizace, TypeScript, Rust a JavaScript, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-algoglyph.png"

@@ -11,7 +11,7 @@ tags = ["Věda a vizualizace", "TypeScript", "JavaScript", "Rust"]
 
 [extra]
 repo = "prismatic-boxer"
-seo_title = "Prismatic BoxER: Věda a vizualizace, TypeScript, 2026 · Tomáš Korčák"
+seo_title = "Prismatic BoxER: Věda a vizualizace, 2026 · Tomáš Korčák"
 og_title = "Prismatic BoxER: Zapni kameru: kliky, točení rukama a údery se spočítají a zdiagnostikují"
 og_description = "Prismatic BoxER: Věda a vizualizace, TypeScript, JavaScript a Rust, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
 og_image = "og/cs-work-prismatic-boxer.png"

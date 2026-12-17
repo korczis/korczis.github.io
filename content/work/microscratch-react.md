@@ -11,7 +11,7 @@ tags = ["Web"]
 
 [extra]
 repo = "microscratch-react"
-seo_title = "microscratch-react: Rect version of microscratch, 2015 · Tomas Korcak"
+seo_title = "microscratch-react: Web, 2015 · Tomas Korcak"
 og_title = "microscratch-react: Rect version of microscratch (2015)"
 og_description = "microscratch-react: Web, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-microscratch-react.png"

@@ -11,7 +11,7 @@ tags = ["Data and GIS"]
 
 [extra]
 repo = "data-playground"
-seo_title = "data-playground: Playground for toying with data, 2020 · Tomas Korcak"
+seo_title = "data-playground: Data and GIS, 2020 · Tomas Korcak"
 og_title = "data-playground: Playground for toying with data (2020)"
 og_description = "data-playground: Data and GIS, 2020, archive. Source on GitHub."
 og_image = "og/work-data-playground.png"

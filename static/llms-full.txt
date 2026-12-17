@@ -112,8 +112,8 @@ What I offer: each service with its problem, method, deliverables, skills and ev
 
 Client work under confidentiality agreements, anonymised: sector and roles declared, period and scale measured and rounded, capabilities inferred (labelled so).
 
-- [Real-estate developer: LLM agents and decision support](https://korczis.github.io/cases/real-estate/): Anonymised case study, real-estate developer: architect, lead engineer, AI engineer and data engineer; LLM agents and decision support.
-- [Financial and investment group: OSINT investigation](https://korczis.github.io/cases/financial-group/): Anonymised case study, financial and investment group: investigator and advisor; OSINT investigation and due diligence.
+- [Real-estate developer: LLM agents](https://korczis.github.io/cases/real-estate/): Anonymised case study, real-estate developer: architect, lead engineer, AI engineer and data engineer; LLM agents and decision support.
+- [Investment group: OSINT investigation](https://korczis.github.io/cases/financial-group/): Anonymised case study, financial and investment group: investigator and advisor; OSINT investigation and due diligence.
 
 ## Blog
 

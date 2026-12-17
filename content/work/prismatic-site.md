@@ -11,7 +11,7 @@ tags = ["Security and OSINT", "JavaScript", "HTML", "Shell"]
 
 [extra]
 repo = "prismatic-site"
-seo_title = "Prismatic site: Security and OSINT in JavaScript, 2026 · Tomas Korcak"
+seo_title = "Prismatic site: Security and OSINT, 2026 · Tomas Korcak"
 og_title = "Prismatic site: The public site of an OSINT platform, every page mined from its own source"
 og_description = "Prismatic site: Security and OSINT in JavaScript, HTML and Shell, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
 og_image = "og/work-prismatic-site.png"

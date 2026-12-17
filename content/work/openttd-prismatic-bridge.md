@@ -11,7 +11,7 @@ tags = ["Media and art", "Python", "Squirrel", "HTML"]
 
 [extra]
 repo = "openttd-prismatic-bridge"
-seo_title = "openttd-prismatic-bridge: Media and art in Python, 2026 · Tomas Korcak"
+seo_title = "openttd-prismatic-bridge: Media and art, 2026 · Tomas Korcak"
 og_title = "openttd-prismatic-bridge: REST/Swagger bridge onto OpenTTD's Admin Network, for…"
 og_description = "openttd-prismatic-bridge: Media and art in Python, Squirrel and HTML, 2026, active in the last 12 months. Source on GitLab."
 og_image = "og/work-openttd-prismatic-bridge.png"

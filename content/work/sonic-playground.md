@@ -11,7 +11,7 @@ tags = ["Media and art", "JavaScript", "Python", "HTML"]
 
 [extra]
 repo = "sonic-playground"
-seo_title = "Sonic Playground: Media and art in JavaScript, 2026 · Tomas Korcak"
+seo_title = "Sonic Playground: Media and art, 2026 · Tomas Korcak"
 og_title = "Sonic Playground: Music that moves you, not algorithmic noise"
 og_description = "Sonic Playground: Media and art in JavaScript, Python and HTML, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
 og_image = "og/work-sonic-playground.png"

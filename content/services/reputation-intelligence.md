@@ -11,6 +11,7 @@ tags = ["Services", "Narrative and reputation analysis", "Source reliability", "
 [extra]
 service = "reputation-intelligence"
 icon = "globe"
+seo_title = "Reputation and adverse-media monitoring · Tomas Korcak"
 og_title = "Reputation intelligence and adverse-media monitoring"
 og_image = "og/service-reputation-intelligence.png"
 schema = "service"

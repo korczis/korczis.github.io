@@ -56,7 +56,7 @@
       "properties": {
         "seo_title": {
           "type": "string",
-          "maxLength": 70
+          "maxLength": 65
         },
         "og_title": {
           "type": "string",

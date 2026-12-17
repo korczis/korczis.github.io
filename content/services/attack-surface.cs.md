@@ -11,6 +11,7 @@ tags = ["Služby", "Infrastrukturní OSINT", "Mapování regulatorní shody", "P
 [extra]
 service = "attack-surface"
 icon = "server"
+seo_title = "Hodnocení vnější útočné plochy · Tomáš Korčák"
 og_title = "Hodnocení vnější útočné plochy a kybernetické expozice"
 og_image = "og/cs-service-attack-surface.png"
 schema = "service"

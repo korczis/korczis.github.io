@@ -11,7 +11,7 @@ tags = ["Science and visualisation", "Elixir"]
 
 [extra]
 repo = "distance-calculator"
-seo_title = "distance-calculator: Science and visualisation, 2024 · Tomas Korcak"
+seo_title = "distance-calculator, 2024 · Tomas Korcak"
 og_title = "distance-calculator: If available in Hex, the package can be installed by adding…"
 og_description = "distance-calculator: Science and visualisation in Elixir, 2024, active in the last 48 months. Source on GitLab."
 og_image = "og/work-distance-calculator.png"

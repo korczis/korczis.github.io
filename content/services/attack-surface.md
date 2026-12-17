@@ -11,6 +11,7 @@ tags = ["Services", "Infrastructure OSINT", "Regulatory compliance mapping", "Co
 [extra]
 service = "attack-surface"
 icon = "server"
+seo_title = "External attack surface assessment · Tomas Korcak"
 og_title = "External attack surface and cyber-exposure assessment"
 og_image = "og/service-attack-surface.png"
 schema = "service"

@@ -11,7 +11,7 @@ tags = ["Science and visualisation", "JavaScript", "HTML", "CSS"]
 
 [extra]
 repo = "oscilla"
-seo_title = "Oscilla: Science and visualisation in JavaScript, 2026 · Tomas Korcak"
+seo_title = "Oscilla: Science and visualisation, 2026 · Tomas Korcak"
 og_title = "Oscilla: A zero-install acoustic laboratory in the browser"
 og_description = "Oscilla: Science and visualisation in JavaScript, HTML and CSS, 2026, active in the last 12 months. Source on GitHub. 2 stars. Live site. Supervised by Majordomus."
 og_image = "og/work-oscilla.png"

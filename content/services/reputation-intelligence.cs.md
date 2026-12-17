@@ -11,6 +11,7 @@ tags = ["Služby", "Analýza narativů a reputace", "Spolehlivost zdrojů", "Pr�
 [extra]
 service = "reputation-intelligence"
 icon = "globe"
+seo_title = "Reputační zpravodajství a negativní zprávy · Tomáš Korčák"
 og_title = "Reputační zpravodajství a monitoring negativních zpráv"
 og_image = "og/cs-service-reputation-intelligence.png"
 schema = "service"

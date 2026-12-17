@@ -11,6 +11,7 @@ tags = ["Services", "Insolvency monitoring", "Continuous monitoring", "Registry 
 [extra]
 service = "continuous-monitoring"
 icon = "clock"
+seo_title = "Insolvency, litigation and register monitoring · Tomas Korcak"
 og_title = "Insolvency, litigation and register change monitoring"
 og_image = "og/service-continuous-monitoring.png"
 schema = "service"
