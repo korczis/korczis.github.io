@@ -3,7 +3,7 @@
 title = "rustas"
 description = "Rust - Assembler, Mathematics, GPU and many others"
 template = "work.html"
-weight = 87
+weight = 88
 updated = "2018-03-08T21:01:44Z"
 
 [taxonomies]

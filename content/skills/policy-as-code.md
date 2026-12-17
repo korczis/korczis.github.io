@@ -13,7 +13,7 @@ skill = "policy-as-code"
 og_title = "Policy as code: skills"
 og_image = "og/skill-policy-as-code.png"
 schema = "skill"
-terms = ["skill", "policy-as-code", "github-pages", "javascript", "flowbite-pro", "tailwind-css", "github-actions", "html", "playwright", "alpine-js", "apache-echarts", "shell"]
+terms = ["skill", "policy-as-code", "github-pages", "javascript", "flowbite-pro", "html", "tailwind-css", "github-actions", "playwright", "alpine-js", "apache-echarts", "shell"]
 keywords = ["Policy as code", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ The concept behind it: [Policy as code](@/glossary/policy-as-code.md).
 
 Services that draw on it: [Governed AI-assisted software delivery](@/services/ai-engineering-governance.md).
 
-Practised with: [GitHub Pages](@/glossary/github-pages.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [GitHub Actions](@/glossary/github-actions.md), [HTML](@/glossary/html.md), [Playwright](@/glossary/playwright.md) and [Alpine.js](@/glossary/alpine-js.md).
+Practised with: [GitHub Pages](@/glossary/github-pages.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [HTML](@/glossary/html.md), [Tailwind CSS](@/glossary/tailwind-css.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md) and [Alpine.js](@/glossary/alpine-js.md).
 
-Public work whose own words show it: [majordomus-reel](https://github.com/korczis/majordomus-reel), [prismatic-site](https://github.com/korczis/prismatic-site), [korczis.github.io](https://github.com/korczis/korczis.github.io) and [sig](https://github.com/korczis/sig).
+Public work whose own words show it: [majordomus-reel](https://github.com/korczis/majordomus-reel), [prismatic-site](https://github.com/korczis/prismatic-site), [sig](https://github.com/korczis/sig) and [korczis.github.io](https://github.com/korczis/korczis.github.io).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

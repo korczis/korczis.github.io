@@ -3,7 +3,7 @@
 title = "Majordomus"
 description = "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen…"
 template = "work.html"
-weight = 1
+weight = 5
 updated = "2026-12-17T15:22:48Z"
 
 [taxonomies]

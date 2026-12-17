@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
+    "grand-finale",
     "korczis.github.io",
-    "sonic-playground",
-    "waveglass"
+    "homenet-public"
    ]
   },
   {
@@ -355,6 +355,17 @@
    ]
   },
   {
+   "name": "Zola",
+   "url": "https://korczis.github.io/cs/glossary/zola/",
+   "keywords": [
+    "Majordomus",
+    "Kompendium",
+    "Prismatic site",
+    "Grand Finale",
+    "U Tygra"
+   ]
+  },
+  {
    "name": "MCP",
    "url": "https://korczis.github.io/cs/glossary/mcp/",
    "keywords": [
@@ -365,22 +376,13 @@
    ]
   },
   {
-   "name": "Zola",
-   "url": "https://korczis.github.io/cs/glossary/zola/",
-   "keywords": [
-    "Majordomus",
-    "Kompendium",
-    "Prismatic site",
-    "U Tygra"
-   ]
-  },
-  {
    "name": "WebAssembly",
    "url": "https://korczis.github.io/cs/glossary/webassembly/",
    "keywords": [
     "Prismatic BoxER",
     "waveglass",
-    "SIG"
+    "SIG",
+    "Grand Finale"
    ]
   },
   {
@@ -389,6 +391,14 @@
    "keywords": [
     "Prismatic BoxER",
     "algoglyph"
+   ]
+  },
+  {
+   "name": "Rhai",
+   "url": "https://korczis.github.io/cs/glossary/rhai/",
+   "keywords": [
+    "SIG",
+    "Grand Finale"
    ]
   },
   {
@@ -466,13 +476,6 @@
    "url": "https://korczis.github.io/cs/glossary/react/",
    "keywords": [
     "homenet"
-   ]
-  },
-  {
-   "name": "Rhai",
-   "url": "https://korczis.github.io/cs/glossary/rhai/",
-   "keywords": [
-    "SIG"
    ]
   },
   {
@@ -646,6 +649,17 @@
    ]
   },
   {
+   "name": "Grand Finale",
+   "description": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+   "url": "https://github.com/korczis/grand-finale",
+   "keywords": [
+    "Rust",
+    "Rhai",
+    "WebAssembly",
+    "Zola"
+   ]
+  },
+  {
    "name": "Prismatic Pocket",
    "description": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.",
    "url": "https://korczis.github.io/prismatic-flipperzero/",
@@ -713,6 +727,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-17T16:44:03Z"
+  "lastModified": "2026-12-17T22:27:53Z"
  }
 }

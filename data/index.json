@@ -1,24 +1,24 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-17T16:44:03Z",
+ "generated_at": "2026-12-17T22:27:53Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
-  "github": 457,
+  "github": 458,
   "gitlab": 416,
-  "merged": 507,
-  "own": 211,
+  "merged": 508,
+  "own": 212,
   "forks": 251,
   "mirrors": 36,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 16
+  "supervised": 17
  },
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-17T16:44:03Z",
+  "measured_at": "2026-12-17T22:27:53Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-16T23:35:40Z",
+   "pushed_at": "2026-12-17T22:15:09Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1349,6 +1349,29 @@
    "curated": false
   },
   {
+   "name": "grand-finale",
+   "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "JavaScript",
+   "topics": [
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2026-12-17T22:13:30Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/grand-finale"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
    "name": "graph-flow",
    "description": null,
    "language": "Rust",
@@ -1431,9 +1454,9 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-16T01:30:49Z",
+   "pushed_at": "2026-12-17T22:06:18Z",
    "archived": false,
-   "share": 0.93,
+   "share": 0.94,
    "hosts": {
     "github": "https://github.com/korczis/homenet-public"
    },
@@ -1682,7 +1705,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-17T03:58:33Z",
+   "pushed_at": "2026-12-17T22:06:41Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -2513,7 +2536,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-17T16:16:46Z",
+   "pushed_at": "2026-12-17T21:58:43Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -4483,52 +4506,34 @@
   }
  ],
  "by_category": {
-  "ai": 6,
-  "web": 15,
   "science": 14,
-  "media": 8,
-  "security": 6,
-  "data": 49,
+  "security": 7,
+  "web": 15,
   "systems": 18,
+  "ai": 6,
+  "media": 8,
+  "data": 49,
   "knowledge": 6,
   "tools": 62,
   "libraries": 6,
   "learning": 21
  },
  "categories": {
-  "ai": {
-   "repos": 6,
-   "sites": 3,
-   "top_language": "Rust",
-   "since": "2025"
-  },
-  "web": {
-   "repos": 15,
-   "sites": 1,
-   "top_language": "JavaScript",
-   "since": "2014"
-  },
   "science": {
    "repos": 14,
    "sites": 5,
    "top_language": "JavaScript",
    "since": "2014"
   },
-  "media": {
-   "repos": 8,
-   "sites": 4,
-   "top_language": "JavaScript",
-   "since": "2015"
-  },
   "security": {
-   "repos": 6,
+   "repos": 7,
    "sites": 2,
-   "top_language": "C++",
+   "top_language": "JavaScript",
    "since": "2014"
   },
-  "data": {
-   "repos": 49,
-   "sites": 2,
+  "web": {
+   "repos": 15,
+   "sites": 1,
    "top_language": "JavaScript",
    "since": "2014"
   },
@@ -4537,6 +4542,24 @@
    "sites": 2,
    "top_language": "Shell",
    "since": "2013"
+  },
+  "ai": {
+   "repos": 6,
+   "sites": 3,
+   "top_language": "Rust",
+   "since": "2025"
+  },
+  "media": {
+   "repos": 8,
+   "sites": 4,
+   "top_language": "JavaScript",
+   "since": "2015"
+  },
+  "data": {
+   "repos": 49,
+   "sites": 2,
+   "top_language": "JavaScript",
+   "since": "2014"
   },
   "knowledge": {
    "repos": 6,
@@ -4566,7 +4589,7 @@
  "languages": [
   {
    "name": "JavaScript",
-   "repos": 47
+   "repos": 48
   },
   {
    "name": "Elixir",
@@ -4760,9 +4783,9 @@
    "Dockerfile": 1
   },
   "2026": {
-   "Rust": 2,
    "TypeScript": 2,
-   "JavaScript": 8,
+   "JavaScript": 9,
+   "Rust": 2,
    "Elixir": 3,
    "HTML": 2,
    "C": 1,
@@ -4773,19 +4796,19 @@
   "languages": [
    {
     "name": "JavaScript",
-    "repos": 47,
+    "repos": 48,
     "evidence": [
+     {
+      "name": "grand-finale",
+      "url": "https://github.com/korczis/grand-finale"
+     },
      {
       "name": "korczis.github.io",
       "url": "https://github.com/korczis/korczis.github.io"
      },
      {
-      "name": "sonic-playground",
-      "url": "https://github.com/korczis/sonic-playground"
-     },
-     {
-      "name": "waveglass",
-      "url": "https://github.com/korczis/waveglass"
+      "name": "homenet-public",
+      "url": "https://github.com/korczis/homenet-public"
      }
     ]
    },
@@ -5222,6 +5245,32 @@
     ]
    },
    {
+    "name": "Zola",
+    "projects": 5,
+    "evidence": [
+     {
+      "name": "Majordomus",
+      "repo": "prismatic-majordomus"
+     },
+     {
+      "name": "Kompendium",
+      "repo": "kompendium-epistemicke-anihilace"
+     },
+     {
+      "name": "Prismatic site",
+      "repo": "prismatic-site"
+     },
+     {
+      "name": "Grand Finale",
+      "repo": "grand-finale"
+     },
+     {
+      "name": "U Tygra",
+      "repo": "u-tygra"
+     }
+    ]
+   },
+   {
     "name": "MCP",
     "projects": 4,
     "evidence": [
@@ -5244,30 +5293,8 @@
     ]
    },
    {
-    "name": "Zola",
-    "projects": 4,
-    "evidence": [
-     {
-      "name": "Majordomus",
-      "repo": "prismatic-majordomus"
-     },
-     {
-      "name": "Kompendium",
-      "repo": "kompendium-epistemicke-anihilace"
-     },
-     {
-      "name": "Prismatic site",
-      "repo": "prismatic-site"
-     },
-     {
-      "name": "U Tygra",
-      "repo": "u-tygra"
-     }
-    ]
-   },
-   {
     "name": "WebAssembly",
-    "projects": 3,
+    "projects": 4,
     "evidence": [
      {
       "name": "Prismatic BoxER",
@@ -5280,6 +5307,10 @@
      {
       "name": "SIG",
       "repo": "sig"
+     },
+     {
+      "name": "Grand Finale",
+      "repo": "grand-finale"
      }
     ]
    },
@@ -5294,6 +5325,20 @@
      {
       "name": "algoglyph",
       "repo": "algoglyph"
+     }
+    ]
+   },
+   {
+    "name": "Rhai",
+    "projects": 2,
+    "evidence": [
+     {
+      "name": "SIG",
+      "repo": "sig"
+     },
+     {
+      "name": "Grand Finale",
+      "repo": "grand-finale"
      }
     ]
    },
@@ -5408,16 +5453,6 @@
     ]
    },
    {
-    "name": "Rhai",
-    "projects": 1,
-    "evidence": [
-     {
-      "name": "SIG",
-      "repo": "sig"
-     }
-    ]
-   },
-   {
     "name": "Web Audio",
     "projects": 1,
     "evidence": [
@@ -5431,14 +5466,18 @@
  },
  "recent": {
   "size": 100,
-  "from": "2018-12-04T11:45:51Z",
-  "to": "2026-12-17T16:16:46Z",
+  "from": "2019-01-20T22:31:23Z",
+  "to": "2026-12-17T22:15:09Z",
   "mix": {
-   "ai": {
-    "Rust": 2,
-    "JavaScript": 1,
-    "Elixir": 1,
-    "Unspecified": 2
+   "science": {
+    "TypeScript": 2,
+    "Rust": 1,
+    "JavaScript": 2,
+    "Elixir": 1
+   },
+   "security": {
+    "JavaScript": 2,
+    "HTML": 1
    },
    "web": {
     "JavaScript": 2,
@@ -5446,11 +5485,17 @@
     "HTML": 2,
     "Elixir": 1
    },
-   "science": {
-    "TypeScript": 2,
-    "Rust": 1,
-    "JavaScript": 2,
-    "Elixir": 1
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 4,
+    "Unspecified": 2
+   },
+   "ai": {
+    "Rust": 2,
+    "JavaScript": 1,
+    "Elixir": 1,
+    "Unspecified": 2
    },
    "media": {
     "JavaScript": 2,
@@ -5459,22 +5504,12 @@
     "Dockerfile": 1,
     "Elixir": 1
    },
-   "security": {
-    "JavaScript": 1,
-    "HTML": 1
-   },
    "data": {
     "Elixir": 5,
     "Python": 1,
     "JavaScript": 13,
     "Shell": 1,
     "Unspecified": 4
-   },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 5,
-    "Unspecified": 2
    },
    "knowledge": {
     "Elixir": 1,
@@ -5504,6 +5539,111 @@
  },
  "repos": [
   {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-17T22:15:09Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "grand-finale",
+   "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "JavaScript",
+   "topics": [
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2026-12-17T22:13:30Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/grand-finale"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-17T22:06:41Z",
+   "archived": false,
+   "share": 0.87,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-17T22:06:18Z",
+   "archived": false,
+   "share": 0.94,
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
+   "curated": true
+  },
+  {
    "name": "prismatic-majordomus",
    "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "language": "Rust",
@@ -5530,7 +5670,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-17T16:16:46Z",
+   "pushed_at": "2026-12-17T21:58:43Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5539,70 +5679,6 @@
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "supervised": true,
    "category": "ai",
-   "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-17T03:58:33Z",
-   "archived": false,
-   "share": 0.87,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-16T23:35:40Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
    "curated": true
   },
   {
@@ -5815,24 +5891,6 @@
    "site": "https://korczis.github.io/crisis-map/",
    "supervised": false,
    "category": "data",
-   "curated": true
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-16T01:30:49Z",
-   "archived": false,
-   "share": 0.93,
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
    "curated": true
   },
   {

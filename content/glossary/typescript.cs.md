@@ -16,8 +16,8 @@ kind = "language"
 definition = "JavaScript se statickými typy, kontrolovanými před spuštěním a kompilovanými do běžného JavaScriptu."
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
-pages = ["projects/science.cs.md", "projects/tools.cs.md", "skills/entity-resolution.cs.md", "skills/interactive-visualisation.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/dispatcher.cs.md", "work/homenet-public.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/ts-logger.cs.md", "work/u-tygra.cs.md", "_index.cs.md"]
-related = ["javascript", "repository", "flowbite-pro", "open-source", "commit", "github-actions", "github-pages", "html"]
+pages = ["projects/science.cs.md", "projects/tools.cs.md", "skills/entity-resolution.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/dispatcher.cs.md", "work/homenet-public.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/ts-logger.cs.md", "work/u-tygra.cs.md", "_index.cs.md"]
+related = ["javascript", "repository", "open-source", "commit", "flowbite-pro", "github-actions", "github-pages", "html"]
 og_title = "TypeScript: slovník"
 og_image = "og/cs-glossary-typescript.png"
 keywords = ["TypeScript", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

@@ -69,13 +69,13 @@
       "repos": 13
     },
     {
-      "id": "gitlab-ci",
-      "name": "GitLab CI",
-      "repos": 12
-    },
-    {
       "id": "zola",
       "name": "Zola",
+      "repos": 13
+    },
+    {
+      "id": "gitlab-ci",
+      "name": "GitLab CI",
       "repos": 12
     },
     {
@@ -144,6 +144,11 @@
       "repos": 7
     },
     {
+      "id": "majordomus",
+      "name": "Majordomus",
+      "repos": 7
+    },
+    {
       "id": "mongodb",
       "name": "MongoDB",
       "repos": 7
@@ -159,6 +164,11 @@
       "repos": 7
     },
     {
+      "id": "webassembly",
+      "name": "WebAssembly",
+      "repos": 7
+    },
+    {
       "id": "bower",
       "name": "Bower",
       "repos": 6
@@ -171,16 +181,6 @@
     {
       "id": "json",
       "name": "JSON",
-      "repos": 6
-    },
-    {
-      "id": "majordomus",
-      "name": "Majordomus",
-      "repos": 6
-    },
-    {
-      "id": "webassembly",
-      "name": "WebAssembly",
       "repos": 6
     },
     {
@@ -236,6 +236,11 @@
     {
       "id": "react",
       "name": "React",
+      "repos": 5
+    },
+    {
+      "id": "rhai",
+      "name": "Rhai",
       "repos": 5
     },
     {
@@ -306,11 +311,6 @@
     {
       "id": "postgis",
       "name": "PostGIS",
-      "repos": 4
-    },
-    {
-      "id": "rhai",
-      "name": "Rhai",
       "repos": 4
     },
     {
@@ -964,10 +964,10 @@
       "name": "JavaScript",
       "kind": "language",
       "counts": {
-        "repos": 87,
-        "primary": 47,
+        "repos": 88,
+        "primary": 48,
         "sites": 22,
-        "work": 87,
+        "work": 88,
         "engagements": 2
       },
       "first": 2013,
@@ -998,15 +998,15 @@
           "n": 4
         },
         {
+          "key": "security",
+          "n": 4
+        },
+        {
           "key": "ai",
           "n": 3
         },
         {
           "key": "libraries",
-          "n": 3
-        },
-        {
-          "key": "security",
           "n": 3
         },
         {
@@ -1019,6 +1019,121 @@
         }
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": 8.4,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": null,
+          "category": "security",
+          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17",
+          "primary": true,
+          "share": 51,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Shell",
+            "Rust",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-17",
+          "primary": true,
+          "share": 67.1,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -1033,7 +1148,7 @@
           "created": "2024-12-24",
           "pushed": "2026-12-17",
           "primary": true,
-          "share": 66.2,
+          "share": 66.3,
           "via": [
             "primary",
             "code"
@@ -1107,52 +1222,6 @@
           ]
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": 8.4,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -1189,43 +1258,6 @@
             "Alpine.js",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-16",
-          "primary": true,
-          "share": 65.5,
-          "via": [
-            "primary",
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -3929,7 +3961,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": true,
           "share": 73.8,
           "via": [
@@ -3979,9 +4011,9 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
-          "share": 33.9,
+          "share": 32.3,
           "via": [
             "code",
             "files"
@@ -7016,10 +7048,10 @@
       "name": "Rust",
       "kind": "language",
       "counts": {
-        "repos": 37,
+        "repos": 38,
         "primary": 13,
         "sites": 8,
-        "work": 37,
+        "work": 38,
         "engagements": 0
       },
       "first": 2016,
@@ -7058,11 +7090,11 @@
           "n": 2
         },
         {
-          "key": "knowledge",
-          "n": 1
+          "key": "security",
+          "n": 2
         },
         {
-          "key": "security",
+          "key": "knowledge",
           "n": 1
         },
         {
@@ -7071,6 +7103,85 @@
         }
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": 13.2,
+          "via": [
+            "code",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": null,
+          "category": "security",
+          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Shell",
+            "Rust",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -7116,53 +7227,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": 13.2,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -9142,10 +9206,10 @@
       "name": "Shell",
       "kind": "language",
       "counts": {
-        "repos": 46,
+        "repos": 47,
         "primary": 13,
         "sites": 11,
-        "work": 46,
+        "work": 47,
         "engagements": 1
       },
       "first": 2013,
@@ -9173,7 +9237,7 @@
         },
         {
           "key": "security",
-          "n": 3
+          "n": 4
         },
         {
           "key": "ai",
@@ -9197,6 +9261,37 @@
         }
       ],
       "repos": [
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": null,
+          "category": "security",
+          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": 1.7,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Shell",
+            "Rust",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -10722,10 +10817,10 @@
       "name": "HTML",
       "kind": "language",
       "counts": {
-        "repos": 44,
+        "repos": 45,
         "primary": 5,
         "sites": 20,
-        "work": 44,
+        "work": 45,
         "engagements": 2
       },
       "first": 2014,
@@ -10756,11 +10851,11 @@
           "n": 3
         },
         {
-          "key": "knowledge",
-          "n": 2
+          "key": "security",
+          "n": 3
         },
         {
-          "key": "security",
+          "key": "knowledge",
           "n": 2
         },
         {
@@ -10769,6 +10864,83 @@
         }
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": 1.5,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": null,
+          "category": "security",
+          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": 45,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Shell",
+            "Rust",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -10783,7 +10955,7 @@
           "created": "2024-12-24",
           "pushed": "2026-12-17",
           "primary": false,
-          "share": 31.4,
+          "share": 31.3,
           "via": [
             "code"
           ],
@@ -10851,52 +11023,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": 1.5,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -12315,10 +12441,10 @@
       "name": "CSS",
       "kind": "language",
       "counts": {
-        "repos": 29,
+        "repos": 30,
         "primary": 4,
         "sites": 9,
-        "work": 29,
+        "work": 30,
         "engagements": 0
       },
       "first": 2014,
@@ -12337,11 +12463,11 @@
           "n": 5
         },
         {
-          "key": "media",
-          "n": 2
+          "key": "security",
+          "n": 3
         },
         {
-          "key": "security",
+          "key": "media",
           "n": 2
         },
         {
@@ -12358,6 +12484,37 @@
         }
       ],
       "repos": [
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": null,
+          "category": "security",
+          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": 2.3,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Shell",
+            "Rust",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
         {
           "name": "crisis-map",
           "title": "Crisis map",
@@ -15643,6 +15800,90 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -15730,54 +15971,6 @@
           ]
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -15814,42 +16007,6 @@
             "Alpine.js",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16515,6 +16672,89 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -16602,53 +16842,6 @@
           ]
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -16685,42 +16878,6 @@
             "Alpine.js",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -17505,6 +17662,54 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -17587,54 +17792,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18172,6 +18329,42 @@
       ],
       "repos": [
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -18253,42 +18446,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18418,6 +18575,90 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -18500,90 +18741,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -19078,6 +19235,54 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -19160,54 +19365,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -19454,10 +19611,10 @@
       "name": "Zola",
       "kind": "technology",
       "counts": {
-        "repos": 12,
+        "repos": 13,
         "primary": 0,
         "sites": 8,
-        "work": 12,
+        "work": 13,
         "engagements": 0
       },
       "first": 2024,
@@ -19476,19 +19633,51 @@
           "n": 2
         },
         {
+          "key": "security",
+          "n": 2
+        },
+        {
           "key": "tools",
           "n": 2
         },
         {
           "key": "knowledge",
           "n": 1
-        },
-        {
-          "key": "security",
-          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": null,
+          "category": "security",
+          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Shell",
+            "Rust",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -19959,15 +20148,19 @@
       "name": "Majordomus",
       "kind": "technology",
       "counts": {
-        "repos": 6,
+        "repos": 7,
         "primary": 0,
         "sites": 5,
-        "work": 6,
+        "work": 7,
         "engagements": 1
       },
       "first": 2024,
       "last": 2026,
       "categories": [
+        {
+          "key": "security",
+          "n": 2
+        },
         {
           "key": "ai",
           "n": 1
@@ -19985,15 +20178,88 @@
           "n": 1
         },
         {
-          "key": "security",
-          "n": 1
-        },
-        {
           "key": "web",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": null,
+          "category": "security",
+          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Shell",
+            "Rust",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -20033,52 +20299,6 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -20610,6 +20830,89 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -20657,52 +20960,6 @@
           ]
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -20740,43 +20997,6 @@
             "Alpine.js",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -21019,7 +21239,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": null,
           "via": [
@@ -22256,6 +22476,88 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -22343,52 +22645,6 @@
           ]
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -22425,42 +22681,6 @@
             "Alpine.js",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -23428,10 +23648,10 @@
       "name": "Rhai",
       "kind": "technology",
       "counts": {
-        "repos": 4,
+        "repos": 5,
         "primary": 0,
         "sites": 4,
-        "work": 4,
+        "work": 5,
         "engagements": 0
       },
       "first": 2026,
@@ -23444,9 +23664,91 @@
         {
           "key": "science",
           "n": 2
+        },
+        {
+          "key": "security",
+          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": 1.5,
+          "via": [
+            "code",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": null,
+          "category": "security",
+          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Shell",
+            "Rust",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -23488,53 +23790,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": 1.5,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -25139,52 +25394,6 @@
       ],
       "repos": [
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-17",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "algoglyph",
           "title": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
@@ -25196,7 +25405,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": null,
           "via": [
@@ -25242,7 +25451,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": null,
           "via": [
@@ -25262,6 +25471,52 @@
             "Mermaid",
             "Vitest",
             "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -25543,7 +25798,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": null,
           "via": [
@@ -25738,7 +25993,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": null,
           "via": [
@@ -25818,6 +26073,88 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -25859,52 +26196,6 @@
           ]
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -25941,42 +26232,6 @@
             "Alpine.js",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -26891,6 +27146,88 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -26977,52 +27314,6 @@
           ]
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -27059,42 +27350,6 @@
             "Alpine.js",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -29068,7 +29323,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": 1.1,
           "via": [
@@ -40374,6 +40629,52 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -40412,52 +40713,6 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -43185,7 +43440,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": null,
           "via": [
@@ -43231,7 +43486,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": null,
           "via": [
@@ -45096,7 +45351,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": null,
           "via": [
@@ -47575,10 +47830,10 @@
       "name": "WebAssembly",
       "kind": "technology",
       "counts": {
-        "repos": 6,
+        "repos": 7,
         "primary": 0,
         "sites": 6,
-        "work": 6,
+        "work": 7,
         "engagements": 0
       },
       "first": 2026,
@@ -47595,9 +47850,90 @@
         {
           "key": "knowledge",
           "n": 1
+        },
+        {
+          "key": "security",
+          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "work": true,
+          "slug": "algoglyph",
+          "site": "https://korczis.github.io/algoglyph/",
+          "category": "science",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
+          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
+          "created": "2026-11-11",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "TypeScript",
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Rhai",
+            "Lean",
+            "p5.js",
+            "Apache ECharts",
+            "Alpine.js",
+            "Flowbite Pro",
+            "Majordomus",
+            "Tailwind CSS",
+            "WebGL",
+            "Three.js",
+            "Mermaid",
+            "Vite",
+            "Vitest",
+            "Playwright",
+            "axe-core",
+            "WebAssembly",
+            "MCP",
+            "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": null,
+          "category": "security",
+          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Shell",
+            "Rust",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -47639,52 +47975,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "work": true,
-          "slug": "algoglyph",
-          "site": "https://korczis.github.io/algoglyph/",
-          "category": "science",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
-          "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
-          "created": "2026-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "TypeScript",
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Rhai",
-            "Lean",
-            "p5.js",
-            "Apache ECharts",
-            "Alpine.js",
-            "Flowbite Pro",
-            "Majordomus",
-            "Tailwind CSS",
-            "WebGL",
-            "Three.js",
-            "Mermaid",
-            "Vite",
-            "Vitest",
-            "Playwright",
-            "axe-core",
-            "WebAssembly",
-            "MCP",
-            "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -48491,7 +48781,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": null,
           "via": [
@@ -48872,7 +49162,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-17",
           "primary": false,
           "share": null,
           "via": [

@@ -1,11 +1,11 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-17T16:44:04Z",
+ "generated_at": "2026-12-17T22:29:58Z",
  "window_days": 1461,
  "periods": [
   {
    "months": 12,
-   "repos": 31
+   "repos": 32
   },
   {
    "months": 24,
@@ -18,8 +18,696 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 2,
+ "asked": 5,
  "repos": [
+  {
+   "name": "homenet-public",
+   "period": 12,
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "category": "systems",
+   "language": "JavaScript",
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-17T22:06:18Z",
+   "last_commit": "2026-12-17T22:28:36Z",
+   "last_message": "chore(export): publish homenet e031687",
+   "commits": [
+    {
+     "at": "2026-12-17T22:28:36Z",
+     "message": "chore(export): publish homenet e031687",
+     "url": "https://github.com/korczis/homenet-public/commit/6b69f3116d8daaa627d95837458ea49fd467844e"
+    },
+    {
+     "at": "2026-12-17T22:06:16Z",
+     "message": "chore(export): publish homenet f5b2788",
+     "url": "https://github.com/korczis/homenet-public/commit/c5636514cb8bdc2ddf73128dd9a1cb2f92f21639"
+    },
+    {
+     "at": "2026-12-17T21:20:29Z",
+     "message": "chore(export): publish homenet d4da3fb",
+     "url": "https://github.com/korczis/homenet-public/commit/d60cb3c32c9b33a457ea42fa70219b7828d1704a"
+    },
+    {
+     "at": "2026-12-17T21:13:26Z",
+     "message": "chore(export): publish homenet 537487f",
+     "url": "https://github.com/korczis/homenet-public/commit/376a68576c5dded9c6c247d705305ea3b6f5c98d"
+    },
+    {
+     "at": "2026-12-17T20:13:59Z",
+     "message": "chore(export): publish homenet 53e64ae",
+     "url": "https://github.com/korczis/homenet-public/commit/c5789ec005bff1bddee8904a85c84972c8490fcd"
+    },
+    {
+     "at": "2026-12-17T19:43:06Z",
+     "message": "chore(export): publish homenet 66822d0",
+     "url": "https://github.com/korczis/homenet-public/commit/06abd3c203402a528bb9723d09119467ffa5f965"
+    },
+    {
+     "at": "2026-12-17T19:18:38Z",
+     "message": "chore(export): publish homenet c61d955",
+     "url": "https://github.com/korczis/homenet-public/commit/6f2e929207a6597d583c3311e2d6d6ae7075f7c4"
+    },
+    {
+     "at": "2026-12-16T01:30:49Z",
+     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
+     "url": "https://github.com/korczis/homenet-public/commit/373bf2282ba08904bc9bea86d035583ea2085832"
+    },
+    {
+     "at": "2026-12-15T17:40:52Z",
+     "message": "chore(export): publish homenet ca80f37",
+     "url": "https://github.com/korczis/homenet-public/commit/d6d83b018fe34c1ba4326111bd84a5ec243319db"
+    },
+    {
+     "at": "2026-12-15T12:13:42Z",
+     "message": "chore(export): publish homenet eb3d674",
+     "url": "https://github.com/korczis/homenet-public/commit/5c9a816aeae1563c268e5071886df4f666d1af2e"
+    },
+    {
+     "at": "2026-12-15T11:20:40Z",
+     "message": "chore(export): publish homenet 0bd2a61",
+     "url": "https://github.com/korczis/homenet-public/commit/27afec5ca93954ae498ead273aac276055f884ed"
+    },
+    {
+     "at": "2026-12-15T00:26:32Z",
+     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
+     "url": "https://github.com/korczis/homenet-public/commit/7372f00eb5f70dd9cf5eb9662a2cee74f9786429"
+    },
+    {
+     "at": "2026-12-14T20:54:10Z",
+     "message": "chore(export): publish homenet 35da4cd",
+     "url": "https://github.com/korczis/homenet-public/commit/88dac4ccf150028c46429328cdacb546780ccdd6"
+    },
+    {
+     "at": "2026-12-14T20:04:44Z",
+     "message": "chore(export): publish homenet 150b917",
+     "url": "https://github.com/korczis/homenet-public/commit/9efdc90d03e85538b1ad3c020d34e6eaca8bde2a"
+    },
+    {
+     "at": "2026-12-14T17:56:06Z",
+     "message": "chore(export): publish homenet 097efd9",
+     "url": "https://github.com/korczis/homenet-public/commit/e3ea4a47e9e003e11917b88740969b4f6e7ed95a"
+    },
+    {
+     "at": "2026-12-14T17:26:30Z",
+     "message": "chore(export): publish homenet 9e346f8",
+     "url": "https://github.com/korczis/homenet-public/commit/dabf704f045143a98c66312e4bd6f8702b875411"
+    },
+    {
+     "at": "2026-12-14T17:17:40Z",
+     "message": "chore(export): publish homenet 481cb7d",
+     "url": "https://github.com/korczis/homenet-public/commit/b979ac3a48c6d2ee2e5d36215cad0870c94a3147"
+    },
+    {
+     "at": "2026-12-14T16:26:31Z",
+     "message": "chore(export): publish homenet 69aecde",
+     "url": "https://github.com/korczis/homenet-public/commit/9bf8e694ecd7a8edc336b48aa1e030afe1198188"
+    },
+    {
+     "at": "2026-12-14T16:16:56Z",
+     "message": "chore(export): publish homenet 8859508",
+     "url": "https://github.com/korczis/homenet-public/commit/da528c01709610d278c53607f39e0a63363f5a1f"
+    },
+    {
+     "at": "2026-12-13T20:57:12Z",
+     "message": "chore(export): publish homenet 5d6de30",
+     "url": "https://github.com/korczis/homenet-public/commit/9e38bab148671da37502210948f8347897bf130d"
+    },
+    {
+     "at": "2026-12-13T20:22:16Z",
+     "message": "chore(export): publish homenet 185764a",
+     "url": "https://github.com/korczis/homenet-public/commit/4be841f7ae46960ccc41b544e39a6be633e121ce"
+    },
+    {
+     "at": "2026-12-13T19:30:52Z",
+     "message": "chore(export): publish homenet dd9c87f",
+     "url": "https://github.com/korczis/homenet-public/commit/fe3cb7c27b132efeb69893064c43f8639b163ccb"
+    },
+    {
+     "at": "2026-12-13T19:16:13Z",
+     "message": "chore(export): publish homenet e066945",
+     "url": "https://github.com/korczis/homenet-public/commit/d4231cd497a8f405220f00462ef4b575bf00057f"
+    },
+    {
+     "at": "2026-12-13T18:28:00Z",
+     "message": "chore(export): publish homenet de3c582",
+     "url": "https://github.com/korczis/homenet-public/commit/1d7349dd110c866f09be0abf09fcd17205080639"
+    },
+    {
+     "at": "2026-12-13T17:55:07Z",
+     "message": "chore(export): publish homenet 6a11a03",
+     "url": "https://github.com/korczis/homenet-public/commit/497d2c3726885494c965cf441cae02b5b9c9107f"
+    },
+    {
+     "at": "2026-12-13T17:38:10Z",
+     "message": "chore(export): publish homenet 3896bf9",
+     "url": "https://github.com/korczis/homenet-public/commit/fce20ca0b326dace35c94fb3527f17cdeb77d362"
+    },
+    {
+     "at": "2026-12-13T17:22:58Z",
+     "message": "chore(export): publish homenet fe0405f",
+     "url": "https://github.com/korczis/homenet-public/commit/a5449d40b6c730b309484798059ba3f5789f92a4"
+    },
+    {
+     "at": "2026-12-13T16:58:44Z",
+     "message": "chore(export): publish homenet 8f5b166",
+     "url": "https://github.com/korczis/homenet-public/commit/4cf1ba576b482163a62d8afdab0eef2fbbc254fc"
+    },
+    {
+     "at": "2026-12-13T16:52:22Z",
+     "message": "chore(export): publish homenet e15af16",
+     "url": "https://github.com/korczis/homenet-public/commit/968391790f9ca0c732e99afbe44889ea016dc701"
+    },
+    {
+     "at": "2026-12-13T16:50:44Z",
+     "message": "chore(export): publish homenet eceae6c",
+     "url": "https://github.com/korczis/homenet-public/commit/354c799d6e7a4098f7e17ac59590a9c94841623b"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 67.1
+    },
+    {
+     "name": "TypeScript",
+     "share": 32.3
+    },
+    {
+     "name": "CSS",
+     "share": 0.4
+    },
+    {
+     "name": "Shell",
+     "share": 0.3
+    }
+   ],
+   "readme": "A home network kept as code. 11 machines, 16 links, 2 DNS resolvers, 4 metrics agents, 7 architecture decisions and 42 binding resolutions, all described once and everything else derived.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [],
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "curated": true,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "algoglyph",
+   "period": 12,
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "category": "science",
+   "language": "TypeScript",
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-17T22:15:09Z",
+   "last_commit": "2026-12-17T22:15:09Z",
+   "last_message": "Merge pull request #145 from korczis/fix/a-late-hash-write-never-pulls-the-reader-back",
+   "commits": [
+    {
+     "at": "2026-12-17T22:15:09Z",
+     "message": "Merge pull request #145 from korczis/fix/a-late-hash-write-never-pulls-the-reader-back",
+     "url": "https://github.com/korczis/algoglyph/commit/0887038fb07480dd7c9e1fd9849a28c1c0463817"
+    },
+    {
+     "at": "2026-12-17T17:38:43Z",
+     "message": "fix(route): a late hash write never pulls the reader back to the plate",
+     "url": "https://github.com/korczis/algoglyph/commit/f642d28460f06c8f7181ac43110994af8fa98f22"
+    },
+    {
+     "at": "2026-12-16T23:20:24Z",
+     "message": "Merge pull request #121 from korczis/fix/mesh-no-addresses",
+     "url": "https://github.com/korczis/algoglyph/commit/bc0e3f06808d50fde423e8cbd1f7764503b0ffb8"
+    },
+    {
+     "at": "2026-12-16T23:20:21Z",
+     "message": "Merge pull request #141 from korczis/chore/derive-main-current",
+     "url": "https://github.com/korczis/algoglyph/commit/0b9717ec794e709033a833e61b4711a6cffea47e"
+    },
+    {
+     "at": "2026-12-16T22:09:35Z",
+     "message": "chore(derive): re-derive main's inventory and README proofs after #102",
+     "url": "https://github.com/korczis/algoglyph/commit/f4f511da6bbf82845e9831a0aa96f7669eef2aab"
+    },
+    {
+     "at": "2026-12-16T22:08:10Z",
+     "message": "Merge pull request #124 from korczis/fix/flow-link-write-race",
+     "url": "https://github.com/korczis/algoglyph/commit/98890d34581823afeab43ebd044f89f07e28c80a"
+    },
+    {
+     "at": "2026-12-16T19:49:55Z",
+     "message": "chore(inventory): re-derive the inventory main left stale",
+     "url": "https://github.com/korczis/algoglyph/commit/31e0ab1018126f081b8cdaf88c130ed6b20e6654"
+    },
+    {
+     "at": "2026-12-16T19:36:35Z",
+     "message": "test(mesh): refuse any address in the public tree, the mesh declaration and the lockfiles",
+     "url": "https://github.com/korczis/algoglyph/commit/2d448e54c861d7fe04852b687ee23e677447b490"
+    },
+    {
+     "at": "2026-12-16T19:27:20Z",
+     "message": "chore(merge): origin/main into fix/mesh-no-addresses",
+     "url": "https://github.com/korczis/algoglyph/commit/b12f92a9f7ebdf5cd0f98fecfb206837378fd83e"
+    },
+    {
+     "at": "2026-12-16T19:21:00Z",
+     "message": "Merge pull request #85 from korczis/feature/golden-dijkstra",
+     "url": "https://github.com/korczis/algoglyph/commit/114e6c58fbd6b31a49eab487140616dbdd1b5e54"
+    },
+    {
+     "at": "2026-12-16T19:20:42Z",
+     "message": "Merge pull request #102 from korczis/feature/quicksort-lean",
+     "url": "https://github.com/korczis/algoglyph/commit/4b4e5322981c1bc9a3aed8922ee176468ab9fa37"
+    },
+    {
+     "at": "2026-12-16T09:42:15Z",
+     "message": "Merge pull request #136 from korczis/fix/draw-audit-wait",
+     "url": "https://github.com/korczis/algoglyph/commit/1aef044b6cdfc610b58d882d185a879b653d3be4"
+    },
+    {
+     "at": "2026-12-16T07:56:52Z",
+     "message": "fix(audit): wait for fft-butterfly's Signal control before reading its options",
+     "url": "https://github.com/korczis/algoglyph/commit/2d5089226b3fb1d0b69cc89866b56fd7356c5250"
+    },
+    {
+     "at": "2026-12-16T07:50:30Z",
+     "message": "chore(coverage): merge main and re-derive the coverage matrix for dijkstra",
+     "url": "https://github.com/korczis/algoglyph/commit/c0ce3322e61fc10dfad8c78459eed04b187021fc"
+    },
+    {
+     "at": "2026-12-16T07:26:40Z",
+     "message": "Merge pull request #133 from korczis/fix/drawing-input",
+     "url": "https://github.com/korczis/algoglyph/commit/cb8bdecb40a16b4abfa1c55a2433a0f294edb103"
+    },
+    {
+     "at": "2026-12-16T06:41:14Z",
+     "message": "Merge pull request #134 from korczis/fix/cli-manifest-tempdir",
+     "url": "https://github.com/korczis/algoglyph/commit/8a608764742da244e3d8d1a0e2ea74a464aa7d82"
+    },
+    {
+     "at": "2026-12-16T06:20:56Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/drawing-input",
+     "url": "https://github.com/korczis/algoglyph/commit/cb3dfec782457d9f9e6cf39dfc191910c8a076a5"
+    },
+    {
+     "at": "2026-12-16T05:50:26Z",
+     "message": "chore(coverage): merge main and re-derive the coverage matrix for dijkstra",
+     "url": "https://github.com/korczis/algoglyph/commit/ba85231a6f0848ae558cb7684fe01e677cafe290"
+    },
+    {
+     "at": "2026-12-16T05:29:53Z",
+     "message": "Merge pull request #131 from korczis/fix/colour-matching-camera",
+     "url": "https://github.com/korczis/algoglyph/commit/500d67ad2a300567781d41049bfd5aaf90dbc669"
+    },
+    {
+     "at": "2026-12-16T05:22:29Z",
+     "message": "Merge branch 'main' into fix/cli-manifest-tempdir",
+     "url": "https://github.com/korczis/algoglyph/commit/05659981261b3fad85513606ceec69c77bdd89b2"
+    },
+    {
+     "at": "2026-12-16T04:19:53Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/drawing-input",
+     "url": "https://github.com/korczis/algoglyph/commit/7191381844a03a455ad02ec869b0a2cdcfde3ede"
+    },
+    {
+     "at": "2026-12-16T04:19:10Z",
+     "message": "test(camera): read the plate's input once published, name the idle state nowhere",
+     "url": "https://github.com/korczis/algoglyph/commit/bc8774e50f52c446508441a84c8c0f3b2e226f49"
+    },
+    {
+     "at": "2026-12-16T04:19:09Z",
+     "message": "fix(camera): bound the wait for a frame before play() settles",
+     "url": "https://github.com/korczis/algoglyph/commit/b87ddd44626a6c6a275eebcdeb8f57f03f103ceb"
+    },
+    {
+     "at": "2026-12-16T04:19:09Z",
+     "message": "docs(colour-matching): describe the camera input and rederive the derived files",
+     "url": "https://github.com/korczis/algoglyph/commit/8e58f85e05a845c191db2628f399dc0c47bcbfe4"
+    },
+    {
+     "at": "2026-12-16T04:18:55Z",
+     "message": "test(camera): judge the camera frame in real Chromium",
+     "url": "https://github.com/korczis/algoglyph/commit/7c9cfe460e0938baf4d8cd469f83b44abfb171b6"
+    },
+    {
+     "at": "2026-12-16T04:18:49Z",
+     "message": "feat(colour-matching): take a camera frame as the target spectrum",
+     "url": "https://github.com/korczis/algoglyph/commit/302631f2cc06ee9be549afe25e33fbd186b76033"
+    },
+    {
+     "at": "2026-12-16T03:50:42Z",
+     "message": "chore(coverage): merge main and re-derive the coverage matrix for dijkstra",
+     "url": "https://github.com/korczis/algoglyph/commit/8344b0c5c9be77296072700feb8049fe848b3c7c"
+    },
+    {
+     "at": "2026-12-16T03:32:33Z",
+     "message": "Merge pull request #129 from korczis/fix/ide-markdown-mermaid",
+     "url": "https://github.com/korczis/algoglyph/commit/eb1811109e613570a164463d09feddd0409de1a6"
+    },
+    {
+     "at": "2026-12-16T03:15:38Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/drawing-input",
+     "url": "https://github.com/korczis/algoglyph/commit/6e6c567b6f47626f4669d0d7f39701a25463c570"
+    },
+    {
+     "at": "2026-12-16T01:55:41Z",
+     "message": "chore(docs): rederive the coverage matrix on the coverage page's main",
+     "url": "https://github.com/korczis/algoglyph/commit/f61a70d005b6781d63fe7379c335fe18e9832374"
+    }
+   ],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "share": 73.8
+    },
+    {
+     "name": "Rust",
+     "share": 13.2
+    },
+    {
+     "name": "JavaScript",
+     "share": 8.4
+    },
+    {
+     "name": "HTML",
+     "share": 1.5
+    },
+    {
+     "name": "Rhai",
+     "share": 1.5
+    },
+    {
+     "name": "Lean",
+     "share": 1.1
+    }
+   ],
+   "readme": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js simulations whose every number is measured from the running state.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "grand-finale",
+   "period": 12,
+   "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "category": "security",
+   "language": "JavaScript",
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2026-12-17T22:13:30Z",
+   "last_commit": "2026-12-17T22:13:09Z",
+   "last_message": "docs(ai): decompose the owner's product vision and atlas specification into .ai records",
+   "commits": [
+    {
+     "at": "2026-12-17T22:13:09Z",
+     "message": "docs(ai): decompose the owner's product vision and atlas specification into .ai records",
+     "url": "https://github.com/korczis/grand-finale/commit/4e8a88f21c74acbacfd5c56410633d266a424aaa"
+    },
+    {
+     "at": "2026-12-17T22:07:46Z",
+     "message": "feat(site): owner's positioning, animated terminal, macOS code windows, site-audit clean",
+     "url": "https://github.com/korczis/grand-finale/commit/e7ef1e1326cc846f8d5d332b7923b441113c2b75"
+    },
+    {
+     "at": "2026-12-17T21:50:05Z",
+     "message": "fix(readme): keep .github README-less so GitHub shows the root README",
+     "url": "https://github.com/korczis/grand-finale/commit/e0c76971c9a38a3d328405f188dea77c1c87bf6f"
+    },
+    {
+     "at": "2026-12-17T21:44:58Z",
+     "message": "feat(site): generated illustrations, README banner and a promo landing",
+     "url": "https://github.com/korczis/grand-finale/commit/d45343ba5b2af37f357d3d9ed2ff09bc032aa441"
+    },
+    {
+     "at": "2026-12-17T21:39:44Z",
+     "message": "docs: README signposts, Zola Pages site and Majordomus integration",
+     "url": "https://github.com/korczis/grand-finale/commit/c6790f40db8d0d64f0ee31e51deed400e80ec510"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 51
+    },
+    {
+     "name": "HTML",
+     "share": 45
+    },
+    {
+     "name": "CSS",
+     "share": 2.3
+    },
+    {
+     "name": "Shell",
+     "share": 1.7
+    }
+   ],
+   "readme": "Your decisions. Even when you can't make them. Some things are too important to leave unfinished.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/grand-finale"
+   },
+   "site": null,
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "period": 12,
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-17T22:06:41Z",
+   "last_commit": "2026-12-17T22:06:38Z",
+   "last_message": "Merge pull request #84 from korczis/perf/audit-parallel",
+   "commits": [
+    {
+     "at": "2026-12-17T22:06:38Z",
+     "message": "Merge pull request #84 from korczis/perf/audit-parallel",
+     "url": "https://github.com/korczis/korczis.github.io/commit/d2bf9c8157d52026398d1ae129d2ae616b3e4717"
+    },
+    {
+     "at": "2026-12-17T21:00:46Z",
+     "message": "Merge pull request #83 from korczis/feature/refresh-since-v1.5",
+     "url": "https://github.com/korczis/korczis.github.io/commit/04ba53fb1a1ca65d1bd1fbff4dec00621d6e9a58"
+    },
+    {
+     "at": "2026-12-17T20:47:14Z",
+     "message": "perf(audit): walk pages on three workers so CI and deploys finish sooner",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9d4ea6dc591d28294ea5d12ce7431818133697e6"
+    },
+    {
+     "at": "2026-12-17T20:33:52Z",
+     "message": "Merge pull request #82 from korczis/fix/pages-retry-same-artifact",
+     "url": "https://github.com/korczis/korczis.github.io/commit/afbbe161a6b5b23da19b489ce250cb16ab003d9c"
+    },
+    {
+     "at": "2026-12-17T20:09:38Z",
+     "message": "docs(knowledge): reflecting what moved since a release",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c9b407edf710160c4708c1874097fdb36360b6de"
+    },
+    {
+     "at": "2026-12-17T20:06:42Z",
+     "message": "fix(seo): every <title> within 65 characters, the owner's site bar",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8109a13d4ca68da6d3e4256b58110e36b0e72caf"
+    },
+    {
+     "at": "2026-12-17T20:02:16Z",
+     "message": "chore(derive): pages follow the re-mined dossiers; WebMCP, rand and Web Workers get their terms",
+     "url": "https://github.com/korczis/korczis.github.io/commit/852d856333e5a0941d544edc50dae5016484b7b4"
+    },
+    {
+     "at": "2026-12-17T19:59:41Z",
+     "message": "chore(dossiers): re-mine 25 dossiers at their measured heads",
+     "url": "https://github.com/korczis/korczis.github.io/commit/09d5b7c1677ae0b9caee8bd1db3006047c6bbc9a"
+    },
+    {
+     "at": "2026-12-17T19:55:57Z",
+     "message": "ci(majordomus): install Majordomus v1.5.0, the pin read from the workflows",
+     "url": "https://github.com/korczis/korczis.github.io/commit/66fb1c6d2a6eecb2c02f58a3136f0d7d120bc6d3"
+    },
+    {
+     "at": "2026-12-17T16:45:22Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9d6c65b34a346a5d2a46f8904d704b2c75a869d0"
+    },
+    {
+     "at": "2026-12-17T03:57:18Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8fbc0023f6bd75c08c220c1b7c944a362cb20ea2"
+    },
+    {
+     "at": "2026-12-16T21:45:35Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a402291e45289968957b305438e19b783b1af265"
+    },
+    {
+     "at": "2026-12-16T21:28:40Z",
+     "message": "fix(ci): retry the Pages deploy with the artifact already uploaded",
+     "url": "https://github.com/korczis/korczis.github.io/commit/38608dc9ef887832df744db20c541f6ee80de6eb"
+    },
+    {
+     "at": "2026-12-16T13:38:15Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/67f9f7a8f79805d820dda4afdb4d5902277642ce"
+    },
+    {
+     "at": "2026-12-16T10:02:24Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/0364d18d142c20fe4e38d2e013c0667433247064"
+    },
+    {
+     "at": "2026-12-16T00:21:44Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/dc882d24d49faea8f63a029c6c2d77c4a4489675"
+    },
+    {
+     "at": "2026-12-16T00:11:15Z",
+     "message": "Merge pull request #81 from korczis/fix/deployed-full-sha",
+     "url": "https://github.com/korczis/korczis.github.io/commit/cf5257d8f0aa8e4d07f834ef04f8d251cf8c594f"
+    },
+    {
+     "at": "2026-12-15T22:35:13Z",
+     "message": "fix(deployed): judge a gh-pages deploy by the full sha of the source it names",
+     "url": "https://github.com/korczis/korczis.github.io/commit/0d1f1905a08f94bdadf9af62a44321d6652bf063"
+    },
+    {
+     "at": "2026-12-15T21:15:24Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/fa7fe497f4964e0b12dcff2786e8ff32656c08c0"
+    },
+    {
+     "at": "2026-12-15T19:17:40Z",
+     "message": "Merge pull request #79 from korczis/fix/root-favicon-ico",
+     "url": "https://github.com/korczis/korczis.github.io/commit/e58a0c41a728af5b9e36702c7c3aa43fa5a7a292"
+    },
+    {
+     "at": "2026-12-15T18:25:32Z",
+     "message": "fix(site): serve /favicon.ico at the domain root, and the SEO gate requires it",
+     "url": "https://github.com/korczis/korczis.github.io/commit/95f099286397ca11f3e2fcb749fff4c48a71a15b"
+    },
+    {
+     "at": "2026-12-15T17:44:28Z",
+     "message": "Merge pull request #78 from korczis/feature/reel-verified",
+     "url": "https://github.com/korczis/korczis.github.io/commit/6f5a6b7f2c7ace3e0f1749fb33525e9f18a06143"
+    },
+    {
+     "at": "2026-12-15T15:53:01Z",
+     "message": "Merge remote-tracking branch 'origin/master' into feature/reel-verified",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8516db0f288f696e18506ba8870595e750b84524"
+    },
+    {
+     "at": "2026-12-15T15:51:30Z",
+     "message": "Merge pull request #77 from korczis/fix/mesh-no-addresses",
+     "url": "https://github.com/korczis/korczis.github.io/commit/cbd64bf28b9539ae25746aa7042c588309df9496"
+    },
+    {
+     "at": "2026-12-15T15:01:21Z",
+     "message": "docs(knowledge): what adding or re-judging a project costs, and the local run that saves it",
+     "url": "https://github.com/korczis/korczis.github.io/commit/235ab032c8393948247bac5c6f7e48d0839f3b14"
+    },
+    {
+     "at": "2026-12-15T14:47:04Z",
+     "message": "docs(readme): regenerate the gate table for the renamed mesh gate",
+     "url": "https://github.com/korczis/korczis.github.io/commit/bb95f6fd68515a8a6bb7f2769bc03ffc20fa436f"
+    },
+    {
+     "at": "2026-12-15T14:28:39Z",
+     "message": "feat(glossary): Next.js, a term for homenet's stack",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7e59a981075e2cbb8e13b5762360e2315fe97dd0"
+    },
+    {
+     "at": "2026-12-15T13:35:27Z",
+     "message": "Merge remote-tracking branch 'origin/master' into fix/mesh-no-addresses",
+     "url": "https://github.com/korczis/korczis.github.io/commit/60812677b59b45b00617501b911dcf1503463bbd"
+    },
+    {
+     "at": "2026-12-15T13:13:44Z",
+     "message": "feat(projects): list homenet, judged by its Verify production job",
+     "url": "https://github.com/korczis/korczis.github.io/commit/aabde5a4c5e5e40af0a217897b1ded55f269a151"
+    },
+    {
+     "at": "2026-12-15T13:02:45Z",
+     "message": "fix(mesh): the mesh gate refuses a published address instead of requiring one",
+     "url": "https://github.com/korczis/korczis.github.io/commit/cf41dd9a4a296736f1fe98ce23d12019b89fdd20"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 66.3
+    },
+    {
+     "name": "HTML",
+     "share": 31.3
+    },
+    {
+     "name": "Shell",
+     "share": 1
+    },
+    {
+     "name": "CSS",
+     "share": 0.8
+    },
+    {
+     "name": "TypeScript",
+     "share": 0.6
+    }
+   ],
+   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "curated": false,
+   "stars": 0,
+   "supervised": true
+  },
   {
    "name": "prismatic-majordomus",
    "period": 12,
@@ -27,7 +715,7 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-17T16:16:46Z",
+   "pushed_at": "2026-12-17T21:58:43Z",
    "last_commit": "2026-12-17T15:22:48Z",
    "last_message": "Merge pull request #3710 from korczis/plan/records-supersede-20261217",
    "commits": [
@@ -238,430 +926,6 @@
    "site": "https://korczis.github.io/prismatic-majordomus/",
    "curated": true,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "period": 12,
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "category": "web",
-   "language": "JavaScript",
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-17T03:58:33Z",
-   "last_commit": "2026-12-17T03:57:18Z",
-   "last_message": "chore(data): refresh the snapshot and the index",
-   "commits": [
-    {
-     "at": "2026-12-17T03:57:18Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/8fbc0023f6bd75c08c220c1b7c944a362cb20ea2"
-    },
-    {
-     "at": "2026-12-16T21:45:35Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a402291e45289968957b305438e19b783b1af265"
-    },
-    {
-     "at": "2026-12-16T13:38:15Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/67f9f7a8f79805d820dda4afdb4d5902277642ce"
-    },
-    {
-     "at": "2026-12-16T10:02:24Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/0364d18d142c20fe4e38d2e013c0667433247064"
-    },
-    {
-     "at": "2026-12-16T00:21:44Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/dc882d24d49faea8f63a029c6c2d77c4a4489675"
-    },
-    {
-     "at": "2026-12-16T00:11:15Z",
-     "message": "Merge pull request #81 from korczis/fix/deployed-full-sha",
-     "url": "https://github.com/korczis/korczis.github.io/commit/cf5257d8f0aa8e4d07f834ef04f8d251cf8c594f"
-    },
-    {
-     "at": "2026-12-15T22:35:13Z",
-     "message": "fix(deployed): judge a gh-pages deploy by the full sha of the source it names",
-     "url": "https://github.com/korczis/korczis.github.io/commit/0d1f1905a08f94bdadf9af62a44321d6652bf063"
-    },
-    {
-     "at": "2026-12-15T21:15:24Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/fa7fe497f4964e0b12dcff2786e8ff32656c08c0"
-    },
-    {
-     "at": "2026-12-15T19:17:40Z",
-     "message": "Merge pull request #79 from korczis/fix/root-favicon-ico",
-     "url": "https://github.com/korczis/korczis.github.io/commit/e58a0c41a728af5b9e36702c7c3aa43fa5a7a292"
-    },
-    {
-     "at": "2026-12-15T18:25:32Z",
-     "message": "fix(site): serve /favicon.ico at the domain root, and the SEO gate requires it",
-     "url": "https://github.com/korczis/korczis.github.io/commit/95f099286397ca11f3e2fcb749fff4c48a71a15b"
-    },
-    {
-     "at": "2026-12-15T17:44:28Z",
-     "message": "Merge pull request #78 from korczis/feature/reel-verified",
-     "url": "https://github.com/korczis/korczis.github.io/commit/6f5a6b7f2c7ace3e0f1749fb33525e9f18a06143"
-    },
-    {
-     "at": "2026-12-15T15:53:01Z",
-     "message": "Merge remote-tracking branch 'origin/master' into feature/reel-verified",
-     "url": "https://github.com/korczis/korczis.github.io/commit/8516db0f288f696e18506ba8870595e750b84524"
-    },
-    {
-     "at": "2026-12-15T15:51:30Z",
-     "message": "Merge pull request #77 from korczis/fix/mesh-no-addresses",
-     "url": "https://github.com/korczis/korczis.github.io/commit/cbd64bf28b9539ae25746aa7042c588309df9496"
-    },
-    {
-     "at": "2026-12-15T15:01:21Z",
-     "message": "docs(knowledge): what adding or re-judging a project costs, and the local run that saves it",
-     "url": "https://github.com/korczis/korczis.github.io/commit/235ab032c8393948247bac5c6f7e48d0839f3b14"
-    },
-    {
-     "at": "2026-12-15T14:47:04Z",
-     "message": "docs(readme): regenerate the gate table for the renamed mesh gate",
-     "url": "https://github.com/korczis/korczis.github.io/commit/bb95f6fd68515a8a6bb7f2769bc03ffc20fa436f"
-    },
-    {
-     "at": "2026-12-15T14:28:39Z",
-     "message": "feat(glossary): Next.js, a term for homenet's stack",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7e59a981075e2cbb8e13b5762360e2315fe97dd0"
-    },
-    {
-     "at": "2026-12-15T13:35:27Z",
-     "message": "Merge remote-tracking branch 'origin/master' into fix/mesh-no-addresses",
-     "url": "https://github.com/korczis/korczis.github.io/commit/60812677b59b45b00617501b911dcf1503463bbd"
-    },
-    {
-     "at": "2026-12-15T13:13:44Z",
-     "message": "feat(projects): list homenet, judged by its Verify production job",
-     "url": "https://github.com/korczis/korczis.github.io/commit/aabde5a4c5e5e40af0a217897b1ded55f269a151"
-    },
-    {
-     "at": "2026-12-15T13:02:45Z",
-     "message": "fix(mesh): the mesh gate refuses a published address instead of requiring one",
-     "url": "https://github.com/korczis/korczis.github.io/commit/cf41dd9a4a296736f1fe98ce23d12019b89fdd20"
-    },
-    {
-     "at": "2026-12-15T12:53:16Z",
-     "message": "feat(deployed): judge majordomus-reel by its Verify production job",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ce6b52361ce43357b849d5b6966c7dec8fd2bb1c"
-    },
-    {
-     "at": "2026-12-15T10:08:07Z",
-     "message": "Merge pull request #75 from korczis/chore/majordomus-update-20261214",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c2bcb5c3b8fbae03882d3b511716b445b57f10e6"
-    },
-    {
-     "at": "2026-12-15T09:51:04Z",
-     "message": "chore(derive): re-measure static/ai.json after the mesh declaration change",
-     "url": "https://github.com/korczis/korczis.github.io/commit/18ac51322e837ef0c777903662c447f3c7c61ab0"
-    },
-    {
-     "at": "2026-12-15T09:50:52Z",
-     "message": "Merge remote-tracking branch 'origin/master' into fix/mesh-no-addresses",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ae3611d729c88567b79d4bf95e0f728754fd06ed"
-    },
-    {
-     "at": "2026-12-15T09:28:01Z",
-     "message": "Merge remote-tracking branch 'origin/master' into chore/majordomus-update-20261214",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f193c93dd0ce8065fa3617a5da8c8e2213dd6dd2"
-    },
-    {
-     "at": "2026-12-15T09:25:29Z",
-     "message": "Merge pull request #67 from korczis/chore/session-lifecycle-hooks",
-     "url": "https://github.com/korczis/korczis.github.io/commit/867ccd0f7ffd4f882fbc3f6139ca0dd93bc2b5d0"
-    },
-    {
-     "at": "2026-12-15T02:53:55Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/aa540398a7374492e5d6dd5a419f20624d631651"
-    },
-    {
-     "at": "2026-12-14T21:37:22Z",
-     "message": "Merge origin/master into chore/majordomus-update-20261214",
-     "url": "https://github.com/korczis/korczis.github.io/commit/310ecc127d15ea0190e11e5e5922681994ce2e7e"
-    },
-    {
-     "at": "2026-12-14T21:31:12Z",
-     "message": "docs(readmes): describe .claude/, which the session hooks add",
-     "url": "https://github.com/korczis/korczis.github.io/commit/0a6423de5d77ba8ee451f0bb429c9a6060df8a95"
-    },
-    {
-     "at": "2026-12-14T21:00:30Z",
-     "message": "fix(mesh): publish no address in the mesh declaration",
-     "url": "https://github.com/korczis/korczis.github.io/commit/3354472a806ff8c7fc0c6ee681cb0b695229e437"
-    },
-    {
-     "at": "2026-12-14T20:56:30Z",
-     "message": "Merge remote-tracking branch 'origin/master' into chore/session-lifecycle-hooks",
-     "url": "https://github.com/korczis/korczis.github.io/commit/84c5d6f62d68ebcd1271eafae01ac8dda6bed8cd"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 66.2
-    },
-    {
-     "name": "HTML",
-     "share": 31.4
-    },
-    {
-     "name": "Shell",
-     "share": 1
-    },
-    {
-     "name": "CSS",
-     "share": 0.8
-    },
-    {
-     "name": "TypeScript",
-     "share": 0.6
-    }
-   ],
-   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "curated": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "algoglyph",
-   "period": 12,
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "category": "science",
-   "language": "TypeScript",
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-16T23:35:40Z",
-   "last_commit": "2026-12-16T23:20:24Z",
-   "last_message": "Merge pull request #121 from korczis/fix/mesh-no-addresses",
-   "commits": [
-    {
-     "at": "2026-12-16T23:20:24Z",
-     "message": "Merge pull request #121 from korczis/fix/mesh-no-addresses",
-     "url": "https://github.com/korczis/algoglyph/commit/bc0e3f06808d50fde423e8cbd1f7764503b0ffb8"
-    },
-    {
-     "at": "2026-12-16T23:20:21Z",
-     "message": "Merge pull request #141 from korczis/chore/derive-main-current",
-     "url": "https://github.com/korczis/algoglyph/commit/0b9717ec794e709033a833e61b4711a6cffea47e"
-    },
-    {
-     "at": "2026-12-16T22:09:35Z",
-     "message": "chore(derive): re-derive main's inventory and README proofs after #102",
-     "url": "https://github.com/korczis/algoglyph/commit/f4f511da6bbf82845e9831a0aa96f7669eef2aab"
-    },
-    {
-     "at": "2026-12-16T22:08:10Z",
-     "message": "Merge pull request #124 from korczis/fix/flow-link-write-race",
-     "url": "https://github.com/korczis/algoglyph/commit/98890d34581823afeab43ebd044f89f07e28c80a"
-    },
-    {
-     "at": "2026-12-16T19:49:55Z",
-     "message": "chore(inventory): re-derive the inventory main left stale",
-     "url": "https://github.com/korczis/algoglyph/commit/31e0ab1018126f081b8cdaf88c130ed6b20e6654"
-    },
-    {
-     "at": "2026-12-16T19:36:35Z",
-     "message": "test(mesh): refuse any address in the public tree, the mesh declaration and the lockfiles",
-     "url": "https://github.com/korczis/algoglyph/commit/2d448e54c861d7fe04852b687ee23e677447b490"
-    },
-    {
-     "at": "2026-12-16T19:27:20Z",
-     "message": "chore(merge): origin/main into fix/mesh-no-addresses",
-     "url": "https://github.com/korczis/algoglyph/commit/b12f92a9f7ebdf5cd0f98fecfb206837378fd83e"
-    },
-    {
-     "at": "2026-12-16T19:21:00Z",
-     "message": "Merge pull request #85 from korczis/feature/golden-dijkstra",
-     "url": "https://github.com/korczis/algoglyph/commit/114e6c58fbd6b31a49eab487140616dbdd1b5e54"
-    },
-    {
-     "at": "2026-12-16T19:20:42Z",
-     "message": "Merge pull request #102 from korczis/feature/quicksort-lean",
-     "url": "https://github.com/korczis/algoglyph/commit/4b4e5322981c1bc9a3aed8922ee176468ab9fa37"
-    },
-    {
-     "at": "2026-12-16T09:42:15Z",
-     "message": "Merge pull request #136 from korczis/fix/draw-audit-wait",
-     "url": "https://github.com/korczis/algoglyph/commit/1aef044b6cdfc610b58d882d185a879b653d3be4"
-    },
-    {
-     "at": "2026-12-16T07:56:52Z",
-     "message": "fix(audit): wait for fft-butterfly's Signal control before reading its options",
-     "url": "https://github.com/korczis/algoglyph/commit/2d5089226b3fb1d0b69cc89866b56fd7356c5250"
-    },
-    {
-     "at": "2026-12-16T07:50:30Z",
-     "message": "chore(coverage): merge main and re-derive the coverage matrix for dijkstra",
-     "url": "https://github.com/korczis/algoglyph/commit/c0ce3322e61fc10dfad8c78459eed04b187021fc"
-    },
-    {
-     "at": "2026-12-16T07:26:40Z",
-     "message": "Merge pull request #133 from korczis/fix/drawing-input",
-     "url": "https://github.com/korczis/algoglyph/commit/cb8bdecb40a16b4abfa1c55a2433a0f294edb103"
-    },
-    {
-     "at": "2026-12-16T06:41:14Z",
-     "message": "Merge pull request #134 from korczis/fix/cli-manifest-tempdir",
-     "url": "https://github.com/korczis/algoglyph/commit/8a608764742da244e3d8d1a0e2ea74a464aa7d82"
-    },
-    {
-     "at": "2026-12-16T06:20:56Z",
-     "message": "Merge remote-tracking branch 'origin/main' into fix/drawing-input",
-     "url": "https://github.com/korczis/algoglyph/commit/cb3dfec782457d9f9e6cf39dfc191910c8a076a5"
-    },
-    {
-     "at": "2026-12-16T05:50:26Z",
-     "message": "chore(coverage): merge main and re-derive the coverage matrix for dijkstra",
-     "url": "https://github.com/korczis/algoglyph/commit/ba85231a6f0848ae558cb7684fe01e677cafe290"
-    },
-    {
-     "at": "2026-12-16T05:29:53Z",
-     "message": "Merge pull request #131 from korczis/fix/colour-matching-camera",
-     "url": "https://github.com/korczis/algoglyph/commit/500d67ad2a300567781d41049bfd5aaf90dbc669"
-    },
-    {
-     "at": "2026-12-16T05:22:29Z",
-     "message": "Merge branch 'main' into fix/cli-manifest-tempdir",
-     "url": "https://github.com/korczis/algoglyph/commit/05659981261b3fad85513606ceec69c77bdd89b2"
-    },
-    {
-     "at": "2026-12-16T04:19:53Z",
-     "message": "Merge remote-tracking branch 'origin/main' into fix/drawing-input",
-     "url": "https://github.com/korczis/algoglyph/commit/7191381844a03a455ad02ec869b0a2cdcfde3ede"
-    },
-    {
-     "at": "2026-12-16T04:19:10Z",
-     "message": "test(camera): read the plate's input once published, name the idle state nowhere",
-     "url": "https://github.com/korczis/algoglyph/commit/bc8774e50f52c446508441a84c8c0f3b2e226f49"
-    },
-    {
-     "at": "2026-12-16T04:19:09Z",
-     "message": "fix(camera): bound the wait for a frame before play() settles",
-     "url": "https://github.com/korczis/algoglyph/commit/b87ddd44626a6c6a275eebcdeb8f57f03f103ceb"
-    },
-    {
-     "at": "2026-12-16T04:19:09Z",
-     "message": "docs(colour-matching): describe the camera input and rederive the derived files",
-     "url": "https://github.com/korczis/algoglyph/commit/8e58f85e05a845c191db2628f399dc0c47bcbfe4"
-    },
-    {
-     "at": "2026-12-16T04:18:55Z",
-     "message": "test(camera): judge the camera frame in real Chromium",
-     "url": "https://github.com/korczis/algoglyph/commit/7c9cfe460e0938baf4d8cd469f83b44abfb171b6"
-    },
-    {
-     "at": "2026-12-16T04:18:49Z",
-     "message": "feat(colour-matching): take a camera frame as the target spectrum",
-     "url": "https://github.com/korczis/algoglyph/commit/302631f2cc06ee9be549afe25e33fbd186b76033"
-    },
-    {
-     "at": "2026-12-16T03:50:42Z",
-     "message": "chore(coverage): merge main and re-derive the coverage matrix for dijkstra",
-     "url": "https://github.com/korczis/algoglyph/commit/8344b0c5c9be77296072700feb8049fe848b3c7c"
-    },
-    {
-     "at": "2026-12-16T03:32:33Z",
-     "message": "Merge pull request #129 from korczis/fix/ide-markdown-mermaid",
-     "url": "https://github.com/korczis/algoglyph/commit/eb1811109e613570a164463d09feddd0409de1a6"
-    },
-    {
-     "at": "2026-12-16T03:15:38Z",
-     "message": "Merge remote-tracking branch 'origin/main' into fix/drawing-input",
-     "url": "https://github.com/korczis/algoglyph/commit/6e6c567b6f47626f4669d0d7f39701a25463c570"
-    },
-    {
-     "at": "2026-12-16T01:55:41Z",
-     "message": "chore(docs): rederive the coverage matrix on the coverage page's main",
-     "url": "https://github.com/korczis/algoglyph/commit/f61a70d005b6781d63fe7379c335fe18e9832374"
-    },
-    {
-     "at": "2026-12-16T01:54:57Z",
-     "message": "docs(quicksort): draw the partition loop as a Mermaid diagram",
-     "url": "https://github.com/korczis/algoglyph/commit/5683ad733fab3bbbb69621669666e140f1ec643f"
-    },
-    {
-     "at": "2026-12-16T01:54:57Z",
-     "message": "chore(docs): rederive the coverage matrix after the new IDE tests",
-     "url": "https://github.com/korczis/algoglyph/commit/cbcac0836103c5195ffffe9e9b0b35ec3482b824"
-    }
-   ],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "share": 73.8
-    },
-    {
-     "name": "Rust",
-     "share": 13.2
-    },
-    {
-     "name": "JavaScript",
-     "share": 8.4
-    },
-    {
-     "name": "HTML",
-     "share": 1.5
-    },
-    {
-     "name": "Rhai",
-     "share": 1.5
-    },
-    {
-     "name": "Lean",
-     "share": 1.1
-    }
-   ],
-   "readme": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js simulations whose every number is measured from the running state.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "curated": true,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -1592,183 +1856,6 @@
     "github": "https://github.com/korczis/crisis-map"
    },
    "site": "https://korczis.github.io/crisis-map/",
-   "curated": true,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "homenet-public",
-   "period": 12,
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "category": "systems",
-   "language": "JavaScript",
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-16T01:30:49Z",
-   "last_commit": "2026-12-16T01:30:49Z",
-   "last_message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
-   "commits": [
-    {
-     "at": "2026-12-16T01:30:49Z",
-     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
-     "url": "https://github.com/korczis/homenet-public/commit/373bf2282ba08904bc9bea86d035583ea2085832"
-    },
-    {
-     "at": "2026-12-15T17:40:52Z",
-     "message": "chore(export): publish homenet ca80f37",
-     "url": "https://github.com/korczis/homenet-public/commit/d6d83b018fe34c1ba4326111bd84a5ec243319db"
-    },
-    {
-     "at": "2026-12-15T12:13:42Z",
-     "message": "chore(export): publish homenet eb3d674",
-     "url": "https://github.com/korczis/homenet-public/commit/5c9a816aeae1563c268e5071886df4f666d1af2e"
-    },
-    {
-     "at": "2026-12-15T11:20:40Z",
-     "message": "chore(export): publish homenet 0bd2a61",
-     "url": "https://github.com/korczis/homenet-public/commit/27afec5ca93954ae498ead273aac276055f884ed"
-    },
-    {
-     "at": "2026-12-15T00:26:32Z",
-     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
-     "url": "https://github.com/korczis/homenet-public/commit/7372f00eb5f70dd9cf5eb9662a2cee74f9786429"
-    },
-    {
-     "at": "2026-12-14T20:54:10Z",
-     "message": "chore(export): publish homenet 35da4cd",
-     "url": "https://github.com/korczis/homenet-public/commit/88dac4ccf150028c46429328cdacb546780ccdd6"
-    },
-    {
-     "at": "2026-12-14T20:04:44Z",
-     "message": "chore(export): publish homenet 150b917",
-     "url": "https://github.com/korczis/homenet-public/commit/9efdc90d03e85538b1ad3c020d34e6eaca8bde2a"
-    },
-    {
-     "at": "2026-12-14T17:56:06Z",
-     "message": "chore(export): publish homenet 097efd9",
-     "url": "https://github.com/korczis/homenet-public/commit/e3ea4a47e9e003e11917b88740969b4f6e7ed95a"
-    },
-    {
-     "at": "2026-12-14T17:26:30Z",
-     "message": "chore(export): publish homenet 9e346f8",
-     "url": "https://github.com/korczis/homenet-public/commit/dabf704f045143a98c66312e4bd6f8702b875411"
-    },
-    {
-     "at": "2026-12-14T17:17:40Z",
-     "message": "chore(export): publish homenet 481cb7d",
-     "url": "https://github.com/korczis/homenet-public/commit/b979ac3a48c6d2ee2e5d36215cad0870c94a3147"
-    },
-    {
-     "at": "2026-12-14T16:26:31Z",
-     "message": "chore(export): publish homenet 69aecde",
-     "url": "https://github.com/korczis/homenet-public/commit/9bf8e694ecd7a8edc336b48aa1e030afe1198188"
-    },
-    {
-     "at": "2026-12-14T16:16:56Z",
-     "message": "chore(export): publish homenet 8859508",
-     "url": "https://github.com/korczis/homenet-public/commit/da528c01709610d278c53607f39e0a63363f5a1f"
-    },
-    {
-     "at": "2026-12-13T20:57:12Z",
-     "message": "chore(export): publish homenet 5d6de30",
-     "url": "https://github.com/korczis/homenet-public/commit/9e38bab148671da37502210948f8347897bf130d"
-    },
-    {
-     "at": "2026-12-13T20:22:16Z",
-     "message": "chore(export): publish homenet 185764a",
-     "url": "https://github.com/korczis/homenet-public/commit/4be841f7ae46960ccc41b544e39a6be633e121ce"
-    },
-    {
-     "at": "2026-12-13T19:30:52Z",
-     "message": "chore(export): publish homenet dd9c87f",
-     "url": "https://github.com/korczis/homenet-public/commit/fe3cb7c27b132efeb69893064c43f8639b163ccb"
-    },
-    {
-     "at": "2026-12-13T19:16:13Z",
-     "message": "chore(export): publish homenet e066945",
-     "url": "https://github.com/korczis/homenet-public/commit/d4231cd497a8f405220f00462ef4b575bf00057f"
-    },
-    {
-     "at": "2026-12-13T18:28:00Z",
-     "message": "chore(export): publish homenet de3c582",
-     "url": "https://github.com/korczis/homenet-public/commit/1d7349dd110c866f09be0abf09fcd17205080639"
-    },
-    {
-     "at": "2026-12-13T17:55:07Z",
-     "message": "chore(export): publish homenet 6a11a03",
-     "url": "https://github.com/korczis/homenet-public/commit/497d2c3726885494c965cf441cae02b5b9c9107f"
-    },
-    {
-     "at": "2026-12-13T17:38:10Z",
-     "message": "chore(export): publish homenet 3896bf9",
-     "url": "https://github.com/korczis/homenet-public/commit/fce20ca0b326dace35c94fb3527f17cdeb77d362"
-    },
-    {
-     "at": "2026-12-13T17:22:58Z",
-     "message": "chore(export): publish homenet fe0405f",
-     "url": "https://github.com/korczis/homenet-public/commit/a5449d40b6c730b309484798059ba3f5789f92a4"
-    },
-    {
-     "at": "2026-12-13T16:58:44Z",
-     "message": "chore(export): publish homenet 8f5b166",
-     "url": "https://github.com/korczis/homenet-public/commit/4cf1ba576b482163a62d8afdab0eef2fbbc254fc"
-    },
-    {
-     "at": "2026-12-13T16:52:22Z",
-     "message": "chore(export): publish homenet e15af16",
-     "url": "https://github.com/korczis/homenet-public/commit/968391790f9ca0c732e99afbe44889ea016dc701"
-    },
-    {
-     "at": "2026-12-13T16:50:44Z",
-     "message": "chore(export): publish homenet eceae6c",
-     "url": "https://github.com/korczis/homenet-public/commit/354c799d6e7a4098f7e17ac59590a9c94841623b"
-    },
-    {
-     "at": "2026-12-13T16:40:48Z",
-     "message": "chore(export): publish homenet 828e0c4",
-     "url": "https://github.com/korczis/homenet-public/commit/69c987b65226187b23c47c17876e49c1686ba0aa"
-    },
-    {
-     "at": "2026-12-13T16:18:02Z",
-     "message": "feat: algoglyph shortest paths, alert summaries by probe",
-     "url": "https://github.com/korczis/homenet-public/commit/aa55fe8c3e6a8087683ea2792e7519ef6048439d"
-    },
-    {
-     "at": "2026-12-13T16:01:44Z",
-     "message": "test: rename an identifier that matched a private word",
-     "url": "https://github.com/korczis/homenet-public/commit/bc0880d237d78d00b8cbcaf246efca47f2c25bd2"
-    },
-    {
-     "at": "2026-12-13T15:59:59Z",
-     "message": "feat: homenet public site, README and generic leak gate",
-     "url": "https://github.com/korczis/homenet-public/commit/a89c6154dcd29ec08650f8985cada7481e602582"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 65.5
-    },
-    {
-     "name": "TypeScript",
-     "share": 33.9
-    },
-    {
-     "name": "CSS",
-     "share": 0.4
-    },
-    {
-     "name": "Shell",
-     "share": 0.3
-    }
-   ],
-   "readme": "A home network kept as code. 10 machines, 15 links, 2 DNS resolvers, 4 metrics agents, 4 architecture decisions and 42 binding resolutions, all described once and everything else derived.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [],
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
    "curated": true,
    "stars": 0,
    "supervised": false
