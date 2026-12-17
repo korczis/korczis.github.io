@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Front-endový build nástroj s vývojovým serverem nad nativními ES moduly a produkčními balíky z Rollupu."
 aliases = []
 reference = { title = "Vite guide", url = "https://vite.dev/guide/" }
-pages = ["work/algoglyph.cs.md"]
+pages = ["work/algoglyph.cs.md", "work/prismatic-boxer.cs.md"]
 related = ["alpine-js", "apache-echarts", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "Vite: slovník"
 og_image = "og/cs-glossary-vite.png"
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Vite je součástí 1 mého veřejného repozitáře, od roku 2026 do 2026.
+Vite je součástí 2 mých veřejných repozitářů, od roku 2026 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (1).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Prismatic BoxER](@/work/prismatic-boxer.cs.md): Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení.
 
-1 z těchto projektů běží jako živý web.
+2 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Vite používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Vite s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The array library under scientific Python: n-dimensional arrays and vectorised maths that run as compiled code."
 aliases = []
 reference = { title = "NumPy documentation", url = "https://numpy.org/doc/stable/" }
-pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md"]
-related = ["commit", "go", "jq", "nodejs", "open-source", "pandas", "python", "repository"]
+pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/waveglass.md"]
+related = ["commit", "open-source", "python", "repository", "go", "jq", "nodejs", "pandas"]
 og_title = "NumPy: glossary"
 og_image = "og/glossary-numpy.png"
 keywords = ["NumPy", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-NumPy is part of 2 of my public repositories, from 2014 to 2015.
+NumPy is part of 3 of my public repositories, from 2014 to 2026.
 
-What it was for: [Data and GIS](@/projects/data.md) (1) and [Systems and infrastructure](@/projects/systems.md) (1).
+What it was for: [Data and GIS](@/projects/data.md) (1), [Science and visualisation](@/projects/science.md) (1) and [Systems and infrastructure](@/projects/systems.md) (1).
 
-Most recently: [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md): Dockerized http://datasciencetoolbox.org; [apollo-box](@/work/apollo-box.md): All needed data science stuff in one box.
+Most recently: [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [docker-datasciencetoolbox](@/work/docker-datasciencetoolbox.md): Dockerized http://datasciencetoolbox.org; [apollo-box](@/work/apollo-box.md): All needed data science stuff in one box.
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses NumPy: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links NumPy to the repositories and to the other languages and technologies they use together.

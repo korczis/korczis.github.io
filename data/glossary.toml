@@ -287,10 +287,18 @@ reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/
 id = "mcp"
 term = "MCP"
 kind = "technology"
-aliases = ["MCP", "model-context-protocol"]
+aliases = ["MCP", "model-context-protocol", "Model Context Protocol"]
 definition = "The Model Context Protocol: an open protocol through which AI applications reach tools and data."
 definition_cs = "Model Context Protocol: otevřený protokol, kterým AI aplikace přistupují k nástrojům a datům."
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
+
+[[terms]]
+id = "webmcp"
+term = "WebMCP"
+kind = "technology"
+definition = "A proposed browser API through which a web page registers its own tools, so that an AI agent in the browser can call them in the page instead of reading the screen."
+definition_cs = "Navrhované rozhraní prohlížeče, kterým webová stránka zaregistruje vlastní nástroje, takže je AI agent v prohlížeči může volat přímo ve stránce místo čtení obrazovky."
+reference = { title = "WebMCP draft (W3C Web Machine Learning Community Group)", url = "https://github.com/webmachinelearning/webmcp" }
 
 [[terms]]
 id = "postgresql"
@@ -2025,14 +2033,6 @@ definition_cs = "Webový framework pro Ruby postavený na konvencích místo kon
 reference = { title = "Ruby on Rails guides", url = "https://guides.rubyonrails.org/" }
 
 [[terms]]
-id = "oban"
-term = "Oban"
-kind = "technology"
-definition = "A background-job library for Elixir backed by PostgreSQL: queues, retries, scheduling and uniqueness in the database."
-definition_cs = "Knihovna pro úlohy na pozadí v Elixiru nad PostgreSQL: fronty, opakování, plánování a unikátnost přímo v databázi."
-reference = { title = "Oban on HexDocs", url = "https://hexdocs.pm/oban/Oban.html" }
-
-[[terms]]
 id = "webassembly"
 term = "WebAssembly"
 kind = "technology"
@@ -2307,6 +2307,23 @@ kind = "technology"
 definition = "Peer-reviewed C++ libraries for containers, algorithms, concurrency and more; several became part of the standard."
 definition_cs = "Recenzované knihovny pro C++ pro kontejnery, algoritmy, souběžnost a další; několik z nich se stalo součástí standardu."
 reference = { title = "Boost documentation", url = "https://www.boost.org/doc/" }
+
+[[terms]]
+id = "rand"
+term = "rand"
+kind = "technology"
+definition = "Rust's standard crate for random numbers: generators, distributions and seedable generators such as ChaCha, so that a seed always gives the same sequence."
+definition_cs = "Standardní crate Rustu pro náhodná čísla: generátory, rozdělení a generátory s volitelným seedem, například ChaCha, takže stejný seed dá vždy stejnou posloupnost."
+reference = { title = "The Rust Rand Book", url = "https://rust-random.github.io/book/" }
+
+[[terms]]
+id = "web-workers"
+term = "Web Workers"
+kind = "technology"
+aliases = ["Web Worker"]
+definition = "Browser threads that run JavaScript or WebAssembly off the page's main thread, so heavy computation does not freeze the interface."
+definition_cs = "Vlákna prohlížeče, která spouštějí JavaScript nebo WebAssembly mimo hlavní vlákno stránky, takže náročný výpočet nezamrazí rozhraní."
+reference = { title = "MDN Web Docs: Web Workers API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API" }
 
 [[terms]]
 id = "rayon"

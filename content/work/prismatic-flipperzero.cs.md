@@ -18,7 +18,7 @@ og_image = "og/cs-work-prismatic-flipperzero.png"
 schema = "project"
 keywords = ["Prismatic Pocket", "prismatic-flipperzero", "Znalosti", "Python", "JavaScript", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["c", "python", "javascript", "shell", "typescript", "html", "flipper-zero", "apache-echarts", "just", "tailwind-css", "flowbite-pro", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
-related_work = ["kompendium-epistemicke-anihilace", "korczis.github.io", "prismatic-majordomus", "prismatic-site", "the-psycho"]
+related_work = ["kompendium-epistemicke-anihilace", "korczis.github.io", "prismatic-boxer", "prismatic-majordomus", "prismatic-site", "the-psycho"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-flipperzero).
 
 Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026), [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021) a [reading](@/work/reading.cs.md) (2019).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Prismatic site](@/work/prismatic-site.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Prismatic site](@/work/prismatic-site.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 
-Za související ho označují dossiery projektů [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [Prismatic site](@/work/prismatic-site.cs.md).
+Za související ho označují dossiery projektů [korczis.github.io](@/work/korczis-github-io.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [Prismatic site](@/work/prismatic-site.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

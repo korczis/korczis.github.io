@@ -17,7 +17,7 @@ og_description = "maze-rs: Science and visualisation in Rust, JavaScript and HTM
 og_image = "og/work-maze-rs.png"
 schema = "project"
 keywords = ["maze-rs", "Science and visualisation", "Rust", "JavaScript", "HTML", "2016–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["rust", "javascript", "html", "clap", "serde", "travis-ci", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "clap", "serde", "rand", "env-logger", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algorithms", "maze", "maze-js", "reading"]
 
 [[extra.viz]]

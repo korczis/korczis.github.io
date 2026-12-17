@@ -3,7 +3,7 @@
 title = "Beneficial ownership"
 description = "The natural person who ultimately owns or controls a company, often behind layers of other companies; registers and chains of shareholdings reveal them."
 template = "term.html"
-weight = 241
+weight = 243
 
 [taxonomies]
 tags = ["Glossary", "Concept"]
@@ -17,7 +17,7 @@ definition = "The natural person who ultimately owns or controls a company, ofte
 aliases = []
 reference = { title = "FATF: beneficial ownership", url = "https://www.fatf-gafi.org/en/topics/beneficial-ownership.html" }
 pages = ["services/_index.md", "services/compliance-screening.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "skills/_index.md", "skills/ownership-analysis.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "service", "python"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "service", "tailwind-css"]
 og_title = "Beneficial ownership: glossary"
 og_image = "og/glossary-beneficial-ownership.png"
 keywords = ["Beneficial ownership", "Concept", "Glossary", "Tomas Korcak"]

@@ -16,7 +16,7 @@ kind = "technology"
 definition = "A Rust logger configured by the RUST_LOG environment variable."
 aliases = []
 reference = { title = "env_logger documentation", url = "https://docs.rs/env_logger/" }
-pages = ["work/graph-flow.md", "work/rocksdb-indexer.md", "work/wims.md"]
+pages = ["work/graph-flow.md", "work/maze-rs.md", "work/rocksdb-indexer.md", "work/wims.md"]
 related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "gis"]
 og_title = "env_logger: glossary"
 og_image = "og/glossary-env-logger.png"
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-env_logger is part of 3 of my public repositories, from 2017 to 2025.
+env_logger is part of 4 of my public repositories, from 2016 to 2026.
 
-What it was for: [Data and GIS](@/projects/data.md) (1), [Science and visualisation](@/projects/science.md) (1) and [Tools](@/projects/tools.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (2), [Data and GIS](@/projects/data.md) (1) and [Tools](@/projects/tools.md) (1).
 
-Most recently: [rocksdb\_indexer](@/work/rocksdb-indexer.md); [wims](@/work/wims.md): Where is my space?; [graph-flow](@/work/graph-flow.md).
+Most recently: [maze-rs](@/work/maze-rs.md): Maze generation algorithms from the book, in Rust; [rocksdb\_indexer](@/work/rocksdb-indexer.md); [wims](@/work/wims.md): Where is my space?.
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses env_logger: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links env_logger to the repositories and to the other languages and technologies they use together.

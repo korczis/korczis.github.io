@@ -18,7 +18,7 @@ og_image = "og/work-prismatic-flipperzero.png"
 schema = "project"
 keywords = ["Prismatic Pocket", "prismatic-flipperzero", "Knowledge", "Python", "JavaScript", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["c", "python", "javascript", "shell", "typescript", "html", "flipper-zero", "apache-echarts", "just", "tailwind-css", "flowbite-pro", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
-related_work = ["kompendium-epistemicke-anihilace", "korczis.github.io", "prismatic-majordomus", "prismatic-site", "the-psycho"]
+related_work = ["kompendium-epistemicke-anihilace", "korczis.github.io", "prismatic-boxer", "prismatic-majordomus", "prismatic-site", "the-psycho"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Its source is on [GitHub](https://github.com/korczis/prismatic-flipperzero).
 
 Related work in [Knowledge](@/projects/knowledge.md): [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026), [MinervaEye](@/work/minervaeye.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021) and [reading](@/work/reading.md) (2019).
 
-Its dossier, inferred from its files, relates it to [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md) and [the-psycho](@/work/the-psycho.md).
+Its dossier, inferred from its files, relates it to [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md) and [the-psycho](@/work/the-psycho.md).
 
-The dossiers of [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md) and [Prismatic site](@/work/prismatic-site.md) name it as related.
+The dossiers of [korczis.github.io](@/work/korczis-github-io.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Majordomus](@/work/prismatic-majordomus.md) and [Prismatic site](@/work/prismatic-site.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

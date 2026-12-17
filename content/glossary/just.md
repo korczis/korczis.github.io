@@ -16,8 +16,8 @@ kind = "language"
 definition = "A command runner: named recipes in a justfile, like make without the build semantics; the entry point of most of these repositories."
 aliases = ["justfile"]
 reference = { title = "just manual", url = "https://just.systems/man/en/" }
-pages = ["projects/tools.md", "skills/narrative-analysis.md", "work/comtesse.md", "work/data-atlas.md", "work/gists-search.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-flipperzero.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]
-related = ["shell", "javascript", "open-source", "repository", "commit", "github-pages", "html", "python"]
+pages = ["projects/tools.md", "work/comtesse.md", "work/data-atlas.md", "work/gists-search.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-flipperzero.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]
+related = ["open-source", "repository", "shell", "commit", "javascript", "github-pages", "html", "playwright"]
 og_title = "Just: glossary"
 og_image = "og/glossary-just.png"
 keywords = ["Just", "Programming language", "Glossary", "Tomas Korcak"]

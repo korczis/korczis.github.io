@@ -3,7 +3,7 @@
 title = "Playwright"
 description = "A browser automation library that drives Chromium, Firefox and WebKit for end-to-end tests and audits."
 template = "term.html"
-weight = 175
+weight = 174
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A browser automation library that drives Chromium, Firefox and WebKit for end-to-end tests and audits."
 aliases = []
 reference = { title = "Playwright documentation", url = "https://playwright.dev/docs/intro" }
-pages = ["production.md", "projects/web.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/audit-trail.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/interactive-visualisation.md", "skills/policy-as-code.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/data-atlas.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/prismatic-flipperzero.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "_index.md"]
-related = ["html", "javascript", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "shell"]
+pages = ["production.md", "projects/web.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/decision-support.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/interactive-visualisation.md", "skills/llm-agents.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/gists-search.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/maze-rs.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md", "_index.md"]
+related = ["javascript", "html", "github-actions", "flowbite-pro", "github-pages", "tailwind-css", "alpine-js", "shell"]
 og_title = "Playwright: glossary"
 og_image = "og/glossary-playwright.png"
 keywords = ["Playwright", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Playwright is part of 12 of my public repositories, from 2024 to 2026.
+Playwright is part of 22 of my public repositories, from 2014 to 2026.
 
-What it was for: [Knowledge](@/projects/knowledge.md) (2), [Media and art](@/projects/media.md) (2), [Science and visualisation](@/projects/science.md) (2) and [Tools](@/projects/tools.md) (2).
+What it was for: [Science and visualisation](@/projects/science.md) (5), [Tools](@/projects/tools.md) (4), [AI engineering](@/projects/ai.md) (2) and [Data and GIS](@/projects/data.md) (2).
 
-Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.
+Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
 
-9 of these projects run as live sites.
+19 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

@@ -17,7 +17,7 @@ definition = "The command-line toolkit and libraries for recording, converting a
 aliases = ["ffmpeg"]
 reference = { title = "FFmpeg documentation", url = "https://ffmpeg.org/documentation.html" }
 pages = ["work/majordomus-reel.md"]
-related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "flowbite-pro", "github-pages", "html"]
+related = ["apache-echarts", "commit", "css", "cytoscape-js", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "FFmpeg: glossary"
 og_image = "og/glossary-ffmpeg.png"
 keywords = ["FFmpeg", "Technology", "Glossary", "Tomas Korcak"]

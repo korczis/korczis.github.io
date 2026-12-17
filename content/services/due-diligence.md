@@ -14,7 +14,7 @@ icon = "shield"
 og_title = "Corporate and counterparty due diligence"
 og_image = "og/service-due-diligence.png"
 schema = "service"
-terms = ["service", "elixir", "phoenix", "postgresql", "meilisearch", "playwright", "due-diligence", "public-registry", "record-linkage", "beneficial-ownership", "financial-statement-analysis", "risk-assessment", "source-criticism", "decision-support-system", "html", "javascript", "flowbite-pro", "tailwind-css", "python", "alpine-js", "github-actions", "dockerfile", "fastapi", "majordomus"]
+terms = ["service", "elixir", "phoenix", "postgresql", "meilisearch", "playwright", "due-diligence", "public-registry", "record-linkage", "beneficial-ownership", "financial-statement-analysis", "risk-assessment", "source-criticism", "decision-support-system", "html", "javascript", "flowbite-pro", "alpine-js", "github-actions", "python", "tailwind-css", "dockerfile", "fastapi", "github-pages"]
 keywords = ["Corporate and counterparty due diligence", "Due diligence", "Registry intelligence", "Entity resolution", "Ownership and link analysis", "Financial statement analysis", "Risk scoring", "Source reliability", "Decision support", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [Due diligence](@/skills/due-diligence.md), [Registry 
 
 It is built with [Elixir](@/glossary/elixir.md), [Phoenix](@/glossary/phoenix.md), [PostgreSQL](@/glossary/postgresql.md), [Meilisearch](@/glossary/meilisearch.md) and [Playwright](@/glossary/playwright.md).
 
-The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Python](@/glossary/python.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md) and [Dockerfile](@/glossary/dockerfile.md).
+The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Python](@/glossary/python.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Dockerfile](@/glossary/dockerfile.md).
 
 6 public repositories show its skills (6 by their own words).
 

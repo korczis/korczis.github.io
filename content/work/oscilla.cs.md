@@ -17,8 +17,8 @@ og_description = "Oscilla: Věda a vizualizace, JavaScript, HTML a CSS, 2026, ak
 og_image = "og/cs-work-oscilla.png"
 schema = "project"
 keywords = ["Oscilla", "Věda a vizualizace", "JavaScript", "HTML", "CSS", "acoustics", "audio", "dsp", "education", "signal-processing", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "html", "css", "swift", "shell", "web-audio", "alpine-js", "p5-js", "tailwind-css", "flowbite-pro", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "dj-schnapps", "korczis.github.io", "majordomus-reel", "prismatic-majordomus", "sonic-playground"]
+terms = ["javascript", "html", "css", "swift", "shell", "web-audio", "web-workers", "alpine-js", "p5-js", "tailwind-css", "flowbite-pro", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "dj-schnapps", "korczis.github.io", "majordomus-reel", "prismatic-majordomus", "sonic-playground", "waveglass"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/oscilla).
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [waveglass](@/work/waveglass.cs.md) (2026), [maze](@/work/maze.cs.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [maze-rs](@/work/maze-rs.cs.md) (2016–2026).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [waveglass](@/work/waveglass.cs.md).
 
-Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [dj-schnapps](@/work/dj-schnapps.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [dj-schnapps](@/work/dj-schnapps.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [waveglass](@/work/waveglass.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

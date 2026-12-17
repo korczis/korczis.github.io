@@ -3,7 +3,7 @@
 title = "OpenStreetMap"
 description = "Svobodná editovatelná mapa světa tvořená dobrovolníky, s otevřenými daty pro geokódování, směrování a dlaždice."
 template = "term.html"
-weight = 170
+weight = 169
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Svobodná editovatelná mapa světa tvořená dobrovolníky, s otevřenými daty pro geokódování, směrování a dlaždice."
 aliases = []
 reference = { title = "OpenStreetMap wiki", url = "https://wiki.openstreetmap.org/" }
-pages = ["skills/geospatial-analysis.cs.md", "work/simple-geocoder.cs.md"]
-related = ["dockerfile", "elixir", "nominatim", "shell", "cachex", "commit", "csv", "eex"]
+pages = ["work/simple-geocoder.cs.md"]
+related = ["cachex", "commit", "csv", "dockerfile", "eex", "elixir", "erlang", "nominatim"]
 og_title = "OpenStreetMap: slovník"
 og_image = "og/cs-glossary-openstreetmap.png"
 keywords = ["OpenStreetMap", "Technologie", "Slovník", "Tomáš Korčák"]

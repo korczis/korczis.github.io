@@ -13,7 +13,7 @@ skill = "narrative-analysis"
 og_title = "Narrative and reputation analysis: skills"
 og_image = "og/skill-narrative-analysis.png"
 schema = "skill"
-terms = ["skill", "reputation-risk", "claude-code", "css", "github-actions", "github-pages", "html", "javascript", "jq", "just", "python", "shell"]
+terms = ["skill", "reputation-risk", "alpine-js", "axe-core", "claude-code", "css", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "jq"]
 keywords = ["Narrative and reputation analysis", "Digital forensics and evidence preservation", "Reputation intelligence and adverse-media monitoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ The concept behind it: [Reputation risk](@/glossary/reputation-risk.md).
 
 Services that draw on it: [Digital forensics and evidence preservation](@/services/digital-forensics.md) and [Reputation intelligence and adverse-media monitoring](@/services/reputation-intelligence.md).
 
-Practised with: [Claude Code](@/glossary/claude-code.md), [CSS](@/glossary/css.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [jq](@/glossary/jq.md) and [Just](@/glossary/just.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [axe-core](@/glossary/axe-core.md), [Claude Code](@/glossary/claude-code.md), [CSS](@/glossary/css.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md) and [HTML](@/glossary/html.md).
 
 Public work whose own words show it: [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 

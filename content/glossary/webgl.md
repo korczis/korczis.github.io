@@ -3,7 +3,7 @@
 title = "WebGL"
 description = "The browser API for GPU-accelerated 2D and 3D graphics, based on OpenGL ES and drawn into a canvas."
 template = "term.html"
-weight = 230
+weight = 231
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The browser API for GPU-accelerated 2D and 3D graphics, based on OpenGL ES and drawn into a canvas."
 aliases = []
 reference = { title = "MDN: WebGL", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API" }
-pages = ["work/maze.md"]
-related = ["brunch", "commit", "css", "data-visualisation", "elixir", "erlang", "guardian", "html"]
+pages = ["work/maze.md", "work/sonic-playground.md"]
+related = ["commit", "css", "data-visualisation", "elixir", "html", "javascript", "open-source", "repository"]
 og_title = "WebGL: glossary"
 og_image = "og/glossary-webgl.png"
 keywords = ["WebGL", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-WebGL is part of 2 of my public repositories, from 2016 to 2026.
+WebGL is part of 3 of my public repositories, from 2016 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (2).
+What it was for: [Science and visualisation](@/projects/science.md) (2) and [Media and art](@/projects/media.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [maze](@/work/maze.md): Maze Web Application.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [maze](@/work/maze.md): Maze Web Application.
 
-1 of these projects runs as a live site.
+2 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses WebGL: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links WebGL to the repositories and to the other languages and technologies they use together.

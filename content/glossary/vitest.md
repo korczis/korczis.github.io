@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A fast test runner for JavaScript and TypeScript built on Vite, with a Jest-compatible API."
 aliases = []
 reference = { title = "Vitest guide", url = "https://vitest.dev/guide/" }
-pages = ["work/algoglyph.md", "work/dispatcher.md"]
-related = ["commit", "javascript", "open-source", "repository", "typescript", "alpine-js", "apache-echarts", "axe-core"]
+pages = ["work/algoglyph.md", "work/dispatcher.md", "work/homenet-public.md", "work/prismatic-boxer.md"]
+related = ["commit", "javascript", "open-source", "repository", "typescript", "apache-echarts", "flowbite-pro", "github-actions"]
 og_title = "Vitest: glossary"
 og_image = "og/glossary-vitest.png"
 keywords = ["Vitest", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Vitest is part of 2 of my public repositories, from 2024 to 2026.
+Vitest is part of 4 of my public repositories, from 2024 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (1) and [Tools](@/projects/tools.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (2), [Systems and infrastructure](@/projects/systems.md) (1) and [Tools](@/projects/tools.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [dispatcher](@/work/dispatcher.md).
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [homenet](@/work/homenet-public.md): DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.
 
-1 of these projects runs as a live site.
+3 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Vitest: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Vitest to the repositories and to the other languages and technologies they use together.

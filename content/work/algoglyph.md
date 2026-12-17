@@ -17,8 +17,8 @@ og_description = "algoglyph: Science and visualisation in TypeScript, Rust and J
 og_image = "og/work-algoglyph.png"
 schema = "project"
 keywords = ["algoglyph", "Science and visualisation", "TypeScript", "Rust", "JavaScript", "algorithms", "alpinejs", "creative-coding", "data-visualization", "flowbite", "generative-art", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["typescript", "rust", "javascript", "html", "rhai", "lean", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
-related_work = ["korczis.github.io", "majordomus-reel", "oscilla", "prismatic-majordomus", "sig", "sonic-playground"]
+terms = ["typescript", "rust", "javascript", "html", "rhai", "lean", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "mermaid", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "mcp", "webmcp", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["homenet-public", "korczis.github.io", "majordomus-reel", "oscilla", "prismatic-boxer", "prismatic-majordomus", "sig", "sonic-playground", "waveglass", "znojemska-trzni-ochrana"]
 
 [[extra.viz]]
 id = "architecture"
@@ -51,8 +51,8 @@ Its source is on [GitHub](https://github.com/korczis/algoglyph).
 
 Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026), [waveglass](@/work/waveglass.md) (2026) and [Oscilla](@/work/oscilla.md) (2026).
 
-Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [Oscilla](@/work/oscilla.md), [Majordomus](@/work/prismatic-majordomus.md) and [Sonic Playground](@/work/sonic-playground.md).
+Its dossier, inferred from its files, relates it to [homenet](@/work/homenet-public.md), [korczis.github.io](@/work/korczis-github-io.md), [Oscilla](@/work/oscilla.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Majordomus](@/work/prismatic-majordomus.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [waveglass](@/work/waveglass.md) and [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md).
 
-The dossiers of [korczis.github.io](@/work/korczis-github-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Majordomus](@/work/prismatic-majordomus.md), [SIG](@/work/sig.md) and [Sonic Playground](@/work/sonic-playground.md) name it as related.
+The dossiers of [homenet](@/work/homenet-public.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Majordomus](@/work/prismatic-majordomus.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [waveglass](@/work/waveglass.md) and [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

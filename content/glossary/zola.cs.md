@@ -3,7 +3,7 @@
 title = "Zola"
 description = "Generátor statických webů v jedné binárce v Rustu: dovnitř Markdown a šablony, ven celý vícejazyčný web."
 template = "term.html"
-weight = 237
+weight = 239
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Generátor statických webů v jedné binárce v Rustu: dovnitř Markdown a šablony, ven celý vícejazyčný web."
 aliases = []
 reference = { title = "getzola.org", url = "https://www.getzola.org/documentation/getting-started/overview/" }
-pages = ["_index.cs.md", "blog/daily-bilingual-blog.cs.md", "projects/ai.cs.md", "projects/knowledge.cs.md", "projects/security.cs.md", "projects/web.cs.md", "services/interactive-data-products.cs.md", "stack.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md"]
+pages = ["_index.cs.md", "blog/daily-bilingual-blog.cs.md", "projects/ai.cs.md", "projects/knowledge.cs.md", "projects/security.cs.md", "projects/web.cs.md", "services/interactive-data-products.cs.md", "stack.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["repository", "flowbite-pro", "html", "javascript", "alpine-js", "commit", "tailwind-css", "github-pages"]
 og_title = "Zola: slovník"
 og_image = "og/cs-glossary-zola.png"
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Zola je součástí 11 mých veřejných repozitářů, od roku 2024 do 2026.
+Zola je součástí 12 mých veřejných repozitářů, od roku 2024 do 2026.
 
-K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (3), [Web](@/projects/web.cs.md) (3), [Nástroje](@/projects/tools.cs.md) (2) a [Inženýrství AI](@/projects/ai.cs.md) (1).
+K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (3), [Web](@/projects/web.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (2) a [Nástroje](@/projects/tools.cs.md) (2).
 
 Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.
 
-7 z těchto projektů běží jako živé weby.
+8 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Zola používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Zola s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

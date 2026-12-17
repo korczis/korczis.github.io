@@ -3,7 +3,7 @@
 title = "WebGL"
 description = "API prohlížeče pro 2D a 3D grafiku akcelerovanou GPU, založené na OpenGL ES a kreslené do canvasu."
 template = "term.html"
-weight = 230
+weight = 231
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -16,8 +16,8 @@ kind = "technology"
 definition = "API prohlížeče pro 2D a 3D grafiku akcelerovanou GPU, založené na OpenGL ES a kreslené do canvasu."
 aliases = []
 reference = { title = "MDN: WebGL", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API" }
-pages = ["work/maze.cs.md"]
-related = ["brunch", "commit", "css", "data-visualisation", "elixir", "erlang", "guardian", "html"]
+pages = ["work/maze.cs.md", "work/sonic-playground.cs.md"]
+related = ["commit", "css", "data-visualisation", "elixir", "html", "javascript", "open-source", "repository"]
 og_title = "WebGL: slovník"
 og_image = "og/cs-glossary-webgl.png"
 keywords = ["WebGL", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-WebGL je součástí 2 mých veřejných repozitářů, od roku 2016 do 2026.
+WebGL je součástí 3 mých veřejných repozitářů, od roku 2016 do 2026.
 
-K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2).
+K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [maze](@/work/maze.cs.md).
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [maze](@/work/maze.cs.md).
 
-1 z těchto projektů běží jako živý web.
+2 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak WebGL používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje WebGL s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

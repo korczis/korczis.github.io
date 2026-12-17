@@ -3,7 +3,7 @@
 title = "WebAssembly"
 description = "Přenositelný binární formát instrukcí, ve kterém běží v prohlížeči kód zkompilovaný z C, C++, Rustu a dalších jazyků téměř nativní rychlostí."
 template = "term.html"
-weight = 229
+weight = 230
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
@@ -17,7 +17,7 @@ definition = "Přenositelný binární formát instrukcí, ve kterém běží v 
 aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
 pages = ["projects/ai.cs.md", "projects/science.cs.md", "work/algoglyph.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md"]
-related = ["javascript", "repository", "rust", "apache-echarts", "commit", "flowbite-pro", "github-pages", "html"]
+related = ["javascript", "repository", "rust", "alpine-js", "apache-echarts", "flowbite-pro", "commit", "github-pages"]
 og_title = "WebAssembly: slovník"
 og_image = "og/cs-glossary-webassembly.png"
 keywords = ["WebAssembly", "Technologie", "Slovník", "Tomáš Korčák"]

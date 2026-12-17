@@ -3,7 +3,7 @@
 title = "Financial statement analysis"
 description = "Reading a company's health from its balance sheet, income statement and cash flow: ratios, trends and what they do not say."
 template = "term.html"
-weight = 254
+weight = 256
 
 [taxonomies]
 tags = ["Glossary", "Concept"]

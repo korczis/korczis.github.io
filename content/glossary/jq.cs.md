@@ -17,7 +17,7 @@ definition = "Procesor pro příkazovou řádku, který filtruje a transformuje 
 aliases = []
 reference = { title = "jq manual", url = "https://jqlang.github.io/jq/manual/" }
 pages = ["skills/narrative-analysis.cs.md", "work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
-related = ["python", "commit", "open-source", "repository", "shell", "claude-code", "css", "github-actions"]
+related = ["commit", "nodejs", "open-source", "python", "repository", "alpine-js", "axe-core", "claude-code"]
 og_title = "jq: slovník"
 og_image = "og/cs-glossary-jq.png"
 keywords = ["jq", "Technologie", "Slovník", "Tomáš Korčák"]

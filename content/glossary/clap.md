@@ -17,7 +17,7 @@ definition = "Rust's command-line argument parser: subcommands, flags, validatio
 aliases = []
 reference = { title = "clap documentation", url = "https://docs.rs/clap/" }
 pages = ["skills/change-monitoring.md", "work/charon.md", "work/graph-flow.md", "work/maze-rs.md", "work/sli2dli.md", "work/streamflow.md", "work/wims.md"]
-related = ["commit", "open-source", "repository", "rust", "csv", "makefile", "serde", "crossbeam"]
+related = ["commit", "open-source", "repository", "rust", "csv", "env-logger", "makefile", "serde"]
 og_title = "clap: glossary"
 og_image = "og/glossary-clap.png"
 keywords = ["clap", "Technology", "Glossary", "Tomas Korcak"]

@@ -17,8 +17,18 @@ og_description = "Prismatic BoxER: Science and visualisation in TypeScript, Java
 og_image = "og/work-prismatic-boxer.png"
 schema = "project"
 keywords = ["Prismatic BoxER", "prismatic-boxer", "Science and visualisation", "TypeScript", "JavaScript", "Rust", "boxing", "fitness", "github-pages", "mediapipe", "pose-estimation", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["typescript", "javascript", "rust", "rhai", "html", "css", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "data-visualisation", "github-pages", "repository", "commit", "open-source"]
-related_work = []
+terms = ["typescript", "javascript", "rust", "rhai", "html", "css", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "vite", "tailwind-css", "three-js", "web-audio", "vitest", "playwright", "axe-core", "openapi", "mcp", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+related_work = ["algoglyph", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site"]
+
+[[extra.viz]]
+id = "architecture"
+kind = "flow"
+source = "work.architecture"
+title = "viz_flow_title"
+lead = "viz_flow_lead"
+span = 3
+height = "lg"
+tone = "night"
 
 [[extra.viz]]
 kind = "pulse"
@@ -40,5 +50,9 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 Its source is on [GitHub](https://github.com/korczis/prismatic-boxer).
 
 Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [waveglass](@/work/waveglass.md) (2026), [Oscilla](@/work/oscilla.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016–2026).
+
+Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md) and [Prismatic site](@/work/prismatic-site.md).
+
+The dossiers of [algoglyph](@/work/algoglyph.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md) and [Prismatic site](@/work/prismatic-site.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

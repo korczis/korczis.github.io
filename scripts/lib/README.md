@@ -18,6 +18,7 @@ What the scripts share, so none keeps its own copy.
 | `gitlab.mjs` | GitLab for the fetchers (fetch-index, fetch-recent), one client for both |
 | `hire.mjs` | The hire lead sentence for the generators (rule project.bot-discoverability) |
 | `nda.mjs` | The NDA denylist as a library (scripts/check-nda.mjs, scripts/mine-experience.mjs --check) |
+| `pins.mjs` | The majordomus every workflow installs |
 | `plain.mjs` | Text measured from a host is shown as text |
 | `repos.mjs` | Rules over repository records, pure and offline so the gates and unit checks can run them |
 | `services.mjs` | What the owner offers (data/services.toml |

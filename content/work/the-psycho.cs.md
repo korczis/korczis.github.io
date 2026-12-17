@@ -18,7 +18,7 @@ og_image = "og/cs-work-the-psycho.png"
 schema = "project"
 keywords = ["the-psycho", "Nástroje", "Elixir", "HTML+EEX", "JavaScript", "2025–2026", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "eex", "javascript", "css", "phoenix", "ecto", "postgresql", "tailwind-css", "open-source", "repository", "commit"]
-related_work = ["bubbler", "catharsis-as-a-service", "kompendium-epistemicke-anihilace", "prism", "prismatic-flipperzero", "sig"]
+related_work = ["bubbler", "catharsis-as-a-service", "kompendium-epistemicke-anihilace", "prism", "prismatic-flipperzero"]
 
 [[extra.viz]]
 id = "architecture"
@@ -48,8 +48,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/the-psycho).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [kanec](@/work/kanec.cs.md) (2019–2026), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022) a [astudo](@/work/astudo.cs.md) (2022).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [prism](@/work/prism.cs.md) a [SIG](@/work/sig.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) a [prism](@/work/prism.cs.md).
 
-Za související ho označují dossiery projektů [bubbler](@/work/bubbler.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [prism](@/work/prism.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) a [SIG](@/work/sig.cs.md).
+Za související ho označují dossiery projektů [bubbler](@/work/bubbler.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [prism](@/work/prism.cs.md) a [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje poslední 4 commity jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

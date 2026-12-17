@@ -17,7 +17,7 @@ og_description = "Gists search: Tools in Python, JavaScript and HTML, 2026, acti
 og_image = "og/work-gists-search.png"
 schema = "project"
 keywords = ["Gists search", "gists-search", "Tools", "Python", "JavaScript", "HTML", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["python", "javascript", "html", "just", "shell", "meilisearch", "github-api", "github-pages", "open-source", "repository", "commit"]
+terms = ["python", "javascript", "html", "just", "shell", "meilisearch", "github-api", "playwright", "github-actions", "github-pages", "open-source", "repository", "commit"]
 related_work = ["korczis.github.io", "llm", "meili_rsex", "osint-case-ratcliffe-moscow-2026"]
 
 [[extra.viz]]
