@@ -13,7 +13,7 @@ skill = "policy-as-code"
 og_title = "Pravidla jako kód: dovednosti"
 og_image = "og/cs-skill-policy-as-code.png"
 schema = "skill"
-terms = ["skill", "policy-as-code", "github-pages", "javascript", "flowbite-pro", "tailwind-css", "github-actions", "html", "playwright", "alpine-js", "apache-echarts", "shell"]
+terms = ["skill", "policy-as-code", "github-pages", "javascript", "flowbite-pro", "html", "tailwind-css", "github-actions", "playwright", "alpine-js", "apache-echarts", "shell"]
 keywords = ["Pravidla jako kód", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ Pojem, na kterém stojí: [Pravidla jako kód](@/glossary/policy-as-code.cs.md).
 
 Služby, které z ní čerpají: [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [GitHub Pages](@/glossary/github-pages.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [HTML](@/glossary/html.cs.md), [Playwright](@/glossary/playwright.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
+Praktikovaná s: [GitHub Pages](@/glossary/github-pages.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [HTML](@/glossary/html.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Playwright](@/glossary/playwright.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [majordomus-reel](https://github.com/korczis/majordomus-reel), [prismatic-site](https://github.com/korczis/prismatic-site), [korczis.github.io](https://github.com/korczis/korczis.github.io) a [sig](https://github.com/korczis/sig).
+Veřejná práce, jejíž vlastní slova ji dokládají: [majordomus-reel](https://github.com/korczis/majordomus-reel), [prismatic-site](https://github.com/korczis/prismatic-site), [sig](https://github.com/korczis/sig) a [korczis.github.io](https://github.com/korczis/korczis.github.io).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

@@ -3,8 +3,8 @@
 title = "homenet"
 description = "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory…"
 template = "work.html"
-weight = 9
-updated = "2026-12-16T01:30:49Z"
+weight = 1
+updated = "2026-12-17T22:28:36Z"
 
 [taxonomies]
 tags = ["Systémy a infrastruktura", "JavaScript", "TypeScript", "CSS"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**homenet** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (65,5 %), dále [TypeScript](@/glossary/typescript.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
+**homenet** je projekt z kategorie [Systémy a infrastruktura](@/projects/systems.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (67,1 %), dále [TypeScript](@/glossary/typescript.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 16. prosince 2026. Zní „<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 17. prosince 2026. Zní „<span data-verbatim>chore(export): publish homenet e031687</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Next.js](@/glossary/nextjs.cs.md), [React](@/glossary/react.cs.md), [ECharts](@/glossary/apache-echarts.cs.md) a [MCP](@/glossary/mcp.cs.md).
 
@@ -55,4 +55,4 @@ Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/wor
 
 Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 27 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

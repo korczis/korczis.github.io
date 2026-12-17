@@ -3,7 +3,7 @@
 title = "osint-case-ratcliffe-moscow-2026"
 description = "osint-case-ratcliffe-moscow-2026: projekt z kategorie Bezpečnost a OSINT, hlavní jazyk HTML, poslední commit 15. prosince 2026."
 template = "work.html"
-weight = 11
+weight = 12
 updated = "2026-12-15T19:31:47Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Prismatic site](@/work/prismatic-site.cs.md) (2026), [magic](@/work/magic.cs.md) (2017), [zlown](@/work/zlown.cs.md) (2016) a [peacemaker](@/work/peacemaker.cs.md) (2014).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Prismatic site](@/work/prismatic-site.cs.md) (2026), [Grand Finale](@/work/grand-finale.cs.md) (2026), [magic](@/work/magic.cs.md) (2017) a [zlown](@/work/zlown.cs.md) (2016).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [Gists search](@/work/gists-search.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 

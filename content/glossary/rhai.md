@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling."
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
-pages = ["projects/ai.md", "work/algoglyph.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md"]
-related = ["javascript", "mcp", "repository", "rust", "webassembly", "alpine-js", "apache-echarts", "commit"]
+pages = ["projects/ai.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md"]
+related = ["javascript", "repository", "rust", "webassembly", "html", "alpine-js", "apache-echarts", "commit"]
 og_title = "Rhai: glossary"
 og_image = "og/glossary-rhai.png"
 keywords = ["Rhai", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,11 +40,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Rhai is part of 4 of my public repositories, from 2026 to 2026.
+Rhai is part of 5 of my public repositories, from 2026 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (2) and [Science and visualisation](@/projects/science.md) (2).
+What it was for: [AI engineering](@/projects/ai.md) (2), [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
 4 of these projects run as live sites.
 

@@ -377,6 +377,25 @@ summary_cs = "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z t
 stack = ["Rust", "WebAssembly", "Rhai", "MCP"]
 featured = false
 
+# Its Pages site is not deployed yet: no `url` until production answers (scripts/deployed.mjs
+# judges every project with a url, and check-data refuses a url whose site does not answer).
+# Once it answers: url = "https://korczis.github.io/grand-finale/en/" (the English pages; the
+# Czech ones are at the root) and `verify` naming its production browser check.
+[[projects]]
+repo = "grand-finale"
+name = "Grand Finale"
+tagline = "Actions you authorize in advance, run after loss of contact, simulated end to end."
+summary = """A self-hostable, simulation-first safeguard for continuity, safety and digital \
+legacy. A person declares in advance when to check in, whom to ask, how to verify and what to \
+do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. \
+Loss of contact is a workflow condition, never a declaration of death, and every real effect is \
+inert: it is simulated, never executed."""
+category = "security"
+tagline_cs = "Akce schválené předem, spuštěné po ztrátě kontaktu, celé simulované."
+summary_cs = "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede."
+stack = ["Rust", "Rhai", "WebAssembly", "Zola"]
+featured = false
+
 [[projects]]
 repo = "prismatic-flipperzero"
 name = "Prismatic Pocket"

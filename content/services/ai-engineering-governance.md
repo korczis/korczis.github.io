@@ -14,7 +14,7 @@ icon = "code"
 og_title = "Governed AI-assisted software delivery"
 og_image = "og/service-ai-engineering-governance.png"
 schema = "service"
-terms = ["service", "rust", "mcp", "claude-api", "majordomus", "github-actions", "policy-as-code", "ai-agent", "audit-trail", "orchestration", "contestability", "javascript", "html", "flowbite-pro", "github-pages", "tailwind-css", "playwright", "alpine-js", "shell", "apache-echarts", "python"]
+terms = ["service", "rust", "mcp", "claude-api", "majordomus", "github-actions", "policy-as-code", "ai-agent", "audit-trail", "orchestration", "contestability", "javascript", "html", "flowbite-pro", "github-pages", "tailwind-css", "alpine-js", "playwright", "shell", "apache-echarts", "python"]
 keywords = ["Governed AI-assisted software delivery", "Policy as code", "LLM agents", "Audit trail", "Orchestration", "AI transformation", "Contestable decisions", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -34,7 +34,7 @@ It draws on these skills: [Policy as code](@/skills/policy-as-code.md), [LLM age
 
 It is built with [Rust](@/glossary/rust.md), [MCP](@/glossary/mcp.md), [Claude API](@/glossary/claude-api.md), [Majordomus](@/glossary/majordomus.md) and [GitHub Actions](@/glossary/github-actions.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Playwright](@/glossary/playwright.md), [Alpine.js](@/glossary/alpine-js.md) and [Shell](@/glossary/shell.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [Playwright](@/glossary/playwright.md) and [Shell](@/glossary/shell.md).
 
 21 public repositories show its skills (21 by their own words).
 

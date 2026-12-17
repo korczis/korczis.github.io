@@ -3,7 +3,7 @@
 title = "magic"
 description = "magic: archivní projekt z kategorie Bezpečnost a OSINT, hlavní jazyk Rust, 2017; poslední commit 8. července 2017."
 template = "work.html"
-weight = 98
+weight = 99
 updated = "2017-07-08T19:01:38Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/magic) a [GitLab](https://gitlab.com/korczis/magic).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [peacemaker](@/work/peacemaker.cs.md) (2014), [Prismatic site](@/work/prismatic-site.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [zlown](@/work/zlown.cs.md) (2016).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [peacemaker](@/work/peacemaker.cs.md) (2014), [Prismatic site](@/work/prismatic-site.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026) a [Grand Finale](@/work/grand-finale.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [rustler-test](@/work/rustler-test.cs.md), [rustler\_mix](@/work/rustler-mix.cs.md) a [streamflow](@/work/streamflow.cs.md).
 
