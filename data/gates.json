@@ -88,6 +88,23 @@
       ]
     },
     {
+      "id": "pre-push",
+      "name": "The pre-push hook judges a push of any branch and refuses it when a gate fails",
+      "rule": "project.new-code-tested",
+      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "readme",
       "name": "README sections generated from this manifest are current",
       "rule": null,

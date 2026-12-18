@@ -46,6 +46,7 @@ export const GATES = [
   { id: 'nda', name: 'No denylisted name in tracked files or commit messages (NDA)', run: ['node', 'scripts/check-nda.mjs'], ci: true },
   { id: 'cli', name: 'Every script answers --help and refuses an unknown flag', run: ['node', 'scripts/gates.mjs', 'cli'], ci: true },
   { id: 'gates', name: 'One gate list: workflows, scripts and hooks run this manifest', run: ['node', 'scripts/gates.mjs', 'check'], ci: true },
+  { id: 'pre-push', name: 'The pre-push hook judges a push of any branch and refuses it when a gate fails', run: ['node', '--test', 'scripts/check-pre-push.mjs'], ci: true, rule: 'project.new-code-tested' },
   { id: 'readme', name: 'README sections generated from this manifest are current', run: ['node', 'scripts/gates.mjs', 'readme', '--check'], ci: true },
   { id: 'readmes', name: 'Every directory is described in Markdown, its files by their own header comments', run: ['node', 'scripts/build-readmes.mjs', '--check'], ci: true, rule: 'project.directories-described' },
   { id: 'i18n-build', name: 'Translations are generated and complete', run: ['node', 'scripts/build-i18n.mjs', '--check'], ci: true, rule: 'project.i18n-everywhere' },
