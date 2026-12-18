@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-18T01:49:34.278Z",
+  "repo": "grand-finale",
+  "revision": "e62af6189d168d7c4ec49246b9875adfd750d2c2",
+  "home": {
+    "en": "https://korczis.github.io/grand-finale/en/",
+    "cs": "https://korczis.github.io/grand-finale/"
+  },
+  "cta": {
+    "en": "https://korczis.github.io/grand-finale/en/simulate/",
+    "cs": "https://korczis.github.io/grand-finale/simulace/"
+  },
+  "image": {
+    "en": "https://korczis.github.io/grand-finale/social/en/page-home.png",
+    "cs": "https://korczis.github.io/grand-finale/social/cs/page-home.png"
+  },
+  "facts": {
+    "connectors": {
+      "total": 60,
+      "by": {
+        "simulated": 26,
+        "proposed": 34
+      }
+    },
+    "scenarios": {
+      "total": 11
+    }
+  }
+}

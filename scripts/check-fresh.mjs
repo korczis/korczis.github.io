@@ -17,7 +17,7 @@ if (!(MAX_HOURS > 0)) {
   process.exit(2);
 }
 const findings = [];
-for (const file of ['data/github.json', 'data/index.json', 'data/recent.json']) {
+for (const file of ['data/github.json', 'data/index.json', 'data/recent.json', 'data/spotlight.json']) {
   const { generated_at: at } = JSON.parse(readFileSync(join(ROOT, file), 'utf8'));
   const hours = (Date.now() - Date.parse(at)) / 3600000;
   if (!(hours <= MAX_HOURS)) findings.push(`${file}: measured ${at}, ${hours.toFixed(1)} h ago (limit ${MAX_HOURS} h); the scheduled refresh (.github/workflows/refresh.yml) is not landing`);
@@ -26,4 +26,4 @@ if (findings.length) {
   for (const f of findings) console.error(`✗ ${f}`);
   process.exit(1);
 }
-console.log(`fresh: data/github.json, index.json and recent.json measured within ${MAX_HOURS} h, PASS`);
+console.log(`fresh: data/github.json, index.json, recent.json and spotlight.json measured within ${MAX_HOURS} h, PASS`);

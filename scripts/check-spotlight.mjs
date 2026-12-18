@@ -1,0 +1,118 @@
+#!/usr/bin/env node
+// Tests of the landing's spotlight measurement (scripts/spotlight.mjs) on recorded answers, no
+// network: the og:image, a JSON list counted by a field, sitemap pages under a prefix, the served
+// commit; a source that answers an error, a fact with no list or prefix, a JSON without the array,
+// and a snapshot with no image, no commit, a fact of 0 or a project the catalogue lacks are each
+// refused, and a refused measurement writes nothing.
+//
+// usage: node scripts/check-spotlight.mjs     run the tests (node:test), exit 1 on a failure
+// The gate (scripts/gates.mjs, spotlight) runs it under node --test with line coverage of
+// scripts/spotlight.mjs at 100 %: a line no test runs fails the gate.
+import assert from 'node:assert/strict';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import test from 'node:test';
+import { cliArgs } from './lib/cli.mjs';
+import { fetchText, main, measure, ogImage, validate } from './spotlight.mjs';
+
+if (!process.env.NODE_TEST_CONTEXT) cliArgs();
+
+const HOME = { en: 'https://x.test/p/en/', cs: 'https://x.test/p/' };
+const CTA = { en: 'https://x.test/p/en/sim/', cs: 'https://x.test/p/sim/' };
+const TOML = `repo = "p"
+revision = "https://x.test/p/revision.txt"
+[home]
+en = "${HOME.en}"
+cs = "${HOME.cs}"
+[cta]
+en = "${CTA.en}"
+cs = "${CTA.cs}"
+[[facts]]
+id = "connectors"
+source = "https://x.test/p/c.json"
+list = "connectors"
+by = "status"
+[[facts]]
+id = "scenarios"
+source = "https://x.test/p/sitemap.xml"
+prefix = "https://x.test/p/en/sim/"
+`;
+const SHA = 'a'.repeat(40);
+const page = (lang) => `<head><meta property="og:image" content="https://x.test/p/${lang}.png"></head>`;
+const ANSWERS = {
+  [HOME.en]: page('en'),
+  [HOME.cs]: page('cs'),
+  'https://x.test/p/c.json': JSON.stringify({ connectors: [{ status: 'simulated' }, { status: 'simulated' }, { status: 'proposed' }] }),
+  'https://x.test/p/sitemap.xml': '<urlset><url><loc>https://x.test/p/en/sim/</loc></url><url><loc> https://x.test/p/en/sim/a/ </loc></url><url><loc>https://x.test/p/en/other/</loc></url></urlset>',
+  'https://x.test/p/revision.txt': `${SHA}\n`,
+};
+
+function scratch({ projects = 'p' } = {}) {
+  const root = mkdtempSync(join(tmpdir(), 'spotlight-'));
+  mkdirSync(join(root, 'data'));
+  writeFileSync(join(root, 'data/spotlight.toml'), TOML);
+  writeFileSync(join(root, 'data/projects.toml'), `[[projects]]\nrepo = "${projects}"\n`);
+  return root;
+}
+const get = (answers) => async (url) => {
+  if (!(url in answers)) throw new Error(`${url} answered 404`);
+  return answers[url];
+};
+const NOW = new Date('2026-12-18T00:00:00Z');
+
+test('measures the image, the facts and the commit, and writes them; --check then passes', async () => {
+  const root = scratch();
+  assert.equal(await main([], { get: get(ANSWERS), now: NOW, root }), 0);
+  const data = JSON.parse(readFileSync(join(root, 'data/spotlight.json'), 'utf8'));
+  assert.deepEqual(data.facts, { connectors: { total: 3, by: { simulated: 2, proposed: 1 } }, scenarios: { total: 1 } });
+  assert.deepEqual(data.image, { en: 'https://x.test/p/en.png', cs: 'https://x.test/p/cs.png' });
+  assert.equal(data.revision, SHA);
+  assert.equal(data.generated_at, NOW.toISOString());
+  assert.equal(await main(['--check'], { root }), 0);
+  rmSync(root, { recursive: true });
+});
+
+test('a fact that measures nothing, a missing image or an unserved commit writes nothing', async () => {
+  for (const broken of [
+    { 'https://x.test/p/c.json': JSON.stringify({ connectors: [] }) },
+    { [HOME.cs]: '<head></head>' },
+    { 'https://x.test/p/revision.txt': 'not found' },
+  ]) {
+    const root = scratch();
+    assert.equal(await main([], { get: get({ ...ANSWERS, ...broken }), now: NOW, root }), 1);
+    assert.equal(existsSync(join(root, 'data/spotlight.json')), false);
+    rmSync(root, { recursive: true });
+  }
+});
+
+test('--check refuses a snapshot of another project, an unknown project, or edited pages', async () => {
+  const root = scratch();
+  await main([], { get: get(ANSWERS), now: NOW, root });
+  const file = join(root, 'data/spotlight.json');
+  const good = JSON.parse(readFileSync(file, 'utf8'));
+  writeFileSync(file, JSON.stringify({ ...good, repo: 'q', generated_at: 'never', cta: { ...good.cta, cs: 'x' } }));
+  assert.equal(await main(['--check'], { root }), 1);
+  const conf = { repo: 'p', home: HOME, cta: CTA, facts: [] };
+  assert.deepEqual(validate(conf, good, [{ repo: 'other' }]), ['p is not a project in data/projects.toml']);
+  assert.match(validate(conf, { ...good, image: undefined, home: undefined }, [{ repo: 'p' }]).join('\n'), /no Open Graph image for en/);
+  rmSync(root, { recursive: true });
+});
+
+test('a source must answer, a fact needs list or prefix, a JSON list must be an array', async () => {
+  await assert.rejects(main([], { get: get({}), now: NOW, root: scratch() }), /answered 404/);
+  assert.throws(() => measure({ id: 'x', source: 's' }, ''), /either list \(JSON\) or prefix/);
+  assert.throws(() => measure({ id: 'x', source: 's', list: 'items' }, '{}'), /has no array "items"/);
+  assert.equal(ogImage('<p>no meta</p>'), null);
+});
+
+test('fetchText returns the body of a 200 and refuses any other status', async () => {
+  const real = globalThis.fetch;
+  globalThis.fetch = async (url) => ({ ok: url.endsWith('/ok'), status: url.endsWith('/ok') ? 200 : 503, text: async () => 'body' });
+  try {
+    assert.equal(await fetchText('https://x.test/ok'), 'body');
+    await assert.rejects(fetchText('https://x.test/down'), /answered 503/);
+  } finally {
+    globalThis.fetch = real;
+  }
+});
