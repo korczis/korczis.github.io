@@ -1297,18 +1297,6 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 3.9,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-18",
-          "skill": "audit-trail"
-        },
-        {
           "name": "gooddata_connectors_metadata",
           "title": "gooddata_connectors_metadata",
           "score": 3.9,
@@ -1319,6 +1307,18 @@
           "site": null,
           "pushed": "2015-01-22",
           "skill": "media-forensics"
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 3.8,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-18",
+          "skill": "audit-trail"
         },
         {
           "name": "gooddata-fs",
@@ -2033,7 +2033,7 @@
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 3.9,
+          "score": 3.8,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
@@ -2636,7 +2636,7 @@
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 3.9,
+          "score": 3.8,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
@@ -3091,7 +3091,7 @@
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 3.9,
+          "score": 3.8,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
@@ -3519,7 +3519,7 @@
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 6,
+          "n": 12,
           "declared": true
         },
         {
@@ -3575,9 +3575,21 @@
           "skill": "policy-as-code"
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 3.8,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-18",
+          "skill": "policy-as-code"
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 3.9,
+          "score": 3.8,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
@@ -3812,12 +3824,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 32
+          "n": 33
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 30
+          "n": 31
         },
         {
           "id": "flowbite-pro",
@@ -3855,29 +3867,24 @@
           "n": 18
         },
         {
+          "id": "python",
+          "name": "Python",
+          "n": 17
+        },
+        {
           "id": "axe-core",
           "name": "axe-core",
           "n": 16
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 16
-        },
-        {
           "id": "zola",
           "name": "Zola",
-          "n": 11
+          "n": 12
         },
         {
           "id": "openapi",
           "name": "OpenAPI",
           "n": 10
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 8
         },
         {
           "id": "nodejs",
@@ -3888,6 +3895,11 @@
           "id": "typescript",
           "name": "TypeScript",
           "n": 4
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 3
         }
       ],
       "related": [
@@ -4051,18 +4063,6 @@
           "skill": "data-integration"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-18",
-          "skill": "interactive-visualisation"
-        },
-        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "score": 3,
@@ -4144,6 +4144,18 @@
           "category": "data",
           "site": null,
           "pushed": "2016-12-19",
+          "skill": "interactive-visualisation"
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-18",
           "skill": "interactive-visualisation"
         },
         {
@@ -6089,7 +6101,7 @@
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 3.9,
+          "score": 3.8,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
@@ -7710,7 +7722,7 @@
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 3.9,
+          "score": 3.8,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
@@ -7888,6 +7900,17 @@
           "pushed": "2026-12-14"
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 3.8,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-18"
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "score": 3.6,
@@ -7990,23 +8013,23 @@
       "engagements": [],
       "technologies": [
         {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 14
+        },
+        {
           "id": "github-pages",
           "name": "GitHub Pages",
           "n": 13
         },
         {
-          "id": "javascript",
-          "name": "JavaScript",
+          "id": "html",
+          "name": "HTML",
           "n": 13
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 12
-        },
-        {
-          "id": "html",
-          "name": "HTML",
           "n": 12
         },
         {
@@ -8047,7 +8070,17 @@
         {
           "id": "zola",
           "name": "Zola",
+          "n": 8
+        },
+        {
+          "id": "python",
+          "name": "Python",
           "n": 7
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 6
         },
         {
           "id": "mcp",
@@ -8058,16 +8091,6 @@
           "id": "openapi",
           "name": "OpenAPI",
           "n": 6
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 6
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 5
         }
       ]
     },
@@ -8078,17 +8101,6 @@
         "interactive-data-products"
       ],
       "repos": [
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-18"
-        },
         {
           "name": "algoglyph",
           "title": "algoglyph",
@@ -8121,6 +8133,17 @@
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
           "pushed": "2026-12-15"
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-18"
         }
       ],
       "engagements": [],

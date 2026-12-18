@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-18T14:12:03Z",
+ "generated_at": "2026-12-18T19:23:40Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,7 +18,7 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 4,
+ "asked": 3,
  "repos": [
   {
    "name": "grand-finale",
@@ -27,177 +27,177 @@
    "category": "security",
    "language": "Rust",
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-18T13:59:05Z",
-   "last_commit": "2026-12-18T12:57:15Z",
-   "last_message": "Merge pull request #115 from korczis/feature/ride-in-the-cli",
+   "pushed_at": "2026-12-18T19:17:14Z",
+   "last_commit": "2026-12-18T19:17:14Z",
+   "last_message": "Merge pull request #123 from korczis/feature/rule-decision-explorer",
    "commits": [
     {
-     "at": "2026-12-18T12:57:15Z",
-     "message": "Merge pull request #115 from korczis/feature/ride-in-the-cli",
-     "url": "https://github.com/korczis/grand-finale/commit/26a9529cb1c5de6add45869f4fe0fcc9e03b8ed5"
+     "at": "2026-12-18T19:17:14Z",
+     "message": "Merge pull request #123 from korczis/feature/rule-decision-explorer",
+     "url": "https://github.com/korczis/grand-finale/commit/81ed578e8df46516c01d52dcfbc3bd5f62a99211"
     },
     {
-     "at": "2026-12-18T12:57:09Z",
-     "message": "Merge pull request #114 from korczis/feature/findings-say-the-repair",
-     "url": "https://github.com/korczis/grand-finale/commit/bdda6d9c9448709bc79672f181a49b8ca78dbe5b"
+     "at": "2026-12-18T18:32:14Z",
+     "message": "Merge pull request #125 from korczis/integrate/third-train",
+     "url": "https://github.com/korczis/grand-finale/commit/a6a5814e603cd6d4640a952fce1fe5c249460a71"
     },
     {
-     "at": "2026-12-18T12:56:57Z",
-     "message": "Merge pull request #102 from korczis/feature/one-plan-guide",
-     "url": "https://github.com/korczis/grand-finale/commit/ffa566a457998e4b33ab021b31a3a8b93cccf3a0"
+     "at": "2026-12-18T18:17:14Z",
+     "message": "merge: the third train into the rule pages, regenerated once",
+     "url": "https://github.com/korczis/grand-finale/commit/8e0623ec45de1ff81d707dc71a5572ba1590ab55"
     },
     {
-     "at": "2026-12-18T12:56:51Z",
-     "message": "Merge pull request #101 from korczis/feature/first-person",
-     "url": "https://github.com/korczis/grand-finale/commit/5c8f41c31388cb937f696e19de06088566cde435"
+     "at": "2026-12-18T17:34:04Z",
+     "message": "Merge pull request #119 from korczis/fix/deploy-needs-every-gate",
+     "url": "https://github.com/korczis/grand-finale/commit/78f724e60bd138fcfaad69343ed97d0a56b8492f"
     },
     {
-     "at": "2026-12-18T12:56:39Z",
-     "message": "Merge pull request #100 from korczis/feature/plan-in-words",
-     "url": "https://github.com/korczis/grand-finale/commit/a808ee5a0899487d508b260d9d8a62b56c235d2e"
+     "at": "2026-12-18T17:05:22Z",
+     "message": "feat(site): the schema of a page's data is one link away (I0079)",
+     "url": "https://github.com/korczis/grand-finale/commit/b7c6e0098b4202e62ba5c8e2487e005c0d2ebbe6"
     },
     {
-     "at": "2026-12-18T12:08:25Z",
-     "message": "Merge pull request #111 from korczis/fix/live-check-asks-again",
-     "url": "https://github.com/korczis/grand-finale/commit/131262c9b307e2ec6aff3a3bae9f498917a886ee"
+     "at": "2026-12-18T16:56:37Z",
+     "message": "fix(site): a proposed rule's page is rendered by a test, and no longer breaks the build (I0173)",
+     "url": "https://github.com/korczis/grand-finale/commit/e7410dde85bb0cfc4a40bcad463bd69b9657001e"
     },
     {
-     "at": "2026-12-18T11:58:37Z",
-     "message": "Merge the findings with the navigation by task into the ride in the CLI (I0119)",
-     "url": "https://github.com/korczis/grand-finale/commit/8085b0f76be5d44bb54252886a9ecdd683d10625"
+     "at": "2026-12-18T16:56:14Z",
+     "message": "Merge chore/record-delivered-issues into the third train",
+     "url": "https://github.com/korczis/grand-finale/commit/711ef90a08c8f6d4d49d77996063263900547c87"
     },
     {
-     "at": "2026-12-18T11:57:26Z",
-     "message": "Merge the guide with the navigation by task into the findings (I0211)",
-     "url": "https://github.com/korczis/grand-finale/commit/24f8b4b7df13b1ec833061497f9a6c497cb46774"
+     "at": "2026-12-18T16:55:23Z",
+     "message": "Merge feature/audience-opens-its-view into the third train",
+     "url": "https://github.com/korczis/grand-finale/commit/ce19633c17fefd080d0c41f254f15db012b7f16c"
     },
     {
-     "at": "2026-12-18T11:55:52Z",
-     "message": "Merge the first person's story with the navigation by task into the guide (I0203)",
-     "url": "https://github.com/korczis/grand-finale/commit/b8be8b173058e1c5531a35493ed09bf6ad642e7f"
+     "at": "2026-12-18T16:54:15Z",
+     "message": "Merge fix/early-stand-down-recorded into the third train",
+     "url": "https://github.com/korczis/grand-finale/commit/688baea15269499aeac025d71f79d045fb9a89db"
     },
     {
-     "at": "2026-12-18T11:53:35Z",
-     "message": "Merge the plan in words with the navigation by task into the first person's story (I0201)",
-     "url": "https://github.com/korczis/grand-finale/commit/4f1e8122866f5c362a0722d29f820dd9729fe780"
+     "at": "2026-12-18T16:53:40Z",
+     "message": "Merge fix/links-fit-a-finger into the third train",
+     "url": "https://github.com/korczis/grand-finale/commit/090aca3d30096850bf520226d0f617300b7c7f09"
     },
     {
-     "at": "2026-12-18T11:51:15Z",
-     "message": "Merge the trunk with the navigation by task (#107) into the plan in words (I0200)",
-     "url": "https://github.com/korczis/grand-finale/commit/97281d2cf84b9e7fc63f4bfd4239c1e463db0911"
+     "at": "2026-12-18T16:53:00Z",
+     "message": "Merge feature/connector-page-contract into the third train",
+     "url": "https://github.com/korczis/grand-finale/commit/e4ceef5f6e7f0e3bde34c2d52d99740fc5b8a430"
     },
     {
-     "at": "2026-12-18T11:48:51Z",
-     "message": "Merge pull request #107 from korczis/feature/navigation-redesign",
-     "url": "https://github.com/korczis/grand-finale/commit/eb44d01abeb5181f33ab6736186bc483b7a0e04c"
+     "at": "2026-12-18T16:50:00Z",
+     "message": "chore(plan): record I0057, I0081 and I0204 done, and repair three dependency lines",
+     "url": "https://github.com/korczis/grand-finale/commit/180acdc4b44416c01de3265846257d1058c0b87c"
     },
     {
-     "at": "2026-12-18T11:43:58Z",
-     "message": "fix(e2e): the live check opens a page again after a 5xx of the host (I0212)",
-     "url": "https://github.com/korczis/grand-finale/commit/1f95fa43fe8c2286402212c0b8c1a2b318d1ce8e"
+     "at": "2026-12-18T16:38:01Z",
+     "message": "Merge main with #117 and #118 into the early stand-down, its pages regenerated",
+     "url": "https://github.com/korczis/grand-finale/commit/fd3f3478f5bba43d859974220640a631f6c5bacf"
     },
     {
-     "at": "2026-12-18T11:22:57Z",
-     "message": "fix(e2e): the live link check asks the host again after a 5xx (I0212)",
-     "url": "https://github.com/korczis/grand-finale/commit/918b1cf8a1af26f97464b6b1aa66e3e07c0c57bd"
+     "at": "2026-12-18T16:36:06Z",
+     "message": "test(engine): a stand-down read in another cycle's hold is told once (I0202)",
+     "url": "https://github.com/korczis/grand-finale/commit/a2371878fc9b93ebcb4a6912f496bc52c1c29d30"
     },
     {
-     "at": "2026-12-18T11:11:42Z",
-     "message": "Merge the findings with the trunk of #108 into the ride in the command line",
-     "url": "https://github.com/korczis/grand-finale/commit/ed5bd78588fd7e1b56d3f24da4f744647e98c3a5"
+     "at": "2026-12-18T16:34:40Z",
+     "message": "fix(site): a page is for an audience only when there is a reason, and the link names the run (I0044)",
+     "url": "https://github.com/korczis/grand-finale/commit/2bd15c365c4a6253f5fc4c49c37bc771aa0e8d37"
     },
     {
-     "at": "2026-12-18T11:10:24Z",
-     "message": "Merge the guide with the trunk of #108 into the findings (I0211)",
-     "url": "https://github.com/korczis/grand-finale/commit/9c9630b01c542a9d9805885d5a2f5836fef192cd"
+     "at": "2026-12-18T16:32:13Z",
+     "message": "Merge main with #118 into the deploy gates, so that CI tests the tree that lands",
+     "url": "https://github.com/korczis/grand-finale/commit/618ed77f5fd1e576e45c78aa42ff888a487b1465"
     },
     {
-     "at": "2026-12-18T11:09:50Z",
-     "message": "merge: the trunk with the health safety repair (#108) and the production check's engine (#109) (I0198)",
-     "url": "https://github.com/korczis/grand-finale/commit/a05825543300fb336c532a06ccf8f8c3c7a7c4c5"
+     "at": "2026-12-18T16:31:42Z",
+     "message": "Merge pull request #118 from korczis/fix/claims-say-what-runs",
+     "url": "https://github.com/korczis/grand-finale/commit/effa021ae1b816505231d66d4f2dd09f0d2a92cc"
     },
     {
-     "at": "2026-12-18T11:08:41Z",
-     "message": "Merge the first person's story with the trunk of #108 into the guide (I0203)",
-     "url": "https://github.com/korczis/grand-finale/commit/95a5cdc20c6172b54a0958002d3311ce19d89687"
+     "at": "2026-12-18T16:24:07Z",
+     "message": "fix(site): the translated label of the view link belongs to the generated config (I0044)",
+     "url": "https://github.com/korczis/grand-finale/commit/bb3e16b5403d18e8cdfb67ec94a767442b5f6f1a"
     },
     {
-     "at": "2026-12-18T11:07:09Z",
-     "message": "Merge the plan in words with the trunk of #108 into the first person's story (I0201)",
-     "url": "https://github.com/korczis/grand-finale/commit/b3c4d187ba7ff0a345c4c10f9554aeaa8115720e"
+     "at": "2026-12-18T16:23:08Z",
+     "message": "feat(site): each audience opens its scenario in the view it starts with (I0044)",
+     "url": "https://github.com/korczis/grand-finale/commit/4a2852aeed49aaa660bd126a70599e7c85c7eea9"
     },
     {
-     "at": "2026-12-18T11:06:42Z",
-     "message": "fix(site): every page's own diagram is shown whole (I0198)",
-     "url": "https://github.com/korczis/grand-finale/commit/389830d7121781a01f09506e00dbfaab13a66e01"
+     "at": "2026-12-18T16:10:32Z",
+     "message": "chore(plan): record 8 more issues done, with what a look at production showed",
+     "url": "https://github.com/korczis/grand-finale/commit/128ec4a8fafdf25c2dd840d3a5d72a20556a6721"
     },
     {
-     "at": "2026-12-18T11:05:42Z",
-     "message": "feat(editor): the plan says how long it waits for the channels' reports (I0200)",
-     "url": "https://github.com/korczis/grand-finale/commit/d3eaa4f6d95653726d4045c12f2a59ca4e6853d2"
+     "at": "2026-12-18T16:08:08Z",
+     "message": "fix(engine): a stand-down for a cycle that is not running is named in the trace (I0202)",
+     "url": "https://github.com/korczis/grand-finale/commit/b305031ec692d38ccd33260cb00b162e27e46507"
     },
     {
-     "at": "2026-12-18T11:03:32Z",
-     "message": "Merge pull request #108 from korczis/fix/health-cannot-vouch-for-the-future",
-     "url": "https://github.com/korczis/grand-finale/commit/a4f82c07b5466f494a5fa3701ef3d01a7f5cde3e"
+     "at": "2026-12-18T15:56:29Z",
+     "message": "chore(plan): record 26 delivered issues done, each with the tests that passed on production",
+     "url": "https://github.com/korczis/grand-finale/commit/3341ca7dc3922ae7452fc4ce24d5b6bd24eb44cd"
     },
     {
-     "at": "2026-12-18T10:56:51Z",
-     "message": "fix(site): the plan walked with the reader's own keys is drawn whole (I0198)",
-     "url": "https://github.com/korczis/grand-finale/commit/e46b69e03b623a0a0f26c13d4e6eec37f1578200"
+     "at": "2026-12-18T15:53:09Z",
+     "message": "fix(site): the links inside an open detail fit a finger too, and no link in a sentence is boxed (I0027)",
+     "url": "https://github.com/korczis/grand-finale/commit/3d7442ef9ab28fcd37ba358033e0079aa4a1128d"
     },
     {
-     "at": "2026-12-18T10:52:16Z",
-     "message": "Merge pull request #109 from korczis/fix/verify-builds-the-engine",
-     "url": "https://github.com/korczis/grand-finale/commit/2c49fbcf1b24ef5ae77d159d706d8dcce9b7b4e0"
+     "at": "2026-12-18T15:40:03Z",
+     "message": "Merge main with the release train (#117, #122) into the delivery records",
+     "url": "https://github.com/korczis/grand-finale/commit/aa3b527b51d9e07780ed84323bb528493151a349"
     },
     {
-     "at": "2026-12-18T10:39:49Z",
-     "message": "chore(plan): the findings record takes a free number, I0211",
-     "url": "https://github.com/korczis/grand-finale/commit/f7a3f6dafe18a1e4fe3ce54cf59fee7e132ecb5a"
+     "at": "2026-12-18T15:39:25Z",
+     "message": "Merge pull request #117 from korczis/integrate/second-train",
+     "url": "https://github.com/korczis/grand-finale/commit/eaf7d868a67b81c630e2e637d6f26e7e4cfa0817"
     },
     {
-     "at": "2026-12-18T10:38:49Z",
-     "message": "Merge the trunk with the own-keys page (#104) into the plan in words (I0200)",
-     "url": "https://github.com/korczis/grand-finale/commit/57ef662dfe0d52c5252f1cc259fa55131ae81992"
+     "at": "2026-12-18T15:38:14Z",
+     "message": "fix(site): a rule names the proof that fails without it, and times its event truly (I0173)",
+     "url": "https://github.com/korczis/grand-finale/commit/2ef2bf17f42804355545b5087b892dae38d5035d"
     },
     {
-     "at": "2026-12-18T10:38:20Z",
-     "message": "merge: the walk with the reader's own keys (#104) into the navigation (I0198)",
-     "url": "https://github.com/korczis/grand-finale/commit/292a230bc872bf46e93a76af2bb19af8df3551ec"
+     "at": "2026-12-18T15:22:38Z",
+     "message": "test(site): a story too short is refused, and the family plan never hands over the letter (I0147, I0150)",
+     "url": "https://github.com/korczis/grand-finale/commit/918df8185d56cca2f51b95db7a5c3822079a7cc7"
     },
     {
-     "at": "2026-12-18T10:34:41Z",
-     "message": "Merge pull request #104 from korczis/feature/shadow-mode-path",
-     "url": "https://github.com/korczis/grand-finale/commit/5b39cbf741221c809000ae98fa16ccd3bedaf093"
+     "at": "2026-12-18T15:20:32Z",
+     "message": "test(site): a connector outside an audience's groups is refused, and a probe states its own limits (I0174, I0149)",
+     "url": "https://github.com/korczis/grand-finale/commit/376336becd1be893c04159249b1910e8bdc571d4"
     },
     {
-     "at": "2026-12-18T10:34:29Z",
-     "message": "merge: connections drawn in the editor's graph (#103) into the navigation (I0198)",
-     "url": "https://github.com/korczis/grand-finale/commit/748e9d0dcc34e2e9946b814b578e19f442be38f4"
+     "at": "2026-12-18T15:03:30Z",
+     "message": "Merge pull request #122 from korczis/fix/live-check-reads-once",
+     "url": "https://github.com/korczis/grand-finale/commit/723764658e4983466e5c16a0654f8feda96e9f14"
     },
     {
-     "at": "2026-12-18T10:30:48Z",
-     "message": "docs(knowledge): the older trace fault is recorded as I0210 (I0204)",
-     "url": "https://github.com/korczis/grand-finale/commit/72240c8aee378e284ab70e19d95c24c80ae4322e"
+     "at": "2026-12-18T14:59:55Z",
+     "message": "fix(site): every link, button and field fits a finger on a phone (I0027)",
+     "url": "https://github.com/korczis/grand-finale/commit/1b07508d9799cf7d63d81350b012ca4b76de7460"
     }
    ],
    "languages": [
     {
      "name": "Rust",
-     "share": 53.5
+     "share": 52.9
     },
     {
      "name": "JavaScript",
-     "share": 26.6
+     "share": 27.1
     },
     {
      "name": "HTML",
-     "share": 10.9
+     "share": 10.4
     },
     {
      "name": "Lean",
-     "share": 6.4
+     "share": 7
     },
     {
      "name": "Python",
@@ -205,7 +205,7 @@
     },
     {
      "name": "Shell",
-     "share": 0.8
+     "share": 0.7
     }
    ],
    "readme": "Your decisions. Even when you can't make them. Some things are too important to leave unfinished.",
@@ -232,10 +232,15 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-18T12:14:53Z",
-   "last_commit": "2026-12-18T12:01:44Z",
-   "last_message": "Merge pull request #105 from korczis/feature/phone-reading-size",
+   "pushed_at": "2026-12-18T14:16:39Z",
+   "last_commit": "2026-12-18T14:14:22Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-12-18T14:14:22Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/09c206e907f619012fc7b13d2dfd3e7a50830fb7"
+    },
     {
      "at": "2026-12-18T12:01:44Z",
      "message": "Merge pull request #105 from korczis/feature/phone-reading-size",
@@ -380,11 +385,6 @@
      "at": "2026-12-18T10:33:31Z",
      "message": "fix(audit): a refused request to another origin is not the site's error",
      "url": "https://github.com/korczis/korczis.github.io/commit/c2d5d3cecbeea701201b9dfc4da5dfc0b815ca18"
-    },
-    {
-     "at": "2026-12-18T10:25:11Z",
-     "message": "test(audit): the noise tests take the shared command line",
-     "url": "https://github.com/korczis/korczis.github.io/commit/e0f1d48d408bae541c209b67c39de908f76bf0a1"
     }
    ],
    "languages": [
@@ -635,7 +635,7 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-18T13:53:34Z",
+   "pushed_at": "2026-12-18T18:54:47Z",
    "last_commit": "2026-12-18T00:52:44Z",
    "last_message": "Merge pull request #3596 from korczis/release/bump-v1.5.1",
    "commits": [

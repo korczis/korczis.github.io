@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-18T14:06:17Z",
-  "index": "2026-12-18T14:12:03Z"
+  "snapshot": "2026-12-18T19:17:51Z",
+  "index": "2026-12-18T19:23:40Z"
  },
  "pages": [
   {
@@ -21030,8 +21030,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/grand-finale/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-18T13:59:05Z",
-   "last_commit": "2026-12-18T12:57:15Z",
+   "active": "2026-12-18T19:17:14Z",
+   "last_commit": "2026-12-18T19:17:14Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21051,7 +21051,7 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-18T13:53:34Z",
+   "active": "2026-12-18T18:54:47Z",
    "last_commit": "2026-12-18T00:52:44Z",
    "period": 12,
    "archive": false,
@@ -21072,8 +21072,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-18T12:14:53Z",
-   "last_commit": "2026-12-18T12:01:44Z",
+   "active": "2026-12-18T14:16:39Z",
+   "last_commit": "2026-12-18T14:14:22Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -25474,8 +25474,8 @@
    },
    "path": "Cargo.toml",
    "line": 19,
-   "commit": "26a9529cb1c5de6add45869f4fe0fcc9e03b8ed5",
-   "proof": "https://github.com/korczis/grand-finale/blob/26a9529cb1c5de6add45869f4fe0fcc9e03b8ed5/Cargo.toml#L19"
+   "commit": "81ed578e8df46516c01d52dcfbc3bd5f62a99211",
+   "proof": "https://github.com/korczis/grand-finale/blob/81ed578e8df46516c01d52dcfbc3bd5f62a99211/Cargo.toml#L19"
   },
   {
    "id": "sig-service-algoglyph",

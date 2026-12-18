@@ -1,22 +1,22 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-18T14:12:20.201Z",
+  "measured_at": "2026-12-18T19:24:01.583Z",
   "max_gaps": 1,
   "totals": {
     "live": 19,
     "deploy": {
-      "current": 19,
-      "deploying": 0,
+      "current": 18,
+      "deploying": 1,
       "stale": 0,
       "hand": 0,
       "none": 0,
       "unknown": 0
     },
     "verify": {
-      "verified": 16,
+      "verified": 17,
       "verifying": 0,
       "gap": 1,
-      "failed": 2,
+      "failed": 1,
       "unrun": 0,
       "undeclared": 0
     }
@@ -322,19 +322,19 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "26a9529cb1c5de6add45869f4fe0fcc9e03b8ed5",
-      "served": "26a9529cb1c5de6add45869f4fe0fcc9e03b8ed5",
+      "head": "81ed578e8df46516c01d52dcfbc3bd5f62a99211",
+      "served": "a6a5814e603cd6d4640a952fce1fe5c249460a71",
       "deploy": {
-        "state": "current",
-        "detail": "production 26a9529c, trunk main 26a9529c",
+        "state": "deploying",
+        "detail": "production a6a5814e, trunk main 81ed578e: 9 commit(s) ahead, undeployed since 2026-12-18T19:17:14Z (0 h)",
         "failing": false
       },
       "verify": {
-        "state": "failed",
-        "detail": "verify (1 job, run 50299941549) on the served 26a9529c: verify failure",
+        "state": "verified",
+        "detail": "verify (1 job, run 50361509990) on the served a6a5814e",
         "job": "verify",
-        "run": "https://github.com/korczis/grand-finale/actions/runs/50299941549",
-        "failing": true
+        "run": "https://github.com/korczis/grand-finale/actions/runs/50361509990",
+        "failing": false
       }
     },
     {
