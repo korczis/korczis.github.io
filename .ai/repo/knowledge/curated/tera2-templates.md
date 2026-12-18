@@ -28,6 +28,7 @@ Zola 0.23.4 ships Tera 2 (the owner's zola fork pins `tera = "2.0.0"`), and Tera
   in `templates/components.html`, called as `{{ <name arg="text" other={expr} /> }}`. Components are
   global, but they do not see the page context: no `config` inside one (use `get_url`).
 - Arrays index as `x[1]`; `x.1` is a parse error.
+- `trim_end(pat=".")` drops a final character; with another argument name it runs and trims nothing.
 - Not available: `trim_start_matches`, `trim_end_matches`, `filter`, `concat`, `slice`. Count
   with `set_global` in a loop instead of building arrays; take "everything after the first piece"
   of a `split` with a loop over it and `loop.first` (partials/post-body.html does).

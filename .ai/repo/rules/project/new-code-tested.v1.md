@@ -51,8 +51,11 @@ into a reading.
   owner's machine or a person at a terminal can run; anything else gets a test (an offline
   fixture reaches most network code through its pure parts).
 - `npm run verify` makes a coverage directory, runs the gates under `NODE_V8_COVERAGE`, the audit
-  with `--coverage`, then the judgement. `--fast` (the pre-push hook) judges `scripts/` and names
-  every `static/js` file and audit script it leaves to the full run. CI's validate job runs the gates and the audit
+  with `--coverage`, then the judgement. `--fast` judges `scripts/` and names every `static/js`
+  file and audit script it leaves to the full run. The pre-push hook runs it for a push of any
+  branch, not only of master (gate `pre-push`), with `--ci` for a branch: only the gates CI runs, none
+  that reads the owner's machine. Before that, on 2026-12-18 two pull requests waited for CI only
+  to be refused for a stale `data/gates.json` and for two untested lines. CI's validate job runs the gates and the audit
   with `COVERAGE_DIR`, then `node scripts/coverage.mjs` as its own step.
 - A failure branch of a gate is run by proving the gate against the input it must refuse, never by
   an exemption: `node scripts/check-refusals.mjs` (gate `refusals`) puts one defect into a linked

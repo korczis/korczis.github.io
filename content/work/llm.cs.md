@@ -3,7 +3,7 @@
 title = "llm"
 description = "llm: projekt z kategorie Inženýrství AI, hlavní jazyk Elixir, poslední commit 21. srpna 2026."
 template = "work.html"
-weight = 28
+weight = 27
 updated = "2026-08-21T13:01:31Z"
 
 [taxonomies]
@@ -18,7 +18,7 @@ og_image = "og/cs-work-llm.png"
 schema = "project"
 keywords = ["llm", "Inženýrství AI", "Elixir", "AI", "chatgpt", "claude", "claude-code", "gemini", "2026", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "ecto", "postgresql", "jason", "streamdata", "gitlab-ci", "ai-agent", "repository", "commit", "open-source"]
-related_work = ["cognitive-reasoning", "gists-search", "prismatic-majordomus"]
+related_work = ["cognitive-reasoning", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -48,8 +48,8 @@ Zdrojový kód: [GitLab](https://gitlab.com/korczis/llm).
 
 Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026), [SIG](@/work/sig.cs.md) (2026), [Majordomus](@/work/prismatic-majordomus.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Gists search](@/work/gists-search.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Majordomus](@/work/prismatic-majordomus.cs.md).
 
-Za související ho označují dossiery projektů [cognitive-reasoning](@/work/cognitive-reasoning.cs.md) a [Gists search](@/work/gists-search.cs.md).
+Za související ho označují dossiery projektů [cognitive-reasoning](@/work/cognitive-reasoning.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 16 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -7,6 +7,16 @@
 {%- if page is defined -%}{%- set fm = page -%}{%- elif section is defined -%}{%- set fm = section -%}{%- endif -%}
 {%- if fm and fm.extra.seo_title is defined -%}{%- set t = fm.extra.seo_title -%}
 {%- elif fm and fm.title -%}{%- set t = fm.title ~ " · " ~ config.title -%}
+  {#- A bare name ("Services") tells a searcher nothing: when the sharing title opens with it and says
+      more, that is the search title too, with the site's name while both fit (searchTitle() in
+      scripts/lib/derive.mjs is the same rule; scripts/check-seo.mjs compares the two). -#}
+  {%- if fm.extra.og_title is defined and fm.extra.og_title is starting_with(pat=fm.title) -%}
+    {%- set_global said = fm.extra.og_title | trim_end(pat=".") -%}
+    {%- if said != fm.title -%}
+      {%- set_global named = said ~ " · " ~ config.title -%}
+      {%- if named | length <= 65 -%}{%- set_global t = named -%}{%- elif said | length <= 65 -%}{%- set_global t = said -%}{%- endif -%}
+    {%- endif -%}
+  {%- endif -%}
 {%- elif term is defined -%}{%- set t = trans(key="tagged", lang=lang) | replace(from="{tag}", to=term.name) ~ " · " ~ config.title -%}
 {%- elif terms is defined -%}{%- set t = trans(key="tags", lang=lang) ~ " · " ~ config.title -%}
 {%- else -%}{%- set t = trans(key="page_not_found", lang=lang) ~ " · " ~ config.title -%}{%- endif -%}

@@ -16,7 +16,7 @@ kind = "technology"
 definition = "An accessibility testing engine that checks rendered pages against WCAG rules; this site's browser audit runs it."
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
-pages = ["services/attack-surface.md", "services/compliance-screening.md", "services/digital-investigation.md", "skills/compliance-mapping.md", "skills/narrative-analysis.md", "skills/registry-intelligence.md", "skills/web-automation.md", "work/algoglyph.md", "work/crisis-map.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
+pages = ["services/attack-surface.md", "services/compliance-screening.md", "skills/compliance-mapping.md", "skills/narrative-analysis.md", "skills/registry-intelligence.md", "skills/web-automation.md", "work/algoglyph.md", "work/crisis-map.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
 related = ["html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "playwright", "css"]
 og_title = "axe-core: glossary"
 og_image = "og/glossary-axe-core.png"

@@ -16,6 +16,9 @@ cs = "Případové studie"
 [cases_lead]
 en = "Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred."
 cs = "Anonymizovaná práce pro klienty pod dohodami o mlčenlivosti: obor, moje role, změřený rozsah a co bylo dodáno; u čísel, zda jsou změřená, nebo odvozená."
+[cases_seo_title]
+en = "Case studies: due diligence, AI and data"
+cs = "Případové studie: due diligence, AI a data"
 [cases_og]
 en = "Case studies: anonymised client work in due diligence, AI and data"
 cs = "Případové studie: anonymizovaná práce pro klienty v due diligence, AI a datech"

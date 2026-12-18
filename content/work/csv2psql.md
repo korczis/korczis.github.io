@@ -3,21 +3,21 @@
 title = "csv2psql"
 description = "CSV into SQL statements for PostgreSQL. Active in the last 12 months; tools."
 template = "work.html"
-weight = 25
-updated = "2026-12-13T22:07:03Z"
+weight = 5
+updated = "2026-12-18T00:13:12Z"
 
 [taxonomies]
-tags = ["Tools", "Ruby", "CSS", "JavaScript"]
+tags = ["Tools", "JavaScript", "Ruby", "HTML"]
 
 [extra]
 repo = "csv2psql"
-seo_title = "csv2psql: Tools in Ruby, 2014–2026 · Tomas Korcak"
+seo_title = "csv2psql: Tools in JavaScript, 2014–2026 · Tomas Korcak"
 og_title = "csv2psql: CSV into SQL statements for PostgreSQL"
-og_description = "CSV into SQL statements for PostgreSQL. Live site. csv2psql: Tools in Ruby, CSS and JavaScript, 2014–2026, active in the last 12 months. Source on GitHub and GitLab."
+og_description = "CSV into SQL statements for PostgreSQL. Live site. csv2psql: Tools in JavaScript, Ruby and HTML, 2014–2026, active in the last 12 months. 5 stars."
 og_image = "og/work-csv2psql.png"
 schema = "project"
-keywords = ["csv2psql", "Tools", "Ruby", "CSS", "JavaScript", "2014–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["ruby", "css", "javascript", "html", "postgresql", "gli", "rspec", "github-actions", "github-pages", "playwright", "open-source", "repository", "commit"]
+keywords = ["csv2psql", "Tools", "JavaScript", "Ruby", "HTML", "2014–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
+terms = ["javascript", "ruby", "html", "css", "shell", "postgresql", "gli", "rspec", "github-actions", "github-pages", "playwright", "open-source", "repository", "commit"]
 related_work = ["ctu-cz", "esri", "gooddata-lcm-tool", "jetel", "json2csv", "sli2dli", "streamflow", "zeman-ucet"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**csv2psql** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [Ruby](@/glossary/ruby.md) (73.4 %), with [CSS](@/glossary/css.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
+**csv2psql** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (73.2 %), with [Ruby](@/glossary/ruby.md), [HTML](@/glossary/html.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 31 August 2014; its latest [commit](@/glossary/commit.md) is from 13 December 2026. It reads “<span data-verbatim>Merge pull request \#2 from korczis/fix/verify-waits-for-pages-build</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 31 August 2014; its latest [commit](@/glossary/commit.md) is from 18 December 2026. It reads “<span data-verbatim>Merge pull request \#3 from korczis/feature/site-bar</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [PostgreSQL](@/glossary/postgresql.md).
 
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/csv2psql) and [GitLab](https://gitlab.com/korczis/csv2psql).
 
-Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [kanec](@/work/kanec.md) (2019–2026) and [prismatic](@/work/prismatic.md) (2025).
+Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [astronomists](@/work/astronomists.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [kanec](@/work/kanec.md) (2019–2026).
 
 Its dossier, inferred from its files, relates it to [jetel](@/work/jetel.md) and [json2csv](@/work/json2csv.md).
 

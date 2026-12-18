@@ -3,7 +3,7 @@
 title = "vomaste.cz"
 description = "vomaste.cz: a project in Tools, main language JavaScript, last commit on 14 December 2026."
 template = "work.html"
-weight = 21
+weight = 22
 updated = "2026-12-14T21:08:41Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "JavaScript", "HTML", "Shell"]
 repo = "vomaste.cz"
 seo_title = "vomaste.cz: Tools in JavaScript, 2026 · Tomas Korcak"
 og_title = "vomaste.cz: Tools in JavaScript"
-og_description = "vomaste.cz: Tools in JavaScript, HTML and Shell, 2026, active in the last 12 months. Source on GitHub."
+og_description = "Live site. vomaste.cz: Tools in JavaScript, HTML and Shell, 2026, active in the last 12 months. Source on GitHub."
 og_image = "og/work-vomaste-cz.png"
 schema = "project"
 keywords = ["vomaste.cz", "Tools", "JavaScript", "HTML", "Shell", "2026", "GitHub", "Tomas Korcak", "korczis"]
@@ -43,9 +43,11 @@ tone = "night"
 
 The [repository](@/glossary/repository.md) was created on 21 July 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#6 from korczis/chore/ui-flowbite-pro</span>”. That places it among the projects active in the last 12 months.
 
+It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/vomaste.cz/>.
+
 Its source is on [GitHub](https://github.com/korczis/vomaste.cz).
 
-Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [Gists search](@/work/gists-search.md) (2026), [prismatic](@/work/prismatic.md) (2025) and [kanec](@/work/kanec.md) (2019–2026).
+Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [csv2psql](@/work/csv2psql.md) (2014–2026), [prismatic](@/work/prismatic.md) (2025) and [kanec](@/work/kanec.md) (2019–2026).
 
 Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [korczis.github.io](@/work/korczis-github-io.md) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md).
 

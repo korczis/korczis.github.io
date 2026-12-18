@@ -7,6 +7,7 @@ path = "production"
 [extra]
 article_title = "Merged, deployed, verified, or it does not exist"
 terms = ["github-pages", "playwright", "github-actions", "commit", "repository", "majordomus"]
+seo_title = "Production: served commits, checked in a browser · Tomas Korcak"
 og_title = "Does production serve the trunk, and did a browser check it?"
 og_image = "og/production.png"
 schema = "about"

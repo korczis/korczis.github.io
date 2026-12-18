@@ -3,7 +3,7 @@
 title = "bubbler"
 description = "Bubbler is a simple JavaScript application that generates a speech bubble with dynamic text over an image of a boy."
 template = "work.html"
-weight = 44
+weight = 43
 updated = "2024-09-16T14:30:54Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/bubbler).
 
-Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [csv2psql](@/work/csv2psql.md) (2014–2026) and [astronomists](@/work/astronomists.md) (2026).
+Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.md) (2022), [astronomists](@/work/astronomists.md) (2026) and [vomaste.cz](@/work/vomaste-cz.md) (2026).
 
 Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md) and [the-psycho](@/work/the-psycho.md).
 

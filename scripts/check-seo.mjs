@@ -189,6 +189,8 @@ const sitemap = readFileSync(join(SITE, 'sitemap.xml'), 'utf8');
 const ico = readFileSync(join(SITE, 'favicon.ico')).subarray(0, 4);
 const icoOk = ico.equals(Buffer.from([0, 0, 1, 0]));
 findings.push(...(icoOk ? [] : ['favicon.ico: not an ICO file (it must start 00 00 01 00)']));
+// The title a page shows is the one the machines' index states (site.json, searchTitle()).
+const stated = new Map(JSON.parse(readFileSync(join(SITE, 'site.json'), 'utf8')).pages.map((p) => [p.url, p.title]));
 const titles = new Map();
 const descriptions = new Map();
 const ogDescriptions = new Map();
@@ -217,6 +219,8 @@ for (const file of html(SITE)) {
   if (title.length > LIMITS.title.max) fail(rel, `title is ${title.length} > ${LIMITS.title.max} characters`);
   if (titles.has(title)) fail(rel, `title duplicates ${titles.get(title)}`);
   titles.set(title, rel);
+  const said = stated.get(`${BASE}/${rel.replace(/index\.html$/, '')}`);
+  if (said && said !== decode(title)) fail(rel, `title "${title}" is not site.json's "${said}"`);
   const description = meta(text, 'description') || '';
   // A description or social description another page has too tells a search engine nothing about
   // this page (a template's README paragraph, a sentence with no fact of its own).

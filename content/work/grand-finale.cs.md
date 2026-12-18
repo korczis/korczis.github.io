@@ -3,21 +3,21 @@
 title = "Grand Finale"
 description = "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci."
 template = "work.html"
-weight = 3
-updated = "2026-12-17T22:13:09Z"
+weight = 2
+updated = "2026-12-18T06:33:03Z"
 
 [taxonomies]
-tags = ["Bezpečnost a OSINT", "JavaScript", "HTML", "CSS"]
+tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "HTML"]
 
 [extra]
 repo = "grand-finale"
-seo_title = "Grand Finale: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák"
+seo_title = "Grand Finale: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák"
 og_title = "Grand Finale: Akce schválené předem, spuštěné po ztrátě kontaktu, celé simulované"
 og_description = "Akce schválené předem, spuštěné po ztrátě kontaktu, celé simulované. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-grand-finale.png"
 schema = "project"
-keywords = ["Grand Finale", "grand-finale", "Bezpečnost a OSINT", "JavaScript", "HTML", "CSS", "dead-mans-switch", "majordomus", "rust", "zola", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "html", "css", "shell", "rust", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
+keywords = ["Grand Finale", "grand-finale", "Bezpečnost a OSINT", "Rust", "JavaScript", "HTML", "dead-mans-switch", "majordomus", "zola", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+terms = ["rust", "javascript", "html", "lean", "python", "shell", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,11 +29,11 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Grand Finale** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (51 %), dále [HTML](@/glossary/html.cs.md), [CSS](@/glossary/css.cs.md) a [Shell](@/glossary/shell.cs.md).
+**Grand Finale** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (57 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 17. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 17. prosince 2026. Zní „<span data-verbatim>docs(ai): decompose the owner's product vision and atlas specification into .ai records</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 17. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 18. prosince 2026. Zní „<span data-verbatim>Merge pull request \#93 from korczis/feature/about-page</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
-Je postavený na [Rust](@/glossary/rust.cs.md), [Rhai](@/glossary/rhai.cs.md), [WebAssembly](@/glossary/webassembly.cs.md) a [Zola](@/glossary/zola.cs.md).
+Je postavený na [Rhai](@/glossary/rhai.cs.md), [WebAssembly](@/glossary/webassembly.cs.md) a [Zola](@/glossary/zola.cs.md).
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/grand-finale/en/>.
 
@@ -41,4 +41,4 @@ Zdrojový kód: [GitHub](https://github.com/korczis/grand-finale).
 
 Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [Prismatic site](@/work/prismatic-site.cs.md) (2026), [magic](@/work/magic.cs.md) (2017) a [zlown](@/work/zlown.cs.md) (2016).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 5 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

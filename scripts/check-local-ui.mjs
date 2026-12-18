@@ -100,11 +100,14 @@ try {
   // move: one open issue that serves an intent, moved from its panel on that intent's workspace.
   const { issues } = await api('/api/v1/plan/issues');
   const moves = [['READY', 'start'], ['ACTIVE', 'verify']];
-  const pick = moves.map(([status, move]) => [issues.find((i) => i.status === status), move]).find(([i]) => i) ?? [];
+  // Only issues under an intent's milestone: the plan's first ready issue may serve none.
+  const ownerOf = (issue) => intents.find((i) => i.milestones.some((m) => m.id === issue?.milestone));
+  const serving = issues.filter(ownerOf);
+  const pick = moves.map(([status, move]) => [serving.find((i) => i.status === status), move]).find(([i]) => i) ?? [];
   const [issue, move] = pick;
-  const owner = intents.find((i) => i.milestones.some((m) => m.id === issue?.milestone));
-  if (!issue || !owner) {
-    check('the plan has an open issue that serves an intent', false, `${issues.length} issue(s), none ready or active under an intent`);
+  const owner = ownerOf(issue);
+  if (!issue) {
+    check('the plan has an open issue that serves an intent', false, `${issues.length} issue(s), ${serving.length} under an intent, none of them ready or active`);
   } else {
     await page.goto(`${base}/ui/idd?intent=${owner.id}&issue=${issue.id}#move`, { waitUntil: 'networkidle' });
     const [started] = await Promise.all([

@@ -3,7 +3,7 @@
 title = "vomaste.cz"
 description = "Otevřený, Git-native systém pro tvorbu a publikaci dohledatelných dossierů ve veřejném zájmu."
 template = "work.html"
-weight = 21
+weight = 22
 updated = "2026-12-14T21:08:41Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Nástroje", "JavaScript", "HTML", "Shell"]
 repo = "vomaste.cz"
 seo_title = "vomaste.cz: Nástroje, JavaScript, 2026 · Tomáš Korčák"
 og_title = "vomaste.cz: Nástroje, JavaScript"
-og_description = "Otevřený, Git-native systém pro tvorbu a publikaci dohledatelných dossierů ve veřejném zájmu. Zdrojový kód: GitHub."
+og_description = "Otevřený, Git-native systém pro tvorbu a publikaci dohledatelných dossierů ve veřejném zájmu. Živý web. Zdrojový kód: GitHub."
 og_image = "og/cs-work-vomaste-cz.png"
 schema = "project"
 keywords = ["vomaste.cz", "Nástroje", "JavaScript", "HTML", "Shell", "2026", "GitHub", "Tomáš Korčák", "korczis"]
@@ -43,9 +43,11 @@ tone = "night"
 
 [Repozitář](@/glossary/repository.cs.md) vznikl 21. července 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#6 from korczis/chore/ui-flowbite-pro</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
+Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/vomaste.cz/>.
+
 Zdrojový kód: [GitHub](https://github.com/korczis/vomaste.cz).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [Gists search](@/work/gists-search.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [kanec](@/work/kanec.cs.md) (2019–2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [csv2psql](@/work/csv2psql.cs.md) (2014–2026), [prismatic](@/work/prismatic.cs.md) (2025) a [kanec](@/work/kanec.cs.md) (2019–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md).
 

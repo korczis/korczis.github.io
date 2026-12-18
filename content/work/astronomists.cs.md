@@ -3,7 +3,7 @@
 title = "astronomists"
 description = "Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy, jednáme vědecky.\" Veřejný web: astronautiste.cz."
 template = "work.html"
-weight = 22
+weight = 23
 updated = "2026-12-14T21:08:35Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Nástroje", "Python", "HTML", "TypeScript"]
 repo = "astronomists"
 seo_title = "astronomists: Nástroje, Python, 2026 · Tomáš Korčák"
 og_title = "astronomists: Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy"
-og_description = "Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy, jednáme vědecky.\" Veřejný web: astronautiste.cz. Zdrojový kód: GitHub."
+og_description = "Brand & web pro hnutí Astronautisté — „Myslíme na hvězdy, jednáme vědecky.\" Veřejný web: astronautiste.cz. Živý web. Zdrojový kód: GitHub."
 og_image = "og/cs-work-astronomists.png"
 schema = "project"
 keywords = ["astronomists", "Nástroje", "Python", "HTML", "TypeScript", "2026", "GitHub", "Tomáš Korčák", "korczis"]
@@ -43,9 +43,11 @@ tone = "night"
 
 [Repozitář](@/glossary/repository.cs.md) vznikl 15. června 2026; poslední [commit](@/glossary/commit.cs.md) je z 14. prosince 2026. Zní „<span data-verbatim>Merge pull request \#3 from korczis/feature/flowbite-pro-ui</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
+Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/astronomists/>.
+
 Zdrojový kód: [GitHub](https://github.com/korczis/astronomists).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [Gists search](@/work/gists-search.cs.md) (2026) a [kanec](@/work/kanec.cs.md) (2019–2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [csv2psql](@/work/csv2psql.cs.md) (2014–2026) a [kanec](@/work/kanec.cs.md) (2019–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [U Tygra](@/work/u-tygra.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 

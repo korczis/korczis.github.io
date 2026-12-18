@@ -17,7 +17,7 @@ definition = "Standardní crate Rustu pro náhodná čísla: generátory, rozdě
 aliases = []
 reference = { title = "The Rust Rand Book", url = "https://rust-random.github.io/book/" }
 pages = ["work/maze-rs.cs.md", "work/skull-rust.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "data-visualisation", "env-logger", "github-actions"]
+related = ["commit", "open-source", "repository", "rust", "clap", "css", "data-visualisation", "env-logger"]
 og_title = "rand: slovník"
 og_image = "og/cs-glossary-rand.png"
 keywords = ["rand", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -17,7 +17,7 @@ definition = "An open-source relational database known for correctness and exten
 aliases = ["postgres"]
 reference = { title = "postgresql.org", url = "https://www.postgresql.org/about/" }
 pages = ["hire.md", "projects/tools.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "skills/document-extraction.md", "work/cluster-kubernetes.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/docker-dstk.md", "work/edna.md", "work/esri.md", "work/gooddata-lcm-tool.md", "work/happ.md", "work/jetel.md", "work/kanec.md", "work/llm.md", "work/mapoffacts.md", "work/pdf-renderer.md", "work/prismatic.md", "work/sandbox.md", "work/server-ansible.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md", "work/wangsta.md", "work/zaas.md", "_index.md"]
-related = ["open-source", "repository", "commit", "elixir", "javascript", "html", "phoenix", "dockerfile"]
+related = ["open-source", "repository", "commit", "elixir", "javascript", "html", "phoenix", "shell"]
 og_title = "PostgreSQL: glossary"
 og_image = "og/glossary-postgresql.png"
 keywords = ["PostgreSQL", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ PostgreSQL is part of 22 of my public repositories, from 2012 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (8), [Data and GIS](@/projects/data.md) (5), [Learning and experiments](@/projects/learning.md) (3) and [Systems and infrastructure](@/projects/systems.md) (3).
 
-Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page; [kanec](@/work/kanec.md).
+Most recently: [csv2psql](@/work/csv2psql.md): Turns CSV into insert or update statements for PostgreSQL; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [Data Atlas](@/work/data-atlas.md): Datasets, cadastre, transport, remote sensing and spatial analytics in one single-file, searchable page.
 
 3 of these projects run as live sites.
 
