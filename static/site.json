@@ -218,6 +218,40 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/a-proof-with-a-hole-is-a-goal/",
+   "lang": "en",
+   "title": "A proof with a hole in it is a goal · Tomas Korcak",
+   "description": "A catalogue called an algorithm proved when a proof file existed. Some of the files said \"sorry\", which is how Lean spells \"to be done\". The count went down.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-proof-with-a-hole-is-a-goal.png",
+   "keywords": [
+    "Science and visualisation",
+    "Testing",
+    "Formal verification",
+    "Theorem proving",
+    "Honest metrics",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/a-receptionist-that-cites-and-waits/",
+   "lang": "en",
+   "title": "A receptionist that cites and waits · Tomas Korcak",
+   "description": "An assistant that drafts replies from your files can leak them politely. This one cites a file for every fact, keeps to its audience and never sends.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-receptionist-that-cites-and-waits.png",
+   "keywords": [
+    "AI engineering",
+    "Rust",
+    "Draft approval",
+    "Information flow",
+    "Knowledge base",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/agents-that-leave-records/",
    "lang": "en",
    "title": "Agents that leave records, not messages · Tomas Korcak",
@@ -249,6 +283,23 @@
     "glibc",
     "musl",
     "Software distribution",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/ask-git-before-the-api/",
+   "lang": "en",
+   "title": "Ask git before you ask the API · Tomas Korcak",
+   "description": "A nightly check asked a shared, limited API about every live site, even when nothing had changed. One git command answers the same question for free.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-ask-git-before-the-api.png",
+   "keywords": [
+    "Tools",
+    "JavaScript",
+    "git ls-remote",
+    "API rate limits",
+    "Deployment monitoring",
     "Tomas Korcak"
    ]
   },
@@ -300,6 +351,23 @@
     "Duplicate content",
     "Refactoring content",
     "Templates",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/one-wrong-bit-makes-two/",
+   "lang": "en",
+   "title": "One wrong bit makes two · Tomas Korcak",
+   "description": "FM stations send their name in a trickle of data next to the music. Errors there come in neighbouring pairs, and a decoder that knows it loses far less.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-one-wrong-bit-makes-two.png",
+   "keywords": [
+    "Science and visualisation",
+    "Rust",
+    "RDS",
+    "Error correction",
+    "Differential coding",
     "Tomas Korcak"
    ]
   },
@@ -469,6 +537,23 @@
     "awk",
     "mawk",
     "Portability",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/wait-for-the-thing-not-the-time/",
+   "lang": "en",
+   "title": "Wait for the thing, not the time · Tomas Korcak",
+   "description": "\"Sleep 300 ms\" in a browser test is a guess about the computer it runs on. Fixed sleeps became questions about the page, and the debt may only shrink.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-wait-for-the-thing-not-the-time.png",
+   "keywords": [
+    "Testing",
+    "JavaScript",
+    "Flaky tests",
+    "Polling",
+    "Technical debt",
     "Tomas Korcak"
    ]
   },
@@ -693,6 +778,40 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/a-proof-with-a-hole-is-a-goal/",
+   "lang": "cs",
+   "title": "Důkaz s dírou je teprve cíl · Tomáš Korčák",
+   "description": "Katalog měl algoritmus za dokázaný, když u něj ležel soubor s důkazem. V některých stálo „sorry“, což v Leanu znamená „doplním později“. Počet klesl.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-proof-with-a-hole-is-a-goal.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Testování",
+    "Formální ověřování",
+    "Dokazování vět",
+    "Poctivé metriky",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/a-receptionist-that-cites-and-waits/",
+   "lang": "cs",
+   "title": "Recepční, která cituje a čeká · Tomáš Korčák",
+   "description": "Asistent, který skládá odpovědi z vašich souborů, je umí zdvořile vynést. Tenhle u každého faktu cituje soubor, zná publikum a nic neodesílá.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-receptionist-that-cites-and-waits.png",
+   "keywords": [
+    "Inženýrství AI",
+    "Rust",
+    "Schvalování konceptů",
+    "Tok informací",
+    "Znalostní báze",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/agents-that-leave-records/",
    "lang": "cs",
    "title": "Agenti, kteří nechávají záznamy, ne zprávy · Tomáš Korčák",
@@ -724,6 +843,23 @@
     "glibc",
     "musl",
     "Distribuce softwaru",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/ask-git-before-the-api/",
+   "lang": "cs",
+   "title": "Než se zeptáte API, zeptejte se gitu · Tomáš Korčák",
+   "description": "Noční kontrola se kvůli každému webu ptala sdíleného API s limitem, i když se nic nezměnilo. Jeden příkaz gitu odpoví na totéž a nic nestojí.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-ask-git-before-the-api.png",
+   "keywords": [
+    "Nástroje",
+    "JavaScript",
+    "git ls-remote",
+    "Limity API",
+    "Dohled nad nasazením",
     "Tomáš Korčák"
    ]
   },
@@ -775,6 +911,23 @@
     "Duplicitní obsah",
     "Refaktoring obsahu",
     "Šablony",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/one-wrong-bit-makes-two/",
+   "lang": "cs",
+   "title": "Jeden špatný bit udělá dva · Tomáš Korčák",
+   "description": "Stanice na FM posílají vedle hudby pramínek dat se svým jménem. Chyby v něm chodí po sousedních dvojicích a dekodér, který to ví, ztratí mnohem méně.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-one-wrong-bit-makes-two.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Rust",
+    "RDS",
+    "Oprava chyb",
+    "Diferenciální kódování",
     "Tomáš Korčák"
    ]
   },
@@ -944,6 +1097,23 @@
     "awk",
     "mawk",
     "Přenositelnost",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/wait-for-the-thing-not-the-time/",
+   "lang": "cs",
+   "title": "Čekejte na věc, ne na čas · Tomáš Korčák",
+   "description": "„Počkej 300 ms“ je v testu prohlížeče odhad cizího počítače. Pevné pauzy se změnily v otázky na stránku a dluh smí už jen klesat.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-wait-for-the-thing-not-the-time.png",
+   "keywords": [
+    "Testování",
+    "JavaScript",
+    "Nestabilní testy",
+    "Čekání na podmínku",
+    "Technický dluh",
     "Tomáš Korčák"
    ]
   },

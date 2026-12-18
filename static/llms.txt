@@ -119,6 +119,11 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 
 Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
 
+- [One wrong bit makes two](https://korczis.github.io/blog/one-wrong-bit-makes-two/) (2026-12-14): FM stations send their name in a trickle of data next to the music. Errors there come in neighbouring pairs, and a decoder that knows it loses far less.
+- [Wait for the thing, not the time](https://korczis.github.io/blog/wait-for-the-thing-not-the-time/) (2026-12-13): "Sleep 300 ms" in a browser test is a guess about the computer it runs on. Fixed sleeps became questions about the page, and the debt may only shrink.
+- [A receptionist that cites and waits](https://korczis.github.io/blog/a-receptionist-that-cites-and-waits/) (2026-12-12): An assistant that drafts replies from your files can leak them politely. This one cites a file for every fact, keeps to its audience and never sends.
+- [Ask git before you ask the API](https://korczis.github.io/blog/ask-git-before-the-api/) (2026-12-11): A nightly check asked a shared, limited API about every live site, even when nothing had changed. One git command answers the same question for free.
+- [A proof with a hole in it is a goal](https://korczis.github.io/blog/a-proof-with-a-hole-is-a-goal/) (2026-12-10): A catalogue called an algorithm proved when a proof file existed. Some of the files said "sorry", which is how Lean spells "to be done". The count went down.
 - [Perfect recall on five punches](https://korczis.github.io/blog/perfect-recall-on-five-punches/) (2026-12-09): Everything found in a handful of tries is 100 %, and it is hardly evidence. An interval from 1927 says what such a score is worth; an empty class gets none.
 - [Read the punch before the filter](https://korczis.github.io/blog/read-the-punch-before-the-filter/) (2026-12-08): A filter that calms a camera's jitter also flattened the fastest thing in the picture. The way out was to read each moment twice, not better tuning.
 - [Six push-ups counted as fifteen](https://korczis.github.io/blog/six-push-ups-counted-as-fifteen/) (2026-12-07): A camera measures the elbow and a counter watches a single line. Noise crosses it again and again. A pair of lines and a memory, an idea from 1938, count right.
