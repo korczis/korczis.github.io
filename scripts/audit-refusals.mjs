@@ -10,6 +10,8 @@
 //   footer       every landing (/ and /cs/) loses its reference column, the site column's heading
 //                and the work column's first link, its columns are stacked and its links shrunk
 //   readme       every work page loses the class that folds a long README
+//   blog         the blog's index logs an error of its own to the console, which no excuse for another
+//                origin's failure (scripts/lib/noise.mjs) may cover
 //   drawer       the landing's drawer toggle is shrunk to 24 px, under the topbar's 44 px tap target
 // scripts/verify-all.sh runs it after the audit, with the same build on the port the audit's server
 // let go, in npm run verify and in CI's audit step; under NODE_V8_COVERAGE the audit's refusal
@@ -69,6 +71,12 @@ const DEFECTS = [
     fails: 'FAIL README of a work page (390 px, then 1440 px)',
     finding: '390 px: the long README is not folded',
     breaks: (path, html) => (html.includes('data-readme-body') ? html.replace("folded && 'max-h-[75vh] overflow-hidden'", 'false') : null),
+  },
+  {
+    check: 'blog',
+    fails: 'FAIL /blog/ (blog, 375/light)',
+    finding: 'console: planted',
+    breaks: (path, html) => (path === 'blog/index.html' ? html.replace('</body>', '<script>console.error("planted")</script></body>') : null),
   },
   {
     check: 'drawer',
