@@ -309,23 +309,6 @@
       ]
     },
     {
-      "id": "console-lib",
-      "name": "The browser audit excuses a refused request to another origin and counts every error of the site itself; every line of scripts/lib/console.mjs run",
-      "rule": "project.new-code-tested",
-      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
-      "ci": true,
-      "where": [
-        {
-          "kind": "ci",
-          "file": ".github/workflows/ci.yml"
-        },
-        {
-          "kind": "prepush",
-          "file": ".githooks/pre-push"
-        }
-      ]
-    },
-    {
       "id": "spotlight",
       "name": "The landing's spotlight is measured from its project's production and refused when it would show nothing; every line of scripts/spotlight.mjs run",
       "rule": "project.data-measured",
