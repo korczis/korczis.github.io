@@ -90,6 +90,19 @@ en = "source"
 cs = "zdroj"
 
 # --- the verdicts ------------------------------------------------------------------------------
+# One project's state in a sentence of badges (component production_state, on the landing).
+[prod_state_serves]
+en = "Production serves {commit}"
+cs = "Produkce servíruje {commit}"
+
+[prod_state_check]
+en = "Browser check: {state}"
+cs = "Kontrola v prohlížeči: {state}"
+
+[prod_state_measured]
+en = "measured {date}"
+cs = "změřeno {date}"
+
 [prod_deploy_current]
 en = "current"
 cs = "aktuální"

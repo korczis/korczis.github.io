@@ -27,6 +27,8 @@ attention to UI, UX and consistency.
   axe-core WCAG 2.2 AA at 375 and 1440 px in light and dark; overflow and errors at 320, 768, 1024 and
   1920 px; CLS at most 0.1; each `[data-viz]` reaches `data-viz-state="ready"` and draws on a non-empty surface once scrolled
   into view; every rendered internal link resolves to a built file.
+- Under the sm breakpoint (640 px) most of a page's text is at least 16 px. The type scale is raised
+  for phones in one place, `styles/app.css` (`--text-sm`, `--text-xs`), never page by page.
 - CI (`.github/workflows/ci.yml`, job `validate`) runs it on every pull request and before every
   deployment, with screenshots as an artefact. Locally: `npm run verify` (one browser launch;
   mind the headless Chrome disk cost on the owner's Mac).
@@ -36,6 +38,8 @@ attention to UI, UX and consistency.
   detail drawer and table view (Details opens with focus and `?project=`, Escape closes and
   returns focus, the table follows the filter), and the command palette (Ctrl+K opens with
   focus, Escape closes, search ranks, Enter opens the project).
+- A work page's README, read live and of any length, is folded to about a screen; its button, a link
+  to one of its headings and the Tab key open it (check `readme`).
 - Every framed visual is maximized, redrawn, restored and deep-linked, and every simulator
   parameter round-trips through its address (`checkFrames`, rule project.viz-ergonomics); every
   list twin's link resolves; a Czech page links only into the Czech tree.

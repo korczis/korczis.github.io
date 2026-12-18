@@ -870,6 +870,23 @@
       ]
     },
     {
+      "id": "nda-boundary",
+      "name": "A made-up forbidden name is refused in every kind of published file, encoded, inflected or in a path",
+      "rule": "project.nda-never-named",
+      "rule_file": ".ai/repo/rules/project/nda-never-named.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "nda-site",
       "name": "No denylisted name in the built site (NDA)",
       "rule": null,

@@ -67,6 +67,27 @@
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
+/* A phone reads at 16 px (the owner's mobile-first bar): under the sm breakpoint the small steps of
+   the type scale go up one, so text-sm is body size and text-xs is 14 px. One place, every page;
+   audit-ui.mjs refuses a page whose prevailing text is smaller. */
+@media (width < 40rem) {
+  :root {
+    --text-sm: 1rem;
+    --text-sm--line-height: 1.5;
+    --text-xs: 0.875rem;
+    --text-xs--line-height: calc(1.25 / 0.875);
+  }
+
+  /* Labels, not reading text: the topbar's controls and the hero's availability pill keep the
+     desktop steps, so Hire me stays on a 375 px screen and the first mail link above its fold. */
+  .type-compact {
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-xs: 0.75rem;
+    --text-xs--line-height: calc(1 / 0.75);
+  }
+}
+
 /* The palette every visual reads (static/js/site.js palette()). Declared once, here, for both
    themes, so a chart, a graph and a card can never disagree on a colour. */
 :root {

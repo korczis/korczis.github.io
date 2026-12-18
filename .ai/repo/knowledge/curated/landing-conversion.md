@@ -27,10 +27,12 @@ provenance:
   employers the CV links and the Majordomus release). Just below the fold: the hiring facts as chips
   (start, work authorization, relocation, time zone, engagement), each a link to its `#terms-<key>`
   row, so a sourcing filter's question has a stable address.
-- **Ten minutes, an engineer.** The chapters after the terms: the track record with computed tenure,
-  a reading path with Zola's reading time, the roles with measured chips, the Majordomus case study,
-  the anonymised client work, the skills table with evidence, how the repositories are counted, the
-  live instruments, how the page is proven (`data/gates.json`), what is shipping now, the archive of
+- **One minute, anyone.** The selected work, right after the two flagships (owner's brief of
+  2026-12-18): six projects, each with its problem, its capability, what production serves and one
+  named action. Before, the live instruments came tenth, and a phone scrolled 47 000 px of page.
+- **Ten minutes, an engineer.** The anonymised client work, the track record with computed tenure,
+  a reading path with Zola's reading time, the roles with measured chips, the skills table with
+  evidence, how the repositories are counted, how the page is proven (`data/gates.json`), what is shipping now, the archive of
   visuals, the FAQ and the contact.
 
 The order and the ids are the contract of `project.landing-contract`; `scripts/check-landing.mjs`
