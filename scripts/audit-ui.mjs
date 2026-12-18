@@ -1513,6 +1513,8 @@ function instrument(browser) {
         const go = page[name].bind(page);
         page[name] = async (...a) => { await takeCoverage(page); return go(...a); };
       }
+      const shut = page.close.bind(page);
+      page.close = async (...a) => { await takeCoverage(page, true); return shut(...a); };
       return page;
     };
     const close = context.close.bind(context);
