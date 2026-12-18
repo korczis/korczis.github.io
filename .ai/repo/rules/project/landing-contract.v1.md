@@ -49,7 +49,9 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
   commit and its date) and whose image (its URL and pixel size, lazy, with an alt naming where it
   leads) come from `data/spotlight.json`, measured from the project's own production by
   `scripts/spotlight.mjs` and refused when a fact measures nothing. At most two buttons: the
-  hands-on proof first, the code second. The research behind it is in
+  hands-on proof first, the code second. The hero announces it with one chip at the top of the hero's figures column,
+  leading to `#spotlight`, only until `announce_until` (`since` plus `announce_days` of the toml):
+  the availability stays the hero's one pill. The research behind it is in
   `.ai/repo/knowledge/curated/landing-conversion.md` (Spotlight).
 - **Everything links.** Every `<a>` in `<main>` has an href that resolves to a built file or is an
   external URL; every in-page and cross-page fragment the page uses (`#terms-*`, `#role-*`,

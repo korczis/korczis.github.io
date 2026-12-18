@@ -682,3 +682,8 @@ cs = "Jak vznikl"
 [spotlight_image_alt]
 en = "Open the {name} simulator"
 cs = "Otevřít simulátor {name}"
+
+# The hero's announcement of the spotlight, shown while it is new (data/spotlight.json announce_until).
+[spotlight_pill]
+en = "{name}, now in its simulation phase"
+cs = "{name} ve fázi simulace"

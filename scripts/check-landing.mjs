@@ -154,6 +154,11 @@ function checkSpotlight(rel, lang, main) {
   if (!img.includes(`width="${size.width}"`) || !img.includes(`height="${size.height}"`)) fail(rel, '#spotlight reserves no box of the image\'s measured size');
   if (!/\sloading="lazy"/.test(img) || !/\salt="[^"]+"/.test(img)) fail(rel, '#spotlight image is not lazy or has no alt');
   if (!section.includes(`href="${spotlight.cta[lang] ?? spotlight.cta.en}"`)) fail(rel, '#spotlight lost its call to action');
+  // The hero's announcement is an indicator: present while the build day is within announce_until,
+  // gone after it, and it leads to #spotlight.
+  const announced = /data-spotlight-pill>\s*<a href="#spotlight"/.test(main);
+  const due = new Date().toISOString().slice(0, 10) <= spotlight.announce_until;
+  if (announced !== due) fail(rel, `the hero ${announced ? 'still announces' : 'does not announce'} the spotlight (announce_until ${spotlight.announce_until})`);
 }
 
 // --- the chapters ---------------------------------------------------------------------------------

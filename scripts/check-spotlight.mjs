@@ -14,7 +14,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 import { cliArgs } from './lib/cli.mjs';
-import { fetchBytes, fetchText, main, measure, ogImage, pngSize, validate } from './spotlight.mjs';
+import { announceUntil, fetchBytes, fetchText, main, measure, ogImage, pngSize, validate } from './spotlight.mjs';
 
 if (!process.env.NODE_TEST_CONTEXT) cliArgs();
 
@@ -22,6 +22,8 @@ const HOME = { en: 'https://x.test/p/en/', cs: 'https://x.test/p/' };
 const CTA = { en: 'https://x.test/p/en/sim/', cs: 'https://x.test/p/sim/' };
 const TOML = `repo = "p"
 revision = "https://x.test/p/revision.txt"
+since = 2026-12-01
+announce_days = 30
 [home]
 en = "${HOME.en}"
 cs = "${HOME.cs}"
@@ -73,6 +75,7 @@ test('measures the image, the facts and the commit, and writes them; --check the
   assert.deepEqual(data.image_size.en, { width: 1200, height: 630 });
   assert.equal(data.revision, SHA);
   assert.equal(data.generated_at, NOW.toISOString());
+  assert.equal(data.announce_until, '2026-12-31');
   assert.equal(await main(['--check'], { root }), 0);
   rmSync(root, { recursive: true });
 });
@@ -95,9 +98,9 @@ test('--check refuses a snapshot of another project, an unknown project, or edit
   await main([], { get: get(ANSWERS), getBytes, now: NOW, root });
   const file = join(root, 'data/spotlight.json');
   const good = JSON.parse(readFileSync(file, 'utf8'));
-  writeFileSync(file, JSON.stringify({ ...good, repo: 'q', generated_at: 'never', cta: { ...good.cta, cs: 'x' } }));
+  writeFileSync(file, JSON.stringify({ ...good, repo: 'q', generated_at: 'never', announce_until: '2027-01-01', cta: { ...good.cta, cs: 'x' } }));
   assert.equal(await main(['--check'], { root }), 1);
-  const conf = { repo: 'p', home: HOME, cta: CTA, facts: [] };
+  const conf = { repo: 'p', home: HOME, cta: CTA, facts: [], since: '2026-12-01', announce_days: 30 };
   assert.deepEqual(validate(conf, good, [{ repo: 'other' }]), ['p is not a project in data/projects.toml']);
   assert.match(validate(conf, { ...good, image: undefined, home: undefined }, [{ repo: 'p' }]).join('\n'), /no Open Graph image for en/);
   rmSync(root, { recursive: true });
@@ -110,6 +113,8 @@ test('a source must answer, a fact needs list or prefix, a JSON list must be an 
   assert.equal(ogImage('<p>no meta</p>'), null);
   assert.equal(pngSize(new Uint8Array([1, 2, 3])), null);
   assert.equal(pngSize(new Uint8Array(24)), null);
+  assert.equal(announceUntil({ since: 'never', announce_days: 30 }), null);
+  assert.equal(announceUntil({ since: '2026-12-01', announce_days: 0 }), null);
 });
 
 test('fetchText returns the body of a 200 and refuses any other status', async () => {

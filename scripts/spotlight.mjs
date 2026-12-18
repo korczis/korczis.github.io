@@ -57,6 +57,7 @@ export function validate(conf, data, projects) {
   if (data.repo !== conf.repo) findings.push(`data/spotlight.json measures ${data.repo}, the toml names ${conf.repo}`);
   if (!/^[0-9a-f]{40}$/.test(data.revision ?? '')) findings.push(`no served commit (revision ${data.revision})`);
   if (Number.isNaN(Date.parse(data.generated_at))) findings.push(`no measurement time (generated_at ${data.generated_at})`);
+  if (data.announce_until !== announceUntil(conf)) findings.push(`announce_until ${data.announce_until} is not since + announce_days`);
   for (const lang of LANGS) {
     if (!/^https:\/\//.test(data.image?.[lang] ?? '')) findings.push(`no Open Graph image for ${lang}`);
     if (!(data.image_size?.[lang]?.width > 0 && data.image_size[lang].height > 0)) findings.push(`no PNG size for the ${lang} image`);
@@ -66,6 +67,14 @@ export function validate(conf, data, projects) {
     if (!(data.facts?.[fact.id]?.total > 0)) findings.push(`fact ${fact.id} measured nothing at ${fact.source}`);
   }
   return findings;
+}
+
+// The last day the hero announces the spotlight: since + announce_days, as YYYY-MM-DD (null when
+// the toml gives no valid window, which the validation reports).
+export function announceUntil(conf) {
+  const since = Date.parse(String(conf.since));
+  if (Number.isNaN(since) || !(conf.announce_days > 0)) return null;
+  return new Date(since + conf.announce_days * 86400000).toISOString().slice(0, 10);
 }
 
 // Measure the spotlight through get(url) -> text and getBytes(url) -> Uint8Array.
@@ -79,7 +88,10 @@ export async function derive(conf, get, now, getBytes) {
   const facts = {};
   for (const fact of conf.facts) facts[fact.id] = measure(fact, await get(fact.source));
   const revision = (await get(conf.revision)).trim();
-  return { generated_at: now.toISOString(), repo: conf.repo, revision, home: conf.home, cta: conf.cta, image, image_size, facts };
+  return {
+    generated_at: now.toISOString(), repo: conf.repo, revision, announce_until: announceUntil(conf),
+    home: conf.home, cta: conf.cta, image, image_size, facts,
+  };
 }
 
 async function fetchOk(url) {

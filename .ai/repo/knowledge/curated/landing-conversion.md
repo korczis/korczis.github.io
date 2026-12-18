@@ -117,7 +117,10 @@ backs. Together they set these rules.
 - **A hero pill is an indicator.** It has 2-5 words, one destination and a clickable look. It is
   shown only while the news is new, and there is at most one pill
   (nngroup.com/articles/indicators-validations-notifications). The hiring pill already fills that
-  slot, which shapes the pill slice.
+  slot, so the spotlight is announced by a chip at the top of the hero's figures column. It leads to
+  `#spotlight` and is built only until `since` plus `announce_days` (30) of data/spotlight.toml.
+  A later build drops it, and check-landing refuses a chip past that day or a missing one before
+  it.
 
 ## Evidence
 

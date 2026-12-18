@@ -9,6 +9,8 @@
 #   cta      the primary call to action, per language: the hands-on proof
 #   revision the project's served commit (its Pages build writes it)
 #   atlas    the page each fact's proof point links, per language (the connector atlas)
+#   since    the day this project became the spotlight; the hero announces it for `announce_days`
+#            after that (an indicator is shown only while it is news; policy, not a figure shown)
 #   [[facts]] one measured fact each, read from the project's production:
 #     id       its key in data/spotlight.json and its i18n label (spotlight_fact_<id>)
 #     source   the URL it is read from
@@ -17,6 +19,8 @@
 repo = "grand-finale"
 
 revision = "https://korczis.github.io/grand-finale/revision.txt"
+since = 2026-12-18
+announce_days = 30
 
 [home]
 en = "https://korczis.github.io/grand-finale/en/"
