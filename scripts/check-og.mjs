@@ -83,6 +83,12 @@ test('refuses repeated og:title and og:description pairs', () => {
   });
 });
 
+test('refuses a sitemap that names no page', () => {
+  withFixture('empty-sitemap', (findings) => {
+    assert.match(findings.join('\n'), /names no page/);
+  });
+});
+
 test('reports a missing sitemap, missing sitemap page, and invalid sitemap URL', () => {
   withFixture('missing-sitemap', (findings) => {
     assert.match(findings.join('\n'), /sitemap is missing/);

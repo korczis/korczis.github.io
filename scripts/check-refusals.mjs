@@ -102,6 +102,15 @@ const CASES = [
       'px wider than the phone viewport', 'og:image https://korczis.github.io/og/home.png is not this page\'s own: 1 other page(s) name it too', '1 failed'],
   },
   {
+    id: 'landing-production',
+    gate: ['scripts/check-landing.mjs'],
+    site: {
+      'index.html': (html) => html.replace(/(data-production="[\s\S]*?): [^<]*(<\/a>)/, '$1$2').replace(/(<time datetime="[^"]*" class="tabular">)[^<]*/, '$1measured 1 Jan 2020'),
+      'cs/index.html': (html) => html.replace(/<p\b([^>]*)\sdata-production="/, '<p$1 data-was-production="'),
+    },
+    expect: ['its production does not say "Production serves ', 'its production does not say "measured ', 'does not show its production ([data-production])'],
+  },
+  {
     id: 'seo-abstract',
     gate: ['scripts/check-seo.mjs'],
     site: { [page(dossiers[0])]: (html) => editJsonLd(html, (ld) => walk(ld, (n) => { if (n.abstract !== undefined) delete n.subjectOf; })) },

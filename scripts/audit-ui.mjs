@@ -2,8 +2,8 @@
 // UI gate (rule project.ui-quality-gate). For every page, at 375 and 1440 px in the light and the
 // dark theme: axe-core WCAG 2.2 AA violations, console and network errors, horizontal overflow,
 // cumulative layout shift, and every visual reaching data-viz-state="ready" once scrolled into
-// view. At 320, 768, 1024 and 1920 px: overflow and errors only. At the phone widths most of a
-// page's text is at least 16 px. Then every internal link the
+// view. At 320, 768, 1024 and 1920 px: overflow and errors only. At the phone widths over
+// half of a page's text is at least 16 px. Then every internal link the
 // pages rendered must resolve to a built file, every link with a fragment to an element with that
 // id in the page it names, and on a page of another language than the default (/cs/) every
 // internal page link stays in that language. While data/cv.toml [hire] available is true, the
@@ -12,7 +12,8 @@
 // (check name home-first-viewport). The architecture of a work page (check name flow, static/js/viz/
 // flow.js) lists every part of its dossier's flowchart and answers every gesture of its model.
 // A long README on a work page is folded to about a screen at 390 and 1440 px, and its button, a
-// link into it and the Tab key open it, while a short one has no button (check name readme).
+// link into it and the Tab key open it, paper gets all of it without the fade and the button, and a
+// short one has no button (check name readme).
 // The pointer on the charts answers (check name frames): the home graph's tooltips name a latest
 // repository and both ends of an edge, the quality ratchet's names every metric and its point opens
 // the commit it was measured on.
@@ -66,7 +67,9 @@ const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 const FULL_RUNS = [[375, 'light'], [375, 'dark'], [1440, 'light'], [1440, 'dark']];
 const LAYOUT_WIDTHS = [320, 768, 1024, 1920];
 const CLS_LIMIT = 0.1;
-// Under the sm breakpoint (styles/app.css) the size most of a page's text is set in is at least this.
+// Under the sm breakpoint (styles/app.css) over half of a page's text is at least this large. The
+// median character is measured, not the most common size: 12, 13 and 14 px together can be most of
+// a page while 16 px is still its most common size.
 const PHONE_WIDTH = 640;
 const PHONE_TEXT = 16;
 // And a control standing on its own is at least this wide and high (half a pixel of rounding allowed).
@@ -274,16 +277,24 @@ async function measure(browser, name, rel, width, scheme, full) {
       const size = parseFloat(getComputedStyle(el).fontSize);
       sizes.set(size, (sizes.get(size) ?? 0) + length);
     }
-    return [...sizes].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+    const half = [...sizes.values()].reduce((a, b) => a + b, 0) / 2;
+    let seen = 0;
+    for (const [size, length] of [...sizes].sort((a, b) => a[0] - b[0])) {
+      seen += length;
+      if (seen >= half) return size;
+    }
+    return null;
   }) : null;
 
   let vizFailures = [];
   if (full) {
-    // Scroll through the page so every lazy visual mounts, then require each to be ready.
+    // Scroll through the page so every lazy visual mounts, then require each to be ready. Every
+    // position is drawn before the next: on a slow machine a timer alone passed several of them
+    // within one frame, and a visual no frame had shown never mounted.
     await page.evaluate(async () => {
       for (let y = 0; y <= document.body.scrollHeight; y += 400) {
         window.scrollTo(0, y);
-        await new Promise((r) => setTimeout(r, 60));
+        await new Promise((r) => requestAnimationFrame(() => setTimeout(r, 60)));
       }
     });
     try {
@@ -592,8 +603,8 @@ async function checkDrawer(browser) {
 
 // The README card of a work page (static/js/components/readme.js) with a README this check serves
 // in the forge's place, so its length is known: a long one is folded to about a screen, the button
-// opens and folds it, a link to a heading below the fold and the Tab key open it there; a short one
-// is shown whole, without a button.
+// opens and folds it, a link to a heading below the fold and the Tab key open it there; a folded one
+// prints whole; a short one is shown whole, without a button.
 async function checkReadme(browser) {
   const findings = [];
   const rel = DERIVED.pages.find(([, , template, lang]) => template === 'work.html' && lang === DEFAULT_LANG)?.[1];
@@ -634,6 +645,14 @@ async function checkReadme(browser) {
     await page.waitForTimeout(150);
     st = await read(page);
     if (st.tall > height || st.expanded !== 'false') findings.push(`${width} px: the button does not fold the README again (${st.tall} px tall)`);
+    await page.emulateMedia({ media: 'print' });
+    const print = await page.evaluate(() => ({
+      cut: [...document.querySelectorAll('[data-readme-body]')].some((b) => b.scrollHeight > b.clientHeight + 1 && getComputedStyle(b).overflowY !== 'visible'),
+      screenOnly: [...document.querySelectorAll('[data-readme-fade], [data-readme-toggle]')].filter((e) => e.checkVisibility()).length,
+    }));
+    await page.emulateMedia({ media: 'screen' });
+    if (print.cut) findings.push(`${width} px: the folded README prints cut off`);
+    if (print.screenOnly) findings.push(`${width} px: the README prints ${print.screenOnly} of its screen controls`);
     await page.click('[data-readme-body] a[href="#readme-the-end"]');
     await page.waitForTimeout(150);
     st = await read(page);
@@ -1875,7 +1894,7 @@ try {
         .map((v) => `axe ${v.id} (${v.impact}) x${v.nodes}: ${v.targets.join(' | ')}`)
         .concat(r.errors)
         .concat(r.overflow > 0 ? [`horizontal overflow ${r.overflow} px`] : [])
-        .concat(r.text !== null && r.text < PHONE_TEXT ? [`most text is ${r.text} px, a phone reads at ${PHONE_TEXT} px`] : [])
+        .concat(r.text !== null && r.text < PHONE_TEXT ? [`half the text is ${r.text} px or smaller, a phone reads at ${PHONE_TEXT} px`] : [])
         .concat(r.small.length ? [`tap targets under ${TAP}x${TAP} px: ${r.small.join(' | ')}`] : [])
         .concat(r.cls > CLS_LIMIT ? [`CLS ${r.cls} > ${CLS_LIMIT}: ${r.shifts.join(' | ')}`] : []);
       const label = `/${rel} (${name}, ${width}/${scheme}${full ? '' : ', layout only'}) cls=${r.cls} ${r.kb} kB`;

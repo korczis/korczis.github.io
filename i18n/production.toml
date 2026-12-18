@@ -92,8 +92,8 @@ cs = "zdroj"
 # --- the verdicts ------------------------------------------------------------------------------
 # One project's state in a sentence of badges (component production_state, on the landing).
 [prod_state_serves]
-en = "Production serves {commit}"
-cs = "Produkce servíruje {commit}"
+en = "Production serves {commit}: {state}"
+cs = "Produkce servíruje {commit}: {state}"
 
 [prod_state_check]
 en = "Browser check: {state}"
