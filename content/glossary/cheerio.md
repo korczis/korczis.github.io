@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A fast HTML parser for Node.js with a jQuery-like API, used to extract data from fetched pages."
 aliases = []
 reference = { title = "Cheerio", url = "https://cheerio.js.org/" }
-pages = ["services/attack-surface.md", "skills/data-integration.md", "skills/web-automation.md", "work/microcrawler-crawler-sreality-cz.md", "work/microcrawler-crawler-xkcd-com.md", "work/microcrawler-crawler-yelp-com.md", "work/microcrawler-js.md", "work/microcrawler-ng.md"]
-related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "shell", "alpine-js"]
+pages = ["skills/data-integration.md", "skills/web-automation.md", "work/microcrawler-crawler-sreality-cz.md", "work/microcrawler-crawler-xkcd-com.md", "work/microcrawler-crawler-yelp-com.md", "work/microcrawler-js.md", "work/microcrawler-ng.md"]
+related = ["javascript", "nodejs", "commit", "gis", "open-source", "repository", "babel", "shell"]
 og_title = "Cheerio: glossary"
 og_image = "og/glossary-cheerio.png"
 keywords = ["Cheerio", "Technology", "Glossary", "Tomas Korcak"]

@@ -14,7 +14,7 @@ icon = "check"
 og_title = "Sankční a PEP prověrky a skuteční majitelé"
 og_image = "og/cs-service-compliance-screening.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "playwright", "majordomus", "axe-core", "github-pages", "tailwind-css"]
+terms = ["service", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "elixir", "postgresql", "openapi"]
 keywords = ["Sankční a PEP prověrky a skuteční majitelé", "Sankční a PEP prověrky", "Analýza vlastnictví a vazeb", "Ztotožnění subjektů", "Hodnocení rizik", "Napadnutelná rozhodnutí", "Mapování regulatorní shody", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Přijetí klientů, dodavatelů nebo zaměstnanců vyžaduje sankční, PEP a vlastnické prověrky, které regulátor přijme.
-
-Párovat jména ve třech pásmech: jistá shoda se hlásí, téměř shoda jde k člověku, pod tím se nic nehlásí; procházet vlastnictví až ke skutečnému majiteli; neúspěšnou prověrku nikdy nevydávat za čistou.
+Sankční a PEP prověrky a skuteční majitelé ve zkratce: normalizovat jména a identifikátory, prověřit proti konsolidovaným seznamům, projít vlastnický řetězec ke skutečnému majiteli, ověřit politickou expozici, téměř shody předat k lidskému posouzení a zaznamenat rozhodnutí i s důkazy. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [Sankční a PEP prověrky](@/skills/sanctions-screening.cs.md), [Analýza vlastnictví a vazeb](@/skills/ownership-analysis.cs.md), [Ztotožnění subjektů](@/skills/entity-resolution.cs.md), [Hodnocení rizik](@/skills/risk-scoring.cs.md), [Napadnutelná rozhodnutí](@/skills/contestable-decisions.cs.md) a [Mapování regulatorní shody](@/skills/compliance-mapping.cs.md).
 
@@ -36,7 +34,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [PostgreSQL](@/glossary/pos
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Playwright](@/glossary/playwright.cs.md), [Majordomus](@/glossary/majordomus.cs.md) a [axe-core](@/glossary/axe-core.cs.md).
 
-Její dovednosti dokládají 4 veřejné repozitáře (4 vlastními slovy).
+Její dovednosti dokládají 4 veřejné repozitáře.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

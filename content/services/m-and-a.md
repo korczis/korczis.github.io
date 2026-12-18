@@ -14,7 +14,7 @@ icon = "briefcase"
 og_title = "M&A pre-deal screening and analysis"
 og_image = "og/service-m-and-a.png"
 schema = "service"
-terms = ["service", "elixir", "phoenix", "postgresql", "monte-carlo-simulation", "mergers-and-acquisitions", "due-diligence", "financial-statement-analysis", "beneficial-ownership", "market-intelligence", "contestability", "risk-assessment", "virtual-data-room", "decision-support-system", "html", "javascript", "flowbite-pro", "playwright", "python", "alpine-js", "github-actions", "dockerfile", "fastapi", "tailwind-css"]
+terms = ["service", "mergers-and-acquisitions", "due-diligence", "financial-statement-analysis", "beneficial-ownership", "market-intelligence", "contestability", "risk-assessment", "virtual-data-room", "decision-support-system", "elixir", "phoenix", "postgresql", "monte-carlo-simulation"]
 keywords = ["M&A pre-deal screening and analysis", "M&A screening", "Due diligence", "Financial statement analysis", "Ownership and link analysis", "Market intelligence", "Contestable decisions", "Risk scoring", "Data room", "Decision support", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Deal teams screen many targets but can afford full due diligence on few, and classic advisory ends in a static report.
-
-Investigate in waves, tie every finding to its source, score the competing deal hypotheses (fair terms, hidden liabilities, regulatory risk, overstated synergies) and set a walk-away position.
+M&A pre-deal screening and analysis in short: take in the target, the deal thesis and the audience, run register and open-source reconnaissance, extract several years of financials from filed statements, map the beneficial owners and the competitors, test the target's public claims against independent evidence and red-team the thesis, write the decision memo and the pre-signing gates. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [M&A screening](@/skills/m-and-a-screening.md), [Due diligence](@/skills/due-diligence.md), [Financial statement analysis](@/skills/financial-analysis.md), [Ownership and link analysis](@/skills/ownership-analysis.md), [Market intelligence](@/skills/market-intelligence.md), [Contestable decisions](@/skills/contestable-decisions.md), [Risk scoring](@/skills/risk-scoring.md), [Data room](@/skills/data-room.md) and [Decision support](@/skills/decision-support.md).
 
@@ -36,7 +34,7 @@ It is built with [Elixir](@/glossary/elixir.md), [Phoenix](@/glossary/phoenix.md
 
 The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md) and [Dockerfile](@/glossary/dockerfile.md).
 
-6 public repositories show its skills (6 by their own words).
+6 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

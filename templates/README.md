@@ -27,7 +27,7 @@ The Tera 2 templates Zola renders the pages with.
 | `quality.html` | The quality ratchet |
 | `repositories.html` |  |
 | `robots.txt` | robots.txt (ADR 0007, rule project.bot-discoverability) |
-| `service.html` | One service (scripts/build-services.mjs from data/services.toml) |
+| `service.html` | One service (scripts/build-services.mjs from data/services.toml, data/sources.toml) |
 | `services.html` | The services (scripts/build-services.mjs) |
 | `sitemap.xml` | Zola's sitemap, less the tags with a single page |
 | `skill.html` | One skill (scripts/build-services.mjs from a capability of data/experience-rules.toml) |

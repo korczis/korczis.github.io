@@ -17,7 +17,7 @@ definition = "Posouzení zdroje dřív, než se mu uvěří: kdo ho vytvořil, k
 aliases = []
 reference = { title = "Wikipedia: source criticism", url = "https://en.wikipedia.org/wiki/Source_criticism" }
 pages = ["blog/a-receptionist-that-cites-and-waits.cs.md", "blog/perfect-recall-on-five-punches.cs.md", "blog/when-the-docstring-is-wrong.cs.md", "services/_index.cs.md", "services/digital-forensics.cs.md", "services/due-diligence.cs.md", "services/reputation-intelligence.cs.md", "skills/_index.cs.md", "skills/source-reliability.cs.md"]
-related = ["alpine-js", "decision-support-system", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright"]
+related = ["decision-support-system", "service", "reputation-risk", "risk-assessment", "ai-agent", "attack-surface", "audit-trail", "beneficial-ownership"]
 og_title = "Kritika zdrojů: slovník"
 og_image = "og/cs-glossary-source-criticism.png"
 keywords = ["Kritika zdrojů", "Source criticism", "Koncept", "Slovník", "Tomáš Korčák"]

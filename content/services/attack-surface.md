@@ -15,7 +15,7 @@ seo_title = "External attack surface assessment · Tomas Korcak"
 og_title = "External attack surface and cyber-exposure assessment"
 og_image = "og/service-attack-surface.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "phoenix", "attack-surface", "regulatory-compliance", "change-detection", "risk-assessment", "web-scraping", "javascript", "nodejs", "html", "alpine-js", "flowbite-pro", "github-actions", "shell", "axe-core", "cheerio", "css"]
+terms = ["service", "attack-surface", "regulatory-compliance", "change-detection", "risk-assessment", "web-scraping", "elixir", "postgresql", "phoenix"]
 keywords = ["External attack surface and cyber-exposure assessment", "Infrastructure OSINT", "Regulatory compliance mapping", "Continuous monitoring", "Risk scoring", "Web automation and crawling", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -27,9 +27,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Buyers and regulated entities need an outside-in view of exposed assets, leaked credentials and compliance gaps.
-
-Discover domains, addresses, certificates and services, correlate them with threat intelligence, rate the exposure with its evidence and map it to the controls of cybersecurity regulation.
+External attack surface and cyber-exposure assessment in short: enumerate the assets, fingerprint the services and look up known vulnerabilities, check breach and reputation exposure, score the risk, map the findings to compliance controls such as NIS2 and set up continuous monitoring. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [Infrastructure OSINT](@/skills/infrastructure-osint.md), [Regulatory compliance mapping](@/skills/compliance-mapping.md), [Continuous monitoring](@/skills/change-monitoring.md), [Risk scoring](@/skills/risk-scoring.md) and [Web automation and crawling](@/skills/web-automation.md).
 
@@ -37,7 +35,7 @@ It is built with [Elixir](@/glossary/elixir.md), [PostgreSQL](@/glossary/postgre
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [Node.js](@/glossary/nodejs.md), [HTML](@/glossary/html.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Shell](@/glossary/shell.md) and [axe-core](@/glossary/axe-core.md).
 
-17 public repositories show its skills (17 by their own words).
+17 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer, as Architect, Lead engineer, AI engineer and Data engineer; the use cases describe the principle and the intent, never a client, person, date or number.
 
