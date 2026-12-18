@@ -292,6 +292,40 @@
       ]
     },
     {
+      "id": "spotlight",
+      "name": "The landing's spotlight is measured from its project's production and refused when it would show nothing; every line of scripts/spotlight.mjs run",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "spotlight-data",
+      "name": "data/spotlight.json measures the project data/spotlight.toml names",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "done-lib",
       "name": "The done check answers not yet or could not tell unless merged, served and verified, and its wiring (finish gate, policy, browser audit) is intact; every line of scripts/done.mjs run",
       "rule": "project.deployed-is-current",
