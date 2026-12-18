@@ -18,11 +18,13 @@ What the scripts share, so none keeps its own copy.
 | `gitlab.mjs` | GitLab for the fetchers (fetch-index, fetch-recent), one client for both |
 | `hire.mjs` | The hire lead sentence for the generators (rule project.bot-discoverability) |
 | `nda.mjs` | The NDA denylist as a library (scripts/check-nda.mjs, scripts/mine-experience.mjs --check) |
+| `noise.mjs` | Which console errors of a page are the browser's echo of another origin failing, not a defect of the site |
 | `og-site.mjs` | The social cards of a built site |
 | `pins.mjs` | The majordomus every workflow installs |
 | `plain.mjs` | Text measured from a host is shown as text |
 | `pool.mjs` | Runs one function over many items on a fixed number of workers, for the browser audit's page walks (scripts/audit-ui.mjs) |
 | `repos.mjs` | Rules over repository records, pure and offline so the gates and unit checks can run them |
+| `scratch.mjs` | The environment for git in a scratch repository that a test makes (scripts/check-boundary.mjs, scripts/check-pre-push.mjs, scripts/coverage.mjs) |
 | `services.mjs` | What the owner offers (data/services.toml |
 | `skills.mjs` | The evidence behind every language and technology the site names |
 | `strings.mjs` | The site's interface texts, grouped by feature |

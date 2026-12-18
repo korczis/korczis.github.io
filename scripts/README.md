@@ -22,6 +22,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `build-twins.mjs` | Writes the markdown twin of every built page that declares one (rule project.bot-discoverability) |
 | `build-work.mjs` | Derives one Zola page per original repository, content/work/&lt;slug>.md in every language, and the list page, from data/recent.json (which holds every original repository of data/index.json, the one set |
 | `check-blog.mjs` | Gate for rule project.blog-bilingual over content/blog/ |
+| `check-boundary.mjs` | Tests of the publication boundary (scripts/check-nda.mjs, scripts/lib/nda.mjs) with a made-up name |
 | `check-data.mjs` | Gate for the site's data, offline |
 | `check-deployed.mjs` | Tests of the deployed-is-current check (scripts/deployed.mjs, rule project.deployed-is-current), offline |
 | `check-derive.mjs` | Unit checks of the derivation's pure rules (scripts/lib/repos.mjs, scripts/lib/derive.mjs), offline, against the fixtures in scripts/fixtures/derive/ |
@@ -41,6 +42,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-local-ui.mjs` | Proves in a real browser what the local Majordomus UI does with this repository's intents (issue I0004) |
 | `check-mesh.mjs` | The mesh declaration opens this repository's servers to the owner's fleet |
 | `check-nda.mjs` | NDA gate |
+| `check-noise.mjs` | Unit tests of scripts/lib/noise.mjs, the console errors the browser audit leaves out, on the messages Chrome writes |
 | `check-numerals.mjs` | Number agreement over the built site (rule project.numerals-agree) |
 | `check-og.mjs` | Tests of the social card rules of a built site (scripts/lib/og-site.mjs) on small fixture sites |
 | `check-pool.mjs` | Tests of the worker pool the browser audit walks its pages with (scripts/lib/pool.mjs) |
