@@ -16,7 +16,7 @@ kind = "technology"
 definition = "A static site generator in one Rust binary: Markdown and templates in, a whole multilingual website out."
 aliases = []
 reference = { title = "getzola.org", url = "https://www.getzola.org/documentation/getting-started/overview/" }
-pages = ["_index.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "projects/ai.md", "projects/knowledge.md", "projects/security.md", "projects/web.md", "services/interactive-data-products.md", "stack.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/prismatic-blog.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]
+pages = ["_index.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/the-build-nobody-tested.md", "projects/ai.md", "projects/knowledge.md", "projects/security.md", "projects/web.md", "services/interactive-data-products.md", "stack.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/prismatic-blog.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]
 related = ["repository", "flowbite-pro", "html", "javascript", "commit", "alpine-js", "github-pages", "open-source"]
 og_title = "Zola: glossary"
 og_image = "og/glossary-zola.png"

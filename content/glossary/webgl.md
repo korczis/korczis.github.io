@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The browser API for GPU-accelerated 2D and 3D graphics, based on OpenGL ES and drawn into a canvas."
 aliases = []
 reference = { title = "MDN: WebGL", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API" }
-pages = ["blog/a-grammar-from-music-to-picture.md", "work/maze.md", "work/sonic-playground.md"]
-related = ["data-visualisation", "javascript", "commit", "css", "elixir", "html", "open-source", "repository"]
+pages = ["blog/a-grammar-from-music-to-picture.md", "blog/withheld-until-it-is-safe.md", "work/maze.md", "work/sonic-playground.md"]
+related = ["javascript", "data-visualisation", "blog", "commit", "css", "elixir", "html", "open-source"]
 og_title = "WebGL: glossary"
 og_image = "og/glossary-webgl.png"
 keywords = ["WebGL", "Technology", "Glossary", "Tomas Korcak"]
