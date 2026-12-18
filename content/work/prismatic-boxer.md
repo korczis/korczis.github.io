@@ -12,8 +12,8 @@ tags = ["Science and visualisation", "TypeScript", "JavaScript", "Rust"]
 [extra]
 repo = "prismatic-boxer"
 seo_title = "Prismatic BoxER: Science and visualisation, 2026 · Tomas Korcak"
-og_title = "Prismatic BoxER: Turn on the camera; push-ups, arm circles and punches are counted and…"
-og_description = "Prismatic BoxER: Science and visualisation in TypeScript, JavaScript and Rust, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by…"
+og_title = "Prismatic BoxER: Turn on the camera; push-ups"
+og_description = "Turn on the camera; push-ups, arm circles and punches are counted and diagnosed. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-prismatic-boxer.png"
 schema = "project"
 keywords = ["Prismatic BoxER", "prismatic-boxer", "Science and visualisation", "TypeScript", "JavaScript", "Rust", "boxing", "fitness", "github-pages", "mediapipe", "pose-estimation", "2026", "GitHub", "Tomas Korcak", "korczis"]

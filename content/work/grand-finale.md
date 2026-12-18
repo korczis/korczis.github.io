@@ -12,8 +12,8 @@ tags = ["Security and OSINT", "JavaScript", "HTML", "CSS"]
 [extra]
 repo = "grand-finale"
 seo_title = "Grand Finale: Security and OSINT, 2026 · Tomas Korcak"
-og_title = "Grand Finale: Actions you authorize in advance, run after loss of contact, simulated…"
-og_description = "Grand Finale: Security and OSINT in JavaScript, HTML and CSS, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
+og_title = "Grand Finale: Actions you authorize in advance, run after loss of contact"
+og_description = "Actions you authorize in advance, run after loss of contact, simulated end to end. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-grand-finale.png"
 schema = "project"
 keywords = ["Grand Finale", "grand-finale", "Security and OSINT", "JavaScript", "HTML", "CSS", "dead-mans-switch", "majordomus", "rust", "zola", "2026", "GitHub", "Tomas Korcak", "korczis"]

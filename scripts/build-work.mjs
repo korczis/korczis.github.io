@@ -14,7 +14,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import {
-  ROOT, cadence, clip, identity, isDefault, languages, limits, local, ogPrefix, q, readJson, readToml, report, slug, suffix, t, writeOrCheck,
+  ROOT, cadence, clip, finished, identity, isDefault, languages, limits, local, ogPrefix, q, readJson, readToml, report, slug, suffix, t, writeOrCheck,
 } from './lib/derive.mjs';
 import { REPOSITORY_TERMS, linkedTerms, listing, loadGlossary, mdEscape, nameLink, onGithubPages, termsForRepo, tl } from './lib/terms.mjs';
 import { vizBlock } from './lib/viz.mjs';
@@ -112,7 +112,7 @@ function describe(r, lang) {
   const curated = curatedOf(r);
   const name = curated?.name ?? r.name;
   const summary = local(curated, 'summary', lang);
-  if (!isDefault(lang) && summary && summary.length >= min) return clip(summary, max);
+  if (!isDefault(lang) && summary && summary.length >= min) return finished(summary, max, min) ?? clip(summary, max);
   const words = ownWords(r, lang);
   const language = mainLanguage(r);
   const vars = {
@@ -127,7 +127,8 @@ function describe(r, lang) {
   if (shared) vars.text = t('derive_work_named', lang, { name, text: vars.text });
   const text = own && own.length >= min && !shared ? own
     : own ? t(`derive_work_description_fallback${kind}`, lang, vars) : t(`derive_work_description${kind}`, lang, vars);
-  return clip(text, max, { min, pad: t(`derive_work_description_pad${kind}`, lang, vars) });
+  const whole = finished(text, max, min) ?? t(`derive_work_description${kind}`, lang, vars);
+  return clip(whole, max, { min, pad: t(`derive_work_description_pad${kind}`, lang, vars) });
 }
 
 // The short "what it is" of a repository in a language: the first sentence of its own words
@@ -163,33 +164,42 @@ function seoTitle(r, lang) {
 }
 
 // The headline of the social card and og:title: name and what it is (and the years of an archive
-// project), cut at a word.
+// project). When the whole of it is longer than the limit it ends at the last comma, colon or dash
+// that fits, a phrase that reads as finished; without one it names the category and the language.
 function ogTitle(r, lang) {
   const { min, max } = LIMITS.ogTitle;
   const name = curatedOf(r)?.name ?? r.name;
   const key = archived(r) ? 'derive_work_og_title_archive' : 'derive_work_og_title';
   // "what" is cut at a word to the room the rest of the headline leaves, so the years stay.
   const room = max - t(key, lang, { name, what: '', years: years(r) }).length;
-  const x = t(key, lang, { name, what: clip(what(r, lang, 200), Math.max(room, 12)), years: years(r) });
+  const whole = what(r, lang, 200);
+  const language = mainLanguage(r);
+  const plain = language ? t('derive_work_seo_what', lang, { category: categoryName(r, lang), language }) : categoryName(r, lang);
+  const x = t(key, lang, { name, what: finished(whole, room, 12)?.replace(/[.!]+$/, '') ?? plain, years: years(r) });
   return clip(x, max, { min, pad: categoryName(r, lang) });
 }
 
-// The card's and og:description's sentence: measured facts only (category, languages, years,
-// state, forges, stars, live site, supervision).
+// og:description: what the project does in its own words, then measured facts (live site, category
+// with languages, years and state, forges, supervision, stars), each a whole sentence that is added
+// only while all of it fits, so a preview never ends in the middle of one.
 function ogDescription(r, lang) {
   const { min, max } = LIMITS.description;
   const langs = langsOf(r).slice(0, 3).map((l) => l.name);
   const forges = [r.hosts.github && 'GitHub', r.hosts.gitlab && 'GitLab'].filter(Boolean);
-  const facts = [
+  const own = what(r, lang, max - 1);
+  const says = ownWords(r, lang).some((w) => w.includes(own)) ? `${own}.` : '';
+  const sentences = [
+    says,
+    r.site ? t('derive_work_og_site', lang) : '',
     t(langs.length ? 'derive_work_og_facts_languages' : 'derive_work_og_facts', lang, {
       name: curatedOf(r)?.name ?? r.name, category: categoryName(r, lang), list: listing(langs, lang), years: years(r),
       state: archived(r) ? t('derive_work_og_archive', lang) : t('derive_work_og_active', lang, { period: r.period }),
     }),
     t('derive_work_og_forges', lang, { list: listing(forges, lang) }),
-    r.stars ? t('derive_work_og_stars', lang, { n: r.stars }) : '',
-    r.site ? t('derive_work_og_site', lang) : '',
     r.supervised ? t('derive_work_og_supervised', lang) : '',
-  ].filter(Boolean).join(' ');
+    r.stars ? t('derive_work_og_stars', lang, { n: r.stars }) : '',
+  ].filter(Boolean);
+  const facts = sentences.reduce((text, s) => (`${text} ${s}`.trim().length <= max ? `${text} ${s}`.trim() : text), '');
   return clip(facts, max, { min, pad: t('derive_work_og_by', lang, { author: me.nameIn(lang) }) });
 }
 

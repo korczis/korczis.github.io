@@ -12,8 +12,8 @@ tags = ["Knowledge", "Swift"]
 [extra]
 repo = "ReadingPhoneNumbersInRealTime"
 seo_title = "ReadingPhoneNumbersInRealTime: Knowledge, 2021 · Tomas Korcak"
-og_title = "ReadingPhoneNumbersInRealTime: Analyze and filter phone numbers from text… (2021)"
-og_description = "ReadingPhoneNumbersInRealTime: Knowledge in Swift, 2021, archive. Source on GitHub."
+og_title = "ReadingPhoneNumbersInRealTime: Knowledge in Swift (2021)"
+og_description = "Analyze and filter phone numbers from text recognized in live capture, building evidence over time. ReadingPhoneNumbersInRealTime: Knowledge in Swift, 2021, archive."
 og_image = "og/work-readingphonenumbersinrealtime.png"
 schema = "project"
 keywords = ["ReadingPhoneNumbersInRealTime", "Knowledge", "Swift", "2021", "GitHub", "Tomas Korcak", "korczis"]

@@ -8,8 +8,14 @@
 // What a card shows, and where each piece comes from (rule project.seo-derived):
 //   - the author, and under it the page's own address: the host and the permalink Zola gives the
 //     page (scripts/lib/derive.mjs permalink()), so a card reads /work/<x>/ or /cs/hire/;
-//   - the title and the description, wrapped by measured text width and clipped only between
-//     words (the shared clip() of lib/derive.mjs), in the space left above the pills;
+//   - on a work page the project's name and, under it, the whole sentence of what it does (the
+//     page's title and description); on every other page its og_title and og_description. The
+//     text takes the largest size at which all of it fits above the pills: a preview never ends
+//     in the middle of a sentence, and --check refuses a card whose text does, on the card or in
+//     the front matter it came from;
+//   - a panel beside the text: what the project is built with (the catalogue's stack, else its
+//     measured languages), or on the owner's pages and the project list three measured figures.
+//     Shares and commit counts stay off it, so a refresh redraws a card only when a fact changes;
 //   - the pills, in the card's language from i18n: a measured fact of the page on every card (on a
 //     work page the repository's state from data/recent.json: supervised by Majordomus, active
 //     within its period, or archive with its years; on every other page the site's own
@@ -82,7 +88,7 @@ const versionOf = () => {
 const hire = readToml('data/cv.toml').hire ?? {};
 const COLOURS = {
   page: '#111827', ink: '#f9fafb', muted: '#9ca3af', primary: '#3b82f6', soft: '#1e3a8a', glyph: '#60a5fa', pill: '#bfdbfe',
-  open: '#064e3b', openInk: '#a7f3d0',
+  open: '#064e3b', openInk: '#a7f3d0', panel: '#1f2937', edge: '#374151',
 };
 
 // The layout, in pixels. Text runs from X to TEXT_RIGHT (the glyph field fades in from FIELD_LEFT);
@@ -91,10 +97,11 @@ const X = 80;
 const FIELD_LEFT = 820;
 const TEXT_RIGHT = 800;
 const TITLE_TOP = 230;
-const TITLE = { large: 66, small: 58, min: 40, lead: 8, maxLines: 3 };
-const DESC = { size: 26, line: 36, gap: 26, width: 680, maxLines: 3 };
+const TITLE = { sizes: [[84, 1], [66, 2], [58, 3], [50, 3], [44, 4], [40, 4]], lead: 8 }; // [size, lines]
+const DESC = { sizes: [32, 30, 28, 26, 24, 22], lead: 10, gap: 22, maxLines: 6 };
+const PANEL = { left: 856, top: 190, width: 264, pad: 28, rows: 4, head: 84, name: 52, figure: 70 };
 const PILL = { top: 540, height: 44, pad: 24, gap: 12, size: 20 };
-const GAP = 16;
+const GAP = 26;
 const DESCENT = 0.24; // below the baseline, as a share of the font size
 
 const escape = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -122,12 +129,15 @@ function measure(text, size, weight = 400) {
 // clipped between words with the shared clip(). Returns the lines and whether the text was cut.
 function wrap(text, { size, weight, width, maxLines }) {
   const fits = (s) => measure(s, size, weight) <= width;
-  const words = text.split(/\s+/).filter(Boolean);
+  // A word wider than the column (a long repository name) may break after its own hyphens, dots
+  // and underscores; every other word stays whole.
+  const words = text.split(/\s+/).filter(Boolean).flatMap((w) => (fits(w) ? [{ word: w, gap: ' ' }]
+    : w.split(/(?<=[-._])/).map((word, i) => ({ word, gap: i ? '' : ' ' }))));
   const lines = [];
   let line = '';
   let used = 0;
-  for (const [i, word] of words.entries()) {
-    const next = line ? `${line} ${word}` : word;
+  for (const [i, { word, gap }] of words.entries()) {
+    const next = line ? `${line}${gap}${word}` : word;
     if (fits(next) || !line) {
       line = next;
       used = i + 1;
@@ -139,7 +149,7 @@ function wrap(text, { size, weight, width, maxLines }) {
     used = i + 1;
   }
   if (used < words.length) {
-    lines.push(clip([line, ...words.slice(used)].join(' '), width, { measure: (s) => measure(s, size, weight) }));
+    lines.push(clip(words.slice(used).reduce((s, { word, gap }) => `${s}${gap}${word}`, line), width, { measure: (s) => measure(s, size, weight) }));
     return { lines, cut: true };
   }
   if (line) lines.push(line);
@@ -161,13 +171,36 @@ function factOf(repo, lang) {
   return t('og_pill_archive', lang, { years: first < last ? `${first}–${last}` : String(last) });
 }
 
-// The pills of a card, in its language: availability first on the owner's pages, then the badge.
-const CHROME = { badge: (lang, card) => factOf(card.repo, lang), available: (lang) => t('hero_hire', lang) };
+// The panel beside the text: its heading and rows ({ value, label } or { label }), or null.
+const catalogue = readToml('data/projects.toml');
+const stackOf = new Map(catalogue.projects.map((p) => [p.repo, p.stack]));
+const index = readJson('data/index.json');
+function panel(card) {
+  const { lang } = card;
+  const r = card.repo ? repoOf.get(card.repo) : null;
+  if (r) {
+    const built = stackOf.get(r.name) ?? r.languages.map((l) => l.name);
+    return built.length ? { head: t('og_panel_built', lang), rows: built.slice(0, PANEL.rows).map((label) => ({ label })) } : null;
+  }
+  if (!PROFILE_SCHEMAS.includes(card.schema) && card.path.replace(/^\/cs/, '') !== '/projects/') return null;
+  return { head: t('og_panel_measured', lang), rows: [
+    { value: catalogue.projects.filter((p) => p.url).length, label: t('og_panel_live', lang) },
+    { value: index.counts.own, label: t('og_panel_repositories', lang) },
+    { value: index.counts.supervised, label: t('og_panel_supervised', lang) },
+  ] };
+}
+
+// The pills of a card, in its language: availability first on the owner's pages, a project's live
+// site first on its own, then the badge.
+const CHROME = {
+  badge: (lang, card) => factOf(card.repo, lang), available: (lang) => t('hero_hire', lang), live: (lang) => t('og_pill_live', lang),
+};
 function pills(card, lang = card.lang) {
   const list = [];
   if (hire.available && PROFILE_SCHEMAS.includes(card.schema)) {
     list.push({ key: 'available', text: CHROME.available(lang, card), fill: COLOURS.open, ink: COLOURS.openInk });
   }
+  if (repoOf.get(card.repo)?.site) list.push({ key: 'live', text: CHROME.live(lang), fill: COLOURS.open, ink: COLOURS.openInk });
   list.push({ key: 'badge', text: CHROME.badge(lang, card), fill: COLOURS.soft, ink: COLOURS.pill });
   let x = X;
   return list.map((p) => {
@@ -181,30 +214,52 @@ function pills(card, lang = card.lang) {
 // The whole card's geometry, computed once: the SVG draws it and --check asserts it.
 function layout(card) {
   const { title, description } = card;
-  // A word wider than the text column (a long repository name, a URL) could only be cut inside
-  // itself: the title takes the size at which its widest word fits with the ellipsis, down to
-  // TITLE.min, so every cut stays between words.
+  // The largest pair of sizes at which every word of both texts is on the card. When none is, the
+  // smallest pair cuts between words, and --check refuses the card.
   const column = TEXT_RIGHT - X;
-  const widest = Math.max(...title.split(/\s+/).filter(Boolean).map((w) => measure(`${w}…`, 1, 800)));
-  const fit = Math.max(TITLE.min, Math.floor(column / widest));
-  let titleSize = Math.min(TITLE.large, fit);
-  let t1 = wrap(title, { size: titleSize, weight: 800, width: column, maxLines: 2 });
-  if (t1.cut || titleSize < TITLE.large) {
-    titleSize = Math.min(TITLE.small, fit);
-    t1 = wrap(title, { size: titleSize, weight: 800, width: column, maxLines: TITLE.maxLines });
+  let best = null;
+  for (const [size, lines] of TITLE.sizes) {
+    const t1 = { ...wrap(title, { size, weight: 800, width: column, maxLines: lines }), size, step: size + TITLE.lead };
+    const wide = t1.lines.some((l) => measure(l, size, 800) > column);
+    const top = TITLE_TOP + (t1.lines.length - 1) * t1.step + DESCENT * size + DESC.gap;
+    for (const d of DESC.sizes) {
+      const step = d + DESC.lead;
+      const room = Math.floor((PILL.top - GAP - DESCENT * d - (top + d)) / step) + 1;
+      const d1 = wrap(description, { size: d, weight: 400, width: column, maxLines: Math.max(1, Math.min(DESC.maxLines, room)) });
+      const bottom = Math.round(top + d) + (d1.lines.length - 1) * step + DESCENT * d;
+      best = { t1, d1: { ...d1, size: d, step, top: Math.round(top + d), bottom }, whole: !t1.cut && !wide && !d1.cut && bottom <= PILL.top - GAP };
+      if (best.whole) break;
+    }
+    if (best.whole) break;
   }
-  const titleStep = titleSize + TITLE.lead;
-  const descTop = TITLE_TOP + t1.lines.length * titleStep + DESC.gap;
-  // As many description lines as fit above the pills, at most DESC.maxLines.
-  const room = Math.floor((PILL.top - GAP - DESCENT * DESC.size - descTop) / DESC.line) + 1;
-  const maxLines = Math.max(1, Math.min(DESC.maxLines, room));
-  const d1 = wrap(description, { size: DESC.size, weight: 400, width: DESC.width, maxLines });
-  const descBottom = descTop + (d1.lines.length - 1) * DESC.line + DESCENT * DESC.size;
+  const { t1, d1 } = best;
   return {
-    title: { ...t1, size: titleSize, step: titleStep },
-    desc: { ...d1, top: descTop, bottom: descBottom },
+    title: t1,
+    desc: d1,
     pills: pills(card),
+    panel: panel(card),
   };
+}
+
+// The panel: a heading, then one row per fact, a figure over its label or a name behind a dot.
+function panelSvg({ head, rows }) {
+  const x = PANEL.left + PANEL.pad;
+  const top = PANEL.top + PANEL.head;
+  const step = rows[0].value === undefined ? PANEL.name : PANEL.figure;
+  const room = PANEL.width - 2 * PANEL.pad;
+  // One size for every label of a panel: the largest at which the widest fits.
+  const fitted = (size, weight, width) => Math.min(size, ...rows.map((row) => Math.floor(width / measure(row.label, 1, weight))));
+  const marks = rows.map(({ value, label }, i) => {
+    const y = Math.round(top + i * step);
+    if (value === undefined) {
+      return `<circle cx="${x + 6}" cy="${y + 5}" r="6" fill="${COLOURS.glyph}"/>`
+        + `<text x="${x + 26}" y="${y + 13}" font-size="${fitted(26, 600, room - 26)}" font-weight="600" fill="${COLOURS.ink}">${escape(label)}</text>`;
+    }
+    return `<text x="${x}" y="${y + 22}" font-size="42" font-weight="800" fill="${COLOURS.ink}">${value}</text>`
+      + `<text x="${x + 88}" y="${y + 20}" font-size="${fitted(20, 400, room - 88)}" fill="${COLOURS.pill}">${escape(label)}</text>`;
+  }).join('');
+  return `<rect x="${PANEL.left}" y="${PANEL.top}" width="${PANEL.width}" height="${PANEL.head + rows.length * step}" rx="16" fill="${COLOURS.panel}" stroke="${COLOURS.edge}" stroke-width="2"/>`
+    + `<text x="${x}" y="${PANEL.top + 46}" font-size="18" font-weight="600" fill="${COLOURS.muted}">${escape(head)}</text>${marks}`;
 }
 
 function svg(card) {
@@ -215,12 +270,13 @@ function svg(card) {
     .map((l, i) => `<text x="${X}" y="${TITLE_TOP + i * box.title.step}" font-size="${box.title.size}" font-weight="800" fill="${COLOURS.ink}">${escape(l)}</text>`)
     .join('');
   const descText = box.desc.lines
-    .map((l, i) => `<text x="${X}" y="${box.desc.top + i * DESC.line}" font-size="${DESC.size}" fill="${COLOURS.muted}">${escape(l)}</text>`)
+    .map((l, i) => `<text x="${X}" y="${box.desc.top + i * box.desc.step}" font-size="${box.desc.size}" fill="${COLOURS.muted}">${escape(l)}</text>`)
     .join('');
   const pillMarks = box.pills
     .map((p) => `<rect x="${p.x}" y="${PILL.top}" width="${p.w}" height="${PILL.height}" rx="${PILL.height / 2}" fill="${p.fill}"/>`
-      + `<text x="${p.x + PILL.pad}" y="${PILL.top + 29}" font-size="${PILL.size}" font-weight="600" fill="${p.ink}">${escape(p.text)}</text>`)
+      + `<text x="${p.x + p.w / 2}" y="${PILL.top + 29}" text-anchor="middle" font-size="${PILL.size}" font-weight="600" fill="${p.ink}">${escape(p.text)}</text>`)
     .join('\n');
+  const panelMarks = box.panel ? panelSvg(box.panel) : '';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xml:lang="${lang}">
 <rect width="${W}" height="${H}" fill="${COLOURS.page}"/>
 <g fill="none" stroke="${COLOURS.glyph}" stroke-width="2" stroke-linecap="round">${glyphField(seed)}</g>
@@ -233,6 +289,7 @@ function svg(card) {
 ${titleText}
 ${descText}
 ${pillMarks}
+${panelMarks}
 </g>
 </svg>
 `;
@@ -277,10 +334,15 @@ function assertCard(card, box, text, rel) {
   const found = [];
   const drawn = unescape(text.match(/<text id="address"[^>]*>([^<]*)</)?.[1] ?? '');
   if (drawn !== card.address) found.push(`${rel}: the card draws ${drawn || 'no address'}, the page is ${card.address}`);
-  const shownTitle = box.title.lines.join(' ');
-  const shownDesc = box.desc.lines.join(' ');
+  // The lines joined as the source writes them: without a space where a long name was broken.
+  const joined = (source, lines) => lines.reduce((a, l) => (source.startsWith(a + l) ? a + l : `${a} ${l}`));
+  const shownTitle = joined(card.title, box.title.lines);
+  const shownDesc = joined(card.description, box.desc.lines);
+  const widest = Math.max(...box.title.lines.map((l) => measure(l, box.title.size, 800)), ...box.desc.lines.map((l) => measure(l, box.desc.size)));
+  if (widest > TEXT_RIGHT - X) found.push(`${rel}: a line is ${widest.toFixed(0)} px wide, past the ${TEXT_RIGHT - X} of the text column`);
   if (!cutAtWord(card.title, shownTitle)) found.push(`${rel}: the card's title is cut inside a word ("${shownTitle}")`);
   if (!cutAtWord(card.description, shownDesc)) found.push(`${rel}: the card's description is cut inside a word ("${shownDesc}")`);
+  if (box.title.cut || box.desc.cut || /…$/.test(card.title) || /…$/.test(card.description)) found.push(`${rel}: the card cuts its text ("${shownTitle}" / "${shownDesc}")`);
   if (box.desc.bottom > PILL.top - GAP) {
     found.push(`${rel}: the description reaches y=${box.desc.bottom.toFixed(0)}, into the pills at ${PILL.top} (gap ${GAP})`);
   }
@@ -354,8 +416,8 @@ for (const page of contentPages()) {
   wanted.add(`${name}.png`);
   const path = permalink(page);
   const card = {
-    title: fm.extra.og_title || fm.title,
-    description: fm.extra.og_description || fm.description,
+    title: (!fm.extra.repo && fm.extra.og_title) || fm.title,
+    description: (!fm.extra.repo && fm.extra.og_description) || fm.description,
     name,
     schema: fm.extra.schema,
     repo: fm.extra.repo ?? null,
