@@ -3,11 +3,11 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "cdd5c026d4ba1034a3c09b84d841ac74ce60181bda3c1b4975ec79cf96f84bc7",
+ "tree": "639371512da2798c61def61d04024836e2c39d8d0066c4e2a5bbd4a620100946",
  "counts": {
-  "objects": 190,
+  "objects": 191,
   "kinds": {
-   "adr": 10,
+   "adr": 11,
    "context": 21,
    "critique": 2,
    "document": 10,
@@ -24,9 +24,9 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 430,
+  "capabilities": 431,
   "mcp_tools": 220,
-  "mcp_resources": 248,
+  "mcp_resources": 249,
   "http_routes": 224
  },
  "objects": [
@@ -109,6 +109,14 @@
    "title": "Offer-first landing - two primary paths, the cases before the catalogue, honest labels and Czech typography",
    "description": "Offer-first landing - two primary paths, the cases before the catalogue, honest labels and Czech typography",
    "path": ".ai/repo/adrs/0010-offer-first-landing-two-primary-paths-cases-before-the-catalo.md"
+  },
+  {
+   "uri": "majordomus://adr/adr-0011",
+   "kind": "adr",
+   "identity": "adr-0011",
+   "title": "Node graphs are Cytoscape.js laid out by ELK through one component, charts stay on ECharts",
+   "description": "Node graphs are Cytoscape.js laid out by ELK through one component, charts stay on ECharts",
+   "path": ".ai/repo/adrs/0011-node-graphs-are-cytoscape-laid-out-by-elk.md"
   },
   {
    "uri": "majordomus://context/ai.layer",
