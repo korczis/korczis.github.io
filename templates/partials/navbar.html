@@ -6,7 +6,7 @@
     <div class="flex items-center justify-between">
       <div class="flex items-center justify-start">
         <button id="toggleSidebarMobile" type="button" data-drawer-target="sidebar" data-drawer-toggle="sidebar" aria-controls="sidebar" aria-expanded="false"
-          class="mr-2 cursor-pointer rounded p-2 text-gray-600 hover:bg-gray-100 hover:text-gray-900 focus:bg-gray-100 focus:ring-2 focus:ring-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white dark:focus:bg-gray-700 dark:focus:ring-gray-700 lg:hidden">
+          class="mr-2 cursor-pointer rounded p-2 min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 text-gray-600 hover:bg-gray-100 hover:text-gray-900 focus:bg-gray-100 focus:ring-2 focus:ring-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white dark:focus:bg-gray-700 dark:focus:ring-gray-700 lg:hidden">
           <span class="sr-only">{{ trans(key="open_navigation", lang=lang) | safe }}</span>{{ <icon name="menu" class="h-6 w-6" /> }}
         </button>
         {#- Pro shell desktop collapse (#toggleSidebar): the sidebar narrows to its icons and widens
@@ -16,7 +16,7 @@
           class="mr-3 hidden cursor-pointer rounded p-2 text-gray-600 hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-gray-100 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white dark:focus:ring-gray-700 lg:inline">
           {{ <icon name="menu" class="h-6 w-6" /> }}
         </button>
-        <a href="{{ config.base_url }}{{ lp }}/" aria-label="{{ trans(key="tomas_korcak_overview", lang=lang) }}" class="mr-4 flex items-center gap-3 lg:mr-14">
+        <a href="{{ config.base_url }}{{ lp }}/" aria-label="{{ trans(key="tomas_korcak_overview", lang=lang) }}" class="mr-4 flex min-h-11 min-w-11 items-center gap-3 sm:min-h-0 sm:min-w-0 lg:mr-14">
           <img src="{{ get_url(path='favicon.svg') }}" class="h-8 w-8" width="32" height="32" alt="">
           <span class="hidden self-center whitespace-nowrap text-xl font-semibold text-gray-900 dark:text-white sm:inline">{{ trans(key="brand", lang=lang) }}</span>
         </a>
@@ -33,8 +33,8 @@
         {%- if page is defined %}{% for tr in page.translations %}{% if tr.lang == other %}{% set_global other_url = tr.permalink %}{% endif %}{% endfor %}
         {%- elif section is defined %}{% for tr in section.translations %}{% if tr.lang == other %}{% set_global other_url = tr.permalink %}{% endif %}{% endfor %}{% endif %}
         {%- if twin_url %}{% set_global other_url = twin_url %}{% endif %}
-        <a href="{{ other_url }}" hreflang="{{ other }}" lang="{{ other }}" class="rounded-lg px-2.5 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-300 dark:hover:bg-gray-700 dark:focus:ring-gray-700">{{ other | upper }}<span class="sr-only"> – {{ trans(key="nav_language_label", lang=lang) }}</span></a>
-        <button type="button" data-js onclick="document.dispatchEvent(new Event('palette:open'))" class="rounded-lg p-2.5 text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-700 lg:hidden">
+        <a href="{{ other_url }}" hreflang="{{ other }}" lang="{{ other }}" class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg px-2.5 py-2 text-sm font-semibold sm:min-h-0 sm:min-w-0 text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-300 dark:hover:bg-gray-700 dark:focus:ring-gray-700">{{ other | upper }}<span class="sr-only"> – {{ trans(key="nav_language_label", lang=lang) }}</span></a>
+        <button type="button" data-js onclick="document.dispatchEvent(new Event('palette:open'))" class="rounded-lg p-2.5 min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-700 lg:hidden">
           <span class="sr-only">{{ trans(key="search", lang=lang) | safe }}</span>{{ <icon name="search" class="h-5 w-5" /> }}
         </button>
         {#- Interfaces: Flowbite Pro admin shell "apps" dropdown (admin dashboard 1.1.1, navbar): a grid
@@ -64,7 +64,7 @@
         {#- Theme: a Flowbite dropdown with three choices, light, dark and the system's
             (static/js/components/theme.js). The icon is chosen by CSS, so nothing shifts on load. #}
         <button id="theme-menu-button" type="button" data-js data-dropdown-toggle="theme-menu" data-dropdown-placement="bottom-end" aria-haspopup="menu" aria-expanded="false"
-          class="rounded-lg p-2.5 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-700">
+          class="rounded-lg p-2.5 min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 text-sm text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-700">
           <span class="sr-only">{{ trans(key="theme_label", lang=lang) | safe }}</span>
           {{ <icon name="moon" class="h-5 w-5 dark:hidden" /> }}
           {{ <icon name="sun" class="hidden h-5 w-5 dark:block" /> }}
