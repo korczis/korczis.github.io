@@ -228,20 +228,18 @@
   }
 
   /* A node graph's legend (static/js/graph-view.js): its kinds, each a button that hides or shows
-     them, on one line that scrolls when there are many. It leaves the top-right corner to the
-     frame's toolbar. */
+     them, along the bottom of the box on as many lines as they need. graph-view.js places it and
+     keeps the drawing clear of it. */
   .graph-legend {
     position: absolute;
-    top: 0.25rem;
-    left: 0.25rem;
-    right: 8.25rem;
     z-index: 10;
     display: flex;
-    overflow-x: auto;
-    scrollbar-width: none;
+    flex-wrap: wrap;
+    pointer-events: none; /* between its buttons the pointer is the drawing's */
   }
 
   .graph-legend button {
+    pointer-events: auto;
     display: inline-flex;
     min-height: 1.75rem;
     align-items: center;

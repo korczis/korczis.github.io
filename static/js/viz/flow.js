@@ -60,7 +60,7 @@ KorczisHub.viz('flow', {
     };
 
     const readout = document.createElement('p');
-    readout.className = 'pointer-events-none absolute bottom-2 left-3 z-10 rounded bg-white/85 px-2 py-0.5 text-xs font-medium text-gray-700 dark:bg-gray-800/85 dark:text-gray-200';
+    readout.className = 'pointer-events-none absolute left-3 right-36 top-2 z-10 w-fit rounded bg-white/85 px-2 py-0.5 text-xs font-medium text-gray-700 dark:bg-gray-800/85 dark:text-gray-200';
     readout.setAttribute('aria-live', 'polite');
     box.append(readout);
 
@@ -72,7 +72,6 @@ KorczisHub.viz('flow', {
     };
     const view = await KorczisGraph.create(box, {
       limits: [0.5, 3],
-      foot: 34,
       tip(el) {
         if (el.isEdge()) {
           const e = graph.edges[el.data('index')];

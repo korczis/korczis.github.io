@@ -918,6 +918,19 @@ const graphModel = (box) => box.evaluate((el) => {
   });
   return { nodes, links, texts: cy.nodes('.text').map((n) => ({ text: n.data('text'), rect: rect(n) })), box: [r.left, r.top, r.width, r.height], zoom: cy.zoom() };
 });
+const legendOf = (box) => box.locator('xpath=ancestor::*[@data-viz-frame][1]').locator('.graph-legend');
+// The legend's entries a reader cannot read whole: cut off by the legend or the box, or under a tool button.
+const legendHidden = (box) => box.evaluate((el) => {
+  const frame = el.closest('[data-viz-frame]') || el;
+  const tools = [...frame.querySelectorAll('.viz-bar button')].map((b) => b.getBoundingClientRect());
+  const key = frame.querySelector('.graph-legend');
+  const within = [frame, key].map((x) => x.getBoundingClientRect());
+  return [...key.querySelectorAll('button')].filter((b) => {
+    const r = b.getBoundingClientRect();
+    return within.some((w) => r.left < w.left - 1 || r.right > w.right + 1 || r.top < w.top - 1 || r.bottom > w.bottom + 1)
+      || tools.some((x) => r.left < x.right - 1 && x.left < r.right - 1 && r.top < x.bottom - 1 && x.top < r.bottom - 1);
+  }).map((b) => b.textContent.trim());
+});
 // The pairs of drawn boxes that cover each other by more than a pixel.
 const covering = (a, b) => a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1;
 const graphTip = (box) => box.locator('.viz-tip.is-on').innerText({ timeout: 2000 }).catch(() => '');
@@ -983,14 +996,34 @@ async function checkGestures(browser) {
     const moved = (await graphModel(box)).nodes.find((n) => n.id === node.id).at;
     if (Math.hypot(moved[0] - node.at[0] - 30, moved[1] - node.at[1] - 16) > 6) findings.push(`${where}: a drag of ${node.name} by 30, 16 moved it by ${moved.map((v, k) => Math.round(v - node.at[k])).join(', ')}`);
     if (page.url() !== address) findings.push(`${where}: a drag of ${node.name} opened ${page.url()}`);
+    const cut = await legendHidden(box);
+    if (cut.length) findings.push(`${where}: the legend hides ${cut.join(', ')}`);
     // The legend: each button hides its own kind and nothing else, and brings it back.
-    const button = box.locator('.graph-legend button').first();
+    const button = legendOf(box).locator('button').first();
     const kind = await button.getAttribute('data-kind');
     await button.click();
     const left = (await graphModel(box)).nodes.filter((n) => n.gone !== (n.kind === kind));
     if (left.length) findings.push(`${where}: with ${kind} switched off, ${left[0].name} is ${left[0].gone ? 'hidden' : 'shown'}`);
     await button.click();
     if ((await graphModel(box)).nodes.some((n) => n.gone)) findings.push(`${where}: ${kind} switched on again did not return`);
+  }
+  // The catalogue's graph of everything, at the width of a large screen: every card and legend entry
+  // is readable, and the pointer on a card names it.
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto(`${BASE}projects/`, { waitUntil: 'load' });
+  const whole = page.locator('[data-viz="graph"]').first();
+  await graphReady(page, whole);
+  await whole.scrollIntoViewIfNeeded();
+  const all = (await graphModel(whole)).nodes;
+  const covered = all.flatMap((a, k) => all.slice(k + 1).filter((b) => covering(a.rect, b.rect)).map((b) => `${a.name} and ${b.name}`));
+  if (covered.length) findings.push(`/projects/ at 1440 px: nodes cover each other: ${covered.slice(0, 3).join('; ')}`);
+  const unread = await legendHidden(whole);
+  if (unread.length) findings.push(`/projects/ at 1440 px: the legend hides ${unread.join(', ')}`);
+  for (const node of new Map(all.map((n) => [n.kind, n])).values()) {
+    await page.mouse.move(0, 0);
+    await page.mouse.move(...node.at);
+    const text = await graphTip(whole);
+    if (text.split('\n')[0] !== node.name) findings.push(`/projects/: the pointer on ${node.name} raised ${JSON.stringify(text)}`);
   }
   // Two fingers zoom the graph and write the address; one finger belongs to the page; the reset
   // action clears it.
@@ -1000,6 +1033,8 @@ async function checkGestures(browser) {
   const frame = phone.locator('[data-viz-frame]').filter({ has: phone.locator('[data-viz="graph"]') }).first();
   const small = frame.locator('[data-viz="graph"]');
   await graphReady(phone, small);
+  const cutOnPhone = await legendHidden(small);
+  if (cutOnPhone.length) findings.push(`/: at 375 px the legend hides ${cutOnPhone.join(', ')}`);
   await small.evaluate((el) => el.scrollIntoView({ block: 'center' }));
   const before = await graphModel(small);
   const [mx, my] = [before.box[0] + before.box[2] / 2, before.box[1] + before.box[3] / 2];
@@ -1039,6 +1074,7 @@ async function checkGestures(browser) {
   await frame.locator('[data-viz-tool="sliders"]').click();
   await graphReady(phone, small);
   const hit = (await graphModel(small)).nodes.find((n) => n.marked);
+  await takeCoverage(phone); // the tap leaves the page, and its coverage with it
   await fingers('touchStart', hit.at);
   await fingers('touchEnd');
   await phone.waitForURL((u) => u.pathname !== home, { timeout: 5000 }).catch(() => {});
@@ -1314,7 +1350,7 @@ async function checkFlow(browser) {
     // A kind the legend takes out takes the labels of its edges with it; a trace dims the rest.
     await page.goto(`${BASE}${rich}`, { waitUntil: 'load' });
     await graphReady(page, box);
-    await box.locator('.graph-legend button[data-kind="decision"]').click();
+    await legendOf(box).locator('button[data-kind="decision"]').click();
     const gone = (await graphModel(box)).nodes.filter((n) => n.gone !== (n.kind === 'decision'));
     if (gone.length) findings.push(`/${rich}: with decisions switched off, ${gone[0].name} is ${gone[0].gone ? 'hidden' : 'shown'}`);
   }

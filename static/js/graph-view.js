@@ -213,7 +213,7 @@
     ];
   }
 
-  async function create(box, { tip, onNode, onEdge = () => {}, onEmpty = () => {}, onZoom = () => {}, limits: [least, most], foot = 8, grab = false }) {
+  async function create(box, { tip, onNode, onEdge = () => {}, onEmpty = () => {}, onZoom = () => {}, limits: [least, most], grab = false }) {
     await libs();
     const host = box.querySelector('[data-canvas]') || box;
     const mouse = window.matchMedia('(pointer: fine)').matches;
@@ -227,16 +227,23 @@
     bubble.className = 'viz-tip';
     const key = document.createElement('ul');
     key.className = 'graph-legend';
-    box.append(bubble, key);
+    // The box is role="img" and may hold no controls: the legend goes beside it, into the frame.
+    (box.closest('[data-viz-frame]') || box).append(key);
+    box.append(bubble);
     let home = 1;
     let level = 1;
     let run = 0;
 
     const room = () => {
-      const top = key.childElementCount ? key.offsetHeight + 12 : 8;
-      return { width: Math.max(120, (host.clientWidth || 600) - 16), height: Math.max(120, (host.clientHeight || 400) - top - foot), top };
+      // Clear of the tool buttons above and of the legend below, which takes as many lines as it needs.
+      const top = box.closest('[data-viz-frame]') ? 48 : 8;
+      key.style.left = `${box.offsetLeft}px`;
+      key.style.width = `${box.offsetWidth}px`;
+      const below = key.childElementCount ? key.offsetHeight + 4 : 0;
+      key.style.top = `${box.offsetTop + box.offsetHeight - key.offsetHeight}px`;
+      return { width: Math.max(120, (host.clientWidth || 600) - 16), height: Math.max(120, (host.clientHeight || 400) - top - below - 8), top };
     };
-    // The whole drawing in the room the legend leaves, never larger than life; zoom 1 is this view.
+    // The whole drawing in the room the tools and the legend leave, never larger than life; zoom 1 is this view.
     function fit() {
       const shown = cy.elements(':visible');
       if (shown.empty()) return;
