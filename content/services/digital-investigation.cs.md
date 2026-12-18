@@ -32,9 +32,9 @@ Digitální vyšetřování a OSINT dossier ve zkratce: dohodnout rozsah a pravi
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Broadway](@/glossary/broadway.cs.md), [Playwright](@/glossary/playwright.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md), [Meilisearch](@/glossary/meilisearch.cs.md) a [Cytoscape.js](@/glossary/cytoscape-js.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Python](@/glossary/python.cs.md) a [Shell](@/glossary/shell.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Python](@/glossary/python.cs.md) a [GitHub Pages](@/glossary/github-pages.cs.md).
 
-Její dovednosti dokládá 26 veřejných repozitářů.
+Její dovednosti dokládá 25 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

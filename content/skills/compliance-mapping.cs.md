@@ -33,6 +33,6 @@ Služby, které z ní čerpají: [Sankční a PEP prověrky a skuteční majitel
 
 Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [axe-core](@/glossary/axe-core.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Playwright](@/glossary/playwright.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site) a [u-tygra](https://github.com/korczis/u-tygra).
+Veřejná práce, jejíž vlastní slova ji dokládají: [korczis.github.io](https://github.com/korczis/korczis.github.io), [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site) a [u-tygra](https://github.com/korczis/u-tygra).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

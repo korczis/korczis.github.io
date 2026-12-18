@@ -32,7 +32,7 @@ Interaktivní datové produkty a simulátory ve zkratce: najít otázku, na kter
 
 Je postavená na: [Apache ECharts](@/glossary/apache-echarts.cs.md), [D3.js](@/glossary/d3.cs.md), [p5.js](@/glossary/p5-js.cs.md), [Web Audio](@/glossary/web-audio.cs.md), [PostGIS](@/glossary/postgis.cs.md) a [Zola](@/glossary/zola.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Playwright](@/glossary/playwright.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md) a [Shell](@/glossary/shell.cs.md).
 
 Její dovednosti dokládá 24 veřejných repozitářů.
 

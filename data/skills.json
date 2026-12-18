@@ -1112,7 +1112,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-18",
           "primary": false,
-          "share": 18.7,
+          "share": 26.6,
           "via": [
             "code"
           ],
@@ -1123,7 +1123,6 @@
             "HTML",
             "Lean",
             "Python",
-            "Shell",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -1144,7 +1143,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-18",
           "primary": true,
-          "share": 70.9,
+          "share": 72.7,
           "via": [
             "primary",
             "code"
@@ -1181,7 +1180,7 @@
           "created": "2024-12-24",
           "pushed": "2026-12-18",
           "primary": true,
-          "share": 66.8,
+          "share": 67.5,
           "via": [
             "primary",
             "code"
@@ -3983,7 +3982,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-18",
           "primary": false,
-          "share": 28.6,
+          "share": 26.8,
           "via": [
             "code",
             "files"
@@ -7133,7 +7132,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-18",
           "primary": true,
-          "share": 57,
+          "share": 53.5,
           "via": [
             "primary",
             "code",
@@ -7147,7 +7146,6 @@
             "HTML",
             "Lean",
             "Python",
-            "Shell",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -8384,7 +8382,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-18",
           "primary": false,
-          "share": 1.8,
+          "share": 1.1,
           "via": [
             "code"
           ],
@@ -8395,7 +8393,6 @@
             "HTML",
             "Lean",
             "Python",
-            "Shell",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -9175,10 +9172,10 @@
       "name": "Shell",
       "kind": "language",
       "counts": {
-        "repos": 46,
+        "repos": 45,
         "primary": 13,
-        "sites": 13,
-        "work": 46,
+        "sites": 12,
+        "work": 45,
         "engagements": 1
       },
       "first": 2013,
@@ -9206,7 +9203,7 @@
         },
         {
           "key": "security",
-          "n": 4
+          "n": 3
         },
         {
           "key": "ai",
@@ -9230,38 +9227,6 @@
         }
       ],
       "repos": [
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "work": true,
-          "slug": "grand-finale",
-          "site": "https://korczis.github.io/grand-finale/en/",
-          "category": "security",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
-          "created": "2026-12-17",
-          "pushed": "2026-12-18",
-          "primary": false,
-          "share": 1.2,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Python",
-            "Shell",
-            "Rhai",
-            "WebAssembly",
-            "Zola",
-            "Majordomus"
-          ]
-        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -10893,7 +10858,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-18",
           "primary": false,
-          "share": 11,
+          "share": 10.9,
           "via": [
             "code"
           ],
@@ -10904,7 +10869,6 @@
             "HTML",
             "Lean",
             "Python",
-            "Shell",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -10925,7 +10889,7 @@
           "created": "2024-12-24",
           "pushed": "2026-12-18",
           "primary": false,
-          "share": 30.9,
+          "share": 30.2,
           "via": [
             "code"
           ],
@@ -19581,7 +19545,6 @@
             "HTML",
             "Lean",
             "Python",
-            "Shell",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -20164,7 +20127,6 @@
             "HTML",
             "Lean",
             "Python",
-            "Shell",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -23623,7 +23585,6 @@
             "HTML",
             "Lean",
             "Python",
-            "Shell",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -29130,7 +29091,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-18",
           "primary": false,
-          "share": 9.7,
+          "share": 6.4,
           "via": [
             "code"
           ],
@@ -29141,7 +29102,6 @@
             "HTML",
             "Lean",
             "Python",
-            "Shell",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -47685,7 +47645,6 @@
             "HTML",
             "Lean",
             "Python",
-            "Shell",
             "Rhai",
             "WebAssembly",
             "Zola",
