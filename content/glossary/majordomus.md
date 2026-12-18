@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The owner's supervisory layer for AI-assisted work: one policy for every coding agent, scoped tasks, and finishes that must be proven."
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
-pages = ["about.md", "blog/daily-bilingual-blog.md", "hire.md", "interfaces.md", "production.md", "quality.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "skills/data-integration.md", "skills/data-room.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
-related = ["alpine-js", "javascript", "flowbite-pro", "github-actions", "html", "claude-api", "skill", "dockerfile"]
+pages = ["about.md", "blog/agents-that-leave-records.md", "blog/an-installer-that-runs-what-it-installs.md", "blog/daily-bilingual-blog.md", "blog/the-checker-that-read-another-source.md", "blog/the-lock-that-forgot-who-was-alive.md", "blog/three-programs-called-awk.md", "hire.md", "interfaces.md", "production.md", "quality.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "skills/data-integration.md", "skills/data-room.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/risk-scoring.md", "stack.md", "_index.md"]
+related = ["github-actions", "alpine-js", "javascript", "flowbite-pro", "html", "claude-api", "skill", "blog"]
 og_title = "Majordomus: glossary"
 og_image = "og/glossary-majordomus.png"
 keywords = ["Majordomus", "Technology", "Glossary", "Tomas Korcak"]

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A pocket multi-tool for radio protocols and hardware with a 128x64 screen; its firmware runs third-party apps written in C."
 aliases = []
 reference = { title = "Flipper Zero developer documentation", url = "https://developer.flipper.net/flipperzero/doxygen/" }
-pages = ["projects/knowledge.md", "work/prismatic-flipperzero.md"]
-related = ["apache-echarts", "c", "flowbite-pro", "python", "repository", "alpine-js", "commit", "cytoscape-js"]
+pages = ["blog/waiting-for-the-right-newline.md", "blog/when-the-docstring-is-wrong.md", "projects/knowledge.md", "work/prismatic-flipperzero.md"]
+related = ["apache-echarts", "blog", "c", "flowbite-pro", "python", "repository", "alpine-js", "commit"]
 og_title = "Flipper Zero: glossary"
 og_image = "og/glossary-flipper-zero.png"
 keywords = ["Flipper Zero", "Technology", "Glossary", "Tomas Korcak"]

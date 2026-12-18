@@ -183,6 +183,76 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/a-count-that-agrees-with-its-word/",
+   "lang": "en",
+   "title": "A count that agrees with its word · Tomas Korcak",
+   "description": "Generated pages get a plural wrong the day the data drops to one. A gate over the built site reads the text and refuses it, in English and in Czech.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-count-that-agrees-with-its-word.png",
+   "keywords": [
+    "Web",
+    "JavaScript",
+    "Testing",
+    "Plural forms",
+    "Number agreement",
+    "Localisation",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/a-grammar-from-music-to-picture/",
+   "lang": "en",
+   "title": "A grammar from music to picture · Tomas Korcak",
+   "description": "Every mode of a music visualiser had its own idea of loud, bright and on the beat. One shared mapping gives them a common language and the same limits.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-grammar-from-music-to-picture.png",
+   "keywords": [
+    "Media and art",
+    "JavaScript",
+    "Music visualisation",
+    "Circle of fifths",
+    "Audio analysis",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/agents-that-leave-records/",
+   "lang": "en",
+   "title": "Agents that leave records, not messages · Tomas Korcak",
+   "description": "Several agents in one repository need more than a chat. Typed, signed records with an owner, a revision and an expiry answer what is still true.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-agents-that-leave-records.png",
+   "keywords": [
+    "AI engineering",
+    "Majordomus",
+    "Rust",
+    "Multi-agent coordination",
+    "Compare-and-swap",
+    "Blackboard",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/an-installer-that-runs-what-it-installs/",
+   "lang": "en",
+   "title": "An installer that runs what it installs · Tomas Korcak",
+   "description": "An installer reported success on an old ARM board and left a program that could not start. Checksums prove what arrived, not that it runs here.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-an-installer-that-runs-what-it-installs.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Shell",
+    "glibc",
+    "musl",
+    "Software distribution",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/daily-bilingual-blog/",
    "lang": "en",
    "title": "A daily bilingual blog under the site's gates · Tomas Korcak",
@@ -197,6 +267,194 @@
     "Bilingual blog",
     "Atom feed",
     "Mermaid",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/one-paragraph-on-sixty-pages/",
+   "lang": "en",
+   "title": "One paragraph on sixty pages · Tomas Korcak",
+   "description": "A reference book on the web repeated 94 paragraphs across its pages. Moving each into one shared template had to leave every page the same, byte for byte.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-one-paragraph-on-sixty-pages.png",
+   "keywords": [
+    "Knowledge",
+    "Duplicate content",
+    "Refactoring content",
+    "Templates",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-build-nobody-tested/",
+   "lang": "en",
+   "title": "The build that nobody had tested · Tomas Korcak",
+   "description": "All 190 tests passed on a laptop, and the first gated deploy refused the site. Different versions of one tool had been building different websites.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-build-nobody-tested.png",
+   "keywords": [
+    "Web",
+    "Testing",
+    "Zola",
+    "Version pinning",
+    "Reproducible builds",
+    "Continuous deployment",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-checker-that-read-another-source/",
+   "lang": "en",
+   "title": "The checker that read another source · Tomas Korcak",
+   "description": "Every deploy failed because a page and its checker counted differently. Both numbers were correct. They had been read from different files.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-checker-that-read-another-source.png",
+   "keywords": [
+    "Majordomus",
+    "Testing",
+    "Single source of truth",
+    "Continuous integration",
+    "Verification",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-font-nobody-had-ever-seen/",
+   "lang": "en",
+   "title": "The font nobody had ever seen · Tomas Korcak",
+   "description": "A site named Inter first in its font list but never served it, so nobody saw it. Serving it properly took a third of the bytes and a tuned fallback.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-font-nobody-had-ever-seen.png",
+   "keywords": [
+    "Web",
+    "Web fonts",
+    "Font subsetting",
+    "Layout shift",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-lock-that-forgot-who-was-alive/",
+   "lang": "en",
+   "title": "The lock that forgot who was alive · Tomas Korcak",
+   "description": "A lock recorded when the computer had booted. On macOS that time moves whenever the clock is corrected, so a living process suddenly looked long dead.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-lock-that-forgot-who-was-alive.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Rust",
+    "File locking",
+    "Process identity",
+    "macOS",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-locomotive-without-power/",
+   "lang": "en",
+   "title": "The locomotive that could run but not be bought · Tomas Korcak",
+   "description": "A transport bot picked the fastest engine that can run on the rail. Once electric engines appeared, it could buy none, and finished lines stood empty.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-locomotive-without-power.png",
+   "keywords": [
+    "Learning and experiments",
+    "Testing",
+    "OpenTTD",
+    "Game AI",
+    "A/B testing",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-sound-that-survives-a-page/",
+   "lang": "en",
+   "title": "The sound that survives a change of page · Tomas Korcak",
+   "description": "In a browser acoustics lab, leaving a page used to silence everything. Now the tone plays on and only a measurement stops. One table says which and why.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-sound-that-survives-a-page.png",
+   "keywords": [
+    "Science and visualisation",
+    "JavaScript",
+    "Audio routing",
+    "State ownership",
+    "Policy table",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/three-programs-called-awk/",
+   "lang": "en",
+   "title": "Three programs called awk · Tomas Korcak",
+   "description": "A link checker that passed on a laptop crashed on the build server. Both ran awk, only not the same one. A check that refuses the construct fixed it.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-three-programs-called-awk.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Shell",
+    "Testing",
+    "awk",
+    "mawk",
+    "Portability",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/waiting-for-the-right-newline/",
+   "lang": "en",
+   "title": "Waiting for the right newline · Tomas Korcak",
+   "description": "A screen capture over USB failed now and then with \"unsupported wire type 4\". The protocol was fine. The program had started to listen a line early.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-waiting-for-the-right-newline.png",
+   "keywords": [
+    "Tools",
+    "Testing",
+    "Serial protocol",
+    "Race condition",
+    "RPC",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/when-the-docstring-is-wrong/",
+   "lang": "en",
+   "title": "When the documentation gets the maths wrong · Tomas Korcak",
+   "description": "Porting a Bayesian calculator to a pocket device, the code said 0.988 and its own documentation 0.976. A little arithmetic by hand decides which is right.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-when-the-docstring-is-wrong.png",
+   "keywords": [
+    "Security and OSINT",
+    "Testing",
+    "Bayesian fusion",
+    "Porting code",
+    "Odds form",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/withheld-until-it-is-safe/",
+   "lang": "en",
+   "title": "Withheld until it is safe · Tomas Korcak",
+   "description": "A visualiser mode flashed up to 3.5 times a second on the default setting, above the accessibility limit. It went offline first and gets fixed after.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-withheld-until-it-is-safe.png",
+   "keywords": [
+    "Media and art",
+    "JavaScript",
+    "Testing",
+    "Photosensitivity",
+    "Accessibility",
+    "Flash detection",
     "Tomas Korcak"
    ]
   },
@@ -317,6 +575,76 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/a-count-that-agrees-with-its-word/",
+   "lang": "cs",
+   "title": "Počet, který ladí se svým slovem · Tomáš Korčák",
+   "description": "Generovaná stránka jednou splete tvar slova za číslem. Kontrola nad sestaveným webem čte text jako čtenář a takovou větu odmítne, česky i anglicky.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-count-that-agrees-with-its-word.png",
+   "keywords": [
+    "Web",
+    "JavaScript",
+    "Testování",
+    "Tvary množného čísla",
+    "Shoda s číslovkou",
+    "Lokalizace",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/a-grammar-from-music-to-picture/",
+   "lang": "cs",
+   "title": "Gramatika od hudby k obrazu · Tomáš Korčák",
+   "description": "Každý režim hudebního vizualizéru měl vlastní představu o tom, co je hlasité, jasné a v rytmu. Společné mapování jim dalo řeč i stejné meze.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-grammar-from-music-to-picture.png",
+   "keywords": [
+    "Média a umění",
+    "JavaScript",
+    "Vizualizace hudby",
+    "Kvintový kruh",
+    "Rozbor zvuku",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/agents-that-leave-records/",
+   "lang": "cs",
+   "title": "Agenti, kteří nechávají záznamy, ne zprávy · Tomáš Korčák",
+   "description": "Několika agentům v jednom repozitáři chat nestačí. Typované a podepsané záznamy s autorem, revizí a platností říkají, co z toho ještě platí.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-agents-that-leave-records.png",
+   "keywords": [
+    "Inženýrství AI",
+    "Majordomus",
+    "Rust",
+    "Koordinace agentů",
+    "Compare-and-swap",
+    "Sdílená nástěnka",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/an-installer-that-runs-what-it-installs/",
+   "lang": "cs",
+   "title": "Instalátor, který spustí, co instaluje · Tomáš Korčák",
+   "description": "Instalátor ohlásil na staré ARM desce úspěch a nechal tam program, který se nespustí. Kontrolní součet dokládá, co dorazilo, ne že to tu poběží.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-an-installer-that-runs-what-it-installs.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Shell",
+    "glibc",
+    "musl",
+    "Distribuce softwaru",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/daily-bilingual-blog/",
    "lang": "cs",
    "title": "Denní blog česky i anglicky, pod kontrolami webu · Tomáš Korčák",
@@ -331,6 +659,194 @@
     "Dvojjazyčný blog",
     "Atom feed",
     "Mermaid",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/one-paragraph-on-sixty-pages/",
+   "lang": "cs",
+   "title": "Jeden odstavec na šedesáti stránkách · Tomáš Korčák",
+   "description": "Webová příručka opakovala 94 odstavců napříč stránkami. Přesun každého do jedné sdílené šablony nesměl na žádné stránce změnit ani bajt.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-one-paragraph-on-sixty-pages.png",
+   "keywords": [
+    "Znalosti",
+    "Duplicitní obsah",
+    "Refaktoring obsahu",
+    "Šablony",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-build-nobody-tested/",
+   "lang": "cs",
+   "title": "Sestavení, které nikdo netestoval · Tomáš Korčák",
+   "description": "Na notebooku prošlo všech 190 testů a první hlídané nasazení web odmítlo. Různé verze jednoho nástroje stavěly různé weby.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-build-nobody-tested.png",
+   "keywords": [
+    "Web",
+    "Testování",
+    "Zola",
+    "Připnutí verze",
+    "Reprodukovatelné sestavení",
+    "Průběžné nasazování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-checker-that-read-another-source/",
+   "lang": "cs",
+   "title": "Kontrola, která četla jiný zdroj · Tomáš Korčák",
+   "description": "Každé nasazení padalo, protože stránka a její kontrola napočítaly něco jiného. Obě čísla byla správná. Každé se četlo z jiného souboru.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-checker-that-read-another-source.png",
+   "keywords": [
+    "Majordomus",
+    "Testování",
+    "Jediný zdroj pravdy",
+    "Průběžná integrace",
+    "Ověřování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-font-nobody-had-ever-seen/",
+   "lang": "cs",
+   "title": "Písmo, které nikdo nikdy neviděl · Tomáš Korčák",
+   "description": "Web měl Inter první v seznamu písem, ale nikdy ho neposílal, takže ho nikdo neviděl. Správné nasazení chtělo třetinu bajtů a vyladěnou náhradu.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-font-nobody-had-ever-seen.png",
+   "keywords": [
+    "Web",
+    "Webová písma",
+    "Výběr znaků písma",
+    "Posun rozložení",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-lock-that-forgot-who-was-alive/",
+   "lang": "cs",
+   "title": "Zámek, který zapomněl, kdo žije · Tomáš Korčák",
+   "description": "Zámek si pamatoval, kdy počítač nastartoval. Na macOS se ten čas posune s každou opravou hodin, a živý proces najednou vypadal dávno mrtvý.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-lock-that-forgot-who-was-alive.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Rust",
+    "Zamykání souborů",
+    "Identita procesu",
+    "macOS",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-locomotive-without-power/",
+   "lang": "cs",
+   "title": "Lokomotiva, která jede, ale koupit nejde · Tomáš Korčák",
+   "description": "Dopravní bot vybíral nejrychlejší lokomotivu, která na trati jede. S příchodem elektrických nekoupil žádnou a hotové tratě zůstaly prázdné.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-locomotive-without-power.png",
+   "keywords": [
+    "Učení a experimenty",
+    "Testování",
+    "OpenTTD",
+    "Herní umělá inteligence",
+    "A/B testování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-sound-that-survives-a-page/",
+   "lang": "cs",
+   "title": "Zvuk, který přežije změnu stránky · Tomáš Korčák",
+   "description": "V akustické laboratoři v prohlížeči každý odchod ze stránky vše umlčel. Teď tón hraje dál a zastaví se jen měření. Co a proč, říká jedna tabulka.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-sound-that-survives-a-page.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "JavaScript",
+    "Směrování zvuku",
+    "Vlastnictví stavu",
+    "Tabulka pravidel",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/three-programs-called-awk/",
+   "lang": "cs",
+   "title": "Tři programy jménem awk · Tomáš Korčák",
+   "description": "Kontrola odkazů procházela na notebooku a na sestavovacím serveru padala. Obojí byl awk, jen pokaždé jiný. Pomohla kontrola, která konstrukci zakáže.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-three-programs-called-awk.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Shell",
+    "Testování",
+    "awk",
+    "mawk",
+    "Přenositelnost",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/waiting-for-the-right-newline/",
+   "lang": "cs",
+   "title": "Čekání na ten správný konec řádku · Tomáš Korčák",
+   "description": "Snímání obrazovky přes USB občas spadlo s hláškou „unsupported wire type 4“. Protokol byl v pořádku, program jen začal poslouchat o řádek dřív.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-waiting-for-the-right-newline.png",
+   "keywords": [
+    "Nástroje",
+    "Testování",
+    "Sériový protokol",
+    "Souběh",
+    "RPC",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/when-the-docstring-is-wrong/",
+   "lang": "cs",
+   "title": "Když se v počtech mýlí dokumentace · Tomáš Korčák",
+   "description": "Při přenosu bayesovské kalkulačky do kapesního zařízení dal kód 0,988 a jeho dokumentace 0,976. Kdo má pravdu, rozhodne trocha ručního počítání.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-when-the-docstring-is-wrong.png",
+   "keywords": [
+    "Bezpečnost a OSINT",
+    "Testování",
+    "Bayesovská fúze",
+    "Převod kódu",
+    "Poměr šancí",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/withheld-until-it-is-safe/",
+   "lang": "cs",
+   "title": "Staženo, dokud to nebude bezpečné · Tomáš Korčák",
+   "description": "Režim vizualizéru blikal při výchozím nastavení až 3,5krát za vteřinu, tedy nad limitem přístupnosti. Nejdřív se stáhl, opravovat se bude potom.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-withheld-until-it-is-safe.png",
+   "keywords": [
+    "Média a umění",
+    "JavaScript",
+    "Testování",
+    "Fotosenzitivita",
+    "Přístupnost",
+    "Detekce blikání",
     "Tomáš Korčák"
    ]
   },
