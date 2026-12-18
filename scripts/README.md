@@ -40,6 +40,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-local-ui.mjs` | Proves in a real browser what the local Majordomus UI does with this repository's intents (issue I0004) |
 | `check-mesh.mjs` | The mesh declaration opens this repository's servers to the owner's fleet |
 | `check-nda.mjs` | NDA gate |
+| `check-noise.mjs` | Unit tests of scripts/lib/noise.mjs, the console errors the browser audit leaves out, on the messages Chrome writes |
 | `check-numerals.mjs` | Number agreement over the built site (rule project.numerals-agree) |
 | `check-pool.mjs` | Tests of the worker pool the browser audit walks its pages with (scripts/lib/pool.mjs) |
 | `check-pre-push.mjs` | Tests of the pre-push hook (.githooks/pre-push) in a scratch repository, with majordomus and npm replaced by recorders |
