@@ -39,7 +39,8 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
   the owner's order. Only the choice, the problem and the name of the action are written there. The
   capability is the project's tagline, and the state (the served commit, the production browser
   check's run, the day both were measured) comes from `data/production.json` through the component
-  `production_state`. The title opens the project's page; the action, the source and the state keep
+  `production_state`, here and in `#latest`: each state in its word and not by its colour alone, a
+  project without a check included. The title opens the project's page; the action, the source and the state keep
   links of their own. Every other live project is one link away.
 - **Once on the page.** A list the page already has, or the catalogue holds, is not repeated: the
   newest repositories are in `#latest` only, the projects' timeline and the evidence of each

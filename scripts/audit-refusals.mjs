@@ -9,11 +9,13 @@
 //                drawing never gets ready
 //   footer       every landing (/ and /cs/) loses its reference column, the site column's heading
 //                and the work column's first link, its columns are stacked and its links shrunk
-//   readme       every work page loses the class that folds a long README
+//   readme       every work page folds a long README to one and a half screens, on paper too, and
+//                prints the fade
 //   production   the production page logs an error of its own to the console, which no excuse for another
 //                origin's failure (scripts/lib/noise.mjs) may cover
 //   drawer       the landing's drawer toggle is shrunk to 24 px, under the topbar's 44 px tap target
-//   about        most of the page's text is 12 px, under the 16 px a phone reads at
+//   about        over half of the page's text is 12 and 13 px, under the 16 px a phone reads at, while 16 px
+//                stays its most common size
 //   stack        a button standing on its own is 24 px high, under the 44 px a thumb needs
 // scripts/verify-all.sh runs it after the audit, with the same build on the port the audit's server
 // let go, in npm run verify and in CI's audit step; under NODE_V8_COVERAGE the audit's refusal
@@ -71,8 +73,10 @@ const DEFECTS = [
   {
     check: 'readme',
     fails: 'FAIL README of a work page (390 px, then 1440 px)',
-    finding: '390 px: the long README is not folded',
-    breaks: (path, html) => (html.includes('data-readme-body') ? html.replace("folded && 'max-h-[75vh] overflow-hidden'", 'false') : null),
+    finding: ['390 px: the long README is not folded', '390 px: the folded README prints cut off', '390 px: the README prints 1 of its screen controls'],
+    breaks: (path, html) => (html.includes('data-readme-body') ? html
+      .replace(`:class="folded && 'max-h-[75vh] overflow-hidden'"`, `:style="folded && 'max-height:150vh;overflow:hidden'"`)
+      .replace('from-white dark:from-gray-800 print:hidden', 'from-white dark:from-gray-800') : null),
   },
   {
     check: 'production',
@@ -90,8 +94,8 @@ const DEFECTS = [
   {
     check: 'about',
     fails: 'FAIL /about/ (about, 375/light)',
-    finding: 'most text is 12 px, a phone reads at 16 px',
-    breaks: (path, html) => (path === 'about/index.html' ? html.replace(/<main\b[^>]*>/, `$&<p style="font-size:12px">${'small text '.repeat(2000)}</p>`) : null),
+    finding: 'half the text is 13 px or smaller, a phone reads at 16 px',
+    breaks: (path, html) => (path === 'about/index.html' ? html.replace(/<main\b[^>]*>/, `$&<p style="font-size:12px">${'small text '.repeat(1800)}</p><p style="font-size:13px">${'small text '.repeat(1800)}</p><p style="font-size:16px">${'plain text '.repeat(2000)}</p>`) : null),
   },
   {
     check: 'stack',
@@ -132,7 +136,7 @@ const failures = [];
 if (status !== 1) failures.push(`the audit over the broken build exited ${status}, not 1`);
 for (const d of DEFECTS) {
   if (!broken.has(d.check)) failures.push(`${d.check}: no served page had what the defect breaks: the site changed, so must this case`);
-  else if (!out.includes(d.fails) || !out.includes(d.finding)) failures.push(`${d.check}: the audit did not refuse the defect put in (no "${d.fails}" naming "${d.finding}")`);
+  else if (![d.fails, ...[d.finding].flat()].every((said) => out.includes(said))) failures.push(`${d.check}: the audit did not refuse the defect put in (no "${d.fails}" naming "${[d.finding].flat().join('", "')}")`);
   else console.log(`ok   ${d.check}: the audit refused the defect put in`);
 }
 if (failures.length) console.error(`${failures.map((f) => `✗ ${f}`).join('\n')}\n--- the audit said:\n${out}`);

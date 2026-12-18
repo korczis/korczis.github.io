@@ -237,6 +237,7 @@ function checkLatest(rel, lang, main) {
     if (!sameSet(forges, new Set(Object.keys(r.hosts)))) fail(where, `forges [${[...forges].join(', ')}] are not data/recent.json's [${Object.keys(r.hosts).join(', ')}]`);
     for (const u of Object.values(r.hosts)) if (!li.includes(`href="${u}"`)) fail(where, `does not link its forge ${u}`);
     if (row?.[2] !== String(r.period)) fail(where, `period ${row?.[2] ?? '(none)'} is not data/recent.json's ${r.period}`);
+    if (production.get(r.name)?.served) checkState(where, li, production.get(r.name), lang);
     const d = dossiers.get(r.name);
     const block = li.match(/<div\b[^>]*\sdata-inferred[^>]*>/);
     if (!d) { if (block) fail(where, 'shows a dossier it does not have'); continue; }
@@ -267,8 +268,32 @@ function checkLatest(rel, lang, main) {
 
 // Selected work (#instruments): the owner's list, each card with its own links and its measured state.
 const SELECTED = readToml('data/site.toml').landing?.selected ?? [];
-const production = new Map(JSON.parse(readFileSync(join(ROOT, 'data/production.json'), 'utf8')).projects.map((p) => [p.repo, p]));
+const { measured_at: MEASURED_AT, projects: PRODUCTION } = JSON.parse(readFileSync(join(ROOT, 'data/production.json'), 'utf8'));
+const production = new Map(PRODUCTION.map((p) => [p.repo, p]));
 const siteOf = new Map((readToml('data/projects.toml').projects ?? []).map((p) => [p.repo, p.url]));
+
+// A day as the templates write it (i18n fmt_date_short): the parts of strftime it uses, in UTC.
+const day = (iso, lang) => {
+  const at = new Date(iso);
+  const parts = { '%-d': at.getUTCDate(), '%-m': at.getUTCMonth() + 1, '%Y': at.getUTCFullYear(), '%b': at.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' }) };
+  return strings.fmt_date_short[lang].replace(/%-?\w/g, (part) => parts[part] ?? part).replace(/\s+/g, ' ');
+};
+// A card's production (component production_state): the served commit and its check, each state in
+// its word, so a reader who does not see the badge's colour reads the same, and the day measured.
+function checkState(where, card, p, lang) {
+  const at = card.search(new RegExp(`<p\\b[^>]*\\sdata-production="${p.repo.replace(/[.]/g, '\\.')}"`));
+  if (at === -1) { fail(where, 'does not show its production ([data-production])'); return; }
+  const block = elementAt(card, at);
+  const said = text(block);
+  const hrefs = new Set([...block.matchAll(/<a\b[^>]*>/g)].map((a) => attr(a[0], 'href')));
+  const word = (key, state) => strings[key][lang].replace('{commit}', p.served.slice(0, 8)).replace('{state}', strings[`prod_${state}`][lang]);
+  const want = [word('prod_state_serves', `deploy_${p.deploy.state}`), word('prod_state_check', `verify_${p.verify.state}`),
+    strings.prod_state_measured[lang].replace('{date}', day(MEASURED_AT, lang))];
+  for (const w of want) if (!said.includes(w)) fail(where, `its production does not say "${w}"`);
+  if (!hrefs.has(`${p.source}/commit/${p.served}`)) fail(where, `does not link the served commit ${p.served.slice(0, 8)}`);
+  if (p.verify.run && !hrefs.has(p.verify.run)) fail(where, `does not link its browser check ${p.verify.run}`);
+}
+
 function checkSelected(rel, lang, main) {
   const part = byId(main, 'instruments');
   if (!part) return;
@@ -290,8 +315,7 @@ function checkSelected(rel, lang, main) {
     if (!hrefs.get(siteOf.get(pick.repo))?.startsWith(pick[`action${own}`])) fail(where, `no "${pick[`action${own}`]}" opens ${siteOf.get(pick.repo)}`);
     const p = production.get(pick.repo);
     if (!p?.served) { fail(where, 'data/production.json measured no served commit: select a project whose production is known'); continue; }
-    if (!hrefs.get(`${p.source}/commit/${p.served}`)?.includes(p.served.slice(0, 8))) fail(where, `does not name and link the served commit ${p.served.slice(0, 8)}`);
-    if (p.verify.run && !hrefs.has(p.verify.run)) fail(where, `does not link its browser check ${p.verify.run}`);
+    checkState(where, card, p, lang);
   }
 }
 

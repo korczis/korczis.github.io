@@ -29,7 +29,7 @@
 // usage: npm run build && node scripts/check-seo.mjs
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, identity, isDefault, languages, limits, readToml } from './lib/derive.mjs';
+import { ROOT, ended, identity, isDefault, languages, limits, readToml } from './lib/derive.mjs';
 import { loadStrings } from './lib/strings.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
@@ -183,7 +183,7 @@ const html = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
 });
 const meta = (text, key) => {
   const m = text.match(new RegExp(`<meta (?:name|property)="${key}" content="([^"]*)"`));
-  return m ? m[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;/g, "'") : null;
+  return m ? decode(m[1]) : null;
 };
 const pngSize = (file) => {
   const header = readFileSync(file).subarray(0, 24);
@@ -236,6 +236,7 @@ for (const file of html(SITE)) {
     if (!value) continue;
     if (seen.has(value)) fail(rel, `${key} duplicates ${seen.get(value)}`);
     seen.set(value, rel);
+    if (!ended(value)) fail(rel, `${key} stops in the middle of a thought: "${value.slice(-40)}"`);
   }
   const { min, max } = LIMITS.description;
   if (description.length < min || description.length > max) fail(rel, `description is ${description.length} characters, not ${min}-${max}`);
