@@ -1366,7 +1366,7 @@
    "hosts": {
     "github": "https://github.com/korczis/grand-finale"
    },
-   "site": null,
+   "site": "https://korczis.github.io/grand-finale/en/",
    "supervised": true,
    "category": "security",
    "curated": true
@@ -2542,7 +2542,7 @@
    "hosts": {
     "github": "https://github.com/korczis/prismatic-majordomus"
    },
-   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "site": "https://majordomus.dev",
    "supervised": true,
    "category": "ai",
    "curated": true
@@ -4527,7 +4527,7 @@
   },
   "security": {
    "repos": 7,
-   "sites": 2,
+   "sites": 3,
    "top_language": "JavaScript",
    "since": "2014"
   },
@@ -5587,7 +5587,7 @@
    "hosts": {
     "github": "https://github.com/korczis/grand-finale"
    },
-   "site": null,
+   "site": "https://korczis.github.io/grand-finale/en/",
    "supervised": true,
    "category": "security",
    "curated": true
@@ -5676,7 +5676,7 @@
    "hosts": {
     "github": "https://github.com/korczis/prismatic-majordomus"
    },
-   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "site": "https://majordomus.dev",
    "supervised": true,
    "category": "ai",
    "curated": true

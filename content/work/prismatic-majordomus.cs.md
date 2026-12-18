@@ -45,7 +45,7 @@ tone = "night"
 
 Je postavený na [MCP](@/glossary/mcp.cs.md) a [Zola](@/glossary/zola.cs.md).
 
-Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/prismatic-majordomus/>.
+Běží jako živý web: <https://majordomus.dev>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-majordomus).
 

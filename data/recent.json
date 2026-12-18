@@ -492,7 +492,7 @@
    "hosts": {
     "github": "https://github.com/korczis/grand-finale"
    },
-   "site": null,
+   "site": "https://korczis.github.io/grand-finale/en/",
    "curated": true,
    "stars": 0,
    "supervised": true
@@ -923,7 +923,7 @@
    "hosts": {
     "github": "https://github.com/korczis/prismatic-majordomus"
    },
-   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "site": "https://majordomus.dev",
    "curated": true,
    "stars": 1,
    "supervised": true
