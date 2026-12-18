@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Gate for rule project.landing-contract over the built landing (public/index.html and every
 // language's twin, or SITE_DIR). While data/cv.toml [hire] available is true it asserts:
-//  - the chapter ids hero-title, case-majordomus, experience, terms, track, path, roles, skills,
+//  - the chapter ids hero-title, spotlight, case-majordomus, experience, terms, track, path, roles, skills,
 //    body-of-work, instruments, proven, latest, now, archive, faq and contact exist, in that order,
 //    the same in every language (without availability: the chapters that do not hire);
 //  - #latest lists exactly the first data/site.toml [landing] latest repositories of
@@ -27,7 +27,7 @@
 //    or a zero font size, no text in a `hidden` element that is not a responsive variant or a copy
 //    button's state, no Unicode tag character, no screen-reader-only prose;
 //  - the employer cards (#proof-<org>) are exactly the data/cv.toml roles that carry a url;
-//  - no i18n value of a home_*, case_*, body_*, skills_*, proven_* or instruments_* key types a
+//  - no i18n value of a home_*, case_*, body_*, skills_*, proven_*, instruments_* or spotlight_* key types a
 //    digit outside a {placeholder} (rule project.data-measured).
 //
 // usage: npm run build && node scripts/check-landing.mjs
@@ -131,8 +131,33 @@ const htmlOf = (file) => {
   return pages.get(file);
 };
 
+// --- the spotlight (#spotlight): every figure, the image and its box are data/spotlight.json's -----
+const spotlight = JSON.parse(readFileSync(join(ROOT, 'data/spotlight.json'), 'utf8'));
+function checkSpotlight(rel, lang, main) {
+  const at = main.search(/\sid="spotlight"/);
+  if (at === -1) return;
+  const section = main.slice(at, main.indexOf('</section>', at));
+  const text = section.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  const conn = spotlight.facts.connectors;
+  const want = {
+    scenarios: String(spotlight.facts.scenarios.total),
+    'connectors simulated': String(conn.by.simulated ?? 0),
+    'connectors total': String(conn.total),
+    'served commit': spotlight.revision.slice(0, 7),
+  };
+  for (const [what, value] of Object.entries(want)) {
+    if (!new RegExp(`(^|\\D)${value}(\\D|$)`).test(text)) fail(rel, `#spotlight does not show the measured ${what} (${value})`);
+  }
+  const img = /<img\b[^>]*>/.exec(section)?.[0] ?? '';
+  const size = spotlight.image_size[lang] ?? spotlight.image_size.en;
+  if (!img.includes(`src="${spotlight.image[lang] ?? spotlight.image.en}"`)) fail(rel, '#spotlight does not show the measured Open Graph image');
+  if (!img.includes(`width="${size.width}"`) || !img.includes(`height="${size.height}"`)) fail(rel, '#spotlight reserves no box of the image\'s measured size');
+  if (!/\sloading="lazy"/.test(img) || !/\salt="[^"]+"/.test(img)) fail(rel, '#spotlight image is not lazy or has no alt');
+  if (!section.includes(`href="${spotlight.cta[lang] ?? spotlight.cta.en}"`)) fail(rel, '#spotlight lost its call to action');
+}
+
 // --- the chapters ---------------------------------------------------------------------------------
-const CHAPTERS = ['hero-title', 'case-majordomus', 'experience', 'terms', 'track', 'path', 'roles', 'skills',
+const CHAPTERS = ['hero-title', 'spotlight', 'case-majordomus', 'experience', 'terms', 'track', 'path', 'roles', 'skills',
   'body-of-work', 'instruments', 'proven', 'latest', 'now', 'archive', 'faq', 'contact'];
 const HIRE_ONLY = new Set(['terms', 'roles', 'faq']);
 const want = CHAPTERS.filter((id) => available || !HIRE_ONLY.has(id));
@@ -143,7 +168,12 @@ const glossary = readToml('data/glossary.toml').terms ?? [];
 const UNCLAIMED = [...new Set(glossary.filter((t) => t.claimed === false).flatMap((t) => [t.term, ...(t.aliases ?? [])]))];
 const FORBIDDEN = [/years of experience/i, /\badopted\b/i];
 // The project sites under this site's origin (data/projects.toml url) are other repositories' Pages.
-const PROJECT_SITES = (readToml('data/projects.toml').projects ?? []).map((p) => p.url).filter((u) => u && u.startsWith(`${me.base}/`));
+// A project's own Pages site on this host is its first path segment (/grand-finale/ holds both its
+// languages), whether data/projects.toml gives its url or data/spotlight.toml its landing.
+const PROJECT_SITES = [...(readToml('data/projects.toml').projects ?? []).map((p) => p.url),
+  ...Object.values(readToml('data/spotlight.toml').home ?? {})]
+  .filter((u) => u && u.startsWith(`${me.base}/`))
+  .map((u) => `${me.base}/${new URL(u).pathname.split('/')[1]}/`);
 const employers = [...new Set((cv.roles ?? []).filter((r) => r.url).map((r) => slugify(r.organisation)))].sort();
 
 // Latest activity (#latest): the first [landing] latest repositories of data/recent.json with a
@@ -246,6 +276,7 @@ for (const lang of langs) {
   orders[lang] = order.join(' ');
   if (!main.includes('id="majordomus-title"')) fail(rel, 'the case study lost its heading #majordomus-title');
   checkLatest(rel, lang, main);
+  checkSpotlight(rel, lang, main);
 
   // Every link resolves, every fragment names an element.
   let mailto = 0;
@@ -363,7 +394,7 @@ if (distinct.size > 1) fail('public/', `the chapters differ between languages: $
 // --- i18n: the landing's words type no figure ----------------------------------------------------
 let keys = 0;
 for (const [key, values] of Object.entries(strings)) {
-  if (!/^(?:home|case|body|skills|proven|instruments)_/.test(key)) continue;
+  if (!/^(?:home|case|body|skills|proven|instruments|spotlight)_/.test(key)) continue;
   keys += 1;
   for (const lang of langs) {
     // A name with a digit inside it (B2B) is a word, not a figure.

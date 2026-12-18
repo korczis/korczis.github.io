@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:49:34.278Z",
+  "generated_at": "2026-12-18T01:53:09.779Z",
   "repo": "grand-finale",
   "revision": "e62af6189d168d7c4ec49246b9875adfd750d2c2",
   "home": {
@@ -13,6 +13,16 @@
   "image": {
     "en": "https://korczis.github.io/grand-finale/social/en/page-home.png",
     "cs": "https://korczis.github.io/grand-finale/social/cs/page-home.png"
+  },
+  "image_size": {
+    "en": {
+      "width": 1200,
+      "height": 630
+    },
+    "cs": {
+      "width": 1200,
+      "height": 630
+    }
   },
   "facts": {
     "connectors": {

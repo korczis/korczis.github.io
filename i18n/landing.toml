@@ -628,3 +628,57 @@ cs = "Případová studie Majordomus"
 [home_forward_cv]
 en = "The CV as data"
 cs = "Životopis jako data"
+
+# The Spotlight chapter (#spotlight, under the hero): the one project data/spotlight.toml names,
+# with every figure measured from its production into data/spotlight.json (no digit typed here).
+[spotlight_eyebrow]
+en = "Flagship project"
+cs = "Vlajkový projekt"
+
+[spotlight_phase]
+en = "Simulation phase"
+cs = "Fáze simulace"
+
+[spotlight_honest]
+en = "Every effect is simulated: nothing is sent, published or handed over. You rehearse a plan end to end before anyone relies on it."
+cs = "Každý účinek je simulovaný: nic se neodešle, nezveřejní ani nepředá. Plán si celý vyzkoušíš dřív, než se na něj kdokoli spolehne."
+
+[spotlight_proof_browser]
+en = "Rehearse it in your browser"
+cs = "Vyzkoušej si to v prohlížeči"
+
+[spotlight_proof_browser_text]
+en = "The Rust engine, compiled to WebAssembly, replays {n} scenarios on synthetic data. Nothing leaves the page."
+cs = "Engine v Rustu zkompilovaný do WebAssembly přehrává scénáře nad syntetickými daty, nyní jich je {n}. Nic neopustí stránku."
+
+[spotlight_proof_atlas]
+en = "Status derived, never typed"
+cs = "Stav odvozený, nikdy psaný ručně"
+
+[spotlight_proof_atlas_text]
+en = "{simulated} of {total} connectors run in simulation, derived from the engine and its fixtures; the rest are proposed."
+cs = "{simulated} z {total} konektorů běží v simulaci; stav se odvozuje z enginu a jeho fixtures, zbytek je navržený."
+
+[spotlight_proof_served]
+en = "Checked on production"
+cs = "Ověřeno na produkci"
+
+[spotlight_proof_served_text]
+en = "Production serves commit {commit}, measured {date}."
+cs = "Produkce servíruje commit {commit}, změřeno {date}."
+
+[spotlight_cta]
+en = "Run a scenario in the simulator"
+cs = "Spusť scénář v simulátoru"
+
+[spotlight_code]
+en = "Code on GitHub"
+cs = "Kód na GitHubu"
+
+[spotlight_more]
+en = "How it was built"
+cs = "Jak vznikl"
+
+[spotlight_image_alt]
+en = "Open the {name} simulator"
+cs = "Otevřít simulátor {name}"

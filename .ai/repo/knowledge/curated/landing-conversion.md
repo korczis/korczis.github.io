@@ -84,6 +84,41 @@ the default page and the canonical stays `/`: the same content for people and bo
   the page's one live poller, and the skills filter is radio buttons styled as Flowbite tabs (no JS).
 - **A copy-email input in the hero** and **a mailto on every role card**: over the CTA budget.
 
+## Spotlight (2026-12-18)
+
+The owner chose, through AskUserQuestion, to put Grand Finale on the homepage everywhere it can
+go: featured on /projects/, a hero pill and a Spotlight chapter under the hero. The answer was
+"vse z toho + extra mile, msui byt best on market, nastuduj si na netu rules, porad se s peers".
+A research pass read the sources below. The grand-finale session agreed which facts production
+backs. Together they set these rules.
+
+- **A concrete flagship under the hero, peeking above the fold.** Featured content tells visitors
+  what the whole site offers, and the area just above the fold gets the attention
+  (nngroup.com/articles/homepage-design-principles, nngroup.com/articles/page-fold-manifesto).
+- **Plain heading, at most two buttons, specific labels.** Use the hands-on proof ("Run a scenario
+  in the simulator") first and the code second. Never "Learn more". An external destination says
+  so with its icon (nngroup.com/articles/learn-more-links, linear.app, stripe.com).
+- **One clickable visual, no carousel, no autoplay.** The image and the primary CTA lead to the same
+  place (nngroup.com/articles/clickable-elements).
+- **Honest phase.** A "Simulation phase" tag and one sentence of what does not run yet stay until
+  the product's own pages say otherwise (design-system.service.gov.uk/components/phase-banner).
+  Aim for calibrated trust, not maximum trust (smashingmagazine.com/2025/09). Every proof point
+  links its artifact, as signal.org/docs does. Imply no audit that does not exist
+  (bitwarden.com/help/is-bitwarden-audited, proton.me/blog/security-audit-all-proton-apps).
+- **Claim no more than the product's own production.** Grand Finale serves no page for its Lean
+  theorems yet, and its CLI digest parity is a pre-alpha gate that production does not show. Both
+  stay out until it does (grand-finale session, 2026-12-18). Its at-risk personas are not pitched
+  here.
+- **Accessible and fast.** The heading is an h2 under the hero's h1 and each proof point an h3. Tap
+  targets are 44 px and contrast is 4.5:1 in both themes. The alt text names where the image leads
+  (w3.org/WAI/tutorials/images/decision-tree). Motion is gated on prefers-reduced-motion. The
+  below-the-fold image is lazy and carries its measured width and height, so nothing shifts
+  (web.dev/articles/browser-level-image-lazy-loading, web.dev/articles/optimize-cls).
+- **A hero pill is an indicator.** It has 2-5 words, one destination and a clickable look. It is
+  shown only while the news is new, and there is at most one pill
+  (nngroup.com/articles/indicators-validations-notifications). The hiring pill already fills that
+  slot, which shapes the pill slice.
+
 ## Evidence
 
 The landing build spec of session `f877b790-5df2-4d41-990a-fddee785c35e` (three concepts judged by a

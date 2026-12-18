@@ -26,6 +26,14 @@ export function ogImage(html) {
   return /<meta\s+property="og:image"\s+content="([^"]+)"/.exec(html)?.[1] ?? null;
 }
 
+// The width and height of a PNG from its IHDR chunk, or null for anything else.
+export function pngSize(bytes) {
+  const sig = [137, 80, 78, 71, 13, 10, 26, 10];
+  if (bytes.length < 24 || sig.some((b, i) => bytes[i] !== b)) return null;
+  const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+  return { width: view.getUint32(16), height: view.getUint32(20) };
+}
+
 // One fact from its source's text: { total, by? }.
 export function measure(fact, text) {
   if (fact.list) {
@@ -51,6 +59,7 @@ export function validate(conf, data, projects) {
   if (Number.isNaN(Date.parse(data.generated_at))) findings.push(`no measurement time (generated_at ${data.generated_at})`);
   for (const lang of LANGS) {
     if (!/^https:\/\//.test(data.image?.[lang] ?? '')) findings.push(`no Open Graph image for ${lang}`);
+    if (!(data.image_size?.[lang]?.width > 0 && data.image_size[lang].height > 0)) findings.push(`no PNG size for the ${lang} image`);
     if (data.home?.[lang] !== conf.home[lang] || data.cta?.[lang] !== conf.cta[lang]) findings.push(`home or cta for ${lang} differ from the toml`);
   }
   for (const fact of conf.facts) {
@@ -59,30 +68,34 @@ export function validate(conf, data, projects) {
   return findings;
 }
 
-// Measure the spotlight through get(url) -> text.
-export async function derive(conf, get, now) {
+// Measure the spotlight through get(url) -> text and getBytes(url) -> Uint8Array.
+export async function derive(conf, get, now, getBytes) {
   const image = {};
+  const image_size = {};
   for (const lang of LANGS) {
     image[lang] = ogImage(await get(conf.home[lang]));
+    image_size[lang] = image[lang] ? pngSize(await getBytes(image[lang])) : null;
   }
   const facts = {};
   for (const fact of conf.facts) facts[fact.id] = measure(fact, await get(fact.source));
   const revision = (await get(conf.revision)).trim();
-  return { generated_at: now.toISOString(), repo: conf.repo, revision, home: conf.home, cta: conf.cta, image, facts };
+  return { generated_at: now.toISOString(), repo: conf.repo, revision, home: conf.home, cta: conf.cta, image, image_size, facts };
 }
 
-export async function fetchText(url) {
+async function fetchOk(url) {
   const res = await fetch(url, { headers: { 'user-agent': 'korczis-hub-spotlight' } });
   if (!res.ok) throw new Error(`${url} answered ${res.status}`);
-  return res.text();
+  return res;
 }
+export const fetchText = async (url) => (await fetchOk(url)).text();
+export const fetchBytes = async (url) => new Uint8Array(await (await fetchOk(url)).arrayBuffer());
 
-export async function main(argv, { get = fetchText, now = new Date(), root = ROOT } = {}) {
+export async function main(argv, { get = fetchText, getBytes = fetchBytes, now = new Date(), root = ROOT } = {}) {
   const opts = cliArgs({ '--check': true }, { argv, file: SELF });
   const conf = parse(readFileSync(join(root, 'data/spotlight.toml'), 'utf8'));
   const { projects } = parse(readFileSync(join(root, 'data/projects.toml'), 'utf8'));
   const out = join(root, 'data/spotlight.json');
-  const data = opts.check ? JSON.parse(readFileSync(out, 'utf8')) : await derive(conf, get, now);
+  const data = opts.check ? JSON.parse(readFileSync(out, 'utf8')) : await derive(conf, get, now, getBytes);
   const findings = validate(conf, data, projects);
   for (const f of findings) console.error(`✗ spotlight: ${f}`);
   if (findings.length) return 1;

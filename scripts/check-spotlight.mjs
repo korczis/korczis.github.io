@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Tests of the landing's spotlight measurement (scripts/spotlight.mjs) on recorded answers, no
-// network: the og:image, a JSON list counted by a field, sitemap pages under a prefix, the served
+// network: the og:image and its PNG size, a JSON list counted by a field, sitemap pages under a prefix, the served
 // commit; a source that answers an error, a fact with no list or prefix, a JSON without the array,
 // and a snapshot with no image, no commit, a fact of 0 or a project the catalogue lacks are each
 // refused, and a refused measurement writes nothing.
@@ -14,7 +14,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 import { cliArgs } from './lib/cli.mjs';
-import { fetchText, main, measure, ogImage, validate } from './spotlight.mjs';
+import { fetchBytes, fetchText, main, measure, ogImage, pngSize, validate } from './spotlight.mjs';
 
 if (!process.env.NODE_TEST_CONTEXT) cliArgs();
 
@@ -55,6 +55,9 @@ function scratch({ projects = 'p' } = {}) {
   writeFileSync(join(root, 'data/projects.toml'), `[[projects]]\nrepo = "${projects}"\n`);
   return root;
 }
+// A PNG header of 1200 x 630 (signature, IHDR length and type, width, height).
+const PNG = new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10, 0, 0, 0, 13, 73, 72, 68, 82, 0, 0, 4, 176, 0, 0, 2, 118]);
+const getBytes = async () => PNG;
 const get = (answers) => async (url) => {
   if (!(url in answers)) throw new Error(`${url} answered 404`);
   return answers[url];
@@ -63,10 +66,11 @@ const NOW = new Date('2026-12-18T00:00:00Z');
 
 test('measures the image, the facts and the commit, and writes them; --check then passes', async () => {
   const root = scratch();
-  assert.equal(await main([], { get: get(ANSWERS), now: NOW, root }), 0);
+  assert.equal(await main([], { get: get(ANSWERS), getBytes, now: NOW, root }), 0);
   const data = JSON.parse(readFileSync(join(root, 'data/spotlight.json'), 'utf8'));
   assert.deepEqual(data.facts, { connectors: { total: 3, by: { simulated: 2, proposed: 1 } }, scenarios: { total: 1 } });
   assert.deepEqual(data.image, { en: 'https://x.test/p/en.png', cs: 'https://x.test/p/cs.png' });
+  assert.deepEqual(data.image_size.en, { width: 1200, height: 630 });
   assert.equal(data.revision, SHA);
   assert.equal(data.generated_at, NOW.toISOString());
   assert.equal(await main(['--check'], { root }), 0);
@@ -80,7 +84,7 @@ test('a fact that measures nothing, a missing image or an unserved commit writes
     { 'https://x.test/p/revision.txt': 'not found' },
   ]) {
     const root = scratch();
-    assert.equal(await main([], { get: get({ ...ANSWERS, ...broken }), now: NOW, root }), 1);
+    assert.equal(await main([], { get: get({ ...ANSWERS, ...broken }), getBytes, now: NOW, root }), 1);
     assert.equal(existsSync(join(root, 'data/spotlight.json')), false);
     rmSync(root, { recursive: true });
   }
@@ -88,7 +92,7 @@ test('a fact that measures nothing, a missing image or an unserved commit writes
 
 test('--check refuses a snapshot of another project, an unknown project, or edited pages', async () => {
   const root = scratch();
-  await main([], { get: get(ANSWERS), now: NOW, root });
+  await main([], { get: get(ANSWERS), getBytes, now: NOW, root });
   const file = join(root, 'data/spotlight.json');
   const good = JSON.parse(readFileSync(file, 'utf8'));
   writeFileSync(file, JSON.stringify({ ...good, repo: 'q', generated_at: 'never', cta: { ...good.cta, cs: 'x' } }));
@@ -100,17 +104,22 @@ test('--check refuses a snapshot of another project, an unknown project, or edit
 });
 
 test('a source must answer, a fact needs list or prefix, a JSON list must be an array', async () => {
-  await assert.rejects(main([], { get: get({}), now: NOW, root: scratch() }), /answered 404/);
+  await assert.rejects(main([], { get: get({}), getBytes, now: NOW, root: scratch() }), /answered 404/);
   assert.throws(() => measure({ id: 'x', source: 's' }, ''), /either list \(JSON\) or prefix/);
   assert.throws(() => measure({ id: 'x', source: 's', list: 'items' }, '{}'), /has no array "items"/);
   assert.equal(ogImage('<p>no meta</p>'), null);
+  assert.equal(pngSize(new Uint8Array([1, 2, 3])), null);
+  assert.equal(pngSize(new Uint8Array(24)), null);
 });
 
 test('fetchText returns the body of a 200 and refuses any other status', async () => {
   const real = globalThis.fetch;
-  globalThis.fetch = async (url) => ({ ok: url.endsWith('/ok'), status: url.endsWith('/ok') ? 200 : 503, text: async () => 'body' });
+  globalThis.fetch = async (url) => ({
+    ok: url.endsWith('/ok'), status: url.endsWith('/ok') ? 200 : 503, text: async () => 'body', arrayBuffer: async () => PNG.buffer,
+  });
   try {
     assert.equal(await fetchText('https://x.test/ok'), 'body');
+    assert.deepEqual(pngSize(await fetchBytes('https://x.test/ok')), { width: 1200, height: 630 });
     await assert.rejects(fetchText('https://x.test/down'), /answered 503/);
   } finally {
     globalThis.fetch = real;

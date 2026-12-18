@@ -8,6 +8,7 @@
 #   home     the project's landing, per language
 #   cta      the primary call to action, per language: the hands-on proof
 #   revision the project's served commit (its Pages build writes it)
+#   atlas    the page each fact's proof point links, per language (the connector atlas)
 #   [[facts]] one measured fact each, read from the project's production:
 #     id       its key in data/spotlight.json and its i18n label (spotlight_fact_<id>)
 #     source   the URL it is read from
@@ -24,6 +25,10 @@ cs = "https://korczis.github.io/grand-finale/"
 [cta]
 en = "https://korczis.github.io/grand-finale/en/simulate/"
 cs = "https://korczis.github.io/grand-finale/simulace/"
+
+[atlas]
+en = "https://korczis.github.io/grand-finale/en/connectors/"
+cs = "https://korczis.github.io/grand-finale/konektory/"
 
 # Connectors by their derived status (simulated, proposed): Grand Finale derives each status from
 # its engine and its fixtures, so the count says what runs, not what is planned.
