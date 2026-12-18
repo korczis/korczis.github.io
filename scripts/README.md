@@ -35,6 +35,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-glossary.mjs` | Every page is also an article (rule project.pages-are-articles) |
 | `check-i18n.mjs` | Gate for rule project.i18n-everywhere |
 | `check-landing.mjs` | Gate for rule project.landing-contract over the built landing (public/index.html and every language's twin, or SITE_DIR) |
+| `check-link-graph.mjs` | node --test scripts/check-link-graph.mjs |
 | `check-live.mjs` | Every live project, reached as a reader reaches it, in a real browser (Playwright) |
 | `check-local-ui.mjs` | Proves in a real browser what the local Majordomus UI does with this repository's intents (issue I0004) |
 | `check-mesh.mjs` | The mesh declaration opens this repository's servers to the owner's fleet |
@@ -58,6 +59,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `fetch-recent.mjs` | Derives data/recent.json |
 | `gates.mjs` | The one list of the repository's gates |
 | `indexnow.mjs` | Tells the IndexNow engines which pages changed (rule project.bot-discoverability) |
+| `link-graph.mjs` | The link-graph gate of the built site (fleet rule fleet.entity-pages-are-linked-both-ways, here under rule project.everything-interlinked |
 | `lint-commits.sh` | Conventional Commits gate, shared by the commit-msg hook and CI |
 | `lundra-runner.sh` | Registers a dedicated self-hosted runner for this repository on lundra, the way algoglyph's ADR 0003 does |
 | `mine-experience.mjs` | Derives data/experience.json |
