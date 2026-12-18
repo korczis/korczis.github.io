@@ -30,18 +30,25 @@ anyone remembering, and the list it checks against cannot live where it would it
   list (`node scripts/check-nda.mjs --secret | gh secret set NDA_DENYLIST …`, the list only ever
   into a pipe). Dependabot runs read their own store, set the same way with `--app dependabot`.
   In CI the gate also fails when it cannot scan the branch's commit messages.
-- A gate's finding names the file and line, never the name it matched.
+- A name is refused in every form a reader can get it: as a whole word without regard to case or
+  diacritics, in its Czech case forms, behind HTML character references, `\u` escapes or
+  percent-encoding, in the path of a page or an image, and in a file of any size (until 2026-12-18
+  a file over 8 MB was passed over in silence). `scripts/check-boundary.mjs` (gate `nda-boundary`)
+  plants a made-up name in each kind of published file and requires the refusal.
+- A gate's finding names the file and line, never the name it matched; a path that matches is
+  reported without the path.
 - An owner's quotation that contains a protected name is recorded with the name replaced by
   `[client]` (ADR 0006 is the example); the redaction is stated where it is made.
 
 # Failure behaviour
 
-`scripts/check-nda.mjs` exits 1 on any match in a tracked text file, the built site or a commit
-message on the branch; under CI it exits 1 when no list is available, naming the secret to set.
+`scripts/check-nda.mjs` exits 1 on any match in a tracked text file, the built site, a file's path
+or a commit message on the branch; under CI it exits 1 when no list is available, naming the secret to set.
 
 # Verification
 
 ```sh
 node scripts/check-nda.mjs
 node scripts/check-nda.mjs --site public
+node --test scripts/check-boundary.mjs
 ```

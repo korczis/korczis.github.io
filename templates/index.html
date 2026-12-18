@@ -3,7 +3,7 @@
 {% block content %}
 {#- The landing (rule project.landing-contract): chapters in a fixed order with stable ids, for a
     hiring team's first seconds and an engineer's first minutes. 1 hero, 2 #case-majordomus,
-    3 #experience, 4 #terms, 5 #track, 6 #path, 7 #roles, 8 #skills, 9 #body-of-work, 10 #instruments,
+    3 #instruments, 4 #experience, 5 #terms, 6 #track, 7 #path, 8 #roles, 9 #skills, 10 #body-of-work,
     11 #proven, 12 #latest, 13 #now, 14 #archive, 15 #faq, 16 #contact, then the article
     (partials/article.html).
     Every figure is measured (data/, Zola), every element links to its page, owner facts come only
@@ -23,6 +23,7 @@
 {%- set gates = load_data(path="data/gates.json") -%}
 {%- set slugs = load_data(path="data/role-slugs.json", required=false) -%}
 {%- set xp = load_data(path="data/experience.json", required=false) -%}
+{%- set xd = config.default_language %}{% if lang is defined %}{% set xd = lang %}{% endif -%}
 {%- set base = config.base_url ~ lp ~ "/" -%}
 {%- set year_now = now() | date(format="%Y") | int -%}
 {%- set year_joined = gh.profile.created_at | date(format="%Y") | int -%}
@@ -43,9 +44,6 @@
 {#- The measured counts the reading path and the chapters share. #}
 {%- set_global n_xp = 0 %}{% if xp %}{% for e in xp.engagements %}{% if e.capabilities | length > 0 or e.period or e.roles | length > 0 or e.sector %}{% set_global n_xp = n_xp + 1 %}{% endif %}{% endfor %}{% endif -%}
 {%- set_global n_live = 0 %}{% for p in cat.projects %}{% if gh.projects[p.repo].live %}{% set_global n_live = n_live + 1 %}{% endif %}{% endfor -%}
-{#- The instruments: featured, live and scientific, the latest push first (derived, never picked). #}
-{%- set_global instruments = "" %}{% set_global n_instr = 0 %}
-{%- for p in cat.projects %}{% if p.featured and p.category == "science" and gh.projects[p.repo].live %}{% set_global n_instr = n_instr + 1 %}{% endif %}{% endfor -%}
 
 <div class="space-y-4 px-4 pb-2 pt-6"{% if hiring %} x-data="hireRole"{% endif %}>
   {%- if hiring %}
@@ -374,6 +372,32 @@
     </div>
   </section>
 
+  {#- Selected work: Flowbite Pro project-portfolio/grid-layout, six cards the owner chose
+      (data/site.toml [[landing.selected]]): the problem, the capability, what production serves and
+      one named action. The whole card opens the project's page; the other links stay their own. The
+      rest of the live projects is one link away. #}
+  <section id="instruments" class="{{ chapter }}" aria-labelledby="instruments-title">
+    {{ <card_head id="instruments-title" title={trans(key="instruments_title", lang=lang)} lead={trans(key="instruments_lead", lang=lang)} action={trans(key="instruments_more_live", lang=lang) | replace(from="{n}", to=n_live ~ "")} href={base ~ "projects/?live=1"} /> }}
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+      {%- for pick in site.landing.selected %}{% for p in cat.projects %}{% if p.repo == pick.repo %}
+      {%- set wp = get_page(path="work/" ~ (p.repo | slugify) ~ xl ~ ".md") %}
+      {%- set_global psrc = "" %}{% for r in ix.repos %}{% if r.name == p.repo %}{% for host, u in r.hosts %}{% if not psrc or host == "github" %}{% set_global psrc = u %}{% endif %}{% endfor %}{% endif %}{% endfor %}
+      <article data-selected="{{ p.repo }}" class="group relative flex min-w-0 flex-col rounded-lg border border-gray-200 bg-white p-4 focus-within:ring-4 focus-within:ring-primary-300 hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-800 dark:focus-within:ring-primary-800 dark:hover:bg-gray-700 sm:p-5">
+        <h3 class="text-lg font-bold leading-tight text-gray-900 dark:text-white"><a href="{{ wp.permalink }}" class="after:absolute after:inset-0 focus:outline-none group-hover:underline" data-selected-work>{{ p.name }}</a></h3>
+        <dl class="mt-3 space-y-2 text-sm">
+          <div><dt class="font-semibold text-gray-900 dark:text-white">{{ trans(key="instruments_problem", lang=lang) }}</dt><dd class="text-gray-600 dark:text-gray-400">{{ pick["problem" ~ sfx] }}</dd></div>
+          <div><dt class="font-semibold text-gray-900 dark:text-white">{{ trans(key="instruments_capability", lang=lang) }}</dt><dd class="text-gray-600 dark:text-gray-400">{{ p["tagline" ~ sfx] }}</dd></div>
+        </dl>
+        <div class="mt-3">{{ <production_state repo={p.repo} lang={xd} /> }}</div>
+        <div class="relative z-10 mt-auto flex flex-wrap items-center gap-x-4 gap-y-1 pt-4">
+          {{ <button label={pick["action" ~ sfx]} href={p.url} icon_after="external" sr={p.name} /> }}
+          <a class="inline-flex min-h-11 items-center text-sm font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ psrc }}">{{ trans(key="instruments_source", lang=lang) }}<span class="sr-only"> {{ p.name }}</span></a>
+        </div>
+      </article>
+      {%- endif %}{% endfor %}{% endfor %}
+    </div>
+  </section>
+
   {#- 7. Client work under NDA: due diligence, M&A and AI, anonymised (the experience partial). #}
   {%- if xp %}{% set xp_landing = true %}{% set xp_roles = hiring %}{% include "partials/experience.html" %}{% endif %}
 
@@ -458,7 +482,7 @@
       </div>
       <div class="min-w-0">
         <h3 class="mb-3 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="home_path_on_page", lang=lang) }}</h3>
-        {%- set on_page = [["case-majordomus", "home_forward_case", trans(key="home_path_note_version", lang=lang) | replace(from="{version}", to="v" ~ gh.majordomus.version)], ["experience", "xp_title", trans(key="home_path_note_engagements", lang=lang) | replace(from="{n}", to=n_xp ~ "")], ["terms", "home_terms_title", ""], ["track", "home_track_title", ""], ["roles", "home_roles_title", ""], ["skills", "skills_title", ""], ["body-of-work", "body_title", trans(key="home_path_note_original", lang=lang) | replace(from="{n}", to=ix.counts.own ~ "")], ["instruments", "instruments_title", trans(key="home_path_note_instruments", lang=lang) | replace(from="{n}", to=n_instr ~ "")], ["proven", "proven_title", trans(key="home_path_note_gates", lang=lang) | replace(from="{n}", to=gates.gates | length ~ "")], ["latest", "home_latest_title", ""], ["now", "home_now_title", ""], ["archive", "archive_title", ""]] %}
+        {%- set on_page = [["case-majordomus", "home_forward_case", trans(key="home_path_note_version", lang=lang) | replace(from="{version}", to="v" ~ gh.majordomus.version)], ["instruments", "instruments_title", trans(key="home_path_note_instruments", lang=lang) | replace(from="{n}", to=site.landing.selected | length ~ "")], ["experience", "xp_title", trans(key="home_path_note_engagements", lang=lang) | replace(from="{n}", to=n_xp ~ "")], ["terms", "home_terms_title", ""], ["track", "home_track_title", ""], ["roles", "home_roles_title", ""], ["skills", "skills_title", ""], ["body-of-work", "body_title", trans(key="home_path_note_original", lang=lang) | replace(from="{n}", to=ix.counts.own ~ "")], ["proven", "proven_title", trans(key="home_path_note_gates", lang=lang) | replace(from="{n}", to=gates.gates | length ~ "")], ["latest", "home_latest_title", ""], ["now", "home_now_title", ""], ["archive", "archive_title", ""]] %}
         <ol class="divide-y divide-gray-200 dark:divide-gray-700">
 
           {%- for item in on_page %}{% if (item[0] != "experience" or n_xp > 0) and (hiring or (item[0] != "terms" and item[0] != "roles")) %}
@@ -560,62 +584,6 @@
     {%- set viz_ids = ["provenance", "stream"] %}{% set viz_bare = false %}{% include "partials/viz-grid.html" %}
   </section>
 
-  {#- 10. Live instruments: Flowbite Pro project-portfolio/grid-layout. The large cards are derived
-      (featured, live, scientific, the latest push first), each with its Open Graph card; the other
-      live projects follow as a compact list. Real anchors only. #}
-  <section id="instruments" class="{{ chapter }}" aria-labelledby="instruments-title">
-    {{ <card_head id="instruments-title" title={trans(key="instruments_title", lang=lang)} lead={trans(key="instruments_lead", lang=lang)} action={trans(key="instruments_more_live", lang=lang) | replace(from="{n}", to=n_live ~ "")} href={base ~ "projects/?live=1"} /> }}
-    <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
-      {%- set_global instr_seen = "|" %}
-      {%- for pass in [1, 2, 3, 4, 5, 6, 7, 8] %}
-      {%- set_global best = "" %}{% set_global best_at = "" %}
-      {%- for p in cat.projects %}{% set f = gh.projects[p.repo] %}{% if p.featured and p.category == "science" and f.live and not ("|" ~ p.repo ~ "|") in instr_seen and f.pushed_at > best_at %}{% set_global best = p.repo %}{% set_global best_at = f.pushed_at %}{% endif %}{% endfor %}
-      {%- if best %}{% set_global instr_seen = instr_seen ~ best ~ "|" %}
-      {%- for p in cat.projects %}{% if p.repo == best %}{% set f = gh.projects[p.repo] %}
-      {%- set pslug = p.repo | lower | replace(from=".", to="-") | replace(from="_", to="-") %}
-      {%- set_global pwork = base ~ "projects/?project=" ~ p.repo %}{% for wp in wsec.pages %}{% if wp.extra.repo == p.repo %}{% set_global pwork = wp.permalink %}{% endif %}{% endfor %}
-      {%- set_global psrc = "https://github.com/" ~ config.extra.github ~ "/" ~ p.repo %}{% for r in ix.repos %}{% if r.name == p.repo %}{% if r.hosts.github is defined %}{% set_global psrc = r.hosts.github %}{% else %}{% set_global psrc = r.hosts.gitlab %}{% endif %}{% endif %}{% endfor %}
-      <article class="group relative flex min-w-0 flex-col overflow-hidden rounded-lg border border-gray-200 bg-white hover:bg-gray-50 focus-within:ring-4 focus-within:ring-primary-300 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700 dark:focus-within:ring-primary-800">
-        {%- if lp %}{% set ogp = "og/" ~ lang ~ "-work-" ~ pslug ~ ".png" %}{% else %}{% set ogp = "og/work-" ~ pslug ~ ".png" %}{% endif %}
-        <img src="{{ get_url(path=ogp) }}" width="1200" height="630" loading="lazy" decoding="async" alt="{{ p.name }}: {{ p["tagline" ~ sfx] }}" class="aspect-[1200/630] h-auto w-full border-b border-gray-200 object-cover dark:border-gray-700">
-        <div class="flex flex-1 flex-col p-4 sm:p-5">
-          <div class="mb-3 flex flex-wrap gap-2">
-            {{ <badge label={trans(key="instruments_live_checked", lang=lang) | replace(from="{status}", to=f.live_status ~ "") | replace(from="{date}", to=gh.generated_at | date(format=trans(key="fmt_date_long", lang=lang), locale=trans(key="date_locale", lang=lang)))} tone="green" dot={true} /> }}
-            {%- if f.supervised %}{{ <badge label={trans(key="instruments_supervised", lang=lang)} tone="primary" /> }}{% endif %}
-            {{ <status_badge activity={f.activity} lang={lang} /> }}
-          </div>
-          <h3 class="text-xl font-bold leading-tight text-gray-900 dark:text-white"><a href="{{ pwork }}" class="after:absolute after:inset-0 focus:outline-none group-hover:underline">{{ p.name }}</a></h3>
-          <p class="mt-1 font-medium text-gray-900 dark:text-gray-100">{{ p["tagline" ~ sfx] }}</p>
-          <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">{{ p["summary" ~ sfx] }}</p>
-          <ul class="relative z-10 mt-3 flex flex-wrap gap-1.5" aria-label="{{ trans(key="built_with", lang=lang) }}">
-            {%- for tech in p.stack %}
-            {%- set_global sth = "" %}{% for gt in gl.terms %}{% if gt.term == tech or tech in gt.aliases | default(value=[]) %}{% set tp = get_page(path="glossary/" ~ gt.id ~ xl ~ ".md") %}{% set_global sth = tp.permalink %}{% endif %}{% endfor %}
-            <li>{{ <chip label={tech} href={sth} size="xs" /> }}</li>
-            {%- endfor %}
-          </ul>
-          <div class="relative z-10 mt-auto flex flex-wrap gap-3 pt-4">
-            {%- if p.url %}{{ <button label={trans(key="instruments_open", lang=lang)} href={p.url} icon_after="external" sr={p.name} /> }}{% endif %}
-            {{ <button label={trans(key="source", lang=lang)} href={psrc} variant="secondary" icon="github" sr={trans(key="of", lang=lang) ~ " " ~ p.name} /> }}
-            {{ <button label={trans(key="instruments_work_page", lang=lang)} href={pwork} variant="ghost" icon_after="arrow-right" sr={p.name} /> }}
-          </div>
-        </div>
-      </article>
-      {%- endif %}{% endfor %}
-      {%- endif %}
-      {%- endfor %}
-    </div>
-    <h3 class="mb-2 mt-6 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="instruments_other", lang=lang) }}</h3>
-    <ul class="grid grid-cols-1 divide-y divide-gray-200 dark:divide-gray-700 md:grid-cols-2 md:gap-x-8 md:divide-y-0">
-      {%- for p in cat.projects %}{% set f = gh.projects[p.repo] %}{% if f.live and not ("|" ~ p.repo ~ "|") in instr_seen %}
-      {%- set_global pwork = base ~ "projects/?project=" ~ p.repo %}{% for wp in wsec.pages %}{% if wp.extra.repo == p.repo %}{% set_global pwork = wp.permalink %}{% endif %}{% endfor %}
-      <li><a href="{{ pwork }}" class="group -mx-2 flex items-center gap-3 rounded-lg px-2 py-2.5 hover:bg-gray-50 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:hover:bg-gray-700 dark:focus:ring-gray-700">
-        <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <category_icon key={p.category} class="h-4 w-4" /> }}</span>
-        <span class="min-w-0 flex-1"><span class="block truncate text-sm font-semibold text-gray-900 group-hover:underline dark:text-white">{{ p.name }}</span><span class="block truncate text-xs text-gray-600 dark:text-gray-400">{{ p["tagline" ~ sfx] }}</span></span>
-      </a></li>
-      {%- endif %}{% endfor %}
-    </ul>
-  </section>
-
   {#- 11. How this page is proven: Flowbite Pro feature-sections/description-icon-list for the three
       pillars, a table card for the gates (data/gates.json, generated from scripts/gates.mjs), and
       cta-sections/cards-icons tiles for the machine-readable files. #}
@@ -711,6 +679,7 @@
               <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-latest-commit data-verbatim>{{ r.last_message }}</p>
               {%- endif %}
               {%- endif %}
+              <div class="mt-3 empty:hidden">{{ <production_state repo={r.name} lang={ld} /> }}</div>
               {%- if ds %}
               {%- set s1 = ds.summary[ld] | split(pat=". ") | first %}{% if s1 is not ending_with(pat=".") %}{% set s1 = s1 ~ "." %}{% endif %}
               {%- set dnote = trans(key="home_latest_dossier_note", lang=lang) | replace(from="{commit}", to="<code>" ~ ds.sources.commit | truncate(length=8, end="") ~ "</code>") | replace(from="{date}", to='<time datetime="' ~ ds.sources.read_at ~ '">' ~ ds.sources.read_at | date(format=trans(key="fmt_date_short", lang=lang), locale=trans(key="date_locale", lang=lang)) ~ "</time>") | replace(from="{confidence}", to=trans(key="dossier_confidence_" ~ ds.confidence, lang=lang)) %}
@@ -731,37 +700,16 @@
     </div>
   </section>
 
-  {#- 13. Shipping now: the pulse of the last weeks (the page's only live GitHub poller) beside the
-      latest pushes across every original repository (data/index.json), Flowbite Pro compact list
-      card. #}
+  {#- 13. Shipping now: the pulse of the last weeks (the page's only live GitHub poller). The newest
+      repositories are listed once, in #latest above. #}
   <section id="now" class="scroll-mt-24 space-y-4" aria-labelledby="now-title">
     <h2 id="now-title" class="sr-only">{{ trans(key="home_now_title", lang=lang) }}</h2>
-    <div class="grid grid-cols-1 gap-4 xl:grid-cols-3">
-      {%- set viz_ids = ["pulse"] %}{% set viz_bare = true %}{% include "partials/viz-grid.html" %}
-      {#- Recently active: the latest pushes across every original repository (data/index.json);
-          each opens its own work page (every original repository has one), in the page's language. #}
-      {% <card labelledby="recent-title" tag="div"> %}
-        {{ <card_head id="recent-title" title={trans(key="recently_active", lang=lang)} action={trans(key="recent_work", lang=lang)} href={base ~ "work/"} level="h3" /> }}
-        <ul class="divide-y divide-gray-200 dark:divide-gray-700">
-          {%- for r in ix.repos %}{% if loop.index <= 9 %}
-          {%- set wp = get_page(path="work/" ~ (r.name | slugify) ~ xl ~ ".md") %}
-          <li>
-            <a href="{{ wp.permalink }}" class="group -mx-2 flex items-center justify-between gap-3 rounded-lg px-2 py-2.5 hover:bg-gray-50 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:hover:bg-gray-700 dark:focus:ring-gray-700">
-              <span class="min-w-0">
-                <span class="block truncate text-sm font-medium text-gray-900 group-hover:underline dark:text-white">{{ r.name }}</span>
-                <span class="block text-xs text-gray-600 dark:text-gray-400">{{ cat.categories[r.category]["name" ~ sfx] }}{% if r.language %} · {{ r.language }}{% endif %}</span>
-              </span>
-              <time datetime="{{ r.pushed_at }}" class="tabular shrink-0 text-xs text-gray-600 dark:text-gray-400">{{ r.pushed_at | date(format=trans(key="fmt_day", lang=lang), locale=trans(key="date_locale", lang=lang)) }}</time>
-            </a>
-          </li>
-          {%- endif %}{% endfor %}
-        </ul>
-      {% </card> %}
-    </div>
+    {%- set viz_ids = ["pulse"] %}{% set viz_bare = false %}{% include "partials/viz-grid.html" %}
   </section>
 
   {#- 14. Explore the archive: the art visuals (night tone first), the categories beside the
-      ecosystem graph, and the timeline (Flowbite timeline, newest first, gh.timeline). #}
+      ecosystem graph, and the timeline (Flowbite timeline, newest first, gh.timeline), which a
+      reader opens: the catalogue holds the same projects. #}
   <section id="archive" class="scroll-mt-24 space-y-4" aria-labelledby="archive-title">
     <div class="px-1">
       <h2 id="archive-title" class="text-xl font-bold leading-none text-gray-900 dark:text-white">{{ trans(key="archive_title", lang=lang) }}</h2>
@@ -793,7 +741,9 @@
     {%- set viz_ids = ["spiral", "languages-pack"] %}{% set viz_bare = false %}{% include "partials/viz-grid.html" %}
     {% <card labelledby="timeline-title" tag="div"> %}
       {{ <card_head id="timeline-title" title={trans(key="timeline", lang=lang)} lead={trans(key="when_each_project_began_newest_first", lang=lang)} action={trans(key="catalogue", lang=lang)} href={base ~ "projects/"} level="h3" /> }}
-      <div class="grid grid-cols-1 gap-x-10 md:grid-cols-2">
+      <details>
+        <summary class="inline-flex min-h-11 cursor-pointer items-center font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="home_timeline_open", lang=lang) | replace(from="{n}", to=gh.timeline | length ~ "") }}</summary>
+      <div class="mt-4 grid grid-cols-1 gap-x-10 md:grid-cols-2">
         {%- set half = (gh.timeline | length / 2) | round(method="ceil") | int %}
         {%- for column in [0, 1] %}
         <ol class="relative border-s border-gray-200 dark:border-gray-700">
@@ -814,6 +764,7 @@
         </ol>
         {%- endfor %}
       </div>
+      </details>
     {% </card> %}
   </section>
 

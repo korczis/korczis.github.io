@@ -28,15 +28,30 @@
   {%- if has_terms %}
   {% <card cls="print:hidden" labelledby="concepts-title"> %}
     {{ <card_head id="concepts-title" title={trans(key="concepts_on_page", lang=lang)} lead={trans(key="concepts_lead", lang=lang)} action={trans(key="all_terms", lang=lang)} href={get_url(path="@/glossary/_index.md", lang=lang)} /> }}
+    {#- Six terms in sight, the rest on demand: a page with thirty terms ended in a long list. #}
     <dl class="grid grid-cols-1 gap-3 sm:grid-cols-2 2xl:grid-cols-3">
-      {%- for id in afm.extra.terms %}
+      {%- for id in afm.extra.terms %}{% if loop.index <= 6 %}
       {%- set tp = get_page(path="glossary/" ~ id ~ alp ~ ".md") %}
       <div class="rounded-lg border border-gray-200 p-3 dark:border-gray-700">
         <dt class="flex flex-wrap items-center gap-2"><a class="tap font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ tp.permalink }}">{{ tp.title }}</a>{{ <badge label={trans(key="kind_term_" ~ tp.extra.kind, lang=lang)} /> }}</dt>
         <dd class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ tp.extra.definition }}</dd>
       </div>
-      {%- endfor %}
+      {%- endif %}{% endfor %}
     </dl>
+    {%- if afm.extra.terms | length > 6 %}
+    <details class="mt-3">
+      <summary class="inline-flex min-h-11 cursor-pointer items-center text-sm font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="concepts_more", lang=lang) | replace(from="{n}", to=(afm.extra.terms | length - 6) ~ "") }}</summary>
+    <dl class="mt-2 grid grid-cols-1 gap-3 sm:grid-cols-2 2xl:grid-cols-3">
+      {%- for id in afm.extra.terms %}{% if loop.index > 6 %}
+      {%- set tp = get_page(path="glossary/" ~ id ~ alp ~ ".md") %}
+      <div class="rounded-lg border border-gray-200 p-3 dark:border-gray-700">
+        <dt class="flex flex-wrap items-center gap-2"><a class="tap font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ tp.permalink }}">{{ tp.title }}</a>{{ <badge label={trans(key="kind_term_" ~ tp.extra.kind, lang=lang)} /> }}</dt>
+        <dd class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ tp.extra.definition }}</dd>
+      </div>
+      {%- endif %}{% endfor %}
+    </dl>
+    </details>
+    {%- endif %}
   {% </card> %}
   {%- endif %}
   {%- if has_tags %}
