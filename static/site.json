@@ -270,6 +270,40 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/the-checker-that-read-another-source/",
+   "lang": "en",
+   "title": "The checker that read another source · Tomas Korcak",
+   "description": "Every deploy failed because a page and its checker counted differently. Both numbers were correct. They had been read from different files.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-checker-that-read-another-source.png",
+   "keywords": [
+    "Majordomus",
+    "Testing",
+    "Single source of truth",
+    "Continuous integration",
+    "Verification",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-lock-that-forgot-who-was-alive/",
+   "lang": "en",
+   "title": "The lock that forgot who was alive · Tomas Korcak",
+   "description": "A lock recorded when the computer had booted. On macOS that time moves whenever the clock is corrected, so a living process suddenly looked long dead.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-lock-that-forgot-who-was-alive.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Rust",
+    "File locking",
+    "Process identity",
+    "macOS",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/the-locomotive-without-power/",
    "lang": "en",
    "title": "The locomotive that could run but not be bought · Tomas Korcak",
@@ -283,6 +317,57 @@
     "OpenTTD",
     "Game AI",
     "A/B testing",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-sound-that-survives-a-page/",
+   "lang": "en",
+   "title": "The sound that survives a change of page · Tomas Korcak",
+   "description": "In a browser acoustics lab, leaving a page used to silence everything. Now the tone plays on and only a measurement stops. One table says which and why.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-sound-that-survives-a-page.png",
+   "keywords": [
+    "Science and visualisation",
+    "JavaScript",
+    "Audio routing",
+    "State ownership",
+    "Policy table",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/waiting-for-the-right-newline/",
+   "lang": "en",
+   "title": "Waiting for the right newline · Tomas Korcak",
+   "description": "A screen capture over USB failed now and then with \"unsupported wire type 4\". The protocol was fine. The program had started to listen a line early.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-waiting-for-the-right-newline.png",
+   "keywords": [
+    "Tools",
+    "Testing",
+    "Serial protocol",
+    "Race condition",
+    "RPC",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/when-the-docstring-is-wrong/",
+   "lang": "en",
+   "title": "When the documentation gets the maths wrong · Tomas Korcak",
+   "description": "Porting a Bayesian calculator to a pocket device, the code said 0.988 and its own documentation 0.976. A little arithmetic by hand decides which is right.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-when-the-docstring-is-wrong.png",
+   "keywords": [
+    "Security and OSINT",
+    "Testing",
+    "Bayesian fusion",
+    "Porting code",
+    "Odds form",
     "Tomas Korcak"
    ]
   },
@@ -490,6 +575,40 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/the-checker-that-read-another-source/",
+   "lang": "cs",
+   "title": "Kontrola, která četla jiný zdroj · Tomáš Korčák",
+   "description": "Každé nasazení padalo, protože stránka a její kontrola napočítaly něco jiného. Obě čísla byla správná. Každé se četlo z jiného souboru.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-checker-that-read-another-source.png",
+   "keywords": [
+    "Majordomus",
+    "Testování",
+    "Jediný zdroj pravdy",
+    "Průběžná integrace",
+    "Ověřování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-lock-that-forgot-who-was-alive/",
+   "lang": "cs",
+   "title": "Zámek, který zapomněl, kdo žije · Tomáš Korčák",
+   "description": "Zámek si pamatoval, kdy počítač nastartoval. Na macOS se ten čas posune s každou opravou hodin, a živý proces najednou vypadal dávno mrtvý.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-lock-that-forgot-who-was-alive.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Rust",
+    "Zamykání souborů",
+    "Identita procesu",
+    "macOS",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/the-locomotive-without-power/",
    "lang": "cs",
    "title": "Lokomotiva, která jede, ale koupit nejde · Tomáš Korčák",
@@ -503,6 +622,57 @@
     "OpenTTD",
     "Herní umělá inteligence",
     "A/B testování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-sound-that-survives-a-page/",
+   "lang": "cs",
+   "title": "Zvuk, který přežije změnu stránky · Tomáš Korčák",
+   "description": "V akustické laboratoři v prohlížeči každý odchod ze stránky vše umlčel. Teď tón hraje dál a zastaví se jen měření. Co a proč, říká jedna tabulka.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-sound-that-survives-a-page.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "JavaScript",
+    "Směrování zvuku",
+    "Vlastnictví stavu",
+    "Tabulka pravidel",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/waiting-for-the-right-newline/",
+   "lang": "cs",
+   "title": "Čekání na ten správný konec řádku · Tomáš Korčák",
+   "description": "Snímání obrazovky přes USB občas spadlo s hláškou „unsupported wire type 4“. Protokol byl v pořádku, program jen začal poslouchat o řádek dřív.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-waiting-for-the-right-newline.png",
+   "keywords": [
+    "Nástroje",
+    "Testování",
+    "Sériový protokol",
+    "Souběh",
+    "RPC",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/when-the-docstring-is-wrong/",
+   "lang": "cs",
+   "title": "Když se v počtech mýlí dokumentace · Tomáš Korčák",
+   "description": "Při přenosu bayesovské kalkulačky do kapesního zařízení dal kód 0,988 a jeho dokumentace 0,976. Kdo má pravdu, rozhodne trocha ručního počítání.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-when-the-docstring-is-wrong.png",
+   "keywords": [
+    "Bezpečnost a OSINT",
+    "Testování",
+    "Bayesovská fúze",
+    "Převod kódu",
+    "Poměr šancí",
     "Tomáš Korčák"
    ]
   },

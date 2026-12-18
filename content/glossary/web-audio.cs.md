@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Rozhraní prohlížeče pro generování, zpracování a analýzu zvuku v reálném čase."
 aliases = ["Web Audio API"]
 reference = { title = "MDN Web Docs: Web Audio API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" }
-pages = ["blog/a-grammar-from-music-to-picture.cs.md", "projects/science.cs.md", "services/interactive-data-products.cs.md", "work/oscilla.cs.md", "work/prismatic-boxer.cs.md", "work/sonic-playground.cs.md", "work/waveglass.cs.md"]
-related = ["data-visualisation", "javascript", "flowbite-pro", "alpine-js", "apache-echarts", "github-actions", "html", "p5-js"]
+pages = ["blog/a-grammar-from-music-to-picture.cs.md", "blog/the-sound-that-survives-a-page.cs.md", "projects/science.cs.md", "services/interactive-data-products.cs.md", "work/oscilla.cs.md", "work/prismatic-boxer.cs.md", "work/sonic-playground.cs.md", "work/waveglass.cs.md"]
+related = ["javascript", "data-visualisation", "alpine-js", "flowbite-pro", "playwright", "apache-echarts", "github-actions", "html"]
 og_title = "Web Audio: slovník"
 og_image = "og/cs-glossary-web-audio.png"
 keywords = ["Web Audio", "Technologie", "Slovník", "Tomáš Korčák"]
