@@ -38,6 +38,7 @@
 //          scripts/lib/pool.mjs): sequential, they took 36 of the audit's 38 minutes in CI
 // scripts/verify-all.sh builds, serves and calls this; CI does the same. One browser launch.
 import { pooled as poolRun, poolSize } from './lib/pool.mjs';
+import { foreignFailure } from './lib/noise.mjs';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -179,7 +180,7 @@ async function measure(browser, name, rel, width, scheme, full) {
     // A failed request to another origin (the live pulse asking api.github.com, rate-limited from a
     // shared runner) is the browser's echo of a response the network rule below already excuses:
     // the visual falls back to its snapshot and says so. Our own scripts' errors still count.
-    if (/^Failed to load resource/.test(m.text()) && !(m.location()?.url ?? '').startsWith(origin)) return;
+    if (foreignFailure(m.text(), m.location()?.url ?? '', origin)) return;
     errors.push(`console: ${m.text().slice(0, 200)}`);
   });
   page.on('response', (r) => {
