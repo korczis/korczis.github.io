@@ -122,7 +122,7 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-17T22:21:48Z",
+  "snapshot": "2026-12-18T01:26:28Z",
   "index": "2026-12-17T22:27:53Z"
  },
  "pages": [
@@ -19984,7 +19984,7 @@
    "name": "Grand Finale",
    "repo": "https://github.com/korczis/grand-finale",
    "url": "https://korczis.github.io/projects/?project=grand-finale",
-   "site": null,
+   "site": "https://korczis.github.io/grand-finale/en/",
    "category": "security",
    "tagline": "Actions you authorize in advance, run after loss of contact, simulated end to end.",
    "stack": [
