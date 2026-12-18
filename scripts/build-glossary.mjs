@@ -10,7 +10,7 @@
 //        node scripts/build-glossary.mjs --check   exit 1 if any is missing, stale or orphaned
 import { join } from 'node:path';
 import {
-  CONTENT, ROOT, cadence, clip, contentPages, identity, languages, limits, local, ogPrefix, q, readToml, suffix, t, writeOrCheck,
+  CONTENT, ROOT, cadence, clip, contentPages, finished, identity, languages, limits, local, ogPrefix, q, readToml, suffix, t, writeOrCheck,
 } from './lib/derive.mjs';
 import { linkedTerms, listing, loadGlossary, mdEscape, tl } from './lib/terms.mjs';
 import { loadSources, renderedTerms, skillEvidence } from './lib/skills.mjs';
@@ -107,7 +107,7 @@ for (const [path, ids] of renderedTerms(g, loadSources())) {
   }
 }
 
-const describe = (text, lang) => clip(text, LIMITS.description.max, { min: LIMITS.description.min, pad: tr('glossary_term_pad', lang) });
+const describe = (text, lang) => clip(finished(text, LIMITS.description.max, LIMITS.description.min) ?? text, LIMITS.description.max, { min: LIMITS.description.min, pad: tr('glossary_term_pad', lang) });
 const KINDS = ['language', 'technology', 'concept'];
 const sorted = [...g.terms].sort((a, b) => KINDS.indexOf(a.kind) - KINDS.indexOf(b.kind) || a.term.localeCompare(b.term));
 

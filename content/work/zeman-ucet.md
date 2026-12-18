@@ -12,8 +12,8 @@ tags = ["Tools", "Ruby", "R", "Shell"]
 [extra]
 repo = "zeman-ucet"
 seo_title = "zeman-ucet: Tools in Ruby, 2017 · Tomas Korcak"
-og_title = "zeman-ucet: Zpravy pro prijemce ze Zemanova transparentniho uctu na predvolebni… (2017)"
-og_description = "zeman-ucet: Tools in Ruby, R and Shell, 2017, archive. Source on GitHub and GitLab. 2 stars."
+og_title = "zeman-ucet: Tools in Ruby (2017)"
+og_description = "Zpravy pro prijemce ze Zemanova transparentniho uctu na predvolebni kampan. zeman-ucet: Tools in Ruby, R and Shell, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-zeman-ucet.png"
 schema = "project"
 keywords = ["zeman-ucet", "Tools", "Ruby", "Shell", "czech-republic", "nokogiri", "prezident", "transparentni-ucet", "zeman", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

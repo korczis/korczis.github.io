@@ -4,7 +4,7 @@ version: 1
 kind: rule
 title: The landing's chapters, their ids and order are a contract; every element links, every figure is measured, nothing is hidden
 description: The home page answers a hiring team in ten seconds and an engineer in ten minutes in fixed chapters with stable ids; every element in its main region leads to its page, every figure comes from data/ or Zola, owner facts only from data/cv.toml, ?role= only reorders and labels, at most four mail links, nothing hidden, and no inflated label.
-statement: Keep the landing's sections hero-title, case-majordomus, experience, terms, track, path, roles, skills, body-of-work, instruments, proven, latest, now, archive, faq and contact in that order and identical in every language; derive #latest from data/recent.json and the dossiers, each dossier text labelled inferred; give every element in <main> a link that resolves; take every figure from data/ or Zola and type no digit in a home_*, case_*, body_*, skills_*, proven_* or instruments_* text; take owner facts only from data/cv.toml; let ?role= reorder and label, never add or remove content; keep at most four mailto links in <main>; hide nothing (ADR 0007); never label public evidence "years of experience" or "adopted"; never list a library the owner does not claim as a skill; and keep scripts/check-landing.mjs and node scripts/gates.mjs json --check passing.
+statement: Keep the landing's sections hero-title, spotlight, case-majordomus, experience, terms, track, path, roles, skills, body-of-work, instruments, proven, latest, now, archive, faq and contact in that order and identical in every language; derive #latest from data/recent.json and the dossiers, each dossier text labelled inferred; show in #spotlight only what scripts/spotlight.mjs measured into data/spotlight.json, with its phase and what does not run yet; give every element in <main> a link that resolves; take every figure from data/ or Zola and type no digit in a home_*, case_*, body_*, skills_*, proven_*, instruments_* or spotlight_* text; take owner facts only from data/cv.toml; let ?role= reorder and label, never add or remove content; keep at most four mailto links in <main>; hide nothing (ADR 0007); never label public evidence "years of experience" or "adopted"; never list a library the owner does not claim as a skill; and keep scripts/check-landing.mjs and node scripts/gates.mjs json --check passing.
 status: active
 class: blocking
 depends_on: [project.hire-surfaces@1, project.data-measured@1, project.everything-interlinked@1, project.i18n-everywhere@1, project.ui-uses-flowbite-pro@1, project.viz-ergonomics@1, project.nda-never-named@1, project.ui-quality-gate@1]
@@ -29,7 +29,8 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
 
 - **The chapters.** `templates/index.html` renders, in this order and with these ids, in every
   language: `hero-title` (the h1, with the two primary paths of ADR 0010 under it: due diligence
-  and M&A, then AI engineering, each with its mail CTA and a link to its case), `case-majordomus`
+  and M&A, then AI engineering, each with its mail CTA and a link to its case), `spotlight` (its
+  h2 keeps `spotlight-title`; owner decision of 2026-12-18), `case-majordomus`
   (its h2 keeps `majordomus-title`), `experience`, `terms`, `track`, `path`, `roles`, `skills`,
   `body-of-work`, `instruments`, `proven`, `latest`, `now`, `archive`, `faq`, `contact` (its heading
   keeps `cta-title`), then the article. The cases come before the terms and the catalogue (ADR 0010). A
@@ -42,6 +43,16 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
   at and its confidence, and links the dossier on its work page (rule `project.dossiers-inferred`).
   Beside it the graph (viz source `recent.related`, the ecosystem graph's model) marks the same
   repositories and holds every repository and pair their dossiers relate, in either direction.
+- **Spotlight, measured.** `#spotlight` shows the one project `data/spotlight.toml` names: its name,
+  tagline and work page from `data/projects.toml`, a phase tag and one sentence of what does not run
+  yet, and proof points whose every figure (scenarios, connectors by derived status, the served
+  commit and its date) and whose image (its URL and pixel size, lazy, with an alt naming where it
+  leads) come from `data/spotlight.json`, measured from the project's own production by
+  `scripts/spotlight.mjs` and refused when a fact measures nothing. At most two buttons: the
+  hands-on proof first, the code second. The hero announces it with one chip at the top of the hero's figures column,
+  leading to `#spotlight`, only until `announce_until` (`since` plus `announce_days` of the toml):
+  the availability stays the hero's one pill. The research behind it is in
+  `.ai/repo/knowledge/curated/landing-conversion.md` (Spotlight).
 - **Everything links.** Every `<a>` in `<main>` has an href that resolves to a built file or is an
   external URL; every in-page and cross-page fragment the page uses (`#terms-*`, `#role-*`,
   `/hire/#role-*`, `/about/#cv-*`, `#faq-*`) names an element of its target (rule

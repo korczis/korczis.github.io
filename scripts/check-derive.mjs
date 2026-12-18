@@ -12,7 +12,7 @@
 import { spawnSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, clip, cutAtWord, identity, languages, permalink, plural, readToml, roleNoun, slug, t } from './lib/derive.mjs';
+import { ROOT, clip, cutAtWord, finished, identity, languages, permalink, plural, readToml, roleNoun, slug, t } from './lib/derive.mjs';
 import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, ruleFindings, words } from './lib/repos.mjs';
 import { batch, judge, refreshSubjects, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
 import { hireLead } from './lib/hire.mjs';
@@ -104,6 +104,11 @@ check('rule findings', ruleFindings({ ...categories, c: { keywords: ['graph'], l
 check('languages from zola.toml', languages()[0], 'en');
 check('slug', slug('pdf_renderer.Ex'), 'pdf-renderer-ex');
 check('clip', clip('one two three four', 12), 'one two…');
+check('finished: whole when it fits', finished('One. Two', 20), 'One. Two');
+check('finished: the last whole sentence', finished('One two. Three, four five', 18), 'One two.');
+check('finished: else the last phrase', finished('One two, three; four five six', 20, 5), 'One two, three');
+check('finished: a short sentence is passed over', finished('Hi. One two, three four', 16, 6), 'Hi. One two');
+check('finished: nothing long enough', finished('One two three four', 10, 3), null);
 check('clip by width, between words', clip('one two, three four', 9, { measure: (x) => x.length }), 'one two…');
 check('clip by width, a first word too wide', clip('abcdefghij', 5, { measure: (x) => x.length }), 'abcd…');
 check('cutAtWord', [cutAtWord('one two three', 'one two…'), cutAtWord('one two three', 'one tw…'), cutAtWord('a b', 'a b')], [true, false, true]);

@@ -12,8 +12,8 @@ tags = ["Tools", "JavaScript", "Shell", "CSS"]
 [extra]
 repo = "lethe.it"
 seo_title = "lethe.it: Tools in JavaScript, 2014–2015 · Tomas Korcak"
-og_title = "lethe.it: your personal smart links archive, organizer, classifier and… (2014–2015)"
-og_description = "lethe.it: Tools in JavaScript, Shell and CSS, 2014–2015, archive. Source on GitHub and GitLab."
+og_title = "lethe.it: your personal smart links archive, organizer (2014–2015)"
+og_description = "your personal smart links archive, organizer, classifier and much more. lethe.it: Tools in JavaScript, Shell and CSS, 2014–2015, archive."
 og_image = "og/work-lethe-it.png"
 schema = "project"
 keywords = ["lethe.it", "Tools", "JavaScript", "Shell", "CSS", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

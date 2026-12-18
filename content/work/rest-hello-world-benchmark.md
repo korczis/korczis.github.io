@@ -12,8 +12,8 @@ tags = ["Tools", "Elixir", "CSS", "HTML"]
 [extra]
 repo = "rest-hello-world-benchmark"
 seo_title = "rest-hello-world-benchmark: Tools in Elixir, 2022 · Tomas Korcak"
-og_title = "rest-hello-world-benchmark: Benchmark of Hello World REST Endpoint in various… (2022)"
-og_description = "rest-hello-world-benchmark: Tools in Elixir, CSS and HTML, 2022, archive. Source on GitHub."
+og_title = "rest-hello-world-benchmark: Tools in Elixir (2022)"
+og_description = "Benchmark of Hello World REST Endpoint in various languages / frameworks. rest-hello-world-benchmark: Tools in Elixir, CSS and HTML, 2022, archive. Source on GitHub."
 og_image = "og/work-rest-hello-world-benchmark.png"
 schema = "project"
 keywords = ["rest-hello-world-benchmark", "Tools", "Elixir", "CSS", "HTML", "2022", "GitHub", "Tomas Korcak", "korczis"]
