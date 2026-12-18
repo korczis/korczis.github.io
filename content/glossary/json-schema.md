@@ -46,6 +46,6 @@ What it was for: [Tools](@/projects/tools.md) (2), [AI engineering](@/projects/a
 
 Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [Sonic Playground](@/work/sonic-playground.md): A hand-picked music blog built with Phoenix and Elixir on the Kita theme; [vomaste.cz](@/work/vomaste-cz.md).
 
-2 of these projects run as live sites.
+3 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses JSON Schema: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links JSON Schema to the repositories and to the other languages and technologies they use together.

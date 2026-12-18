@@ -3,7 +3,7 @@
 title = "llm"
 description = "Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed"
 template = "work.html"
-weight = 28
+weight = 27
 updated = "2026-08-21T13:01:31Z"
 
 [taxonomies]
@@ -18,7 +18,7 @@ og_image = "og/work-llm.png"
 schema = "project"
 keywords = ["llm", "AI engineering", "Elixir", "AI", "chatgpt", "claude", "claude-code", "gemini", "2026", "GitLab", "Tomas Korcak", "korczis"]
 terms = ["elixir", "ecto", "postgresql", "jason", "streamdata", "gitlab-ci", "ai-agent", "repository", "commit", "open-source"]
-related_work = ["cognitive-reasoning", "gists-search", "prismatic-majordomus"]
+related_work = ["cognitive-reasoning", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -48,8 +48,8 @@ Its source is on [GitLab](https://gitlab.com/korczis/llm).
 
 Related work in [AI engineering](@/projects/ai.md): [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026), [SIG](@/work/sig.md) (2026), [Majordomus](@/work/prismatic-majordomus.md) (2026) and [edna](@/work/edna.md) (2025).
 
-Its dossier, inferred from its files, relates it to [Gists search](@/work/gists-search.md) and [Majordomus](@/work/prismatic-majordomus.md).
+Its dossier, inferred from its files, relates it to [Majordomus](@/work/prismatic-majordomus.md).
 
-The dossiers of [cognitive-reasoning](@/work/cognitive-reasoning.md) and [Gists search](@/work/gists-search.md) name it as related.
+The dossiers of [cognitive-reasoning](@/work/cognitive-reasoning.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 16 commits as a heartbeat, one lane per commit type (feat, fix, docs…), from a snapshot refreshed every 6 hours. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -16,7 +16,7 @@ kind = "language"
 definition = "Spouštěč příkazů: pojmenované recepty v souboru justfile, jako make bez buildovací logiky; vstupní bod většiny těchto repozitářů."
 aliases = ["justfile"]
 reference = { title = "just manual", url = "https://just.systems/man/en/" }
-pages = ["projects/tools.cs.md", "work/comtesse.cs.md", "work/data-atlas.cs.md", "work/gists-search.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-flipperzero.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+pages = ["projects/tools.cs.md", "work/comtesse.cs.md", "work/data-atlas.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-flipperzero.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["open-source", "repository", "shell", "commit", "javascript", "github-pages", "html", "playwright"]
 og_title = "Just: slovník"
 og_image = "og/cs-glossary-just.png"
@@ -40,9 +40,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Just jsem psal v 6 veřejných repozitářích, od roku 2025 do 2026; v 1 z nich je hlavním jazykem.
+Just jsem psal v 5 veřejných repozitářích, od roku 2025 do 2026; v 1 z nich je hlavním jazykem.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (1), [Znalosti](@/projects/knowledge.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1), [Znalosti](@/projects/knowledge.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
 Naposledy: [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md); [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md): Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache.
 

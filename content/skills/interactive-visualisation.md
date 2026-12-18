@@ -13,7 +13,7 @@ skill = "interactive-visualisation"
 og_title = "Interactive visualisation: skills"
 og_image = "og/skill-interactive-visualisation.png"
 schema = "skill"
-terms = ["skill", "data-visualisation", "html", "javascript", "alpine-js", "css", "flowbite-pro", "github-actions", "github-pages", "majordomus", "p5-js", "playwright"]
+terms = ["skill", "data-visualisation", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "lean", "majordomus", "p5-js", "playwright"]
 keywords = ["Interactive visualisation", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ The concept behind it: [Data visualisation](@/glossary/data-visualisation.md).
 
 Services that draw on it: [Interactive data products and simulators](@/services/interactive-data-products.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [CSS](@/glossary/css.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md) and [Majordomus](@/glossary/majordomus.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [Lean](@/glossary/lean.md) and [Majordomus](@/glossary/majordomus.md).
 
-Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph), [gooddata-graphql](https://github.com/korczis/gooddata-graphql), [astronomists](https://github.com/korczis/astronomists) and [grand-finale](https://github.com/korczis/grand-finale).
+Public work whose own words show it: [grand-finale](https://github.com/korczis/grand-finale), [algoglyph](https://github.com/korczis/algoglyph), [gooddata-graphql](https://github.com/korczis/gooddata-graphql) and [astronomists](https://github.com/korczis/astronomists).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

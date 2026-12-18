@@ -4,7 +4,7 @@ title = "Science and visualisation"
 description = "Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured."
 template = "category.html"
 weight = 2
-updated = "2026-12-17T22:15:09Z"
+updated = "2026-12-18T05:02:35Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "Oscilla", "Prismatic BoxER", "algoglyph", "waveglass"]
@@ -14,7 +14,7 @@ category = "science"
 og_title = "Science and visualisation: 14 repositories."
 og_image = "og/category-science.png"
 schema = "collection"
-terms = ["data-visualisation", "javascript", "rust", "cpp", "typescript", "elixir", "haskell", "python", "web-audio", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
+terms = ["data-visualisation", "javascript", "cpp", "rust", "typescript", "elixir", "haskell", "python", "web-audio", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
 keywords = ["Science and visualisation", "Oscilla", "Prismatic BoxER", "algoglyph", "waveglass", "maze-rs", "big-png", "distance-calculator", "rustas", "graph-flow", "maze", "maze-js", "haskell-world", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
 
-The category holds 14 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md), [C++](@/glossary/cpp.md), [TypeScript](@/glossary/typescript.md) and [Elixir](@/glossary/elixir.md). Featured: **Oscilla**, **Prismatic BoxER**, **algoglyph**, **waveglass**, **maze-rs** and **big-png**.
+The category holds 14 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [C++](@/glossary/cpp.md), [Rust](@/glossary/rust.md), [TypeScript](@/glossary/typescript.md) and [Elixir](@/glossary/elixir.md). Featured: **Oscilla**, **Prismatic BoxER**, **algoglyph**, **waveglass**, **maze-rs** and **big-png**.
 
 Key concept: [Data visualisation](@/glossary/data-visualisation.md).
 

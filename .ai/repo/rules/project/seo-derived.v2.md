@@ -67,6 +67,11 @@ route, and search engines treat it so.
   period, or archive with its years; on every other page the site's own supervision), and profile
   cards (home, about, hire) also show `hero_hire`. A live
   project's card says so.
+- **A search title says what the page holds.** A page without a `seo_title` whose `og_title` opens
+  with its title and says more is titled by that, with the site's name while both fit
+  (`searchTitle()` in `scripts/lib/derive.mjs`, the same rule in `templates/partials/seo.html`).
+  `check-seo.mjs` refuses a built title that differs from the one `site.json` states. On
+  2026-12-18 the services page was "Services" to a search engine.
 - **A preview is a finished sentence.** A card takes the largest type at which all of its text fits
   above the pills, and `build-og.mjs --check` refuses one whose text is cut, wider than its column
   or into the pills. A project's card is its name, the whole sentence of what it does and the

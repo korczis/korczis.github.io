@@ -46,6 +46,6 @@ K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (17), [Nástroje](@/pr
 
 Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Majordomus reel](@/work/majordomus-reel.cs.md): Hlas, snímky, hudba i zvuk, vše generované a verzované jako software; [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami.
 
-5 z těchto projektů běží jako živé weby.
+6 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Node.js používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Node.js s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

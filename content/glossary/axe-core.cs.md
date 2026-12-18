@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Engine pro testování přístupnosti, který kontroluje vykreslené stránky podle pravidel WCAG; spouští ho browser audit tohoto webu."
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
-pages = ["services/attack-surface.cs.md", "services/compliance-screening.cs.md", "services/digital-investigation.cs.md", "skills/compliance-mapping.cs.md", "skills/narrative-analysis.cs.md", "skills/registry-intelligence.cs.md", "skills/web-automation.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+pages = ["services/attack-surface.cs.md", "services/compliance-screening.cs.md", "skills/compliance-mapping.cs.md", "skills/narrative-analysis.cs.md", "skills/registry-intelligence.cs.md", "skills/web-automation.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "playwright", "css"]
 og_title = "axe-core: slovník"
 og_image = "og/cs-glossary-axe-core.png"

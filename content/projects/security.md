@@ -4,7 +4,7 @@ title = "Security and OSINT"
 description = "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them."
 template = "category.html"
 weight = 6
-updated = "2026-12-17T22:13:30Z"
+updated = "2026-12-18T07:13:52Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Prismatic site", "Grand Finale", "osint-case-ratcliffe-moscow-2026", "magic"]
@@ -14,7 +14,7 @@ category = "security"
 og_title = "Security and OSINT: 7 repositories."
 og_image = "og/category-security.png"
 schema = "collection"
-terms = ["osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "javascript", "cpp", "html", "ruby", "rust", "zola", "nodejs", "apache-echarts", "alpine-js", "flowbite-pro", "rhai", "webassembly", "repository"]
+terms = ["osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "rust", "cpp", "html", "javascript", "ruby", "zola", "nodejs", "apache-echarts", "alpine-js", "flowbite-pro", "rhai", "webassembly", "repository"]
 keywords = ["Security and OSINT", "Prismatic site", "Grand Finale", "osint-case-ratcliffe-moscow-2026", "magic", "zlown", "peacemaker", "ratnet", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.
 
-The category holds 7 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [C++](@/glossary/cpp.md), [HTML](@/glossary/html.md), [Ruby](@/glossary/ruby.md) and [Rust](@/glossary/rust.md). Featured: **Prismatic site** and **Grand Finale**.
+The category holds 7 original repositories, written most often in [Rust](@/glossary/rust.md), [C++](@/glossary/cpp.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md) and [Ruby](@/glossary/ruby.md). Featured: **Prismatic site** and **Grand Finale**.
 
 Key concept: [OSINT](@/glossary/osint.md), [Due diligence](@/glossary/due-diligence.md), [Mergers and acquisitions](@/glossary/mergers-and-acquisitions.md), [Virtual data room](@/glossary/virtual-data-room.md), [Risk assessment](@/glossary/risk-assessment.md), [Market intelligence](@/glossary/market-intelligence.md), [Decision support system](@/glossary/decision-support-system.md), [Insolvency](@/glossary/insolvency.md), [Entity resolution](@/glossary/record-linkage.md), [Knowledge graph](@/glossary/knowledge-graph.md), [Data integration](@/glossary/data-integration.md), [Audit trail](@/glossary/audit-trail.md), [Information extraction](@/glossary/information-extraction.md) and [Orchestration](@/glossary/orchestration.md).
 

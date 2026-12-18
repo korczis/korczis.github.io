@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T02:04:50.929Z",
+  "generated_at": "2026-12-18T07:42:08.140Z",
   "repo": "grand-finale",
-  "revision": "e62af6189d168d7c4ec49246b9875adfd750d2c2",
+  "revision": "24fcad87d7d42fb3e215b106dbaf05ef24a03f05",
   "announce_until": "2027-01-17",
   "home": {
     "en": "https://korczis.github.io/grand-finale/en/",
@@ -29,12 +29,13 @@
     "connectors": {
       "total": 60,
       "by": {
-        "simulated": 26,
-        "proposed": 34
+        "simulated": 25,
+        "proposed": 34,
+        "documented": 1
       }
     },
     "scenarios": {
-      "total": 11
+      "total": 12
     }
   }
 }

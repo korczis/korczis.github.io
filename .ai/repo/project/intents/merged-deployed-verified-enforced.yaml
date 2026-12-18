@@ -4,6 +4,7 @@ statement: "Owner, 2026-12-03, verbatim: \"Co není integrated na main/master, d
 invariants: []
 milestones:
 - finish-refuses-work-that-is-not-served
+- deliveries-land-sooner
 satisfaction:
 - id: done-is-tested
   criterion: "scripts/done.mjs answers done, not yet or cannot tell, proven by its tests"
@@ -17,5 +18,9 @@ satisfaction:
   criterion: "The job Verify production runs the Playwright browser audit, and a test fails when it stops"
   evidence: command
   ref: node scripts/check-done.mjs
+- id: a-small-change-lands-within-the-hour
+  criterion: "The last three Pages runs on master each went from their start to the end of Verify production, green, in under 60 minutes, read from the runs"
+  evidence: command
+  ref: "gh run list --workflow pages.yml --branch master --status completed --limit 3 --json conclusion,startedAt,updatedAt --jq 'if length == 3 and all(.[]; .conclusion == \"success\" and ((.updatedAt | fromdate) - (.startedAt | fromdate)) < 3600) then \"within the hour\" else error(\"not within the hour\") end'"
 created_at: 2026-12-03
-updated_at: 2026-12-04
+updated_at: 2026-12-18

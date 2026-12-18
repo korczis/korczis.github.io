@@ -3,7 +3,7 @@
 title = "lethe.it"
 description = "lethe.it: archivní projekt z kategorie Nástroje, hlavní jazyk JavaScript, 2014–2015; poslední commit 17. ledna 2015."
 template = "work.html"
-weight = 171
+weight = 170
 updated = "2015-01-17T00:45:58Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/lethe.it) a [GitLab](https://gitlab.com/korczis/lethe-it).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [astronomists](@/work/astronomists.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [bcnode-old](@/work/bcnode-old.cs.md) (2018).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [astronomists](@/work/astronomists.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026) a [csv2psql](@/work/csv2psql.cs.md) (2014–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [generator-microscratch](@/work/generator-microscratch.cs.md), [microscratch](@/work/microscratch.cs.md) a [microscratch-react](@/work/microscratch-react.cs.md).
 

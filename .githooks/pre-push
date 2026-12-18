@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Majordomus supervision is mandatory here: a push must satisfy the active task's finish contract.
-# A push to master is a production deploy, so it must also pass every gate CI runs before the
-# browser audit (npm run verify -- --fast); a failing gate refuses the push locally instead of
-# turning the deploy red.
+# A push of any branch must also pass the gates CI runs before the browser audit, and the coverage of
+# the lines it changes (npm run verify -- --fast --ci): a stale derived file or an untested line is
+# refused here in about a minute, not by CI after its queue. A push to master is a production
+# deploy and passes the owner's local gates as well (--fast). A deletion and a tag run no gate.
 set -euo pipefail
 
 refs=""
@@ -14,15 +15,28 @@ if ! command -v majordomus >/dev/null 2>&1; then
 fi
 majordomus finish --check </dev/null || exit $?
 
+zero=0000000000000000000000000000000000000000
+judge=""   # the branches this checkout can judge
+list=--ci  # which gates: CI's, or every one when master is among them
 while read -r _localref localsha remoteref _remotesha; do
-  [ "$remoteref" = "refs/heads/master" ] || continue
-  [ "$localsha" = "0000000000000000000000000000000000000000" ] && continue
+  case "$remoteref" in refs/heads/*) ;; *) continue ;; esac
+  [ "$localsha" = "$zero" ] && continue
+  branch=${remoteref#refs/heads/}
+  # The gates read the working tree, so they can judge only the commit that is checked out.
   if [ "$(git rev-parse HEAD)" != "$localsha" ]; then
-    echo "pre-push: pushing $localsha to master from a checkout at $(git rev-parse --short HEAD); check out what you deploy" >&2
-    exit 1
+    if [ "$branch" = master ]; then
+      echo "pre-push: pushing $localsha to master from a checkout at $(git rev-parse --short HEAD); check out what you deploy" >&2
+      exit 1
+    fi
+    echo "pre-push: $branch at $localsha is not checked out here; CI judges it" >&2
+    continue
   fi
-  echo "pre-push: master is a deploy; running npm run verify -- --fast" >&2
-  npm run --silent verify -- --fast </dev/null || { echo "pre-push: a gate failed; nothing was pushed" >&2; exit 1; }
+  judge="$judge $branch"
+  [ "$branch" != master ] || list=""
 done <<REFS
 $refs
 REFS
+if [ -n "$judge" ]; then
+  echo "pre-push: judging$judge; running npm run verify -- --fast${list:+ $list}" >&2
+  npm run --silent verify -- --fast ${list:+"$list"} </dev/null || { echo "pre-push: a gate failed; nothing was pushed" >&2; exit 1; }
+fi

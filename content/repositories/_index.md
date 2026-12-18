@@ -6,6 +6,7 @@ template = "repositories.html"
 [extra]
 article_title = "What counts as original"
 terms = ["repository", "commit", "fork", "mirror", "open-source"]
+seo_title = "Repositories: every public one, original work only · Tomas Korcak"
 og_title = "Every public repository, original work only."
 og_image = "og/repositories.png"
 schema = "index"

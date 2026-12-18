@@ -3,7 +3,7 @@
 title = "prism"
 description = "PRISM is an advanced system for behavioral analysis, pattern recognition"
 template = "work.html"
-weight = 31
+weight = 30
 updated = "2026-02-04T23:37:02Z"
 
 [taxonomies]

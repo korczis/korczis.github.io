@@ -27,16 +27,16 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-12-17T22:27:53Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-12-18T07:42:03Z.
 
-- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 48 original repositories; evidence: [grand-finale](https://github.com/korczis/grand-finale), [korczis.github.io](https://github.com/korczis/korczis.github.io), [homenet-public](https://github.com/korczis/homenet-public)
+- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 49 original repositories; evidence: [homenet-public](https://github.com/korczis/homenet-public), [korczis.github.io](https://github.com/korczis/korczis.github.io), [csv2psql](https://github.com/korczis/csv2psql)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 25 original repositories; evidence: [crisis-map](https://github.com/korczis/crisis-map), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [kanec](https://github.com/korczis/kanec)
-- [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 20 original repositories; evidence: [csv2psql](https://github.com/korczis/csv2psql), [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet)
-- [Rust](https://korczis.github.io/glossary/rust/): primary language of 13 original repositories; evidence: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig), [maze-rs](https://github.com/korczis/maze-rs)
+- [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 19 original repositories; evidence: [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet), [cluster](https://github.com/korczis/cluster)
+- [Rust](https://korczis.github.io/glossary/rust/): primary language of 13 original repositories; evidence: [grand-finale](https://github.com/korczis/grand-finale), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig)
 - [Shell](https://korczis.github.io/glossary/shell/): primary language of 13 original repositories; evidence: [microcrawler](https://gitlab.com/korczis/microcrawler), [home](https://github.com/korczis/home), [server-archlinux](https://github.com/korczis/server-archlinux)
 - [C++](https://korczis.github.io/glossary/cpp/): primary language of 6 original repositories; evidence: [happ](https://github.com/korczis/happ), [algorithms-ruby](https://github.com/korczis/algorithms-ruby), [iCave](https://github.com/korczis/iCave)
-- [Python](https://korczis.github.io/glossary/python/): primary language of 6 original repositories; evidence: [data-atlas](https://github.com/korczis/data-atlas), [astronomists](https://github.com/korczis/astronomists), [gists-search](https://github.com/korczis/gists-search)
 - [HTML](https://korczis.github.io/glossary/html/): primary language of 5 original repositories; evidence: [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026), [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service), [ApolloCrawler-github-io](https://gitlab.com/korczis/ApolloCrawler-github-io)
+- [Python](https://korczis.github.io/glossary/python/): primary language of 5 original repositories; evidence: [data-atlas](https://github.com/korczis/data-atlas), [astronomists](https://github.com/korczis/astronomists), [openttd-prismatic-bridge](https://gitlab.com/korczis/openttd-prismatic-bridge)
 - [CSS](https://korczis.github.io/glossary/css/): primary language of 4 original repositories; evidence: [korczis.gitlab.io](https://gitlab.com/korczis/korczis.gitlab.io), [korczis-github-com](https://gitlab.com/korczis/korczis-github-com), [nestravenkam](https://github.com/korczis/nestravenkam)
 - [Dockerfile](https://korczis.github.io/glossary/dockerfile/): primary language of 4 original repositories; evidence: [docks](https://gitlab.com/korczis/docks), [prismatic-blog](https://github.com/korczis/prismatic-blog), [gh-exec-3000](https://github.com/korczis/gh-exec-3000)
 - [TypeScript](https://korczis.github.io/glossary/typescript/): primary language of 4 original repositories; evidence: [algoglyph](https://github.com/korczis/algoglyph), [prismatic-boxer](https://github.com/korczis/prismatic-boxer), [dispatcher](https://gitlab.com/korczis/dispatcher)
@@ -167,7 +167,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 - [Services](https://korczis.github.io/services/): Due diligence, M&A, digital investigation, forensics and reputation: the problem each service solves, its method, its skills and the evidence.
 - [Skills](https://korczis.github.io/skills/): Every skill my services draw on, defined, with the public work that shows it, the client use cases and the technologies behind it.
 - [Stack](https://korczis.github.io/stack/): The tools and practices behind every project, and how this site itself is built, checked and deployed.
-- [Work](https://korczis.github.io/work/): All 212 original repositories on GitHub and GitLab since 2012, each with its own page: 53 active in the last 48 months, the rest as dated archive.
+- [Work](https://korczis.github.io/work/): All 211 original repositories on GitHub and GitLab since 2012, each with its own page: 52 active in the last 48 months, the rest as dated archive.
 - [Tomáš Korčák (cs)](https://korczis.github.io/cs/): Software, který svou práci dokládá: AI agenti, kteří prokazují výsledky, poctivé přístroje v prohlížeči, ověřitelné znalosti.
 
 ## AI engineering
@@ -233,7 +233,6 @@ Websites and web applications: single-page apps, Phoenix and Elm frontends, land
 
 Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search. https://korczis.github.io/projects/tools/
 
-- [Gists search](https://github.com/korczis/gists-search): Catalogue, enrichment and search over a mirror of my gists. Live: https://korczis.github.io/gists-search/
 - [json2csv](https://github.com/korczis/json2csv): Easy to use tool for converting JSON to CSV.
 - [csv2psql](https://github.com/korczis/csv2psql): CSV into SQL statements for PostgreSQL. Live: https://korczis.github.io/csv2psql/
 

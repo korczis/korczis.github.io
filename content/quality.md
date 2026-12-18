@@ -7,6 +7,7 @@ path = "quality"
 [extra]
 article_title = "Why the site may only get better"
 terms = ["majordomus", "github-actions", "commit", "repository", "json-ld", "open-graph", "i18n", "apache-echarts"]
+seo_title = "Quality: measured, never below its bar · Tomas Korcak"
 og_title = "Measured quality, and a bar it may not fall below."
 og_image = "og/quality.png"
 schema = "about"
