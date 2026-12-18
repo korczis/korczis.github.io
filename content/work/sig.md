@@ -51,6 +51,8 @@ Its source is on [GitHub](https://github.com/korczis/sig).
 
 Related work in [AI engineering](@/projects/ai.md): [Majordomus](@/work/prismatic-majordomus.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) (2026), [llm](@/work/llm.md) (2026) and [edna](@/work/edna.md) (2025).
 
+Its source proves that it builds on [algoglyph](@/work/algoglyph.md) (service at run time) and [Majordomus](@/work/prismatic-majordomus.md) (service at run time).
+
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md) and [Majordomus](@/work/prismatic-majordomus.md).
 
 The dossiers of [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md) and [Majordomus](@/work/prismatic-majordomus.md) name it as related.

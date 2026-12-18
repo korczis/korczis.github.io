@@ -19,6 +19,8 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `github.json` |  |
 | `glossary.toml` | The glossary |
 | `index.json` |  |
+| `integrations.json` |  |
+| `integrations.toml` | Which of the public projects really work together, and the line of source that proves it |
 | `link-graph.json` |  |
 | `nav.toml` | The site's navigation, once |
 | `og.json` |  |

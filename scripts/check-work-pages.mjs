@@ -25,7 +25,9 @@
 //     relates it to and those whose dossiers relate them to it, each linking its work page in the
 //     page's language (under /work/, as the breadcrumb), labelled inferred;
 //   - static/llms-full.txt or static/site.json does not name the page in every language, or
-//     site.json's pages[] gives it no category.
+//     site.json's pages[] gives it no category;
+//   - its "Works with" card is not exactly the relations data/integrations.json proves, or one does
+//     not link the other project's page and the line that proves it.
 //
 // usage: npm run build && node scripts/check-work-pages.mjs [--dossiers <dir>]
 //          --dossiers  the dossiers in another directory than data/dossiers (scripts/check-refusals.mjs
@@ -35,6 +37,7 @@ import { isAbsolute, join, resolve } from 'node:path';
 import { ROOT, identity, isDefault, languages, limits, readJson, readToml, report, slug, t } from './lib/derive.mjs';
 import { loadStrings } from './lib/strings.mjs';
 import { cliArgs } from './lib/cli.mjs';
+import { proven } from './integrations.mjs';
 
 const opts = cliArgs({ '--dossiers': '<dir>' });
 
@@ -56,6 +59,7 @@ const DOSSIERS = opts.dossiers ? (isAbsolute(opts.dossiers) ? opts.dossiers : re
 const dossiers = new Map(readdirSync(DOSSIERS).filter((f) => f.endsWith('.json'))
   .map((f) => JSON.parse(readFileSync(join(DOSSIERS, f), 'utf8'))).map((d) => [d.repo, d]));
 const strings = loadStrings();
+const INTEGRATIONS = proven(readJson('data/integrations.json'));
 // The palette's index per language: work page url -> its searchable text (terms and about).
 const palettes = new Map(languages().map((lang) => {
   const file = join(SITE, isDefault(lang) ? '' : lang, 'palette.json');
@@ -64,6 +68,7 @@ const palettes = new Map(languages().map((lang) => {
 }));
 let withDossier = 0;
 let related = 0;
+let integrated = 0;
 const original = new Set(index.repos.map((x) => x.name));
 if (!sitemap) report([`${SITE}/sitemap.xml is missing; run npm run build first`]);
 
@@ -132,6 +137,7 @@ for (const r of index.repos) {
     if (code.creativeWorkStatus !== state) fail(rel, `JSON-LD creativeWorkStatus is ${code.creativeWorkStatus}, not ${state} as data/recent.json measured`);
     checkDossier(rel, lang, url, html, code, r, detail);
     checkRelated(rel, lang, html, r);
+    checkIntegrations(rel, lang, html, r);
   }
   // Every language's page, in llms-full.txt and site.json (repositories[].pages, and pages[] with
   // the repository's category).
@@ -207,6 +213,22 @@ function checkRelated(rel, lang, html, r) {
   if (want.size) related += 1;
 }
 
+// "Works with": exactly the proven relations of this repository, both ways, each linking the other
+// project's work page in the page's language and the line that proves it.
+function checkIntegrations(rel, lang, html, r) {
+  const want = INTEGRATIONS.filter((e) => e.from === r.name || e.to === r.name);
+  const shown = new Map([...html.matchAll(/<li\b[^>]*\sdata-integration="([^"]*)"[^>]*>([\s\S]*?)<\/li>/g)].map((m) => [m[1], unescape(m[2])]));
+  if (shown.size !== want.length || want.some((e) => !shown.has(e.id))) {
+    fail(rel, `shows the integrations [${[...shown.keys()].join(', ')}], data/integrations.json proves [${want.map((e) => e.id).join(', ')}]`);
+    return;
+  }
+  for (const e of want) {
+    const page = `${me.base}/${prefixOf(lang)}work/${slug(e.from === r.name ? e.to : e.from)}/`;
+    for (const href of [page, e.url]) if (!shown.get(e.id).includes(`href="${href}"`)) fail(rel, `integration ${e.id} does not link ${href}`);
+  }
+  if (want.length) integrated += 1;
+}
+
 // No built work page without its repository.
 const own = new Set(index.repos.map((r) => slug(r.name)));
 for (const lang of LANGS) {
@@ -218,5 +240,5 @@ for (const lang of LANGS) {
 
 report(findings, `work pages: ${index.repos.length} original repositories, ${pages} pages in ${LANGS.join('/')}, each with title, ` +
   'description, OG card, canonical in the sitemap, hreflang, SoftwareSourceCode on every forge, in llms-full.txt and site.json; ' +
-  `${withDossier} with their dossier as abstract, keywords and an inferred CreativeWork, found in the palette by stack and summary; ${related} with their related work in the sidebar, PASS`,
+  `${withDossier} with their dossier as abstract, keywords and an inferred CreativeWork, found in the palette by stack and summary; ${related} with their related work in the sidebar; ${integrated} with their proven integrations, PASS`,
 'run npm run derive && npm run build');

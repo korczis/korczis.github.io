@@ -89,7 +89,7 @@ jobs:
       - name: Measure (GitHub, GitLab, majordomus.dev; the last 12, 24 and 48 months)
         if: steps.due.outputs.due == 'true'
         timeout-minutes: 45
-        run: npm run --silent data && npm run --silent index && npm run --silent recent && npm run --silent spotlight
+        run: npm run --silent data && npm run --silent index && npm run --silent recent && npm run --silent spotlight && npm run --silent integrations
       # The Production page (templates/production.html) renders this judgement of every live
       # project; --write exits 0 whatever it finds, since another project's red deploy must not
       # stop the refresh (the daily monitor.yml run of the same script is the gate that fails).

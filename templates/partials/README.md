@@ -17,6 +17,7 @@ The parts several templates share.
 | `hire-jsonld.html` | The /hire/ additions to the JSON-LD Person (rule project.bot-discoverability, ADR 0007), each in parity with a visible part of /hire/ |
 | `hire-lead.html` | The first paragraph of /hire/ |
 | `hire-terms.html` | The hiring terms, built once for /hire/ (terms_mode = "card" |
+| `integrations.html` | The proven relations of one repository with the others (data/integrations.json, measured by scripts/integrations.mjs) |
 | `link-index.html` | One index of the site's own pages, in the page's language, for every script on it (rule project.everything-interlinked) |
 | `navbar.html` | Flowbite Pro application shell |
 | `palette.html` | Command palette (⌘K, Ctrl+K or /) |

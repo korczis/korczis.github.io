@@ -1,0 +1,77 @@
+# Which of the public projects really work together, and the line of source that proves it.
+# Hand-written: the two projects, the kind of the relation, the file and the text to find in it.
+# The commit, the line number and the link are measured by `npm run integrations` into
+# data/integrations.json. A relation whose text is no longer found on the trunk is shown nowhere.
+# A similar stack is not an integration and does not belong here.
+#
+# Fields of an [[integrations]] entry
+#   from      the repository that uses the other one; the proof is in its source
+#   to        the repository it uses
+#   type      library (compiled in), service (called at run time), data (reads its data),
+#             port (rewritten from it); the words for both directions are in i18n/integrations.toml
+#   path      the file in `from` that proves it
+#   contains  the text one line of that file must contain
+#   note      what it is used for, in one sentence; note_cs the same in Czech
+
+[[integrations]]
+from = "waveglass"
+to = "algoglyph"
+type = "library"
+path = "native/Cargo.toml"
+contains = 'algoglyph-kernels = { git = "https://github.com/korczis/algoglyph"'
+note = "The receiver's signal processing runs on AlgoGlyph's Rust kernels, pinned to one revision."
+note_cs = "Zpracování signálu v přijímači běží na jádrech AlgoGlyphu v Rustu, připnutých na jednu revizi."
+
+[[integrations]]
+from = "grand-finale"
+to = "algoglyph"
+type = "library"
+path = "Cargo.toml"
+contains = 'algoglyph-kernels = { git = "https://github.com/korczis/algoglyph"'
+note = "The simulated plan's steps are put in order by AlgoGlyph's topological sort."
+note_cs = "Kroky simulovaného plánu řadí topologické třídění z AlgoGlyphu."
+
+[[integrations]]
+from = "sig"
+to = "algoglyph"
+type = "service"
+path = "crates/sig-cli/src/host.rs"
+contains = '"algoglyph_topological-sort"'
+note = "SIG asks AlgoGlyph's MCP server to order the steps of an intent and checks the answer before it runs them."
+note_cs = "SIG si nechá kroky záměru seřadit MCP serverem AlgoGlyphu a odpověď před spuštěním sám ověří."
+
+[[integrations]]
+from = "sig"
+to = "prismatic-majordomus"
+type = "service"
+path = "crates/sig-cli/src/run.rs"
+contains = "majordomus::ensure_ledger("
+note = "Every run is a Majordomus task with a write scope, a verification command and a finish contract."
+note_cs = "Každý běh je úkol Majordoma s vymezeným zápisem, ověřovacím příkazem a podmínkami dokončení."
+
+[[integrations]]
+from = "prismatic-boxer"
+to = "algoglyph"
+type = "data"
+path = "scripts/algoglyph.mjs"
+contains = "export const SITE = 'https://korczis.github.io/algoglyph/'"
+note = "BoxER takes the names and states of the algorithms it links from AlgoGlyph's published catalogue."
+note_cs = "BoxER přebírá názvy a stavy odkazovaných algoritmů z publikovaného katalogu AlgoGlyphu."
+
+[[integrations]]
+from = "prismatic-flipperzero"
+to = "kompendium-epistemicke-anihilace"
+type = "data"
+path = ".github/workflows/ci.yml"
+contains = "KOMPENDIUM_REPO: korczis/kompendium-epistemicke-anihilace"
+note = "The knowledge pack for the device is built from a pinned commit of the Kompendium."
+note_cs = "Znalostní balíček pro zařízení se sestavuje z připnutého commitu Kompendia."
+
+[[integrations]]
+from = "algoglyph"
+to = "maze-rs"
+type = "port"
+path = "crates/algoglyph-kernels/Cargo.toml"
+contains = "ported from github.com/korczis/maze-rs"
+note = "The maze generators were rewritten from maze-rs; AlgoGlyph does not depend on it."
+note_cs = "Generátory bludišť jsou přepsané z maze-rs; AlgoGlyph na něm nezávisí."

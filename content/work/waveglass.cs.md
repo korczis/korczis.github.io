@@ -51,6 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/waveglass).
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [Oscilla](@/work/oscilla.cs.md) (2026) a [maze](@/work/maze.cs.md) (2016).
 
+Jeho zdrojový kód dokládá, na čem staví: [algoglyph](@/work/algoglyph.cs.md) (knihovna).
+
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Oscilla](@/work/oscilla.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
 Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [Oscilla](@/work/oscilla.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
