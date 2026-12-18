@@ -12,8 +12,8 @@ tags = ["Web", "JavaScript", "Elixir", "Elm"]
 [extra]
 repo = "the-scratch"
 seo_title = "the-scratch: Web in JavaScript, 2017–2018 · Tomas Korcak"
-og_title = "the-scratch: Single Page Application written in Elm with Elixir/Phoenix… (2017–2018)"
-og_description = "the-scratch: Web in JavaScript, Elixir and Elm, 2017–2018, archive. Source on GitHub and GitLab. 3 stars."
+og_title = "the-scratch: Web in JavaScript (2017–2018)"
+og_description = "Single Page Application written in Elm with Elixir/Phoenix Backend. the-scratch: Web in JavaScript, Elixir and Elm, 2017–2018, archive. Source on GitHub and GitLab."
 og_image = "og/work-the-scratch.png"
 schema = "project"
 keywords = ["the-scratch", "Web", "JavaScript", "Elixir", "Elm", "ecto", "phoenix", "phoenix-backend", "single-page-app", "2017–2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

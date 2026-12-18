@@ -12,8 +12,8 @@ tags = ["Tools", "Elixir", "JavaScript", "Python"]
 [extra]
 repo = "prismatic"
 seo_title = "prismatic: Tools in Elixir, 2025 · Tomas Korcak"
-og_title = "prismatic: Advanced AI Agent Framework with Enterprise-Grade BEAM VM Introspection and…"
-og_description = "prismatic: Tools in Elixir, JavaScript and Python, 2025, active in the last 24 months. Source on GitHub."
+og_title = "prismatic: Tools in Elixir"
+og_description = "Advanced AI Agent Framework with Enterprise-Grade BEAM VM Introspection and Consolidation Tools. Source on GitHub."
 og_image = "og/work-prismatic.png"
 schema = "project"
 keywords = ["prismatic", "Tools", "Elixir", "JavaScript", "Python", "2025", "GitHub", "Tomas Korcak", "korczis"]

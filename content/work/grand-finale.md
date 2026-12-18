@@ -12,12 +12,12 @@ tags = ["Security and OSINT", "JavaScript", "HTML", "CSS"]
 [extra]
 repo = "grand-finale"
 seo_title = "Grand Finale: Security and OSINT, 2026 · Tomas Korcak"
-og_title = "Grand Finale: Actions you authorize in advance, run after loss of contact, simulated…"
-og_description = "Grand Finale: Security and OSINT in JavaScript, HTML and CSS, 2026, active in the last 12 months. Source on GitHub. Supervised by Majordomus."
+og_title = "Grand Finale: Actions you authorize in advance, run after loss of contact"
+og_description = "Actions you authorize in advance, run after loss of contact, simulated end to end. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-grand-finale.png"
 schema = "project"
 keywords = ["Grand Finale", "grand-finale", "Security and OSINT", "JavaScript", "HTML", "CSS", "dead-mans-switch", "majordomus", "rust", "zola", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "html", "css", "shell", "rust", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+terms = ["javascript", "html", "css", "shell", "rust", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -34,6 +34,8 @@ tone = "night"
 The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 17 December 2026. It reads “<span data-verbatim>docs(ai): decompose the owner's product vision and atlas specification into .ai records</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rust](@/glossary/rust.md), [Rhai](@/glossary/rhai.md), [WebAssembly](@/glossary/webassembly.md) and [Zola](@/glossary/zola.md).
+
+It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/grand-finale/en/>.
 
 Its source is on [GitHub](https://github.com/korczis/grand-finale).
 

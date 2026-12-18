@@ -12,8 +12,8 @@ tags = ["Learning and experiments", "Elixir", "Rust"]
 [extra]
 repo = "rustler-test"
 seo_title = "rustler-test: Learning and experiments, 2017 · Tomas Korcak"
-og_title = "rustler-test: Working Example of Rustler - Safe Rust bridge for creating Erlang… (2017)"
-og_description = "rustler-test: Learning and experiments in Elixir and Rust, 2017, archive. Source on GitHub and GitLab."
+og_title = "rustler-test: Learning and experiments in Elixir (2017)"
+og_description = "Working Example of Rustler - Safe Rust bridge for creating Erlang NIF functions. rustler-test: Learning and experiments in Elixir and Rust, 2017, archive."
 og_image = "og/work-rustler-test.png"
 schema = "project"
 keywords = ["rustler-test", "Learning and experiments", "Elixir", "Rust", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -71,6 +71,12 @@ const CASES = [
     expect: [`sidebar related work is [`],
   },
   {
+    id: 'work-pages-live-site',
+    gate: ['scripts/check-work-pages.mjs'],
+    site: { 'work/grand-finale/index.html': (html) => html.replaceAll('href="https://korczis.github.io/grand-finale/en/"', 'href="https://korczis.github.io/grand-finale/"') },
+    expect: ['work/grand-finale/', 'does not link the live site https://korczis.github.io/grand-finale/en/'],
+  },
+  {
     id: 'work-pages-no-dossier',
     gate: ['scripts/check-work-pages.mjs', '--dossiers', '{dossiers}'],
     dossiers: { omit: [dossiers[0].file] },

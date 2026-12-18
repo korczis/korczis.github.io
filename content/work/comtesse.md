@@ -12,8 +12,8 @@ tags = ["Tools", "Just", "Shell", "Rust"]
 [extra]
 repo = "comtesse"
 seo_title = "comtesse: Tools in Just, 2025 · Tomas Korcak"
-og_title = "comtesse: Mission: Improve accuracy and consistency of per-commit assessments while…"
-og_description = "comtesse: Tools in Just, Shell and Rust, 2025, active in the last 24 months. Source on GitLab."
+og_title = "comtesse: Tools in Just"
+og_description = "Mission: Improve accuracy and consistency of per-commit assessments while keeping context minimal and traceability maximal. Source on GitLab."
 og_image = "og/work-comtesse.png"
 schema = "project"
 keywords = ["comtesse", "Tools", "Just", "Shell", "Rust", "2025", "GitLab", "Tomas Korcak", "korczis"]

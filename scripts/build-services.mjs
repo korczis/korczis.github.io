@@ -9,7 +9,7 @@
 // usage: node scripts/build-services.mjs           write them (and remove stale ones)
 //        node scripts/build-services.mjs --check   exit 1 if any is missing, stale or orphaned
 import { join } from 'node:path';
-import { ROOT, clip, identity, languages, limits, local, ogPrefix, q, readToml, suffix, t, writeOrCheck } from './lib/derive.mjs';
+import { ROOT, clip, finished, identity, languages, limits, local, ogPrefix, q, readToml, suffix, t, writeOrCheck } from './lib/derive.mjs';
 import { listing, loadGlossary, mdEscape, termLink, tl } from './lib/terms.mjs';
 import { loadSources } from './lib/skills.mjs';
 import { loadServices, serviceEvidence, shortTitle } from './lib/services.mjs';
@@ -30,7 +30,7 @@ const LANGS = languages();
 const LIMITS = limits();
 
 // A description within the schema's limits (the full text stays on the page), padded when short.
-const describe = (text, lang) => clip(text, LIMITS.description.max, { min: LIMITS.description.min, pad: t('derive_service_pad', lang, { author: me.nameIn(lang) }) });
+const describe = (text, lang) => clip(finished(text, LIMITS.description.max, LIMITS.description.min) ?? text, LIMITS.description.max, { min: LIMITS.description.min, pad: t('derive_service_pad', lang, { author: me.nameIn(lang) }) });
 
 const capName = (key, lang) => local(rules.capabilities[key], 'name', lang) ?? key;
 const sectorName = (key, lang) => local(rules.sectors?.[key], 'name', lang) ?? null;

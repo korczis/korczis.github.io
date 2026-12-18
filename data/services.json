@@ -1060,7 +1060,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "pushed": "2026-12-17",
           "skill": "audit-trail"
         },
@@ -1825,7 +1825,7 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "pushed": "2026-12-17",
           "skill": "orchestration"
         },
@@ -2382,7 +2382,7 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "pushed": "2026-12-17",
           "skill": "llm-agents"
         },
@@ -2447,7 +2447,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "pushed": "2026-12-17",
           "skill": "audit-trail"
         },
@@ -2826,7 +2826,7 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "pushed": "2026-12-17",
           "skill": "policy-as-code"
         },
@@ -2904,7 +2904,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "pushed": "2026-12-17",
           "skill": "audit-trail"
         },
@@ -3454,7 +3454,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "pushed": "2026-12-17",
           "skill": "interactive-visualisation"
         },
@@ -5243,7 +5243,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "pushed": "2026-12-17"
         },
         {
@@ -5561,7 +5561,7 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "pushed": "2026-12-17"
         },
         {
@@ -5877,7 +5877,7 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "pushed": "2026-12-17"
         }
       ],
@@ -7067,7 +7067,7 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "pushed": "2026-12-17"
         },
         {
@@ -7291,7 +7291,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "pushed": "2026-12-17"
         }
       ],

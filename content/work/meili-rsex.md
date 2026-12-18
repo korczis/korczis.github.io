@@ -12,8 +12,8 @@ tags = ["Data and GIS", "Elixir", "Rust"]
 [extra]
 repo = "meili_rsex"
 seo_title = "meili_rsex: Data and GIS in Elixir, 2024 · Tomas Korcak"
-og_title = "meili_rsex: Minimal \"steps-to-reproduce\" project to demonstrate fucked-up integration…"
-og_description = "meili_rsex: Data and GIS in Elixir and Rust, 2024, active in the last 48 months. Source on GitLab."
+og_title = "meili_rsex: Data and GIS in Elixir"
+og_description = "Minimal \"steps-to-reproduce\" project to demonstrate fucked-up integration of meilisearch (rust) with elixir using rustler. Source on GitLab."
 og_image = "og/work-meili-rsex.png"
 schema = "project"
 keywords = ["meili_rsex", "Data and GIS", "Elixir", "Rust", "2024", "GitLab", "Tomas Korcak", "korczis"]

@@ -4,7 +4,7 @@
 //   contentPages()                      every content/*.md with its parsed front matter and body
 //   writeOrCheck()                      write derived files, or --check them (stale, missing, orphaned)
 //   t(), plural()                       i18n/*.toml through loadStrings(), with {var} and plural forms
-//   clip(), slug(), pool(), local()     small helpers that were copy-pasted three times
+//   clip(), finished(), slug(), pool(), local()     small helpers that were copy-pasted three times
 //   cutAtWord()                         whether a clipped text was cut between words
 //   permalink(), urlOf()                a content page's URL as Zola makes it (path, language)
 //   roleNoun(), PROFILE_SCHEMAS         the owner's role noun, and the pages that present the owner
@@ -138,6 +138,18 @@ export function clip(text, max, { min = 0, pad = '', measure = null } = {}) {
   if (out.length > max) out = `${out.slice(0, max - 3).replace(/\s+\S*$/, '')}…`;
   if (out.length < min && pad) out = `${out} ${pad}`;
   return out;
+}
+
+// The longest finished part of a text within max characters: the whole of it, else up to its last
+// sentence end, else up to its last comma, semicolon, colon or dash; null when neither leaves min
+// characters. A preview must not stop in the middle of a thought (rule project.seo-derived).
+export function finished(text, max, min = 0) {
+  if (text.length <= max) return text;
+  const room = text.slice(0, max + 1);
+  const part = room.match(/^(.*[.!?])\s/)?.[1];
+  if (part?.length >= min) return part;
+  const phrase = room.match(/^(.*\S)\s*[,;:–—]\s/)?.[1];
+  return phrase?.length >= min ? phrase : null;
 }
 
 // Whether `shown` is `source` itself, or a cut of it between two words (an ellipsis after a
