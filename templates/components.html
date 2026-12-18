@@ -79,7 +79,7 @@
 {%- set ui = load_data(path="data/ui.toml") -%}
 {%- set t = ui.tones[tone] -%}
 {%- set cls = "inline-flex items-center gap-1.5 rounded-md px-2.5 py-0.5 text-xs font-medium " ~ t.badge -%}
-{%- if href %}<a href="{{ href }}" class="{{ cls }} hover:underline">{% else %}<span class="{{ cls }}">{% endif -%}
+{%- if href %}<a href="{{ href }}" class="tap-box {{ cls }} hover:underline">{% else %}<span class="{{ cls }}">{% endif -%}
 {%- if dot %}<span class="h-1.5 w-1.5 rounded-full {{ t.dot }}" aria-hidden="true"></span>{% endif %}{{ label | safe }}
 {%- if href %}</a>{% else %}</span>{% endif -%}
 {% endcomponent %}
@@ -119,7 +119,7 @@
 {%- set cls = "inline-flex items-center gap-1.5 font-medium focus:outline-none focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-800 " ~ z ~ " " ~ v -%}
 {#- A linked chip is named by its visible text (label and count), never by an aria-label that would
     differ from it (WCAG 2.5.3); a chip in a closed disclosure is out of the tab order anyway. -#}
-{%- if href %}<a href="{{ href }}" class="{{ cls }}"{% if tip %} data-tooltip-target="{{ tip_id }}"{% endif %}>{% else %}<span class="{{ cls }}">{% endif -%}
+{%- if href %}<a href="{{ href }}" class="tap-box {{ cls }}"{% if tip %} data-tooltip-target="{{ tip_id }}"{% endif %}>{% else %}<span class="{{ cls }}">{% endif -%}
 {%- if icon %}{{ <category_icon key={icon} class="h-4 w-4 text-primary-700 dark:text-primary-400" /> }}{% endif %}{{ label }}
 {%- if count %}<span class="tabular rounded-full bg-primary-100 px-1.5 text-xs font-semibold text-primary-800 dark:bg-primary-900 dark:text-primary-300">{{ count }}</span>{% endif -%}
 {%- if href %}</a>{% else %}</span>{% endif -%}
@@ -225,13 +225,13 @@
       {{ <badge label={label} /> }}
       {{ <status_badge activity={f.activity} lang={lang} /> }}
       {%- if f.supervised %}
-      <button type="button" data-tooltip-target="tip-mj-{{ p.repo }}" class="inline-flex items-center gap-1 rounded-md bg-primary-100 px-2.5 py-0.5 text-xs font-medium text-primary-800 focus:outline-none focus:ring-2 focus:ring-primary-300 dark:bg-primary-900 dark:text-primary-300 dark:focus:ring-primary-800">{{ <icon name="shield" class="h-3.5 w-3.5" /> }}Majordomus</button>
+      <button type="button" data-tooltip-target="tip-mj-{{ p.repo }}" class="tap-box inline-flex items-center gap-1 rounded-md bg-primary-100 px-2.5 py-0.5 text-xs font-medium text-primary-800 focus:outline-none focus:ring-2 focus:ring-primary-300 dark:bg-primary-900 dark:text-primary-300 dark:focus:ring-primary-800">{{ <icon name="shield" class="h-3.5 w-3.5" /> }}Majordomus</button>
       {{ <tooltip id={"tip-mj-" ~ p.repo} text={trans(key="supervised", lang=lang) ~ ' <span class="font-mono">.ai/manifest.yaml</span> ' ~ trans(key="is_on_the_default_branch", lang=lang)} /> }}
       {%- endif %}
     </div>
   </div>
   <h3 class="mb-2 text-xl font-bold leading-tight text-gray-900 dark:text-white">
-    <a href="{{ source }}" class="hover:underline">{{ p.name }}</a>
+    <a href="{{ source }}" class="tap hover:underline">{{ p.name }}</a>
   </h3>
   <p class="mb-2 font-medium text-gray-900 dark:text-gray-100">{{ p["tagline" ~ sfx] }}</p>
   <p class="mb-4 text-sm text-gray-600 dark:text-gray-400">{{ p["summary" ~ sfx] }}</p>
@@ -266,9 +266,9 @@
   <div class="mb-1 w-full">
     <nav class="mb-5 flex print:hidden" aria-label="{{ trans(key="breadcrumb", lang=lang) }}">
       <ol class="inline-flex flex-wrap items-center space-x-1 text-sm font-medium md:space-x-2">
-        <li class="inline-flex items-center"><a href="{{ home }}" class="inline-flex items-center text-gray-700 hover:text-primary-700 dark:text-gray-300 dark:hover:text-white">{{ <icon name="home" class="mr-2.5 h-5 w-5" /> }}{{ trans(key="overview", lang=lang) | safe }}</a></li>
+        <li class="inline-flex items-center"><a href="{{ home }}" class="tap-box inline-flex items-center text-gray-700 hover:text-primary-700 dark:text-gray-300 dark:hover:text-white">{{ <icon name="home" class="mr-2.5 h-5 w-5" /> }}{{ trans(key="overview", lang=lang) | safe }}</a></li>
         {%- if parent %}
-        <li><div class="flex items-center">{{ <icon name="chevron-right" class="h-4 w-4 text-gray-500 dark:text-gray-400" /> }}<a href="{{ parent_url }}" class="ml-1 text-gray-700 hover:text-primary-700 dark:text-gray-300 dark:hover:text-white md:ml-2">{{ parent }}</a></div></li>
+        <li><div class="flex items-center">{{ <icon name="chevron-right" class="h-4 w-4 text-gray-500 dark:text-gray-400" /> }}<a href="{{ parent_url }}" class="tap ml-1 text-gray-700 hover:text-primary-700 dark:text-gray-300 dark:hover:text-white md:ml-2">{{ parent }}</a></div></li>
         {%- endif %}
         <li aria-current="page"><div class="flex items-center">{{ <icon name="chevron-right" class="h-4 w-4 text-gray-500 dark:text-gray-400" /> }}<span class="ml-1 text-gray-600 dark:text-gray-400 md:ml-2">{{ title }}</span></div></li>
       </ol>
@@ -322,7 +322,7 @@
   <td class="whitespace-nowrap px-4 py-3"><time datetime="{{ f.pushed_at }}">{{ trans(key="xp_month_" ~ (f.pushed_at | date(format="%-m")), lang=lang) }} {{ f.pushed_at | date(format="%Y") }}</time></td>
   <td class="whitespace-nowrap px-4 py-3">{% if f.supervised %}{{ <badge label="Majordomus" tone="primary" /> }}{% else %}—{% endif %}</td>
   <td class="whitespace-nowrap px-4 py-3 text-right">
-    {%- if p.url and f.live %}<a href="{{ p.url }}" class="font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="open", lang=lang) | safe }}<span class="sr-only"> {{ p.name }}</span></a> · {% endif %}<a href="{{ source }}" class="font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="source", lang=lang) | safe }}<span class="sr-only"> {{ trans(key="of", lang=lang) | safe }} {{ p.name }}</span></a>
+    {%- if p.url and f.live %}<a href="{{ p.url }}" class="tap font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="open", lang=lang) | safe }}<span class="sr-only"> {{ p.name }}</span></a> · {% endif %}<a href="{{ source }}" class="font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="source", lang=lang) | safe }}<span class="sr-only"> {{ trans(key="of", lang=lang) | safe }} {{ p.name }}</span></a>
   </td>
 </tr>
 {% endcomponent %}
@@ -421,7 +421,7 @@
 {%- set zc = load_data(path="zola.toml") -%}
 {%- set_global rules = "|" %}{% for g in mg.gates %}{% if g.rule and not ("|" ~ g.rule ~ "|") in rules %}{% set_global rules = rules ~ g.rule ~ "|" %}{% endif %}{% endfor -%}
 <div class="overflow-x-auto"><table><caption class="sr-only">{{ trans(key="blog_gates_caption", lang=lang) }}</caption><thead><tr><th scope="col">{{ trans(key="blog_rule", lang=lang) }}</th><th scope="col">{{ trans(key="blog_gates_n", lang=lang) }}</th><th scope="col">{{ trans(key="blog_gate_ids", lang=lang) }}</th></tr></thead><tbody>
-{%- for r in rules | split(pat="|") %}{% if r %}{% set_global ids = "" %}{% set_global k = 0 %}{% set_global rf = "" %}{% for g in mg.gates %}{% if g.rule == r %}{% set_global k = k + 1 %}{% set_global rf = g.rule_file %}{% if ids %}{% set_global ids = ids ~ " " %}{% endif %}{% set_global ids = ids ~ "<code>" ~ g.id ~ "</code>" %}{% endif %}{% endfor %}<tr><th scope="row"><a href="{{ zc.extra.repo_url }}/blob/master/{{ rf }}">{{ r }}</a></th><td class="tabular">{{ k }}</td><td>{{ ids | safe }}</td></tr>{% endif %}{% endfor -%}
+{%- for r in rules | split(pat="|") %}{% if r %}{% set_global ids = "" %}{% set_global k = 0 %}{% set_global rf = "" %}{% for g in mg.gates %}{% if g.rule == r %}{% set_global k = k + 1 %}{% set_global rf = g.rule_file %}{% if ids %}{% set_global ids = ids ~ " " %}{% endif %}{% set_global ids = ids ~ "<code>" ~ g.id ~ "</code>" %}{% endif %}{% endfor %}<tr><th scope="row"><a class="tap" href="{{ zc.extra.repo_url }}/blob/master/{{ rf }}">{{ r }}</a></th><td class="tabular">{{ k }}</td><td>{{ ids | safe }}</td></tr>{% endif %}{% endfor -%}
 {%- set_global ids = "" %}{% set_global k = 0 %}{% for g in mg.gates %}{% if not g.rule %}{% set_global k = k + 1 %}{% if ids %}{% set_global ids = ids ~ " " %}{% endif %}{% set_global ids = ids ~ "<code>" ~ g.id ~ "</code>" %}{% endif %}{% endfor %}{% if k > 0 %}<tr><th scope="row">{{ trans(key="blog_no_rule", lang=lang) }}</th><td class="tabular">{{ k }}</td><td>{{ ids | safe }}</td></tr>{% endif -%}
 </tbody></table></div>
 {%- endcomponent %}

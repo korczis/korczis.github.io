@@ -33,7 +33,7 @@
       {%- for id in afm.extra.terms %}{% if loop.index <= 6 %}
       {%- set tp = get_page(path="glossary/" ~ id ~ alp ~ ".md") %}
       <div class="rounded-lg border border-gray-200 p-3 dark:border-gray-700">
-        <dt class="flex flex-wrap items-center gap-2"><a class="font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ tp.permalink }}">{{ tp.title }}</a>{{ <badge label={trans(key="kind_term_" ~ tp.extra.kind, lang=lang)} /> }}</dt>
+        <dt class="flex flex-wrap items-center gap-2"><a class="tap font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ tp.permalink }}">{{ tp.title }}</a>{{ <badge label={trans(key="kind_term_" ~ tp.extra.kind, lang=lang)} /> }}</dt>
         <dd class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ tp.extra.definition }}</dd>
       </div>
       {%- endif %}{% endfor %}
@@ -45,7 +45,7 @@
       {%- for id in afm.extra.terms %}{% if loop.index > 6 %}
       {%- set tp = get_page(path="glossary/" ~ id ~ alp ~ ".md") %}
       <div class="rounded-lg border border-gray-200 p-3 dark:border-gray-700">
-        <dt class="flex flex-wrap items-center gap-2"><a class="font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ tp.permalink }}">{{ tp.title }}</a>{{ <badge label={trans(key="kind_term_" ~ tp.extra.kind, lang=lang)} /> }}</dt>
+        <dt class="flex flex-wrap items-center gap-2"><a class="tap font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ tp.permalink }}">{{ tp.title }}</a>{{ <badge label={trans(key="kind_term_" ~ tp.extra.kind, lang=lang)} /> }}</dt>
         <dd class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ tp.extra.definition }}</dd>
       </div>
       {%- endif %}{% endfor %}

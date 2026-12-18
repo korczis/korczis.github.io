@@ -56,7 +56,7 @@
       <div class="mt-5 rounded-lg border border-gray-200 p-4 dark:border-gray-700">
         <p class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="latest_commit", lang=lang) | safe }}</p>
         {%- if r.commits | length > 0 and r.commits[0].url %}
-        <p class="mt-1 font-mono text-sm text-gray-900 dark:text-white" data-verbatim><a class="hover:underline" href="{{ r.commits[0].url }}">{{ r.last_message }}</a></p>
+        <p class="mt-1 font-mono text-sm text-gray-900 dark:text-white" data-verbatim><a class="tap hover:underline" href="{{ r.commits[0].url }}">{{ r.last_message }}</a></p>
         {%- else %}
         <p class="mt-1 font-mono text-sm text-gray-900 dark:text-white" data-verbatim>{{ r.last_message }}</p>
         {%- endif %}
@@ -75,14 +75,14 @@
     {% <card labelledby="facts-title"> %}
       <h2 id="facts-title" class="text-xl font-bold leading-none text-gray-900 dark:text-white">{{ trans(key="facts", lang=lang) | safe }}</h2>
       <dl class="tabular mt-4 space-y-3 text-sm">
-        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="work_status", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white">{% if r.period %}<a class="{{ link }}" href="{{ base }}work/#period-{{ r.period }}">{{ trans(key="active_within", lang=lang) | safe }} {{ r.period }} {{ trans(key="months", lang=lang) | safe }}</a>{% else %}<a class="{{ link }}" href="{{ base }}work/#archive-{{ last_y }}">{{ trans(key="work_archive_years", lang=lang) | replace(from="{years}", to=years) }}</a>{% endif %}</dd></div>
+        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="work_status", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white">{% if r.period %}<a class="tap {{ link }}" href="{{ base }}work/#period-{{ r.period }}">{{ trans(key="active_within", lang=lang) | safe }} {{ r.period }} {{ trans(key="months", lang=lang) | safe }}</a>{% else %}<a class="tap {{ link }}" href="{{ base }}work/#archive-{{ last_y }}">{{ trans(key="work_archive_years", lang=lang) | replace(from="{years}", to=years) }}</a>{% endif %}</dd></div>
         <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="first_year", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white">{{ first_y }}</dd></div>
         <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="created", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white"><time datetime="{{ r.created_at }}">{{ created_text }}</time></dd></div>
         <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{% if r.last_commit %}{{ trans(key="last_commit", lang=lang) | safe }}{% else %}{{ trans(key="active", lang=lang) | safe }}{% endif %}</dt><dd class="font-semibold text-gray-900 dark:text-white"><time datetime="{{ last_at }}">{{ last_text }}</time></dd></div>
-        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="category", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white"><a class="{{ link }}" href="{{ base }}projects/{{ r.category }}/">{{ cat.categories[r.category]["name" ~ sfx] }}</a></dd></div>
-        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="primary_language", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white">{% if r.language %}{% if r.language in ptags %}<a class="{{ link }}" href="{{ get_taxonomy_url(kind="tags", name=r.language, lang=lang) }}">{{ r.language }}</a>{% else %}<a class="{{ link }}" href="{{ base }}repositories/?language={{ r.language | urlencode }}">{{ r.language }}</a>{% endif %}{% elif r.languages | length > 0 %}{{ r.languages[0].name }}{% else %}—{% endif %}</dd></div>
+        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="category", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white"><a class="tap {{ link }}" href="{{ base }}projects/{{ r.category }}/">{{ cat.categories[r.category]["name" ~ sfx] }}</a></dd></div>
+        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="primary_language", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white">{% if r.language %}{% if r.language in ptags %}<a class="tap {{ link }}" href="{{ get_taxonomy_url(kind="tags", name=r.language, lang=lang) }}">{{ r.language }}</a>{% else %}<a class="tap {{ link }}" href="{{ base }}repositories/?language={{ r.language | urlencode }}">{{ r.language }}</a>{% endif %}{% elif r.languages | length > 0 %}{{ r.languages[0].name }}{% else %}—{% endif %}</dd></div>
         <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="stars_2", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white">{{ r.stars }}</dd></div>
-        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="hosts", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white">{% if r.hosts.github is defined %}<a class="{{ link }}" href="{{ r.hosts.github }}">GitHub</a>{% endif %}{% if r.hosts.github is defined and r.hosts.gitlab is defined %} · {% endif %}{% if r.hosts.gitlab is defined %}<a class="{{ link }}" href="{{ r.hosts.gitlab }}">GitLab</a>{% endif %}</dd></div>
+        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="hosts", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white">{% if r.hosts.github is defined %}<a class="tap {{ link }}" href="{{ r.hosts.github }}">GitHub</a>{% endif %}{% if r.hosts.github is defined and r.hosts.gitlab is defined %} · {% endif %}{% if r.hosts.gitlab is defined %}<a class="tap {{ link }}" href="{{ r.hosts.gitlab }}">GitLab</a>{% endif %}</dd></div>
       </dl>
       {%- if r.languages | length > 0 %}
       <h3 class="mb-2 mt-6 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="languages", lang=lang) | safe }}</h3>
@@ -91,7 +91,7 @@
       {{ <lang_bar languages={r.languages} label={trans(key="aria_language_breakdown", lang=lang) | replace(from="{list}", to=lb)} tall={true} /> }}
       <ul class="mt-3 space-y-1 text-sm">
         {%- for l in r.languages %}
-        <li class="flex justify-between"><span class="text-gray-900 dark:text-white">{% if l.name in ptags %}<a class="{{ link }}" href="{{ get_taxonomy_url(kind="tags", name=l.name, lang=lang) }}">{{ l.name }}</a>{% else %}{{ l.name }}{% endif %}</span><span class="tabular text-gray-600 dark:text-gray-400">{{ l.share }}%</span></li>
+        <li class="flex justify-between"><span class="text-gray-900 dark:text-white">{% if l.name in ptags %}<a class="tap {{ link }}" href="{{ get_taxonomy_url(kind="tags", name=l.name, lang=lang) }}">{{ l.name }}</a>{% else %}{{ l.name }}{% endif %}</span><span class="tabular text-gray-600 dark:text-gray-400">{{ l.share }}%</span></li>
         {%- endfor %}
       </ul>
       {%- endif %}

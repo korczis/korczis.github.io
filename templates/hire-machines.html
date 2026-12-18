@@ -31,7 +31,7 @@
     {{ <card_head id="extract-title" title={trans(key="machines_extract_title", lang=lang)} lead={trans(key="machines_extract_lead", lang=lang) | replace(from="{n}", to=dc.extractor.budget | num_format(locale=lang))} action={trans(key="machines_extract_twin", lang=lang)} href={hire_url ~ "index.md"} icon="external" /> }}
     <dl class="divide-y divide-gray-200 rounded-lg border border-gray-200 dark:divide-gray-700 dark:border-gray-700" data-machines-extract>
       <div class="p-4"><dt class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">h1</dt>
-        <dd class="mt-1 text-lg font-bold text-gray-900 dark:text-white" data-extract="h1"><a class="hover:underline" href="{{ hire_url }}#hire-title">{{ config.extra.author }} · {{ headline }}</a></dd></div>
+        <dd class="mt-1 text-lg font-bold text-gray-900 dark:text-white" data-extract="h1"><a class="tap hover:underline" href="{{ hire_url }}#hire-title">{{ config.extra.author }} · {{ headline }}</a></dd></div>
       <div class="p-4"><dt class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="machines_extract_first", lang=lang) }}</dt>
         <dd class="mt-1 text-gray-900 dark:text-white" data-extract="lead">{{ mlead | trim }}</dd></div>
       <div class="p-4"><dt class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="machines_extract_proof", lang=lang) }}</dt>
@@ -53,7 +53,7 @@
           <tr class="border-t border-gray-200 dark:border-gray-700" data-parity="{{ row.node }}.{{ row.property }}">
             <td class="{{ td }}"><code class="{{ code }}">{{ row.node }}</code></td>
             <th scope="row" class="{{ td }} font-medium text-gray-900 dark:text-white"><code class="{{ code }}">{{ row.property }}</code></th>
-            <td class="{{ td }}"><a class="{{ link }}" href="{{ hire_url }}#{{ row.anchor }}">{{ trans(key=row.label, lang=lang) }}</a></td>
+            <td class="{{ td }}"><a class="tap {{ link }}" href="{{ hire_url }}#{{ row.anchor }}">{{ trans(key=row.label, lang=lang) }}</a></td>
           </tr>
           {%- endfor %}
         </tbody>
@@ -82,7 +82,7 @@
         <div class="py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">basics.summary</code> {{ trans(key="machines_resume_summary", lang=lang) }}</dt><dd class="mt-1 font-medium text-gray-900 dark:text-white">{{ rz.basics.summary }}</dd></div>
         {%- endif %}
         <div class="flex justify-between gap-4 py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">basics.location</code> {{ trans(key="machines_resume_location", lang=lang) }}</dt><dd class="text-end font-medium text-gray-900 dark:text-white">{{ rz.basics.location.city | default(value="") }}{% if rz.basics.location.countryCode is defined %}, {{ rz.basics.location.countryCode }}{% endif %}</dd></div>
-        <div class="flex justify-between gap-4 py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">basics.profiles</code> {{ trans(key="machines_resume_profiles", lang=lang) }}</dt><dd class="text-end font-medium text-gray-900 dark:text-white">{% for p in rz.basics.profiles %}<a class="{{ link }}" href="{{ p.url }}">{{ p.network }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>
+        <div class="flex justify-between gap-4 py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">basics.profiles</code> {{ trans(key="machines_resume_profiles", lang=lang) }}</dt><dd class="text-end font-medium text-gray-900 dark:text-white">{% for p in rz.basics.profiles %}<a class="tap {{ link }}" href="{{ p.url }}">{{ p.network }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>
         <div class="flex justify-between gap-4 py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">work</code> {{ trans(key="machines_resume_work", lang=lang) }}</dt><dd class="tabular text-end font-medium text-gray-900 dark:text-white">{{ rz.work | length | num_format(locale=lang) }}</dd></div>
         <div class="flex justify-between gap-4 py-3"><dt class="text-gray-600 dark:text-gray-400"><code class="{{ code }}">skills</code> {{ trans(key="machines_resume_skills", lang=lang) }}</dt><dd class="text-end font-medium text-gray-900 dark:text-white">{% for s in rz.skills %}{% if loop.index <= 8 %}{{ s.name }}{% if loop.index < 8 and not loop.last %}, {% endif %}{% endif %}{% endfor %}{% if rz.skills | length > 8 %} (+{{ (rz.skills | length) - 8 }}){% endif %}</dd></div>
       </dl>
@@ -104,7 +104,7 @@
             <th scope="row" class="{{ td }} font-medium text-gray-900 dark:text-white"><code class="{{ code }}">{{ c.ua }}</code></th>
             <td class="{{ td }}">{{ c.vendor }}</td>
             <td class="{{ td }}">{{ trans(key="machines_kind_" ~ c.kind, lang=lang) }}</td>
-            <td class="{{ td }}"><a class="{{ link }}" href="{{ c.doc }}">{% if c.source is defined and c.source == "directory" %}{{ trans(key="machines_doc_directory", lang=lang) }}{% else %}{{ trans(key="machines_doc_vendor", lang=lang) }}{% endif %}<span class="sr-only">: {{ c.ua }}</span></a></td>
+            <td class="{{ td }}"><a class="tap {{ link }}" href="{{ c.doc }}">{% if c.source is defined and c.source == "directory" %}{{ trans(key="machines_doc_directory", lang=lang) }}{% else %}{{ trans(key="machines_doc_vendor", lang=lang) }}{% endif %}<span class="sr-only">: {{ c.ua }}</span></a></td>
           </tr>
           {%- endfor %}
         </tbody>

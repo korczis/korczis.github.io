@@ -322,6 +322,27 @@
   }
 }
 
+/* A control standing on its own is a 44 px tap target on a phone (the owner's mobile-first bar);
+   audit-ui.mjs refuses a smaller one. `tap` is for a text link, which keeps its words' spacing and
+   wrapping; `tap-box` for a control that is a flex box already (a chip, a badge, an icon button).
+   Links inside a sentence stay inline (WCAG 2.5.8's exception). Outside every layer, so both win
+   over the desktop utilities beside them. */
+@media (width < 40rem) {
+  .tap {
+    display: inline-block;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding-block: calc((2.75rem - 1lh) / 2);
+  }
+
+  .tap-box {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
 /* A maximized visual covers the viewport. Outside every layer, so it wins over the box's height
    utility (h-80, h-[28rem]) without !important: unlayered styles outrank layered ones. */
 .viz-frame.is-max {
