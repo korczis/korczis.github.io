@@ -292,6 +292,8 @@ from it:
 | Every count agrees with its word (en, cs plural forms) | `node scripts/check-numerals.mjs` | check, verify, CI | `project.numerals-agree` |
 | No denylisted name in the built site (NDA) | `node scripts/check-nda.mjs --site public` | check, verify, CI |  |
 | data/gates.json is this gate list | `node scripts/gates.mjs json --check` | check, verify, CI | `project.landing-contract` |
+| The link-graph gate refuses each planted defect alone; every line of scripts/link-graph.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/link-graph.mjs --test-coverage-lines=100 scripts/check-link-graph.mjs` | check, verify, CI | `project.everything-interlinked` |
+| Every page in the sitemap is linked both ways from page content (data/link-graph.json floors, shrink-only exceptions) | `node scripts/link-graph.mjs public --site https://korczis.github.io/ --policy data/link-graph.json` | check, verify, CI | `project.everything-interlinked` |
 | The landing keeps its contract: sections, links, CTA budget, nothing hidden | `node scripts/check-landing.mjs` | check, verify, CI | `project.landing-contract` |
 | Quality only ratchets up: no hard metric below its bar in data/quality.json, every gain written | `node scripts/quality.mjs --check` | check, verify, CI | `project.quality-ratchet` |
 | Every site gate refuses the build it must refuse: one defect put into a copy, named by the gate | `node scripts/check-refusals.mjs` | check, verify, CI | `project.new-code-tested` |

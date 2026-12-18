@@ -19,6 +19,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `github.json` |  |
 | `glossary.toml` | The glossary |
 | `index.json` |  |
+| `link-graph.json` |  |
 | `nav.toml` | The site's navigation, once |
 | `og.json` |  |
 | `production.json` |  |
