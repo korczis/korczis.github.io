@@ -785,6 +785,40 @@
       ]
     },
     {
+      "id": "link-graph-unit",
+      "name": "The link-graph gate refuses each planted defect alone; every line of scripts/link-graph.mjs run",
+      "rule": "project.everything-interlinked",
+      "rule_file": ".ai/repo/rules/project/everything-interlinked.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "link-graph",
+      "name": "Every page in the sitemap is linked both ways from page content (data/link-graph.json floors, shrink-only exceptions)",
+      "rule": "project.everything-interlinked",
+      "rule_file": ".ai/repo/rules/project/everything-interlinked.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "landing",
       "name": "The landing keeps its contract: sections, links, CTA budget, nothing hidden",
       "rule": "project.landing-contract",
