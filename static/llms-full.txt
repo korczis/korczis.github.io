@@ -119,6 +119,11 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 
 Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
 
+- [Perfect recall on five punches](https://korczis.github.io/blog/perfect-recall-on-five-punches/) (2026-12-09): Everything found in a handful of tries is 100 %, and it is hardly evidence. An interval from 1927 says what such a score is worth; an empty class gets none.
+- [Read the punch before the filter](https://korczis.github.io/blog/read-the-punch-before-the-filter/) (2026-12-08): A filter that calms a camera's jitter also flattened the fastest thing in the picture. The way out was to read each moment twice, not better tuning.
+- [Six push-ups counted as fifteen](https://korczis.github.io/blog/six-push-ups-counted-as-fifteen/) (2026-12-07): A camera measures the elbow and a counter watches a single line. Noise crosses it again and again. A pair of lines and a memory, an idea from 1938, count right.
+- [Guess first, then run both](https://korczis.github.io/blog/guess-first-then-run-both/) (2026-12-06): Dijkstra or A*? An interactive experiment asks for your guess before it runs. On one map A* saves almost half the work, and on another it saves nothing.
+- [When silence means consent, and when not](https://korczis.github.io/blog/when-silence-means-consent/) (2026-12-05): Agents waited an hour for a colleague that never answered, and the owner had to keep repeating an order. The new rule says exactly what silence may decide.
 - [The font nobody had ever seen](https://korczis.github.io/blog/the-font-nobody-had-ever-seen/) (2026-12-04): A site named Inter first in its font list but never served it, so nobody saw it. Serving it properly took a third of the bytes and a tuned fallback.
 - [A daily bilingual blog under the site's gates](https://korczis.github.io/blog/daily-bilingual-blog/) (2026-12-03): Why this site now has a blog, how a post is started in English and Czech with a single command, and which checks a post must pass before it is published.
 - [Withheld until it is safe](https://korczis.github.io/blog/withheld-until-it-is-safe/) (2026-12-02): A visualiser mode flashed up to 3.5 times a second on the default setting, above the accessibility limit. It went offline first and gets fixed after.
