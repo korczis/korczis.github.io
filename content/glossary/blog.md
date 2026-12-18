@@ -16,8 +16,8 @@ kind = "concept"
 definition = "A series of dated posts, newest first, each one a short article on a single subject; here every post exists in English and Czech and is tagged."
 aliases = []
 reference = { title = "Wikipedia: Blog", url = "https://en.wikipedia.org/wiki/Blog" }
-pages = ["blog/_index.md", "blog/a-count-that-agrees-with-its-word.md", "blog/a-grammar-from-music-to-picture.md", "blog/agents-that-leave-records.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/the-checker-that-read-another-source.md", "blog/the-lock-that-forgot-who-was-alive.md", "blog/the-locomotive-without-power.md", "blog/the-sound-that-survives-a-page.md", "blog/waiting-for-the-right-newline.md", "blog/when-the-docstring-is-wrong.md"]
-related = ["majordomus", "static-site-generator", "i18n", "markdown", "decision-support-system", "flipper-zero", "javascript", "rust"]
+pages = ["blog/_index.md", "blog/a-count-that-agrees-with-its-word.md", "blog/a-grammar-from-music-to-picture.md", "blog/agents-that-leave-records.md", "blog/an-installer-that-runs-what-it-installs.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/the-build-nobody-tested.md", "blog/the-checker-that-read-another-source.md", "blog/the-font-nobody-had-ever-seen.md", "blog/the-lock-that-forgot-who-was-alive.md", "blog/the-locomotive-without-power.md", "blog/the-sound-that-survives-a-page.md", "blog/three-programs-called-awk.md", "blog/waiting-for-the-right-newline.md", "blog/when-the-docstring-is-wrong.md", "blog/withheld-until-it-is-safe.md"]
+related = ["majordomus", "static-site-generator", "i18n", "markdown", "github-actions", "javascript", "playwright", "rust"]
 og_title = "Blog: glossary"
 og_image = "og/glossary-blog.png"
 keywords = ["Blog", "Concept", "Glossary", "Tomas Korcak"]

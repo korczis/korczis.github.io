@@ -236,6 +236,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/an-installer-that-runs-what-it-installs/",
+   "lang": "en",
+   "title": "An installer that runs what it installs · Tomas Korcak",
+   "description": "An installer reported success on an old ARM board and left a program that could not start. Checksums prove what arrived, not that it runs here.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-an-installer-that-runs-what-it-installs.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Shell",
+    "glibc",
+    "musl",
+    "Software distribution",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/daily-bilingual-blog/",
    "lang": "en",
    "title": "A daily bilingual blog under the site's gates · Tomas Korcak",
@@ -270,6 +287,24 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/the-build-nobody-tested/",
+   "lang": "en",
+   "title": "The build that nobody had tested · Tomas Korcak",
+   "description": "All 190 tests passed on a laptop, and the first gated deploy refused the site. Different versions of one tool had been building different websites.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-build-nobody-tested.png",
+   "keywords": [
+    "Web",
+    "Testing",
+    "Zola",
+    "Version pinning",
+    "Reproducible builds",
+    "Continuous deployment",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/the-checker-that-read-another-source/",
    "lang": "en",
    "title": "The checker that read another source · Tomas Korcak",
@@ -283,6 +318,22 @@
     "Single source of truth",
     "Continuous integration",
     "Verification",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-font-nobody-had-ever-seen/",
+   "lang": "en",
+   "title": "The font nobody had ever seen · Tomas Korcak",
+   "description": "A site named Inter first in its font list but never served it, so nobody saw it. Serving it properly took a third of the bytes and a tuned fallback.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-font-nobody-had-ever-seen.png",
+   "keywords": [
+    "Web",
+    "Web fonts",
+    "Font subsetting",
+    "Layout shift",
     "Tomas Korcak"
    ]
   },
@@ -338,6 +389,24 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/three-programs-called-awk/",
+   "lang": "en",
+   "title": "Three programs called awk · Tomas Korcak",
+   "description": "A link checker that passed on a laptop crashed on the build server. Both ran awk, only not the same one. A check that refuses the construct fixed it.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-three-programs-called-awk.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Shell",
+    "Testing",
+    "awk",
+    "mawk",
+    "Portability",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/waiting-for-the-right-newline/",
    "lang": "en",
    "title": "Waiting for the right newline · Tomas Korcak",
@@ -368,6 +437,24 @@
     "Bayesian fusion",
     "Porting code",
     "Odds form",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/withheld-until-it-is-safe/",
+   "lang": "en",
+   "title": "Withheld until it is safe · Tomas Korcak",
+   "description": "A visualiser mode flashed up to 3.5 times a second on the default setting, above the accessibility limit. It went offline first and gets fixed after.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-withheld-until-it-is-safe.png",
+   "keywords": [
+    "Media and art",
+    "JavaScript",
+    "Testing",
+    "Photosensitivity",
+    "Accessibility",
+    "Flash detection",
     "Tomas Korcak"
    ]
   },
@@ -541,6 +628,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/an-installer-that-runs-what-it-installs/",
+   "lang": "cs",
+   "title": "Instalátor, který spustí, co instaluje · Tomáš Korčák",
+   "description": "Instalátor ohlásil na staré ARM desce úspěch a nechal tam program, který se nespustí. Kontrolní součet dokládá, co dorazilo, ne že to tu poběží.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-an-installer-that-runs-what-it-installs.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Shell",
+    "glibc",
+    "musl",
+    "Distribuce softwaru",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/daily-bilingual-blog/",
    "lang": "cs",
    "title": "Denní blog česky i anglicky, pod kontrolami webu · Tomáš Korčák",
@@ -575,6 +679,24 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/the-build-nobody-tested/",
+   "lang": "cs",
+   "title": "Sestavení, které nikdo netestoval · Tomáš Korčák",
+   "description": "Na notebooku prošlo všech 190 testů a první hlídané nasazení web odmítlo. Různé verze jednoho nástroje stavěly různé weby.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-build-nobody-tested.png",
+   "keywords": [
+    "Web",
+    "Testování",
+    "Zola",
+    "Připnutí verze",
+    "Reprodukovatelné sestavení",
+    "Průběžné nasazování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/the-checker-that-read-another-source/",
    "lang": "cs",
    "title": "Kontrola, která četla jiný zdroj · Tomáš Korčák",
@@ -588,6 +710,22 @@
     "Jediný zdroj pravdy",
     "Průběžná integrace",
     "Ověřování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-font-nobody-had-ever-seen/",
+   "lang": "cs",
+   "title": "Písmo, které nikdo nikdy neviděl · Tomáš Korčák",
+   "description": "Web měl Inter první v seznamu písem, ale nikdy ho neposílal, takže ho nikdo neviděl. Správné nasazení chtělo třetinu bajtů a vyladěnou náhradu.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-font-nobody-had-ever-seen.png",
+   "keywords": [
+    "Web",
+    "Webová písma",
+    "Výběr znaků písma",
+    "Posun rozložení",
     "Tomáš Korčák"
    ]
   },
@@ -643,6 +781,24 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/three-programs-called-awk/",
+   "lang": "cs",
+   "title": "Tři programy jménem awk · Tomáš Korčák",
+   "description": "Kontrola odkazů procházela na notebooku a na sestavovacím serveru padala. Obojí byl awk, jen pokaždé jiný. Pomohla kontrola, která konstrukci zakáže.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-three-programs-called-awk.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Shell",
+    "Testování",
+    "awk",
+    "mawk",
+    "Přenositelnost",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/waiting-for-the-right-newline/",
    "lang": "cs",
    "title": "Čekání na ten správný konec řádku · Tomáš Korčák",
@@ -673,6 +829,24 @@
     "Bayesovská fúze",
     "Převod kódu",
     "Poměr šancí",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/withheld-until-it-is-safe/",
+   "lang": "cs",
+   "title": "Staženo, dokud to nebude bezpečné · Tomáš Korčák",
+   "description": "Režim vizualizéru blikal při výchozím nastavení až 3,5krát za vteřinu, tedy nad limitem přístupnosti. Nejdřív se stáhl, opravovat se bude potom.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-withheld-until-it-is-safe.png",
+   "keywords": [
+    "Média a umění",
+    "JavaScript",
+    "Testování",
+    "Fotosenzitivita",
+    "Přístupnost",
+    "Detekce blikání",
     "Tomáš Korčák"
    ]
   },

@@ -27,6 +27,11 @@
    "png": "d5ad9a65eadb3bd4",
    "by": "pngquant 3.0.3"
   },
+  "blog-an-installer-that-runs-what-it-installs": {
+   "svg": "ed3c0963bc8b20ed",
+   "png": "6545e1784c0ec8d5",
+   "by": "pngquant 3.0.3"
+  },
   "blog-daily-bilingual-blog": {
    "svg": "1b0ae6a6b21b465c",
    "png": "9527c92fa33c4744",
@@ -37,9 +42,19 @@
    "png": "49baf1780e90992f",
    "by": "pngquant 3.0.3"
   },
+  "blog-the-build-nobody-tested": {
+   "svg": "92117aec08c6ef98",
+   "png": "a19578f0f864711b",
+   "by": "pngquant 3.0.3"
+  },
   "blog-the-checker-that-read-another-source": {
    "svg": "6b83f7cd7270a563",
    "png": "4056b8f63a590c3e",
+   "by": "pngquant 3.0.3"
+  },
+  "blog-the-font-nobody-had-ever-seen": {
+   "svg": "6ce6e433231a97b9",
+   "png": "c6cf0c50079e9ebd",
    "by": "pngquant 3.0.3"
   },
   "blog-the-lock-that-forgot-who-was-alive": {
@@ -57,6 +72,11 @@
    "png": "775f56e8a4e88479",
    "by": "pngquant 3.0.3"
   },
+  "blog-three-programs-called-awk": {
+   "svg": "38303ffa5c7815f9",
+   "png": "a1c6c154bb7c50da",
+   "by": "pngquant 3.0.3"
+  },
   "blog-waiting-for-the-right-newline": {
    "svg": "cdf6692482086d3d",
    "png": "a38390ab51c512a9",
@@ -65,6 +85,11 @@
   "blog-when-the-docstring-is-wrong": {
    "svg": "bc87eeaba02c1c54",
    "png": "cc737d206c4b1cf2",
+   "by": "pngquant 3.0.3"
+  },
+  "blog-withheld-until-it-is-safe": {
+   "svg": "cf19370552cec856",
+   "png": "112e6695bab8c0ba",
    "by": "pngquant 3.0.3"
   },
   "case-financial-group": {
@@ -162,6 +187,11 @@
    "png": "a3b8bc6b1a758e3b",
    "by": "pngquant 3.0.3"
   },
+  "cs-blog-an-installer-that-runs-what-it-installs": {
+   "svg": "7605fb2e6253386f",
+   "png": "46c7187710a93abe",
+   "by": "pngquant 3.0.3"
+  },
   "cs-blog-daily-bilingual-blog": {
    "svg": "99c9815d20858243",
    "png": "561c738c41052f61",
@@ -172,9 +202,19 @@
    "png": "1677e7100e211113",
    "by": "pngquant 3.0.3"
   },
+  "cs-blog-the-build-nobody-tested": {
+   "svg": "04f8e92c9f42e7d7",
+   "png": "caea5bd5145e6e66",
+   "by": "pngquant 3.0.3"
+  },
   "cs-blog-the-checker-that-read-another-source": {
    "svg": "d4fbddca49aa49e5",
    "png": "1f70392b04508227",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-the-font-nobody-had-ever-seen": {
+   "svg": "c30b46fc7488a6ca",
+   "png": "d294f579ea5a3e54",
    "by": "pngquant 3.0.3"
   },
   "cs-blog-the-lock-that-forgot-who-was-alive": {
@@ -192,6 +232,11 @@
    "png": "7ccd2d96883c2504",
    "by": "pngquant 3.0.3"
   },
+  "cs-blog-three-programs-called-awk": {
+   "svg": "edccebc41cd95007",
+   "png": "9d558f69a66b9ed1",
+   "by": "pngquant 3.0.3"
+  },
   "cs-blog-waiting-for-the-right-newline": {
    "svg": "1c11b7799994e192",
    "png": "498e467349675027",
@@ -200,6 +245,11 @@
   "cs-blog-when-the-docstring-is-wrong": {
    "svg": "fd2dfb31f7513927",
    "png": "ba742b62532b99e7",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-withheld-until-it-is-safe": {
+   "svg": "4805892dc67d8e52",
+   "png": "29b53344f95a173f",
    "by": "pngquant 3.0.3"
   },
   "cs-case-financial-group": {
