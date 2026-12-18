@@ -16,8 +16,8 @@ kind = "language"
 definition = "A small embeddable scripting language; OpenTTD runs its AI players and game scripts in it."
 aliases = []
 reference = { title = "Squirrel on GitHub", url = "https://github.com/albertodemichelis/squirrel" }
-pages = ["work/openttd-prismatic-bridge.md"]
-related = ["commit", "data-visualisation", "fastapi", "flowbite-pro", "html", "httpx", "javascript", "leaflet"]
+pages = ["blog/the-locomotive-without-power.md", "work/openttd-prismatic-bridge.md"]
+related = ["open-source", "blog", "commit", "data-visualisation", "decision-support-system", "fastapi", "flowbite-pro", "html"]
 og_title = "Squirrel: glossary"
 og_image = "og/glossary-squirrel.png"
 keywords = ["Squirrel", "Programming language", "Glossary", "Tomas Korcak"]

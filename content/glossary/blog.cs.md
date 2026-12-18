@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Řada datovaných článků od nejnovějšího, každý krátký text na jedno téma; tady každý článek existuje česky i anglicky a nese štítky."
 aliases = []
 reference = { title = "Wikipedia: Blog", url = "https://en.wikipedia.org/wiki/Blog" }
-pages = ["blog/_index.cs.md", "blog/daily-bilingual-blog.cs.md"]
-related = ["i18n", "markdown", "web-feed", "front-matter", "json-ld", "majordomus", "mermaid", "open-graph"]
+pages = ["blog/_index.cs.md", "blog/a-count-that-agrees-with-its-word.cs.md", "blog/a-grammar-from-music-to-picture.cs.md", "blog/agents-that-leave-records.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/one-paragraph-on-sixty-pages.cs.md", "blog/the-locomotive-without-power.cs.md"]
+related = ["i18n", "markdown", "static-site-generator", "majordomus", "web-feed", "zola", "ai-agent", "audit-trail"]
 og_title = "Blog: slovník"
 og_image = "og/cs-glossary-blog.png"
 keywords = ["Blog", "Koncept", "Slovník", "Tomáš Korčák"]
