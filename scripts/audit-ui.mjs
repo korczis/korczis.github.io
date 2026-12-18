@@ -45,6 +45,7 @@ import { createRequire } from 'node:module';
 import { join, relative } from 'node:path';
 import { parse } from 'smol-toml';
 import { cliArgs } from './lib/cli.mjs';
+import { excusedError } from './lib/console.mjs';
 import { neighbours, parse as parseFlowchart, trace } from './lib/flowchart.mjs';
 import { lines, paint } from './lib/v8lines.mjs';
 import { hireLead } from './lib/hire.mjs';
@@ -180,11 +181,9 @@ async function measure(browser, name, rel, width, scheme, full) {
   page.on('pageerror', (e) => errors.push(`page error: ${e.message}`));
   page.on('console', (m) => {
     if (m.type() !== 'error') return;
-    // A failed request to another origin (the live pulse asking api.github.com, rate-limited from a
-    // shared runner) is the browser's echo of a response the network rule below already excuses:
-    // the visual falls back to its snapshot and says so. Our own scripts' errors still count.
-    if (/^Failed to load resource/.test(m.text()) && !(m.location()?.url ?? '').startsWith(origin)) return;
-    errors.push(`console: ${m.text().slice(0, 200)}`);
+    // A request to another origin that the network refused; our own scripts' errors still count.
+    if (excusedError(m.text(), m.location()?.url ?? '', origin)) return;
+    errors.push(`console: ${m.text().slice(0, 400)}`);
   });
   page.on('response', (r) => {
     // The live Majordomus card may fail offline; the card then says "Snapshot". Not a finding.
