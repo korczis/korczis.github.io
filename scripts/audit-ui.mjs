@@ -1338,21 +1338,28 @@ async function checkFlow(browser) {
     checked.push(`/${rich}`);
     const box = page.locator('[data-viz="flow"]');
     const want = flowchart(rich).edges.filter((e) => e.label).map((e) => e.label).sort();
-    for (const [labels, expect] of [['1', want], ['0', []]]) {
-      await page.goto(`${BASE}${rich}?architecture.labels=${labels}`, { waitUntil: 'load' });
+    // A drawing that failed is a finding; asking it for its model would throw and lose the others.
+    const drawn = async (query) => {
+      await page.goto(`${BASE}${rich}${query}`, { waitUntil: 'load' });
       await graphReady(page, box);
+      const state = await box.getAttribute('data-viz-state');
+      if (state !== 'ready') findings.push(`/${rich}${query}: the architecture is ${state}, not ready`);
+      return state === 'ready';
+    };
+    for (const [labels, expect] of [['1', want], ['0', []]]) {
+      if (!(await drawn(`?architecture.labels=${labels}`))) continue;
       const m = await graphModel(box);
-      const drawn = m.texts.map((x) => x.text).sort();
-      if (JSON.stringify(drawn) !== JSON.stringify(expect)) findings.push(`/${rich}: labels=${labels} draws the edge labels ${JSON.stringify(drawn)}, not ${JSON.stringify(expect)}`);
+      const texts = m.texts.map((x) => x.text).sort();
+      if (JSON.stringify(texts) !== JSON.stringify(expect)) findings.push(`/${rich}: labels=${labels} draws the edge labels ${JSON.stringify(texts)}, not ${JSON.stringify(expect)}`);
       const boxes = [...m.nodes.map((n) => [n.name, n.rect]), ...m.texts.map((x) => [x.text, x.rect])];
       for (const [i, [a, ra]] of boxes.entries()) for (const [b, rb] of boxes.slice(i + 1)) if (covering(ra, rb)) findings.push(`/${rich}: ${a} covers ${b}`);
     }
     // A kind the legend takes out takes the labels of its edges with it; a trace dims the rest.
-    await page.goto(`${BASE}${rich}`, { waitUntil: 'load' });
-    await graphReady(page, box);
-    await legendOf(box).locator('button[data-kind="decision"]').click();
-    const gone = (await graphModel(box)).nodes.filter((n) => n.gone !== (n.kind === 'decision'));
-    if (gone.length) findings.push(`/${rich}: with decisions switched off, ${gone[0].name} is ${gone[0].gone ? 'hidden' : 'shown'}`);
+    if (await drawn('')) {
+      await legendOf(box).locator('button[data-kind="decision"]').click();
+      const gone = (await graphModel(box)).nodes.filter((n) => n.gone !== (n.kind === 'decision'));
+      if (gone.length) findings.push(`/${rich}: with decisions switched off, ${gone[0].name} is ${gone[0].gone ? 'hidden' : 'shown'}`);
+    }
   }
   await context.close();
   return { findings, checked };
