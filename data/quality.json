@@ -1,8 +1,8 @@
 {
   "schema": "korczis-hub-quality/v1",
   "about": "The quality ratchet of the site (scripts/quality.mjs, rule project.quality-ratchet): each metric's bar is the best value written; the gate fails when a hard metric falls below it. Written by node scripts/quality.mjs --write, never by hand.",
-  "measured_at": "2026-12-18T07:45:41.018Z",
-  "commit": "f032ff479a4c63e55fcf93684776e4543fdb45c5",
+  "measured_at": "2026-12-18T11:30:49.968Z",
+  "commit": "1abfdae33a8138d2a6c8827f8b14af971d672018",
   "metrics": [
     {
       "id": "dossiers.count",
@@ -110,7 +110,7 @@
       "unit": "share",
       "tolerance": 0,
       "margin": 0,
-      "why": "Tag pages share the home card, and a new language in the index adds tag pages."
+      "why": "Every indexable page has a card of its own; only pages outside the sitemap may share one."
     },
     {
       "id": "i18n.parity",
@@ -143,9 +143,9 @@
     "live.answering": 1,
     "seo.jsonld": 1,
     "og.present": 1,
-    "og.own": 0.9237,
+    "og.own": 1,
     "i18n.parity": 1,
-    "pages.total": 1232
+    "pages.total": 1298
   },
   "history": [
     {
@@ -470,6 +470,26 @@
       "accepted": [
         "dossiers.count"
       ]
+    },
+    {
+      "at": "2026-12-18T11:30:49.968Z",
+      "commit": "1abfdae33a8138d2a6c8827f8b14af971d672018",
+      "values": {
+        "dossiers.count": 210,
+        "dossiers.coverage": 0.9953,
+        "dossiers.fresh": 0.9762,
+        "dossiers.high": 0.2667,
+        "links.mean": 25.82,
+        "links.min": 12,
+        "links.orphans": 0,
+        "glossary.evidenced": 0.8252,
+        "live.answering": 1,
+        "seo.jsonld": 1,
+        "og.present": 1,
+        "og.own": 1,
+        "i18n.parity": 1,
+        "pages.total": 1298
+      }
     }
   ]
 }
