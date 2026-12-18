@@ -7,7 +7,6 @@ What the scripts share, so none keeps its own copy.
 | File | What it is |
 | --- | --- |
 | `cli.mjs` | The command-line contract every script in scripts/ shares, so none of them can be misread |
-| `console.mjs` | Which console errors of a page the browser audit (scripts/audit-ui.mjs) does not count |
 | `derive.mjs` | What every generator and gate of the site shares, so none keeps its own copy (audit F10) |
 | `discoverability.mjs` | The discoverability of the site to answer engines, crawlers and sourcing tools, measured per channel on a built site (rule project.bot-discoverability) |
 | `dossiers.mjs` | Which repository dossiers (data/dossiers/&lt;repo>.json, rule project.dossiers-inferred) are behind their repository's measured head, as pure functions over the data, so that scripts/dossiers-stale.mjs and its fixtures (scripts/check-derive.mjs) judge the same way |
