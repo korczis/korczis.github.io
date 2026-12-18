@@ -23,6 +23,7 @@ What the scripts share, so none keeps its own copy.
 | `plain.mjs` | Text measured from a host is shown as text |
 | `pool.mjs` | Runs one function over many items on a fixed number of workers, for the browser audit's page walks (scripts/audit-ui.mjs) |
 | `repos.mjs` | Rules over repository records, pure and offline so the gates and unit checks can run them |
+| `scratch.mjs` | The environment for git in a scratch repository that a test makes (scripts/check-boundary.mjs, scripts/check-pre-push.mjs, scripts/coverage.mjs) |
 | `services.mjs` | What the owner offers (data/services.toml |
 | `skills.mjs` | The evidence behind every language and technology the site names |
 | `strings.mjs` | The site's interface texts, grouped by feature |

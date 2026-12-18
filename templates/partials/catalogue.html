@@ -26,11 +26,11 @@
       <div class="flex flex-wrap items-center gap-2" role="group" aria-label="{{ trans(key="category", lang=lang) }}">
         <button type="button" @click="category = 'all'" :aria-pressed="category === 'all'"
           :class="category === 'all' ? 'bg-primary-700 text-white dark:bg-primary-600' : 'bg-white text-gray-900 hover:bg-gray-100 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700'"
-          class="rounded-lg border border-gray-200 px-3 py-2.5 text-sm font-medium leading-tight focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:focus:ring-gray-700">{{ trans(key="all", lang=lang) | safe }}</button>
+          class="rounded-lg border border-gray-200 min-h-11 px-3 py-2.5 text-sm font-medium leading-tight sm:min-h-0 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:focus:ring-gray-700">{{ trans(key="all", lang=lang) | safe }}</button>
         {%- for key, c in cat.categories %}
         <button type="button" @click="category = '{{ key }}'" :aria-pressed="category === '{{ key }}'"
           :class="category === '{{ key }}' ? 'bg-primary-700 text-white dark:bg-primary-600' : 'bg-white text-gray-900 hover:bg-gray-100 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700'"
-          class="rounded-lg border border-gray-200 px-3 py-2.5 text-sm font-medium leading-tight focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:focus:ring-gray-700">{{ c["name" ~ sfx] }}</button>
+          class="rounded-lg border border-gray-200 min-h-11 px-3 py-2.5 text-sm font-medium leading-tight sm:min-h-0 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:focus:ring-gray-700">{{ c["name" ~ sfx] }}</button>
         {%- endfor %}
       </div>
       {%- endif %}

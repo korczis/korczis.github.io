@@ -11,7 +11,7 @@
 {%- set xwk = get_section(path="work/_index" ~ xl ~ ".md") -%}
 {%- set xpr = get_section(path="projects/_index" ~ xl ~ ".md") -%}
 {%- set xcard = "min-w-0 rounded-lg bg-white p-4 shadow dark:bg-gray-800 sm:p-6" -%}
-{%- set xbadge = "inline-flex items-center rounded-md bg-gray-100 px-2 py-0.5 text-xs font-medium text-gray-800 hover:bg-primary-100 hover:text-primary-800 dark:bg-gray-700 dark:text-gray-300 dark:hover:bg-primary-900 dark:hover:text-primary-300" -%}
+{%- set xbadge = "tap-box inline-flex items-center rounded-md bg-gray-100 px-2 py-0.5 text-xs font-medium text-gray-800 hover:bg-primary-100 hover:text-primary-800 dark:bg-gray-700 dark:text-gray-300 dark:hover:bg-primary-900 dark:hover:text-primary-300" -%}
 {%- set xlink = "font-medium text-primary-700 hover:underline dark:text-primary-400" -%}
 
 {#- What the data holds: engagements with something to show, the measured ones, their period, the
@@ -63,10 +63,20 @@
       <div class="mb-3 flex items-start gap-3">
         <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name={d.icon} class="h-5 w-5" /> }}</span>
         <div class="min-w-0">
-          <h3 id="xp-domain-{{ dkey }}" class="text-lg font-semibold text-gray-900 dark:text-white">{% if xdurl %}<a href="{{ xdurl }}" class="hover:text-primary-700 hover:underline dark:hover:text-primary-400">{{ d["name" ~ xs] }}</a>{% else %}{{ d["name" ~ xs] }}{% endif %}</h3>
+          <h3 id="xp-domain-{{ dkey }}" class="text-lg font-semibold text-gray-900 dark:text-white">{% if xdurl %}<a href="{{ xdurl }}" class="tap hover:text-primary-700 hover:underline dark:hover:text-primary-400">{{ d["name" ~ xs] }}</a>{% else %}{{ d["name" ~ xs] }}{% endif %}</h3>
           <p class="text-sm text-gray-600 dark:text-gray-400">{{ d["description" ~ xs] }}</p>
         </div>
       </div>
+      {#- The names first, each linked to its glossary term; what each one is and what it was inferred
+          from opens on demand (a link to #xp-cap-<key> opens it too). #}
+      <ul class="flex flex-wrap gap-1.5">
+        {%- for ckey, c in xr.capabilities %}{% if c.domain == dkey and ("|" ~ ckey ~ "|") in xcaps %}
+        {%- set_global xterm = "" %}{% for p in xgl.pages %}{% if p.extra.term == c.term %}{% set_global xterm = p.permalink %}{% endif %}{% endfor %}
+        <li>{{ <chip label={c["name" ~ xs]} href={xterm} size="xs" /> }}</li>
+        {%- endif %}{% endfor %}
+      </ul>
+      <details class="mt-3">
+        <summary class="inline-flex min-h-11 cursor-pointer items-center text-sm font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="xp_evidence_open", lang=lang) | replace(from="{n}", to=xdn ~ "") }}<span class="sr-only">: {{ d["name" ~ xs] }}</span></summary>
       <ul class="divide-y divide-gray-200 dark:divide-gray-700">
         {%- for ckey, c in xr.capabilities %}{% if c.domain == dkey and ("|" ~ ckey ~ "|") in xcaps %}
         {%- set_global xce = 0 %}{% set_global xcc = 0 %}{% set_global xch = 0 %}{% set_global xcp = 0 %}{% set_global xcd = false %}
@@ -75,7 +85,7 @@
         {%- if xce == 1 %}{% set xform = "one" %}{% elif xce >= 2 and xce <= 4 %}{% set xform = "few" %}{% else %}{% set xform = "other" %}{% endif %}
         <li id="xp-cap-{{ ckey }}" class="scroll-mt-24 py-3 first:pt-0 last:pb-0">
           <div class="flex items-start justify-between gap-3">
-            <h4 class="font-semibold text-gray-900 dark:text-white">{% if xterm %}<a href="{{ xterm }}" class="hover:text-primary-700 hover:underline dark:hover:text-primary-400" title="{{ trans(key="xp_glossary", lang=lang) }}">{{ c["name" ~ xs] }}</a>{% else %}{{ c["name" ~ xs] }}{% endif %}</h4>
+            <h4 class="font-semibold text-gray-900 dark:text-white">{% if xterm %}<a href="{{ xterm }}" class="tap hover:text-primary-700 hover:underline dark:hover:text-primary-400" title="{{ trans(key="xp_glossary", lang=lang) }}">{{ c["name" ~ xs] }}</a>{% else %}{{ c["name" ~ xs] }}{% endif %}</h4>
             <span class="tabular shrink-0 rounded-md bg-primary-100 px-2 py-0.5 text-xs font-medium text-primary-800 dark:bg-primary-900 dark:text-primary-300">{{ trans(key="xp_n_engagements__" ~ xform, lang=lang) | replace(from="{n}", to=xce ~ "") }}</span>
           </div>
           <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ c["description" ~ xs] }}</p>
@@ -100,6 +110,7 @@
         </li>
         {%- endif %}{% endfor %}
       </ul>
+      </details>
     </article>
     {%- endif %}
     {%- endfor %}
@@ -151,7 +162,7 @@
           </ul>
           {#- Its case study (scripts/build-cases.mjs), when it has measurable sources. #}
           {%- if e.sector and e.capabilities | length > 0 %}
-          <a href="{{ get_url(path='@/cases/' ~ e.sector ~ '.md', lang=lang) }}" class="mt-2 inline-flex min-h-6 items-center text-sm {{ xlink }}">{{ trans(key="cases_open", lang=lang) }}{{ <icon name="arrow-right" class="ms-1 h-4 w-4" /> }}</a>
+          <a href="{{ get_url(path='@/cases/' ~ e.sector ~ '.md', lang=lang) }}" class="tap-box mt-2 inline-flex min-h-6 items-center text-sm {{ xlink }}">{{ trans(key="cases_open", lang=lang) }}{{ <icon name="arrow-right" class="ms-1 h-4 w-4" /> }}</a>
           {%- endif %}
           {#- What was solved: each role's description, then the capabilities named in full: the strongest
               of each domain first (rules' domain_order), then by score, [display] solved in all; each
@@ -161,7 +172,8 @@
           {%- for dkey in xr.domain_order %}{% set_global xdone = false %}{% for x in e.capabilities %}{% if not xdone and xnp < xsolved and xr.capabilities[x.key].domain == dkey %}{% set_global xpick = xpick ~ x.key ~ "|" %}{% set_global xnp = xnp + 1 %}{% set_global xdone = true %}{% endif %}{% endfor %}{% endfor %}
           {%- for x in e.capabilities %}{% if xnp < xsolved and not ("|" ~ x.key ~ "|") in xpick %}{% set_global xpick = xpick ~ x.key ~ "|" %}{% set_global xnp = xnp + 1 %}{% endif %}{% endfor %}
           {%- if e.roles | length > 0 or e.capabilities | length > 0 %}
-          <h5 class="mt-3 text-sm font-semibold text-gray-900 dark:text-white">{{ trans(key="xp_solved", lang=lang) }}</h5>
+          <details class="mt-1">
+          <summary class="inline-flex min-h-11 cursor-pointer items-center text-sm {{ xlink }}">{{ trans(key="xp_solved", lang=lang) }}</summary>
           <ul class="mt-1 space-y-1.5 text-sm text-gray-700 dark:text-gray-300">
             {%- for r in e.roles %}
             <li class="flex gap-2">{{ <icon name="check" class="mt-0.5 h-4 w-4 shrink-0 text-primary-700 dark:text-primary-400" /> }}<span><span class="font-medium text-gray-900 dark:text-white">{{ xr.roles[r]["name" ~ xs] }}:</span> {{ xr.roles[r]["description" ~ xs] }}</span></li>
@@ -170,6 +182,7 @@
             <li class="flex gap-2">{{ <icon name="check" class="mt-0.5 h-4 w-4 shrink-0 text-primary-700 dark:text-primary-400" /> }}<span><a href="#xp-cap-{{ x.key }}" class="{{ xlink }}">{{ xr.capabilities[x.key]["name" ~ xs] }}</a>: {{ xr.capabilities[x.key]["description" ~ xs] }}</span></li>
             {%- endif %}{% endfor %}
           </ul>
+          </details>
           {%- endif %}
           {%- if e.capabilities | length > xnp %}
           <ul class="mt-3 flex flex-wrap items-center gap-1.5" aria-label="{{ trans(key="xp_capabilities", lang=lang) }}">
@@ -196,9 +209,9 @@
   {%- if xp_landing is defined and xp_landing %}
   {#- On the landing: where this work is put to use, the roles and the skills it evidences. #}
   <p class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
-    {%- if xp_roles is defined and xp_roles %}<a href="#roles" class="{{ xlink }}">{{ trans(key="xp_see_roles", lang=lang) }}</a>{% endif %}
-    <a href="#skills" class="{{ xlink }}">{{ trans(key="xp_see_skills", lang=lang) }}</a>
-    <a href="{{ get_url(path='@/cases/_index.md', lang=lang) }}" class="{{ xlink }}">{{ trans(key="cases_all", lang=lang) }}</a>
+    {%- if xp_roles is defined and xp_roles %}<a href="#roles" class="tap {{ xlink }}">{{ trans(key="xp_see_roles", lang=lang) }}</a>{% endif %}
+    <a href="#skills" class="tap {{ xlink }}">{{ trans(key="xp_see_skills", lang=lang) }}</a>
+    <a href="{{ get_url(path='@/cases/_index.md', lang=lang) }}" class="tap {{ xlink }}">{{ trans(key="cases_all", lang=lang) }}</a>
   </p>
   {%- endif %}
   <p class="mt-6 border-t border-gray-200 pt-3 text-xs text-gray-600 dark:border-gray-700 dark:text-gray-400">

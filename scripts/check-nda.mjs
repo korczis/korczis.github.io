@@ -1,10 +1,12 @@
 #!/usr/bin/env node
 // NDA gate: no name under a confidentiality agreement may reach this public repository or the
 // site built from it. The names are never in the repository (scripts/lib/nda.mjs says where they
-// come from); this gate scans, case-insensitively and as whole words:
+// come from); this gate scans, case-insensitively, as whole words and in their Czech case forms,
+// as written and with entities, \u escapes and percent-encoding decoded:
 //   - every tracked text file, and every untracked file git would add (binaries and the vendor
 //     bundles are skipped);
-//   - the built site, when given a directory (--site public);
+//   - the built site, when given a directory (--site public), every file of any size;
+//   - the path of each of those files, since a path is published as an address;
 //   - every commit message and the branch name in origin/master..HEAD.
 // It prints only "<file>:<line> matches a denylisted name", never the name.
 //
@@ -21,7 +23,7 @@
 //        node scripts/check-nda.mjs --secret | <consumer>
 //        exit 0 clean or skipped, 1 on a match or a missing list or base in CI, 2 on bad arguments
 //        or --secret to a terminal or in CI
-import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -66,10 +68,11 @@ const git = (...a) => spawnSync('git', ['-C', opts.root, ...a], { encoding: 'utf
 // Vendor bundles are third-party code built from node_modules; a minified bundle is one long line.
 const SKIP = /(^|\/)(node_modules|vendor)\/|\.min\.(js|css)$|\.(png|jpe?g|gif|webp|ico|pdf|woff2?|ttf|otf|zip|gz)$/i;
 function scanFile(path, label) {
+  // A file's own path is published as its address, an image's and a bundle's too.
+  if (matchingLines(test, label).length) findings.push('a file path matches a denylisted name');
   if (SKIP.test(label)) return 0;
   let buffer;
   try {
-    if (statSync(path).size > 8 << 20) return 0;
     buffer = readFileSync(path);
   } catch {
     return 0;

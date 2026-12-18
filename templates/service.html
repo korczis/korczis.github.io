@@ -125,12 +125,12 @@
       {%- for u in se.sources %}{% for x in sr.sources %}{% if x.name == u.name %}
       <li class="min-w-0 border-s-2 border-gray-200 ps-4 dark:border-gray-700">
         {%- if x.url is defined %}
-        <a class="{{ link }} inline-flex min-h-6 items-center gap-1" href="{{ x.url }}" rel="noopener">{{ x["name" ~ sfx] | default(value=x.name) }}{{ <icon name="external" class="h-3.5 w-3.5 shrink-0" /> }}</a>
+        <a class="tap-box {{ link }} inline-flex min-h-6 items-center gap-1" href="{{ x.url }}" rel="noopener">{{ x["name" ~ sfx] | default(value=x.name) }}{{ <icon name="external" class="h-3.5 w-3.5 shrink-0" /> }}</a>
         {%- else %}
-        <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/glossary/' ~ x.term ~ '.md', lang=lang) }}">{{ x["name" ~ sfx] | default(value=x.name) }}</a>
+        <a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/glossary/' ~ x.term ~ '.md', lang=lang) }}">{{ x["name" ~ sfx] | default(value=x.name) }}</a>
         {%- endif %}
         <p class="mt-0.5 text-sm text-gray-600 dark:text-gray-400">{{ x["text" ~ sfx] }}</p>
-        <p class="tabular mt-1 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="service_read_in", lang=lang) }}{% for n in u.steps %} <a class="{{ link }} inline-flex min-h-6 min-w-6 items-center justify-center" href="#step-{{ n }}" aria-label="{{ trans(key='service_step', lang=lang) }} {{ n }}">{{ n }}</a>{% if not loop.last %},{% endif %}{% endfor %}</p>
+        <p class="tabular mt-1 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="service_read_in", lang=lang) }}{% for n in u.steps %} <a class="tap-box {{ link }} inline-flex min-h-6 min-w-6 items-center justify-center" href="#step-{{ n }}" aria-label="{{ trans(key='service_step', lang=lang) }} {{ n }}">{{ n }}</a>{% if not loop.last %},{% endif %}{% endfor %}</p>
       </li>
       {%- endif %}{% endfor %}{% endfor %}
     </ul>
@@ -164,7 +164,7 @@
         {%- for r in se.related %}{% for o in sv.services %}{% if o.id == r.id %}
         <li class="flex items-start gap-3">
           <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name={o.icon} class="h-4 w-4" /> }}</span>
-          <div class="min-w-0"><a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/services/' ~ o.id ~ '.md', lang=lang) }}">{{ o["name" ~ sfx] }}</a>
+          <div class="min-w-0"><a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/services/' ~ o.id ~ '.md', lang=lang) }}">{{ o["name" ~ sfx] }}</a>
             <p class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="service_shares", lang=lang) }} {% for k in r.shared %}{{ xr.capabilities[k]["name" ~ sfx] }}{% if not loop.last %}, {% endif %}{% endfor %}</p></div>
         </li>
         {%- endif %}{% endfor %}{% endfor %}
@@ -175,12 +175,12 @@
       <ul class="space-y-4" data-service-reading>
         {%- for c in se.cases %}{% set cp = get_page(path="cases/" ~ c.slug ~ ".md", lang=lang) %}
         <li><p class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="service_case_study", lang=lang) }}</p>
-          <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ cp.permalink }}">{{ cp.title }}</a>
+          <a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ cp.permalink }}">{{ cp.title }}</a>
           <p class="tabular text-sm text-gray-600 dark:text-gray-400">{{ trans(key="service_case_covers", lang=lang) | replace(from="{hit}", to=c.hit ~ "") | replace(from="{of}", to=c.of ~ "") }}</p></li>
         {%- endfor %}
         {%- for b in se.posts %}{% set bp = get_page(path="blog/" ~ b.slug ~ ".md", lang=lang) %}
         <li><p class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="service_post", lang=lang) }}</p>
-          <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ bp.permalink }}">{{ bp.title }}</a>
+          <a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ bp.permalink }}">{{ bp.title }}</a>
           <p class="text-sm text-gray-600 dark:text-gray-400">{{ bp.description }}</p></li>
         {%- endfor %}
       </ul>

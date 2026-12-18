@@ -71,7 +71,7 @@
 {%- set ds = load_data(path="data/dossiers/" ~ p.extra.repo ~ ".json", required=false) %}
 {%- set_global psite = "" %}{% for x in rel_rc.repos %}{% if x.name == p.extra.repo and x.site %}{% set_global psite = x.site %}{% endif %}{% endfor %}
   <li data-proof="{{ p.extra.repo }}" class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
-    <p><a class="font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ p.permalink }}">{{ p.title }}</a></p>
+    <p><a class="tap font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ p.permalink }}">{{ p.title }}</a></p>
     <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ p.description }}</p>
     <p class="mt-2 flex flex-wrap items-center gap-1.5">
       {%- if ds %}{{ <chip label={trans(key="dossier_title", lang=lang)} href={p.permalink ~ "#dossier-title"} size="xs" variant="primary" /> }} {% endif %}

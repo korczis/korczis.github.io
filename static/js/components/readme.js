@@ -7,6 +7,8 @@
 // then the API's /readme for a README under another name; GitLab by its files API at HEAD. One
 // answer per repository is kept for the session. Offline, blocked or without a README the card
 // says so and links the repository; the README excerpt the build measured stays on the page.
+// A README taller than a screen and a half is folded (`long`, `folded`): the button, a link to one
+// of its headings and the focus moving below the fold open it.
 //
 //   <section x-data="readme({ github: 'https://github.com/o/r', gitlab: '…' })">
 //     <div x-ref="body"></div> … state: 'loading' | 'ready' | 'missing' | 'failed'
@@ -122,6 +124,8 @@ document.addEventListener('alpine:init', () => {
   Alpine.data('readme', (hosts) => ({
     state: 'loading',
     source: hosts.github || hosts.gitlab,
+    long: false,
+    folded: false,
 
     async init() {
       const forge = hosts.github ? 'github' : 'gitlab';
@@ -133,7 +137,41 @@ document.addEventListener('alpine:init', () => {
         this.state = 'ready';
       } catch {
         this.state = 'failed';
+        return;
       }
+      // x-show reveals the text a task later, so its height is read when it has one.
+      const shown = new ResizeObserver(() => {
+        if (!this.$refs.body.clientHeight) return;
+        shown.disconnect();
+        this.long = this.$refs.body.scrollHeight > 1.5 * window.innerHeight;
+        this.folded = this.long;
+        this.follow();
+      });
+      shown.observe(this.$refs.body);
+    },
+
+    toggle() {
+      this.folded = !this.folded;
+      if (this.folded) this.$nextTick(() => this.$root.scrollIntoView({ block: 'start' }));
+    },
+
+    // The focus went below the fold: show what has it.
+    reach(el) {
+      const body = this.$refs.body;
+      const bottom = el.getBoundingClientRect().bottom - body.getBoundingClientRect().top + body.scrollTop;
+      if (this.folded && bottom > body.clientHeight) this.unfoldTo(el);
+    },
+
+    // The address names a heading of the README, which loads after the page: open it there.
+    follow() {
+      const el = location.hash.startsWith('#readme-') && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (el && this.$refs.body.contains(el) && el !== this.$refs.body) this.unfoldTo(el);
+    },
+
+    unfoldTo(el) {
+      this.folded = false;
+      this.$refs.body.scrollTop = 0;
+      this.$nextTick(() => el.scrollIntoView({ block: 'center' }));
     },
   }));
 });

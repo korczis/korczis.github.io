@@ -41,6 +41,7 @@ import { dirname, join, relative } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parse } from 'smol-toml';
 import { cliArgs } from './lib/cli.mjs';
+import { scratchEnv } from './lib/scratch.mjs';
 import { INERT, lines, measuredLength, paint } from './lib/v8lines.mjs';
 
 const opts = cliArgs({ '--dir': '<dir>', '--changed': '<ref>', '--no-browser': true, '--self-test': true });
@@ -250,8 +251,9 @@ function selfTest() {
   const work = realpathSync(mkdtempSync(join(tmpdir(), 'coverage-self-')));
   const repo = join(work, 'repo');
   const cov = join(work, 'cov');
-  // A hook exports GIT_DIR and friends: the scratch repository must never act on the calling one.
-  const clean = Object.fromEntries(Object.entries(process.env).filter(([k]) => !k.startsWith('GIT_') && k !== 'COVERAGE_BASE' && k !== 'COVERAGE_DIR'));
+  const clean = scratchEnv();
+  delete clean.COVERAGE_BASE;
+  delete clean.COVERAGE_DIR;
   const failures = [];
   let passed = 0;
   const write = (rel, text) => { mkdirSync(dirname(join(repo, rel)), { recursive: true }); writeFileSync(join(repo, rel), text); };

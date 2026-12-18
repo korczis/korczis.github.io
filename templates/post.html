@@ -29,7 +29,7 @@
           </span>
         </address>
         {%- for tr in page.translations %}{% if tr.lang != lang %}
-        <a href="{{ tr.permalink }}" hreflang="{{ tr.lang }}" lang="{{ tr.lang }}" class="inline-flex items-center gap-2 rounded-lg border border-gray-200 px-3 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-600 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-primary-800">{{ <icon name="language" class="h-4 w-4" /> }}{{ trans(key="blog_translation_note", lang=lang) }}</a>
+        <a href="{{ tr.permalink }}" hreflang="{{ tr.lang }}" lang="{{ tr.lang }}" class="tap-box inline-flex items-center gap-2 rounded-lg border border-gray-200 px-3 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-600 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-primary-800">{{ <icon name="language" class="h-4 w-4" /> }}{{ trans(key="blog_translation_note", lang=lang) }}</a>
         {%- endif %}{% endfor %}
       </header>
       {%- if page.taxonomies.tags is defined %}
@@ -50,10 +50,10 @@
           {{ <card_head id="toc-title" title={trans(key="blog_toc", lang=lang)} /> }}
           <ol class="space-y-2 text-sm">
             {%- for h in page.toc %}
-            <li><a href="{{ h.permalink | safe }}" class="text-gray-700 hover:text-primary-700 hover:underline dark:text-gray-300 dark:hover:text-primary-300">{{ h.title }}</a>
+            <li><a href="{{ h.permalink | safe }}" class="tap text-gray-700 hover:text-primary-700 hover:underline dark:text-gray-300 dark:hover:text-primary-300">{{ h.title }}</a>
               {%- if h.children | length > 0 %}
               <ol class="mt-2 space-y-2 border-l border-gray-200 pl-3 dark:border-gray-700">
-                {%- for c in h.children %}<li><a href="{{ c.permalink | safe }}" class="text-gray-600 hover:text-primary-700 hover:underline dark:text-gray-400 dark:hover:text-primary-300">{{ c.title }}</a></li>{% endfor %}
+                {%- for c in h.children %}<li><a href="{{ c.permalink | safe }}" class="tap text-gray-600 hover:text-primary-700 hover:underline dark:text-gray-400 dark:hover:text-primary-300">{{ c.title }}</a></li>{% endfor %}
               </ol>
               {%- endif %}
             </li>

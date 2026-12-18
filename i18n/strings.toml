@@ -1162,6 +1162,10 @@ cs = "Koncept"
 en = "Concepts on this page"
 cs = "Pojmy na této stránce"
 
+[concepts_more]
+en = "More concepts: {n}"
+cs = "Další pojmy: {n}"
+
 [concepts_lead]
 en = "The terms this page builds on, each defined in the glossary with a source to read further."
 cs = "Pojmy, na kterých tato stránka stojí; každý je ve slovníku definovaný a má zdroj k dalšímu čtení."

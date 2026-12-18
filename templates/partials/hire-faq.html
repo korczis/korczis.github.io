@@ -59,7 +59,7 @@
             <p class="ms-6 text-sm text-gray-600 dark:text-gray-400">{{ item[2] }}</p>
             {%- if item[0] == "available" %}{% set fsee = "#terms-engagement" %}{% elif item[0] == "roles" or item[0] == "contact" %}{% set fsee = "#" ~ item[0] %}{% elif item[0] == "experience" %}{% set fsee = config.base_url ~ flp ~ "/about/#cv-title" %}{% else %}{% set fsee = "#terms-" ~ item[0] %}{% endif %}
             {%- if fsee %}
-            <a href="{{ fsee }}" class="ms-6 mt-1 inline-block min-h-6 py-0.5 text-sm font-medium text-primary-700 hover:underline dark:text-primary-400">{% if item[0] == "experience" %}{{ trans(key="hire_cv_link", lang=lang) }}{% elif item[0] == "roles" %}{{ trans(key="home_roles_title", lang=lang) }}{% elif item[0] == "contact" %}{{ trans(key="home_contact_title", lang=lang) }}{% else %}{{ trans(key="home_faq_see", lang=lang) }}{% endif %}<span class="sr-only">: {{ item[1] }}</span></a>
+            <a href="{{ fsee }}" class="tap ms-6 mt-1 inline-block min-h-6 py-0.5 text-sm font-medium text-primary-700 hover:underline dark:text-primary-400">{% if item[0] == "experience" %}{{ trans(key="hire_cv_link", lang=lang) }}{% elif item[0] == "roles" %}{{ trans(key="home_roles_title", lang=lang) }}{% elif item[0] == "contact" %}{{ trans(key="home_contact_title", lang=lang) }}{% else %}{{ trans(key="home_faq_see", lang=lang) }}{% endif %}<span class="sr-only">: {{ item[1] }}</span></a>
             {%- endif %}
             </div>
           </div>

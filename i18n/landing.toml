@@ -184,8 +184,8 @@ en = "original repositories: {n}"
 cs = "původní repozitáře: {n}"
 
 [home_path_note_instruments]
-en = "live instruments: {n}"
-cs = "živé nástroje: {n}"
+en = "projects to try: {n}"
+cs = "projekty k vyzkoušení: {n}"
 
 [home_path_note_gates]
 en = "gates: {n}"
@@ -409,39 +409,39 @@ cs = "Veřejné doklady: původní repozitáře založené v každém roce, podl
 en = "Public contributions in the last year"
 cs = "Veřejné příspěvky za poslední rok"
 
-# --- 10. Live instruments -----------------------------------------------------------------------
+# --- 4. Selected work (#instruments) -----------------------------------------------------------------------
 
 [instruments_title]
-en = "Live instruments"
-cs = "Živé nástroje"
+en = "Selected work"
+cs = "Vybraná práce"
 
 [instruments_lead]
-en = "Zero-install tools in the browser, each checked live and linked to its source."
-cs = "Nástroje v prohlížeči bez instalace, každý ověřený naživo a s odkazem na zdroj."
+en = "What each project solves, what it can do, and what its production really serves. Try it, or read how it is built."
+cs = "Co který projekt řeší, co umí a co jeho produkce opravdu servíruje. Vyzkoušejte ho, nebo si přečtěte, jak je postavený."
 
-[instruments_open]
-en = "Open the instrument"
-cs = "Otevřít nástroj"
+[instruments_problem]
+en = "Problem"
+cs = "Problém"
 
-[instruments_live_checked]
-en = "Live · HTTP {status} · checked {date}"
-cs = "Živě · HTTP {status} · ověřeno {date}"
+[instruments_capability]
+en = "What it does"
+cs = "Co umí"
 
 [instruments_more_live]
 en = "All live projects: {n}"
 cs = "Všechny živé projekty: {n}"
 
-[instruments_work_page]
-en = "Work page"
-cs = "Stránka projektu"
+[instruments_built]
+en = "How it is built"
+cs = "Jak je postavený"
 
-[instruments_supervised]
-en = "Supervised by Majordomus"
-cs = "Pod dohledem Majordomu"
+[instruments_source]
+en = "Source"
+cs = "Zdrojový kód"
 
-[instruments_other]
-en = "More live projects"
-cs = "Další živé projekty"
+[home_timeline_open]
+en = "Open the timeline ({n} projects)"
+cs = "Otevřít časovou osu (projektů: {n})"
 
 # --- 11. How this page is proven ----------------------------------------------------------------
 

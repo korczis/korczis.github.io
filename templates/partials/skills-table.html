@@ -73,13 +73,13 @@
       {%- set tp = get_page(path="glossary/" ~ sterm.id ~ sk_xl ~ ".md") %}
       {%- set lq = sk_base ~ "repositories/?language=" ~ l.name | urlencode %}
       <tr data-kind="language" data-skill="{{ l.name }}" class="block border-b border-gray-200 py-3 dark:border-gray-700 md:table-row md:py-0">
-        <th scope="row" class="block font-medium text-gray-900 dark:text-white md:table-cell md:px-4 md:py-3"><a class="{{ sk_link }}" href="{{ tp.permalink }}">{{ l.name }}</a></th>
+        <th scope="row" class="block font-medium text-gray-900 dark:text-white md:table-cell md:px-4 md:py-3"><a class="tap {{ sk_link }}" href="{{ tp.permalink }}">{{ l.name }}</a></th>
         <td class="{{ sk_td }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_kind", lang=lang) }}</span>{{ <badge label={trans(key="skills_languages", lang=lang)} /> }}</td>
-        <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_count", lang=lang) }}</span><a class="tabular hover:underline" href="{{ lq }}">{{ trans(key="skills_n_repos", lang=lang) | replace(from="{n}", to=l.repos ~ "") }}</a></td>
+        <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_count", lang=lang) }}</span><a class="tap tabular hover:underline" href="{{ lq }}">{{ trans(key="skills_n_repos", lang=lang) | replace(from="{n}", to=l.repos ~ "") }}</a></td>
         <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_span", lang=lang) }}</span><span class="tabular">{% if y0 > 0 %}<time datetime="{{ y0 }}">{{ y0 }}</time>{% if y1 > y0 %}–<time datetime="{{ y1 }}">{{ y1 }}</time>{% endif %}{% endif %}</span></td>
         <td class="{{ sk_td }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_evidence", lang=lang) }}</span><span>{% for e in l.evidence %}{% if loop.index <= 3 %}
           {%- set_global eu = e.url %}{% for p in sk_wsec.pages %}{% if p.extra.repo == e.name %}{% set_global eu = p.permalink %}{% endif %}{% endfor -%}
-          <a class="inline-block min-h-6 min-w-6 py-0.5 hover:underline" href="{{ eu }}">{{ e.name }}</a>{% if not loop.last and loop.index < 3 %}, {% endif %}{% endif %}{% endfor %}</span></td>
+          <a class="tap inline-block min-h-6 min-w-6 py-0.5 hover:underline" href="{{ eu }}">{{ e.name }}</a>{% if not loop.last and loop.index < 3 %}, {% endif %}{% endif %}{% endfor %}</span></td>
       </tr>
       {%- endif %}
       {%- endfor %}
@@ -94,13 +94,13 @@
       {%- set pq = sk_base ~ "projects/?project=" ~ t.evidence[0].repo %}
       {%- if sterm %}{% set tp = get_page(path="glossary/" ~ sterm.id ~ sk_xl ~ ".md") %}{% set th = tp.permalink %}{% else %}{% set th = pq %}{% endif %}
       <tr data-kind="technology" data-skill="{{ t.name }}" class="block border-b border-gray-200 py-3 dark:border-gray-700 md:table-row md:py-0">
-        <th scope="row" class="block font-medium text-gray-900 dark:text-white md:table-cell md:px-4 md:py-3"><a class="{{ sk_link }}" href="{{ th }}">{{ t.name }}</a></th>
+        <th scope="row" class="block font-medium text-gray-900 dark:text-white md:table-cell md:px-4 md:py-3"><a class="tap {{ sk_link }}" href="{{ th }}">{{ t.name }}</a></th>
         <td class="{{ sk_td }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_kind", lang=lang) }}</span>{{ <badge label={trans(key="skills_technologies", lang=lang)} tone="primary" /> }}</td>
-        <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_count", lang=lang) }}</span><a class="tabular hover:underline" href="{{ pq }}">{{ trans(key="skills_n_projects", lang=lang) | replace(from="{n}", to=t.projects ~ "") }}</a></td>
+        <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_count", lang=lang) }}</span><a class="tap tabular hover:underline" href="{{ pq }}">{{ trans(key="skills_n_projects", lang=lang) | replace(from="{n}", to=t.projects ~ "") }}</a></td>
         <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_span", lang=lang) }}</span><span class="tabular">{% if y0 > 0 %}<time datetime="{{ y0 }}">{{ y0 }}</time>{% if y1 > y0 %}–<time datetime="{{ y1 }}">{{ y1 }}</time>{% endif %}{% endif %}</span></td>
         <td class="{{ sk_td }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_evidence", lang=lang) }}</span><span>{% for e in t.evidence %}
           {%- set_global eu = sk_base ~ "projects/?project=" ~ e.repo %}{% for p in sk_wsec.pages %}{% if p.extra.repo == e.repo %}{% set_global eu = p.permalink %}{% endif %}{% endfor -%}
-          <a class="inline-block min-h-6 min-w-6 py-0.5 hover:underline" href="{{ eu }}">{{ e.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span></td>
+          <a class="tap inline-block min-h-6 min-w-6 py-0.5 hover:underline" href="{{ eu }}">{{ e.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span></td>
       </tr>
       {%- endif %}
       {%- endfor %}
@@ -115,11 +115,11 @@
       {%- for e in sk_xp.engagements %}{% if t in e.technologies | default(value=[]) %}{% set_global xn = xn + 1 %}{% if e.period %}{% set ya = e.period.from | truncate(length=4, end="") | int %}{% set yb = e.period.to | truncate(length=4, end="") | int %}{% if y0 == 0 or ya < y0 %}{% set_global y0 = ya %}{% endif %}{% if yb > y1 %}{% set_global y1 = yb %}{% endif %}{% endif %}{% endif %}{% endfor %}
       {%- if sterm %}{% set tp = get_page(path="glossary/" ~ sterm.id ~ sk_xl ~ ".md") %}{% set th = tp.permalink %}{% else %}{% set th = sk_base ~ "#experience" %}{% endif %}
       <tr data-kind="technology" data-skill="{{ t }}" class="block border-b border-gray-200 py-3 dark:border-gray-700 md:table-row md:py-0">
-        <th scope="row" class="block font-medium text-gray-900 dark:text-white md:table-cell md:px-4 md:py-3"><a class="{{ sk_link }}" href="{{ th }}">{{ t }}</a></th>
+        <th scope="row" class="block font-medium text-gray-900 dark:text-white md:table-cell md:px-4 md:py-3"><a class="tap {{ sk_link }}" href="{{ th }}">{{ t }}</a></th>
         <td class="{{ sk_td }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_kind", lang=lang) }}</span>{{ <badge label={trans(key="skills_technologies", lang=lang)} tone="primary" /> }}</td>
-        <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_count", lang=lang) }}</span><a class="tabular hover:underline" href="{{ sk_base }}#experience">{{ trans(key="skills_n_engagements", lang=lang) | replace(from="{n}", to=xn ~ "") }}</a></td>
+        <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_count", lang=lang) }}</span><a class="tap tabular hover:underline" href="{{ sk_base }}#experience">{{ trans(key="skills_n_engagements", lang=lang) | replace(from="{n}", to=xn ~ "") }}</a></td>
         <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_span", lang=lang) }}</span><span class="tabular">{% if y0 > 0 %}<time datetime="{{ y0 }}">{{ y0 }}</time>{% if y1 > y0 %}–<time datetime="{{ y1 }}">{{ y1 }}</time>{% endif %}{% endif %}</span></td>
-        <td class="{{ sk_td }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_evidence", lang=lang) }}</span><a class="inline-block min-h-6 min-w-6 py-0.5 hover:underline" href="{{ sk_base }}#experience">{{ trans(key="skills_client_work", lang=lang) }}</a></td>
+        <td class="{{ sk_td }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_evidence", lang=lang) }}</span><a class="tap inline-block min-h-6 min-w-6 py-0.5 hover:underline" href="{{ sk_base }}#experience">{{ trans(key="skills_client_work", lang=lang) }}</a></td>
       </tr>
       {%- endif %}
       {%- endfor %}{% endif %}
@@ -133,13 +133,13 @@
       {%- if xhit %}{% set_global xn = xn + 1 %}{% if e.period %}{% set ya = e.period.from | truncate(length=4, end="") | int %}{% set yb = e.period.to | truncate(length=4, end="") | int %}{% if y0 == 0 or ya < y0 %}{% set_global y0 = ya %}{% endif %}{% if yb > y1 %}{% set_global y1 = yb %}{% endif %}{% endif %}{% endif %}{% endfor %}
       {%- set_global th = sk_base ~ "#xp-cap-" ~ ckey %}{% for gt in sk_gl.terms %}{% if c.term is defined and gt.id == c.term %}{% set tp = get_page(path="glossary/" ~ gt.id ~ sk_xl ~ ".md") %}{% set_global th = tp.permalink %}{% endif %}{% endfor %}
       <tr data-kind="capability" data-skill="{{ c.name }}" class="block border-b border-gray-200 py-3 dark:border-gray-700 md:table-row md:py-0">
-        <th scope="row" class="block font-medium text-gray-900 dark:text-white md:table-cell md:px-4 md:py-3"><a class="{{ sk_link }}" href="{{ th }}">{{ c["name" ~ sk_sfx] | default(value=c.name) }}</a></th>
+        <th scope="row" class="block font-medium text-gray-900 dark:text-white md:table-cell md:px-4 md:py-3"><a class="tap {{ sk_link }}" href="{{ th }}">{{ c["name" ~ sk_sfx] | default(value=c.name) }}</a></th>
         <td class="{{ sk_td }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_kind", lang=lang) }}</span>{{ <badge label={trans(key="skills_capabilities", lang=lang)} tone="green" /> }}</td>
-        <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_count", lang=lang) }}</span><a class="tabular hover:underline" href="{{ sk_base }}#xp-cap-{{ ckey }}">{{ trans(key="skills_n_engagements", lang=lang) | replace(from="{n}", to=xn ~ "") }}</a></td>
+        <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_count", lang=lang) }}</span><a class="tap tabular hover:underline" href="{{ sk_base }}#xp-cap-{{ ckey }}">{{ trans(key="skills_n_engagements", lang=lang) | replace(from="{n}", to=xn ~ "") }}</a></td>
         <td class="{{ sk_tdn }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_span", lang=lang) }}</span><span class="tabular">{% if y0 > 0 %}<time datetime="{{ y0 }}">{{ y0 }}</time>{% if y1 > y0 %}–<time datetime="{{ y1 }}">{{ y1 }}</time>{% endif %}{% endif %}</span></td>
         <td class="{{ sk_td }}"><span class="{{ sk_lbl }}">{{ trans(key="skills_col_evidence", lang=lang) }}</span><span>{% if sk_xp.public_work[ckey] is defined %}{% for repo in sk_xp.public_work[ckey] %}{% if loop.index <= 3 %}
           {%- set_global eu = "" %}{% for p in sk_wsec.pages %}{% if p.extra.repo == repo %}{% set_global eu = p.permalink %}{% endif %}{% endfor -%}
-          {%- if eu %}<a class="inline-block min-h-6 min-w-6 py-0.5 hover:underline" href="{{ eu }}">{{ repo }}</a>{% else %}{{ repo }}{% endif %}{% if not loop.last and loop.index < 3 %}, {% endif %}{% endif %}{% endfor %}{% endif %}</span></td>
+          {%- if eu %}<a class="tap inline-block min-h-6 min-w-6 py-0.5 hover:underline" href="{{ eu }}">{{ repo }}</a>{% else %}{{ repo }}{% endif %}{% if not loop.last and loop.index < 3 %}, {% endif %}{% endif %}{% endfor %}{% endif %}</span></td>
       </tr>
       {%- endif %}
       {%- endfor %}{% endif %}

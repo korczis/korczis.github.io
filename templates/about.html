@@ -36,11 +36,11 @@
         </div>
       </div>
       <dl class="tabular space-y-3 text-sm">
-        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="on_github_since", lang=lang) | safe }}</dt><dd><a class="{{ link }}" href="https://github.com/{{ gh.profile.login }}">{{ trans(key="month_gen_" ~ (gh.profile.created_at | date(format="%-m")), lang=lang) }} {{ gh.profile.created_at | date(format="%Y") }}</a></dd></div>
-        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="original_public_repositories", lang=lang) | safe }}</dt><dd><a class="{{ link }}" href="{{ base }}repositories/">{{ ix.counts.own }}</a></dd></div>
+        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="on_github_since", lang=lang) | safe }}</dt><dd><a class="tap {{ link }}" href="https://github.com/{{ gh.profile.login }}">{{ trans(key="month_gen_" ~ (gh.profile.created_at | date(format="%-m")), lang=lang) }} {{ gh.profile.created_at | date(format="%Y") }}</a></dd></div>
+        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="original_public_repositories", lang=lang) | safe }}</dt><dd><a class="tap {{ link }}" href="{{ base }}repositories/">{{ ix.counts.own }}</a></dd></div>
         <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="contributions_12_months", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white">{{ gh.contributions.total | num_format(locale=lang) }}</dd></div>
         <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="most_used_language", lang=lang) | safe }}</dt><dd class="font-semibold text-gray-900 dark:text-white">{{ ix.languages[0].name }} ({{ ix.languages[0].repos }})</dd></div>
-        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="author_of", lang=lang) | safe }}</dt><dd><a class="{{ link }}" href="{{ config.extra.majordomus_url }}">Majordomus</a></dd></div>
+        <div class="flex justify-between gap-4"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="author_of", lang=lang) | safe }}</dt><dd><a class="tap {{ link }}" href="{{ config.extra.majordomus_url }}">Majordomus</a></dd></div>
       </dl>
       <div class="mt-5 flex flex-wrap gap-2 border-t border-gray-200 pt-4 dark:border-gray-700 print:hidden">
         {%- if hiring %}
@@ -97,7 +97,7 @@
               <div class="absolute -start-1.5 mt-1.5 h-3 w-3 rounded-full border border-white bg-primary-600 dark:border-gray-900 dark:bg-primary-500"></div>
               <time class="tabular mb-1 block text-sm font-normal leading-none text-gray-600 dark:text-gray-400">{{ e.start | default(value="") }}{% if e.start is defined %} – {% endif %}{% if e.end is defined %}{{ e.end }}{% elif e.title is defined %}{{ trans(key="cv_present", lang=lang) | safe }}{% endif %}</time>
               <p class="font-semibold text-gray-900 dark:text-white">{{ head }}</p>
-              <p class="text-sm text-gray-600 dark:text-gray-400">{% if e.url is defined %}<a class="{{ link }}" href="{{ e.url }}">{{ org }}</a>{% else %}{{ org }}{% endif %}</p>
+              <p class="text-sm text-gray-600 dark:text-gray-400">{% if e.url is defined %}<a class="tap {{ link }}" href="{{ e.url }}">{{ org }}</a>{% else %}{{ org }}{% endif %}</p>
               {%- if note %}<p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ note }}</p>{% endif %}
             </li>
             {%- endfor %}

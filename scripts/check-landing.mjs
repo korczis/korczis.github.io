@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Gate for rule project.landing-contract over the built landing (public/index.html and every
 // language's twin, or SITE_DIR). While data/cv.toml [hire] available is true it asserts:
-//  - the chapter ids hero-title, spotlight, case-majordomus, experience, terms, track, path, roles, skills,
-//    body-of-work, instruments, proven, latest, now, archive, faq and contact exist, in that order,
+//  - the chapter ids hero-title, spotlight, case-majordomus, instruments, experience, terms, track, path,
+//    roles, skills, body-of-work, proven, latest, now, archive, faq and contact exist, in that order,
 //    the same in every language (without availability: the chapters that do not hire);
 //  - #latest lists exactly the first data/site.toml [landing] latest repositories of
 //    data/recent.json with a period (newest commit first), each linking its work page in the page's
@@ -11,6 +11,10 @@
 //    with the commit it was read at and a link to the dossier on its work page; the graph beside it
 //    (data island related-data) marks the same repositories and holds exactly every repository and
 //    pair their dossiers relate, in either direction;
+//  - #instruments shows exactly data/site.toml [[landing.selected]], in its order: each card's title
+//    links the project's page in the page's language, its action is named in that language and opens
+//    the project's site, and its state is data/production.json's (the served commit and the browser
+//    check's run, both linked);
 //  - every <a> in <main> has an href that resolves to a built file, the page itself or an external
 //    URL, and every fragment it names (#terms-*, #role-*, /hire/#role-*, /about/#cv-*, #faq-*, ...)
 //    is an id of its target;
@@ -162,8 +166,8 @@ function checkSpotlight(rel, lang, main) {
 }
 
 // --- the chapters ---------------------------------------------------------------------------------
-const CHAPTERS = ['hero-title', 'spotlight', 'case-majordomus', 'experience', 'terms', 'track', 'path', 'roles', 'skills',
-  'body-of-work', 'instruments', 'proven', 'latest', 'now', 'archive', 'faq', 'contact'];
+const CHAPTERS = ['hero-title', 'spotlight', 'case-majordomus', 'instruments', 'experience', 'terms', 'track', 'path', 'roles', 'skills',
+  'body-of-work', 'proven', 'latest', 'now', 'archive', 'faq', 'contact'];
 const HIRE_ONLY = new Set(['terms', 'roles', 'faq']);
 const want = CHAPTERS.filter((id) => available || !HIRE_ONLY.has(id));
 const orders = {};
@@ -261,6 +265,36 @@ function checkLatest(rel, lang, main) {
   if (!sameSet(pairs, relatedPairs)) fail(rel, `related-data relates ${pairs.size} pairs, the dossiers ${relatedPairs.size}`);
 }
 
+// Selected work (#instruments): the owner's list, each card with its own links and its measured state.
+const SELECTED = readToml('data/site.toml').landing?.selected ?? [];
+const production = new Map(JSON.parse(readFileSync(join(ROOT, 'data/production.json'), 'utf8')).projects.map((p) => [p.repo, p]));
+const siteOf = new Map((readToml('data/projects.toml').projects ?? []).map((p) => [p.repo, p.url]));
+function checkSelected(rel, lang, main) {
+  const part = byId(main, 'instruments');
+  if (!part) return;
+  const cards = [...part.matchAll(/<article\b[^>]*\sdata-selected="([^"]*)"[^>]*>/g)];
+  const shown = cards.map((m) => decode(m[1])).join(', ');
+  const chosen = SELECTED.map((x) => x.repo).join(', ');
+  if (!chosen || shown !== chosen) fail(rel, `#instruments shows [${shown}], data/site.toml selects [${chosen}]`);
+  for (const m of cards) {
+    const pick = SELECTED.find((x) => x.repo === decode(m[1]));
+    if (!pick) continue;
+    const card = elementAt(part, m.index);
+    const where = `${rel} #instruments ${pick.repo}`;
+    const work = `${me.base}/${prefix(lang)}work/${slug(pick.repo)}/`;
+    const title = card.match(/<a\s+href="([^"]+)"[^>]*\sdata-selected-work/)?.[1];
+    if (decode(title ?? '') !== work) fail(where, `the title links ${title ?? 'nothing'}, not its page ${work}`);
+    const own = isDefault(lang) ? '' : `_${lang}`;
+    if (!text(card).includes(pick[`problem${own}`])) fail(where, 'does not say the problem of data/site.toml');
+    const hrefs = new Map([...card.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)].map((a) => [attr(`<a ${a[1]}>`, 'href'), text(a[2])]));
+    if (!hrefs.get(siteOf.get(pick.repo))?.startsWith(pick[`action${own}`])) fail(where, `no "${pick[`action${own}`]}" opens ${siteOf.get(pick.repo)}`);
+    const p = production.get(pick.repo);
+    if (!p?.served) { fail(where, 'data/production.json measured no served commit: select a project whose production is known'); continue; }
+    if (!hrefs.get(`${p.source}/commit/${p.served}`)?.includes(p.served.slice(0, 8))) fail(where, `does not name and link the served commit ${p.served.slice(0, 8)}`);
+    if (p.verify.run && !hrefs.has(p.verify.run)) fail(where, `does not link its browser check ${p.verify.run}`);
+  }
+}
+
 let links = 0;
 let fragments = 0;
 for (const lang of langs) {
@@ -281,6 +315,7 @@ for (const lang of langs) {
   orders[lang] = order.join(' ');
   if (!main.includes('id="majordomus-title"')) fail(rel, 'the case study lost its heading #majordomus-title');
   checkLatest(rel, lang, main);
+  checkSelected(rel, lang, main);
   checkSpotlight(rel, lang, main);
 
   // Every link resolves, every fragment names an element.

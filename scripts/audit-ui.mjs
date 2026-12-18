@@ -2,7 +2,8 @@
 // UI gate (rule project.ui-quality-gate). For every page, at 375 and 1440 px in the light and the
 // dark theme: axe-core WCAG 2.2 AA violations, console and network errors, horizontal overflow,
 // cumulative layout shift, and every visual reaching data-viz-state="ready" once scrolled into
-// view. At 320, 768, 1024 and 1920 px: overflow and errors only. Then every internal link the
+// view. At 320, 768, 1024 and 1920 px: overflow and errors only. At the phone widths most of a
+// page's text is at least 16 px. Then every internal link the
 // pages rendered must resolve to a built file, every link with a fragment to an element with that
 // id in the page it names, and on a page of another language than the default (/cs/) every
 // internal page link stays in that language. While data/cv.toml [hire] available is true, the
@@ -10,6 +11,8 @@
 // /hire/ link, the topbar's Hire me is at least 24x24 px, and the proof band precedes the visuals
 // (check name home-first-viewport). The architecture of a work page (check name flow, static/js/viz/
 // flow.js) lists every part of its dossier's flowchart and answers every gesture of its model.
+// A long README on a work page is folded to about a screen at 390 and 1440 px, and its button, a
+// link into it and the Tab key open it, while a short one has no button (check name readme).
 // The pointer on the charts answers (check name frames): the home graph's tooltips name a latest
 // repository and both ends of an edge, the quality ratchet's names every metric and its point opens
 // the commit it was measured on.
@@ -63,6 +66,11 @@ const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 const FULL_RUNS = [[375, 'light'], [375, 'dark'], [1440, 'light'], [1440, 'dark']];
 const LAYOUT_WIDTHS = [320, 768, 1024, 1920];
 const CLS_LIMIT = 0.1;
+// Under the sm breakpoint (styles/app.css) the size most of a page's text is set in is at least this.
+const PHONE_WIDTH = 640;
+const PHONE_TEXT = 16;
+// And a control standing on its own is at least this wide and high (half a pixel of rounding allowed).
+const TAP = 44;
 const ROOT = new URL('..', import.meta.url).pathname;
 const CONFIG = parse(readFileSync(join(ROOT, 'zola.toml'), 'utf8'));
 const DEFAULT_LANG = CONFIG.default_language || 'en';
@@ -164,6 +172,37 @@ if (opts.pages) {
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright-core');
 const AXE = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 
+// The controls a thumb would miss, one line per kind with its count. What the finger really hits is
+// measured: a checkbox or a radio by its label, a link stretched over its card (an absolute ::after)
+// by the card. Not judged: a link inside a sentence, whose line sets its height (WCAG 2.5.8 exempts
+// it), the skip link, which only the keyboard shows, and marks drawn inside an SVG visual.
+// The page measures every control and the sizes are judged here, so a clean page runs each line too.
+async function smallTargets(page) {
+  const controls = await page.evaluate(() => {
+    const text = (el) => el.textContent.replace(/\s+/g, ' ').trim();
+    const found = [];
+    for (const el of document.querySelectorAll('a[href], button, summary, select, input:not([type="hidden"])')) {
+      if (el.closest('svg') || !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
+      const style = getComputedStyle(el);
+      const stretched = getComputedStyle(el, '::after').position === 'absolute' && style.position === 'static';
+      const target = (/^(checkbox|radio)$/.test(el.type) && el.labels[0]) || (stretched && el.offsetParent) || el;
+      const r = target.getBoundingClientRect();
+      if (style.clipPath !== 'none' || r.width <= 1 || r.height <= 1 || r.right <= 0 || r.left >= innerWidth) continue;
+      let block = el.parentElement;
+      while (getComputedStyle(block).display.startsWith('inline')) block = block.parentElement;
+      if (style.display === 'inline' && text(block).length > text(el).length + 3) continue;
+      const tag = el.tagName.toLowerCase();
+      const at = `${el.parentElement.tagName.toLowerCase()}.${el.parentElement.className}`;
+      found.push({ kind: `${tag}.${el.className} ${at}`, tag, at, name: (el.getAttribute('aria-label') || text(el)).slice(0, 30), width: r.width, height: r.height });
+    }
+    return found;
+  });
+  const kinds = new Map();
+  for (const c of controls.filter((x) => x.width < TAP - 0.5 || x.height < TAP - 0.5)) kinds.set(c.kind, [...(kinds.get(c.kind) ?? []), c]);
+  return [...kinds.values()].sort((a, b) => b.length - a.length)
+    .map(([c, ...same]) => `${same.length + 1}x ${c.tag} "${c.name}" ${Math.round(c.width)}x${Math.round(c.height)} in ${c.at}`.slice(0, 140));
+}
+
 async function measure(browser, name, rel, width, scheme, full) {
   const context = await browser.newContext({
     viewport: { width, height: 900 },
@@ -224,6 +263,19 @@ async function measure(browser, name, rel, width, scheme, full) {
     shifts: window.__shifts.sort((a, b) => b.value - a.value).slice(0, 3)
       .map((s) => `${Math.round(s.value * 1000) / 1000} ${s.nodes.slice(0, 3).join(', ')}`),
   }));
+
+  const text = width < PHONE_WIDTH ? await page.evaluate(() => {
+    const sizes = new Map();
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+      const length = walker.currentNode.data.trim().length;
+      const el = walker.currentNode.parentElement;
+      if (!length || !el.checkVisibility({ opacityProperty: true, visibilityProperty: true }) || el.getBoundingClientRect().width <= 1) continue;
+      const size = parseFloat(getComputedStyle(el).fontSize);
+      sizes.set(size, (sizes.get(size) ?? 0) + length);
+    }
+    return [...sizes].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+  }) : null;
 
   let vizFailures = [];
   if (full) {
@@ -359,8 +411,9 @@ async function measure(browser, name, rel, width, scheme, full) {
       await page.screenshot({ path: join(SHOTS, `${name}-${width}-${scheme}.png`), fullPage: true });
     }
   }
+  const small = width < PHONE_WIDTH ? await smallTargets(page) : [];
   await context.close();
-  return { name, path: rel, width, scheme, full, errors: errors.concat(vizFailures), kb: Math.round(bytes / 1024), axe, hrefs, ...before };
+  return { name, path: rel, width, scheme, full, errors: errors.concat(vizFailures), kb: Math.round(bytes / 1024), axe, hrefs, text, small, ...before };
 }
 
 const LINKS = new Map();
@@ -537,6 +590,72 @@ async function checkDrawer(browser) {
   return findings;
 }
 
+// The README card of a work page (static/js/components/readme.js) with a README this check serves
+// in the forge's place, so its length is known: a long one is folded to about a screen, the button
+// opens and folds it, a link to a heading below the fold and the Tab key open it there; a short one
+// is shown whole, without a button.
+async function checkReadme(browser) {
+  const findings = [];
+  const rel = DERIVED.pages.find(([, , template, lang]) => template === 'work.html' && lang === DEFAULT_LANG)?.[1];
+  if (!rel) return ['no work page in the build'];
+  const long = `# Title\n\n[To the end](#the-end)\n\n${'A paragraph of the README.\n\n'.repeat(200)}## The end\n\n[last](https://example.com/)\n`;
+  for (const [width, height] of [[390, 844], [1440, 900]]) {
+    const context = await browser.newContext({ viewport: { width, height }, reducedMotion: 'reduce' });
+    let md = long;
+    const answer = (route) => route.fulfill({ status: 200, contentType: 'text/plain; charset=utf-8', headers: { 'access-control-allow-origin': '*' }, body: md });
+    await context.route(/^https:\/\/raw\.githubusercontent\.com\/|^https:\/\/gitlab\.com\/api\/v4\/projects\/.*README\.md\/raw/, answer);
+    const open = async () => {
+      const page = await context.newPage();
+      await page.goto(BASE + rel, { waitUntil: 'load' });
+      await page.waitForSelector('[data-readme-body] > *', { state: 'attached' });
+      await page.waitForTimeout(200);
+      return page;
+    };
+    const read = (page) => page.evaluate(() => {
+      const body = document.querySelector('[data-readme-body]').getBoundingClientRect();
+      const button = document.querySelector('[data-readme-toggle]');
+      const end = document.getElementById('readme-the-end')?.getBoundingClientRect();
+      return {
+        tall: Math.round(body.height), button: Math.round(button.getBoundingClientRect().height),
+        expanded: button.getAttribute('aria-expanded'), end: Boolean(end && end.top >= 0 && end.bottom <= window.innerHeight),
+      };
+    });
+    const opened = (st, how) => {
+      if (st.tall < 2 * height || st.expanded !== 'true') findings.push(`${width} px: ${how} does not open the README (${st.tall} px tall, aria-expanded ${st.expanded})`);
+    };
+    let page = await open();
+    let st = await read(page);
+    if (st.tall > height) findings.push(`${width} px: the long README is not folded (${st.tall} px tall)`);
+    if (st.button < 44 || st.expanded !== 'false') findings.push(`${width} px: the folded README's button is ${st.button} px tall, aria-expanded ${st.expanded}`);
+    await page.click('[data-readme-toggle]', { timeout: 5000 });
+    await page.waitForTimeout(150);
+    opened(await read(page), 'the button');
+    await page.click('[data-readme-toggle]', { timeout: 5000 });
+    await page.waitForTimeout(150);
+    st = await read(page);
+    if (st.tall > height || st.expanded !== 'false') findings.push(`${width} px: the button does not fold the README again (${st.tall} px tall)`);
+    await page.click('[data-readme-body] a[href="#readme-the-end"]');
+    await page.waitForTimeout(150);
+    st = await read(page);
+    opened(st, 'a link below the fold');
+    if (!st.end) findings.push(`${width} px: a link below the fold does not show its heading`);
+    await page.close();
+    page = await open();
+    await page.focus('[data-readme-body] a[href="#readme-the-end"]');
+    if ((await read(page)).expanded !== 'false') findings.push(`${width} px: the focus above the fold opens the README`);
+    await page.keyboard.press('Tab');
+    await page.waitForTimeout(150);
+    opened(await read(page), 'the Tab key');
+    await page.evaluate(() => sessionStorage.clear());
+    await page.close();
+    md = '# Title\n\nA short README.\n';
+    page = await open();
+    st = await read(page);
+    if (st.button !== 0) findings.push(`${width} px: a short README has a button`);
+    await context.close();
+  }
+  return findings;
+}
 // The Pro shell's desktop collapse, driven like a person would at 1440 px: the toggle narrows the
 // sidebar to its icons and the content follows, labels leave the eye but not the accessibility
 // tree, hover and keyboard focus widen it again, the choice survives a reload, the toggle's
@@ -1543,7 +1662,7 @@ async function checkFirstViewport(browser) {
 // With --coverage every page any check opens records V8's precise block coverage over the Chrome
 // DevTools Protocol from before it navigates. Chrome drops a document's script coverage when the
 // page loads another one, so it is taken before every navigation the audit asks for and when the
-// context closes; each script's paintings merge (executed anywhere is executed). The source painted
+// page or its context closes; each script's paintings merge (executed anywhere is executed). The source painted
 // is the served file, and its hash goes with the reading so a stale reading is never judged.
 // A function this file hands to the page (page.evaluate and the like) is compiled there from its own
 // text, as a script with no URL: found once in this file (by the script's hash), its coverage paints
@@ -1600,6 +1719,8 @@ function instrument(browser) {
         const go = page[name].bind(page);
         page[name] = async (...a) => { await takeCoverage(page); return go(...a); };
       }
+      const shut = page.close.bind(page);
+      page.close = async (...a) => { await takeCoverage(page, true); return shut(...a); };
       return page;
     };
     const close = context.close.bind(context);
@@ -1800,6 +1921,16 @@ try {
       console.log('ok   drawer: topbar controls 44 px, opens, focus inside, links on top, Escape closes, desktop exposed');
     }
   }
+  if (!ONLY || ONLY.test('readme')) {
+    const readme = await checkReadme(browser).catch((error) => [`threw: ${error.message.split('\n')[0]}`]);
+    if (readme.length) {
+      failed += 1;
+      console.log('FAIL README of a work page (390 px, then 1440 px)');
+      for (const f of readme) console.log(`     ${f}`);
+    } else {
+      console.log('ok   readme: a long one is folded, the button, a link and the Tab key open it, a short one is whole');
+    }
+  }
   if (!ONLY || ONLY.test('collapse')) {
     const collapse = await checkCollapse(browser).catch((error) => [`threw: ${error.message.split('\n')[0]}`]);
     if (collapse.length) {
@@ -1823,6 +1954,8 @@ try {
         .map((v) => `axe ${v.id} (${v.impact}) x${v.nodes}: ${v.targets.join(' | ')}`)
         .concat(r.errors)
         .concat(r.overflow > 0 ? [`horizontal overflow ${r.overflow} px`] : [])
+        .concat(r.text !== null && r.text < PHONE_TEXT ? [`most text is ${r.text} px, a phone reads at ${PHONE_TEXT} px`] : [])
+        .concat(r.small.length ? [`tap targets under ${TAP}x${TAP} px: ${r.small.join(' | ')}`] : [])
         .concat(r.cls > CLS_LIMIT ? [`CLS ${r.cls} > ${CLS_LIMIT}: ${r.shifts.join(' | ')}`] : []);
       const label = `/${rel} (${name}, ${width}/${scheme}${full ? '' : ', layout only'}) cls=${r.cls} ${r.kb} kB`;
       if (findings.length) {

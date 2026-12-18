@@ -12,7 +12,54 @@ point_terms = ["ai-agent", "orchestration", "audit-trail", "mcp"]
 # recently active original repositories (data/recent.json, newest commit first) it lists; the graph
 # beside it (viz source recent.related) relates the same ones. scripts/check-landing.mjs reads it.
 [landing]
-latest = 8
+latest = 5
+
+# The landing's selected work (#instruments, right after the flagship): the owner's choice and order,
+# so a visitor sees the breadth of the work in six cards. Only the choice, the problem in one
+# sentence and the name of the action are written here. The capability is the project's tagline
+# (data/projects.toml), the state and its date are measured (data/production.json).
+# scripts/check-landing.mjs compares the cards with this list.
+[[landing.selected]]
+repo = "sig"
+problem = "Questions about projects get answered from memory, without a source."
+problem_cs = "Na otázky o projektech se odpovídá z paměti a bez zdroje."
+action = "Ask the receptionist"
+action_cs = "Zeptat se recepčního"
+
+[[landing.selected]]
+repo = "prismatic-site"
+problem = "A platform's documentation drifts away from its code."
+problem_cs = "Dokumentace platformy se časem rozejde s jejím kódem."
+action = "Walk through the platform"
+action_cs = "Projít platformu"
+
+[[landing.selected]]
+repo = "crisis-map"
+problem = "Incident reports come in different shapes and without coordinates."
+problem_cs = "Hlášení incidentů přicházejí v různých podobách a bez souřadnic."
+action = "Open the crisis map"
+action_cs = "Otevřít krizovou mapu"
+
+[[landing.selected]]
+repo = "algoglyph"
+problem = "A still picture does not show how an algorithm behaves."
+problem_cs = "Nehybný obrázek neukáže, jak se algoritmus chová."
+action = "Run an algorithm"
+action_cs = "Spustit algoritmus"
+
+[[landing.selected]]
+repo = "waveglass"
+problem = "Listening to a radio band usually takes installed software and drivers."
+problem_cs = "Poslech rádiového pásma obvykle vyžaduje nainstalovaný program a ovladače."
+action = "Try the receiver"
+action_cs = "Vyzkoušet přijímač"
+
+[[landing.selected]]
+repo = "prismatic-boxer"
+problem = "When you train alone, nobody tells you what is wrong with your form."
+problem_cs = "Když cvičíte sami, nikdo vám neřekne, co děláte špatně."
+action = "Open the training diary"
+action_cs = "Otevřít tréninkový deník"
 
 # The blog (templates/blog.html, post.html): posts shown as cover cards under the featured latest
 # one (the rest form the dated archive), and how many related posts a post links.

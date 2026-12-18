@@ -270,3 +270,15 @@ machine-readable files.
 
 Accepted by the owner's brief quoted above (session `722683c2-2436-46ba-b4d9-131b406a2580`,
 2026-11-18), which asked for exactly these changes to be made and deployed.
+
+## Addendum: the selected work follows the flagships (2026-12-18)
+
+The owner's brief of 2026-12-18 asks for the selected projects right below the first screen, each
+with its problem, one capability, its verified state, the date and the main action, and for a home
+page that does not repeat the tables of its detail pages.
+
+- `instruments` becomes the selected work and moves after `case-majordomus`, before `experience`.
+  Six projects the owner chose replace the derived gallery of scientific projects and the list of
+  every other live project, which stays one link away.
+- The evidence of each capability and the projects' timeline open on demand, and the list of recent
+  pushes goes: `latest` already names the newest repositories, now with the state of their deploy.

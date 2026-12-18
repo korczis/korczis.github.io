@@ -59,6 +59,15 @@ const CASES = [
     expect: ['#latest lists [refused-repository'],
   },
   {
+    id: 'landing-selected',
+    gate: ['scripts/check-landing.mjs'],
+    site: {
+      'index.html': (html) => html.replace(/(<article\b[^>]*\sdata-selected=")[^"]*"/, '$1refused-repository"'),
+      'cs/index.html': (html) => html.replace(/(<a href=")[^"]*("[^>]*\sdata-selected-work)/, '$1https://korczis.github.io/work/$2'),
+    },
+    expect: ['#instruments shows [refused-repository', 'the title links https://korczis.github.io/work/, not its page'],
+  },
+  {
     id: 'seo-abstract',
     gate: ['scripts/check-seo.mjs'],
     site: { [page(dossiers[0])]: (html) => editJsonLd(html, (ld) => walk(ld, (n) => { if (n.abstract !== undefined) delete n.subjectOf; })) },

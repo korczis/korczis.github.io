@@ -33,7 +33,7 @@
       {%- for r in ix.repos %}{% if r.category == scope and not r.curated %}
       {%- if r.hosts.github is defined %}{% set u = r.hosts.github %}{% else %}{% set u = r.hosts.gitlab %}{% endif %}
       <li class="flex items-baseline justify-between gap-3 border-b border-gray-200 py-2 text-sm dark:border-gray-700">
-        <span class="min-w-0"><a href="{{ u }}" class="font-medium text-gray-900 hover:underline dark:text-white">{{ r.name }}</a>{% if r.description %}<span class="block truncate text-xs text-gray-600 dark:text-gray-400">{{ r.description }}</span>{% endif %}</span>
+        <span class="min-w-0"><a href="{{ u }}" class="tap font-medium text-gray-900 hover:underline dark:text-white">{{ r.name }}</a>{% if r.description %}<span class="block truncate text-xs text-gray-600 dark:text-gray-400">{{ r.description }}</span>{% endif %}</span>
         <span class="tabular shrink-0 text-xs text-gray-600 dark:text-gray-400">{% if r.language %}{{ r.language }} · {% endif %}{{ r.created_at | date(format="%Y") }}</span>
       </li>
       {%- endif %}{% endfor %}

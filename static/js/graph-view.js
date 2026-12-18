@@ -279,6 +279,7 @@
         const li = document.createElement('li');
         const b = document.createElement('button');
         b.type = 'button';
+        b.className = 'tap-box';
         b.dataset.kind = entry.key;
         b.setAttribute('aria-pressed', String(!hidden.has(entry.key)));
         const dot = document.createElement('span');
