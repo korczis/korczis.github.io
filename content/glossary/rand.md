@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Rust's standard crate for random numbers: generators, distributions and seedable generators such as ChaCha, so that a seed always gives the same sequence."
 aliases = []
 reference = { title = "The Rust Rand Book", url = "https://rust-random.github.io/book/" }
-pages = ["work/maze-rs.md", "work/skull-rust.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "css", "data-visualisation", "env-logger"]
+pages = ["blog/the-maze-that-filtered-itself-slow.md", "work/maze-rs.md", "work/skull-rust.md"]
+related = ["rust", "commit", "open-source", "repository", "blog", "clap", "css", "data-visualisation"]
 og_title = "rand: glossary"
 og_image = "og/glossary-rand.png"
 keywords = ["rand", "Technology", "Glossary", "Tomas Korcak"]

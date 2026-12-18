@@ -14,7 +14,7 @@ icon = "lock"
 og_title = "Digital forensics and evidence preservation"
 og_image = "og/service-digital-forensics.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "lean", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "javascript", "html", "playwright", "github-pages", "python", "shell", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions"]
+terms = ["service", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "elixir", "postgresql", "lean"]
 keywords = ["Digital forensics and evidence preservation", "Web and media forensics", "Chain of custody", "Infrastructure OSINT", "Audit trail", "Narrative and reputation analysis", "Source reliability", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Online evidence disappears or changes, and a conclusion is worth nothing if its origin cannot be proven.
-
-Hash and chain every raw acquisition into an append-only store, keep the investigation replayable, and keep the reconstruction of the timeline apart from opinion.
+Digital forensics and evidence preservation in short: capture the raw source with its metadata, hash it and link it into the custody chain, extract the artefacts: metadata, edits, archive snapshots, infrastructure history, reconstruct the timeline, verify the integrity of the chain and export a sealed evidence package. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [Web and media forensics](@/skills/media-forensics.md), [Chain of custody](@/skills/chain-of-custody.md), [Infrastructure OSINT](@/skills/infrastructure-osint.md), [Audit trail](@/skills/audit-trail.md), [Narrative and reputation analysis](@/skills/narrative-analysis.md) and [Source reliability](@/skills/source-reliability.md).
 
@@ -36,7 +34,7 @@ It is built with [Elixir](@/glossary/elixir.md), [PostgreSQL](@/glossary/postgre
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Playwright](@/glossary/playwright.md), [GitHub Pages](@/glossary/github-pages.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Alpine.js](@/glossary/alpine-js.md).
 
-13 public repositories show its skills (13 by their own words).
+13 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

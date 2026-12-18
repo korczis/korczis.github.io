@@ -17,7 +17,7 @@ definition = "A fast open-source search engine with typo tolerance and filters, 
 aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
 pages = ["services/digital-investigation.md", "services/due-diligence.md", "work/comtesse.md", "work/meili-rsex.md", "work/prism.md"]
-related = ["elixir", "commit", "open-source", "repository", "alpine-js", "beneficial-ownership", "flowbite-pro", "github-actions"]
+related = ["elixir", "commit", "open-source", "repository", "beneficial-ownership", "playwright", "postgresql", "public-registry"]
 og_title = "Meilisearch: glossary"
 og_image = "og/glossary-meilisearch.png"
 keywords = ["Meilisearch", "Technology", "Glossary", "Tomas Korcak"]

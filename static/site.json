@@ -218,6 +218,40 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/a-proof-with-a-hole-is-a-goal/",
+   "lang": "en",
+   "title": "A proof with a hole in it is a goal · Tomas Korcak",
+   "description": "A catalogue called an algorithm proved when a proof file existed. Some of the files said \"sorry\", which is how Lean spells \"to be done\". The count went down.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-proof-with-a-hole-is-a-goal.png",
+   "keywords": [
+    "Science and visualisation",
+    "Testing",
+    "Formal verification",
+    "Theorem proving",
+    "Honest metrics",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/a-receptionist-that-cites-and-waits/",
+   "lang": "en",
+   "title": "A receptionist that cites and waits · Tomas Korcak",
+   "description": "An assistant that drafts replies from your files can leak them politely. This one cites a file for every fact, keeps to its audience and never sends.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-receptionist-that-cites-and-waits.png",
+   "keywords": [
+    "AI engineering",
+    "Rust",
+    "Draft approval",
+    "Information flow",
+    "Knowledge base",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/agents-that-leave-records/",
    "lang": "en",
    "title": "Agents that leave records, not messages · Tomas Korcak",
@@ -253,6 +287,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/ask-git-before-the-api/",
+   "lang": "en",
+   "title": "Ask git before you ask the API · Tomas Korcak",
+   "description": "A nightly check asked a shared, limited API about every live site, even when nothing had changed. One git command answers the same question for free.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-ask-git-before-the-api.png",
+   "keywords": [
+    "Tools",
+    "JavaScript",
+    "git ls-remote",
+    "API rate limits",
+    "Deployment monitoring",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/daily-bilingual-blog/",
    "lang": "en",
    "title": "A daily bilingual blog under the site's gates · Tomas Korcak",
@@ -271,6 +322,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/guess-first-then-run-both/",
+   "lang": "en",
+   "title": "Guess first, then run both · Tomas Korcak",
+   "description": "Dijkstra or A*? An interactive experiment asks for your guess before it runs. On one map A* saves almost half the work, and on another it saves nothing.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-guess-first-then-run-both.png",
+   "keywords": [
+    "Science and visualisation",
+    "Rust",
+    "Dijkstra",
+    "A* search",
+    "Interactive learning",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/one-paragraph-on-sixty-pages/",
    "lang": "en",
    "title": "One paragraph on sixty pages · Tomas Korcak",
@@ -283,6 +351,72 @@
     "Duplicate content",
     "Refactoring content",
     "Templates",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/one-wrong-bit-makes-two/",
+   "lang": "en",
+   "title": "One wrong bit makes two · Tomas Korcak",
+   "description": "FM stations send their name in a trickle of data next to the music. Errors there come in neighbouring pairs, and a decoder that knows it loses far less.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-one-wrong-bit-makes-two.png",
+   "keywords": [
+    "Science and visualisation",
+    "Rust",
+    "RDS",
+    "Error correction",
+    "Differential coding",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/perfect-recall-on-five-punches/",
+   "lang": "en",
+   "title": "Perfect recall on five punches · Tomas Korcak",
+   "description": "Everything found in a handful of tries is 100 %, and it is hardly evidence. An interval from 1927 says what such a score is worth; an empty class gets none.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-perfect-recall-on-five-punches.png",
+   "keywords": [
+    "Science and visualisation",
+    "Testing",
+    "Wilson score interval",
+    "Recall",
+    "Evaluation metrics",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/read-the-punch-before-the-filter/",
+   "lang": "en",
+   "title": "Read the punch before the filter · Tomas Korcak",
+   "description": "A filter that calms a camera's jitter also flattened the fastest thing in the picture. The way out was to read each moment twice, not better tuning.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-read-the-punch-before-the-filter.png",
+   "keywords": [
+    "Science and visualisation",
+    "One Euro filter",
+    "Pose estimation",
+    "Signal processing",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/six-push-ups-counted-as-fifteen/",
+   "lang": "en",
+   "title": "Six push-ups counted as fifteen · Tomas Korcak",
+   "description": "A camera measures the elbow and a counter watches a single line. Noise crosses it again and again. A pair of lines and a memory, an idea from 1938, count right.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-six-push-ups-counted-as-fifteen.png",
+   "keywords": [
+    "Science and visualisation",
+    "Schmitt trigger",
+    "Hysteresis",
+    "Pose estimation",
     "Tomas Korcak"
    ]
   },
@@ -338,6 +472,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/the-gate-that-demanded-the-leak/",
+   "lang": "en",
+   "title": "The gate that demanded the leak · Tomas Korcak",
+   "description": "A fix took private network addresses out of a public repository, and the build refused it: an older check required at least one address to be there.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-gate-that-demanded-the-leak.png",
+   "keywords": [
+    "Security and OSINT",
+    "Testing",
+    "Negative controls",
+    "Configuration leaks",
+    "Policy gates",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/the-lock-that-forgot-who-was-alive/",
    "lang": "en",
    "title": "The lock that forgot who was alive · Tomas Korcak",
@@ -368,6 +519,41 @@
     "OpenTTD",
     "Game AI",
     "A/B testing",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-maze-that-filtered-itself-slow/",
+   "lang": "en",
+   "title": "The maze that filtered itself to a halt · Tomas Korcak",
+   "description": "Wilson's algorithm draws every possible maze with equal chance. One tidy line made a million cells hopeless, and shuffling once put it right.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-maze-that-filtered-itself-slow.png",
+   "keywords": [
+    "Science and visualisation",
+    "Rust",
+    "Wilson's algorithm",
+    "Uniform spanning tree",
+    "Complexity",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-pages-nobody-could-reach/",
+   "lang": "en",
+   "title": "The thirty-two pages nobody could reach · Tomas Korcak",
+   "description": "No link on this site was broken, yet 32 pages were nearly unreachable. A link checker asks where links lead. Nobody had asked where they come from.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-pages-nobody-could-reach.png",
+   "keywords": [
+    "Web",
+    "JavaScript",
+    "Testing",
+    "Orphan pages",
+    "Internal linking",
+    "Information architecture",
     "Tomas Korcak"
    ]
   },
@@ -407,6 +593,41 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/unknown-is-not-silence/",
+   "lang": "en",
+   "title": "Unknown is not silence · Tomas Korcak",
+   "description": "A plan that acts when you stop responding has to tell your silence from its own deafness. A week counts only if somebody was listening all along.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-unknown-is-not-silence.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Grand Finale",
+    "Rust",
+    "Dead man's switch",
+    "Deterministic engine",
+    "Event replay",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/wait-for-the-thing-not-the-time/",
+   "lang": "en",
+   "title": "Wait for the thing, not the time · Tomas Korcak",
+   "description": "\"Sleep 300 ms\" in a browser test is a guess about the computer it runs on. Fixed sleeps became questions about the page, and the debt may only shrink.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-wait-for-the-thing-not-the-time.png",
+   "keywords": [
+    "Testing",
+    "JavaScript",
+    "Flaky tests",
+    "Polling",
+    "Technical debt",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/waiting-for-the-right-newline/",
    "lang": "en",
    "title": "Waiting for the right newline · Tomas Korcak",
@@ -420,6 +641,23 @@
     "Serial protocol",
     "Race condition",
     "RPC",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/when-silence-means-consent/",
+   "lang": "en",
+   "title": "When silence means consent, and when not · Tomas Korcak",
+   "description": "Agents waited an hour for a colleague that never answered, and the owner had to keep repeating an order. The new rule says exactly what silence may decide.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-when-silence-means-consent.png",
+   "keywords": [
+    "AI engineering",
+    "Majordomus",
+    "Agent governance",
+    "Human in the loop",
+    "Consensus",
     "Tomas Korcak"
    ]
   },
@@ -610,6 +848,40 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/a-proof-with-a-hole-is-a-goal/",
+   "lang": "cs",
+   "title": "Důkaz s dírou je teprve cíl · Tomáš Korčák",
+   "description": "Katalog měl algoritmus za dokázaný, když u něj ležel soubor s důkazem. V některých stálo „sorry“, což v Leanu znamená „doplním později“. Počet klesl.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-proof-with-a-hole-is-a-goal.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Testování",
+    "Formální ověřování",
+    "Dokazování vět",
+    "Poctivé metriky",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/a-receptionist-that-cites-and-waits/",
+   "lang": "cs",
+   "title": "Recepční, která cituje a čeká · Tomáš Korčák",
+   "description": "Asistent, který skládá odpovědi z vašich souborů, je umí zdvořile vynést. Tenhle u každého faktu cituje soubor, zná publikum a nic neodesílá.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-receptionist-that-cites-and-waits.png",
+   "keywords": [
+    "Inženýrství AI",
+    "Rust",
+    "Schvalování konceptů",
+    "Tok informací",
+    "Znalostní báze",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/agents-that-leave-records/",
    "lang": "cs",
    "title": "Agenti, kteří nechávají záznamy, ne zprávy · Tomáš Korčák",
@@ -645,6 +917,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/ask-git-before-the-api/",
+   "lang": "cs",
+   "title": "Než se zeptáte API, zeptejte se gitu · Tomáš Korčák",
+   "description": "Noční kontrola se kvůli každému webu ptala sdíleného API s limitem, i když se nic nezměnilo. Jeden příkaz gitu odpoví na totéž a nic nestojí.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-ask-git-before-the-api.png",
+   "keywords": [
+    "Nástroje",
+    "JavaScript",
+    "git ls-remote",
+    "Limity API",
+    "Dohled nad nasazením",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/daily-bilingual-blog/",
    "lang": "cs",
    "title": "Denní blog česky i anglicky, pod kontrolami webu · Tomáš Korčák",
@@ -663,6 +952,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/guess-first-then-run-both/",
+   "lang": "cs",
+   "title": "Nejdřív hádejte, pak spusťte obojí · Tomáš Korčák",
+   "description": "Dijkstra, nebo A*? Interaktivní pokus se před spuštěním zeptá na váš tip. Na jedné mapě A* ušetří skoro půlku práce, na jiné vůbec nic.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-guess-first-then-run-both.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Rust",
+    "Dijkstra",
+    "Hledání A*",
+    "Interaktivní učení",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/one-paragraph-on-sixty-pages/",
    "lang": "cs",
    "title": "Jeden odstavec na šedesáti stránkách · Tomáš Korčák",
@@ -675,6 +981,72 @@
     "Duplicitní obsah",
     "Refaktoring obsahu",
     "Šablony",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/one-wrong-bit-makes-two/",
+   "lang": "cs",
+   "title": "Jeden špatný bit udělá dva · Tomáš Korčák",
+   "description": "Stanice na FM posílají vedle hudby pramínek dat se svým jménem. Chyby v něm chodí po sousedních dvojicích a dekodér, který to ví, ztratí mnohem méně.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-one-wrong-bit-makes-two.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Rust",
+    "RDS",
+    "Oprava chyb",
+    "Diferenciální kódování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/perfect-recall-on-five-punches/",
+   "lang": "cs",
+   "title": "Stoprocentní úspěšnost na pěti úderech · Tomáš Korčák",
+   "description": "Najít vše v hrstce pokusů je 100 % a skoro to nic nedokazuje. Interval z roku 1927 řekne, jakou to má cenu, a prázdná třída výsledek nedostane.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-perfect-recall-on-five-punches.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Testování",
+    "Wilsonův interval",
+    "Úplnost",
+    "Metriky hodnocení",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/read-the-punch-before-the-filter/",
+   "lang": "cs",
+   "title": "Úder čtěte před filtrem · Tomáš Korčák",
+   "description": "Filtr, který uklidní chvění kamery, zploštil i to nejrychlejší v obraze. Pomohlo dvojí čtení téhož okamžiku, ne lepší ladění.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-read-the-punch-before-the-filter.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Filtr One Euro",
+    "Odhad pózy",
+    "Zpracování signálu",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/six-push-ups-counted-as-fifteen/",
+   "lang": "cs",
+   "title": "Šest kliků, napočítáno patnáct · Tomáš Korčák",
+   "description": "Kamera měří loket a počítadlo hlídá jedinou čáru. Šum ji překračuje znovu a znovu. Dvojice čar a paměť, nápad z roku 1938, počítají správně.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-six-push-ups-counted-as-fifteen.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Schmittův klopný obvod",
+    "Hystereze",
+    "Odhad pózy",
     "Tomáš Korčák"
    ]
   },
@@ -730,6 +1102,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/the-gate-that-demanded-the-leak/",
+   "lang": "cs",
+   "title": "Kontrola, která si únik vynucovala · Tomáš Korčák",
+   "description": "Oprava odstranila z veřejného repozitáře adresy privátní sítě a sestavení ji odmítlo: starší kontrola totiž vyžadovala, aby tam aspoň jedna byla.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-gate-that-demanded-the-leak.png",
+   "keywords": [
+    "Bezpečnost a OSINT",
+    "Testování",
+    "Negativní kontroly",
+    "Únik konfigurace",
+    "Kontroly pravidel",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/the-lock-that-forgot-who-was-alive/",
    "lang": "cs",
    "title": "Zámek, který zapomněl, kdo žije · Tomáš Korčák",
@@ -760,6 +1149,41 @@
     "OpenTTD",
     "Herní umělá inteligence",
     "A/B testování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-maze-that-filtered-itself-slow/",
+   "lang": "cs",
+   "title": "Bludiště, které se zfiltrovalo k zastavení · Tomáš Korčák",
+   "description": "Wilsonův algoritmus losuje každé možné bludiště se stejnou šancí. Jeden úhledný řádek ho na milionu políček zadusil a stačilo jednou zamíchat.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-maze-that-filtered-itself-slow.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Rust",
+    "Wilsonův algoritmus",
+    "Náhodná kostra grafu",
+    "Složitost",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-pages-nobody-could-reach/",
+   "lang": "cs",
+   "title": "Dvaatřicet stránek, kam nikdo nedošel · Tomáš Korčák",
+   "description": "Na webu nebyl jediný rozbitý odkaz, a přesto bylo 32 stránek skoro nedostupných. Kontrola se ptá, kam odkazy vedou. Odkud, se neptal nikdo.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-pages-nobody-could-reach.png",
+   "keywords": [
+    "Web",
+    "JavaScript",
+    "Testování",
+    "Osiřelé stránky",
+    "Vnitřní odkazy",
+    "Informační architektura",
     "Tomáš Korčák"
    ]
   },
@@ -799,6 +1223,41 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/unknown-is-not-silence/",
+   "lang": "cs",
+   "title": "Nevím není totéž co ticho · Tomáš Korčák",
+   "description": "Plán, který jedná, když se přestanete ozývat, musí rozeznat vaše ticho od vlastní hluchoty. Týden se počítá, jen když celou dobu někdo poslouchal.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-unknown-is-not-silence.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Grand Finale",
+    "Rust",
+    "Pojistka mrtvého muže",
+    "Deterministické jádro",
+    "Přehrání událostí",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/wait-for-the-thing-not-the-time/",
+   "lang": "cs",
+   "title": "Čekejte na věc, ne na čas · Tomáš Korčák",
+   "description": "„Počkej 300 ms“ je v testu prohlížeče odhad cizího počítače. Pevné pauzy se změnily v otázky na stránku a dluh smí už jen klesat.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-wait-for-the-thing-not-the-time.png",
+   "keywords": [
+    "Testování",
+    "JavaScript",
+    "Nestabilní testy",
+    "Čekání na podmínku",
+    "Technický dluh",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/waiting-for-the-right-newline/",
    "lang": "cs",
    "title": "Čekání na ten správný konec řádku · Tomáš Korčák",
@@ -812,6 +1271,23 @@
     "Sériový protokol",
     "Souběh",
     "RPC",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/when-silence-means-consent/",
+   "lang": "cs",
+   "title": "Kdy mlčení znamená souhlas a kdy ne · Tomáš Korčák",
+   "description": "Agenti hodinu čekali na kolegu, který neodpovídal, a vlastník musel příkaz opakovat. Nové pravidlo přesně říká, o čem smí rozhodnout mlčení.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-when-silence-means-consent.png",
+   "keywords": [
+    "Inženýrství AI",
+    "Majordomus",
+    "Řízení agentů",
+    "Člověk v rozhodování",
+    "Konsenzus",
     "Tomáš Korčák"
    ]
   },
@@ -24970,6 +25446,106 @@
    "archive": true,
    "stars": 1,
    "supervised": false
+  }
+ ],
+ "integrations": [
+  {
+   "id": "waveglass-library-algoglyph",
+   "from": "waveglass",
+   "to": "algoglyph",
+   "type": "library",
+   "note": {
+    "en": "The receiver's signal processing runs on AlgoGlyph's Rust kernels, pinned to one revision.",
+    "cs": "Zpracování signálu v přijímači běží na jádrech AlgoGlyphu v Rustu, připnutých na jednu revizi."
+   },
+   "path": "native/Cargo.toml",
+   "line": 19,
+   "commit": "ba8055ceb58ba04ec42583152472c502c7e03021",
+   "proof": "https://github.com/korczis/waveglass/blob/ba8055ceb58ba04ec42583152472c502c7e03021/native/Cargo.toml#L19"
+  },
+  {
+   "id": "grand-finale-library-algoglyph",
+   "from": "grand-finale",
+   "to": "algoglyph",
+   "type": "library",
+   "note": {
+    "en": "The simulated plan's steps are put in order by AlgoGlyph's topological sort.",
+    "cs": "Kroky simulovaného plánu řadí topologické třídění z AlgoGlyphu."
+   },
+   "path": "Cargo.toml",
+   "line": 19,
+   "commit": "8aa67cd525fbde7bb196ed17256471c7a57f0a43",
+   "proof": "https://github.com/korczis/grand-finale/blob/8aa67cd525fbde7bb196ed17256471c7a57f0a43/Cargo.toml#L19"
+  },
+  {
+   "id": "sig-service-algoglyph",
+   "from": "sig",
+   "to": "algoglyph",
+   "type": "service",
+   "note": {
+    "en": "SIG asks AlgoGlyph's MCP server to order the steps of an intent and checks the answer before it runs them.",
+    "cs": "SIG si nechá kroky záměru seřadit MCP serverem AlgoGlyphu a odpověď před spuštěním sám ověří."
+   },
+   "path": "crates/sig-cli/src/host.rs",
+   "line": 252,
+   "commit": "7fd1809788ad93865025dc9530ad96d3d4bf28ec",
+   "proof": "https://github.com/korczis/sig/blob/7fd1809788ad93865025dc9530ad96d3d4bf28ec/crates/sig-cli/src/host.rs#L252"
+  },
+  {
+   "id": "sig-service-prismatic-majordomus",
+   "from": "sig",
+   "to": "prismatic-majordomus",
+   "type": "service",
+   "note": {
+    "en": "Every run is a Majordomus task with a write scope, a verification command and a finish contract.",
+    "cs": "Každý běh je úkol Majordoma s vymezeným zápisem, ověřovacím příkazem a podmínkami dokončení."
+   },
+   "path": "crates/sig-cli/src/run.rs",
+   "line": 447,
+   "commit": "7fd1809788ad93865025dc9530ad96d3d4bf28ec",
+   "proof": "https://github.com/korczis/sig/blob/7fd1809788ad93865025dc9530ad96d3d4bf28ec/crates/sig-cli/src/run.rs#L447"
+  },
+  {
+   "id": "prismatic-boxer-data-algoglyph",
+   "from": "prismatic-boxer",
+   "to": "algoglyph",
+   "type": "data",
+   "note": {
+    "en": "BoxER takes the names and states of the algorithms it links from AlgoGlyph's published catalogue.",
+    "cs": "BoxER přebírá názvy a stavy odkazovaných algoritmů z publikovaného katalogu AlgoGlyphu."
+   },
+   "path": "scripts/algoglyph.mjs",
+   "line": 17,
+   "commit": "6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb",
+   "proof": "https://github.com/korczis/prismatic-boxer/blob/6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb/scripts/algoglyph.mjs#L17"
+  },
+  {
+   "id": "prismatic-flipperzero-data-kompendium-epistemicke-anihilace",
+   "from": "prismatic-flipperzero",
+   "to": "kompendium-epistemicke-anihilace",
+   "type": "data",
+   "note": {
+    "en": "The knowledge pack for the device is built from a pinned commit of the Kompendium.",
+    "cs": "Znalostní balíček pro zařízení se sestavuje z připnutého commitu Kompendia."
+   },
+   "path": ".github/workflows/ci.yml",
+   "line": 23,
+   "commit": "3af19a01fafab1c38435cf1db129dcad244e0a8f",
+   "proof": "https://github.com/korczis/prismatic-flipperzero/blob/3af19a01fafab1c38435cf1db129dcad244e0a8f/.github/workflows/ci.yml#L23"
+  },
+  {
+   "id": "algoglyph-port-maze-rs",
+   "from": "algoglyph",
+   "to": "maze-rs",
+   "type": "port",
+   "note": {
+    "en": "The maze generators were rewritten from maze-rs; AlgoGlyph does not depend on it.",
+    "cs": "Generátory bludišť jsou přepsané z maze-rs; AlgoGlyph na něm nezávisí."
+   },
+   "path": "crates/algoglyph-kernels/Cargo.toml",
+   "line": 50,
+   "commit": "0887038fb07480dd7c9e1fd9849a28c1c0463817",
+   "proof": "https://github.com/korczis/algoglyph/blob/0887038fb07480dd7c9e1fd9849a28c1c0463817/crates/algoglyph-kernels/Cargo.toml#L50"
   }
  ],
  "counts": {

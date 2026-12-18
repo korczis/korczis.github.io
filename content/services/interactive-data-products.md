@@ -14,7 +14,7 @@ icon = "graph"
 og_title = "Interactive data products and simulators"
 og_image = "og/service-interactive-data-products.png"
 schema = "service"
-terms = ["service", "apache-echarts", "d3", "p5-js", "web-audio", "postgis", "zola", "data-visualisation", "gis", "data-integration", "knowledge-graph", "decision-support-system", "javascript", "html", "shell", "nodejs", "playwright", "python", "alpine-js", "dockerfile", "flowbite-pro", "github-actions"]
+terms = ["service", "data-visualisation", "gis", "data-integration", "knowledge-graph", "decision-support-system", "apache-echarts", "d3", "p5-js", "web-audio", "postgis", "zola"]
 keywords = ["Interactive data products and simulators", "Interactive visualisation", "Geospatial analysis", "Data integration", "Knowledge graph", "Decision support", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Reports and static charts hide the model behind them; readers cannot ask their own questions of the data.
-
-Build the model first and let the reader drive it: parameters, time and filters in the address, every mark linked to its evidence, accessible and fast on a phone.
+Interactive data products and simulators in short: find the question the data must answer, model it and measure the inputs, design the interaction around the question, link every mark to its source, test accessibility and performance and ship it as a page that refreshes itself. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [Interactive visualisation](@/skills/interactive-visualisation.md), [Geospatial analysis](@/skills/geospatial-analysis.md), [Data integration](@/skills/data-integration.md), [Knowledge graph](@/skills/knowledge-graph.md) and [Decision support](@/skills/decision-support.md).
 
@@ -36,7 +34,7 @@ It is built with [Apache ECharts](@/glossary/apache-echarts.md), [D3.js](@/gloss
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md), [Node.js](@/glossary/nodejs.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md), [Alpine.js](@/glossary/alpine-js.md) and [Dockerfile](@/glossary/dockerfile.md).
 
-24 public repositories show its skills (24 by their own words).
+24 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

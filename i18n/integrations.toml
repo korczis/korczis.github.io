@@ -1,0 +1,47 @@
+# The relations between projects that are proven in source (data/integrations.json): the card of a
+# work page (templates/partials/integrations.html) and the sentences of its article
+# (scripts/build-work.mjs).
+
+[integrations_title]
+en = "Works with"
+cs = "Spolupracuje s"
+
+[integrations_lead]
+en = "Each relation is proven by a line of public source, found at the commit it links. A similar stack does not count."
+cs = "Každou vazbu dokládá řádek veřejného zdrojového kódu v odkazovaném commitu. Podobné technologie se nepočítají."
+
+[integrations_out]
+en = "Builds on"
+cs = "Staví na"
+
+[integrations_in]
+en = "Basis for"
+cs = "Staví na něm"
+
+[integrations_type_library]
+en = "library"
+cs = "knihovna"
+
+[integrations_type_service]
+en = "service at run time"
+cs = "služba za běhu"
+
+[integrations_type_data]
+en = "data"
+cs = "data"
+
+[integrations_type_port]
+en = "port, not a dependency"
+cs = "přepis, ne závislost"
+
+[integrations_proof]
+en = "Proof: {path}, line {line}"
+cs = "Důkaz: {path}, řádek {line}"
+
+[derive_work_integrations_out]
+en = "Its source proves that it builds on {list}."
+cs = "Jeho zdrojový kód dokládá, na čem staví: {list}."
+
+[derive_work_integrations_in]
+en = "The source of these projects proves that they build on it: {list}."
+cs = "Zdrojový kód těchto projektů dokládá, že na něm staví: {list}."

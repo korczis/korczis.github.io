@@ -12,6 +12,7 @@
 import { join } from 'node:path';
 import { ROOT, clip, identity, languages, limits, local, ogPrefix, q, readJson, readToml, suffix, t, writeOrCheck } from './lib/derive.mjs';
 import { listing, loadGlossary, mdEscape, nameLink, tl } from './lib/terms.mjs';
+import { caseStudies, servicesCovered } from './lib/services.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs({ '--check': true }, { derived: true });
@@ -43,23 +44,15 @@ const repoLink = (name, lang) => (workOf.has(name)
   ? `[${mdEscape(name)}](@/work/${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}${suffix(lang)}.md)`
   : mdEscape(name));
 
-// A case is an engagement with a sector and at least one inferred capability; the others have no
-// measurable sources and are only counted (the landing says so too).
-const cases = xp.engagements.filter((e) => e.sector && e.capabilities.length > 0);
+// The engagements without measurable sources are only counted (the landing says so too).
+const cases = caseStudies(xp);
 const slugOf = (e) => e.sector;
 const capsOf = (e) => e.capabilities.map((c) => c.key);
 const domainsOf = (e) => {
   const order = rules.domain_order ?? [];
   return uniq(capsOf(e).map((k) => rules.capabilities[k]?.domain)).sort((a, b) => order.indexOf(a) - order.indexOf(b));
 };
-// The services whose skills this case covers best: at least half of a service's skills, or the two
-// best when none reaches half; each with its overlap, so the claim is exactly as strong as the data.
-const servicesOf = (e) => {
-  const ranked = services.map((s) => ({ s, hit: s.skills.filter((k) => capsOf(e).includes(k)).length, of: s.skills.length }))
-    .filter((x) => x.hit > 0).sort((a, b) => b.hit / b.of - a.hit / a.of || b.hit - a.hit);
-  const half = ranked.filter((x) => x.hit * 2 >= x.of);
-  return half.length ? half : ranked.slice(0, 2);
-};
+const servicesOf = (e) => servicesCovered(services, capsOf(e));
 // A label inside a sentence: lower-case its first letter unless it starts an acronym (LLM, OSINT).
 const lc = (x) => (/^\p{Lu}\p{Ll}/u.test(x) ? x[0].toLocaleLowerCase() + x.slice(1) : x);
 const num = (n, lang) => new Intl.NumberFormat(lang === 'cs' ? 'cs-CZ' : 'en-GB').format(n);

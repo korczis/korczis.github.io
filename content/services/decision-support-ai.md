@@ -14,7 +14,7 @@ icon = "puzzle"
 og_title = "Decision support and AI agents for analysts"
 og_image = "og/service-decision-support-ai.png"
 schema = "service"
-terms = ["service", "elixir", "mcp", "claude-api", "ollama", "phoenix", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "javascript", "html", "flowbite-pro", "tailwind-css", "alpine-js", "github-actions", "playwright", "shell", "github-pages", "python"]
+terms = ["service", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "elixir", "mcp", "claude-api", "ollama", "phoenix"]
 keywords = ["Decision support and AI agents for analysts", "LLM agents", "Decision support", "Contestable decisions", "AI transformation", "Orchestration", "Document extraction", "Audit trail", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Analyst teams spend their time collecting and formatting instead of judging, and unmanaged AI output cannot be defended.
-
-Agents work through governed tool interfaces; every AI output waits for a human; each decision records its hypotheses, uncertainty, dissent and the person accountable, and predictions are calibrated against outcomes.
+Decision support and AI agents for analysts in short: frame the question as a case, let agents collect and transform the material, score the hypotheses, quantify the uncertainty and show the next evidence worth gathering, a human reviews and signs and record the outcome and recalibrate. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [LLM agents](@/skills/llm-agents.md), [Decision support](@/skills/decision-support.md), [Contestable decisions](@/skills/contestable-decisions.md), [AI transformation](@/skills/ai-transformation.md), [Orchestration](@/skills/orchestration.md), [Document extraction](@/skills/document-extraction.md) and [Audit trail](@/skills/audit-trail.md).
 
@@ -36,7 +34,7 @@ It is built with [Elixir](@/glossary/elixir.md), [MCP](@/glossary/mcp.md), [Clau
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md) and [Shell](@/glossary/shell.md).
 
-17 public repositories show its skills (17 by their own words).
+17 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

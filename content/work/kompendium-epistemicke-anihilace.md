@@ -51,6 +51,8 @@ Its source is on [GitHub](https://github.com/korczis/kompendium-epistemicke-anih
 
 Related work in [Knowledge](@/projects/knowledge.md): [Prismatic Pocket](@/work/prismatic-flipperzero.md) (2026), [MinervaEye](@/work/minervaeye.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021) and [reading](@/work/reading.md) (2019).
 
+The source of these projects proves that they build on it: [Prismatic Pocket](@/work/prismatic-flipperzero.md) (data).
+
 Its dossier, inferred from its files, relates it to [Catharsis as a Service](@/work/catharsis-as-a-service.md), [korczis.github.io](@/work/korczis-github-io.md), [prism](@/work/prism.md), [prismatic](@/work/prismatic.md), [Majordomus](@/work/prismatic-majordomus.md) and [the-psycho](@/work/the-psycho.md).
 
 The dossiers of [Catharsis as a Service](@/work/catharsis-as-a-service.md), [korczis.github.io](@/work/korczis-github-io.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Sonic Playground](@/work/sonic-playground.md) and [the-psycho](@/work/the-psycho.md) name it as related.

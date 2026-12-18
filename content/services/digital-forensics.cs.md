@@ -14,7 +14,7 @@ icon = "lock"
 og_title = "Digitální forenzní analýza a zajištění důkazů"
 og_image = "og/cs-service-digital-forensics.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "lean", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "javascript", "html", "playwright", "github-pages", "python", "shell", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions"]
+terms = ["service", "digital-forensics", "chain-of-custody", "attack-surface", "audit-trail", "reputation-risk", "source-criticism", "elixir", "postgresql", "lean"]
 keywords = ["Digitální forenzní analýza a zajištění důkazů", "Forenzní analýza webu a médií", "Řetězec úschovy důkazů", "Infrastrukturní OSINT", "Auditní stopa", "Analýza narativů a reputace", "Spolehlivost zdrojů", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Online důkazy mizí nebo se mění a závěr nemá cenu, pokud nelze doložit jeho původ.
-
-Každý surový sběr zahashovat a zřetězit do úložiště jen pro zápis, udržet šetření zpětně přehratelné a rekonstrukci časové osy držet odděleně od názoru.
+Digitální forenzní analýza a zajištění důkazů ve zkratce: zachytit surový zdroj s metadaty, zahashovat ho a připojit do řetězce úschovy, vytěžit artefakty: metadata, úpravy, snímky z archivů, historii infrastruktury, rekonstruovat časovou osu, ověřit neporušenost řetězce a exportovat zapečetěný balík důkazů. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [Forenzní analýza webu a médií](@/skills/media-forensics.cs.md), [Řetězec úschovy důkazů](@/skills/chain-of-custody.cs.md), [Infrastrukturní OSINT](@/skills/infrastructure-osint.cs.md), [Auditní stopa](@/skills/audit-trail.cs.md), [Analýza narativů a reputace](@/skills/narrative-analysis.cs.md) a [Spolehlivost zdrojů](@/skills/source-reliability.cs.md).
 
@@ -36,7 +34,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [PostgreSQL](@/glossary/pos
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Playwright](@/glossary/playwright.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
 
-Její dovednosti dokládá 13 veřejných repozitářů (13 vlastními slovy).
+Její dovednosti dokládá 13 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

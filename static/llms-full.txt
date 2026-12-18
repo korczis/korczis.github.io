@@ -94,7 +94,7 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 
 ## Services
 
-What I offer: each service with its problem, method, deliverables, skills and evidence.
+What I offer: each page says when the service fits, its method step by step, its sources, deliverables and limits, answers questions and links the evidence. In full: https://korczis.github.io/llms-full.txt.
 
 - [Corporate and counterparty due diligence](https://korczis.github.io/services/due-diligence/): Know who you are dealing with before you sign: one resolved entity, every source cross-checked, every red flag explained.
 - [M&A pre-deal screening and analysis](https://korczis.github.io/services/m-and-a/): A fast, evidenced answer before the term sheet: go, or first ask for these documents.
@@ -119,6 +119,20 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 
 Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
 
+- [The thirty-two pages nobody could reach](https://korczis.github.io/blog/the-pages-nobody-could-reach/) (2026-12-18): No link on this site was broken, yet 32 pages were nearly unreachable. A link checker asks where links lead. Nobody had asked where they come from.
+- [Unknown is not silence](https://korczis.github.io/blog/unknown-is-not-silence/) (2026-12-17): A plan that acts when you stop responding has to tell your silence from its own deafness. A week counts only if somebody was listening all along.
+- [The maze that filtered itself to a halt](https://korczis.github.io/blog/the-maze-that-filtered-itself-slow/) (2026-12-16): Wilson's algorithm draws every possible maze with equal chance. One tidy line made a million cells hopeless, and shuffling once put it right.
+- [The gate that demanded the leak](https://korczis.github.io/blog/the-gate-that-demanded-the-leak/) (2026-12-15): A fix took private network addresses out of a public repository, and the build refused it: an older check required at least one address to be there.
+- [One wrong bit makes two](https://korczis.github.io/blog/one-wrong-bit-makes-two/) (2026-12-14): FM stations send their name in a trickle of data next to the music. Errors there come in neighbouring pairs, and a decoder that knows it loses far less.
+- [Wait for the thing, not the time](https://korczis.github.io/blog/wait-for-the-thing-not-the-time/) (2026-12-13): "Sleep 300 ms" in a browser test is a guess about the computer it runs on. Fixed sleeps became questions about the page, and the debt may only shrink.
+- [A receptionist that cites and waits](https://korczis.github.io/blog/a-receptionist-that-cites-and-waits/) (2026-12-12): An assistant that drafts replies from your files can leak them politely. This one cites a file for every fact, keeps to its audience and never sends.
+- [Ask git before you ask the API](https://korczis.github.io/blog/ask-git-before-the-api/) (2026-12-11): A nightly check asked a shared, limited API about every live site, even when nothing had changed. One git command answers the same question for free.
+- [A proof with a hole in it is a goal](https://korczis.github.io/blog/a-proof-with-a-hole-is-a-goal/) (2026-12-10): A catalogue called an algorithm proved when a proof file existed. Some of the files said "sorry", which is how Lean spells "to be done". The count went down.
+- [Perfect recall on five punches](https://korczis.github.io/blog/perfect-recall-on-five-punches/) (2026-12-09): Everything found in a handful of tries is 100 %, and it is hardly evidence. An interval from 1927 says what such a score is worth; an empty class gets none.
+- [Read the punch before the filter](https://korczis.github.io/blog/read-the-punch-before-the-filter/) (2026-12-08): A filter that calms a camera's jitter also flattened the fastest thing in the picture. The way out was to read each moment twice, not better tuning.
+- [Six push-ups counted as fifteen](https://korczis.github.io/blog/six-push-ups-counted-as-fifteen/) (2026-12-07): A camera measures the elbow and a counter watches a single line. Noise crosses it again and again. A pair of lines and a memory, an idea from 1938, count right.
+- [Guess first, then run both](https://korczis.github.io/blog/guess-first-then-run-both/) (2026-12-06): Dijkstra or A*? An interactive experiment asks for your guess before it runs. On one map A* saves almost half the work, and on another it saves nothing.
+- [When silence means consent, and when not](https://korczis.github.io/blog/when-silence-means-consent/) (2026-12-05): Agents waited an hour for a colleague that never answered, and the owner had to keep repeating an order. The new rule says exactly what silence may decide.
 - [The font nobody had ever seen](https://korczis.github.io/blog/the-font-nobody-had-ever-seen/) (2026-12-04): A site named Inter first in its font list but never served it, so nobody saw it. Serving it properly took a third of the bytes and a tuned fallback.
 - [A daily bilingual blog under the site's gates](https://korczis.github.io/blog/daily-bilingual-blog/) (2026-12-03): Why this site now has a blog, how a post is started in English and Czech with a single command, and which checks a post must pass before it is published.
 - [Withheld until it is safe](https://korczis.github.io/blog/withheld-until-it-is-safe/) (2026-12-02): A visualiser mode flashed up to 3.5 times a second on the default setting, above the accessibility limit. It went offline first and gets fixed after.
@@ -228,6 +242,362 @@ Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist s
 - [Full index for language models](https://korczis.github.io/llms-full.txt): every original repository with its links
 - [GitHub profile](https://github.com/korczis)
 - [GitLab profile](https://gitlab.com/korczis)
+
+## Services in full
+
+### Corporate and counterparty due diligence
+
+https://korczis.github.io/services/due-diligence/
+
+Know who you are dealing with before you sign: one resolved entity, every source cross-checked, every red flag explained.
+
+Problem: A partner, supplier or target has to be judged while the facts are scattered across registers, courts and filings, and some are hidden on purpose.
+When to call: You are about to sign a long contract, extend credit or pay an advance. The company is new to you, foreign, or recently changed its owner or name. You have an extract from a register and still do not know what it means for you.
+
+1. Resolve the subject's identity: Names, registration numbers and addresses are tied to one entity first, so a namesake or a dissolved predecessor never enters the file. Sources: ARES, GLEIF.
+2. Collect from the registers in parallel: Every register is asked for the same subject at the same time, and each answer keeps its source and the moment it was read. Sources: Commercial Register, OpenCorporates, Companies House, SEC EDGAR.
+3. Map officers, owners and related parties: Statutory bodies, shareholders and addresses become a graph that shows who stands behind the company and where else the same people sit. Sources: Beneficial ownership registers, ČÚZK cadastre.
+4. Check legal standing: insolvency, litigation, enforcement: Insolvency, court and enforcement records are read for the subject and for the companies around it, because trouble often starts next door. Sources: ISIR, Court case lookup.
+5. Analyse the filed financial statements: Filed statements are turned into comparable years, so a trend, a gap in the filings or a late statement is visible at once. Sources: Sbírka listin.
+6. Score and explain the risk profile: Each finding gets a severity, a confidence and its evidence, and the profile says which of them should change your decision.
+
+- Deliverable, Red-flag matrix with severity: Each flag with its severity, its source and what would clear it.
+- Deliverable, Entity relationship graph: People, companies and addresses with the link that joins them.
+- Deliverable, Findings register linked to its evidence: Every claim leads to the record it came from and the day it was read.
+- Deliverable, Executive one-page brief: The answer, the main reasons and the open questions on one page.
+- Deliverable, Structured data beside the report: The same findings as a table or JSON for your own systems.
+- Limit: It is not a legal opinion, a tax audit or a statutory audit of the accounts.
+- Limit: It works with public and licensed sources and with what you provide, never with data obtained by deception.
+
+Q: What can be found out about a company from public sources?
+A: Who acts for it and who owned it over time, its filed accounts, insolvency proceedings, many court hearings, real estate when you know the parcel, and its traces abroad. The value is in comparing them, because each register sees only its own part.
+
+Q: How does this differ from an extract from the commercial register?
+A: An extract says what the company reported. Due diligence checks whether it fits the other sources, who is connected to it and what is missing, and it explains the consequence for your decision.
+
+Q: What if a register returns nothing?
+A: An empty answer is treated as a question, not as a clean record. The register is asked again about a subject known to be there, and only when that works does the empty answer count.
+
+### M&A pre-deal screening and analysis
+
+https://korczis.github.io/services/m-and-a/
+
+A fast, evidenced answer before the term sheet: go, or first ask for these documents.
+
+Problem: Deal teams screen many targets but can afford full due diligence on few, and classic advisory ends in a static report.
+When to call: You are deciding whether a target is worth a term sheet and an expensive full review. The story of the target rests on partnerships, growth or technology you cannot verify yourself. You are selling and want to answer buyers quickly while keeping control of what they see.
+
+1. Take in the target, the deal thesis and the audience: The work starts with what you want to buy, why, and who will read the result, so the questions follow the thesis and not a generic checklist.
+2. Run register and open-source reconnaissance: Public sources give a first picture before any document is requested, and they show what to ask the seller for. Sources: ARES, Commercial Register, ISIR.
+3. Extract several years of financials from filed statements: Several filed years are put on one scale, and the assumptions that move the price most are tested by simulation. Sources: Sbírka listin, Monte Carlo simulation.
+4. Map the beneficial owners and the competitors: The ownership chain is followed to people, and the target is placed among the companies it really competes with. Sources: GLEIF, Companies House.
+5. Test the target's public claims against independent evidence: Customers, partnerships and figures the target names in public are checked from the other side, where the target does not control the text. Sources: SEC EDGAR.
+6. Red-team the thesis, write the decision memo and the pre-signing gates: The strongest case against the deal is written down, answered or turned into a condition, and the memo says when to walk away.
+
+- Deliverable, Master findings and red-flag register: All findings in one register, ordered by what they can do to the price.
+- Deliverable, Decision memo with a walk-away position: A recommendation with its reasons and the line you should not cross.
+- Deliverable, Pre-signing information requests: Precise questions for the seller, each tied to the finding behind it.
+- Deliverable, Document bundles for the board, the investment committee and counsel: The same facts, arranged for the decision each reader has to make.
+- Deliverable, The case under version control, updated rather than rewritten: Each new document changes the case and the change stays visible.
+- Limit: It does not replace legal, tax and accounting advisers; it tells them where to look first.
+- Limit: It is not a valuation opinion, and the decision stays with you.
+
+Q: When does pre-deal screening make sense?
+A: Before the term sheet, when you can still change the price or leave without cost. The same facts found during the full review have already been paid for.
+
+Q: How do you verify what the target says about itself?
+A: Each claim is looked up where the target does not write the text: at the named partner, in registers, in archived pages and in filings. A claim nobody else confirms is reported as unconfirmed, not as false.
+
+Q: What is a walk-away position?
+A: A condition set before negotiations get emotional: if this is not proved or that is not fixed by signing, the deal does not happen. It is written in the memo, so nobody has to invent it under pressure.
+
+### Digital investigation and OSINT dossiers
+
+https://korczis.github.io/services/digital-investigation/
+
+A complete, sourced picture of a person, a company or a network, from open sources only.
+
+Problem: Lawyers, security teams and investigators need to know who stands behind an entity, what it is connected to and what its history is.
+When to call: You need to know who is behind a company, a website or a campaign. Several pieces look related and nobody has put them next to each other. You have to support a claim with sources another person can check.
+
+1. Agree the scope and the rules of engagement: The question, the legal basis and the limits are agreed in writing first, because they decide which sources may be used at all.
+2. Collect the identifiers: Names, numbers, domains, addresses and images from your material become the starting points, each with the place it came from. Sources: Whois.
+3. Expand through every collector: Automated collectors follow each identifier through registers, web infrastructure, archives and public procurement, and log what they asked. Sources: Corporate registers, Passive DNS, Certificate transparency, Common Crawl, TED.
+4. Resolve and deduplicate the entities: Different spellings and identifiers of one person or company are merged only when the evidence allows it, and the merge can be undone.
+5. Analyse the links and the timeline: Links and dates are laid side by side, so it is clear who was connected to whom, and whether it was before or after the event that matters. Sources: Wayback Machine, GDELT.
+6. Write the dossier with a confidence for each claim: Each statement carries its source and a degree of confidence, and what could not be found is written down too. Sources: EUR-Lex, EU Transparency Register.
+
+- Deliverable, Dossier: A readable account of what was found, how sure it is and what remains open.
+- Deliverable, Relationship graph: An interactive map of people, companies, domains and addresses.
+- Deliverable, Timeline: Events in order, with the gaps left visible.
+- Deliverable, Source appendix: Every source with its address and the time it was read.
+- Deliverable, Evidence export: Saved copies of the pages and records with their checksums.
+- Limit: Only lawful sources are used: no breaking into accounts, no false identities, no covert tracking of people.
+- Limit: Personal data is collected only as far as the agreed purpose needs it.
+
+Q: What is OSINT?
+A: Open-source intelligence: finding, checking and connecting information anyone may lawfully reach, such as registers, archives, filings, certificates and news. The craft is in verification, not in secret access.
+
+Q: Is an OSINT investigation legal?
+A: Reading public sources is, but processing personal data needs a purpose and a legal basis. That is why the scope is agreed first and the dossier holds only what the purpose needs.
+
+Q: How is confidence in a claim expressed?
+A: By how many independent sources support it and how reliable each of them is. One source repeated in ten articles still counts as one.
+
+### Digital forensics and evidence preservation
+
+https://korczis.github.io/services/digital-forensics/
+
+Findings that hold up when someone challenges them.
+
+Problem: Online evidence disappears or changes, and a conclusion is worth nothing if its origin cannot be proven.
+When to call: Something online matters to a dispute and may disappear tomorrow. You doubt that a photo, a document or a message is what it claims to be. Your evidence will be read by someone who has every reason to question it.
+
+1. Capture the raw source with its metadata: The page, file or image is saved as it was served, together with its address, headers and time, before anyone can change it. Sources: EXIF and file metadata.
+2. Hash it and link it into the custody chain: A checksum fixes the content, and each later step adds a record that refers to the previous one. Sources: Cryptographic hashing.
+3. Extract the artefacts: metadata, edits, archive snapshots, infrastructure history: The traces inside and around the item are read: who made it, with what, where it appeared before and on which infrastructure. Sources: Reverse image search, Passive DNS, Certificate transparency.
+4. Reconstruct the timeline: Times from independent sources are put in one order, and a time that does not fit is kept and explained. Sources: Wayback Machine.
+5. Verify the integrity of the chain: The whole chain is recomputed from the first record, so any later change of the evidence shows. Sources: Cryptographic hashing.
+6. Export a sealed evidence package: The evidence, its log and the way to verify it leave together, so the recipient does not have to take my word for it.
+
+- Deliverable, Custody log: Who handled the item, when and what changed hands.
+- Deliverable, Integrity verification: A check anyone can repeat with common tools.
+- Deliverable, Reconstructed timeline: The order of events with the source of each time.
+- Deliverable, Attribution assessment: Where the item most likely comes from and how sure that is.
+- Deliverable, Sealed audit package: One archive with the originals, the log and the checksums.
+- Limit: It is not a court-appointed expert opinion; it prepares evidence such an expert or a lawyer can work with.
+- Limit: Devices and accounts are examined only with the consent of the person entitled to give it.
+
+Q: Is a screenshot good evidence?
+A: It is better than nothing, but it is easy to dispute. A saved page with its address, headers, time and checksum shows much more, above all when an independent archive holds the same version.
+
+Q: What does a checksum prove?
+A: That the content has not changed since the checksum was made. It does not prove that the content is true or who wrote it, so it is always combined with the source and the time.
+
+Q: Can a photo be dated without its metadata?
+A: Often at least roughly. The first archived or published copy sets the latest possible date, and the content of the picture and its edits narrow it further.
+
+### Reputation intelligence and adverse-media monitoring
+
+https://korczis.github.io/services/reputation-intelligence/
+
+Know what is being said, how credible it is, and when the narrative shifts.
+
+Problem: Organisations and executives learn about their reputational exposure too late and cannot tell a real signal from noise or a coordinated campaign.
+When to call: You are appointing, investing or partnering, and the public record of the other side matters. Negative mentions jumped and you do not know whether they are real criticism or a campaign. You hear about articles on your company from others and too late.
+
+1. Define the watch list of entities and topics: You name the people, companies and topics that matter, with their spellings and the languages they are written about in.
+2. Monitor news, social media and archives: Sources are read repeatedly and older versions are kept, so a quietly edited article still has its history. Sources: National and international news, News and social search, Wayback Machine.
+3. Score sentiment and relevance: A language model sorts mentions by tone and relevance, and a sample is read by a human to measure how often it is wrong. Sources: Language-model classification.
+4. Detect manipulation patterns and shifts of narrative: The spread of a story is followed in time: who wrote first, who copied it, and whether the accounts behave like people. Sources: GDELT.
+5. Escalate with the evidence: An alert says what happened, why it matters and where it can be read, and it goes only to the person who can act on it.
+6. Report the trend periodically: A regular summary compares the period with the previous one, so a slow change is as visible as a sudden one.
+
+- Deliverable, Adverse-media screening report: Each negative mention traced to its origin and weighed.
+- Deliverable, Reputational risk score: A score you can open down to the mentions that make it up.
+- Deliverable, Early-warning alerts: Short messages with the reason and the source.
+- Deliverable, Narrative and manipulation analysis: How the story spread and what points to coordination.
+- Limit: It does not delete, suppress or drown out criticism, and it writes no paid praise.
+- Limit: Private messages and closed groups are out of scope.
+
+Q: What is adverse-media screening?
+A: A systematic search of news and public records for serious negative information about a person or a company, such as fraud, litigation or sanctions. Each hit is checked for identity and origin before it counts.
+
+Q: How do you recognise a coordinated campaign?
+A: By several signs together: the same wording, accounts created shortly before, posts at matching times and one origin behind many copies. One sign alone proves nothing.
+
+Q: Can a language model judge reputation?
+A: It can sort a large volume of text, but irony, namesakes and context mislead it. It therefore selects and a human decides, and its error rate is measured on a sample.
+
+### Sanctions, PEP and beneficial-ownership screening
+
+https://korczis.github.io/services/compliance-screening/
+
+Screening that neither drowns you in false positives nor quietly misses a true match.
+
+Problem: Onboarding clients, suppliers or staff requires sanctions, political-exposure and ownership checks a regulator accepts.
+When to call: The law or your bank requires you to know your counterparties. You trade across borders or with companies whose owners are hard to see. Your tool returns so many partial matches that people approve them without reading.
+
+1. Normalise names and identifiers: Transliterations, diacritics, name order and company forms are brought to one shape, so a match does not depend on how a clerk typed the name. Sources: GLEIF.
+2. Screen against the consolidated lists: Each subject is compared with the current lists, and the version of the list is stored with the result. Sources: OpenSanctions, OFAC SDN list, UN consolidated list, EU consolidated list.
+3. Walk the ownership chain to the ultimate beneficial owner: Holdings are followed through each layer to people, because a listed owner can sit several companies above the one you deal with. Sources: Companies House, Beneficial ownership registers.
+4. Check political exposure: Public functions of owners and managers, and of those close to them, are looked up, because they raise the level of care rather than forbid the deal. Sources: OpenSanctions.
+5. Put near-misses through human review: A partial match goes to a person together with the birth date, the country and other identifiers that can decide it.
+6. Record the decision with its evidence: Who decided, on what evidence and against which version of the list is written down, so the decision stands up later.
+
+- Deliverable, Screening certificate per subject: What was checked, against which lists and with what result.
+- Deliverable, Ownership chain diagram: Every layer from the company to the person, with its source.
+- Deliverable, Review queue: Near-misses in order of risk, with the identifiers beside them.
+- Deliverable, Audit-ready compliance report: The method, the decisions and their evidence in one document.
+- Limit: It is not legal advice, and the duty of an obliged entity stays with that entity.
+- Limit: A clean result holds for the day and the lists it names, not forever.
+
+Q: What is the difference between a sanctioned person and a PEP?
+A: Dealing with a sanctioned person is restricted or forbidden. A politically exposed person holds or held an important public function: business is allowed, but with closer checks of the origin of funds.
+
+Q: How do you find the beneficial owner when a register does not show them?
+A: The chain is rebuilt from shareholder lists, filings, annual reports and foreign registers. If it breaks, the report says where and why, and that is a finding in itself.
+
+Q: How often should screening be repeated?
+A: Sanctions lists change without notice, so existing partners are best compared with each new version. The ownership check is repeated when the structure changes or the risk is higher.
+
+### Insolvency, litigation and register change monitoring
+
+https://korczis.github.io/services/continuous-monitoring/
+
+Learn about trouble at a counterparty the day it becomes public, not at the next annual review.
+
+Problem: A portfolio of counterparties changes all the time: insolvency filings, court actions, new directors or owners.
+When to call: You lend, supply on credit or depend on a few key suppliers. You vetted your partners once and the file has been ageing ever since. Somebody opens the registers by hand every week and one day will forget.
+
+1. Set up the portfolio: The companies and people to watch are loaded once, with their identifiers and with the related companies that can affect them.
+2. Set the refresh policy per source: Each source is read as often as it changes and as its operator allows, which keeps the data fresh and the source reachable.
+3. Collect continuously: Collectors run on their own, retry after a failure and report a source that went silent, because silence is not good news. Sources: ISIR, Court notice boards, Court case lookup.
+4. Detect changes by comparing content: The new content is compared with the stored one field by field, so a redesigned page does not look like a new fact. Sources: Commercial and trade registers.
+5. Score their materiality: An insolvency petition and a new phone number are both changes; the score decides which of them wakes somebody up. Sources: Sanctions lists, VAT unreliable payers.
+6. Alert and update the case: The alert leads to the case, where the change is already filed next to the earlier findings. Sources: ISIR.
+
+- Deliverable, Real-time alerts: A message with the change, its weight and a link to the source.
+- Deliverable, Change history: What the record said before and after, and when.
+- Deliverable, Portfolio risk dashboard: The whole portfolio ordered by what needs attention.
+- Deliverable, Periodic digest: A summary for those who do not need every alert.
+- Limit: It reports what a source published; it cannot know what has not been filed yet.
+- Limit: Deadlines in proceedings remain the responsibility of you and your lawyer.
+
+Q: Why watch related companies too?
+A: Trouble in a group often shows first at a sister company or a parent. Watching only the borrower means learning about it last.
+
+Q: How are false alarms kept low?
+A: The comparison works with the meaning of the fields and not with the look of the page, and each kind of change has a weight. An alert you marked as unimportant adjusts the weight for the next time.
+
+Q: What happens when a source stops answering?
+A: The outage is reported as an outage. The last known state stays marked with its date, so an old value never pretends to be current.
+
+### External attack surface and cyber-exposure assessment
+
+https://korczis.github.io/services/attack-surface/
+
+See your organisation, or an acquisition target, the way an attacker sees it.
+
+Problem: Buyers and regulated entities need an outside-in view of exposed assets, leaked credentials and compliance gaps.
+When to call: You are buying a company and will inherit its servers with it. You have grown by projects and nobody holds a complete list of what is online. New obligations such as NIS2 apply to you and you need a starting point.
+
+1. Enumerate the assets: Domains, subdomains, addresses and cloud services are gathered from public records, including those nobody remembers owning. Sources: Certificate transparency, Amass, Subfinder.
+2. Fingerprint the services and look up known vulnerabilities: Versions and settings of the reachable services are compared with published vulnerabilities, and each hit is verified before it is reported. Sources: Shodan, Censys, Nmap, NVD.
+3. Check breach and reputation exposure: Addresses of the organisation are looked for in known leaks and on block lists, without using any password found there. Sources: theHarvester.
+4. Score the risk: The order follows how easily a weakness can be used and what it opens, not only the number in a database. Sources: NVD.
+5. Map the findings to compliance controls such as NIS2: Each finding is tied to the control it breaks, so one list serves both the administrator and the auditor.
+6. Set up continuous monitoring: The inventory is repeated, and a new host, an expiring certificate or an opened port shows as a change. Sources: Certificate transparency.
+
+- Deliverable, Exposure report: What is visible from outside, with the evidence and the owner.
+- Deliverable, Security rating: One grade with the findings that lower it.
+- Deliverable, Remediation list: What to fix first, how, and how to verify it.
+- Deliverable, Compliance gap map: Each control with its evidence or with what is missing.
+- Limit: It is not a penetration test: nothing is exploited, and active scanning runs only with the owner's written consent.
+- Limit: It sees the outside; the internal network and the source code need a separate review.
+
+Q: What is an external attack surface?
+A: Everything of yours that a stranger can reach from the internet: sites, interfaces, mail, remote access, forgotten test servers and services of suppliers that run under your name.
+
+Q: How does it differ from a penetration test?
+A: It finds and orders what is exposed. A penetration test then tries to get in through a chosen part. Without the first step, the second often tests the wrong door.
+
+Q: Can a company be assessed without its knowledge?
+A: Only from records that others have already published, such as certificates and search engines for devices. Anything that touches its systems needs written consent.
+
+### Decision support and AI agents for analysts
+
+https://korczis.github.io/services/decision-support-ai/
+
+AI that makes analysts faster without taking their signature away.
+
+Problem: Analyst teams spend their time collecting and formatting instead of judging, and unmanaged AI output cannot be defended.
+When to call: Your experts spend their days collecting and have little time left to judge. You tried a chatbot and cannot tell which of its answers to trust. You have to explain a decision to a board, a regulator or a court.
+
+1. Frame the question as a case: A vague question becomes a case: what is being decided, by whom, until when and which answers are possible.
+2. Let agents collect and transform the material: Agents fetch, read and structure documents through defined tools, and an action with consequences waits for approval. Sources: Model Context Protocol, Claude, Local language models.
+3. Score the hypotheses: Each piece of evidence moves the hypotheses up or down by an amount that can be read and disputed. Sources: Bayesian scoring.
+4. Quantify the uncertainty and show the next evidence worth gathering: A range is given instead of one number, and the system names the document that would narrow it most. Sources: Monte Carlo simulation.
+5. A human reviews and signs: The analyst sees the proposal with its sources, changes it or rejects it, and signs under their own name.
+6. Record the outcome and recalibrate: What really happened is compared with the estimate, so the next estimate is more honest.
+
+- Deliverable, Decision record with its explanation: What was decided, why, on what evidence and who signed.
+- Deliverable, Calibration reports: How often estimates of a given strength came true.
+- Deliverable, Analyst workspaces and tools: The case, the sources and the agents' work in one place.
+- Limit: The system proposes and a named person decides; it is not an autopilot for decisions about people.
+- Limit: Data leaves your environment only where you allow it; where it must not, local models are used.
+
+Q: What is an AI agent compared with a chatbot?
+A: A chatbot answers. An agent also acts: it opens documents, queries a register or writes into a system. That is why it needs defined tools, permissions and a log.
+
+Q: How do you keep a language model from inventing facts?
+A: It cannot be ruled out, so it is made visible. Every claim must point to a document, the link is checked by a program, and a claim without a source does not reach the report.
+
+Q: What does a calibrated estimate mean?
+A: That of the things called eighty percent likely, about eighty in a hundred really happen. It can be measured only if estimates and outcomes are recorded.
+
+### Governed AI-assisted software delivery
+
+https://korczis.github.io/services/ai-engineering-governance/
+
+AI agents that write code under rules they cannot skip, with the evidence of every change kept.
+
+Problem: Teams adopt coding agents and lose track of what changed, why, and whether anyone checked it.
+When to call: Your team already uses coding agents and nobody can say what they changed and why. Agents report finished work that does not run. Several people and agents work in one repository and step on each other.
+
+1. Map the repository and its risks: The build, the tests, the deployment and the places where a mistake hurts most are found before any agent is let in.
+2. Write the rules and the decision records: Rules are written once, in the repository, in words that people and agents read the same way, with the reason beside them. Sources: Architecture decision records, Majordomus.
+3. Wire the gates into hooks and CI: What a rule demands is checked by a program before a commit, before a push and in continuous integration, by the same command. Sources: Git hooks, Continuous integration.
+4. Run agents inside scoped tasks: Each agent works in its own task and worktree, announces the files it touches and sees what the others are doing. Sources: Model Context Protocol.
+5. Verify before any claim of progress: Done means that the tests ran, the change is deployed and production was looked at, with the output kept as evidence. Sources: Continuous integration.
+6. Review the evidence and evolve the rules: Refusals and incidents are read regularly: a rule that only annoys is removed, and a repeated mistake gets a new gate.
+
+- Deliverable, A supervised repository layer: Rules, workflows and knowledge every agent reads first.
+- Deliverable, Gates in hooks and CI: Checks that refuse a change and say why.
+- Deliverable, Decision and handover records: Why it was done this way and where the next one should start.
+- Deliverable, A dashboard of the work and its evidence: Who works on what, what passed and what is deployed.
+- Limit: It does not replace code review by a person who understands the domain.
+- Limit: It does not tie you to one provider: the rules are files in your repository.
+
+Q: Why is a good prompt not enough?
+A: A prompt is a request and an agent can overlook it, above all in a long session. A gate in a hook or in continuous integration refuses the change regardless of what the agent remembered.
+
+Q: Where can I see it working?
+A: On this site. It is built by agents under the supervision of Majordomus, its gates are listed with their results on the quality page, and the rules are in the public repository.
+
+Q: Does governance slow the work down?
+A: A gate costs minutes, and a mistake in production costs days. The checks run in parallel and only on what changed, and a check that never catches anything is removed.
+
+### Interactive data products and simulators
+
+https://korczis.github.io/services/interactive-data-products/
+
+Data and models people drive themselves, where every mark leads to its source.
+
+Problem: Reports and static charts hide the model behind them; readers cannot ask their own questions of the data.
+When to call: Your report is correct and nobody reads it. People keep asking for one more variant of the same table. You need to explain how something behaves, not only how it looks today.
+
+1. Find the question the data must answer: We write down the question a reader brings and the decision that follows from the answer, and leave out everything else.
+2. Model it and measure the inputs: Sources are joined into one model, and each input says when it was measured and how it can be measured again. Sources: PostGIS.
+3. Design the interaction around the question: The reader changes a parameter, a time or a place and sees the consequence, instead of looking at a finished picture. Sources: Apache ECharts, D3, p5.js, Web Audio.
+4. Link every mark to its source: A point in a chart opens the record behind it, so a surprising value can be checked and not only admired.
+5. Test accessibility and performance: It is tried with a keyboard, a screen reader, a small phone and a slow connection, and the limits are checked on every change.
+6. Ship it as a page that refreshes itself: The data is measured and published on a schedule, and the page shows its age, so nobody has to ask whether it is current. Sources: GitHub Pages.
+
+- Deliverable, An interactive site or dashboard: Works on a phone, has addresses you can share and needs no installation.
+- Deliverable, The data pipeline behind it: From the source to the page, repeatable and documented.
+- Deliverable, Accessibility and performance audit: Measured results and the list of what was fixed.
+- Limit: A chart does not repair bad data; if the inputs cannot be measured, that is the first finding.
+- Limit: It is not a replacement for a full business intelligence platform with hundreds of reports.
+
+Q: When is a simulator better than a chart?
+A: When the reader asks what would happen if. A chart shows one state, and a simulator lets them try their own assumption and understand why the result changed.
+
+Q: Does it need a server?
+A: Often not. Data can be prepared in advance and the calculation can run in the browser, so a static page is enough, which is cheaper, faster and harder to break.
+
+Q: Where are working examples?
+A: Below in the public evidence: each project has a page with its source, and those that run in a browser have a link to the live version.
 
 ## Every original repository
 

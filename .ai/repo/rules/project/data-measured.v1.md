@@ -45,6 +45,12 @@ stale silently; a measured snapshot with a date stays honest even when it ages.
   owner-curated `[index] mirrors` or `hidden` lists in `data/projects.toml`. Everything else is
   counted and the counts are shown. Its category is inferred from the declarative `keywords` and
   `languages` of `[categories.*]`; `npm run index -- --derive` re-derives offline.
+- A relation between projects is proven, not told: `data/integrations.toml` declares the two
+  repositories, the kind and the text that proves it, and `npm run integrations` finds that text on
+  the trunk and writes the commit, the line and the link into `data/integrations.json`. Both
+  directions come from the one declaration. Only public repositories are read; a relation whose
+  text is gone is shown nowhere, and the daily monitor names it (`--strict`). A similar stack is no
+  relation. `check-work-pages.mjs` holds each page's "Works with" card to exactly the proven ones.
 - Words read from a repository's own files (its problem, solution, stack and architecture) are
   not measurements: they are dossiers in `data/dossiers/`, inferred and labelled so, with their
   provenance (rule `project.dossiers-inferred`).

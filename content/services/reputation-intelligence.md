@@ -15,7 +15,7 @@ seo_title = "Reputation and adverse-media monitoring · Tomas Korcak"
 og_title = "Reputation intelligence and adverse-media monitoring"
 og_image = "og/service-reputation-intelligence.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "ollama", "claude-api", "phoenix", "reputation-risk", "source-criticism", "change-detection", "osint", "decision-support-system", "javascript", "html", "flowbite-pro", "tailwind-css", "playwright", "python", "alpine-js", "github-actions", "shell", "github-pages"]
+terms = ["service", "reputation-risk", "source-criticism", "change-detection", "osint", "decision-support-system", "elixir", "broadway", "ollama", "claude-api", "phoenix"]
 keywords = ["Reputation intelligence and adverse-media monitoring", "Narrative and reputation analysis", "Source reliability", "Continuous monitoring", "OSINT investigation", "Decision support", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -27,9 +27,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Organisations and executives learn about their reputational exposure too late and cannot tell a real signal from noise or a coordinated campaign.
-
-Collect adverse-media signals, score them for strength, noise, narrative coherence and likelihood of manipulation, and alert when an early-warning signal rises. Defensive only.
+Reputation intelligence and adverse-media monitoring in short: define the watch list of entities and topics, monitor news, social media and archives, score sentiment and relevance, detect manipulation patterns and shifts of narrative, escalate with the evidence and report the trend periodically. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [Narrative and reputation analysis](@/skills/narrative-analysis.md), [Source reliability](@/skills/source-reliability.md), [Continuous monitoring](@/skills/change-monitoring.md), [OSINT investigation](@/skills/osint-investigation.md) and [Decision support](@/skills/decision-support.md).
 
@@ -37,7 +35,7 @@ It is built with [Elixir](@/glossary/elixir.md), [Broadway](@/glossary/broadway.
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md), [Alpine.js](@/glossary/alpine-js.md) and [GitHub Actions](@/glossary/github-actions.md).
 
-10 public repositories show its skills (10 by their own words).
+10 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

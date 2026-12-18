@@ -14,7 +14,7 @@ icon = "graph"
 og_title = "Interaktivní datové produkty a simulátory"
 og_image = "og/cs-service-interactive-data-products.png"
 schema = "service"
-terms = ["service", "apache-echarts", "d3", "p5-js", "web-audio", "postgis", "zola", "data-visualisation", "gis", "data-integration", "knowledge-graph", "decision-support-system", "javascript", "html", "shell", "nodejs", "playwright", "python", "alpine-js", "dockerfile", "flowbite-pro", "github-actions"]
+terms = ["service", "data-visualisation", "gis", "data-integration", "knowledge-graph", "decision-support-system", "apache-echarts", "d3", "p5-js", "web-audio", "postgis", "zola"]
 keywords = ["Interaktivní datové produkty a simulátory", "Interaktivní vizualizace", "Geoprostorová analýza", "Integrace dat", "Znalostní graf", "Podpora rozhodování", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Reporty a statické grafy skrývají model, který za nimi stojí; čtenáři nemohou datům klást vlastní otázky.
-
-Nejdřív postavit model a nechat čtenáře ho řídit: parametry, čas a filtry v adrese, každá značka propojená s doklady, přístupně a rychle i na telefonu.
+Interaktivní datové produkty a simulátory ve zkratce: najít otázku, na kterou mají data odpovědět, vymodelovat ji a změřit vstupy, navrhnout interakci kolem otázky, propojit každou značku se zdrojem, otestovat přístupnost a výkon a nasadit jako stránku, která se sama obnovuje. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [Interaktivní vizualizace](@/skills/interactive-visualisation.cs.md), [Geoprostorová analýza](@/skills/geospatial-analysis.cs.md), [Integrace dat](@/skills/data-integration.cs.md), [Znalostní graf](@/skills/knowledge-graph.cs.md) a [Podpora rozhodování](@/skills/decision-support.cs.md).
 
@@ -36,7 +34,7 @@ Je postavená na: [Apache ECharts](@/glossary/apache-echarts.cs.md), [D3.js](@/g
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Shell](@/glossary/shell.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
 
-Její dovednosti dokládá 24 veřejných repozitářů (24 vlastními slovy).
+Její dovednosti dokládá 24 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Standardní crate Rustu pro náhodná čísla: generátory, rozdělení a generátory s volitelným seedem, například ChaCha, takže stejný seed dá vždy stejnou posloupnost."
 aliases = []
 reference = { title = "The Rust Rand Book", url = "https://rust-random.github.io/book/" }
-pages = ["work/maze-rs.cs.md", "work/skull-rust.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "css", "data-visualisation", "env-logger"]
+pages = ["blog/the-maze-that-filtered-itself-slow.cs.md", "work/maze-rs.cs.md", "work/skull-rust.cs.md"]
+related = ["rust", "commit", "open-source", "repository", "blog", "clap", "css", "data-visualisation"]
 og_title = "rand: slovník"
 og_image = "og/cs-glossary-rand.png"
 keywords = ["rand", "Technologie", "Slovník", "Tomáš Korčák"]

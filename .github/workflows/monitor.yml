@@ -42,6 +42,11 @@ jobs:
       - name: The data is fresh (the six-hourly refresh lands)
         if: ${{ !cancelled() }}
         run: node scripts/check-fresh.mjs
+      # A relation whose line of source is gone is shown nowhere; here it is named until it is
+      # corrected or deleted in data/integrations.toml.
+      - name: Every declared integration is still proven (data/integrations.toml)
+        if: ${{ !cancelled() }}
+        run: node scripts/integrations.mjs --check --strict
       # The daily dossier agent keeps up (.ai/repo/workflows/daily-dossiers.md); judged here, never
       # in the refresh, so a late re-mining never stops the data from landing.
       - name: The dossiers are re-mined (stale_budget, stale_max_days)

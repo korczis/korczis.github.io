@@ -343,6 +343,40 @@
       ]
     },
     {
+      "id": "integrations",
+      "name": "A relation between projects is proven by a line of public source or shown nowhere; every line of scripts/integrations.mjs run",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "integrations-data",
+      "name": "data/integrations.json proves the relations data/integrations.toml declares",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "done-lib",
       "name": "The done check answers not yet or could not tell unless merged, served and verified, and its wiring (finish gate, policy, browser audit) is intact; every line of scripts/done.mjs run",
       "rule": "project.deployed-is-current",
@@ -466,6 +500,23 @@
       "name": "Work pages are current",
       "rule": "project.data-measured",
       "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "services-lib",
+      "name": "A service whose step, source, text or translation is missing is refused, and what it leads on to is derived; every line of scripts/lib/services.mjs run",
+      "rule": "project.services-derived",
+      "rule_file": ".ai/repo/rules/project/services-derived.v1.md",
       "ci": true,
       "where": [
         {

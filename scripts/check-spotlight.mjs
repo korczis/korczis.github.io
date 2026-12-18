@@ -139,7 +139,7 @@ test('the spotlight ages like every other snapshot: check-fresh names it when it
   const run = (hours) => spawnSync(process.execPath, [script], { encoding: 'utf8', env: { ...process.env, MAX_HOURS: hours } });
   const fresh = run('1e9');
   assert.equal(fresh.status, 0, fresh.stderr);
-  assert.match(fresh.stdout, /data\/spotlight\.json measured within 1000000000 h, PASS/);
+  assert.match(fresh.stdout, /data\/spotlight\.json, .*measured within 1000000000 h, PASS/);
   const stale = run('1e-9');
   assert.equal(stale.status, 1);
   assert.match(stale.stderr, /✗ data\/spotlight\.json: measured /);

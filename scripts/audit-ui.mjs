@@ -176,7 +176,7 @@ const AXE = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const smallTargets = (page) => page.evaluate((min) => {
   const small = {};
   const length = (el) => el.textContent.replace(/\s+/g, ' ').trim().length;
-  for (const el of document.querySelectorAll('a[href], button, select, input:not([type="hidden"])')) {
+  for (const el of document.querySelectorAll('a[href], button, summary, select, input:not([type="hidden"])')) {
     if (el.closest('svg') || !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
     const style = getComputedStyle(el);
     if (style.clipPath !== 'none') continue;

@@ -34,6 +34,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-front-matter.mjs` | Gate for the front-matter contract (static/schemas/front-matter.schema.json, served at /schemas/) |
 | `check-glossary.mjs` | Every page is also an article (rule project.pages-are-articles) |
 | `check-i18n.mjs` | Gate for rule project.i18n-everywhere |
+| `check-integrations.mjs` | Tests of the measured relations between projects (scripts/integrations.mjs) on recorded answers, no network |
 | `check-landing.mjs` | Gate for rule project.landing-contract over the built landing (public/index.html and every language's twin, or SITE_DIR) |
 | `check-link-graph.mjs` | node --test scripts/check-link-graph.mjs |
 | `check-live.mjs` | Every live project, reached as a reader reaches it, in a real browser (Playwright) |
@@ -47,6 +48,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-quality.mjs` | Tests of the quality ratchet (scripts/quality.mjs, rule project.quality-ratchet), offline, on the fixtures in scripts/fixtures/quality/ (a data/ tree and a built site) |
 | `check-refusals.mjs` | Every gate is proven against the build it must refuse (rule project.new-code-tested) |
 | `check-seo.mjs` | SEO gate over the built site (rule project.seo-derived) |
+| `check-services.mjs` | Tests of the services model (scripts/lib/services.mjs) on small fixtures |
 | `check-spotlight.mjs` | Tests of the landing's spotlight measurement (scripts/spotlight.mjs) on recorded answers, no network |
 | `check-viz-layer.mjs` | Gate for rules project.viz-component-layer and project.viz-ergonomics, static (no browser) |
 | `check-work-pages.mjs` | Every original repository has its own page, complete (rule project.every-repository-page) |
@@ -60,6 +62,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `fetch-recent.mjs` | Derives data/recent.json |
 | `gates.mjs` | The one list of the repository's gates |
 | `indexnow.mjs` | Tells the IndexNow engines which pages changed (rule project.bot-discoverability) |
+| `integrations.mjs` | Which projects really work together, measured |
 | `link-graph.mjs` | The link-graph gate of the built site (fleet rule fleet.entity-pages-are-linked-both-ways, here under rule project.everything-interlinked |
 | `lint-commits.sh` | Conventional Commits gate, shared by the commit-msg hook and CI |
 | `lundra-runner.sh` | Registers a dedicated self-hosted runner for this repository on lundra, the way algoglyph's ADR 0003 does |

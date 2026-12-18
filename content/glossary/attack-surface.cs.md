@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Vše z organizace, na co útočník dosáhne z internetu: domény, servery, služby, certifikáty a uniklé přihlašovací údaje."
 aliases = []
 reference = { title = "OWASP: attack surface analysis", url = "https://cheatsheetseries.owasp.org/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.html" }
-pages = ["services/_index.cs.md", "services/attack-surface.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "skills/_index.cs.md", "skills/infrastructure-osint.cs.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "service", "shell", "change-detection"]
+pages = ["blog/the-gate-that-demanded-the-leak.cs.md", "services/_index.cs.md", "services/attack-surface.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "skills/_index.cs.md", "skills/infrastructure-osint.cs.md"]
+related = ["service", "change-detection", "digital-forensics", "web-scraping", "audit-trail", "beneficial-ownership", "chain-of-custody", "elixir"]
 og_title = "Útočná plocha: slovník"
 og_image = "og/cs-glossary-attack-surface.png"
 keywords = ["Útočná plocha", "Attack surface", "Koncept", "Slovník", "Tomáš Korčák"]

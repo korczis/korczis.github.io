@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Judging a source before believing it: who made it, when, how and why, and whether independent sources agree."
 aliases = []
 reference = { title = "Wikipedia: source criticism", url = "https://en.wikipedia.org/wiki/Source_criticism" }
-pages = ["blog/when-the-docstring-is-wrong.md", "services/_index.md", "services/digital-forensics.md", "services/due-diligence.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/source-reliability.md"]
-related = ["alpine-js", "decision-support-system", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright"]
+pages = ["blog/a-receptionist-that-cites-and-waits.md", "blog/perfect-recall-on-five-punches.md", "blog/when-the-docstring-is-wrong.md", "services/_index.md", "services/digital-forensics.md", "services/due-diligence.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/source-reliability.md"]
+related = ["decision-support-system", "service", "reputation-risk", "risk-assessment", "ai-agent", "attack-surface", "audit-trail", "beneficial-ownership"]
 og_title = "Source criticism: glossary"
 og_image = "og/glossary-source-criticism.png"
 keywords = ["Source criticism", "Concept", "Glossary", "Tomas Korcak"]
