@@ -7,6 +7,7 @@ path = "cs/production"
 [extra]
 article_title = "Sloučeno, nasazeno, ověřeno, jinak to neexistuje"
 terms = ["github-pages", "playwright", "github-actions", "commit", "repository", "majordomus"]
+seo_title = "Produkce: nasazené verze ověřené v prohlížeči · Tomáš Korčák"
 og_title = "Servíruje produkce trunk a ověřil ji prohlížeč?"
 og_image = "og/cs-production.png"
 schema = "about"
