@@ -66,6 +66,8 @@ const CLS_LIMIT = 0.1;
 // Under the sm breakpoint (styles/app.css) the size most of a page's text is set in is at least this.
 const PHONE_WIDTH = 640;
 const PHONE_TEXT = 16;
+// And a control standing on its own is at least this wide and high (half a pixel of rounding allowed).
+const TAP = 44;
 const ROOT = new URL('..', import.meta.url).pathname;
 const CONFIG = parse(readFileSync(join(ROOT, 'zola.toml'), 'utf8'));
 const DEFAULT_LANG = CONFIG.default_language || 'en';
@@ -166,6 +168,37 @@ if (opts.pages) {
 }
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright-core');
 const AXE = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+
+// The controls a thumb would miss: { what it is: how many }. What the finger really hits is measured:
+// a checkbox or a radio by its label, a link stretched over its card (an absolute ::after) by the card.
+// Not judged: a link inside a sentence, whose line sets its height (WCAG 2.5.8 exempts it), the skip
+// link, which only the keyboard shows, and marks drawn inside an SVG visual.
+const smallTargets = (page) => page.evaluate((min) => {
+  const small = {};
+  const length = (el) => el.textContent.replace(/\s+/g, ' ').trim().length;
+  for (const el of document.querySelectorAll('a[href], button, select, input:not([type="hidden"])')) {
+    if (el.closest('svg') || !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
+    const style = getComputedStyle(el);
+    if (style.clipPath !== 'none') continue;
+    let target = el;
+    if (/^(checkbox|radio)$/.test(el.type)) target = el.labels[0] ?? el;
+    if (getComputedStyle(el, '::after').position === 'absolute' && style.position === 'static') target = el.offsetParent ?? el;
+    const r = target.getBoundingClientRect();
+    if (r.width <= 1 || r.height <= 1 || r.right <= 0 || r.left >= innerWidth) continue;
+    if (r.width >= min - 0.5 && r.height >= min - 0.5) continue;
+    if (style.display === 'inline') {
+      let block = el.parentElement;
+      while (getComputedStyle(block).display.startsWith('inline')) block = block.parentElement;
+      if (length(block) > length(el) + 3) continue;
+    }
+    const at = el.parentElement;
+    const key = `${el.tagName.toLowerCase()} "${(el.getAttribute('aria-label') || el.textContent).replace(/\s+/g, ' ').trim().slice(0, 30)}" ${Math.round(r.width)}x${Math.round(r.height)} in ${at.tagName.toLowerCase()}.${at.className}`.slice(0, 120);
+    const kind = `${el.tagName}.${el.className} ${at.tagName}.${at.className}`;
+    small[kind] ??= [key, 0];
+    small[kind][1] += 1;
+  }
+  return Object.values(small).sort((a, b) => b[1] - a[1]).map(([key, n]) => `${n}x ${key}`);
+}, TAP);
 
 async function measure(browser, name, rel, width, scheme, full) {
   const context = await browser.newContext({
@@ -375,8 +408,9 @@ async function measure(browser, name, rel, width, scheme, full) {
       await page.screenshot({ path: join(SHOTS, `${name}-${width}-${scheme}.png`), fullPage: true });
     }
   }
+  const small = width < PHONE_WIDTH ? await smallTargets(page) : [];
   await context.close();
-  return { name, path: rel, width, scheme, full, errors: errors.concat(vizFailures), kb: Math.round(bytes / 1024), axe, hrefs, text, ...before };
+  return { name, path: rel, width, scheme, full, errors: errors.concat(vizFailures), kb: Math.round(bytes / 1024), axe, hrefs, text, small, ...before };
 }
 
 const LINKS = new Map();
@@ -1693,6 +1727,7 @@ try {
         .concat(r.errors)
         .concat(r.overflow > 0 ? [`horizontal overflow ${r.overflow} px`] : [])
         .concat(r.text !== null && r.text < PHONE_TEXT ? [`most text is ${r.text} px, a phone reads at ${PHONE_TEXT} px`] : [])
+        .concat(r.small.length ? [`tap targets under ${TAP}x${TAP} px: ${r.small.join(' | ')}`] : [])
         .concat(r.cls > CLS_LIMIT ? [`CLS ${r.cls} > ${CLS_LIMIT}: ${r.shifts.join(' | ')}`] : []);
       const label = `/${rel} (${name}, ${width}/${scheme}${full ? '' : ', layout only'}) cls=${r.cls} ${r.kb} kB`;
       if (findings.length) {

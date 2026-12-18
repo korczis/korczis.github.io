@@ -29,6 +29,9 @@ attention to UI, UX and consistency.
   into view; every rendered internal link resolves to a built file.
 - Under the sm breakpoint (640 px) most of a page's text is at least 16 px. The type scale is raised
   for phones in one place, `styles/app.css` (`--text-sm`, `--text-xs`), never page by page.
+- At the same widths a control standing on its own (a link, a button, a form field) is a tap target of
+  at least 44x44 px; a text link takes the class `tap`, a chip, badge or icon button `tap-box`. A link
+  inside a sentence is exempt, as in WCAG 2.5.8.
 - CI (`.github/workflows/ci.yml`, job `validate`) runs it on every pull request and before every
   deployment, with screenshots as an artefact. Locally: `npm run verify` (one browser launch;
   mind the headless Chrome disk cost on the owner's Mac).

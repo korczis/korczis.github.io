@@ -45,16 +45,16 @@
         {%- for r in se.repos %}
         <tr class="border-b border-gray-200 align-top last:border-0 hover:bg-gray-50 dark:border-gray-700 dark:hover:bg-gray-700">
           <th scope="row" class="px-4 py-3 font-medium text-gray-900 dark:text-white">
-            {%- if r.slug %}<a class="{{ link }} inline-flex min-h-6 min-w-6 items-center" href="{{ get_url(path='@/work/' ~ r.slug ~ '.md', lang=lang) }}">{{ r.title }}</a>{% else %}<a class="{{ link }} inline-flex min-h-6 min-w-6 items-center" href="{{ r.url }}" rel="noopener">{{ r.title }}</a>{% endif %}
+            {%- if r.slug %}<a class="tap-box {{ link }} inline-flex min-h-6 min-w-6 items-center" href="{{ get_url(path='@/work/' ~ r.slug ~ '.md', lang=lang) }}">{{ r.title }}</a>{% else %}<a class="tap-box {{ link }} inline-flex min-h-6 min-w-6 items-center" href="{{ r.url }}" rel="noopener">{{ r.title }}</a>{% endif %}
             <div class="mt-1 flex flex-wrap gap-x-3 text-xs font-normal">
-              <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{% if "gitlab.com" in r.url %}GitLab{% else %}GitHub{% endif %}</a>
-              {%- if r.site %}<a class="{{ link }} inline-flex min-h-6 items-center" href="{{ r.site }}" rel="noopener">{{ trans(key="skill_site", lang=lang) }}</a>{% endif %}
-              <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/projects/' ~ r.category ~ '.md', lang=lang) }}">{{ cat.categories[r.category]["name" ~ sfx] }}</a>
+              <a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{% if "gitlab.com" in r.url %}GitLab{% else %}GitHub{% endif %}</a>
+              {%- if r.site %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.site }}" rel="noopener">{{ trans(key="skill_site", lang=lang) }}</a>{% endif %}
+              <a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/projects/' ~ r.category ~ '.md', lang=lang) }}">{{ cat.categories[r.category]["name" ~ sfx] }}</a>
             </div>
           </th>
           <td class="max-w-md px-4 py-3">{% if r.description %}{{ r.description }}{% else %}—{% endif %}</td>
           <td class="px-4 py-3">{% if r.how == "words" %}{{ <badge label={trans(key="service_how_words", lang=lang)} tone="primary" /> }}{% else %}{{ <badge label={trans(key="service_how_field", lang=lang)} /> }}{% endif %}</td>
-          {%- if se.skills is defined %}<td class="px-4 py-3">{% if r.skill is defined %}<a class="{{ link }}" href="{{ get_url(path='@/skills/' ~ r.skill ~ '.md', lang=lang) }}">{{ xr.capabilities[r.skill]["name" ~ sfx] }}</a>{% endif %}</td>{% endif %}
+          {%- if se.skills is defined %}<td class="px-4 py-3">{% if r.skill is defined %}<a class="tap {{ link }}" href="{{ get_url(path='@/skills/' ~ r.skill ~ '.md', lang=lang) }}">{{ xr.capabilities[r.skill]["name" ~ sfx] }}</a>{% endif %}</td>{% endif %}
         </tr>
         {%- endfor %}
       </tbody>
@@ -69,7 +69,7 @@
   <ul class="grid grid-cols-1 gap-4 lg:grid-cols-2">
     {%- for e in se.engagements %}
     <li class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
-      <h3 class="text-base font-semibold text-gray-900 dark:text-white"><a class="hover:text-primary-700 hover:underline dark:hover:text-primary-300" href="{{ get_url(path='@/_index.md', lang=lang) }}#experience-{{ e.id }}">{% if e.sector and xr.sectors[e.sector] is defined %}{{ xr.sectors[e.sector]["name" ~ sfx] }}{% else %}{{ trans(key="sector_undisclosed", lang=lang) }}{% endif %}</a></h3>
+      <h3 class="text-base font-semibold text-gray-900 dark:text-white"><a class="tap hover:text-primary-700 hover:underline dark:hover:text-primary-300" href="{{ get_url(path='@/_index.md', lang=lang) }}#experience-{{ e.id }}">{% if e.sector and xr.sectors[e.sector] is defined %}{{ xr.sectors[e.sector]["name" ~ sfx] }}{% else %}{{ trans(key="sector_undisclosed", lang=lang) }}{% endif %}</a></h3>
       <p class="mt-1 text-sm text-gray-600 dark:text-gray-400"><span class="font-semibold">{{ trans(key="skill_role", lang=lang) }}:</span> {% for k in e.roles %}{{ xr.roles[k]["name" ~ sfx] }}{% if not loop.last %}, {% endif %}{% endfor %}</p>
       {%- if e.skills is defined %}{% set eks = e.skills %}{% else %}{% set eks = e.with %}{% endif %}
       {%- if eks | length > 0 %}
