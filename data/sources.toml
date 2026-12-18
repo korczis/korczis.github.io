@@ -1,0 +1,375 @@
+# The public sources and techniques the services read (data/services.toml, [[services.steps]] sources),
+# each once: what it holds and where it leads. Which service reads it, and in which step, is derived
+# (scripts/lib/services.mjs), so an entry no step uses is refused. Rule project.services-derived.
+#
+#   name, name_cs   the proper noun, with a Czech form where one exists
+#   url             the official address, or
+#   term            the glossary page that defines a technique with no single address
+#   text            what it holds, in one sentence
+
+[[sources]]
+name = "ARES"
+url = "https://ares.gov.cz/"
+text = "Register of economic entities of the Czech Ministry of Finance: identity, seat and legal form in one query."
+text_cs = "Registr ekonomických subjektů Ministerstva financí: totožnost, sídlo a právní forma v jednom dotazu."
+
+[[sources]]
+name = "Commercial Register"
+name_cs = "Obchodní rejstřík"
+url = "https://or.justice.cz/"
+text = "Czech public register: statutory bodies, shareholders, capital and their history."
+text_cs = "Veřejný rejstřík: statutární orgány, společníci, kapitál a jejich historie."
+
+[[sources]]
+name = "Sbírka listin"
+url = "https://or.justice.cz/"
+text = "Collection of deeds of the Czech registers: filed accounts, founding documents and decisions."
+text_cs = "Uložené účetní závěrky, zakladatelské dokumenty a rozhodnutí firem."
+
+[[sources]]
+name = "ISIR"
+url = "https://isir.justice.cz/"
+text = "Czech insolvency register: proceedings, petitions and the documents filed in them."
+text_cs = "Insolvenční rejstřík: řízení, návrhy a listiny, které v nich byly podány."
+
+[[sources]]
+name = "ČÚZK cadastre"
+name_cs = "Katastr nemovitostí"
+url = "https://nahlizenidokn.cuzk.gov.cz/"
+text = "Czech land registry: the owner of a parcel or a building and the restrictions on it."
+text_cs = "Vlastník pozemku nebo stavby a omezení, která na nich váznou."
+
+[[sources]]
+name = "Beneficial ownership registers"
+name_cs = "Evidence skutečných majitelů"
+url = "https://esm.justice.cz/"
+text = "Who ultimately owns or controls a company, where the rules of the country allow access."
+text_cs = "Kdo firmu v konečném důsledku vlastní nebo ovládá, pokud pravidla dané země přístup dovolují."
+
+[[sources]]
+name = "OpenCorporates"
+url = "https://opencorporates.com/"
+text = "Company records of many countries in one shape, a start for a foreign counterparty."
+text_cs = "Firemní záznamy mnoha zemí v jednom tvaru, výchozí bod u zahraniční protistrany."
+
+[[sources]]
+name = "GLEIF"
+url = "https://search.gleif.org/"
+text = "Global register of legal entity identifiers, with the direct and ultimate parent."
+text_cs = "Světový registr identifikátorů právnických osob, s přímou i konečnou mateřskou firmou."
+
+[[sources]]
+name = "Companies House"
+url = "https://find-and-update.company-information.service.gov.uk/"
+text = "Register of the United Kingdom: officers, persons with significant control and filed accounts."
+text_cs = "Rejstřík Spojeného království: vedení, osoby s významným vlivem a uložené závěrky."
+
+[[sources]]
+name = "SEC EDGAR"
+url = "https://www.sec.gov/edgar/search/"
+text = "Filings of companies listed in the United States, searchable in full text."
+text_cs = "Výkazy firem obchodovaných ve Spojených státech, prohledávatelné plným textem."
+
+[[sources]]
+name = "Court case lookup"
+name_cs = "Vyhledání soudního řízení"
+url = "https://infosoud.gov.cz/InfoSoud"
+text = "State of a Czech court case by its file number, and the hearings ahead."
+text_cs = "Stav řízení u českého soudu podle spisové značky a nařízená jednání."
+
+[[sources]]
+name = "Court notice boards"
+name_cs = "Úřední desky soudů"
+url = "https://infodeska.gov.cz/eudpub/"
+text = "Documents courts publish because the party could not be reached or the law requires it."
+text_cs = "Písemnosti, které soudy vyvěšují, protože účastníka nezastihly nebo to vyžaduje zákon."
+
+[[sources]]
+name = "Monte Carlo simulation"
+name_cs = "Simulace Monte Carlo"
+term = "monte-carlo-simulation"
+text = "Thousands of random trials that turn uncertain inputs into a range of results."
+text_cs = "Tisíce náhodných pokusů, které z nejistých vstupů udělají rozpětí výsledků."
+
+[[sources]]
+name = "Corporate registers"
+name_cs = "Firemní rejstříky"
+term = "public-registry"
+text = "Official company records of the countries the subject appears in."
+text_cs = "Úřední záznamy o firmách v zemích, kde se subjekt objevuje."
+
+[[sources]]
+name = "Commercial and trade registers"
+name_cs = "Obchodní a živnostenský rejstřík"
+url = "https://rzp.gov.cz/"
+text = "Changes of bodies, owners, seats and trade licences."
+text_cs = "Změny orgánů, společníků, sídel a živnostenských oprávnění."
+
+[[sources]]
+name = "Whois"
+url = "https://lookup.icann.org/"
+text = "Who registered a domain, when and through whom, as far as it is still public."
+text_cs = "Kdo, kdy a přes koho doménu zaregistroval, pokud je to ještě veřejné."
+
+[[sources]]
+name = "Passive DNS"
+name_cs = "Pasivní DNS"
+url = "https://www.circl.lu/services/passive-dns/"
+text = "Where a domain pointed in the past and what else lived on the same address."
+text_cs = "Kam doména mířila v minulosti a co dalšího běželo na stejné adrese."
+
+[[sources]]
+name = "Certificate transparency"
+url = "https://certificate.transparency.dev/"
+text = "Public logs of issued certificates, which reveal hosts and the time they appeared."
+text_cs = "Veřejné záznamy vydaných certifikátů, které prozradí servery a čas jejich vzniku."
+
+[[sources]]
+name = "Wayback Machine"
+url = "https://web.archive.org/"
+text = "Archived versions of pages with the date of capture."
+text_cs = "Archivované verze stránek s datem uložení."
+
+[[sources]]
+name = "Common Crawl"
+url = "https://commoncrawl.org/"
+text = "An open crawl of the web, for finding mentions that search engines no longer show."
+text_cs = "Otevřený otisk webu pro hledání zmínek, které vyhledávače už neukazují."
+
+[[sources]]
+name = "GDELT"
+url = "https://www.gdeltproject.org/"
+text = "World news as data: events, places, tone and time."
+text_cs = "Světové zprávy jako data: události, místa, tón a čas."
+
+[[sources]]
+name = "EUR-Lex"
+url = "https://eur-lex.europa.eu/"
+text = "Law and case law of the European Union."
+text_cs = "Právo a judikatura Evropské unie."
+
+[[sources]]
+name = "TED"
+url = "https://ted.europa.eu/"
+text = "Public procurement notices of the European Union: who won what from whom."
+text_cs = "Veřejné zakázky Evropské unie: kdo, co a od koho získal."
+
+[[sources]]
+name = "EU Transparency Register"
+name_cs = "Rejstřík transparentnosti EU"
+url = "https://transparency-register.europa.eu/"
+text = "Organisations that seek to influence European policy, with their clients and budgets."
+text_cs = "Organizace, které se snaží ovlivnit evropskou politiku, s klienty a rozpočty."
+
+[[sources]]
+name = "EXIF and file metadata"
+name_cs = "EXIF a metadata souborů"
+url = "https://exiftool.org/"
+text = "Device, time, place and software recorded inside a file."
+text_cs = "Zařízení, čas, místo a program zapsané uvnitř souboru."
+
+[[sources]]
+name = "Reverse image search"
+name_cs = "Zpětné hledání obrázků"
+url = "https://tineye.com/"
+text = "Earlier copies of a picture and the pages that carried it."
+text_cs = "Starší kopie snímku a stránky, na kterých byl."
+
+[[sources]]
+name = "Cryptographic hashing"
+name_cs = "Kryptografické otisky"
+url = "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+text = "A checksum that changes with a single changed bit of the content."
+text_cs = "Kontrolní součet, který se změní s jediným změněným bitem obsahu."
+
+[[sources]]
+name = "National and international news"
+name_cs = "Domácí a světové zpravodajství"
+term = "osint"
+text = "Newsrooms and agencies in the languages of the subject."
+text_cs = "Redakce a agentury v jazycích, které se subjektu týkají."
+
+[[sources]]
+name = "News and social search"
+name_cs = "Hledání ve zprávách a sociálních sítích"
+term = "osint"
+text = "Public posts and articles found by name, topic and time."
+text_cs = "Veřejné příspěvky a články nalezené podle jména, tématu a času."
+
+[[sources]]
+name = "Language-model classification"
+name_cs = "Klasifikace jazykovým modelem"
+term = "llm"
+text = "Sorting mentions by tone and relevance, with a measured error rate."
+text_cs = "Třídění zmínek podle tónu a důležitosti, se změřenou chybovostí."
+
+[[sources]]
+name = "OpenSanctions"
+url = "https://www.opensanctions.org/"
+text = "Sanctions lists and politically exposed persons of the world in one open dataset."
+text_cs = "Sankční seznamy a politicky exponované osoby světa v jedné otevřené sadě."
+
+[[sources]]
+name = "OFAC SDN list"
+name_cs = "Seznam OFAC SDN"
+url = "https://sanctionssearch.ofac.treas.gov/"
+text = "Persons and companies blocked by the United States Treasury."
+text_cs = "Osoby a firmy blokované ministerstvem financí Spojených států."
+
+[[sources]]
+name = "UN consolidated list"
+name_cs = "Konsolidovaný seznam OSN"
+url = "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list"
+text = "Everyone under measures of the United Nations Security Council."
+text_cs = "Všichni, na koho se vztahují opatření Rady bezpečnosti OSN."
+
+[[sources]]
+name = "EU consolidated list"
+name_cs = "Konsolidovaný seznam EU"
+url = "https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions"
+text = "Persons, groups and entities under financial sanctions of the European Union."
+text_cs = "Osoby, skupiny a subjekty pod finančními sankcemi Evropské unie."
+
+[[sources]]
+name = "Sanctions lists"
+name_cs = "Sankční seznamy"
+term = "sanctions-screening"
+text = "New versions of the lists compared with the watched portfolio."
+text_cs = "Nové verze seznamů porovnané se sledovaným portfoliem."
+
+[[sources]]
+name = "VAT unreliable payers"
+name_cs = "Nespolehliví plátci DPH"
+url = "https://adisspr.mfcr.cz/"
+text = "Czech list of unreliable taxpayers, where the buyer can become liable for the tax."
+text_cs = "Seznam Finanční správy; u nespolehlivého plátce může za daň ručit odběratel."
+
+[[sources]]
+name = "Shodan"
+url = "https://www.shodan.io/"
+text = "Search engine of devices and services reachable from the internet."
+text_cs = "Vyhledávač zařízení a služeb dostupných z internetu."
+
+[[sources]]
+name = "Censys"
+url = "https://censys.com/"
+text = "Inventory of hosts and certificates seen on the internet."
+text_cs = "Soupis serverů a certifikátů viditelných na internetu."
+
+[[sources]]
+name = "NVD"
+url = "https://nvd.nist.gov/"
+text = "Database of published vulnerabilities with their severity."
+text_cs = "Databáze zveřejněných zranitelností s jejich závažností."
+
+[[sources]]
+name = "Nmap"
+url = "https://nmap.org/"
+text = "Port and service scan, run only with the owner's consent."
+text_cs = "Sken portů a služeb, jen se souhlasem vlastníka."
+
+[[sources]]
+name = "Amass"
+url = "https://github.com/owasp-amass/amass"
+text = "Mapping of domains and networks of an organisation."
+text_cs = "Mapování domén a sítí organizace."
+
+[[sources]]
+name = "Subfinder"
+url = "https://github.com/projectdiscovery/subfinder"
+text = "Subdomains gathered from passive sources."
+text_cs = "Poddomény sebrané z pasivních zdrojů."
+
+[[sources]]
+name = "theHarvester"
+url = "https://github.com/laramies/theHarvester"
+text = "Addresses and hosts of an organisation found in public sources."
+text_cs = "Adresy a servery organizace nalezené ve veřejných zdrojích."
+
+[[sources]]
+name = "Model Context Protocol"
+term = "mcp"
+text = "The interface through which an agent reaches tools and data."
+text_cs = "Rozhraní, přes které agent dosáhne na nástroje a data."
+
+[[sources]]
+name = "Claude"
+term = "claude-api"
+text = "Language model for reading, extraction and reasoning over documents."
+text_cs = "Jazykový model na čtení, vytěžování a úvahy nad dokumenty."
+
+[[sources]]
+name = "Local language models"
+name_cs = "Lokální jazykové modely"
+term = "ollama"
+text = "Models on your own hardware, for data that must not leave it."
+text_cs = "Modely na vlastním hardwaru, pro data, která ho nesmějí opustit."
+
+[[sources]]
+name = "Bayesian scoring"
+name_cs = "Bayesovské skórování"
+url = "https://plato.stanford.edu/entries/bayes-theorem/"
+text = "Updating the probability of a hypothesis with each piece of evidence."
+text_cs = "Úprava pravděpodobnosti hypotézy s každým novým důkazem."
+
+[[sources]]
+name = "Majordomus"
+term = "majordomus"
+text = "My supervisory layer for AI agents in a repository: rules, gates, tasks and evidence."
+text_cs = "Moje dohledová vrstva pro AI agenty v repozitáři: pravidla, brány, úkoly a doklady."
+
+[[sources]]
+name = "Git hooks"
+url = "https://git-scm.com/docs/githooks"
+text = "Checks that run before a commit and before a push."
+text_cs = "Kontroly, které běží před commitem a před pushem."
+
+[[sources]]
+name = "Continuous integration"
+name_cs = "Průběžná integrace"
+term = "github-actions"
+text = "The same checks on a clean machine for every change."
+text_cs = "Stejné kontroly na čistém stroji při každé změně."
+
+[[sources]]
+name = "Architecture decision records"
+name_cs = "Záznamy architektonických rozhodnutí"
+url = "https://adr.github.io/"
+text = "Short records of a decision, its reason and its consequences."
+text_cs = "Krátké záznamy rozhodnutí, jeho důvodu a následků."
+
+[[sources]]
+name = "Apache ECharts"
+term = "apache-echarts"
+text = "Charts with zoom, filters and drill-down."
+text_cs = "Grafy s přiblížením, filtry a rozklikáváním."
+
+[[sources]]
+name = "D3"
+term = "d3"
+text = "Custom layouts and force models."
+text_cs = "Vlastní rozvržení a silové modely."
+
+[[sources]]
+name = "p5.js"
+term = "p5-js"
+text = "Drawn and animated models in the browser."
+text_cs = "Kreslené a animované modely v prohlížeči."
+
+[[sources]]
+name = "Web Audio"
+term = "web-audio"
+text = "Data and models that can be heard."
+text_cs = "Data a modely, které je možné slyšet."
+
+[[sources]]
+name = "PostGIS"
+term = "postgis"
+text = "Places, areas and distances in a database."
+text_cs = "Místa, oblasti a vzdálenosti v databázi."
+
+[[sources]]
+name = "GitHub Pages"
+term = "github-pages"
+text = "Hosting of a static page straight from the repository."
+text_cs = "Hosting statické stránky přímo z repozitáře."

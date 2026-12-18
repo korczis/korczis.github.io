@@ -14,7 +14,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { cliArgs } from './lib/cli.mjs';
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { parse } from 'smol-toml';
@@ -281,7 +281,7 @@ test('--write records the judgement for the Production page and exits 0 even whe
   try {
     const { fetch } = github(answers);
     const lines = [];
-    const code = await main(['--write', file], { fetch, env: {}, now: () => NOW, out: (l) => lines.push(l), projects, owner: 'o' });
+    const code = await main(['--write', file], { fetch, env: { GH_TOKEN: 't' }, now: () => NOW, out: (l) => lines.push(l), projects, owner: 'o' });
     assert.equal(code, 0, 'the plain run fails (B cannot be read); --write still exits 0');
     assert.equal(lines.at(-1), `wrote ${file}`);
     const doc = JSON.parse(readFileSync(file, 'utf8'));
@@ -311,6 +311,44 @@ test('--write records the judgement for the Production page and exits 0 even whe
   }
 });
 
+test('an abbreviation the forge calls ambiguous is found among the latest commits of the trunk', async () => {
+  const full = '178d68a3' + 'e'.repeat(32);
+  const answers = repo('big', { pages: { build_type: 'legacy', source: { branch: 'gh-pages' } }, head: full, extra: {
+    '/repos/o/big/commits/gh-pages': { commit: { message: 'deploy: site from 178d68a (registry 8c46b61eca36)' } },
+    '/repos/o/big/commits?sha=main&per_page=100': [{ sha: 'f'.repeat(40) }, { sha: full }],
+    '/repos/o/big/commits/178d68a': 422,
+  } });
+  const { code, lines } = await run(answers, [{ name: 'Big', repo: 'big', url: 'https://x/big/', verify_gap: 'none yet' }]);
+  assert.match(lines[0], /^ok   current +Big .*production 178d68a3/);
+  assert.equal(code, 0);
+});
+
+// On 2026-12-18 an anonymous run hit GitHub's limit and wrote "0 of 19 verified" over a good reading.
+test('--write keeps the last reading when GitHub refuses the reader or no token is set', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'deployed-'));
+  const file = join(dir, 'production.json');
+  const projects = [{ name: 'B', repo: 'b', url: 'https://x/b/', verify_gap: 'none yet' }];
+  try {
+    writeFileSync(file, 'the last reading');
+    for (const [env, status, said] of [
+      [{}, 200, /needs GITHUB_TOKEN or GH_TOKEN/],
+      [{ GH_TOKEN: 't' }, 401, /refused to answer for 1 project/],
+      [{ GH_TOKEN: 't' }, 403, /refused to answer for 1 project/],
+      [{ GITHUB_TOKEN: 't' }, 429, /refused to answer for 1 project/],
+    ]) {
+      const lines = [];
+      const { fetch, calls } = github({ '/repos/o/b': status });
+      const code = await main(['--write', file], { fetch, env, now: () => NOW, out: (l) => lines.push(l), projects, owner: 'o' });
+      assert.equal(code, 1);
+      assert.match(lines.at(-1), said);
+      assert.equal(readFileSync(file, 'utf8'), 'the last reading');
+      if (!Object.keys(env).length) assert.equal(calls.length, 0, 'without a token nothing is asked');
+    }
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test('record keeps registry order and names no run when the check never ran', () => {
   const rows = [{ p: { name: 'G', repo: 'g', url: 'u', verify_gap: 'why' }, state: 'none', detail: 'd',
     verified: { state: 'gap', detail: 'no production browser check: why' } }];
@@ -330,6 +368,7 @@ test('a deploy branch that names its source abbreviated is judged by the full sh
   const answers = {
     ...repo('reel', { pages: { build_type: 'legacy', source: { branch: 'gh-pages' } }, head: full, extra: {
       '/repos/o/reel/commits/gh-pages': { commit: { message: 'deploy: site from 83aa4e8' } },
+      '/repos/o/reel/commits?sha=main&per_page=100': [],
       '/repos/o/reel/commits/83aa4e8': { sha: full },
       [runs]: { workflow_runs: [{ id: 7, created_at: '2026-12-15T12:00:00Z' }] },
       '/repos/o/reel/actions/runs/7/jobs?per_page=100': { jobs: [{ name: 'Verify production', status: 'completed', conclusion: 'success' }] },

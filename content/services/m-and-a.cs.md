@@ -14,7 +14,7 @@ icon = "briefcase"
 og_title = "Prověrka a analýza M&A transakcí"
 og_image = "og/cs-service-m-and-a.png"
 schema = "service"
-terms = ["service", "elixir", "phoenix", "postgresql", "monte-carlo-simulation", "mergers-and-acquisitions", "due-diligence", "financial-statement-analysis", "beneficial-ownership", "market-intelligence", "contestability", "risk-assessment", "virtual-data-room", "decision-support-system", "html", "javascript", "flowbite-pro", "playwright", "python", "alpine-js", "github-actions", "dockerfile", "fastapi", "tailwind-css"]
+terms = ["service", "mergers-and-acquisitions", "due-diligence", "financial-statement-analysis", "beneficial-ownership", "market-intelligence", "contestability", "risk-assessment", "virtual-data-room", "decision-support-system", "elixir", "phoenix", "postgresql", "monte-carlo-simulation"]
 keywords = ["Prověrka a analýza M&A transakcí", "Prověrka M&A", "Due diligence", "Analýza účetních závěrek", "Analýza vlastnictví a vazeb", "Tržní zpravodajství", "Napadnutelná rozhodnutí", "Hodnocení rizik", "Datová místnost", "Podpora rozhodování", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Transakční týmy prověřují mnoho cílů, ale plnou due diligence si mohou dovolit jen u několika, a klasické poradenství končí statickým reportem.
-
-Šetřit ve vlnách, každé zjištění svázat se zdrojem, ohodnotit soupeřící hypotézy transakce (férové podmínky, skryté závazky, regulatorní riziko, nadsazené synergie) a stanovit hranici pro odchod od jednání.
+Prověrka a analýza M&A transakcí ve zkratce: převzít cíl, tezi transakce a publikum, provést průzkum rejstříků a otevřených zdrojů, vytěžit několik let financí z uložených výkazů, zmapovat skutečné majitele a konkurenty, ověřit veřejná tvrzení cíle proti nezávislým důkazům a oponovat tezi, sepsat rozhodovací memo a podmínky před podpisem. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [Prověrka M&A](@/skills/m-and-a-screening.cs.md), [Due diligence](@/skills/due-diligence.cs.md), [Analýza účetních závěrek](@/skills/financial-analysis.cs.md), [Analýza vlastnictví a vazeb](@/skills/ownership-analysis.cs.md), [Tržní zpravodajství](@/skills/market-intelligence.cs.md), [Napadnutelná rozhodnutí](@/skills/contestable-decisions.cs.md), [Hodnocení rizik](@/skills/risk-scoring.cs.md), [Datová místnost](@/skills/data-room.cs.md) a [Podpora rozhodování](@/skills/decision-support.cs.md).
 
@@ -36,7 +34,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Phoenix](@/glossary/phoeni
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
 
-Její dovednosti dokládá 6 veřejných repozitářů (6 vlastními slovy).
+Její dovednosti dokládá 6 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

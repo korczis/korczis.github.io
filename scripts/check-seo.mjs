@@ -23,6 +23,8 @@
 //     shows (rule project.bot-discoverability): hasOccupation opens with one Occupation per visible
 //     role, its skills the role's glossary chips; seeks.description is the visible lead
 //     ([data-hire-lead]); workLocation's time zone is the visible #terms-timezone row.
+//   - every service page (rule project.services-derived) declares the questions it shows, both ways,
+//     and an offer for each deliverable on the page.
 //
 // usage: npm run build && node scripts/check-seo.mjs
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
@@ -38,6 +40,8 @@ const BASE = identity().base;
 const LIMITS = limits();
 const { width: OG_W, height: OG_H } = LIMITS.og;
 const findings = [];
+const SERVICES = readToml('data/services.toml').services.length;
+let servicePages = 0;
 const fail = (where, what) => findings.push(`${where}: ${what}`);
 const ME = identity();
 const CV = readToml('data/cv.toml');
@@ -109,16 +113,14 @@ function checkPerson(rel, lang, person) {
   }
 }
 
-function checkHire(rel, lang, text, graph) {
-  const h1 = plain((text.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/) || [])[1] ?? '');
-  if (!h1.includes(ME.author)) fail(rel, `the h1 "${h1}" does not name ${ME.author}`);
-  // FAQPage parity, both ways.
+// FAQPage parity, both ways: the questions a page shows (data-faq-item) are the ones it declares.
+function checkFaq(rel, text, graph, why) {
   const faq = graph.find((n) => n['@type'] === 'FAQPage');
   const shown = [...text.matchAll(/<details\b[^>]*data-faq-item[^>]*>([\s\S]*?)<\/details>/g)].map((m) => ({
     q: plain((m[1].match(/<summary\b[^>]*>([\s\S]*?)<\/summary>/) || [])[1] ?? ''),
     a: plain(m[1].replace(/<summary\b[\s\S]*?<\/summary>/, '')),
   }));
-  if (!faq) fail(rel, 'no FAQPage while cv.toml [hire] available');
+  if (!faq) fail(rel, `no FAQPage, but ${why}`);
   else {
     // Whitespace compares as plain() makes it: a non-breaking space (static/js/typography.js) is a space.
     const ws = (t) => (t ?? '').replace(/\s+/g, ' ').trim();
@@ -130,6 +132,12 @@ function checkHire(rel, lang, text, graph) {
     }
     for (const s of shown) if (!asked.some((x) => x.q === s.q)) fail(rel, `visible question "${s.q}" is not in the FAQPage`);
   }
+}
+
+function checkHire(rel, lang, text, graph) {
+  const h1 = plain((text.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/) || [])[1] ?? '');
+  if (!h1.includes(ME.author)) fail(rel, `the h1 "${h1}" does not name ${ME.author}`);
+  checkFaq(rel, text, graph, 'cv.toml [hire] available');
   // Every hire role links its evidence: a built work page of this language.
   const roles = CV.hire[`roles_${lang}`] ?? CV.hire.roles;
   const blocks = [...text.matchAll(/<p\b[^>]*data-hire-evidence="(\d+)"[^>]*>([\s\S]*?)<\/p>/g)];
@@ -189,6 +197,8 @@ const sitemap = readFileSync(join(SITE, 'sitemap.xml'), 'utf8');
 const ico = readFileSync(join(SITE, 'favicon.ico')).subarray(0, 4);
 const icoOk = ico.equals(Buffer.from([0, 0, 1, 0]));
 findings.push(...(icoOk ? [] : ['favicon.ico: not an ICO file (it must start 00 00 01 00)']));
+// The title a page shows is the one the machines' index states (site.json, searchTitle()).
+const stated = new Map(JSON.parse(readFileSync(join(SITE, 'site.json'), 'utf8')).pages.map((p) => [p.url, p.title]));
 const titles = new Map();
 const descriptions = new Map();
 const ogDescriptions = new Map();
@@ -217,6 +227,8 @@ for (const file of html(SITE)) {
   if (title.length > LIMITS.title.max) fail(rel, `title is ${title.length} > ${LIMITS.title.max} characters`);
   if (titles.has(title)) fail(rel, `title duplicates ${titles.get(title)}`);
   titles.set(title, rel);
+  const said = stated.get(`${BASE}/${rel.replace(/index\.html$/, '')}`);
+  if (said && said !== decode(title)) fail(rel, `title "${title}" is not site.json's "${said}"`);
   const description = meta(text, 'description') || '';
   // A description or social description another page has too tells a search engine nothing about
   // this page (a template's README paragraph, a sentence with no fact of its own).
@@ -269,6 +281,16 @@ for (const file of html(SITE)) {
       hirePages += 1;
       checkHire(rel, lang, text, graph);
     }
+    // A service page (rule project.services-derived): its questions, and an offer per deliverable shown.
+    const service = /(?:^|\/)services\/([^/]+)\/index\.html$/.exec(rel);
+    if (service && Array.isArray(graph)) {
+      servicePages += 1;
+      checkFaq(rel, text, graph, 'a service answers questions');
+      const offers = graph.flatMap((n) => n.mainEntity?.hasOfferCatalog?.itemListElement ?? []).map((o) => o.itemOffered?.name);
+      const page = plain(text.replace(/<script\b[\s\S]*?<\/script>/g, ''));
+      if (!offers.length) fail(rel, 'the service declares no offer');
+      for (const o of offers) if (!page.includes(plain(o ?? ''))) fail(rel, `the offer "${o}" is not on the page`);
+    }
   }
 }
 
@@ -277,6 +299,7 @@ for (const file of html(SITE)) {
 // this build that names this page back (Google ignores one-way pairs).
 const LANGS = languages();
 let pairs = 0;
+if (servicePages !== SERVICES * LANGS.length) fail('services', `${servicePages} service pages checked, ${SERVICES} services in ${LANGS.length} languages are declared`);
 for (const [canonical, { rel, lang, links }] of alternates) {
   const langs = Object.keys(links).filter((l) => l !== 'x-default');
   for (const l of LANGS) if (!links[l]) fail(rel, `no hreflang ${l}`);
@@ -299,5 +322,5 @@ if (findings.length) {
 }
 console.log(`seo: ${pages} pages, ${titles.size} indexable with unique titles and descriptions, tags, images and JSON-LD valid, ` +
   `hreflang ${LANGS.join('/')} on every one, ${pairs / 2} pairs mutual; knowsAbout ${KNOWS.size} terms, sameAs ` +
-  `profiles only, ${(CV.roles ?? []).length} dated roles${HIRING ? `, /hire/ FAQ, evidence and times on ${hirePages} pages` : ''}, ` +
+  `profiles only, ${(CV.roles ?? []).length} dated roles${HIRING ? `, /hire/ FAQ, evidence and times on ${hirePages} pages` : ''}, questions and offers on ${servicePages} service pages, ` +
   `${abstracts} abstracts disclosed as inferred, no description carries one, PASS`);

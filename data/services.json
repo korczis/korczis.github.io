@@ -2,6 +2,8 @@
   "schema": "korczis-hub-services/v1",
   "generated_from": [
     "data/services.toml",
+    "data/sources.toml",
+    "content/blog",
     "data/experience-rules.toml",
     "data/experience.json",
     "data/index.json",
@@ -54,22 +56,8 @@
       ],
       "repos": [
         {
-          "name": "vomaste.cz",
-          "title": "vomaste.cz",
-          "how": "words",
-          "score": 3.3,
-          "slug": "vomaste-cz",
-          "url": "https://github.com/korczis/vomaste.cz",
-          "description": null,
-          "category": "tools",
-          "site": null,
-          "pushed": "2026-12-14",
-          "skill": "due-diligence"
-        },
-        {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 3,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -82,7 +70,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2.6,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -95,7 +82,6 @@
         {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
-          "how": "words",
           "score": 2.6,
           "slug": "openttd-prismatic-bridge",
           "url": "https://gitlab.com/korczis/openttd-prismatic-bridge",
@@ -108,20 +94,18 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "entity-resolution"
         },
         {
           "name": "gooddata-graphql",
           "title": "gooddata-graphql",
-          "how": "words",
           "score": 2,
           "slug": "gooddata-graphql",
           "url": "https://github.com/korczis/gooddata-graphql",
@@ -130,6 +114,18 @@
           "site": null,
           "pushed": "2016-12-19",
           "skill": "decision-support"
+        },
+        {
+          "name": "vomaste.cz",
+          "title": "vomaste.cz",
+          "score": 3.3,
+          "slug": "vomaste-cz",
+          "url": "https://github.com/korczis/vomaste.cz",
+          "description": null,
+          "category": "tools",
+          "site": "https://korczis.github.io/vomaste.cz/",
+          "pushed": "2026-12-14",
+          "skill": "due-diligence"
         }
       ],
       "engagements": [
@@ -244,6 +240,136 @@
           "name": "Majordomus",
           "n": 3
         }
+      ],
+      "related": [
+        {
+          "id": "m-and-a",
+          "shared": [
+            "due-diligence",
+            "ownership-analysis",
+            "financial-analysis",
+            "risk-scoring",
+            "decision-support"
+          ]
+        },
+        {
+          "id": "digital-investigation",
+          "shared": [
+            "registry-intelligence",
+            "entity-resolution",
+            "ownership-analysis"
+          ]
+        },
+        {
+          "id": "compliance-screening",
+          "shared": [
+            "entity-resolution",
+            "ownership-analysis",
+            "risk-scoring"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "slug": "real-estate",
+          "hit": 4,
+          "of": 8
+        },
+        {
+          "slug": "financial-group",
+          "hit": 3,
+          "of": 8
+        }
+      ],
+      "posts": [
+        {
+          "slug": "when-the-docstring-is-wrong",
+          "about": [
+            "risk-assessment",
+            "source-criticism",
+            "decision-support-system"
+          ]
+        },
+        {
+          "slug": "the-locomotive-without-power",
+          "about": [
+            "decision-support-system"
+          ]
+        },
+        {
+          "slug": "unknown-is-not-silence",
+          "about": [
+            "risk-assessment"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ARES",
+          "steps": [
+            1
+          ]
+        },
+        {
+          "name": "GLEIF",
+          "steps": [
+            1
+          ]
+        },
+        {
+          "name": "Commercial Register",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "OpenCorporates",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Companies House",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "SEC EDGAR",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Beneficial ownership registers",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "ČÚZK cadastre",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "ISIR",
+          "steps": [
+            4
+          ]
+        },
+        {
+          "name": "Court case lookup",
+          "steps": [
+            4
+          ]
+        },
+        {
+          "name": "Sbírka listin",
+          "steps": [
+            5
+          ]
+        }
       ]
     },
     "m-and-a": {
@@ -286,22 +412,8 @@
       ],
       "repos": [
         {
-          "name": "vomaste.cz",
-          "title": "vomaste.cz",
-          "how": "words",
-          "score": 3.3,
-          "slug": "vomaste-cz",
-          "url": "https://github.com/korczis/vomaste.cz",
-          "description": null,
-          "category": "tools",
-          "site": null,
-          "pushed": "2026-12-14",
-          "skill": "due-diligence"
-        },
-        {
           "name": "cs-benchmark",
           "title": "cs-benchmark",
-          "how": "words",
           "score": 3.2,
           "slug": "cs-benchmark",
           "url": "https://github.com/korczis/cs-benchmark",
@@ -314,7 +426,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 3,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -327,7 +438,6 @@
         {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
-          "how": "words",
           "score": 2.6,
           "slug": "openttd-prismatic-bridge",
           "url": "https://gitlab.com/korczis/openttd-prismatic-bridge",
@@ -340,7 +450,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2.3,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -353,7 +462,6 @@
         {
           "name": "gooddata-graphql",
           "title": "gooddata-graphql",
-          "how": "words",
           "score": 2,
           "slug": "gooddata-graphql",
           "url": "https://github.com/korczis/gooddata-graphql",
@@ -362,6 +470,18 @@
           "site": null,
           "pushed": "2016-12-19",
           "skill": "decision-support"
+        },
+        {
+          "name": "vomaste.cz",
+          "title": "vomaste.cz",
+          "score": 3.3,
+          "slug": "vomaste-cz",
+          "url": "https://github.com/korczis/vomaste.cz",
+          "description": null,
+          "category": "tools",
+          "site": "https://korczis.github.io/vomaste.cz/",
+          "pushed": "2026-12-14",
+          "skill": "due-diligence"
         }
       ],
       "engagements": [
@@ -478,6 +598,111 @@
           "name": "Pydantic",
           "n": 4
         }
+      ],
+      "related": [
+        {
+          "id": "due-diligence",
+          "shared": [
+            "due-diligence",
+            "financial-analysis",
+            "ownership-analysis",
+            "risk-scoring",
+            "decision-support"
+          ]
+        },
+        {
+          "id": "compliance-screening",
+          "shared": [
+            "ownership-analysis",
+            "contestable-decisions",
+            "risk-scoring"
+          ]
+        },
+        {
+          "id": "decision-support-ai",
+          "shared": [
+            "contestable-decisions",
+            "decision-support"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "slug": "real-estate",
+          "hit": 6,
+          "of": 9
+        }
+      ],
+      "posts": [
+        {
+          "slug": "when-silence-means-consent",
+          "about": [
+            "contestability"
+          ]
+        },
+        {
+          "slug": "when-the-docstring-is-wrong",
+          "about": [
+            "risk-assessment",
+            "decision-support-system"
+          ]
+        },
+        {
+          "slug": "the-locomotive-without-power",
+          "about": [
+            "decision-support-system"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ARES",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Commercial Register",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "ISIR",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Sbírka listin",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Monte Carlo simulation",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "GLEIF",
+          "steps": [
+            4
+          ]
+        },
+        {
+          "name": "Companies House",
+          "steps": [
+            4
+          ]
+        },
+        {
+          "name": "SEC EDGAR",
+          "steps": [
+            5
+          ]
+        }
       ]
     },
     "digital-investigation": {
@@ -534,7 +759,6 @@
         {
           "name": "gooddata_connectors_metadata",
           "title": "gooddata_connectors_metadata",
-          "how": "words",
           "score": 3.9,
           "slug": "gooddata-connectors-metadata",
           "url": "https://github.com/korczis/gooddata_connectors_metadata",
@@ -545,22 +769,8 @@
           "skill": "media-forensics"
         },
         {
-          "name": "microcrawler-crawler-all",
-          "title": "microcrawler-crawler-all",
-          "how": "words",
-          "score": 3.8,
-          "slug": "microcrawler-crawler-all",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-all",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
           "score": 3.6,
           "slug": "osint-case-ratcliffe-moscow-2026",
           "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
@@ -571,22 +781,8 @@
           "skill": "osint-investigation"
         },
         {
-          "name": "microcrawler-crawler-sreality-cz",
-          "title": "microcrawler-crawler-sreality-cz",
-          "how": "words",
-          "score": 3.6,
-          "slug": "microcrawler-crawler-sreality-cz",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-sreality-cz",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
           "name": "microcrawler-js",
           "title": "microcrawler-js",
-          "how": "words",
           "score": 3.6,
           "slug": "microcrawler-js",
           "url": "https://gitlab.com/korczis/microcrawler-js",
@@ -597,22 +793,8 @@
           "skill": "web-automation"
         },
         {
-          "name": "microcrawler-crawler-xkcd-com",
-          "title": "microcrawler-crawler-xkcd-com",
-          "how": "words",
-          "score": 3.3,
-          "slug": "microcrawler-crawler-xkcd-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-xkcd-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 3,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -623,48 +805,8 @@
           "skill": "osint-investigation"
         },
         {
-          "name": "microcrawler-crawler-google-com",
-          "title": "microcrawler-crawler-google-com",
-          "how": "words",
-          "score": 3,
-          "slug": "microcrawler-crawler-google-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-google-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
-          "name": "microcrawler-crawler-news-ycombinator-com",
-          "title": "microcrawler-crawler-news-ycombinator-com",
-          "how": "words",
-          "score": 3,
-          "slug": "microcrawler-crawler-news-ycombinator-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-news-ycombinator-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
-          "name": "microcrawler-crawler-yelp-com",
-          "title": "microcrawler-crawler-yelp-com",
-          "how": "words",
-          "score": 3,
-          "slug": "microcrawler-crawler-yelp-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-yelp-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
           "name": "gooddata-fs",
           "title": "gooddata-fs",
-          "how": "words",
           "score": 3,
           "slug": "gooddata-fs",
           "url": "https://github.com/korczis/gooddata-fs",
@@ -677,7 +819,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2.6,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -688,22 +829,8 @@
           "skill": "osint-investigation"
         },
         {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "how": "words",
-          "score": 2.6,
-          "slug": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "description": null,
-          "category": "web",
-          "site": "https://korczis.github.io/u-tygra/",
-          "pushed": "2026-12-14",
-          "skill": "web-automation"
-        },
-        {
           "name": "llm",
           "title": "llm",
-          "how": "words",
           "score": 2.6,
           "slug": "llm",
           "url": "https://gitlab.com/korczis/llm",
@@ -716,7 +843,6 @@
         {
           "name": "apollo-crawler-extension",
           "title": "apollo-crawler-extension",
-          "how": "words",
           "score": 2.6,
           "slug": "apollo-crawler-extension",
           "url": "https://gitlab.com/korczis/apollo-crawler-extension",
@@ -727,35 +853,8 @@
           "skill": "web-automation"
         },
         {
-          "name": "microcrawler-crawler-craiglist-com",
-          "title": "microcrawler-crawler-craiglist-com",
-          "how": "words",
-          "score": 2.6,
-          "slug": "microcrawler-crawler-craiglist-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-craiglist-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
-          "name": "microcrawler-crawler-firmy-cz",
-          "title": "microcrawler-crawler-firmy-cz",
-          "how": "words",
-          "score": 2.6,
-          "slug": "microcrawler-crawler-firmy-cz",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-firmy-cz",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 2.3,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -768,20 +867,30 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "entity-resolution"
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-18",
+          "skill": "knowledge-graph"
         },
         {
           "name": "streamflow",
           "title": "streamflow",
-          "how": "words",
           "score": 2,
           "slug": "streamflow",
           "url": "https://github.com/korczis/streamflow",
@@ -794,7 +903,6 @@
         {
           "name": "microscratch",
           "title": "microscratch",
-          "how": "words",
           "score": 2,
           "slug": "microscratch",
           "url": "https://github.com/korczis/microscratch",
@@ -805,22 +913,8 @@
           "skill": "change-monitoring"
         },
         {
-          "name": "skull-c",
-          "title": "skull-c",
-          "how": "words",
-          "score": 2,
-          "slug": "skull-c",
-          "url": "https://github.com/korczis/skull-c",
-          "description": null,
-          "category": "learning",
-          "site": null,
-          "pushed": "2014-08-05",
-          "skill": "infrastructure-osint"
-        },
-        {
           "name": "microcrawler-couchapp",
           "title": "microcrawler-couchapp",
-          "how": "words",
           "score": 2,
           "slug": "microcrawler-couchapp",
           "url": "https://github.com/korczis/microcrawler-couchapp",
@@ -833,7 +927,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 0,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -846,7 +939,6 @@
         {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
-          "how": "words",
           "score": 0,
           "slug": "openttd-prismatic-bridge",
           "url": "https://gitlab.com/korczis/openttd-prismatic-bridge",
@@ -855,6 +947,126 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "osint-investigation"
+        },
+        {
+          "name": "microcrawler-crawler-all",
+          "title": "microcrawler-crawler-all",
+          "score": 3.8,
+          "slug": "microcrawler-crawler-all",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-all",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-sreality-cz",
+          "title": "microcrawler-crawler-sreality-cz",
+          "score": 3.6,
+          "slug": "microcrawler-crawler-sreality-cz",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-sreality-cz",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-xkcd-com",
+          "title": "microcrawler-crawler-xkcd-com",
+          "score": 3.3,
+          "slug": "microcrawler-crawler-xkcd-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-xkcd-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-google-com",
+          "title": "microcrawler-crawler-google-com",
+          "score": 3,
+          "slug": "microcrawler-crawler-google-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-google-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-news-ycombinator-com",
+          "title": "microcrawler-crawler-news-ycombinator-com",
+          "score": 3,
+          "slug": "microcrawler-crawler-news-ycombinator-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-news-ycombinator-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-yelp-com",
+          "title": "microcrawler-crawler-yelp-com",
+          "score": 3,
+          "slug": "microcrawler-crawler-yelp-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-yelp-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "score": 2.6,
+          "slug": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "description": null,
+          "category": "web",
+          "site": "https://korczis.github.io/u-tygra/",
+          "pushed": "2026-12-14",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-craiglist-com",
+          "title": "microcrawler-crawler-craiglist-com",
+          "score": 2.6,
+          "slug": "microcrawler-crawler-craiglist-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-craiglist-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-firmy-cz",
+          "title": "microcrawler-crawler-firmy-cz",
+          "score": 2.6,
+          "slug": "microcrawler-crawler-firmy-cz",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-firmy-cz",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "skull-c",
+          "title": "skull-c",
+          "score": 2,
+          "slug": "skull-c",
+          "url": "https://github.com/korczis/skull-c",
+          "description": null,
+          "category": "learning",
+          "site": null,
+          "pushed": "2014-08-05",
+          "skill": "infrastructure-osint"
         }
       ],
       "engagements": [
@@ -890,12 +1102,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 26
+          "n": 27
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 15
+          "n": 16
         },
         {
           "id": "nodejs",
@@ -920,6 +1132,11 @@
         {
           "id": "python",
           "name": "Python",
+          "n": 10
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 9
         },
         {
@@ -938,18 +1155,13 @@
           "n": 7
         },
         {
-          "id": "shell",
-          "name": "Shell",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 7
         },
         {
           "id": "css",
           "name": "CSS",
-          "n": 6
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
           "n": 6
         },
         {
@@ -966,6 +1178,103 @@
           "id": "mcp",
           "name": "MCP",
           "n": 4
+        }
+      ],
+      "related": [
+        {
+          "id": "due-diligence",
+          "shared": [
+            "registry-intelligence",
+            "entity-resolution",
+            "ownership-analysis"
+          ]
+        },
+        {
+          "id": "continuous-monitoring",
+          "shared": [
+            "registry-intelligence",
+            "entity-resolution",
+            "change-monitoring"
+          ]
+        },
+        {
+          "id": "attack-surface",
+          "shared": [
+            "infrastructure-osint",
+            "web-automation",
+            "change-monitoring"
+          ]
+        }
+      ],
+      "cases": [],
+      "posts": [
+        {
+          "slug": "the-gate-that-demanded-the-leak",
+          "about": [
+            "attack-surface"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Whois",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Corporate registers",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Passive DNS",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Certificate transparency",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Common Crawl",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "TED",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Wayback Machine",
+          "steps": [
+            5
+          ]
+        },
+        {
+          "name": "GDELT",
+          "steps": [
+            5
+          ]
+        },
+        {
+          "name": "EUR-Lex",
+          "steps": [
+            6
+          ]
+        },
+        {
+          "name": "EU Transparency Register",
+          "steps": [
+            6
+          ]
         }
       ]
     },
@@ -1002,7 +1311,6 @@
         {
           "name": "gooddata_connectors_metadata",
           "title": "gooddata_connectors_metadata",
-          "how": "words",
           "score": 3.9,
           "slug": "gooddata-connectors-metadata",
           "url": "https://github.com/korczis/gooddata_connectors_metadata",
@@ -1015,7 +1323,6 @@
         {
           "name": "gooddata-fs",
           "title": "gooddata-fs",
-          "how": "words",
           "score": 3,
           "slug": "gooddata-fs",
           "url": "https://github.com/korczis/gooddata-fs",
@@ -1028,7 +1335,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 2.8,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -1041,7 +1347,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 2.8,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -1054,20 +1359,18 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "how": "words",
           "score": 2.6,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "audit-trail"
         },
         {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
-          "how": "words",
           "score": 2.6,
           "slug": "catharsis-as-a-service",
           "url": "https://github.com/korczis/catharsis-as-a-service",
@@ -1080,7 +1383,6 @@
         {
           "name": "llm",
           "title": "llm",
-          "how": "words",
           "score": 2.6,
           "slug": "llm",
           "url": "https://gitlab.com/korczis/llm",
@@ -1093,20 +1395,18 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "audit-trail"
         },
         {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 2,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -1119,7 +1419,6 @@
         {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
           "score": 2,
           "slug": "osint-case-ratcliffe-moscow-2026",
           "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
@@ -1130,22 +1429,8 @@
           "skill": "narrative-analysis"
         },
         {
-          "name": "vomaste.cz",
-          "title": "vomaste.cz",
-          "how": "words",
-          "score": 2,
-          "slug": "vomaste-cz",
-          "url": "https://github.com/korczis/vomaste.cz",
-          "description": null,
-          "category": "tools",
-          "site": null,
-          "pushed": "2026-12-14",
-          "skill": "audit-trail"
-        },
-        {
           "name": "bcnode-old",
           "title": "bcnode-old",
-          "how": "words",
           "score": 2,
           "slug": "bcnode-old",
           "url": "https://github.com/korczis/bcnode-old",
@@ -1156,9 +1441,20 @@
           "skill": "chain-of-custody"
         },
         {
+          "name": "vomaste.cz",
+          "title": "vomaste.cz",
+          "score": 2,
+          "slug": "vomaste-cz",
+          "url": "https://github.com/korczis/vomaste.cz",
+          "description": null,
+          "category": "tools",
+          "site": "https://korczis.github.io/vomaste.cz/",
+          "pushed": "2026-12-14",
+          "skill": "audit-trail"
+        },
+        {
           "name": "skull-c",
           "title": "skull-c",
-          "how": "words",
           "score": 2,
           "slug": "skull-c",
           "url": "https://github.com/korczis/skull-c",
@@ -1217,6 +1513,11 @@
           "n": 7
         },
         {
+          "id": "python",
+          "name": "Python",
+          "n": 7
+        },
+        {
           "id": "shell",
           "name": "Shell",
           "n": 7
@@ -1242,19 +1543,9 @@
           "n": 6
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 6
-        },
-        {
           "id": "rust",
           "name": "Rust",
           "n": 6
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 5
         },
         {
           "id": "majordomus",
@@ -1267,6 +1558,11 @@
           "n": 4
         },
         {
+          "id": "css",
+          "name": "CSS",
+          "n": 4
+        },
+        {
           "id": "zola",
           "name": "Zola",
           "n": 4
@@ -1275,6 +1571,88 @@
           "id": "apache-echarts",
           "name": "Apache ECharts",
           "n": 3
+        }
+      ],
+      "related": [
+        {
+          "id": "digital-investigation",
+          "shared": [
+            "media-forensics",
+            "infrastructure-osint"
+          ]
+        },
+        {
+          "id": "reputation-intelligence",
+          "shared": [
+            "narrative-analysis",
+            "source-reliability"
+          ]
+        },
+        {
+          "id": "due-diligence",
+          "shared": [
+            "source-reliability"
+          ]
+        }
+      ],
+      "cases": [],
+      "posts": [
+        {
+          "slug": "the-gate-that-demanded-the-leak",
+          "about": [
+            "attack-surface"
+          ]
+        },
+        {
+          "slug": "unknown-is-not-silence",
+          "about": [
+            "audit-trail"
+          ]
+        },
+        {
+          "slug": "agents-that-leave-records",
+          "about": [
+            "audit-trail"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "EXIF and file metadata",
+          "steps": [
+            1
+          ]
+        },
+        {
+          "name": "Cryptographic hashing",
+          "steps": [
+            2,
+            5
+          ]
+        },
+        {
+          "name": "Reverse image search",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Passive DNS",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Certificate transparency",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Wayback Machine",
+          "steps": [
+            4
+          ]
         }
       ]
     },
@@ -1322,7 +1700,6 @@
         {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
           "score": 3.6,
           "slug": "osint-case-ratcliffe-moscow-2026",
           "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
@@ -1335,7 +1712,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 3,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -1348,7 +1724,6 @@
         {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 3,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -1361,7 +1736,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2.6,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -1374,7 +1748,6 @@
         {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
-          "how": "words",
           "score": 2.6,
           "slug": "openttd-prismatic-bridge",
           "url": "https://gitlab.com/korczis/openttd-prismatic-bridge",
@@ -1387,7 +1760,6 @@
         {
           "name": "streamflow",
           "title": "streamflow",
-          "how": "words",
           "score": 2,
           "slug": "streamflow",
           "url": "https://github.com/korczis/streamflow",
@@ -1400,7 +1772,6 @@
         {
           "name": "gooddata-graphql",
           "title": "gooddata-graphql",
-          "how": "words",
           "score": 2,
           "slug": "gooddata-graphql",
           "url": "https://github.com/korczis/gooddata-graphql",
@@ -1413,7 +1784,6 @@
         {
           "name": "microscratch",
           "title": "microscratch",
-          "how": "words",
           "score": 2,
           "slug": "microscratch",
           "url": "https://github.com/korczis/microscratch",
@@ -1426,7 +1796,6 @@
         {
           "name": "microcrawler-couchapp",
           "title": "microcrawler-couchapp",
-          "how": "words",
           "score": 2,
           "slug": "microcrawler-couchapp",
           "url": "https://github.com/korczis/microcrawler-couchapp",
@@ -1439,7 +1808,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 0,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -1559,6 +1927,89 @@
           "name": "OpenAPI",
           "n": 3
         }
+      ],
+      "related": [
+        {
+          "id": "due-diligence",
+          "shared": [
+            "source-reliability",
+            "decision-support"
+          ]
+        },
+        {
+          "id": "digital-investigation",
+          "shared": [
+            "change-monitoring",
+            "osint-investigation"
+          ]
+        },
+        {
+          "id": "digital-forensics",
+          "shared": [
+            "narrative-analysis",
+            "source-reliability"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "slug": "financial-group",
+          "hit": 2,
+          "of": 5
+        }
+      ],
+      "posts": [
+        {
+          "slug": "when-the-docstring-is-wrong",
+          "about": [
+            "source-criticism",
+            "decision-support-system"
+          ]
+        },
+        {
+          "slug": "the-locomotive-without-power",
+          "about": [
+            "decision-support-system"
+          ]
+        },
+        {
+          "slug": "a-receptionist-that-cites-and-waits",
+          "about": [
+            "source-criticism"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "National and international news",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "News and social search",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Wayback Machine",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Language-model classification",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "GDELT",
+          "steps": [
+            4
+          ]
+        }
       ]
     },
     "compliance-screening": {
@@ -1594,7 +2045,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 2.8,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -1607,7 +2057,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 2.8,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -1620,20 +2069,18 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "entity-resolution"
         },
         {
           "name": "u-tygra",
           "title": "U Tygra",
-          "how": "words",
           "score": 2,
           "slug": "u-tygra",
           "url": "https://github.com/korczis/u-tygra",
@@ -1752,6 +2199,97 @@
           "name": "CSS",
           "n": 2
         }
+      ],
+      "related": [
+        {
+          "id": "due-diligence",
+          "shared": [
+            "ownership-analysis",
+            "entity-resolution",
+            "risk-scoring"
+          ]
+        },
+        {
+          "id": "m-and-a",
+          "shared": [
+            "ownership-analysis",
+            "risk-scoring",
+            "contestable-decisions"
+          ]
+        },
+        {
+          "id": "digital-investigation",
+          "shared": [
+            "ownership-analysis",
+            "entity-resolution"
+          ]
+        }
+      ],
+      "cases": [],
+      "posts": [
+        {
+          "slug": "when-silence-means-consent",
+          "about": [
+            "contestability"
+          ]
+        },
+        {
+          "slug": "unknown-is-not-silence",
+          "about": [
+            "risk-assessment"
+          ]
+        },
+        {
+          "slug": "withheld-until-it-is-safe",
+          "about": [
+            "risk-assessment"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "GLEIF",
+          "steps": [
+            1
+          ]
+        },
+        {
+          "name": "OpenSanctions",
+          "steps": [
+            2,
+            4
+          ]
+        },
+        {
+          "name": "OFAC SDN list",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "UN consolidated list",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "EU consolidated list",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Companies House",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Beneficial ownership registers",
+          "steps": [
+            3
+          ]
+        }
       ]
     },
     "continuous-monitoring": {
@@ -1793,7 +2331,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2.6,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -1806,33 +2343,30 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "entity-resolution"
         },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
-          "how": "words",
           "score": 2,
           "slug": "prismatic-majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "orchestration"
         },
         {
           "name": "streamflow",
           "title": "streamflow",
-          "how": "words",
           "score": 2,
           "slug": "streamflow",
           "url": "https://github.com/korczis/streamflow",
@@ -1845,7 +2379,6 @@
         {
           "name": "microscratch",
           "title": "microscratch",
-          "how": "words",
           "score": 2,
           "slug": "microscratch",
           "url": "https://github.com/korczis/microscratch",
@@ -1858,7 +2391,6 @@
         {
           "name": "microcrawler-couchapp",
           "title": "microcrawler-couchapp",
-          "how": "words",
           "score": 2,
           "slug": "microcrawler-couchapp",
           "url": "https://github.com/korczis/microcrawler-couchapp",
@@ -1979,6 +2511,97 @@
           "name": "Bootstrap",
           "n": 2
         }
+      ],
+      "related": [
+        {
+          "id": "due-diligence",
+          "shared": [
+            "registry-intelligence",
+            "entity-resolution",
+            "risk-scoring"
+          ]
+        },
+        {
+          "id": "digital-investigation",
+          "shared": [
+            "change-monitoring",
+            "registry-intelligence",
+            "entity-resolution"
+          ]
+        },
+        {
+          "id": "compliance-screening",
+          "shared": [
+            "entity-resolution",
+            "risk-scoring"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "slug": "real-estate",
+          "hit": 4,
+          "of": 6
+        }
+      ],
+      "posts": [
+        {
+          "slug": "when-silence-means-consent",
+          "about": [
+            "orchestration"
+          ]
+        },
+        {
+          "slug": "agents-that-leave-records",
+          "about": [
+            "orchestration"
+          ]
+        },
+        {
+          "slug": "unknown-is-not-silence",
+          "about": [
+            "risk-assessment"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "ISIR",
+          "steps": [
+            3,
+            6
+          ]
+        },
+        {
+          "name": "Court notice boards",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Court case lookup",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Commercial and trade registers",
+          "steps": [
+            4
+          ]
+        },
+        {
+          "name": "Sanctions lists",
+          "steps": [
+            5
+          ]
+        },
+        {
+          "name": "VAT unreliable payers",
+          "steps": [
+            5
+          ]
+        }
       ]
     },
     "attack-surface": {
@@ -2011,35 +2634,8 @@
       ],
       "repos": [
         {
-          "name": "microcrawler-crawler-all",
-          "title": "microcrawler-crawler-all",
-          "how": "words",
-          "score": 3.8,
-          "slug": "microcrawler-crawler-all",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-all",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
-          "name": "microcrawler-crawler-sreality-cz",
-          "title": "microcrawler-crawler-sreality-cz",
-          "how": "words",
-          "score": 3.6,
-          "slug": "microcrawler-crawler-sreality-cz",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-sreality-cz",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
           "name": "microcrawler-js",
           "title": "microcrawler-js",
-          "how": "words",
           "score": 3.6,
           "slug": "microcrawler-js",
           "url": "https://gitlab.com/korczis/microcrawler-js",
@@ -2050,61 +2646,8 @@
           "skill": "web-automation"
         },
         {
-          "name": "microcrawler-crawler-xkcd-com",
-          "title": "microcrawler-crawler-xkcd-com",
-          "how": "words",
-          "score": 3.3,
-          "slug": "microcrawler-crawler-xkcd-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-xkcd-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
-          "name": "microcrawler-crawler-google-com",
-          "title": "microcrawler-crawler-google-com",
-          "how": "words",
-          "score": 3,
-          "slug": "microcrawler-crawler-google-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-google-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
-          "name": "microcrawler-crawler-news-ycombinator-com",
-          "title": "microcrawler-crawler-news-ycombinator-com",
-          "how": "words",
-          "score": 3,
-          "slug": "microcrawler-crawler-news-ycombinator-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-news-ycombinator-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
-          "name": "microcrawler-crawler-yelp-com",
-          "title": "microcrawler-crawler-yelp-com",
-          "how": "words",
-          "score": 3,
-          "slug": "microcrawler-crawler-yelp-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-yelp-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 2.8,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -2117,7 +2660,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 2.8,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -2128,22 +2670,8 @@
           "skill": "compliance-mapping"
         },
         {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "how": "words",
-          "score": 2.6,
-          "slug": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "description": null,
-          "category": "web",
-          "site": "https://korczis.github.io/u-tygra/",
-          "pushed": "2026-12-14",
-          "skill": "web-automation"
-        },
-        {
           "name": "apollo-crawler-extension",
           "title": "apollo-crawler-extension",
-          "how": "words",
           "score": 2.6,
           "slug": "apollo-crawler-extension",
           "url": "https://gitlab.com/korczis/apollo-crawler-extension",
@@ -2154,35 +2682,8 @@
           "skill": "web-automation"
         },
         {
-          "name": "microcrawler-crawler-craiglist-com",
-          "title": "microcrawler-crawler-craiglist-com",
-          "how": "words",
-          "score": 2.6,
-          "slug": "microcrawler-crawler-craiglist-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-craiglist-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
-          "name": "microcrawler-crawler-firmy-cz",
-          "title": "microcrawler-crawler-firmy-cz",
-          "how": "words",
-          "score": 2.6,
-          "slug": "microcrawler-crawler-firmy-cz",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-firmy-cz",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "web-automation"
-        },
-        {
           "name": "streamflow",
           "title": "streamflow",
-          "how": "words",
           "score": 2,
           "slug": "streamflow",
           "url": "https://github.com/korczis/streamflow",
@@ -2195,7 +2696,6 @@
         {
           "name": "microscratch",
           "title": "microscratch",
-          "how": "words",
           "score": 2,
           "slug": "microscratch",
           "url": "https://github.com/korczis/microscratch",
@@ -2206,22 +2706,8 @@
           "skill": "change-monitoring"
         },
         {
-          "name": "skull-c",
-          "title": "skull-c",
-          "how": "words",
-          "score": 2,
-          "slug": "skull-c",
-          "url": "https://github.com/korczis/skull-c",
-          "description": null,
-          "category": "learning",
-          "site": null,
-          "pushed": "2014-08-05",
-          "skill": "infrastructure-osint"
-        },
-        {
           "name": "microcrawler-couchapp",
           "title": "microcrawler-couchapp",
-          "how": "words",
           "score": 2,
           "slug": "microcrawler-couchapp",
           "url": "https://github.com/korczis/microcrawler-couchapp",
@@ -2230,6 +2716,126 @@
           "site": null,
           "pushed": "2014-06-22",
           "skill": "change-monitoring"
+        },
+        {
+          "name": "microcrawler-crawler-all",
+          "title": "microcrawler-crawler-all",
+          "score": 3.8,
+          "slug": "microcrawler-crawler-all",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-all",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-sreality-cz",
+          "title": "microcrawler-crawler-sreality-cz",
+          "score": 3.6,
+          "slug": "microcrawler-crawler-sreality-cz",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-sreality-cz",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-xkcd-com",
+          "title": "microcrawler-crawler-xkcd-com",
+          "score": 3.3,
+          "slug": "microcrawler-crawler-xkcd-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-xkcd-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-google-com",
+          "title": "microcrawler-crawler-google-com",
+          "score": 3,
+          "slug": "microcrawler-crawler-google-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-google-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-news-ycombinator-com",
+          "title": "microcrawler-crawler-news-ycombinator-com",
+          "score": 3,
+          "slug": "microcrawler-crawler-news-ycombinator-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-news-ycombinator-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-yelp-com",
+          "title": "microcrawler-crawler-yelp-com",
+          "score": 3,
+          "slug": "microcrawler-crawler-yelp-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-yelp-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "score": 2.6,
+          "slug": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "description": null,
+          "category": "web",
+          "site": "https://korczis.github.io/u-tygra/",
+          "pushed": "2026-12-14",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-craiglist-com",
+          "title": "microcrawler-crawler-craiglist-com",
+          "score": 2.6,
+          "slug": "microcrawler-crawler-craiglist-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-craiglist-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "microcrawler-crawler-firmy-cz",
+          "title": "microcrawler-crawler-firmy-cz",
+          "score": 2.6,
+          "slug": "microcrawler-crawler-firmy-cz",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-firmy-cz",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "web-automation"
+        },
+        {
+          "name": "skull-c",
+          "title": "skull-c",
+          "score": 2,
+          "slug": "skull-c",
+          "url": "https://github.com/korczis/skull-c",
+          "description": null,
+          "category": "learning",
+          "site": null,
+          "pushed": "2014-08-05",
+          "skill": "infrastructure-osint"
         }
       ],
       "engagements": [
@@ -2328,6 +2934,103 @@
           "name": "Bower",
           "n": 2
         }
+      ],
+      "related": [
+        {
+          "id": "digital-investigation",
+          "shared": [
+            "infrastructure-osint",
+            "change-monitoring",
+            "web-automation"
+          ]
+        },
+        {
+          "id": "compliance-screening",
+          "shared": [
+            "compliance-mapping",
+            "risk-scoring"
+          ]
+        },
+        {
+          "id": "continuous-monitoring",
+          "shared": [
+            "change-monitoring",
+            "risk-scoring"
+          ]
+        }
+      ],
+      "cases": [],
+      "posts": [
+        {
+          "slug": "the-gate-that-demanded-the-leak",
+          "about": [
+            "attack-surface"
+          ]
+        },
+        {
+          "slug": "unknown-is-not-silence",
+          "about": [
+            "risk-assessment"
+          ]
+        },
+        {
+          "slug": "withheld-until-it-is-safe",
+          "about": [
+            "risk-assessment"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Certificate transparency",
+          "steps": [
+            1,
+            6
+          ]
+        },
+        {
+          "name": "Amass",
+          "steps": [
+            1
+          ]
+        },
+        {
+          "name": "Subfinder",
+          "steps": [
+            1
+          ]
+        },
+        {
+          "name": "Shodan",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Censys",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Nmap",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "NVD",
+          "steps": [
+            2,
+            4
+          ]
+        },
+        {
+          "name": "theHarvester",
+          "steps": [
+            3
+          ]
+        }
       ]
     },
     "decision-support-ai": {
@@ -2376,20 +3079,18 @@
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
-          "how": "words",
           "score": 3.5,
           "slug": "prismatic-majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "llm-agents"
         },
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 3,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -2402,7 +3103,6 @@
         {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
           "score": 3,
           "slug": "osint-case-ratcliffe-moscow-2026",
           "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
@@ -2415,7 +3115,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 2.8,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -2428,7 +3127,6 @@
         {
           "name": "llm",
           "title": "llm",
-          "how": "words",
           "score": 2.8,
           "slug": "llm",
           "url": "https://gitlab.com/korczis/llm",
@@ -2441,20 +3139,18 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "how": "words",
           "score": 2.6,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "audit-trail"
         },
         {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
-          "how": "words",
           "score": 2.6,
           "slug": "catharsis-as-a-service",
           "url": "https://github.com/korczis/catharsis-as-a-service",
@@ -2467,7 +3163,6 @@
         {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
-          "how": "words",
           "score": 2.6,
           "slug": "openttd-prismatic-bridge",
           "url": "https://gitlab.com/korczis/openttd-prismatic-bridge",
@@ -2480,7 +3175,6 @@
         {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
-          "how": "words",
           "score": 2.3,
           "slug": "prismatic-boxer",
           "url": "https://github.com/korczis/prismatic-boxer",
@@ -2493,7 +3187,6 @@
         {
           "name": "waveglass",
           "title": "waveglass",
-          "how": "words",
           "score": 2.3,
           "slug": "waveglass",
           "url": "https://github.com/korczis/waveglass",
@@ -2506,7 +3199,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2.3,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -2517,48 +3209,20 @@
           "skill": "decision-support"
         },
         {
-          "name": "astronomists",
-          "title": "astronomists",
-          "how": "words",
-          "score": 2.3,
-          "slug": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "description": null,
-          "category": "tools",
-          "site": null,
-          "pushed": "2026-12-15",
-          "skill": "llm-agents"
-        },
-        {
-          "name": "server-archlinux",
-          "title": "server-archlinux",
-          "how": "words",
-          "score": 2.3,
-          "slug": "server-archlinux",
-          "url": "https://github.com/korczis/server-archlinux",
-          "description": null,
-          "category": "systems",
-          "site": null,
-          "pushed": "2019-04-04",
-          "skill": "ai-transformation"
-        },
-        {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "audit-trail"
         },
         {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 2,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -2569,22 +3233,8 @@
           "skill": "audit-trail"
         },
         {
-          "name": "vomaste.cz",
-          "title": "vomaste.cz",
-          "how": "words",
-          "score": 2,
-          "slug": "vomaste-cz",
-          "url": "https://github.com/korczis/vomaste.cz",
-          "description": null,
-          "category": "tools",
-          "site": null,
-          "pushed": "2026-12-14",
-          "skill": "audit-trail"
-        },
-        {
           "name": "gooddata-graphql",
           "title": "gooddata-graphql",
-          "how": "words",
           "score": 2,
           "slug": "gooddata-graphql",
           "url": "https://github.com/korczis/gooddata-graphql",
@@ -2593,6 +3243,42 @@
           "site": null,
           "pushed": "2016-12-19",
           "skill": "decision-support"
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "score": 2.3,
+          "slug": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "description": null,
+          "category": "tools",
+          "site": "https://korczis.github.io/astronomists/",
+          "pushed": "2026-12-15",
+          "skill": "llm-agents"
+        },
+        {
+          "name": "server-archlinux",
+          "title": "server-archlinux",
+          "score": 2.3,
+          "slug": "server-archlinux",
+          "url": "https://github.com/korczis/server-archlinux",
+          "description": null,
+          "category": "systems",
+          "site": null,
+          "pushed": "2019-04-04",
+          "skill": "ai-transformation"
+        },
+        {
+          "name": "vomaste.cz",
+          "title": "vomaste.cz",
+          "score": 2,
+          "slug": "vomaste-cz",
+          "url": "https://github.com/korczis/vomaste.cz",
+          "description": null,
+          "category": "tools",
+          "site": "https://korczis.github.io/vomaste.cz/",
+          "pushed": "2026-12-14",
+          "skill": "audit-trail"
         }
       ],
       "engagements": [
@@ -2676,7 +3362,7 @@
         {
           "id": "python",
           "name": "Python",
-          "n": 15
+          "n": 16
         },
         {
           "id": "axe-core",
@@ -2699,14 +3385,102 @@
           "n": 7
         },
         {
-          "id": "css",
-          "name": "CSS",
-          "n": 6
-        },
-        {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 6
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 5
+        }
+      ],
+      "related": [
+        {
+          "id": "ai-engineering-governance",
+          "shared": [
+            "llm-agents",
+            "contestable-decisions",
+            "ai-transformation",
+            "orchestration",
+            "audit-trail"
+          ]
+        },
+        {
+          "id": "m-and-a",
+          "shared": [
+            "decision-support",
+            "contestable-decisions"
+          ]
+        },
+        {
+          "id": "due-diligence",
+          "shared": [
+            "decision-support"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "slug": "real-estate",
+          "hit": 6,
+          "of": 7
+        }
+      ],
+      "posts": [
+        {
+          "slug": "when-silence-means-consent",
+          "about": [
+            "ai-agent",
+            "orchestration",
+            "contestability"
+          ]
+        },
+        {
+          "slug": "agents-that-leave-records",
+          "about": [
+            "ai-agent",
+            "orchestration",
+            "audit-trail"
+          ]
+        },
+        {
+          "slug": "unknown-is-not-silence",
+          "about": [
+            "audit-trail"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Model Context Protocol",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Claude",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Local language models",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Bayesian scoring",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Monte Carlo simulation",
+          "steps": [
+            4
+          ]
         }
       ]
     },
@@ -2755,7 +3529,6 @@
         {
           "name": "majordomus-reel",
           "title": "Majordomus reel",
-          "how": "words",
           "score": 5.3,
           "slug": "majordomus-reel",
           "url": "https://github.com/korczis/majordomus-reel",
@@ -2768,7 +3541,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 5.2,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -2781,7 +3553,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 4.8,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -2794,46 +3565,18 @@
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "how": "words",
-          "score": 4.3,
+          "score": 4,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-17",
-          "skill": "policy-as-code"
-        },
-        {
-          "name": "u-tygra",
-          "title": "U Tygra",
-          "how": "words",
-          "score": 4.2,
-          "slug": "u-tygra",
-          "url": "https://github.com/korczis/u-tygra",
-          "description": null,
-          "category": "web",
-          "site": "https://korczis.github.io/u-tygra/",
-          "pushed": "2026-12-14",
-          "skill": "policy-as-code"
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "how": "words",
-          "score": 4,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://majordomus.dev",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "policy-as-code"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
-          "how": "words",
           "score": 3.6,
           "slug": "kompendium-epistemicke-anihilace",
           "url": "https://github.com/korczis/kompendium-epistemicke-anihilace",
@@ -2844,9 +3587,20 @@
           "skill": "policy-as-code"
         },
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 3.5,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-18",
+          "skill": "llm-agents"
+        },
+        {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 3,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -2859,7 +3613,6 @@
         {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
           "score": 3,
           "slug": "osint-case-ratcliffe-moscow-2026",
           "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
@@ -2872,7 +3625,6 @@
         {
           "name": "prismatic-flipperzero",
           "title": "Prismatic Pocket",
-          "how": "words",
           "score": 2.8,
           "slug": "prismatic-flipperzero",
           "url": "https://github.com/korczis/prismatic-flipperzero",
@@ -2885,7 +3637,6 @@
         {
           "name": "llm",
           "title": "llm",
-          "how": "words",
           "score": 2.8,
           "slug": "llm",
           "url": "https://gitlab.com/korczis/llm",
@@ -2898,20 +3649,18 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "how": "words",
           "score": 2.6,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "audit-trail"
         },
         {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
-          "how": "words",
           "score": 2.6,
           "slug": "catharsis-as-a-service",
           "url": "https://github.com/korczis/catharsis-as-a-service",
@@ -2924,7 +3673,6 @@
         {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
-          "how": "words",
           "score": 2.3,
           "slug": "prismatic-boxer",
           "url": "https://github.com/korczis/prismatic-boxer",
@@ -2937,7 +3685,6 @@
         {
           "name": "waveglass",
           "title": "waveglass",
-          "how": "words",
           "score": 2.3,
           "slug": "waveglass",
           "url": "https://github.com/korczis/waveglass",
@@ -2948,48 +3695,20 @@
           "skill": "llm-agents"
         },
         {
-          "name": "astronomists",
-          "title": "astronomists",
-          "how": "words",
-          "score": 2.3,
-          "slug": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "description": null,
-          "category": "tools",
-          "site": null,
-          "pushed": "2026-12-15",
-          "skill": "llm-agents"
-        },
-        {
-          "name": "server-archlinux",
-          "title": "server-archlinux",
-          "how": "words",
-          "score": 2.3,
-          "slug": "server-archlinux",
-          "url": "https://github.com/korczis/server-archlinux",
-          "description": null,
-          "category": "systems",
-          "site": null,
-          "pushed": "2019-04-04",
-          "skill": "ai-transformation"
-        },
-        {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "audit-trail"
         },
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -3002,7 +3721,6 @@
         {
           "name": "znojemska-trzni-ochrana",
           "title": "znojemska-trzni-ochrana",
-          "how": "words",
           "score": 2,
           "slug": "znojemska-trzni-ochrana",
           "url": "https://github.com/korczis/znojemska-trzni-ochrana",
@@ -3013,15 +3731,50 @@
           "skill": "policy-as-code"
         },
         {
+          "name": "u-tygra",
+          "title": "U Tygra",
+          "score": 4.2,
+          "slug": "u-tygra",
+          "url": "https://github.com/korczis/u-tygra",
+          "description": null,
+          "category": "web",
+          "site": "https://korczis.github.io/u-tygra/",
+          "pushed": "2026-12-14",
+          "skill": "policy-as-code"
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "score": 2.3,
+          "slug": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "description": null,
+          "category": "tools",
+          "site": "https://korczis.github.io/astronomists/",
+          "pushed": "2026-12-15",
+          "skill": "llm-agents"
+        },
+        {
+          "name": "server-archlinux",
+          "title": "server-archlinux",
+          "score": 2.3,
+          "slug": "server-archlinux",
+          "url": "https://github.com/korczis/server-archlinux",
+          "description": null,
+          "category": "systems",
+          "site": null,
+          "pushed": "2019-04-04",
+          "skill": "ai-transformation"
+        },
+        {
           "name": "vomaste.cz",
           "title": "vomaste.cz",
-          "how": "words",
           "score": 2,
           "slug": "vomaste-cz",
           "url": "https://github.com/korczis/vomaste.cz",
           "description": null,
           "category": "tools",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "pushed": "2026-12-14",
           "skill": "audit-trail"
         }
@@ -3104,7 +3857,7 @@
         {
           "id": "python",
           "name": "Python",
-          "n": 16
+          "n": 17
         },
         {
           "id": "axe-core",
@@ -3124,7 +3877,7 @@
         {
           "id": "css",
           "name": "CSS",
-          "n": 9
+          "n": 8
         },
         {
           "id": "typescript",
@@ -3136,6 +3889,94 @@
           "name": "Dockerfile",
           "n": 3
         }
+      ],
+      "related": [
+        {
+          "id": "decision-support-ai",
+          "shared": [
+            "llm-agents",
+            "audit-trail",
+            "orchestration",
+            "ai-transformation",
+            "contestable-decisions"
+          ]
+        },
+        {
+          "id": "m-and-a",
+          "shared": [
+            "contestable-decisions"
+          ]
+        },
+        {
+          "id": "digital-forensics",
+          "shared": [
+            "audit-trail"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "slug": "real-estate",
+          "hit": 4,
+          "of": 6
+        }
+      ],
+      "posts": [
+        {
+          "slug": "when-silence-means-consent",
+          "about": [
+            "ai-agent",
+            "orchestration",
+            "contestability"
+          ]
+        },
+        {
+          "slug": "agents-that-leave-records",
+          "about": [
+            "ai-agent",
+            "orchestration",
+            "audit-trail"
+          ]
+        },
+        {
+          "slug": "the-gate-that-demanded-the-leak",
+          "about": [
+            "policy-as-code"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "Architecture decision records",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Majordomus",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Git hooks",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Continuous integration",
+          "steps": [
+            3,
+            5
+          ]
+        },
+        {
+          "name": "Model Context Protocol",
+          "steps": [
+            4
+          ]
+        }
       ]
     },
     "interactive-data-products": {
@@ -3143,7 +3984,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 1,
+          "n": 0,
           "declared": true
         },
         {
@@ -3186,22 +4027,20 @@
       ],
       "repos": [
         {
-          "name": "microcrawler-crawler-all",
-          "title": "microcrawler-crawler-all",
-          "how": "words",
-          "score": 3.8,
-          "slug": "microcrawler-crawler-all",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-all",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "data-integration"
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 4.8,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-18",
+          "skill": "interactive-visualisation"
         },
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 3.6,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -3212,35 +4051,8 @@
           "skill": "geospatial-analysis"
         },
         {
-          "name": "microcrawler-crawler-sreality-cz",
-          "title": "microcrawler-crawler-sreality-cz",
-          "how": "words",
-          "score": 3.3,
-          "slug": "microcrawler-crawler-sreality-cz",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-sreality-cz",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "data-integration"
-        },
-        {
-          "name": "microcrawler-crawler-xkcd-com",
-          "title": "microcrawler-crawler-xkcd-com",
-          "how": "words",
-          "score": 3.3,
-          "slug": "microcrawler-crawler-xkcd-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-xkcd-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "data-integration"
-        },
-        {
           "name": "llm",
           "title": "llm",
-          "how": "words",
           "score": 3.2,
           "slug": "llm",
           "url": "https://gitlab.com/korczis/llm",
@@ -3253,7 +4065,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 3,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -3264,48 +4075,8 @@
           "skill": "decision-support"
         },
         {
-          "name": "microcrawler-crawler-google-com",
-          "title": "microcrawler-crawler-google-com",
-          "how": "words",
-          "score": 3,
-          "slug": "microcrawler-crawler-google-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-google-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "data-integration"
-        },
-        {
-          "name": "microcrawler-crawler-news-ycombinator-com",
-          "title": "microcrawler-crawler-news-ycombinator-com",
-          "how": "words",
-          "score": 3,
-          "slug": "microcrawler-crawler-news-ycombinator-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-news-ycombinator-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "data-integration"
-        },
-        {
-          "name": "microcrawler-crawler-yelp-com",
-          "title": "microcrawler-crawler-yelp-com",
-          "how": "words",
-          "score": 3,
-          "slug": "microcrawler-crawler-yelp-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-yelp-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "data-integration"
-        },
-        {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 2.8,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -3318,33 +4089,18 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2.6,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "skill": "interactive-visualisation"
-        },
-        {
-          "name": "simple_geocoder",
-          "title": "simple_geocoder",
-          "how": "words",
-          "score": 2.6,
-          "slug": "simple-geocoder",
-          "url": "https://gitlab.com/korczis/simple_geocoder",
-          "description": null,
-          "category": "tools",
-          "site": null,
-          "pushed": "2026-12-13",
-          "skill": "geospatial-analysis"
         },
         {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
-          "how": "words",
           "score": 2.6,
           "slug": "openttd-prismatic-bridge",
           "url": "https://gitlab.com/korczis/openttd-prismatic-bridge",
@@ -3357,7 +4113,6 @@
         {
           "name": "apollo-crawler-extension",
           "title": "apollo-crawler-extension",
-          "how": "words",
           "score": 2.6,
           "slug": "apollo-crawler-extension",
           "url": "https://gitlab.com/korczis/apollo-crawler-extension",
@@ -3368,35 +4123,8 @@
           "skill": "data-integration"
         },
         {
-          "name": "microcrawler-crawler-craiglist-com",
-          "title": "microcrawler-crawler-craiglist-com",
-          "how": "words",
-          "score": 2.6,
-          "slug": "microcrawler-crawler-craiglist-com",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-craiglist-com",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "data-integration"
-        },
-        {
-          "name": "microcrawler-crawler-firmy-cz",
-          "title": "microcrawler-crawler-firmy-cz",
-          "how": "words",
-          "score": 2.6,
-          "slug": "microcrawler-crawler-firmy-cz",
-          "url": "https://gitlab.com/korczis/microcrawler-crawler-firmy-cz",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "data-integration"
-        },
-        {
           "name": "microcrawler-js",
           "title": "microcrawler-js",
-          "how": "words",
           "score": 2.6,
           "slug": "microcrawler-js",
           "url": "https://gitlab.com/korczis/microcrawler-js",
@@ -3409,7 +4137,6 @@
         {
           "name": "gooddata-graphql",
           "title": "gooddata-graphql",
-          "how": "words",
           "score": 2.6,
           "slug": "gooddata-graphql",
           "url": "https://github.com/korczis/gooddata-graphql",
@@ -3420,48 +4147,8 @@
           "skill": "interactive-visualisation"
         },
         {
-          "name": "astronomists",
-          "title": "astronomists",
-          "how": "words",
-          "score": 2.3,
-          "slug": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "description": null,
-          "category": "tools",
-          "site": null,
-          "pushed": "2026-12-15",
-          "skill": "interactive-visualisation"
-        },
-        {
-          "name": "microcrawler",
-          "title": "microcrawler",
-          "how": "words",
-          "score": 2.3,
-          "slug": "microcrawler",
-          "url": "https://gitlab.com/korczis/microcrawler",
-          "description": null,
-          "category": "data",
-          "site": null,
-          "pushed": "2025-12-20",
-          "skill": "geospatial-analysis"
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "how": "words",
-          "score": 2,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-17",
-          "skill": "interactive-visualisation"
-        },
-        {
           "name": "docks",
           "title": "docks",
-          "how": "words",
           "score": 2,
           "slug": "docks",
           "url": "https://gitlab.com/korczis/docks",
@@ -3474,7 +4161,6 @@
         {
           "name": "lethe.it",
           "title": "lethe.it",
-          "how": "words",
           "score": 2,
           "slug": "lethe-it",
           "url": "https://github.com/korczis/lethe.it",
@@ -3487,7 +4173,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 0,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -3496,6 +4181,138 @@
           "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-16",
           "skill": "data-integration"
+        },
+        {
+          "name": "microcrawler-crawler-all",
+          "title": "microcrawler-crawler-all",
+          "score": 3.8,
+          "slug": "microcrawler-crawler-all",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-all",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "data-integration"
+        },
+        {
+          "name": "microcrawler-crawler-sreality-cz",
+          "title": "microcrawler-crawler-sreality-cz",
+          "score": 3.3,
+          "slug": "microcrawler-crawler-sreality-cz",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-sreality-cz",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "data-integration"
+        },
+        {
+          "name": "microcrawler-crawler-xkcd-com",
+          "title": "microcrawler-crawler-xkcd-com",
+          "score": 3.3,
+          "slug": "microcrawler-crawler-xkcd-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-xkcd-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "data-integration"
+        },
+        {
+          "name": "microcrawler-crawler-google-com",
+          "title": "microcrawler-crawler-google-com",
+          "score": 3,
+          "slug": "microcrawler-crawler-google-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-google-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "data-integration"
+        },
+        {
+          "name": "microcrawler-crawler-news-ycombinator-com",
+          "title": "microcrawler-crawler-news-ycombinator-com",
+          "score": 3,
+          "slug": "microcrawler-crawler-news-ycombinator-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-news-ycombinator-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "data-integration"
+        },
+        {
+          "name": "microcrawler-crawler-yelp-com",
+          "title": "microcrawler-crawler-yelp-com",
+          "score": 3,
+          "slug": "microcrawler-crawler-yelp-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-yelp-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "data-integration"
+        },
+        {
+          "name": "simple_geocoder",
+          "title": "simple_geocoder",
+          "score": 2.6,
+          "slug": "simple-geocoder",
+          "url": "https://gitlab.com/korczis/simple_geocoder",
+          "description": null,
+          "category": "tools",
+          "site": null,
+          "pushed": "2026-12-13",
+          "skill": "geospatial-analysis"
+        },
+        {
+          "name": "microcrawler-crawler-craiglist-com",
+          "title": "microcrawler-crawler-craiglist-com",
+          "score": 2.6,
+          "slug": "microcrawler-crawler-craiglist-com",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-craiglist-com",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "data-integration"
+        },
+        {
+          "name": "microcrawler-crawler-firmy-cz",
+          "title": "microcrawler-crawler-firmy-cz",
+          "score": 2.6,
+          "slug": "microcrawler-crawler-firmy-cz",
+          "url": "https://gitlab.com/korczis/microcrawler-crawler-firmy-cz",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "data-integration"
+        },
+        {
+          "name": "astronomists",
+          "title": "astronomists",
+          "score": 2.3,
+          "slug": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "description": null,
+          "category": "tools",
+          "site": "https://korczis.github.io/astronomists/",
+          "pushed": "2026-12-15",
+          "skill": "interactive-visualisation"
+        },
+        {
+          "name": "microcrawler",
+          "title": "microcrawler",
+          "score": 2.3,
+          "slug": "microcrawler",
+          "url": "https://gitlab.com/korczis/microcrawler",
+          "description": null,
+          "category": "data",
+          "site": null,
+          "pushed": "2025-12-20",
+          "skill": "geospatial-analysis"
         }
       ],
       "engagements": [
@@ -3530,12 +4347,17 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 26
+          "n": 28
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 16
+          "n": 18
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 14
         },
         {
           "id": "nodejs",
@@ -3543,13 +4365,13 @@
           "n": 11
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 11
-        },
-        {
           "id": "playwright",
           "name": "Playwright",
+          "n": 10
+        },
+        {
+          "id": "python",
+          "name": "Python",
           "n": 10
         },
         {
@@ -3578,23 +4400,18 @@
           "n": 8
         },
         {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 7
+        },
+        {
           "id": "github-pages",
           "name": "GitHub Pages",
           "n": 6
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 6
-        },
-        {
           "id": "elixir",
           "name": "Elixir",
-          "n": 5
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
           "n": 5
         },
         {
@@ -3606,6 +4423,91 @@
           "id": "cheerio",
           "name": "Cheerio",
           "n": 4
+        }
+      ],
+      "related": [
+        {
+          "id": "due-diligence",
+          "shared": [
+            "decision-support"
+          ]
+        },
+        {
+          "id": "m-and-a",
+          "shared": [
+            "decision-support"
+          ]
+        },
+        {
+          "id": "digital-investigation",
+          "shared": [
+            "knowledge-graph"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "slug": "real-estate",
+          "hit": 3,
+          "of": 5
+        }
+      ],
+      "posts": [
+        {
+          "slug": "when-the-docstring-is-wrong",
+          "about": [
+            "decision-support-system"
+          ]
+        },
+        {
+          "slug": "the-locomotive-without-power",
+          "about": [
+            "decision-support-system"
+          ]
+        },
+        {
+          "slug": "six-push-ups-counted-as-fifteen",
+          "about": [
+            "data-visualisation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "PostGIS",
+          "steps": [
+            2
+          ]
+        },
+        {
+          "name": "Apache ECharts",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "D3",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "p5.js",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "Web Audio",
+          "steps": [
+            3
+          ]
+        },
+        {
+          "name": "GitHub Pages",
+          "steps": [
+            6
+          ]
         }
       ]
     }
@@ -3622,13 +4524,12 @@
         {
           "name": "vomaste.cz",
           "title": "vomaste.cz",
-          "how": "words",
           "score": 3.3,
           "slug": "vomaste-cz",
           "url": "https://github.com/korczis/vomaste.cz",
           "description": null,
           "category": "tools",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "pushed": "2026-12-14"
         }
       ],
@@ -4099,7 +5000,6 @@
         {
           "name": "cs-benchmark",
           "title": "cs-benchmark",
-          "how": "words",
           "score": 3.2,
           "slug": "cs-benchmark",
           "url": "https://github.com/korczis/cs-benchmark",
@@ -4224,7 +5124,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 3,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -4236,7 +5135,6 @@
         {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
-          "how": "words",
           "score": 2.6,
           "slug": "openttd-prismatic-bridge",
           "url": "https://gitlab.com/korczis/openttd-prismatic-bridge",
@@ -4248,7 +5146,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2.3,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -4260,7 +5157,6 @@
         {
           "name": "gooddata-graphql",
           "title": "gooddata-graphql",
-          "how": "words",
           "score": 2,
           "slug": "gooddata-graphql",
           "url": "https://github.com/korczis/gooddata-graphql",
@@ -4396,7 +5292,6 @@
         {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
           "score": 3.6,
           "slug": "osint-case-ratcliffe-moscow-2026",
           "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
@@ -4408,7 +5303,6 @@
         {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 3,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -4420,7 +5314,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2.6,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -4432,7 +5325,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 2.3,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -4444,7 +5336,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 0,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -4456,7 +5347,6 @@
         {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
-          "how": "words",
           "score": 0,
           "slug": "openttd-prismatic-bridge",
           "url": "https://gitlab.com/korczis/openttd-prismatic-bridge",
@@ -4702,14 +5592,13 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17"
+          "pushed": "2026-12-18"
         }
       ],
       "engagements": [
@@ -4834,7 +5723,19 @@
         "digital-investigation",
         "interactive-data-products"
       ],
-      "repos": [],
+      "repos": [
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-18"
+        }
+      ],
       "engagements": [
         {
           "id": "e2",
@@ -4854,6 +5755,31 @@
         }
       ],
       "technologies": [
+        {
+          "id": "html",
+          "name": "HTML",
+          "n": 2
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 2
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 2
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "n": 2
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 2
+        },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
@@ -4885,23 +5811,13 @@
           "n": 1
         },
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 1
-        },
-        {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 1
-        },
-        {
           "id": "kubernetes",
           "name": "Kubernetes",
           "n": 1
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "lean",
+          "name": "Lean",
           "n": 1
         },
         {
@@ -4918,21 +5834,6 @@
           "id": "postgresql",
           "name": "PostgreSQL",
           "n": 1
-        },
-        {
-          "id": "pydantic",
-          "name": "Pydantic",
-          "n": 1
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 1
-        },
-        {
-          "id": "react",
-          "name": "React",
-          "n": 1
         }
       ]
     },
@@ -4946,7 +5847,6 @@
         {
           "name": "microcrawler-crawler-all",
           "title": "microcrawler-crawler-all",
-          "how": "words",
           "score": 3.8,
           "slug": "microcrawler-crawler-all",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-all",
@@ -4958,7 +5858,6 @@
         {
           "name": "microcrawler-crawler-sreality-cz",
           "title": "microcrawler-crawler-sreality-cz",
-          "how": "words",
           "score": 3.3,
           "slug": "microcrawler-crawler-sreality-cz",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-sreality-cz",
@@ -4970,7 +5869,6 @@
         {
           "name": "microcrawler-crawler-xkcd-com",
           "title": "microcrawler-crawler-xkcd-com",
-          "how": "words",
           "score": 3.3,
           "slug": "microcrawler-crawler-xkcd-com",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-xkcd-com",
@@ -4982,7 +5880,6 @@
         {
           "name": "llm",
           "title": "llm",
-          "how": "words",
           "score": 3.2,
           "slug": "llm",
           "url": "https://gitlab.com/korczis/llm",
@@ -4994,7 +5891,6 @@
         {
           "name": "microcrawler-crawler-google-com",
           "title": "microcrawler-crawler-google-com",
-          "how": "words",
           "score": 3,
           "slug": "microcrawler-crawler-google-com",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-google-com",
@@ -5006,7 +5902,6 @@
         {
           "name": "microcrawler-crawler-news-ycombinator-com",
           "title": "microcrawler-crawler-news-ycombinator-com",
-          "how": "words",
           "score": 3,
           "slug": "microcrawler-crawler-news-ycombinator-com",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-news-ycombinator-com",
@@ -5018,7 +5913,6 @@
         {
           "name": "microcrawler-crawler-yelp-com",
           "title": "microcrawler-crawler-yelp-com",
-          "how": "words",
           "score": 3,
           "slug": "microcrawler-crawler-yelp-com",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-yelp-com",
@@ -5030,7 +5924,6 @@
         {
           "name": "apollo-crawler-extension",
           "title": "apollo-crawler-extension",
-          "how": "words",
           "score": 2.6,
           "slug": "apollo-crawler-extension",
           "url": "https://gitlab.com/korczis/apollo-crawler-extension",
@@ -5042,7 +5935,6 @@
         {
           "name": "microcrawler-crawler-craiglist-com",
           "title": "microcrawler-crawler-craiglist-com",
-          "how": "words",
           "score": 2.6,
           "slug": "microcrawler-crawler-craiglist-com",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-craiglist-com",
@@ -5054,7 +5946,6 @@
         {
           "name": "microcrawler-crawler-firmy-cz",
           "title": "microcrawler-crawler-firmy-cz",
-          "how": "words",
           "score": 2.6,
           "slug": "microcrawler-crawler-firmy-cz",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-firmy-cz",
@@ -5066,7 +5957,6 @@
         {
           "name": "microcrawler-js",
           "title": "microcrawler-js",
-          "how": "words",
           "score": 2.6,
           "slug": "microcrawler-js",
           "url": "https://gitlab.com/korczis/microcrawler-js",
@@ -5076,9 +5966,19 @@
           "pushed": "2025-12-20"
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-18"
+        },
+        {
           "name": "lethe.it",
           "title": "lethe.it",
-          "how": "words",
           "score": 2,
           "slug": "lethe-it",
           "url": "https://github.com/korczis/lethe.it",
@@ -5090,7 +5990,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 0,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -5122,7 +6021,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 13
+          "n": 14
         },
         {
           "id": "nodejs",
@@ -5135,18 +6034,28 @@
           "n": 4
         },
         {
+          "id": "html",
+          "name": "HTML",
+          "n": 4
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 4
+        },
+        {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 3
         },
         {
-          "id": "html",
-          "name": "HTML",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 3
         },
         {
-          "id": "shell",
-          "name": "Shell",
+          "id": "python",
+          "name": "Python",
           "n": 3
         },
         {
@@ -5170,11 +6079,6 @@
           "n": 2
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 2
-        },
-        {
           "id": "playwright",
           "name": "Playwright",
           "n": 2
@@ -5185,19 +6089,14 @@
           "n": 2
         },
         {
-          "id": "python",
-          "name": "Python",
+          "id": "rhai",
+          "name": "Rhai",
           "n": 2
         },
         {
-          "id": "typescript",
-          "name": "TypeScript",
+          "id": "rust",
+          "name": "Rust",
           "n": 2
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 1
         }
       ]
     },
@@ -5213,7 +6112,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 2.8,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -5225,7 +6123,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 2.8,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -5237,19 +6134,17 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "how": "words",
           "score": 2.6,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-17"
+          "pushed": "2026-12-18"
         },
         {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
-          "how": "words",
           "score": 2.6,
           "slug": "catharsis-as-a-service",
           "url": "https://github.com/korczis/catharsis-as-a-service",
@@ -5261,7 +6156,6 @@
         {
           "name": "llm",
           "title": "llm",
-          "how": "words",
           "score": 2.6,
           "slug": "llm",
           "url": "https://gitlab.com/korczis/llm",
@@ -5273,19 +6167,17 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17"
+          "pushed": "2026-12-18"
         },
         {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 2,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -5297,13 +6189,12 @@
         {
           "name": "vomaste.cz",
           "title": "vomaste.cz",
-          "how": "words",
           "score": 2,
           "slug": "vomaste-cz",
           "url": "https://github.com/korczis/vomaste.cz",
           "description": null,
           "category": "tools",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "pushed": "2026-12-14"
         }
       ],
@@ -5361,6 +6252,11 @@
           "n": 6
         },
         {
+          "id": "python",
+          "name": "Python",
+          "n": 6
+        },
+        {
           "id": "shell",
           "name": "Shell",
           "n": 6
@@ -5391,16 +6287,6 @@
           "n": 5
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 5
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 4
-        },
-        {
           "id": "rust",
           "name": "Rust",
           "n": 4
@@ -5419,6 +6305,11 @@
           "id": "axe-core",
           "name": "axe-core",
           "n": 3
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 3
         }
       ]
     },
@@ -5433,7 +6324,6 @@
         {
           "name": "server-archlinux",
           "title": "server-archlinux",
-          "how": "words",
           "score": 2.3,
           "slug": "server-archlinux",
           "url": "https://github.com/korczis/server-archlinux",
@@ -5555,19 +6445,17 @@
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
-          "how": "words",
           "score": 3.5,
           "slug": "prismatic-majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-17"
+          "pushed": "2026-12-18"
         },
         {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
           "score": 3,
           "slug": "osint-case-ratcliffe-moscow-2026",
           "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
@@ -5579,7 +6467,6 @@
         {
           "name": "llm",
           "title": "llm",
-          "how": "words",
           "score": 2.8,
           "slug": "llm",
           "url": "https://gitlab.com/korczis/llm",
@@ -5591,7 +6478,6 @@
         {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
-          "how": "words",
           "score": 2.3,
           "slug": "prismatic-boxer",
           "url": "https://github.com/korczis/prismatic-boxer",
@@ -5603,7 +6489,6 @@
         {
           "name": "waveglass",
           "title": "waveglass",
-          "how": "words",
           "score": 2.3,
           "slug": "waveglass",
           "url": "https://github.com/korczis/waveglass",
@@ -5615,19 +6500,17 @@
         {
           "name": "astronomists",
           "title": "astronomists",
-          "how": "words",
           "score": 2.3,
           "slug": "astronomists",
           "url": "https://github.com/korczis/astronomists",
           "description": null,
           "category": "tools",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "pushed": "2026-12-15"
         },
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 2,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -5748,7 +6631,6 @@
         {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 0,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -5871,14 +6753,13 @@
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
-          "how": "words",
           "score": 2,
           "slug": "prismatic-majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-17"
+          "pushed": "2026-12-18"
         }
       ],
       "engagements": [
@@ -5994,7 +6875,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2.6,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -6134,7 +7014,6 @@
         {
           "name": "skull-c",
           "title": "skull-c",
-          "how": "words",
           "score": 2,
           "slug": "skull-c",
           "url": "https://github.com/korczis/skull-c",
@@ -6174,7 +7053,6 @@
         {
           "name": "gooddata_connectors_metadata",
           "title": "gooddata_connectors_metadata",
-          "how": "words",
           "score": 3.9,
           "slug": "gooddata-connectors-metadata",
           "url": "https://github.com/korczis/gooddata_connectors_metadata",
@@ -6186,7 +7064,6 @@
         {
           "name": "gooddata-fs",
           "title": "gooddata-fs",
-          "how": "words",
           "score": 3,
           "slug": "gooddata-fs",
           "url": "https://github.com/korczis/gooddata-fs",
@@ -6198,7 +7075,6 @@
         {
           "name": "llm",
           "title": "llm",
-          "how": "words",
           "score": 2.6,
           "slug": "llm",
           "url": "https://gitlab.com/korczis/llm",
@@ -6302,7 +7178,6 @@
         {
           "name": "bcnode-old",
           "title": "bcnode-old",
-          "how": "words",
           "score": 2,
           "slug": "bcnode-old",
           "url": "https://github.com/korczis/bcnode-old",
@@ -6399,7 +7274,6 @@
         {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
-          "how": "words",
           "score": 2,
           "slug": "osint-case-ratcliffe-moscow-2026",
           "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026",
@@ -6506,7 +7380,6 @@
         {
           "name": "streamflow",
           "title": "streamflow",
-          "how": "words",
           "score": 2,
           "slug": "streamflow",
           "url": "https://github.com/korczis/streamflow",
@@ -6518,7 +7391,6 @@
         {
           "name": "microscratch",
           "title": "microscratch",
-          "how": "words",
           "score": 2,
           "slug": "microscratch",
           "url": "https://github.com/korczis/microscratch",
@@ -6530,7 +7402,6 @@
         {
           "name": "microcrawler-couchapp",
           "title": "microcrawler-couchapp",
-          "how": "words",
           "score": 2,
           "slug": "microcrawler-couchapp",
           "url": "https://github.com/korczis/microcrawler-couchapp",
@@ -6635,7 +7506,6 @@
         {
           "name": "microcrawler-crawler-all",
           "title": "microcrawler-crawler-all",
-          "how": "words",
           "score": 3.8,
           "slug": "microcrawler-crawler-all",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-all",
@@ -6647,7 +7517,6 @@
         {
           "name": "microcrawler-crawler-sreality-cz",
           "title": "microcrawler-crawler-sreality-cz",
-          "how": "words",
           "score": 3.6,
           "slug": "microcrawler-crawler-sreality-cz",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-sreality-cz",
@@ -6659,7 +7528,6 @@
         {
           "name": "microcrawler-js",
           "title": "microcrawler-js",
-          "how": "words",
           "score": 3.6,
           "slug": "microcrawler-js",
           "url": "https://gitlab.com/korczis/microcrawler-js",
@@ -6671,7 +7539,6 @@
         {
           "name": "microcrawler-crawler-xkcd-com",
           "title": "microcrawler-crawler-xkcd-com",
-          "how": "words",
           "score": 3.3,
           "slug": "microcrawler-crawler-xkcd-com",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-xkcd-com",
@@ -6683,7 +7550,6 @@
         {
           "name": "microcrawler-crawler-google-com",
           "title": "microcrawler-crawler-google-com",
-          "how": "words",
           "score": 3,
           "slug": "microcrawler-crawler-google-com",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-google-com",
@@ -6695,7 +7561,6 @@
         {
           "name": "microcrawler-crawler-news-ycombinator-com",
           "title": "microcrawler-crawler-news-ycombinator-com",
-          "how": "words",
           "score": 3,
           "slug": "microcrawler-crawler-news-ycombinator-com",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-news-ycombinator-com",
@@ -6707,7 +7572,6 @@
         {
           "name": "microcrawler-crawler-yelp-com",
           "title": "microcrawler-crawler-yelp-com",
-          "how": "words",
           "score": 3,
           "slug": "microcrawler-crawler-yelp-com",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-yelp-com",
@@ -6719,7 +7583,6 @@
         {
           "name": "u-tygra",
           "title": "U Tygra",
-          "how": "words",
           "score": 2.6,
           "slug": "u-tygra",
           "url": "https://github.com/korczis/u-tygra",
@@ -6731,7 +7594,6 @@
         {
           "name": "apollo-crawler-extension",
           "title": "apollo-crawler-extension",
-          "how": "words",
           "score": 2.6,
           "slug": "apollo-crawler-extension",
           "url": "https://gitlab.com/korczis/apollo-crawler-extension",
@@ -6743,7 +7605,6 @@
         {
           "name": "microcrawler-crawler-craiglist-com",
           "title": "microcrawler-crawler-craiglist-com",
-          "how": "words",
           "score": 2.6,
           "slug": "microcrawler-crawler-craiglist-com",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-craiglist-com",
@@ -6755,7 +7616,6 @@
         {
           "name": "microcrawler-crawler-firmy-cz",
           "title": "microcrawler-crawler-firmy-cz",
-          "how": "words",
           "score": 2.6,
           "slug": "microcrawler-crawler-firmy-cz",
           "url": "https://gitlab.com/korczis/microcrawler-crawler-firmy-cz",
@@ -6873,7 +7733,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 2.8,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -6885,7 +7744,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 2.8,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -6897,7 +7755,6 @@
         {
           "name": "u-tygra",
           "title": "U Tygra",
-          "how": "words",
           "score": 2,
           "slug": "u-tygra",
           "url": "https://github.com/korczis/u-tygra",
@@ -7001,7 +7858,6 @@
         {
           "name": "majordomus-reel",
           "title": "Majordomus reel",
-          "how": "words",
           "score": 5.3,
           "slug": "majordomus-reel",
           "url": "https://github.com/korczis/majordomus-reel",
@@ -7013,7 +7869,6 @@
         {
           "name": "prismatic-site",
           "title": "Prismatic site",
-          "how": "words",
           "score": 5.2,
           "slug": "prismatic-site",
           "url": "https://github.com/korczis/prismatic-site",
@@ -7025,7 +7880,6 @@
         {
           "name": "sig",
           "title": "SIG",
-          "how": "words",
           "score": 4.8,
           "slug": "sig",
           "url": "https://github.com/korczis/sig",
@@ -7035,21 +7889,8 @@
           "pushed": "2026-12-16"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "how": "words",
-          "score": 4.3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-17"
-        },
-        {
           "name": "u-tygra",
           "title": "U Tygra",
-          "how": "words",
           "score": 4.2,
           "slug": "u-tygra",
           "url": "https://github.com/korczis/u-tygra",
@@ -7059,21 +7900,19 @@
           "pushed": "2026-12-14"
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "how": "words",
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
           "score": 4,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://majordomus.dev",
-          "pushed": "2026-12-17"
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-18"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
-          "how": "words",
           "score": 3.6,
           "slug": "kompendium-epistemicke-anihilace",
           "url": "https://github.com/korczis/kompendium-epistemicke-anihilace",
@@ -7083,9 +7922,19 @@
           "pushed": "2026-12-15"
         },
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 3,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-18"
+        },
+        {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 3,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -7097,7 +7946,6 @@
         {
           "name": "prismatic-flipperzero",
           "title": "Prismatic Pocket",
-          "how": "words",
           "score": 2.8,
           "slug": "prismatic-flipperzero",
           "url": "https://github.com/korczis/prismatic-flipperzero",
@@ -7109,7 +7957,6 @@
         {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
-          "how": "words",
           "score": 2.3,
           "slug": "catharsis-as-a-service",
           "url": "https://github.com/korczis/catharsis-as-a-service",
@@ -7121,7 +7968,6 @@
         {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
-          "how": "words",
           "score": 2,
           "slug": "prismatic-boxer",
           "url": "https://github.com/korczis/prismatic-boxer",
@@ -7133,7 +7979,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 2,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -7145,7 +7990,6 @@
         {
           "name": "znojemska-trzni-ochrana",
           "title": "znojemska-trzni-ochrana",
-          "how": "words",
           "score": 2,
           "slug": "znojemska-trzni-ochrana",
           "url": "https://github.com/korczis/znojemska-trzni-ochrana",
@@ -7247,21 +8091,30 @@
       ],
       "repos": [
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 4.8,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-18"
+        },
+        {
           "name": "algoglyph",
           "title": "algoglyph",
-          "how": "words",
           "score": 2.6,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-17"
+          "pushed": "2026-12-18"
         },
         {
           "name": "gooddata-graphql",
           "title": "gooddata-graphql",
-          "how": "words",
           "score": 2.6,
           "slug": "gooddata-graphql",
           "url": "https://github.com/korczis/gooddata-graphql",
@@ -7273,26 +8126,13 @@
         {
           "name": "astronomists",
           "title": "astronomists",
-          "how": "words",
           "score": 2.3,
           "slug": "astronomists",
           "url": "https://github.com/korczis/astronomists",
           "description": null,
           "category": "tools",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "pushed": "2026-12-15"
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "how": "words",
-          "score": 2,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-17"
         }
       ],
       "engagements": [],
@@ -7313,11 +8153,6 @@
           "n": 2
         },
         {
-          "id": "css",
-          "name": "CSS",
-          "n": 2
-        },
-        {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
           "n": 2
@@ -7333,6 +8168,11 @@
           "n": 2
         },
         {
+          "id": "lean",
+          "name": "Lean",
+          "n": 2
+        },
+        {
           "id": "majordomus",
           "name": "Majordomus",
           "n": 2
@@ -7345,6 +8185,11 @@
         {
           "id": "playwright",
           "name": "Playwright",
+          "n": 2
+        },
+        {
+          "id": "python",
+          "name": "Python",
           "n": 2
         },
         {
@@ -7371,11 +8216,6 @@
           "id": "typescript",
           "name": "TypeScript",
           "n": 2
-        },
-        {
-          "id": "webassembly",
-          "name": "WebAssembly",
-          "n": 2
         }
       ]
     },
@@ -7389,7 +8229,6 @@
         {
           "name": "crisis-map",
           "title": "Crisis map",
-          "how": "words",
           "score": 3.6,
           "slug": "crisis-map",
           "url": "https://github.com/korczis/crisis-map",
@@ -7401,7 +8240,6 @@
         {
           "name": "data-atlas",
           "title": "Data Atlas",
-          "how": "words",
           "score": 2.8,
           "slug": "data-atlas",
           "url": "https://github.com/korczis/data-atlas",
@@ -7413,7 +8251,6 @@
         {
           "name": "simple_geocoder",
           "title": "simple_geocoder",
-          "how": "words",
           "score": 2.6,
           "slug": "simple-geocoder",
           "url": "https://gitlab.com/korczis/simple_geocoder",
@@ -7425,7 +8262,6 @@
         {
           "name": "microcrawler",
           "title": "microcrawler",
-          "how": "words",
           "score": 2.3,
           "slug": "microcrawler",
           "url": "https://gitlab.com/korczis/microcrawler",
@@ -7437,7 +8273,6 @@
         {
           "name": "docks",
           "title": "docks",
-          "how": "words",
           "score": 2,
           "slug": "docks",
           "url": "https://gitlab.com/korczis/docks",

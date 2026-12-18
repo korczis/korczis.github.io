@@ -11,6 +11,8 @@ scope:
   - "scripts"
   - ".ai/repo/adrs"
 depends_on: []
+serves:
+  - "merged-deployed-verified-enforced#a-small-change-lands-within-the-hour"
 acceptance_criteria:
   - "A pull request's CI and a Pages run on master each complete on the self-hosted runner, green, with the runner name in the job record."
   - "The host's load, memory and free disk at registration and during the proving run are recorded in the ADR that routes work to it."

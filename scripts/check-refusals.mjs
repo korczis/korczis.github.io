@@ -65,6 +65,12 @@ const CASES = [
     expect: ['has an abstract no CreativeWork labels'],
   },
   {
+    id: 'seo-service-question',
+    gate: ['scripts/check-seo.mjs'],
+    site: { 'services/due-diligence/index.html': (html) => html.replace('data-faq-item', 'data-was-a-question') },
+    expect: ['services/due-diligence/index.html: FAQPage question "', 'is not a visible <summary>'],
+  },
+  {
     id: 'work-pages-related',
     gate: ['scripts/check-work-pages.mjs'],
     site: { [page(related)]: (html) => html.replace(/<a href="[^"]*"[^>]*\sdata-related="[^"]*"[^>]*>/, '<a>') },

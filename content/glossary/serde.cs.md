@@ -17,7 +17,7 @@ definition = "Framework Rustu pro serializaci a deserializaci datových struktur
 aliases = ["serde_json"]
 reference = { title = "serde", url = "https://serde.rs/" }
 pages = ["work/maze-rs.cs.md", "work/rocksdb-indexer.cs.md", "work/sli2dli.cs.md", "work/wims.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "csv", "data-visualisation"]
+related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "css", "csv"]
 og_title = "serde: slovník"
 og_image = "og/cs-glossary-serde.png"
 keywords = ["serde", "Technologie", "Slovník", "Tomáš Korčák"]

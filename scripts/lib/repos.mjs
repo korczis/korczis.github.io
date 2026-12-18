@@ -1,6 +1,7 @@
 // Rules over repository records, pure and offline so the gates and unit checks can run them:
 //   inferCategory()  the scored category inference of data/projects.toml [inference]
 //   ruleFindings()   rules that can never decide anything (shadowed or dead)
+//   publicRepo()     the forge's answer for a catalogued repository, refused unless it is public
 // fetch-index.mjs applies them; check-data.mjs and check-derive.mjs prove them.
 
 // Words of a text: lower case, split on anything that is not a letter or digit, and camelCase
@@ -192,10 +193,26 @@ export function droppedSince(previousOwn, records) {
     const r = now.get(before.name.toLowerCase());
     const into = r ? null : Object.values(before.hosts ?? {}).map((u) => byUrl.get(u)).find(Boolean) ?? bySlug.get(slugOf(before.name));
     if (into) out.push({ name: before.name, now: 'merged', into: into.name });
-    else if (!r) out.push({ name: before.name, now: 'gone' });
+    // Deleted or private now: counted, never named, because data/index.json is published.
+    else if (!r) out.push({ now: 'gone' });
     else if (r.fork) out.push({ name: before.name, now: 'fork' });
     else if (r.share === null && r.state !== 'error') out.push({ name: before.name, now: 'empty' });
     else if (r.share !== null && r.share < 0.5) out.push({ name: before.name, now: 'mirror' });
   }
   return out;
+}
+
+// The forge's answer for a catalogued repository, refused unless it is public. The refresh's token
+// gets a 404 for a repository that turned private; the owner's own token reads it, so the
+// visibility is asked as well. Anything else that went wrong stays the error it was.
+export function publicRepo(name, read) {
+  const refuse = () => new Error(`${name} is not public: take it out of data/projects.toml, data/dossiers/ and the measured data; this site shows public repositories only`);
+  let repo;
+  try {
+    repo = read();
+  } catch (error) {
+    throw /HTTP 404/.test(`${error.stderr ?? ''}`) ? refuse() : error;
+  }
+  if (repo.visibility !== 'public') throw refuse();
+  return repo;
 }

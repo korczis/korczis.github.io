@@ -3,7 +3,7 @@
 title = "meili_rsex"
 description = "meili_rsex: projekt z kategorie Data a GIS, hlavní jazyk Elixir, poslední commit 3. června 2024."
 template = "work.html"
-weight = 46
+weight = 45
 updated = "2024-06-03T20:20:06Z"
 
 [taxonomies]
@@ -18,7 +18,7 @@ og_image = "og/cs-work-meili-rsex.png"
 schema = "project"
 keywords = ["meili_rsex", "Data a GIS", "Elixir", "Rust", "2024", "GitLab", "Tomáš Korčák", "korczis"]
 terms = ["elixir", "rust", "rustler", "meilisearch", "gitlab-ci", "gis", "repository", "commit", "open-source"]
-related_work = ["astudo", "comtesse", "gists-search", "rustler-test", "rustler_mix"]
+related_work = ["astudo", "comtesse", "rustler-test", "rustler_mix"]
 
 [[extra.viz]]
 id = "architecture"
@@ -50,6 +50,6 @@ Související práce v kategorii [Data a GIS](@/projects/data.cs.md): [kuzu-ex](
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [astudo](@/work/astudo.cs.md), [comtesse](@/work/comtesse.cs.md), [rustler-test](@/work/rustler-test.cs.md) a [rustler\_mix](@/work/rustler-mix.cs.md).
 
-Za související ho označují dossiery projektů [astudo](@/work/astudo.cs.md), [comtesse](@/work/comtesse.cs.md) a [Gists search](@/work/gists-search.cs.md).
+Za související ho označují dossiery projektů [astudo](@/work/astudo.cs.md) a [comtesse](@/work/comtesse.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 7 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…), ze snímku obnovovaného každých 6 hodin. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

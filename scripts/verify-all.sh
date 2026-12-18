@@ -13,6 +13,9 @@
 # usage: npm run verify                          every gate, then the browser audit
 #        npm run verify -- --fast                every gate except the browser audit; the coverage
 #                                                judgement leaves static/js to the full run
+#        npm run verify -- --fast --ci           the same with only the gates CI runs: nothing that
+#                                                reads the owner's machine (the pre-push hook, for
+#                                                a branch)
 #        npm run verify -- --from <id> | --only <id,...> | --skip <id,...>
 #                                                passed to node scripts/gates.mjs run (ids:
 #                                                node scripts/gates.mjs list); no browser audit and
@@ -26,11 +29,13 @@ cd "$(dirname "$0")/.."
 
 fast=0
 audit_only=0
+ci_list=()
 gate_args=()
 while [ $# -gt 0 ]; do
   case "$1" in
     --help|-h) sed -n '2,/^set -euo/p' "$0" | sed -e '$d' -e 's/^# \{0,1\}//'; exit 0 ;;
     --fast) fast=1; shift ;;
+    --ci) ci_list=(--ci); shift ;;
     --audit-only) audit_only=1; shift; break ;;
     --from|--only|--skip)
       [ $# -ge 2 ] || { echo "verify-all.sh: $1 needs a gate id; run with --help" >&2; exit 2; }
@@ -56,7 +61,7 @@ trap 'exit 130' INT TERM
 export COVERAGE_DIR NODE_V8_COVERAGE="$COVERAGE_DIR/node"
 
 if [ "$audit_only" = 0 ]; then
-  node scripts/gates.mjs run ${gate_args[@]+"${gate_args[@]}"}
+  node scripts/gates.mjs run ${ci_list[@]+"${ci_list[@]}"} ${gate_args[@]+"${gate_args[@]}"}
   if [ ${#gate_args[@]} -gt 0 ]; then
     printf '\nverify: the gates passed; no browser audit and no coverage judgement (a gate selection)\n'
     exit 0

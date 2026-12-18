@@ -17,7 +17,7 @@ definition = "A creative-coding library descended from Processing, for drawing a
 aliases = ["p5js"]
 reference = { title = "p5js.org", url = "https://p5js.org/" }
 pages = ["projects/science.md", "services/interactive-data-products.md", "skills/interactive-visualisation.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sonic-playground.md"]
-related = ["flowbite-pro", "javascript", "alpine-js", "github-pages", "html", "tailwind-css", "apache-echarts", "github-actions"]
+related = ["flowbite-pro", "github-pages", "javascript", "alpine-js", "apache-echarts", "html", "repository", "tailwind-css"]
 og_title = "p5.js: glossary"
 og_image = "og/glossary-p5-js.png"
 keywords = ["p5.js", "Technology", "Glossary", "Tomas Korcak"]
@@ -46,6 +46,6 @@ What it was for: [Science and visualisation](@/projects/science.md) (3), [Media 
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
-7 of these projects run as live sites.
+8 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses p5.js: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links p5.js to the repositories and to the other languages and technologies they use together.

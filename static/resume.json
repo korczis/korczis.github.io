@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "grand-finale",
+    "homenet-public",
     "korczis.github.io",
-    "homenet-public"
+    "csv2psql"
    ]
   },
   {
@@ -138,18 +138,18 @@
    "name": "Ruby",
    "url": "https://korczis.github.io/glossary/ruby/",
    "keywords": [
-    "csv2psql",
     "gdc-dumpator",
-    "zeman-ucet"
+    "zeman-ucet",
+    "cluster"
    ]
   },
   {
    "name": "Rust",
    "url": "https://korczis.github.io/glossary/rust/",
    "keywords": [
+    "grand-finale",
     "prismatic-majordomus",
-    "sig",
-    "maze-rs"
+    "sig"
    ]
   },
   {
@@ -171,21 +171,21 @@
    ]
   },
   {
-   "name": "Python",
-   "url": "https://korczis.github.io/glossary/python/",
-   "keywords": [
-    "data-atlas",
-    "astronomists",
-    "gists-search"
-   ]
-  },
-  {
    "name": "HTML",
    "url": "https://korczis.github.io/glossary/html/",
    "keywords": [
     "osint-case-ratcliffe-moscow-2026",
     "catharsis-as-a-service",
     "ApolloCrawler-github-io"
+   ]
+  },
+  {
+   "name": "Python",
+   "url": "https://korczis.github.io/glossary/python/",
+   "keywords": [
+    "data-atlas",
+    "astronomists",
+    "openttd-prismatic-bridge"
    ]
   },
   {
@@ -683,14 +683,6 @@
    ]
   },
   {
-   "name": "Gists search",
-   "description": "A searchable index over a mirror of my GitHub gists.",
-   "url": "https://korczis.github.io/gists-search/",
-   "keywords": [
-    "Python"
-   ]
-  },
-  {
    "name": "json2csv",
    "description": "A small Ruby command-line converter.",
    "url": "https://github.com/korczis/json2csv",
@@ -727,6 +719,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-18T01:26:28Z"
+  "lastModified": "2026-12-18T07:42:03Z"
  }
 }

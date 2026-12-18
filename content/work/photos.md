@@ -3,7 +3,7 @@
 title = "photos"
 description = "My Photos. Archive, 2014; tools. An archived project by Tomas Korcak, 2014."
 template = "work.html"
-weight = 190
+weight = 189
 updated = "2014-07-04T05:15:44Z"
 
 [taxonomies]

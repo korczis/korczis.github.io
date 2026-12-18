@@ -16,8 +16,8 @@ kind = "technology"
 definition = "GitHub's REST and GraphQL APIs for repositories, issues, pull requests, users and events; this site reads its data from them."
 aliases = []
 reference = { title = "GitHub REST API documentation", url = "https://docs.github.com/en/rest" }
-pages = ["blog/ask-git-before-the-api.md", "work/gists-search.md", "work/github-extractor.md"]
-related = ["javascript", "commit", "github-actions", "open-source", "repository", "blog", "gis", "git"]
+pages = ["blog/ask-git-before-the-api.md", "work/github-extractor.md"]
+related = ["javascript", "blog", "commit", "gis", "git", "github-actions", "nodejs", "open-source"]
 og_title = "GitHub API: glossary"
 og_image = "og/glossary-github-api.png"
 keywords = ["GitHub API", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GitHub API is part of 2 of my public repositories, from 2014 to 2026.
+GitHub API is part of 1 of my public repositories, from 2014 to 2014.
 
-What it was for: [Data and GIS](@/projects/data.md) (1) and [Tools](@/projects/tools.md) (1).
+What it was for: [Data and GIS](@/projects/data.md) (1).
 
-Most recently: [Gists search](@/work/gists-search.md): A searchable index over a mirror of my GitHub gists; [github-extractor](@/work/github-extractor.md): Extracts Data From Github.
-
-1 of these projects runs as a live site.
+Most recently: [github-extractor](@/work/github-extractor.md): Extracts Data From Github.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses GitHub API: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links GitHub API to the repositories and to the other languages and technologies they use together.

@@ -6,6 +6,7 @@ template = "repositories.html"
 [extra]
 article_title = "Co se počítá za původní"
 terms = ["repository", "commit", "fork", "mirror", "open-source"]
+seo_title = "Repozitáře: všechny veřejné, jen původní práce · Tomáš Korčák"
 og_title = "Každý veřejný repozitář, jen původní práce."
 og_image = "og/cs-repositories.png"
 schema = "index"

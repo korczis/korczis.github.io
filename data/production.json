@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-17T16:44:12.416Z",
+  "measured_at": "2026-12-18T08:37:38.429Z",
   "max_gaps": 1,
   "totals": {
     "live": 19,
@@ -13,10 +13,10 @@
       "unknown": 0
     },
     "verify": {
-      "verified": 16,
-      "verifying": 0,
+      "verified": 15,
+      "verifying": 2,
       "gap": 1,
-      "failed": 2,
+      "failed": 1,
       "unrun": 0,
       "undeclared": 0
     }
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "ced305d06185cf747629baddc3242ca62c9f2498",
-      "served": "82623c4056b8dcf03607599baf3f6a1527f11acd",
+      "head": "178d68a3808195d45abc1417a2619582e9cf9a19",
+      "served": "178d68a3808195d45abc1417a2619582e9cf9a19",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 82623c40, trunk master ced305d0: 2 commit(s) ahead, undeployed since 2026-12-17T15:22:48Z (1 h)",
+        "state": "current",
+        "detail": "production 178d68a3, trunk master 178d68a3",
         "failing": false
       },
       "verify": {
@@ -91,19 +91,19 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "bc0e3f06808d50fde423e8cbd1f7764503b0ffb8",
-      "served": "bc0e3f06808d50fde423e8cbd1f7764503b0ffb8",
+      "head": "0887038fb07480dd7c9e1fd9849a28c1c0463817",
+      "served": "0887038fb07480dd7c9e1fd9849a28c1c0463817",
       "deploy": {
         "state": "current",
-        "detail": "production bc0e3f06 (revision.txt), trunk main bc0e3f06",
+        "detail": "production 0887038f (revision.txt), trunk main 0887038f",
         "failing": false
       },
       "verify": {
-        "state": "failed",
-        "detail": "Verify production (1 job, run 49930457282) on the served bc0e3f06: Verify production / Verify production failure",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 50170723876) on the served 0887038f",
         "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/49930457282",
-        "failing": true
+        "run": "https://github.com/korczis/algoglyph/actions/runs/50170723876",
+        "failing": false
       }
     },
     {
@@ -196,18 +196,18 @@
       "repo": "homenet-public",
       "source": "https://github.com/korczis/homenet-public",
       "trunk": "main",
-      "head": "373bf2282ba08904bc9bea86d035583ea2085832",
-      "served": "373bf2282ba08904bc9bea86d035583ea2085832",
+      "head": "7d76e8a8517951188fecea8e498e833d880507a1",
+      "served": "7d76e8a8517951188fecea8e498e833d880507a1",
       "deploy": {
         "state": "current",
-        "detail": "production 373bf228 (revision.txt), trunk main 373bf228",
+        "detail": "production 7d76e8a8 (revision.txt), trunk main 7d76e8a8",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 49693392975) on the served 373bf228",
+        "state": "verifying",
+        "detail": "Verify production (1 job, run 50243510325) on the served 7d76e8a8: still running",
         "job": "Verify production",
-        "run": "https://github.com/korczis/homenet-public/actions/runs/49693392975",
+        "run": "https://github.com/korczis/homenet-public/actions/runs/50243510325",
         "failing": false
       }
     },
@@ -317,6 +317,27 @@
       }
     },
     {
+      "name": "Grand Finale",
+      "url": "https://korczis.github.io/grand-finale/en/",
+      "repo": "grand-finale",
+      "source": "https://github.com/korczis/grand-finale",
+      "trunk": "main",
+      "head": "8aa67cd525fbde7bb196ed17256471c7a57f0a43",
+      "served": "464f0f8ca8cd1b0be991714306cd292e74976eb2",
+      "deploy": {
+        "state": "deploying",
+        "detail": "production 464f0f8c, trunk main 8aa67cd5: 48 commit(s) ahead, undeployed since 2026-12-18T05:38:52Z (2 h)",
+        "failing": false
+      },
+      "verify": {
+        "state": "verifying",
+        "detail": "verify (1 job, run 50228212598) on the served 464f0f8c: still running",
+        "job": "verify",
+        "run": "https://github.com/korczis/grand-finale/actions/runs/50228212598",
+        "failing": false
+      }
+    },
+    {
       "name": "Prismatic Pocket",
       "url": "https://korczis.github.io/prismatic-flipperzero/",
       "repo": "prismatic-flipperzero",
@@ -359,44 +380,23 @@
       }
     },
     {
-      "name": "Gists search",
-      "url": "https://korczis.github.io/gists-search/",
-      "repo": "gists-search",
-      "source": "https://github.com/korczis/gists-search",
-      "trunk": "main",
-      "head": "e6004f5e59557965c0b1d45406c191b498b84c65",
-      "served": "e6004f5e59557965c0b1d45406c191b498b84c65",
-      "deploy": {
-        "state": "current",
-        "detail": "production e6004f5e (revision.txt), trunk main e6004f5e",
-        "failing": false
-      },
-      "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 49170320558) on the served e6004f5e",
-        "job": "Verify production",
-        "run": "https://github.com/korczis/gists-search/actions/runs/49170320558",
-        "failing": false
-      }
-    },
-    {
       "name": "maze-rs",
       "url": "https://korczis.github.io/maze-rs/",
       "repo": "maze-rs",
       "source": "https://github.com/korczis/maze-rs",
       "trunk": "master",
-      "head": "93a44a1b54ca75f047a26abdf4d6f796e068b7b4",
-      "served": "93a44a1b54ca75f047a26abdf4d6f796e068b7b4",
+      "head": "ca7cec4040f0499d400caa3a62898c0b8d87b387",
+      "served": "ca7cec4040f0499d400caa3a62898c0b8d87b387",
       "deploy": {
         "state": "current",
-        "detail": "production 93a44a1b (revision.txt), trunk master 93a44a1b",
+        "detail": "production ca7cec40 (revision.txt), trunk master ca7cec40",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 49909512926) on the served 93a44a1b",
+        "detail": "Verify production (1 job, run 50190287143) on the served ca7cec40",
         "job": "Verify production",
-        "run": "https://github.com/korczis/maze-rs/actions/runs/49909512926",
+        "run": "https://github.com/korczis/maze-rs/actions/runs/50190287143",
         "failing": false
       }
     },
@@ -406,18 +406,18 @@
       "repo": "csv2psql",
       "source": "https://github.com/korczis/csv2psql",
       "trunk": "master",
-      "head": "2885e013b88091e47c3c4ee845fa3cf83847bbc7",
-      "served": "2885e013b88091e47c3c4ee845fa3cf83847bbc7",
+      "head": "9e3bb5a410bb9a1f695082f5073d9bc2e25e89bd",
+      "served": "9e3bb5a410bb9a1f695082f5073d9bc2e25e89bd",
       "deploy": {
         "state": "current",
-        "detail": "production 2885e013 (revision.txt), trunk master 2885e013",
+        "detail": "production 9e3bb5a4 (revision.txt), trunk master 9e3bb5a4",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 49170338432) on the served 2885e013",
+        "detail": "Verify production (1 job, run 50190296559) on the served 9e3bb5a4",
         "job": "Verify production",
-        "run": "https://github.com/korczis/csv2psql/actions/runs/49170338432",
+        "run": "https://github.com/korczis/csv2psql/actions/runs/50190296559",
         "failing": false
       }
     }

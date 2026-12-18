@@ -3,7 +3,7 @@
 title = "pdf_renderer"
 description = "Create a service that accepts PDF files containing one or more pages."
 template = "work.html"
-weight = 51
+weight = 50
 updated = "2024-03-25T16:33:15Z"
 
 [taxonomies]

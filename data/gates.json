@@ -88,6 +88,23 @@
       ]
     },
     {
+      "id": "pre-push",
+      "name": "The pre-push hook judges a push of any branch and refuses it when a gate fails",
+      "rule": "project.new-code-tested",
+      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "readme",
       "name": "README sections generated from this manifest are current",
       "rule": null,
@@ -483,6 +500,23 @@
       "name": "Work pages are current",
       "rule": "project.data-measured",
       "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "services-lib",
+      "name": "A service whose step, source, text or translation is missing is refused, and what it leads on to is derived; every line of scripts/lib/services.mjs run",
+      "rule": "project.services-derived",
+      "rule_file": ".ai/repo/rules/project/services-derived.v1.md",
       "ci": true,
       "where": [
         {

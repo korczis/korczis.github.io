@@ -15,7 +15,7 @@ seo_title = "Reputační zpravodajství a negativní zprávy · Tomáš Korčák
 og_title = "Reputační zpravodajství a monitoring negativních zpráv"
 og_image = "og/cs-service-reputation-intelligence.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "ollama", "claude-api", "phoenix", "reputation-risk", "source-criticism", "change-detection", "osint", "decision-support-system", "javascript", "html", "flowbite-pro", "tailwind-css", "playwright", "python", "alpine-js", "github-actions", "shell", "github-pages"]
+terms = ["service", "reputation-risk", "source-criticism", "change-detection", "osint", "decision-support-system", "elixir", "broadway", "ollama", "claude-api", "phoenix"]
 keywords = ["Reputační zpravodajství a monitoring negativních zpráv", "Analýza narativů a reputace", "Spolehlivost zdrojů", "Průběžný monitoring", "OSINT šetření", "Podpora rozhodování", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -27,9 +27,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Organizace a vedení se o reputační expozici dozvídají pozdě a nedokážou odlišit skutečný signál od šumu nebo koordinované kampaně.
-
-Sbírat signály negativních zpráv, hodnotit je podle síly, šumu, soudržnosti narativu a pravděpodobnosti manipulace a upozornit, když roste signál včasného varování. Pouze obranně.
+Reputační zpravodajství a monitoring negativních zpráv ve zkratce: definovat sledované entity a témata, monitorovat zprávy, sociální sítě a archivy, hodnotit sentiment a relevanci, rozpoznat vzorce manipulace a posuny narativu, eskalovat i s důkazy a pravidelně reportovat vývoj. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [Analýza narativů a reputace](@/skills/narrative-analysis.cs.md), [Spolehlivost zdrojů](@/skills/source-reliability.cs.md), [Průběžný monitoring](@/skills/change-monitoring.cs.md), [OSINT šetření](@/skills/osint-investigation.cs.md) a [Podpora rozhodování](@/skills/decision-support.cs.md).
 
@@ -37,7 +35,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Broadway](@/glossary/broad
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [GitHub Actions](@/glossary/github-actions.cs.md).
 
-Její dovednosti dokládá 10 veřejných repozitářů (10 vlastními slovy).
+Její dovednosti dokládá 10 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

@@ -15,7 +15,7 @@ seo_title = "Insolvency, litigation and register monitoring · Tomas Korcak"
 og_title = "Insolvency, litigation and register change monitoring"
 og_image = "og/service-continuous-monitoring.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "phoenix", "postgresql", "insolvency", "change-detection", "public-registry", "record-linkage", "orchestration", "risk-assessment", "javascript", "html", "alpine-js", "flowbite-pro", "github-actions", "playwright", "claude-api", "dockerfile", "fastapi", "majordomus"]
+terms = ["service", "insolvency", "change-detection", "public-registry", "record-linkage", "orchestration", "risk-assessment", "elixir", "broadway", "phoenix", "postgresql"]
 keywords = ["Insolvency, litigation and register change monitoring", "Insolvency monitoring", "Continuous monitoring", "Registry intelligence", "Entity resolution", "Orchestration", "Risk scoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -27,9 +27,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-A portfolio of counterparties changes all the time: insolvency filings, court actions, new directors or owners.
-
-Re-collect the sources on a schedule, fingerprint the content, classify each change and alert only on the material ones, with backpressure so load never hides a failure.
+Insolvency, litigation and register change monitoring in short: set up the portfolio, set the refresh policy per source, collect continuously, detect changes by comparing content, score their materiality and alert and update the case. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [Insolvency monitoring](@/skills/insolvency-monitoring.md), [Continuous monitoring](@/skills/change-monitoring.md), [Registry intelligence](@/skills/registry-intelligence.md), [Entity resolution](@/skills/entity-resolution.md), [Orchestration](@/skills/orchestration.md) and [Risk scoring](@/skills/risk-scoring.md).
 
@@ -37,7 +35,7 @@ It is built with [Elixir](@/glossary/elixir.md), [Broadway](@/glossary/broadway.
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md), [Claude API](@/glossary/claude-api.md) and [Dockerfile](@/glossary/dockerfile.md).
 
-6 public repositories show its skills (6 by their own words).
+6 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

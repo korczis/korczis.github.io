@@ -3,7 +3,7 @@
 title = "zeman-ucet"
 description = "Zpravy pro prijemce ze Zemanova transparentniho uctu na predvolebni kampan"
 template = "work.html"
-weight = 93
+weight = 92
 updated = "2017-10-07T19:59:48Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 3 September 2017; its 
 
 Its source is on [GitHub](https://github.com/korczis/zeman-ucet) and [GitLab](https://gitlab.com/korczis/zeman-ucet).
 
-Related work in [Tools](@/projects/tools.md): [gdc-dumpator](@/work/gdc-dumpator.md) (2017), [bcnode-old](@/work/bcnode-old.md) (2018), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018) and [home](@/work/home.md) (2019).
+Related work in [Tools](@/projects/tools.md): [csv2psql](@/work/csv2psql.md) (2014–2026), [gdc-dumpator](@/work/gdc-dumpator.md) (2017), [bcnode-old](@/work/bcnode-old.md) (2018) and [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018).
 
 Its dossier, inferred from its files, relates it to [csv2psql](@/work/csv2psql.md), [czech-stats](@/work/czech-stats.md), [json2csv](@/work/json2csv.md) and [zaas](@/work/zaas.md).
 

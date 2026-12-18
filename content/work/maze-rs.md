@@ -4,20 +4,20 @@ title = "maze-rs"
 description = "Mazes for Programmers, in Rust. Active in the last 12 months; science and visualisation."
 template = "work.html"
 weight = 6
-updated = "2026-12-16T21:29:35Z"
+updated = "2026-12-18T00:13:09Z"
 
 [taxonomies]
-tags = ["Science and visualisation", "Rust", "JavaScript", "HTML"]
+tags = ["Science and visualisation", "JavaScript", "Rust", "HTML"]
 
 [extra]
 repo = "maze-rs"
 seo_title = "maze-rs: Mazes for Programmers, in Rust, 2016–2026 · Tomas Korcak"
 og_title = "maze-rs: Mazes for Programmers, in Rust"
-og_description = "Mazes for Programmers, in Rust. Live site. maze-rs: Science and visualisation in Rust, JavaScript and HTML, 2016–2026, active in the last 12 months. 8 stars."
+og_description = "Mazes for Programmers, in Rust. Live site. maze-rs: Science and visualisation in JavaScript, Rust and HTML, 2016–2026, active in the last 12 months. 8 stars."
 og_image = "og/work-maze-rs.png"
 schema = "project"
-keywords = ["maze-rs", "Science and visualisation", "Rust", "JavaScript", "HTML", "2016–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["rust", "javascript", "html", "clap", "serde", "rand", "env-logger", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+keywords = ["maze-rs", "Science and visualisation", "JavaScript", "Rust", "HTML", "2016–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
+terms = ["javascript", "rust", "html", "css", "shell", "clap", "serde", "rand", "env-logger", "playwright", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algorithms", "maze", "maze-js", "reading"]
 
 [[extra.viz]]
@@ -39,15 +39,15 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**maze-rs** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [Rust](@/glossary/rust.md) (89.8 %), with [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
+**maze-rs** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (62.7 %), with [Rust](@/glossary/rust.md), [HTML](@/glossary/html.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 11 November 2016; its latest [commit](@/glossary/commit.md) is from 16 December 2026. It reads “<span data-verbatim>Merge pull request \#13 from korczis/feature/modern-rust</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 November 2016; its latest [commit](@/glossary/commit.md) is from 18 December 2026. It reads “<span data-verbatim>Merge pull request \#14 from korczis/feature/site-bar</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/maze-rs/>.
 
 Its source is on [GitHub](https://github.com/korczis/maze-rs) and [GitLab](https://gitlab.com/korczis/maze-rs).
 
-Related work in [Science and visualisation](@/projects/science.md): [waveglass](@/work/waveglass.md) (2026), [algoglyph](@/work/algoglyph.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [Oscilla](@/work/oscilla.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [waveglass](@/work/waveglass.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [Oscilla](@/work/oscilla.md) (2026) and [maze](@/work/maze.md) (2016).
 
 The source of these projects proves that they build on it: [algoglyph](@/work/algoglyph.md) (port, not a dependency).
 

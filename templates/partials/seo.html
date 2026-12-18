@@ -7,6 +7,16 @@
 {%- if page is defined -%}{%- set fm = page -%}{%- elif section is defined -%}{%- set fm = section -%}{%- endif -%}
 {%- if fm and fm.extra.seo_title is defined -%}{%- set t = fm.extra.seo_title -%}
 {%- elif fm and fm.title -%}{%- set t = fm.title ~ " · " ~ config.title -%}
+  {#- A bare name ("Services") tells a searcher nothing: when the sharing title opens with it and says
+      more, that is the search title too, with the site's name while both fit (searchTitle() in
+      scripts/lib/derive.mjs is the same rule; scripts/check-seo.mjs compares the two). -#}
+  {%- if fm.extra.og_title is defined and fm.extra.og_title is starting_with(pat=fm.title) -%}
+    {%- set_global said = fm.extra.og_title | trim_end(pat=".") -%}
+    {%- if said != fm.title -%}
+      {%- set_global named = said ~ " · " ~ config.title -%}
+      {%- if named | length <= 65 -%}{%- set_global t = named -%}{%- elif said | length <= 65 -%}{%- set_global t = said -%}{%- endif -%}
+    {%- endif -%}
+  {%- endif -%}
 {%- elif term is defined -%}{%- set t = trans(key="tagged", lang=lang) | replace(from="{tag}", to=term.name) ~ " · " ~ config.title -%}
 {%- elif terms is defined -%}{%- set t = trans(key="tags", lang=lang) ~ " · " ~ config.title -%}
 {%- else -%}{%- set t = trans(key="page_not_found", lang=lang) ~ " · " ~ config.title -%}{%- endif -%}
@@ -294,11 +304,14 @@
       "sameAs": {{ fm.extra.reference.url | json_encode | safe }},
       "inDefinedTermSet": {"@type": "DefinedTermSet", "@id": {{ (gloss ~ "#set") | json_encode | safe }}, "name": {{ trans(key="glossary", lang=lang) | json_encode | safe }}, "url": {{ gloss | json_encode | safe }}}},
      {%- endif %}
-     {%- if schema == "service" %}{% set svs = get_url(path="@/services/_index.md", lang=lang) %}{% set svd = load_data(path="data/services.json") %}{% set svx = load_data(path="data/experience-rules.toml") %}
+     {%- if schema == "service" %}{% set svs = get_url(path="@/services/_index.md", lang=lang) %}{% set svd = load_data(path="data/services.json") %}
      "mainEntity": {"@type": "Service", "@id": {{ (url ~ "#service") | json_encode | safe }}, "name": {{ fm.title | json_encode | safe }},
       "description": {{ fm.description | json_encode | safe }}, "url": {{ url | json_encode | safe }}, "serviceType": {{ fm.title | json_encode | safe }},
       "provider": {"@id": {{ person | json_encode | safe }}}, "areaServed": "Worldwide",
-      "isRelatedTo": [{% for k in svd.services[fm.extra.service].skills %}{"@type": "DefinedTerm", "name": {{ svx.capabilities[k]["name" ~ (salp | replace(from=".", to="_"))] | default(value=k) | json_encode | safe }}, "url": {{ get_url(path="@/skills/" ~ k ~ ".md", lang=lang) | json_encode | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]},
+      {%- set ssfx = salp | replace(from=".", to="_") %}{% set svt = load_data(path="data/services.toml") %}{% for x in svt.services %}{% if x.id == fm.extra.service %}{% set_global svo = x %}{% endif %}{% endfor %}
+      "hasOfferCatalog": {"@type": "OfferCatalog", "name": {{ trans(key="service_deliverables", lang=lang) | json_encode | safe }}, "itemListElement": [{% for d in svo.deliverables %}{"@type": "Offer", "itemOffered": {"@type": "Service", "name": {{ d["name" ~ ssfx] | json_encode | safe }}, "description": {{ d["text" ~ ssfx] | json_encode | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]},
+      "isRelatedTo": [{% for r in svd.services[fm.extra.service].related %}{% set rp = get_page(path="services/" ~ r.id ~ ".md", lang=lang) %}{"@type": "Service", "name": {{ rp.title | json_encode | safe }}, "url": {{ rp.permalink | json_encode | safe }}}{% if not loop.last %},{% endif %}{% endfor %}],
+      "category": [{% for k in svd.services[fm.extra.service].skills %}{{ get_url(path="@/skills/" ~ k ~ ".md", lang=lang) | json_encode | safe }}{% if not loop.last %},{% endif %}{% endfor %}]},
      {%- endif %}
      {%- if schema == "skill" %}{% set sks = get_url(path="@/skills/_index.md", lang=lang) %}
      "mainEntity": {"@type": "DefinedTerm", "@id": {{ (url ~ "#skill") | json_encode | safe }}, "name": {{ fm.title | json_encode | safe }},
@@ -332,6 +345,11 @@
     {%- if schema == "hire" and scv.hire is defined and scv.hire.available %},
     {"@type": "FAQPage", "@id": {{ (url ~ "#faq") | json_encode | safe }}, "isPartOf": {"@id": {{ (url ~ "#webpage") | json_encode | safe }}}, "mainEntity": [
       {%- set faq_as = "json" %}{% include "partials/hire-faq.html" %}
+    ]}
+    {%- endif %}
+    {%- if schema == "service" %},
+    {"@type": "FAQPage", "@id": {{ (url ~ "#faq") | json_encode | safe }}, "isPartOf": {"@id": {{ (url ~ "#webpage") | json_encode | safe }}}, "mainEntity": [
+      {%- for x in svo.questions %}{"@type": "Question", "name": {{ x["q" ~ ssfx] | json_encode | safe }}, "acceptedAnswer": {"@type": "Answer", "text": {{ x["a" ~ ssfx] | json_encode | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}
     ]}
     {%- endif %}
   ]}

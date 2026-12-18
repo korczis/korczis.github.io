@@ -12,12 +12,11 @@
 import { spawnSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, clip, cutAtWord, finished, identity, languages, permalink, plural, readToml, roleNoun, slug, t } from './lib/derive.mjs';
-import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, ruleFindings, words } from './lib/repos.mjs';
+import { ROOT, clip, cutAtWord, finished, identity, languages, permalink, plural, readToml, roleNoun, searchTitle, slug, t } from './lib/derive.mjs';
+import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, publicRepo, ruleFindings, words } from './lib/repos.mjs';
 import { batch, judge, refreshSubjects, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
 import { hireLead } from './lib/hire.mjs';
 import { majordomusPin } from './lib/pins.mjs';
-import { shortTitle } from './lib/services.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs();
@@ -42,6 +41,17 @@ for (const c of [{ login: me.github }, { name: me.author }, { name: me.authorNat
 for (const c of [{ login: 'someone' }, { name: `Petr ${me.author.split(' ').at(-1)}` }, { name: `${me.author.split(' ')[0]} Novak` }, { name: '' }, {}]) {
   check(`not owner ${JSON.stringify(c)}`, isOwner(c), false);
 }
+
+// A catalogued repository is measured only while it is public: a 404 (private to the refresh's
+// token) and a private answer (the owner's token) are refused by name, any other error passes on.
+const readAs = (answer) => {
+  try { return publicRepo('r', answer).visibility; } catch (error) { return error.message.split(':')[0]; }
+};
+const answering = (stderr) => () => { throw Object.assign(new Error('gh failed'), { stderr }); };
+check('a public repository is measured', readAs(() => ({ visibility: 'public' })), 'public');
+check('a private one is refused', readAs(() => ({ visibility: 'private' })), 'r is not public');
+check('a 404 is refused as not public', readAs(answering('gh: Not Found (HTTP 404)')), 'r is not public');
+check('another failure stays itself', readAs(answering('gh: Bad gateway (HTTP 502)')), 'gh failed');
 
 // Contributors are read page by page to the end, not the first 10 or 20.
 const pages = [1, 2, 3].map((n) => fixture(`github-contributors-${n}.json`));
@@ -69,7 +79,7 @@ check('GitLab without languages', primaryLanguage({}), null);
 // Own last time, empty now: reported; an unreadable list is not.
 check('own -> empty is dropped', droppedSince([{ name: 'a' }, { name: 'b' }, { name: 'c' }, { name: 'd' }],
   [{ name: 'a', share: null, state: 'measured' }, { name: 'b', share: null, state: 'error' }, { name: 'c', share: 0.2 }]),
-  [{ name: 'a', now: 'empty' }, { name: 'c', now: 'mirror' }, { name: 'd', now: 'gone' }]);
+  [{ name: 'a', now: 'empty' }, { name: 'c', now: 'mirror' }, { now: 'gone' }]);
 // A GitLab twin that joined its GitHub repository is merged, by its forge URL or by its slug.
 check('a twin is merged, not gone', droppedSince([{ name: 'lethe-it', hosts: { gitlab: 'g/lethe-it' } }, { name: 'gauc-ex' }],
   [{ name: 'lethe.it', share: 1, hosts: { github: 'h/lethe.it', gitlab: 'g/lethe-it' } }, { name: 'gauc.ex', share: 1, hosts: { github: 'h/gauc.ex' } }]),
@@ -109,6 +119,13 @@ check('finished: the last whole sentence', finished('One two. Three, four five',
 check('finished: else the last phrase', finished('One two, three; four five six', 20, 5), 'One two, three');
 check('finished: a short sentence is passed over', finished('Hi. One two, three four', 16, 6), 'Hi. One two');
 check('finished: nothing long enough', finished('One two three four', 10, 3), null);
+const page = (title, extra) => searchTitle({ title, extra }, 'Ann Lee', 30);
+check('search title: the seo_title as written', page('Skills', { seo_title: 'Own', og_title: 'Skills: many' }), 'Own');
+check('search title: the sharing title that says more, with the site', page('Skills', { og_title: 'Skills: many of them.' }), 'Skills: many of them · Ann Lee');
+check('search title: without the site when both do not fit', page('Skills', { og_title: 'Skills: many of them, proven' }), 'Skills: many of them, proven');
+check('search title: too long a sharing title is left out', page('Skills', { og_title: `Skills: ${'x'.repeat(40)}` }), 'Skills · Ann Lee');
+check('search title: a sharing title that drops the name is left out', page('Skills', { og_title: 'Many of them' }), 'Skills · Ann Lee');
+check('search title: no title is the site', page(undefined, {}), 'Ann Lee');
 check('clip by width, between words', clip('one two, three four', 9, { measure: (x) => x.length }), 'one two…');
 check('clip by width, a first word too wide', clip('abcdefghij', 5, { measure: (x) => x.length }), 'abcd…');
 check('cutAtWord', [cutAtWord('one two three', 'one two…'), cutAtWord('one two three', 'one tw…'), cutAtWord('a b', 'a b')], [true, false, true]);
@@ -215,16 +232,6 @@ check('a differing pin is refused', pinOf('differ'),
 check('a workflow without a pin is refused', pinOf('missing'), '.github/workflows/refresh.yml: no MAJORDOMUS_VERSION pin');
 check('this tree pins one majordomus', /^v\d+\.\d+\.\d+$/.test(majordomusPin(ROOT)), true);
 
-// A service's title (scripts/lib/services.mjs shortTitle): its name when it fits, else its short
-// name; a long name without a short one, or a short one too long, is refused.
-const titled = (o) => { try { return shortTitle({ id: 'x', field: 'short', by: ' · A', max: 12, ...o }); } catch (e) { return e.message; } };
-check('a name that fits keeps the page title', titled({ name: 'Fits' }), null);
-check('a long name is titled by its short name', titled({ name: 'A long service name', short: 'Short' }), 'Short · A');
-check('a long name without a short one is refused', titled({ name: 'A long service name' }),
-  'data/services.toml x: "A long service name · A" is 23 > 12 characters; give it short');
-check('a short name still too long is refused', titled({ name: 'A long service name', short: 'Still too long' }),
-  'data/services.toml x: "Still too long · A" is 18 > 12 characters; shorten short');
-
 // No identity or URL literal in the derivation: the owner's logins, names, host and Majordomus
 // URLs live in zola.toml [extra] only (audit F5). Schema ids ("korczis-hub-index/v1") are format
 // names, not claims about the owner, and stay.
@@ -248,4 +255,4 @@ if (failures.length) {
   console.error(`derive: ${failures.length} of ${passed + failures.length} assertions failed`);
   process.exit(1);
 }
-console.log(`derive: ${passed} assertions over scripts/lib/repos.mjs, derive.mjs, dossiers.mjs, pins.mjs and services.mjs, PASS`);
+console.log(`derive: ${passed} assertions over scripts/lib/repos.mjs, derive.mjs, dossiers.mjs and pins.mjs, PASS`);

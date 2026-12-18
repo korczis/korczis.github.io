@@ -3,7 +3,7 @@
 title = "SIG"
 description = "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor"
 template = "work.html"
-weight = 8
+weight = 9
 updated = "2026-12-16T20:13:58Z"
 
 [taxonomies]

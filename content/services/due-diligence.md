@@ -14,7 +14,7 @@ icon = "shield"
 og_title = "Corporate and counterparty due diligence"
 og_image = "og/service-due-diligence.png"
 schema = "service"
-terms = ["service", "elixir", "phoenix", "postgresql", "meilisearch", "playwright", "due-diligence", "public-registry", "record-linkage", "beneficial-ownership", "financial-statement-analysis", "risk-assessment", "source-criticism", "decision-support-system", "html", "javascript", "flowbite-pro", "alpine-js", "github-actions", "python", "tailwind-css", "dockerfile", "fastapi", "github-pages"]
+terms = ["service", "due-diligence", "public-registry", "record-linkage", "beneficial-ownership", "financial-statement-analysis", "risk-assessment", "source-criticism", "decision-support-system", "elixir", "phoenix", "postgresql", "meilisearch", "playwright"]
 keywords = ["Corporate and counterparty due diligence", "Due diligence", "Registry intelligence", "Entity resolution", "Ownership and link analysis", "Financial statement analysis", "Risk scoring", "Source reliability", "Decision support", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-A partner, supplier or target has to be judged while the facts are scattered across registers, courts and filings, and some are hidden on purpose.
-
-Resolve the subject to one entity, cross-check independent sources, flag contradictions instead of averaging them, and grade every finding by depth, from a single-source lookup to an adversarial review.
+Corporate and counterparty due diligence in short: resolve the subject's identity, collect from the registers in parallel, map officers, owners and related parties, check legal standing: insolvency, litigation, enforcement, analyse the filed financial statements and score and explain the risk profile. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [Due diligence](@/skills/due-diligence.md), [Registry intelligence](@/skills/registry-intelligence.md), [Entity resolution](@/skills/entity-resolution.md), [Ownership and link analysis](@/skills/ownership-analysis.md), [Financial statement analysis](@/skills/financial-analysis.md), [Risk scoring](@/skills/risk-scoring.md), [Source reliability](@/skills/source-reliability.md) and [Decision support](@/skills/decision-support.md).
 
@@ -36,7 +34,7 @@ It is built with [Elixir](@/glossary/elixir.md), [Phoenix](@/glossary/phoenix.md
 
 The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Python](@/glossary/python.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Dockerfile](@/glossary/dockerfile.md).
 
-6 public repositories show its skills (6 by their own words).
+6 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

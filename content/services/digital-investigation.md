@@ -14,7 +14,7 @@ icon = "search"
 og_title = "Digital investigation and OSINT dossiers"
 og_image = "og/service-digital-investigation.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "playwright", "postgresql", "meilisearch", "cytoscape-js", "osint", "public-registry", "record-linkage", "beneficial-ownership", "attack-surface", "digital-forensics", "knowledge-graph", "web-scraping", "change-detection", "javascript", "html", "nodejs", "flowbite-pro", "alpine-js", "github-actions", "python", "github-pages", "tailwind-css", "axe-core"]
+terms = ["service", "osint", "public-registry", "record-linkage", "beneficial-ownership", "attack-surface", "digital-forensics", "knowledge-graph", "web-scraping", "change-detection", "elixir", "broadway", "playwright", "postgresql", "meilisearch", "cytoscape-js"]
 keywords = ["Digital investigation and OSINT dossiers", "OSINT investigation", "Registry intelligence", "Entity resolution", "Ownership and link analysis", "Infrastructure OSINT", "Web and media forensics", "Knowledge graph", "Web automation and crawling", "Continuous monitoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -26,17 +26,15 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Lawyers, security teams and investigators need to know who stands behind an entity, what it is connected to and what its history is.
-
-Many independent collectors (registers, the web, network infrastructure, social media, archives) feed one entity-resolution core; the link graph shows what no single source does.
+Digital investigation and OSINT dossiers in short: agree the scope and the rules of engagement, collect the identifiers, expand through every collector, resolve and deduplicate the entities, analyse the links and the timeline and write the dossier with a confidence for each claim. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [OSINT investigation](@/skills/osint-investigation.md), [Registry intelligence](@/skills/registry-intelligence.md), [Entity resolution](@/skills/entity-resolution.md), [Ownership and link analysis](@/skills/ownership-analysis.md), [Infrastructure OSINT](@/skills/infrastructure-osint.md), [Web and media forensics](@/skills/media-forensics.md), [Knowledge graph](@/skills/knowledge-graph.md), [Web automation and crawling](@/skills/web-automation.md) and [Continuous monitoring](@/skills/change-monitoring.md).
 
 It is built with [Elixir](@/glossary/elixir.md), [Broadway](@/glossary/broadway.md), [Playwright](@/glossary/playwright.md), [PostgreSQL](@/glossary/postgresql.md), [Meilisearch](@/glossary/meilisearch.md) and [Cytoscape.js](@/glossary/cytoscape-js.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Node.js](@/glossary/nodejs.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Python](@/glossary/python.md) and [GitHub Pages](@/glossary/github-pages.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Node.js](@/glossary/nodejs.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Python](@/glossary/python.md) and [Shell](@/glossary/shell.md).
 
-25 public repositories show its skills (25 by their own words).
+26 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

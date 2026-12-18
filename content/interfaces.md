@@ -7,6 +7,7 @@ path = "interfaces"
 [extra]
 article_title = "Why a personal site has interfaces"
 terms = ["majordomus", "mcp", "openapi", "ai-agent", "json-ld", "github-pages"]
+seo_title = "Interfaces: the same facts for people and machines · Tomas Korcak"
 og_title = "The same facts, for people and for machines."
 og_image = "og/interfaces.png"
 schema = "about"
