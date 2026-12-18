@@ -115,9 +115,9 @@
             <p class="mt-1 flex-1 text-sm text-gray-600 dark:text-gray-300">{{ trans(key="home_offer_" ~ op[0] ~ "_body", lang=lang) }}</p>
             <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
               {%- if gh.profile.email %}{{ <button label={trans(key="home_offer_" ~ op[0] ~ "_cta", lang=lang)} href={"mailto:" ~ gh.profile.email ~ "?subject=" ~ trans(key="home_offer_" ~ op[0] ~ "_subject", lang=lang) | replace(from="{host}", to=host) | urlencode} icon="mail" sr={gh.profile.email} /> }}{% endif %}
-              <a href="{{ op[1] }}" class="inline-flex min-h-6 items-center text-sm {{ link }}">{{ trans(key="home_offer_" ~ op[0] ~ "_proof", lang=lang) }}</a>
+              <a href="{{ op[1] }}" class="tap-box inline-flex min-h-6 items-center text-sm {{ link }}">{{ trans(key="home_offer_" ~ op[0] ~ "_proof", lang=lang) }}</a>
               {%- set osp = get_page(path="services/" ~ op[2] ~ ".md", lang=lang) %}
-              <a href="{{ osp.permalink }}" class="inline-flex min-h-6 items-center text-sm {{ link }}">{{ trans(key="home_offer_service", lang=lang) }}</a>
+              <a href="{{ osp.permalink }}" class="tap-box inline-flex min-h-6 items-center text-sm {{ link }}">{{ trans(key="home_offer_service", lang=lang) }}</a>
             </div>
           </article>
           {%- endfor %}
@@ -223,28 +223,28 @@
           <p class="font-mono text-xs font-medium uppercase tracking-wider text-primary-700 dark:text-primary-400">{{ trans(key="spotlight_eyebrow", lang=lang) }}</p>
           <span data-spotlight-phase class="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-medium text-amber-900 dark:bg-amber-900 dark:text-amber-100"><span class="h-2 w-2 rounded-full bg-amber-500" aria-hidden="true"></span>{{ trans(key="spotlight_phase", lang=lang) }}</span>
         </div>
-        <h2 id="spotlight-title" class="text-2xl font-extrabold leading-tight tracking-tight text-gray-900 dark:text-white sm:text-3xl"><a href="{{ sp_work | default(value=base ~ "projects/?project=" ~ spot.repo) }}" class="hover:underline">{{ sp.name }}</a></h2>
+        <h2 id="spotlight-title" class="text-2xl font-extrabold leading-tight tracking-tight text-gray-900 dark:text-white sm:text-3xl"><a href="{{ sp_work | default(value=base ~ "projects/?project=" ~ spot.repo) }}" class="tap hover:underline">{{ sp.name }}</a></h2>
         <p class="mt-2 text-lg text-gray-700 dark:text-gray-300">{{ sp["tagline" ~ sfx] | default(value=sp.tagline) }}</p>
         <p class="mt-3 text-gray-700 dark:text-gray-300" data-spotlight-honest>{{ trans(key="spotlight_honest", lang=lang) }}</p>
         <ul class="mt-6 space-y-5">
           <li class="flex gap-3">
             <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="code" class="h-5 w-5" /> }}</span>
             <div class="min-w-0">
-              <h3 class="font-semibold text-gray-900 dark:text-white"><a href="{{ sp_cta }}" class="hover:underline">{{ trans(key="spotlight_proof_browser", lang=lang) }}</a></h3>
+              <h3 class="font-semibold text-gray-900 dark:text-white"><a href="{{ sp_cta }}" class="tap hover:underline">{{ trans(key="spotlight_proof_browser", lang=lang) }}</a></h3>
               <p class="text-gray-700 dark:text-gray-300" data-spotlight-fact="scenarios">{{ trans(key="spotlight_proof_browser_text", lang=lang) | replace(from="{n}", to=spot.facts.scenarios.total ~ "") }}</p>
             </div>
           </li>
           <li class="flex gap-3">
             <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="graph" class="h-5 w-5" /> }}</span>
             <div class="min-w-0">
-              <h3 class="font-semibold text-gray-900 dark:text-white"><a href="{{ spot_conf.atlas[sp_lang] }}" class="hover:underline">{{ trans(key="spotlight_proof_atlas", lang=lang) }}</a></h3>
+              <h3 class="font-semibold text-gray-900 dark:text-white"><a href="{{ spot_conf.atlas[sp_lang] }}" class="tap hover:underline">{{ trans(key="spotlight_proof_atlas", lang=lang) }}</a></h3>
               <p class="text-gray-700 dark:text-gray-300" data-spotlight-fact="connectors">{{ trans(key="spotlight_proof_atlas_text", lang=lang) | replace(from="{simulated}", to=sp_conn.by.simulated | default(value=0) ~ "") | replace(from="{total}", to=sp_conn.total ~ "") }}</p>
             </div>
           </li>
           <li class="flex gap-3">
             <span class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="shield" class="h-5 w-5" /> }}</span>
             <div class="min-w-0">
-              <h3 class="font-semibold text-gray-900 dark:text-white"><a href="{{ base }}production/" class="hover:underline">{{ trans(key="spotlight_proof_served", lang=lang) }}</a></h3>
+              <h3 class="font-semibold text-gray-900 dark:text-white"><a href="{{ base }}production/" class="tap hover:underline">{{ trans(key="spotlight_proof_served", lang=lang) }}</a></h3>
               <p class="text-gray-700 dark:text-gray-300" data-spotlight-fact="served">{{ trans(key="spotlight_proof_served_text", lang=lang) | replace(from="{commit}", to=sp_commit) | replace(from="{date}", to=sp_date) | safe }}</p>
             </div>
           </li>
@@ -276,7 +276,7 @@
         <div class="mb-4 flex items-start justify-between gap-3">
           <div class="min-w-0">
             <p class="mb-2 font-mono text-xs font-medium uppercase tracking-wider text-primary-700 dark:text-primary-400">{{ trans(key="case_eyebrow", lang=lang) }}</p>
-            <h2 id="majordomus-title" class="text-2xl font-extrabold leading-tight text-gray-900 dark:text-white"><a href="{{ mj_work }}" class="hover:underline">Majordomus</a></h2>
+            <h2 id="majordomus-title" class="text-2xl font-extrabold leading-tight text-gray-900 dark:text-white"><a href="{{ mj_work }}" class="tap hover:underline">Majordomus</a></h2>
             {%- if mj %}<p class="mt-2 text-lg text-gray-700 dark:text-gray-300">{{ mj["tagline" ~ sfx] | default(value=mj.tagline) }}</p>{% endif %}
           </div>
           <span class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-gray-100 px-2.5 py-1 text-xs font-medium text-gray-800 dark:bg-gray-700 dark:text-gray-300">
@@ -293,14 +293,14 @@
           {%- set pts = site.majordomus["points" ~ sfx] | default(value=site.majordomus.points) %}
           {%- for line in pts %}
           {%- set_global pt_href = "" %}{% if site.majordomus.point_terms is defined and site.majordomus.point_terms | length > loop.index0 %}{% set pt = site.majordomus.point_terms[loop.index0] %}{% for gt in gl.terms %}{% if gt.id == pt %}{% set tp = get_page(path="glossary/" ~ gt.id ~ xl ~ ".md") %}{% set_global pt_href = tp.permalink %}{% endif %}{% endfor %}{% endif %}
-          <li class="flex items-start gap-2">{{ <icon name="check" class="mt-0.5 h-5 w-5 shrink-0 text-primary-700 dark:text-primary-400" /> }}{% if pt_href %}<a href="{{ pt_href }}" class="hover:text-primary-700 hover:underline dark:hover:text-primary-400">{{ line }}</a>{% else %}{{ line }}{% endif %}</li>
+          <li class="flex items-start gap-2">{{ <icon name="check" class="mt-0.5 h-5 w-5 shrink-0 text-primary-700 dark:text-primary-400" /> }}{% if pt_href %}<a href="{{ pt_href }}" class="tap hover:text-primary-700 hover:underline dark:hover:text-primary-400">{{ line }}</a>{% else %}{{ line }}{% endif %}</li>
           {%- endfor %}
         </ul>
         <h3 class="mb-2 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="case_proof", lang=lang) }}</h3>
         <dl class="tabular mb-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
           <div>
             <dt class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="version", lang=lang) | safe }}</dt>
-            <dd class="text-2xl font-bold text-gray-900 dark:text-white"><a href="{{ gh.majordomus.notes_url }}" :href="release.notes_url" class="hover:underline" x-text="'v' + release.version">v{{ gh.majordomus.version }}</a></dd>
+            <dd class="text-2xl font-bold text-gray-900 dark:text-white"><a href="{{ gh.majordomus.notes_url }}" :href="release.notes_url" class="tap hover:underline" x-text="'v' + release.version">v{{ gh.majordomus.version }}</a></dd>
           </div>
           <div>
             <dt class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="published", lang=lang) | safe }}</dt>
@@ -308,14 +308,14 @@
           </div>
           <div>
             <dt class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="site_built_from", lang=lang) | safe }}</dt>
-            <dd class="font-mono text-base font-semibold text-gray-900 dark:text-white"><a href="https://github.com/{{ config.extra.github }}/prismatic-majordomus/commit/{{ gh.majordomus.commit }}" :href="'https://github.com/{{ config.extra.github }}/prismatic-majordomus/commit/' + release.commit" class="hover:underline" x-text="shortCommit">{{ gh.majordomus.commit | truncate(length=7, end="") }}</a></dd>
+            <dd class="font-mono text-base font-semibold text-gray-900 dark:text-white"><a href="https://github.com/{{ config.extra.github }}/prismatic-majordomus/commit/{{ gh.majordomus.commit }}" :href="'https://github.com/{{ config.extra.github }}/prismatic-majordomus/commit/' + release.commit" class="tap hover:underline" x-text="shortCommit">{{ gh.majordomus.commit | truncate(length=7, end="") }}</a></dd>
           </div>
           <div>
             <dt class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="commit_time", lang=lang) | safe }}</dt>
             <dd class="text-base font-semibold text-gray-900 dark:text-white" x-text="date(release.commit_time)">{{ gh.majordomus.commit_time | date(format=trans(key="fmt_date_short", lang=lang), locale=trans(key="date_locale", lang=lang)) }}</dd>
           </div>
         </dl>
-        <p class="mb-2 text-sm"><a href="{{ base }}repositories/?supervision=yes" class="{{ link }}">{{ trans(key="home_proof_supervised", lang=lang) | replace(from="{n}", to=ix.counts.supervised ~ "") }}</a></p>
+        <p class="mb-2 text-sm"><a href="{{ base }}repositories/?supervision=yes" class="tap {{ link }}">{{ trans(key="home_proof_supervised", lang=lang) | replace(from="{n}", to=ix.counts.supervised ~ "") }}</a></p>
         <ul class="mb-4 flex flex-wrap gap-1.5" aria-label="{{ trans(key="case_supervised", lang=lang) }}">
           {%- for r in ix.repos %}{% if r.supervised %}
           {%- if r.hosts.github is defined %}{% set_global su = r.hosts.github %}{% else %}{% set_global su = r.hosts.gitlab %}{% endif %}
@@ -332,7 +332,7 @@
           {%- endif %}{% endfor %}
         </ul>
         {%- endif %}{% endfor %}
-        <p class="mb-1 text-sm"><a href="{{ base }}interfaces/" class="{{ link }}">{{ trans(key="case_this_site", lang=lang) | replace(from="{rules}", to=ai.counts.kinds.rule ~ "") | replace(from="{tools}", to=ai.counts.mcp_tools ~ "") }}</a></p>
+        <p class="mb-1 text-sm"><a href="{{ base }}interfaces/" class="tap {{ link }}">{{ trans(key="case_this_site", lang=lang) | replace(from="{rules}", to=ai.counts.kinds.rule ~ "") | replace(from="{tools}", to=ai.counts.mcp_tools ~ "") }}</a></p>
         <p class="mb-5 text-sm text-gray-600 dark:text-gray-400">{{ trans(key="case_layer_note", lang=lang) }}</p>
         <div class="flex flex-wrap gap-3">
           {{ <button label={trans(key="case_read", lang=lang)} href={mj_work} icon_after="arrow-right" /> }}
@@ -358,7 +358,7 @@
         <div class="relative">
           <input id="case-install" type="text" readonly value="{{ config.extra.majordomus_install }}" class="block w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-3 pe-12 font-mono text-xs text-gray-900 focus:border-primary-500 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:focus:border-primary-500 dark:focus:ring-primary-500">
           <button type="button" data-js data-copy-to-clipboard-target="case-install" data-tooltip-target="tip-copy-install" data-copy-tooltip="tip-copy-install"
-            class="absolute end-2 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-lg text-gray-600 hover:bg-gray-100 hover:text-primary-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white dark:focus:ring-gray-700">
+            class="absolute end-0 top-1/2 inline-flex h-11 w-11 sm:end-2 sm:h-8 sm:w-8 -translate-y-1/2 items-center justify-center rounded-lg text-gray-600 hover:bg-gray-100 hover:text-primary-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white dark:focus:ring-gray-700">
             <span class="sr-only" data-copy-default>{{ trans(key="case_copy", lang=lang) }}</span>
             <span class="sr-only hidden" data-copy-success>{{ trans(key="js_copied", lang=lang) }}</span>
             <span data-copy-default>{{ <icon name="clipboard" class="h-4 w-4" /> }}</span>
@@ -433,7 +433,7 @@
         <p class="tabular mt-3 text-3xl font-extrabold leading-none text-gray-900 dark:text-white">{{ <tenure start={t_start} end={t_to} lang={lang} /> }}</p>
         <p class="tabular mt-2 text-xs text-gray-600 dark:text-gray-400"><time datetime="{{ t_start }}">{{ t_start | truncate(length=4, end="") }}</time>–{% if t_current %}{{ trans(key="cv_present", lang=lang) | safe }}{% else %}<time datetime="{{ t_end }}">{{ t_end | truncate(length=4, end="") }}</time>{% endif %}</p>
         {%- if t_summary %}<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">{{ t_summary }}</p>{% endif %}
-        <a href="{{ r.url }}" class="relative z-10 mt-auto inline-flex items-center self-start pt-3 text-sm {{ link }}">{{ trans(key="home_proof_role_link", lang=lang) | replace(from="{org}", to=org) }}{{ <icon name="external" class="ms-1 h-4 w-4" /> }}</a>
+        <a href="{{ r.url }}" class="relative z-10 mt-auto inline-flex min-h-11 items-center self-start pt-3 sm:min-h-0 text-sm {{ link }}">{{ trans(key="home_proof_role_link", lang=lang) | replace(from="{org}", to=org) }}{{ <icon name="external" class="ms-1 h-4 w-4" /> }}</a>
       {% </evidence_card> %}
       {%- endif %}{% endfor %}
       {#- The release through the majordomusLive x-data (static/js/components/majordomus.js): the
@@ -444,11 +444,11 @@
           <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">{{ trans(key="home_proof_supervised", lang=lang) | replace(from="{n}", to=ix.counts.supervised ~ "") }}</p>
           <p class="tabular mt-2 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="published", lang=lang) | safe }} <time datetime="{{ gh.majordomus.published_at }}" :datetime="release.published_at" x-text="date(release.published_at)">{{ gh.majordomus.published_at | date(format=trans(key="fmt_date_short", lang=lang), locale=trans(key="date_locale", lang=lang)) }}</time></p>
         </div>
-        <a href="{{ config.extra.majordomus_url }}" class="relative z-10 mt-auto inline-flex items-center self-start pt-3 text-sm {{ link }}">majordomus.dev{{ <icon name="external" class="ms-1 h-4 w-4" /> }}</a>
+        <a href="{{ config.extra.majordomus_url }}" class="relative z-10 mt-auto inline-flex min-h-11 items-center self-start pt-3 sm:min-h-0 text-sm {{ link }}">majordomus.dev{{ <icon name="external" class="ms-1 h-4 w-4" /> }}</a>
       {% </evidence_card> %}
       {% <evidence_card href="#body-of-work" title={trans(key="home_proof_public_output", lang=lang)} id="proof-output" figure={gh.contributions.total | num_format(locale=lang)} note={trans(key="home_proof_contributions", lang=lang) | replace(from="{from}", to=gh.contributions.from) | replace(from="{to}", to=gh.contributions.to)}> %}
         <p class="mt-2 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="home_proof_original", lang=lang) | replace(from="{n}", to=ix.counts.own ~ "") }}</p>
-        <a href="https://github.com/{{ config.extra.github }}" rel="me" class="relative z-10 mt-auto inline-flex items-center self-start pt-3 text-sm {{ link }}">GitHub{{ <icon name="external" class="ms-1 h-4 w-4" /> }}</a>
+        <a href="https://github.com/{{ config.extra.github }}" rel="me" class="relative z-10 mt-auto inline-flex min-h-11 items-center self-start pt-3 sm:min-h-0 text-sm {{ link }}">GitHub{{ <icon name="external" class="ms-1 h-4 w-4" /> }}</a>
       {% </evidence_card> %}
     </div>
     <p class="mt-4 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="hero_measured", lang=lang) | replace(from="{date}", to=as_of) }} <a href="{{ base }}stack/#data" class="{{ link }}">{{ trans(key="how_these_numbers_are_made", lang=lang) }}</a></p>
@@ -486,12 +486,12 @@
         <ol class="divide-y divide-gray-200 dark:divide-gray-700">
 
           {%- for item in on_page %}{% if (item[0] != "experience" or n_xp > 0) and (hiring or (item[0] != "terms" and item[0] != "roles")) %}
-          <li><a href="#{{ item[0] }}" class="flex items-baseline justify-between gap-3 py-2 {{ link }}"><span>{{ trans(key=item[1], lang=lang) }}</span>{% if item[2] %}<span class="tabular shrink-0 text-xs font-normal text-gray-600 dark:text-gray-400">{{ item[2] }}</span>{% endif %}</a></li>
+          <li><a href="#{{ item[0] }}" class="flex items-baseline justify-between gap-3 py-3 sm:py-2 {{ link }}"><span>{{ trans(key=item[1], lang=lang) }}</span>{% if item[2] %}<span class="tabular shrink-0 text-xs font-normal text-gray-600 dark:text-gray-400">{{ item[2] }}</span>{% endif %}</a></li>
           {%- endif %}{% endfor %}
           {%- if hiring %}
-          <li><a href="#faq" class="flex items-baseline justify-between gap-3 py-2 {{ link }}">{{ trans(key="home_faq_title", lang=lang) }}</a></li>
+          <li><a href="#faq" class="flex items-baseline justify-between gap-3 py-3 sm:py-2 {{ link }}">{{ trans(key="home_faq_title", lang=lang) }}</a></li>
           {%- endif %}
-          <li><a href="#contact" class="flex items-baseline justify-between gap-3 py-2 {{ link }}">{{ trans(key="home_contact_title", lang=lang) }}</a></li>
+          <li><a href="#contact" class="flex items-baseline justify-between gap-3 py-3 sm:py-2 {{ link }}">{{ trans(key="home_contact_title", lang=lang) }}</a></li>
         </ol>
       </div>
     </div>
@@ -512,12 +512,12 @@
         <div class="mb-3 flex items-start gap-3">
           <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="briefcase" class="h-5 w-5" /> }}</span>
           <div class="min-w-0">
-            <h3 class="text-lg font-semibold leading-tight text-gray-900 dark:text-white"><a href="{{ base }}hire/#role-{{ rslug }}" class="hover:text-primary-700 hover:underline dark:hover:text-primary-400">{{ rhead }}</a></h3>
+            <h3 class="text-lg font-semibold leading-tight text-gray-900 dark:text-white"><a href="{{ base }}hire/#role-{{ rslug }}" class="tap hover:text-primary-700 hover:underline dark:hover:text-primary-400">{{ rhead }}</a></h3>
             <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ rlead }}</p>
           </div>
         </div>
         {%- set re_mode = "chips" %}{% set re_limit = 4 %}{% include "partials/role-evidence.html" %}
-        <a href="{{ base }}hire/#role-{{ rslug }}" class="mt-auto inline-flex items-center self-start pt-4 text-sm {{ link }}">{{ trans(key="home_role_evidence", lang=lang) }}<span class="sr-only">: {{ rhead }}</span>{{ <icon name="arrow-right" class="ms-1 h-4 w-4" /> }}</a>
+        <a href="{{ base }}hire/#role-{{ rslug }}" class="mt-auto inline-flex min-h-11 items-center self-start pt-4 sm:min-h-0 text-sm {{ link }}">{{ trans(key="home_role_evidence", lang=lang) }}<span class="sr-only">: {{ rhead }}</span>{{ <icon name="arrow-right" class="ms-1 h-4 w-4" /> }}</a>
       </li>
       {%- endfor %}
     </ul>
@@ -555,27 +555,27 @@
         <div class="rounded-lg bg-gray-50 p-4 dark:bg-gray-900">
           <p class="mb-2 text-sm font-medium text-gray-900 dark:text-white">{{ trans(key="body_counted", lang=lang) }}</p>
           <dl class="tabular grid grid-cols-2 gap-3 text-sm">
-            <div><dt><a href="{{ fork_term.permalink }}" class="{{ link }}">{{ trans(key="js_provenance_fork", lang=lang) }}</a></dt><dd class="text-xl font-bold text-gray-900 dark:text-white">{{ ix.counts.forks }}</dd></div>
-            <div><dt><a href="{{ mirror_term.permalink }}" class="{{ link }}">{{ trans(key="js_provenance_mirror", lang=lang) }}</a></dt><dd class="text-xl font-bold text-gray-900 dark:text-white">{{ ix.counts.mirrors }}</dd></div>
+            <div><dt><a href="{{ fork_term.permalink }}" class="tap {{ link }}">{{ trans(key="js_provenance_fork", lang=lang) }}</a></dt><dd class="text-xl font-bold text-gray-900 dark:text-white">{{ ix.counts.forks }}</dd></div>
+            <div><dt><a href="{{ mirror_term.permalink }}" class="tap {{ link }}">{{ trans(key="js_provenance_mirror", lang=lang) }}</a></dt><dd class="text-xl font-bold text-gray-900 dark:text-white">{{ ix.counts.mirrors }}</dd></div>
           </dl>
           {#- The rest of the listings: counted, not listed. Each opens the provenance simulator
               with its hidden-and-empty toggle on, where they are nodes. #}
           <p class="mb-2 mt-4 text-sm font-medium text-gray-900 dark:text-white">{{ trans(key="body_counted_rest", lang=lang) }}</p>
           <dl class="tabular grid grid-cols-2 gap-3 text-sm">
-            <div><dt><a href="?viz=provenance&amp;provenance.hidden=1" class="{{ link }}">{{ trans(key="js_provenance_empty", lang=lang) }}</a></dt><dd class="text-xl font-bold text-gray-900 dark:text-white">{{ ix.counts.empty }}</dd></div>
-            <div><dt><a href="?viz=provenance&amp;provenance.hidden=1" class="{{ link }}">{{ trans(key="js_provenance_hidden_node", lang=lang) }}</a></dt><dd class="text-xl font-bold text-gray-900 dark:text-white">{{ ix.counts.hidden }}</dd></div>
+            <div><dt><a href="?viz=provenance&amp;provenance.hidden=1" class="tap {{ link }}">{{ trans(key="js_provenance_empty", lang=lang) }}</a></dt><dd class="text-xl font-bold text-gray-900 dark:text-white">{{ ix.counts.empty }}</dd></div>
+            <div><dt><a href="?viz=provenance&amp;provenance.hidden=1" class="tap {{ link }}">{{ trans(key="js_provenance_hidden_node", lang=lang) }}</a></dt><dd class="text-xl font-bold text-gray-900 dark:text-white">{{ ix.counts.hidden }}</dd></div>
           </dl>
         </div>
         <div class="rounded-lg bg-gray-50 p-4 dark:bg-gray-900">
           <p class="mb-2 text-sm font-medium text-gray-900 dark:text-white">{{ trans(key="body_original", lang=lang) }}</p>
           <dl class="tabular grid grid-cols-3 gap-3 text-sm">
             {%- for hs in [["both", "body_host_both", hb], ["github", "body_host_github_only", hg], ["gitlab", "body_host_gitlab_only", hl]] %}
-            <div><dt><a href="{{ base }}repositories/?host={{ hs[0] }}" class="{{ link }}">{{ trans(key=hs[1], lang=lang) }}</a></dt><dd class="text-xl font-bold text-gray-900 dark:text-white">{{ hs[2] }}</dd></div>
+            <div><dt><a href="{{ base }}repositories/?host={{ hs[0] }}" class="tap {{ link }}">{{ trans(key=hs[1], lang=lang) }}</a></dt><dd class="text-xl font-bold text-gray-900 dark:text-white">{{ hs[2] }}</dd></div>
             {%- endfor %}
           </dl>
         </div>
         <div class="rounded-lg bg-gray-50 p-4 dark:bg-gray-900">
-          <p class="mb-2 text-sm font-medium text-gray-900 dark:text-white"><a href="?viz=spiral" class="{{ link }}">{{ trans(key="body_contributions", lang=lang) }}</a></p>
+          <p class="mb-2 text-sm font-medium text-gray-900 dark:text-white"><a href="?viz=spiral" class="tap {{ link }}">{{ trans(key="body_contributions", lang=lang) }}</a></p>
           <p class="tabular text-xl font-bold text-gray-900 dark:text-white">{{ gh.contributions.total | num_format(locale=lang) }}</p>
           <p class="mt-1 text-xs text-gray-600 dark:text-gray-400"><time datetime="{{ gh.contributions.from }}">{{ gh.contributions.from }}</time> – <time datetime="{{ gh.contributions.to }}">{{ gh.contributions.to }}</time> · <a href="https://github.com/{{ config.extra.github }}" rel="me" class="{{ link }}">GitHub</a></p>
         </div>
@@ -593,15 +593,15 @@
     {{ <card_head id="proven-title" title={trans(key="proven_title", lang=lang)} lead={trans(key="proven_lead", lang=lang)} /> }}
     <dl class="mb-6 grid grid-cols-1 gap-6 md:grid-cols-3">
       <div>
-        <dt class="mb-2 flex items-center gap-2 font-semibold text-gray-900 dark:text-white"><span class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="graph" class="h-4 w-4" /> }}</span><a href="{{ base }}stack/#data" class="hover:underline">{{ trans(key="proven_measured", lang=lang) }}</a></dt>
+        <dt class="mb-2 flex items-center gap-2 font-semibold text-gray-900 dark:text-white"><span class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="graph" class="h-4 w-4" /> }}</span><a href="{{ base }}stack/#data" class="tap hover:underline">{{ trans(key="proven_measured", lang=lang) }}</a></dt>
         <dd class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="proven_measured_text", lang=lang) | replace(from="{date}", to=as_of) }}</dd>
       </div>
       <div>
-        <dt class="mb-2 flex items-center gap-2 font-semibold text-gray-900 dark:text-white"><span class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="check" class="h-4 w-4" /> }}</span><a href="{{ wcag_term.permalink }}" class="hover:underline">{{ trans(key="proven_checked", lang=lang) }}</a></dt>
+        <dt class="mb-2 flex items-center gap-2 font-semibold text-gray-900 dark:text-white"><span class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="check" class="h-4 w-4" /> }}</span><a href="{{ wcag_term.permalink }}" class="tap hover:underline">{{ trans(key="proven_checked", lang=lang) }}</a></dt>
         <dd class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="proven_checked_text", lang=lang) | replace(from="{gate}", to=audit_name) }}</dd>
       </div>
       <div>
-        <dt class="mb-2 flex items-center gap-2 font-semibold text-gray-900 dark:text-white"><span class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="shield" class="h-4 w-4" /> }}</span><a href="{{ base }}interfaces/" class="hover:underline">{{ trans(key="proven_supervised", lang=lang) }}</a></dt>
+        <dt class="mb-2 flex items-center gap-2 font-semibold text-gray-900 dark:text-white"><span class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="shield" class="h-4 w-4" /> }}</span><a href="{{ base }}interfaces/" class="tap hover:underline">{{ trans(key="proven_supervised", lang=lang) }}</a></dt>
         <dd class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="proven_supervised_text", lang=lang) | replace(from="{n}", to=ai.counts.kinds.rule ~ "") }} <a href="{{ mj_term.permalink }}" class="{{ link }}">Majordomus</a></dd>
       </div>
     </dl>
@@ -664,7 +664,7 @@
             <span class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-primary-100 text-primary-700 ring-8 ring-white dark:bg-primary-900 dark:text-primary-300 dark:ring-gray-800">{{ <category_icon key={r.category} class="h-3.5 w-3.5" /> }}</span>
             <div class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
               <div class="flex flex-wrap items-start justify-between gap-2">
-                <h3 class="flex flex-wrap items-center gap-2 text-base font-semibold text-gray-900 dark:text-white"><a href="{{ lwp.permalink }}" class="hover:underline" data-latest-work>{{ r.name }}</a>{% if r.curated %}{{ <badge label={trans(key="featured", lang=lang)} tone="primary" /> }}{% endif %}</h3>
+                <h3 class="flex flex-wrap items-center gap-2 text-base font-semibold text-gray-900 dark:text-white"><a href="{{ lwp.permalink }}" class="tap hover:underline" data-latest-work>{{ r.name }}</a>{% if r.curated %}{{ <badge label={trans(key="featured", lang=lang)} tone="primary" /> }}{% endif %}</h3>
                 <time datetime="{{ r.last_commit }}" class="tabular shrink-0 text-xs text-gray-600 dark:text-gray-400">{{ r.last_commit | date(format=trans(key="fmt_date_short", lang=lang), locale=trans(key="date_locale", lang=lang)) }}</time>
               </div>
               <div class="mt-2 flex flex-wrap items-center gap-2" data-latest-forges="{% for host, u in r.hosts %}{{ host }}{% if not loop.last %} {% endif %}{% endfor %}" data-latest-period="{{ r.period }}">
@@ -674,7 +674,7 @@
               {%- if r.last_message %}
               <p class="mt-3 text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="home_latest_commit", lang=lang) }}</p>
               {%- if r.commits | length > 0 and r.commits[0].url %}
-              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-verbatim><a href="{{ r.commits[0].url }}" class="hover:underline" data-latest-commit>{{ r.last_message }}</a></p>
+              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-verbatim><a href="{{ r.commits[0].url }}" class="tap hover:underline" data-latest-commit>{{ r.last_message }}</a></p>
               {%- else %}
               <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-latest-commit data-verbatim>{{ r.last_message }}</p>
               {%- endif %}
@@ -726,7 +726,7 @@
           {%- set_global n = 0 %}{% set_global nl = 0 %}
           {%- for p in cat.projects %}{% if p.category == key %}{% set_global n = n + 1 %}{% if gh.projects[p.repo].live %}{% set_global nl = nl + 1 %}{% endif %}{% endif %}{% endfor %}
           <li>
-            <a href="{{ base }}projects/{{ key }}/" class="group block rounded-lg focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700">
+            <a href="{{ base }}projects/{{ key }}/" class="group block rounded-lg py-1 focus:outline-none sm:py-0 focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700">
               <div class="mb-1.5 flex items-center justify-between gap-3">
                 <span class="flex min-w-0 items-center gap-2 text-sm font-medium text-gray-900 group-hover:text-primary-700 dark:text-white dark:group-hover:text-primary-400">{{ <category_icon key={key} class="h-4 w-4 shrink-0 text-gray-500 dark:text-gray-400" /> }}<span class="truncate">{{ c["name" ~ sfx] }}</span></span>
                 <span class="tabular shrink-0 text-xs text-gray-600 dark:text-gray-400">{{ n }} · {{ <count n={nl} key="n_live" lang={lang} /> }}</span>
@@ -754,7 +754,7 @@
             <span class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-primary-100 text-primary-700 ring-8 ring-white dark:bg-primary-900 dark:text-primary-300 dark:ring-gray-800">{{ <category_icon key={p.category} class="h-3.5 w-3.5" /> }}</span>
             <time datetime="{{ f.created_at }}" class="mb-1 block text-sm font-normal leading-none text-gray-600 dark:text-gray-400">{{ trans(key="month_" ~ (f.created_at | date(format="%-m")), lang=lang) }} {{ f.created_at | date(format="%Y") }}</time>
             <h4 class="flex flex-wrap items-center gap-2 text-base font-semibold text-gray-900 dark:text-white">
-              <a href="{{ base }}projects/?project={{ repo }}" class="hover:underline">{{ p.name }}</a>
+              <a href="{{ base }}projects/?project={{ repo }}" class="tap hover:underline">{{ p.name }}</a>
               {{ <status_badge activity={f.activity} lang={lang} /> }}
             </h4>
             <p class="text-sm text-gray-600 dark:text-gray-400">{{ p["tagline" ~ sfx] }}</p>
@@ -811,7 +811,7 @@
       <article class="flex flex-col rounded-lg bg-gray-50 p-6 dark:bg-gray-700" aria-labelledby="contact-contract-title">
         <h3 id="contact-contract-title" class="mb-2 text-xl font-bold text-gray-900 dark:text-white">{{ trans(key="home_contact_contract_title", lang=lang) }}</h3>
         <p class="mb-2 text-gray-600 dark:text-gray-300">{{ trans(key="home_contact_contract_lead", lang=lang) }}</p>
-        {%- if rate %}<p class="tabular mb-5 text-2xl font-extrabold text-gray-900 dark:text-white"><a href="#terms-rate" class="hover:underline">{{ rate }}</a></p>{% endif %}
+        {%- if rate %}<p class="tabular mb-5 text-2xl font-extrabold text-gray-900 dark:text-white"><a href="#terms-rate" class="tap hover:underline">{{ rate }}</a></p>{% endif %}
         <div class="mt-auto flex flex-wrap gap-3">
           {%- if gh.profile.email %}{{ <button label={trans(key="hire_contact_cta", lang=lang)} href={"mailto:" ~ gh.profile.email ~ "?subject=" ~ trans(key="home_mail_subject_contract", lang=lang) | urlencode} icon="mail" sr={gh.profile.email} attrs="data-mail-role" /> }}{% endif %}
           {{ <button label={trans(key="home_terms_full", lang=lang)} href={base ~ "hire/"} variant="secondary" icon_after="arrow-right" /> }}
@@ -826,7 +826,7 @@
       <div class="relative">
         <input id="contact-email" type="text" readonly value="{{ gh.profile.email }}" class="block w-full rounded-lg border border-gray-300 bg-gray-50 p-2.5 pe-12 text-sm text-gray-900 focus:border-primary-500 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:focus:border-primary-500 dark:focus:ring-primary-500">
         <button type="button" data-js data-copy-to-clipboard-target="contact-email" data-tooltip-target="tip-copy-email" data-copy-tooltip="tip-copy-email"
-          class="absolute end-2 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-lg text-gray-600 hover:bg-gray-100 hover:text-primary-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white dark:focus:ring-gray-700">
+          class="absolute end-0 top-1/2 inline-flex h-11 w-11 sm:end-2 sm:h-8 sm:w-8 -translate-y-1/2 items-center justify-center rounded-lg text-gray-600 hover:bg-gray-100 hover:text-primary-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white dark:focus:ring-gray-700">
           <span class="sr-only" data-copy-default>{{ trans(key="home_copy_email", lang=lang) }}</span>
           <span class="sr-only hidden" data-copy-success>{{ trans(key="js_copied", lang=lang) }}</span>
           <span data-copy-default>{{ <icon name="clipboard" class="h-4 w-4" /> }}</span>

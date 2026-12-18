@@ -44,13 +44,13 @@
           {%- for p in d.projects %}
           <tr id="p-{{ p.repo }}" data-deploy="{{ p.deploy.state }}" data-verify="{{ p.verify.state }}" class="border-t border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800">
             <th scope="row" class="{{ td }} font-medium text-gray-900 dark:text-white">
-              <a class="{{ link }}" href="{{ p.url }}">{{ p.name }}</a>
-              <p class="mt-1 text-xs font-normal"><a class="{{ link }}" href="{{ p.source }}">{{ trans(key="prod_source", lang=lang) }}: <code class="{{ code }}">{{ p.repo }}</code></a></p>
+              <a class="tap {{ link }}" href="{{ p.url }}">{{ p.name }}</a>
+              <p class="mt-1 text-xs font-normal"><a class="tap {{ link }}" href="{{ p.source }}">{{ trans(key="prod_source", lang=lang) }}: <code class="{{ code }}">{{ p.repo }}</code></a></p>
             </th>
             <td class="{{ td }} whitespace-nowrap">
               {{ <badge label={trans(key="prod_deploy_" ~ p.deploy.state, lang=lang)} tone={ui.production.deploy[p.deploy.state]} dot={true} /> }}
               <p class="mt-1 text-xs">
-                {%- if p.served %}<a class="{{ link }}" href="{{ p.source }}/commit/{{ p.served }}"><code class="{{ code }}">{{ p.served | truncate(length=8, end="") }}</code></a>{% else %}{{ trans(key="prod_none_served", lang=lang) }}{% endif -%}
+                {%- if p.served %}<a class="tap {{ link }}" href="{{ p.source }}/commit/{{ p.served }}"><code class="{{ code }}">{{ p.served | truncate(length=8, end="") }}</code></a>{% else %}{{ trans(key="prod_none_served", lang=lang) }}{% endif -%}
                 {%- if p.head and p.served != p.head %} · {{ trans(key="prod_served_of", lang=lang) | replace(from="{trunk}", to=p.trunk) }} <a class="{{ link }}" href="{{ p.source }}/commit/{{ p.head }}"><code class="{{ code }}">{{ p.head | truncate(length=8, end="") }}</code></a>{% endif -%}
               </p>
             </td>
@@ -60,7 +60,7 @@
               {%- else %}
               {{ <badge label={trans(key="prod_verify_" ~ p.verify.state, lang=lang)} tone={ui.production.verify[p.verify.state]} dot={true} /> }}
               {%- endif %}
-              {%- if p.verify.job %}<p class="mt-1 text-xs">{% if p.verify.run %}<a class="{{ link }}" href="{{ p.verify.run }}">{{ p.verify.job }}</a>{% else %}{{ p.verify.job }}{% endif %}</p>{% endif %}
+              {%- if p.verify.job %}<p class="mt-1 text-xs">{% if p.verify.run %}<a class="tap {{ link }}" href="{{ p.verify.run }}">{{ p.verify.job }}</a>{% else %}{{ p.verify.job }}{% endif %}</p>{% endif %}
             </td>
             <td class="{{ td }} min-w-64 text-sm" lang="en">{{ p.deploy.detail }}<br>{{ p.verify.detail }}</td>
           </tr>

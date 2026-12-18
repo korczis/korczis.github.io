@@ -13,7 +13,8 @@
 //   production   the production page logs an error of its own to the console, which no excuse for another
 //                origin's failure (scripts/lib/noise.mjs) may cover
 //   drawer       the landing's drawer toggle is shrunk to 24 px, under the topbar's 44 px tap target
-//   blog         most of the page's text is 12 px, under the 16 px a phone reads at
+//   about        most of the page's text is 12 px, under the 16 px a phone reads at
+//   stack        a button standing on its own is 24 px high, under the 44 px a thumb needs
 // scripts/verify-all.sh runs it after the audit, with the same build on the port the audit's server
 // let go, in npm run verify and in CI's audit step; under NODE_V8_COVERAGE the audit's refusal
 // branches count as run.
@@ -87,10 +88,16 @@ const DEFECTS = [
       ? html.replace('id="toggleSidebarMobile"', 'id="toggleSidebarMobile" style="width:24px;height:24px;min-width:0;min-height:0;padding:0;overflow:hidden"') : null),
   },
   {
-    check: 'blog',
-    fails: 'FAIL /blog/ (blog, 375/light)',
+    check: 'about',
+    fails: 'FAIL /about/ (about, 375/light)',
     finding: 'most text is 12 px, a phone reads at 16 px',
-    breaks: (path, html) => (path === 'blog/index.html' ? html.replace(/<main\b[^>]*>/, `$&<p style="font-size:12px">${'small text '.repeat(2000)}</p>`) : null),
+    breaks: (path, html) => (path === 'about/index.html' ? html.replace(/<main\b[^>]*>/, `$&<p style="font-size:12px">${'small text '.repeat(2000)}</p>`) : null),
+  },
+  {
+    check: 'stack',
+    fails: 'FAIL /stack/ (stack, 375/light)',
+    finding: 'tap targets under 44x44 px: 1x button "Planted" 80x24',
+    breaks: (path, html) => (path === 'stack/index.html' ? html.replace(/<main\b[^>]*>/, '$&<button type="button" style="width:80px;height:24px">Planted</button>') : null),
   },
 ];
 

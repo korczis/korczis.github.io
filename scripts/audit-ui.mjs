@@ -69,6 +69,8 @@ const CLS_LIMIT = 0.1;
 // Under the sm breakpoint (styles/app.css) the size most of a page's text is set in is at least this.
 const PHONE_WIDTH = 640;
 const PHONE_TEXT = 16;
+// And a control standing on its own is at least this wide and high (half a pixel of rounding allowed).
+const TAP = 44;
 const ROOT = new URL('..', import.meta.url).pathname;
 const CONFIG = parse(readFileSync(join(ROOT, 'zola.toml'), 'utf8'));
 const DEFAULT_LANG = CONFIG.default_language || 'en';
@@ -169,6 +171,37 @@ if (opts.pages) {
 }
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright-core');
 const AXE = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+
+// The controls a thumb would miss, one line per kind with its count. What the finger really hits is
+// measured: a checkbox or a radio by its label, a link stretched over its card (an absolute ::after)
+// by the card. Not judged: a link inside a sentence, whose line sets its height (WCAG 2.5.8 exempts
+// it), the skip link, which only the keyboard shows, and marks drawn inside an SVG visual.
+// The page measures every control and the sizes are judged here, so a clean page runs each line too.
+async function smallTargets(page) {
+  const controls = await page.evaluate(() => {
+    const text = (el) => el.textContent.replace(/\s+/g, ' ').trim();
+    const found = [];
+    for (const el of document.querySelectorAll('a[href], button, summary, select, input:not([type="hidden"])')) {
+      if (el.closest('svg') || !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
+      const style = getComputedStyle(el);
+      const stretched = getComputedStyle(el, '::after').position === 'absolute' && style.position === 'static';
+      const target = (/^(checkbox|radio)$/.test(el.type) && el.labels[0]) || (stretched && el.offsetParent) || el;
+      const r = target.getBoundingClientRect();
+      if (style.clipPath !== 'none' || r.width <= 1 || r.height <= 1 || r.right <= 0 || r.left >= innerWidth) continue;
+      let block = el.parentElement;
+      while (getComputedStyle(block).display.startsWith('inline')) block = block.parentElement;
+      if (style.display === 'inline' && text(block).length > text(el).length + 3) continue;
+      const tag = el.tagName.toLowerCase();
+      const at = `${el.parentElement.tagName.toLowerCase()}.${el.parentElement.className}`;
+      found.push({ kind: `${tag}.${el.className} ${at}`, tag, at, name: (el.getAttribute('aria-label') || text(el)).slice(0, 30), width: r.width, height: r.height });
+    }
+    return found;
+  });
+  const kinds = new Map();
+  for (const c of controls.filter((x) => x.width < TAP - 0.5 || x.height < TAP - 0.5)) kinds.set(c.kind, [...(kinds.get(c.kind) ?? []), c]);
+  return [...kinds.values()].sort((a, b) => b.length - a.length)
+    .map(([c, ...same]) => `${same.length + 1}x ${c.tag} "${c.name}" ${Math.round(c.width)}x${Math.round(c.height)} in ${c.at}`.slice(0, 140));
+}
 
 async function measure(browser, name, rel, width, scheme, full) {
   const context = await browser.newContext({
@@ -378,8 +411,9 @@ async function measure(browser, name, rel, width, scheme, full) {
       await page.screenshot({ path: join(SHOTS, `${name}-${width}-${scheme}.png`), fullPage: true });
     }
   }
+  const small = width < PHONE_WIDTH ? await smallTargets(page) : [];
   await context.close();
-  return { name, path: rel, width, scheme, full, errors: errors.concat(vizFailures), kb: Math.round(bytes / 1024), axe, hrefs, text, ...before };
+  return { name, path: rel, width, scheme, full, errors: errors.concat(vizFailures), kb: Math.round(bytes / 1024), axe, hrefs, text, small, ...before };
 }
 
 const LINKS = new Map();
@@ -1774,6 +1808,7 @@ try {
         .concat(r.errors)
         .concat(r.overflow > 0 ? [`horizontal overflow ${r.overflow} px`] : [])
         .concat(r.text !== null && r.text < PHONE_TEXT ? [`most text is ${r.text} px, a phone reads at ${PHONE_TEXT} px`] : [])
+        .concat(r.small.length ? [`tap targets under ${TAP}x${TAP} px: ${r.small.join(' | ')}`] : [])
         .concat(r.cls > CLS_LIMIT ? [`CLS ${r.cls} > ${CLS_LIMIT}: ${r.shifts.join(' | ')}`] : []);
       const label = `/${rel} (${name}, ${width}/${scheme}${full ? '' : ', layout only'}) cls=${r.cls} ${r.kb} kB`;
       if (findings.length) {

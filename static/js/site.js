@@ -253,7 +253,7 @@
     reset: '<path d="M4 4v6h6M20 20v-6h-6M5 15a7 7 0 0 0 12 3M19 9A7 7 0 0 0 7 6"/>',
   };
   const icon = (name) => `<svg class="h-5 w-5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">${ICON[name]}</svg>`;
-  const TOOL_BUTTON = 'inline-flex items-center justify-center rounded-lg bg-white/90 p-2 text-gray-600 shadow-sm ring-1 ring-gray-200 hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:bg-gray-800/90 dark:text-gray-300 dark:ring-gray-700 dark:hover:bg-gray-700 dark:hover:text-white dark:focus:ring-gray-700';
+  const TOOL_BUTTON = 'tap-box inline-flex items-center justify-center rounded-lg bg-white/90 p-2 text-gray-600 shadow-sm ring-1 ring-gray-200 hover:bg-gray-100 hover:text-gray-900 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:bg-gray-800/90 dark:text-gray-300 dark:ring-gray-700 dark:hover:bg-gray-700 dark:hover:text-white dark:focus:ring-gray-700';
   const RANGE = 'h-2 w-full cursor-pointer appearance-none rounded-lg bg-gray-200 accent-primary-600 dark:bg-gray-600';
   const SELECT = 'block w-full rounded-lg border border-gray-300 bg-gray-50 p-2 text-sm text-gray-900 focus:border-primary-500 focus:ring-primary-500 dark:border-gray-500 dark:bg-gray-600 dark:text-white dark:focus:border-primary-500 dark:focus:ring-primary-500';
   const LABEL = 'mb-1 flex items-baseline justify-between gap-2 text-sm font-medium text-gray-900 dark:text-white';

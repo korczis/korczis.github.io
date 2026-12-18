@@ -36,13 +36,13 @@
   <ul class="grid grid-cols-1 gap-x-6 gap-y-4 md:grid-cols-2 2xl:grid-cols-3">
     {%- for r in se.repos %}{% if loop.index <= 6 %}
     <li class="min-w-0 border-s-2 border-gray-200 ps-4 dark:border-gray-700">
-      {%- if r.slug %}<a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/work/' ~ r.slug ~ '.md', lang=lang) }}">{{ r.title }}</a>{% else %}<a class="{{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{{ r.title }}</a>{% endif %}
+      {%- if r.slug %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/work/' ~ r.slug ~ '.md', lang=lang) }}">{{ r.title }}</a>{% else %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{{ r.title }}</a>{% endif %}
       {%- if r.description %}<p class="mt-0.5 text-sm text-gray-600 dark:text-gray-400">{{ r.description }}</p>{% endif %}
       <p class="mt-1 flex flex-wrap items-center gap-x-3 text-xs text-gray-600 dark:text-gray-400">
-        {%- if r.skill is defined %}<a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/skills/' ~ r.skill ~ '.md', lang=lang) }}">{{ xr.capabilities[r.skill]["name" ~ sfx] }}</a>{% endif %}
-        {%- if r.site %}<a class="{{ link }} inline-flex min-h-6 items-center" href="{{ r.site }}" rel="noopener">{{ trans(key="skill_site", lang=lang) }}<span class="sr-only">: {{ r.title }}</span></a>{% endif %}
-        <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{% if "gitlab.com" in r.url %}GitLab{% else %}GitHub{% endif %}<span class="sr-only">: {{ r.title }}</span></a>
-        <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/projects/' ~ r.category ~ '.md', lang=lang) }}">{{ cat.categories[r.category]["name" ~ sfx] }}</a>
+        {%- if r.skill is defined %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/skills/' ~ r.skill ~ '.md', lang=lang) }}">{{ xr.capabilities[r.skill]["name" ~ sfx] }}</a>{% endif %}
+        {%- if r.site %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.site }}" rel="noopener">{{ trans(key="skill_site", lang=lang) }}<span class="sr-only">: {{ r.title }}</span></a>{% endif %}
+        <a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{% if "gitlab.com" in r.url %}GitLab{% else %}GitHub{% endif %}<span class="sr-only">: {{ r.title }}</span></a>
+        <a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/projects/' ~ r.category ~ '.md', lang=lang) }}">{{ cat.categories[r.category]["name" ~ sfx] }}</a>
       </p>
     </li>
     {%- endif %}{% endfor %}
@@ -53,13 +53,13 @@
     <ul class="mt-2 grid grid-cols-1 gap-x-6 gap-y-4 md:grid-cols-2 2xl:grid-cols-3">
       {%- for r in se.repos %}{% if loop.index > 6 %}
       <li class="min-w-0 border-s-2 border-gray-200 ps-4 dark:border-gray-700">
-      {%- if r.slug %}<a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/work/' ~ r.slug ~ '.md', lang=lang) }}">{{ r.title }}</a>{% else %}<a class="{{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{{ r.title }}</a>{% endif %}
+      {%- if r.slug %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/work/' ~ r.slug ~ '.md', lang=lang) }}">{{ r.title }}</a>{% else %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{{ r.title }}</a>{% endif %}
       {%- if r.description %}<p class="mt-0.5 text-sm text-gray-600 dark:text-gray-400">{{ r.description }}</p>{% endif %}
       <p class="mt-1 flex flex-wrap items-center gap-x-3 text-xs text-gray-600 dark:text-gray-400">
-        {%- if r.skill is defined %}<a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/skills/' ~ r.skill ~ '.md', lang=lang) }}">{{ xr.capabilities[r.skill]["name" ~ sfx] }}</a>{% endif %}
-        {%- if r.site %}<a class="{{ link }} inline-flex min-h-6 items-center" href="{{ r.site }}" rel="noopener">{{ trans(key="skill_site", lang=lang) }}<span class="sr-only">: {{ r.title }}</span></a>{% endif %}
-        <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{% if "gitlab.com" in r.url %}GitLab{% else %}GitHub{% endif %}<span class="sr-only">: {{ r.title }}</span></a>
-        <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/projects/' ~ r.category ~ '.md', lang=lang) }}">{{ cat.categories[r.category]["name" ~ sfx] }}</a>
+        {%- if r.skill is defined %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/skills/' ~ r.skill ~ '.md', lang=lang) }}">{{ xr.capabilities[r.skill]["name" ~ sfx] }}</a>{% endif %}
+        {%- if r.site %}<a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.site }}" rel="noopener">{{ trans(key="skill_site", lang=lang) }}<span class="sr-only">: {{ r.title }}</span></a>{% endif %}
+        <a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ r.url }}" rel="noopener">{% if "gitlab.com" in r.url %}GitLab{% else %}GitHub{% endif %}<span class="sr-only">: {{ r.title }}</span></a>
+        <a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/projects/' ~ r.category ~ '.md', lang=lang) }}">{{ cat.categories[r.category]["name" ~ sfx] }}</a>
       </p>
     </li>
       {%- endif %}{% endfor %}
@@ -75,7 +75,7 @@
   <ul class="grid grid-cols-1 gap-4 lg:grid-cols-2">
     {%- for e in se.engagements %}
     <li class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
-      <h3 class="text-base font-semibold text-gray-900 dark:text-white"><a class="hover:text-primary-700 hover:underline dark:hover:text-primary-300" href="{{ get_url(path='@/_index.md', lang=lang) }}#experience-{{ e.id }}">{% if e.sector and xr.sectors[e.sector] is defined %}{{ xr.sectors[e.sector]["name" ~ sfx] }}{% else %}{{ trans(key="sector_undisclosed", lang=lang) }}{% endif %}</a></h3>
+      <h3 class="text-base font-semibold text-gray-900 dark:text-white"><a class="tap hover:text-primary-700 hover:underline dark:hover:text-primary-300" href="{{ get_url(path='@/_index.md', lang=lang) }}#experience-{{ e.id }}">{% if e.sector and xr.sectors[e.sector] is defined %}{{ xr.sectors[e.sector]["name" ~ sfx] }}{% else %}{{ trans(key="sector_undisclosed", lang=lang) }}{% endif %}</a></h3>
       <p class="mt-1 text-sm text-gray-600 dark:text-gray-400"><span class="font-semibold">{{ trans(key="skill_role", lang=lang) }}:</span> {% for k in e.roles %}{{ xr.roles[k]["name" ~ sfx] }}{% if not loop.last %}, {% endif %}{% endfor %}</p>
       {%- if e.skills is defined %}{% set eks = e.skills %}{% else %}{% set eks = e.with %}{% endif %}
       {%- if eks | length > 0 %}

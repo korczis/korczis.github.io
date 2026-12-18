@@ -46,7 +46,7 @@
                   {%- if o.description and o.description != o.title %}<p class="mt-1 max-w-2xl text-sm font-normal text-gray-600 dark:text-gray-400">{{ o.description }}</p>{% endif %}
                 </th>
                 <td class="{{ td }}"><code class="{{ code }} break-all">{{ o.uri }}</code></td>
-                <td class="{{ td }} whitespace-nowrap"><a href="{{ config.extra.repo_url }}/blob/master/{{ o.path }}" class="font-medium text-primary-700 hover:underline dark:text-primary-400">{{ o.path | split(pat="/") | last }}</a></td>
+                <td class="{{ td }} whitespace-nowrap"><a href="{{ config.extra.repo_url }}/blob/master/{{ o.path }}" class="tap font-medium text-primary-700 hover:underline dark:text-primary-400">{{ o.path | split(pat="/") | last }}</a></td>
               </tr>
               {%- endif %}{% endfor %}
             </tbody>
@@ -90,7 +90,7 @@
             {%- for path, ops in oa.paths %}{% for method, op in ops %}
             <tr class="border-t border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800">
               <th scope="row" class="{{ td }} whitespace-nowrap font-medium text-gray-900 dark:text-white">
-                <span class="me-2 rounded bg-green-100 px-1.5 py-0.5 font-mono text-xs font-semibold text-green-800 dark:bg-green-900 dark:text-green-300">{{ method | upper }}</span><a href="{{ config.base_url }}{{ path }}" class="font-mono hover:underline">{{ path }}</a>
+                <span class="me-2 rounded bg-green-100 px-1.5 py-0.5 font-mono text-xs font-semibold text-green-800 dark:bg-green-900 dark:text-green-300">{{ method | upper }}</span><a href="{{ config.base_url }}{{ path }}" class="tap font-mono hover:underline">{{ path }}</a>
               </th>
               <td class="{{ td }}">{{ op.summary }}{% for t in op.tags %} {{ <badge label={t} /> }}{% endfor %}</td>
             </tr>
