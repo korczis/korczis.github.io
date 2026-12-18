@@ -170,36 +170,36 @@ if (opts.pages) {
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright-core');
 const AXE = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 
-// The controls a thumb would miss: { what it is: how many }. What the finger really hits is measured:
-// a checkbox or a radio by its label, a link stretched over its card (an absolute ::after) by the card.
-// Not judged: a link inside a sentence, whose line sets its height (WCAG 2.5.8 exempts it), the skip
-// link, which only the keyboard shows, and marks drawn inside an SVG visual.
-const smallTargets = (page) => page.evaluate((min) => {
-  const small = {};
-  const length = (el) => el.textContent.replace(/\s+/g, ' ').trim().length;
-  for (const el of document.querySelectorAll('a[href], button, summary, select, input:not([type="hidden"])')) {
-    if (el.closest('svg') || !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
-    const style = getComputedStyle(el);
-    if (style.clipPath !== 'none') continue;
-    let target = el;
-    if (/^(checkbox|radio)$/.test(el.type)) target = el.labels[0] ?? el;
-    if (getComputedStyle(el, '::after').position === 'absolute' && style.position === 'static') target = el.offsetParent ?? el;
-    const r = target.getBoundingClientRect();
-    if (r.width <= 1 || r.height <= 1 || r.right <= 0 || r.left >= innerWidth) continue;
-    if (r.width >= min - 0.5 && r.height >= min - 0.5) continue;
-    if (style.display === 'inline') {
+// The controls a thumb would miss, one line per kind with its count. What the finger really hits is
+// measured: a checkbox or a radio by its label, a link stretched over its card (an absolute ::after)
+// by the card. Not judged: a link inside a sentence, whose line sets its height (WCAG 2.5.8 exempts
+// it), the skip link, which only the keyboard shows, and marks drawn inside an SVG visual.
+// The page measures every control and the sizes are judged here, so a clean page runs each line too.
+async function smallTargets(page) {
+  const controls = await page.evaluate(() => {
+    const text = (el) => el.textContent.replace(/\s+/g, ' ').trim();
+    const found = [];
+    for (const el of document.querySelectorAll('a[href], button, summary, select, input:not([type="hidden"])')) {
+      if (el.closest('svg') || !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
+      const style = getComputedStyle(el);
+      const stretched = getComputedStyle(el, '::after').position === 'absolute' && style.position === 'static';
+      const target = (/^(checkbox|radio)$/.test(el.type) && el.labels[0]) || (stretched && el.offsetParent) || el;
+      const r = target.getBoundingClientRect();
+      if (style.clipPath !== 'none' || r.width <= 1 || r.height <= 1 || r.right <= 0 || r.left >= innerWidth) continue;
       let block = el.parentElement;
       while (getComputedStyle(block).display.startsWith('inline')) block = block.parentElement;
-      if (length(block) > length(el) + 3) continue;
+      if (style.display === 'inline' && text(block).length > text(el).length + 3) continue;
+      const tag = el.tagName.toLowerCase();
+      const at = `${el.parentElement.tagName.toLowerCase()}.${el.parentElement.className}`;
+      found.push({ kind: `${tag}.${el.className} ${at}`, tag, at, name: (el.getAttribute('aria-label') || text(el)).slice(0, 30), width: r.width, height: r.height });
     }
-    const at = el.parentElement;
-    const key = `${el.tagName.toLowerCase()} "${(el.getAttribute('aria-label') || el.textContent).replace(/\s+/g, ' ').trim().slice(0, 30)}" ${Math.round(r.width)}x${Math.round(r.height)} in ${at.tagName.toLowerCase()}.${at.className}`.slice(0, 120);
-    const kind = `${el.tagName}.${el.className} ${at.tagName}.${at.className}`;
-    small[kind] ??= [key, 0];
-    small[kind][1] += 1;
-  }
-  return Object.values(small).sort((a, b) => b[1] - a[1]).map(([key, n]) => `${n}x ${key}`);
-}, TAP);
+    return found;
+  });
+  const kinds = new Map();
+  for (const c of controls.filter((x) => x.width < TAP - 0.5 || x.height < TAP - 0.5)) kinds.set(c.kind, [...(kinds.get(c.kind) ?? []), c]);
+  return [...kinds.values()].sort((a, b) => b.length - a.length)
+    .map(([c, ...same]) => `${same.length + 1}x ${c.tag} "${c.name}" ${Math.round(c.width)}x${Math.round(c.height)} in ${c.at}`.slice(0, 140));
+}
 
 async function measure(browser, name, rel, width, scheme, full) {
   const context = await browser.newContext({
