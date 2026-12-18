@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Derives the Open Graph images (1200x630) from each page's front matter: [extra] og_title (or the
-// title), og_description (or the description), and the og_image path. The card is an SVG drawn
-// deterministically here (a seeded glyph field like the hero's); the PNG is rendered from it with
+// title), og_description (or the description), and the og_image path. A seeded glyph field and a
+// kind-specific motif make each card's right side distinct; the PNG is rendered from the SVG with
 // rsvg-convert (librsvg), which reads the SVG from stdin, and only the PNG is kept: no page
 // references the SVG, and its hash in data/og.json is the whole record of it.
 //
@@ -52,17 +52,19 @@
 //                                                 overlaps the pills
 //        node scripts/build-og.mjs --check --site public
 //                                                 also: the drawn address is the canonical URL of the built
-//                                                 page, and that page's og:image names the card
+//                                                 page names its card; sitemap cards and metadata
+//                                                 pairs are unique and present
 // CI runs --check only (no renderer needed); regenerate locally after changing front matter.
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import {
-  CHECK, PROFILE_SCHEMAS, ROOT, clip, contentPages, cutAtWord, defaultLanguage, identity, isDefault, limits, permalink, readJson,
-  readToml, report, t,
+  CHECK, PROFILE_SCHEMAS, ROOT, clip, contentPages, cutAtWord, defaultLanguage, identity, isDefault, limits, ogPrefix, permalink, readJson,
+  readToml, report, slug, t,
 } from './lib/derive.mjs';
 import { cliArgs } from './lib/cli.mjs';
+import { checkBuiltCard, checkSiteMetadata } from './lib/og-site.mjs';
 
 const opts = cliArgs({ '--check': true, '--site': '<dir>' }, { derived: true });
 if (opts.site && !CHECK) {
@@ -89,6 +91,10 @@ const hire = readToml('data/cv.toml').hire ?? {};
 const COLOURS = {
   page: '#111827', ink: '#f9fafb', muted: '#9ca3af', primary: '#3b82f6', soft: '#1e3a8a', glyph: '#60a5fa', pill: '#bfdbfe',
   open: '#064e3b', openInk: '#a7f3d0', panel: '#1f2937', edge: '#374151',
+  accents: {
+    post: '#f59e0b', term: '#a78bfa', skill: '#34d399', service: '#22d3ee',
+    category: '#fb7185', case: '#f97316', repository: '#60a5fa', page: '#c4b5fd', tag: '#fbbf24',
+  },
 };
 
 // The layout, in pixels. Text runs from X to TEXT_RIGHT (the glyph field fades in from FIELD_LEFT);
@@ -190,6 +196,87 @@ function panel(card) {
   ] };
 }
 
+// Taxonomy cards use the same tag values and language Zola reads from page front matter.
+function taxonomyPages(pages) {
+  const config = readToml('zola.toml');
+  const grouped = new Map();
+  for (const page of pages) {
+    for (const name of page.fm?.taxonomies?.tags ?? []) {
+      const key = `${page.lang}\0${name}`;
+      if (!grouped.has(key)) grouped.set(key, { name, lang: page.lang, pages: [] });
+      grouped.get(key).pages.push(page);
+    }
+  }
+  const siteTitle = (lang) => config.languages?.[lang]?.title ?? config.title;
+  const titleOf = (name, lang) => `${t('tagged', lang, { tag: name })} · ${siteTitle(lang)}`;
+  const descriptionOf = (name, lang, count) => t('tag_description', lang, { tag: name, n: count });
+  const langPrefix = (lang) => isDefault(lang) ? '' : `${lang}/`;
+  const tags = [...grouped.values()].map(({ name, lang, pages: members }) => {
+    const tagSlug = slug(name.normalize('NFD').replace(/\p{M}/gu, ''));
+    const path = `/${langPrefix(lang)}tags/${tagSlug}/`;
+    const title = titleOf(name, lang);
+    const description = descriptionOf(name, lang, members.length);
+    const image = `og/${ogPrefix(lang)}tag-${tagSlug}.png`;
+    return {
+      path: `taxonomy:${path}`,
+      rel: `taxonomy:${path}`,
+      lang,
+      fm: {
+        path: path.replace(/^\//, '').replace(/\/$/, ''), title, description,
+        taxonomies: { tags: [name] },
+        extra: {
+          schema: 'tag', og_title: t('tagged', lang, { tag: name }), og_description: description, og_image: image,
+          taxonomyCount: members.length,
+        },
+      },
+    };
+  });
+  return [...tags, ...[defaultLanguage(), ...Object.keys(config.languages ?? {})]
+    .filter((lang, i, langs) => langs.indexOf(lang) === i)
+    .map((lang) => {
+      const path = `/${langPrefix(lang)}tags/`;
+      const title = `${t('tags', lang)} · ${siteTitle(lang)}`;
+      const description = t('tags_description', lang);
+      const image = `og/${ogPrefix(lang)}tags.png`;
+      return {
+        path: `taxonomy:${path}`,
+        rel: `taxonomy:${path}`,
+        lang,
+        fm: {
+          path: path.replace(/^\//, '').replace(/\/$/, ''), title, description,
+          extra: {
+            schema: 'tag-list', og_title: t('tags', lang), og_description: description, og_image: image,
+            taxonomyCount: [...grouped.values()].filter((tag) => tag.lang === lang).length,
+          },
+        },
+      };
+    })];
+}
+
+function motifOf(page, path) {
+  const fm = page.fm;
+  const schema = fm.extra.schema;
+  let kind = schema;
+  if (schema === 'project') kind = 'repository';
+  else if (schema === 'collection' && fm.extra.category) kind = 'category';
+  else if (schema === 'tag-list') kind = 'tag';
+  else if (!COLOURS.accents[kind]) kind = 'page';
+  if (kind === 'post') return { kind, data: { date: fm.date, tags: fm.taxonomies?.tags ?? [] } };
+  if (kind === 'term') return { kind, data: { termKind: fm.extra.kind } };
+  if (kind === 'category') {
+    // The number the category page itself states: its original repositories (data/index.json).
+    return { kind, data: { count: index.by_category[fm.extra.category] ?? 0 } };
+  }
+  if (kind === 'tag') return { kind, data: { count: fm.extra.taxonomyCount ?? 1 } };
+  if (kind === 'repository') return {
+    kind,
+    data: {
+      languages: repoOf.get(fm.extra.repo)?.languages.map((language) => language.name) ?? [],
+    },
+  };
+  return { kind, data: { seed: path } };
+}
+
 // The pills of a card, in its language: availability first on the owner's pages, a project's live
 // site first on its own, then the badge.
 const CHROME = {
@@ -264,8 +351,10 @@ function panelSvg({ head, rows }) {
 
 function svg(card) {
   const { name, lang, address } = card;
-  const seed = [...name].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const seed = [...`${name}:${card.motifData?.termKind ?? ''}`]
+    .reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
   const box = layout(card);
+  const accent = COLOURS.accents[card.kind] ?? COLOURS.accents.page;
   const titleText = box.title.lines
     .map((l, i) => `<text x="${X}" y="${TITLE_TOP + i * box.title.step}" font-size="${box.title.size}" font-weight="800" fill="${COLOURS.ink}">${escape(l)}</text>`)
     .join('');
@@ -277,10 +366,14 @@ function svg(card) {
       + `<text x="${p.x + p.w / 2}" y="${PILL.top + 29}" text-anchor="middle" font-size="${PILL.size}" font-weight="600" fill="${p.ink}">${escape(p.text)}</text>`)
     .join('\n');
   const panelMarks = box.panel ? panelSvg(box.panel) : '';
+  // Above the measured panel where there is one, else larger, in the middle of the free right side.
+  const drawn = motifSvg(card, seed, accent);
+  const motif = box.panel ? drawn : `<g transform="translate(-236 130) scale(1.2)">${drawn}</g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xml:lang="${lang}">
 <rect width="${W}" height="${H}" fill="${COLOURS.page}"/>
 <g fill="none" stroke="${COLOURS.glyph}" stroke-width="2" stroke-linecap="round">${glyphField(seed)}</g>
-<rect x="0" y="0" width="8" height="${H}" fill="${COLOURS.primary}"/>
+<rect x="0" y="0" width="8" height="${H}" fill="${accent}"/>
+${motif}
 <g font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif">
 <rect x="${X}" y="72" width="56" height="56" rx="12" fill="#1d4ed8"/>
 <g fill="none" stroke="#fff" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"><path d="M97.5 86v28M97.5 100l15.7-14M104.5 93.9l12.3 20.1"/></g>
@@ -293,6 +386,69 @@ ${panelMarks}
 </g>
 </svg>
 `;
+}
+
+// A compact, data-derived mark occupies only the right side above the measured panel.
+function motifSvg(card, seed, accent) {
+  const x = 896;
+  const y = 92;
+  const kind = card.kind;
+  const data = card.motifData ?? {};
+  const line = `fill="none" stroke="${accent}" stroke-width="5" `
+    + 'stroke-linecap="round" stroke-linejoin="round"';
+  if (kind === 'post') {
+    const date = String(data.date ?? '').replace(/\D/g, '').slice(-6).padStart(6, '0');
+    const marks = [...date].map((d, i) => `<rect x="${x + 56 + i * 36}" `
+      + `y="${y + 22 + Number(d) * 4}" width="14" height="${48 - Number(d) * 4}" `
+      + `rx="4" fill="${accent}" opacity="0.82"/>`).join('');
+    const tagMarks = (data.tags ?? []).slice(0, 5).map((tag, i) => {
+      const offset = [...tag].reduce((sum, char) => sum + char.charCodeAt(0), i) % 12;
+      return `<circle cx="${x + 16 + i * 15}" cy="${y + 12 + offset}" r="3" fill="${accent}"/>`;
+    }).join('');
+    return `<g ${line}><rect x="${x}" y="${y}" width="268" height="92" rx="15"/>`
+      + `<path d="M${x} ${y + 25}h268"/>${marks}${tagMarks}</g>`;
+  }
+  if (kind === 'term') {
+    const points = [0, 1, 2, 3].map((i) => [x + 28 + i * 66, y + 34 + ((seed >>> (i * 3)) % 27)]);
+    const path = points.map(([px, py], i) => `${i ? 'L' : 'M'}${px} ${py}`).join('');
+    const nodes = points.map(([px, py], i) => `<circle cx="${px}" cy="${py}" `
+      + `r="${8 + (i === 1 ? 4 : 0)}" fill="${i === 1 ? accent : COLOURS.page}"/>`).join('');
+    return `<g ${line}><path d="${path}"/>${nodes}</g>`;
+  }
+  if (kind === 'skill') {
+    const count = 3 + (seed % 3);
+    const bars = Array.from({ length: count }, (_, i) => {
+      const length = 90 + ((seed >>> (i * 4)) % 150);
+      return `<path d="M${x} ${y + 14 + i * 20}h${length}"/>`;
+    }).join('');
+    return `<g ${line}>${bars}<circle cx="${x + 256}" cy="${y + 48}" r="32"/></g>`;
+  }
+  if (kind === 'service') {
+    return `<g ${line}><path d="M${x + 22} ${y + 46}h220M${x + 86} ${y + 18}v56m68-56v56"/>${[22, 86, 154, 242].map((dx) => `<circle cx="${x + dx}" cy="${y + (dx === 22 || dx === 242 ? 46 : 18)}" r="10" fill="${accent}"/>`).join('')}</g>`;
+  }
+  if (kind === 'category' || kind === 'tag') {
+    const total = Math.max(1, Number(data.count) || 1);
+    const count = Math.min(7, total);
+    return `<g ${line}><path d="M${x} ${y + 82}h270"/>${Array.from({ length: count }, (_, i) => {
+      const height = kind === 'tag'
+        ? Math.min(60, 12 + total * 3 + i * 3)
+        : 18 + ((seed >>> (i * 3)) % 42);
+      return `<rect x="${x + 12 + i * 36}" y="${y + 76 - height}" `
+        + `width="18" height="${height}" rx="4" fill="${accent}"/>`;
+    }).join('')}</g>`;
+  }
+  if (kind === 'case') {
+    return `<g ${line}><path d="M${x + 8} ${y + 48}h250"/>${[20, 92, 176, 254].map((dx, i) => `<circle cx="${x + dx}" cy="${y + 48}" r="${i === 1 ? 15 : 9}" fill="${accent}"/>`).join('')}<path d="M${x + 92} ${y + 48}v-30m84 30v28"/></g>`;
+  }
+  if (kind === 'repository') {
+    const languages = data.languages ?? [];
+    const count = Math.max(1, Math.min(6, languages.length));
+    return `<g ${line}>${Array.from({ length: count }, (_, i) => `<rect x="${x + i * 44}" y="${y + 12 + ((seed >>> (i * 4)) % 30)}" width="28" height="${64 - ((seed >>> (i * 4)) % 30)}" rx="14" fill="${accent}" opacity="${(0.55 + i * 0.07).toFixed(2)}"/>`).join('')}</g>`;
+  }
+  const arrows = `M${x + 104} ${y + 46}h162m-120-26 26 26-26 26`
+    + 'm74-52 26 26-26 26';
+  return `<g ${line}><circle cx="${x + 42}" cy="${y + 46}" r="34"/>`
+    + `<path d="${arrows}"/></g>`;
 }
 
 // The hero's glyph alphabet: segments of a 3x3 lattice, chosen by a seeded generator.
@@ -362,20 +518,7 @@ function assertCard(card, box, text, rel) {
 function assertSite(dir, page, card, rel) {
   const file = join(dir, card.path, 'index.html');
   if (!existsSync(file)) return [`${rel}: ${card.path}index.html is not in the build at ${opts.site}`];
-  const html = readFileSync(file, 'utf8');
-  const attr = (tag, name) => tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1];
-  const tags = [...html.matchAll(/<(?:link|meta)\b[^>]*>/g)].map((m) => m[0]);
-  const canonical = tags.filter((x) => attr(x, 'rel') === 'canonical').map((x) => attr(x, 'href'))[0];
-  const image = tags.filter((x) => attr(x, 'property') === 'og:image').map((x) => attr(x, 'content'))[0];
-  const found = [];
-  if (!canonical) found.push(`${rel}: the built page ${card.path} has no canonical URL`);
-  else if (canonical.replace(/^https?:\/\//, '') !== card.address) {
-    found.push(`${rel}: the card draws ${card.address}, the built page's canonical is ${canonical}`);
-  }
-  if (!image?.endsWith(`/${page.fm.extra.og_image}`)) {
-    found.push(`${rel}: the built page ${card.path} names ${image ?? 'no og:image'}, not ${page.fm.extra.og_image}`);
-  }
-  return found;
+  return checkBuiltCard(readFileSync(file, 'utf8'), { path: card.path, address: card.address, image: page.fm.extra.og_image }, rel);
 }
 
 function pngSize(file) {
@@ -408,19 +551,24 @@ if (site && !existsSync(site)) {
 }
 mkdirSync(DIR, { recursive: true });
 let bytes = 0;
-for (const page of contentPages()) {
+const sourcePages = contentPages();
+const pages = [...sourcePages, ...taxonomyPages(sourcePages)];
+for (const page of pages) {
   const { path: file, fm } = page;
   if (!fm?.extra?.og_image) continue;
   const png = join(ROOT, 'static', fm.extra.og_image);
   const name = fm.extra.og_image.replace(/^og\//, '').replace(/\.png$/, '');
   wanted.add(`${name}.png`);
   const path = permalink(page);
+  const motif = motifOf(page, path);
   const card = {
     title: (!fm.extra.repo && fm.extra.og_title) || fm.title,
     description: (!fm.extra.repo && fm.extra.og_description) || fm.description,
     name,
     schema: fm.extra.schema,
     repo: fm.extra.repo ?? null,
+    kind: motif.kind,
+    motifData: motif.data,
     lang: page.lang,
     path,
     address: `${me.host}${path}`,
@@ -456,6 +604,8 @@ for (const page of contentPages()) {
   }
   manifest.images[name] = record;
 }
+
+if (site) findings.push(...checkSiteMetadata(site));
 
 // A file no page names any more (an orphan card, or an SVG source of the earlier layout).
 for (const f of readdirSync(DIR).filter((x) => !wanted.has(x)).sort()) {

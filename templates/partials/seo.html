@@ -28,7 +28,18 @@
 {%- set indexable = fm or (term is defined and term.pages | length > 1) or terms is defined -%}
 {%- if fm and fm.extra.og_title is defined -%}{%- set og_t = fm.extra.og_title -%}{%- else -%}{%- set og_t = t -%}{%- endif -%}
 {%- if fm and fm.extra.og_description is defined -%}{%- set og_d = fm.extra.og_description -%}{%- else -%}{%- set og_d = d -%}{%- endif -%}
-{%- if fm and fm.extra.og_image is defined -%}{%- set og_img = fm.extra.og_image -%}{%- elif lang == "cs" -%}{%- set og_img = "og/cs-home.png" -%}{%- else -%}{%- set og_img = "og/home.png" -%}{%- endif -%}
+{%- if fm and fm.extra.og_image is defined -%}{%- set og_img = fm.extra.og_image -%}
+{%- elif term is defined -%}
+{%- set og_img = "og/" -%}{% if lang == "cs" %}{% set og_img = og_img ~ "cs-" %}{% endif %}
+{%- set og_img = og_img ~ "tag-" ~ term.slug ~ ".png" -%}
+{%- elif terms is defined -%}
+{%- set og_img = "og/" -%}{% if lang == "cs" %}{% set og_img = og_img ~ "cs-" %}{% endif %}
+{%- set og_img = og_img ~ "tags.png" -%}
+{%- elif lang == "cs" -%}
+{%- set og_img = "og/cs-home.png" -%}
+{%- else -%}
+{%- set og_img = "og/home.png" -%}
+{%- endif -%}
 {%- if fm and fm.extra.schema is defined -%}{%- set schema = fm.extra.schema -%}{%- else -%}{%- set schema = "none" -%}{%- endif -%}
 {%- set url = config.base_url ~ here -%}
 {%- set img = config.base_url ~ "/" ~ og_img -%}

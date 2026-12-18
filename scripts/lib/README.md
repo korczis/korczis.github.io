@@ -18,6 +18,7 @@ What the scripts share, so none keeps its own copy.
 | `gitlab.mjs` | GitLab for the fetchers (fetch-index, fetch-recent), one client for both |
 | `hire.mjs` | The hire lead sentence for the generators (rule project.bot-discoverability) |
 | `nda.mjs` | The NDA denylist as a library (scripts/check-nda.mjs, scripts/mine-experience.mjs --check) |
+| `og-site.mjs` | The social cards of a built site |
 | `pins.mjs` | The majordomus every workflow installs |
 | `plain.mjs` | Text measured from a host is shown as text |
 | `pool.mjs` | Runs one function over many items on a fixed number of workers, for the browser audit's page walks (scripts/audit-ui.mjs) |
