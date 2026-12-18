@@ -1,23 +1,23 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-18T07:33:56.145Z",
+  "measured_at": "2026-12-18T08:37:38.429Z",
   "max_gaps": 1,
   "totals": {
     "live": 19,
     "deploy": {
-      "current": 0,
-      "deploying": 0,
+      "current": 18,
+      "deploying": 1,
       "stale": 0,
       "hand": 0,
-      "none": 6,
-      "unknown": 13
+      "none": 0,
+      "unknown": 0
     },
     "verify": {
-      "verified": 0,
-      "verifying": 0,
+      "verified": 15,
+      "verifying": 2,
       "gap": 1,
-      "failed": 0,
-      "unrun": 18,
+      "failed": 1,
+      "unrun": 0,
       "undeclared": 0
     }
   },
@@ -29,10 +29,10 @@
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
       "head": "178d68a3808195d45abc1417a2619582e9cf9a19",
-      "served": null,
+      "served": "178d68a3808195d45abc1417a2619582e9cf9a19",
       "deploy": {
-        "state": "none",
-        "detail": "no GitHub Pages site; nothing to compare",
+        "state": "current",
+        "detail": "production 178d68a3, trunk master 178d68a3",
         "failing": false
       },
       "verify": {
@@ -50,17 +50,17 @@
       "source": "https://github.com/korczis/oscilla",
       "trunk": "main",
       "head": "bb9d275a81a4cb8ca30c7101624db715df0e995f",
-      "served": null,
+      "served": "bb9d275a81a4cb8ca30c7101624db715df0e995f",
       "deploy": {
-        "state": "none",
-        "detail": "no GitHub Pages site; nothing to compare",
+        "state": "current",
+        "detail": "production bb9d275a, trunk main bb9d275a",
         "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "production names no commit for Public smoke to have checked",
+        "state": "failed",
+        "detail": "Public smoke (1 job, run 49563468525) on the served bb9d275a: Public smoke (${{ matrix.browser }}) skipped",
         "job": "Public smoke",
-        "run": null,
+        "run": "https://github.com/korczis/oscilla/actions/runs/49563468525",
         "failing": true
       }
     },
@@ -69,20 +69,20 @@
       "url": "https://korczis.github.io/prismatic-boxer/",
       "repo": "prismatic-boxer",
       "source": "https://github.com/korczis/prismatic-boxer",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb",
+      "served": "6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/prismatic-boxer/actions/runs?head_sha=6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production 6e070bb4 (revision.txt), trunk main 6e070bb4",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49612083477) on the served 6e070bb4",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/prismatic-boxer/actions/runs/49612083477",
+        "failing": false
       }
     },
     {
@@ -90,20 +90,20 @@
       "url": "https://korczis.github.io/algoglyph/",
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "0887038fb07480dd7c9e1fd9849a28c1c0463817",
+      "served": "0887038fb07480dd7c9e1fd9849a28c1c0463817",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/algoglyph/actions/runs/50170723824/jobs?per_page=100",
-        "failing": true
+        "state": "current",
+        "detail": "production 0887038f (revision.txt), trunk main 0887038f",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 50170723876) on the served 0887038f",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/algoglyph/actions/runs/50170723876",
+        "failing": false
       }
     },
     {
@@ -111,20 +111,20 @@
       "url": "https://korczis.github.io/waveglass/",
       "repo": "waveglass",
       "source": "https://github.com/korczis/waveglass",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "ba8055ceb58ba04ec42583152472c502c7e03021",
+      "served": "ba8055ceb58ba04ec42583152472c502c7e03021",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/waveglass/actions/runs?head_sha=ba8055ceb58ba04ec42583152472c502c7e03021&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production ba8055ce (revision.txt), trunk main ba8055ce",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49855399403) on the served ba8055ce",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/waveglass/actions/runs/49855399403",
+        "failing": false
       }
     },
     {
@@ -132,20 +132,20 @@
       "url": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
       "repo": "kompendium-epistemicke-anihilace",
       "source": "https://github.com/korczis/kompendium-epistemicke-anihilace",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "b83be7a225320e5e34e77ee791105dda0416f902",
+      "served": "b83be7a225320e5e34e77ee791105dda0416f902",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/kompendium-epistemicke-anihilace/actions/runs?head_sha=b83be7a225320e5e34e77ee791105dda0416f902&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production b83be7a2 (revision.txt), trunk main b83be7a2",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49577979075) on the served b83be7a2",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/kompendium-epistemicke-anihilace/actions/runs/49577979075",
+        "failing": false
       }
     },
     {
@@ -153,20 +153,20 @@
       "url": "https://korczis.github.io/data-atlas/",
       "repo": "data-atlas",
       "source": "https://github.com/korczis/data-atlas",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "b38c4ed6d7d0c348a48c1670f923410cde00784a",
+      "served": "b38c4ed6d7d0c348a48c1670f923410cde00784a",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/data-atlas/actions/runs?head_sha=b38c4ed6d7d0c348a48c1670f923410cde00784a&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production b38c4ed6 (revision.txt), trunk main b38c4ed6",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49583065988) on the served b38c4ed6",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/data-atlas/actions/runs/49583065988",
+        "failing": false
       }
     },
     {
@@ -176,18 +176,18 @@
       "source": "https://github.com/korczis/majordomus-reel",
       "trunk": "main",
       "head": "c5540446f4c69c86831acd8bfbc97b8f669221de",
-      "served": null,
+      "served": "83aa4e850342f2374eb26d7c20e2ff659527ef3c",
       "deploy": {
-        "state": "none",
-        "detail": "no GitHub Pages site; nothing to compare",
+        "state": "current",
+        "detail": "production 83aa4e85, trunk main c5540446: 2 commit(s) ahead change documentation only",
         "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "production names no commit for Verify production to have checked",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49527098743) on the served 83aa4e85",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/majordomus-reel/actions/runs/49527098743",
+        "failing": false
       }
     },
     {
@@ -195,20 +195,20 @@
       "url": "https://korczis.github.io/homenet-public/",
       "repo": "homenet-public",
       "source": "https://github.com/korczis/homenet-public",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "7d76e8a8517951188fecea8e498e833d880507a1",
+      "served": "7d76e8a8517951188fecea8e498e833d880507a1",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/homenet-public/actions/runs?head_sha=2c141bc105d88a27f87d292ea35bd1e4e96f0c34&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production 7d76e8a8 (revision.txt), trunk main 7d76e8a8",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verifying",
+        "detail": "Verify production (1 job, run 50243510325) on the served 7d76e8a8: still running",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/homenet-public/actions/runs/50243510325",
+        "failing": false
       }
     },
     {
@@ -216,20 +216,20 @@
       "url": "https://korczis.github.io/crisis-map/",
       "repo": "crisis-map",
       "source": "https://github.com/korczis/crisis-map",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "ae47eb39dff9ff2895113f386f69fe81a278ff6e",
+      "served": "ae47eb39dff9ff2895113f386f69fe81a278ff6e",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/crisis-map/actions/runs/49793586449/jobs?per_page=100",
-        "failing": true
+        "state": "current",
+        "detail": "production ae47eb39 (revision.txt), trunk main ae47eb39",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49793586449) on the served ae47eb39",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/crisis-map/actions/runs/49793586449",
+        "failing": false
       }
     },
     {
@@ -239,18 +239,18 @@
       "source": "https://github.com/korczis/catharsis-as-a-service",
       "trunk": "main",
       "head": "f4a0a91034524ceef3d07bade070cba32ab2399f",
-      "served": null,
+      "served": "f4a0a91034524ceef3d07bade070cba32ab2399f",
       "deploy": {
-        "state": "none",
-        "detail": "no GitHub Pages site; nothing to compare",
+        "state": "current",
+        "detail": "production f4a0a910, trunk main f4a0a910",
         "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "production names no commit for Verify production to have checked",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49598556454) on the served f4a0a910",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/catharsis-as-a-service/actions/runs/49598556454",
+        "failing": false
       }
     },
     {
@@ -258,20 +258,20 @@
       "url": "https://korczis.github.io/sonic-playground/",
       "repo": "sonic-playground",
       "source": "https://github.com/korczis/sonic-playground",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "2e2d571869a94f3af055631753f8dda20dc73ec9",
+      "served": "2e2d571869a94f3af055631753f8dda20dc73ec9",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/sonic-playground/actions/runs?head_sha=2e2d571869a94f3af055631753f8dda20dc73ec9&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production 2e2d5718 (revision.txt), trunk main 2e2d5718",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (6 jobs, run 49909297326) on the served 2e2d5718",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/sonic-playground/actions/runs/49909297326",
+        "failing": false
       }
     },
     {
@@ -281,18 +281,18 @@
       "source": "https://github.com/korczis/prismatic-site",
       "trunk": "master",
       "head": "e1af50f9a2653cf9afd0056f8a2804b75ccc3ca0",
-      "served": null,
+      "served": "e1af50f9a2653cf9afd0056f8a2804b75ccc3ca0",
       "deploy": {
-        "state": "none",
-        "detail": "no GitHub Pages site; nothing to compare",
+        "state": "current",
+        "detail": "production e1af50f9, trunk master e1af50f9",
         "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "production names no commit for deploy to have checked",
+        "state": "verified",
+        "detail": "deploy (1 job, run 49390546480) on the served e1af50f9",
         "job": "deploy",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/prismatic-site/actions/runs/49390546480",
+        "failing": false
       }
     },
     {
@@ -300,20 +300,20 @@
       "url": "https://korczis.github.io/sig/",
       "repo": "sig",
       "source": "https://github.com/korczis/sig",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "7fd1809788ad93865025dc9530ad96d3d4bf28ec",
+      "served": "7fd1809788ad93865025dc9530ad96d3d4bf28ec",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/sig/actions/runs?head_sha=7fd1809788ad93865025dc9530ad96d3d4bf28ec&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production 7fd18097 (revision.txt), trunk main 7fd18097",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49894275171) on the served 7fd18097",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/sig/actions/runs/49894275171",
+        "failing": false
       }
     },
     {
@@ -322,19 +322,19 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "00b4be0ac92528ca7db83ca631348aad4960ac93",
-      "served": null,
+      "head": "8aa67cd525fbde7bb196ed17256471c7a57f0a43",
+      "served": "464f0f8ca8cd1b0be991714306cd292e74976eb2",
       "deploy": {
-        "state": "none",
-        "detail": "no GitHub Pages site; nothing to compare",
+        "state": "deploying",
+        "detail": "production 464f0f8c, trunk main 8aa67cd5: 48 commit(s) ahead, undeployed since 2026-12-18T05:38:52Z (2 h)",
         "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "production names no commit for verify to have checked",
+        "state": "verifying",
+        "detail": "verify (1 job, run 50228212598) on the served 464f0f8c: still running",
         "job": "verify",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/grand-finale/actions/runs/50228212598",
+        "failing": false
       }
     },
     {
@@ -342,20 +342,20 @@
       "url": "https://korczis.github.io/prismatic-flipperzero/",
       "repo": "prismatic-flipperzero",
       "source": "https://github.com/korczis/prismatic-flipperzero",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "3af19a01fafab1c38435cf1db129dcad244e0a8f",
+      "served": "3af19a01fafab1c38435cf1db129dcad244e0a8f",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/prismatic-flipperzero/actions/runs?head_sha=3af19a01fafab1c38435cf1db129dcad244e0a8f&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production 3af19a01 (revision.txt), trunk main 3af19a01",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49577960644) on the served 3af19a01",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/prismatic-flipperzero/actions/runs/49577960644",
+        "failing": false
       }
     },
     {
@@ -363,20 +363,20 @@
       "url": "https://korczis.github.io/u-tygra/",
       "repo": "u-tygra",
       "source": "https://github.com/korczis/u-tygra",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "main",
+      "head": "059a1a5ce07c4ec699f1db7e51db742440910330",
+      "served": "059a1a5ce07c4ec699f1db7e51db742440910330",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/u-tygra/actions/runs?head_sha=059a1a5ce07c4ec699f1db7e51db742440910330&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production 059a1a5c (revision.txt), trunk main 059a1a5c",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "verify (1 job, run 49388751618) on the served 059a1a5c",
         "job": "verify",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/u-tygra/actions/runs/49388751618",
+        "failing": false
       }
     },
     {
@@ -384,20 +384,20 @@
       "url": "https://korczis.github.io/maze-rs/",
       "repo": "maze-rs",
       "source": "https://github.com/korczis/maze-rs",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "master",
+      "head": "ca7cec4040f0499d400caa3a62898c0b8d87b387",
+      "served": "ca7cec4040f0499d400caa3a62898c0b8d87b387",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/maze-rs/actions/runs?head_sha=ca7cec4040f0499d400caa3a62898c0b8d87b387&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production ca7cec40 (revision.txt), trunk master ca7cec40",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 50190287143) on the served ca7cec40",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/maze-rs/actions/runs/50190287143",
+        "failing": false
       }
     },
     {
@@ -405,20 +405,20 @@
       "url": "https://korczis.github.io/csv2psql/",
       "repo": "csv2psql",
       "source": "https://github.com/korczis/csv2psql",
-      "trunk": null,
-      "head": null,
-      "served": null,
+      "trunk": "master",
+      "head": "9e3bb5a410bb9a1f695082f5073d9bc2e25e89bd",
+      "served": "9e3bb5a410bb9a1f695082f5073d9bc2e25e89bd",
       "deploy": {
-        "state": "unknown",
-        "detail": "GitHub answered 403 for /repos/korczis/csv2psql/actions/runs?head_sha=9e3bb5a410bb9a1f695082f5073d9bc2e25e89bd&per_page=20",
-        "failing": true
+        "state": "current",
+        "detail": "production 9e3bb5a4 (revision.txt), trunk master 9e3bb5a4",
+        "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "not read: the deploy could not be read",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 50190296559) on the served 9e3bb5a4",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/csv2psql/actions/runs/50190296559",
+        "failing": false
       }
     }
   ]

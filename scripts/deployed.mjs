@@ -30,7 +30,9 @@
 //          the same judgement, also written as JSON (schema korczis-hub-production/v1) for the
 //          Production page (templates/production.html); exits 0 whatever it found, because the
 //          refresh that writes it must not stop on another project's red deploy (the plain run,
-//          gate `deployed` in monitor.yml, is what fails)
+//          gate `deployed` in monitor.yml, is what fails). It writes nothing and exits 1 when the
+//          measurement itself could not be made: no token (GitHub hides the Pages settings and
+//          allows 60 anonymous calls an hour), or an answer GitHub refused (401, 403, 429)
 // GITHUB_TOKEN or GH_TOKEN, when set, authenticates the API calls (about five per project).
 // Tests: scripts/check-deployed.mjs (gate deployed-lib) runs main() on recorded answers.
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -44,6 +46,8 @@ const SELF = join(ROOT, 'scripts/deployed.mjs');
 export const GRACE_HOURS = 24;
 export const DOCS = /^(?:[^/]+\.md|docs\/.*|\.ai\/.*|LICENSE.*)$/;
 export const FAILING = ['stale', 'unknown'];
+// Statuses that say GitHub refused the reader, not that a project is broken.
+export const REFUSED = [401, 403, 429];
 // Live projects with no production browser check, measured 2026-12-13; lower it as each gains one.
 export const MAX_VERIFY_GAPS = 1;
 export const UNVERIFIED = ['failed', 'unrun', 'undeclared'];
@@ -117,7 +121,9 @@ export async function api(fetch, token, path) {
   const signal = AbortSignal.timeout(20000);
   const response = await fetch(`https://api.github.com${path}`, { headers, signal });
   if (response.status === 404) return null;
-  if (!response.ok) throw new Error(`GitHub answered ${response.status} for ${path}`);
+  if (!response.ok) {
+    throw Object.assign(new Error(`GitHub answered ${response.status} for ${path}`), { refused: REFUSED.includes(response.status) });
+  }
   return response.json();
 }
 
@@ -136,8 +142,13 @@ export async function inspect(get, owner, repo, now, served = null) {
     deployed = branch === trunk ? head : sourceSha((await get(`${base}/commits/${branch}`)).commit.message);
     // A deploy commit may name its source abbreviated ("deploy: site from 83aa4e8"), and the runs of a
     // commit are listed by its full sha only, so the verify run was never found (majordomus-reel,
-    // 2026-12-15). Ask the forge for the full sha of an abbreviated one.
-    deployed = /^[0-9a-f]{7,39}$/.test(deployed ?? '') ? (await get(`${base}/commits/${deployed}`)).sha : deployed;
+    // 2026-12-15). An abbreviation two objects of a large repository share is refused with a 422
+    // (prismatic-majordomus 178d68a, 2026-12-18), so the trunk's latest commits are asked first.
+    if (/^[0-9a-f]{7,39}$/.test(deployed ?? '')) {
+      const short = deployed;
+      const latest = await get(`${base}/commits?sha=${trunk}&per_page=100`);
+      deployed = latest?.find((c) => c.sha.startsWith(short))?.sha ?? (await get(`${base}/commits/${short}`)).sha;
+    }
   }
   const compare = deployed && deployed !== head
     ? await get(`${base}/compare/${deployed}...${head}`)
@@ -219,6 +230,10 @@ export async function main(argv = process.argv.slice(2), {
   const opts = cliArgs({ '--write': '<file>' }, { argv, file: SELF });
   const token = env.GITHUB_TOKEN || env.GH_TOKEN;
   const get = (path) => api(fetch, token, path);
+  if (opts.write && !token) {
+    out(`FAIL ${opts.write} not written: the measurement needs GITHUB_TOKEN or GH_TOKEN (locally: GH_TOKEN=$(gh auth token))`);
+    return 1;
+  }
   const live = projects.filter((p) => p.url && p.repo);
   const rows = await Promise.all(live.map(async (p) => {
     try {
@@ -226,7 +241,7 @@ export async function main(argv = process.argv.slice(2), {
       const row = await inspect(get, owner, p.repo, now(), served);
       return { p, ...row, verified: await verification(get, owner, p, row.deployed) };
     } catch (e) {
-      return { p, state: 'unknown', detail: e.message, verified: { state: 'unrun', detail: 'not read: the deploy could not be read' } };
+      return { p, state: 'unknown', detail: e.message, refused: e.refused === true, verified: { state: 'unrun', detail: 'not read: the deploy could not be read' } };
     }
   }));
   for (const { p, state, detail } of rows) {
@@ -247,6 +262,11 @@ export async function main(argv = process.argv.slice(2), {
     + `${gaps} without a browser check (at most ${maxGaps}), ${unverified} failing`);
   out(`deployed: ${live.length} live projects, ${count('current')} current, ${count('deploying')} deploying, `
     + `${count('hand')} published by hand, ${count('none')} without Pages, ${failed} failing, ${bad ? 'FAIL' : 'PASS'}`);
+  const refused = rows.filter((r) => r.refused).length;
+  if (opts.write && refused) {
+    out(`FAIL ${opts.write} not written: GitHub refused to answer for ${refused} project(s), so nothing was measured for them`);
+    return 1;
+  }
   if (opts.write) {
     writeFileSync(resolve(opts.write), `${JSON.stringify(record(rows, { owner, now: now(), maxGaps }), null, 2)}\n`);
     out(`wrote ${opts.write}`);
