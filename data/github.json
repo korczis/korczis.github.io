@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-github/v1",
-  "generated_at": "2026-12-17T22:21:48Z",
+  "generated_at": "2026-12-18T01:26:28Z",
   "profile": {
     "login": "korczis",
     "name": "Tomas Korcak",
@@ -12,9 +12,9 @@
     "public_repos": 207
   },
   "contributions": {
-    "total": 41371,
+    "total": 41534,
     "from": "2025-12-14",
-    "to": "2026-12-17",
+    "to": "2026-12-18",
     "days": [
       [
         "2025-12-14",
@@ -1462,7 +1462,7 @@
       ],
       [
         "2026-12-10",
-        436
+        438
       ],
       [
         "2026-12-11",
@@ -1482,15 +1482,19 @@
       ],
       [
         "2026-12-15",
-        319
+        322
       ],
       [
         "2026-12-16",
-        191
+        193
       ],
       [
         "2026-12-17",
-        55
+        84
+      ],
+      [
+        "2026-12-18",
+        127
       ]
     ]
   },
@@ -1498,12 +1502,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "repos": 42
+      "repos": 43
     },
     {
       "name": "Ruby",
       "color": "#701516",
-      "repos": 25
+      "repos": 24
     },
     {
       "name": "Shell",
@@ -1558,7 +1562,7 @@
       "language": "Rust",
       "license": "MIT",
       "created_at": "2026-09-03T20:24:57Z",
-      "pushed_at": "2026-12-17T21:58:43Z",
+      "pushed_at": "2026-12-18T01:17:45Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1678,7 +1682,7 @@
       "language": "JavaScript",
       "license": "NOASSERTION",
       "created_at": "2026-12-13T16:00:05Z",
-      "pushed_at": "2026-12-17T22:06:18Z",
+      "pushed_at": "2026-12-18T01:08:57Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1765,16 +1769,16 @@
     "grand-finale": {
       "stars": 0,
       "forks": 0,
-      "language": "JavaScript",
-      "license": null,
+      "language": "Rust",
+      "license": "MIT",
       "created_at": "2026-12-17T21:40:03Z",
-      "pushed_at": "2026-12-17T22:13:30Z",
+      "pushed_at": "2026-12-18T01:26:29Z",
       "activity": "active",
       "archived": false,
       "fork": false,
       "visibility": "public",
-      "live_status": null,
-      "live": null,
+      "live_status": 200,
+      "live": true,
       "supervised": true
     },
     "prismatic-flipperzero": {
@@ -1840,10 +1844,10 @@
     "maze-rs": {
       "stars": 8,
       "forks": 1,
-      "language": "Rust",
+      "language": "JavaScript",
       "license": "MIT",
       "created_at": "2016-11-11T16:45:18Z",
-      "pushed_at": "2026-12-16T21:41:23Z",
+      "pushed_at": "2026-12-18T00:14:23Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1855,10 +1859,10 @@
     "csv2psql": {
       "stars": 5,
       "forks": 2,
-      "language": "Ruby",
+      "language": "JavaScript",
       "license": "MIT",
       "created_at": "2014-08-31T00:01:40Z",
-      "pushed_at": "2026-12-13T22:07:54Z",
+      "pushed_at": "2026-12-18T00:14:32Z",
       "activity": "active",
       "archived": false,
       "fork": false,
