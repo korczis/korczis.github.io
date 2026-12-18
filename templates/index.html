@@ -706,7 +706,7 @@
               {%- if r.last_message %}
               <p class="mt-3 text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="home_latest_commit", lang=lang) }}</p>
               {%- if r.commits | length > 0 and r.commits[0].url %}
-              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-verbatim><a href="{{ r.commits[0].url }}" class="hover:underline" data-latest-commit>{{ r.last_message }}</a></p>
+              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-verbatim><a href="{{ r.commits[0].url }}" class="tap hover:underline" data-latest-commit>{{ r.last_message }}</a></p>
               {%- else %}
               <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-latest-commit data-verbatim>{{ r.last_message }}</p>
               {%- endif %}
