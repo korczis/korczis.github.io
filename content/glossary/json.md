@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A text format for structured data (objects, arrays, strings, numbers) that nearly every language reads and writes."
 aliases = []
 reference = { title = "RFC 8259: The JSON Data Interchange Format", url = "https://www.rfc-editor.org/rfc/rfc8259" }
-pages = ["blog/the-checker-that-read-another-source.md", "work/apollo-schemas.md", "work/bubbler.md", "work/gdc-dumpator.md", "work/jetel-modules.md", "work/nosqlight.md", "work/zeman-ucet.md"]
-related = ["commit", "open-source", "repository", "gis", "ruby", "blog", "c", "cpp"]
+pages = ["blog/the-checker-that-read-another-source.md", "blog/the-pages-nobody-could-reach.md", "work/apollo-schemas.md", "work/bubbler.md", "work/gdc-dumpator.md", "work/jetel-modules.md", "work/nosqlight.md", "work/zeman-ucet.md"]
+related = ["commit", "open-source", "repository", "gis", "blog", "javascript", "ruby", "static-site-generator"]
 og_title = "JSON: glossary"
 og_image = "og/glossary-json.png"
 keywords = ["JSON", "Technology", "Glossary", "Tomas Korcak"]

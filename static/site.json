@@ -472,6 +472,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/the-gate-that-demanded-the-leak/",
+   "lang": "en",
+   "title": "The gate that demanded the leak · Tomas Korcak",
+   "description": "A fix took private network addresses out of a public repository, and the build refused it: an older check required at least one address to be there.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-gate-that-demanded-the-leak.png",
+   "keywords": [
+    "Security and OSINT",
+    "Testing",
+    "Negative controls",
+    "Configuration leaks",
+    "Policy gates",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/the-lock-that-forgot-who-was-alive/",
    "lang": "en",
    "title": "The lock that forgot who was alive · Tomas Korcak",
@@ -502,6 +519,41 @@
     "OpenTTD",
     "Game AI",
     "A/B testing",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-maze-that-filtered-itself-slow/",
+   "lang": "en",
+   "title": "The maze that filtered itself to a halt · Tomas Korcak",
+   "description": "Wilson's algorithm draws every possible maze with equal chance. One tidy line made a million cells hopeless, and shuffling once put it right.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-maze-that-filtered-itself-slow.png",
+   "keywords": [
+    "Science and visualisation",
+    "Rust",
+    "Wilson's algorithm",
+    "Uniform spanning tree",
+    "Complexity",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-pages-nobody-could-reach/",
+   "lang": "en",
+   "title": "The thirty-two pages nobody could reach · Tomas Korcak",
+   "description": "No link on this site was broken, yet 32 pages were nearly unreachable. A link checker asks where links lead. Nobody had asked where they come from.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-pages-nobody-could-reach.png",
+   "keywords": [
+    "Web",
+    "JavaScript",
+    "Testing",
+    "Orphan pages",
+    "Internal linking",
+    "Information architecture",
     "Tomas Korcak"
    ]
   },
@@ -537,6 +589,24 @@
     "awk",
     "mawk",
     "Portability",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/unknown-is-not-silence/",
+   "lang": "en",
+   "title": "Unknown is not silence · Tomas Korcak",
+   "description": "A plan that acts when you stop responding has to tell your silence from its own deafness. A week counts only if somebody was listening all along.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-unknown-is-not-silence.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Grand Finale",
+    "Rust",
+    "Dead man's switch",
+    "Deterministic engine",
+    "Event replay",
     "Tomas Korcak"
    ]
   },
@@ -1032,6 +1102,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/the-gate-that-demanded-the-leak/",
+   "lang": "cs",
+   "title": "Kontrola, která si únik vynucovala · Tomáš Korčák",
+   "description": "Oprava odstranila z veřejného repozitáře adresy privátní sítě a sestavení ji odmítlo: starší kontrola totiž vyžadovala, aby tam aspoň jedna byla.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-gate-that-demanded-the-leak.png",
+   "keywords": [
+    "Bezpečnost a OSINT",
+    "Testování",
+    "Negativní kontroly",
+    "Únik konfigurace",
+    "Kontroly pravidel",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/the-lock-that-forgot-who-was-alive/",
    "lang": "cs",
    "title": "Zámek, který zapomněl, kdo žije · Tomáš Korčák",
@@ -1062,6 +1149,41 @@
     "OpenTTD",
     "Herní umělá inteligence",
     "A/B testování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-maze-that-filtered-itself-slow/",
+   "lang": "cs",
+   "title": "Bludiště, které se zfiltrovalo k zastavení · Tomáš Korčák",
+   "description": "Wilsonův algoritmus losuje každé možné bludiště se stejnou šancí. Jeden úhledný řádek ho na milionu políček zadusil a stačilo jednou zamíchat.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-maze-that-filtered-itself-slow.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Rust",
+    "Wilsonův algoritmus",
+    "Náhodná kostra grafu",
+    "Složitost",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-pages-nobody-could-reach/",
+   "lang": "cs",
+   "title": "Dvaatřicet stránek, kam nikdo nedošel · Tomáš Korčák",
+   "description": "Na webu nebyl jediný rozbitý odkaz, a přesto bylo 32 stránek skoro nedostupných. Kontrola se ptá, kam odkazy vedou. Odkud, se neptal nikdo.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-pages-nobody-could-reach.png",
+   "keywords": [
+    "Web",
+    "JavaScript",
+    "Testování",
+    "Osiřelé stránky",
+    "Vnitřní odkazy",
+    "Informační architektura",
     "Tomáš Korčák"
    ]
   },
@@ -1097,6 +1219,24 @@
     "awk",
     "mawk",
     "Přenositelnost",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/unknown-is-not-silence/",
+   "lang": "cs",
+   "title": "Nevím není totéž co ticho · Tomáš Korčák",
+   "description": "Plán, který jedná, když se přestanete ozývat, musí rozeznat vaše ticho od vlastní hluchoty. Týden se počítá, jen když celou dobu někdo poslouchal.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-unknown-is-not-silence.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Grand Finale",
+    "Rust",
+    "Pojistka mrtvého muže",
+    "Deterministické jádro",
+    "Přehrání událostí",
     "Tomáš Korčák"
    ]
   },

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Lidsky čitelný datový formát odsazených map a seznamů, používaný pro konfiguraci, CI pipeline a front matter."
 aliases = []
 reference = { title = "YAML specification", url = "https://yaml.org/spec/" }
-pages = ["work/prismatic-majordomus.cs.md"]
-related = ["ai-agent", "alpine-js", "apache-echarts", "commit", "css", "cytoscape-js", "flowbite-pro", "git"]
+pages = ["blog/the-gate-that-demanded-the-leak.cs.md", "work/prismatic-majordomus.cs.md"]
+related = ["github-actions", "javascript", "ai-agent", "alpine-js", "apache-echarts", "attack-surface", "blog", "commit"]
 og_title = "YAML: slovník"
 og_image = "og/cs-glossary-yaml.png"
 keywords = ["YAML", "Technologie", "Slovník", "Tomáš Korčák"]

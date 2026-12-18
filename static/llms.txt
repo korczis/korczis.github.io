@@ -119,6 +119,10 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 
 Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
 
+- [The thirty-two pages nobody could reach](https://korczis.github.io/blog/the-pages-nobody-could-reach/) (2026-12-18): No link on this site was broken, yet 32 pages were nearly unreachable. A link checker asks where links lead. Nobody had asked where they come from.
+- [Unknown is not silence](https://korczis.github.io/blog/unknown-is-not-silence/) (2026-12-17): A plan that acts when you stop responding has to tell your silence from its own deafness. A week counts only if somebody was listening all along.
+- [The maze that filtered itself to a halt](https://korczis.github.io/blog/the-maze-that-filtered-itself-slow/) (2026-12-16): Wilson's algorithm draws every possible maze with equal chance. One tidy line made a million cells hopeless, and shuffling once put it right.
+- [The gate that demanded the leak](https://korczis.github.io/blog/the-gate-that-demanded-the-leak/) (2026-12-15): A fix took private network addresses out of a public repository, and the build refused it: an older check required at least one address to be there.
 - [One wrong bit makes two](https://korczis.github.io/blog/one-wrong-bit-makes-two/) (2026-12-14): FM stations send their name in a trickle of data next to the music. Errors there come in neighbouring pairs, and a decoder that knows it loses far less.
 - [Wait for the thing, not the time](https://korczis.github.io/blog/wait-for-the-thing-not-the-time/) (2026-12-13): "Sleep 300 ms" in a browser test is a guess about the computer it runs on. Fixed sleeps became questions about the page, and the debt may only shrink.
 - [A receptionist that cites and waits](https://korczis.github.io/blog/a-receptionist-that-cites-and-waits/) (2026-12-12): An assistant that drafts replies from your files can leak them politely. This one cites a file for every fact, keeps to its audience and never sends.
