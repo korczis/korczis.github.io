@@ -16,8 +16,8 @@ kind = "technology"
 definition = "REST a GraphQL API GitHubu pro repozitáře, issues, pull requesty, uživatele a události; tento web z nich čte svá data."
 aliases = []
 reference = { title = "GitHub REST API documentation", url = "https://docs.github.com/en/rest" }
-pages = ["work/gists-search.cs.md", "work/github-extractor.cs.md"]
-related = ["commit", "javascript", "open-source", "repository", "gis", "github-actions", "github-pages", "html"]
+pages = ["work/github-extractor.cs.md"]
+related = ["commit", "gis", "javascript", "nodejs", "open-source", "repository"]
 og_title = "GitHub API: slovník"
 og_image = "og/cs-glossary-github-api.png"
 keywords = ["GitHub API", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GitHub API je součástí 2 mých veřejných repozitářů, od roku 2014 do 2026.
+GitHub API je součástí 1 mého veřejného repozitáře, od roku 2014 do 2014.
 
-K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1) a [Nástroje](@/projects/tools.cs.md) (1).
+K čemu to sloužilo: [Data a GIS](@/projects/data.cs.md) (1).
 
-Naposledy: [Gists search](@/work/gists-search.cs.md): Prohledávatelný index nad zrcadlem mých GitHub gistů; [github-extractor](@/work/github-extractor.cs.md).
-
-1 z těchto projektů běží jako živý web.
+Naposledy: [github-extractor](@/work/github-extractor.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak GitHub API používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje GitHub API s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

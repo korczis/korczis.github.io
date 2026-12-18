@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Rychlý open-source vyhledávač s tolerancí překlepů a filtry, použitý pro fulltext nad sebranými důkazy."
 aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
-pages = ["services/digital-investigation.cs.md", "services/due-diligence.cs.md", "work/comtesse.cs.md", "work/gists-search.cs.md", "work/meili-rsex.cs.md", "work/prism.cs.md"]
-related = ["commit", "elixir", "open-source", "repository", "github-actions", "github-pages", "html", "javascript"]
+pages = ["services/digital-investigation.cs.md", "services/due-diligence.cs.md", "work/comtesse.cs.md", "work/meili-rsex.cs.md", "work/prism.cs.md"]
+related = ["elixir", "commit", "open-source", "repository", "alpine-js", "beneficial-ownership", "flowbite-pro", "github-actions"]
 og_title = "Meilisearch: slovník"
 og_image = "og/cs-glossary-meilisearch.png"
 keywords = ["Meilisearch", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,10 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Meilisearch je součástí 4 mých veřejných repozitářů, od roku 2024 do 2026.
+Meilisearch je součástí 3 mých veřejných repozitářů, od roku 2024 do 2026.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3) a [Data a GIS](@/projects/data.cs.md) (1).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2) a [Data a GIS](@/projects/data.cs.md) (1).
 
-Naposledy: [Gists search](@/work/gists-search.cs.md): Prohledávatelný index nad zrcadlem mých GitHub gistů; [prism](@/work/prism.cs.md); [comtesse](@/work/comtesse.cs.md).
-
-1 z těchto projektů běží jako živý web.
+Naposledy: [prism](@/work/prism.cs.md); [comtesse](@/work/comtesse.cs.md); [meili\_rsex](@/work/meili-rsex.cs.md).
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Meilisearch používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Meilisearch s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

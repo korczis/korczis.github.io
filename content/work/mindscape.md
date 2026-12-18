@@ -3,7 +3,7 @@
 title = "MindScape"
 description = "MindScape is an AI-powered platform for mental health diagnosis and treatment."
 template = "work.html"
-weight = 52
+weight = 51
 updated = "2023-02-18T16:21:16Z"
 
 [taxonomies]

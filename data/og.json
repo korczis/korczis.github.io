@@ -3,8 +3,8 @@
  "encoder": "pngquant 16 --speed 1 --strip --nofs",
  "images": {
   "about": {
-   "svg": "5e9d8be93c4e4d02",
-   "png": "e60cc9c00148877a",
+   "svg": "2dc69e758bedd773",
+   "png": "3bf09f85a35da933",
    "by": "pngquant 3.0.3"
   },
   "blog": {
@@ -78,8 +78,8 @@
    "by": "pngquant 3.0.3"
   },
   "category-tools": {
-   "svg": "3a1bb61015c01f36",
-   "png": "487e7ef674d42ba7",
+   "svg": "80df65ecd9c7641d",
+   "png": "07ee278330602777",
    "by": "pngquant 3.0.3"
   },
   "category-web": {
@@ -88,8 +88,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-about": {
-   "svg": "e70b80967bd0a44a",
-   "png": "6ff6c293d2dc3d2c",
+   "svg": "6bb57a3f10baab78",
+   "png": "1d422a1543454815",
    "by": "pngquant 3.0.3"
   },
   "cs-blog": {
@@ -163,8 +163,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-tools": {
-   "svg": "c81716df59ad7f9c",
-   "png": "2e9b1a8bcc114d7c",
+   "svg": "7215e6c42bda374c",
+   "png": "b85c8e1fefb537cf",
    "by": "pngquant 3.0.3"
   },
   "cs-category-web": {
@@ -1608,8 +1608,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-hire": {
-   "svg": "7dfa7142af648322",
-   "png": "532f89ffc57a84f7",
+   "svg": "a754065062983da1",
+   "png": "655eb9f82fdd4270",
    "by": "pngquant 3.0.3"
   },
   "cs-hire-machines": {
@@ -1618,8 +1618,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-home": {
-   "svg": "59289183885596a0",
-   "png": "1a39f931807c96f2",
+   "svg": "addd47aa6cbfa11d",
+   "png": "2e84c790c825279e",
    "by": "pngquant 3.0.3"
   },
   "cs-interfaces": {
@@ -1633,8 +1633,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-projects": {
-   "svg": "e4a0657c67192932",
-   "png": "b5109a4ec426c486",
+   "svg": "c016fe431989e9f5",
+   "png": "a3716d3cedd80a05",
    "by": "pngquant 3.0.3"
   },
   "cs-quality": {
@@ -1878,8 +1878,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work": {
-   "svg": "9b33e6ac70f95114",
-   "png": "5948195697ab3b22",
+   "svg": "07861cefe79cc71b",
+   "png": "c3d605691d3b675e",
    "by": "pngquant 3.0.3"
   },
   "cs-work-3d-print": {
@@ -1953,8 +1953,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-astronomists": {
-   "svg": "b263eb7c8efc7266",
-   "png": "8b7550cca2102e66",
+   "svg": "c83cebf9314312d5",
+   "png": "e5e118abbd7ed4b2",
    "by": "pngquant 3.0.3"
   },
   "cs-work-astudo": {
@@ -2197,11 +2197,6 @@
    "png": "bbc5e5725ba742a1",
    "by": "pngquant 3.0.3"
   },
-  "cs-work-gists-search": {
-   "svg": "2b81b94c181facb2",
-   "png": "2eb4d2e56fea5252",
-   "by": "pngquant 3.0.3"
-  },
   "cs-work-github-extractor": {
    "svg": "35d73c5fda29fd36",
    "png": "9f35ccc46ccde60a",
@@ -2358,8 +2353,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-korczis-github-io": {
-   "svg": "0cd363adc2f7ff1f",
-   "png": "03803a140fc6a709",
+   "svg": "34264b57e4546636",
+   "png": "f5b51d376084009a",
    "by": "pngquant 3.0.3"
   },
   "cs-work-korczis-gitlab-io": {
@@ -2893,8 +2888,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-vomaste-cz": {
-   "svg": "e4e000033dd5b370",
-   "png": "63a9a9a79baa7a22",
+   "svg": "1ef66aee7cbde089",
+   "png": "518211d84e57aab9",
    "by": "pngquant 3.0.3"
   },
   "cs-work-wangsta": {
@@ -4378,8 +4373,8 @@
    "by": "pngquant 3.0.3"
   },
   "hire": {
-   "svg": "f2c58daa143f61cf",
-   "png": "cdc981cb84678f86",
+   "svg": "c614404fbcf51b34",
+   "png": "edabecc30501a588",
    "by": "pngquant 3.0.3"
   },
   "hire-machines": {
@@ -4388,8 +4383,8 @@
    "by": "pngquant 3.0.3"
   },
   "home": {
-   "svg": "dc3954a883c50e08",
-   "png": "083fbea49c59626e",
+   "svg": "dbb0fd67270b8e53",
+   "png": "95fb72e99574ea07",
    "by": "pngquant 3.0.3"
   },
   "interfaces": {
@@ -4403,8 +4398,8 @@
    "by": "pngquant 3.0.3"
   },
   "projects": {
-   "svg": "87e50ba17cad18bb",
-   "png": "f849763f740354ee",
+   "svg": "d972a383f2c7165a",
+   "png": "4771ee5fe3438b09",
    "by": "pngquant 3.0.3"
   },
   "quality": {
@@ -4648,8 +4643,8 @@
    "by": "pngquant 3.0.3"
   },
   "work": {
-   "svg": "145c74b388142033",
-   "png": "45533c57365d5e14",
+   "svg": "fd7b027058dcf438",
+   "png": "0bac4bda64d03ea6",
    "by": "pngquant 3.0.3"
   },
   "work-3d-print": {
@@ -4723,8 +4718,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-astronomists": {
-   "svg": "11289d6e1dc6069d",
-   "png": "c64129ee92f0f862",
+   "svg": "e4718152e00d1022",
+   "png": "5b6eb53851f6283b",
    "by": "pngquant 3.0.3"
   },
   "work-astudo": {
@@ -4965,11 +4960,6 @@
   "work-ght": {
    "svg": "6c01400a96e384ae",
    "png": "a388506cc0cdf8ff",
-   "by": "pngquant 3.0.3"
-  },
-  "work-gists-search": {
-   "svg": "00412db34f90b447",
-   "png": "59677a757ab83c6f",
    "by": "pngquant 3.0.3"
   },
   "work-github-extractor": {
@@ -5663,8 +5653,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-vomaste-cz": {
-   "svg": "6dff5b3dcf028839",
-   "png": "620a0d4ae7b35346",
+   "svg": "f41b1e56dc7e1586",
+   "png": "386bea007bb90b7b",
    "by": "pngquant 3.0.3"
   },
   "work-wangsta": {

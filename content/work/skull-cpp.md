@@ -3,7 +3,7 @@
 title = "skull-cpp"
 description = "C++ Skull. Archive, 2014–2015; learning and experiments."
 template = "work.html"
-weight = 155
+weight = 154
 updated = "2015-07-24T13:54:50Z"
 
 [taxonomies]

@@ -46,6 +46,6 @@ K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2), [Inženýrství A
 
 Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita; [vomaste.cz](@/work/vomaste-cz.cs.md).
 
-2 z těchto projektů běží jako živé weby.
+3 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak JSON Schema používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje JSON Schema s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

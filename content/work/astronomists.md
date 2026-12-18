@@ -3,7 +3,7 @@
 title = "astronomists"
 description = "astronomists: a project in Tools, main language Python, last commit on 14 December 2026."
 template = "work.html"
-weight = 22
+weight = 23
 updated = "2026-12-14T21:08:35Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Python", "HTML", "TypeScript"]
 repo = "astronomists"
 seo_title = "astronomists: Tools in Python, 2026 · Tomas Korcak"
 og_title = "astronomists: Tools in Python"
-og_description = "astronomists: Tools in Python, HTML and TypeScript, 2026, active in the last 12 months. Source on GitHub."
+og_description = "Live site. astronomists: Tools in Python, HTML and TypeScript, 2026, active in the last 12 months. Source on GitHub."
 og_image = "og/work-astronomists.png"
 schema = "project"
 keywords = ["astronomists", "Tools", "Python", "HTML", "TypeScript", "2026", "GitHub", "Tomas Korcak", "korczis"]
@@ -43,9 +43,11 @@ tone = "night"
 
 The [repository](@/glossary/repository.md) was created on 15 June 2026; its latest [commit](@/glossary/commit.md) is from 14 December 2026. It reads “<span data-verbatim>Merge pull request \#3 from korczis/feature/flowbite-pro-ui</span>”. That places it among the projects active in the last 12 months.
 
+It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/astronomists/>.
+
 Its source is on [GitHub](https://github.com/korczis/astronomists).
 
-Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [vomaste.cz](@/work/vomaste-cz.md) (2026), [Gists search](@/work/gists-search.md) (2026) and [kanec](@/work/kanec.md) (2019–2026).
+Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [vomaste.cz](@/work/vomaste-cz.md) (2026), [csv2psql](@/work/csv2psql.md) (2014–2026) and [kanec](@/work/kanec.md) (2019–2026).
 
 Its dossier, inferred from its files, relates it to [korczis.github.io](@/work/korczis-github-io.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md).
 

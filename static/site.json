@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-18T01:26:28Z",
-  "index": "2026-12-17T22:27:53Z"
+  "snapshot": "2026-12-18T07:33:54Z",
+  "index": "2026-12-18T07:42:03Z"
  },
  "pages": [
   {
@@ -5030,14 +5030,13 @@
   {
    "url": "https://korczis.github.io/cs/projects/tools/",
    "lang": "cs",
-   "title": "Nástroje: 62 repozitářů · Tomáš Korčák",
+   "title": "Nástroje: 61 repozitářů · Tomáš Korčák",
    "description": "Malé, ostré nástroje pro příkazovou řádku a indexy: převody dat, CSV do SQL, hledání v gistech.",
    "type": "collection",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/cs-category-tools.png",
    "keywords": [
     "Nástroje",
-    "Gists search",
     "json2csv",
     "csv2psql",
     "kanec",
@@ -5877,8 +5876,8 @@
   {
    "url": "https://korczis.github.io/cs/work/",
    "lang": "cs",
-   "title": "Práce: 212 projektů od roku 2012 · Tomáš Korčák",
-   "description": "212 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 53 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
+   "title": "Práce: 211 projektů od roku 2012 · Tomáš Korčák",
+   "description": "211 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 52 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-work.png",
@@ -5886,13 +5885,13 @@
     "Tomáš Korčák: projekty",
     "korczis",
     "homenet-public",
-    "algoglyph",
     "grand-finale",
     "korczis.github.io",
     "prismatic-majordomus",
+    "csv2psql",
     "maze-rs",
-    "sonic-playground",
-    "sig"
+    "algoglyph",
+    "sonic-playground"
    ]
   },
   {
@@ -6621,7 +6620,7 @@
   {
    "url": "https://korczis.github.io/cs/work/csv2psql/",
    "lang": "cs",
-   "title": "csv2psql: Nástroje, Ruby, 2014–2026 · Tomáš Korčák",
+   "title": "csv2psql: Nástroje, JavaScript, 2014–2026 · Tomáš Korčák",
    "description": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
    "type": "project",
    "category": "tools",
@@ -6629,9 +6628,9 @@
    "keywords": [
     "csv2psql",
     "Nástroje",
-    "Ruby",
-    "CSS",
     "JavaScript",
+    "Ruby",
+    "HTML",
     "2014–2026",
     "GitHub",
     "GitLab",
@@ -7120,27 +7119,6 @@
    ]
   },
   {
-   "url": "https://korczis.github.io/cs/work/gists-search/",
-   "lang": "cs",
-   "title": "Gists search: Nástroje, Python, 2026 · Tomáš Korčák",
-   "description": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-   "type": "project",
-   "category": "tools",
-   "og_image": "https://korczis.github.io/og/cs-work-gists-search.png",
-   "keywords": [
-    "Gists search",
-    "gists-search",
-    "Nástroje",
-    "Python",
-    "JavaScript",
-    "HTML",
-    "2026",
-    "GitHub",
-    "Tomáš Korčák",
-    "korczis"
-   ]
-  },
-  {
    "url": "https://korczis.github.io/cs/work/github-extractor/",
    "lang": "cs",
    "title": "github-extractor: Data a GIS, JavaScript, 2014 · Tomáš Korčák",
@@ -7342,7 +7320,7 @@
   {
    "url": "https://korczis.github.io/cs/work/grand-finale/",
    "lang": "cs",
-   "title": "Grand Finale: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák",
+   "title": "Grand Finale: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák",
    "description": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci.",
    "type": "project",
    "category": "security",
@@ -7351,12 +7329,11 @@
     "Grand Finale",
     "grand-finale",
     "Bezpečnost a OSINT",
+    "Rust",
     "JavaScript",
     "HTML",
-    "CSS",
     "dead-mans-switch",
     "majordomus",
-    "rust",
     "zola",
     "2026",
     "GitHub",
@@ -7761,7 +7738,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 17. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 18. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -8069,7 +8046,7 @@
   {
    "url": "https://korczis.github.io/cs/work/maze-rs/",
    "lang": "cs",
-   "title": "maze-rs: Věda a vizualizace, Rust, 2016–2026 · Tomáš Korčák",
+   "title": "maze-rs: Věda a vizualizace, JavaScript, 2016–2026 · Tomáš Korčák",
    "description": "Bludiště pro programátory, v Rustu. Aktivní za posledních 12 měsíců; věda a vizualizace.",
    "type": "project",
    "category": "science",
@@ -8077,8 +8054,8 @@
    "keywords": [
     "maze-rs",
     "Věda a vizualizace",
-    "Rust",
     "JavaScript",
+    "Rust",
     "HTML",
     "2016–2026",
     "GitHub",
@@ -14672,14 +14649,13 @@
   {
    "url": "https://korczis.github.io/projects/tools/",
    "lang": "en",
-   "title": "Tools: 62 repositories · Tomas Korcak",
+   "title": "Tools: 61 repositories · Tomas Korcak",
    "description": "Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.",
    "type": "collection",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/category-tools.png",
    "keywords": [
     "Tools",
-    "Gists search",
     "json2csv",
     "csv2psql",
     "kanec",
@@ -15519,8 +15495,8 @@
   {
    "url": "https://korczis.github.io/work/",
    "lang": "en",
-   "title": "Work: 212 projects since 2012 · Tomas Korcak",
-   "description": "All 212 original repositories on GitHub and GitLab since 2012, each with its own page: 53 active in the last 48 months, the rest as dated archive.",
+   "title": "Work: 211 projects since 2012 · Tomas Korcak",
+   "description": "All 211 original repositories on GitHub and GitLab since 2012, each with its own page: 52 active in the last 48 months, the rest as dated archive.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/work.png",
@@ -15528,13 +15504,13 @@
     "Tomas Korcak projects",
     "korczis",
     "homenet-public",
-    "algoglyph",
     "grand-finale",
     "korczis.github.io",
     "prismatic-majordomus",
+    "csv2psql",
     "maze-rs",
-    "sonic-playground",
-    "sig"
+    "algoglyph",
+    "sonic-playground"
    ]
   },
   {
@@ -16263,7 +16239,7 @@
   {
    "url": "https://korczis.github.io/work/csv2psql/",
    "lang": "en",
-   "title": "csv2psql: Tools in Ruby, 2014–2026 · Tomas Korcak",
+   "title": "csv2psql: Tools in JavaScript, 2014–2026 · Tomas Korcak",
    "description": "CSV into SQL statements for PostgreSQL. Active in the last 12 months; tools.",
    "type": "project",
    "category": "tools",
@@ -16271,9 +16247,9 @@
    "keywords": [
     "csv2psql",
     "Tools",
-    "Ruby",
-    "CSS",
     "JavaScript",
+    "Ruby",
+    "HTML",
     "2014–2026",
     "GitHub",
     "GitLab",
@@ -16762,27 +16738,6 @@
    ]
   },
   {
-   "url": "https://korczis.github.io/work/gists-search/",
-   "lang": "en",
-   "title": "Gists search: Tools in Python, 2026 · Tomas Korcak",
-   "description": "Catalogue, enrichment and search over a mirror of my gists.",
-   "type": "project",
-   "category": "tools",
-   "og_image": "https://korczis.github.io/og/work-gists-search.png",
-   "keywords": [
-    "Gists search",
-    "gists-search",
-    "Tools",
-    "Python",
-    "JavaScript",
-    "HTML",
-    "2026",
-    "GitHub",
-    "Tomas Korcak",
-    "korczis"
-   ]
-  },
-  {
    "url": "https://korczis.github.io/work/github-extractor/",
    "lang": "en",
    "title": "github-extractor: Extracts Data From Github, 2014 · Tomas Korcak",
@@ -16984,7 +16939,7 @@
   {
    "url": "https://korczis.github.io/work/grand-finale/",
    "lang": "en",
-   "title": "Grand Finale: Security and OSINT, 2026 · Tomas Korcak",
+   "title": "Grand Finale: Security and OSINT in Rust, 2026 · Tomas Korcak",
    "description": "Actions you authorize in advance, run after loss of contact, simulated end to end.",
    "type": "project",
    "category": "security",
@@ -16993,12 +16948,11 @@
     "Grand Finale",
     "grand-finale",
     "Security and OSINT",
+    "Rust",
     "JavaScript",
     "HTML",
-    "CSS",
     "dead-mans-switch",
     "majordomus",
-    "rust",
     "zola",
     "2026",
     "GitHub",
@@ -17719,8 +17673,8 @@
    "keywords": [
     "maze-rs",
     "Science and visualisation",
-    "Rust",
     "JavaScript",
+    "Rust",
     "HTML",
     "2016–2026",
     "GitHub",
@@ -19787,7 +19741,7 @@
    "name": "Tools",
    "description": "Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.",
    "url": "https://korczis.github.io/projects/tools/",
-   "repositories": 62
+   "repositories": 61
   }
  ],
  "projects": [
@@ -20024,17 +19978,6 @@
    ]
   },
   {
-   "name": "Gists search",
-   "repo": "https://github.com/korczis/gists-search",
-   "url": "https://korczis.github.io/projects/?project=gists-search",
-   "site": "https://korczis.github.io/gists-search/",
-   "category": "tools",
-   "tagline": "Catalogue, enrichment and search over a mirror of my gists.",
-   "stack": [
-    "Python"
-   ]
-  },
-  {
    "name": "json2csv",
    "repo": "https://github.com/korczis/json2csv",
    "url": "https://korczis.github.io/projects/?project=json2csv",
@@ -20082,30 +20025,9 @@
  ],
  "repositories": [
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-17T22:15:09Z",
-   "last_commit": "2026-12-17T22:15:09Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "grand-finale",
-   "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "JavaScript",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
    "category": "security",
    "page": "https://korczis.github.io/work/grand-finale/",
    "pages": {
@@ -20116,32 +20038,32 @@
    "gitlab": null,
    "site": "https://korczis.github.io/grand-finale/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-17T22:13:30Z",
-   "last_commit": "2026-12-17T22:13:09Z",
+   "active": "2026-12-18T07:13:52Z",
+   "last_commit": "2026-12-18T06:33:03Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
   },
   {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
    "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
    },
-   "github": "https://github.com/korczis/korczis.github.io",
+   "github": "https://github.com/korczis/prismatic-majordomus",
    "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-17T22:06:41Z",
-   "last_commit": "2026-12-17T22:06:38Z",
+   "site": "https://majordomus.dev",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-18T07:10:20Z",
+   "last_commit": "2026-12-18T00:52:44Z",
    "period": 12,
    "archive": false,
-   "stars": 0,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -20158,33 +20080,96 @@
    "gitlab": null,
    "site": "https://korczis.github.io/homenet-public/",
    "created": "2026-12-13T16:00:05Z",
-   "active": "2026-12-17T22:06:18Z",
-   "last_commit": "2026-12-17T22:28:36Z",
+   "active": "2026-12-18T06:52:39Z",
+   "last_commit": "2026-12-18T06:52:37Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": false
   },
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
    "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
    },
-   "github": "https://github.com/korczis/prismatic-majordomus",
+   "github": "https://github.com/korczis/korczis.github.io",
    "gitlab": null,
-   "site": "https://majordomus.dev",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-17T21:58:43Z",
-   "last_commit": "2026-12-17T15:22:48Z",
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-18T06:41:22Z",
+   "last_commit": "2026-12-18T06:18:42Z",
    "period": 12,
    "archive": false,
-   "stars": 1,
+   "stars": 0,
    "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-18T05:02:35Z",
+   "last_commit": "2026-12-17T22:15:09Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "csv2psql",
+   "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+   "language": "JavaScript",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/csv2psql/",
+   "pages": {
+    "en": "https://korczis.github.io/work/csv2psql/",
+    "cs": "https://korczis.github.io/cs/work/csv2psql/"
+   },
+   "github": "https://github.com/korczis/csv2psql",
+   "gitlab": "https://gitlab.com/korczis/csv2psql",
+   "site": "https://korczis.github.io/csv2psql/",
+   "created": "2014-08-31T00:01:40Z",
+   "active": "2026-12-18T00:14:32Z",
+   "last_commit": "2026-12-18T00:13:12Z",
+   "period": 12,
+   "archive": false,
+   "stars": 5,
+   "supervised": false
+  },
+  {
+   "name": "maze-rs",
+   "description": "Maze for Programmers (Rust)",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/maze-rs/",
+   "pages": {
+    "en": "https://korczis.github.io/work/maze-rs/",
+    "cs": "https://korczis.github.io/cs/work/maze-rs/"
+   },
+   "github": "https://github.com/korczis/maze-rs",
+   "gitlab": "https://gitlab.com/korczis/maze-rs",
+   "site": "https://korczis.github.io/maze-rs/",
+   "created": "2016-11-11T16:45:18Z",
+   "active": "2026-12-18T00:14:23Z",
+   "last_commit": "2026-12-18T00:13:09Z",
+   "period": 12,
+   "archive": false,
+   "stars": 8,
+   "supervised": false
   },
   {
    "name": "sig",
@@ -20227,27 +20212,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "maze-rs",
-   "description": "Maze for Programmers (Rust)",
-   "language": "Rust",
-   "category": "science",
-   "page": "https://korczis.github.io/work/maze-rs/",
-   "pages": {
-    "en": "https://korczis.github.io/work/maze-rs/",
-    "cs": "https://korczis.github.io/cs/work/maze-rs/"
-   },
-   "github": "https://github.com/korczis/maze-rs",
-   "gitlab": "https://gitlab.com/korczis/maze-rs",
-   "site": "https://korczis.github.io/maze-rs/",
-   "created": "2016-11-11T16:45:18Z",
-   "active": "2026-12-16T21:41:23Z",
-   "last_commit": "2026-12-16T21:29:35Z",
-   "period": 12,
-   "archive": false,
-   "stars": 8,
-   "supervised": false
   },
   {
    "name": "prismatic-boxer",
@@ -20534,7 +20498,7 @@
    },
    "github": "https://github.com/korczis/astronomists",
    "gitlab": null,
-   "site": null,
+   "site": "https://korczis.github.io/astronomists/",
    "created": "2026-06-15T09:04:31Z",
    "active": "2026-12-15T02:16:09Z",
    "last_commit": "2026-12-14T21:08:35Z",
@@ -20555,7 +20519,7 @@
    },
    "github": "https://github.com/korczis/vomaste.cz",
    "gitlab": null,
-   "site": null,
+   "site": "https://korczis.github.io/vomaste.cz/",
    "created": "2026-07-21T08:54:25Z",
    "active": "2026-12-14T21:08:41Z",
    "last_commit": "2026-12-14T21:08:41Z",
@@ -20584,48 +20548,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "csv2psql",
-   "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-   "language": "Ruby",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/csv2psql/",
-   "pages": {
-    "en": "https://korczis.github.io/work/csv2psql/",
-    "cs": "https://korczis.github.io/cs/work/csv2psql/"
-   },
-   "github": "https://github.com/korczis/csv2psql",
-   "gitlab": "https://gitlab.com/korczis/csv2psql",
-   "site": "https://korczis.github.io/csv2psql/",
-   "created": "2014-08-31T00:01:40Z",
-   "active": "2026-12-13T22:07:54Z",
-   "last_commit": "2026-12-13T22:07:03Z",
-   "period": 12,
-   "archive": false,
-   "stars": 5,
-   "supervised": false
-  },
-  {
-   "name": "gists-search",
-   "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-   "language": "Python",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/gists-search/",
-   "pages": {
-    "en": "https://korczis.github.io/work/gists-search/",
-    "cs": "https://korczis.github.io/cs/work/gists-search/"
-   },
-   "github": "https://github.com/korczis/gists-search",
-   "gitlab": null,
-   "site": "https://korczis.github.io/gists-search/",
-   "created": "2026-08-27T20:23:18Z",
-   "active": "2026-12-13T22:07:45Z",
-   "last_commit": "2026-12-13T22:06:55Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "korczis.gitlab.io",
@@ -24535,10 +24457,10 @@
   }
  ],
  "counts": {
-  "github": 458,
+  "github": 457,
   "gitlab": 416,
-  "merged": 508,
-  "own": 212,
+  "merged": 507,
+  "own": 211,
   "forks": 251,
   "mirrors": 36,
   "empty": 3,

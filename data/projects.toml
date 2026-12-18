@@ -427,19 +427,6 @@ stack = ["Zola", "Alpine.js", "Flowbite Pro", "Firebase", "Playwright"]
 featured = false
 
 [[projects]]
-repo = "gists-search"
-name = "Gists search"
-tagline = "Catalogue, enrichment and search over a mirror of my gists."
-summary = "A searchable index over a mirror of my GitHub gists."
-category = "tools"
-url = "https://korczis.github.io/gists-search/"
-verify = "Verify production"
-tagline_cs = "Katalog, obohacení a hledání nad zrcadlem mých gistů."
-summary_cs = "Prohledávatelný index nad zrcadlem mých GitHub gistů."
-stack = ["Python"]
-featured = false
-
-[[projects]]
 repo = "json2csv"
 name = "json2csv"
 tagline = "Easy to use tool for converting JSON to CSV."
