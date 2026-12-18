@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "cec0ce71208845573f3fff04c717ce50a345bd1c75f099e8d4c9d7e48903002a",
+ "tree": "3004dc2b73aaff406c59a974b0c1f4e610eae808d1883d377577e455bf9faba0",
  "counts": {
-  "objects": 190,
+  "objects": 193,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -13,7 +13,7 @@
    "document": 10,
    "intent": 2,
    "issue": 10,
-   "knowledge": 13,
+   "knowledge": 16,
    "mesh-declaration": 1,
    "milestone": 5,
    "policy": 1,
@@ -24,9 +24,9 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 430,
+  "capabilities": 433,
   "mcp_tools": 220,
-  "mcp_resources": 248,
+  "mcp_resources": 251,
   "http_routes": 224
  },
  "objects": [
@@ -511,6 +511,14 @@
    "path": ".ai/repo/knowledge/curated/gitlab-token-secret.md"
   },
   {
+   "uri": "majordomus://knowledge/landing-a-stack-of-small-changes",
+   "kind": "knowledge",
+   "identity": "landing-a-stack-of-small-changes",
+   "title": "Small stacked pull requests land through the top one; the derived files are regenerated, never merged by hand",
+   "description": "Before splitting a large change of the hub into several pull requests, or when a pull request shows DIRTY and no check runs.",
+   "path": ".ai/repo/knowledge/curated/landing-a-stack-of-small-changes.md"
+  },
+  {
    "uri": "majordomus://knowledge/landing-conversion",
    "kind": "knowledge",
    "identity": "landing-conversion",
@@ -573,6 +581,22 @@
    "title": "Chart and graph mount points take their size from width and height; grid items need min-w-0",
    "description": "When a visual (Cytoscape, ECharts, Chart.js, p5) is added or its card layout changes.",
    "path": ".ai/repo/knowledge/curated/viz-mount-sizing.md"
+  },
+  {
+   "uri": "majordomus://knowledge/what-a-green-gate-does-not-see",
+   "kind": "knowledge",
+   "identity": "what-a-green-gate-does-not-see",
+   "title": "After 62 green gates an independent review found nine defects: what each gate was blind to",
+   "description": "Before writing or trusting a gate of this site: which kinds of defect passed every gate, and the planted defect that now refuses each.",
+   "path": ".ai/repo/knowledge/curated/what-a-green-gate-does-not-see.md"
+  },
+  {
+   "uri": "majordomus://knowledge/working-on-the-hub-from-a-loaded-workstation",
+   "kind": "knowledge",
+   "identity": "working-on-the-hub-from-a-loaded-workstation",
+   "title": "Pinned tools, inherited git variables, a loaded host: what makes a local run of the gates lie",
+   "description": "Before running the gates, the audit or a scratch repository of the hub on a workstation shared by several sessions.",
+   "path": ".ai/repo/knowledge/curated/working-on-the-hub-from-a-loaded-workstation.md"
   },
   {
    "uri": "majordomus://mesh-declaration/mesh",
