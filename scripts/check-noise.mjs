@@ -4,7 +4,10 @@
 // usage: node --test scripts/check-noise.mjs
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { cliArgs } from './lib/cli.mjs';
 import { foreignFailure } from './lib/noise.mjs';
+
+cliArgs();
 
 const SITE = 'https://korczis.github.io';
 const API = 'https://api.github.com/users/korczis/events/public?per_page=100';
