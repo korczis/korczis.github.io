@@ -55,7 +55,7 @@
     "flowbite": "5.0.0",
     "flowbite-typography": "1.0.5",
     "marked": "18.4.1",
-    "p5": "2.3.4",
+    "p5": "2.4.0",
     "playwright-core": "1.63.0",
     "smol-toml": "1.9.1",
     "tailwindcss": "4.3.5"
