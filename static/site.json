@@ -271,6 +271,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/guess-first-then-run-both/",
+   "lang": "en",
+   "title": "Guess first, then run both · Tomas Korcak",
+   "description": "Dijkstra or A*? An interactive experiment asks for your guess before it runs. On one map A* saves almost half the work, and on another it saves nothing.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-guess-first-then-run-both.png",
+   "keywords": [
+    "Science and visualisation",
+    "Rust",
+    "Dijkstra",
+    "A* search",
+    "Interactive learning",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/one-paragraph-on-sixty-pages/",
    "lang": "en",
    "title": "One paragraph on sixty pages · Tomas Korcak",
@@ -283,6 +300,55 @@
     "Duplicate content",
     "Refactoring content",
     "Templates",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/perfect-recall-on-five-punches/",
+   "lang": "en",
+   "title": "Perfect recall on five punches · Tomas Korcak",
+   "description": "Everything found in a handful of tries is 100 %, and it is hardly evidence. An interval from 1927 says what such a score is worth; an empty class gets none.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-perfect-recall-on-five-punches.png",
+   "keywords": [
+    "Science and visualisation",
+    "Testing",
+    "Wilson score interval",
+    "Recall",
+    "Evaluation metrics",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/read-the-punch-before-the-filter/",
+   "lang": "en",
+   "title": "Read the punch before the filter · Tomas Korcak",
+   "description": "A filter that calms a camera's jitter also flattened the fastest thing in the picture. The way out was to read each moment twice, not better tuning.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-read-the-punch-before-the-filter.png",
+   "keywords": [
+    "Science and visualisation",
+    "One Euro filter",
+    "Pose estimation",
+    "Signal processing",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/six-push-ups-counted-as-fifteen/",
+   "lang": "en",
+   "title": "Six push-ups counted as fifteen · Tomas Korcak",
+   "description": "A camera measures the elbow and a counter watches a single line. Noise crosses it again and again. A pair of lines and a memory, an idea from 1938, count right.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-six-push-ups-counted-as-fifteen.png",
+   "keywords": [
+    "Science and visualisation",
+    "Schmitt trigger",
+    "Hysteresis",
+    "Pose estimation",
     "Tomas Korcak"
    ]
   },
@@ -420,6 +486,23 @@
     "Serial protocol",
     "Race condition",
     "RPC",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/when-silence-means-consent/",
+   "lang": "en",
+   "title": "When silence means consent, and when not · Tomas Korcak",
+   "description": "Agents waited an hour for a colleague that never answered, and the owner had to keep repeating an order. The new rule says exactly what silence may decide.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-when-silence-means-consent.png",
+   "keywords": [
+    "AI engineering",
+    "Majordomus",
+    "Agent governance",
+    "Human in the loop",
+    "Consensus",
     "Tomas Korcak"
    ]
   },
@@ -663,6 +746,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/guess-first-then-run-both/",
+   "lang": "cs",
+   "title": "Nejdřív hádejte, pak spusťte obojí · Tomáš Korčák",
+   "description": "Dijkstra, nebo A*? Interaktivní pokus se před spuštěním zeptá na váš tip. Na jedné mapě A* ušetří skoro půlku práce, na jiné vůbec nic.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-guess-first-then-run-both.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Rust",
+    "Dijkstra",
+    "Hledání A*",
+    "Interaktivní učení",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/one-paragraph-on-sixty-pages/",
    "lang": "cs",
    "title": "Jeden odstavec na šedesáti stránkách · Tomáš Korčák",
@@ -675,6 +775,55 @@
     "Duplicitní obsah",
     "Refaktoring obsahu",
     "Šablony",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/perfect-recall-on-five-punches/",
+   "lang": "cs",
+   "title": "Stoprocentní úspěšnost na pěti úderech · Tomáš Korčák",
+   "description": "Najít vše v hrstce pokusů je 100 % a skoro to nic nedokazuje. Interval z roku 1927 řekne, jakou to má cenu, a prázdná třída výsledek nedostane.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-perfect-recall-on-five-punches.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Testování",
+    "Wilsonův interval",
+    "Úplnost",
+    "Metriky hodnocení",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/read-the-punch-before-the-filter/",
+   "lang": "cs",
+   "title": "Úder čtěte před filtrem · Tomáš Korčák",
+   "description": "Filtr, který uklidní chvění kamery, zploštil i to nejrychlejší v obraze. Pomohlo dvojí čtení téhož okamžiku, ne lepší ladění.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-read-the-punch-before-the-filter.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Filtr One Euro",
+    "Odhad pózy",
+    "Zpracování signálu",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/six-push-ups-counted-as-fifteen/",
+   "lang": "cs",
+   "title": "Šest kliků, napočítáno patnáct · Tomáš Korčák",
+   "description": "Kamera měří loket a počítadlo hlídá jedinou čáru. Šum ji překračuje znovu a znovu. Dvojice čar a paměť, nápad z roku 1938, počítají správně.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-six-push-ups-counted-as-fifteen.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Schmittův klopný obvod",
+    "Hystereze",
+    "Odhad pózy",
     "Tomáš Korčák"
    ]
   },
@@ -812,6 +961,23 @@
     "Sériový protokol",
     "Souběh",
     "RPC",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/when-silence-means-consent/",
+   "lang": "cs",
+   "title": "Kdy mlčení znamená souhlas a kdy ne · Tomáš Korčák",
+   "description": "Agenti hodinu čekali na kolegu, který neodpovídal, a vlastník musel příkaz opakovat. Nové pravidlo přesně říká, o čem smí rozhodnout mlčení.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-when-silence-means-consent.png",
+   "keywords": [
+    "Inženýrství AI",
+    "Majordomus",
+    "Řízení agentů",
+    "Člověk v rozhodování",
+    "Konsenzus",
     "Tomáš Korčák"
    ]
   },

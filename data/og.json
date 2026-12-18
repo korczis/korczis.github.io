@@ -37,9 +37,29 @@
    "png": "9527c92fa33c4744",
    "by": "pngquant 3.0.3"
   },
+  "blog-guess-first-then-run-both": {
+   "svg": "b4c17cdf6d0b9496",
+   "png": "052a56b416e7270a",
+   "by": "pngquant 3.0.3"
+  },
   "blog-one-paragraph-on-sixty-pages": {
    "svg": "dbb7e4d95fcf1e81",
    "png": "49baf1780e90992f",
+   "by": "pngquant 3.0.3"
+  },
+  "blog-perfect-recall-on-five-punches": {
+   "svg": "1e5226dc01d5b871",
+   "png": "38babbdf6c977922",
+   "by": "pngquant 3.0.3"
+  },
+  "blog-read-the-punch-before-the-filter": {
+   "svg": "9a25f52fcb2055d9",
+   "png": "8a03d89e25af0054",
+   "by": "pngquant 3.0.3"
+  },
+  "blog-six-push-ups-counted-as-fifteen": {
+   "svg": "fb3a54be07df093c",
+   "png": "8e7949de39c101ce",
    "by": "pngquant 3.0.3"
   },
   "blog-the-build-nobody-tested": {
@@ -80,6 +100,11 @@
   "blog-waiting-for-the-right-newline": {
    "svg": "cdf6692482086d3d",
    "png": "a38390ab51c512a9",
+   "by": "pngquant 3.0.3"
+  },
+  "blog-when-silence-means-consent": {
+   "svg": "a7a013c1b216c3d8",
+   "png": "3aa07080928d636d",
    "by": "pngquant 3.0.3"
   },
   "blog-when-the-docstring-is-wrong": {
@@ -197,9 +222,29 @@
    "png": "561c738c41052f61",
    "by": "pngquant 3.0.3"
   },
+  "cs-blog-guess-first-then-run-both": {
+   "svg": "dfec948069ba1982",
+   "png": "e46a2544681a2115",
+   "by": "pngquant 3.0.3"
+  },
   "cs-blog-one-paragraph-on-sixty-pages": {
    "svg": "69d3ba43736ebf37",
    "png": "1677e7100e211113",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-perfect-recall-on-five-punches": {
+   "svg": "b91f0d79dd0b3453",
+   "png": "0ee6d3f9b218ac45",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-read-the-punch-before-the-filter": {
+   "svg": "c17ad1d251a6a91d",
+   "png": "ae11a592b88ab505",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-six-push-ups-counted-as-fifteen": {
+   "svg": "929ca01a780fb315",
+   "png": "babaf727f4988d3a",
    "by": "pngquant 3.0.3"
   },
   "cs-blog-the-build-nobody-tested": {
@@ -240,6 +285,11 @@
   "cs-blog-waiting-for-the-right-newline": {
    "svg": "1c11b7799994e192",
    "png": "498e467349675027",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-when-silence-means-consent": {
+   "svg": "d6e80c6530dae60e",
+   "png": "8ee2d7939724afe5",
    "by": "pngquant 3.0.3"
   },
   "cs-blog-when-the-docstring-is-wrong": {
