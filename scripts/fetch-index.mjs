@@ -48,7 +48,7 @@ const gitlab = gitlabClient();
 
 // A description that says it is someone else's code marks a mirror even when the copy's own
 // history was squashed into the owner's commits (osmocom-bb: "Mirror of git://...").
-// Not when the copy is of the owner's own data (gists-search: "a mirror of <login>'s gists").
+// Not when the copy is of the owner's own data ("a mirror of <login>'s gists").
 const MIRROR = new RegExp(`\\b(mirror of|mirrored from|cloned from|just cloned|leaked|repository from|fork of|copy of|import of)\\b(?!\\s+(?:${[me.github, me.gitlab, 'my'].join('|')})\\b)`, 'i');
 const curatedCategory = new Map(catalogue.projects.map((p) => [p.repo.toLowerCase(), p.category]));
 // The live address the catalogue declares (an English entry page, a custom domain) outranks the one

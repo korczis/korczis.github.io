@@ -16,6 +16,7 @@ import { parse } from 'smol-toml';
 import { identity } from './lib/derive.mjs';
 import { forges } from './lib/forge.mjs';
 import { gitlabClient } from './lib/gitlab.mjs';
+import { publicRepo } from './lib/repos.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs({ '--stdout': true });
@@ -136,7 +137,7 @@ function activity(pushedAt) {
 }
 
 async function project(entry) {
-  const repo = gh(['api', `repos/${LOGIN}/${entry.repo}`]);
+  const repo = publicRepo(entry.repo, () => gh(['api', `repos/${LOGIN}/${entry.repo}`]));
   const status = entry.url ? await probe(entry.url) : null;
   return [
     entry.repo,

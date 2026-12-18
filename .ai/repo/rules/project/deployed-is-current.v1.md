@@ -64,7 +64,7 @@ In both cases every local gate was green, and the reader still saw something els
   Sonic Playground serving a build whose shard 2 of Verify production failed.
 - Gaps are listed in every run and may not exceed `MAX_VERIFY_GAPS` (1 on 2026-12-15: 8 at
   first; prismatic-site's deploy job was read again and found auditing production in Chromium,
-  and prismatic-flipperzero, crisis-map, maze-rs, gists-search and csv2psql gained a Verify
+  and prismatic-flipperzero, crisis-map, maze-rs, csv2psql and one more gained a Verify
   production job that passed on the commit they serve; on 2026-12-15 majordomus-reel gained one,
   dispatched by its deploy script on the trunk commit the gh-pages deploy names). A project that gains a production browser check moves from
   `verify_gap` to `verify`, and the same change lowers the bound; the offline test refuses a
