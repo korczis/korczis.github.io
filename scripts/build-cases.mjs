@@ -130,6 +130,7 @@ page_template = "case.html"
 sort_by = "weight"
 
 [extra]
+seo_title = ${q(`${t('cases_seo_title', lang)} · ${me.nameIn(lang)}`)}
 og_title = ${q(t('cases_og', lang, { n: cases.length }))}
 og_image = ${q(`og/${ogPrefix(lang)}cases.png`)}
 schema = "collection"

@@ -152,6 +152,16 @@ export function finished(text, max, min = 0) {
   return phrase?.length >= min ? phrase : null;
 }
 
+// A page's search title (<title>): its seo_title, else its title with the site's name. A bare name
+// ("Services") tells a searcher nothing, so when the sharing title opens with it and says more, that
+// is used, with the site's name while both fit. templates/partials/seo.html is the same rule.
+export function searchTitle(fm, site, max = limits().title.max) {
+  if (fm.extra?.seo_title) return fm.extra.seo_title;
+  if (!fm.title) return site;
+  const said = fm.extra?.og_title?.startsWith(fm.title) ? fm.extra.og_title.replace(/\.+$/, '') : fm.title;
+  return [`${said} · ${site}`, said].find((x) => said !== fm.title && x.length <= max) ?? `${fm.title} · ${site}`;
+}
+
 // Whether `shown` is `source` itself, or a cut of it between two words (an ellipsis after a
 // whole word, punctuation dropped): the assertion behind every clipped title and description.
 export function cutAtWord(source, shown) {

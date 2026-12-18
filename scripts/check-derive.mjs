@@ -12,7 +12,7 @@
 import { spawnSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, clip, cutAtWord, finished, identity, languages, permalink, plural, readToml, roleNoun, slug, t } from './lib/derive.mjs';
+import { ROOT, clip, cutAtWord, finished, identity, languages, permalink, plural, readToml, roleNoun, searchTitle, slug, t } from './lib/derive.mjs';
 import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, ruleFindings, words } from './lib/repos.mjs';
 import { batch, judge, refreshSubjects, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
 import { hireLead } from './lib/hire.mjs';
@@ -109,6 +109,13 @@ check('finished: the last whole sentence', finished('One two. Three, four five',
 check('finished: else the last phrase', finished('One two, three; four five six', 20, 5), 'One two, three');
 check('finished: a short sentence is passed over', finished('Hi. One two, three four', 16, 6), 'Hi. One two');
 check('finished: nothing long enough', finished('One two three four', 10, 3), null);
+const page = (title, extra) => searchTitle({ title, extra }, 'Ann Lee', 30);
+check('search title: the seo_title as written', page('Skills', { seo_title: 'Own', og_title: 'Skills: many' }), 'Own');
+check('search title: the sharing title that says more, with the site', page('Skills', { og_title: 'Skills: many of them.' }), 'Skills: many of them · Ann Lee');
+check('search title: without the site when both do not fit', page('Skills', { og_title: 'Skills: many of them, proven' }), 'Skills: many of them, proven');
+check('search title: too long a sharing title is left out', page('Skills', { og_title: `Skills: ${'x'.repeat(40)}` }), 'Skills · Ann Lee');
+check('search title: a sharing title that drops the name is left out', page('Skills', { og_title: 'Many of them' }), 'Skills · Ann Lee');
+check('search title: no title is the site', page(undefined, {}), 'Ann Lee');
 check('clip by width, between words', clip('one two, three four', 9, { measure: (x) => x.length }), 'one two…');
 check('clip by width, a first word too wide', clip('abcdefghij', 5, { measure: (x) => x.length }), 'abcd…');
 check('cutAtWord', [cutAtWord('one two three', 'one two…'), cutAtWord('one two three', 'one tw…'), cutAtWord('a b', 'a b')], [true, false, true]);

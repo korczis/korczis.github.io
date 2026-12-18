@@ -7,6 +7,7 @@ page_template = "case.html"
 sort_by = "weight"
 
 [extra]
+seo_title = "Případové studie: due diligence, AI a data · Tomáš Korčák"
 og_title = "Případové studie: anonymizovaná práce pro klienty v due diligence, AI a datech"
 og_image = "og/cs-cases.png"
 schema = "collection"

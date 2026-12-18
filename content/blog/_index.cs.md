@@ -6,6 +6,7 @@ page_template = "post.html"
 sort_by = "date"
 
 [extra]
+seo_title = "Blog: důkazy, AI agenti a nástroje tohoto webu · Tomáš Korčák"
 og_title = "Blog: poznámky o důkazech, AI agentech a nástrojích za tímto webem"
 og_image = "og/cs-blog.png"
 schema = "blog"

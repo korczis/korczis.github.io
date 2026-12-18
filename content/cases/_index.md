@@ -7,6 +7,7 @@ page_template = "case.html"
 sort_by = "weight"
 
 [extra]
+seo_title = "Case studies: due diligence, AI and data · Tomas Korcak"
 og_title = "Case studies: anonymised client work in due diligence, AI and data"
 og_image = "og/cases.png"
 schema = "collection"
