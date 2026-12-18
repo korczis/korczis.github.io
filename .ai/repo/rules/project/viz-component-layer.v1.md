@@ -3,7 +3,7 @@ id: project.viz-component-layer
 version: 1
 kind: rule
 title: Every visual goes through one component layer
-description: p5.js, D3 and Apache ECharts are constructed only in static/js/viz/<name>.js, registered with KorczisHub.viz, lazy-loaded, themed from the CSS tokens and given a text alternative.
+description: p5.js, D3 and Apache ECharts are constructed only in static/js/viz/<name>.js and Cytoscape.js with ELK only in static/js/graph-view.js, registered with KorczisHub.viz, lazy-loaded, themed from the CSS tokens and given a text alternative.
 statement: Construct a visual only in static/js/viz/<name>.js registered as KorczisHub.viz('<name>'), mount it with data-viz="<name>" on a box that reserves its size, read colours from KorczisHub.palette(), and give the box a role and an aria-label that states what it shows.
 status: active
 class: blocking
@@ -39,7 +39,7 @@ theme change, error reporting and the ready state the audit waits for.
 - Everything clickable: every visual answers a click or tap and leads somewhere (a repository,
   a work page, a filtered index, GitHub activity of a day), and shows the pointer where it does.
   `scripts/check-viz-layer.mjs` refuses a visual without a click handler or pointer cursor (the
-  decorative hero `glyphs` excepted; ECharts sets the pointer itself), and a visual no page uses.
+  decorative hero `glyphs` excepted; ECharts and the graph component set the pointer themselves), and a visual no page uses.
 - The constellation draws the whole index as a galaxy on a canvas with its own 3D projection
   (no WebGL: a few hundred points need none, and the browser audit runs headless).
 - Realtime: the pulse is the one visual that reads the network, in two modes: `recent.commits`

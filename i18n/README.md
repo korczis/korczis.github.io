@@ -27,5 +27,5 @@ Every interface text in every language, one file per feature. npm run i18n write
 | `ui.toml` | Interface texts of the shell and the shared components (lane ui-components) |
 | `viz-canvas.toml` | The canvas and force simulators (static/js/viz/constellation.js, pulse.js, atlas.js) |
 | `viz-d3.toml` | The D3 simulators (static/js/viz/stream.js, pack.js, spiral.js) |
-| `viz-echarts.toml` | The ECharts visuals (static/js/viz/graph.js, languages.js, skillset.js) |
+| `viz-echarts.toml` | The node graph (static/js/viz/graph.js, Cytoscape.js laid out by ELK) and the ECharts visuals (languages.js, skillset.js) |
 | `viz.toml` | The shared frame of every visual (static/js/site.js) |

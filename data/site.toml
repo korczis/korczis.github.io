@@ -67,10 +67,18 @@ here_cs = "Filtry, detailní drawer, příkazová paleta, živá karta Majordomu
 [[stack.tools]]
 name = "Apache ECharts"
 icon = "graph"
-role = "Dense, interactive charts and networks: sunbursts, graphs, stacked bars, drilled down in place."
-role_cs = "Husté interaktivní grafy a sítě: sunbursty, grafy vztahů, skládané sloupce, s proklikem do hloubky."
-here = "The skillset sunburst, the ecosystem graph and the language charts."
-here_cs = "Sunburst dovedností, graf ekosystému a grafy jazyků."
+role = "Dense, interactive charts: sunbursts, sankeys, stacked bars, drilled down in place."
+role_cs = "Husté interaktivní grafy: sunbursty, sankeye, skládané sloupce, s proklikem do hloubky."
+here = "The skillset sunburst, the experience sankey and the language charts."
+here_cs = "Sunburst dovedností, sankey zkušeností a grafy jazyků."
+
+[[stack.tools]]
+name = "Cytoscape.js"
+icon = "graph"
+role = "Networks and diagrams, laid out by ELK: cards that never overlap, edges that go around them."
+role_cs = "Sítě a diagramy rozložené knihovnou ELK: karty se nepřekrývají a hrany je obcházejí."
+here = "The ecosystem graph and the architecture of every work page."
+here_cs = "Graf ekosystému a architektura na stránce každého projektu."
 
 [[stack.tools]]
 name = "D3.js"

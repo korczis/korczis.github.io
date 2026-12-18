@@ -3,7 +3,8 @@
 // Every visual file is parsed (acorn), so a word in a comment or in unrelated code proves nothing.
 //
 // The layer:
-//  - a chart, graph or sketch library is constructed only in static/js/viz/<name>.js;
+//  - a chart or sketch library is constructed only in static/js/viz/<name>.js, and Cytoscape.js and
+//    ELK only in static/js/graph-view.js, the one node-graph component, which animates nothing;
 //  - each such file registers exactly one visual, KorczisHub.viz('<name>', {…}), named after it;
 //    a visual is static only by its registration (`static: '<reason>'`), never by its name;
 //  - every data-viz="<name>" in templates/ has a registered visual, the template loads
@@ -21,8 +22,10 @@
 //  - reads its state from the address only through ctx.param, never location or URLSearchParams;
 //  - takes every duration from motion() or honours reducedMotion, with no literal duration;
 //  - holds no colour literal (#hex, rgb(, rgba(, hsl(): colours come from palette();
-//  - references neither Chart.js nor Cytoscape (one ECharts layer);
-//  - answers a click or tap and shows the pointer where it does (ECharts does that itself).
+//  - references neither Chart.js, Cytoscape nor ELK itself: charts are ECharts, node graphs go
+//    through the component (lib: 'graph', KorczisGraph);
+//  - answers a click or tap and shows the pointer where it does (ECharts and the graph component do
+//    that themselves).
 // Everywhere in static/js: no site path is built by hand (`${base}projects/`, 'work/' + slug); the
 // site's pages come from KorczisHub.link(kind, key), which knows the real addresses.
 //
@@ -41,7 +44,9 @@ const require = createRequire(import.meta.url);
 const acorn = require('acorn');
 const ROOT = process.env.VIZ_ROOT || join(dirname(fileURLToPath(import.meta.url)), '..');
 const findings = [];
-const CONSTRUCTORS = /\bnew\s+p5\s*\(|\bcytoscape\s*\(\s*\{|\becharts\.init\s*\(|\bnew\s+Chart\s*\(/;
+const CONSTRUCTORS = /\bnew\s+p5\s*\(|\becharts\.init\s*\(|\bnew\s+Chart\s*\(/;
+const GRAPH_CONSTRUCTORS = /\bcytoscape\s*\(|\bnew\s+ELK\s*\(/;
+const GRAPH_VIEW = 'static/js/graph-view.js';
 const SCHEMA = 'static/schemas/front-matter.schema.json';
 // The ECharts the site ships, as scripts/vendor.mjs bundles it: the entry sets the global echarts.
 await import(pathToFileURL(join(ROOT, 'scripts/lib/echarts-entry.mjs')).href);
@@ -146,8 +151,12 @@ for (const file of walk(join(ROOT, 'static/js')).filter((f) => f.endsWith('.js')
   const text = readFileSync(file, 'utf8');
   const inViz = rel.startsWith('static/js/viz/');
   if (CONSTRUCTORS.test(text) && !inViz) findings.push(`${rel}: constructs a visual outside static/js/viz/`);
+  if (GRAPH_CONSTRUCTORS.test(text) && rel !== GRAPH_VIEW) findings.push(`${rel}: constructs a node graph outside ${GRAPH_VIEW}; use lib 'graph' and KorczisGraph`);
   const ast = parseJs(text, rel);
   if (!ast) continue;
+  if (rel === GRAPH_VIEW) {
+    for (const n of nodes(ast)) if (n.type === 'CallExpression' && isMember(n.callee, null, 'animate')) findings.push(`${rel}:${line(n)}: animates; a graph changes at once, whatever the visitor's motion setting`);
+  }
 
   // A hand-built site path: a template literal with an interpolation, or a + concatenation, whose
   // text names a section of the site.
@@ -235,7 +244,7 @@ for (const file of walk(join(ROOT, 'static/js')).filter((f) => f.endsWith('.js')
     }
   }
   if (!all.some((n) => n.type === 'CallExpression' && (n.callee.name === 'go' || isMember(n.callee, null, 'go')))) findings.push(`${rel}: never navigates through go(url, event)`);
-  if (!ids('motion').length && !ids('reducedMotion').length) findings.push(`${rel}: animates without motion() or reducedMotion`);
+  if (reg.lib !== 'graph' && !ids('motion').length && !ids('reducedMotion').length) findings.push(`${rel}: animates without motion() or reducedMotion`);
   const literal = (v) => v?.type === 'Literal' && typeof v.value === 'number' && v.value > 0;
   for (const n of all) {
     if (n.type === 'CallExpression' && ['duration', 'delay'].some((p) => isMember(n.callee, null, p)) && literal(n.arguments[0])) {
@@ -249,16 +258,16 @@ for (const file of walk(join(ROOT, 'static/js')).filter((f) => f.endsWith('.js')
     const colour = value.match(/(?:^|[\s,(:])(#(?:[0-9a-f]{8}|[0-9a-f]{6}|[0-9a-f]{3,4}))(?![\w-])|\b(?:rgba?|hsla?)\(/i);
     if (colour) findings.push(`${rel}:${line(n)}: a colour literal (${colour[1] ?? colour[0]}); take colours from palette()`);
   }
-  for (const n of [...ids('Chart'), ...ids('cytoscape')]) findings.push(`${rel}:${line(n)}: references ${n.name}; charts and graphs are ECharts through the layer`);
-  if (['chartjs', 'cytoscape'].includes(reg.lib)) findings.push(`${rel}: lib '${reg.lib}'; charts and graphs are ECharts through the layer`);
+  for (const n of [...ids('Chart'), ...ids('cytoscape'), ...ids('ELK')]) findings.push(`${rel}:${line(n)}: references ${n.name}; charts are ECharts, node graphs go through KorczisGraph`);
+  if (['chartjs', 'cytoscape', 'elk'].includes(reg.lib)) findings.push(`${rel}: lib '${reg.lib}'; charts are lib 'echarts', node graphs lib 'graph'`);
 
-  // Interactive: a click or tap handler, and the pointer shown (ECharts sets the pointer itself).
+  // Interactive: a click or tap handler, and the pointer shown (ECharts and the graph component set the pointer themselves).
   const clicks = all.some((n) => n.type === 'CallExpression'
     && (isMember(n.callee, null, 'on') || isMember(n.callee, null, 'addEventListener'))
     && n.arguments[0]?.type === 'Literal' && ['click', 'tap', 'pointerup', 'pointerdown'].includes(n.arguments[0].value))
-    || all.some((n) => n.type === 'Property' && keyName(n) === 'onClick');
+    || all.some((n) => n.type === 'Property' && ['onClick', 'onNode'].includes(keyName(n)));
   if (!clicks) findings.push(`${rel}: answers no click or tap; every visual leads somewhere`);
-  const cursor = reg.lib === 'echarts' || all.some((n) => (n.type === 'Literal' && n.value === 'cursor')
+  const cursor = ['echarts', 'graph'].includes(reg.lib) || all.some((n) => (n.type === 'Literal' && n.value === 'cursor')
     || (n.type === 'MemberExpression' && (n.property.name ?? n.property.value) === 'cursor')
     || (n.type === 'Property' && keyName(n) === 'cursor'));
   if (!cursor) findings.push(`${rel}: never sets the pointer cursor; show what is clickable`);

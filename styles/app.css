@@ -227,6 +227,44 @@
     background: var(--color-gray-700);
   }
 
+  /* A node graph's legend (static/js/graph-view.js): its kinds, each a button that hides or shows
+     them, on one line that scrolls when there are many. It leaves the top-right corner to the
+     frame's toolbar. */
+  .graph-legend {
+    position: absolute;
+    top: 0.25rem;
+    left: 0.25rem;
+    right: 8.25rem;
+    z-index: 10;
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .graph-legend button {
+    display: inline-flex;
+    min-height: 1.75rem;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0 0.5rem;
+    border-radius: 0.5rem;
+    color: inherit;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .graph-legend button[aria-pressed='false'] {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
+
+  .graph-legend span {
+    width: 0.75rem;
+    height: 0.625rem;
+    border-radius: 0.125rem;
+  }
+
   .viz-box svg {
     display: block;
     overflow: visible;

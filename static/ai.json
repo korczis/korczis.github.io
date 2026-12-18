@@ -3,7 +3,7 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "73c544c2468159cd59bc4c0ff027d5dae5eba2dada152aec89d3c56facb8b365",
+ "tree": "cdd5c026d4ba1034a3c09b84d841ac74ce60181bda3c1b4975ec79cf96f84bc7",
  "counts": {
   "objects": 190,
   "kinds": {
@@ -1459,7 +1459,7 @@
    "kind": "rule",
    "identity": "project.viz-component-layer@1",
    "title": "Every visual goes through one component layer",
-   "description": "p5.js, D3 and Apache ECharts are constructed only in static/js/viz/<name>.js, registered with KorczisHub.viz, lazy-loaded, themed from the CSS tokens and given a text alternative.",
+   "description": "p5.js, D3 and Apache ECharts are constructed only in static/js/viz/<name>.js and Cytoscape.js with ELK only in static/js/graph-view.js, registered with KorczisHub.viz, lazy-loaded, themed from the CSS tokens and given a text alternative.",
    "path": ".ai/repo/rules/project/viz-component-layer.v1.md"
   },
   {
@@ -1467,7 +1467,7 @@
    "kind": "rule",
    "identity": "project.viz-ergonomics@1",
    "title": "Every visual is a maximizable simulator on the best library",
-   "description": "Every visual that is not declared static can be maximized to the viewport, deep-linked, restored with Escape, and is a model the visitor drives through declared parameters whose state lives in the address; charts and graphs are Apache ECharts through the layer, D3 is for bespoke layouts and physics, p5 for generative art.",
+   "description": "Every visual that is not declared static can be maximized to the viewport, deep-linked, restored with Escape, and is a model the visitor drives through declared parameters whose state lives in the address; charts are Apache ECharts through the layer, node graphs Cytoscape.js laid out by ELK through one component, D3 is for bespoke layouts and physics, p5 for generative art.",
    "path": ".ai/repo/rules/project/viz-ergonomics.v1.md"
   },
   {
