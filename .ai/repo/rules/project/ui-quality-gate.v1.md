@@ -36,6 +36,8 @@ attention to UI, UX and consistency.
   detail drawer and table view (Details opens with focus and `?project=`, Escape closes and
   returns focus, the table follows the filter), and the command palette (Ctrl+K opens with
   focus, Escape closes, search ranks, Enter opens the project).
+- A work page's README, read live and of any length, is folded to about a screen; its button, a link
+  to one of its headings and the Tab key open it (check `readme`).
 - Every framed visual is maximized, redrawn, restored and deep-linked, and every simulator
   parameter round-trips through its address (`checkFrames`, rule project.viz-ergonomics); every
   list twin's link resolves; a Czech page links only into the Czech tree.

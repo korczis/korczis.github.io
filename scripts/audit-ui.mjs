@@ -10,6 +10,8 @@
 // /hire/ link, the topbar's Hire me is at least 24x24 px, and the proof band precedes the visuals
 // (check name home-first-viewport). The architecture of a work page (check name flow, static/js/viz/
 // flow.js) lists every part of its dossier's flowchart and answers every gesture of its model.
+// A long README on a work page is folded to about a screen at 390 and 1440 px, and its button, a
+// link into it and the Tab key open it, while a short one has no button (check name readme).
 // The pointer on the charts answers (check name frames): the home graph's tooltips name a latest
 // repository and both ends of an edge, the quality ratchet's names every metric and its point opens
 // the commit it was measured on.
@@ -536,6 +538,72 @@ async function checkDrawer(browser) {
   return findings;
 }
 
+// The README card of a work page (static/js/components/readme.js) with a README this check serves
+// in the forge's place, so its length is known: a long one is folded to about a screen, the button
+// opens and folds it, a link to a heading below the fold and the Tab key open it there; a short one
+// is shown whole, without a button.
+async function checkReadme(browser) {
+  const findings = [];
+  const rel = DERIVED.pages.find(([, , template, lang]) => template === 'work.html' && lang === DEFAULT_LANG)?.[1];
+  if (!rel) return ['no work page in the build'];
+  const long = `# Title\n\n[To the end](#the-end)\n\n${'A paragraph of the README.\n\n'.repeat(200)}## The end\n\n[last](https://example.com/)\n`;
+  for (const [width, height] of [[390, 844], [1440, 900]]) {
+    const context = await browser.newContext({ viewport: { width, height }, reducedMotion: 'reduce' });
+    let md = long;
+    const answer = (route) => route.fulfill({ status: 200, contentType: 'text/plain; charset=utf-8', headers: { 'access-control-allow-origin': '*' }, body: md });
+    await context.route(/^https:\/\/raw\.githubusercontent\.com\/|^https:\/\/gitlab\.com\/api\/v4\/projects\/.*README\.md\/raw/, answer);
+    const open = async () => {
+      const page = await context.newPage();
+      await page.goto(BASE + rel, { waitUntil: 'load' });
+      await page.waitForSelector('[data-readme-body] > *', { state: 'attached' });
+      await page.waitForTimeout(200);
+      return page;
+    };
+    const read = (page) => page.evaluate(() => {
+      const body = document.querySelector('[data-readme-body]').getBoundingClientRect();
+      const button = document.querySelector('[data-readme-toggle]');
+      const end = document.getElementById('readme-the-end')?.getBoundingClientRect();
+      return {
+        tall: Math.round(body.height), button: Math.round(button.getBoundingClientRect().height),
+        expanded: button.getAttribute('aria-expanded'), end: Boolean(end && end.top >= 0 && end.bottom <= window.innerHeight),
+      };
+    });
+    const opened = (st, how) => {
+      if (st.tall < 2 * height || st.expanded !== 'true') findings.push(`${width} px: ${how} does not open the README (${st.tall} px tall, aria-expanded ${st.expanded})`);
+    };
+    let page = await open();
+    let st = await read(page);
+    if (st.tall > height) findings.push(`${width} px: the long README is not folded (${st.tall} px tall)`);
+    if (st.button < 44 || st.expanded !== 'false') findings.push(`${width} px: the folded README's button is ${st.button} px tall, aria-expanded ${st.expanded}`);
+    await page.click('[data-readme-toggle]', { timeout: 5000 });
+    await page.waitForTimeout(150);
+    opened(await read(page), 'the button');
+    await page.click('[data-readme-toggle]', { timeout: 5000 });
+    await page.waitForTimeout(150);
+    st = await read(page);
+    if (st.tall > height || st.expanded !== 'false') findings.push(`${width} px: the button does not fold the README again (${st.tall} px tall)`);
+    await page.click('[data-readme-body] a[href="#readme-the-end"]');
+    await page.waitForTimeout(150);
+    st = await read(page);
+    opened(st, 'a link below the fold');
+    if (!st.end) findings.push(`${width} px: a link below the fold does not show its heading`);
+    await page.close();
+    page = await open();
+    await page.focus('[data-readme-body] a[href="#readme-the-end"]');
+    if ((await read(page)).expanded !== 'false') findings.push(`${width} px: the focus above the fold opens the README`);
+    await page.keyboard.press('Tab');
+    await page.waitForTimeout(150);
+    opened(await read(page), 'the Tab key');
+    await page.evaluate(() => sessionStorage.clear());
+    await page.close();
+    md = '# Title\n\nA short README.\n';
+    page = await open();
+    st = await read(page);
+    if (st.button !== 0) findings.push(`${width} px: a short README has a button`);
+    await context.close();
+  }
+  return findings;
+}
 // The Pro shell's desktop collapse, driven like a person would at 1440 px: the toggle narrows the
 // sidebar to its icons and the content follows, labels leave the eye but not the accessibility
 // tree, hover and keyboard focus widen it again, the choice survives a reload, the toggle's
@@ -1643,6 +1711,16 @@ try {
       for (const f of drawer) console.log(`     ${f}`);
     } else {
       console.log('ok   drawer: topbar controls 44 px, opens, focus inside, links on top, Escape closes, desktop exposed');
+    }
+  }
+  if (!ONLY || ONLY.test('readme')) {
+    const readme = await checkReadme(browser).catch((error) => [`threw: ${error.message.split('\n')[0]}`]);
+    if (readme.length) {
+      failed += 1;
+      console.log('FAIL README of a work page (390 px, then 1440 px)');
+      for (const f of readme) console.log(`     ${f}`);
+    } else {
+      console.log('ok   readme: a long one is folded, the button, a link and the Tab key open it, a short one is whole');
     }
   }
   if (!ONLY || ONLY.test('collapse')) {

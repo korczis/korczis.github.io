@@ -13,6 +13,14 @@ cs = "Vlastní README repozitáře, načtené živě z {forge} při každé náv
 en = "Open the README"
 cs = "Otevřít README"
 
+[readme_unfold]
+en = "Show the whole README"
+cs = "Zobrazit celé README"
+
+[readme_fold]
+en = "Fold the README"
+cs = "Sbalit README"
+
 [readme_loading]
 en = "Loading the README from the repository…"
 cs = "Načítám README z repozitáře…"
