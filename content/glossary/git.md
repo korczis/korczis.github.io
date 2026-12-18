@@ -16,8 +16,8 @@ kind = "technology"
 definition = "The distributed version-control system: every clone holds the full history of commits, branches and tags."
 aliases = ["Git submodules"]
 reference = { title = "Git documentation", url = "https://git-scm.com/doc" }
-pages = ["work/datasciencecoursera.md", "work/generator-the-scratch.md", "work/prismatic-majordomus.md", "work/skull.md", "work/zdeny-docker.md"]
-related = ["commit", "open-source", "repository", "shell", "javascript", "python", "travis-ci", "ai-agent"]
+pages = ["blog/the-lock-that-forgot-who-was-alive.md", "work/datasciencecoursera.md", "work/generator-the-scratch.md", "work/prismatic-majordomus.md", "work/skull.md", "work/zdeny-docker.md"]
+related = ["commit", "open-source", "repository", "shell", "javascript", "python", "rust", "travis-ci"]
 og_title = "Git: glossary"
 og_image = "og/glossary-git.png"
 keywords = ["Git", "Technology", "Glossary", "Tomas Korcak"]

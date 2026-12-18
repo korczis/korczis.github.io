@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Kapesní multinástroj pro rádiové protokoly a hardware s displejem 128x64; jeho firmware spouští aplikace třetích stran psané v C."
 aliases = []
 reference = { title = "Flipper Zero developer documentation", url = "https://developer.flipper.net/flipperzero/doxygen/" }
-pages = ["projects/knowledge.cs.md", "work/prismatic-flipperzero.cs.md"]
-related = ["apache-echarts", "c", "flowbite-pro", "python", "repository", "alpine-js", "commit", "cytoscape-js"]
+pages = ["blog/waiting-for-the-right-newline.cs.md", "blog/when-the-docstring-is-wrong.cs.md", "projects/knowledge.cs.md", "work/prismatic-flipperzero.cs.md"]
+related = ["apache-echarts", "blog", "c", "flowbite-pro", "python", "repository", "alpine-js", "commit"]
 og_title = "Flipper Zero: slovník"
 og_image = "og/cs-glossary-flipper-zero.png"
 keywords = ["Flipper Zero", "Technologie", "Slovník", "Tomáš Korčák"]
