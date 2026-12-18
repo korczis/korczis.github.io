@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 3 September 2026; its 
 
 It is built with [MCP](@/glossary/mcp.md) and [Zola](@/glossary/zola.md).
 
-It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/prismatic-majordomus/>.
+It runs as a live site: <https://majordomus.dev>.
 
 Its source is on [GitHub](https://github.com/korczis/prismatic-majordomus).
 
