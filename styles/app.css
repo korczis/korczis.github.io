@@ -227,6 +227,42 @@
     background: var(--color-gray-700);
   }
 
+  /* A node graph's legend (static/js/graph-view.js): its kinds, each a button that hides or shows
+     them, along the bottom of the box on as many lines as they need. graph-view.js places it and
+     keeps the drawing clear of it. */
+  .graph-legend {
+    position: absolute;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    pointer-events: none; /* between its buttons the pointer is the drawing's */
+  }
+
+  .graph-legend button {
+    pointer-events: auto;
+    display: inline-flex;
+    min-height: 1.75rem;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0 0.5rem;
+    border-radius: 0.5rem;
+    color: inherit;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .graph-legend button[aria-pressed='false'] {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
+
+  .graph-legend span {
+    width: 0.75rem;
+    height: 0.625rem;
+    border-radius: 0.125rem;
+  }
+
   .viz-box svg {
     display: block;
     overflow: visible;

@@ -19,8 +19,8 @@ having to remember; the gates below refuse a change that does not.
    every channel, the weakest one and the next strategy from the note; take that strategy when the
    task allows, and never lower a score (the `discoverability` gate refuses it).
 2. **UI.** Any markup, style or visual follows the skill `majordomus://skill/fleet-flowbite-pro`:
-   pick the Pro block first, adapt it, verify it. Charts and graphs follow the owner's ECharts
-   standard (`~/.claude/skills/echarts-viz-layer`).
+   pick the Pro block first, adapt it, verify it. Charts follow the owner's ECharts
+   standard (`~/.claude/skills/echarts-viz-layer`), node graphs ADR 0011 (`KorczisGraph`).
 3. **A visual is a simulator.** Register it with `KorczisHub.viz`; return `controls()` (at least one
    parameter that changes the model), `resize()`, `items()`; navigate with `ctx.go`, link with
    `ctx.link`, time with `ctx.motion()`. The layer gives it the toolbar, the maximized view, the URL

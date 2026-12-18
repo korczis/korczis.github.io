@@ -48,8 +48,8 @@ route, and search engines treat it so.
   `templates/partials/hire-faq.html`, which renders the visible accordion and the `FAQPage`, so
   every `Question.name` is a visible `<summary>` and every answer is in the page text, both ways.
 - **knowsAbout is measured.** `Person.knowsAbout` is the skills of `data/index.json` together with
-  the technologies of `data/experience.json`, without the libraries rule `project.viz-ergonomics`
-  keeps out of the bundle (Chart.js, Cytoscape), each a `DefinedTerm` whose `url` is a built
+  the technologies of `data/experience.json`, without the libraries the owner does not claim
+  (glossary `claimed = false`: Chart.js, Cytoscape.js), each a `DefinedTerm` whose `url` is a built
   /glossary/ page.
 - **sameAs names the person's profiles only**: the GitHub and GitLab accounts and the URLs of
   `cv.links`. A product the person made (Majordomus) is its own `SoftwareApplication` node with

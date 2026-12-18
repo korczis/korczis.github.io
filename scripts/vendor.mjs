@@ -4,8 +4,9 @@
 // Exact versions are pinned in package.json; static/js/vendor/ is ignored by git and rebuilt by
 // every build, locally and in CI. ECharts is the exception: it is bundled from
 // scripts/lib/echarts-entry.mjs with only the charts and components the site draws, because the
-// full dist costs a phone 373 KB gzip. It is the site's one chart library (the owner's standard):
-// the graph and the bars that once needed Cytoscape and Chart.js are ECharts series now. The
+// full dist costs a phone 373 KB gzip. It is the site's one chart library; node graphs are
+// Cytoscape.js laid out by ELK (the owner's standard, ADR 0011), drawn by static/js/graph-view.js
+// with ELK's own worker file. The
 // flowchart grammar and layout (scripts/lib/flowchart.mjs) are bundled too, as the global
 // KorczisFlowchart: the work pages' architecture (static/js/viz/flow.js) parses with the very module
 // the dossier gate does.
@@ -24,6 +25,9 @@ const BUNDLES = {
   'alpine.min.js': 'node_modules/alpinejs/dist/cdn.min.js',
   'p5.min.js': 'node_modules/p5/lib/p5.min.js',
   'd3.min.js': 'node_modules/d3/dist/d3.min.js',
+  'cytoscape.min.js': 'node_modules/cytoscape/dist/cytoscape.min.js',
+  'elk-api.js': 'node_modules/elkjs/lib/elk-api.js',
+  'elk-worker.min.js': 'node_modules/elkjs/lib/elk-worker.min.js',
   // A work page renders its repository's README live: marked parses it, DOMPurify sanitises it.
   'marked.min.js': 'node_modules/marked/lib/marked.umd.js',
   'purify.min.js': 'node_modules/dompurify/dist/purify.min.js',

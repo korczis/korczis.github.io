@@ -890,9 +890,57 @@ async function checkFrames(browser) {
   return { findings, visuals };
 }
 
-// The pointer on the charts (rule project.viz-ergonomics), with the mouse a visitor moves: on the
-// home's graph of the latest activity a ringed (marked) repository's tooltip names it and says it is
-// among the latest, and an edge's names both its ends; on /quality/ the ratchet's axis tooltip names
+// A node graph (static/js/graph-view.js) as it is drawn: its cards and edges in page pixels, read from
+// the component's own Cytoscape instance. An edge's point is the middle of its drawn route, with
+// the distance to the nearest card, so a pointer can be sent to one that is free.
+async function graphReady(page, box) {
+  await box.scrollIntoViewIfNeeded();
+  await page.waitForFunction((el) => ['ready', 'error'].includes(el.dataset.vizState) && el.dataset.graph !== 'laying-out', await box.elementHandle(), { timeout: 30000 }).catch(() => {});
+}
+const graphModel = (box) => box.evaluate((el) => {
+  const canvas = el.querySelector('[data-canvas]') || el;
+  const { cy } = KorczisGraph.of(canvas);
+  const r = canvas.getBoundingClientRect();
+  const rect = (n) => {
+    const b = n.renderedBoundingBox({ includeLabels: n.hasClass('text'), includeOverlays: false });
+    return { left: b.x1 + r.left, top: b.y1 + r.top, right: b.x2 + r.left, bottom: b.y2 + r.top };
+  };
+  const nodes = cy.nodes('.card').map((n) => ({
+    id: n.id(), name: n.data('name'), kind: n.data('kind'), at: [n.renderedPosition().x + r.left, n.renderedPosition().y + r.top],
+    rect: rect(n), marked: n.hasClass('marked'), off: n.hasClass('off'), gone: n.hasClass('gone'),
+  }));
+  const free = (p) => Math.min(...nodes.map((n) => Math.hypot(Math.max(n.rect.left - p[0], 0, p[0] - n.rect.right), Math.max(n.rect.top - p[1], 0, p[1] - n.rect.bottom))));
+  // An edge whose end the legend took out is not drawn and has no point.
+  const links = cy.edges(':visible').map((e) => {
+    const m = e.renderedMidpoint();
+    const at = [m.x + r.left, m.y + r.top];
+    return { index: e.data('index'), from: e.source().id(), to: e.target().id(), at, free: free(at) };
+  });
+  return { nodes, links, texts: cy.nodes('.text').map((n) => ({ text: n.data('text'), rect: rect(n) })), box: [r.left, r.top, r.width, r.height], zoom: cy.zoom() };
+});
+const legendOf = (box) => box.locator('xpath=ancestor::*[@data-viz-frame][1]').locator('.graph-legend');
+// The legend's entries a reader cannot read whole: cut off by the legend or the box, or under a tool button.
+const legendHidden = (box) => box.evaluate((el) => {
+  const frame = el.closest('[data-viz-frame]') || el;
+  const tools = [...frame.querySelectorAll('.viz-bar button')].map((b) => b.getBoundingClientRect());
+  const key = frame.querySelector('.graph-legend');
+  const within = [frame, key].map((x) => x.getBoundingClientRect());
+  return [...key.querySelectorAll('button')].filter((b) => {
+    const r = b.getBoundingClientRect();
+    return within.some((w) => r.left < w.left - 1 || r.right > w.right + 1 || r.top < w.top - 1 || r.bottom > w.bottom + 1)
+      || tools.some((x) => r.left < x.right - 1 && x.left < r.right - 1 && r.top < x.bottom - 1 && x.top < r.bottom - 1);
+  }).map((b) => b.textContent.trim());
+});
+// The pairs of drawn boxes that cover each other by more than a pixel.
+const covering = (a, b) => a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1;
+const graphTip = (box) => box.locator('.viz-tip.is-on').innerText({ timeout: 2000 }).catch(() => '');
+
+// The pointer on the charts (rule project.viz-ergonomics), with the mouse a visitor moves. On the
+// home's graph of the latest activity every ringed (marked) repository's tooltip names it and says it
+// is among the latest, one that is not ringed does not, an edge's names both its ends, a node of every
+// kind answers, a drag moves a node without opening it, a legend button takes its kind out of the
+// drawing and puts it back, two fingers zoom and one does not, the reset clears the address, and a
+// layout that fails leaves the visual in its error state. On /quality/ the ratchet's axis tooltip names
 // every drawn metric at a measurement, and a click on that point opens the commit it was measured
 // on (data/quality.json, a new tab: an external address, answered here without the network).
 async function checkGestures(browser) {
@@ -909,52 +957,139 @@ async function checkGestures(browser) {
   const tip = (box) => box.evaluate((el) => (el.querySelector('[data-canvas]') || el).lastElementChild?.innerText ?? '').catch(() => '');
   const latest = t('js_graph_latest', DEFAULT_LANG);
 
-  // The graph whose nodes are ringed: every node and edge as drawn, in page pixels.
+  // The graph whose nodes are ringed.
   await page.goto(BASE, { waitUntil: 'load' });
   const graphs = page.locator('[data-viz="graph"]');
-  let graph = null;
-  for (let i = 0; i < await graphs.count() && !graph; i += 1) {
+  const drawings = [];
+  for (let i = 0; i < await graphs.count(); i += 1) {
     const box = graphs.nth(i);
-    await ready(box);
-    const m = await box.evaluate((el) => {
-      const canvas = el.querySelector('[data-canvas]') || el;
-      const chart = echarts.getInstanceByDom(canvas);
-      const s = chart.getModel().getSeriesByIndex(0);
-      const data = s.getData();
-      const r = canvas.getBoundingClientRect();
-      const at = (i) => chart.convertToPixel({ seriesIndex: 0 }, data.getItemLayout(i)).map((v, k) => v + (k ? r.top : r.left));
-      const nodes = [];
-      for (let i = 0; i < data.count(); i += 1) nodes.push({ id: data.getId(i), name: data.getName(i), at: at(i), marked: data.getItemModel(i).get(['itemStyle', 'borderWidth']) === 2.5 });
-      const links = [];
-      s.getGraph().eachEdge((e) => links.push({ from: e.node1.id, to: e.node2.id, a: at(e.node1.dataIndex), b: at(e.node2.dataIndex) }));
-      return { nodes, links };
-    });
-    if (m.nodes.some((n) => n.marked)) graph = { box, ...m };
+    await graphReady(page, box);
+    drawings.push({ box, nodes: (await graphModel(box)).nodes });
   }
-  if (!graph) findings.push('the home has no graph with a ringed (latest) repository');
-  else {
-    // Nodes and labels overlap, so the pointer tries the points with the most room first: every
-    // tooltip it raises names one node, which says it is among the latest exactly when it is ringed,
-    // until a ringed one has answered; the same for an edge, whose tooltip names both its ends.
-    const room = (p, but = null) => Math.min(...graph.nodes.filter((n) => n !== but).map((n) => Math.hypot(n.at[0] - p[0], n.at[1] - p[1])));
-    const hover = async (p) => { await page.mouse.move(0, 0); await page.mouse.move(...p); await page.waitForTimeout(300); return tip(graph.box); };
-    let ringed = null;
-    for (const node of graph.nodes.filter((n) => n.marked).sort((x, y) => room(y.at, y) - room(x.at, x))) {
+  const ringedAt = drawings.findIndex((g) => g.nodes.some((n) => n.marked));
+  if (ringedAt < 0) findings.push('the home has no graph with a ringed (latest) repository');
+  for (const [i, { box }] of drawings.entries()) {
+    const where = `/: graph ${i + 1}`;
+    await box.scrollIntoViewIfNeeded();
+    const g = await graphModel(box);
+    const hover = async (p) => { await page.mouse.move(0, 0); await page.mouse.move(...p); return graphTip(box); };
+    const overlaps = g.nodes.flatMap((a, k) => g.nodes.slice(k + 1).filter((b) => covering(a.rect, b.rect)).map((b) => `${a.name} and ${b.name}`));
+    if (overlaps.length) findings.push(`${where}: nodes cover each other: ${overlaps.slice(0, 3).join('; ')}`);
+    // Every ringed repository, and the first node of every kind.
+    const kinds = [...new Map(g.nodes.filter((n) => !n.marked).map((n) => [n.kind, n])).values()];
+    for (const node of [...g.nodes.filter((n) => n.marked), ...kinds]) {
       const text = await hover(node.at);
-      const shown = graph.nodes.find((n) => n.name === text.split('\n')[0]);
-      if (shown && shown.marked !== text.includes(latest)) findings.push(`/: the tooltip of ${shown.name} ${shown.marked ? 'does not say' : 'says'} "${latest}" (${JSON.stringify(text)})`);
-      if (shown?.marked) { ringed = shown; break; }
+      if (text.split('\n')[0] !== node.name) findings.push(`${where}: the pointer on ${node.name} raised ${JSON.stringify(text)}`);
+      else if (node.marked !== text.includes(latest)) findings.push(`${where}: the tooltip of ${node.name} ${node.marked ? 'does not say' : 'says'} "${latest}" (${JSON.stringify(text)})`);
     }
-    if (!ringed) findings.push(`/: no ringed repository of the graph answered the pointer with its tooltip`);
-    const mid = (l) => [(l.a[0] + l.b[0]) / 2, (l.a[1] + l.b[1]) / 2];
-    const label = (id) => graph.nodes.find((n) => n.id === id).name;
-    let edged = false;
-    for (const edge of graph.links.slice().sort((x, y) => room(mid(y)) - room(mid(x))).slice(0, 5)) {
-      const text = await hover(mid(edge));
-      if (text.includes(label(edge.from)) && text.includes(label(edge.to))) { edged = true; break; }
-    }
-    if (!edged) findings.push('/: no edge of the graph answered the pointer with a tooltip naming both its ends');
+    const name = (id) => g.nodes.find((n) => n.id === id).name;
+    const edge = g.links.sort((a, b) => b.free - a.free)[0];
+    const said = await hover(edge.at);
+    if (!g.links.some((l) => said.includes(name(l.from)) && said.includes(name(l.to)))) findings.push(`${where}: an edge's tooltip does not name both ends of any edge (${JSON.stringify(said)})`);
+    // A drag moves the node and opens nothing.
+    const node = kinds[0];
+    const address = page.url();
+    await page.mouse.move(...node.at);
+    await page.mouse.down();
+    await page.mouse.move(node.at[0] + 30, node.at[1] + 16, { steps: 5 });
+    await page.mouse.up();
+    const moved = (await graphModel(box)).nodes.find((n) => n.id === node.id).at;
+    if (Math.hypot(moved[0] - node.at[0] - 30, moved[1] - node.at[1] - 16) > 6) findings.push(`${where}: a drag of ${node.name} by 30, 16 moved it by ${moved.map((v, k) => Math.round(v - node.at[k])).join(', ')}`);
+    if (page.url() !== address) findings.push(`${where}: a drag of ${node.name} opened ${page.url()}`);
+    const cut = await legendHidden(box);
+    if (cut.length) findings.push(`${where}: the legend hides ${cut.join(', ')}`);
+    // The legend: each button hides its own kind and nothing else, and brings it back.
+    const button = legendOf(box).locator('button').first();
+    const kind = await button.getAttribute('data-kind');
+    await button.click();
+    const left = (await graphModel(box)).nodes.filter((n) => n.gone !== (n.kind === kind));
+    if (left.length) findings.push(`${where}: with ${kind} switched off, ${left[0].name} is ${left[0].gone ? 'hidden' : 'shown'}`);
+    await button.click();
+    if ((await graphModel(box)).nodes.some((n) => n.gone)) findings.push(`${where}: ${kind} switched on again did not return`);
   }
+  // The catalogue's graph of everything, at the width of a large screen: every card and legend entry
+  // is readable, and the pointer on a card names it.
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto(`${BASE}projects/`, { waitUntil: 'load' });
+  const whole = page.locator('[data-viz="graph"]').first();
+  await graphReady(page, whole);
+  await whole.scrollIntoViewIfNeeded();
+  const all = (await graphModel(whole)).nodes;
+  const covered = all.flatMap((a, k) => all.slice(k + 1).filter((b) => covering(a.rect, b.rect)).map((b) => `${a.name} and ${b.name}`));
+  if (covered.length) findings.push(`/projects/ at 1440 px: nodes cover each other: ${covered.slice(0, 3).join('; ')}`);
+  const unread = await legendHidden(whole);
+  if (unread.length) findings.push(`/projects/ at 1440 px: the legend hides ${unread.join(', ')}`);
+  for (const node of new Map(all.map((n) => [n.kind, n])).values()) {
+    await page.mouse.move(0, 0);
+    await page.mouse.move(...node.at);
+    const text = await graphTip(whole);
+    if (text.split('\n')[0] !== node.name) findings.push(`/projects/: the pointer on ${node.name} raised ${JSON.stringify(text)}`);
+  }
+  // Two fingers zoom the graph and write the address; one finger belongs to the page; the reset
+  // action clears it.
+  const touch = await browser.newContext({ viewport: { width: 375, height: 800 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' });
+  const phone = await touch.newPage();
+  await phone.goto(BASE, { waitUntil: 'load' });
+  const frame = phone.locator('[data-viz-frame]').filter({ has: phone.locator('[data-viz="graph"]') }).first();
+  const small = frame.locator('[data-viz="graph"]');
+  await graphReady(phone, small);
+  const cutOnPhone = await legendHidden(small);
+  if (cutOnPhone.length) findings.push(`/: at 375 px the legend hides ${cutOnPhone.join(', ')}`);
+  await small.evaluate((el) => el.scrollIntoView({ block: 'center' }));
+  const before = await graphModel(small);
+  const [mx, my] = [before.box[0] + before.box[2] / 2, before.box[1] + before.box[3] / 2];
+  const cdp = await touch.newCDPSession(phone);
+  const home = new URL(phone.url()).pathname;
+  const fingers = (type, ...points) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: points.map(([x, y], id) => ({ x, y, id })) });
+  const swipe = async ([x, y], dx, dy) => {
+    await fingers('touchStart', [x, y]);
+    for (let i = 1; i <= 10; i += 1) await fingers('touchMove', [x + (dx * i) / 10, y + (dy * i) / 10]);
+    await fingers('touchEnd');
+    await phone.waitForTimeout(400);
+  };
+  // From a card, sideways (the page has nowhere to go) and then up (the page scrolls).
+  const card = before.nodes.find((n) => n.marked);
+  const top = () => phone.evaluate(() => window.scrollY);
+  const started = await top();
+  await swipe(card.at, card.at[0] > 187 ? -80 : 80, 0);
+  await swipe(card.at, 0, -120);
+  if (new URL(phone.url()).pathname !== home) findings.push(`/: a finger that moved over ${card.name} opened ${phone.url()}`);
+  if (!((await top()) - started > 60)) findings.push(`/: one finger moved 120 px up from ${card.name} scrolled the page by ${Math.round((await top()) - started)} px`);
+  if ((await graphModel(small)).zoom !== before.zoom) findings.push('/: one finger changed the zoom of the graph; it belongs to the page');
+  await small.evaluate((el) => el.scrollIntoView({ block: 'center' }));
+  await fingers('touchStart', [mx - 30, my], [mx + 30, my]);
+  for (const d of [40, 55, 70]) await fingers('touchMove', [mx - d, my], [mx + d, my]);
+  await fingers('touchEnd');
+  await phone.waitForTimeout(300);
+  if (new URL(phone.url()).pathname !== home) findings.push(`/: two fingers on the graph opened ${phone.url()} when lifted`);
+  const id = await frame.getAttribute('data-viz-frame');
+  const param = () => new URL(phone.url()).searchParams.get(`${id}.zoom`);
+  await phone.waitForFunction((k) => new URL(location.href).searchParams.has(k), `${id}.zoom`, { timeout: 3000 }).catch(() => {});
+  if (!((await graphModel(small)).zoom > before.zoom) || !(Number(param()) > 1)) findings.push(`/: two fingers spread did not zoom the graph (${id}.zoom=${param()})`);
+  await frame.locator('[data-viz-tool="sliders"]').click();
+  await frame.locator('[data-viz-control="reset"]').click();
+  await phone.waitForFunction((k) => !new URL(location.href).searchParams.has(k), `${id}.zoom`, { timeout: 3000 }).catch(() => {});
+  if (param() !== null) findings.push(`/: the reset of ${id} left its zoom in the address (${param()})`);
+  // A tap opens the node's page (the panel is closed first: it covers part of a small graph).
+  await frame.locator('[data-viz-tool="sliders"]').click();
+  await graphReady(phone, small);
+  const hit = (await graphModel(small)).nodes.find((n) => n.marked);
+  await takeCoverage(phone); // the tap leaves the page, and its coverage with it
+  await fingers('touchStart', hit.at);
+  await fingers('touchEnd');
+  await phone.waitForURL((u) => u.pathname !== home, { timeout: 5000 }).catch(() => {});
+  if (new URL(phone.url()).pathname === home) findings.push(`/: a tap on ${hit.name} opened nothing`);
+  await touch.close();
+  // A layout that fails: ELK's worker answers every request with an error.
+  const broken = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
+  await broken.route('**/elk-worker.min.js', (route) => route.fulfill({ contentType: 'text/javascript', body: "onmessage = (e) => postMessage({ id: e.data.id, error: { message: 'no layout' } });" }));
+  const failing = await broken.newPage();
+  await failing.goto(BASE, { waitUntil: 'load' });
+  const stuck = failing.locator('[data-viz="graph"]').first();
+  await graphReady(failing, stuck);
+  const states = await stuck.evaluate((el) => `${el.dataset.vizState}/${el.dataset.graph}`);
+  if (states !== 'error/error') findings.push(`/: a graph whose layout failed says ${states}, not error`);
+  await broken.close();
 
   // The ratchet: the newest measurement, hovered, then clicked.
   await page.goto(`${BASE}quality/`, { waitUntil: 'load' });
@@ -1050,7 +1185,8 @@ async function checkProduction(browser) {
 
 // The architecture of a work page (static/js/viz/flow.js, rule project.dossiers-inferred), in every
 // language, on the work page PAGES samples (or, when that one has no dossier, the first work page of
-// the sitemap that has one, named in the result): the flow mounts; its caption is the dossier's,
+// the sitemap that has one, named in the result), with no part covering another, and once on a page
+// whose flowchart has a decision and labelled edges, where no label may cover a part or a label: the flow mounts; its caption is the dossier's,
 // labelled inferred; its list twin holds every part the island's flowchart has (parsed here with
 // scripts/lib/flowchart.mjs, the module the browser bundles), each with the parts flowing in and out;
 // and the model answers the visitor: hover shows a part and an edge, a click on a part traces
@@ -1084,24 +1220,12 @@ async function checkFlow(browser) {
     const open = async (query = '') => {
       await page.goto(`${BASE}${rel}${query}`, { waitUntil: 'load' });
       const box = page.locator('[data-viz="flow"]');
-      await box.scrollIntoViewIfNeeded();
-      await page.waitForFunction((el) => ['ready', 'error'].includes(el.dataset.vizState), await box.elementHandle(), { timeout: 15000 }).catch(() => {});
+      await graphReady(page, box);
       return box;
     };
-    // The chart's own model: every node and edge as drawn, in page pixels.
-    const model = () => page.evaluate(() => {
-      const canvas = document.querySelector('[data-viz="flow"] [data-canvas]');
-      const chart = echarts.getInstanceByDom(canvas);
-      const s = chart.getOption().series[0];
-      const r = canvas.getBoundingClientRect();
-      const px = (d) => chart.convertToPixel({ seriesIndex: 0 }, [d.x, d.y]).map((v, i) => v + (i ? r.top : r.left));
-      const points = Object.fromEntries(s.data.map((d) => [d.id, px(d)]));
-      return {
-        nodes: s.data.filter((d) => d.name).map((d) => ({ id: d.id, at: points[d.id], opacity: d.itemStyle.opacity })),
-        links: s.links.map((l) => ({ index: l.index, from: points[l.source], to: points[l.target], labelled: l.label.show, curved: l.lineStyle.curveness })),
-        box: [r.left, r.top, r.width, r.height],
-      };
-    });
+    // The address follows a gesture on the layer's own schedule.
+    const says = (key, value) => page.waitForFunction(([k, v]) => new URL(location.href).searchParams.get(k) === v, [`architecture.${key}`, value], { timeout: 3000 }).catch(() => {});
+    const model = () => graphModel(page.locator('[data-viz="flow"]'));
     const param = (key) => new URL(page.url()).searchParams.get(`architecture.${key}`);
 
     let box = await open();
@@ -1127,15 +1251,16 @@ async function checkFlow(browser) {
     let m = await model();
     const first = graph.nodes.find((n) => near.get(n.id).out.length) ?? graph.nodes[0];
     const at = (id) => m.nodes.find((n) => n.id === id).at;
+    for (const [i, a] of m.nodes.entries()) for (const b of m.nodes.slice(i + 1)) if (covering(a.rect, b.rect)) findings.push(`${where}: ${a.name} covers ${b.name}`);
     await page.mouse.move(...at(first.id));
-    await page.waitForTimeout(250);
-    const tip = await page.locator('[data-viz="flow"] [data-canvas] > div').last().innerText().catch(() => '');
+    const tip = await graphTip(box);
     if (!tip.includes(first.label)) findings.push(`${where}: hovering ${first.label} shows no tooltip naming it (${JSON.stringify(tip)})`);
-    const straight = m.links.find((l) => !l.curved);
-    if (straight) {
-      await page.mouse.move((straight.from[0] + straight.to[0]) / 2, (straight.from[1] + straight.to[1]) / 2);
-      await page.waitForTimeout(250);
-    }
+    const label = (id) => graph.nodes.find((n) => n.id === id).label;
+    const clear = [...m.links].sort((a, b) => b.free - a.free)[0];
+    await page.mouse.move(0, 0);
+    await page.mouse.move(...clear.at);
+    const said = await graphTip(box);
+    if (!said.includes(label(clear.from)) || !said.includes(label(clear.to))) findings.push(`${where}: hovering the edge ${clear.from} → ${clear.to} does not name both its ends (${JSON.stringify(said)})`);
     // A drag is not a click: the view pans, nothing is traced.
     await page.mouse.move(...at(first.id));
     await page.mouse.down();
@@ -1147,26 +1272,21 @@ async function checkFlow(browser) {
     box = await open();
     m = await model();
     await page.mouse.click(...at(first.id));
-    await page.waitForTimeout(400);
+    await says('from', first.id);
     if (param('from') !== first.id) findings.push(`${where}: a click on ${first.label} did not trace from it (from=${param('from')})`);
     m = await model();
-    const lit = m.nodes.filter((n) => n.opacity === 1).map((n) => n.id).sort();
+    const lit = m.nodes.filter((n) => !n.off).map((n) => n.id).sort();
     const expect = [...trace(graph, first.id, 'down').nodes].sort();
     if (JSON.stringify(lit) !== JSON.stringify(expect)) findings.push(`${where}: traced from ${first.label}, lit ${lit.join(', ')}, the module traces ${expect.join(', ')}`);
     // The empty canvas lets it go.
     const [bx, by, bw, bh] = m.box;
     await page.mouse.click(bx + bw - 30, by + bh - 10);
-    await page.waitForTimeout(400);
+    await says('from', null);
     if (param('from')) findings.push(`${where}: a click on the empty canvas kept the trace from ${param('from')}`);
     // An edge traces from its source.
-    if (straight) {
-      m = await model();
-      const link = m.links.find((l) => l.index === straight.index);
-      await page.mouse.click((link.from[0] + link.to[0]) / 2, (link.from[1] + link.to[1]) / 2);
-      await page.waitForTimeout(400);
-      const from = graph.edges[straight.index].from;
-      if (param('from') !== from) findings.push(`${where}: a click on the edge ${graph.edges[straight.index].from} → ${graph.edges[straight.index].to} did not trace from its source (from=${param('from')})`);
-    } else findings.push(`${where}: no straight edge to click`);
+    await page.mouse.click(...clear.at);
+    await says('from', clear.from);
+    if (param('from') !== clear.from) findings.push(`${where}: a click on the edge ${clear.from} → ${clear.to} did not trace from its source (from=${param('from')})`);
     // A second click on the traced part opens its page, the list twin's link.
     box = await open(`?architecture.from=${encodeURIComponent(first.id)}`);
     m = await model();
@@ -1183,10 +1303,6 @@ async function checkFlow(browser) {
       const d = (at(e0.to)[axis] - at(e0.from)[axis]) * sign;
       if (!(d > 0)) findings.push(`${where}: with dir=${dir}, ${e0.from} → ${e0.to} does not run along the flow`);
     }
-    // Edge labels hide.
-    box = await open('?architecture.labels=0');
-    m = await model();
-    if (m.links.some((l) => l.labelled)) findings.push(`${where}: labels=0 still shows edge labels`);
     // Ctrl + wheel zooms and writes the address; a plain wheel scrolls the page; at the limit it stops.
     box = await open();
     m = await model();
@@ -1213,6 +1329,37 @@ async function checkFlow(browser) {
     await page.waitForTimeout(400);
     if ([...new URL(page.url()).searchParams.keys()].some((k) => k.startsWith('architecture.'))) findings.push(`${where}: reset left ${new URL(page.url()).search} in the address`);
     if ((await box.getAttribute('data-viz-state')) !== 'ready') findings.push(`${where}: not ready after the theme event and reset`);
+  }
+  // A decision and labelled edges: the first work page whose flowchart has both.
+  const flowchart = (rel) => parseFlowchart(JSON.parse(html(rel).match(/<script type="application\/json" id="architecture-data">([\s\S]*?)<\/script>/)[1]).mermaid);
+  const rich = sitemap.find((r) => r.startsWith('work/') && hasFlow(r) && flowchart(r).nodes.some((n) => n.shape === 'diamond') && flowchart(r).edges.some((e) => e.label));
+  if (!rich) findings.push('no work page has a flowchart with a decision and labelled edges: their drawing is unchecked');
+  else {
+    checked.push(`/${rich}`);
+    const box = page.locator('[data-viz="flow"]');
+    const want = flowchart(rich).edges.filter((e) => e.label).map((e) => e.label).sort();
+    // A drawing that failed is a finding; asking it for its model would throw and lose the others.
+    const drawn = async (query) => {
+      await page.goto(`${BASE}${rich}${query}`, { waitUntil: 'load' });
+      await graphReady(page, box);
+      const state = await box.getAttribute('data-viz-state');
+      if (state !== 'ready') findings.push(`/${rich}${query}: the architecture is ${state}, not ready`);
+      return state === 'ready';
+    };
+    for (const [labels, expect] of [['1', want], ['0', []]]) {
+      if (!(await drawn(`?architecture.labels=${labels}`))) continue;
+      const m = await graphModel(box);
+      const texts = m.texts.map((x) => x.text).sort();
+      if (JSON.stringify(texts) !== JSON.stringify(expect)) findings.push(`/${rich}: labels=${labels} draws the edge labels ${JSON.stringify(texts)}, not ${JSON.stringify(expect)}`);
+      const boxes = [...m.nodes.map((n) => [n.name, n.rect]), ...m.texts.map((x) => [x.text, x.rect])];
+      for (const [i, [a, ra]] of boxes.entries()) for (const [b, rb] of boxes.slice(i + 1)) if (covering(ra, rb)) findings.push(`/${rich}: ${a} covers ${b}`);
+    }
+    // A kind the legend takes out takes the labels of its edges with it; a trace dims the rest.
+    if (await drawn('')) {
+      await legendOf(box).locator('button[data-kind="decision"]').click();
+      const gone = (await graphModel(box)).nodes.filter((n) => n.gone !== (n.kind === 'decision'));
+      if (gone.length) findings.push(`/${rich}: with decisions switched off, ${gone[0].name} is ${gone[0].gone ? 'hidden' : 'shown'}`);
+    }
   }
   await context.close();
   return { findings, checked };
