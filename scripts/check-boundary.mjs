@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Tests of the publication boundary (scripts/check-nda.mjs, scripts/lib/nda.mjs) with a made-up
-// name: a small repository and a small built site are clean, then one projection at a time carries
-// the name, and the gate refuses each without ever printing it.
+// Tests of the publication boundary (scripts/check-nda.mjs, scripts/lib/nda.mjs) with made-up
+// names: a small repository and a small built site are clean, then one projection at a time carries
+// one, and the gate refuses each without ever printing it.
 //
 // usage: node scripts/check-boundary.mjs     run the tests (node:test), exit 1 on a failure
 // The gate (scripts/gates.mjs, nda-boundary) runs it under node --test.
@@ -22,6 +22,8 @@ const GATE = join(dirname(fileURLToPath(import.meta.url)), 'check-nda.mjs');
 // Nobody's name: built here from pieces, so this file itself holds none of its forms.
 const NAME = ['Zkuš', 'ebnov'].join('');
 const PLAIN = NAME.replace('š', 's');
+const TWO = [['Zkuš', 'ebna'].join(''), ['Vym', 'yšlená'].join('')];
+const ascii = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 const work = mkdtempSync(join(tmpdir(), 'boundary-'));
 after(() => rmSync(work, { recursive: true, force: true }));
 
@@ -54,7 +56,7 @@ function judge(files, { message = 'docs: a page', env = {} } = {}) {
   for (const [path, text] of Object.entries(files)) write(join(site, path), text);
   const run = spawnSync(process.execPath, [GATE, '--root', root, '--site', site, '--base', 'base'], {
     encoding: 'utf8',
-    env: scratchEnv({ CI: '', NDA_DENYLIST: NAME, EXPERIENCE_MAP: join(work, 'no-map.toml'), ...env }),
+    env: scratchEnv({ CI: '', NDA_DENYLIST: `${NAME}\n${TWO.join(' ')}`, EXPERIENCE_MAP: join(work, 'no-map.toml'), ...env }),
   });
   return { status: run.status, output: run.stdout + run.stderr };
 }
@@ -82,6 +84,12 @@ const PLANTED = {
   'an inflected form': { 'cs/index.html': `<p>s ${NAME}em a u ${NAME}ovi</p>` },
   'the path of a page': { [`work/${PLAIN.toLowerCase()}/index.html`]: '<p>x</p>' },
   'the path of an image': { [`og/${PLAIN.toLowerCase()}.png`]: 'x' },
+  'a text right after a JSON line break': { 'data.json': JSON.stringify({ a: `first\n${NAME}` }) },
+  'a script with a byte escape': { 'js/a.js': `const a="${NAME.replace('e', '\\x65')}";` },
+  'two words over a line break': { 'index.html': `<p>${TWO.join('\n  ')}</p>` },
+  'two words with markup between': { 'index.html': `<p>${TWO[0]} <b class="x">${TWO[1]}</b></p>` },
+  'two words, each in its case': { 'cs/index.html': `<p>pro ${TWO[0].slice(0, -1)}u ${TWO[1].slice(0, -1)}ou</p>` },
+  'the path of a page, two words': { [`work/${TWO.map(ascii).join('-')}/index.html`]: '<p>x</p>' },
   'a file over eight megabytes': { 'big.json': `${'x'.repeat(9 << 20)}\n${NAME}\n` },
 };
 for (const [where, files] of Object.entries(PLANTED)) {
@@ -130,6 +138,21 @@ test('every script that makes a scratch repository runs its git in the scratch e
   for (const f of makers) assert.match(readFileSync(join(dir, f), 'utf8'), /from '\.\/lib\/scratch\.mjs'/, f);
 });
 
+test('a name is found in the cases, the possessive and the adjective forms of Czech', () => {
+  const forms = {
+    Abcdný: ['Abcdného', 'abcdnému', 'abcdným', 'Abcdní'],
+    Abcda: ['Abcdy', 'Abcdě', 'abcdou', 'abcdami'],
+    Abcdnák: ['Abcdnákův', 'abcdnákovými', 'Abcdnákova', 'abcdnáci'],
+    Abcdha: ['v Abcdze', 'Abcdhy'],
+    Abcdek: ['Abcdka', 'abcdkem', 'Abcdek'],
+  };
+  for (const [name, all] of Object.entries(forms)) {
+    const test = compileDenylist([name]);
+    for (const form of all) assert.ok(test(`o ${form}.`), `${name}: ${form}`);
+  }
+  assert.ok(!compileDenylist(['Abcda Efghi'])('abcda a pak efghi'), 'two words apart are not the name');
+});
+
 test('an ending makes a match only on a long name, and an ordinary longer word does not match', () => {
   assert.ok(!compileDenylist(['Abcd'])('abcdem'), 'a short name stays a whole word');
   assert.ok(compileDenylist(['Abcdefa'])('o abcdefou'), 'a name ending in a vowel loses it');
@@ -142,4 +165,6 @@ test('an invalid character reference decodes to a space, and lines are counted f
   assert.equal(decoded('\\u{161}eb \\u0161eb'), 'šeb šeb');
   assert.equal(decoded('a&#0;b&nbsp;c &amp; &#9999999;'), 'a b c &  ');
   assert.deepEqual(matchingLines(compileDenylist(['Abcdef']), 'x\nAbcdef\n%41bcdef'), [2, 3]);
+  assert.deepEqual(matchingLines(compileDenylist(['Abcdef']), '&#10;%0A\\n\nAbcdef'), [2], 'a decoded break adds no line');
+  assert.deepEqual(matchingLines(compileDenylist([]), 'Abcdef'), []);
 });
