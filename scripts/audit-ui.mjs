@@ -2,7 +2,8 @@
 // UI gate (rule project.ui-quality-gate). For every page, at 375 and 1440 px in the light and the
 // dark theme: axe-core WCAG 2.2 AA violations, console and network errors, horizontal overflow,
 // cumulative layout shift, and every visual reaching data-viz-state="ready" once scrolled into
-// view. At 320, 768, 1024 and 1920 px: overflow and errors only. Then every internal link the
+// view. At 320, 768, 1024 and 1920 px: overflow and errors only. At the phone widths most of a
+// page's text is at least 16 px. Then every internal link the
 // pages rendered must resolve to a built file, every link with a fragment to an element with that
 // id in the page it names, and on a page of another language than the default (/cs/) every
 // internal page link stays in that language. While data/cv.toml [hire] available is true, the
@@ -64,6 +65,9 @@ const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
 const FULL_RUNS = [[375, 'light'], [375, 'dark'], [1440, 'light'], [1440, 'dark']];
 const LAYOUT_WIDTHS = [320, 768, 1024, 1920];
 const CLS_LIMIT = 0.1;
+// Under the sm breakpoint (styles/app.css) the size most of a page's text is set in is at least this.
+const PHONE_WIDTH = 640;
+const PHONE_TEXT = 16;
 const ROOT = new URL('..', import.meta.url).pathname;
 const CONFIG = parse(readFileSync(join(ROOT, 'zola.toml'), 'utf8'));
 const DEFAULT_LANG = CONFIG.default_language || 'en';
@@ -226,6 +230,19 @@ async function measure(browser, name, rel, width, scheme, full) {
       .map((s) => `${Math.round(s.value * 1000) / 1000} ${s.nodes.slice(0, 3).join(', ')}`),
   }));
 
+  const text = width < PHONE_WIDTH ? await page.evaluate(() => {
+    const sizes = new Map();
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+      const length = walker.currentNode.data.trim().length;
+      const el = walker.currentNode.parentElement;
+      if (!length || !el.checkVisibility({ opacityProperty: true, visibilityProperty: true }) || el.getBoundingClientRect().width <= 1) continue;
+      const size = parseFloat(getComputedStyle(el).fontSize);
+      sizes.set(size, (sizes.get(size) ?? 0) + length);
+    }
+    return [...sizes].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+  }) : null;
+
   let vizFailures = [];
   if (full) {
     // Scroll through the page so every lazy visual mounts, then require each to be ready.
@@ -361,7 +378,7 @@ async function measure(browser, name, rel, width, scheme, full) {
     }
   }
   await context.close();
-  return { name, path: rel, width, scheme, full, errors: errors.concat(vizFailures), kb: Math.round(bytes / 1024), axe, hrefs, ...before };
+  return { name, path: rel, width, scheme, full, errors: errors.concat(vizFailures), kb: Math.round(bytes / 1024), axe, hrefs, text, ...before };
 }
 
 const LINKS = new Map();
@@ -864,14 +881,21 @@ async function checkFrames(browser) {
       const small = await surface();
       const maxButton = frame.locator('[data-viz-tool="max"]');
       await maxButton.click();
-      await page.waitForTimeout(700);
+      // The redraw is waited for, not timed: on a slow runner the atlas needed more than the 700 ms this
+      // once slept, and one deploy stopped on it (Pages run 50262975036). One that never comes still fails below.
+      // A box emptied for its redraw is 0 px high for a moment, so it must have grown as well.
+      await page.waitForFunction(([b, before]) => {
+        const r = b.getBoundingClientRect();
+        return r.height > before * 1.2 && [...b.querySelectorAll('canvas, svg')].map((c) => c.getBoundingClientRect())
+          .some((c) => c.width >= r.width * 0.8 && c.height >= r.height * 0.8);
+      }, [await box.elementHandle(), small.h], { timeout: 15000 }).catch(() => {});
       const vp = page.viewportSize();
       const rect = await frame.evaluate((f) => f.getBoundingClientRect().toJSON());
       if (rect.width < vp.width * 0.98 || rect.height < vp.height * 0.98) findings.push(`${where}: maximized frame is ${Math.round(rect.width)}x${Math.round(rect.height)}, not the viewport`);
       const big = await surface();
       if (big.h <= small.h * 1.2) findings.push(`${where}: the box did not grow when maximized (${Math.round(small.h)} -> ${Math.round(big.h)} px high)`);
       if (big.dw < big.w * 0.8 || big.dh < big.h * 0.8) findings.push(`${where}: the visual did not redraw to the maximized box (draws ${Math.round(big.dw)}x${Math.round(big.dh)} in ${Math.round(big.w)}x${Math.round(big.h)})`);
-      await page.waitForTimeout(250);
+      await page.waitForFunction((v) => new URLSearchParams(window.location.search).get('viz') === v, id, { timeout: 5000 }).catch(() => {});
       if (new URL(page.url()).searchParams.get('viz') !== id) findings.push(`${where}: maximized, but the address does not say ?viz=${id}`);
       await page.keyboard.press('Escape');
       await page.waitForTimeout(400);
@@ -1746,6 +1770,7 @@ try {
         .map((v) => `axe ${v.id} (${v.impact}) x${v.nodes}: ${v.targets.join(' | ')}`)
         .concat(r.errors)
         .concat(r.overflow > 0 ? [`horizontal overflow ${r.overflow} px`] : [])
+        .concat(r.text !== null && r.text < PHONE_TEXT ? [`most text is ${r.text} px, a phone reads at ${PHONE_TEXT} px`] : [])
         .concat(r.cls > CLS_LIMIT ? [`CLS ${r.cls} > ${CLS_LIMIT}: ${r.shifts.join(' | ')}`] : []);
       const label = `/${rel} (${name}, ${width}/${scheme}${full ? '' : ', layout only'}) cls=${r.cls} ${r.kb} kB`;
       if (findings.length) {

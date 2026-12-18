@@ -1,7 +1,7 @@
 {%- set lp = "" %}{% if lang is defined and lang != config.default_language %}{% set lp = "/" ~ lang %}{% endif -%}
 {#- Flowbite Pro application shell: navbar (admin dashboard 1.1.1, section 3). The drawer toggle
     opens #sidebar below lg; the search submits to the catalogue, which filters by ?q=. -#}
-<nav id="topbar" class="fixed z-30 w-full border-b border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800" aria-label="{{ trans(key="main", lang=lang) }}">
+<nav id="topbar" class="type-compact fixed z-30 w-full border-b border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800" aria-label="{{ trans(key="main", lang=lang) }}">
   <div class="px-3 py-3 lg:px-5 lg:pl-3">
     <div class="flex items-center justify-between">
       <div class="flex items-center justify-start">

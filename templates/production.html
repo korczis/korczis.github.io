@@ -62,7 +62,7 @@
               {%- endif %}
               {%- if p.verify.job %}<p class="mt-1 text-xs">{% if p.verify.run %}<a class="{{ link }}" href="{{ p.verify.run }}">{{ p.verify.job }}</a>{% else %}{{ p.verify.job }}{% endif %}</p>{% endif %}
             </td>
-            <td class="{{ td }} min-w-64 text-xs" lang="en">{{ p.deploy.detail }}<br>{{ p.verify.detail }}</td>
+            <td class="{{ td }} min-w-64 text-sm" lang="en">{{ p.deploy.detail }}<br>{{ p.verify.detail }}</td>
           </tr>
           {%- endfor %}
         </tbody>

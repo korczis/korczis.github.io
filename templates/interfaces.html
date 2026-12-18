@@ -43,7 +43,7 @@
               <tr class="border-t border-gray-200 dark:border-gray-700">
                 <th scope="row" class="{{ td }} font-medium text-gray-900 dark:text-white">
                   {% if o.title %}{{ o.title }}{% else %}<code class="font-mono text-xs">{{ o.identity }}</code>{% endif %}
-                  {%- if o.description and o.description != o.title %}<p class="mt-1 max-w-2xl text-xs font-normal text-gray-600 dark:text-gray-400">{{ o.description }}</p>{% endif %}
+                  {%- if o.description and o.description != o.title %}<p class="mt-1 max-w-2xl text-sm font-normal text-gray-600 dark:text-gray-400">{{ o.description }}</p>{% endif %}
                 </th>
                 <td class="{{ td }}"><code class="{{ code }} break-all">{{ o.uri }}</code></td>
                 <td class="{{ td }} whitespace-nowrap"><a href="{{ config.extra.repo_url }}/blob/master/{{ o.path }}" class="font-medium text-primary-700 hover:underline dark:text-primary-400">{{ o.path | split(pat="/") | last }}</a></td>
