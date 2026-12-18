@@ -273,6 +273,7 @@ from it:
 | Every dossier architecture parses and lays out; the grammar holds on its fixtures, in Node and the browser bundle | `node scripts/check-flowchart.mjs` | check, verify, CI | `project.dossiers-inferred` |
 | Category pages are current | `node scripts/build-categories.mjs --check` | check, verify, CI | `project.data-measured` |
 | Work pages are current | `node scripts/build-work.mjs --check` | check, verify, CI | `project.data-measured` |
+| A service whose step, source, text or translation is missing is refused, and what it leads on to is derived; every line of scripts/lib/services.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/lib/services.mjs --test-coverage-lines=100 scripts/check-services.mjs` | check, verify, CI | `project.services-derived` |
 | Service and skill pages are current | `node scripts/build-services.mjs --check` | check, verify, CI | `project.services-derived` |
 | Case study pages are current | `node scripts/build-cases.mjs --check` | check, verify, CI | `project.cases-derived` |
 | Every blog post in every language, dated, tagged alike, no draft left; the gate refuses each defect on a scratch post | `node scripts/check-blog.mjs` | check, verify, CI | `project.blog-bilingual` |

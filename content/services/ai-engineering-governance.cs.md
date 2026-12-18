@@ -14,7 +14,7 @@ icon = "code"
 og_title = "Řízený vývoj softwaru s AI"
 og_image = "og/cs-service-ai-engineering-governance.png"
 schema = "service"
-terms = ["service", "rust", "mcp", "claude-api", "majordomus", "github-actions", "policy-as-code", "ai-agent", "audit-trail", "orchestration", "contestability", "javascript", "html", "flowbite-pro", "github-pages", "tailwind-css", "alpine-js", "playwright", "shell", "apache-echarts", "python"]
+terms = ["service", "policy-as-code", "ai-agent", "audit-trail", "orchestration", "contestability", "rust", "mcp", "claude-api", "majordomus", "github-actions"]
 keywords = ["Řízený vývoj softwaru s AI", "Pravidla jako kód", "Agenti s LLM", "Auditní stopa", "Orchestrace", "Transformace s AI", "Napadnutelná rozhodnutí", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Týmy nasazují kódovací agenty a ztrácejí přehled o tom, co se změnilo, proč a zda to někdo zkontroloval.
-
-Pravidla, rozhodnutí a předávky držet v repozitáři jako kód, vynucovat je branami v hooks a CI a každé tvrzení o postupu nechat projít ověřovacím příkazem.
+Řízený vývoj softwaru s AI ve zkratce: zmapovat repozitář a jeho rizika, sepsat pravidla a záznamy rozhodnutí, zapojit brány do hooks a CI, spouštět agenty uvnitř ohraničených úkolů, ověřit dřív, než se ohlásí postup a projít doklady a vyvíjet pravidla. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [Pravidla jako kód](@/skills/policy-as-code.cs.md), [Agenti s LLM](@/skills/llm-agents.cs.md), [Auditní stopa](@/skills/audit-trail.cs.md), [Orchestrace](@/skills/orchestration.cs.md), [Transformace s AI](@/skills/ai-transformation.cs.md) a [Napadnutelná rozhodnutí](@/skills/contestable-decisions.cs.md).
 
@@ -36,7 +34,7 @@ Je postavená na: [Rust](@/glossary/rust.cs.md), [MCP](@/glossary/mcp.cs.md), [C
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Playwright](@/glossary/playwright.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-Její dovednosti dokládá 21 veřejných repozitářů (21 vlastními slovy).
+Její dovednosti dokládá 21 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

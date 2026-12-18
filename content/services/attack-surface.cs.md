@@ -15,7 +15,7 @@ seo_title = "Hodnocení vnější útočné plochy · Tomáš Korčák"
 og_title = "Hodnocení vnější útočné plochy a kybernetické expozice"
 og_image = "og/cs-service-attack-surface.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "phoenix", "attack-surface", "regulatory-compliance", "change-detection", "risk-assessment", "web-scraping", "javascript", "nodejs", "html", "alpine-js", "flowbite-pro", "github-actions", "shell", "axe-core", "cheerio", "css"]
+terms = ["service", "attack-surface", "regulatory-compliance", "change-detection", "risk-assessment", "web-scraping", "elixir", "postgresql", "phoenix"]
 keywords = ["Hodnocení vnější útočné plochy a kybernetické expozice", "Infrastrukturní OSINT", "Mapování regulatorní shody", "Průběžný monitoring", "Hodnocení rizik", "Webová automatizace a crawling", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -27,9 +27,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Kupci a regulované subjekty potřebují pohled zvenčí na vystavená aktiva, uniklé přihlašovací údaje a mezery ve shodě.
-
-Objevit domény, adresy, certifikáty a služby, propojit je se zpravodajstvím o hrozbách, ohodnotit expozici i s důkazy a namapovat ji na opatření kybernetické regulace.
+Hodnocení vnější útočné plochy a kybernetické expozice ve zkratce: vyjmenovat aktiva, otisknout služby a vyhledat známé zranitelnosti, ověřit expozici v únicích a reputaci, ohodnotit riziko, namapovat zjištění na opatření shody, například NIS2 a nastavit průběžný monitoring. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [Infrastrukturní OSINT](@/skills/infrastructure-osint.cs.md), [Mapování regulatorní shody](@/skills/compliance-mapping.cs.md), [Průběžný monitoring](@/skills/change-monitoring.cs.md), [Hodnocení rizik](@/skills/risk-scoring.cs.md) a [Webová automatizace a crawling](@/skills/web-automation.cs.md).
 
@@ -37,7 +35,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [PostgreSQL](@/glossary/pos
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [Node.js](@/glossary/nodejs.cs.md), [HTML](@/glossary/html.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Shell](@/glossary/shell.cs.md) a [axe-core](@/glossary/axe-core.cs.md).
 
-Její dovednosti dokládá 17 veřejných repozitářů (17 vlastními slovy).
+Její dovednosti dokládá 17 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí, v roli: Architekt, Vedoucí inženýr, Inženýr AI a Datový inženýr; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

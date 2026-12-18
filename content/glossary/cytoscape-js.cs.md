@@ -17,7 +17,7 @@ definition = "Knihovna pro kreslení a analýzu grafů (sítí uzlů a hran) v p
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
 pages = ["projects/knowledge.cs.md", "services/digital-investigation.cs.md", "stack.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/majordomus-reel.cs.md", "work/prismatic-majordomus.cs.md"]
-related = ["flowbite-pro", "apache-echarts", "github-pages", "tailwind-css", "alpine-js", "javascript", "python", "repository"]
+related = ["apache-echarts", "flowbite-pro", "github-pages", "repository", "tailwind-css", "alpine-js", "commit", "javascript"]
 og_title = "Cytoscape.js: slovník"
 og_image = "og/cs-glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technologie", "Slovník", "Tomáš Korčák"]

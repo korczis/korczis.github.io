@@ -17,7 +17,7 @@ definition = "Odhad nejistého výsledku opakovaným vzorkováním vstupů a čt
 aliases = ["Monte Carlo"]
 reference = { title = "Wikipedia: Monte Carlo method", url = "https://en.wikipedia.org/wiki/Monte_Carlo_method" }
 pages = ["blog/perfect-recall-on-five-punches.cs.md", "blog/the-maze-that-filtered-itself-slow.cs.md", "services/m-and-a.cs.md"]
-related = ["blog", "alpine-js", "beneficial-ownership", "contestability", "decision-support-system", "dockerfile", "due-diligence", "elixir"]
+related = ["blog", "beneficial-ownership", "contestability", "decision-support-system", "due-diligence", "elixir", "financial-statement-analysis", "market-intelligence"]
 og_title = "Monte Carlo simulation: slovník"
 og_image = "og/cs-glossary-monte-carlo-simulation.png"
 keywords = ["Monte Carlo simulation", "Koncept", "Slovník", "Tomáš Korčák"]

@@ -17,7 +17,7 @@ definition = "The spatial extension of PostgreSQL: points, shapes and geographic
 aliases = []
 reference = { title = "postgis.net", url = "https://postgis.net/" }
 pages = ["projects/data.md", "services/interactive-data-products.md", "skills/geospatial-analysis.md", "work/crisis-map.md", "work/docks.md", "work/esri.md"]
-related = ["gis", "shell", "html", "javascript", "repository", "commit", "dockerfile", "elixir"]
+related = ["gis", "repository", "shell", "commit", "elixir", "html", "javascript", "mcp"]
 og_title = "PostGIS: glossary"
 og_image = "og/glossary-postgis.png"
 keywords = ["PostGIS", "Technology", "Glossary", "Tomas Korcak"]

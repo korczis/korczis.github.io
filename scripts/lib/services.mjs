@@ -11,11 +11,98 @@ import { infer } from './experience.mjs';
 import { skillEvidence } from './skills.mjs';
 
 export const loadServices = () => readToml('data/services.toml');
+export const loadSourceRegister = () => readToml('data/sources.toml').sources;
 
 
 const rank = (map, g) => [...map].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([id, n]) => ({ id, name: g.byId.get(id).term, n }));
 
-export function serviceEvidence(g, sources, services = loadServices()) {
+// What is wrong with the words, as a list of sentences (empty when nothing is): every text in both
+// languages, every step on skills of its own service and sources of the register, every skill of a
+// service practised in a step, every source read by one, and the parts a service page is made of.
+const PARTS = ['signals', 'limits', 'steps', 'deliverables', 'questions', 'cases'];
+export function serviceFaults(services, register, isTerm = () => true) {
+  const out = [];
+  const twins = (where, o, keys) => {
+    for (const k of keys) {
+      for (const f of [k, `${k}_cs`]) if (!o[f]?.length) out.push(`${where}: no ${f}`);
+      if (Array.isArray(o[k]) && o[k].length !== o[`${k}_cs`]?.length) out.push(`${where}: ${k} and ${k}_cs differ in length`);
+    }
+  };
+  const known = new Set();
+  for (const s of register) {
+    const where = `data/sources.toml "${s.name}"`;
+    if (known.has(s.name)) out.push(`${where}: listed twice`);
+    known.add(s.name);
+    twins(where, s, ['text']);
+    if (Boolean(s.url) === Boolean(s.term)) out.push(`${where}: give it either a url or a term`);
+    if (s.url && !s.url.startsWith('https://')) out.push(`${where}: the url is not https`);
+    if (s.term && !isTerm(s.term)) out.push(`${where}: no glossary term "${s.term}"`);
+  }
+  const read = new Set();
+  const ids = new Set();
+  for (const s of services) {
+    const at = `data/services.toml ${s.id}`;
+    if (ids.has(s.id)) out.push(`${at}: listed twice`);
+    ids.add(s.id);
+    for (const part of PARTS) if (!s[part]?.length) out.push(`${at}: no ${part}`);
+    twins(at, s, ['name', 'promise', 'problem', 'principle', 'signals', 'limits']);
+    const practised = new Set();
+    for (const [i, x] of (s.steps ?? []).entries()) {
+      twins(`${at} step ${i + 1}`, x, ['name', 'text']);
+      if (!x.skills?.length) out.push(`${at} step ${i + 1}: practises no skill`);
+      for (const k of x.skills ?? []) {
+        practised.add(k);
+        if (!s.skills.includes(k)) out.push(`${at} step ${i + 1}: "${k}" is not a skill of the service`);
+      }
+      for (const n of x.sources ?? []) {
+        read.add(n);
+        if (!known.has(n)) out.push(`${at} step ${i + 1}: source "${n}" is not in data/sources.toml`);
+      }
+    }
+    for (const k of s.skills) if (!practised.has(k)) out.push(`${at}: no step practises "${k}"`);
+    for (const [i, x] of (s.deliverables ?? []).entries()) twins(`${at} deliverable ${i + 1}`, x, ['name', 'text']);
+    for (const [i, x] of (s.questions ?? []).entries()) twins(`${at} question ${i + 1}`, x, ['q', 'a']);
+  }
+  for (const n of known) if (!read.has(n)) out.push(`data/sources.toml "${n}": no step reads it`);
+  return out;
+}
+
+// The services whose skills a piece of client work covers best: at least half of a service's
+// skills, or the two best when none reaches half; each with its overlap, so the claim is exactly
+// as strong as the data. Read by the case studies, and inverted by the services.
+export function servicesCovered(services, caps) {
+  const ranked = services.map((s) => ({ s, hit: s.skills.filter((k) => caps.includes(k)).length, of: s.skills.length }))
+    .filter((x) => x.hit > 0).sort((a, b) => b.hit / b.of - a.hit / a.of || b.hit - a.hit);
+  const half = ranked.filter((x) => x.hit * 2 >= x.of);
+  return half.length ? half : ranked.slice(0, 2);
+}
+
+// The case studies there are: an engagement with a sector and at least one inferred capability.
+export const caseStudies = (experience) => experience.engagements.filter((e) => e.sector && e.capabilities.length > 0);
+
+// What a service leads on to, from one declaration each way: the three services that share most
+// of its skills, the case studies that cover it, the posts about its concepts (a concept
+// few posts name weighs more), and its sources with the steps that read them.
+export function serviceLinks(s, services, { experience, posts = [], concepts }) {
+  const related = services.filter((o) => o.id !== s.id)
+    .map((o) => ({ id: o.id, shared: s.skills.filter((k) => o.skills.includes(k)) }))
+    .filter((x) => x.shared.length)
+    .sort((a, b) => b.shared.length - a.shared.length || services.findIndex((x) => x.id === a.id) - services.findIndex((x) => x.id === b.id))
+    .slice(0, 3);
+  const cases = caseStudies(experience)
+    .map((e) => ({ slug: e.sector, ...servicesCovered(services, e.capabilities.map((c) => c.key)).find((x) => x.s.id === s.id) }))
+    .filter((x) => x.hit).map(({ slug: id, hit, of }) => ({ slug: id, hit, of }));
+  const naming = (id) => posts.filter((p) => p.terms.includes(id)).length;
+  const written = posts.map((p) => ({ slug: p.slug, date: p.date, about: p.terms.filter((id) => concepts.has(id)) }))
+    .map((p) => ({ ...p, score: p.about.reduce((sum, id) => sum + 1 / naming(id), 0) }))
+    .filter((p) => p.about.length).sort((a, b) => b.score - a.score || b.date.localeCompare(a.date))
+    .slice(0, 3).map(({ slug: id, about }) => ({ slug: id, about }));
+  const read = new Map();
+  s.steps.forEach((x, i) => (x.sources ?? []).forEach((n) => read.set(n, [...(read.get(n) ?? []), i + 1])));
+  return { related, cases, posts: written, sources: [...read].map(([name, steps]) => ({ name, steps })) };
+}
+
+export function serviceEvidence(g, sources, services = loadServices(), posts = []) {
   const rules = readToml('data/experience-rules.toml');
   const { index, recent, catalogue, experience } = sources;
   const recentOf = new Set(recent.repos.map((r) => r.name));
@@ -53,7 +140,6 @@ export function serviceEvidence(g, sources, services = loadServices()) {
       return {
         name,
         title: curatedOf.get(name)?.name ?? name,
-        how: 'words',
         score,
         // The work page's slug (scripts/build-work.mjs names it so), when the repository has one.
         slug: recentOf.has(name) ? slug(name) : null,
@@ -105,9 +191,11 @@ export function serviceEvidence(g, sources, services = loadServices()) {
     out[s.id] = {
       stack: declared.map((id) => ({ id, name: g.byId.get(id).term, n: tech.get(id) ?? 0, declared: true })),
       skills: s.skills,
-      repos: [...repos.values()].sort((a, b) => b.score - a.score || b.pushed.localeCompare(a.pushed)),
+      // A repository that says what it is comes before one that leaves the reader to guess.
+      repos: [...repos.values()].sort((a, b) => Number(Boolean(b.description)) - Number(Boolean(a.description)) || b.score - a.score || b.pushed.localeCompare(a.pushed)),
       engagements: [...engagements.values()],
       technologies: measured.slice(0, 16),
+      ...serviceLinks(s, services.services, { experience, posts, concepts: new Set(s.skills.map((k) => rules.capabilities[k]?.term).filter(Boolean)) }),
     };
   }
   return { services: out, skills };

@@ -14,7 +14,7 @@ icon = "search"
 og_title = "Digitální vyšetřování a OSINT dossier"
 og_image = "og/cs-service-digital-investigation.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "playwright", "postgresql", "meilisearch", "cytoscape-js", "osint", "public-registry", "record-linkage", "beneficial-ownership", "attack-surface", "digital-forensics", "knowledge-graph", "web-scraping", "change-detection", "javascript", "html", "nodejs", "flowbite-pro", "alpine-js", "github-actions", "python", "shell", "github-pages", "tailwind-css"]
+terms = ["service", "osint", "public-registry", "record-linkage", "beneficial-ownership", "attack-surface", "digital-forensics", "knowledge-graph", "web-scraping", "change-detection", "elixir", "broadway", "playwright", "postgresql", "meilisearch", "cytoscape-js"]
 keywords = ["Digitální vyšetřování a OSINT dossier", "OSINT šetření", "Rejstříkové zpravodajství", "Ztotožnění subjektů", "Analýza vlastnictví a vazeb", "Infrastrukturní OSINT", "Forenzní analýza webu a médií", "Znalostní graf", "Webová automatizace a crawling", "Průběžný monitoring", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Právníci, bezpečnostní týmy a vyšetřovatelé potřebují vědět, kdo za entitou stojí, s čím je propojená a jakou má historii.
-
-Mnoho nezávislých sběračů (rejstříky, web, síťová infrastruktura, sociální sítě, archivy) živí jedno jádro rozpoznávání entit; graf vazeb ukáže, co žádný jednotlivý zdroj.
+Digitální vyšetřování a OSINT dossier ve zkratce: dohodnout rozsah a pravidla postupu, sebrat identifikátory, rozšířit je přes všechny sběrače, rozpoznat a sloučit duplicitní entity, analyzovat vazby a časovou osu a sepsat dossier s mírou jistoty u každého tvrzení. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [OSINT šetření](@/skills/osint-investigation.cs.md), [Rejstříkové zpravodajství](@/skills/registry-intelligence.cs.md), [Ztotožnění subjektů](@/skills/entity-resolution.cs.md), [Analýza vlastnictví a vazeb](@/skills/ownership-analysis.cs.md), [Infrastrukturní OSINT](@/skills/infrastructure-osint.cs.md), [Forenzní analýza webu a médií](@/skills/media-forensics.cs.md), [Znalostní graf](@/skills/knowledge-graph.cs.md), [Webová automatizace a crawling](@/skills/web-automation.cs.md) a [Průběžný monitoring](@/skills/change-monitoring.cs.md).
 
@@ -36,7 +34,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Broadway](@/glossary/broad
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Python](@/glossary/python.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-Její dovednosti dokládá 26 veřejných repozitářů (26 vlastními slovy).
+Její dovednosti dokládá 26 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

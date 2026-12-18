@@ -29,6 +29,7 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CHECK, ROOT, config as siteConfig, contentPages, defaultLanguage, identity, isDefault, languages, readJson, readToml, report, slug } from './lib/derive.mjs';
+import { loadServices } from './lib/services.mjs';
 import { loadGlossary } from './lib/terms.mjs';
 import { hireLead } from './lib/hire.mjs';
 import { cliArgs } from './lib/cli.mjs';
@@ -141,7 +142,7 @@ const sectionPages = (dir) => contentPages()
   .sort((a, b) => (b.fm.date ?? '').localeCompare(a.fm.date ?? '') || (a.fm.weight ?? 0) - (b.fm.weight ?? 0) || a.rel.localeCompare(b.rel))
   .map((p) => `- [${p.fm.title}](${base}/${p.rel.replace(/\.md$/, '')}/)${p.fm.date ? ` (${p.fm.date})` : ''}: ${oneLine(p.fm.description)}`);
 for (const [dir, heading, note] of [
-  ['services', '## Services', 'What I offer: each service with its problem, method, deliverables, skills and evidence.'],
+  ['services', '## Services', `What I offer: each page says when the service fits, its method step by step, its sources, deliverables and limits, answers questions and links the evidence. In full: ${base}/llms-full.txt.`],
   ['cases', '## Case studies', 'Client work under confidentiality agreements, anonymised: sector and roles declared, period and scale measured and rounded, capabilities inferred (labelled so).'],
   ['blog', '## Blog', `Short dated posts, each in English and Czech; Atom feeds ${base}/atom.xml and ${base}/cs/atom.xml.`],
 ]) {
@@ -204,7 +205,14 @@ const dossiers = new Map(readdirSync(join(ROOT, 'data/dossiers')).filter((f) => 
   .map((f) => readJson(`data/dossiers/${f}`)).map((d) => [d.repo, d]));
 const dossierLabel = (d) => `Dossier, inferred from its files at commit ${d.sources.commit.slice(0, 8)} on ${d.sources.read_at}, confidence ${d.confidence} (not measured)`;
 const dossierLine = (d) => `  - ${dossierLabel(d)}: ${oneLine(d.summary.en)} Problem: ${oneLine(d.problem.en)} Solution: ${oneLine(d.solution.en)}`;
-const full = [text.trimEnd(), '', '## Every original repository', '',
+// Every service with its words (data/services.toml): when it fits, the steps with their sources, what
+// is delivered, what it is not, and the questions with their answers, as its page states them.
+const services = loadServices().services;
+const serviceText = (s) => [`### ${s.name}`, '', `${base}/services/${s.id}/`, '', oneLine(s.promise), '', `Problem: ${oneLine(s.problem)}`, `When to call: ${s.signals.map(oneLine).join(' ')}`, '',
+  ...s.steps.map((x, i) => `${i + 1}. ${x.name}: ${oneLine(x.text)}${x.sources?.length ? ` Sources: ${x.sources.join(', ')}.` : ''}`), '',
+  ...s.deliverables.map((d) => `- Deliverable, ${d.name}: ${oneLine(d.text)}`), ...s.limits.map((x) => `- Limit: ${oneLine(x)}`), '',
+  ...s.questions.flatMap((x) => [`Q: ${oneLine(x.q)}`, `A: ${oneLine(x.a)}`, ''])];
+const full = [text.trimEnd(), '', '## Services in full', '', ...services.flatMap(serviceText), '## Every original repository', '',
   `> ${index.counts.own} repositories on GitHub and GitLab where the owner wrote at least half of the commits,`,
   `> derived ${index.generated_at}. Forks and mirrors (${index.counts.forks + index.counts.mirrors}) are not listed.`, ''];
 for (const [key, category] of Object.entries(catalogue.categories)) {
@@ -251,6 +259,7 @@ function promisesFull(body) {
   const found = [];
   const lines = body.split('\n');
   const listed = new Set(index.repos.map((r) => r.name));
+  for (const s of services) if (!body.includes(serviceText(s).join('\n'))) found.push(`static/llms-full.txt: the service ${s.id} is not written in full`);
   for (const [repo, d] of dossiers) {
     if (!listed.has(repo)) continue;
     const at = lines.findIndex((l) => l.startsWith(`- ${repo}:`) || l.startsWith(`- ${repo} (`));

@@ -14,7 +14,7 @@ icon = "puzzle"
 og_title = "Podpora rozhodování a AI agenti pro analytiky"
 og_image = "og/cs-service-decision-support-ai.png"
 schema = "service"
-terms = ["service", "elixir", "mcp", "claude-api", "ollama", "phoenix", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "javascript", "html", "flowbite-pro", "tailwind-css", "alpine-js", "github-actions", "playwright", "shell", "github-pages", "python"]
+terms = ["service", "ai-agent", "decision-support-system", "contestability", "orchestration", "information-extraction", "audit-trail", "elixir", "mcp", "claude-api", "ollama", "phoenix"]
 keywords = ["Podpora rozhodování a AI agenti pro analytiky", "Agenti s LLM", "Podpora rozhodování", "Napadnutelná rozhodnutí", "Transformace s AI", "Orchestrace", "Vytěžování dokumentů", "Auditní stopa", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Analytické týmy tráví čas sběrem a formátováním místo úsudku a neřízený výstup AI nelze obhájit.
-
-Agenti pracují přes řízená rozhraní nástrojů; každý výstup AI čeká na člověka; každé rozhodnutí zaznamenává hypotézy, nejistotu, nesouhlas a odpovědnou osobu a předpovědi se kalibrují podle výsledků.
+Podpora rozhodování a AI agenti pro analytiky ve zkratce: formulovat otázku jako případ, nechat agenty sebrat a zpracovat podklady, ohodnotit hypotézy, vyčíslit nejistotu a ukázat, který další důkaz stojí za sběr, člověk posoudí a podepíše a zaznamenat výsledek a překalibrovat. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [Agenti s LLM](@/skills/llm-agents.cs.md), [Podpora rozhodování](@/skills/decision-support.cs.md), [Napadnutelná rozhodnutí](@/skills/contestable-decisions.cs.md), [Transformace s AI](@/skills/ai-transformation.cs.md), [Orchestrace](@/skills/orchestration.cs.md), [Vytěžování dokumentů](@/skills/document-extraction.cs.md) a [Auditní stopa](@/skills/audit-trail.cs.md).
 
@@ -36,7 +34,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [MCP](@/glossary/mcp.cs.md)
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Playwright](@/glossary/playwright.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-Její dovednosti dokládá 17 veřejných repozitářů (17 vlastními slovy).
+Její dovednosti dokládá 17 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

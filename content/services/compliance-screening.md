@@ -14,7 +14,7 @@ icon = "check"
 og_title = "Sanctions, PEP and beneficial-ownership screening"
 og_image = "og/service-compliance-screening.png"
 schema = "service"
-terms = ["service", "elixir", "postgresql", "openapi", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "playwright", "majordomus", "axe-core", "github-pages", "tailwind-css"]
+terms = ["service", "sanctions-screening", "beneficial-ownership", "record-linkage", "risk-assessment", "contestability", "regulatory-compliance", "elixir", "postgresql", "openapi"]
 keywords = ["Sanctions, PEP and beneficial-ownership screening", "Sanctions and PEP screening", "Ownership and link analysis", "Entity resolution", "Risk scoring", "Contestable decisions", "Regulatory compliance mapping", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Onboarding clients, suppliers or staff requires sanctions, political-exposure and ownership checks a regulator accepts.
-
-Match names in three bands: a confident match is reported, a near-miss goes to a human, below that nothing is raised; walk ownership to the ultimate owner; never show a failed screen as a clean one.
+Sanctions, PEP and beneficial-ownership screening in short: normalise names and identifiers, screen against the consolidated lists, walk the ownership chain to the ultimate beneficial owner, check political exposure, put near-misses through human review and record the decision with its evidence. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [Sanctions and PEP screening](@/skills/sanctions-screening.md), [Ownership and link analysis](@/skills/ownership-analysis.md), [Entity resolution](@/skills/entity-resolution.md), [Risk scoring](@/skills/risk-scoring.md), [Contestable decisions](@/skills/contestable-decisions.md) and [Regulatory compliance mapping](@/skills/compliance-mapping.md).
 
@@ -36,7 +34,7 @@ It is built with [Elixir](@/glossary/elixir.md), [PostgreSQL](@/glossary/postgre
 
 The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md), [Majordomus](@/glossary/majordomus.md) and [axe-core](@/glossary/axe-core.md).
 
-4 public repositories show its skills (4 by their own words).
+4 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

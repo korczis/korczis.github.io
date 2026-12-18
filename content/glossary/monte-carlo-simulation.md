@@ -17,7 +17,7 @@ definition = "Estimating an uncertain outcome by sampling its inputs many times 
 aliases = ["Monte Carlo"]
 reference = { title = "Wikipedia: Monte Carlo method", url = "https://en.wikipedia.org/wiki/Monte_Carlo_method" }
 pages = ["blog/perfect-recall-on-five-punches.md", "blog/the-maze-that-filtered-itself-slow.md", "services/m-and-a.md"]
-related = ["blog", "alpine-js", "beneficial-ownership", "contestability", "decision-support-system", "dockerfile", "due-diligence", "elixir"]
+related = ["blog", "beneficial-ownership", "contestability", "decision-support-system", "due-diligence", "elixir", "financial-statement-analysis", "market-intelligence"]
 og_title = "Monte Carlo simulation: glossary"
 og_image = "og/glossary-monte-carlo-simulation.png"
 keywords = ["Monte Carlo simulation", "Concept", "Glossary", "Tomas Korcak"]

@@ -17,7 +17,7 @@ definition = "Pravidla vedená jako kód vedle toho, co řídí, kontrolovaná a
 aliases = []
 reference = { title = "Open Policy Agent: policy as code", url = "https://www.openpolicyagent.org/docs/latest/" }
 pages = ["blog/the-gate-that-demanded-the-leak.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "skills/_index.cs.md", "skills/policy-as-code.cs.md"]
-related = ["github-actions", "javascript", "alpine-js", "flowbite-pro", "github-pages", "html", "playwright", "shell"]
+related = ["github-actions", "javascript", "ai-agent", "alpine-js", "attack-surface", "audit-trail", "contestability", "flowbite-pro"]
 og_title = "Pravidla jako kód: slovník"
 og_image = "og/cs-glossary-policy-as-code.png"
 keywords = ["Pravidla jako kód", "Policy as code", "Koncept", "Slovník", "Tomáš Korčák"]
