@@ -19,6 +19,7 @@
     "vendor": "node scripts/vendor.mjs",
     "css": "tailwindcss --input styles/app.css --output static/css/app.css --minify",
     "assets": "npm run --silent vendor && npm run --silent css",
+    "link-graph": "node scripts/link-graph.mjs public --site https://korczis.github.io/ --policy data/link-graph.json",
     "data": "node scripts/fetch-github.mjs",
     "llms": "node scripts/build-llms.mjs",
     "resume": "node scripts/build-resume.mjs",
