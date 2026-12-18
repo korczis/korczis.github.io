@@ -62,7 +62,7 @@
       {%- for p in posts %}{% if loop.index > covers + 1 %}
       <li class="flex flex-col gap-1 py-3 sm:flex-row sm:items-baseline sm:gap-4">
         <span class="tabular w-40 shrink-0 text-sm text-gray-600 dark:text-gray-400">{{ <post_date date={p.date} lang={lang} /> }}</span>
-        <a href="{{ p.permalink }}" class="font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300">{{ p.title }}</a>
+        <a href="{{ p.permalink }}" class="tap font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300">{{ p.title }}</a>
       </li>
       {%- endif %}{% endfor %}
     </ol>
