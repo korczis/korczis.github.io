@@ -41,6 +41,7 @@
 //          scripts/lib/pool.mjs): sequential, they took 36 of the audit's 38 minutes in CI
 // scripts/verify-all.sh builds, serves and calls this; CI does the same. One browser launch.
 import { pooled as poolRun, poolSize } from './lib/pool.mjs';
+import { foreignFailure } from './lib/noise.mjs';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -185,7 +186,7 @@ async function measure(browser, name, rel, width, scheme, full) {
     // A failed request to another origin (the live pulse asking api.github.com, rate-limited from a
     // shared runner) is the browser's echo of a response the network rule below already excuses:
     // the visual falls back to its snapshot and says so. Our own scripts' errors still count.
-    if (/^Failed to load resource/.test(m.text()) && !(m.location()?.url ?? '').startsWith(origin)) return;
+    if (foreignFailure(m.text(), m.location()?.url ?? '', origin)) return;
     errors.push(`console: ${m.text().slice(0, 200)}`);
   });
   page.on('response', (r) => {
@@ -1480,7 +1481,7 @@ async function checkFirstViewport(browser) {
 // With --coverage every page any check opens records V8's precise block coverage over the Chrome
 // DevTools Protocol from before it navigates. Chrome drops a document's script coverage when the
 // page loads another one, so it is taken before every navigation the audit asks for and when the
-// context closes; each script's paintings merge (executed anywhere is executed). The source painted
+// page or its context closes; each script's paintings merge (executed anywhere is executed). The source painted
 // is the served file, and its hash goes with the reading so a stale reading is never judged.
 // A function this file hands to the page (page.evaluate and the like) is compiled there from its own
 // text, as a script with no URL: found once in this file (by the script's hash), its coverage paints
@@ -1537,6 +1538,8 @@ function instrument(browser) {
         const go = page[name].bind(page);
         page[name] = async (...a) => { await takeCoverage(page); return go(...a); };
       }
+      const shut = page.close.bind(page);
+      page.close = async (...a) => { await takeCoverage(page, true); return shut(...a); };
       return page;
     };
     const close = context.close.bind(context);
