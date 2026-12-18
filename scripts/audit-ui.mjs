@@ -448,6 +448,52 @@ function checkLinks() {
 // The Pro shell's mobile drawer, driven like a person would: open, focus inside, a link inside is
 // on top (not under the backdrop), Escape closes and focus returns to the toggle; at desktop width
 // the sidebar is visible and not aria-hidden.
+// The footer's link columns, derived from data/nav.toml (rule project.everything-interlinked):
+// one headed column per footer_group of the entries with footer = true, in first-seen order, plus
+// the "site" column; each column holds exactly its group's links in the page's language, the
+// columns stand side by side at 1280 px, and every footer link is a 44 px tap target at 390 px.
+function footerModel(nav) {
+  const groups = [];
+  for (const n of nav.nav) if (n.footer && !groups.includes(n.footer_group)) groups.push(n.footer_group);
+  if (!groups.includes('site')) groups.push('site');
+  return { groups, paths: (g) => nav.nav.filter((n) => n.footer && n.footer_group === g).map((n) => n.path) };
+}
+
+async function checkFooter(browser) {
+  const findings = [];
+  const model = footerModel(parse(readFileSync(join(ROOT, 'data/nav.toml'), 'utf8')));
+  const context = await browser.newContext({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce' });
+  const page = await context.newPage();
+  for (const prefix of ['', 'cs/']) {
+    await page.goto(BASE + prefix, { waitUntil: 'networkidle' });
+    const seen = await page.evaluate(() => [...document.querySelectorAll('footer nav[aria-labelledby]')].map((n) => ({
+      group: n.getAttribute('aria-labelledby').replace(/^footer-/, ''),
+      heading: document.getElementById(n.getAttribute('aria-labelledby'))?.textContent.trim() || '',
+      left: Math.round(n.getBoundingClientRect().left),
+      hrefs: [...n.querySelectorAll('a[href]')].map((a) => new URL(a.href).pathname + new URL(a.href).hash),
+    })));
+    const at = `/${prefix}`;
+    const order = seen.map((c) => c.group).join(',');
+    if (order !== model.groups.join(',')) findings.push(`${at}: columns ${order}, data says ${model.groups.join(',')}`);
+    if (new Set(seen.map((c) => c.left)).size < seen.length) findings.push(`${at}: columns not side by side at 1280 px`);
+    const base = new URL(BASE).pathname;
+    for (const c of seen) {
+      if (!c.heading) findings.push(`${at}: column ${c.group} has no heading`);
+      for (const p of model.paths(c.group)) {
+        const want = `${base}${prefix}${p.replace(/^\//, '')}`;
+        if (!c.hrefs.includes(want)) findings.push(`${at}: column ${c.group} lacks ${want}`);
+      }
+    }
+  }
+  await page.setViewportSize({ width: 390, height: 800 });
+  await page.goto(BASE, { waitUntil: 'networkidle' });
+  const small = await page.evaluate(() => [...document.querySelectorAll('footer nav a[href]')]
+    .filter((a) => a.getBoundingClientRect().height < 44).map((a) => a.textContent.trim()));
+  if (small.length) findings.push(`/ at 390 px: footer links under 44 px tall: ${small.join(', ')}`);
+  await context.close();
+  return findings;
+}
+
 async function checkDrawer(browser) {
   const findings = [];
   const context = await browser.newContext({ viewport: { width: 375, height: 800 }, reducedMotion: 'reduce' });
@@ -1571,6 +1617,16 @@ try {
       for (const f of detail) console.log(`     ${f}`);
     } else {
       console.log('ok   detail: Details opens with focus and address, Escape closes and returns focus, table follows filter');
+    }
+  }
+  if (!ONLY || ONLY.test('footer')) {
+    const footer = await checkFooter(browser).catch((error) => [`threw: ${error.message.split('\n')[0]}`]);
+    if (footer.length) {
+      failed += 1;
+      console.log('FAIL footer link columns (1280 px, then 390 px)');
+      for (const f of footer) console.log(`     ${f}`);
+    } else {
+      console.log('ok   footer: one headed column per footer_group of data/nav.toml in / and /cs/, side by side, 44 px links');
     }
   }
   if (!ONLY || ONLY.test('drawer')) {

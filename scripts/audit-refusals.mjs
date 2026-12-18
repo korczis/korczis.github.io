@@ -7,6 +7,8 @@
 //   hire-reader  every /hire/ page carries a text in <main> that is not rendered (a plain `hidden`)
 //   flow         every work page's architecture island holds a flowchart that does not parse, so the
 //                drawing never gets ready
+//   footer       every landing (/ and /cs/) loses its reference column, the site column's heading
+//                and the work column's first link, its columns are stacked and its links shrunk
 // scripts/verify-all.sh runs it after the audit, with the same build on the port the audit's server
 // let go, in npm run verify and in CI's audit step; under NODE_V8_COVERAGE the audit's refusal
 // branches count as run.
@@ -46,6 +48,19 @@ const DEFECTS = [
     finding: 'the architecture is error, not ready',
     breaks: (path, html) => (html.includes('id="architecture-data"')
       ? html.replace(/("mermaid":\s*)"(?:[^"\\]|\\.)*"/, '$1"flowchart LR\\n  a[an unclosed label --> b"') : null),
+  },
+  {
+    check: 'footer',
+    fails: 'FAIL footer link columns (1280 px, then 390 px)',
+    finding: 'columns work,evidence,site, data says work,evidence,reference,site',
+    breaks: (path, html) => (/^(cs\/)?index\.html$/.test(path) && html.includes('id="footer-reference"')
+      ? html
+        .replace(/<nav aria-labelledby="footer-reference">[\s\S]*?<\/nav>/, '')
+        .replace(/(<h2 id="footer-site"[^>]*>)[^<]*/, '$1')
+        .replace(/(<nav aria-labelledby="footer-work">[\s\S]*?<ul[^>]*>)\s*<li>[\s\S]*?<\/li>/, '$1')
+        .replace('<div class="grid gap-6 sm:grid-cols-2 lg:flex', '<div style="display:block" class="grid gap-6 sm:grid-cols-2 lg:flex')
+        .replaceAll('class="inline-flex min-h-11 items-center hover:underline"', 'style="display:inline;min-height:0" class="hover:underline"')
+      : null),
   },
 ];
 
