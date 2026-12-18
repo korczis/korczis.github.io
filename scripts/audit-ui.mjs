@@ -454,6 +454,12 @@ async function checkDrawer(browser) {
   const page = await context.newPage();
   await page.goto(BASE, { waitUntil: 'networkidle' });
   await page.waitForTimeout(300);
+  // Every control the topbar shows on a phone is a 44 px tap target (the owner's mobile-first bar).
+  const small = await page.evaluate(() => [...document.querySelectorAll('#topbar a[href], #topbar button')]
+    .filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && r.right <= innerWidth && getComputedStyle(e).visibility !== 'hidden'; })
+    .filter((e) => { const r = e.getBoundingClientRect(); return r.width < 44 || r.height < 44; })
+    .map((e) => { const r = e.getBoundingClientRect(); return `${(e.getAttribute('aria-label') || e.textContent).trim().slice(0, 24)} ${Math.round(r.width)}x${Math.round(r.height)}`; }));
+  if (small.length) findings.push(`topbar controls under 44x44 at 375 px: ${small.join(', ')}`);
   const state = () => page.evaluate(() => {
     const s = document.getElementById('sidebar');
     return { inert: s.hasAttribute('inert'), hidden: s.getAttribute('aria-hidden'), left: Math.round(s.getBoundingClientRect().left),
@@ -1580,7 +1586,7 @@ try {
       console.log('FAIL drawer (375 px, then 1280 px)');
       for (const f of drawer) console.log(`     ${f}`);
     } else {
-      console.log('ok   drawer: opens, focus inside, links on top, Escape closes, desktop exposed');
+      console.log('ok   drawer: topbar controls 44 px, opens, focus inside, links on top, Escape closes, desktop exposed');
     }
   }
   if (!ONLY || ONLY.test('collapse')) {

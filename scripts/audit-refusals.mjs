@@ -7,6 +7,7 @@
 //   hire-reader  every /hire/ page carries a text in <main> that is not rendered (a plain `hidden`)
 //   flow         every work page's architecture island holds a flowchart that does not parse, so the
 //                drawing never gets ready
+//   drawer       the landing's drawer toggle is shrunk to 24 px, under the topbar's 44 px tap target
 // scripts/verify-all.sh runs it after the audit, with the same build on the port the audit's server
 // let go, in npm run verify and in CI's audit step; under NODE_V8_COVERAGE the audit's refusal
 // branches count as run.
@@ -46,6 +47,13 @@ const DEFECTS = [
     finding: 'the architecture is error, not ready',
     breaks: (path, html) => (html.includes('id="architecture-data"')
       ? html.replace(/("mermaid":\s*)"(?:[^"\\]|\\.)*"/, '$1"flowchart LR\\n  a[an unclosed label --> b"') : null),
+  },
+  {
+    check: 'drawer',
+    fails: 'FAIL drawer (375 px, then 1280 px)',
+    finding: 'topbar controls under 44x44 at 375 px',
+    breaks: (path, html) => (path === 'index.html' && html.includes('id="toggleSidebarMobile"')
+      ? html.replace('id="toggleSidebarMobile"', 'id="toggleSidebarMobile" style="width:24px;height:24px;min-width:0;min-height:0;padding:0;overflow:hidden"') : null),
   },
 ];
 
