@@ -294,6 +294,7 @@ from it:
 | Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity | `node scripts/check-discoverability.mjs --check` | check, verify, CI | `project.bot-discoverability` |
 | The mesh declaration trusts the fleet, publishes no address and loads | `node scripts/check-mesh.mjs` | check, verify, CI | `project.mesh-fleet` |
 | Every count agrees with its word (en, cs plural forms) | `node scripts/check-numerals.mjs` | check, verify, CI | `project.numerals-agree` |
+| A made-up forbidden name is refused in every kind of published file, encoded, inflected or in a path | `node --test scripts/check-boundary.mjs` | check, verify, CI | `project.nda-never-named` |
 | No denylisted name in the built site (NDA) | `node scripts/check-nda.mjs --site public` | check, verify, CI |  |
 | data/gates.json is this gate list | `node scripts/gates.mjs json --check` | check, verify, CI | `project.landing-contract` |
 | The link-graph gate refuses each planted defect alone; every line of scripts/link-graph.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/link-graph.mjs --test-coverage-lines=100 scripts/check-link-graph.mjs` | check, verify, CI | `project.everything-interlinked` |
