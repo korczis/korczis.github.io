@@ -22,6 +22,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `build-twins.mjs` | Writes the markdown twin of every built page that declares one (rule project.bot-discoverability) |
 | `build-work.mjs` | Derives one Zola page per original repository, content/work/&lt;slug>.md in every language, and the list page, from data/recent.json (which holds every original repository of data/index.json, the one set |
 | `check-blog.mjs` | Gate for rule project.blog-bilingual over content/blog/ |
+| `check-console.mjs` | Tests of the rule that says which console errors the browser audit excuses (scripts/lib/console.mjs) |
 | `check-data.mjs` | Gate for the site's data, offline |
 | `check-deployed.mjs` | Tests of the deployed-is-current check (scripts/deployed.mjs, rule project.deployed-is-current), offline |
 | `check-derive.mjs` | Unit checks of the derivation's pure rules (scripts/lib/repos.mjs, scripts/lib/derive.mjs), offline, against the fixtures in scripts/fixtures/derive/ |
