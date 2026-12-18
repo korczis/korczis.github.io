@@ -3,16 +3,19 @@
 // network: the og:image and its PNG size, a JSON list counted by a field, sitemap pages under a prefix, the served
 // commit; a source that answers an error, a fact with no list or prefix, a JSON without the array,
 // and a snapshot with no image, no commit, a fact of 0 or a project the catalogue lacks are each
-// refused, and a refused measurement writes nothing.
+// refused, and a refused measurement writes nothing. And its age is bounded: scripts/check-fresh.mjs
+// judges data/spotlight.json with every other measured snapshot.
 //
 // usage: node scripts/check-spotlight.mjs     run the tests (node:test), exit 1 on a failure
 // The gate (scripts/gates.mjs, spotlight) runs it under node --test with line coverage of
 // scripts/spotlight.mjs at 100 %: a line no test runs fails the gate.
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
 import { cliArgs } from './lib/cli.mjs';
 import { announceUntil, fetchBytes, fetchText, main, measure, ogImage, pngSize, validate } from './spotlight.mjs';
 
@@ -129,4 +132,16 @@ test('fetchText returns the body of a 200 and refuses any other status', async (
   } finally {
     globalThis.fetch = real;
   }
+});
+
+test('the spotlight ages like every other snapshot: check-fresh names it when it is too old', () => {
+  const script = join(dirname(fileURLToPath(import.meta.url)), 'check-fresh.mjs');
+  const run = (hours) => spawnSync(process.execPath, [script], { encoding: 'utf8', env: { ...process.env, MAX_HOURS: hours } });
+  const fresh = run('1e9');
+  assert.equal(fresh.status, 0, fresh.stderr);
+  assert.match(fresh.stdout, /data\/spotlight\.json measured within 1000000000 h, PASS/);
+  const stale = run('1e-9');
+  assert.equal(stale.status, 1);
+  assert.match(stale.stderr, /✗ data\/spotlight\.json: measured /);
+  assert.equal(run('0').status, 2);
 });
