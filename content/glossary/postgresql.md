@@ -17,7 +17,7 @@ definition = "An open-source relational database known for correctness and exten
 aliases = ["postgres"]
 reference = { title = "postgresql.org", url = "https://www.postgresql.org/about/" }
 pages = ["hire.md", "projects/tools.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "skills/document-extraction.md", "work/cluster-kubernetes.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/docker-dstk.md", "work/edna.md", "work/esri.md", "work/gooddata-lcm-tool.md", "work/happ.md", "work/jetel.md", "work/kanec.md", "work/llm.md", "work/mapoffacts.md", "work/pdf-renderer.md", "work/prismatic.md", "work/sandbox.md", "work/server-ansible.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md", "work/wangsta.md", "work/zaas.md", "_index.md"]
-related = ["open-source", "repository", "commit", "elixir", "javascript", "html", "phoenix", "shell"]
+related = ["open-source", "repository", "commit", "elixir", "phoenix", "javascript", "html", "shell"]
 og_title = "PostgreSQL: glossary"
 og_image = "og/glossary-postgresql.png"
 keywords = ["PostgreSQL", "Technology", "Glossary", "Tomas Korcak"]

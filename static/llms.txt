@@ -94,7 +94,7 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 
 ## Services
 
-What I offer: each service with its problem, method, deliverables, skills and evidence.
+What I offer: each page says when the service fits, its method step by step, its sources, deliverables and limits, answers questions and links the evidence. In full: https://korczis.github.io/llms-full.txt.
 
 - [Corporate and counterparty due diligence](https://korczis.github.io/services/due-diligence/): Know who you are dealing with before you sign: one resolved entity, every source cross-checked, every red flag explained.
 - [M&A pre-deal screening and analysis](https://korczis.github.io/services/m-and-a/): A fast, evidenced answer before the term sheet: go, or first ask for these documents.

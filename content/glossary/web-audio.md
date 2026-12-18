@@ -17,7 +17,7 @@ definition = "The browser API for generating, processing and analysing sound in 
 aliases = ["Web Audio API"]
 reference = { title = "MDN Web Docs: Web Audio API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" }
 pages = ["blog/a-grammar-from-music-to-picture.md", "blog/the-sound-that-survives-a-page.md", "blog/wait-for-the-thing-not-the-time.md", "projects/science.md", "services/interactive-data-products.md", "work/oscilla.md", "work/prismatic-boxer.md", "work/sonic-playground.md", "work/waveglass.md"]
-related = ["javascript", "data-visualisation", "playwright", "alpine-js", "flowbite-pro", "apache-echarts", "github-actions", "html"]
+related = ["javascript", "data-visualisation", "playwright", "alpine-js", "apache-echarts", "flowbite-pro", "p5-js", "repository"]
 og_title = "Web Audio: glossary"
 og_image = "og/glossary-web-audio.png"
 keywords = ["Web Audio", "Technology", "Glossary", "Tomas Korcak"]

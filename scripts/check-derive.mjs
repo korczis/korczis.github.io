@@ -17,7 +17,6 @@ import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, pag
 import { batch, judge, refreshSubjects, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
 import { hireLead } from './lib/hire.mjs';
 import { majordomusPin } from './lib/pins.mjs';
-import { shortTitle } from './lib/services.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs();
@@ -233,16 +232,6 @@ check('a differing pin is refused', pinOf('differ'),
 check('a workflow without a pin is refused', pinOf('missing'), '.github/workflows/refresh.yml: no MAJORDOMUS_VERSION pin');
 check('this tree pins one majordomus', /^v\d+\.\d+\.\d+$/.test(majordomusPin(ROOT)), true);
 
-// A service's title (scripts/lib/services.mjs shortTitle): its name when it fits, else its short
-// name; a long name without a short one, or a short one too long, is refused.
-const titled = (o) => { try { return shortTitle({ id: 'x', field: 'short', by: ' · A', max: 12, ...o }); } catch (e) { return e.message; } };
-check('a name that fits keeps the page title', titled({ name: 'Fits' }), null);
-check('a long name is titled by its short name', titled({ name: 'A long service name', short: 'Short' }), 'Short · A');
-check('a long name without a short one is refused', titled({ name: 'A long service name' }),
-  'data/services.toml x: "A long service name · A" is 23 > 12 characters; give it short');
-check('a short name still too long is refused', titled({ name: 'A long service name', short: 'Still too long' }),
-  'data/services.toml x: "Still too long · A" is 18 > 12 characters; shorten short');
-
 // No identity or URL literal in the derivation: the owner's logins, names, host and Majordomus
 // URLs live in zola.toml [extra] only (audit F5). Schema ids ("korczis-hub-index/v1") are format
 // names, not claims about the owner, and stay.
@@ -266,4 +255,4 @@ if (failures.length) {
   console.error(`derive: ${failures.length} of ${passed + failures.length} assertions failed`);
   process.exit(1);
 }
-console.log(`derive: ${passed} assertions over scripts/lib/repos.mjs, derive.mjs, dossiers.mjs, pins.mjs and services.mjs, PASS`);
+console.log(`derive: ${passed} assertions over scripts/lib/repos.mjs, derive.mjs, dossiers.mjs and pins.mjs, PASS`);

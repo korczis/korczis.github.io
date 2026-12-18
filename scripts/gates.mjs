@@ -69,6 +69,7 @@ export const GATES = [
   { id: 'flowchart', name: 'Every dossier architecture parses and lays out; the grammar holds on its fixtures, in Node and the browser bundle', run: ['node', 'scripts/check-flowchart.mjs'], ci: true, rule: 'project.dossiers-inferred' },
   { id: 'categories', name: 'Category pages are current', run: ['node', 'scripts/build-categories.mjs', '--check'], ci: true, rule: 'project.data-measured' },
   { id: 'work', name: 'Work pages are current', run: ['node', 'scripts/build-work.mjs', '--check'], ci: true, rule: 'project.data-measured' },
+  { id: 'services-lib', name: 'A service whose step, source, text or translation is missing is refused, and what it leads on to is derived; every line of scripts/lib/services.mjs run', run: ['node', '--test', '--experimental-test-coverage', '--test-coverage-include=scripts/lib/services.mjs', '--test-coverage-lines=100', 'scripts/check-services.mjs'], ci: true, rule: 'project.services-derived' },
   { id: 'services', name: 'Service and skill pages are current', run: ['node', 'scripts/build-services.mjs', '--check'], ci: true, rule: 'project.services-derived' },
   { id: 'cases', name: 'Case study pages are current', run: ['node', 'scripts/build-cases.mjs', '--check'], ci: true, rule: 'project.cases-derived' },
   { id: 'blog', name: 'Every blog post in every language, dated, tagged alike, no draft left; the gate refuses each defect on a scratch post', run: ['node', 'scripts/check-blog.mjs'], ci: true, rule: 'project.blog-bilingual' },

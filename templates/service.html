@@ -1,77 +1,111 @@
 {% extends "base.html" %}
 
-{#- One service (scripts/build-services.mjs from data/services.toml): the owner's words (promise,
-    problem, principle, method, deliverables, sources, use cases) and the derived evidence
-    (data/services.json): the skills it draws on, the technologies, the public repositories and the
-    client engagements by sector and role. Rule project.services-derived. #}
+{#- One service (scripts/build-services.mjs from data/services.toml, data/sources.toml): the owner's
+    words (problem, principle, when to call, the steps with the skills and sources of each, what is
+    delivered, what it is not, questions, use cases) and what is derived (data/services.json): the
+    sources with the steps that read them, the related services, case studies and posts, and the
+    evidence (partials/service-evidence.html). Rule project.services-derived. #}
 {% block content %}
 {%- set sfx = "" %}{% if lang is defined and lang != config.default_language %}{% set sfx = "_" ~ lang %}{% endif -%}
 {%- set link = "font-medium text-primary-700 hover:underline dark:text-primary-300" -%}
+{%- set label = "text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400" -%}
 {%- set sv = load_data(path="data/services.toml") -%}
+{%- set sr = load_data(path="data/sources.toml") -%}
 {%- set sj = load_data(path="data/services.json") -%}
 {%- set xr = load_data(path="data/experience-rules.toml") -%}
 {%- set cat = load_data(path="data/projects.toml") -%}
+{%- set cv = load_data(path="data/cv.toml") -%}
+{%- set gh = load_data(path="data/github.json") -%}
 {%- for x in sv.services %}{% if x.id == page.extra.service %}{% set_global s = x %}{% endif %}{% endfor -%}
 {%- set se = sj.services[s.id] -%}
+{%- set mail = "mailto:" ~ gh.profile.email ~ "?subject=" ~ (s["name" ~ sfx] | urlencode) -%}
 {{ <page_header title={page.title} lead={page.description} parent={trans(key="services_title", lang=lang)} parent_url={get_url(path="@/services/_index.md", lang=lang)} lang={lang} /> }}
 
 <div class="space-y-4 px-4 pt-6">
-  {#- The case for it: the problem and the principle, beside the skills it draws on. #}
+  {#- The case for it, beside the way on: the parts of this page and the contact. #}
   <div class="grid grid-cols-1 gap-4 xl:grid-cols-3">
     {% <card cls="xl:col-span-2" labelledby="problem-title"> %}
       <div class="flex items-start gap-4">
-        <span class="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name={s.icon} class="h-6 w-6" /> }}</span>
+        <span class="hidden h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300 sm:inline-flex">{{ <icon name={s.icon} class="h-6 w-6" /> }}</span>
         <div class="min-w-0">
-          <h2 id="problem-title" class="text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="service_problem", lang=lang) }}</h2>
+          <h2 id="problem-title" class="{{ label }}">{{ trans(key="service_problem", lang=lang) }}</h2>
           <p class="mt-2 text-lg leading-relaxed text-gray-900 dark:text-white">{{ s["problem" ~ sfx] }}</p>
         </div>
       </div>
-      <h2 class="mt-6 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="service_principle", lang=lang) }}</h2>
-      <p class="mt-2 leading-relaxed text-gray-700 dark:text-gray-300">{{ s["principle" ~ sfx] }}</p>
-      <h2 class="mt-6 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="service_sources", lang=lang) }}</h2>
-      <ul class="mt-2 flex flex-wrap gap-1.5">{% for src in s.sources %}<li>{{ <chip label={src} variant="plain" /> }}</li>{% endfor %}</ul>
+      <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div>
+          <h2 id="signals-title" class="{{ label }}">{{ trans(key="service_signals", lang=lang) }}</h2>
+          <ul class="mt-2 space-y-2">
+            {%- for x in s["signals" ~ sfx] %}
+            <li class="flex items-start gap-2 text-gray-700 dark:text-gray-300">{{ <icon name="check" class="mt-0.5 h-5 w-5 shrink-0 text-primary-700 dark:text-primary-400" /> }}<span>{{ x }}</span></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        <div>
+          <h2 id="principle-title" class="{{ label }}">{{ trans(key="service_principle", lang=lang) }}</h2>
+          <p class="mt-2 leading-relaxed text-gray-700 dark:text-gray-300">{{ s["principle" ~ sfx] }}</p>
+        </div>
+      </div>
     {% </card> %}
-    {% <card labelledby="skills-title"> %}
-      {{ <card_head id="skills-title" title={trans(key="service_skills", lang=lang)} action={trans(key="services_all_skills", lang=lang)} href={get_url(path="@/skills/_index.md", lang=lang)} /> }}
-      <ul class="space-y-2">
-        {%- for k in s.skills %}{% set c = xr.capabilities[k] %}
-        <li><a href="{{ get_url(path='@/skills/' ~ k ~ '.md', lang=lang) }}" class="group block rounded-lg border border-gray-200 p-3 hover:border-primary-300 hover:bg-primary-50 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-primary-800">
-          <span class="font-semibold text-gray-900 group-hover:text-primary-700 dark:text-white dark:group-hover:text-primary-300">{{ c["name" ~ sfx] }}</span>
-          <span class="mt-0.5 block text-xs text-gray-600 line-clamp-2 dark:text-gray-400">{{ c["description" ~ sfx] }}</span>
-        </a></li>
-        {%- endfor %}
-      </ul>
+    {% <card labelledby="start-title"> %}
+      {{ <card_head id="start-title" title={trans(key="service_start", lang=lang)} lead={trans(key="service_start_lead", lang=lang)} /> }}
+      <div class="flex flex-wrap gap-2">
+        {{ <button label={trans(key="service_write", lang=lang)} href={mail} icon="mail" /> }}
+        {%- if cv.hire is defined and cv.hire.available %}
+        {{ <button label={trans(key="service_hire", lang=lang)} href={get_url(path="@/hire.md", lang=lang)} variant="secondary" icon_after="arrow-right" /> }}
+        {%- endif %}
+      </div>
+      <nav class="mt-5 border-t border-gray-200 pt-4 dark:border-gray-700 print:hidden" aria-label="{{ trans(key='service_on_page', lang=lang) }}">
+        <ul class="grid grid-cols-2 gap-x-4 text-sm">
+          {%- set parts = [["method-title", "service_method", s.steps | length], ["deliverables-title", "service_deliverables", s.deliverables | length], ["cases-title", "service_cases", s.cases | length], ["sources-title", "service_sources", se.sources | length], ["questions-title", "service_questions", s.questions | length], ["public-title", "service_public", se.repos | length]] %}
+          {%- for p in parts %}
+          <li><a class="{{ link }} flex min-h-11 items-center justify-between gap-2" href="#{{ p[0] }}"><span>{{ trans(key=p[1], lang=lang) }}</span><span class="tabular text-xs text-gray-600 dark:text-gray-400">{{ p[2] }}</span></a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
     {% </card> %}
   </div>
 
-  {#- Method (Flowbite Pro stepper, vertical) and what is delivered. #}
-  <div class="grid grid-cols-1 gap-4 xl:grid-cols-3">
+  {#- Method (Flowbite Pro stepper, vertical): each step with the skills it practises and the sources
+      it reads; what is delivered beside it. #}
+  <div class="grid grid-cols-1 items-start gap-4 xl:grid-cols-3">
     {% <card cls="xl:col-span-2" labelledby="method-title"> %}
-      {{ <card_head id="method-title" title={trans(key="service_method", lang=lang)} /> }}
-      <ol class="relative space-y-6 border-s border-gray-200 ps-8 dark:border-gray-700">
-        {%- for step in s["method" ~ sfx] %}
-        <li class="relative">
+      {{ <card_head id="method-title" title={trans(key="service_method", lang=lang)} lead={trans(key="service_method_lead", lang=lang)} action={trans(key="services_all_skills", lang=lang)} href={get_url(path="@/skills/_index.md", lang=lang)} /> }}
+      <ol class="relative ms-4 space-y-8 border-s border-gray-200 ps-8 dark:border-gray-700" data-service-steps>
+        {%- for step in s.steps %}
+        <li class="relative" id="step-{{ loop.index }}">
           <span class="absolute -start-12 flex h-8 w-8 items-center justify-center rounded-full bg-primary-100 text-sm font-bold text-primary-800 ring-4 ring-white dark:bg-primary-900 dark:text-primary-300 dark:ring-gray-800">{{ loop.index }}</span>
-          <p class="pt-1 text-gray-900 dark:text-white">{{ step }}</p>
+          <h3 class="pt-1 font-semibold text-gray-900 dark:text-white">{{ step["name" ~ sfx] }}</h3>
+          <p class="mt-1 leading-relaxed text-gray-700 dark:text-gray-300">{{ step["text" ~ sfx] }}</p>
+          <ul class="mt-3 flex flex-wrap gap-2" aria-label="{{ trans(key='service_skills', lang=lang) }}">
+            {%- for k in step.skills %}
+            <li>{{ <chip label={xr.capabilities[k]["name" ~ sfx]} href={get_url(path="@/skills/" ~ k ~ ".md", lang=lang)} size="xs" variant="primary" /> }}</li>
+            {%- endfor %}
+          </ul>
         </li>
         {%- endfor %}
       </ol>
     {% </card> %}
     {% <card labelledby="deliverables-title"> %}
       {{ <card_head id="deliverables-title" title={trans(key="service_deliverables", lang=lang)} /> }}
-      <ul class="space-y-3">
-        {%- for d in s["deliverables" ~ sfx] %}
-        <li class="flex items-start gap-2 text-gray-700 dark:text-gray-300">{{ <icon name="check" class="mt-0.5 h-5 w-5 shrink-0 text-green-600 dark:text-green-400" /> }}<span>{{ d }}</span></li>
+      <ul class="space-y-4">
+        {%- for d in s.deliverables %}
+        <li class="flex items-start gap-2">{{ <icon name="check" class="mt-0.5 h-5 w-5 shrink-0 text-green-600 dark:text-green-400" /> }}<span class="min-w-0"><span class="font-semibold text-gray-900 dark:text-white">{{ d["name" ~ sfx] }}</span><span class="mt-0.5 block text-sm text-gray-600 dark:text-gray-400">{{ d["text" ~ sfx] }}</span></span></li>
+        {%- endfor %}
+      </ul>
+      <h3 id="limits-title" class="mt-6 border-t border-gray-200 pt-4 dark:border-gray-700 {{ label }}">{{ trans(key="service_limits", lang=lang) }}</h3>
+      <ul class="mt-3 space-y-3">
+        {%- for x in s["limits" ~ sfx] %}
+        <li class="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">{{ <icon name="lock" class="mt-0.5 h-4 w-4 shrink-0 text-gray-600 dark:text-gray-400" /> }}<span>{{ x }}</span></li>
         {%- endfor %}
       </ul>
     {% </card> %}
   </div>
 
   {#- Abstract use cases: problem, approach, outcome. #}
-  {%- if s.cases is defined and s.cases | length > 0 %}
   {% <card labelledby="cases-title"> %}
     {{ <card_head id="cases-title" title={trans(key="service_cases", lang=lang)} lead={trans(key="service_cases_lead", lang=lang)} /> }}
-    <ol class="grid grid-cols-1 gap-4 lg:grid-cols-2">
+    <ol class="grid grid-cols-1 gap-4{% if s.cases | length > 1 %} lg:grid-cols-2{% endif %}">
       {%- for c in s.cases %}
       <li class="rounded-lg border border-gray-200 p-4 dark:border-gray-700">
         <dl class="space-y-3 text-sm">
@@ -83,10 +117,75 @@
       {%- endfor %}
     </ol>
   {% </card> %}
-  {%- endif %}
 
-  {%- include "partials/viz-grid.html" %}
+  {#- The sources (data/sources.toml): what each holds, its address, the steps that read it. #}
+  {% <card labelledby="sources-title"> %}
+    {{ <card_head id="sources-title" title={trans(key="service_sources", lang=lang)} lead={trans(key="service_sources_lead", lang=lang)} /> }}
+    <ul class="grid grid-cols-1 gap-x-6 gap-y-4 md:grid-cols-2 2xl:grid-cols-3" data-service-sources>
+      {%- for u in se.sources %}{% for x in sr.sources %}{% if x.name == u.name %}
+      <li class="min-w-0 border-s-2 border-gray-200 ps-4 dark:border-gray-700">
+        {%- if x.url is defined %}
+        <a class="{{ link }} inline-flex min-h-6 items-center gap-1" href="{{ x.url }}" rel="noopener">{{ x["name" ~ sfx] | default(value=x.name) }}{{ <icon name="external" class="h-3.5 w-3.5 shrink-0" /> }}</a>
+        {%- else %}
+        <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/glossary/' ~ x.term ~ '.md', lang=lang) }}">{{ x["name" ~ sfx] | default(value=x.name) }}</a>
+        {%- endif %}
+        <p class="mt-0.5 text-sm text-gray-600 dark:text-gray-400">{{ x["text" ~ sfx] }}</p>
+        <p class="tabular mt-1 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="service_read_in", lang=lang) }}{% for n in u.steps %} <a class="{{ link }} inline-flex min-h-6 min-w-6 items-center justify-center" href="#step-{{ n }}" aria-label="{{ trans(key='service_step', lang=lang) }} {{ n }}">{{ n }}</a>{% if not loop.last %},{% endif %}{% endfor %}</p>
+      </li>
+      {%- endif %}{% endfor %}{% endfor %}
+    </ul>
+  {% </card> %}
+
+  {#- The questions (Flowbite Pro faq-sections/accordion on native details); partials/seo.html
+      renders the same list as the FAQPage and scripts/check-seo.mjs proves the parity both ways. #}
+  {% <card labelledby="questions-title"> %}
+    {{ <card_head id="questions-title" title={trans(key="service_questions", lang=lang)} /> }}
+    <div class="divide-y divide-gray-200 overflow-hidden rounded-lg border border-gray-200 dark:divide-gray-700 dark:border-gray-700">
+      {%- for x in s.questions %}
+      <details class="group" data-faq-item{% if loop.first %} open{% endif %}>
+        <summary class="flex min-h-11 cursor-pointer items-center justify-between gap-3 bg-gray-50 px-4 py-3 font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-inset focus:ring-primary-300 dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600 dark:focus:ring-primary-800">
+          <span>{{ x["q" ~ sfx] }}</span>{{ <icon name="chevron-up-down" class="h-4 w-4 shrink-0" /> }}
+        </summary>
+        <p class="max-w-3xl px-4 py-3 leading-relaxed text-gray-700 dark:text-gray-300">{{ x["a" ~ sfx] }}</p>
+      </details>
+      {%- endfor %}
+    </div>
+  {% </card> %}
+
   {%- include "partials/service-evidence.html" %}
+  {%- include "partials/viz-grid.html" %}
+
+  {#- Where to go on, all derived (scripts/lib/services.mjs serviceLinks): services that share its
+      skills, case studies that cover it, posts about its concepts. #}
+  <div class="grid grid-cols-1 items-start gap-4 lg:grid-cols-2">
+    {% <card labelledby="related-title"> %}
+      {{ <card_head id="related-title" title={trans(key="service_related", lang=lang)} action={trans(key="services_all", lang=lang)} href={get_url(path="@/services/_index.md", lang=lang)} /> }}
+      <ul class="space-y-4" data-service-related>
+        {%- for r in se.related %}{% for o in sv.services %}{% if o.id == r.id %}
+        <li class="flex items-start gap-3">
+          <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name={o.icon} class="h-4 w-4" /> }}</span>
+          <div class="min-w-0"><a class="{{ link }} inline-flex min-h-6 items-center" href="{{ get_url(path='@/services/' ~ o.id ~ '.md', lang=lang) }}">{{ o["name" ~ sfx] }}</a>
+            <p class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="service_shares", lang=lang) }} {% for k in r.shared %}{{ xr.capabilities[k]["name" ~ sfx] }}{% if not loop.last %}, {% endif %}{% endfor %}</p></div>
+        </li>
+        {%- endif %}{% endfor %}{% endfor %}
+      </ul>
+    {% </card> %}
+    {% <card labelledby="reading-title"> %}
+      {{ <card_head id="reading-title" title={trans(key="service_reading", lang=lang)} action={trans(key="cases_all", lang=lang)} href={get_url(path="@/cases/_index.md", lang=lang)} /> }}
+      <ul class="space-y-4" data-service-reading>
+        {%- for c in se.cases %}{% set cp = get_page(path="cases/" ~ c.slug ~ ".md", lang=lang) %}
+        <li><p class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="service_case_study", lang=lang) }}</p>
+          <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ cp.permalink }}">{{ cp.title }}</a>
+          <p class="tabular text-sm text-gray-600 dark:text-gray-400">{{ trans(key="service_case_covers", lang=lang) | replace(from="{hit}", to=c.hit ~ "") | replace(from="{of}", to=c.of ~ "") }}</p></li>
+        {%- endfor %}
+        {%- for b in se.posts %}{% set bp = get_page(path="blog/" ~ b.slug ~ ".md", lang=lang) %}
+        <li><p class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="service_post", lang=lang) }}</p>
+          <a class="{{ link }} inline-flex min-h-6 items-center" href="{{ bp.permalink }}">{{ bp.title }}</a>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ bp.description }}</p></li>
+        {%- endfor %}
+      </ul>
+    {% </card> %}
+  </div>
 
   {%- if page.lower %}{% set lo = page.lower %}{% else %}{% set lo = {"permalink": "", "title": "", "description": ""} %}{% endif %}
   {%- if page.higher %}{% set hi = page.higher %}{% else %}{% set hi = {"permalink": "", "title": "", "description": ""} %}{% endif %}

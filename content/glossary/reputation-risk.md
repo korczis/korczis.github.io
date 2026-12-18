@@ -17,7 +17,7 @@ definition = "The risk that what is said about an organisation or a person, true
 aliases = []
 reference = { title = "Wikipedia: reputational risk", url = "https://en.wikipedia.org/wiki/Reputational_risk" }
 pages = ["services/_index.md", "services/digital-forensics.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/narrative-analysis.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "python"]
+related = ["service", "source-criticism", "alpine-js", "attack-surface", "audit-trail", "chain-of-custody", "change-detection", "decision-support-system"]
 og_title = "Reputation risk: glossary"
 og_image = "og/glossary-reputation-risk.png"
 keywords = ["Reputation risk", "Concept", "Glossary", "Tomas Korcak"]

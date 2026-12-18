@@ -9,10 +9,10 @@
 // usage: node scripts/build-services.mjs           write them (and remove stale ones)
 //        node scripts/build-services.mjs --check   exit 1 if any is missing, stale or orphaned
 import { join } from 'node:path';
-import { ROOT, clip, finished, identity, languages, limits, local, ogPrefix, q, readToml, suffix, t, writeOrCheck } from './lib/derive.mjs';
+import { ROOT, clip, contentPages, finished, identity, isDefault, languages, limits, local, ogPrefix, q, readToml, report, suffix, t, writeOrCheck } from './lib/derive.mjs';
 import { listing, loadGlossary, mdEscape, termLink, tl } from './lib/terms.mjs';
 import { loadSources } from './lib/skills.mjs';
-import { loadServices, serviceEvidence, shortTitle } from './lib/services.mjs';
+import { loadServices, loadSourceRegister, serviceEvidence, serviceFaults, shortTitle } from './lib/services.mjs';
 import { vizBlock } from './lib/viz.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
@@ -25,7 +25,12 @@ const me = identity();
 const sources = loadSources();
 const services = loadServices();
 const rules = readToml('data/experience-rules.toml');
-const ev = serviceEvidence(g, sources, services);
+const faults = serviceFaults(services.services, loadSourceRegister(), (id) => g.byId.has(id));
+if (faults.length) report(faults, '');
+// The posts, by the concepts they name: what a service's "read on" is derived from.
+const posts = contentPages().filter((p) => isDefault(p.lang) && p.rel.startsWith('blog/') && p.fm?.date)
+  .map((p) => ({ slug: p.rel.slice('blog/'.length, -'.md'.length), date: p.fm.date, terms: p.fm.extra?.terms ?? [] }));
+const ev = serviceEvidence(g, sources, services, posts);
 const LANGS = languages();
 const LIMITS = limits();
 
@@ -38,6 +43,8 @@ const roleName = (key, lang) => local(rules.roles[key], 'name', lang) ?? key;
 const skillLink = (key, lang) => `[${capName(key, lang)}](@/skills/${key}${suffix(lang)}.md)`;
 const serviceLink = (s, lang) => `[${local(s, 'name', lang)}](@/services/${s.id}${suffix(lang)}.md)`;
 const techLinks = (list, lang, n = 8) => list.slice(0, n).map((x) => termLink(g, x.id, lang));
+// A step's name inside a sentence: its first letter small, unless it starts an acronym.
+const lower = (x) => (/^\p{Lu}{2}/u.test(x) ? x : x[0].toLowerCase() + x.slice(1));
 const uniq = (xs) => [...new Set(xs.filter(Boolean))];
 const domainOf = (key) => rules.capabilities[key]?.domain;
 
@@ -49,13 +56,13 @@ const termsOf = (skills, technologies) => uniq([
 
 function serviceArticle(s, lang) {
   const e = ev.services[s.id];
-  const p = [local(s, 'problem', lang), local(s, 'principle', lang)];
+  // The words of the service are the page above; the article says how the page's evidence adds up.
+  const p = [t('derive_service_intro', lang, { name: local(s, 'name', lang), steps: listing(s.steps.map((x) => lower(local(x, 'name', lang))), lang) })];
   p.push(t('derive_service_skills', lang, { list: listing(e.skills.map((k) => skillLink(k, lang)), lang) }));
   if (e.stack.length) p.push(t('derive_service_stack', lang, { list: listing(e.stack.map((x) => termLink(g, x.id, lang)), lang) }));
   const tech = techLinks(e.technologies, lang);
   if (tech.length) p.push(t('derive_service_tech', lang, { list: listing(tech, lang) }));
-  const work = e.repos.filter((r) => r.how === 'words').length;
-  if (e.repos.length) p.push(t('derive_service_repos', lang, { n: e.repos.length, words: work }));
+  if (e.repos.length) p.push(t('derive_service_repos', lang, { n: e.repos.length }));
   if (e.engagements.length) {
     const sectors = uniq(e.engagements.map((x) => sectorName(x.sector, lang)));
     const roles = uniq(e.engagements.flatMap((x) => x.roles).map((k) => roleName(k, lang)));
@@ -74,9 +81,7 @@ function skillArticle(key, lang) {
   if (used.length) p.push(t('derive_skill_services', lang, { list: listing(used.map((s) => serviceLink(s, lang)), lang) }));
   const tech = techLinks(e.technologies, lang);
   if (tech.length) p.push(t('derive_skill_tech', lang, { list: listing(tech, lang) }));
-  const words = e.repos.filter((r) => r.how === 'words');
-  if (words.length) p.push(t('derive_skill_public_words', lang, { list: listing(words.slice(0, 4).map((r) => `[${mdEscape(r.name)}](${r.url})`), lang) }));
-  else if (e.repos.length) p.push(t('derive_skill_public_field', lang, { n: e.repos.length }));
+  if (e.repos.length) p.push(t('derive_skill_public_words', lang, { list: listing(e.repos.slice(0, 4).map((r) => `[${mdEscape(r.name)}](${r.url})`), lang) }));
   if (e.engagements.length) {
     const sectors = uniq(e.engagements.map((x) => sectorName(x.sector, lang)));
     p.push(t('derive_skill_clients_cases', lang, { sectors: listing(sectors, lang) || t('derive_service_sector_any', lang) }));
@@ -132,7 +137,7 @@ icon = ${q(s.icon)}
 ${seo ? `seo_title = ${q(seo)}\n` : ''}og_title = ${q(local(s, 'name', lang))}
 og_image = ${q(`og/${ogPrefix(lang)}service-${s.id}.png`)}
 schema = "service"
-terms = [${uniq(['service', ...e.stack.map((x) => x.id), ...termsOf(e.skills, e.technologies)]).map(q).join(', ')}]
+terms = [${uniq(['service', ...termsOf(e.skills, []), ...e.stack.map((x) => x.id)]).map(q).join(', ')}]
 keywords = [${[local(s, 'name', lang), ...e.skills.map((k) => capName(k, lang)), me.nameIn(lang)].map(q).join(', ')}]
 ${graph('viz_service_graph_title', 'viz_service_graph_lead')}+++
 ${serviceArticle(s, lang)}
@@ -185,7 +190,7 @@ ${skillArticle(key, lang)}
   });
 }
 
-const json = `${JSON.stringify({ schema: 'korczis-hub-services/v1', generated_from: ['data/services.toml', 'data/experience-rules.toml', 'data/experience.json', 'data/index.json', 'data/recent.json', 'data/projects.toml'], ...ev }, null, 2)}\n`;
+const json = `${JSON.stringify({ schema: 'korczis-hub-services/v1', generated_from: ['data/services.toml', 'data/sources.toml', 'content/blog', 'data/experience-rules.toml', 'data/experience.json', 'data/index.json', 'data/recent.json', 'data/projects.toml'], ...ev }, null, 2)}\n`;
 writeOrCheck(files.services, { dir: join(ROOT, 'content/services'), mark: MARK_SERVICES, label: 'services', orphanWhy: 'has no service any more' });
 writeOrCheck(files.skills, { dir: join(ROOT, 'content/skills'), mark: MARK_SKILLS, label: 'skills', orphanWhy: 'has no capability any more' });
 writeOrCheck(new Map([['services.json', json]]), { dir: join(ROOT, 'data'), mark: null, label: 'services.json' });

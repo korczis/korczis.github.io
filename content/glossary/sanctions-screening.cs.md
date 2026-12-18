@@ -17,7 +17,7 @@ definition = "Kontrola osob a firem proti sankčním seznamům a politicky expon
 aliases = []
 reference = { title = "OpenSanctions documentation", url = "https://www.opensanctions.org/docs/" }
 pages = ["services/_index.cs.md", "services/compliance-screening.cs.md", "skills/_index.cs.md", "skills/sanctions-screening.cs.md"]
-related = ["alpine-js", "beneficial-ownership", "contestability", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
+related = ["beneficial-ownership", "contestability", "record-linkage", "regulatory-compliance", "risk-assessment", "service", "skill", "ai-agent"]
 og_title = "Sankční prověrka: slovník"
 og_image = "og/cs-glossary-sanctions-screening.png"
 keywords = ["Sankční prověrka", "Sanctions screening", "Koncept", "Slovník", "Tomáš Korčák"]
