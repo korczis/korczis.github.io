@@ -9,6 +9,9 @@
 #            (tags in the page's language), blog (posts in the page's language); empty for none
 #   hint     i18n key of the palette's one-line description
 #   sidebar, footer, palette   where the entry is shown
+#   footer_group   the footer column of an entry with footer = true: work, evidence, reference or
+#            site; templates/partials/footer.html derives one headed column per group, in the
+#            order groups first appear here, its heading the i18n key footer_group_<group>
 #
 # It lives beside data/site.toml, not in it: site.toml holds words with Czech twins, and these are
 # keys and paths, the same in every language.
@@ -41,6 +44,7 @@ badge = "blog"
 hint = "hint_blog"
 sidebar = true
 footer = true
+footer_group = "work"
 palette = true
 
 [[nav]]
@@ -51,6 +55,7 @@ badge = ""
 hint = "hint_hire"
 sidebar = true
 footer = true
+footer_group = "work"
 palette = true
 
 [[nav]]
@@ -61,6 +66,7 @@ badge = ""
 hint = "hint_services"
 sidebar = true
 footer = true
+footer_group = "work"
 palette = true
 
 [[nav]]
@@ -71,6 +77,7 @@ badge = ""
 hint = "hint_cases"
 sidebar = true
 footer = true
+footer_group = "work"
 palette = true
 
 [[nav]]
@@ -101,6 +108,7 @@ badge = "projects"
 hint = "hint_projects"
 sidebar = true
 footer = true
+footer_group = "evidence"
 palette = true
 
 [[nav]]
@@ -121,6 +129,7 @@ badge = ""
 hint = "hint_stack"
 sidebar = true
 footer = true
+footer_group = "evidence"
 palette = true
 
 [[nav]]
@@ -131,6 +140,7 @@ badge = ""
 hint = "hint_interfaces"
 sidebar = true
 footer = true
+footer_group = "evidence"
 palette = true
 
 [[nav]]
@@ -141,6 +151,7 @@ badge = ""
 hint = "hint_production"
 sidebar = true
 footer = true
+footer_group = "evidence"
 palette = true
 
 [[nav]]
@@ -151,6 +162,7 @@ badge = ""
 hint = "hint_quality"
 sidebar = false
 footer = true
+footer_group = "evidence"
 palette = true
 
 [[nav]]
@@ -161,6 +173,7 @@ badge = ""
 hint = "hint_glossary"
 sidebar = true
 footer = true
+footer_group = "reference"
 palette = true
 
 [[nav]]
@@ -171,6 +184,7 @@ badge = "tags"
 hint = "hint_tags"
 sidebar = true
 footer = true
+footer_group = "reference"
 palette = true
 
 [[nav]]
@@ -181,6 +195,7 @@ badge = ""
 hint = "hint_data"
 sidebar = false
 footer = true
+footer_group = "evidence"
 palette = false
 
 # The topbar's interfaces menu (templates/partials/navbar.html): the site's machine interfaces,
