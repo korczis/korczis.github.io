@@ -16,8 +16,8 @@ kind = "technology"
 definition = "GitHub's REST and GraphQL APIs for repositories, issues, pull requests, users and events; this site reads its data from them."
 aliases = []
 reference = { title = "GitHub REST API documentation", url = "https://docs.github.com/en/rest" }
-pages = ["work/gists-search.md", "work/github-extractor.md"]
-related = ["commit", "javascript", "open-source", "repository", "gis", "github-actions", "github-pages", "html"]
+pages = ["blog/ask-git-before-the-api.md", "work/gists-search.md", "work/github-extractor.md"]
+related = ["javascript", "commit", "github-actions", "open-source", "repository", "blog", "gis", "git"]
 og_title = "GitHub API: glossary"
 og_image = "og/glossary-github-api.png"
 keywords = ["GitHub API", "Technology", "Glossary", "Tomas Korcak"]

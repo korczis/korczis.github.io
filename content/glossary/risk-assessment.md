@@ -16,8 +16,8 @@ kind = "concept"
 definition = "Identifying risks, estimating how likely and how severe each is, and ranking them so the work starts with what matters most."
 aliases = []
 reference = { title = "ISO 31000: risk management", url = "https://www.iso.org/iso-31000-risk-management.html" }
-pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/due-diligence.md", "services/m-and-a.md", "skills/_index.md", "skills/risk-scoring.md", "work/grand-finale.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]
-related = ["record-linkage", "decision-support-system", "due-diligence", "insolvency", "javascript", "market-intelligence", "mergers-and-acquisitions", "orchestration"]
+pages = ["blog/unknown-is-not-silence.md", "blog/when-the-docstring-is-wrong.md", "blog/withheld-until-it-is-safe.md", "cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/due-diligence.md", "services/m-and-a.md", "skills/_index.md", "skills/risk-scoring.md", "work/grand-finale.md", "work/magic.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]
+related = ["decision-support-system", "record-linkage", "due-diligence", "javascript", "audit-trail", "insolvency", "market-intelligence", "mergers-and-acquisitions"]
 og_title = "Risk assessment: glossary"
 og_image = "og/glossary-risk-assessment.png"
 keywords = ["Risk assessment", "Concept", "Glossary", "Tomas Korcak"]

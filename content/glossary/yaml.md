@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A human-readable data format of indented maps and lists, used for configuration, CI pipelines and front matter."
 aliases = []
 reference = { title = "YAML specification", url = "https://yaml.org/spec/" }
-pages = ["work/prismatic-majordomus.md"]
-related = ["ai-agent", "alpine-js", "apache-echarts", "commit", "css", "cytoscape-js", "flowbite-pro", "git"]
+pages = ["blog/the-gate-that-demanded-the-leak.md", "work/prismatic-majordomus.md"]
+related = ["github-actions", "javascript", "ai-agent", "alpine-js", "apache-echarts", "attack-surface", "blog", "commit"]
 og_title = "YAML: glossary"
 og_image = "og/glossary-yaml.png"
 keywords = ["YAML", "Technology", "Glossary", "Tomas Korcak"]

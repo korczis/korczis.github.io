@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A Debian-based Linux distribution, common on servers, in containers and in CI runners."
 aliases = []
 reference = { title = "Ubuntu documentation", url = "https://help.ubuntu.com/" }
-pages = ["work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md"]
-related = ["commit", "open-source", "python", "repository", "dockerfile", "go", "java", "jq"]
+pages = ["blog/an-installer-that-runs-what-it-installs.md", "blog/three-programs-called-awk.md", "work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md"]
+related = ["shell", "commit", "open-source", "python", "repository", "blog", "dockerfile", "go"]
 og_title = "Ubuntu: glossary"
 og_image = "og/glossary-ubuntu.png"
 keywords = ["Ubuntu", "Technology", "Glossary", "Tomas Korcak"]

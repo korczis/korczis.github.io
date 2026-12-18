@@ -16,8 +16,8 @@ kind = "technology"
 definition = "REST a GraphQL API GitHubu pro repozitáře, issues, pull requesty, uživatele a události; tento web z nich čte svá data."
 aliases = []
 reference = { title = "GitHub REST API documentation", url = "https://docs.github.com/en/rest" }
-pages = ["work/gists-search.cs.md", "work/github-extractor.cs.md"]
-related = ["commit", "javascript", "open-source", "repository", "gis", "github-actions", "github-pages", "html"]
+pages = ["blog/ask-git-before-the-api.cs.md", "work/gists-search.cs.md", "work/github-extractor.cs.md"]
+related = ["javascript", "commit", "github-actions", "open-source", "repository", "blog", "gis", "git"]
 og_title = "GitHub API: slovník"
 og_image = "og/cs-glossary-github-api.png"
 keywords = ["GitHub API", "Technologie", "Slovník", "Tomáš Korčák"]

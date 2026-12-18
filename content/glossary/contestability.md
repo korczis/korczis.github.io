@@ -16,7 +16,7 @@ kind = "concept"
 definition = "The property of a decision that can be questioned: its evidence, assumptions, uncertainty and the person accountable are on record."
 aliases = []
 reference = { title = "OECD AI principles: accountability", url = "https://oecd.ai/en/dashboards/ai-principles/P9" }
-pages = ["services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/decision-support-ai.md", "services/m-and-a.md", "skills/_index.md", "skills/contestable-decisions.md"]
+pages = ["blog/when-silence-means-consent.md", "services/_index.md", "services/ai-engineering-governance.md", "services/compliance-screening.md", "services/decision-support-ai.md", "services/m-and-a.md", "skills/_index.md", "skills/contestable-decisions.md"]
 related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "service", "tailwind-css"]
 og_title = "Contestability: glossary"
 og_image = "og/glossary-contestability.png"

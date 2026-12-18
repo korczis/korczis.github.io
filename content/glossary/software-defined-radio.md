@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Radio where filtering and demodulation run in software on raw samples from cheap receivers such as RTL-SDR and HackRF."
 aliases = ["SDR", "HackRF", "RTL-SDR", "liquid-dsp"]
 reference = { title = "GNU Radio: what is SDR", url = "https://wiki.gnuradio.org/index.php/What_Is_GNU_Radio" }
-pages = ["work/magic.md", "work/waveglass.md"]
-related = ["commit", "javascript", "open-source", "repository", "rust", "alpine-js", "apache-echarts", "audit-trail"]
+pages = ["blog/one-wrong-bit-makes-two.md", "work/magic.md", "work/waveglass.md"]
+related = ["rust", "commit", "javascript", "open-source", "repository", "webassembly", "alpine-js", "apache-echarts"]
 og_title = "Software-defined radio: glossary"
 og_image = "og/glossary-software-defined-radio.png"
 keywords = ["Software-defined radio", "Technology", "Glossary", "Tomas Korcak"]

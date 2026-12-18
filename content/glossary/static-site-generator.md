@@ -16,8 +16,8 @@ kind = "concept"
 definition = "A program that turns content and templates into plain files before anyone visits, so the site needs no server code."
 aliases = []
 reference = { title = "Static site generator (Wikipedia)", url = "https://en.wikipedia.org/wiki/Static_site_generator" }
-pages = ["_index.md", "blog/daily-bilingual-blog.md", "projects/web.md", "work/annasabatova-cz.md", "work/apollocrawler-github-io.md", "work/craftsmen.md", "work/korczis-com.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/microscratch-react.md", "work/microscratch.md", "work/nestravenkam.md", "work/pavian-eu.md", "work/the-scratch.md", "work/tosh.md", "work/u-tygra.md", "work/web-spa.md"]
-related = ["repository", "commit", "open-source", "javascript", "css", "html", "elixir", "zola"]
+pages = ["_index.md", "blog/a-count-that-agrees-with-its-word.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/the-build-nobody-tested.md", "blog/the-checker-that-read-another-source.md", "blog/the-pages-nobody-could-reach.md", "projects/web.md", "work/annasabatova-cz.md", "work/apollocrawler-github-io.md", "work/craftsmen.md", "work/korczis-com.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/microscratch-react.md", "work/microscratch.md", "work/nestravenkam.md", "work/pavian-eu.md", "work/the-scratch.md", "work/tosh.md", "work/u-tygra.md", "work/web-spa.md"]
+related = ["repository", "commit", "open-source", "javascript", "css", "html", "zola", "blog"]
 og_title = "Static site generator: glossary"
 og_image = "og/glossary-static-site-generator.png"
 keywords = ["Static site generator", "Concept", "Glossary", "Tomas Korcak"]

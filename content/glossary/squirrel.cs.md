@@ -16,8 +16,8 @@ kind = "language"
 definition = "Malý vložitelný skriptovací jazyk; OpenTTD v něm spouští své AI hráče a herní skripty."
 aliases = []
 reference = { title = "Squirrel on GitHub", url = "https://github.com/albertodemichelis/squirrel" }
-pages = ["work/openttd-prismatic-bridge.cs.md"]
-related = ["commit", "data-visualisation", "fastapi", "flowbite-pro", "html", "httpx", "javascript", "leaflet"]
+pages = ["blog/the-locomotive-without-power.cs.md", "work/openttd-prismatic-bridge.cs.md"]
+related = ["open-source", "blog", "commit", "data-visualisation", "decision-support-system", "fastapi", "flowbite-pro", "html"]
 og_title = "Squirrel: slovník"
 og_image = "og/cs-glossary-squirrel.png"
 keywords = ["Squirrel", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Textový formát pro strukturovaná data (objekty, pole, řetězce, čísla), který čte a zapisuje téměř každý jazyk."
 aliases = []
 reference = { title = "RFC 8259: The JSON Data Interchange Format", url = "https://www.rfc-editor.org/rfc/rfc8259" }
-pages = ["work/apollo-schemas.cs.md", "work/bubbler.cs.md", "work/gdc-dumpator.cs.md", "work/jetel-modules.cs.md", "work/nosqlight.cs.md", "work/zeman-ucet.cs.md"]
-related = ["commit", "open-source", "repository", "gis", "ruby", "c", "cpp", "css"]
+pages = ["blog/the-checker-that-read-another-source.cs.md", "blog/the-pages-nobody-could-reach.cs.md", "work/apollo-schemas.cs.md", "work/bubbler.cs.md", "work/gdc-dumpator.cs.md", "work/jetel-modules.cs.md", "work/nosqlight.cs.md", "work/zeman-ucet.cs.md"]
+related = ["commit", "open-source", "repository", "gis", "blog", "javascript", "ruby", "static-site-generator"]
 og_title = "JSON: slovník"
 og_image = "og/cs-glossary-json.png"
 keywords = ["JSON", "Technologie", "Slovník", "Tomáš Korčák"]
