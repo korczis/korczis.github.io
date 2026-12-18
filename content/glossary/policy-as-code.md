@@ -17,7 +17,7 @@ definition = "Rules kept as code beside what they govern, checked automatically 
 aliases = []
 reference = { title = "Open Policy Agent: policy as code", url = "https://www.openpolicyagent.org/docs/latest/" }
 pages = ["blog/the-gate-that-demanded-the-leak.md", "services/_index.md", "services/ai-engineering-governance.md", "skills/_index.md", "skills/policy-as-code.md"]
-related = ["github-actions", "javascript", "alpine-js", "flowbite-pro", "github-pages", "html", "playwright", "shell"]
+related = ["github-actions", "javascript", "ai-agent", "alpine-js", "attack-surface", "audit-trail", "contestability", "flowbite-pro"]
 og_title = "Policy as code: glossary"
 og_image = "og/glossary-policy-as-code.png"
 keywords = ["Policy as code", "Concept", "Glossary", "Tomas Korcak"]

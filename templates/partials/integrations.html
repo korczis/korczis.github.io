@@ -1,0 +1,38 @@
+{#- The proven relations of one repository with the others (data/integrations.json, measured by
+    scripts/integrations.mjs): what it uses and what uses it, both directions from one declaration.
+    Expects `r`, the repository of the page. A relation that is gone is never shown, and a
+    repository with none gets no card. -#}
+{%- set ints = load_data(path="data/integrations.json") -%}
+{%- if lang is defined and lang != config.default_language %}{% set il = lang %}{% set isx = "." ~ lang %}{% else %}{% set il = config.default_language %}{% set isx = "" %}{% endif -%}
+{%- set_global has_out = false %}{% set_global has_in = false -%}
+{%- for e in ints.integrations %}{% if e.status == "proven" %}{% if e.from == r.name %}{% set_global has_out = true %}{% endif %}{% if e.to == r.name %}{% set_global has_in = true %}{% endif %}{% endif %}{% endfor -%}
+{%- if has_out or has_in %}
+{% <card tag="section" labelledby="integrations-title" attrs="data-integrations"> %}
+  {{ <card_head id="integrations-title" title={trans(key="integrations_title", lang=lang)} lead={trans(key="integrations_lead", lang=lang)} /> }}
+  <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+    {%- for dir in ["out", "in"] %}
+    {%- if dir == "out" and has_out or dir == "in" and has_in %}
+    <div>
+      <h3 class="mb-2 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="integrations_" ~ dir, lang=lang) | safe }}</h3>
+      <ul class="divide-y divide-gray-200 dark:divide-gray-700">
+        {%- for e in ints.integrations %}
+        {%- if e.status == "proven" and (dir == "out" and e.from == r.name or dir == "in" and e.to == r.name) %}
+        {%- if dir == "out" %}{% set other = e.to %}{% else %}{% set other = e.from %}{% endif %}
+        {%- set owp = get_page(path="work/" ~ (other | slugify) ~ isx ~ ".md") %}
+        <li class="py-3" data-integration="{{ e.id }}">
+          <div class="flex flex-wrap items-center gap-x-3">
+            <a class="inline-flex min-h-11 items-center font-semibold text-primary-700 hover:underline dark:text-primary-400" href="{{ owp.permalink }}">{{ owp.title }}</a>
+            {{ <badge label={trans(key="integrations_type_" ~ e.type, lang=lang)} tone="gray" /> }}
+          </div>
+          <p class="text-sm text-gray-700 dark:text-gray-200">{{ e.note[il] }}</p>
+          <a class="inline-flex min-h-11 items-center text-sm [overflow-wrap:anywhere] text-gray-600 underline hover:text-primary-700 dark:text-gray-400 dark:hover:text-primary-400" href="{{ e.url }}">{{ trans(key="integrations_proof", lang=lang) | replace(from="{path}", to=e.path) | replace(from="{line}", to=e.line ~ "") }}</a>
+        </li>
+        {%- endif %}
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+{% </card> %}
+{%- endif %}

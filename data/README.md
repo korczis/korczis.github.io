@@ -19,6 +19,8 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `github.json` |  |
 | `glossary.toml` | The glossary |
 | `index.json` |  |
+| `integrations.json` |  |
+| `integrations.toml` | Which of the public projects really work together, and the line of source that proves it |
 | `link-graph.json` |  |
 | `nav.toml` | The site's navigation, once |
 | `og.json` |  |
@@ -31,6 +33,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `services.toml` | What Tomas Korcak offers |
 | `site.toml` | Words of the site that are content, not interface |
 | `skills.json` |  |
+| `sources.toml` | The public sources and techniques the services read (data/services.toml, [[services.steps]] sources), each once |
 | `spotlight.json` |  |
 | `spotlight.toml` | The one project the landing spotlights (owner decision 2026-12-18 |
 | `ui.toml` | The colours of the shared components (templates/components.html), as data |

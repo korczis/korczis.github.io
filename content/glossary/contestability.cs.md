@@ -17,7 +17,7 @@ definition = "Vlastnost rozhodnutí, které lze zpochybnit: jeho důkazy, předp
 aliases = []
 reference = { title = "OECD AI principles: accountability", url = "https://oecd.ai/en/dashboards/ai-principles/P9" }
 pages = ["blog/when-silence-means-consent.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "services/compliance-screening.cs.md", "services/decision-support-ai.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/contestable-decisions.cs.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "playwright", "service", "tailwind-css"]
+related = ["service", "ai-agent", "orchestration", "audit-trail", "beneficial-ownership", "decision-support-system", "risk-assessment", "due-diligence"]
 og_title = "Napadnutelnost: slovník"
 og_image = "og/cs-glossary-contestability.png"
 keywords = ["Napadnutelnost", "Contestability", "Koncept", "Slovník", "Tomáš Korčák"]

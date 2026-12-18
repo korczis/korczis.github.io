@@ -38,6 +38,7 @@
 //          scripts/lib/pool.mjs): sequential, they took 36 of the audit's 38 minutes in CI
 // scripts/verify-all.sh builds, serves and calls this; CI does the same. One browser launch.
 import { pooled as poolRun, poolSize } from './lib/pool.mjs';
+import { foreignFailure } from './lib/noise.mjs';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -179,7 +180,7 @@ async function measure(browser, name, rel, width, scheme, full) {
     // A failed request to another origin (the live pulse asking api.github.com, rate-limited from a
     // shared runner) is the browser's echo of a response the network rule below already excuses:
     // the visual falls back to its snapshot and says so. Our own scripts' errors still count.
-    if (/^Failed to load resource/.test(m.text()) && !(m.location()?.url ?? '').startsWith(origin)) return;
+    if (foreignFailure(m.text(), m.location()?.url ?? '', origin)) return;
     errors.push(`console: ${m.text().slice(0, 200)}`);
   });
   page.on('response', (r) => {
@@ -796,14 +797,21 @@ async function checkFrames(browser) {
       const small = await surface();
       const maxButton = frame.locator('[data-viz-tool="max"]');
       await maxButton.click();
-      await page.waitForTimeout(700);
+      // The redraw is waited for, not timed: on a slow runner the atlas needed more than the 700 ms this
+      // once slept, and one deploy stopped on it (Pages run 50262975036). One that never comes still fails below.
+      // A box emptied for its redraw is 0 px high for a moment, so it must have grown as well.
+      await page.waitForFunction(([b, before]) => {
+        const r = b.getBoundingClientRect();
+        return r.height > before * 1.2 && [...b.querySelectorAll('canvas, svg')].map((c) => c.getBoundingClientRect())
+          .some((c) => c.width >= r.width * 0.8 && c.height >= r.height * 0.8);
+      }, [await box.elementHandle(), small.h], { timeout: 15000 }).catch(() => {});
       const vp = page.viewportSize();
       const rect = await frame.evaluate((f) => f.getBoundingClientRect().toJSON());
       if (rect.width < vp.width * 0.98 || rect.height < vp.height * 0.98) findings.push(`${where}: maximized frame is ${Math.round(rect.width)}x${Math.round(rect.height)}, not the viewport`);
       const big = await surface();
       if (big.h <= small.h * 1.2) findings.push(`${where}: the box did not grow when maximized (${Math.round(small.h)} -> ${Math.round(big.h)} px high)`);
       if (big.dw < big.w * 0.8 || big.dh < big.h * 0.8) findings.push(`${where}: the visual did not redraw to the maximized box (draws ${Math.round(big.dw)}x${Math.round(big.dh)} in ${Math.round(big.w)}x${Math.round(big.h)})`);
-      await page.waitForTimeout(250);
+      await page.waitForFunction((v) => new URLSearchParams(window.location.search).get('viz') === v, id, { timeout: 5000 }).catch(() => {});
       if (new URL(page.url()).searchParams.get('viz') !== id) findings.push(`${where}: maximized, but the address does not say ?viz=${id}`);
       await page.keyboard.press('Escape');
       await page.waitForTimeout(400);

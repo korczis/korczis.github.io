@@ -9,6 +9,8 @@
 //                drawing never gets ready
 //   footer       every landing (/ and /cs/) loses its reference column, the site column's heading
 //                and the work column's first link, its columns are stacked and its links shrunk
+//   blog         the blog's index logs an error of its own to the console, which no excuse for another
+//                origin's failure (scripts/lib/noise.mjs) may cover
 //   drawer       the landing's drawer toggle is shrunk to 24 px, under the topbar's 44 px tap target
 // scripts/verify-all.sh runs it after the audit, with the same build on the port the audit's server
 // let go, in npm run verify and in CI's audit step; under NODE_V8_COVERAGE the audit's refusal
@@ -62,6 +64,12 @@ const DEFECTS = [
         .replace('<div class="grid gap-6 sm:grid-cols-2 lg:flex', '<div style="display:block" class="grid gap-6 sm:grid-cols-2 lg:flex')
         .replaceAll('class="inline-flex min-h-11 items-center hover:underline"', 'style="display:inline;min-height:0" class="hover:underline"')
       : null),
+  },
+  {
+    check: 'blog',
+    fails: 'FAIL /blog/ (blog, 375/light)',
+    finding: 'console: planted',
+    breaks: (path, html) => (path === 'blog/index.html' ? html.replace('</body>', '<script>console.error("planted")</script></body>') : null),
   },
   {
     check: 'drawer',

@@ -54,14 +54,14 @@ cs = "Čerpá z těchto dovedností: {list}."
 en = "The technologies behind it, measured from the work that shows those skills: {list}."
 cs = "Technologie za ní, změřené z práce, která tyto dovednosti dokládá: {list}."
 [derive_service_repos__one]
-en = "{n} public repository shows its skills ({words} by its own words)."
-cs = "Její dovednosti dokládá {n} veřejný repozitář ({words} vlastními slovy)."
+en = "{n} public repository shows its skills."
+cs = "Její dovednosti dokládá {n} veřejný repozitář."
 [derive_service_repos__few]
-en = "{n} public repositories show its skills ({words} by their own words)."
-cs = "Její dovednosti dokládají {n} veřejné repozitáře ({words} vlastními slovy)."
+en = "{n} public repositories show its skills."
+cs = "Její dovednosti dokládají {n} veřejné repozitáře."
 [derive_service_repos__other]
-en = "{n} public repositories show its skills ({words} by their own words)."
-cs = "Její dovednosti dokládá {n} veřejných repozitářů ({words} vlastními slovy)."
+en = "{n} public repositories show its skills."
+cs = "Její dovednosti dokládá {n} veřejných repozitářů."
 [derive_service_clients]
 en = "It was delivered in client work under confidentiality agreements, in {sectors}, as {roles}; the use cases describe the principle and the intent, never a client, person, date or number."
 cs = "Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: {sectors}, v roli: {roles}; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo."
@@ -84,15 +84,6 @@ cs = "Praktikovaná s: {list}."
 [derive_skill_public_words]
 en = "Public work whose own words show it: {list}."
 cs = "Veřejná práce, jejíž vlastní slova ji dokládají: {list}."
-[derive_skill_public_field__one]
-en = "{n} public repository works in the same field."
-cs = "Ve stejném oboru pracuje {n} veřejný repozitář."
-[derive_skill_public_field__few]
-en = "{n} public repositories work in the same field."
-cs = "Ve stejném oboru pracují {n} veřejné repozitáře."
-[derive_skill_public_field__other]
-en = "{n} public repositories work in the same field."
-cs = "Ve stejném oboru pracuje {n} veřejných repozitářů."
 [derive_skill_clients_cases]
 en = "It was applied in client work in {sectors}; the use cases below give the principle and the intent, without names or numbers."
 cs = "Byla použita v klientské práci v odvětví: {sectors}; případy užití níže uvádějí princip a záměr, bez jmen a čísel."
@@ -144,14 +135,8 @@ cs = "Změřené z veřejné práce a klientských zakázek, které dokládají 
 en = "Public evidence"
 cs = "Veřejné doklady"
 [service_public_lead]
-en = "Public repositories that show its skills: first those whose own words do, then the most recent of the same field."
-cs = "Veřejné repozitáře, které dokládají její dovednosti: nejdřív ty, jejichž vlastní slova to dokládají, pak nejnovější ze stejného oboru."
-[service_how_words]
-en = "own words"
-cs = "vlastní slova"
-[service_how_field]
-en = "same field"
-cs = "stejný obor"
+en = "Public repositories whose own words show its skills: those with a description first, then by strength."
+cs = "Veřejné repozitáře, jejichž vlastní slova dokládají její dovednosti: nejdřív ty s popisem, pak podle síly."
 [service_engagements]
 en = "Delivered in client work"
 cs = "Dodáno v klientské práci"
@@ -220,3 +205,65 @@ cs = "Kde se tato znalost uplatňuje"
 [knowledge_practised_lead]
 en = "The skills that rest on it and the services that draw on them; the evidence below is the first skill's."
 cs = "Dovednosti, které na ní stojí, a služby, které z nich čerpají; doklady níže patří první dovednosti."
+
+# The service page in depth: when to call, the steps, sources, questions and the way on.
+[service_signals]
+en = "When to call"
+cs = "Kdy se to hodí"
+[service_limits]
+en = "What it is not"
+cs = "Co to není"
+[service_start]
+en = "Start here"
+cs = "Jak začít"
+[service_start_lead]
+en = "Write what you are deciding and by when. The first answer says whether this service fits and what it would need."
+cs = "Napište, o čem se rozhodujete a do kdy. První odpověď řekne, jestli se tahle služba hodí a co by k ní bylo potřeba."
+[service_write]
+en = "Write to me"
+cs = "Napsat mi"
+[service_hire]
+en = "How I work"
+cs = "Jak spolupracuji"
+[service_on_page]
+en = "Parts of this page"
+cs = "Části této stránky"
+[service_method_lead]
+en = "Step by step, with the skills each step practises; every skill opens its evidence."
+cs = "Krok za krokem, s dovednostmi, které každý krok používá; každá dovednost otevře své doklady."
+[service_sources_lead]
+en = "What each source holds, where it is, and the steps that read it."
+cs = "Co který zdroj obsahuje, kde je a ve kterých krocích se čte."
+[service_read_in]
+en = "Read in step"
+cs = "Čte se v kroku"
+[service_step]
+en = "Step"
+cs = "Krok"
+[service_questions]
+en = "Questions and answers"
+cs = "Otázky a odpovědi"
+[service_more_repos]
+en = "More repositories: {n}"
+cs = "Další repozitáře: {n}"
+[service_related]
+en = "Services that build on the same skills"
+cs = "Služby, které stojí na stejných dovednostech"
+[service_shares]
+en = "Shared skills:"
+cs = "Společné dovednosti:"
+[service_reading]
+en = "Case studies and posts"
+cs = "Případové studie a články"
+[service_case_study]
+en = "Case study"
+cs = "Případová studie"
+[service_post]
+en = "Blog post"
+cs = "Článek"
+[service_case_covers]
+en = "Covers {hit} of the {of} skills of this service"
+cs = "Pokrývá {hit} z {of} dovedností této služby"
+[derive_service_intro]
+en = "{name} in short: {steps}. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills."
+cs = "{name} ve zkratce: {steps}. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností."

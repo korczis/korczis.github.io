@@ -14,7 +14,7 @@ icon = "code"
 og_title = "Governed AI-assisted software delivery"
 og_image = "og/service-ai-engineering-governance.png"
 schema = "service"
-terms = ["service", "rust", "mcp", "claude-api", "majordomus", "github-actions", "policy-as-code", "ai-agent", "audit-trail", "orchestration", "contestability", "javascript", "html", "flowbite-pro", "github-pages", "tailwind-css", "alpine-js", "playwright", "shell", "apache-echarts", "python"]
+terms = ["service", "policy-as-code", "ai-agent", "audit-trail", "orchestration", "contestability", "rust", "mcp", "claude-api", "majordomus", "github-actions"]
 keywords = ["Governed AI-assisted software delivery", "Policy as code", "LLM agents", "Audit trail", "Orchestration", "AI transformation", "Contestable decisions", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Teams adopt coding agents and lose track of what changed, why, and whether anyone checked it.
-
-Keep the rules, decisions and handovers in the repository as code, enforce them with gates in hooks and CI, and make every claim of progress pass a verification command.
+Governed AI-assisted software delivery in short: map the repository and its risks, write the rules and the decision records, wire the gates into hooks and CI, run agents inside scoped tasks, verify before any claim of progress and review the evidence and evolve the rules. Each step above names the skills it practises and the sources it reads; what follows is the evidence for those skills.
 
 It draws on these skills: [Policy as code](@/skills/policy-as-code.md), [LLM agents](@/skills/llm-agents.md), [Audit trail](@/skills/audit-trail.md), [Orchestration](@/skills/orchestration.md), [AI transformation](@/skills/ai-transformation.md) and [Contestable decisions](@/skills/contestable-decisions.md).
 
@@ -36,7 +34,7 @@ It is built with [Rust](@/glossary/rust.md), [MCP](@/glossary/mcp.md), [Claude A
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [Playwright](@/glossary/playwright.md) and [Shell](@/glossary/shell.md).
 
-21 public repositories show its skills (21 by their own words).
+21 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

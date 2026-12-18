@@ -17,7 +17,7 @@ definition = "Standardní, na jazyce nezávislý popis HTTP rozhraní: jeho cest
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
 pages = ["interfaces.cs.md", "services/compliance-screening.cs.md", "skills/geospatial-analysis.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["github-pages", "html", "javascript", "mcp", "alpine-js", "commit", "flowbite-pro", "github-actions"]
+related = ["github-pages", "mcp", "html", "javascript", "commit", "open-source", "repository", "shell"]
 og_title = "OpenAPI: slovník"
 og_image = "og/cs-glossary-openapi.png"
 keywords = ["OpenAPI", "Technologie", "Slovník", "Tomáš Korčák"]

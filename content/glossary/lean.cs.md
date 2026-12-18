@@ -17,7 +17,7 @@ definition = "Funkcionální jazyk a asistent důkazů: programy i matematické 
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
 pages = ["blog/a-proof-with-a-hole-is-a-goal.cs.md", "services/digital-forensics.cs.md", "skills/interactive-visualisation.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md"]
-related = ["github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "playwright", "rhai"]
+related = ["github-pages", "html", "javascript", "rhai", "rust", "alpine-js", "audit-trail", "commit"]
 og_title = "Lean: slovník"
 og_image = "og/cs-glossary-lean.png"
 keywords = ["Lean", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

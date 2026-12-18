@@ -15,6 +15,7 @@ Every interface text in every language, one file per feature. npm run i18n write
 | `experience.toml` | The experience section (templates/partials/experience.html) and its simulator (static/js/viz/experience.js) |
 | `flow.toml` | The architecture of a work page (static/js/viz/flow.js, source work.architecture) |
 | `hire.toml` | Interface texts of /hire/ and of the availability signal (ADR 0007) |
+| `integrations.toml` | The relations between projects that are proven in source (data/integrations.json) |
 | `landing.toml` | Interface texts of the landing page (templates/index.html, rule project.landing-contract) |
 | `latest.toml` | The landing's "Latest activity" chapter (templates/index.html #latest, rule project.landing-contract) |
 | `production.toml` | The production of every live project (/production/, templates/production.html) |

@@ -41,4 +41,6 @@ Zdrojový kód: [GitHub](https://github.com/korczis/grand-finale).
 
 Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [Prismatic site](@/work/prismatic-site.cs.md) (2026), [magic](@/work/magic.cs.md) (2017) a [zlown](@/work/zlown.cs.md) (2016).
 
+Jeho zdrojový kód dokládá, na čem staví: [algoglyph](@/work/algoglyph.cs.md) (knihovna).
+
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

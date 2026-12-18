@@ -309,6 +309,23 @@
       ]
     },
     {
+      "id": "noise-lib",
+      "name": "The browser audit leaves out only another origin failing, never an error of the site; every line of scripts/lib/noise.mjs run",
+      "rule": "project.new-code-tested",
+      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "spotlight",
       "name": "The landing's spotlight is measured from its project's production and refused when it would show nothing; every line of scripts/spotlight.mjs run",
       "rule": "project.data-measured",
@@ -328,6 +345,40 @@
     {
       "id": "spotlight-data",
       "name": "data/spotlight.json measures the project data/spotlight.toml names",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "name": "A relation between projects is proven by a line of public source or shown nowhere; every line of scripts/integrations.mjs run",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "integrations-data",
+      "name": "data/integrations.json proves the relations data/integrations.toml declares",
       "rule": "project.data-measured",
       "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
       "ci": true,
@@ -466,6 +517,23 @@
       "name": "Work pages are current",
       "rule": "project.data-measured",
       "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "services-lib",
+      "name": "A service whose step, source, text or translation is missing is refused, and what it leads on to is derived; every line of scripts/lib/services.mjs run",
+      "rule": "project.services-derived",
+      "rule_file": ".ai/repo/rules/project/services-derived.v1.md",
       "ci": true,
       "where": [
         {

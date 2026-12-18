@@ -14,7 +14,7 @@ icon = "clock"
 og_title = "Monitoring insolvencí, sporů a změn v rejstřících"
 og_image = "og/cs-service-continuous-monitoring.png"
 schema = "service"
-terms = ["service", "elixir", "broadway", "phoenix", "postgresql", "insolvency", "change-detection", "public-registry", "record-linkage", "orchestration", "risk-assessment", "javascript", "html", "alpine-js", "flowbite-pro", "github-actions", "playwright", "claude-api", "dockerfile", "fastapi", "majordomus"]
+terms = ["service", "insolvency", "change-detection", "public-registry", "record-linkage", "orchestration", "risk-assessment", "elixir", "broadway", "phoenix", "postgresql"]
 keywords = ["Monitoring insolvencí, sporů a změn v rejstřících", "Sledování insolvencí", "Průběžný monitoring", "Rejstříkové zpravodajství", "Ztotožnění subjektů", "Orchestrace", "Hodnocení rizik", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Portfolio protistran se mění neustále: insolvenční návrhy, soudní řízení, noví statutáři nebo vlastníci.
-
-Zdroje pravidelně sbírat znovu, otiskovat obsah, každou změnu klasifikovat a upozorňovat jen na podstatné, s backpressure, aby zátěž nikdy neskryla selhání.
+Monitoring insolvencí, sporů a změn v rejstřících ve zkratce: nastavit portfolio, nastavit frekvenci obnovy pro každý zdroj, průběžně sbírat, rozpoznat změny porovnáním obsahu, ohodnotit jejich význam a upozornit a aktualizovat případ. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [Sledování insolvencí](@/skills/insolvency-monitoring.cs.md), [Průběžný monitoring](@/skills/change-monitoring.cs.md), [Rejstříkové zpravodajství](@/skills/registry-intelligence.cs.md), [Ztotožnění subjektů](@/skills/entity-resolution.cs.md), [Orchestrace](@/skills/orchestration.cs.md) a [Hodnocení rizik](@/skills/risk-scoring.cs.md).
 
@@ -36,7 +34,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Broadway](@/glossary/broad
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Playwright](@/glossary/playwright.cs.md), [Claude API](@/glossary/claude-api.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
 
-Její dovednosti dokládá 6 veřejných repozitářů (6 vlastními slovy).
+Její dovednosti dokládá 6 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

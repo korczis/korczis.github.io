@@ -13,10 +13,13 @@
 #   name, promise, problem, principle    one line each (the promise is the page description)
 #   short         a shorter name for <title>, required only where "<name> · <author>" exceeds the
 #                 schema's seo_title limit (scripts/lib/services.mjs shortTitle refuses it otherwise)
-#   method        the steps, in order; deliverables  what the client receives
+#   signals       when the service is worth calling for; limits  what it is not and does not do
 #   skills        capability keys of data/experience-rules.toml, the strongest first
-#   sources       public sources and techniques it uses (proper nouns)
 #   stack         the languages and technologies it is built with, by glossary name (each needs a term)
+#   [[services.steps]]         the method, in order: what is done and why (name, text), the skills it
+#                 practises (of the service's own) and the sources it reads (names of data/sources.toml)
+#   [[services.deliverables]]  what the client receives (name) and what it is good for (text)
+#   [[services.questions]]     what a reader asks before calling, answered (the FAQPage on the page)
 #   [[services.cases]]  abstract use cases: the problem, what was done, the outcome
 
 [[services]]
@@ -30,13 +33,107 @@ problem = "A partner, supplier or target has to be judged while the facts are sc
 problem_cs = "Partnera, dodavatele nebo cíl je třeba posoudit, zatímco fakta jsou rozptýlená po rejstřících, soudech a výkazech a některá jsou skrytá záměrně."
 principle = "Resolve the subject to one entity, cross-check independent sources, flag contradictions instead of averaging them, and grade every finding by depth, from a single-source lookup to an adversarial review."
 principle_cs = "Rozpoznat subjekt jako jednu entitu, ověřit nezávislé zdroje navzájem, rozpory označit místo jejich průměrování a každé zjištění odstupňovat podle hloubky, od jednoho zdroje po oponentní prověrku."
-method = ["Resolve the subject's identity", "Collect from the registers in parallel", "Map officers, owners and related parties", "Check legal standing: insolvency, litigation, enforcement", "Analyse the filed financial statements", "Score and explain the risk profile"]
-method_cs = ["Rozpoznat totožnost subjektu", "Souběžně sebrat data z rejstříků", "Zmapovat statutáry, vlastníky a spřízněné strany", "Prověřit právní stav: insolvence, spory, exekuce", "Analyzovat uložené účetní závěrky", "Ohodnotit a vysvětlit rizikový profil"]
-deliverables = ["Red-flag matrix with severity", "Entity relationship graph", "Findings register linked to its evidence", "Executive one-page brief", "Structured data beside the report"]
-deliverables_cs = ["Matice varovných signálů se závažností", "Graf vztahů entit", "Registr zjištění propojený s důkazy", "Jednostránkové shrnutí pro vedení", "Strukturovaná data vedle reportu"]
 skills = ["due-diligence", "registry-intelligence", "entity-resolution", "ownership-analysis", "financial-analysis", "risk-scoring", "source-reliability", "decision-support"]
-sources = ["ARES", "Commercial Register", "Sbírka listin", "ISIR", "ČÚZK cadastre", "Beneficial ownership register", "OpenCorporates", "GLEIF", "Companies House", "SEC EDGAR"]
 stack = ["Elixir", "Phoenix", "PostgreSQL", "Meilisearch", "Playwright"]
+signals = ["You are about to sign a long contract, extend credit or pay an advance.", "The company is new to you, foreign, or recently changed its owner or name.", "You have an extract from a register and still do not know what it means for you."]
+signals_cs = ["Chystáte se podepsat dlouhou smlouvu, poskytnout úvěr nebo zaplatit zálohu.", "Firmu neznáte, je zahraniční, nebo nedávno změnila majitele či jméno.", "Máte výpis z rejstříku a pořád nevíte, co pro vás znamená."]
+limits = ["It is not a legal opinion, a tax audit or a statutory audit of the accounts.", "It works with public and licensed sources and with what you provide, never with data obtained by deception."]
+limits_cs = ["Není to právní stanovisko, daňová kontrola ani zákonný audit účetnictví.", "Pracuje s veřejnými a licencovanými zdroji a s tím, co dodáte, nikdy s údaji získanými lstí."]
+
+[[services.steps]]
+name = "Resolve the subject's identity"
+name_cs = "Rozpoznat totožnost subjektu"
+text = "Names, registration numbers and addresses are tied to one entity first, so a namesake or a dissolved predecessor never enters the file."
+text_cs = "Jména, identifikační čísla a adresy se nejdřív svážou s jednou entitou, aby se do spisu nedostal jmenovec ani zaniklý předchůdce."
+skills = ["entity-resolution"]
+sources = ["ARES", "GLEIF"]
+
+[[services.steps]]
+name = "Collect from the registers in parallel"
+name_cs = "Souběžně sebrat data z rejstříků"
+text = "Every register is asked for the same subject at the same time, and each answer keeps its source and the moment it was read."
+text_cs = "Všechny rejstříky se zeptají na stejný subjekt ve stejnou dobu a každá odpověď si nese zdroj a okamžik, kdy byla přečtena."
+skills = ["registry-intelligence"]
+sources = ["Commercial Register", "OpenCorporates", "Companies House", "SEC EDGAR"]
+
+[[services.steps]]
+name = "Map officers, owners and related parties"
+name_cs = "Zmapovat statutáry, vlastníky a spřízněné strany"
+text = "Statutory bodies, shareholders and addresses become a graph that shows who stands behind the company and where else the same people sit."
+text_cs = "Ze statutárních orgánů, společníků a adres vznikne graf, který ukáže, kdo za firmou stojí a kde jinde titíž lidé působí."
+skills = ["ownership-analysis"]
+sources = ["Beneficial ownership registers", "ČÚZK cadastre"]
+
+[[services.steps]]
+name = "Check legal standing: insolvency, litigation, enforcement"
+name_cs = "Prověřit právní stav: insolvence, spory, exekuce"
+text = "Insolvency, court and enforcement records are read for the subject and for the companies around it, because trouble often starts next door."
+text_cs = "Insolvenční, soudní a exekuční záznamy se čtou pro subjekt i pro firmy kolem něj, protože potíže často začínají vedle."
+skills = ["due-diligence"]
+sources = ["ISIR", "Court case lookup"]
+
+[[services.steps]]
+name = "Analyse the filed financial statements"
+name_cs = "Analyzovat uložené účetní závěrky"
+text = "Filed statements are turned into comparable years, so a trend, a gap in the filings or a late statement is visible at once."
+text_cs = "Uložené závěrky se převedou na srovnatelné roky, takže trend, mezera v listinách nebo pozdě uložená závěrka jsou vidět hned."
+skills = ["financial-analysis"]
+sources = ["Sbírka listin"]
+
+[[services.steps]]
+name = "Score and explain the risk profile"
+name_cs = "Ohodnotit a vysvětlit rizikový profil"
+text = "Each finding gets a severity, a confidence and its evidence, and the profile says which of them should change your decision."
+text_cs = "Každé zjištění dostane závažnost, míru jistoty a důkaz a profil řekne, která z nich mají změnit vaše rozhodnutí."
+skills = ["risk-scoring", "source-reliability", "decision-support"]
+
+[[services.deliverables]]
+name = "Red-flag matrix with severity"
+name_cs = "Matice varovných signálů se závažností"
+text = "Each flag with its severity, its source and what would clear it."
+text_cs = "Každý signál se závažností, zdrojem a tím, co by ho vyvrátilo."
+
+[[services.deliverables]]
+name = "Entity relationship graph"
+name_cs = "Graf vztahů entit"
+text = "People, companies and addresses with the link that joins them."
+text_cs = "Lidé, firmy a adresy i s vazbou, která je spojuje."
+
+[[services.deliverables]]
+name = "Findings register linked to its evidence"
+name_cs = "Registr zjištění propojený s důkazy"
+text = "Every claim leads to the record it came from and the day it was read."
+text_cs = "Každé tvrzení vede k záznamu, ze kterého pochází, a ke dni, kdy byl přečten."
+
+[[services.deliverables]]
+name = "Executive one-page brief"
+name_cs = "Jednostránkové shrnutí pro vedení"
+text = "The answer, the main reasons and the open questions on one page."
+text_cs = "Odpověď, hlavní důvody a otevřené otázky na jedné stránce."
+
+[[services.deliverables]]
+name = "Structured data beside the report"
+name_cs = "Strukturovaná data vedle reportu"
+text = "The same findings as a table or JSON for your own systems."
+text_cs = "Stejná zjištění jako tabulka nebo JSON pro vaše systémy."
+
+[[services.questions]]
+q = "What can be found out about a company from public sources?"
+q_cs = "Co se dá o firmě zjistit z veřejných zdrojů?"
+a = "Who acts for it and who owned it over time, its filed accounts, insolvency proceedings, many court hearings, real estate when you know the parcel, and its traces abroad. The value is in comparing them, because each register sees only its own part."
+a_cs = "Kdo za ni jedná a kdo ji v čase vlastnil, uložené účetní závěrky, insolvenční řízení, řada soudních jednání, nemovitosti, pokud znáte parcelu, a stopy v zahraničí. Hodnota je v jejich porovnání, protože každý rejstřík vidí jen svou část."
+
+[[services.questions]]
+q = "How does this differ from an extract from the commercial register?"
+q_cs = "Čím se to liší od výpisu z obchodního rejstříku?"
+a = "An extract says what the company reported. Due diligence checks whether it fits the other sources, who is connected to it and what is missing, and it explains the consequence for your decision."
+a_cs = "Výpis říká, co firma ohlásila. Due diligence ověří, zda to sedí s ostatními zdroji, kdo je s ní propojený a co chybí, a vysvětlí, co z toho plyne pro vaše rozhodnutí."
+
+[[services.questions]]
+q = "What if a register returns nothing?"
+q_cs = "Co když rejstřík nic nevrátí?"
+a = "An empty answer is treated as a question, not as a clean record. The register is asked again about a subject known to be there, and only when that works does the empty answer count."
+a_cs = "Prázdná odpověď je otázka, ne čistý záznam. Rejstřík se zkusí znovu na subjektu, o kterém se ví, že v něm je, a prázdná odpověď platí, teprve když tahle kontrola projde."
 
 [[services.cases]]
 problem = "A buyer had to know whether a supplier was financially sound and legally clean before a long contract."
@@ -65,13 +162,106 @@ problem = "Deal teams screen many targets but can afford full due diligence on f
 problem_cs = "Transakční týmy prověřují mnoho cílů, ale plnou due diligence si mohou dovolit jen u několika, a klasické poradenství končí statickým reportem."
 principle = "Investigate in waves, tie every finding to its source, score the competing deal hypotheses (fair terms, hidden liabilities, regulatory risk, overstated synergies) and set a walk-away position."
 principle_cs = "Šetřit ve vlnách, každé zjištění svázat se zdrojem, ohodnotit soupeřící hypotézy transakce (férové podmínky, skryté závazky, regulatorní riziko, nadsazené synergie) a stanovit hranici pro odchod od jednání."
-method = ["Take in the target, the deal thesis and the audience", "Run register and open-source reconnaissance", "Extract several years of financials from filed statements", "Map the beneficial owners and the competitors", "Test the target's public claims against independent evidence", "Red-team the thesis, write the decision memo and the pre-signing gates"]
-method_cs = ["Převzít cíl, tezi transakce a publikum", "Provést průzkum rejstříků a otevřených zdrojů", "Vytěžit několik let financí z uložených výkazů", "Zmapovat skutečné majitele a konkurenty", "Ověřit veřejná tvrzení cíle proti nezávislým důkazům", "Oponovat tezi, sepsat rozhodovací memo a podmínky před podpisem"]
-deliverables = ["Master findings and red-flag register", "Decision memo with a walk-away position", "Pre-signing information requests", "Document bundles for the board, the investment committee and counsel", "The case under version control, updated rather than rewritten"]
-deliverables_cs = ["Hlavní zjištění a registr varovných signálů", "Rozhodovací memo s hranicí pro odchod", "Žádosti o informace před podpisem", "Balíky dokumentů pro představenstvo, investiční výbor a právníky", "Případ ve verzovacím systému, aktualizovaný místo přepisování"]
 skills = ["m-and-a-screening", "due-diligence", "financial-analysis", "ownership-analysis", "market-intelligence", "contestable-decisions", "risk-scoring", "data-room", "decision-support"]
-sources = ["ARES", "Commercial Register", "Sbírka listin", "ISIR", "GLEIF", "Companies House", "SEC EDGAR", "Monte Carlo sensitivity analysis"]
 stack = ["Elixir", "Phoenix", "PostgreSQL", "Monte Carlo simulation"]
+signals = ["You are deciding whether a target is worth a term sheet and an expensive full review.", "The story of the target rests on partnerships, growth or technology you cannot verify yourself.", "You are selling and want to answer buyers quickly while keeping control of what they see."]
+signals_cs = ["Rozhodujete, zda cíl stojí za term sheet a drahou plnou prověrku.", "Příběh cíle stojí na partnerstvích, růstu nebo technologii, které sami neověříte.", "Prodáváte a chcete kupujícím odpovídat rychle, a přitom držet v rukou, co vidí."]
+limits = ["It does not replace legal, tax and accounting advisers; it tells them where to look first.", "It is not a valuation opinion, and the decision stays with you."]
+limits_cs = ["Nenahrazuje právní, daňové a účetní poradce; říká jim, kam se podívat nejdřív.", "Není to znalecké ocenění a rozhodnutí zůstává na vás."]
+
+[[services.steps]]
+name = "Take in the target, the deal thesis and the audience"
+name_cs = "Převzít cíl, tezi transakce a publikum"
+text = "The work starts with what you want to buy, why, and who will read the result, so the questions follow the thesis and not a generic checklist."
+text_cs = "Začíná se tím, co chcete koupit, proč a kdo bude výsledek číst, takže otázky vycházejí z teze, ne z obecného seznamu."
+skills = ["m-and-a-screening"]
+
+[[services.steps]]
+name = "Run register and open-source reconnaissance"
+name_cs = "Provést průzkum rejstříků a otevřených zdrojů"
+text = "Public sources give a first picture before any document is requested, and they show what to ask the seller for."
+text_cs = "Veřejné zdroje dají první obraz dřív, než se vyžádá jediný dokument, a ukážou, na co se prodávajícího zeptat."
+skills = ["due-diligence"]
+sources = ["ARES", "Commercial Register", "ISIR"]
+
+[[services.steps]]
+name = "Extract several years of financials from filed statements"
+name_cs = "Vytěžit několik let financí z uložených výkazů"
+text = "Several filed years are put on one scale, and the assumptions that move the price most are tested by simulation."
+text_cs = "Několik uložených let se převede na jedno měřítko a předpoklady, které nejvíc hýbou cenou, se prověří simulací."
+skills = ["financial-analysis"]
+sources = ["Sbírka listin", "Monte Carlo simulation"]
+
+[[services.steps]]
+name = "Map the beneficial owners and the competitors"
+name_cs = "Zmapovat skutečné majitele a konkurenty"
+text = "The ownership chain is followed to people, and the target is placed among the companies it really competes with."
+text_cs = "Vlastnický řetězec se sleduje až k lidem a cíl se zasadí mezi firmy, se kterými opravdu soupeří."
+skills = ["ownership-analysis", "market-intelligence"]
+sources = ["GLEIF", "Companies House"]
+
+[[services.steps]]
+name = "Test the target's public claims against independent evidence"
+name_cs = "Ověřit veřejná tvrzení cíle proti nezávislým důkazům"
+text = "Customers, partnerships and figures the target names in public are checked from the other side, where the target does not control the text."
+text_cs = "Zákazníci, partnerství a čísla, která cíl veřejně uvádí, se ověřují z druhé strany, kde text nemá cíl v rukou."
+skills = ["data-room", "risk-scoring"]
+sources = ["SEC EDGAR"]
+
+[[services.steps]]
+name = "Red-team the thesis, write the decision memo and the pre-signing gates"
+name_cs = "Oponovat tezi, sepsat rozhodovací memo a podmínky před podpisem"
+text = "The strongest case against the deal is written down, answered or turned into a condition, and the memo says when to walk away."
+text_cs = "Sepíše se nejsilnější argument proti transakci, zodpoví se, nebo se z něj stane podmínka, a memo řekne, kdy od stolu odejít."
+skills = ["contestable-decisions", "decision-support"]
+
+[[services.deliverables]]
+name = "Master findings and red-flag register"
+name_cs = "Hlavní zjištění a registr varovných signálů"
+text = "All findings in one register, ordered by what they can do to the price."
+text_cs = "Všechna zjištění v jednom registru, seřazená podle toho, co mohou udělat s cenou."
+
+[[services.deliverables]]
+name = "Decision memo with a walk-away position"
+name_cs = "Rozhodovací memo s hranicí pro odchod"
+text = "A recommendation with its reasons and the line you should not cross."
+text_cs = "Doporučení s důvody a hranicí, kterou byste neměli překročit."
+
+[[services.deliverables]]
+name = "Pre-signing information requests"
+name_cs = "Žádosti o informace před podpisem"
+text = "Precise questions for the seller, each tied to the finding behind it."
+text_cs = "Přesné otázky na prodávajícího, každá svázaná se zjištěním, ze kterého vychází."
+
+[[services.deliverables]]
+name = "Document bundles for the board, the investment committee and counsel"
+name_cs = "Balíky dokumentů pro představenstvo, investiční výbor a právníky"
+text = "The same facts, arranged for the decision each reader has to make."
+text_cs = "Stejná fakta uspořádaná pro rozhodnutí, které má každý čtenář udělat."
+
+[[services.deliverables]]
+name = "The case under version control, updated rather than rewritten"
+name_cs = "Případ ve verzovacím systému, aktualizovaný místo přepisování"
+text = "Each new document changes the case and the change stays visible."
+text_cs = "Každý nový dokument případ mění a změna zůstává vidět."
+
+[[services.questions]]
+q = "When does pre-deal screening make sense?"
+q_cs = "Kdy má prověrka před transakcí smysl?"
+a = "Before the term sheet, when you can still change the price or leave without cost. The same facts found during the full review have already been paid for."
+a_cs = "Před term sheetem, kdy ještě můžete bez nákladů změnit cenu nebo odejít. Stejná fakta nalezená až při plné prověrce už máte zaplacená."
+
+[[services.questions]]
+q = "How do you verify what the target says about itself?"
+q_cs = "Jak se ověřuje, co o sobě cíl tvrdí?"
+a = "Each claim is looked up where the target does not write the text: at the named partner, in registers, in archived pages and in filings. A claim nobody else confirms is reported as unconfirmed, not as false."
+a_cs = "Každé tvrzení se hledá tam, kde text nepíše cíl: u jmenovaného partnera, v rejstřících, v archivovaných stránkách a ve výkazech. Tvrzení, které nikdo jiný nepotvrdí, se uvede jako nepotvrzené, ne jako nepravdivé."
+
+[[services.questions]]
+q = "What is a walk-away position?"
+q_cs = "Co je hranice pro odchod?"
+a = "A condition set before negotiations get emotional: if this is not proved or that is not fixed by signing, the deal does not happen. It is written in the memo, so nobody has to invent it under pressure."
+a_cs = "Podmínka stanovená dřív, než jednání začne být emotivní: pokud se do podpisu něco nedoloží nebo nenapraví, transakce nebude. Je napsaná v memu, takže ji nikdo nemusí vymýšlet pod tlakem."
 
 [[services.cases]]
 problem = "A private-equity buyer was weighing a software company whose story rested on strategic partnerships."
@@ -100,13 +290,106 @@ problem = "Lawyers, security teams and investigators need to know who stands beh
 problem_cs = "Právníci, bezpečnostní týmy a vyšetřovatelé potřebují vědět, kdo za entitou stojí, s čím je propojená a jakou má historii."
 principle = "Many independent collectors (registers, the web, network infrastructure, social media, archives) feed one entity-resolution core; the link graph shows what no single source does."
 principle_cs = "Mnoho nezávislých sběračů (rejstříky, web, síťová infrastruktura, sociální sítě, archivy) živí jedno jádro rozpoznávání entit; graf vazeb ukáže, co žádný jednotlivý zdroj."
-method = ["Agree the scope and the rules of engagement", "Collect the identifiers", "Expand through every collector", "Resolve and deduplicate the entities", "Analyse the links and the timeline", "Write the dossier with a confidence for each claim"]
-method_cs = ["Dohodnout rozsah a pravidla postupu", "Sebrat identifikátory", "Rozšířit je přes všechny sběrače", "Rozpoznat a sloučit duplicitní entity", "Analyzovat vazby a časovou osu", "Sepsat dossier s mírou jistoty u každého tvrzení"]
-deliverables = ["Dossier", "Relationship graph", "Timeline", "Source appendix", "Evidence export"]
-deliverables_cs = ["Dossier", "Graf vztahů", "Časová osa", "Příloha se zdroji", "Export důkazů"]
 skills = ["osint-investigation", "registry-intelligence", "entity-resolution", "ownership-analysis", "infrastructure-osint", "media-forensics", "knowledge-graph", "web-automation", "change-monitoring"]
-sources = ["Corporate registers", "Whois", "Passive DNS", "Certificate transparency", "Wayback Machine", "Common Crawl", "GDELT", "EUR-Lex", "TED", "EU Transparency Register"]
 stack = ["Elixir", "Broadway", "Playwright", "PostgreSQL", "Meilisearch", "Cytoscape.js"]
+signals = ["You need to know who is behind a company, a website or a campaign.", "Several pieces look related and nobody has put them next to each other.", "You have to support a claim with sources another person can check."]
+signals_cs = ["Potřebujete vědět, kdo stojí za firmou, webem nebo kampaní.", "Několik věcí vypadá propojeně a nikdo je nepoložil vedle sebe.", "Musíte tvrzení opřít o zdroje, které může zkontrolovat i někdo jiný."]
+limits = ["Only lawful sources are used: no breaking into accounts, no false identities, no covert tracking of people.", "Personal data is collected only as far as the agreed purpose needs it."]
+limits_cs = ["Používají se jen zákonné zdroje: žádné vstupy do cizích účtů, falešné identity ani skryté sledování lidí.", "Osobní údaje se sbírají jen v rozsahu, který vyžaduje dohodnutý účel."]
+
+[[services.steps]]
+name = "Agree the scope and the rules of engagement"
+name_cs = "Dohodnout rozsah a pravidla postupu"
+text = "The question, the legal basis and the limits are agreed in writing first, because they decide which sources may be used at all."
+text_cs = "Nejdřív se písemně dohodne otázka, právní základ a meze, protože ty rozhodují, které zdroje se vůbec smějí použít."
+skills = ["osint-investigation"]
+
+[[services.steps]]
+name = "Collect the identifiers"
+name_cs = "Sebrat identifikátory"
+text = "Names, numbers, domains, addresses and images from your material become the starting points, each with the place it came from."
+text_cs = "Jména, čísla, domény, adresy a obrázky z vašich podkladů se stanou výchozími body, každý s místem, odkud pochází."
+skills = ["media-forensics"]
+sources = ["Whois"]
+
+[[services.steps]]
+name = "Expand through every collector"
+name_cs = "Rozšířit je přes všechny sběrače"
+text = "Automated collectors follow each identifier through registers, web infrastructure, archives and public procurement, and log what they asked."
+text_cs = "Automatické sběrače sledují každý identifikátor v rejstřících, webové infrastruktuře, archivech a veřejných zakázkách a zapisují, na co se ptaly."
+skills = ["registry-intelligence", "infrastructure-osint", "web-automation"]
+sources = ["Corporate registers", "Passive DNS", "Certificate transparency", "Common Crawl", "TED"]
+
+[[services.steps]]
+name = "Resolve and deduplicate the entities"
+name_cs = "Rozpoznat a sloučit duplicitní entity"
+text = "Different spellings and identifiers of one person or company are merged only when the evidence allows it, and the merge can be undone."
+text_cs = "Různé zápisy a identifikátory jedné osoby nebo firmy se sloučí, jen když to důkazy dovolí, a sloučení jde vrátit."
+skills = ["entity-resolution", "ownership-analysis"]
+
+[[services.steps]]
+name = "Analyse the links and the timeline"
+name_cs = "Analyzovat vazby a časovou osu"
+text = "Links and dates are laid side by side, so it is clear who was connected to whom, and whether it was before or after the event that matters."
+text_cs = "Vazby a data se položí vedle sebe, takže je jasné, kdo byl s kým propojený a jestli to bylo před událostí, na které záleží, nebo po ní."
+skills = ["knowledge-graph"]
+sources = ["Wayback Machine", "GDELT"]
+
+[[services.steps]]
+name = "Write the dossier with a confidence for each claim"
+name_cs = "Sepsat dossier s mírou jistoty u každého tvrzení"
+text = "Each statement carries its source and a degree of confidence, and what could not be found is written down too."
+text_cs = "Každé tvrzení nese zdroj a míru jistoty a zapíše se i to, co se najít nepodařilo."
+skills = ["change-monitoring"]
+sources = ["EUR-Lex", "EU Transparency Register"]
+
+[[services.deliverables]]
+name = "Dossier"
+name_cs = "Dossier"
+text = "A readable account of what was found, how sure it is and what remains open."
+text_cs = "Čtivý popis toho, co se našlo, jak je to jisté a co zůstává otevřené."
+
+[[services.deliverables]]
+name = "Relationship graph"
+name_cs = "Graf vztahů"
+text = "An interactive map of people, companies, domains and addresses."
+text_cs = "Interaktivní mapa lidí, firem, domén a adres."
+
+[[services.deliverables]]
+name = "Timeline"
+name_cs = "Časová osa"
+text = "Events in order, with the gaps left visible."
+text_cs = "Události v pořadí, s mezerami, které zůstávají vidět."
+
+[[services.deliverables]]
+name = "Source appendix"
+name_cs = "Příloha se zdroji"
+text = "Every source with its address and the time it was read."
+text_cs = "Každý zdroj s adresou a časem, kdy byl přečten."
+
+[[services.deliverables]]
+name = "Evidence export"
+name_cs = "Export důkazů"
+text = "Saved copies of the pages and records with their checksums."
+text_cs = "Uložené kopie stránek a záznamů i s kontrolními součty."
+
+[[services.questions]]
+q = "What is OSINT?"
+q_cs = "Co je OSINT?"
+a = "Open-source intelligence: finding, checking and connecting information anyone may lawfully reach, such as registers, archives, filings, certificates and news. The craft is in verification, not in secret access."
+a_cs = "Zpravodajství z otevřených zdrojů: hledání, ověřování a propojování informací, ke kterým se smí zákonně dostat kdokoli, třeba rejstříků, archivů, výkazů, certifikátů a zpráv. Řemeslo je v ověřování, ne v tajném přístupu."
+
+[[services.questions]]
+q = "Is an OSINT investigation legal?"
+q_cs = "Je vyšetřování z otevřených zdrojů legální?"
+a = "Reading public sources is, but processing personal data needs a purpose and a legal basis. That is why the scope is agreed first and the dossier holds only what the purpose needs."
+a_cs = "Čtení veřejných zdrojů ano, zpracování osobních údajů ale potřebuje účel a právní základ. Proto se nejdřív dohodne rozsah a dossier obsahuje jen to, co účel vyžaduje."
+
+[[services.questions]]
+q = "How is confidence in a claim expressed?"
+q_cs = "Jak se vyjadřuje jistota tvrzení?"
+a = "By how many independent sources support it and how reliable each of them is. One source repeated in ten articles still counts as one."
+a_cs = "Podle toho, kolik nezávislých zdrojů ho podporuje a jak spolehlivý každý z nich je. Jeden zdroj zopakovaný v deseti článcích je pořád jeden."
 
 [[services.cases]]
 problem = "A law firm needed to know who really controlled a set of companies that looked unrelated."
@@ -135,13 +418,107 @@ problem = "Online evidence disappears or changes, and a conclusion is worth noth
 problem_cs = "Online důkazy mizí nebo se mění a závěr nemá cenu, pokud nelze doložit jeho původ."
 principle = "Hash and chain every raw acquisition into an append-only store, keep the investigation replayable, and keep the reconstruction of the timeline apart from opinion."
 principle_cs = "Každý surový sběr zahashovat a zřetězit do úložiště jen pro zápis, udržet šetření zpětně přehratelné a rekonstrukci časové osy držet odděleně od názoru."
-method = ["Capture the raw source with its metadata", "Hash it and link it into the custody chain", "Extract the artefacts: metadata, edits, archive snapshots, infrastructure history", "Reconstruct the timeline", "Verify the integrity of the chain", "Export a sealed evidence package"]
-method_cs = ["Zachytit surový zdroj s metadaty", "Zahashovat ho a připojit do řetězce úschovy", "Vytěžit artefakty: metadata, úpravy, snímky z archivů, historii infrastruktury", "Rekonstruovat časovou osu", "Ověřit neporušenost řetězce", "Exportovat zapečetěný balík důkazů"]
-deliverables = ["Custody log", "Integrity verification", "Reconstructed timeline", "Attribution assessment", "Sealed audit package"]
-deliverables_cs = ["Záznam úschovy", "Ověření neporušenosti", "Rekonstruovaná časová osa", "Posouzení původu", "Zapečetěný auditní balík"]
 skills = ["media-forensics", "chain-of-custody", "infrastructure-osint", "audit-trail", "narrative-analysis", "source-reliability"]
-sources = ["EXIF and file metadata", "Reverse image search", "Wayback Machine", "DNS history", "Certificate transparency", "Cryptographic hashing"]
 stack = ["Elixir", "PostgreSQL", "Lean"]
+signals = ["Something online matters to a dispute and may disappear tomorrow.", "You doubt that a photo, a document or a message is what it claims to be.", "Your evidence will be read by someone who has every reason to question it."]
+signals_cs = ["Něco na internetu je důležité pro spor a zítra to může zmizet.", "Pochybujete, že fotka, dokument nebo zpráva je tím, za co se vydává.", "Vaše důkazy bude číst někdo, kdo má všechny důvody je zpochybnit."]
+limits = ["It is not a court-appointed expert opinion; it prepares evidence such an expert or a lawyer can work with.", "Devices and accounts are examined only with the consent of the person entitled to give it."]
+limits_cs = ["Není to znalecký posudek; připravuje důkazy, se kterými může znalec nebo právník pracovat.", "Zařízení a účty se zkoumají jen se souhlasem toho, kdo ho smí dát."]
+
+[[services.steps]]
+name = "Capture the raw source with its metadata"
+name_cs = "Zachytit surový zdroj s metadaty"
+text = "The page, file or image is saved as it was served, together with its address, headers and time, before anyone can change it."
+text_cs = "Stránka, soubor nebo obrázek se uloží tak, jak byly vydány, s adresou, hlavičkami a časem, dřív než je někdo změní."
+skills = ["media-forensics"]
+sources = ["EXIF and file metadata"]
+
+[[services.steps]]
+name = "Hash it and link it into the custody chain"
+name_cs = "Zahashovat ho a připojit do řetězce úschovy"
+text = "A checksum fixes the content, and each later step adds a record that refers to the previous one."
+text_cs = "Kontrolní součet obsah zafixuje a každý další krok přidá záznam, který odkazuje na ten předchozí."
+skills = ["chain-of-custody"]
+sources = ["Cryptographic hashing"]
+
+[[services.steps]]
+name = "Extract the artefacts: metadata, edits, archive snapshots, infrastructure history"
+name_cs = "Vytěžit artefakty: metadata, úpravy, snímky z archivů, historii infrastruktury"
+text = "The traces inside and around the item are read: who made it, with what, where it appeared before and on which infrastructure."
+text_cs = "Přečtou se stopy uvnitř i kolem: kdo věc vytvořil, čím, kde se objevila dřív a na jaké infrastruktuře."
+skills = ["infrastructure-osint"]
+sources = ["Reverse image search", "Passive DNS", "Certificate transparency"]
+
+[[services.steps]]
+name = "Reconstruct the timeline"
+name_cs = "Rekonstruovat časovou osu"
+text = "Times from independent sources are put in one order, and a time that does not fit is kept and explained."
+text_cs = "Časy z nezávislých zdrojů se seřadí do jedné řady a čas, který nesedí, se ponechá a vysvětlí."
+skills = ["narrative-analysis", "source-reliability"]
+sources = ["Wayback Machine"]
+
+[[services.steps]]
+name = "Verify the integrity of the chain"
+name_cs = "Ověřit neporušenost řetězce"
+text = "The whole chain is recomputed from the first record, so any later change of the evidence shows."
+text_cs = "Celý řetězec se přepočítá od prvního záznamu, takže se ukáže každá pozdější změna důkazu."
+skills = ["audit-trail"]
+sources = ["Cryptographic hashing"]
+
+[[services.steps]]
+name = "Export a sealed evidence package"
+name_cs = "Exportovat zapečetěný balík důkazů"
+text = "The evidence, its log and the way to verify it leave together, so the recipient does not have to take my word for it."
+text_cs = "Důkazy, jejich záznam i návod na ověření odcházejí společně, takže příjemce nemusí nic věřit jen na slovo."
+skills = ["audit-trail"]
+
+[[services.deliverables]]
+name = "Custody log"
+name_cs = "Záznam úschovy"
+text = "Who handled the item, when and what changed hands."
+text_cs = "Kdo s věcí zacházel, kdy a co se předávalo."
+
+[[services.deliverables]]
+name = "Integrity verification"
+name_cs = "Ověření neporušenosti"
+text = "A check anyone can repeat with common tools."
+text_cs = "Kontrola, kterou zopakuje kdokoli běžnými nástroji."
+
+[[services.deliverables]]
+name = "Reconstructed timeline"
+name_cs = "Rekonstruovaná časová osa"
+text = "The order of events with the source of each time."
+text_cs = "Pořadí událostí se zdrojem každého časového údaje."
+
+[[services.deliverables]]
+name = "Attribution assessment"
+name_cs = "Posouzení původu"
+text = "Where the item most likely comes from and how sure that is."
+text_cs = "Odkud věc nejspíš pochází a jak je to jisté."
+
+[[services.deliverables]]
+name = "Sealed audit package"
+name_cs = "Zapečetěný auditní balík"
+text = "One archive with the originals, the log and the checksums."
+text_cs = "Jeden archiv s originály, záznamem a kontrolními součty."
+
+[[services.questions]]
+q = "Is a screenshot good evidence?"
+q_cs = "Je snímek obrazovky dobrý důkaz?"
+a = "It is better than nothing, but it is easy to dispute. A saved page with its address, headers, time and checksum shows much more, above all when an independent archive holds the same version."
+a_cs = "Lepší než nic, ale snadno se zpochybní. Uložená stránka s adresou, hlavičkami, časem a kontrolním součtem ukáže mnohem víc, hlavně když má stejnou verzi i nezávislý archiv."
+
+[[services.questions]]
+q = "What does a checksum prove?"
+q_cs = "Co dokazuje kontrolní součet?"
+a = "That the content has not changed since the checksum was made. It does not prove that the content is true or who wrote it, so it is always combined with the source and the time."
+a_cs = "Že se obsah od výpočtu součtu nezměnil. Nedokazuje, že je pravdivý ani kdo ho napsal, proto se vždy spojuje se zdrojem a časem."
+
+[[services.questions]]
+q = "Can a photo be dated without its metadata?"
+q_cs = "Dá se fotka datovat bez metadat?"
+a = "Often at least roughly. The first archived or published copy sets the latest possible date, and the content of the picture and its edits narrow it further."
+a_cs = "Často aspoň zhruba. První archivovaná nebo zveřejněná kopie určí nejpozdější možné datum a obsah snímku a jeho úpravy ho dál zpřesní."
 
 [[services.cases]]
 problem = "A disputed online statement was about to be taken down."
@@ -172,13 +549,99 @@ problem = "Organisations and executives learn about their reputational exposure 
 problem_cs = "Organizace a vedení se o reputační expozici dozvídají pozdě a nedokážou odlišit skutečný signál od šumu nebo koordinované kampaně."
 principle = "Collect adverse-media signals, score them for strength, noise, narrative coherence and likelihood of manipulation, and alert when an early-warning signal rises. Defensive only."
 principle_cs = "Sbírat signály negativních zpráv, hodnotit je podle síly, šumu, soudržnosti narativu a pravděpodobnosti manipulace a upozornit, když roste signál včasného varování. Pouze obranně."
-method = ["Define the watch list of entities and topics", "Monitor news, social media and archives", "Score sentiment and relevance", "Detect manipulation patterns and shifts of narrative", "Escalate with the evidence", "Report the trend periodically"]
-method_cs = ["Definovat sledované entity a témata", "Monitorovat zprávy, sociální sítě a archivy", "Hodnotit sentiment a relevanci", "Rozpoznat vzorce manipulace a posuny narativu", "Eskalovat i s důkazy", "Pravidelně reportovat vývoj"]
-deliverables = ["Adverse-media screening report", "Reputational risk score", "Early-warning alerts", "Narrative and manipulation analysis"]
-deliverables_cs = ["Report z prověrky negativních zpráv", "Skóre reputačního rizika", "Upozornění včasného varování", "Analýza narativu a manipulace"]
 skills = ["narrative-analysis", "source-reliability", "change-monitoring", "osint-investigation", "decision-support"]
-sources = ["National and international news", "GDELT", "News and social search", "Wayback Machine", "Language-model classification"]
 stack = ["Elixir", "Broadway", "Ollama", "Claude API", "Phoenix"]
+signals = ["You are appointing, investing or partnering, and the public record of the other side matters.", "Negative mentions jumped and you do not know whether they are real criticism or a campaign.", "You hear about articles on your company from others and too late."]
+signals_cs = ["Jmenujete, investujete nebo vstupujete do partnerství a na veřejném obrazu druhé strany záleží.", "Negativních zmínek skokem přibylo a nevíte, jestli je to skutečná kritika, nebo kampaň.", "O článcích o své firmě se dozvídáte od jiných a pozdě."]
+limits = ["It does not delete, suppress or drown out criticism, and it writes no paid praise.", "Private messages and closed groups are out of scope."]
+limits_cs = ["Nemaže, nepotlačuje ani nepřehlušuje kritiku a nepíše placenou chválu.", "Soukromé zprávy a uzavřené skupiny jsou mimo rozsah."]
+
+[[services.steps]]
+name = "Define the watch list of entities and topics"
+name_cs = "Definovat sledované entity a témata"
+text = "You name the people, companies and topics that matter, with their spellings and the languages they are written about in."
+text_cs = "Určíte lidi, firmy a témata, na kterých záleží, s různými zápisy a jazyky, ve kterých se o nich píše."
+skills = ["change-monitoring"]
+
+[[services.steps]]
+name = "Monitor news, social media and archives"
+name_cs = "Monitorovat zprávy, sociální sítě a archivy"
+text = "Sources are read repeatedly and older versions are kept, so a quietly edited article still has its history."
+text_cs = "Zdroje se čtou opakovaně a starší verze se ukládají, takže i potichu upravený článek má svou historii."
+skills = ["osint-investigation"]
+sources = ["National and international news", "News and social search", "Wayback Machine"]
+
+[[services.steps]]
+name = "Score sentiment and relevance"
+name_cs = "Hodnotit sentiment a relevanci"
+text = "A language model sorts mentions by tone and relevance, and a sample is read by a human to measure how often it is wrong."
+text_cs = "Jazykový model třídí zmínky podle tónu a důležitosti a vzorek čte člověk, aby se změřilo, jak často se model plete."
+skills = ["narrative-analysis"]
+sources = ["Language-model classification"]
+
+[[services.steps]]
+name = "Detect manipulation patterns and shifts of narrative"
+name_cs = "Rozpoznat vzorce manipulace a posuny narativu"
+text = "The spread of a story is followed in time: who wrote first, who copied it, and whether the accounts behave like people."
+text_cs = "Šíření příběhu se sleduje v čase: kdo napsal první, kdo opisoval a jestli se účty chovají jako lidé."
+skills = ["source-reliability"]
+sources = ["GDELT"]
+
+[[services.steps]]
+name = "Escalate with the evidence"
+name_cs = "Eskalovat i s důkazy"
+text = "An alert says what happened, why it matters and where it can be read, and it goes only to the person who can act on it."
+text_cs = "Upozornění řekne, co se stalo, proč na tom záleží a kde si to přečíst, a jde jen tomu, kdo s tím může něco udělat."
+skills = ["decision-support"]
+
+[[services.steps]]
+name = "Report the trend periodically"
+name_cs = "Pravidelně reportovat vývoj"
+text = "A regular summary compares the period with the previous one, so a slow change is as visible as a sudden one."
+text_cs = "Pravidelné shrnutí srovnává období s předchozím, takže pomalá změna je stejně vidět jako náhlá."
+skills = ["narrative-analysis", "decision-support"]
+
+[[services.deliverables]]
+name = "Adverse-media screening report"
+name_cs = "Report z prověrky negativních zpráv"
+text = "Each negative mention traced to its origin and weighed."
+text_cs = "Každá negativní zmínka dohledaná k původu a zvážená."
+
+[[services.deliverables]]
+name = "Reputational risk score"
+name_cs = "Skóre reputačního rizika"
+text = "A score you can open down to the mentions that make it up."
+text_cs = "Skóre, které jde rozkliknout až na zmínky, ze kterých se skládá."
+
+[[services.deliverables]]
+name = "Early-warning alerts"
+name_cs = "Upozornění včasného varování"
+text = "Short messages with the reason and the source."
+text_cs = "Krátké zprávy s důvodem a zdrojem."
+
+[[services.deliverables]]
+name = "Narrative and manipulation analysis"
+name_cs = "Analýza narativu a manipulace"
+text = "How the story spread and what points to coordination."
+text_cs = "Jak se příběh šířil a co ukazuje na koordinaci."
+
+[[services.questions]]
+q = "What is adverse-media screening?"
+q_cs = "Co je prověrka negativních zpráv?"
+a = "A systematic search of news and public records for serious negative information about a person or a company, such as fraud, litigation or sanctions. Each hit is checked for identity and origin before it counts."
+a_cs = "Systematické hledání závažných negativních informací o osobě nebo firmě ve zprávách a veřejných záznamech, třeba podvodů, sporů nebo sankcí. Každý nález se před započtením ověří, zda jde o tutéž osobu a odkud pochází."
+
+[[services.questions]]
+q = "How do you recognise a coordinated campaign?"
+q_cs = "Jak se pozná koordinovaná kampaň?"
+a = "By several signs together: the same wording, accounts created shortly before, posts at matching times and one origin behind many copies. One sign alone proves nothing."
+a_cs = "Podle více znaků najednou: stejné formulace, čerstvě založené účty, příspěvky ve shodných časech a jeden původ za mnoha kopiemi. Jediný znak sám nedokazuje nic."
+
+[[services.questions]]
+q = "Can a language model judge reputation?"
+q_cs = "Může reputaci posoudit jazykový model?"
+a = "It can sort a large volume of text, but irony, namesakes and context mislead it. It therefore selects and a human decides, and its error rate is measured on a sample."
+a_cs = "Umí roztřídit velké množství textu, ale matou ho ironie, jmenovci a kontext. Proto vybírá on a rozhoduje člověk a jeho chybovost se měří na vzorku."
 
 [[services.cases]]
 problem = "Before an appointment, a board needed adverse-media clearance on a candidate."
@@ -207,13 +670,100 @@ problem = "Onboarding clients, suppliers or staff requires sanctions, political-
 problem_cs = "Přijetí klientů, dodavatelů nebo zaměstnanců vyžaduje sankční, PEP a vlastnické prověrky, které regulátor přijme."
 principle = "Match names in three bands: a confident match is reported, a near-miss goes to a human, below that nothing is raised; walk ownership to the ultimate owner; never show a failed screen as a clean one."
 principle_cs = "Párovat jména ve třech pásmech: jistá shoda se hlásí, téměř shoda jde k člověku, pod tím se nic nehlásí; procházet vlastnictví až ke skutečnému majiteli; neúspěšnou prověrku nikdy nevydávat za čistou."
-method = ["Normalise names and identifiers", "Screen against the consolidated lists", "Walk the ownership chain to the ultimate beneficial owner", "Check political exposure", "Put near-misses through human review", "Record the decision with its evidence"]
-method_cs = ["Normalizovat jména a identifikátory", "Prověřit proti konsolidovaným seznamům", "Projít vlastnický řetězec ke skutečnému majiteli", "Ověřit politickou expozici", "Téměř shody předat k lidskému posouzení", "Zaznamenat rozhodnutí i s důkazy"]
-deliverables = ["Screening certificate per subject", "Ownership chain diagram", "Review queue", "Audit-ready compliance report"]
-deliverables_cs = ["Osvědčení o prověrce pro každý subjekt", "Diagram vlastnického řetězce", "Fronta k posouzení", "Report o shodě připravený na audit"]
 skills = ["sanctions-screening", "ownership-analysis", "entity-resolution", "risk-scoring", "contestable-decisions", "compliance-mapping"]
-sources = ["OpenSanctions", "OFAC SDN list", "UN consolidated list", "EU consolidated list", "GLEIF", "Companies House", "Beneficial ownership registers"]
 stack = ["Elixir", "PostgreSQL", "OpenAPI"]
+signals = ["The law or your bank requires you to know your counterparties.", "You trade across borders or with companies whose owners are hard to see.", "Your tool returns so many partial matches that people approve them without reading."]
+signals_cs = ["Zákon nebo vaše banka po vás chtějí, abyste znali své protistrany.", "Obchodujete přes hranice nebo s firmami, jejichž majitelé nejsou vidět.", "Váš nástroj vrací tolik částečných shod, že je lidé schvalují bez čtení."]
+limits = ["It is not legal advice, and the duty of an obliged entity stays with that entity.", "A clean result holds for the day and the lists it names, not forever."]
+limits_cs = ["Není to právní poradenství a povinnosti povinné osoby zůstávají na ní.", "Čistý výsledek platí pro uvedený den a seznamy, ne napořád."]
+
+[[services.steps]]
+name = "Normalise names and identifiers"
+name_cs = "Normalizovat jména a identifikátory"
+text = "Transliterations, diacritics, name order and company forms are brought to one shape, so a match does not depend on how a clerk typed the name."
+text_cs = "Přepisy, diakritika, pořadí jmen a právní formy se převedou do jednoho tvaru, aby shoda nezávisela na tom, jak jméno někdo napsal."
+skills = ["entity-resolution"]
+sources = ["GLEIF"]
+
+[[services.steps]]
+name = "Screen against the consolidated lists"
+name_cs = "Prověřit proti konsolidovaným seznamům"
+text = "Each subject is compared with the current lists, and the version of the list is stored with the result."
+text_cs = "Každý subjekt se porovná s platnými seznamy a k výsledku se uloží verze seznamu."
+skills = ["sanctions-screening"]
+sources = ["OpenSanctions", "OFAC SDN list", "UN consolidated list", "EU consolidated list"]
+
+[[services.steps]]
+name = "Walk the ownership chain to the ultimate beneficial owner"
+name_cs = "Projít vlastnický řetězec ke skutečnému majiteli"
+text = "Holdings are followed through each layer to people, because a listed owner can sit several companies above the one you deal with."
+text_cs = "Podíly se sledují vrstvu po vrstvě až k lidem, protože majitel ze seznamu může být několik firem nad tou, se kterou jednáte."
+skills = ["ownership-analysis"]
+sources = ["Companies House", "Beneficial ownership registers"]
+
+[[services.steps]]
+name = "Check political exposure"
+name_cs = "Ověřit politickou expozici"
+text = "Public functions of owners and managers, and of those close to them, are looked up, because they raise the level of care rather than forbid the deal."
+text_cs = "Dohledají se veřejné funkce majitelů, vedení a jejich blízkých, protože zvyšují potřebnou péči, ale obchod nezakazují."
+skills = ["risk-scoring"]
+sources = ["OpenSanctions"]
+
+[[services.steps]]
+name = "Put near-misses through human review"
+name_cs = "Téměř shody předat k lidskému posouzení"
+text = "A partial match goes to a person together with the birth date, the country and other identifiers that can decide it."
+text_cs = "Částečná shoda jde k člověku i s datem narození, zemí a dalšími identifikátory, které o ní mohou rozhodnout."
+skills = ["contestable-decisions"]
+
+[[services.steps]]
+name = "Record the decision with its evidence"
+name_cs = "Zaznamenat rozhodnutí i s důkazy"
+text = "Who decided, on what evidence and against which version of the list is written down, so the decision stands up later."
+text_cs = "Zapíše se, kdo rozhodl, na základě čeho a proti které verzi seznamu, takže rozhodnutí obstojí i později."
+skills = ["compliance-mapping"]
+
+[[services.deliverables]]
+name = "Screening certificate per subject"
+name_cs = "Osvědčení o prověrce pro každý subjekt"
+text = "What was checked, against which lists and with what result."
+text_cs = "Co se ověřovalo, proti kterým seznamům a s jakým výsledkem."
+
+[[services.deliverables]]
+name = "Ownership chain diagram"
+name_cs = "Diagram vlastnického řetězce"
+text = "Every layer from the company to the person, with its source."
+text_cs = "Každá vrstva od firmy k člověku, i se zdrojem."
+
+[[services.deliverables]]
+name = "Review queue"
+name_cs = "Fronta k posouzení"
+text = "Near-misses in order of risk, with the identifiers beside them."
+text_cs = "Téměř shody seřazené podle rizika, s identifikátory vedle nich."
+
+[[services.deliverables]]
+name = "Audit-ready compliance report"
+name_cs = "Report o shodě připravený na audit"
+text = "The method, the decisions and their evidence in one document."
+text_cs = "Postup, rozhodnutí a jejich důkazy v jednom dokumentu."
+
+[[services.questions]]
+q = "What is the difference between a sanctioned person and a PEP?"
+q_cs = "Jaký je rozdíl mezi sankcionovanou osobou a PEP?"
+a = "Dealing with a sanctioned person is restricted or forbidden. A politically exposed person holds or held an important public function: business is allowed, but with closer checks of the origin of funds."
+a_cs = "Obchod se sankcionovanou osobou je omezený nebo zakázaný. Politicky exponovaná osoba zastává nebo zastávala významnou veřejnou funkci: obchodovat s ní se smí, ale s důkladnější kontrolou původu peněz."
+
+[[services.questions]]
+q = "How do you find the beneficial owner when a register does not show them?"
+q_cs = "Jak najít skutečného majitele, když ho rejstřík neukáže?"
+a = "The chain is rebuilt from shareholder lists, filings, annual reports and foreign registers. If it breaks, the report says where and why, and that is a finding in itself."
+a_cs = "Řetězec se složí ze seznamů společníků, listin, výročních zpráv a zahraničních rejstříků. Když se přetrhne, report řekne kde a proč, a to je samo o sobě zjištění."
+
+[[services.questions]]
+q = "How often should screening be repeated?"
+q_cs = "Jak často prověrku opakovat?"
+a = "Sanctions lists change without notice, so existing partners are best compared with each new version. The ownership check is repeated when the structure changes or the risk is higher."
+a_cs = "Sankční seznamy se mění bez ohlášení, proto je nejlepší porovnávat stávající partnery s každou novou verzí. Vlastnictví se ověřuje znovu při změně struktury nebo při vyšším riziku."
 
 [[services.cases]]
 problem = "A regulated operator had to vet its suppliers."
@@ -244,13 +794,100 @@ problem = "A portfolio of counterparties changes all the time: insolvency filing
 problem_cs = "Portfolio protistran se mění neustále: insolvenční návrhy, soudní řízení, noví statutáři nebo vlastníci."
 principle = "Re-collect the sources on a schedule, fingerprint the content, classify each change and alert only on the material ones, with backpressure so load never hides a failure."
 principle_cs = "Zdroje pravidelně sbírat znovu, otiskovat obsah, každou změnu klasifikovat a upozorňovat jen na podstatné, s backpressure, aby zátěž nikdy neskryla selhání."
-method = ["Set up the portfolio", "Set the refresh policy per source", "Collect continuously", "Detect changes by comparing content", "Score their materiality", "Alert and update the case"]
-method_cs = ["Nastavit portfolio", "Nastavit frekvenci obnovy pro každý zdroj", "Průběžně sbírat", "Rozpoznat změny porovnáním obsahu", "Ohodnotit jejich význam", "Upozornit a aktualizovat případ"]
-deliverables = ["Real-time alerts", "Change history", "Portfolio risk dashboard", "Periodic digest"]
-deliverables_cs = ["Upozornění v reálném čase", "Historie změn", "Dashboard rizik portfolia", "Pravidelný přehled"]
 skills = ["insolvency-monitoring", "change-monitoring", "registry-intelligence", "entity-resolution", "orchestration", "risk-scoring"]
-sources = ["ISIR", "Court notice boards", "Court case lookup", "Commercial and trade registers", "Sanctions lists", "VAT unreliable payers"]
 stack = ["Elixir", "Broadway", "Phoenix", "PostgreSQL"]
+signals = ["You lend, supply on credit or depend on a few key suppliers.", "You vetted your partners once and the file has been ageing ever since.", "Somebody opens the registers by hand every week and one day will forget."]
+signals_cs = ["Půjčujete, dodáváte na fakturu nebo závisíte na několika klíčových dodavatelích.", "Partnery jste jednou prověřili a spis od té doby stárne.", "Někdo každý týden ručně otevírá rejstříky a jednou zapomene."]
+limits = ["It reports what a source published; it cannot know what has not been filed yet.", "Deadlines in proceedings remain the responsibility of you and your lawyer."]
+limits_cs = ["Hlásí, co zdroj zveřejnil; nemůže vědět to, co ještě nikdo nepodal.", "Lhůty v řízeních zůstávají odpovědností vaší a vašeho právníka."]
+
+[[services.steps]]
+name = "Set up the portfolio"
+name_cs = "Nastavit portfolio"
+text = "The companies and people to watch are loaded once, with their identifiers and with the related companies that can affect them."
+text_cs = "Sledované firmy a lidé se nahrají jednou, s identifikátory a s propojenými firmami, které je mohou ovlivnit."
+skills = ["entity-resolution"]
+
+[[services.steps]]
+name = "Set the refresh policy per source"
+name_cs = "Nastavit frekvenci obnovy pro každý zdroj"
+text = "Each source is read as often as it changes and as its operator allows, which keeps the data fresh and the source reachable."
+text_cs = "Každý zdroj se čte tak často, jak se mění a jak jeho provozovatel dovoluje, takže data zůstávají čerstvá a zdroj dostupný."
+skills = ["orchestration"]
+
+[[services.steps]]
+name = "Collect continuously"
+name_cs = "Průběžně sbírat"
+text = "Collectors run on their own, retry after a failure and report a source that went silent, because silence is not good news."
+text_cs = "Sběrače běží samy, po chybě to zkusí znovu a ohlásí zdroj, který se odmlčel, protože ticho není dobrá zpráva."
+skills = ["registry-intelligence"]
+sources = ["ISIR", "Court notice boards", "Court case lookup"]
+
+[[services.steps]]
+name = "Detect changes by comparing content"
+name_cs = "Rozpoznat změny porovnáním obsahu"
+text = "The new content is compared with the stored one field by field, so a redesigned page does not look like a new fact."
+text_cs = "Nový obsah se porovná s uloženým pole po poli, takže přepracovaná stránka nevypadá jako nová skutečnost."
+skills = ["change-monitoring"]
+sources = ["Commercial and trade registers"]
+
+[[services.steps]]
+name = "Score their materiality"
+name_cs = "Ohodnotit jejich význam"
+text = "An insolvency petition and a new phone number are both changes; the score decides which of them wakes somebody up."
+text_cs = "Insolvenční návrh i nové telefonní číslo jsou změny; skóre rozhodne, která z nich někoho vzbudí."
+skills = ["risk-scoring"]
+sources = ["Sanctions lists", "VAT unreliable payers"]
+
+[[services.steps]]
+name = "Alert and update the case"
+name_cs = "Upozornit a aktualizovat případ"
+text = "The alert leads to the case, where the change is already filed next to the earlier findings."
+text_cs = "Upozornění vede do případu, kde je už změna založená vedle dřívějších zjištění."
+skills = ["insolvency-monitoring"]
+sources = ["ISIR"]
+
+[[services.deliverables]]
+name = "Real-time alerts"
+name_cs = "Upozornění v reálném čase"
+text = "A message with the change, its weight and a link to the source."
+text_cs = "Zpráva se změnou, její vahou a odkazem na zdroj."
+
+[[services.deliverables]]
+name = "Change history"
+name_cs = "Historie změn"
+text = "What the record said before and after, and when."
+text_cs = "Co záznam říkal před změnou a po ní a kdy."
+
+[[services.deliverables]]
+name = "Portfolio risk dashboard"
+name_cs = "Dashboard rizik portfolia"
+text = "The whole portfolio ordered by what needs attention."
+text_cs = "Celé portfolio seřazené podle toho, co potřebuje pozornost."
+
+[[services.deliverables]]
+name = "Periodic digest"
+name_cs = "Pravidelný přehled"
+text = "A summary for those who do not need every alert."
+text_cs = "Shrnutí pro ty, kdo nepotřebují každé upozornění."
+
+[[services.questions]]
+q = "Why watch related companies too?"
+q_cs = "Proč sledovat i propojené firmy?"
+a = "Trouble in a group often shows first at a sister company or a parent. Watching only the borrower means learning about it last."
+a_cs = "Potíže ve skupině se často ukážou nejdřív u sesterské nebo mateřské firmy. Kdo sleduje jen dlužníka, dozví se to poslední."
+
+[[services.questions]]
+q = "How are false alarms kept low?"
+q_cs = "Jak se omezují plané poplachy?"
+a = "The comparison works with the meaning of the fields and not with the look of the page, and each kind of change has a weight. An alert you marked as unimportant adjusts the weight for the next time."
+a_cs = "Porovnává se význam polí, ne vzhled stránky, a každý druh změny má svou váhu. Upozornění, které označíte za nedůležité, váhu pro příště upraví."
+
+[[services.questions]]
+q = "What happens when a source stops answering?"
+q_cs = "Co se stane, když zdroj přestane odpovídat?"
+a = "The outage is reported as an outage. The last known state stays marked with its date, so an old value never pretends to be current."
+a_cs = "Výpadek se ohlásí jako výpadek. Poslední známý stav zůstane označený datem, takže se stará hodnota nikdy netváří jako aktuální."
 
 [[services.cases]]
 problem = "A lender had to know early when a borrower's group came under pressure."
@@ -281,13 +918,101 @@ problem = "Buyers and regulated entities need an outside-in view of exposed asse
 problem_cs = "Kupci a regulované subjekty potřebují pohled zvenčí na vystavená aktiva, uniklé přihlašovací údaje a mezery ve shodě."
 principle = "Discover domains, addresses, certificates and services, correlate them with threat intelligence, rate the exposure with its evidence and map it to the controls of cybersecurity regulation."
 principle_cs = "Objevit domény, adresy, certifikáty a služby, propojit je se zpravodajstvím o hrozbách, ohodnotit expozici i s důkazy a namapovat ji na opatření kybernetické regulace."
-method = ["Enumerate the assets", "Fingerprint the services and look up known vulnerabilities", "Check breach and reputation exposure", "Score the risk", "Map the findings to compliance controls such as NIS2", "Set up continuous monitoring"]
-method_cs = ["Vyjmenovat aktiva", "Otisknout služby a vyhledat známé zranitelnosti", "Ověřit expozici v únicích a reputaci", "Ohodnotit riziko", "Namapovat zjištění na opatření shody, například NIS2", "Nastavit průběžný monitoring"]
-deliverables = ["Exposure report", "Security rating", "Remediation list", "Compliance gap map"]
-deliverables_cs = ["Report o expozici", "Bezpečnostní hodnocení", "Seznam náprav", "Mapa mezer ve shodě"]
 skills = ["infrastructure-osint", "compliance-mapping", "change-monitoring", "risk-scoring", "web-automation"]
-sources = ["Certificate transparency", "Shodan", "Censys", "NVD", "Nmap", "Amass", "Subfinder", "theHarvester"]
 stack = ["Elixir", "PostgreSQL", "Phoenix"]
+signals = ["You are buying a company and will inherit its servers with it.", "You have grown by projects and nobody holds a complete list of what is online.", "New obligations such as NIS2 apply to you and you need a starting point."]
+signals_cs = ["Kupujete firmu a s ní zdědíte i její servery.", "Rostli jste po projektech a nikdo nemá úplný seznam toho, co je na internetu.", "Týkají se vás nové povinnosti, třeba NIS2, a potřebujete výchozí bod."]
+limits = ["It is not a penetration test: nothing is exploited, and active scanning runs only with the owner's written consent.", "It sees the outside; the internal network and the source code need a separate review."]
+limits_cs = ["Není to penetrační test: nic se nezneužívá a aktivní skenování běží jen s písemným souhlasem vlastníka.", "Vidí vnějšek; vnitřní síť a zdrojový kód potřebují samostatnou prověrku."]
+
+[[services.steps]]
+name = "Enumerate the assets"
+name_cs = "Vyjmenovat aktiva"
+text = "Domains, subdomains, addresses and cloud services are gathered from public records, including those nobody remembers owning."
+text_cs = "Domény, poddomény, adresy a cloudové služby se seberou z veřejných záznamů, včetně těch, na které si nikdo nevzpomíná."
+skills = ["infrastructure-osint"]
+sources = ["Certificate transparency", "Amass", "Subfinder"]
+
+[[services.steps]]
+name = "Fingerprint the services and look up known vulnerabilities"
+name_cs = "Otisknout služby a vyhledat známé zranitelnosti"
+text = "Versions and settings of the reachable services are compared with published vulnerabilities, and each hit is verified before it is reported."
+text_cs = "Verze a nastavení dostupných služeb se porovnají se zveřejněnými zranitelnostmi a každý nález se před nahlášením ověří."
+skills = ["web-automation"]
+sources = ["Shodan", "Censys", "Nmap", "NVD"]
+
+[[services.steps]]
+name = "Check breach and reputation exposure"
+name_cs = "Ověřit expozici v únicích a reputaci"
+text = "Addresses of the organisation are looked for in known leaks and on block lists, without using any password found there."
+text_cs = "Adresy organizace se hledají ve známých únicích a na blokovacích seznamech, bez použití jakéhokoli nalezeného hesla."
+skills = ["infrastructure-osint"]
+sources = ["theHarvester"]
+
+[[services.steps]]
+name = "Score the risk"
+name_cs = "Ohodnotit riziko"
+text = "The order follows how easily a weakness can be used and what it opens, not only the number in a database."
+text_cs = "Pořadí se řídí tím, jak snadno se slabina zneužije a co otevře, ne jen číslem v databázi."
+skills = ["risk-scoring"]
+sources = ["NVD"]
+
+[[services.steps]]
+name = "Map the findings to compliance controls such as NIS2"
+name_cs = "Namapovat zjištění na opatření shody, například NIS2"
+text = "Each finding is tied to the control it breaks, so one list serves both the administrator and the auditor."
+text_cs = "Každé zjištění se sváže s opatřením, které porušuje, takže jeden seznam slouží správci i auditorovi."
+skills = ["compliance-mapping"]
+
+[[services.steps]]
+name = "Set up continuous monitoring"
+name_cs = "Nastavit průběžný monitoring"
+text = "The inventory is repeated, and a new host, an expiring certificate or an opened port shows as a change."
+text_cs = "Soupis se opakuje a nový server, končící certifikát nebo otevřený port se ukáže jako změna."
+skills = ["change-monitoring"]
+sources = ["Certificate transparency"]
+
+[[services.deliverables]]
+name = "Exposure report"
+name_cs = "Report o expozici"
+text = "What is visible from outside, with the evidence and the owner."
+text_cs = "Co je zvenku vidět, i s důkazem a vlastníkem."
+
+[[services.deliverables]]
+name = "Security rating"
+name_cs = "Bezpečnostní hodnocení"
+text = "One grade with the findings that lower it."
+text_cs = "Jedna známka se zjištěními, která ji snižují."
+
+[[services.deliverables]]
+name = "Remediation list"
+name_cs = "Seznam náprav"
+text = "What to fix first, how, and how to verify it."
+text_cs = "Co opravit nejdřív, jak a jak opravu ověřit."
+
+[[services.deliverables]]
+name = "Compliance gap map"
+name_cs = "Mapa mezer ve shodě"
+text = "Each control with its evidence or with what is missing."
+text_cs = "Každé opatření s důkazem nebo s tím, co chybí."
+
+[[services.questions]]
+q = "What is an external attack surface?"
+q_cs = "Co je vnější útočná plocha?"
+a = "Everything of yours that a stranger can reach from the internet: sites, interfaces, mail, remote access, forgotten test servers and services of suppliers that run under your name."
+a_cs = "Všechno vaše, na co se z internetu dostane cizí člověk: weby, rozhraní, pošta, vzdálený přístup, zapomenuté testovací servery i služby dodavatelů běžící pod vaším jménem."
+
+[[services.questions]]
+q = "How does it differ from a penetration test?"
+q_cs = "Čím se liší od penetračního testu?"
+a = "It finds and orders what is exposed. A penetration test then tries to get in through a chosen part. Without the first step, the second often tests the wrong door."
+a_cs = "Najde a seřadí, co je vystavené. Penetrační test se pak vybranou částí zkusí dostat dovnitř. Bez prvního kroku druhý často zkouší nesprávné dveře."
+
+[[services.questions]]
+q = "Can a company be assessed without its knowledge?"
+q_cs = "Dá se firma posoudit bez jejího vědomí?"
+a = "Only from records that others have already published, such as certificates and search engines for devices. Anything that touches its systems needs written consent."
+a_cs = "Jen ze záznamů, které už zveřejnil někdo jiný, třeba z certifikátů a vyhledávačů zařízení. Cokoli, co se dotkne jejích systémů, potřebuje písemný souhlas."
 
 [[services.cases]]
 problem = "A buyer wanted to know the cyber exposure of a target before pricing the deal."
@@ -316,13 +1041,93 @@ problem = "Analyst teams spend their time collecting and formatting instead of j
 problem_cs = "Analytické týmy tráví čas sběrem a formátováním místo úsudku a neřízený výstup AI nelze obhájit."
 principle = "Agents work through governed tool interfaces; every AI output waits for a human; each decision records its hypotheses, uncertainty, dissent and the person accountable, and predictions are calibrated against outcomes."
 principle_cs = "Agenti pracují přes řízená rozhraní nástrojů; každý výstup AI čeká na člověka; každé rozhodnutí zaznamenává hypotézy, nejistotu, nesouhlas a odpovědnou osobu a předpovědi se kalibrují podle výsledků."
-method = ["Frame the question as a case", "Let agents collect and transform the material", "Score the hypotheses", "Quantify the uncertainty and show the next evidence worth gathering", "A human reviews and signs", "Record the outcome and recalibrate"]
-method_cs = ["Formulovat otázku jako případ", "Nechat agenty sebrat a zpracovat podklady", "Ohodnotit hypotézy", "Vyčíslit nejistotu a ukázat, který další důkaz stojí za sběr", "Člověk posoudí a podepíše", "Zaznamenat výsledek a překalibrovat"]
-deliverables = ["Decision record with its explanation", "Calibration reports", "Analyst workspaces and tools"]
-deliverables_cs = ["Záznam rozhodnutí s vysvětlením", "Kalibrační reporty", "Pracovní prostředí a nástroje pro analytiky"]
 skills = ["llm-agents", "decision-support", "contestable-decisions", "ai-transformation", "orchestration", "document-extraction", "audit-trail"]
-sources = ["Model Context Protocol", "Claude", "Local language models", "Monte Carlo simulation", "Bayesian scoring"]
 stack = ["Elixir", "MCP", "Claude API", "Ollama", "Phoenix"]
+signals = ["Your experts spend their days collecting and have little time left to judge.", "You tried a chatbot and cannot tell which of its answers to trust.", "You have to explain a decision to a board, a regulator or a court."]
+signals_cs = ["Vaši odborníci tráví dny sběrem a na úsudek jim zbývá málo času.", "Zkusili jste chatbota a nepoznáte, kterým jeho odpovědím věřit.", "Musíte rozhodnutí vysvětlit představenstvu, regulátorovi nebo soudu."]
+limits = ["The system proposes and a named person decides; it is not an autopilot for decisions about people.", "Data leaves your environment only where you allow it; where it must not, local models are used."]
+limits_cs = ["Systém navrhuje a rozhoduje jmenovaný člověk; není to autopilot pro rozhodování o lidech.", "Data opouštějí vaše prostředí jen tam, kde to dovolíte; kde nesmějí, použijí se lokální modely."]
+
+[[services.steps]]
+name = "Frame the question as a case"
+name_cs = "Formulovat otázku jako případ"
+text = "A vague question becomes a case: what is being decided, by whom, until when and which answers are possible."
+text_cs = "Z neurčité otázky se stane případ: o čem se rozhoduje, kdo rozhoduje, do kdy a jaké odpovědi jsou možné."
+skills = ["decision-support"]
+
+[[services.steps]]
+name = "Let agents collect and transform the material"
+name_cs = "Nechat agenty sebrat a zpracovat podklady"
+text = "Agents fetch, read and structure documents through defined tools, and an action with consequences waits for approval."
+text_cs = "Agenti přes definované nástroje hledají, čtou a strukturují dokumenty a krok s následky čeká na schválení."
+skills = ["llm-agents", "document-extraction", "orchestration"]
+sources = ["Model Context Protocol", "Claude", "Local language models"]
+
+[[services.steps]]
+name = "Score the hypotheses"
+name_cs = "Ohodnotit hypotézy"
+text = "Each piece of evidence moves the hypotheses up or down by an amount that can be read and disputed."
+text_cs = "Každý důkaz posune hypotézy nahoru nebo dolů o hodnotu, kterou jde přečíst a zpochybnit."
+skills = ["contestable-decisions"]
+sources = ["Bayesian scoring"]
+
+[[services.steps]]
+name = "Quantify the uncertainty and show the next evidence worth gathering"
+name_cs = "Vyčíslit nejistotu a ukázat, který další důkaz stojí za sběr"
+text = "A range is given instead of one number, and the system names the document that would narrow it most."
+text_cs = "Místo jednoho čísla se uvede rozpětí a systém pojmenuje dokument, který by ho nejvíc zúžil."
+skills = ["decision-support"]
+sources = ["Monte Carlo simulation"]
+
+[[services.steps]]
+name = "A human reviews and signs"
+name_cs = "Člověk posoudí a podepíše"
+text = "The analyst sees the proposal with its sources, changes it or rejects it, and signs under their own name."
+text_cs = "Analytik vidí návrh i se zdroji, upraví ho, nebo odmítne, a podepíše se vlastním jménem."
+skills = ["audit-trail"]
+
+[[services.steps]]
+name = "Record the outcome and recalibrate"
+name_cs = "Zaznamenat výsledek a překalibrovat"
+text = "What really happened is compared with the estimate, so the next estimate is more honest."
+text_cs = "Co se opravdu stalo, se porovná s odhadem, takže příští odhad je poctivější."
+skills = ["ai-transformation"]
+
+[[services.deliverables]]
+name = "Decision record with its explanation"
+name_cs = "Záznam rozhodnutí s vysvětlením"
+text = "What was decided, why, on what evidence and who signed."
+text_cs = "Co se rozhodlo, proč, na základě čeho a kdo to podepsal."
+
+[[services.deliverables]]
+name = "Calibration reports"
+name_cs = "Kalibrační reporty"
+text = "How often estimates of a given strength came true."
+text_cs = "Jak často se odhady dané síly vyplnily."
+
+[[services.deliverables]]
+name = "Analyst workspaces and tools"
+name_cs = "Pracovní prostředí a nástroje pro analytiky"
+text = "The case, the sources and the agents' work in one place."
+text_cs = "Případ, zdroje a práce agentů na jednom místě."
+
+[[services.questions]]
+q = "What is an AI agent compared with a chatbot?"
+q_cs = "Čím se AI agent liší od chatbota?"
+a = "A chatbot answers. An agent also acts: it opens documents, queries a register or writes into a system. That is why it needs defined tools, permissions and a log."
+a_cs = "Chatbot odpovídá. Agent i jedná: otevírá dokumenty, ptá se rejstříku nebo zapisuje do systému. Proto potřebuje definované nástroje, oprávnění a záznam."
+
+[[services.questions]]
+q = "How do you keep a language model from inventing facts?"
+q_cs = "Jak zabránit tomu, aby si jazykový model vymýšlel?"
+a = "It cannot be ruled out, so it is made visible. Every claim must point to a document, the link is checked by a program, and a claim without a source does not reach the report."
+a_cs = "Vyloučit se to nedá, proto se to zviditelní. Každé tvrzení musí ukázat na dokument, odkaz kontroluje program a tvrzení bez zdroje se do reportu nedostane."
+
+[[services.questions]]
+q = "What does a calibrated estimate mean?"
+q_cs = "Co znamená kalibrovaný odhad?"
+a = "That of the things called eighty percent likely, about eighty in a hundred really happen. It can be measured only if estimates and outcomes are recorded."
+a_cs = "Že z věcí označených za pravděpodobné na osmdesát procent se jich opravdu stane asi osmdesát ze sta. Změřit to jde, jen když se odhady i výsledky zapisují."
 
 [[services.cases]]
 problem = "An analyst team spent most of its time on routine collection."
@@ -351,13 +1156,100 @@ problem = "Teams adopt coding agents and lose track of what changed, why, and wh
 problem_cs = "Týmy nasazují kódovací agenty a ztrácejí přehled o tom, co se změnilo, proč a zda to někdo zkontroloval."
 principle = "Keep the rules, decisions and handovers in the repository as code, enforce them with gates in hooks and CI, and make every claim of progress pass a verification command."
 principle_cs = "Pravidla, rozhodnutí a předávky držet v repozitáři jako kód, vynucovat je branami v hooks a CI a každé tvrzení o postupu nechat projít ověřovacím příkazem."
-method = ["Map the repository and its risks", "Write the rules and the decision records", "Wire the gates into hooks and CI", "Run agents inside scoped tasks", "Verify before any claim of progress", "Review the evidence and evolve the rules"]
-method_cs = ["Zmapovat repozitář a jeho rizika", "Sepsat pravidla a záznamy rozhodnutí", "Zapojit brány do hooks a CI", "Spouštět agenty uvnitř ohraničených úkolů", "Ověřit dřív, než se ohlásí postup", "Projít doklady a vyvíjet pravidla"]
-deliverables = ["A supervised repository layer", "Gates in hooks and CI", "Decision and handover records", "A dashboard of the work and its evidence"]
-deliverables_cs = ["Řízená vrstva repozitáře", "Brány v hooks a CI", "Záznamy rozhodnutí a předávek", "Dashboard práce a jejích dokladů"]
 skills = ["policy-as-code", "llm-agents", "audit-trail", "orchestration", "ai-transformation", "contestable-decisions"]
-sources = ["Majordomus", "Model Context Protocol", "Git hooks", "Continuous integration", "Architecture decision records"]
 stack = ["Rust", "MCP", "Claude API", "Majordomus", "GitHub Actions"]
+signals = ["Your team already uses coding agents and nobody can say what they changed and why.", "Agents report finished work that does not run.", "Several people and agents work in one repository and step on each other."]
+signals_cs = ["Váš tým už používá kódovací agenty a nikdo neumí říct, co a proč změnili.", "Agenti hlásí hotovou práci, která nefunguje.", "V jednom repozitáři pracuje víc lidí a agentů a šlapou si po nohou."]
+limits = ["It does not replace code review by a person who understands the domain.", "It does not tie you to one provider: the rules are files in your repository."]
+limits_cs = ["Nenahrazuje revizi kódu člověkem, který rozumí oboru.", "Neváže vás na jednoho dodavatele: pravidla jsou soubory ve vašem repozitáři."]
+
+[[services.steps]]
+name = "Map the repository and its risks"
+name_cs = "Zmapovat repozitář a jeho rizika"
+text = "The build, the tests, the deployment and the places where a mistake hurts most are found before any agent is let in."
+text_cs = "Dřív než dovnitř pustíte agenta, najde se sestavení, testy, nasazení a místa, kde chyba bolí nejvíc."
+skills = ["ai-transformation"]
+
+[[services.steps]]
+name = "Write the rules and the decision records"
+name_cs = "Sepsat pravidla a záznamy rozhodnutí"
+text = "Rules are written once, in the repository, in words that people and agents read the same way, with the reason beside them."
+text_cs = "Pravidla se napíšou jednou, v repozitáři, slovy, která lidé i agenti čtou stejně, a s důvodem vedle."
+skills = ["policy-as-code"]
+sources = ["Architecture decision records", "Majordomus"]
+
+[[services.steps]]
+name = "Wire the gates into hooks and CI"
+name_cs = "Zapojit brány do hooks a CI"
+text = "What a rule demands is checked by a program before a commit, before a push and in continuous integration, by the same command."
+text_cs = "Co pravidlo požaduje, kontroluje program před commitem, před pushem i v průběžné integraci, stejným příkazem."
+skills = ["policy-as-code"]
+sources = ["Git hooks", "Continuous integration"]
+
+[[services.steps]]
+name = "Run agents inside scoped tasks"
+name_cs = "Spouštět agenty uvnitř ohraničených úkolů"
+text = "Each agent works in its own task and worktree, announces the files it touches and sees what the others are doing."
+text_cs = "Každý agent pracuje ve vlastním úkolu a pracovním stromu, oznamuje soubory, kterých se dotkne, a vidí, co dělají ostatní."
+skills = ["llm-agents", "orchestration"]
+sources = ["Model Context Protocol"]
+
+[[services.steps]]
+name = "Verify before any claim of progress"
+name_cs = "Ověřit dřív, než se ohlásí postup"
+text = "Done means that the tests ran, the change is deployed and production was looked at, with the output kept as evidence."
+text_cs = "Hotovo znamená, že testy proběhly, změna je nasazená a produkci někdo zkontroloval, s výstupem uloženým jako doklad."
+skills = ["audit-trail"]
+sources = ["Continuous integration"]
+
+[[services.steps]]
+name = "Review the evidence and evolve the rules"
+name_cs = "Projít doklady a vyvíjet pravidla"
+text = "Refusals and incidents are read regularly: a rule that only annoys is removed, and a repeated mistake gets a new gate."
+text_cs = "Odmítnutí a incidenty se pravidelně procházejí: pravidlo, které jen obtěžuje, zmizí a opakovaná chyba dostane novou bránu."
+skills = ["contestable-decisions"]
+
+[[services.deliverables]]
+name = "A supervised repository layer"
+name_cs = "Řízená vrstva repozitáře"
+text = "Rules, workflows and knowledge every agent reads first."
+text_cs = "Pravidla, postupy a znalosti, které každý agent čte jako první."
+
+[[services.deliverables]]
+name = "Gates in hooks and CI"
+name_cs = "Brány v hooks a CI"
+text = "Checks that refuse a change and say why."
+text_cs = "Kontroly, které změnu odmítnou a řeknou proč."
+
+[[services.deliverables]]
+name = "Decision and handover records"
+name_cs = "Záznamy rozhodnutí a předávek"
+text = "Why it was done this way and where the next one should start."
+text_cs = "Proč se to udělalo takhle a kde má začít další."
+
+[[services.deliverables]]
+name = "A dashboard of the work and its evidence"
+name_cs = "Dashboard práce a jejích dokladů"
+text = "Who works on what, what passed and what is deployed."
+text_cs = "Kdo na čem pracuje, co prošlo a co je nasazené."
+
+[[services.questions]]
+q = "Why is a good prompt not enough?"
+q_cs = "Proč nestačí dobrý prompt?"
+a = "A prompt is a request and an agent can overlook it, above all in a long session. A gate in a hook or in continuous integration refuses the change regardless of what the agent remembered."
+a_cs = "Prompt je prosba a agent ji může přehlédnout, hlavně v dlouhé relaci. Brána v hooku nebo průběžné integraci změnu odmítne bez ohledu na to, co si agent pamatoval."
+
+[[services.questions]]
+q = "Where can I see it working?"
+q_cs = "Kde je to vidět v provozu?"
+a = "On this site. It is built by agents under the supervision of Majordomus, its gates are listed with their results on the quality page, and the rules are in the public repository."
+a_cs = "Na tomto webu. Staví ho agenti pod dohledem Majordomu, jeho brány jsou i s výsledky na stránce kvality a pravidla leží ve veřejném repozitáři."
+
+[[services.questions]]
+q = "Does governance slow the work down?"
+q_cs = "Nezpomalí dohled práci?"
+a = "A gate costs minutes, and a mistake in production costs days. The checks run in parallel and only on what changed, and a check that never catches anything is removed."
+a_cs = "Brána stojí minuty, chyba v produkci dny. Kontroly běží souběžně a jen na tom, co se změnilo, a kontrola, která nikdy nic nechytí, se odstraní."
 
 [[services.cases]]
 problem = "Several coding agents worked in one repository and overwrote each other's work."
@@ -378,13 +1270,93 @@ problem = "Reports and static charts hide the model behind them; readers cannot 
 problem_cs = "Reporty a statické grafy skrývají model, který za nimi stojí; čtenáři nemohou datům klást vlastní otázky."
 principle = "Build the model first and let the reader drive it: parameters, time and filters in the address, every mark linked to its evidence, accessible and fast on a phone."
 principle_cs = "Nejdřív postavit model a nechat čtenáře ho řídit: parametry, čas a filtry v adrese, každá značka propojená s doklady, přístupně a rychle i na telefonu."
-method = ["Find the question the data must answer", "Model it and measure the inputs", "Design the interaction around the question", "Link every mark to its source", "Test accessibility and performance", "Ship it as a page that refreshes itself"]
-method_cs = ["Najít otázku, na kterou mají data odpovědět", "Vymodelovat ji a změřit vstupy", "Navrhnout interakci kolem otázky", "Propojit každou značku se zdrojem", "Otestovat přístupnost a výkon", "Nasadit jako stránku, která se sama obnovuje"]
-deliverables = ["An interactive site or dashboard", "The data pipeline behind it", "Accessibility and performance audit"]
-deliverables_cs = ["Interaktivní web nebo dashboard", "Datová pipeline za ním", "Audit přístupnosti a výkonu"]
 skills = ["interactive-visualisation", "geospatial-analysis", "data-integration", "knowledge-graph", "decision-support"]
-sources = ["Apache ECharts", "D3", "p5.js", "Web Audio", "PostGIS", "GitHub Pages"]
 stack = ["Apache ECharts", "D3", "p5.js", "Web Audio", "PostGIS", "Zola"]
+signals = ["Your report is correct and nobody reads it.", "People keep asking for one more variant of the same table.", "You need to explain how something behaves, not only how it looks today."]
+signals_cs = ["Váš report je správný a nikdo ho nečte.", "Lidé si pořád říkají o další variantu téže tabulky.", "Potřebujete vysvětlit, jak se něco chová, nejen jak to vypadá dnes."]
+limits = ["A chart does not repair bad data; if the inputs cannot be measured, that is the first finding.", "It is not a replacement for a full business intelligence platform with hundreds of reports."]
+limits_cs = ["Graf neopraví špatná data; když se vstupy nedají změřit, je to první zjištění.", "Není to náhrada celé platformy business intelligence se stovkami reportů."]
+
+[[services.steps]]
+name = "Find the question the data must answer"
+name_cs = "Najít otázku, na kterou mají data odpovědět"
+text = "We write down the question a reader brings and the decision that follows from the answer, and leave out everything else."
+text_cs = "Sepíše se otázka, se kterou čtenář přichází, a rozhodnutí, které z odpovědi plyne, a všechno ostatní se vynechá."
+skills = ["decision-support"]
+
+[[services.steps]]
+name = "Model it and measure the inputs"
+name_cs = "Vymodelovat ji a změřit vstupy"
+text = "Sources are joined into one model, and each input says when it was measured and how it can be measured again."
+text_cs = "Zdroje se spojí do jednoho modelu a každý vstup říká, kdy byl změřen a jak ho změřit znovu."
+skills = ["data-integration", "geospatial-analysis"]
+sources = ["PostGIS"]
+
+[[services.steps]]
+name = "Design the interaction around the question"
+name_cs = "Navrhnout interakci kolem otázky"
+text = "The reader changes a parameter, a time or a place and sees the consequence, instead of looking at a finished picture."
+text_cs = "Čtenář mění parametr, čas nebo místo a vidí důsledek, místo aby se díval na hotový obrázek."
+skills = ["interactive-visualisation"]
+sources = ["Apache ECharts", "D3", "p5.js", "Web Audio"]
+
+[[services.steps]]
+name = "Link every mark to its source"
+name_cs = "Propojit každou značku se zdrojem"
+text = "A point in a chart opens the record behind it, so a surprising value can be checked and not only admired."
+text_cs = "Bod v grafu otevře záznam, který za ním stojí, takže se překvapivá hodnota dá ověřit, a ne jen obdivovat."
+skills = ["knowledge-graph"]
+
+[[services.steps]]
+name = "Test accessibility and performance"
+name_cs = "Otestovat přístupnost a výkon"
+text = "It is tried with a keyboard, a screen reader, a small phone and a slow connection, and the limits are checked on every change."
+text_cs = "Zkouší se s klávesnicí, čtečkou, na malém telefonu a na pomalém připojení a limity se kontrolují při každé změně."
+skills = ["interactive-visualisation"]
+
+[[services.steps]]
+name = "Ship it as a page that refreshes itself"
+name_cs = "Nasadit jako stránku, která se sama obnovuje"
+text = "The data is measured and published on a schedule, and the page shows its age, so nobody has to ask whether it is current."
+text_cs = "Data se měří a publikují podle rozvrhu a stránka ukazuje jejich stáří, takže se nikdo nemusí ptát, jestli platí."
+skills = ["data-integration"]
+sources = ["GitHub Pages"]
+
+[[services.deliverables]]
+name = "An interactive site or dashboard"
+name_cs = "Interaktivní web nebo dashboard"
+text = "Works on a phone, has addresses you can share and needs no installation."
+text_cs = "Funguje na telefonu, má adresy, které jde sdílet, a nic se neinstaluje."
+
+[[services.deliverables]]
+name = "The data pipeline behind it"
+name_cs = "Datová pipeline za ním"
+text = "From the source to the page, repeatable and documented."
+text_cs = "Od zdroje ke stránce, opakovatelně a s dokumentací."
+
+[[services.deliverables]]
+name = "Accessibility and performance audit"
+name_cs = "Audit přístupnosti a výkonu"
+text = "Measured results and the list of what was fixed."
+text_cs = "Změřené výsledky a seznam toho, co se opravilo."
+
+[[services.questions]]
+q = "When is a simulator better than a chart?"
+q_cs = "Kdy je simulátor lepší než graf?"
+a = "When the reader asks what would happen if. A chart shows one state, and a simulator lets them try their own assumption and understand why the result changed."
+a_cs = "Když se čtenář ptá, co by se stalo, kdyby. Graf ukazuje jeden stav, simulátor dovolí vyzkoušet vlastní předpoklad a pochopit, proč se výsledek změnil."
+
+[[services.questions]]
+q = "Does it need a server?"
+q_cs = "Potřebuje to server?"
+a = "Often not. Data can be prepared in advance and the calculation can run in the browser, so a static page is enough, which is cheaper, faster and harder to break."
+a_cs = "Často ne. Data se dají připravit předem a výpočet může běžet v prohlížeči, takže stačí statická stránka, a ta je levnější, rychlejší a hůř se rozbije."
+
+[[services.questions]]
+q = "Where are working examples?"
+q_cs = "Kde jsou fungující ukázky?"
+a = "Below in the public evidence: each project has a page with its source, and those that run in a browser have a link to the live version."
+a_cs = "Níže ve veřejných dokladech: každý projekt má stránku se zdrojem a ty, které běží v prohlížeči, i odkaz na živou verzi."
 
 [[services.cases]]
 problem = "A crisis had to be followed on a map from reports that arrived as free text."

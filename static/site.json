@@ -25448,6 +25448,106 @@
    "supervised": false
   }
  ],
+ "integrations": [
+  {
+   "id": "waveglass-library-algoglyph",
+   "from": "waveglass",
+   "to": "algoglyph",
+   "type": "library",
+   "note": {
+    "en": "The receiver's signal processing runs on AlgoGlyph's Rust kernels, pinned to one revision.",
+    "cs": "Zpracování signálu v přijímači běží na jádrech AlgoGlyphu v Rustu, připnutých na jednu revizi."
+   },
+   "path": "native/Cargo.toml",
+   "line": 19,
+   "commit": "ba8055ceb58ba04ec42583152472c502c7e03021",
+   "proof": "https://github.com/korczis/waveglass/blob/ba8055ceb58ba04ec42583152472c502c7e03021/native/Cargo.toml#L19"
+  },
+  {
+   "id": "grand-finale-library-algoglyph",
+   "from": "grand-finale",
+   "to": "algoglyph",
+   "type": "library",
+   "note": {
+    "en": "The simulated plan's steps are put in order by AlgoGlyph's topological sort.",
+    "cs": "Kroky simulovaného plánu řadí topologické třídění z AlgoGlyphu."
+   },
+   "path": "Cargo.toml",
+   "line": 19,
+   "commit": "8aa67cd525fbde7bb196ed17256471c7a57f0a43",
+   "proof": "https://github.com/korczis/grand-finale/blob/8aa67cd525fbde7bb196ed17256471c7a57f0a43/Cargo.toml#L19"
+  },
+  {
+   "id": "sig-service-algoglyph",
+   "from": "sig",
+   "to": "algoglyph",
+   "type": "service",
+   "note": {
+    "en": "SIG asks AlgoGlyph's MCP server to order the steps of an intent and checks the answer before it runs them.",
+    "cs": "SIG si nechá kroky záměru seřadit MCP serverem AlgoGlyphu a odpověď před spuštěním sám ověří."
+   },
+   "path": "crates/sig-cli/src/host.rs",
+   "line": 252,
+   "commit": "7fd1809788ad93865025dc9530ad96d3d4bf28ec",
+   "proof": "https://github.com/korczis/sig/blob/7fd1809788ad93865025dc9530ad96d3d4bf28ec/crates/sig-cli/src/host.rs#L252"
+  },
+  {
+   "id": "sig-service-prismatic-majordomus",
+   "from": "sig",
+   "to": "prismatic-majordomus",
+   "type": "service",
+   "note": {
+    "en": "Every run is a Majordomus task with a write scope, a verification command and a finish contract.",
+    "cs": "Každý běh je úkol Majordoma s vymezeným zápisem, ověřovacím příkazem a podmínkami dokončení."
+   },
+   "path": "crates/sig-cli/src/run.rs",
+   "line": 447,
+   "commit": "7fd1809788ad93865025dc9530ad96d3d4bf28ec",
+   "proof": "https://github.com/korczis/sig/blob/7fd1809788ad93865025dc9530ad96d3d4bf28ec/crates/sig-cli/src/run.rs#L447"
+  },
+  {
+   "id": "prismatic-boxer-data-algoglyph",
+   "from": "prismatic-boxer",
+   "to": "algoglyph",
+   "type": "data",
+   "note": {
+    "en": "BoxER takes the names and states of the algorithms it links from AlgoGlyph's published catalogue.",
+    "cs": "BoxER přebírá názvy a stavy odkazovaných algoritmů z publikovaného katalogu AlgoGlyphu."
+   },
+   "path": "scripts/algoglyph.mjs",
+   "line": 17,
+   "commit": "6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb",
+   "proof": "https://github.com/korczis/prismatic-boxer/blob/6e070bb432e0cb558a3a26cf2ffaa9cb1a98e6bb/scripts/algoglyph.mjs#L17"
+  },
+  {
+   "id": "prismatic-flipperzero-data-kompendium-epistemicke-anihilace",
+   "from": "prismatic-flipperzero",
+   "to": "kompendium-epistemicke-anihilace",
+   "type": "data",
+   "note": {
+    "en": "The knowledge pack for the device is built from a pinned commit of the Kompendium.",
+    "cs": "Znalostní balíček pro zařízení se sestavuje z připnutého commitu Kompendia."
+   },
+   "path": ".github/workflows/ci.yml",
+   "line": 23,
+   "commit": "3af19a01fafab1c38435cf1db129dcad244e0a8f",
+   "proof": "https://github.com/korczis/prismatic-flipperzero/blob/3af19a01fafab1c38435cf1db129dcad244e0a8f/.github/workflows/ci.yml#L23"
+  },
+  {
+   "id": "algoglyph-port-maze-rs",
+   "from": "algoglyph",
+   "to": "maze-rs",
+   "type": "port",
+   "note": {
+    "en": "The maze generators were rewritten from maze-rs; AlgoGlyph does not depend on it.",
+    "cs": "Generátory bludišť jsou přepsané z maze-rs; AlgoGlyph na něm nezávisí."
+   },
+   "path": "crates/algoglyph-kernels/Cargo.toml",
+   "line": 50,
+   "commit": "0887038fb07480dd7c9e1fd9849a28c1c0463817",
+   "proof": "https://github.com/korczis/algoglyph/blob/0887038fb07480dd7c9e1fd9849a28c1c0463817/crates/algoglyph-kernels/Cargo.toml#L50"
+  }
+ ],
  "counts": {
   "github": 457,
   "gitlab": 416,

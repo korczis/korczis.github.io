@@ -51,6 +51,8 @@ Its source is on [GitHub](https://github.com/korczis/waveglass).
 
 Related work in [Science and visualisation](@/projects/science.md): [maze-rs](@/work/maze-rs.md) (2016–2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [Oscilla](@/work/oscilla.md) (2026) and [maze](@/work/maze.md) (2016).
 
+Its source proves that it builds on [algoglyph](@/work/algoglyph.md) (library).
+
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Oscilla](@/work/oscilla.md) and [Majordomus](@/work/prismatic-majordomus.md).
 
 The dossiers of [algoglyph](@/work/algoglyph.md), [Oscilla](@/work/oscilla.md) and [Majordomus](@/work/prismatic-majordomus.md) name it as related.

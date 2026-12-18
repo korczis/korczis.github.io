@@ -18,6 +18,7 @@
         <span class="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name={s.icon} class="h-6 w-6" /> }}</span>
         <h2 class="mt-4 text-xl font-bold text-gray-900 group-hover:text-primary-700 dark:text-white dark:group-hover:text-primary-300">{{ s["name" ~ sfx] }}</h2>
         <p class="mt-2 text-gray-600 dark:text-gray-400">{{ s["promise" ~ sfx] }}</p>
+        <p class="mt-4 flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">{{ <icon name="check" class="mt-0.5 h-4 w-4 shrink-0 text-primary-700 dark:text-primary-400" /> }}<span><span class="sr-only">{{ trans(key="service_signals", lang=lang) }}: </span>{{ s["signals" ~ sfx] | first }}</span></p>
         <ul class="mt-4 flex flex-wrap gap-1.5" aria-label="{{ trans(key='service_skills', lang=lang) }}">
           {%- for k in s.skills %}{% if loop.index <= 4 %}<li class="rounded-md bg-primary-50 px-2 py-0.5 text-xs font-medium text-primary-800 dark:bg-primary-900 dark:text-primary-300">{{ xr.capabilities[k]["name" ~ sfx] }}</li>{% endif %}{% endfor %}
           {%- if s.skills | length > 4 %}<li class="rounded-md bg-gray-100 px-2 py-0.5 text-xs font-medium text-gray-700 dark:bg-gray-700 dark:text-gray-300">+{{ s.skills | length - 4 }}</li>{% endif %}

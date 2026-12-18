@@ -14,7 +14,7 @@ icon = "shield"
 og_title = "Due diligence firem a protistran"
 og_image = "og/cs-service-due-diligence.png"
 schema = "service"
-terms = ["service", "elixir", "phoenix", "postgresql", "meilisearch", "playwright", "due-diligence", "public-registry", "record-linkage", "beneficial-ownership", "financial-statement-analysis", "risk-assessment", "source-criticism", "decision-support-system", "html", "javascript", "flowbite-pro", "alpine-js", "github-actions", "python", "tailwind-css", "dockerfile", "fastapi", "github-pages"]
+terms = ["service", "due-diligence", "public-registry", "record-linkage", "beneficial-ownership", "financial-statement-analysis", "risk-assessment", "source-criticism", "decision-support-system", "elixir", "phoenix", "postgresql", "meilisearch", "playwright"]
 keywords = ["Due diligence firem a protistran", "Due diligence", "Rejstříkové zpravodajství", "Ztotožnění subjektů", "Analýza vlastnictví a vazeb", "Analýza účetních závěrek", "Hodnocení rizik", "Spolehlivost zdrojů", "Podpora rozhodování", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -26,9 +26,7 @@ span = 3
 height = "lg"
 tone = "night"
 +++
-Partnera, dodavatele nebo cíl je třeba posoudit, zatímco fakta jsou rozptýlená po rejstřících, soudech a výkazech a některá jsou skrytá záměrně.
-
-Rozpoznat subjekt jako jednu entitu, ověřit nezávislé zdroje navzájem, rozpory označit místo jejich průměrování a každé zjištění odstupňovat podle hloubky, od jednoho zdroje po oponentní prověrku.
+Due diligence firem a protistran ve zkratce: rozpoznat totožnost subjektu, souběžně sebrat data z rejstříků, zmapovat statutáry, vlastníky a spřízněné strany, prověřit právní stav: insolvence, spory, exekuce, analyzovat uložené účetní závěrky a ohodnotit a vysvětlit rizikový profil. U každého kroku výše stojí dovednosti, které používá, a zdroje, které čte; níže jsou doklady těchto dovedností.
 
 Čerpá z těchto dovedností: [Due diligence](@/skills/due-diligence.cs.md), [Rejstříkové zpravodajství](@/skills/registry-intelligence.cs.md), [Ztotožnění subjektů](@/skills/entity-resolution.cs.md), [Analýza vlastnictví a vazeb](@/skills/ownership-analysis.cs.md), [Analýza účetních závěrek](@/skills/financial-analysis.cs.md), [Hodnocení rizik](@/skills/risk-scoring.cs.md), [Spolehlivost zdrojů](@/skills/source-reliability.cs.md) a [Podpora rozhodování](@/skills/decision-support.cs.md).
 
@@ -36,7 +34,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Phoenix](@/glossary/phoeni
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Python](@/glossary/python.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
 
-Její dovednosti dokládá 6 veřejných repozitářů (6 vlastními slovy).
+Její dovednosti dokládá 6 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 
