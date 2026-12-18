@@ -169,12 +169,13 @@
     <p class="text-sm text-gray-600 dark:text-gray-400" x-cloak x-show="state === 'failed'" role="alert">{{ trans(key="readme_failed", lang=lang) | safe }}</p>
     <noscript><p class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="readme_noscript", lang=lang) | safe }}</p></noscript>
     {#- A long README is folded to about a screen, or a phone scrolls a hundred screens past it. The
-        whole text stays in the page; the button, a link into it and the Tab key open it. #}
+        whole text stays in the page; the button, a link into it and the Tab key open it, and paper
+        gets all of it. #}
     <div class="relative" x-cloak x-show="state === 'ready'">
-      <div id="readme-body" x-ref="body" data-readme-body class="format format-blue max-w-none dark:format-invert" :class="folded && 'max-h-[75vh] overflow-hidden'" @focusin="reach($event.target)" @hashchange.window="follow()"></div>
-      <div x-show="folded" class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-white dark:from-gray-800" aria-hidden="true"></div>
+      <div id="readme-body" x-ref="body" data-readme-body class="format format-blue max-w-none dark:format-invert print:max-h-none print:overflow-visible" :class="folded && 'max-h-[75vh] overflow-hidden'" @focusin="reach($event.target)" @hashchange.window="follow()"></div>
+      <div x-show="folded" data-readme-fade class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-white dark:from-gray-800 print:hidden" aria-hidden="true"></div>
     </div>
-    <button type="button" x-cloak x-show="long" @click="toggle()" :aria-expanded="(!folded).toString()" aria-controls="readme-body" data-readme-toggle class="mt-4 inline-flex min-h-11 items-center rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-primary-800">
+    <button type="button" x-cloak x-show="long" @click="toggle()" :aria-expanded="(!folded).toString()" aria-controls="readme-body" data-readme-toggle class="print:hidden mt-4 inline-flex min-h-11 items-center rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-primary-800">
       <span x-show="folded">{{ trans(key="readme_unfold", lang=lang) | safe }}</span>
       <span x-show="!folded">{{ trans(key="readme_fold", lang=lang) | safe }}</span>
     </button>
