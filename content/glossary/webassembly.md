@@ -16,7 +16,7 @@ kind = "technology"
 definition = "A portable binary instruction format that runs compiled code from C, C++, Rust and others in the browser at near-native speed."
 aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
-pages = ["blog/guess-first-then-run-both.md", "blog/read-the-punch-before-the-filter.md", "projects/ai.md", "projects/science.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md"]
+pages = ["blog/guess-first-then-run-both.md", "blog/one-wrong-bit-makes-two.md", "blog/read-the-punch-before-the-filter.md", "projects/ai.md", "projects/science.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md"]
 related = ["rust", "javascript", "repository", "alpine-js", "apache-echarts", "flowbite-pro", "html", "commit"]
 og_title = "WebAssembly: glossary"
 og_image = "og/glossary-webassembly.png"
