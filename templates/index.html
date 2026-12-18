@@ -59,7 +59,7 @@
       the owner is available (data/cv.toml [hire], ADR 0007) it leads with hiring: the pill is the
       availability and the rate, the h1 the name and the headline, the CTAs Hire me, Email and
       LinkedIn, a proof strip the employers the CV links, and the fact chips the hiring terms. Below
-      sm the sub-lead follows the CTAs (CSS order, never hidden), so the pill, the h1, Hire me, the
+      sm the login line and the sub-lead follow the CTAs (CSS order, never hidden), so the pill, the h1, Hire me, the
       mail link and the rate fit a phone's first screen. #}
   <section class="relative isolate overflow-hidden rounded-lg bg-white shadow dark:bg-gray-800" aria-labelledby="hero-title">
     <div class="viz-hero" data-viz="glyphs" data-seed="{{ config.extra.github }}" aria-hidden="true"></div>
@@ -68,12 +68,12 @@
       <div class="flex min-w-0 flex-col xl:col-span-3">
         {%- if hiring %}
         {#- The availability pill: Flowbite's announcement pill, leading to the language's /hire/. #}
-        <a href="{{ base }}hire/" data-hire-pill class="order-1 mb-5 inline-flex max-w-full items-center self-start rounded-2xl bg-green-50 p-1 pr-4 text-sm text-green-900 ring-1 ring-green-200 hover:bg-green-100 focus:outline-none focus:ring-4 focus:ring-green-300 dark:bg-green-900/40 dark:text-green-200 dark:ring-green-800 dark:hover:bg-green-900 dark:focus:ring-green-800 sm:order-none sm:rounded-full">
+        <a href="{{ base }}hire/" data-hire-pill class="type-compact order-1 mb-4 sm:mb-5 inline-flex max-w-full items-center self-start rounded-2xl bg-green-50 p-1 pr-4 text-sm text-green-900 ring-1 ring-green-200 hover:bg-green-100 focus:outline-none focus:ring-4 focus:ring-green-300 dark:bg-green-900/40 dark:text-green-200 dark:ring-green-800 dark:hover:bg-green-900 dark:focus:ring-green-800 sm:order-none sm:rounded-full">
           <span class="mr-3 inline-flex shrink-0 items-center gap-1.5 rounded-full bg-green-700 px-3 py-1 text-xs font-medium text-white"><span class="h-1.5 w-1.5 rounded-full bg-white" aria-hidden="true"></span>{{ trans(key="hire_status", lang=lang) }}</span>
           <span class="text-sm font-medium" data-rate>{{ trans(key="hero_hire", lang=lang) }}{% if rate %} · {{ trans(key="home_rate_contract", lang=lang) | replace(from="{rate}", to=rate) }}{% endif %}</span>
           {{ <icon name="arrow-right" class="ml-2 h-4 w-4 shrink-0" /> }}
         </a>
-        <p class="order-1 mb-3 font-mono text-sm font-medium uppercase tracking-widest text-primary-700 dark:text-primary-400 sm:order-none">{{ gh.profile.login }} · {{ host }}</p>
+        <p class="order-6 mb-3 font-mono text-sm font-medium uppercase tracking-widest text-primary-700 dark:text-primary-400 sm:order-none">{{ gh.profile.login }} · {{ host }}</p>
         <h1 id="hero-title" class="order-2 mb-4 font-extrabold tracking-tight text-gray-900 dark:text-white sm:order-none"><span class="block text-3xl leading-tight sm:text-4xl xl:text-5xl">{{ config.extra.author }}</span> <span class="mt-2 block text-xl font-bold leading-snug text-primary-700 dark:text-primary-400 sm:text-2xl xl:text-3xl">{{ headline }}</span></h1>
         {#- ?role=<slug>: the one text the page adds, under the h1 (Flowbite dismissible badge). #}
         <template x-if="roleSlug">
@@ -87,7 +87,7 @@
             </span>
           </p>
         </template>
-        <p class="order-4 mb-3 text-lg font-semibold text-gray-800 dark:text-gray-100 sm:order-none sm:text-xl">{{ trans(key="hero_title", lang=lang) | safe }}</p>
+        <p class="order-4 mb-3 text-base font-semibold text-gray-800 dark:text-gray-100 sm:order-none sm:text-xl">{{ trans(key="hero_title", lang=lang) | safe }}</p>
         {%- else %}
         <a href="{{ gh.majordomus.notes_url }}"
           x-data="majordomusLive('{{ config.extra.majordomus_build }}', {{ gh.majordomus | json_encode }})"
