@@ -82,7 +82,8 @@ route, and search engines treat it so.
   or into the pills. A project's card is its name, the whole sentence of what it does and the
   technologies it is built with; the owner's pages and the project list show three measured
   figures. `og:description` of a work page opens with what the project does and adds facts as whole
-  sentences while they fit; `og:title` ends at a phrase. On 2026-12-18 the shared link of a project
+  sentences while they fit; `og:title` ends at a phrase. Every `description` and `og:description`
+  ends as a sentence does, and `check-seo.mjs` refuses one that stops in the middle of a thought. On 2026-12-18 the shared link of a project
   read "run after loss…" over a list of its languages.
 
 # Failure behaviour
