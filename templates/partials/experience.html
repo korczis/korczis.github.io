@@ -67,6 +67,16 @@
           <p class="text-sm text-gray-600 dark:text-gray-400">{{ d["description" ~ xs] }}</p>
         </div>
       </div>
+      {#- The names first, each linked to its glossary term; what each one is and what it was inferred
+          from opens on demand (a link to #xp-cap-<key> opens it too). #}
+      <ul class="flex flex-wrap gap-1.5">
+        {%- for ckey, c in xr.capabilities %}{% if c.domain == dkey and ("|" ~ ckey ~ "|") in xcaps %}
+        {%- set_global xterm = "" %}{% for p in xgl.pages %}{% if p.extra.term == c.term %}{% set_global xterm = p.permalink %}{% endif %}{% endfor %}
+        <li>{{ <chip label={c["name" ~ xs]} href={xterm} size="xs" /> }}</li>
+        {%- endif %}{% endfor %}
+      </ul>
+      <details class="mt-3">
+        <summary class="inline-flex min-h-11 cursor-pointer items-center text-sm font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="xp_evidence_open", lang=lang) | replace(from="{n}", to=xdn ~ "") }}<span class="sr-only">: {{ d["name" ~ xs] }}</span></summary>
       <ul class="divide-y divide-gray-200 dark:divide-gray-700">
         {%- for ckey, c in xr.capabilities %}{% if c.domain == dkey and ("|" ~ ckey ~ "|") in xcaps %}
         {%- set_global xce = 0 %}{% set_global xcc = 0 %}{% set_global xch = 0 %}{% set_global xcp = 0 %}{% set_global xcd = false %}
@@ -100,6 +110,7 @@
         </li>
         {%- endif %}{% endfor %}
       </ul>
+      </details>
     </article>
     {%- endif %}
     {%- endfor %}
@@ -161,7 +172,8 @@
           {%- for dkey in xr.domain_order %}{% set_global xdone = false %}{% for x in e.capabilities %}{% if not xdone and xnp < xsolved and xr.capabilities[x.key].domain == dkey %}{% set_global xpick = xpick ~ x.key ~ "|" %}{% set_global xnp = xnp + 1 %}{% set_global xdone = true %}{% endif %}{% endfor %}{% endfor %}
           {%- for x in e.capabilities %}{% if xnp < xsolved and not ("|" ~ x.key ~ "|") in xpick %}{% set_global xpick = xpick ~ x.key ~ "|" %}{% set_global xnp = xnp + 1 %}{% endif %}{% endfor %}
           {%- if e.roles | length > 0 or e.capabilities | length > 0 %}
-          <h5 class="mt-3 text-sm font-semibold text-gray-900 dark:text-white">{{ trans(key="xp_solved", lang=lang) }}</h5>
+          <details class="mt-1">
+          <summary class="inline-flex min-h-11 cursor-pointer items-center text-sm {{ xlink }}">{{ trans(key="xp_solved", lang=lang) }}</summary>
           <ul class="mt-1 space-y-1.5 text-sm text-gray-700 dark:text-gray-300">
             {%- for r in e.roles %}
             <li class="flex gap-2">{{ <icon name="check" class="mt-0.5 h-4 w-4 shrink-0 text-primary-700 dark:text-primary-400" /> }}<span><span class="font-medium text-gray-900 dark:text-white">{{ xr.roles[r]["name" ~ xs] }}:</span> {{ xr.roles[r]["description" ~ xs] }}</span></li>
@@ -170,6 +182,7 @@
             <li class="flex gap-2">{{ <icon name="check" class="mt-0.5 h-4 w-4 shrink-0 text-primary-700 dark:text-primary-400" /> }}<span><a href="#xp-cap-{{ x.key }}" class="{{ xlink }}">{{ xr.capabilities[x.key]["name" ~ xs] }}</a>: {{ xr.capabilities[x.key]["description" ~ xs] }}</span></li>
             {%- endif %}{% endfor %}
           </ul>
+          </details>
           {%- endif %}
           {%- if e.capabilities | length > xnp %}
           <ul class="mt-3 flex flex-wrap items-center gap-1.5" aria-label="{{ trans(key="xp_capabilities", lang=lang) }}">

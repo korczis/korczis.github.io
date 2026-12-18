@@ -91,6 +91,21 @@
 {{ <badge label={trans(key=st.label, lang=lang)} tone={st.tone} dot={dot} /> }}
 {%- endcomponent %}
 
+{#- What a live project's production serves and whether a browser checked it, with the day it was
+    measured (data/production.json, rule project.deployed-is-current): the commit links the commit, the
+    check its run. A project without a measured production renders nothing. -#}
+{% component production_state(repo: string, lang: string) %}
+{%- set pd = load_data(path="data/production.json") -%}
+{%- set ui = load_data(path="data/ui.toml") -%}
+{%- for p in pd.projects %}{% if p.repo == repo and p.served %}
+<p class="relative z-10 flex flex-wrap items-center gap-2 text-xs text-gray-600 dark:text-gray-400" data-production="{{ repo }}">
+  {{ <badge label={trans(key="prod_state_serves", lang=lang) | replace(from="{commit}", to=p.served | truncate(length=8, end=""))} tone={ui.production.deploy[p.deploy.state]} dot={true} href={p.source ~ "/commit/" ~ p.served} /> }}
+  {% if p.verify.run %}{{ <badge label={trans(key="prod_state_check", lang=lang) | replace(from="{state}", to=trans(key="prod_verify_" ~ p.verify.state, lang=lang))} tone={ui.production.verify[p.verify.state]} dot={true} href={p.verify.run} /> }}{% endif %}
+  <time datetime="{{ pd.measured_at }}" class="tabular">{{ trans(key="prod_state_measured", lang=lang) | replace(from="{date}", to=pd.measured_at | date(format=trans(key="fmt_date_short", lang=lang), locale=trans(key="date_locale", lang=lang))) }}</time>
+</p>
+{%- endif %}{% endfor %}
+{%- endcomponent %}
+
 {#- A chip: a linked term with an optional count (Flowbite Pro badge with a counter). Sizes xs (dense
     rows), sm, md, lg (the tag cloud scales by use); variant primary is the filled pill. `tip` adds a
     Flowbite tooltip with that text (`tip_id` names it). -#}
