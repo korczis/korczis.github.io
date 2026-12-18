@@ -123,6 +123,12 @@ const CASES = [
     expect: ['services/due-diligence/index.html: FAQPage question "', 'is not a visible <summary>'],
   },
   {
+    id: 'seo-unfinished-description',
+    gate: ['scripts/check-seo.mjs'],
+    site: { 'about/index.html': (html) => html.replace(/(<meta (?:name="description"|property="og:description") content="[^"]*?)[.!?…]"/g, '$1 and"') },
+    expect: ['about/index.html: description stops in the middle of a thought', 'about/index.html: og:description stops in the middle of a thought'],
+  },
+  {
     id: 'work-pages-related',
     gate: ['scripts/check-work-pages.mjs'],
     site: { [page(related)]: (html) => html.replace(/<a href="[^"]*"[^>]*\sdata-related="[^"]*"[^>]*>/, '<a>') },
