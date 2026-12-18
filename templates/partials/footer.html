@@ -1,26 +1,47 @@
 {%- set lp = "" %}{% if lang is defined and lang != config.default_language %}{% set lp = "/" ~ lang %}{% endif -%}
 {%- set sfx = "" %}{% if lang is defined and lang != config.default_language %}{% set sfx = "_" ~ lang %}{% endif -%}
-{#- Flowbite Pro application shell: footer card (admin dashboard 1.1.1, section 2). -#}
-<footer class="mx-4 my-6 rounded-lg bg-white p-4 shadow dark:bg-gray-800 md:flex md:items-center md:justify-between md:p-6 xl:p-8">
-  <div>
-    <p class="mb-1 flex items-center gap-2 font-semibold text-gray-900 dark:text-white">
-      <img src="{{ get_url(path='favicon.svg') }}" class="h-6 w-6" width="24" height="24" alt="">{{ trans(key="brand", lang=lang) }}
-    </p>
-    <p class="text-sm text-gray-600 dark:text-gray-400">
-      {%- set fgh = load_data(path="data/github.json") %}
-      © {{ fgh.profile.created_at | date(format="%Y") }}–{{ now() | date(format="%Y") }} · {{ config.extra["location" ~ sfx] }} {{ trans(key="zola_and_flowbite_pro_supervised_by", lang=lang) | safe }}
-      <a href="{{ config.extra.majordomus_url }}" class="font-medium text-primary-700 hover:underline dark:text-primary-400">Majordomus</a>
-    </p>
-  </div>
-  <ul class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-gray-900 dark:text-gray-200 md:mt-0">
-    {%- if fgh.profile.email %}
-    <li><a href="mailto:{{ fgh.profile.email }}" class="hover:underline">{{ trans(key="contact_email", lang=lang) | safe }}</a></li>
-    {%- endif %}
-    {%- set fnav = load_data(path="data/nav.toml") %}
-    {%- for link in fnav.nav %}{% if link.footer %}
-    <li><a href="{{ config.base_url }}{{ lp }}{{ link.path }}" class="hover:underline">{{ trans(key=link.key, lang=lang) | safe }}</a></li>
+{#- Flowbite Pro application shell: footer card (admin dashboard 1.1.1, section 2) with the sitemap
+    footer's link columns. The columns are derived from data/nav.toml: one per footer_group of the
+    entries with footer = true, in the order the groups first appear, headed by footer_group_<group>.
+    The "site" column always exists and also carries the email, llms.txt and the source. -#}
+{%- set fnav = load_data(path="data/nav.toml") %}
+{%- set fgh = load_data(path="data/github.json") %}
+{#- Tera 2 has no array append: the groups are kept as ",work,evidence," and split;
+    the empty ends of the split are skipped. -#}
+{%- set_global fseen = "," %}
+{%- for link in fnav.nav %}{% if link.footer and ("," ~ link.footer_group ~ ",") not in fseen %}
+{%- set_global fseen = fseen ~ link.footer_group ~ "," %}
+{%- endif %}{% endfor %}
+{%- if ",site," not in fseen %}{% set_global fseen = fseen ~ "site," %}{% endif %}
+{%- set fgroups = fseen | split(pat=",") %}
+{%- set flink = "inline-flex min-h-11 items-center hover:underline" %}
+<footer class="mx-4 my-6 rounded-lg bg-white p-4 shadow dark:bg-gray-800 md:p-6 xl:p-8">
+  <div class="grid gap-6 sm:grid-cols-2 lg:flex lg:justify-between lg:gap-10">
+    <div class="lg:max-w-xs">
+      <p class="mb-1 flex items-center gap-2 font-semibold text-gray-900 dark:text-white">
+        <img src="{{ get_url(path='favicon.svg') }}" class="h-6 w-6" width="24" height="24" alt="">{{ trans(key="brand", lang=lang) }}
+      </p>
+      <p class="text-sm text-gray-600 dark:text-gray-400">
+        © {{ fgh.profile.created_at | date(format="%Y") }}–{{ now() | date(format="%Y") }} · {{ config.extra["location" ~ sfx] }} {{ trans(key="zola_and_flowbite_pro_supervised_by", lang=lang) | safe }}
+        <a href="{{ config.extra.majordomus_url }}" class="font-medium text-primary-700 hover:underline dark:text-primary-400">Majordomus</a>
+      </p>
+    </div>
+    {%- for g in fgroups %}{% if g %}
+    <nav aria-labelledby="footer-{{ g }}">
+      <h2 id="footer-{{ g }}" class="mb-1 text-sm font-semibold uppercase text-gray-900 dark:text-white">{{ trans(key="footer_group_" ~ g, lang=lang) }}</h2>
+      <ul class="text-sm text-gray-600 dark:text-gray-300">
+        {%- if g == "site" and fgh.profile.email %}
+        <li><a href="mailto:{{ fgh.profile.email }}" class="{{ flink }}">{{ trans(key="contact_email", lang=lang) | safe }}</a></li>
+        {%- endif %}
+        {%- for link in fnav.nav %}{% if link.footer and link.footer_group == g %}
+        <li><a href="{{ config.base_url }}{{ lp }}{{ link.path }}" class="{{ flink }}">{{ trans(key=link.key, lang=lang) | safe }}</a></li>
+        {%- endif %}{% endfor %}
+        {%- if g == "site" %}
+        <li><a href="{{ get_url(path='llms.txt') }}" class="{{ flink }}">llms.txt</a></li>
+        <li><a href="{{ config.extra.repo_url }}" class="{{ flink }}">{{ trans(key="source", lang=lang) | safe }}</a></li>
+        {%- endif %}
+      </ul>
+    </nav>
     {%- endif %}{% endfor %}
-    <li><a href="{{ get_url(path='llms.txt') }}" class="hover:underline">llms.txt</a></li>
-    <li><a href="{{ config.extra.repo_url }}" class="hover:underline">{{ trans(key="source", lang=lang) | safe }}</a></li>
-  </ul>
+  </div>
 </footer>

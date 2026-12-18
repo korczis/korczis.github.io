@@ -260,3 +260,19 @@ cs = "prosince"
 
 
 
+
+[footer_group_work]
+en = "Work with me"
+cs = "Nabídka"
+
+[footer_group_evidence]
+en = "Evidence"
+cs = "Důkazy"
+
+[footer_group_reference]
+en = "Reference"
+cs = "Rejstřík"
+
+[footer_group_site]
+en = "This site"
+cs = "Tento web"
