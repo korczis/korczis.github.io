@@ -71,6 +71,18 @@ const CASES = [
     expect: [`sidebar related work is [`],
   },
   {
+    id: 'work-pages-integration-missing',
+    gate: ['scripts/check-work-pages.mjs'],
+    site: { 'work/waveglass/index.html': (html) => html.replace('data-integration="waveglass-library-algoglyph"', '') },
+    expect: ['work/waveglass/', 'shows the integrations [], data/integrations.json proves [waveglass-library-algoglyph]'],
+  },
+  {
+    id: 'work-pages-integration-proof',
+    gate: ['scripts/check-work-pages.mjs'],
+    site: { 'cs/work/waveglass/index.html': (html) => html.replace(/(href="[^"]*native\/Cargo\.toml)#L\d+"/, '$1"') },
+    expect: ['cs/work/waveglass/', 'integration waveglass-library-algoglyph does not link'],
+  },
+  {
     id: 'work-pages-live-site',
     gate: ['scripts/check-work-pages.mjs'],
     site: { 'work/grand-finale/index.html': (html) => html.replaceAll('href="https://korczis.github.io/grand-finale/en/"', 'href="https://korczis.github.io/grand-finale/"') },

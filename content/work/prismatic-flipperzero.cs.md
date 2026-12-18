@@ -51,6 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-flipperzero).
 
 Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (2026), [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021) a [reading](@/work/reading.cs.md) (2019).
 
+Jeho zdrojový kód dokládá, na čem staví: [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md) (data).
+
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Prismatic site](@/work/prismatic-site.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 
 Za související ho označují dossiery projektů [korczis.github.io](@/work/korczis-github-io.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [Prismatic site](@/work/prismatic-site.cs.md).

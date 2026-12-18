@@ -51,6 +51,8 @@ Its source is on [GitHub](https://github.com/korczis/prismatic-flipperzero).
 
 Related work in [Knowledge](@/projects/knowledge.md): [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (2026), [MinervaEye](@/work/minervaeye.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.md) (2021) and [reading](@/work/reading.md) (2019).
 
+Its source proves that it builds on [Kompendium](@/work/kompendium-epistemicke-anihilace.md) (data).
+
 Its dossier, inferred from its files, relates it to [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md) and [the-psycho](@/work/the-psycho.md).
 
 The dossiers of [korczis.github.io](@/work/korczis-github-io.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Majordomus](@/work/prismatic-majordomus.md) and [Prismatic site](@/work/prismatic-site.md) name it as related.

@@ -49,6 +49,8 @@ Its source is on [GitHub](https://github.com/korczis/maze-rs) and [GitLab](https
 
 Related work in [Science and visualisation](@/projects/science.md): [waveglass](@/work/waveglass.md) (2026), [algoglyph](@/work/algoglyph.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [Oscilla](@/work/oscilla.md) (2026).
 
+The source of these projects proves that they build on it: [algoglyph](@/work/algoglyph.md) (port, not a dependency).
+
 Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md), [maze](@/work/maze.md), [maze-js](@/work/maze-js.md) and [reading](@/work/reading.md).
 
 The dossiers of [maze](@/work/maze.md), [maze-js](@/work/maze-js.md) and [reading](@/work/reading.md) name it as related.

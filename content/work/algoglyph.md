@@ -51,6 +51,10 @@ Its source is on [GitHub](https://github.com/korczis/algoglyph).
 
 Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026), [waveglass](@/work/waveglass.md) (2026) and [Oscilla](@/work/oscilla.md) (2026).
 
+Its source proves that it builds on [maze-rs](@/work/maze-rs.md) (port, not a dependency).
+
+The source of these projects proves that they build on it: [waveglass](@/work/waveglass.md) (library), [Grand Finale](@/work/grand-finale.md) (library), [SIG](@/work/sig.md) (service at run time) and [Prismatic BoxER](@/work/prismatic-boxer.md) (data).
+
 Its dossier, inferred from its files, relates it to [homenet](@/work/homenet-public.md), [korczis.github.io](@/work/korczis-github-io.md), [Oscilla](@/work/oscilla.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Majordomus](@/work/prismatic-majordomus.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [waveglass](@/work/waveglass.md) and [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md).
 
 The dossiers of [homenet](@/work/homenet-public.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Majordomus](@/work/prismatic-majordomus.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [waveglass](@/work/waveglass.md) and [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) name it as related.

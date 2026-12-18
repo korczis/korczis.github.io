@@ -10,6 +10,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CHECK, ROOT, config as siteConfig, contentPages, identity, isDefault, languages, readJson, readToml, report, slug } from './lib/derive.mjs';
 import { cliArgs } from './lib/cli.mjs';
+import { proven } from './integrations.mjs';
 
 cliArgs({ '--check': true }, { derived: true });
 
@@ -90,6 +91,8 @@ const site = {
       stars: r.stars, supervised: r.supervised ?? null,
     };
   }),
+  // The relations between them that a line of public source proves (data/integrations.json).
+  integrations: proven(readJson('data/integrations.json')).map(({ id, from, to, type, note, path, line, commit, url }) => ({ id, from, to, type, note, path, line, commit, proof: url })),
   counts: index.counts,
 };
 

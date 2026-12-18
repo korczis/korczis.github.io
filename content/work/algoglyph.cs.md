@@ -51,6 +51,10 @@ Zdrojový kód: [GitHub](https://github.com/korczis/algoglyph).
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [waveglass](@/work/waveglass.cs.md) (2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
 
+Jeho zdrojový kód dokládá, na čem staví: [maze-rs](@/work/maze-rs.cs.md) (přepis, ne závislost).
+
+Zdrojový kód těchto projektů dokládá, že na něm staví: [waveglass](@/work/waveglass.cs.md) (knihovna), [Grand Finale](@/work/grand-finale.cs.md) (knihovna), [SIG](@/work/sig.cs.md) (služba za běhu) a [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (data).
+
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Oscilla](@/work/oscilla.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md), [waveglass](@/work/waveglass.cs.md) a [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md).
 
 Za související ho označují dossiery projektů [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md), [waveglass](@/work/waveglass.cs.md) a [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md).

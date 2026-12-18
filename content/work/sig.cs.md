@@ -51,6 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/sig).
 
 Související práce v kategorii [Inženýrství AI](@/projects/ai.cs.md): [Majordomus](@/work/prismatic-majordomus.cs.md) (2026), [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.cs.md) (2026), [llm](@/work/llm.cs.md) (2026) a [edna](@/work/edna.cs.md) (2025).
 
+Jeho zdrojový kód dokládá, na čem staví: [algoglyph](@/work/algoglyph.cs.md) (služba za běhu) a [Majordomus](@/work/prismatic-majordomus.cs.md) (služba za běhu).
+
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
 Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).

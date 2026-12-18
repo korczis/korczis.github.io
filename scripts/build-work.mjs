@@ -20,6 +20,7 @@ import { REPOSITORY_TERMS, linkedTerms, listing, loadGlossary, mdEscape, nameLin
 import { vizBlock } from './lib/viz.mjs';
 import { cliArgs } from './lib/cli.mjs';
 import { loadDossierLinks, loadDossierStacks } from './lib/skills.mjs';
+import { proven } from './integrations.mjs';
 
 cliArgs({ '--check': true }, { derived: true });
 
@@ -36,6 +37,8 @@ const DOSSIER_LINKS = loadDossierLinks();
 // Both ways in one list, by name: what the sidebar of a work page leads to (extra.related_work).
 const dossierRelated = (name) => [...new Set([...(DOSSIER_LINKS.out.get(name) ?? []), ...(DOSSIER_LINKS.in.get(name) ?? [])])]
   .filter((n) => n !== name && recent.repos.some((o) => o.name === n)).sort();
+// The relations a line of source proves (data/integrations.json), one declaration for both ways.
+const INTEGRATIONS = proven(readJson('data/integrations.json'));
 const me = identity();
 const LIMITS = limits();
 const periods = recent.periods.map((p) => p.months);
@@ -250,6 +253,14 @@ function article(r, curated, lang) {
       category, list: listing(near.map((o) => `[${mdEscape(curatedOf(o)?.name ?? o.name)}](@/work/${slug(o.name)}${suffix(lang)}.md) (${years(o)})`), lang),
     }));
   }
+  const integrated = (edges, end) => listing(edges.map((e) => {
+    const o = recent.repos.find((x) => x.name === e[end]);
+    return `[${mdEscape(curatedOf(o)?.name ?? o.name)}](@/work/${slug(o.name)}${suffix(lang)}.md) (${t(`integrations_type_${e.type}`, lang)})`;
+  }), lang);
+  const uses = INTEGRATIONS.filter((e) => e.from === r.name);
+  if (uses.length) p.push(t('derive_work_integrations_out', lang, { list: integrated(uses, 'to') }));
+  const usedBy = INTEGRATIONS.filter((e) => e.to === r.name);
+  if (usedBy.length) p.push(t('derive_work_integrations_in', lang, { list: integrated(usedBy, 'from') }));
   const page = (names) => names.map((n) => recent.repos.find((o) => o.name === n)).filter(Boolean)
     .map((o) => `[${mdEscape(curatedOf(o)?.name ?? o.name)}](@/work/${slug(o.name)}${suffix(lang)}.md)`);
   const out = page(DOSSIER_LINKS.out.get(r.name) ?? []);

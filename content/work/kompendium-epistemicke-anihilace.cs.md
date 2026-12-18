@@ -51,6 +51,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/kompendium-epistemicke-anihi
 
 Související práce v kategorii [Znalosti](@/projects/knowledge.cs.md): [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) (2026), [MinervaEye](@/work/minervaeye.cs.md) (2020–2021), [ReadingPhoneNumbersInRealTime](@/work/readingphonenumbersinrealtime.cs.md) (2021) a [reading](@/work/reading.cs.md) (2019).
 
+Zdrojový kód těchto projektů dokládá, že na něm staví: [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) (data).
+
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [prism](@/work/prism.cs.md), [prismatic](@/work/prismatic.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 
 Za související ho označují dossiery projektů [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [the-psycho](@/work/the-psycho.cs.md).

@@ -49,6 +49,8 @@ Zdrojový kód: [GitHub](https://github.com/korczis/maze-rs) a [GitLab](https://
 
 Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [waveglass](@/work/waveglass.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
 
+Zdrojový kód těchto projektů dokládá, že na něm staví: [algoglyph](@/work/algoglyph.cs.md) (přepis, ne závislost).
+
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms](@/work/algorithms.cs.md), [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
 
 Za související ho označují dossiery projektů [maze](@/work/maze.cs.md), [maze-js](@/work/maze-js.cs.md) a [reading](@/work/reading.cs.md).
