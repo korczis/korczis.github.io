@@ -16,8 +16,8 @@ kind = "concept"
 definition = "A series of dated posts, newest first, each one a short article on a single subject; here every post exists in English and Czech and is tagged."
 aliases = []
 reference = { title = "Wikipedia: Blog", url = "https://en.wikipedia.org/wiki/Blog" }
-pages = ["blog/_index.md", "blog/daily-bilingual-blog.md"]
-related = ["i18n", "markdown", "web-feed", "front-matter", "json-ld", "majordomus", "mermaid", "open-graph"]
+pages = ["blog/_index.md", "blog/a-count-that-agrees-with-its-word.md", "blog/a-grammar-from-music-to-picture.md", "blog/agents-that-leave-records.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/the-locomotive-without-power.md"]
+related = ["i18n", "markdown", "static-site-generator", "majordomus", "web-feed", "zola", "ai-agent", "audit-trail"]
 og_title = "Blog: glossary"
 og_image = "og/glossary-blog.png"
 keywords = ["Blog", "Concept", "Glossary", "Tomas Korcak"]

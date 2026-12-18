@@ -183,6 +183,59 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/a-count-that-agrees-with-its-word/",
+   "lang": "en",
+   "title": "A count that agrees with its word · Tomas Korcak",
+   "description": "Generated pages get a plural wrong the day the data drops to one. A gate over the built site reads the text and refuses it, in English and in Czech.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-count-that-agrees-with-its-word.png",
+   "keywords": [
+    "Web",
+    "JavaScript",
+    "Testing",
+    "Plural forms",
+    "Number agreement",
+    "Localisation",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/a-grammar-from-music-to-picture/",
+   "lang": "en",
+   "title": "A grammar from music to picture · Tomas Korcak",
+   "description": "Every mode of a music visualiser had its own idea of loud, bright and on the beat. One shared mapping gives them a common language and the same limits.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-grammar-from-music-to-picture.png",
+   "keywords": [
+    "Media and art",
+    "JavaScript",
+    "Music visualisation",
+    "Circle of fifths",
+    "Audio analysis",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/agents-that-leave-records/",
+   "lang": "en",
+   "title": "Agents that leave records, not messages · Tomas Korcak",
+   "description": "Several agents in one repository need more than a chat. Typed, signed records with an owner, a revision and an expiry answer what is still true.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-agents-that-leave-records.png",
+   "keywords": [
+    "AI engineering",
+    "Majordomus",
+    "Rust",
+    "Multi-agent coordination",
+    "Compare-and-swap",
+    "Blackboard",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/daily-bilingual-blog/",
    "lang": "en",
    "title": "A daily bilingual blog under the site's gates · Tomas Korcak",
@@ -197,6 +250,39 @@
     "Bilingual blog",
     "Atom feed",
     "Mermaid",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/one-paragraph-on-sixty-pages/",
+   "lang": "en",
+   "title": "One paragraph on sixty pages · Tomas Korcak",
+   "description": "A reference book on the web repeated 94 paragraphs across its pages. Moving each into one shared template had to leave every page the same, byte for byte.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-one-paragraph-on-sixty-pages.png",
+   "keywords": [
+    "Knowledge",
+    "Duplicate content",
+    "Refactoring content",
+    "Templates",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-locomotive-without-power/",
+   "lang": "en",
+   "title": "The locomotive that could run but not be bought · Tomas Korcak",
+   "description": "A transport bot picked the fastest engine that can run on the rail. Once electric engines appeared, it could buy none, and finished lines stood empty.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-locomotive-without-power.png",
+   "keywords": [
+    "Learning and experiments",
+    "Testing",
+    "OpenTTD",
+    "Game AI",
+    "A/B testing",
     "Tomas Korcak"
    ]
   },
@@ -317,6 +403,59 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/a-count-that-agrees-with-its-word/",
+   "lang": "cs",
+   "title": "Počet, který ladí se svým slovem · Tomáš Korčák",
+   "description": "Generovaná stránka jednou splete tvar slova za číslem. Kontrola nad sestaveným webem čte text jako čtenář a takovou větu odmítne, česky i anglicky.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-count-that-agrees-with-its-word.png",
+   "keywords": [
+    "Web",
+    "JavaScript",
+    "Testování",
+    "Tvary množného čísla",
+    "Shoda s číslovkou",
+    "Lokalizace",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/a-grammar-from-music-to-picture/",
+   "lang": "cs",
+   "title": "Gramatika od hudby k obrazu · Tomáš Korčák",
+   "description": "Každý režim hudebního vizualizéru měl vlastní představu o tom, co je hlasité, jasné a v rytmu. Společné mapování jim dalo řeč i stejné meze.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-grammar-from-music-to-picture.png",
+   "keywords": [
+    "Média a umění",
+    "JavaScript",
+    "Vizualizace hudby",
+    "Kvintový kruh",
+    "Rozbor zvuku",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/agents-that-leave-records/",
+   "lang": "cs",
+   "title": "Agenti, kteří nechávají záznamy, ne zprávy · Tomáš Korčák",
+   "description": "Několika agentům v jednom repozitáři chat nestačí. Typované a podepsané záznamy s autorem, revizí a platností říkají, co z toho ještě platí.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-agents-that-leave-records.png",
+   "keywords": [
+    "Inženýrství AI",
+    "Majordomus",
+    "Rust",
+    "Koordinace agentů",
+    "Compare-and-swap",
+    "Sdílená nástěnka",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/daily-bilingual-blog/",
    "lang": "cs",
    "title": "Denní blog česky i anglicky, pod kontrolami webu · Tomáš Korčák",
@@ -331,6 +470,39 @@
     "Dvojjazyčný blog",
     "Atom feed",
     "Mermaid",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/one-paragraph-on-sixty-pages/",
+   "lang": "cs",
+   "title": "Jeden odstavec na šedesáti stránkách · Tomáš Korčák",
+   "description": "Webová příručka opakovala 94 odstavců napříč stránkami. Přesun každého do jedné sdílené šablony nesměl na žádné stránce změnit ani bajt.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-one-paragraph-on-sixty-pages.png",
+   "keywords": [
+    "Znalosti",
+    "Duplicitní obsah",
+    "Refaktoring obsahu",
+    "Šablony",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-locomotive-without-power/",
+   "lang": "cs",
+   "title": "Lokomotiva, která jede, ale koupit nejde · Tomáš Korčák",
+   "description": "Dopravní bot vybíral nejrychlejší lokomotivu, která na trati jede. S příchodem elektrických nekoupil žádnou a hotové tratě zůstaly prázdné.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-locomotive-without-power.png",
+   "keywords": [
+    "Učení a experimenty",
+    "Testování",
+    "OpenTTD",
+    "Herní umělá inteligence",
+    "A/B testování",
     "Tomáš Korčák"
    ]
   },

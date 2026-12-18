@@ -120,6 +120,11 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
 
 - [A daily bilingual blog under the site's gates](https://korczis.github.io/blog/daily-bilingual-blog/) (2026-12-03): Why this site now has a blog, how a post is started in English and Czech with a single command, and which checks a post must pass before it is published.
+- [A grammar from music to picture](https://korczis.github.io/blog/a-grammar-from-music-to-picture/) (2026-11-23): Every mode of a music visualiser had its own idea of loud, bright and on the beat. One shared mapping gives them a common language and the same limits.
+- [One paragraph on sixty pages](https://korczis.github.io/blog/one-paragraph-on-sixty-pages/) (2026-11-22): A reference book on the web repeated 94 paragraphs across its pages. Moving each into one shared template had to leave every page the same, byte for byte.
+- [The locomotive that could run but not be bought](https://korczis.github.io/blog/the-locomotive-without-power/) (2026-11-21): A transport bot picked the fastest engine that can run on the rail. Once electric engines appeared, it could buy none, and finished lines stood empty.
+- [Agents that leave records, not messages](https://korczis.github.io/blog/agents-that-leave-records/) (2026-11-20): Several agents in one repository need more than a chat. Typed, signed records with an owner, a revision and an expiry answer what is still true.
+- [A count that agrees with its word](https://korczis.github.io/blog/a-count-that-agrees-with-its-word/) (2026-11-19): Generated pages get a plural wrong the day the data drops to one. A gate over the built site reads the text and refuses it, in English and in Czech.
 
 ## Pages
 
