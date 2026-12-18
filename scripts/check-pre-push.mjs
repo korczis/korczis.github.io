@@ -14,6 +14,7 @@ import { delimiter, dirname, join } from 'node:path';
 import test, { after } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { cliArgs } from './lib/cli.mjs';
+import { scratchEnv } from './lib/scratch.mjs';
 
 if (!process.env.NODE_TEST_CONTEXT) cliArgs();
 
@@ -21,9 +22,7 @@ const HOOK = join(dirname(fileURLToPath(import.meta.url)), '..', '.githooks', 'p
 const ZERO = '0'.repeat(40);
 const dir = mkdtempSync(join(tmpdir(), 'pre-push-'));
 after(() => rmSync(dir, { recursive: true, force: true }));
-// A hook of a linked worktree hands its GIT_DIR down: without this the scratch commits would land
-// in the real repository.
-const env = Object.fromEntries(Object.entries(process.env).filter(([k]) => !k.startsWith('GIT_')));
+const env = scratchEnv();
 
 const bin = join(dir, 'bin');
 const log = join(dir, 'log');

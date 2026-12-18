@@ -7,13 +7,14 @@
 // The gate (scripts/gates.mjs, nda-boundary) runs it under node --test.
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import test, { after } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { cliArgs } from './lib/cli.mjs';
 import { compileDenylist, decoded, matchingLines } from './lib/nda.mjs';
+import { scratchEnv } from './lib/scratch.mjs';
 
 if (!process.env.NODE_TEST_CONTEXT) cliArgs();
 
@@ -29,8 +30,9 @@ const write = (path, text) => {
   writeFileSync(path, text);
 };
 const git = (root, ...args) => {
-  const run = spawnSync('git', ['-C', root, '-c', 'user.name=t', '-c', 'user.email=t@example.test', '-c', 'commit.gpgsign=false', '-c', 'core.hooksPath=/dev/null', ...args], { encoding: 'utf8' });
+  const run = spawnSync('git', ['-C', root, '-c', 'user.name=t', '-c', 'user.email=t@example.test', '-c', 'commit.gpgsign=false', '-c', 'core.hooksPath=/dev/null', ...args], { encoding: 'utf8', env: scratchEnv() });
   assert.equal(run.status, 0, run.stderr);
+  return run.stdout;
 };
 
 let count = 0;
@@ -52,7 +54,7 @@ function judge(files, { message = 'docs: a page', env = {} } = {}) {
   for (const [path, text] of Object.entries(files)) write(join(site, path), text);
   const run = spawnSync(process.execPath, [GATE, '--root', root, '--site', site, '--base', 'base'], {
     encoding: 'utf8',
-    env: { ...process.env, CI: '', NDA_DENYLIST: NAME, EXPERIENCE_MAP: join(work, 'no-map.toml'), ...env },
+    env: scratchEnv({ CI: '', NDA_DENYLIST: NAME, EXPERIENCE_MAP: join(work, 'no-map.toml'), ...env }),
   });
   return { status: run.status, output: run.stdout + run.stderr };
 }
@@ -103,6 +105,29 @@ test('in CI a missing list is a failure, never a pass', () => {
   const { status, output } = judge({}, { env: { CI: 'true', NDA_DENYLIST: '', HOME: home } });
   assert.equal(status, 1, output);
   assert.match(output, /no denylist in CI/);
+});
+
+test('a hook\'s GIT_DIR never leads a scratch repository into the calling one', () => {
+  const real = join(work, 'real');
+  mkdirSync(real);
+  git(real, 'init', '-q', '-b', 'trunk');
+  git(real, 'commit', '-q', '--allow-empty', '-m', 'docs: start');
+  const state = () => git(real, 'log', '--all', '--format=%H %D') + readFileSync(join(real, '.git/config'), 'utf8');
+  const before = state();
+  process.env.GIT_DIR = join(real, '.git');
+  try {
+    assert.equal(judge({}).status, 0);
+  } finally {
+    delete process.env.GIT_DIR;
+  }
+  assert.equal(state(), before);
+});
+
+test('every script that makes a scratch repository runs its git in the scratch environment', () => {
+  const dir = dirname(GATE);
+  const makers = readdirSync(dir).filter((f) => f.endsWith('.mjs') && /['"]init['"]/.test(readFileSync(join(dir, f), 'utf8')));
+  assert.ok(makers.includes('check-boundary.mjs'));
+  for (const f of makers) assert.match(readFileSync(join(dir, f), 'utf8'), /from '\.\/lib\/scratch\.mjs'/, f);
 });
 
 test('an ending makes a match only on a long name, and an ordinary longer word does not match', () => {
