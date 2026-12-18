@@ -3,7 +3,7 @@
 title = "kuzu-ex"
 description = "Elixir SDK for KuzuDB with graph schema DSL and query builder, designed for large-scale graph analytics and data exploration."
 template = "work.html"
-weight = 41
+weight = 40
 updated = "2024-11-29T05:06:28Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Data and GIS", "Elixir", "Python"]
 [extra]
 repo = "kuzu-ex"
 seo_title = "kuzu-ex: Data and GIS in Elixir, 2024 · Tomas Korcak"
-og_title = "kuzu-ex: Elixir SDK for KuzuDB with graph schema DSL and query builder, designed for…"
-og_description = "kuzu-ex: Data and GIS in Elixir and Python, 2024, active in the last 48 months. Source on GitLab."
+og_title = "kuzu-ex: Elixir SDK for KuzuDB with graph schema DSL and query builder"
+og_description = "Elixir SDK for KuzuDB with graph schema DSL and query builder, designed for large-scale graph analytics and data exploration. Source on GitLab."
 og_image = "og/work-kuzu-ex.png"
 schema = "project"
 keywords = ["kuzu-ex", "Data and GIS", "Elixir", "Python", "2024", "GitLab", "Tomas Korcak", "korczis"]

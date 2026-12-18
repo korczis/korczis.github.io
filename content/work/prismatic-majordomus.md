@@ -3,8 +3,8 @@
 title = "Majordomus"
 description = "AI agents say the work is done; Majordomus makes them prove it."
 template = "work.html"
-weight = 5
-updated = "2026-12-17T15:22:48Z"
+weight = 4
+updated = "2026-12-18T00:52:44Z"
 
 [taxonomies]
 tags = ["AI engineering", "Rust", "Shell", "JavaScript"]
@@ -13,7 +13,7 @@ tags = ["AI engineering", "Rust", "Shell", "JavaScript"]
 repo = "prismatic-majordomus"
 seo_title = "Majordomus: AI engineering in Rust, 2026 · Tomas Korcak"
 og_title = "Majordomus: AI agents say the work is done; Majordomus makes them prove it"
-og_description = "Majordomus: AI engineering in Rust, Shell and JavaScript, 2026, active in the last 12 months. Source on GitHub. 1 star. Live site. Supervised by Majordomus."
+og_description = "AI agents say the work is done; Majordomus makes them prove it. Live site. Source on GitHub. Supervised by Majordomus. 1 star."
 og_image = "og/work-prismatic-majordomus.png"
 schema = "project"
 keywords = ["Majordomus", "prismatic-majordomus", "AI engineering", "Rust", "Shell", "JavaScript", "agentic-ai", "ai", "ai-agents", "ai-governance", "claude-code", "cli", "2026", "GitHub", "Tomas Korcak", "korczis"]
@@ -41,11 +41,11 @@ tone = "night"
 +++
 **Majordomus** is a project in [AI engineering](@/projects/ai.md). Its code is written mainly in [Rust](@/glossary/rust.md) (60.8 %), with [Shell](@/glossary/shell.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 3 September 2026; its latest [commit](@/glossary/commit.md) is from 17 December 2026. It reads “<span data-verbatim>Merge pull request \#3710 from korczis/plan/records-supersede-20261217</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 3 September 2026; its latest [commit](@/glossary/commit.md) is from 18 December 2026. It reads “<span data-verbatim>Merge pull request \#3596 from korczis/release/bump-v1.5.1</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [MCP](@/glossary/mcp.md) and [Zola](@/glossary/zola.md).
 
-It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/prismatic-majordomus/>.
+It runs as a live site: <https://majordomus.dev>.
 
 Its source is on [GitHub](https://github.com/korczis/prismatic-majordomus).
 

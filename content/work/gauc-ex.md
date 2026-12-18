@@ -3,7 +3,7 @@
 title = "gauc.ex"
 description = "Elxir Wrapper for Gauc - Rust Wrapper for Couchbase"
 template = "work.html"
-weight = 86
+weight = 85
 updated = "2018-03-31T23:07:30Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Libraries", "Elixir", "Rust"]
 repo = "gauc.ex"
 seo_title = "gauc.ex: Libraries in Elixir, 2017–2018 · Tomas Korcak"
 og_title = "gauc.ex: Elxir Wrapper for Gauc - Rust Wrapper for Couchbase (2017–2018)"
-og_description = "gauc.ex: Libraries in Elixir and Rust, 2017–2018, archive. Source on GitHub and GitLab. 3 stars."
+og_description = "Elxir Wrapper for Gauc - Rust Wrapper for Couchbase. gauc.ex: Libraries in Elixir and Rust, 2017–2018, archive. Source on GitHub and GitLab. 3 stars."
 og_image = "og/work-gauc-ex.png"
 schema = "project"
 keywords = ["gauc.ex", "Libraries", "Elixir", "Rust", "2017–2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

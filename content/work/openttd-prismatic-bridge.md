@@ -3,7 +3,7 @@
 title = "openttd-prismatic-bridge"
 description = "REST/Swagger bridge onto OpenTTD's Admin Network, for prismatic-platform"
 template = "work.html"
-weight = 27
+weight = 26
 updated = "2026-11-19T00:49:27Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Media and art", "Python", "Squirrel", "HTML"]
 [extra]
 repo = "openttd-prismatic-bridge"
 seo_title = "openttd-prismatic-bridge: Media and art, 2026 · Tomas Korcak"
-og_title = "openttd-prismatic-bridge: REST/Swagger bridge onto OpenTTD's Admin Network, for…"
-og_description = "openttd-prismatic-bridge: Media and art in Python, Squirrel and HTML, 2026, active in the last 12 months. Source on GitLab."
+og_title = "openttd-prismatic-bridge: REST/Swagger bridge onto OpenTTD's Admin Network"
+og_description = "REST/Swagger bridge onto OpenTTD's Admin Network, for prismatic-platform. Source on GitLab."
 og_image = "og/work-openttd-prismatic-bridge.png"
 schema = "project"
 keywords = ["openttd-prismatic-bridge", "Media and art", "Python", "Squirrel", "HTML", "2026", "GitLab", "Tomas Korcak", "korczis"]

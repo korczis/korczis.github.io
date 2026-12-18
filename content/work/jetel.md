@@ -3,7 +3,7 @@
 title = "jetel"
 description = "Just simple ETeL. Archive, 2015–2016; data and gis."
 template = "work.html"
-weight = 124
+weight = 123
 updated = "2016-09-28T12:41:43Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "Ruby", "HTML", "Shell"]
 repo = "jetel"
 seo_title = "jetel: Just simple ETeL, 2015–2016 · Tomas Korcak"
 og_title = "jetel: Just simple ETeL (2015–2016)"
-og_description = "jetel: Data and GIS in Ruby, HTML and Shell, 2015–2016, archive. Source on GitHub and GitLab."
+og_description = "Just simple ETeL. jetel: Data and GIS in Ruby, HTML and Shell, 2015–2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-jetel.png"
 schema = "project"
 keywords = ["jetel", "Data and GIS", "Ruby", "HTML", "Shell", "2015–2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

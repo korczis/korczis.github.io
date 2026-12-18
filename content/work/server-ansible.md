@@ -3,7 +3,7 @@
 title = "server-ansible"
 description = "Server Ansible. Archive, 2019; systems and infrastructure."
 template = "work.html"
-weight = 79
+weight = 78
 updated = "2019-01-29T06:47:10Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure", "Shell"]
 repo = "server-ansible"
 seo_title = "server-ansible: Server Ansible, 2019 · Tomas Korcak"
 og_title = "server-ansible: Server Ansible (2019)"
-og_description = "server-ansible: Systems and infrastructure in Shell, 2019, archive. Source on GitHub and GitLab."
+og_description = "Server Ansible. server-ansible: Systems and infrastructure in Shell, 2019, archive. Source on GitHub and GitLab."
 og_image = "og/work-server-ansible.png"
 schema = "project"
 keywords = ["server-ansible", "Systems and infrastructure", "Shell", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

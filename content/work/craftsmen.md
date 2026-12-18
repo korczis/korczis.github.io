@@ -3,7 +3,7 @@
 title = "craftsmen"
 description = "Web UI for listing of czech companies. Archive, 2014; web."
 template = "work.html"
-weight = 198
+weight = 197
 updated = "2014-02-24T01:38:24Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Web", "JavaScript", "CSS", "Shell"]
 repo = "craftsmen"
 seo_title = "craftsmen: Web in JavaScript, 2014 · Tomas Korcak"
 og_title = "craftsmen: Web UI for listing of czech companies (2014)"
-og_description = "craftsmen: Web in JavaScript, CSS and Shell, 2014, archive. Source on GitHub and GitLab."
+og_description = "Web UI for listing of czech companies. craftsmen: Web in JavaScript, CSS and Shell, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-craftsmen.png"
 schema = "project"
 keywords = ["craftsmen", "Web", "JavaScript", "CSS", "Shell", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

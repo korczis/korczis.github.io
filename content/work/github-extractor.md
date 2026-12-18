@@ -3,7 +3,7 @@
 title = "github-extractor"
 description = "Extracts Data From Github. Archive, 2014; data and gis."
 template = "work.html"
-weight = 194
+weight = 193
 updated = "2014-05-14T06:48:18Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "JavaScript"]
 repo = "github-extractor"
 seo_title = "github-extractor: Extracts Data From Github, 2014 · Tomas Korcak"
 og_title = "github-extractor: Extracts Data From Github (2014)"
-og_description = "github-extractor: Data and GIS in JavaScript, 2014, archive. Source on GitHub and GitLab."
+og_description = "Extracts Data From Github. github-extractor: Data and GIS in JavaScript, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-github-extractor.png"
 schema = "project"
 keywords = ["github-extractor", "Data and GIS", "JavaScript", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

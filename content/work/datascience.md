@@ -3,7 +3,7 @@
 title = "datascience"
 description = "Various datascience toy projects. Nothing serious. Mostly."
 template = "work.html"
-weight = 139
+weight = 138
 updated = "2016-04-30T16:01:50Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "R"]
 repo = "datascience"
 seo_title = "datascience: Data and GIS in R, 2016 · Tomas Korcak"
 og_title = "datascience: Various datascience toy projects (2016)"
-og_description = "datascience: Data and GIS in R, 2016, archive. Source on GitHub and GitLab."
+og_description = "Various datascience toy projects. datascience: Data and GIS in R, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-datascience.png"
 schema = "project"
 keywords = ["datascience", "Data and GIS", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

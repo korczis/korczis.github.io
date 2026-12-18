@@ -3,7 +3,7 @@
 title = "zaas"
 description = "ZaaS - Zeman As A Service. Archive, 2017; tools. An archived project by Tomas Korcak, 2017."
 template = "work.html"
-weight = 96
+weight = 95
 updated = "2017-09-07T20:14:05Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "JavaScript", "Elixir", "Elm"]
 repo = "zaas"
 seo_title = "zaas: Zeman As A Service, 2017 · Tomas Korcak"
 og_title = "zaas: Zeman As A Service (2017)"
-og_description = "zaas: Tools in JavaScript, Elixir and Elm, 2017, archive. Source on GitHub and GitLab."
+og_description = "Zeman As A Service. zaas: Tools in JavaScript, Elixir and Elm, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-zaas.png"
 schema = "project"
 keywords = ["zaas", "Tools", "JavaScript", "Elixir", "Elm", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

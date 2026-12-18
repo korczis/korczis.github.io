@@ -3,7 +3,7 @@
 title = "Data Atlas"
 description = "Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce."
 template = "work.html"
-weight = 15
+weight = 16
 updated = "2026-12-15T15:58:51Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data a GIS", "Python", "HTML", "JavaScript"]
 repo = "data-atlas"
 seo_title = "Data Atlas: Data a GIS, Python, 2026 · Tomáš Korčák"
 og_title = "Data Atlas: Prohledávatelný katalog zdrojů GIS a geodat"
-og_description = "Data Atlas: Data a GIS, Python, HTML a JavaScript, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
+og_description = "Prohledávatelný katalog zdrojů GIS a geodat. Živý web. Data Atlas: Data a GIS, Python, HTML a JavaScript, 2026, aktivní za posledních 12 měsíců."
 og_image = "og/cs-work-data-atlas.png"
 schema = "project"
 keywords = ["Data Atlas", "data-atlas", "Data a GIS", "Python", "HTML", "JavaScript", "catalog", "czech-republic", "geodata", "geospatial", "gis", "open-data", "2026", "GitHub", "Tomáš Korčák", "korczis"]

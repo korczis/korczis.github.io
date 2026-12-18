@@ -3,7 +3,7 @@
 title = "Prismatic BoxER"
 description = "Turn on the camera; push-ups, arm circles and punches are counted and diagnosed."
 template = "work.html"
-weight = 13
+weight = 14
 updated = "2026-12-15T18:12:56Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Science and visualisation", "TypeScript", "JavaScript", "Rust"]
 [extra]
 repo = "prismatic-boxer"
 seo_title = "Prismatic BoxER: Science and visualisation, 2026 · Tomas Korcak"
-og_title = "Prismatic BoxER: Turn on the camera; push-ups, arm circles and punches are counted and…"
-og_description = "Prismatic BoxER: Science and visualisation in TypeScript, JavaScript and Rust, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by…"
+og_title = "Prismatic BoxER: Turn on the camera; push-ups"
+og_description = "Turn on the camera; push-ups, arm circles and punches are counted and diagnosed. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-prismatic-boxer.png"
 schema = "project"
 keywords = ["Prismatic BoxER", "prismatic-boxer", "Science and visualisation", "TypeScript", "JavaScript", "Rust", "boxing", "fitness", "github-pages", "mediapipe", "pose-estimation", "2026", "GitHub", "Tomas Korcak", "korczis"]
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/prismatic-boxer).
 
-Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [waveglass](@/work/waveglass.md) (2026), [Oscilla](@/work/oscilla.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016–2026).
+Related work in [Science and visualisation](@/projects/science.md): [algoglyph](@/work/algoglyph.md) (2026), [waveglass](@/work/waveglass.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md) and [Prismatic site](@/work/prismatic-site.md).
 

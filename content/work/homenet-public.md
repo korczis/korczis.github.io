@@ -4,7 +4,7 @@ title = "homenet"
 description = "A home and lab network generated from one inventory, published pseudonymised."
 template = "work.html"
 weight = 1
-updated = "2026-12-17T22:28:36Z"
+updated = "2026-12-18T06:52:37Z"
 
 [taxonomies]
 tags = ["Systems and infrastructure", "JavaScript", "TypeScript", "CSS"]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure", "JavaScript", "TypeScript", "CSS"]
 repo = "homenet-public"
 seo_title = "homenet: Systems and infrastructure, 2026 · Tomas Korcak"
 og_title = "homenet: A home and lab network generated from one inventory, published pseudonymised"
-og_description = "homenet: Systems and infrastructure in JavaScript, TypeScript and CSS, 2026, active in the last 12 months. Source on GitHub. Live site."
+og_description = "A home and lab network generated from one inventory, published pseudonymised. Live site. Source on GitHub."
 og_image = "og/work-homenet-public.png"
 schema = "project"
 keywords = ["homenet", "homenet-public", "Systems and infrastructure", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**homenet** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (67.1 %), with [TypeScript](@/glossary/typescript.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
+**homenet** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (70.9 %), with [TypeScript](@/glossary/typescript.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 17 December 2026. It reads “<span data-verbatim>chore(export): publish homenet e031687</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 18 December 2026. It reads “<span data-verbatim>chore(export): publish homenet 58603b5</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Next.js](@/glossary/nextjs.md), [React](@/glossary/react.md), [ECharts](@/glossary/apache-echarts.md) and [MCP](@/glossary/mcp.md).
 

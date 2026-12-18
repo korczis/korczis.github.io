@@ -3,7 +3,7 @@
 title = "gooddata-graphql"
 description = "GoodData Web Application Written in Elixir. Archive, 2016; data and gis."
 template = "work.html"
-weight = 115
+weight = 114
 updated = "2016-12-19T16:02:02Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "Elixir", "JavaScript", "HTML"]
 repo = "gooddata-graphql"
 seo_title = "gooddata-graphql: Data and GIS in Elixir, 2016 · Tomas Korcak"
 og_title = "gooddata-graphql: GoodData Web Application Written in Elixir (2016)"
-og_description = "gooddata-graphql: Data and GIS in Elixir, JavaScript and HTML, 2016, archive. Source on GitHub and GitLab. 1 star."
+og_description = "GoodData Web Application Written in Elixir. gooddata-graphql: Data and GIS in Elixir, JavaScript and HTML, 2016, archive. Source on GitHub and GitLab. 1 star."
 og_image = "og/work-gooddata-graphql.png"
 schema = "project"
 keywords = ["gooddata-graphql", "Data and GIS", "Elixir", "JavaScript", "HTML", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

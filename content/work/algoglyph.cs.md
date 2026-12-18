@@ -3,7 +3,7 @@
 title = "algoglyph"
 description = "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem."
 template = "work.html"
-weight = 2
+weight = 7
 updated = "2026-12-17T22:15:09Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Věda a vizualizace", "TypeScript", "Rust", "JavaScript"]
 repo = "algoglyph"
 seo_title = "algoglyph: Věda a vizualizace, TypeScript, 2026 · Tomáš Korčák"
 og_title = "algoglyph: Algoritmy a fyzika kreslené jako glyfy"
-og_description = "algoglyph: Věda a vizualizace, TypeScript, Rust a JavaScript, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
+og_description = "Algoritmy a fyzika kreslené jako glyfy. Živý web. algoglyph: Věda a vizualizace, TypeScript, Rust a JavaScript, 2026, aktivní za posledních 12 měsíců."
 og_image = "og/cs-work-algoglyph.png"
 schema = "project"
 keywords = ["algoglyph", "Věda a vizualizace", "TypeScript", "Rust", "JavaScript", "algorithms", "alpinejs", "creative-coding", "data-visualization", "flowbite", "generative-art", "2026", "GitHub", "Tomáš Korčák", "korczis"]

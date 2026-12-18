@@ -3,7 +3,7 @@
 title = "skull"
 description = "skull: Programming learning materials, examples, sources . Archive, 2014; learning and experiments."
 template = "work.html"
-weight = 183
+weight = 182
 updated = "2014-08-03T22:00:13Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments", "Shell", "Ruby"]
 repo = "skull"
 seo_title = "skull: Learning and experiments in Shell, 2014 · Tomas Korcak"
 og_title = "skull: Programming learning materials, examples, sources  (2014)"
-og_description = "skull: Learning and experiments in Shell and Ruby, 2014, archive. Source on GitHub and GitLab. 2 stars."
+og_description = "Programming learning materials, examples, sources . skull: Learning and experiments in Shell and Ruby, 2014, archive. Source on GitHub and GitLab. 2 stars."
 og_image = "og/work-skull.png"
 schema = "project"
 keywords = ["skull", "Learning and experiments", "Shell", "Ruby", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

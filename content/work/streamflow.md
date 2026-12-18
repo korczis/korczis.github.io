@@ -3,7 +3,7 @@
 title = "streamflow"
 description = "Stream Flow - Fast Stream Processing in Rust. Archive, 2017; tools."
 template = "work.html"
-weight = 100
+weight = 99
 updated = "2017-05-22T20:09:57Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Rust", "Makefile"]
 repo = "streamflow"
 seo_title = "streamflow: Tools in Rust, 2017 · Tomas Korcak"
 og_title = "streamflow: Stream Flow - Fast Stream Processing in Rust (2017)"
-og_description = "streamflow: Tools in Rust and Makefile, 2017, archive. Source on GitHub and GitLab."
+og_description = "Stream Flow - Fast Stream Processing in Rust. streamflow: Tools in Rust and Makefile, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-streamflow.png"
 schema = "project"
 keywords = ["streamflow", "Tools", "Rust", "Makefile", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

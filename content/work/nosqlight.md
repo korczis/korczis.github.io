@@ -3,7 +3,7 @@
 title = "nosqlight"
 description = "Document Oriented SQLite like Database. Archive, 2014; data and gis."
 template = "work.html"
-weight = 196
+weight = 195
 updated = "2014-04-24T19:56:58Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS"]
 repo = "nosqlight"
 seo_title = "nosqlight: Data and GIS, 2014 · Tomas Korcak"
 og_title = "nosqlight: Document Oriented SQLite like Database (2014)"
-og_description = "nosqlight: Data and GIS, 2014, archive. Source on GitHub and GitLab."
+og_description = "Document Oriented SQLite like Database. nosqlight: Data and GIS, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-nosqlight.png"
 schema = "project"
 keywords = ["nosqlight", "Data and GIS", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

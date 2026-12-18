@@ -3,7 +3,7 @@
 title = "apollo-schemas"
 description = "NoSql Schemas for Apollo. Archive, 2014; data and gis."
 template = "work.html"
-weight = 189
+weight = 188
 updated = "2014-07-10T04:33:45Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS"]
 repo = "apollo-schemas"
 seo_title = "apollo-schemas: NoSql Schemas for Apollo, 2014 · Tomas Korcak"
 og_title = "apollo-schemas: NoSql Schemas for Apollo (2014)"
-og_description = "apollo-schemas: Data and GIS, 2014, archive. Source on GitHub and GitLab."
+og_description = "NoSql Schemas for Apollo. apollo-schemas: Data and GIS, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-apollo-schemas.png"
 schema = "project"
 keywords = ["apollo-schemas", "Data and GIS", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

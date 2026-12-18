@@ -3,7 +3,7 @@
 title = "ideas"
 description = "Just Ideas. Archive, 2016; tools. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 119
+weight = 118
 updated = "2016-11-14T19:03:37Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "ideas"
 seo_title = "ideas: Just Ideas, 2016 · Tomas Korcak"
 og_title = "ideas: Just Ideas (2016)"
-og_description = "ideas: Tools, 2016, archive. Source on GitHub and GitLab."
+og_description = "Just Ideas. ideas: Tools, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-ideas.png"
 schema = "project"
 keywords = ["ideas", "Tools", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

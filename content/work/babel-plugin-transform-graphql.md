@@ -3,7 +3,7 @@
 title = "babel-plugin-transform-graphql"
 description = "Babel Plugin for Transforming GraphQL. Archive, 2016; libraries."
 template = "work.html"
-weight = 141
+weight = 140
 updated = "2016-04-15T11:56:20Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Libraries", "JavaScript"]
 repo = "babel-plugin-transform-graphql"
 seo_title = "babel-plugin-transform-graphql: Libraries, 2016 · Tomas Korcak"
 og_title = "babel-plugin-transform-graphql: Babel Plugin for Transforming GraphQL (2016)"
-og_description = "babel-plugin-transform-graphql: Libraries in JavaScript, 2016, archive. Source on GitHub and GitLab."
+og_description = "Babel Plugin for Transforming GraphQL. babel-plugin-transform-graphql: Libraries in JavaScript, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-babel-plugin-transform-graphql.png"
 schema = "project"
 keywords = ["babel-plugin-transform-graphql", "Libraries", "JavaScript", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

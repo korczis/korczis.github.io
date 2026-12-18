@@ -3,7 +3,7 @@
 title = "microscratch-react"
 description = "Rect version of microscratch. Archive, 2015; web. An archived project by Tomas Korcak, 2015."
 template = "work.html"
-weight = 157
+weight = 156
 updated = "2015-07-18T12:35:26Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Web"]
 repo = "microscratch-react"
 seo_title = "microscratch-react: Web, 2015 · Tomas Korcak"
 og_title = "microscratch-react: Rect version of microscratch (2015)"
-og_description = "microscratch-react: Web, 2015, archive. Source on GitHub and GitLab."
+og_description = "Rect version of microscratch. microscratch-react: Web, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-microscratch-react.png"
 schema = "project"
 keywords = ["microscratch-react", "Web", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "docker-conf2015"
 description = "Dockerfile for GD ConferenceDay 2015. Archive, 2015; systems and infrastructure."
 template = "work.html"
-weight = 165
+weight = 164
 updated = "2015-02-27T10:00:49Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure", "JavaScript"]
 repo = "docker-conf2015"
 seo_title = "docker-conf2015: Systems and infrastructure, 2015 · Tomas Korcak"
 og_title = "docker-conf2015: Dockerfile for GD ConferenceDay 2015 (2015)"
-og_description = "docker-conf2015: Systems and infrastructure in JavaScript, 2015, archive. Source on GitHub and GitLab."
+og_description = "Dockerfile for GD ConferenceDay 2015. docker-conf2015: Systems and infrastructure in JavaScript, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-docker-conf2015.png"
 schema = "project"
 keywords = ["docker-conf2015", "Systems and infrastructure", "JavaScript", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "gooddata-proxy"
 description = "GoodData Proxy. Archive, 2016; data and gis. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 137
+weight = 136
 updated = "2016-05-17T11:29:42Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "JavaScript", "HTML"]
 repo = "gooddata-proxy"
 seo_title = "gooddata-proxy: GoodData Proxy, 2016 · Tomas Korcak"
 og_title = "gooddata-proxy: GoodData Proxy (2016)"
-og_description = "gooddata-proxy: Data and GIS in JavaScript and HTML, 2016, archive. Source on GitHub and GitLab."
+og_description = "GoodData Proxy. gooddata-proxy: Data and GIS in JavaScript and HTML, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-gooddata-proxy.png"
 schema = "project"
 keywords = ["gooddata-proxy", "Data and GIS", "JavaScript", "HTML", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 9
+weight = 10
 updated = "2026-12-16T17:09:30Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Science and visualisation", "JavaScript", "Python", "HTML"]
 repo = "waveglass"
 seo_title = "waveglass: Science and visualisation, 2026 · Tomas Korcak"
 og_title = "waveglass: A software-defined radio in the browser: WFM, NFM and AM you can hear"
-og_description = "waveglass: Science and visualisation in JavaScript, Python and HTML, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
+og_description = "A software-defined radio in the browser: WFM, NFM and AM you can hear. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-waveglass.png"
 schema = "project"
 keywords = ["waveglass", "Science and visualisation", "JavaScript", "Python", "HTML", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomas Korcak", "korczis"]
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/waveglass).
 
-Related work in [Science and visualisation](@/projects/science.md): [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [Oscilla](@/work/oscilla.md) (2026), [maze](@/work/maze.md) (2016) and [maze-rs](@/work/maze-rs.md) (2016–2026).
+Related work in [Science and visualisation](@/projects/science.md): [maze-rs](@/work/maze-rs.md) (2016–2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [Oscilla](@/work/oscilla.md) (2026) and [maze](@/work/maze.md) (2016).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Oscilla](@/work/oscilla.md) and [Majordomus](@/work/prismatic-majordomus.md).
 

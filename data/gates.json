@@ -88,6 +88,23 @@
       ]
     },
     {
+      "id": "pre-push",
+      "name": "The pre-push hook judges a push of any branch and refuses it when a gate fails",
+      "rule": "project.new-code-tested",
+      "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "readme",
       "name": "README sections generated from this manifest are current",
       "rule": null,
@@ -279,6 +296,40 @@
       "name": "The browser audit's worker pool keeps order, bounds and closes its workers, and stops on an error; every line of scripts/lib/pool.mjs run",
       "rule": "project.new-code-tested",
       "rule_file": ".ai/repo/rules/project/new-code-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "spotlight",
+      "name": "The landing's spotlight is measured from its project's production and refused when it would show nothing; every line of scripts/spotlight.mjs run",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "spotlight-data",
+      "name": "data/spotlight.json measures the project data/spotlight.toml names",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
       "ci": true,
       "where": [
         {
@@ -772,6 +823,40 @@
       "name": "data/gates.json is this gate list",
       "rule": "project.landing-contract",
       "rule_file": ".ai/repo/rules/project/landing-contract.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "link-graph-unit",
+      "name": "The link-graph gate refuses each planted defect alone; every line of scripts/link-graph.mjs run",
+      "rule": "project.everything-interlinked",
+      "rule_file": ".ai/repo/rules/project/everything-interlinked.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "link-graph",
+      "name": "Every page in the sitemap is linked both ways from page content (data/link-graph.json floors, shrink-only exceptions)",
+      "rule": "project.everything-interlinked",
+      "rule_file": ".ai/repo/rules/project/everything-interlinked.v1.md",
       "ci": true,
       "where": [
         {

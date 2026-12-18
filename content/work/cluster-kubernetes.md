@@ -3,7 +3,7 @@
 title = "cluster-kubernetes"
 description = "Kubernetes Cluster. Archive, 2017–2018; systems and infrastructure."
 template = "work.html"
-weight = 89
+weight = 88
 updated = "2018-01-30T12:21:00Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure", "Shell", "Smarty"]
 repo = "cluster-kubernetes"
 seo_title = "cluster-kubernetes: Kubernetes Cluster, 2017–2018 · Tomas Korcak"
 og_title = "cluster-kubernetes: Kubernetes Cluster (2017–2018)"
-og_description = "cluster-kubernetes: Systems and infrastructure in Shell and Smarty, 2017–2018, archive. Source on GitHub and GitLab. 1 star."
+og_description = "Kubernetes Cluster. cluster-kubernetes: Systems and infrastructure in Shell and Smarty, 2017–2018, archive. Source on GitHub and GitLab. 1 star."
 og_image = "og/work-cluster-kubernetes.png"
 schema = "project"
 keywords = ["cluster-kubernetes", "Systems and infrastructure", "Shell", "Smarty", "kubernetes", "2017–2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

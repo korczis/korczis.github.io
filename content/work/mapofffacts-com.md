@@ -3,7 +3,7 @@
 title = "mapofffacts.com"
 description = "Map Of Facts. Archive, 2015; data and gis. An archived project by Tomas Korcak, 2015."
 template = "work.html"
-weight = 146
+weight = 145
 updated = "2015-11-14T22:01:23Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS"]
 repo = "mapofffacts.com"
 seo_title = "mapofffacts.com: Map Of Facts, 2015 · Tomas Korcak"
 og_title = "mapofffacts.com: Map Of Facts (2015)"
-og_description = "mapofffacts.com: Data and GIS, 2015, archive. Source on GitHub and GitLab."
+og_description = "Map Of Facts. mapofffacts.com: Data and GIS, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-mapofffacts-com.png"
 schema = "project"
 keywords = ["mapofffacts.com", "Data and GIS", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

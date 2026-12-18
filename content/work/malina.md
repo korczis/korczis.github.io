@@ -3,7 +3,7 @@
 title = "malina"
 description = "Raspberry Pi playground. Archive, 2013; learning and experiments."
 template = "work.html"
-weight = 208
+weight = 207
 updated = "2013-01-08T20:06:33Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments", "Shell"]
 repo = "malina"
 seo_title = "malina: Raspberry Pi playground, 2013 · Tomas Korcak"
 og_title = "malina: Raspberry Pi playground (2013)"
-og_description = "malina: Learning and experiments in Shell, 2013, archive. Source on GitHub and GitLab."
+og_description = "Raspberry Pi playground. malina: Learning and experiments in Shell, 2013, archive. Source on GitHub and GitLab."
 og_image = "og/work-malina.png"
 schema = "project"
 keywords = ["malina", "Learning and experiments", "Shell", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

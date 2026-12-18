@@ -3,7 +3,7 @@
 title = "codecademy"
 description = "exmples. Archive, 2014; tools. An archived project by Tomas Korcak, 2014."
 template = "work.html"
-weight = 193
+weight = 192
 updated = "2014-05-20T05:53:58Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Ruby"]
 repo = "codecademy"
 seo_title = "codecademy: exmples, 2014 · Tomas Korcak"
 og_title = "codecademy: exmples (2014)"
-og_description = "codecademy: Tools in Ruby, 2014, archive. Source on GitHub and GitLab."
+og_description = "exmples. codecademy: Tools in Ruby, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-codecademy.png"
 schema = "project"
 keywords = ["codecademy", "Tools", "Ruby", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

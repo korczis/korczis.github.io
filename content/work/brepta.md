@@ -3,7 +3,7 @@
 title = "brepta"
 description = "TTS via REST. Archive, 2017; media and art. An archived project by Tomas Korcak, 2017."
 template = "work.html"
-weight = 113
+weight = 112
 updated = "2017-01-20T13:48:44Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Media and art", "JavaScript"]
 repo = "brepta"
 seo_title = "brepta: TTS via REST, 2017 · Tomas Korcak"
 og_title = "brepta: TTS via REST (2017)"
-og_description = "brepta: Media and art in JavaScript, 2017, archive. Source on GitHub and GitLab."
+og_description = "TTS via REST. brepta: Media and art in JavaScript, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-brepta.png"
 schema = "project"
 keywords = ["brepta", "Media and art", "JavaScript", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "happ"
 description = "Playground App created during my Hospital Stay. Archive, 2021; learning and experiments."
 template = "work.html"
-weight = 60
+weight = 59
 updated = "2021-06-03T20:11:52Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments", "Objective-C", "Swift"]
 repo = "happ"
 seo_title = "happ: Learning and experiments in C++, 2021 · Tomas Korcak"
 og_title = "happ: Playground App created during my Hospital Stay (2021)"
-og_description = "happ: Learning and experiments in C++, Objective-C and Swift, 2021, archive. Source on GitHub and GitLab. 1 star."
+og_description = "Playground App created during my Hospital Stay. happ: Learning and experiments in C++, Objective-C and Swift, 2021, archive. Source on GitHub and GitLab. 1 star."
 og_image = "og/work-happ.png"
 schema = "project"
 keywords = ["happ", "Learning and experiments", "C++", "Objective-C", "Swift", "2021", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

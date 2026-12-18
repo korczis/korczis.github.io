@@ -3,7 +3,7 @@
 title = "reading"
 description = "Reading list. Archive, 2019; knowledge. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 68
+weight = 67
 updated = "2019-10-16T20:25:14Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Knowledge"]
 repo = "reading"
 seo_title = "reading: Reading list, 2019 · Tomas Korcak"
 og_title = "reading: Reading list (2019)"
-og_description = "reading: Knowledge, 2019, archive. Source on GitHub and GitLab. 1 star."
+og_description = "Reading list. reading: Knowledge, 2019, archive. Source on GitHub and GitLab. 1 star."
 og_image = "og/work-reading.png"
 schema = "project"
 keywords = ["reading", "Knowledge", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

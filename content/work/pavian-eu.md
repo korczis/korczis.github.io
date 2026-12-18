@@ -3,7 +3,7 @@
 title = "pavian.eu"
 description = "pavian.eu website. Archive, 2015; web. An archived project by Tomas Korcak, 2015."
 template = "work.html"
-weight = 153
+weight = 152
 updated = "2015-08-31T13:48:54Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Web", "ApacheConf", "HTML", "CSS"]
 repo = "pavian.eu"
 seo_title = "pavian.eu: pavian.eu website, 2015 · Tomas Korcak"
 og_title = "pavian.eu: pavian.eu website (2015)"
-og_description = "pavian.eu: Web in ApacheConf, HTML and CSS, 2015, archive. Source on GitHub and GitLab."
+og_description = "pavian.eu website. pavian.eu: Web in ApacheConf, HTML and CSS, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-pavian-eu.png"
 schema = "project"
 keywords = ["pavian.eu", "Web", "ApacheConf", "HTML", "CSS", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

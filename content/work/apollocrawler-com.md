@@ -3,7 +3,7 @@
 title = "apollocrawler.com"
 description = "Website for apollocrawler.com . Archive, 2014; data and gis."
 template = "work.html"
-weight = 197
+weight = 196
 updated = "2014-02-24T01:42:46Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "JavaScript", "CSS", "Shell"]
 repo = "apollocrawler.com"
 seo_title = "apollocrawler.com: Data and GIS, 2014 · Tomas Korcak"
 og_title = "apollocrawler.com: Website for apollocrawler.com  (2014)"
-og_description = "apollocrawler.com: Data and GIS in JavaScript, CSS and Shell, 2014, archive. Source on GitHub and GitLab."
+og_description = "Website for apollocrawler.com . apollocrawler.com: Data and GIS in JavaScript, CSS and Shell, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-apollocrawler-com.png"
 schema = "project"
 keywords = ["apollocrawler.com", "Data and GIS", "JavaScript", "CSS", "Shell", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

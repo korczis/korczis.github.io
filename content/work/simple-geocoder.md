@@ -3,7 +3,7 @@
 title = "simple_geocoder"
 description = "Simple Geocoder is an Elixir library designed to facilitate geocoding and routing functionalities within your Elixir applications."
 template = "work.html"
-weight = 48
+weight = 47
 updated = "2024-04-24T20:43:37Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Tools", "Elixir", "Shell", "HTML+EEX"]
 [extra]
 repo = "simple_geocoder"
 seo_title = "simple_geocoder: Tools in Elixir, 2024 · Tomas Korcak"
-og_title = "simple_geocoder: Simple Geocoder is an Elixir library designed to facilitate geocoding…"
-og_description = "simple_geocoder: Tools in Elixir, Shell and HTML+EEX, 2024, active in the last 48 months. Source on GitLab."
+og_title = "simple_geocoder: Tools in Elixir"
+og_description = "Simple Geocoder is an Elixir library designed to facilitate geocoding and routing functionalities within your Elixir applications. Source on GitLab."
 og_image = "og/work-simple-geocoder.png"
 schema = "project"
 keywords = ["simple_geocoder", "Tools", "Elixir", "Shell", "HTML+EEX", "2024", "GitLab", "Tomas Korcak", "korczis"]

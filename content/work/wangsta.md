@@ -3,7 +3,7 @@
 title = "wangsta"
 description = "Wanna be Gangsta. Archive, 2015; tools. An archived project by Tomas Korcak, 2015."
 template = "work.html"
-weight = 162
+weight = 161
 updated = "2015-04-03T00:50:55Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "wangsta"
 seo_title = "wangsta: Wanna be Gangsta, 2015 · Tomas Korcak"
 og_title = "wangsta: Wanna be Gangsta (2015)"
-og_description = "wangsta: Tools, 2015, archive. Source on GitHub and GitLab."
+og_description = "Wanna be Gangsta. wangsta: Tools, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-wangsta.png"
 schema = "project"
 keywords = ["wangsta", "Tools", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

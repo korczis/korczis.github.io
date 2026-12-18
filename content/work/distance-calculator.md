@@ -3,7 +3,7 @@
 title = "distance-calculator"
 description = "If available in Hex, the package can be installed by adding distancecalculator to your list of dependencies in mix.exs:"
 template = "work.html"
-weight = 49
+weight = 48
 updated = "2024-04-23T20:00:08Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Science and visualisation", "Elixir"]
 [extra]
 repo = "distance-calculator"
 seo_title = "distance-calculator, 2024 · Tomas Korcak"
-og_title = "distance-calculator: If available in Hex, the package can be installed by adding…"
-og_description = "distance-calculator: Science and visualisation in Elixir, 2024, active in the last 48 months. Source on GitLab."
+og_title = "distance-calculator: If available in Hex"
+og_description = "If available in Hex, the package can be installed by adding distancecalculator to your list of dependencies in mix.exs:. Source on GitLab."
 og_image = "og/work-distance-calculator.png"
 schema = "project"
 keywords = ["distance-calculator", "Science and visualisation", "Elixir", "2024", "GitLab", "Tomas Korcak", "korczis"]

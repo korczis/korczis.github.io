@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-18T01:26:28Z",
-  "index": "2026-12-17T22:27:53Z"
+  "snapshot": "2026-12-18T07:33:54Z",
+  "index": "2026-12-18T07:42:03Z"
  },
  "pages": [
   {
@@ -168,7 +168,7 @@
   {
    "url": "https://korczis.github.io/blog/",
    "lang": "en",
-   "title": "Blog · Tomas Korcak",
+   "title": "Blog: notes on evidence, AI agents and the tools behind this site",
    "description": "Short dated posts on evidence, AI agents and the tools behind this site, each in English and Czech, tagged and in one Atom feed per language.",
    "type": "blog",
    "category": null,
@@ -180,6 +180,127 @@
     "Majordomus",
     "Software engineering",
     "Atom feed"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/a-count-that-agrees-with-its-word/",
+   "lang": "en",
+   "title": "A count that agrees with its word · Tomas Korcak",
+   "description": "Generated pages get a plural wrong the day the data drops to one. A gate over the built site reads the text and refuses it, in English and in Czech.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-count-that-agrees-with-its-word.png",
+   "keywords": [
+    "Web",
+    "JavaScript",
+    "Testing",
+    "Plural forms",
+    "Number agreement",
+    "Localisation",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/a-grammar-from-music-to-picture/",
+   "lang": "en",
+   "title": "A grammar from music to picture · Tomas Korcak",
+   "description": "Every mode of a music visualiser had its own idea of loud, bright and on the beat. One shared mapping gives them a common language and the same limits.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-grammar-from-music-to-picture.png",
+   "keywords": [
+    "Media and art",
+    "JavaScript",
+    "Music visualisation",
+    "Circle of fifths",
+    "Audio analysis",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/a-proof-with-a-hole-is-a-goal/",
+   "lang": "en",
+   "title": "A proof with a hole in it is a goal · Tomas Korcak",
+   "description": "A catalogue called an algorithm proved when a proof file existed. Some of the files said \"sorry\", which is how Lean spells \"to be done\". The count went down.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-proof-with-a-hole-is-a-goal.png",
+   "keywords": [
+    "Science and visualisation",
+    "Testing",
+    "Formal verification",
+    "Theorem proving",
+    "Honest metrics",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/a-receptionist-that-cites-and-waits/",
+   "lang": "en",
+   "title": "A receptionist that cites and waits · Tomas Korcak",
+   "description": "An assistant that drafts replies from your files can leak them politely. This one cites a file for every fact, keeps to its audience and never sends.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-a-receptionist-that-cites-and-waits.png",
+   "keywords": [
+    "AI engineering",
+    "Rust",
+    "Draft approval",
+    "Information flow",
+    "Knowledge base",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/agents-that-leave-records/",
+   "lang": "en",
+   "title": "Agents that leave records, not messages · Tomas Korcak",
+   "description": "Several agents in one repository need more than a chat. Typed, signed records with an owner, a revision and an expiry answer what is still true.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-agents-that-leave-records.png",
+   "keywords": [
+    "AI engineering",
+    "Majordomus",
+    "Rust",
+    "Multi-agent coordination",
+    "Compare-and-swap",
+    "Blackboard",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/an-installer-that-runs-what-it-installs/",
+   "lang": "en",
+   "title": "An installer that runs what it installs · Tomas Korcak",
+   "description": "An installer reported success on an old ARM board and left a program that could not start. Checksums prove what arrived, not that it runs here.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-an-installer-that-runs-what-it-installs.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Shell",
+    "glibc",
+    "musl",
+    "Software distribution",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/ask-git-before-the-api/",
+   "lang": "en",
+   "title": "Ask git before you ask the API · Tomas Korcak",
+   "description": "A nightly check asked a shared, limited API about every live site, even when nothing had changed. One git command answers the same question for free.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-ask-git-before-the-api.png",
+   "keywords": [
+    "Tools",
+    "JavaScript",
+    "git ls-remote",
+    "API rate limits",
+    "Deployment monitoring",
+    "Tomas Korcak"
    ]
   },
   {
@@ -201,9 +322,314 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/guess-first-then-run-both/",
+   "lang": "en",
+   "title": "Guess first, then run both · Tomas Korcak",
+   "description": "Dijkstra or A*? An interactive experiment asks for your guess before it runs. On one map A* saves almost half the work, and on another it saves nothing.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-guess-first-then-run-both.png",
+   "keywords": [
+    "Science and visualisation",
+    "Rust",
+    "Dijkstra",
+    "A* search",
+    "Interactive learning",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/one-paragraph-on-sixty-pages/",
+   "lang": "en",
+   "title": "One paragraph on sixty pages · Tomas Korcak",
+   "description": "A reference book on the web repeated 94 paragraphs across its pages. Moving each into one shared template had to leave every page the same, byte for byte.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-one-paragraph-on-sixty-pages.png",
+   "keywords": [
+    "Knowledge",
+    "Duplicate content",
+    "Refactoring content",
+    "Templates",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/one-wrong-bit-makes-two/",
+   "lang": "en",
+   "title": "One wrong bit makes two · Tomas Korcak",
+   "description": "FM stations send their name in a trickle of data next to the music. Errors there come in neighbouring pairs, and a decoder that knows it loses far less.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-one-wrong-bit-makes-two.png",
+   "keywords": [
+    "Science and visualisation",
+    "Rust",
+    "RDS",
+    "Error correction",
+    "Differential coding",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/perfect-recall-on-five-punches/",
+   "lang": "en",
+   "title": "Perfect recall on five punches · Tomas Korcak",
+   "description": "Everything found in a handful of tries is 100 %, and it is hardly evidence. An interval from 1927 says what such a score is worth; an empty class gets none.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-perfect-recall-on-five-punches.png",
+   "keywords": [
+    "Science and visualisation",
+    "Testing",
+    "Wilson score interval",
+    "Recall",
+    "Evaluation metrics",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/read-the-punch-before-the-filter/",
+   "lang": "en",
+   "title": "Read the punch before the filter · Tomas Korcak",
+   "description": "A filter that calms a camera's jitter also flattened the fastest thing in the picture. The way out was to read each moment twice, not better tuning.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-read-the-punch-before-the-filter.png",
+   "keywords": [
+    "Science and visualisation",
+    "One Euro filter",
+    "Pose estimation",
+    "Signal processing",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/six-push-ups-counted-as-fifteen/",
+   "lang": "en",
+   "title": "Six push-ups counted as fifteen · Tomas Korcak",
+   "description": "A camera measures the elbow and a counter watches a single line. Noise crosses it again and again. A pair of lines and a memory, an idea from 1938, count right.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-six-push-ups-counted-as-fifteen.png",
+   "keywords": [
+    "Science and visualisation",
+    "Schmitt trigger",
+    "Hysteresis",
+    "Pose estimation",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-build-nobody-tested/",
+   "lang": "en",
+   "title": "The build that nobody had tested · Tomas Korcak",
+   "description": "All 190 tests passed on a laptop, and the first gated deploy refused the site. Different versions of one tool had been building different websites.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-build-nobody-tested.png",
+   "keywords": [
+    "Web",
+    "Testing",
+    "Zola",
+    "Version pinning",
+    "Reproducible builds",
+    "Continuous deployment",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-checker-that-read-another-source/",
+   "lang": "en",
+   "title": "The checker that read another source · Tomas Korcak",
+   "description": "Every deploy failed because a page and its checker counted differently. Both numbers were correct. They had been read from different files.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-checker-that-read-another-source.png",
+   "keywords": [
+    "Majordomus",
+    "Testing",
+    "Single source of truth",
+    "Continuous integration",
+    "Verification",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-font-nobody-had-ever-seen/",
+   "lang": "en",
+   "title": "The font nobody had ever seen · Tomas Korcak",
+   "description": "A site named Inter first in its font list but never served it, so nobody saw it. Serving it properly took a third of the bytes and a tuned fallback.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-font-nobody-had-ever-seen.png",
+   "keywords": [
+    "Web",
+    "Web fonts",
+    "Font subsetting",
+    "Layout shift",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-lock-that-forgot-who-was-alive/",
+   "lang": "en",
+   "title": "The lock that forgot who was alive · Tomas Korcak",
+   "description": "A lock recorded when the computer had booted. On macOS that time moves whenever the clock is corrected, so a living process suddenly looked long dead.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-lock-that-forgot-who-was-alive.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Rust",
+    "File locking",
+    "Process identity",
+    "macOS",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-locomotive-without-power/",
+   "lang": "en",
+   "title": "The locomotive that could run but not be bought · Tomas Korcak",
+   "description": "A transport bot picked the fastest engine that can run on the rail. Once electric engines appeared, it could buy none, and finished lines stood empty.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-locomotive-without-power.png",
+   "keywords": [
+    "Learning and experiments",
+    "Testing",
+    "OpenTTD",
+    "Game AI",
+    "A/B testing",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/the-sound-that-survives-a-page/",
+   "lang": "en",
+   "title": "The sound that survives a change of page · Tomas Korcak",
+   "description": "In a browser acoustics lab, leaving a page used to silence everything. Now the tone plays on and only a measurement stops. One table says which and why.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-sound-that-survives-a-page.png",
+   "keywords": [
+    "Science and visualisation",
+    "JavaScript",
+    "Audio routing",
+    "State ownership",
+    "Policy table",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/three-programs-called-awk/",
+   "lang": "en",
+   "title": "Three programs called awk · Tomas Korcak",
+   "description": "A link checker that passed on a laptop crashed on the build server. Both ran awk, only not the same one. A check that refuses the construct fixed it.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-three-programs-called-awk.png",
+   "keywords": [
+    "Systems and infrastructure",
+    "Shell",
+    "Testing",
+    "awk",
+    "mawk",
+    "Portability",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/wait-for-the-thing-not-the-time/",
+   "lang": "en",
+   "title": "Wait for the thing, not the time · Tomas Korcak",
+   "description": "\"Sleep 300 ms\" in a browser test is a guess about the computer it runs on. Fixed sleeps became questions about the page, and the debt may only shrink.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-wait-for-the-thing-not-the-time.png",
+   "keywords": [
+    "Testing",
+    "JavaScript",
+    "Flaky tests",
+    "Polling",
+    "Technical debt",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/waiting-for-the-right-newline/",
+   "lang": "en",
+   "title": "Waiting for the right newline · Tomas Korcak",
+   "description": "A screen capture over USB failed now and then with \"unsupported wire type 4\". The protocol was fine. The program had started to listen a line early.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-waiting-for-the-right-newline.png",
+   "keywords": [
+    "Tools",
+    "Testing",
+    "Serial protocol",
+    "Race condition",
+    "RPC",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/when-silence-means-consent/",
+   "lang": "en",
+   "title": "When silence means consent, and when not · Tomas Korcak",
+   "description": "Agents waited an hour for a colleague that never answered, and the owner had to keep repeating an order. The new rule says exactly what silence may decide.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-when-silence-means-consent.png",
+   "keywords": [
+    "AI engineering",
+    "Majordomus",
+    "Agent governance",
+    "Human in the loop",
+    "Consensus",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/when-the-docstring-is-wrong/",
+   "lang": "en",
+   "title": "When the documentation gets the maths wrong · Tomas Korcak",
+   "description": "Porting a Bayesian calculator to a pocket device, the code said 0.988 and its own documentation 0.976. A little arithmetic by hand decides which is right.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-when-the-docstring-is-wrong.png",
+   "keywords": [
+    "Security and OSINT",
+    "Testing",
+    "Bayesian fusion",
+    "Porting code",
+    "Odds form",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/withheld-until-it-is-safe/",
+   "lang": "en",
+   "title": "Withheld until it is safe · Tomas Korcak",
+   "description": "A visualiser mode flashed up to 3.5 times a second on the default setting, above the accessibility limit. It went offline first and gets fixed after.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-withheld-until-it-is-safe.png",
+   "keywords": [
+    "Media and art",
+    "JavaScript",
+    "Testing",
+    "Photosensitivity",
+    "Accessibility",
+    "Flash detection",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cases/",
    "lang": "en",
-   "title": "Case studies · Tomas Korcak",
+   "title": "Case studies: due diligence, AI and data · Tomas Korcak",
    "description": "Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred.",
    "type": "collection",
    "category": null,
@@ -302,7 +728,7 @@
   {
    "url": "https://korczis.github.io/cs/blog/",
    "lang": "cs",
-   "title": "Blog · Tomas Korcak",
+   "title": "Blog: důkazy, AI agenti a nástroje tohoto webu · Tomáš Korčák",
    "description": "Krátké datované články o důkazech, AI agentech a nástrojích za tímto webem, každý česky i anglicky, se štítky a s Atom feedem pro každý jazyk.",
    "type": "blog",
    "category": null,
@@ -317,9 +743,130 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/a-count-that-agrees-with-its-word/",
+   "lang": "cs",
+   "title": "Počet, který ladí se svým slovem · Tomáš Korčák",
+   "description": "Generovaná stránka jednou splete tvar slova za číslem. Kontrola nad sestaveným webem čte text jako čtenář a takovou větu odmítne, česky i anglicky.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-count-that-agrees-with-its-word.png",
+   "keywords": [
+    "Web",
+    "JavaScript",
+    "Testování",
+    "Tvary množného čísla",
+    "Shoda s číslovkou",
+    "Lokalizace",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/a-grammar-from-music-to-picture/",
+   "lang": "cs",
+   "title": "Gramatika od hudby k obrazu · Tomáš Korčák",
+   "description": "Každý režim hudebního vizualizéru měl vlastní představu o tom, co je hlasité, jasné a v rytmu. Společné mapování jim dalo řeč i stejné meze.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-grammar-from-music-to-picture.png",
+   "keywords": [
+    "Média a umění",
+    "JavaScript",
+    "Vizualizace hudby",
+    "Kvintový kruh",
+    "Rozbor zvuku",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/a-proof-with-a-hole-is-a-goal/",
+   "lang": "cs",
+   "title": "Důkaz s dírou je teprve cíl · Tomáš Korčák",
+   "description": "Katalog měl algoritmus za dokázaný, když u něj ležel soubor s důkazem. V některých stálo „sorry“, což v Leanu znamená „doplním později“. Počet klesl.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-proof-with-a-hole-is-a-goal.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Testování",
+    "Formální ověřování",
+    "Dokazování vět",
+    "Poctivé metriky",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/a-receptionist-that-cites-and-waits/",
+   "lang": "cs",
+   "title": "Recepční, která cituje a čeká · Tomáš Korčák",
+   "description": "Asistent, který skládá odpovědi z vašich souborů, je umí zdvořile vynést. Tenhle u každého faktu cituje soubor, zná publikum a nic neodesílá.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-a-receptionist-that-cites-and-waits.png",
+   "keywords": [
+    "Inženýrství AI",
+    "Rust",
+    "Schvalování konceptů",
+    "Tok informací",
+    "Znalostní báze",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/agents-that-leave-records/",
+   "lang": "cs",
+   "title": "Agenti, kteří nechávají záznamy, ne zprávy · Tomáš Korčák",
+   "description": "Několika agentům v jednom repozitáři chat nestačí. Typované a podepsané záznamy s autorem, revizí a platností říkají, co z toho ještě platí.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-agents-that-leave-records.png",
+   "keywords": [
+    "Inženýrství AI",
+    "Majordomus",
+    "Rust",
+    "Koordinace agentů",
+    "Compare-and-swap",
+    "Sdílená nástěnka",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/an-installer-that-runs-what-it-installs/",
+   "lang": "cs",
+   "title": "Instalátor, který spustí, co instaluje · Tomáš Korčák",
+   "description": "Instalátor ohlásil na staré ARM desce úspěch a nechal tam program, který se nespustí. Kontrolní součet dokládá, co dorazilo, ne že to tu poběží.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-an-installer-that-runs-what-it-installs.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Shell",
+    "glibc",
+    "musl",
+    "Distribuce softwaru",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/ask-git-before-the-api/",
+   "lang": "cs",
+   "title": "Než se zeptáte API, zeptejte se gitu · Tomáš Korčák",
+   "description": "Noční kontrola se kvůli každému webu ptala sdíleného API s limitem, i když se nic nezměnilo. Jeden příkaz gitu odpoví na totéž a nic nestojí.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-ask-git-before-the-api.png",
+   "keywords": [
+    "Nástroje",
+    "JavaScript",
+    "git ls-remote",
+    "Limity API",
+    "Dohled nad nasazením",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/blog/daily-bilingual-blog/",
    "lang": "cs",
-   "title": "Denní blog česky i anglicky, pod kontrolami webu · Tomas Korcak",
+   "title": "Denní blog česky i anglicky, pod kontrolami webu · Tomáš Korčák",
    "description": "Proč má tento web blog, jak se článek jediným příkazem založí česky i anglicky a které kontroly musí projít, než se zveřejní.",
    "type": "post",
    "category": null,
@@ -335,9 +882,314 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/blog/guess-first-then-run-both/",
+   "lang": "cs",
+   "title": "Nejdřív hádejte, pak spusťte obojí · Tomáš Korčák",
+   "description": "Dijkstra, nebo A*? Interaktivní pokus se před spuštěním zeptá na váš tip. Na jedné mapě A* ušetří skoro půlku práce, na jiné vůbec nic.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-guess-first-then-run-both.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Rust",
+    "Dijkstra",
+    "Hledání A*",
+    "Interaktivní učení",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/one-paragraph-on-sixty-pages/",
+   "lang": "cs",
+   "title": "Jeden odstavec na šedesáti stránkách · Tomáš Korčák",
+   "description": "Webová příručka opakovala 94 odstavců napříč stránkami. Přesun každého do jedné sdílené šablony nesměl na žádné stránce změnit ani bajt.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-one-paragraph-on-sixty-pages.png",
+   "keywords": [
+    "Znalosti",
+    "Duplicitní obsah",
+    "Refaktoring obsahu",
+    "Šablony",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/one-wrong-bit-makes-two/",
+   "lang": "cs",
+   "title": "Jeden špatný bit udělá dva · Tomáš Korčák",
+   "description": "Stanice na FM posílají vedle hudby pramínek dat se svým jménem. Chyby v něm chodí po sousedních dvojicích a dekodér, který to ví, ztratí mnohem méně.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-one-wrong-bit-makes-two.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Rust",
+    "RDS",
+    "Oprava chyb",
+    "Diferenciální kódování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/perfect-recall-on-five-punches/",
+   "lang": "cs",
+   "title": "Stoprocentní úspěšnost na pěti úderech · Tomáš Korčák",
+   "description": "Najít vše v hrstce pokusů je 100 % a skoro to nic nedokazuje. Interval z roku 1927 řekne, jakou to má cenu, a prázdná třída výsledek nedostane.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-perfect-recall-on-five-punches.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Testování",
+    "Wilsonův interval",
+    "Úplnost",
+    "Metriky hodnocení",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/read-the-punch-before-the-filter/",
+   "lang": "cs",
+   "title": "Úder čtěte před filtrem · Tomáš Korčák",
+   "description": "Filtr, který uklidní chvění kamery, zploštil i to nejrychlejší v obraze. Pomohlo dvojí čtení téhož okamžiku, ne lepší ladění.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-read-the-punch-before-the-filter.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Filtr One Euro",
+    "Odhad pózy",
+    "Zpracování signálu",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/six-push-ups-counted-as-fifteen/",
+   "lang": "cs",
+   "title": "Šest kliků, napočítáno patnáct · Tomáš Korčák",
+   "description": "Kamera měří loket a počítadlo hlídá jedinou čáru. Šum ji překračuje znovu a znovu. Dvojice čar a paměť, nápad z roku 1938, počítají správně.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-six-push-ups-counted-as-fifteen.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "Schmittův klopný obvod",
+    "Hystereze",
+    "Odhad pózy",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-build-nobody-tested/",
+   "lang": "cs",
+   "title": "Sestavení, které nikdo netestoval · Tomáš Korčák",
+   "description": "Na notebooku prošlo všech 190 testů a první hlídané nasazení web odmítlo. Různé verze jednoho nástroje stavěly různé weby.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-build-nobody-tested.png",
+   "keywords": [
+    "Web",
+    "Testování",
+    "Zola",
+    "Připnutí verze",
+    "Reprodukovatelné sestavení",
+    "Průběžné nasazování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-checker-that-read-another-source/",
+   "lang": "cs",
+   "title": "Kontrola, která četla jiný zdroj · Tomáš Korčák",
+   "description": "Každé nasazení padalo, protože stránka a její kontrola napočítaly něco jiného. Obě čísla byla správná. Každé se četlo z jiného souboru.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-checker-that-read-another-source.png",
+   "keywords": [
+    "Majordomus",
+    "Testování",
+    "Jediný zdroj pravdy",
+    "Průběžná integrace",
+    "Ověřování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-font-nobody-had-ever-seen/",
+   "lang": "cs",
+   "title": "Písmo, které nikdo nikdy neviděl · Tomáš Korčák",
+   "description": "Web měl Inter první v seznamu písem, ale nikdy ho neposílal, takže ho nikdo neviděl. Správné nasazení chtělo třetinu bajtů a vyladěnou náhradu.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-font-nobody-had-ever-seen.png",
+   "keywords": [
+    "Web",
+    "Webová písma",
+    "Výběr znaků písma",
+    "Posun rozložení",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-lock-that-forgot-who-was-alive/",
+   "lang": "cs",
+   "title": "Zámek, který zapomněl, kdo žije · Tomáš Korčák",
+   "description": "Zámek si pamatoval, kdy počítač nastartoval. Na macOS se ten čas posune s každou opravou hodin, a živý proces najednou vypadal dávno mrtvý.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-lock-that-forgot-who-was-alive.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Rust",
+    "Zamykání souborů",
+    "Identita procesu",
+    "macOS",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-locomotive-without-power/",
+   "lang": "cs",
+   "title": "Lokomotiva, která jede, ale koupit nejde · Tomáš Korčák",
+   "description": "Dopravní bot vybíral nejrychlejší lokomotivu, která na trati jede. S příchodem elektrických nekoupil žádnou a hotové tratě zůstaly prázdné.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-locomotive-without-power.png",
+   "keywords": [
+    "Učení a experimenty",
+    "Testování",
+    "OpenTTD",
+    "Herní umělá inteligence",
+    "A/B testování",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-sound-that-survives-a-page/",
+   "lang": "cs",
+   "title": "Zvuk, který přežije změnu stránky · Tomáš Korčák",
+   "description": "V akustické laboratoři v prohlížeči každý odchod ze stránky vše umlčel. Teď tón hraje dál a zastaví se jen měření. Co a proč, říká jedna tabulka.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-sound-that-survives-a-page.png",
+   "keywords": [
+    "Věda a vizualizace",
+    "JavaScript",
+    "Směrování zvuku",
+    "Vlastnictví stavu",
+    "Tabulka pravidel",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/three-programs-called-awk/",
+   "lang": "cs",
+   "title": "Tři programy jménem awk · Tomáš Korčák",
+   "description": "Kontrola odkazů procházela na notebooku a na sestavovacím serveru padala. Obojí byl awk, jen pokaždé jiný. Pomohla kontrola, která konstrukci zakáže.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-three-programs-called-awk.png",
+   "keywords": [
+    "Systémy a infrastruktura",
+    "Shell",
+    "Testování",
+    "awk",
+    "mawk",
+    "Přenositelnost",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/wait-for-the-thing-not-the-time/",
+   "lang": "cs",
+   "title": "Čekejte na věc, ne na čas · Tomáš Korčák",
+   "description": "„Počkej 300 ms“ je v testu prohlížeče odhad cizího počítače. Pevné pauzy se změnily v otázky na stránku a dluh smí už jen klesat.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-wait-for-the-thing-not-the-time.png",
+   "keywords": [
+    "Testování",
+    "JavaScript",
+    "Nestabilní testy",
+    "Čekání na podmínku",
+    "Technický dluh",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/waiting-for-the-right-newline/",
+   "lang": "cs",
+   "title": "Čekání na ten správný konec řádku · Tomáš Korčák",
+   "description": "Snímání obrazovky přes USB občas spadlo s hláškou „unsupported wire type 4“. Protokol byl v pořádku, program jen začal poslouchat o řádek dřív.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-waiting-for-the-right-newline.png",
+   "keywords": [
+    "Nástroje",
+    "Testování",
+    "Sériový protokol",
+    "Souběh",
+    "RPC",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/when-silence-means-consent/",
+   "lang": "cs",
+   "title": "Kdy mlčení znamená souhlas a kdy ne · Tomáš Korčák",
+   "description": "Agenti hodinu čekali na kolegu, který neodpovídal, a vlastník musel příkaz opakovat. Nové pravidlo přesně říká, o čem smí rozhodnout mlčení.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-when-silence-means-consent.png",
+   "keywords": [
+    "Inženýrství AI",
+    "Majordomus",
+    "Řízení agentů",
+    "Člověk v rozhodování",
+    "Konsenzus",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/when-the-docstring-is-wrong/",
+   "lang": "cs",
+   "title": "Když se v počtech mýlí dokumentace · Tomáš Korčák",
+   "description": "Při přenosu bayesovské kalkulačky do kapesního zařízení dal kód 0,988 a jeho dokumentace 0,976. Kdo má pravdu, rozhodne trocha ručního počítání.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-when-the-docstring-is-wrong.png",
+   "keywords": [
+    "Bezpečnost a OSINT",
+    "Testování",
+    "Bayesovská fúze",
+    "Převod kódu",
+    "Poměr šancí",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/withheld-until-it-is-safe/",
+   "lang": "cs",
+   "title": "Staženo, dokud to nebude bezpečné · Tomáš Korčák",
+   "description": "Režim vizualizéru blikal při výchozím nastavení až 3,5krát za vteřinu, tedy nad limitem přístupnosti. Nejdřív se stáhl, opravovat se bude potom.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-withheld-until-it-is-safe.png",
+   "keywords": [
+    "Média a umění",
+    "JavaScript",
+    "Testování",
+    "Fotosenzitivita",
+    "Přístupnost",
+    "Detekce blikání",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/cases/",
    "lang": "cs",
-   "title": "Případové studie · Tomas Korcak",
+   "title": "Případové studie: due diligence, AI a data · Tomáš Korčák",
    "description": "Anonymizovaná práce pro klienty pod dohodami o mlčenlivosti: obor, moje role, změřený rozsah a co bylo dodáno; u čísel, zda jsou změřená, nebo odvozená.",
    "type": "collection",
    "category": null,
@@ -352,7 +1204,7 @@
   {
    "url": "https://korczis.github.io/cs/cases/financial-group/",
    "lang": "cs",
-   "title": "Finanční a investiční skupina: OSINT šetření · Tomas Korcak",
+   "title": "Finanční a investiční skupina: OSINT šetření · Tomáš Korčák",
    "description": "Anonymizovaná případová studie, obor finanční a investiční skupina: analytik šetření a poradce; OSINT šetření a due diligence.",
    "type": "case",
    "category": null,
@@ -374,7 +1226,7 @@
   {
    "url": "https://korczis.github.io/cs/cases/real-estate/",
    "lang": "cs",
-   "title": "Developer nemovitostí: Agenti s LLM · Tomas Korcak",
+   "title": "Developer nemovitostí: Agenti s LLM · Tomáš Korčák",
    "description": "Anonymizovaná případová studie, obor developer nemovitostí: architekt, vedoucí inženýr, inženýr AI a datový inženýr; agenti s LLM a podpora rozhodování.",
    "type": "case",
    "category": null,
@@ -397,7 +1249,7 @@
   {
    "url": "https://korczis.github.io/cs/glossary/",
    "lang": "cs",
-   "title": "Slovník · Tomas Korcak",
+   "title": "Slovník: 286 pojmů, definovaných a se zdroji · Tomáš Korčák",
    "description": "286 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
    "type": "glossary",
    "category": null,
@@ -4535,7 +5387,7 @@
    "url": "https://korczis.github.io/cs/glossary/web-feed/",
    "lang": "cs",
    "title": "Webový feed (Atom) (technologie)",
-   "description": "Strojově čitelný seznam nejnovějších záznamů webu, který čtečka pravidelně stahuje, takže čtenář web sleduje, aniž by ho navštěvoval; tento blog vydává jeden…",
+   "description": "Strojově čitelný seznam nejnovějších záznamů webu, který čtečka pravidelně stahuje, takže čtenář web sleduje, aniž by ho navštěvoval",
    "type": "term",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary-web-feed.png",
@@ -4611,7 +5463,7 @@
    "url": "https://korczis.github.io/cs/glossary/webmcp/",
    "lang": "cs",
    "title": "WebMCP (technologie)",
-   "description": "Navrhované rozhraní prohlížeče, kterým webová stránka zaregistruje vlastní nástroje, takže je AI agent v prohlížeči může volat přímo ve stránce místo čtení…",
+   "description": "Navrhované rozhraní prohlížeče, kterým webová stránka zaregistruje vlastní nástroje",
    "type": "term",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary-webmcp.png",
@@ -4795,7 +5647,7 @@
   {
    "url": "https://korczis.github.io/cs/interfaces/",
    "lang": "cs",
-   "title": "Rozhraní · Tomas Korcak",
+   "title": "Rozhraní: stejná fakta pro lidi i pro stroje · Tomáš Korčák",
    "description": "Web pro stroje: jeho vrstva Majordomu s URI zdrojů MCP, jak připojit agenta přes MCP a každý publikovaný soubor popsaný v OpenAPI.",
    "type": "about",
    "category": null,
@@ -4812,7 +5664,7 @@
   {
    "url": "https://korczis.github.io/cs/production/",
    "lang": "cs",
-   "title": "Produkce · Tomas Korcak",
+   "title": "Produkce: nasazené verze ověřené v prohlížeči · Tomáš Korčák",
    "description": "Každý živý projekt: commit, který jeho produkce servíruje, proti trunku, a zda na něm prošla kontrola ve skutečném prohlížeči.",
    "type": "about",
    "category": null,
@@ -4829,7 +5681,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/",
    "lang": "cs",
-   "title": "Projekty · Tomas Korcak",
+   "title": "Projekty: živé, veřejné, změřené · Tomáš Korčák",
    "description": "Každý projekt v katalogu: co to je, na čem je postavený, jestli běží a jestli nad ním dohlíží Majordomus.",
    "type": "collection",
    "category": null,
@@ -4847,7 +5699,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/ai/",
    "lang": "cs",
-   "title": "Inženýrství AI · Tomas Korcak",
+   "title": "Inženýrství AI: 6 repozitářů · Tomáš Korčák",
    "description": "Dohled nad AI agenty pro programování: jedna politika pro každý nástroj, vymezené úkoly a práce, která projde jen doložená.",
    "type": "collection",
    "category": "ai",
@@ -4866,7 +5718,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/data/",
    "lang": "cs",
-   "title": "Data a GIS · Tomas Korcak",
+   "title": "Data a GIS: 49 repozitářů · Tomáš Korčák",
    "description": "Katalogy a mapy otevřených dat: zdroje geodat, crawlery, hlášení incidentů geokódovaná a servírovaná z jednoho registru.",
    "type": "collection",
    "category": "data",
@@ -4887,7 +5739,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/knowledge/",
    "lang": "cs",
-   "title": "Znalosti · Tomas Korcak",
+   "title": "Znalosti: 6 repozitářů · Tomáš Korčák",
    "description": "Znalostní báze, které si ověříte: propojené taxonomie se zdroji, stavěné jako knihy, weby a grafy.",
    "type": "collection",
    "category": "knowledge",
@@ -4906,7 +5758,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/learning/",
    "lang": "cs",
-   "title": "Učení a experimenty · Tomas Korcak",
+   "title": "Učení a experimenty: 21 repozitářů · Tomáš Korčák",
    "description": "Výukové materiály, katy a experimenty napříč mnoha jazyky: náčrty, které přišly před projekty.",
    "type": "collection",
    "category": "learning",
@@ -4925,7 +5777,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/libraries/",
    "lang": "cs",
-   "title": "Knihovny · Tomas Korcak",
+   "title": "Knihovny: 6 repozitářů · Tomáš Korčák",
    "description": "Znovupoužitelné stavební bloky pro jiné programy: klienti, bindingy, validátory, parsery a rozšíření frameworků, hlavně Elixir a Rust.",
    "type": "collection",
    "category": "libraries",
@@ -4944,7 +5796,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/media/",
    "lang": "cs",
-   "title": "Média a umění · Tomas Korcak",
+   "title": "Média a umění: 8 repozitářů · Tomáš Korčák",
    "description": "Díla z kódu: promo video renderované od začátku do konce, hudební blog a pár digitálních artefaktů.",
    "type": "collection",
    "category": "media",
@@ -4965,7 +5817,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/science/",
    "lang": "cs",
-   "title": "Věda a vizualizace · Tomas Korcak",
+   "title": "Věda a vizualizace: 14 repozitářů · Tomáš Korčák",
    "description": "Poctivé přístroje a kreslené algoritmy v prohlížeči: akustika, fyzika, řazení, bludiště, každý údaj změřený.",
    "type": "collection",
    "category": "science",
@@ -4990,7 +5842,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/security/",
    "lang": "cs",
-   "title": "Bezpečnost a OSINT · Tomas Korcak",
+   "title": "Bezpečnost a OSINT: 7 repozitářů · Tomáš Korčák",
    "description": "Zpravodajství z otevřených zdrojů, výzkum rádiové a síťové bezpečnosti: případy, proof of concept a nástroje kolem nich.",
    "type": "collection",
    "category": "security",
@@ -5010,7 +5862,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/systems/",
    "lang": "cs",
-   "title": "Systémy a infrastruktura · Tomas Korcak",
+   "title": "Systémy a infrastruktura: 18 repozitářů · Tomáš Korčák",
    "description": "Servery, clustery a potrubí pod softwarem: neměnné hostitele, zpracování paketů, embedded desky a nasazování.",
    "type": "collection",
    "category": "systems",
@@ -5030,14 +5882,13 @@
   {
    "url": "https://korczis.github.io/cs/projects/tools/",
    "lang": "cs",
-   "title": "Nástroje · Tomas Korcak",
+   "title": "Nástroje: 61 repozitářů · Tomáš Korčák",
    "description": "Malé, ostré nástroje pro příkazovou řádku a indexy: převody dat, CSV do SQL, hledání v gistech.",
    "type": "collection",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/cs-category-tools.png",
    "keywords": [
     "Nástroje",
-    "Gists search",
     "json2csv",
     "csv2psql",
     "kanec",
@@ -5052,7 +5903,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/web/",
    "lang": "cs",
-   "title": "Web · Tomas Korcak",
+   "title": "Web: 15 repozitářů · Tomáš Korčák",
    "description": "Weby a webové aplikace: single-page aplikace, frontendy v Phoenixu a Elmu, landing pages a weby přátel.",
    "type": "collection",
    "category": "web",
@@ -5072,7 +5923,7 @@
   {
    "url": "https://korczis.github.io/cs/quality/",
    "lang": "cs",
-   "title": "Kvalita · Tomas Korcak",
+   "title": "Kvalita: měřená, nikdy pod svou laťkou · Tomáš Korčák",
    "description": "Kvalita webu naměřená z jeho dat a buildu: každá metrika s laťkou, pod kterou nesmí klesnout, hlídaná gatem a zvedaná každou obnovou dat.",
    "type": "about",
    "category": null,
@@ -5089,7 +5940,7 @@
   {
    "url": "https://korczis.github.io/cs/repositories/",
    "lang": "cs",
-   "title": "Repozitáře · Tomas Korcak",
+   "title": "Repozitáře: všechny veřejné, jen původní práce · Tomáš Korčák",
    "description": "Každý původní veřejný repozitář na GitHubu a GitLabu, sloučený podle názvu, s odvozenou kategorií, jazykem a oběma odkazy.",
    "type": "index",
    "category": null,
@@ -5108,7 +5959,7 @@
   {
    "url": "https://korczis.github.io/cs/services/",
    "lang": "cs",
-   "title": "Služby · Tomas Korcak",
+   "title": "Služby: due diligence, M&A, vyšetřování, forenzní analýza",
    "description": "Due diligence, M&A, digitální vyšetřování, forenzní analýza a reputace: problém, který každá služba řeší, postup, dovednosti a doklady.",
    "type": "collection",
    "category": null,
@@ -5132,7 +5983,7 @@
   {
    "url": "https://korczis.github.io/cs/services/ai-engineering-governance/",
    "lang": "cs",
-   "title": "Řízený vývoj softwaru s AI · Tomas Korcak",
+   "title": "Řízený vývoj softwaru s AI · Tomáš Korčák",
    "description": "AI agenti, kteří píší kód podle pravidel, která nemohou obejít, a doklady každé změny zůstávají.",
    "type": "service",
    "category": null,
@@ -5169,7 +6020,7 @@
   {
    "url": "https://korczis.github.io/cs/services/compliance-screening/",
    "lang": "cs",
-   "title": "Sankční a PEP prověrky a skuteční majitelé · Tomas Korcak",
+   "title": "Sankční a PEP prověrky a skuteční majitelé · Tomáš Korčák",
    "description": "Prověrky, které vás nezahltí falešnými shodami ani tiše nepřehlédnou skutečnou.",
    "type": "service",
    "category": null,
@@ -5188,7 +6039,7 @@
   {
    "url": "https://korczis.github.io/cs/services/continuous-monitoring/",
    "lang": "cs",
-   "title": "Monitoring insolvencí, sporů a změn v rejstřících · Tomas Korcak",
+   "title": "Monitoring insolvencí, sporů a změn v rejstřících · Tomáš Korčák",
    "description": "Dozvíte se o problému protistrany v den, kdy se stane veřejným, ne při příští roční revizi.",
    "type": "service",
    "category": null,
@@ -5207,7 +6058,7 @@
   {
    "url": "https://korczis.github.io/cs/services/decision-support-ai/",
    "lang": "cs",
-   "title": "Podpora rozhodování a AI agenti pro analytiky · Tomas Korcak",
+   "title": "Podpora rozhodování a AI agenti pro analytiky · Tomáš Korčák",
    "description": "AI, která analytiky zrychlí, ale podpis jim nebere.",
    "type": "service",
    "category": null,
@@ -5227,7 +6078,7 @@
   {
    "url": "https://korczis.github.io/cs/services/digital-forensics/",
    "lang": "cs",
-   "title": "Digitální forenzní analýza a zajištění důkazů · Tomas Korcak",
+   "title": "Digitální forenzní analýza a zajištění důkazů · Tomáš Korčák",
    "description": "Zjištění, která obstojí, když je někdo zpochybní.  Nabízí Tomáš Korčák.",
    "type": "service",
    "category": null,
@@ -5246,7 +6097,7 @@
   {
    "url": "https://korczis.github.io/cs/services/digital-investigation/",
    "lang": "cs",
-   "title": "Digitální vyšetřování a OSINT dossier · Tomas Korcak",
+   "title": "Digitální vyšetřování a OSINT dossier · Tomáš Korčák",
    "description": "Úplný a ozdrojovaný obraz osoby, firmy nebo sítě, jen z otevřených zdrojů.",
    "type": "service",
    "category": null,
@@ -5268,7 +6119,7 @@
   {
    "url": "https://korczis.github.io/cs/services/due-diligence/",
    "lang": "cs",
-   "title": "Due diligence firem a protistran · Tomas Korcak",
+   "title": "Due diligence firem a protistran · Tomáš Korčák",
    "description": "Vězte, s kým jednáte, dřív než podepíšete: jedna rozpoznaná entita, každý zdroj ověřený proti ostatním, každý varovný signál vysvětlený.",
    "type": "service",
    "category": null,
@@ -5289,7 +6140,7 @@
   {
    "url": "https://korczis.github.io/cs/services/interactive-data-products/",
    "lang": "cs",
-   "title": "Interaktivní datové produkty a simulátory · Tomas Korcak",
+   "title": "Interaktivní datové produkty a simulátory · Tomáš Korčák",
    "description": "Data a modely, které lidé sami ovládají a kde každá značka vede ke svému zdroji.",
    "type": "service",
    "category": null,
@@ -5307,7 +6158,7 @@
   {
    "url": "https://korczis.github.io/cs/services/m-and-a/",
    "lang": "cs",
-   "title": "Prověrka a analýza M&A transakcí · Tomas Korcak",
+   "title": "Prověrka a analýza M&A transakcí · Tomáš Korčák",
    "description": "Rychlá, doložená odpověď před term sheetem: jít dál, nebo si nejdřív vyžádat tyto podklady.",
    "type": "service",
    "category": null,
@@ -5347,7 +6198,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/",
    "lang": "cs",
-   "title": "Dovednosti · Tomas Korcak",
+   "title": "Dovednosti za službami, každá s doklady · Tomáš Korčák",
    "description": "Každá dovednost, ze které moje služby čerpají, s definicí, veřejnou prací, která ji dokládá, případy užití z klientské práce a technologiemi za ní.",
    "type": "collection",
    "category": null,
@@ -5372,7 +6223,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/ai-transformation/",
    "lang": "cs",
-   "title": "Transformace s AI · Tomas Korcak",
+   "title": "Transformace s AI: dovednosti · Tomáš Korčák",
    "description": "Program transformace s AI: kde AI pomáhá, pravidla a řízení, pod kterými pracuje, a plán, který ji zavádí.",
    "type": "skill",
    "category": null,
@@ -5387,7 +6238,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/audit-trail/",
    "lang": "cs",
-   "title": "Auditní stopa · Tomas Korcak",
+   "title": "Auditní stopa: dovednosti · Tomáš Korčák",
    "description": "Důkazy a původ uchované ke každému kroku, s branami, které nepřipustí tichou ztrátu, aby šlo práci zpětně ověřit.",
    "type": "skill",
    "category": null,
@@ -5403,8 +6254,8 @@
   {
    "url": "https://korczis.github.io/cs/skills/chain-of-custody/",
    "lang": "cs",
-   "title": "Řetězec úschovy důkazů · Tomas Korcak",
-   "description": "Důkazy, na kterých je vidět každá manipulace a které lze zpětně přehrát: každý sběr zahashovaný a zřetězený do úložiště jen pro zápis, ověřený a exportovaný jako…",
+   "title": "Řetězec úschovy důkazů: dovednosti · Tomáš Korčák",
+   "description": "Důkazy, na kterých je vidět každá manipulace a které lze zpětně přehrát: každý sběr zahashovaný a zřetězený do úložiště jen pro zápis",
    "type": "skill",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-skill-chain-of-custody.png",
@@ -5417,7 +6268,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/change-monitoring/",
    "lang": "cs",
-   "title": "Průběžný monitoring · Tomas Korcak",
+   "title": "Průběžný monitoring: dovednosti · Tomáš Korčák",
    "description": "Sběr, který běží pořád a hlásí jen to podstatné: otisky zdrojů, změny tříděné podle významu, backpressure a opakování, aby žádné selhání nezůstalo tiché.",
    "type": "skill",
    "category": null,
@@ -5434,7 +6285,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/compliance-mapping/",
    "lang": "cs",
-   "title": "Mapování regulatorní shody · Tomas Korcak",
+   "title": "Mapování regulatorní shody: dovednosti · Tomáš Korčák",
    "description": "Zjištění převedená na regulatorní důkazy: expozice a výsledky prověrek namapované na opatření režimů kybernetické bezpečnosti a odolnosti, jako je NIS2.",
    "type": "skill",
    "category": null,
@@ -5449,8 +6300,8 @@
   {
    "url": "https://korczis.github.io/cs/skills/contestable-decisions/",
    "lang": "cs",
-   "title": "Napadnutelná rozhodnutí · Tomas Korcak",
-   "description": "Rozhodnutí, která lze zpochybnit: soupeřící hypotézy s hodnocením, nejistota rozdělená na tu, kterou další důkazy sníží, a tu, kterou ne, a zaznamenaný nesouhlas…",
+   "title": "Napadnutelná rozhodnutí: dovednosti · Tomáš Korčák",
+   "description": "Rozhodnutí, která lze zpochybnit: soupeřící hypotézy s hodnocením, nejistota rozdělená na tu, kterou další důkazy sníží, a tu, kterou ne",
    "type": "skill",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-skill-contestable-decisions.png",
@@ -5466,7 +6317,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/data-integration/",
    "lang": "cs",
-   "title": "Integrace dat · Tomas Korcak",
+   "title": "Integrace dat: dovednosti · Tomáš Korčák",
    "description": "Konektory na rejstříky a API, se stahováním, mezipamětí a limity, aby každý zdroj dorazil v jednom jednotném tvaru.",
    "type": "skill",
    "category": null,
@@ -5480,7 +6331,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/data-room/",
    "lang": "cs",
-   "title": "Datová místnost · Tomas Korcak",
+   "title": "Datová místnost: dovednosti · Tomáš Korčák",
    "description": "Virtuální datová místnost: dokumenty roztříděné, zaindexované a prohledávatelné pro každou stranu transakce, s pohledem podle role.",
    "type": "skill",
    "category": null,
@@ -5494,7 +6345,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/decision-support/",
    "lang": "cs",
-   "title": "Podpora rozhodování · Tomas Korcak",
+   "title": "Podpora rozhodování: dovednosti · Tomáš Korčák",
    "description": "Zprávy, přehledy a jednostránkové shrnutí, která z podkladů dělají rozhodnutí pro ty, kdo ho podepisují.",
    "type": "skill",
    "category": null,
@@ -5512,7 +6363,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/document-extraction/",
    "lang": "cs",
-   "title": "Vytěžování dokumentů · Tomas Korcak",
+   "title": "Vytěžování dokumentů: dovednosti · Tomáš Korčák",
    "description": "Čtení naskenovaných i digitálních dokumentů pomocí OCR a modelů vidění do strukturovaných, ověřených polí.",
    "type": "skill",
    "category": null,
@@ -5526,7 +6377,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/due-diligence/",
    "lang": "cs",
-   "title": "Due diligence · Tomas Korcak",
+   "title": "Due diligence: dovednosti · Tomáš Korčák",
    "description": "Technická, datová a podkladová prověrka cíle: vlastnictví, lidé, majetek a varovné signály, každé zjištění s jeho zdrojem.",
    "type": "skill",
    "category": null,
@@ -5541,7 +6392,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/entity-resolution/",
    "lang": "cs",
-   "title": "Ztotožnění subjektů · Tomas Korcak",
+   "title": "Ztotožnění subjektů: dovednosti · Tomáš Korčák",
    "description": "Spárování záznamů, které ve více zdrojích jmenují tutéž firmu nebo osobu, nejdřív podle identifikátoru, pak podle podobnosti.",
    "type": "skill",
    "category": null,
@@ -5558,7 +6409,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/financial-analysis/",
    "lang": "cs",
-   "title": "Analýza účetních závěrek · Tomas Korcak",
+   "title": "Analýza účetních závěrek: dovednosti · Tomáš Korčák",
    "description": "Finanční zdraví vyčtené z uložených výkazů: několik let vytěžených z dokumentů v rejstříku do ukazatelů, trendů a otázek, které vyvolávají.",
    "type": "skill",
    "category": null,
@@ -5573,7 +6424,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/geospatial-analysis/",
    "lang": "cs",
-   "title": "Geoprostorová analýza · Tomas Korcak",
+   "title": "Geoprostorová analýza: dovednosti · Tomáš Korčák",
    "description": "Místa jako data: geokódování, prostorové dotazy a mapy, které umisťují události, majetek a rejstříky na zem.",
    "type": "skill",
    "category": null,
@@ -5587,7 +6438,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/infrastructure-osint/",
    "lang": "cs",
-   "title": "Infrastrukturní OSINT · Tomas Korcak",
+   "title": "Infrastrukturní OSINT: dovednosti · Tomáš Korčák",
    "description": "Domény, IP adresy a certifikáty zkoumané zvenčí: historie Whois a DNS, certificate transparency, subdomény a vystavené služby.",
    "type": "skill",
    "category": null,
@@ -5603,7 +6454,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/insolvency-monitoring/",
    "lang": "cs",
-   "title": "Sledování insolvencí · Tomas Korcak",
+   "title": "Sledování insolvencí: dovednosti · Tomáš Korčák",
    "description": "Sledování veřejného insolvenčního rejstříku ve velkém: dlužníci, přihlášky věřitelů a každá změna, s kontrolou úplnosti.",
    "type": "skill",
    "category": null,
@@ -5617,7 +6468,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/interactive-visualisation/",
    "lang": "cs",
-   "title": "Interaktivní vizualizace · Tomas Korcak",
+   "title": "Interaktivní vizualizace: dovednosti · Tomáš Korčák",
    "description": "Data a modely, které čtenář sám ovládá: simulátory, explorable explanations a dashboardy, kde každá značka vede ke svému zdroji.",
    "type": "skill",
    "category": null,
@@ -5631,7 +6482,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/knowledge-graph/",
    "lang": "cs",
-   "title": "Znalostní graf · Tomas Korcak",
+   "title": "Znalostní graf: dovednosti · Tomáš Korčák",
    "description": "Graf subjektů a jejich vztahů, postavený z podkladů a dotazovaný tak, aby ukázal vazby, které tabulka skryje.",
    "type": "skill",
    "category": null,
@@ -5646,7 +6497,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/llm-agents/",
    "lang": "cs",
-   "title": "Agenti s LLM · Tomas Korcak",
+   "title": "Agenti s LLM: dovednosti · Tomáš Korčák",
    "description": "Agenti na velkých jazykových modelech, kteří plánují, volají nástroje a předávají práci s důkazem, pod jednou politikou.",
    "type": "skill",
    "category": null,
@@ -5661,7 +6512,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/m-and-a-screening/",
    "lang": "cs",
-   "title": "Prověrka M&A · Tomas Korcak",
+   "title": "Prověrka M&A: dovednosti · Tomáš Korčák",
    "description": "Prověrka akvizice nebo investice: souvislosti transakce, její strany, financování a podklady pro ocenění.",
    "type": "skill",
    "category": null,
@@ -5675,7 +6526,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/market-intelligence/",
    "lang": "cs",
-   "title": "Tržní zpravodajství · Tomas Korcak",
+   "title": "Tržní zpravodajství: dovednosti · Tomáš Korčák",
    "description": "Srovnatelné případy, ceny a konkurence sebrané z veřejných zdrojů do obrazu trhu, o který se dá opřít rozhodnutí.",
    "type": "skill",
    "category": null,
@@ -5689,7 +6540,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/media-forensics/",
    "lang": "cs",
-   "title": "Forenzní analýza webu a médií · Tomas Korcak",
+   "title": "Forenzní analýza webu a médií: dovednosti · Tomáš Korčák",
    "description": "Odkud webový obsah a obrázky pocházejí a jak se měnily: metadata, zpětné vyhledávání obrázků a historie v archivech, oddělené od názoru.",
    "type": "skill",
    "category": null,
@@ -5704,8 +6555,8 @@
   {
    "url": "https://korczis.github.io/cs/skills/narrative-analysis/",
    "lang": "cs",
-   "title": "Analýza narativů a reputace · Tomas Korcak",
-   "description": "Skutečný signál odlišený od šumu a od koordinované kampaně: negativní zprávy hodnocené podle síly, soudržnosti a manipulace, s včasným varováním při posunu…",
+   "title": "Analýza narativů a reputace: dovednosti · Tomáš Korčák",
+   "description": "Skutečný signál odlišený od šumu a od koordinované kampaně: negativní zprávy hodnocené podle síly, soudržnosti a manipulace, s včasným varováním při posunu narativu.",
    "type": "skill",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-skill-narrative-analysis.png",
@@ -5719,7 +6570,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/orchestration/",
    "lang": "cs",
-   "title": "Orchestrace · Tomas Korcak",
+   "title": "Orchestrace: dovednosti · Tomáš Korčák",
    "description": "Orchestrace pipeline a agentů: fronty, workflow a plány, které spolehlivě a ve správném pořadí spouštějí mnoho kroků.",
    "type": "skill",
    "category": null,
@@ -5735,7 +6586,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/osint-investigation/",
    "lang": "cs",
-   "title": "OSINT šetření · Tomas Korcak",
+   "title": "OSINT šetření: dovednosti · Tomáš Korčák",
    "description": "Šetření z otevřených zdrojů a veřejných rejstříků: firmy, lidé a jejich vazby, každé tvrzení dohledatelné ke zdroji.",
    "type": "skill",
    "category": null,
@@ -5750,7 +6601,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/ownership-analysis/",
    "lang": "cs",
-   "title": "Analýza vlastnictví a vazeb · Tomas Korcak",
+   "title": "Analýza vlastnictví a vazeb: dovednosti · Tomáš Korčák",
    "description": "Dohledání kontroly a skrytých vztahů: vlastnické řetězce až ke skutečnému majiteli, statutáři a adresy sdílené mezi firmami, offshore vrstvy a kruhové vlastnictví.",
    "type": "skill",
    "category": null,
@@ -5767,7 +6618,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/policy-as-code/",
    "lang": "cs",
-   "title": "Pravidla jako kód · Tomas Korcak",
+   "title": "Pravidla jako kód: dovednosti · Tomáš Korčák",
    "description": "Pravidla zapsaná jako kód a vynucená branami: co smí AI agent nebo vývojář změnit, se kontroluje dřív, než změna přistane, a doklady zůstávají.",
    "type": "skill",
    "category": null,
@@ -5781,7 +6632,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/registry-intelligence/",
    "lang": "cs",
-   "title": "Rejstříkové zpravodajství · Tomas Korcak",
+   "title": "Rejstříkové zpravodajství: dovednosti · Tomáš Korčák",
    "description": "Veřejné rejstříky převedené na spolehlivá strukturovaná data: nativní konektory s limity a cache a pozitivní kontrola dřív, než se uvěří výsledku „nic nenalezeno“.",
    "type": "skill",
    "category": null,
@@ -5797,7 +6648,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/risk-scoring/",
    "lang": "cs",
-   "title": "Hodnocení rizik · Tomas Korcak",
+   "title": "Hodnocení rizik: dovednosti · Tomáš Korčák",
    "description": "Bodování a řazení rizik ze změřených signálů, aby prověrka začala tím nejdůležitějším.",
    "type": "skill",
    "category": null,
@@ -5815,8 +6666,8 @@
   {
    "url": "https://korczis.github.io/cs/skills/sanctions-screening/",
    "lang": "cs",
-   "title": "Sankční a PEP prověrky · Tomas Korcak",
-   "description": "Prověrka proti sankčním seznamům a politicky exponovaným osobám s kalibrovaným párováním jmen: shoda, téměř shoda k lidskému posouzení, nebo nic, a neúspěšná…",
+   "title": "Sankční a PEP prověrky: dovednosti · Tomáš Korčák",
+   "description": "Prověrka proti sankčním seznamům a politicky exponovaným osobám s kalibrovaným párováním jmen: shoda, téměř shoda k lidskému posouzení, nebo nic",
    "type": "skill",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-skill-sanctions-screening.png",
@@ -5829,7 +6680,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/source-reliability/",
    "lang": "cs",
-   "title": "Spolehlivost zdrojů · Tomas Korcak",
+   "title": "Spolehlivost zdrojů: dovednosti · Tomáš Korčák",
    "description": "Nakolik lze věřit každému zdroji a kde se zdroje rozcházejí: spolehlivost po zdrojích, matice shody a mezery v pokrytí odhalené dřív, než svedou.",
    "type": "skill",
    "category": null,
@@ -5845,7 +6696,7 @@
   {
    "url": "https://korczis.github.io/cs/skills/web-automation/",
    "lang": "cs",
-   "title": "Webová automatizace a crawling · Tomas Korcak",
+   "title": "Webová automatizace a crawling: dovednosti · Tomáš Korčák",
    "description": "Data i ze špatně dostupných zdrojů: automatizace prohlížeče v mezích pravidel a crawlery, které se samy omezují, s každou stránkou uloženou jako důkaz.",
    "type": "skill",
    "category": null,
@@ -5860,7 +6711,7 @@
   {
    "url": "https://korczis.github.io/cs/stack/",
    "lang": "cs",
-   "title": "Stack · Tomas Korcak",
+   "title": "Stack · Tomáš Korčák",
    "description": "Nástroje a postupy za každým projektem a jak se tento web staví, kontroluje a nasazuje.",
    "type": "about",
    "category": null,
@@ -5877,8 +6728,8 @@
   {
    "url": "https://korczis.github.io/cs/work/",
    "lang": "cs",
-   "title": "Práce: 212 projektů od roku 2012 · Tomáš Korčák",
-   "description": "212 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 53 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
+   "title": "Práce: 211 projektů od roku 2012 · Tomáš Korčák",
+   "description": "211 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 52 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-work.png",
@@ -5886,13 +6737,13 @@
     "Tomáš Korčák: projekty",
     "korczis",
     "homenet-public",
-    "algoglyph",
     "grand-finale",
     "korczis.github.io",
     "prismatic-majordomus",
+    "csv2psql",
     "maze-rs",
-    "sonic-playground",
-    "sig"
+    "algoglyph",
+    "sonic-playground"
    ]
   },
   {
@@ -6541,7 +7392,7 @@
    "url": "https://korczis.github.io/cs/work/corvidae/",
    "lang": "cs",
    "title": "corvidae: Nástroje, TeX, 2025 · Tomáš Korčák",
-   "description": "Osobní a vědecký projekt zaměřený na pozorování, dokumentaci a vztah s volně žijící vránou šedou (Corvus cornix) jménem Šedka. Projekt klade důraz na etiku,…",
+   "description": "Osobní a vědecký projekt zaměřený na pozorování, dokumentaci a vztah s volně žijící vránou šedou (Corvus cornix) jménem Šedka.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/cs-work-corvidae.png",
@@ -6621,7 +7472,7 @@
   {
    "url": "https://korczis.github.io/cs/work/csv2psql/",
    "lang": "cs",
-   "title": "csv2psql: Nástroje, Ruby, 2014–2026 · Tomáš Korčák",
+   "title": "csv2psql: Nástroje, JavaScript, 2014–2026 · Tomáš Korčák",
    "description": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
    "type": "project",
    "category": "tools",
@@ -6629,9 +7480,9 @@
    "keywords": [
     "csv2psql",
     "Nástroje",
-    "Ruby",
-    "CSS",
     "JavaScript",
+    "Ruby",
+    "HTML",
     "2014–2026",
     "GitHub",
     "GitLab",
@@ -6954,7 +7805,7 @@
    "url": "https://korczis.github.io/cs/work/edna/",
    "lang": "cs",
    "title": "edna: Inženýrství AI, 2025 · Tomáš Korčák",
-   "description": "Edna je digitální kartářka, astroložka a analytička poháněná AI. Projekt spojuje mystiku, astrologii a psychologii s moderními LLM modely, aby uživatelům…",
+   "description": "Edna je digitální kartářka, astroložka a analytička poháněná AI.",
    "type": "project",
    "category": "ai",
    "og_image": "https://korczis.github.io/og/cs-work-edna.png",
@@ -7115,27 +7966,6 @@
     "Nástroje",
     "2025",
     "GitLab",
-    "Tomáš Korčák",
-    "korczis"
-   ]
-  },
-  {
-   "url": "https://korczis.github.io/cs/work/gists-search/",
-   "lang": "cs",
-   "title": "Gists search: Nástroje, Python, 2026 · Tomáš Korčák",
-   "description": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-   "type": "project",
-   "category": "tools",
-   "og_image": "https://korczis.github.io/og/cs-work-gists-search.png",
-   "keywords": [
-    "Gists search",
-    "gists-search",
-    "Nástroje",
-    "Python",
-    "JavaScript",
-    "HTML",
-    "2026",
-    "GitHub",
     "Tomáš Korčák",
     "korczis"
    ]
@@ -7342,8 +8172,8 @@
   {
    "url": "https://korczis.github.io/cs/work/grand-finale/",
    "lang": "cs",
-   "title": "Grand Finale: Bezpečnost a OSINT, JavaScript, 2026 · Tomáš Korčák",
-   "description": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to…",
+   "title": "Grand Finale: Bezpečnost a OSINT, Rust, 2026 · Tomáš Korčák",
+   "description": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci.",
    "type": "project",
    "category": "security",
    "og_image": "https://korczis.github.io/og/cs-work-grand-finale.png",
@@ -7351,12 +8181,11 @@
     "Grand Finale",
     "grand-finale",
     "Bezpečnost a OSINT",
+    "Rust",
     "JavaScript",
     "HTML",
-    "CSS",
     "dead-mans-switch",
     "majordomus",
-    "rust",
     "zola",
     "2026",
     "GitHub",
@@ -7447,7 +8276,7 @@
    "url": "https://korczis.github.io/cs/work/homenet-public/",
    "lang": "cs",
    "title": "homenet: Systémy a infrastruktura, 2026 · Tomáš Korčák",
-   "description": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory…",
+   "description": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert",
    "type": "project",
    "category": "systems",
    "og_image": "https://korczis.github.io/og/cs-work-homenet-public.png",
@@ -7761,7 +8590,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 17. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 18. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -8069,7 +8898,7 @@
   {
    "url": "https://korczis.github.io/cs/work/maze-rs/",
    "lang": "cs",
-   "title": "maze-rs: Věda a vizualizace, Rust, 2016–2026 · Tomáš Korčák",
+   "title": "maze-rs: Věda a vizualizace, JavaScript, 2016–2026 · Tomáš Korčák",
    "description": "Bludiště pro programátory, v Rustu. Aktivní za posledních 12 měsíců; věda a vizualizace.",
    "type": "project",
    "category": "science",
@@ -8077,8 +8906,8 @@
    "keywords": [
     "maze-rs",
     "Věda a vizualizace",
-    "Rust",
     "JavaScript",
+    "Rust",
     "HTML",
     "2016–2026",
     "GitHub",
@@ -8867,7 +9696,7 @@
    "url": "https://korczis.github.io/cs/work/prismatic-boxer/",
    "lang": "cs",
    "title": "Prismatic BoxER: Věda a vizualizace, 2026 · Tomáš Korčák",
-   "description": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku…",
+   "description": "Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly)",
    "type": "project",
    "category": "science",
    "og_image": "https://korczis.github.io/og/cs-work-prismatic-boxer.png",
@@ -8893,7 +9722,7 @@
    "url": "https://korczis.github.io/cs/work/prismatic-flipperzero/",
    "lang": "cs",
    "title": "Prismatic Pocket: Znalosti, C, 2026 · Tomáš Korčák",
-   "description": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví…",
+   "description": "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64.",
    "type": "project",
    "category": "knowledge",
    "og_image": "https://korczis.github.io/og/cs-work-prismatic-flipperzero.png",
@@ -8913,7 +9742,7 @@
    "url": "https://korczis.github.io/cs/work/prismatic-majordomus/",
    "lang": "cs",
    "title": "Majordomus: Inženýrství AI, Rust, 2026 · Tomáš Korčák",
-   "description": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen…",
+   "description": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta",
    "type": "project",
    "category": "ai",
    "og_image": "https://korczis.github.io/og/cs-work-prismatic-majordomus.png",
@@ -8940,7 +9769,7 @@
    "url": "https://korczis.github.io/cs/work/prismatic-site/",
    "lang": "cs",
    "title": "Prismatic site: Bezpečnost a OSINT, 2026 · Tomáš Korčák",
-   "description": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a…",
+   "description": "Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek",
    "type": "project",
    "category": "security",
    "og_image": "https://korczis.github.io/og/cs-work-prismatic-site.png",
@@ -9289,7 +10118,7 @@
    "url": "https://korczis.github.io/cs/work/sig/",
    "lang": "cs",
    "title": "SIG: Inženýrství AI, Rust, 2026 · Tomáš Korčák",
-   "description": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor, čte…",
+   "description": "Odpovídá lidem, kteří se ptají na autora a jeho projekty, z toho, co každý repozitář zapsal ve své vrstvě .ai pro Majordomus: každý fakt cituje svůj soubor",
    "type": "project",
    "category": "ai",
    "og_image": "https://korczis.github.io/og/cs-work-sig.png",
@@ -9840,7 +10669,7 @@
    "url": "https://korczis.github.io/cs/work/u-tygra/",
    "lang": "cs",
    "title": "U Tygra: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright…",
+   "description": "Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-u-tygra.png",
@@ -9862,7 +10691,7 @@
    "url": "https://korczis.github.io/cs/work/vomaste-cz/",
    "lang": "cs",
    "title": "vomaste.cz: Nástroje, JavaScript, 2026 · Tomáš Korčák",
-   "description": "Otevřený, Git-native systém pro tvorbu a publikaci dohledatelných dossierů ve veřejném zájmu. Tvrzení, zdroje, entity, kauzy a vztahy jsou strukturovaná,…",
+   "description": "Otevřený, Git-native systém pro tvorbu a publikaci dohledatelných dossierů ve veřejném zájmu.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/cs-work-vomaste-cz.png",
@@ -9900,7 +10729,7 @@
    "url": "https://korczis.github.io/cs/work/waveglass/",
    "lang": "cs",
    "title": "waveglass: Věda a vizualizace, JavaScript, 2026 · Tomáš Korčák",
-   "description": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API…",
+   "description": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči.",
    "type": "project",
    "category": "science",
    "og_image": "https://korczis.github.io/og/cs-work-waveglass.png",
@@ -10071,7 +10900,7 @@
   {
    "url": "https://korczis.github.io/glossary/",
    "lang": "en",
-   "title": "Glossary · Tomas Korcak",
+   "title": "Glossary: 286 terms, defined and sourced · Tomas Korcak",
    "description": "The 286 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
    "type": "glossary",
    "category": null,
@@ -11087,7 +11916,7 @@
    "url": "https://korczis.github.io/glossary/due-diligence/",
    "lang": "en",
    "title": "Due diligence (concept)",
-   "description": "The investigation of a company, a person or an asset before a decision such as an acquisition or an investment: who owns it, what it holds, what it owes and what…",
+   "description": "The investigation of a company, a person or an asset before a decision such as an acquisition or an investment: who owns it, what it holds",
    "type": "term",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary-due-diligence.png",
@@ -14178,7 +15007,7 @@
    "url": "https://korczis.github.io/glossary/web-feed/",
    "lang": "en",
    "title": "Web feed (Atom) (technology)",
-   "description": "A machine-readable list of a site's newest entries that a feed reader polls, so readers follow the site without visiting it; this blog publishes one Atom feed…",
+   "description": "A machine-readable list of a site's newest entries that a feed reader polls, so readers follow the site without visiting it",
    "type": "term",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary-web-feed.png",
@@ -14437,7 +15266,7 @@
   {
    "url": "https://korczis.github.io/interfaces/",
    "lang": "en",
-   "title": "Interfaces · Tomas Korcak",
+   "title": "Interfaces: the same facts for people and machines · Tomas Korcak",
    "description": "The site for machines: its Majordomus layer with MCP resource URIs, how to connect an agent over MCP, and every published file described in OpenAPI.",
    "type": "about",
    "category": null,
@@ -14454,7 +15283,7 @@
   {
    "url": "https://korczis.github.io/production/",
    "lang": "en",
-   "title": "Production · Tomas Korcak",
+   "title": "Production: served commits, checked in a browser · Tomas Korcak",
    "description": "Every live project: the commit its production serves against its trunk, and whether a check in a real browser passed on that commit.",
    "type": "about",
    "category": null,
@@ -14471,7 +15300,7 @@
   {
    "url": "https://korczis.github.io/projects/",
    "lang": "en",
-   "title": "Projects · Tomas Korcak",
+   "title": "Projects: live, public, measured · Tomas Korcak",
    "description": "Every project in the catalogue: what it is, what it is built with, whether it is live, and whether Majordomus supervises it.",
    "type": "collection",
    "category": null,
@@ -14489,7 +15318,7 @@
   {
    "url": "https://korczis.github.io/projects/ai/",
    "lang": "en",
-   "title": "AI engineering · Tomas Korcak",
+   "title": "AI engineering: 6 repositories · Tomas Korcak",
    "description": "Supervision for AI coding agents: one policy for every tool, scoped tasks, and work that lands only when it is proven.",
    "type": "collection",
    "category": "ai",
@@ -14508,7 +15337,7 @@
   {
    "url": "https://korczis.github.io/projects/data/",
    "lang": "en",
-   "title": "Data and GIS · Tomas Korcak",
+   "title": "Data and GIS: 49 repositories · Tomas Korcak",
    "description": "Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry.",
    "type": "collection",
    "category": "data",
@@ -14529,7 +15358,7 @@
   {
    "url": "https://korczis.github.io/projects/knowledge/",
    "lang": "en",
-   "title": "Knowledge · Tomas Korcak",
+   "title": "Knowledge: 6 repositories · Tomas Korcak",
    "description": "Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs.",
    "type": "collection",
    "category": "knowledge",
@@ -14548,7 +15377,7 @@
   {
    "url": "https://korczis.github.io/projects/learning/",
    "lang": "en",
-   "title": "Learning and experiments · Tomas Korcak",
+   "title": "Learning and experiments: 21 repositories · Tomas Korcak",
    "description": "Learning materials, katas and experiments across many languages: the sketches that came before the projects.",
    "type": "collection",
    "category": "learning",
@@ -14567,7 +15396,7 @@
   {
    "url": "https://korczis.github.io/projects/libraries/",
    "lang": "en",
-   "title": "Libraries · Tomas Korcak",
+   "title": "Libraries: 6 repositories · Tomas Korcak",
    "description": "Reusable building blocks for other programs: clients, bindings, validators, parsers and framework extensions, mostly Elixir and Rust.",
    "type": "collection",
    "category": "libraries",
@@ -14586,7 +15415,7 @@
   {
    "url": "https://korczis.github.io/projects/media/",
    "lang": "en",
-   "title": "Media and art · Tomas Korcak",
+   "title": "Media and art: 8 repositories · Tomas Korcak",
    "description": "Work made from code: a promo reel rendered end to end, a music blog, and a digital artifact or two.",
    "type": "collection",
    "category": "media",
@@ -14607,7 +15436,7 @@
   {
    "url": "https://korczis.github.io/projects/science/",
    "lang": "en",
-   "title": "Science and visualisation · Tomas Korcak",
+   "title": "Science and visualisation: 14 repositories · Tomas Korcak",
    "description": "Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.",
    "type": "collection",
    "category": "science",
@@ -14632,7 +15461,7 @@
   {
    "url": "https://korczis.github.io/projects/security/",
    "lang": "en",
-   "title": "Security and OSINT · Tomas Korcak",
+   "title": "Security and OSINT: 7 repositories · Tomas Korcak",
    "description": "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.",
    "type": "collection",
    "category": "security",
@@ -14652,7 +15481,7 @@
   {
    "url": "https://korczis.github.io/projects/systems/",
    "lang": "en",
-   "title": "Systems and infrastructure · Tomas Korcak",
+   "title": "Systems and infrastructure: 18 repositories · Tomas Korcak",
    "description": "Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment.",
    "type": "collection",
    "category": "systems",
@@ -14672,14 +15501,13 @@
   {
    "url": "https://korczis.github.io/projects/tools/",
    "lang": "en",
-   "title": "Tools · Tomas Korcak",
+   "title": "Tools: 61 repositories · Tomas Korcak",
    "description": "Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.",
    "type": "collection",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/category-tools.png",
    "keywords": [
     "Tools",
-    "Gists search",
     "json2csv",
     "csv2psql",
     "kanec",
@@ -14694,7 +15522,7 @@
   {
    "url": "https://korczis.github.io/projects/web/",
    "lang": "en",
-   "title": "Web · Tomas Korcak",
+   "title": "Web: 15 repositories · Tomas Korcak",
    "description": "Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.",
    "type": "collection",
    "category": "web",
@@ -14714,7 +15542,7 @@
   {
    "url": "https://korczis.github.io/quality/",
    "lang": "en",
-   "title": "Quality · Tomas Korcak",
+   "title": "Quality: measured, never below its bar · Tomas Korcak",
    "description": "The site's quality, measured from its data and its build: every metric with the bar it may not fall below, enforced by a gate and raised by every refresh.",
    "type": "about",
    "category": null,
@@ -14731,7 +15559,7 @@
   {
    "url": "https://korczis.github.io/repositories/",
    "lang": "en",
-   "title": "Repositories · Tomas Korcak",
+   "title": "Repositories: every public one, original work only · Tomas Korcak",
    "description": "Every original public repository on GitHub and GitLab, merged by name, with its inferred category, language and both links.",
    "type": "index",
    "category": null,
@@ -14750,7 +15578,7 @@
   {
    "url": "https://korczis.github.io/services/",
    "lang": "en",
-   "title": "Services · Tomas Korcak",
+   "title": "Services: due diligence, M&A, investigation, forensics",
    "description": "Due diligence, M&A, digital investigation, forensics and reputation: the problem each service solves, its method, its skills and the evidence.",
    "type": "collection",
    "category": null,
@@ -14989,7 +15817,7 @@
   {
    "url": "https://korczis.github.io/skills/",
    "lang": "en",
-   "title": "Skills · Tomas Korcak",
+   "title": "Skills behind the services, each with its evidence · Tomas Korcak",
    "description": "Every skill my services draw on, defined, with the public work that shows it, the client use cases and the technologies behind it.",
    "type": "collection",
    "category": null,
@@ -15014,7 +15842,7 @@
   {
    "url": "https://korczis.github.io/skills/ai-transformation/",
    "lang": "en",
-   "title": "AI transformation · Tomas Korcak",
+   "title": "AI transformation: skills · Tomas Korcak",
    "description": "An AI transformation programme: where AI helps, the doctrine and governance it works under, and the roadmap that delivers it.",
    "type": "skill",
    "category": null,
@@ -15029,7 +15857,7 @@
   {
    "url": "https://korczis.github.io/skills/audit-trail/",
    "lang": "en",
-   "title": "Audit trail · Tomas Korcak",
+   "title": "Audit trail: skills · Tomas Korcak",
    "description": "Evidence and provenance kept for every step, with gates that refuse a silent loss, so a reviewer can retrace the work.",
    "type": "skill",
    "category": null,
@@ -15045,7 +15873,7 @@
   {
    "url": "https://korczis.github.io/skills/chain-of-custody/",
    "lang": "en",
-   "title": "Chain of custody · Tomas Korcak",
+   "title": "Chain of custody: skills · Tomas Korcak",
    "description": "Evidence that shows any tampering and can be replayed: every acquisition hashed and chained into an append-only store, verified and exported as a sealed package.",
    "type": "skill",
    "category": null,
@@ -15059,8 +15887,8 @@
   {
    "url": "https://korczis.github.io/skills/change-monitoring/",
    "lang": "en",
-   "title": "Continuous monitoring · Tomas Korcak",
-   "description": "Collection that runs all the time and reports only what matters: sources fingerprinted, changes classified by materiality, backpressure and retries so a failure…",
+   "title": "Continuous monitoring: skills · Tomas Korcak",
+   "description": "Collection that runs all the time and reports only what matters: sources fingerprinted, changes classified by materiality",
    "type": "skill",
    "category": null,
    "og_image": "https://korczis.github.io/og/skill-change-monitoring.png",
@@ -15076,7 +15904,7 @@
   {
    "url": "https://korczis.github.io/skills/compliance-mapping/",
    "lang": "en",
-   "title": "Regulatory compliance mapping · Tomas Korcak",
+   "title": "Regulatory compliance mapping: skills · Tomas Korcak",
    "description": "Findings turned into regulatory evidence: exposures and vetting results mapped to the controls of cybersecurity and resilience regimes such as NIS2.",
    "type": "skill",
    "category": null,
@@ -15091,8 +15919,8 @@
   {
    "url": "https://korczis.github.io/skills/contestable-decisions/",
    "lang": "en",
-   "title": "Contestable decisions · Tomas Korcak",
-   "description": "Decisions that can be challenged: competing hypotheses scored, uncertainty split into what more evidence can reduce and what it cannot, dissent and a named…",
+   "title": "Contestable decisions: skills · Tomas Korcak",
+   "description": "Decisions that can be challenged: competing hypotheses scored, uncertainty split into what more evidence can reduce and what it cannot",
    "type": "skill",
    "category": null,
    "og_image": "https://korczis.github.io/og/skill-contestable-decisions.png",
@@ -15108,7 +15936,7 @@
   {
    "url": "https://korczis.github.io/skills/data-integration/",
    "lang": "en",
-   "title": "Data integration · Tomas Korcak",
+   "title": "Data integration: skills · Tomas Korcak",
    "description": "Connectors to registers and APIs, with ingestion, caching and quotas, so every source arrives in one consistent shape.",
    "type": "skill",
    "category": null,
@@ -15122,7 +15950,7 @@
   {
    "url": "https://korczis.github.io/skills/data-room/",
    "lang": "en",
-   "title": "Data room · Tomas Korcak",
+   "title": "Data room: skills · Tomas Korcak",
    "description": "A virtual data room: documents sorted, indexed and searchable for every party of a transaction, with views per role.",
    "type": "skill",
    "category": null,
@@ -15136,7 +15964,7 @@
   {
    "url": "https://korczis.github.io/skills/decision-support/",
    "lang": "en",
-   "title": "Decision support · Tomas Korcak",
+   "title": "Decision support: skills · Tomas Korcak",
    "description": "Reports, dashboards and one-page briefs that turn the evidence into a decision for the people who sign it.",
    "type": "skill",
    "category": null,
@@ -15154,7 +15982,7 @@
   {
    "url": "https://korczis.github.io/skills/document-extraction/",
    "lang": "en",
-   "title": "Document extraction · Tomas Korcak",
+   "title": "Document extraction: skills · Tomas Korcak",
    "description": "Reading scanned and digital documents with OCR and vision models into structured, checked fields.",
    "type": "skill",
    "category": null,
@@ -15168,7 +15996,7 @@
   {
    "url": "https://korczis.github.io/skills/due-diligence/",
    "lang": "en",
-   "title": "Due diligence · Tomas Korcak",
+   "title": "Due diligence: skills · Tomas Korcak",
    "description": "Technical, data and background due diligence of a target: ownership, people, assets and red flags, each finding with its source.",
    "type": "skill",
    "category": null,
@@ -15183,7 +16011,7 @@
   {
    "url": "https://korczis.github.io/skills/entity-resolution/",
    "lang": "en",
-   "title": "Entity resolution · Tomas Korcak",
+   "title": "Entity resolution: skills · Tomas Korcak",
    "description": "Matching records that name the same company or person across sources, by identifier first and by fuzzy evidence second.",
    "type": "skill",
    "category": null,
@@ -15200,7 +16028,7 @@
   {
    "url": "https://korczis.github.io/skills/financial-analysis/",
    "lang": "en",
-   "title": "Financial statement analysis · Tomas Korcak",
+   "title": "Financial statement analysis: skills · Tomas Korcak",
    "description": "Financial health read from filed statements: several years extracted from registry documents into ratios, trends and the questions they raise.",
    "type": "skill",
    "category": null,
@@ -15215,7 +16043,7 @@
   {
    "url": "https://korczis.github.io/skills/geospatial-analysis/",
    "lang": "en",
-   "title": "Geospatial analysis · Tomas Korcak",
+   "title": "Geospatial analysis: skills · Tomas Korcak",
    "description": "Places as data: geocoding, spatial queries and maps that put events, assets and registers on the ground.",
    "type": "skill",
    "category": null,
@@ -15229,7 +16057,7 @@
   {
    "url": "https://korczis.github.io/skills/infrastructure-osint/",
    "lang": "en",
-   "title": "Infrastructure OSINT · Tomas Korcak",
+   "title": "Infrastructure OSINT: skills · Tomas Korcak",
    "description": "Domains, IP addresses and certificates investigated from the outside: Whois and DNS history, certificate transparency, subdomains and exposed services.",
    "type": "skill",
    "category": null,
@@ -15245,7 +16073,7 @@
   {
    "url": "https://korczis.github.io/skills/insolvency-monitoring/",
    "lang": "en",
-   "title": "Insolvency monitoring · Tomas Korcak",
+   "title": "Insolvency monitoring: skills · Tomas Korcak",
    "description": "Monitoring of a public insolvency register at scale: debtors, creditors' claims and every change, checked for completeness.",
    "type": "skill",
    "category": null,
@@ -15259,7 +16087,7 @@
   {
    "url": "https://korczis.github.io/skills/interactive-visualisation/",
    "lang": "en",
-   "title": "Interactive visualisation · Tomas Korcak",
+   "title": "Interactive visualisation: skills · Tomas Korcak",
    "description": "Data and models a reader drives: simulators, explorable explanations and dashboards where every mark leads to its source.",
    "type": "skill",
    "category": null,
@@ -15273,7 +16101,7 @@
   {
    "url": "https://korczis.github.io/skills/knowledge-graph/",
    "lang": "en",
-   "title": "Knowledge graph · Tomas Korcak",
+   "title": "Knowledge graph: skills · Tomas Korcak",
    "description": "A graph of entities and their relations, built from the evidence and queried to find the links a table hides.",
    "type": "skill",
    "category": null,
@@ -15288,7 +16116,7 @@
   {
    "url": "https://korczis.github.io/skills/llm-agents/",
    "lang": "en",
-   "title": "LLM agents · Tomas Korcak",
+   "title": "LLM agents: skills · Tomas Korcak",
    "description": "Agents on large language models that plan, call tools and hand their work over with proof, under one policy.",
    "type": "skill",
    "category": null,
@@ -15303,7 +16131,7 @@
   {
    "url": "https://korczis.github.io/skills/m-and-a-screening/",
    "lang": "en",
-   "title": "M&A screening · Tomas Korcak",
+   "title": "M&A screening: skills · Tomas Korcak",
    "description": "Screening of an acquisition or investment: the transaction's context, its parties, financing and valuation inputs.",
    "type": "skill",
    "category": null,
@@ -15317,7 +16145,7 @@
   {
    "url": "https://korczis.github.io/skills/market-intelligence/",
    "lang": "en",
-   "title": "Market intelligence · Tomas Korcak",
+   "title": "Market intelligence: skills · Tomas Korcak",
    "description": "Comparables, prices and competitors gathered from public sources into a market picture a decision can rest on.",
    "type": "skill",
    "category": null,
@@ -15331,7 +16159,7 @@
   {
    "url": "https://korczis.github.io/skills/media-forensics/",
    "lang": "en",
-   "title": "Web and media forensics · Tomas Korcak",
+   "title": "Web and media forensics: skills · Tomas Korcak",
    "description": "Where web content and images came from and how they changed: metadata, reverse image search and archive history, kept apart from opinion.",
    "type": "skill",
    "category": null,
@@ -15346,8 +16174,8 @@
   {
    "url": "https://korczis.github.io/skills/narrative-analysis/",
    "lang": "en",
-   "title": "Narrative and reputation analysis · Tomas Korcak",
-   "description": "Real signal told apart from noise and from a coordinated campaign: adverse media scored for strength, coherence and manipulation, with early warning when the…",
+   "title": "Narrative and reputation analysis: skills · Tomas Korcak",
+   "description": "Real signal told apart from noise and from a coordinated campaign: adverse media scored for strength, coherence and manipulation",
    "type": "skill",
    "category": null,
    "og_image": "https://korczis.github.io/og/skill-narrative-analysis.png",
@@ -15361,7 +16189,7 @@
   {
    "url": "https://korczis.github.io/skills/orchestration/",
    "lang": "en",
-   "title": "Orchestration · Tomas Korcak",
+   "title": "Orchestration: skills · Tomas Korcak",
    "description": "Orchestration of pipelines and agents: queues, workflows and schedules that run many steps reliably and in order.",
    "type": "skill",
    "category": null,
@@ -15377,7 +16205,7 @@
   {
    "url": "https://korczis.github.io/skills/osint-investigation/",
    "lang": "en",
-   "title": "OSINT investigation · Tomas Korcak",
+   "title": "OSINT investigation: skills · Tomas Korcak",
    "description": "Investigation from open sources and public registers: companies, people and their links, every claim traced to its source.",
    "type": "skill",
    "category": null,
@@ -15392,8 +16220,8 @@
   {
    "url": "https://korczis.github.io/skills/ownership-analysis/",
    "lang": "en",
-   "title": "Ownership and link analysis · Tomas Korcak",
-   "description": "Tracing control and hidden relationships: ownership chains walked to the ultimate owner, officers and addresses shared across companies, offshore layers and…",
+   "title": "Ownership and link analysis: skills · Tomas Korcak",
+   "description": "Tracing control and hidden relationships: ownership chains walked to the ultimate owner, officers and addresses shared across companies",
    "type": "skill",
    "category": null,
    "og_image": "https://korczis.github.io/og/skill-ownership-analysis.png",
@@ -15409,7 +16237,7 @@
   {
    "url": "https://korczis.github.io/skills/policy-as-code/",
    "lang": "en",
-   "title": "Policy as code · Tomas Korcak",
+   "title": "Policy as code: skills · Tomas Korcak",
    "description": "Rules written as code and enforced by gates: what an AI agent or a developer may change is checked before the change lands, with the evidence kept.",
    "type": "skill",
    "category": null,
@@ -15423,7 +16251,7 @@
   {
    "url": "https://korczis.github.io/skills/registry-intelligence/",
    "lang": "en",
-   "title": "Registry intelligence · Tomas Korcak",
+   "title": "Registry intelligence: skills · Tomas Korcak",
    "description": "Public registers turned into reliable, structured data: native connectors with rate limits and caching, and a positive control before a \"nothing found\" is believed.",
    "type": "skill",
    "category": null,
@@ -15439,7 +16267,7 @@
   {
    "url": "https://korczis.github.io/skills/risk-scoring/",
    "lang": "en",
-   "title": "Risk scoring · Tomas Korcak",
+   "title": "Risk scoring: skills · Tomas Korcak",
    "description": "Scoring and ranking of risks from measured signals, so the review starts with what matters most.",
    "type": "skill",
    "category": null,
@@ -15457,8 +16285,8 @@
   {
    "url": "https://korczis.github.io/skills/sanctions-screening/",
    "lang": "en",
-   "title": "Sanctions and PEP screening · Tomas Korcak",
-   "description": "Screening against sanctions and politically exposed persons with calibrated name matching: a match, a near-miss for a human to review, or nothing, and a failed…",
+   "title": "Sanctions and PEP screening: skills · Tomas Korcak",
+   "description": "Screening against sanctions and politically exposed persons with calibrated name matching: a match, a near-miss for a human to review, or nothing",
    "type": "skill",
    "category": null,
    "og_image": "https://korczis.github.io/og/skill-sanctions-screening.png",
@@ -15471,7 +16299,7 @@
   {
    "url": "https://korczis.github.io/skills/source-reliability/",
    "lang": "en",
-   "title": "Source reliability · Tomas Korcak",
+   "title": "Source reliability: skills · Tomas Korcak",
    "description": "How far each source can be trusted and where sources disagree: reliability per source, an agreement matrix, coverage gaps found before they mislead.",
    "type": "skill",
    "category": null,
@@ -15487,7 +16315,7 @@
   {
    "url": "https://korczis.github.io/skills/web-automation/",
    "lang": "en",
-   "title": "Web automation and crawling · Tomas Korcak",
+   "title": "Web automation and crawling: skills · Tomas Korcak",
    "description": "Data out of sources that are hard to reach: policy-bound browser automation and crawlers that limit themselves, with every page kept as evidence.",
    "type": "skill",
    "category": null,
@@ -15519,8 +16347,8 @@
   {
    "url": "https://korczis.github.io/work/",
    "lang": "en",
-   "title": "Work: 212 projects since 2012 · Tomas Korcak",
-   "description": "All 212 original repositories on GitHub and GitLab since 2012, each with its own page: 53 active in the last 48 months, the rest as dated archive.",
+   "title": "Work: 211 projects since 2012 · Tomas Korcak",
+   "description": "All 211 original repositories on GitHub and GitLab since 2012, each with its own page: 52 active in the last 48 months, the rest as dated archive.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/work.png",
@@ -15528,13 +16356,13 @@
     "Tomas Korcak projects",
     "korczis",
     "homenet-public",
-    "algoglyph",
     "grand-finale",
     "korczis.github.io",
     "prismatic-majordomus",
+    "csv2psql",
     "maze-rs",
-    "sonic-playground",
-    "sig"
+    "algoglyph",
+    "sonic-playground"
    ]
   },
   {
@@ -16009,7 +16837,7 @@
    "url": "https://korczis.github.io/work/bubbler/",
    "lang": "en",
    "title": "bubbler: Tools in JavaScript, 2024 · Tomas Korcak",
-   "description": "Bubbler is a simple JavaScript application that generates a speech bubble with dynamic text over an image of a boy. The text is passed through a URL query…",
+   "description": "Bubbler is a simple JavaScript application that generates a speech bubble with dynamic text over an image of a boy.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/work-bubbler.png",
@@ -16263,7 +17091,7 @@
   {
    "url": "https://korczis.github.io/work/csv2psql/",
    "lang": "en",
-   "title": "csv2psql: Tools in Ruby, 2014–2026 · Tomas Korcak",
+   "title": "csv2psql: Tools in JavaScript, 2014–2026 · Tomas Korcak",
    "description": "CSV into SQL statements for PostgreSQL. Active in the last 12 months; tools.",
    "type": "project",
    "category": "tools",
@@ -16271,9 +17099,9 @@
    "keywords": [
     "csv2psql",
     "Tools",
-    "Ruby",
-    "CSS",
     "JavaScript",
+    "Ruby",
+    "HTML",
     "2014–2026",
     "GitHub",
     "GitLab",
@@ -16762,27 +17590,6 @@
    ]
   },
   {
-   "url": "https://korczis.github.io/work/gists-search/",
-   "lang": "en",
-   "title": "Gists search: Tools in Python, 2026 · Tomas Korcak",
-   "description": "Catalogue, enrichment and search over a mirror of my gists.",
-   "type": "project",
-   "category": "tools",
-   "og_image": "https://korczis.github.io/og/work-gists-search.png",
-   "keywords": [
-    "Gists search",
-    "gists-search",
-    "Tools",
-    "Python",
-    "JavaScript",
-    "HTML",
-    "2026",
-    "GitHub",
-    "Tomas Korcak",
-    "korczis"
-   ]
-  },
-  {
    "url": "https://korczis.github.io/work/github-extractor/",
    "lang": "en",
    "title": "github-extractor: Extracts Data From Github, 2014 · Tomas Korcak",
@@ -16984,7 +17791,7 @@
   {
    "url": "https://korczis.github.io/work/grand-finale/",
    "lang": "en",
-   "title": "Grand Finale: Security and OSINT, 2026 · Tomas Korcak",
+   "title": "Grand Finale: Security and OSINT in Rust, 2026 · Tomas Korcak",
    "description": "Actions you authorize in advance, run after loss of contact, simulated end to end.",
    "type": "project",
    "category": "security",
@@ -16993,12 +17800,11 @@
     "Grand Finale",
     "grand-finale",
     "Security and OSINT",
+    "Rust",
     "JavaScript",
     "HTML",
-    "CSS",
     "dead-mans-switch",
     "majordomus",
-    "rust",
     "zola",
     "2026",
     "GitHub",
@@ -17507,7 +18313,7 @@
    "url": "https://korczis.github.io/work/llm/",
    "lang": "en",
    "title": "llm: AI engineering in Elixir, 2026 · Tomas Korcak",
-   "description": "Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in…",
+   "description": "Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed",
    "type": "project",
    "category": "ai",
    "og_image": "https://korczis.github.io/og/work-llm.png",
@@ -17719,8 +18525,8 @@
    "keywords": [
     "maze-rs",
     "Science and visualisation",
-    "Rust",
     "JavaScript",
+    "Rust",
     "HTML",
     "2016–2026",
     "GitHub",
@@ -18124,7 +18930,7 @@
    "url": "https://korczis.github.io/work/mindscape/",
    "lang": "en",
    "title": "MindScape: Tools, 2023 · Tomas Korcak",
-   "description": "MindScape is an AI-powered platform for mental health diagnosis and treatment. It uses machine learning algorithms and virtual reality technology to create…",
+   "description": "MindScape is an AI-powered platform for mental health diagnosis and treatment.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/work-mindscape.png",
@@ -18343,7 +19149,7 @@
    "url": "https://korczis.github.io/work/pdf-renderer/",
    "lang": "en",
    "title": "pdf_renderer: Tools in Python, 2024 · Tomas Korcak",
-   "description": "Create a service that accepts PDF files containing one or more pages. These pages should be rendered to “normalized png” files: they should fit into a 1200x1600…",
+   "description": "Create a service that accepts PDF files containing one or more pages.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/work-pdf-renderer.png",
@@ -18474,7 +19280,7 @@
    "url": "https://korczis.github.io/work/prism/",
    "lang": "en",
    "title": "prism: Tools, 2024–2026 · Tomas Korcak",
-   "description": "PRISM is an advanced system for behavioral analysis, pattern recognition, and social modeling using cutting-edge artificial intelligence and machine learning…",
+   "description": "PRISM is an advanced system for behavioral analysis, pattern recognition",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/work-prism.png",
@@ -18491,7 +19297,7 @@
    "url": "https://korczis.github.io/work/prismatic-blog/",
    "lang": "en",
    "title": "prismatic-blog: Media and art in Dockerfile, 2025 · Tomas Korcak",
-   "description": "Book Template is a starter template of [Zola][zola] with [book][book] theme, including automatic publishing feature to [GitHub Pages][github-pages]. Contains…",
+   "description": "Book Template is a starter template of [Zola][zola] with [book][book] theme, including automatic publishing feature to [GitHub Pages][github-pages].",
    "type": "project",
    "category": "media",
    "og_image": "https://korczis.github.io/og/work-prismatic-blog.png",
@@ -19362,7 +20168,7 @@
    "url": "https://korczis.github.io/work/the-psycho/",
    "lang": "en",
    "title": "the-psycho: Tools in Elixir, 2025–2026 · Tomas Korcak",
-   "description": "Advanced research framework analyzing psychological manipulation patterns, dark psychology, and defense strategies. Integrating comprehensive behavioral analysis…",
+   "description": "Advanced research framework analyzing psychological manipulation patterns, dark psychology, and defense strategies.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/work-the-psycho.png",
@@ -19787,7 +20593,7 @@
    "name": "Tools",
    "description": "Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.",
    "url": "https://korczis.github.io/projects/tools/",
-   "repositories": 62
+   "repositories": 61
   }
  ],
  "projects": [
@@ -20024,17 +20830,6 @@
    ]
   },
   {
-   "name": "Gists search",
-   "repo": "https://github.com/korczis/gists-search",
-   "url": "https://korczis.github.io/projects/?project=gists-search",
-   "site": "https://korczis.github.io/gists-search/",
-   "category": "tools",
-   "tagline": "Catalogue, enrichment and search over a mirror of my gists.",
-   "stack": [
-    "Python"
-   ]
-  },
-  {
    "name": "json2csv",
    "repo": "https://github.com/korczis/json2csv",
    "url": "https://korczis.github.io/projects/?project=json2csv",
@@ -20082,30 +20877,9 @@
  ],
  "repositories": [
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-17T22:15:09Z",
-   "last_commit": "2026-12-17T22:15:09Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "grand-finale",
-   "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "JavaScript",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
    "category": "security",
    "page": "https://korczis.github.io/work/grand-finale/",
    "pages": {
@@ -20114,34 +20888,34 @@
    },
    "github": "https://github.com/korczis/grand-finale",
    "gitlab": null,
-   "site": null,
+   "site": "https://korczis.github.io/grand-finale/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-17T22:13:30Z",
-   "last_commit": "2026-12-17T22:13:09Z",
+   "active": "2026-12-18T07:13:52Z",
+   "last_commit": "2026-12-18T06:33:03Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
   },
   {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
    "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
    },
-   "github": "https://github.com/korczis/korczis.github.io",
+   "github": "https://github.com/korczis/prismatic-majordomus",
    "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-17T22:06:41Z",
-   "last_commit": "2026-12-17T22:06:38Z",
+   "site": "https://majordomus.dev",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-18T07:10:20Z",
+   "last_commit": "2026-12-18T00:52:44Z",
    "period": 12,
    "archive": false,
-   "stars": 0,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -20158,33 +20932,96 @@
    "gitlab": null,
    "site": "https://korczis.github.io/homenet-public/",
    "created": "2026-12-13T16:00:05Z",
-   "active": "2026-12-17T22:06:18Z",
-   "last_commit": "2026-12-17T22:28:36Z",
+   "active": "2026-12-18T06:52:39Z",
+   "last_commit": "2026-12-18T06:52:37Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": false
   },
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
    "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
    },
-   "github": "https://github.com/korczis/prismatic-majordomus",
+   "github": "https://github.com/korczis/korczis.github.io",
    "gitlab": null,
-   "site": "https://korczis.github.io/prismatic-majordomus/",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-17T21:58:43Z",
-   "last_commit": "2026-12-17T15:22:48Z",
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-18T06:41:22Z",
+   "last_commit": "2026-12-18T06:18:42Z",
    "period": 12,
    "archive": false,
-   "stars": 1,
+   "stars": 0,
    "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-18T05:02:35Z",
+   "last_commit": "2026-12-17T22:15:09Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "csv2psql",
+   "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+   "language": "JavaScript",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/csv2psql/",
+   "pages": {
+    "en": "https://korczis.github.io/work/csv2psql/",
+    "cs": "https://korczis.github.io/cs/work/csv2psql/"
+   },
+   "github": "https://github.com/korczis/csv2psql",
+   "gitlab": "https://gitlab.com/korczis/csv2psql",
+   "site": "https://korczis.github.io/csv2psql/",
+   "created": "2014-08-31T00:01:40Z",
+   "active": "2026-12-18T00:14:32Z",
+   "last_commit": "2026-12-18T00:13:12Z",
+   "period": 12,
+   "archive": false,
+   "stars": 5,
+   "supervised": false
+  },
+  {
+   "name": "maze-rs",
+   "description": "Maze for Programmers (Rust)",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/maze-rs/",
+   "pages": {
+    "en": "https://korczis.github.io/work/maze-rs/",
+    "cs": "https://korczis.github.io/cs/work/maze-rs/"
+   },
+   "github": "https://github.com/korczis/maze-rs",
+   "gitlab": "https://gitlab.com/korczis/maze-rs",
+   "site": "https://korczis.github.io/maze-rs/",
+   "created": "2016-11-11T16:45:18Z",
+   "active": "2026-12-18T00:14:23Z",
+   "last_commit": "2026-12-18T00:13:09Z",
+   "period": 12,
+   "archive": false,
+   "stars": 8,
+   "supervised": false
   },
   {
    "name": "sig",
@@ -20227,27 +21064,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "maze-rs",
-   "description": "Maze for Programmers (Rust)",
-   "language": "Rust",
-   "category": "science",
-   "page": "https://korczis.github.io/work/maze-rs/",
-   "pages": {
-    "en": "https://korczis.github.io/work/maze-rs/",
-    "cs": "https://korczis.github.io/cs/work/maze-rs/"
-   },
-   "github": "https://github.com/korczis/maze-rs",
-   "gitlab": "https://gitlab.com/korczis/maze-rs",
-   "site": "https://korczis.github.io/maze-rs/",
-   "created": "2016-11-11T16:45:18Z",
-   "active": "2026-12-16T21:41:23Z",
-   "last_commit": "2026-12-16T21:29:35Z",
-   "period": 12,
-   "archive": false,
-   "stars": 8,
-   "supervised": false
   },
   {
    "name": "prismatic-boxer",
@@ -20534,7 +21350,7 @@
    },
    "github": "https://github.com/korczis/astronomists",
    "gitlab": null,
-   "site": null,
+   "site": "https://korczis.github.io/astronomists/",
    "created": "2026-06-15T09:04:31Z",
    "active": "2026-12-15T02:16:09Z",
    "last_commit": "2026-12-14T21:08:35Z",
@@ -20555,7 +21371,7 @@
    },
    "github": "https://github.com/korczis/vomaste.cz",
    "gitlab": null,
-   "site": null,
+   "site": "https://korczis.github.io/vomaste.cz/",
    "created": "2026-07-21T08:54:25Z",
    "active": "2026-12-14T21:08:41Z",
    "last_commit": "2026-12-14T21:08:41Z",
@@ -20584,48 +21400,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "csv2psql",
-   "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-   "language": "Ruby",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/csv2psql/",
-   "pages": {
-    "en": "https://korczis.github.io/work/csv2psql/",
-    "cs": "https://korczis.github.io/cs/work/csv2psql/"
-   },
-   "github": "https://github.com/korczis/csv2psql",
-   "gitlab": "https://gitlab.com/korczis/csv2psql",
-   "site": "https://korczis.github.io/csv2psql/",
-   "created": "2014-08-31T00:01:40Z",
-   "active": "2026-12-13T22:07:54Z",
-   "last_commit": "2026-12-13T22:07:03Z",
-   "period": 12,
-   "archive": false,
-   "stars": 5,
-   "supervised": false
-  },
-  {
-   "name": "gists-search",
-   "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-   "language": "Python",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/gists-search/",
-   "pages": {
-    "en": "https://korczis.github.io/work/gists-search/",
-    "cs": "https://korczis.github.io/cs/work/gists-search/"
-   },
-   "github": "https://github.com/korczis/gists-search",
-   "gitlab": null,
-   "site": "https://korczis.github.io/gists-search/",
-   "created": "2026-08-27T20:23:18Z",
-   "active": "2026-12-13T22:07:45Z",
-   "last_commit": "2026-12-13T22:06:55Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "korczis.gitlab.io",
@@ -24535,10 +25309,10 @@
   }
  ],
  "counts": {
-  "github": 458,
+  "github": 457,
   "gitlab": 416,
-  "merged": 508,
-  "own": 212,
+  "merged": 507,
+  "own": 211,
   "forks": 251,
   "mirrors": 36,
   "empty": 3,

@@ -3,7 +3,7 @@
 title = "korczis.gitlab.io"
 description = "Kita is a clean, elegant and simple blog theme for Zola."
 template = "work.html"
-weight = 36
+weight = 35
 updated = "2025-08-22T20:21:57Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Web", "CSS", "Elixir", "SCSS"]
 repo = "korczis.gitlab.io"
 seo_title = "korczis.gitlab.io: Web in CSS, 2025 · Tomas Korcak"
 og_title = "korczis.gitlab.io: Kita is a clean, elegant and simple blog theme for Zola"
-og_description = "korczis.gitlab.io: Web in CSS, Elixir and SCSS, 2025, active in the last 24 months. Source on GitLab."
+og_description = "Kita is a clean, elegant and simple blog theme for Zola. korczis.gitlab.io: Web in CSS, Elixir and SCSS, 2025, active in the last 24 months. Source on GitLab."
 og_image = "og/work-korczis-gitlab-io.png"
 schema = "project"
 keywords = ["korczis.gitlab.io", "Web", "CSS", "Elixir", "SCSS", "2025", "GitLab", "Tomas Korcak", "korczis"]

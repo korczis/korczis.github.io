@@ -3,7 +3,7 @@
 title = "bc-apple"
 description = "BlockCollider Apple Apps. Archive, 2018; tools. An archived project by Tomas Korcak, 2018."
 template = "work.html"
-weight = 83
+weight = 82
 updated = "2018-06-03T22:30:26Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Swift"]
 repo = "bc-apple"
 seo_title = "bc-apple: BlockCollider Apple Apps, 2018 · Tomas Korcak"
 og_title = "bc-apple: BlockCollider Apple Apps (2018)"
-og_description = "bc-apple: Tools in Swift, 2018, archive. Source on GitHub and GitLab."
+og_description = "BlockCollider Apple Apps. bc-apple: Tools in Swift, 2018, archive. Source on GitHub and GitLab."
 og_image = "og/work-bc-apple.png"
 schema = "project"
 keywords = ["bc-apple", "Tools", "Swift", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

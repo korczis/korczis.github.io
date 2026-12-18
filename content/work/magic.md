@@ -3,7 +3,7 @@
 title = "magic"
 description = "All the magic happens here. Archive, 2017; security and osint."
 template = "work.html"
-weight = 99
+weight = 98
 updated = "2017-07-08T19:01:38Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Security and OSINT", "Rust", "JavaScript", "Elixir"]
 repo = "magic"
 seo_title = "magic: All the magic happens here, 2017 · Tomas Korcak"
 og_title = "magic: All the magic happens here (2017)"
-og_description = "magic: Security and OSINT in Rust, JavaScript and Elixir, 2017, archive. Source on GitHub and GitLab. 2 stars."
+og_description = "All the magic happens here. magic: Security and OSINT in Rust, JavaScript and Elixir, 2017, archive. Source on GitHub and GitLab. 2 stars."
 og_image = "og/work-magic.png"
 schema = "project"
 keywords = ["magic", "Security and OSINT", "Rust", "JavaScript", "Elixir", "elixir-phoenix", "hackrf", "rtl", "sdr", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 29 May 2017; its lates
 
 Its source is on [GitHub](https://github.com/korczis/magic) and [GitLab](https://gitlab.com/korczis/magic).
 
-Related work in [Security and OSINT](@/projects/security.md): [peacemaker](@/work/peacemaker.md) (2014), [Prismatic site](@/work/prismatic-site.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Grand Finale](@/work/grand-finale.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [Grand Finale](@/work/grand-finale.md) (2026), [peacemaker](@/work/peacemaker.md) (2014), [Prismatic site](@/work/prismatic-site.md) (2026) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026).
 
 Its dossier, inferred from its files, relates it to [rustler-test](@/work/rustler-test.md), [rustler\_mix](@/work/rustler-mix.md) and [streamflow](@/work/streamflow.md).
 

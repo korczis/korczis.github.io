@@ -3,7 +3,7 @@
 title = "ares"
 description = "Simple (AMQP Based) Monitoring framework. Archive, 2012; tools."
 template = "work.html"
-weight = 210
+weight = 209
 updated = "2012-10-07T21:50:08Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Ruby"]
 repo = "ares"
 seo_title = "ares: Tools in Ruby, 2012 · Tomas Korcak"
 og_title = "ares: Simple (AMQP Based) Monitoring framework (2012)"
-og_description = "ares: Tools in Ruby, 2012, archive. Source on GitHub and GitLab."
+og_description = "Simple (AMQP Based) Monitoring framework. ares: Tools in Ruby, 2012, archive. Source on GitHub and GitLab."
 og_image = "og/work-ares.png"
 schema = "project"
 keywords = ["ares", "Tools", "Ruby", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

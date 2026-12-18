@@ -3,7 +3,7 @@
 title = "gh-exec-3000"
 description = "github executor 3000. Archive, 2022; systems and infrastructure."
 template = "work.html"
-weight = 54
+weight = 53
 updated = "2022-10-08T11:22:54Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure", "Dockerfile", "Shell"]
 repo = "gh-exec-3000"
 seo_title = "gh-exec-3000: github executor 3000, 2022 · Tomas Korcak"
 og_title = "gh-exec-3000: github executor 3000 (2022)"
-og_description = "gh-exec-3000: Systems and infrastructure in Dockerfile and Shell, 2022, archive. Source on GitHub."
+og_description = "github executor 3000. gh-exec-3000: Systems and infrastructure in Dockerfile and Shell, 2022, archive. Source on GitHub."
 og_image = "og/work-gh-exec-3000.png"
 schema = "project"
 keywords = ["gh-exec-3000", "Systems and infrastructure", "Dockerfile", "Shell", "2022", "GitHub", "Tomas Korcak", "korczis"]

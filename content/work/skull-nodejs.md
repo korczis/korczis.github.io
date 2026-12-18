@@ -3,7 +3,7 @@
 title = "skull-nodejs"
 description = "Node.js Skull. Archive, 2014; learning and experiments."
 template = "work.html"
-weight = 186
+weight = 185
 updated = "2014-08-03T04:09:35Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments", "Makefile"]
 repo = "skull-nodejs"
 seo_title = "skull-nodejs: Node.js Skull, 2014 · Tomas Korcak"
 og_title = "skull-nodejs: Node.js Skull (2014)"
-og_description = "skull-nodejs: Learning and experiments in Makefile, 2014, archive. Source on GitHub and GitLab."
+og_description = "Node.js Skull. skull-nodejs: Learning and experiments in Makefile, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-skull-nodejs.png"
 schema = "project"
 keywords = ["skull-nodejs", "Learning and experiments", "Makefile", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

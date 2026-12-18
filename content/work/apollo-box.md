@@ -3,7 +3,7 @@
 title = "apollo-box"
 description = "All needed data science stuff in one box. Archive, 2014; data and gis."
 template = "work.html"
-weight = 195
+weight = 194
 updated = "2014-05-05T04:07:07Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "Shell"]
 repo = "apollo-box"
 seo_title = "apollo-box: Data and GIS in Shell, 2014 · Tomas Korcak"
 og_title = "apollo-box: All needed data science stuff in one box (2014)"
-og_description = "apollo-box: Data and GIS in Shell, 2014, archive. Source on GitHub and GitLab."
+og_description = "All needed data science stuff in one box. apollo-box: Data and GIS in Shell, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-apollo-box.png"
 schema = "project"
 keywords = ["apollo-box", "Data and GIS", "Shell", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

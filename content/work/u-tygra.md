@@ -3,7 +3,7 @@
 title = "U Tygra"
 description = "A pub website with live beer lists, TV signage and a staff admin panel (Czech)."
 template = "work.html"
-weight = 23
+weight = 24
 updated = "2026-12-14T20:46:06Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Web", "JavaScript", "HTML", "TypeScript"]
 repo = "u-tygra"
 seo_title = "U Tygra: Web in JavaScript, 2024–2026 · Tomas Korcak"
 og_title = "U Tygra: A pub website with live beer lists, TV signage and a staff admin panel (Czech)"
-og_description = "U Tygra: Web in JavaScript, HTML and TypeScript, 2024–2026, active in the last 12 months. Source on GitHub and GitLab. Live site. Supervised by Majordomus."
+og_description = "A pub website with live beer lists, TV signage and a staff admin panel (Czech). Live site. Source on GitHub and GitLab. Supervised by Majordomus."
 og_image = "og/work-u-tygra.png"
 schema = "project"
 keywords = ["U Tygra", "u-tygra", "Web", "JavaScript", "HTML", "TypeScript", "2024–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

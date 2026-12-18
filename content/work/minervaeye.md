@@ -3,7 +3,7 @@
 title = "MinervaEye"
 description = "iOS application for book management. Archive, 2020–2021; knowledge."
 template = "work.html"
-weight = 61
+weight = 60
 updated = "2021-05-08T22:40:45Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Knowledge", "Swift", "Shell"]
 repo = "MinervaEye"
 seo_title = "MinervaEye: Knowledge in Swift, 2020–2021 · Tomas Korcak"
 og_title = "MinervaEye: iOS application for book management (2020–2021)"
-og_description = "MinervaEye: Knowledge in Swift and Shell, 2020–2021, archive. Source on GitHub."
+og_description = "iOS application for book management. MinervaEye: Knowledge in Swift and Shell, 2020–2021, archive. Source on GitHub."
 og_image = "og/work-minervaeye.png"
 schema = "project"
 keywords = ["MinervaEye", "Knowledge", "Swift", "Shell", "2020–2021", "GitHub", "Tomas Korcak", "korczis"]

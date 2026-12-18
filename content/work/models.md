@@ -3,7 +3,7 @@
 title = "models"
 description = "Just Models ;-). Archive, 2017; tools. An archived project by Tomas Korcak, 2017."
 template = "work.html"
-weight = 90
+weight = 89
 updated = "2017-11-20T03:35:48Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "models"
 seo_title = "models: Just Models ;-), 2017 · Tomas Korcak"
 og_title = "models: Just Models ;-) (2017)"
-og_description = "models: Tools, 2017, archive. Source on GitHub and GitLab."
+og_description = "Just Models ;-). models: Tools, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-models.png"
 schema = "project"
 keywords = ["models", "Tools", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

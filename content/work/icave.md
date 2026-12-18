@@ -3,7 +3,7 @@
 title = "iCave"
 description = "Open Home Automation Platform. Archive, 2014–2015; tools."
 template = "work.html"
-weight = 168
+weight = 167
 updated = "2015-02-22T22:23:02Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Arduino"]
 repo = "iCave"
 seo_title = "iCave: Open Home Automation Platform, 2014–2015 · Tomas Korcak"
 og_title = "iCave: Open Home Automation Platform (2014–2015)"
-og_description = "iCave: Tools in C++, Arduino and C, 2014–2015, archive. Source on GitHub and GitLab. 1 star."
+og_description = "Open Home Automation Platform. iCave: Tools in C++, Arduino and C, 2014–2015, archive. Source on GitHub and GitLab. 1 star."
 og_image = "og/work-icave.png"
 schema = "project"
 keywords = ["iCave", "Tools", "C++", "Arduino", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

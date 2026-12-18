@@ -3,7 +3,7 @@
 title = "skull-rust"
 description = "Rust experiments. Archive, 2016; learning and experiments."
 template = "work.html"
-weight = 136
+weight = 135
 updated = "2016-05-24T18:29:31Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments", "Rust"]
 repo = "skull-rust"
 seo_title = "skull-rust: Rust experiments, 2016 · Tomas Korcak"
 og_title = "skull-rust: Rust experiments (2016)"
-og_description = "skull-rust: Learning and experiments in Rust, 2016, archive. Source on GitHub and GitLab."
+og_description = "Rust experiments. skull-rust: Learning and experiments in Rust, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-skull-rust.png"
 schema = "project"
 keywords = ["skull-rust", "Learning and experiments", "Rust", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

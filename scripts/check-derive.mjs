@@ -12,8 +12,8 @@
 import { spawnSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, clip, cutAtWord, identity, languages, permalink, plural, readToml, roleNoun, slug, t } from './lib/derive.mjs';
-import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, ruleFindings, words } from './lib/repos.mjs';
+import { ROOT, clip, cutAtWord, finished, identity, languages, permalink, plural, readToml, roleNoun, searchTitle, slug, t } from './lib/derive.mjs';
+import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, publicRepo, ruleFindings, words } from './lib/repos.mjs';
 import { batch, judge, refreshSubjects, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
 import { hireLead } from './lib/hire.mjs';
 import { majordomusPin } from './lib/pins.mjs';
@@ -43,6 +43,17 @@ for (const c of [{ login: 'someone' }, { name: `Petr ${me.author.split(' ').at(-
   check(`not owner ${JSON.stringify(c)}`, isOwner(c), false);
 }
 
+// A catalogued repository is measured only while it is public: a 404 (private to the refresh's
+// token) and a private answer (the owner's token) are refused by name, any other error passes on.
+const readAs = (answer) => {
+  try { return publicRepo('r', answer).visibility; } catch (error) { return error.message.split(':')[0]; }
+};
+const answering = (stderr) => () => { throw Object.assign(new Error('gh failed'), { stderr }); };
+check('a public repository is measured', readAs(() => ({ visibility: 'public' })), 'public');
+check('a private one is refused', readAs(() => ({ visibility: 'private' })), 'r is not public');
+check('a 404 is refused as not public', readAs(answering('gh: Not Found (HTTP 404)')), 'r is not public');
+check('another failure stays itself', readAs(answering('gh: Bad gateway (HTTP 502)')), 'gh failed');
+
 // Contributors are read page by page to the end, not the first 10 or 20.
 const pages = [1, 2, 3].map((n) => fixture(`github-contributors-${n}.json`));
 const asked = [];
@@ -69,7 +80,7 @@ check('GitLab without languages', primaryLanguage({}), null);
 // Own last time, empty now: reported; an unreadable list is not.
 check('own -> empty is dropped', droppedSince([{ name: 'a' }, { name: 'b' }, { name: 'c' }, { name: 'd' }],
   [{ name: 'a', share: null, state: 'measured' }, { name: 'b', share: null, state: 'error' }, { name: 'c', share: 0.2 }]),
-  [{ name: 'a', now: 'empty' }, { name: 'c', now: 'mirror' }, { name: 'd', now: 'gone' }]);
+  [{ name: 'a', now: 'empty' }, { name: 'c', now: 'mirror' }, { now: 'gone' }]);
 // A GitLab twin that joined its GitHub repository is merged, by its forge URL or by its slug.
 check('a twin is merged, not gone', droppedSince([{ name: 'lethe-it', hosts: { gitlab: 'g/lethe-it' } }, { name: 'gauc-ex' }],
   [{ name: 'lethe.it', share: 1, hosts: { github: 'h/lethe.it', gitlab: 'g/lethe-it' } }, { name: 'gauc.ex', share: 1, hosts: { github: 'h/gauc.ex' } }]),
@@ -104,6 +115,18 @@ check('rule findings', ruleFindings({ ...categories, c: { keywords: ['graph'], l
 check('languages from zola.toml', languages()[0], 'en');
 check('slug', slug('pdf_renderer.Ex'), 'pdf-renderer-ex');
 check('clip', clip('one two three four', 12), 'one two…');
+check('finished: whole when it fits', finished('One. Two', 20), 'One. Two');
+check('finished: the last whole sentence', finished('One two. Three, four five', 18), 'One two.');
+check('finished: else the last phrase', finished('One two, three; four five six', 20, 5), 'One two, three');
+check('finished: a short sentence is passed over', finished('Hi. One two, three four', 16, 6), 'Hi. One two');
+check('finished: nothing long enough', finished('One two three four', 10, 3), null);
+const page = (title, extra) => searchTitle({ title, extra }, 'Ann Lee', 30);
+check('search title: the seo_title as written', page('Skills', { seo_title: 'Own', og_title: 'Skills: many' }), 'Own');
+check('search title: the sharing title that says more, with the site', page('Skills', { og_title: 'Skills: many of them.' }), 'Skills: many of them · Ann Lee');
+check('search title: without the site when both do not fit', page('Skills', { og_title: 'Skills: many of them, proven' }), 'Skills: many of them, proven');
+check('search title: too long a sharing title is left out', page('Skills', { og_title: `Skills: ${'x'.repeat(40)}` }), 'Skills · Ann Lee');
+check('search title: a sharing title that drops the name is left out', page('Skills', { og_title: 'Many of them' }), 'Skills · Ann Lee');
+check('search title: no title is the site', page(undefined, {}), 'Ann Lee');
 check('clip by width, between words', clip('one two, three four', 9, { measure: (x) => x.length }), 'one two…');
 check('clip by width, a first word too wide', clip('abcdefghij', 5, { measure: (x) => x.length }), 'abcd…');
 check('cutAtWord', [cutAtWord('one two three', 'one two…'), cutAtWord('one two three', 'one tw…'), cutAtWord('a b', 'a b')], [true, false, true]);

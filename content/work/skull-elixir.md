@@ -3,7 +3,7 @@
 title = "skull-elixir"
 description = "skull-elixir: Programming learning materials, examples, sources . Archive, 2016; learning and experiments."
 template = "work.html"
-weight = 116
+weight = 115
 updated = "2016-12-05T20:30:08Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments", "Elixir", "Shell"]
 repo = "skull-elixir"
 seo_title = "skull-elixir: Learning and experiments, 2016 · Tomas Korcak"
 og_title = "skull-elixir: Programming learning materials, examples, sources  (2016)"
-og_description = "skull-elixir: Learning and experiments in Elixir and Shell, 2016, archive. Source on GitHub and GitLab."
+og_description = "Programming learning materials, examples, sources . skull-elixir: Learning and experiments in Elixir and Shell, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-skull-elixir.png"
 schema = "project"
 keywords = ["skull-elixir", "Learning and experiments", "Elixir", "Shell", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "json2csv"
 description = "Easy to use tool for converting JSON to CSV. Archive, 2014–2015; tools."
 template = "work.html"
-weight = 150
+weight = 149
 updated = "2015-09-18T22:36:20Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Ruby"]
 repo = "json2csv"
 seo_title = "json2csv: Tools in Ruby, 2014–2015 · Tomas Korcak"
 og_title = "json2csv: Easy to use tool for converting JSON to CSV (2014–2015)"
-og_description = "json2csv: Tools in Ruby, 2014–2015, archive. Source on GitHub and GitLab. 34 stars."
+og_description = "Easy to use tool for converting JSON to CSV. json2csv: Tools in Ruby, 2014–2015, archive. Source on GitHub and GitLab. 34 stars."
 og_image = "og/work-json2csv.png"
 schema = "project"
 keywords = ["json2csv", "Tools", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

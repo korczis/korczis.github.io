@@ -9,6 +9,8 @@
 //     SoftwareSourceCode with a codeRepository for every forge the repository is on, its languages,
 //     its dates and its state (active or archive, as data/recent.json measured it);
 //   - it links none of its own tag pages (/tags/<tag>/, its category and languages);
+//   - the catalogue (data/projects.toml) gives the project a live address and its page does not link
+//     exactly that one, which check-live would refuse on production after the deploy;
 //   - for a repository with a dossier (data/dossiers/<repo>.json, rule project.dossiers-inferred):
 //     the SoftwareSourceCode's abstract is not the dossier's summary in the page's language, its
 //     keywords lack a technology of the dossier's stack, its programmingLanguage names one the
@@ -30,7 +32,7 @@
 //                      hands it one without a dossier the build drew, which must be refused)
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { isAbsolute, join, resolve } from 'node:path';
-import { ROOT, identity, isDefault, languages, limits, readJson, report, slug, t } from './lib/derive.mjs';
+import { ROOT, identity, isDefault, languages, limits, readJson, readToml, report, slug, t } from './lib/derive.mjs';
 import { loadStrings } from './lib/strings.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
@@ -46,6 +48,8 @@ const siteJson = readJson('static/site.json');
 const site = new Map(siteJson.repositories.map((r) => [r.name, r]));
 const sitePages = new Map(siteJson.pages.map((p) => [p.url, p]));
 const sitemap = existsSync(join(SITE, 'sitemap.xml')) ? readFileSync(join(SITE, 'sitemap.xml'), 'utf8') : '';
+// Where the catalogue says a project lives: what check-live looks for on production after a deploy.
+const liveAt = new Map(readToml('data/projects.toml').projects.filter((p) => p.url).map((p) => [p.repo, p.url]));
 const findings = [];
 const fail = (where, what) => findings.push(`${where}: ${what}`);
 const DOSSIERS = opts.dossiers ? (isAbsolute(opts.dossiers) ? opts.dossiers : resolve(opts.dossiers)) : join(ROOT, 'data/dossiers');
@@ -121,6 +125,8 @@ for (const r of index.repos) {
     if (Array.isArray(code.programmingLanguage) && !code.programmingLanguage.length) fail(rel, 'JSON-LD SoftwareSourceCode has an empty programmingLanguage');
     // Each tag of the page (its category and languages) links its own tag page, not only /tags/.
     const tagsHere = [...html.matchAll(/<a [^>]*href="([^"]*\/tags\/[^"/]+\/)"/g)].length;
+    const live = liveAt.get(r.name);
+    if (live && !html.slice(html.indexOf('<main')).includes(`href="${live}"`)) fail(rel, `does not link the live site ${live} of data/projects.toml`);
     if (!tagsHere) fail(rel, 'links no tag page of its own (/tags/<tag>/)');
     const state = t(detail?.period ? 'active' : 'archive', lang);
     if (code.creativeWorkStatus !== state) fail(rel, `JSON-LD creativeWorkStatus is ${code.creativeWorkStatus}, not ${state} as data/recent.json measured`);

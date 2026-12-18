@@ -3,7 +3,7 @@
 title = "bcnode-old"
 description = "Mining node with built-in block rover and DHT. Archive, 2018; tools."
 template = "work.html"
-weight = 85
+weight = 84
 updated = "2018-04-12T17:34:21Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "JavaScript", "Rust", "Yacc"]
 repo = "bcnode-old"
 seo_title = "bcnode-old: Tools in JavaScript, 2018 · Tomas Korcak"
 og_title = "bcnode-old: Mining node with built-in block rover and DHT (2018)"
-og_description = "bcnode-old: Tools in JavaScript, Rust and Yacc, 2018, archive. Source on GitHub and GitLab."
+og_description = "Mining node with built-in block rover and DHT. bcnode-old: Tools in JavaScript, Rust and Yacc, 2018, archive. Source on GitHub and GitLab."
 og_image = "og/work-bcnode-old.png"
 schema = "project"
 keywords = ["bcnode-old", "Tools", "JavaScript", "Rust", "Yacc", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

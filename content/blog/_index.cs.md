@@ -6,6 +6,7 @@ page_template = "post.html"
 sort_by = "date"
 
 [extra]
+seo_title = "Blog: důkazy, AI agenti a nástroje tohoto webu · Tomáš Korčák"
 og_title = "Blog: poznámky o důkazech, AI agentech a nástrojích za tímto webem"
 og_image = "og/cs-blog.png"
 schema = "blog"
@@ -16,5 +17,7 @@ article_title = "O tomto blogu"
 [Blog](@/glossary/blog.cs.md) krátkých článků, každý o jednom tématu, od nejnovějšího. Zbytek webu ukazuje, co stavím, změřené z repozitářů; články jsou pro úvahy mezi commity: proč nějaká kontrola existuje, co mě naučil nepovedený deploy, v čem se agent spletl a jak se na to přišlo.
 
 Každý článek je napsaný česky i anglicky, se stejným datem, a nese štítky. Štítek vede na svou stránku, kde jsou články vedle projektů se stejným štítkem, a každý pojem, na kterém článek staví, ho uvádí ve slovníku. Článek je [Markdown](@/glossary/markdown.cs.md) s front matter a kontroly webu odmítnou článek, kterému chybí druhý jazyk ([i18n](@/glossary/i18n.cs.md)).
+
+Příspěvky s daty od 19. listopadu do 18. prosince 2026, kromě toho z 3. prosince, vznikly společně a zpětně 18. prosince 2026. Každý stojí pod dnem, kdy se jeho změna začlenila, a odkazuje na commit, o kterém vypráví, takže se příběh dá ověřit u zdroje. Práce pro klienty se tu neobjevuje.
 
 Blog můžete sledovat přes [Atom feed](@/glossary/web-feed.cs.md) svého jazyka.

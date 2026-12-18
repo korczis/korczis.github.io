@@ -7,6 +7,7 @@ path = "cs/interfaces"
 [extra]
 article_title = "Proč má osobní web rozhraní"
 terms = ["majordomus", "mcp", "openapi", "ai-agent", "json-ld", "github-pages"]
+seo_title = "Rozhraní: stejná fakta pro lidi i pro stroje · Tomáš Korčák"
 og_title = "Stejná fakta pro lidi i pro stroje."
 og_image = "og/cs-interfaces.png"
 schema = "about"

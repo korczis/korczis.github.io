@@ -3,7 +3,7 @@
 title = "gooddata_rails_app"
 description = "GoodData as Rails Application. Archive, 2014; data and gis."
 template = "work.html"
-weight = 174
+weight = 173
 updated = "2014-10-31T14:45:35Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "Ruby", "CSS", "JavaScript"]
 repo = "gooddata_rails_app"
 seo_title = "gooddata_rails_app: Data and GIS in Ruby, 2014 · Tomas Korcak"
 og_title = "gooddata_rails_app: GoodData as Rails Application (2014)"
-og_description = "gooddata_rails_app: Data and GIS in Ruby, CSS and JavaScript, 2014, archive. Source on GitHub and GitLab."
+og_description = "GoodData as Rails Application. gooddata_rails_app: Data and GIS in Ruby, CSS and JavaScript, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-gooddata-rails-app.png"
 schema = "project"
 keywords = ["gooddata_rails_app", "Data and GIS", "Ruby", "CSS", "JavaScript", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

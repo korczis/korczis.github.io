@@ -3,7 +3,7 @@
 title = "cs-benchmark"
 description = "Simple C# Benchmark. Archive, 2014; learning and experiments."
 template = "work.html"
-weight = 201
+weight = 200
 updated = "2014-01-07T10:43:26Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments"]
 repo = "cs-benchmark"
 seo_title = "cs-benchmark: Simple C# Benchmark, 2014 · Tomas Korcak"
 og_title = "cs-benchmark: Simple C# Benchmark (2014)"
-og_description = "cs-benchmark: Learning and experiments in C#, 2014, archive. Source on GitHub and GitLab."
+og_description = "Simple C# Benchmark. cs-benchmark: Learning and experiments in C#, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-cs-benchmark.png"
 schema = "project"
 keywords = ["cs-benchmark", "Learning and experiments", "C#", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

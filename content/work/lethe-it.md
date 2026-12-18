@@ -3,7 +3,7 @@
 title = "lethe.it"
 description = "lethe.it: lethe.it - your personal smart links archive, organizer, classifier and much more. Archive, 2014–2015; tools."
 template = "work.html"
-weight = 171
+weight = 170
 updated = "2015-01-17T00:45:58Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Tools", "JavaScript", "Shell", "CSS"]
 [extra]
 repo = "lethe.it"
 seo_title = "lethe.it: Tools in JavaScript, 2014–2015 · Tomas Korcak"
-og_title = "lethe.it: your personal smart links archive, organizer, classifier and… (2014–2015)"
-og_description = "lethe.it: Tools in JavaScript, Shell and CSS, 2014–2015, archive. Source on GitHub and GitLab."
+og_title = "lethe.it: your personal smart links archive, organizer (2014–2015)"
+og_description = "your personal smart links archive, organizer, classifier and much more. lethe.it: Tools in JavaScript, Shell and CSS, 2014–2015, archive."
 og_image = "og/work-lethe-it.png"
 schema = "project"
 keywords = ["lethe.it", "Tools", "JavaScript", "Shell", "CSS", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 20 December 2014; its 
 
 Its source is on [GitHub](https://github.com/korczis/lethe.it) and [GitLab](https://gitlab.com/korczis/lethe-it).
 
-Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [bcnode-old](@/work/bcnode-old.md) (2018).
+Related work in [Tools](@/projects/tools.md): [prismatic](@/work/prismatic.md) (2025), [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [csv2psql](@/work/csv2psql.md) (2014–2026).
 
 Its dossier, inferred from its files, relates it to [generator-microscratch](@/work/generator-microscratch.md), [microscratch](@/work/microscratch.md) and [microscratch-react](@/work/microscratch-react.md).
 

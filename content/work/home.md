@@ -3,7 +3,7 @@
 title = "home"
 description = "home directory. Archive, 2019; tools. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 71
+weight = 70
 updated = "2019-06-27T01:07:02Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Shell"]
 repo = "home"
 seo_title = "home: home directory, 2019 · Tomas Korcak"
 og_title = "home: home directory (2019)"
-og_description = "home: Tools in Shell, 2019, archive. Source on GitHub and GitLab."
+og_description = "home directory. home: Tools in Shell, 2019, archive. Source on GitHub and GitLab."
 og_image = "og/work-home.png"
 schema = "project"
 keywords = ["home", "Tools", "Shell", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

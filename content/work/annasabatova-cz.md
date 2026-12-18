@@ -3,7 +3,7 @@
 title = "annasabatova.cz"
 description = "Petice za odvolani annysabatove.cz. Archive, 2014; web."
 template = "work.html"
-weight = 175
+weight = 174
 updated = "2014-10-06T23:15:13Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Web", "CSS", "JavaScript"]
 repo = "annasabatova.cz"
 seo_title = "annasabatova.cz: Web in CSS, 2014 · Tomas Korcak"
 og_title = "annasabatova.cz: Petice za odvolani annysabatove.cz (2014)"
-og_description = "annasabatova.cz: Web in CSS and JavaScript, 2014, archive. Source on GitHub and GitLab."
+og_description = "Petice za odvolani annysabatove.cz. annasabatova.cz: Web in CSS and JavaScript, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-annasabatova-cz.png"
 schema = "project"
 keywords = ["annasabatova.cz", "Web", "CSS", "JavaScript", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

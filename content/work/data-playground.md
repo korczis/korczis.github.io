@@ -3,7 +3,7 @@
 title = "data-playground"
 description = "Playground for toying with data. Archive, 2020; data and gis."
 template = "work.html"
-weight = 64
+weight = 63
 updated = "2020-04-25T01:53:19Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS"]
 repo = "data-playground"
 seo_title = "data-playground: Data and GIS, 2020 · Tomas Korcak"
 og_title = "data-playground: Playground for toying with data (2020)"
-og_description = "data-playground: Data and GIS, 2020, archive. Source on GitHub."
+og_description = "Playground for toying with data. data-playground: Data and GIS, 2020, archive. Source on GitHub."
 og_image = "og/work-data-playground.png"
 schema = "project"
 keywords = ["data-playground", "Data and GIS", "2020", "GitHub", "Tomas Korcak", "korczis"]

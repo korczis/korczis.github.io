@@ -3,7 +3,7 @@
 title = "data"
 description = "Various data. Archive, 2014–2015; data and gis. An archived project by Tomas Korcak, 2014–2015."
 template = "work.html"
-weight = 148
+weight = 147
 updated = "2015-11-02T18:26:50Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS"]
 repo = "data"
 seo_title = "data: Various data, 2014–2015 · Tomas Korcak"
 og_title = "data: Various data (2014–2015)"
-og_description = "data: Data and GIS, 2014–2015, archive. Source on GitHub and GitLab. 2 stars."
+og_description = "Various data. data: Data and GIS, 2014–2015, archive. Source on GitHub and GitLab. 2 stars."
 og_image = "og/work-data.png"
 schema = "project"
 keywords = ["data", "Data and GIS", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

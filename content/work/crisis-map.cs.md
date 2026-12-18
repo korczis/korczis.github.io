@@ -3,7 +3,7 @@
 title = "Crisis map"
 description = "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI."
 template = "work.html"
-weight = 10
+weight = 11
 updated = "2026-12-16T12:11:42Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data a GIS", "Elixir", "JavaScript", "CSS"]
 repo = "crisis-map"
 seo_title = "Crisis map: Data a GIS, Elixir, 2026 · Tomáš Korčák"
 og_title = "Crisis map: Hlášení incidentů normalizovaná, geokódovaná a zmapovaná"
-og_description = "Crisis map: Data a GIS, Elixir, JavaScript a CSS, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web."
+og_description = "Hlášení incidentů normalizovaná, geokódovaná a zmapovaná. Živý web. Crisis map: Data a GIS, Elixir, JavaScript a CSS, 2026, aktivní za posledních 12 měsíců."
 og_image = "og/cs-work-crisis-map.png"
 schema = "project"
 keywords = ["Crisis map", "crisis-map", "Data a GIS", "Elixir", "JavaScript", "CSS", "2026", "GitHub", "Tomáš Korčák", "korczis"]

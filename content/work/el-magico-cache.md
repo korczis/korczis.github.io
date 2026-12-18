@@ -3,7 +3,7 @@
 title = "el-magico-cache"
 description = "Elixir Cache. Active in the last 48 months; tools."
 template = "work.html"
-weight = 53
+weight = 52
 updated = "2023-01-27T17:10:03Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Elixir", "Shell", "Makefile"]
 repo = "el-magico-cache"
 seo_title = "el-magico-cache: Elixir Cache, 2023 · Tomas Korcak"
 og_title = "el-magico-cache: Elixir Cache"
-og_description = "el-magico-cache: Tools in Elixir, Shell and Makefile, 2023, active in the last 48 months. Source on GitHub."
+og_description = "Elixir Cache. el-magico-cache: Tools in Elixir, Shell and Makefile, 2023, active in the last 48 months. Source on GitHub."
 og_image = "og/work-el-magico-cache.png"
 schema = "project"
 keywords = ["el-magico-cache", "Tools", "Elixir", "Shell", "Makefile", "2023", "GitHub", "Tomas Korcak", "korczis"]

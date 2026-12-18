@@ -3,7 +3,7 @@
 title = "wims"
 description = "Where is my space?. Archive, 2017; tools. An archived project by Tomas Korcak, 2017."
 template = "work.html"
-weight = 102
+weight = 101
 updated = "2017-05-06T12:07:24Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Rust"]
 repo = "wims"
 seo_title = "wims: Where is my space?, 2017 · Tomas Korcak"
 og_title = "wims: Where is my space? (2017)"
-og_description = "wims: Tools in Rust, 2017, archive. Source on GitHub and GitLab."
+og_description = "Where is my space?. wims: Tools in Rust, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-wims.png"
 schema = "project"
 keywords = ["wims", "Tools", "Rust", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

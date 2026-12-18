@@ -3,7 +3,7 @@
 title = "books"
 description = "List of good books. Archive, 2013; knowledge. An archived project by Tomas Korcak, 2013."
 template = "work.html"
-weight = 203
+weight = 202
 updated = "2013-12-20T18:16:19Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Knowledge"]
 repo = "books"
 seo_title = "books: List of good books, 2013 · Tomas Korcak"
 og_title = "books: List of good books (2013)"
-og_description = "books: Knowledge, 2013, archive. Source on GitHub and GitLab."
+og_description = "List of good books. books: Knowledge, 2013, archive. Source on GitHub and GitLab."
 og_image = "og/work-books.png"
 schema = "project"
 keywords = ["books", "Knowledge", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

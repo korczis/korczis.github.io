@@ -3,7 +3,7 @@
 title = "nestravenkam"
 description = "Stravenky. Archive, 2019; web. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 70
+weight = 69
 updated = "2019-08-09T02:56:27Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Web", "CSS", "HTML", "JavaScript"]
 repo = "nestravenkam"
 seo_title = "nestravenkam: Stravenky, 2019 · Tomas Korcak"
 og_title = "nestravenkam: Stravenky (2019)"
-og_description = "nestravenkam: Web in CSS, HTML and JavaScript, 2019, archive. Source on GitHub and GitLab."
+og_description = "Stravenky. nestravenkam: Web in CSS, HTML and JavaScript, 2019, archive. Source on GitHub and GitLab."
 og_image = "og/work-nestravenkam.png"
 schema = "project"
 keywords = ["nestravenkam", "Web", "CSS", "HTML", "JavaScript", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

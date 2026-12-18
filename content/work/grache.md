@@ -3,7 +3,7 @@
 title = "grache"
 description = "Cache for ruby gems. Archive, 2015; tools. An archived project by Tomas Korcak, 2015."
 template = "work.html"
-weight = 169
+weight = 168
 updated = "2015-02-11T17:33:55Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Ruby"]
 repo = "grache"
 seo_title = "grache: Cache for ruby gems, 2015 · Tomas Korcak"
 og_title = "grache: Cache for ruby gems (2015)"
-og_description = "grache: Tools in Ruby, 2015, archive. Source on GitHub and GitLab."
+og_description = "Cache for ruby gems. grache: Tools in Ruby, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-grache.png"
 schema = "project"
 keywords = ["grache", "Tools", "Ruby", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

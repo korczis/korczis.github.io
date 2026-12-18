@@ -3,7 +3,7 @@
 title = "peg-parser"
 description = "Parser built using peg.js. Archive, 2016; libraries."
 template = "work.html"
-weight = 138
+weight = 137
 updated = "2016-05-04T18:08:32Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Libraries", "JavaScript", "HTML"]
 repo = "peg-parser"
 seo_title = "peg-parser: Parser built using peg.js, 2016 · Tomas Korcak"
 og_title = "peg-parser: Parser built using peg.js (2016)"
-og_description = "peg-parser: Libraries in JavaScript and HTML, 2016, archive. Source on GitHub and GitLab."
+og_description = "Parser built using peg.js. peg-parser: Libraries in JavaScript and HTML, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-peg-parser.png"
 schema = "project"
 keywords = ["peg-parser", "Libraries", "JavaScript", "HTML", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

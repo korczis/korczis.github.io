@@ -3,7 +3,7 @@
 title = "tosh"
 description = "Yet Another Web Application Template/Framework. Archive, 2019; web."
 template = "work.html"
-weight = 80
+weight = 79
 updated = "2019-01-20T22:31:07Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Web", "Elixir", "JavaScript", "CSS"]
 repo = "tosh"
 seo_title = "tosh: Web in Elixir, 2019 · Tomas Korcak"
 og_title = "tosh: Yet Another Web Application Template/Framework (2019)"
-og_description = "tosh: Web in Elixir, JavaScript and CSS, 2019, archive. Source on GitHub and GitLab."
+og_description = "Yet Another Web Application Template/Framework. tosh: Web in Elixir, JavaScript and CSS, 2019, archive. Source on GitHub and GitLab."
 og_image = "og/work-tosh.png"
 schema = "project"
 keywords = ["tosh", "Web", "Elixir", "JavaScript", "CSS", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

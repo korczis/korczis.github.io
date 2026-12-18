@@ -17,7 +17,7 @@ definition = "Rust's standard crate for random numbers: generators, distribution
 aliases = []
 reference = { title = "The Rust Rand Book", url = "https://rust-random.github.io/book/" }
 pages = ["work/maze-rs.md", "work/skull-rust.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "data-visualisation", "env-logger", "github-actions"]
+related = ["commit", "open-source", "repository", "rust", "clap", "css", "data-visualisation", "env-logger"]
 og_title = "rand: glossary"
 og_image = "og/glossary-rand.png"
 keywords = ["rand", "Technology", "Glossary", "Tomas Korcak"]

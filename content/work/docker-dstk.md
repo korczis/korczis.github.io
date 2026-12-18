@@ -3,7 +3,7 @@
 title = "docker-dstk"
 description = "Dockerized http://www.datasciencetoolkit.org. Archive, 2015; systems and infrastructure."
 template = "work.html"
-weight = 159
+weight = 158
 updated = "2015-06-07T10:39:46Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure", "Shell"]
 repo = "docker-dstk"
 seo_title = "docker-dstk: Systems and infrastructure, 2015 · Tomas Korcak"
 og_title = "docker-dstk: Dockerized http://www.datasciencetoolkit.org (2015)"
-og_description = "docker-dstk: Systems and infrastructure in Shell, 2015, archive. Source on GitHub and GitLab. 5 stars."
+og_description = "Dockerized http://www.datasciencetoolkit.org. docker-dstk: Systems and infrastructure in Shell, 2015, archive. Source on GitHub and GitLab. 5 stars."
 og_image = "og/work-docker-dstk.png"
 schema = "project"
 keywords = ["docker-dstk", "Systems and infrastructure", "Shell", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

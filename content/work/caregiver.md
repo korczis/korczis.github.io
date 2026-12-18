@@ -3,7 +3,7 @@
 title = "caregiver"
 description = "Takes responsibility for your containers so you can spend more time with your"
 template = "work.html"
-weight = 56
+weight = 55
 updated = "2022-07-15T14:59:33Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Tools"]
 [extra]
 repo = "caregiver"
 seo_title = "caregiver: Tools, 2022 · Tomas Korcak"
-og_title = "caregiver: Takes responsibility for your containers so you can spend more time… (2022)"
-og_description = "caregiver: Tools, 2022, archive. Source on GitHub."
+og_title = "caregiver: Tools (2022)"
+og_description = "Takes responsibility for your containers so you can spend more time with your. caregiver: Tools, 2022, archive. Source on GitHub."
 og_image = "og/work-caregiver.png"
 schema = "project"
 keywords = ["caregiver", "Tools", "2022", "GitHub", "Tomas Korcak", "korczis"]

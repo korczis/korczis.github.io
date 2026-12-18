@@ -3,7 +3,7 @@
 title = "korczis-com"
 description = "korczis.com website. Archive, 2014–2015; web. An archived project by Tomas Korcak, 2014–2015."
 template = "work.html"
-weight = 151
+weight = 150
 updated = "2015-09-03T21:24:38Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Web", "HTML", "CSS", "JavaScript"]
 repo = "korczis-com"
 seo_title = "korczis-com: korczis.com website, 2014–2015 · Tomas Korcak"
 og_title = "korczis-com: korczis.com website (2014–2015)"
-og_description = "korczis-com: Web in HTML, CSS and JavaScript, 2014–2015, archive. Source on GitLab."
+og_description = "korczis.com website. korczis-com: Web in HTML, CSS and JavaScript, 2014–2015, archive. Source on GitLab."
 og_image = "og/work-korczis-com.png"
 schema = "project"
 keywords = ["korczis-com", "Web", "HTML", "CSS", "JavaScript", "2014–2015", "GitLab", "Tomas Korcak", "korczis"]

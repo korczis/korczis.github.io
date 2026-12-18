@@ -3,7 +3,7 @@
 title = "pissaleck"
 description = "Anything about everything and vice versa. Active in the last 48 months; tools."
 template = "work.html"
-weight = 47
+weight = 46
 updated = "2024-04-27T13:20:36Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "pissaleck"
 seo_title = "pissaleck: Tools, 2024 · Tomas Korcak"
 og_title = "pissaleck: Anything about everything and vice versa"
-og_description = "pissaleck: Tools, 2024, active in the last 48 months. Source on GitHub."
+og_description = "Anything about everything and vice versa. pissaleck: Tools, 2024, active in the last 48 months. Source on GitHub."
 og_image = "og/work-pissaleck.png"
 schema = "project"
 keywords = ["pissaleck", "Tools", "2024", "GitHub", "Tomas Korcak", "korczis"]

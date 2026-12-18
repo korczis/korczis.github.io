@@ -3,7 +3,7 @@
 title = "sli2dli"
 description = "SLI to DLI implementation written in rust. Nothing more, nothing less."
 template = "work.html"
-weight = 101
+weight = 100
 updated = "2017-05-14T16:59:44Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Rust", "Makefile"]
 repo = "sli2dli"
 seo_title = "sli2dli: Tools in Rust, 2017 · Tomas Korcak"
 og_title = "sli2dli: SLI to DLI implementation written in rust (2017)"
-og_description = "sli2dli: Tools in Rust and Makefile, 2017, archive. Source on GitHub and GitLab."
+og_description = "SLI to DLI implementation written in rust. sli2dli: Tools in Rust and Makefile, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-sli2dli.png"
 schema = "project"
 keywords = ["sli2dli", "Tools", "Rust", "Makefile", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

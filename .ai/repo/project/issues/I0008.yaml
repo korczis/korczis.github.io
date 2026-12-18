@@ -11,6 +11,8 @@ scope:
   - "data/gates.json"
   - "README.md"
 depends_on: []
+serves:
+  - "merged-deployed-verified-enforced#a-small-change-lands-within-the-hour"
 acceptance_criteria:
   - "Every page run, list and frame check still passes, with the same counts as the sequential audit (408 page runs, 62 visuals, 36 pages with lists)."
   - "The audit step of the pull request's CI run takes less than half of 2316 s."

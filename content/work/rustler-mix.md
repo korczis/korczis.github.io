@@ -3,7 +3,7 @@
 title = "rustler_mix"
 description = "Rustler Mix. Archive, 2016; tools. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 121
+weight = 120
 updated = "2016-10-18T14:12:22Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Elixir", "Erlang", "Rust"]
 repo = "rustler_mix"
 seo_title = "rustler_mix: Rustler Mix, 2016 · Tomas Korcak"
 og_title = "rustler_mix: Rustler Mix (2016)"
-og_description = "rustler_mix: Tools in Elixir, Erlang and Rust, 2016, archive. Source on GitHub and GitLab."
+og_description = "Rustler Mix. rustler_mix: Tools in Elixir, Erlang and Rust, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-rustler-mix.png"
 schema = "project"
 keywords = ["rustler_mix", "Tools", "Elixir", "Erlang", "Rust", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

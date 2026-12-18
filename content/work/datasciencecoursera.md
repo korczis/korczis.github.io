@@ -3,7 +3,7 @@
 title = "datasciencecoursera"
 description = "Data Science Coursera Coursera. Archive, 2015; data and gis."
 template = "work.html"
-weight = 161
+weight = 160
 updated = "2015-05-08T16:30:19Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS"]
 repo = "datasciencecoursera"
 seo_title = "datasciencecoursera: Data and GIS, 2015 · Tomas Korcak"
 og_title = "datasciencecoursera: Data Science Coursera Coursera (2015)"
-og_description = "datasciencecoursera: Data and GIS, 2015, archive. Source on GitHub and GitLab."
+og_description = "Data Science Coursera Coursera. datasciencecoursera: Data and GIS, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-datasciencecoursera.png"
 schema = "project"
 keywords = ["datasciencecoursera", "Data and GIS", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

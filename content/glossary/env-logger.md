@@ -17,7 +17,7 @@ definition = "A Rust logger configured by the RUST_LOG environment variable."
 aliases = []
 reference = { title = "env_logger documentation", url = "https://docs.rs/env_logger/" }
 pages = ["work/graph-flow.md", "work/maze-rs.md", "work/rocksdb-indexer.md", "work/wims.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "gis"]
+related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "css"]
 og_title = "env_logger: glossary"
 og_image = "og/glossary-env-logger.png"
 keywords = ["env_logger", "Technology", "Glossary", "Tomas Korcak"]

@@ -359,6 +359,32 @@ Mapa nahoře kreslí tytéž vazby jako síť: každý pojem je hvězda, větš�
 
 # The pill of the Open Graph cards (scripts/build-og.mjs): a measured fact of the page
 
+[og_pill_live]
+en = "Live site"
+cs = "Živý web"
+
+# The panel of a card: what a project is built with, or the measured figures of the owner's pages
+
+[og_panel_built]
+en = "Built with"
+cs = "Postaveno na"
+
+[og_panel_measured]
+en = "Measured, public"
+cs = "Změřeno, veřejné"
+
+[og_panel_live]
+en = "live projects"
+cs = "živých projektů"
+
+[og_panel_repositories]
+en = "repositories"
+cs = "repozitářů"
+
+[og_panel_supervised]
+en = "supervised"
+cs = "pod dohledem"
+
 [og_pill_site]
 en = "Supervised by Majordomus"
 cs = "Pod dohledem Majordomu"

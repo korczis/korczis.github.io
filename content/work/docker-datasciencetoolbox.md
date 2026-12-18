@@ -3,7 +3,7 @@
 title = "docker-datasciencetoolbox"
 description = "Dockerized http://datasciencetoolbox.org. Archive, 2015; systems and infrastructure."
 template = "work.html"
-weight = 160
+weight = 159
 updated = "2015-06-06T15:11:52Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure"]
 repo = "docker-datasciencetoolbox"
 seo_title = "docker-datasciencetoolbox, 2015 · Tomas Korcak"
 og_title = "docker-datasciencetoolbox: Dockerized http://datasciencetoolbox.org (2015)"
-og_description = "docker-datasciencetoolbox: Systems and infrastructure, 2015, archive. Source on GitHub and GitLab."
+og_description = "Dockerized http://datasciencetoolbox.org. docker-datasciencetoolbox: Systems and infrastructure, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-docker-datasciencetoolbox.png"
 schema = "project"
 keywords = ["docker-datasciencetoolbox", "Systems and infrastructure", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

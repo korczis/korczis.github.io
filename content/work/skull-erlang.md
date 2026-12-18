@@ -3,7 +3,7 @@
 title = "skull-erlang"
 description = "skull-erlang: Programming learning materials, examples, sources . Archive, 2014; learning and experiments."
 template = "work.html"
-weight = 188
+weight = 187
 updated = "2014-08-03T04:07:59Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments", "Erlang"]
 repo = "skull-erlang"
 seo_title = "skull-erlang: Learning and experiments, 2014 · Tomas Korcak"
 og_title = "skull-erlang: Programming learning materials, examples, sources  (2014)"
-og_description = "skull-erlang: Learning and experiments in Erlang, 2014, archive. Source on GitHub and GitLab."
+og_description = "Programming learning materials, examples, sources . skull-erlang: Learning and experiments in Erlang, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-skull-erlang.png"
 schema = "project"
 keywords = ["skull-erlang", "Learning and experiments", "Erlang", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

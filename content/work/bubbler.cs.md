@@ -3,7 +3,7 @@
 title = "bubbler"
 description = "bubbler: projekt z kategorie Nástroje, hlavní jazyk JavaScript, poslední commit 16. září 2024."
 template = "work.html"
-weight = 44
+weight = 43
 updated = "2024-09-16T14:30:54Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Nástroje", "JavaScript", "HTML", "CSS"]
 repo = "bubbler"
 seo_title = "bubbler: Nástroje, JavaScript, 2024 · Tomáš Korčák"
 og_title = "bubbler: Nástroje, JavaScript"
-og_description = "bubbler: Nástroje, JavaScript, HTML a CSS, 2024, aktivní za posledních 48 měsíců. Zdrojový kód: GitHub. Živý web."
+og_description = "Živý web. bubbler: Nástroje, JavaScript, HTML a CSS, 2024, aktivní za posledních 48 měsíců. Zdrojový kód: GitHub."
 og_image = "og/cs-work-bubbler.png"
 schema = "project"
 keywords = ["bubbler", "Nástroje", "JavaScript", "HTML", "CSS", "2024", "GitHub", "Tomáš Korčák", "korczis"]
@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/bubbler).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [csv2psql](@/work/csv2psql.cs.md) (2014–2026) a [astronomists](@/work/astronomists.cs.md) (2026).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [prismatic](@/work/prismatic.cs.md) (2025), [rest-hello-world-benchmark](@/work/rest-hello-world-benchmark.cs.md) (2022), [astronomists](@/work/astronomists.cs.md) (2026) a [vomaste.cz](@/work/vomaste-cz.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md) a [the-psycho](@/work/the-psycho.cs.md).
 

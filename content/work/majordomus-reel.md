@@ -3,7 +3,7 @@
 title = "Majordomus reel"
 description = "A promo reel rendered entirely from code. Active in the last 12 months; media and art."
 template = "work.html"
-weight = 18
+weight = 19
 updated = "2026-12-15T15:35:36Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Media and art", "JavaScript", "HTML", "Shell"]
 repo = "majordomus-reel"
 seo_title = "Majordomus reel: Media and art in JavaScript, 2026 · Tomas Korcak"
 og_title = "Majordomus reel: A promo reel rendered entirely from code"
-og_description = "Majordomus reel: Media and art in JavaScript, HTML and Shell, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
+og_description = "A promo reel rendered entirely from code. Live site. Majordomus reel: Media and art in JavaScript, HTML and Shell, 2026, active in the last 12 months."
 og_image = "og/work-majordomus-reel.png"
 schema = "project"
 keywords = ["Majordomus reel", "majordomus-reel", "Media and art", "JavaScript", "HTML", "Shell", "ai-agents", "ffmpeg", "generative", "majordomus", "puppeteer", "video", "2026", "GitHub", "Tomas Korcak", "korczis"]

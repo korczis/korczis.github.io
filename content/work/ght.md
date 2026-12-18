@@ -3,7 +3,7 @@
 title = "GHT"
 description = "Copyright © 2024–2025 Tomas Korcak. ALL RIGHTS RESERVED."
 template = "work.html"
-weight = 34
+weight = 33
 updated = "2025-08-28T19:47:43Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "GHT"
 seo_title = "GHT: Copyright © 2024–2025 Tomas Korcak, 2025 · Tomas Korcak"
 og_title = "GHT: Copyright © 2024–2025 Tomas Korcak"
-og_description = "GHT: Tools, 2025, active in the last 24 months. Source on GitLab."
+og_description = "Copyright © 2024–2025 Tomas Korcak. GHT: Tools, 2025, active in the last 24 months. Source on GitLab."
 og_image = "og/work-ght.png"
 schema = "project"
 keywords = ["GHT", "Tools", "2025", "GitLab", "Tomas Korcak", "korczis"]

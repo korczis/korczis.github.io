@@ -3,7 +3,7 @@
 title = "skype-adapter-client"
 description = "Ruby client application for korczis/skype-adapter. Archive, 2013; libraries."
 template = "work.html"
-weight = 206
+weight = 205
 updated = "2013-05-01T20:29:51Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Libraries"]
 repo = "skype-adapter-client"
 seo_title = "skype-adapter-client: Libraries, 2013 · Tomas Korcak"
 og_title = "skype-adapter-client: Ruby client application for korczis/skype-adapter (2013)"
-og_description = "skype-adapter-client: Libraries, 2013, archive. Source on GitHub and GitLab."
+og_description = "Ruby client application for korczis/skype-adapter. skype-adapter-client: Libraries, 2013, archive. Source on GitHub and GitLab."
 og_image = "og/work-skype-adapter-client.png"
 schema = "project"
 keywords = ["skype-adapter-client", "Libraries", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

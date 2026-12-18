@@ -3,7 +3,7 @@
 title = "algorithms-ruby"
 description = "Fundamental algorithms in ruby. Archive, 2015; science and visualisation."
 template = "work.html"
-weight = 164
+weight = 163
 updated = "2015-03-02T02:08:04Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Science and visualisation", "Ruby", "Shell"]
 repo = "algorithms-ruby"
 seo_title = "algorithms-ruby: Science and visualisation, 2015 · Tomas Korcak"
 og_title = "algorithms-ruby: Fundamental algorithms in ruby (2015)"
-og_description = "algorithms-ruby: Science and visualisation in C++, Ruby and Shell, 2015, archive. Source on GitHub and GitLab."
+og_description = "Fundamental algorithms in ruby. algorithms-ruby: Science and visualisation in C++, Ruby and Shell, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-algorithms-ruby.png"
 schema = "project"
 keywords = ["algorithms-ruby", "Science and visualisation", "C++", "Ruby", "Shell", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

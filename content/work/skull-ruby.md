@@ -3,7 +3,7 @@
 title = "skull-ruby"
 description = "Ruby Skull. Archive, 2014; learning and experiments."
 template = "work.html"
-weight = 185
+weight = 184
 updated = "2014-08-03T04:10:03Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments", "Ruby"]
 repo = "skull-ruby"
 seo_title = "skull-ruby: Ruby Skull, 2014 · Tomas Korcak"
 og_title = "skull-ruby: Ruby Skull (2014)"
-og_description = "skull-ruby: Learning and experiments in Ruby, 2014, archive. Source on GitHub and GitLab."
+og_description = "Ruby Skull. skull-ruby: Learning and experiments in Ruby, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-skull-ruby.png"
 schema = "project"
 keywords = ["skull-ruby", "Learning and experiments", "Ruby", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

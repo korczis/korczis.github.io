@@ -3,7 +3,7 @@
 title = "jetel-modules"
 description = "Optional Jetel Modules. Archive, 2015; data and gis."
 template = "work.html"
-weight = 147
+weight = 146
 updated = "2015-11-07T01:37:33Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS"]
 repo = "jetel-modules"
 seo_title = "jetel-modules: Optional Jetel Modules, 2015 · Tomas Korcak"
 og_title = "jetel-modules: Optional Jetel Modules (2015)"
-og_description = "jetel-modules: Data and GIS, 2015, archive. Source on GitHub and GitLab."
+og_description = "Optional Jetel Modules. jetel-modules: Data and GIS, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-jetel-modules.png"
 schema = "project"
 keywords = ["jetel-modules", "Data and GIS", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -33,6 +33,6 @@ Services that draw on it: [Governed AI-assisted software delivery](@/services/ai
 
 Practised with: [GitHub Pages](@/glossary/github-pages.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [HTML](@/glossary/html.md), [Tailwind CSS](@/glossary/tailwind-css.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md) and [Alpine.js](@/glossary/alpine-js.md).
 
-Public work whose own words show it: [majordomus-reel](https://github.com/korczis/majordomus-reel), [prismatic-site](https://github.com/korczis/prismatic-site), [sig](https://github.com/korczis/sig) and [korczis.github.io](https://github.com/korczis/korczis.github.io).
+Public work whose own words show it: [majordomus-reel](https://github.com/korczis/majordomus-reel), [prismatic-site](https://github.com/korczis/prismatic-site), [sig](https://github.com/korczis/sig) and [u-tygra](https://github.com/korczis/u-tygra).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

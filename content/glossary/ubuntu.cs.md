@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Distribuce Linuxu založená na Debianu, běžná na serverech, v kontejnerech a v CI runnerech."
 aliases = []
 reference = { title = "Ubuntu documentation", url = "https://help.ubuntu.com/" }
-pages = ["work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/docker-dstk.cs.md"]
-related = ["commit", "open-source", "python", "repository", "dockerfile", "go", "java", "jq"]
+pages = ["blog/an-installer-that-runs-what-it-installs.cs.md", "blog/three-programs-called-awk.cs.md", "work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/docker-dstk.cs.md"]
+related = ["shell", "commit", "open-source", "python", "repository", "blog", "dockerfile", "go"]
 og_title = "Ubuntu: slovník"
 og_image = "og/cs-glossary-ubuntu.png"
 keywords = ["Ubuntu", "Technologie", "Slovník", "Tomáš Korčák"]

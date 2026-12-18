@@ -1,0 +1,49 @@
+# The one project the landing spotlights (owner decision 2026-12-18: Grand Finale, "best on
+# market"), and where its facts are measured. Hand-written: which project, which pages, which
+# sources. Every number and image the chapter shows is measured from the project's own production
+# by `npm run spotlight` into data/spotlight.json, never typed here or in a template.
+#
+# Fields
+#   repo     the project in data/projects.toml (its name, tagline and summary come from there)
+#   home     the project's landing, per language
+#   cta      the primary call to action, per language: the hands-on proof
+#   revision the project's served commit (its Pages build writes it)
+#   atlas    the page each fact's proof point links, per language (the connector atlas)
+#   since    the day this project became the spotlight; the hero announces it for `announce_days`
+#            after that (an indicator is shown only while it is news; policy, not a figure shown)
+#   [[facts]] one measured fact each, read from the project's production:
+#     id       its key in data/spotlight.json and its i18n label (spotlight_fact_<id>)
+#     source   the URL it is read from
+#     list     a JSON source: the array to count, grouped by `by`
+#     prefix   an XML sitemap: count the <loc> pages under this URL (the prefix itself excluded)
+repo = "grand-finale"
+
+revision = "https://korczis.github.io/grand-finale/revision.txt"
+since = 2026-12-18
+announce_days = 30
+
+[home]
+en = "https://korczis.github.io/grand-finale/en/"
+cs = "https://korczis.github.io/grand-finale/"
+
+[cta]
+en = "https://korczis.github.io/grand-finale/en/simulate/"
+cs = "https://korczis.github.io/grand-finale/simulace/"
+
+[atlas]
+en = "https://korczis.github.io/grand-finale/en/connectors/"
+cs = "https://korczis.github.io/grand-finale/konektory/"
+
+# Connectors by their derived status (simulated, proposed): Grand Finale derives each status from
+# its engine and its fixtures, so the count says what runs, not what is planned.
+[[facts]]
+id = "connectors"
+source = "https://korczis.github.io/grand-finale/data/connectors.json"
+list = "connectors"
+by = "status"
+
+# Scenarios a visitor can replay in the browser (the Rust engine compiled to WebAssembly).
+[[facts]]
+id = "scenarios"
+source = "https://korczis.github.io/grand-finale/sitemap.xml"
+prefix = "https://korczis.github.io/grand-finale/en/simulate/"

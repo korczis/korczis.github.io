@@ -3,7 +3,7 @@
 title = "past"
 description = "\"Capture the soul of the story, not just its words.\""
 template = "work.html"
-weight = 32
+weight = 31
 updated = "2026-02-04T23:37:01Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "past"
 seo_title = "past: Tools, 2025–2026 · Tomas Korcak"
 og_title = "past: \"Capture the soul of the story, not just its words.\""
-og_description = "past: Tools, 2025–2026, active in the last 12 months. Source on GitLab."
+og_description = "\"Capture the soul of the story, not just its words.\". past: Tools, 2025–2026, active in the last 12 months. Source on GitLab."
 og_image = "og/work-past.png"
 schema = "project"
 keywords = ["past", "Tools", "2025–2026", "GitLab", "Tomas Korcak", "korczis"]

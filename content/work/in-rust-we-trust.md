@@ -3,7 +3,7 @@
 title = "in-rust-we-trust"
 description = "In Rust We Trust. Archive, 2017; tools. An archived project by Tomas Korcak, 2017."
 template = "work.html"
-weight = 92
+weight = 91
 updated = "2017-10-11T15:15:41Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "in-rust-we-trust"
 seo_title = "in-rust-we-trust: In Rust We Trust, 2017 · Tomas Korcak"
 og_title = "in-rust-we-trust: In Rust We Trust (2017)"
-og_description = "in-rust-we-trust: Tools, 2017, archive. Source on GitHub and GitLab."
+og_description = "In Rust We Trust. in-rust-we-trust: Tools, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-in-rust-we-trust.png"
 schema = "project"
 keywords = ["in-rust-we-trust", "Tools", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

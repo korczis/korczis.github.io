@@ -3,7 +3,7 @@
 title = "magicbiz"
 description = "A Decentralized Autonomous Organization Proof of Concept"
 template = "work.html"
-weight = 158
+weight = 157
 updated = "2015-06-17T20:09:22Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "magicbiz"
 seo_title = "magicbiz: Tools, 2015 · Tomas Korcak"
 og_title = "magicbiz: A Decentralized Autonomous Organization Proof of Concept (2015)"
-og_description = "magicbiz: Tools, 2015, archive. Source on GitHub and GitLab."
+og_description = "A Decentralized Autonomous Organization Proof of Concept. magicbiz: Tools, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-magicbiz.png"
 schema = "project"
 keywords = ["magicbiz", "Tools", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

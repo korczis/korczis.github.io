@@ -3,7 +3,7 @@
 title = "dj-schnapps"
 description = "Dj Schnapps. Archive, 2019; media and art. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 67
+weight = 66
 updated = "2019-11-26T22:13:03Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Media and art", "Elixir", "CSS", "JavaScript"]
 repo = "dj-schnapps"
 seo_title = "dj-schnapps: Dj Schnapps, 2019 · Tomas Korcak"
 og_title = "dj-schnapps: Dj Schnapps (2019)"
-og_description = "dj-schnapps: Media and art in Elixir, CSS and JavaScript, 2019, archive. Source on GitHub and GitLab."
+og_description = "Dj Schnapps. dj-schnapps: Media and art in Elixir, CSS and JavaScript, 2019, archive. Source on GitHub and GitLab."
 og_image = "og/work-dj-schnapps.png"
 schema = "project"
 keywords = ["dj-schnapps", "Media and art", "Elixir", "CSS", "JavaScript", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

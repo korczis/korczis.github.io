@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A template engine for Rust inspired by Jinja2: inheritance, macros, filters; the static-site generator Zola renders its pages with it."
 aliases = []
 reference = { title = "Tera documentation", url = "https://keats.github.io/tera/docs/" }
-pages = ["work/korczis-github-io.md", "work/prismatic-site.md", "work/u-tygra.md", "work/vomaste-cz.md"]
-related = ["commit", "css", "github-pages", "html", "javascript", "open-source", "playwright", "repository"]
+pages = ["blog/one-paragraph-on-sixty-pages.md", "work/korczis-github-io.md", "work/prismatic-site.md", "work/u-tygra.md", "work/vomaste-cz.md"]
+related = ["zola", "commit", "css", "github-pages", "html", "javascript", "open-source", "playwright"]
 og_title = "Tera: glossary"
 og_image = "og/glossary-tera.png"
 keywords = ["Tera", "Technology", "Glossary", "Tomas Korcak"]
@@ -46,6 +46,6 @@ What it was for: [Web](@/projects/web.md) (2), [Security and OSINT](@/projects/s
 
 Most recently: [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic site](@/work/prismatic-site.md): Applications, dependencies, domains, decisions and governance of the Prismatic umbrella, mined at one commit through an NDA text guard and derived into pages, visuals and llms.txt. Refreshed daily and gated before every deploy; [U Tygra](@/work/u-tygra.md): A Zola site on GitHub and GitLab Pages: menus from Google Sheets, events from Firestore that only staff can write, a glossary of about four hundred beer terms, and Playwright gates on coverage, accessibility and production.
 
-2 of these projects run as live sites.
+3 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Tera: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Tera to the repositories and to the other languages and technologies they use together.

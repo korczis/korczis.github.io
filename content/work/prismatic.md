@@ -3,7 +3,7 @@
 title = "prismatic"
 description = "Advanced AI Agent Framework with Enterprise-Grade BEAM VM Introspection and Consolidation Tools"
 template = "work.html"
-weight = 37
+weight = 36
 updated = "2025-08-04T17:45:57Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Tools", "Elixir", "JavaScript", "Python"]
 [extra]
 repo = "prismatic"
 seo_title = "prismatic: Tools in Elixir, 2025 · Tomas Korcak"
-og_title = "prismatic: Advanced AI Agent Framework with Enterprise-Grade BEAM VM Introspection and…"
-og_description = "prismatic: Tools in Elixir, JavaScript and Python, 2025, active in the last 24 months. Source on GitHub."
+og_title = "prismatic: Tools in Elixir"
+og_description = "Advanced AI Agent Framework with Enterprise-Grade BEAM VM Introspection and Consolidation Tools. Source on GitHub."
 og_image = "og/work-prismatic.png"
 schema = "project"
 keywords = ["prismatic", "Tools", "Elixir", "JavaScript", "Python", "2025", "GitHub", "Tomas Korcak", "korczis"]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 24 July 2025; its late
 
 Its source is on [GitHub](https://github.com/korczis/prismatic).
 
-Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [Gists search](@/work/gists-search.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026) and [kanec](@/work/kanec.md) (2019–2026).
+Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [kanec](@/work/kanec.md) (2019–2026) and [csv2psql](@/work/csv2psql.md) (2014–2026).
 
 Its dossier, inferred from its files, relates it to [prismatic-blog](@/work/prismatic-blog.md) and [Majordomus](@/work/prismatic-majordomus.md).
 

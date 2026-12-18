@@ -3,7 +3,7 @@
 title = "ratnet"
 description = "Educational Purposes Botnet. Archive, 2014; security and osint."
 template = "work.html"
-weight = 181
+weight = 180
 updated = "2014-08-23T06:04:10Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Security and OSINT"]
 repo = "ratnet"
 seo_title = "ratnet: Educational Purposes Botnet, 2014 · Tomas Korcak"
 og_title = "ratnet: Educational Purposes Botnet (2014)"
-og_description = "ratnet: Security and OSINT, 2014, archive. Source on GitHub and GitLab."
+og_description = "Educational Purposes Botnet. ratnet: Security and OSINT, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-ratnet.png"
 schema = "project"
 keywords = ["ratnet", "Security and OSINT", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

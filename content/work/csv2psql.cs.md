@@ -3,21 +3,21 @@
 title = "csv2psql"
 description = "Převádí CSV na příkazy insert nebo update pro PostgreSQL."
 template = "work.html"
-weight = 25
-updated = "2026-12-13T22:07:03Z"
+weight = 5
+updated = "2026-12-18T00:13:12Z"
 
 [taxonomies]
-tags = ["Nástroje", "Ruby", "CSS", "JavaScript"]
+tags = ["Nástroje", "JavaScript", "Ruby", "HTML"]
 
 [extra]
 repo = "csv2psql"
-seo_title = "csv2psql: Nástroje, Ruby, 2014–2026 · Tomáš Korčák"
+seo_title = "csv2psql: Nástroje, JavaScript, 2014–2026 · Tomáš Korčák"
 og_title = "csv2psql: CSV do SQL příkazů pro PostgreSQL"
-og_description = "csv2psql: Nástroje, Ruby, CSS a JavaScript, 2014–2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub a GitLab. 5 hvězd. Živý web."
+og_description = "CSV do SQL příkazů pro PostgreSQL. Živý web. csv2psql: Nástroje, JavaScript, Ruby a HTML, 2014–2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub a GitLab."
 og_image = "og/cs-work-csv2psql.png"
 schema = "project"
-keywords = ["csv2psql", "Nástroje", "Ruby", "CSS", "JavaScript", "2014–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["ruby", "css", "javascript", "html", "postgresql", "gli", "rspec", "github-actions", "github-pages", "playwright", "open-source", "repository", "commit"]
+keywords = ["csv2psql", "Nástroje", "JavaScript", "Ruby", "HTML", "2014–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
+terms = ["javascript", "ruby", "html", "css", "shell", "postgresql", "gli", "rspec", "github-actions", "github-pages", "playwright", "open-source", "repository", "commit"]
 related_work = ["ctu-cz", "esri", "gooddata-lcm-tool", "jetel", "json2csv", "sli2dli", "streamflow", "zeman-ucet"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**csv2psql** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [Ruby](@/glossary/ruby.cs.md) (73,4 %), dále [CSS](@/glossary/css.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [HTML](@/glossary/html.cs.md).
+**csv2psql** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (73,2 %), dále [Ruby](@/glossary/ruby.cs.md), [HTML](@/glossary/html.cs.md) a [CSS](@/glossary/css.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 31. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 13. prosince 2026. Zní „<span data-verbatim>Merge pull request \#2 from korczis/fix/verify-waits-for-pages-build</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 31. srpna 2014; poslední [commit](@/glossary/commit.cs.md) je z 18. prosince 2026. Zní „<span data-verbatim>Merge pull request \#3 from korczis/feature/site-bar</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [PostgreSQL](@/glossary/postgresql.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/csv2psql) a [GitLab](https://gitlab.com/korczis/csv2psql).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [astronomists](@/work/astronomists.cs.md) (2026), [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [kanec](@/work/kanec.cs.md) (2019–2026) a [prismatic](@/work/prismatic.cs.md) (2025).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [astronomists](@/work/astronomists.cs.md) (2026), [prismatic](@/work/prismatic.cs.md) (2025) a [kanec](@/work/kanec.cs.md) (2019–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [jetel](@/work/jetel.cs.md) a [json2csv](@/work/json2csv.cs.md).
 

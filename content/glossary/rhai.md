@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A small scripting language embedded in Rust programs, sandboxed by default, used to let data or users supply logic without recompiling."
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
-pages = ["projects/ai.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md"]
-related = ["javascript", "repository", "rust", "webassembly", "html", "alpine-js", "apache-echarts", "commit"]
+pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "blog/a-receptionist-that-cites-and-waits.md", "projects/ai.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md"]
+related = ["rust", "javascript", "repository", "webassembly", "html", "alpine-js", "apache-echarts", "commit"]
 og_title = "Rhai: glossary"
 og_image = "og/glossary-rhai.png"
 keywords = ["Rhai", "Technology", "Glossary", "Tomas Korcak"]
@@ -46,6 +46,6 @@ What it was for: [AI engineering](@/projects/ai.md) (2), [Science and visualisat
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
-4 of these projects run as live sites.
+5 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Rhai: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Rhai to the repositories and to the other languages and technologies they use together.

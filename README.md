@@ -249,6 +249,7 @@ from it:
 | No denylisted name in tracked files or commit messages (NDA) | `node scripts/check-nda.mjs` | check, verify, CI |  |
 | Every script answers --help and refuses an unknown flag | `node scripts/gates.mjs cli` | check, verify, CI |  |
 | One gate list: workflows, scripts and hooks run this manifest | `node scripts/gates.mjs check` | check, verify, CI |  |
+| The pre-push hook judges a push of any branch and refuses it when a gate fails | `node --test scripts/check-pre-push.mjs` | check, verify, CI | `project.new-code-tested` |
 | README sections generated from this manifest are current | `node scripts/gates.mjs readme --check` | check, verify, CI |  |
 | Every directory is described in Markdown, its files by their own header comments | `node scripts/build-readmes.mjs --check` | check, verify, CI | `project.directories-described` |
 | Translations are generated and complete | `node scripts/build-i18n.mjs --check` | check, verify, CI | `project.i18n-everywhere` |
@@ -261,6 +262,8 @@ from it:
 | The quality ratchet behaves on its fixtures, every line of scripts/quality.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/quality.mjs --test-coverage-lines=100 scripts/check-quality.mjs` | check, verify, CI | `project.quality-ratchet` |
 | The deployed-is-current check behaves on recorded GitHub answers, every line of scripts/deployed.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/deployed.mjs --test-coverage-lines=100 scripts/check-deployed.mjs` | check, verify, CI | `project.deployed-is-current` |
 | The browser audit's worker pool keeps order, bounds and closes its workers, and stops on an error; every line of scripts/lib/pool.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/lib/pool.mjs --test-coverage-lines=100 scripts/check-pool.mjs` | check, verify, CI | `project.new-code-tested` |
+| The landing's spotlight is measured from its project's production and refused when it would show nothing; every line of scripts/spotlight.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/spotlight.mjs --test-coverage-lines=100 scripts/check-spotlight.mjs` | check, verify, CI | `project.data-measured` |
+| data/spotlight.json measures the project data/spotlight.toml names | `node scripts/spotlight.mjs --check` | check, verify, CI | `project.data-measured` |
 | The done check answers not yet or could not tell unless merged, served and verified, and its wiring (finish gate, policy, browser audit) is intact; every line of scripts/done.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/done.mjs --test-coverage-lines=100 scripts/check-done.mjs` | check, verify, CI | `project.deployed-is-current` |
 | The coverage gate refuses an added line no test ran (proven on a scratch repository) | `node scripts/coverage.mjs --self-test` | check, verify, CI | `project.new-code-tested` |
 | Experience data matches its schema | `node scripts/check-experience.mjs` | check, verify, CI |  |
@@ -290,6 +293,8 @@ from it:
 | Every count agrees with its word (en, cs plural forms) | `node scripts/check-numerals.mjs` | check, verify, CI | `project.numerals-agree` |
 | No denylisted name in the built site (NDA) | `node scripts/check-nda.mjs --site public` | check, verify, CI |  |
 | data/gates.json is this gate list | `node scripts/gates.mjs json --check` | check, verify, CI | `project.landing-contract` |
+| The link-graph gate refuses each planted defect alone; every line of scripts/link-graph.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/link-graph.mjs --test-coverage-lines=100 scripts/check-link-graph.mjs` | check, verify, CI | `project.everything-interlinked` |
+| Every page in the sitemap is linked both ways from page content (data/link-graph.json floors, shrink-only exceptions) | `node scripts/link-graph.mjs public --site https://korczis.github.io/ --policy data/link-graph.json` | check, verify, CI | `project.everything-interlinked` |
 | The landing keeps its contract: sections, links, CTA budget, nothing hidden | `node scripts/check-landing.mjs` | check, verify, CI | `project.landing-contract` |
 | Quality only ratchets up: no hard metric below its bar in data/quality.json, every gain written | `node scripts/quality.mjs --check` | check, verify, CI | `project.quality-ratchet` |
 | Every site gate refuses the build it must refuse: one defect put into a copy, named by the gate | `node scripts/check-refusals.mjs` | check, verify, CI | `project.new-code-tested` |

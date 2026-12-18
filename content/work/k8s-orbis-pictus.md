@@ -3,7 +3,7 @@
 title = "k8s-orbis-pictus"
 description = "Playground for learning docker, kubernetes, ansible and friends"
 template = "work.html"
-weight = 75
+weight = 74
 updated = "2019-03-14T14:08:30Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure"]
 repo = "k8s-orbis-pictus"
 seo_title = "k8s-orbis-pictus: Systems and infrastructure, 2019 · Tomas Korcak"
 og_title = "k8s-orbis-pictus: Playground for learning docker, kubernetes, ansible and friends (2019)"
-og_description = "k8s-orbis-pictus: Systems and infrastructure, 2019, archive. Source on GitHub and GitLab."
+og_description = "Playground for learning docker, kubernetes, ansible and friends. k8s-orbis-pictus: Systems and infrastructure, 2019, archive. Source on GitHub and GitLab."
 og_image = "og/work-k8s-orbis-pictus.png"
 schema = "project"
 keywords = ["k8s-orbis-pictus", "Systems and infrastructure", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

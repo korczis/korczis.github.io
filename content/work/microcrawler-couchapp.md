@@ -3,7 +3,7 @@
 title = "microcrawler-couchapp"
 description = "Microcrawler Web UI for browsing results (couchapp) ..."
 template = "work.html"
-weight = 192
+weight = 191
 updated = "2014-06-22T01:04:23Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "JavaScript", "CSS", "Shell"]
 repo = "microcrawler-couchapp"
 seo_title = "microcrawler-couchapp: Data and GIS, 2014 · Tomas Korcak"
 og_title = "microcrawler-couchapp: Microcrawler Web UI for browsing results (couchapp)  (2014)"
-og_description = "microcrawler-couchapp: Data and GIS in JavaScript, CSS and Shell, 2014, archive. Source on GitHub and GitLab."
+og_description = "Microcrawler Web UI for browsing results (couchapp) . microcrawler-couchapp: Data and GIS in JavaScript, CSS and Shell, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-microcrawler-couchapp.png"
 schema = "project"
 keywords = ["microcrawler-couchapp", "Data and GIS", "JavaScript", "CSS", "Shell", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

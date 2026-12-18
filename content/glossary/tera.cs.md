@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Šablonovací engine pro Rust inspirovaný Jinja2: dědičnost, makra, filtry; statický generátor Zola s ním vykresluje stránky."
 aliases = []
 reference = { title = "Tera documentation", url = "https://keats.github.io/tera/docs/" }
-pages = ["work/korczis-github-io.cs.md", "work/prismatic-site.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md"]
-related = ["commit", "css", "github-pages", "html", "javascript", "open-source", "playwright", "repository"]
+pages = ["blog/one-paragraph-on-sixty-pages.cs.md", "work/korczis-github-io.cs.md", "work/prismatic-site.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md"]
+related = ["zola", "commit", "css", "github-pages", "html", "javascript", "open-source", "playwright"]
 og_title = "Tera: slovník"
 og_image = "og/cs-glossary-tera.png"
 keywords = ["Tera", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -46,6 +46,6 @@ K čemu to sloužilo: [Web](@/projects/web.cs.md) (2), [Bezpečnost a OSINT](@/p
 
 Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Prismatic site](@/work/prismatic-site.cs.md): Aplikace, závislosti, domény, rozhodnutí a governance umbrelly Prismatic, vytěžené v jednom commitu přes NDA strážce textu a odvozené do stránek, vizualizací a llms.txt. Obnovuje se denně a před každým nasazením projde branami; [U Tygra](@/work/u-tygra.cs.md): Web v Zole na GitHub i GitLab Pages: lístky z Google Sheets, akce z Firestore, kam smí zapisovat jen personál, glosář asi čtyř set pivních pojmů a Playwright brány na pokrytí, přístupnost i produkci.
 
-2 z těchto projektů běží jako živé weby.
+3 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Tera používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Tera s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

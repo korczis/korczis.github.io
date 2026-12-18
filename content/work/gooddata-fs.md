@@ -3,7 +3,7 @@
 title = "gooddata-fs"
 description = "GoodData as Filesystem (using FUSE). Archive, 2016; data and gis."
 template = "work.html"
-weight = 134
+weight = 133
 updated = "2016-07-15T15:52:20Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "Rust", "Makefile", "Shell"]
 repo = "gooddata-fs"
 seo_title = "gooddata-fs: Data and GIS in Rust, 2016 · Tomas Korcak"
 og_title = "gooddata-fs: GoodData as Filesystem (using FUSE) (2016)"
-og_description = "gooddata-fs: Data and GIS in Rust, Makefile and Shell, 2016, archive. Source on GitHub and GitLab."
+og_description = "GoodData as Filesystem (using FUSE). gooddata-fs: Data and GIS in Rust, Makefile and Shell, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-gooddata-fs.png"
 schema = "project"
 keywords = ["gooddata-fs", "Data and GIS", "Rust", "Makefile", "Shell", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

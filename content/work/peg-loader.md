@@ -3,7 +3,7 @@
 title = "peg-loader"
 description = "Peg.js grammar loader. Archive, 2016; tools. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 140
+weight = 139
 updated = "2016-04-26T19:04:37Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "JavaScript"]
 repo = "peg-loader"
 seo_title = "peg-loader: Peg.js grammar loader, 2016 · Tomas Korcak"
 og_title = "peg-loader: Peg.js grammar loader (2016)"
-og_description = "peg-loader: Tools in JavaScript, 2016, archive. Source on GitHub and GitLab."
+og_description = "Peg.js grammar loader. peg-loader: Tools in JavaScript, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-peg-loader.png"
 schema = "project"
 keywords = ["peg-loader", "Tools", "JavaScript", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

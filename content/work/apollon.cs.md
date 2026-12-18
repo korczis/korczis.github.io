@@ -3,7 +3,7 @@
 title = "apollon"
 description = "apollon: archivní projekt z kategorie Systémy a infrastruktura, hlavní jazyk Ruby, 2014–2015; poslední commit 25. února 2015."
 template = "work.html"
-weight = 166
+weight = 165
 updated = "2015-02-25T17:37:45Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systémy a infrastruktura", "Ruby"]
 repo = "apollon"
 seo_title = "apollon: Systémy a infrastruktura, Ruby, 2014–2015 · Tomáš Korčák"
 og_title = "apollon: Systémy a infrastruktura, Ruby (2014–2015)"
-og_description = "apollon: Systémy a infrastruktura, Ruby, 2014–2015, archiv. Zdrojový kód: GitHub a GitLab. 4 hvězdy. Živý web."
+og_description = "Živý web. apollon: Systémy a infrastruktura, Ruby, 2014–2015, archiv. Zdrojový kód: GitHub a GitLab. 4 hvězdy."
 og_image = "og/cs-work-apollon.png"
 schema = "project"
 keywords = ["apollon", "Systémy a infrastruktura", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]

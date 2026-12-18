@@ -3,7 +3,7 @@
 title = "gooddata-ruby-examples"
 description = "gooddata-ruby-examples. Archive, 2014–2015; data and gis."
 template = "work.html"
-weight = 154
+weight = 153
 updated = "2015-07-30T11:35:40Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "HTML", "Ruby"]
 repo = "gooddata-ruby-examples"
 seo_title = "gooddata-ruby-examples: Data and GIS, 2014–2015 · Tomas Korcak"
 og_title = "gooddata-ruby-examples: gooddata-ruby-examples (2014–2015)"
-og_description = "gooddata-ruby-examples: Data and GIS in HTML and Ruby, 2014–2015, archive. Source on GitHub and GitLab."
+og_description = "gooddata-ruby-examples. gooddata-ruby-examples: Data and GIS in HTML and Ruby, 2014–2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-gooddata-ruby-examples.png"
 schema = "project"
 keywords = ["gooddata-ruby-examples", "Data and GIS", "HTML", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

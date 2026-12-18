@@ -3,7 +3,7 @@
 title = "Oscilla"
 description = "A zero-install acoustic laboratory in the browser."
 template = "work.html"
-weight = 19
+weight = 20
 updated = "2026-12-15T14:29:26Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Science and visualisation", "JavaScript", "HTML", "CSS"]
 repo = "oscilla"
 seo_title = "Oscilla: Science and visualisation, 2026 · Tomas Korcak"
 og_title = "Oscilla: A zero-install acoustic laboratory in the browser"
-og_description = "Oscilla: Science and visualisation in JavaScript, HTML and CSS, 2026, active in the last 12 months. Source on GitHub. 2 stars. Live site. Supervised by Majordomus."
+og_description = "A zero-install acoustic laboratory in the browser. Live site. Oscilla: Science and visualisation in JavaScript, HTML and CSS, 2026, active in the last 12 months."
 og_image = "og/work-oscilla.png"
 schema = "project"
 keywords = ["Oscilla", "Science and visualisation", "JavaScript", "HTML", "CSS", "acoustics", "audio", "dsp", "education", "signal-processing", "2026", "GitHub", "Tomas Korcak", "korczis"]
@@ -49,7 +49,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/oscilla).
 
-Related work in [Science and visualisation](@/projects/science.md): [waveglass](@/work/waveglass.md) (2026), [maze](@/work/maze.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016–2026).
+Related work in [Science and visualisation](@/projects/science.md): [waveglass](@/work/waveglass.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026), [maze](@/work/maze.md) (2016) and [Prismatic BoxER](@/work/prismatic-boxer.md) (2026).
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus](@/work/prismatic-majordomus.md), [Sonic Playground](@/work/sonic-playground.md) and [waveglass](@/work/waveglass.md).
 

@@ -3,7 +3,7 @@
 title = "comtesse"
 description = "Mission: Improve accuracy and consistency of per-commit assessments while keeping context minimal and traceability maximal."
 template = "work.html"
-weight = 35
+weight = 34
 updated = "2025-08-28T18:57:49Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Tools", "Just", "Shell", "Rust"]
 [extra]
 repo = "comtesse"
 seo_title = "comtesse: Tools in Just, 2025 · Tomas Korcak"
-og_title = "comtesse: Mission: Improve accuracy and consistency of per-commit assessments while…"
-og_description = "comtesse: Tools in Just, Shell and Rust, 2025, active in the last 24 months. Source on GitLab."
+og_title = "comtesse: Tools in Just"
+og_description = "Mission: Improve accuracy and consistency of per-commit assessments while keeping context minimal and traceability maximal. Source on GitLab."
 og_image = "og/work-comtesse.png"
 schema = "project"
 keywords = ["comtesse", "Tools", "Just", "Shell", "Rust", "2025", "GitLab", "Tomas Korcak", "korczis"]
@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 27 August 2025; its la
 
 Its source is on [GitLab](https://gitlab.com/korczis/comtesse).
 
-Related work in [Tools](@/projects/tools.md): [Gists search](@/work/gists-search.md) (2026), [vomaste.cz](@/work/vomaste-cz.md) (2026), [bcnode-old](@/work/bcnode-old.md) (2018) and [prismatic](@/work/prismatic.md) (2025).
+Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [bcnode-old](@/work/bcnode-old.md) (2018), [prismatic](@/work/prismatic.md) (2025) and [corvidae](@/work/corvidae.md) (2025).
 
 Its dossier, inferred from its files, relates it to [GHT](@/work/ght.md) and [meili\_rsex](@/work/meili-rsex.md).
 

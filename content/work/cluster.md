@@ -3,7 +3,7 @@
 title = "cluster"
 description = "Run your own CoreOS/Kubernetes cluster. Archive, 2017; systems and infrastructure."
 template = "work.html"
-weight = 108
+weight = 107
 updated = "2017-03-07T13:25:41Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure", "Ruby"]
 repo = "cluster"
 seo_title = "cluster: Systems and infrastructure in Ruby, 2017 · Tomas Korcak"
 og_title = "cluster: Run your own CoreOS/Kubernetes cluster (2017)"
-og_description = "cluster: Systems and infrastructure in Ruby, 2017, archive. Source on GitHub and GitLab."
+og_description = "Run your own CoreOS/Kubernetes cluster. cluster: Systems and infrastructure in Ruby, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-cluster.png"
 schema = "project"
 keywords = ["cluster", "Systems and infrastructure", "Ruby", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

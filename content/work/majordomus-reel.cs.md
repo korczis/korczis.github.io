@@ -3,7 +3,7 @@
 title = "Majordomus reel"
 description = "Hlas, snímky, hudba i zvuk, vše generované a verzované jako software."
 template = "work.html"
-weight = 18
+weight = 19
 updated = "2026-12-15T15:35:36Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Média a umění", "JavaScript", "HTML", "Shell"]
 repo = "majordomus-reel"
 seo_title = "Majordomus reel: Média a umění, JavaScript, 2026 · Tomáš Korčák"
 og_title = "Majordomus reel: Promo video renderované celé z kódu"
-og_description = "Majordomus reel: Média a umění, JavaScript, HTML a Shell, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
+og_description = "Promo video renderované celé z kódu. Živý web. Majordomus reel: Média a umění, JavaScript, HTML a Shell, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub."
 og_image = "og/cs-work-majordomus-reel.png"
 schema = "project"
 keywords = ["Majordomus reel", "majordomus-reel", "Média a umění", "JavaScript", "HTML", "Shell", "ai-agents", "ffmpeg", "generative", "majordomus", "puppeteer", "video", "2026", "GitHub", "Tomáš Korčák", "korczis"]

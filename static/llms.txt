@@ -27,16 +27,16 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-12-17T22:27:53Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-12-18T07:42:03Z.
 
-- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 48 original repositories; evidence: [grand-finale](https://github.com/korczis/grand-finale), [korczis.github.io](https://github.com/korczis/korczis.github.io), [homenet-public](https://github.com/korczis/homenet-public)
+- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 49 original repositories; evidence: [homenet-public](https://github.com/korczis/homenet-public), [korczis.github.io](https://github.com/korczis/korczis.github.io), [csv2psql](https://github.com/korczis/csv2psql)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 25 original repositories; evidence: [crisis-map](https://github.com/korczis/crisis-map), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [kanec](https://github.com/korczis/kanec)
-- [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 20 original repositories; evidence: [csv2psql](https://github.com/korczis/csv2psql), [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet)
-- [Rust](https://korczis.github.io/glossary/rust/): primary language of 13 original repositories; evidence: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig), [maze-rs](https://github.com/korczis/maze-rs)
+- [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 19 original repositories; evidence: [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet), [cluster](https://github.com/korczis/cluster)
+- [Rust](https://korczis.github.io/glossary/rust/): primary language of 13 original repositories; evidence: [grand-finale](https://github.com/korczis/grand-finale), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig)
 - [Shell](https://korczis.github.io/glossary/shell/): primary language of 13 original repositories; evidence: [microcrawler](https://gitlab.com/korczis/microcrawler), [home](https://github.com/korczis/home), [server-archlinux](https://github.com/korczis/server-archlinux)
 - [C++](https://korczis.github.io/glossary/cpp/): primary language of 6 original repositories; evidence: [happ](https://github.com/korczis/happ), [algorithms-ruby](https://github.com/korczis/algorithms-ruby), [iCave](https://github.com/korczis/iCave)
-- [Python](https://korczis.github.io/glossary/python/): primary language of 6 original repositories; evidence: [data-atlas](https://github.com/korczis/data-atlas), [astronomists](https://github.com/korczis/astronomists), [gists-search](https://github.com/korczis/gists-search)
 - [HTML](https://korczis.github.io/glossary/html/): primary language of 5 original repositories; evidence: [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026), [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service), [ApolloCrawler-github-io](https://gitlab.com/korczis/ApolloCrawler-github-io)
+- [Python](https://korczis.github.io/glossary/python/): primary language of 5 original repositories; evidence: [data-atlas](https://github.com/korczis/data-atlas), [astronomists](https://github.com/korczis/astronomists), [openttd-prismatic-bridge](https://gitlab.com/korczis/openttd-prismatic-bridge)
 - [CSS](https://korczis.github.io/glossary/css/): primary language of 4 original repositories; evidence: [korczis.gitlab.io](https://gitlab.com/korczis/korczis.gitlab.io), [korczis-github-com](https://gitlab.com/korczis/korczis-github-com), [nestravenkam](https://github.com/korczis/nestravenkam)
 - [Dockerfile](https://korczis.github.io/glossary/dockerfile/): primary language of 4 original repositories; evidence: [docks](https://gitlab.com/korczis/docks), [prismatic-blog](https://github.com/korczis/prismatic-blog), [gh-exec-3000](https://github.com/korczis/gh-exec-3000)
 - [TypeScript](https://korczis.github.io/glossary/typescript/): primary language of 4 original repositories; evidence: [algoglyph](https://github.com/korczis/algoglyph), [prismatic-boxer](https://github.com/korczis/prismatic-boxer), [dispatcher](https://gitlab.com/korczis/dispatcher)
@@ -119,7 +119,32 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 
 Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
 
+- [One wrong bit makes two](https://korczis.github.io/blog/one-wrong-bit-makes-two/) (2026-12-14): FM stations send their name in a trickle of data next to the music. Errors there come in neighbouring pairs, and a decoder that knows it loses far less.
+- [Wait for the thing, not the time](https://korczis.github.io/blog/wait-for-the-thing-not-the-time/) (2026-12-13): "Sleep 300 ms" in a browser test is a guess about the computer it runs on. Fixed sleeps became questions about the page, and the debt may only shrink.
+- [A receptionist that cites and waits](https://korczis.github.io/blog/a-receptionist-that-cites-and-waits/) (2026-12-12): An assistant that drafts replies from your files can leak them politely. This one cites a file for every fact, keeps to its audience and never sends.
+- [Ask git before you ask the API](https://korczis.github.io/blog/ask-git-before-the-api/) (2026-12-11): A nightly check asked a shared, limited API about every live site, even when nothing had changed. One git command answers the same question for free.
+- [A proof with a hole in it is a goal](https://korczis.github.io/blog/a-proof-with-a-hole-is-a-goal/) (2026-12-10): A catalogue called an algorithm proved when a proof file existed. Some of the files said "sorry", which is how Lean spells "to be done". The count went down.
+- [Perfect recall on five punches](https://korczis.github.io/blog/perfect-recall-on-five-punches/) (2026-12-09): Everything found in a handful of tries is 100 %, and it is hardly evidence. An interval from 1927 says what such a score is worth; an empty class gets none.
+- [Read the punch before the filter](https://korczis.github.io/blog/read-the-punch-before-the-filter/) (2026-12-08): A filter that calms a camera's jitter also flattened the fastest thing in the picture. The way out was to read each moment twice, not better tuning.
+- [Six push-ups counted as fifteen](https://korczis.github.io/blog/six-push-ups-counted-as-fifteen/) (2026-12-07): A camera measures the elbow and a counter watches a single line. Noise crosses it again and again. A pair of lines and a memory, an idea from 1938, count right.
+- [Guess first, then run both](https://korczis.github.io/blog/guess-first-then-run-both/) (2026-12-06): Dijkstra or A*? An interactive experiment asks for your guess before it runs. On one map A* saves almost half the work, and on another it saves nothing.
+- [When silence means consent, and when not](https://korczis.github.io/blog/when-silence-means-consent/) (2026-12-05): Agents waited an hour for a colleague that never answered, and the owner had to keep repeating an order. The new rule says exactly what silence may decide.
+- [The font nobody had ever seen](https://korczis.github.io/blog/the-font-nobody-had-ever-seen/) (2026-12-04): A site named Inter first in its font list but never served it, so nobody saw it. Serving it properly took a third of the bytes and a tuned fallback.
 - [A daily bilingual blog under the site's gates](https://korczis.github.io/blog/daily-bilingual-blog/) (2026-12-03): Why this site now has a blog, how a post is started in English and Czech with a single command, and which checks a post must pass before it is published.
+- [Withheld until it is safe](https://korczis.github.io/blog/withheld-until-it-is-safe/) (2026-12-02): A visualiser mode flashed up to 3.5 times a second on the default setting, above the accessibility limit. It went offline first and gets fixed after.
+- [Three programs called awk](https://korczis.github.io/blog/three-programs-called-awk/) (2026-12-01): A link checker that passed on a laptop crashed on the build server. Both ran awk, only not the same one. A check that refuses the construct fixed it.
+- [The build that nobody had tested](https://korczis.github.io/blog/the-build-nobody-tested/) (2026-11-30): All 190 tests passed on a laptop, and the first gated deploy refused the site. Different versions of one tool had been building different websites.
+- [An installer that runs what it installs](https://korczis.github.io/blog/an-installer-that-runs-what-it-installs/) (2026-11-29): An installer reported success on an old ARM board and left a program that could not start. Checksums prove what arrived, not that it runs here.
+- [Waiting for the right newline](https://korczis.github.io/blog/waiting-for-the-right-newline/) (2026-11-28): A screen capture over USB failed now and then with "unsupported wire type 4". The protocol was fine. The program had started to listen a line early.
+- [The lock that forgot who was alive](https://korczis.github.io/blog/the-lock-that-forgot-who-was-alive/) (2026-11-27): A lock recorded when the computer had booted. On macOS that time moves whenever the clock is corrected, so a living process suddenly looked long dead.
+- [The checker that read another source](https://korczis.github.io/blog/the-checker-that-read-another-source/) (2026-11-26): Every deploy failed because a page and its checker counted differently. Both numbers were correct. They had been read from different files.
+- [When the documentation gets the maths wrong](https://korczis.github.io/blog/when-the-docstring-is-wrong/) (2026-11-25): Porting a Bayesian calculator to a pocket device, the code said 0.988 and its own documentation 0.976. A little arithmetic by hand decides which is right.
+- [The sound that survives a change of page](https://korczis.github.io/blog/the-sound-that-survives-a-page/) (2026-11-24): In a browser acoustics lab, leaving a page used to silence everything. Now the tone plays on and only a measurement stops. One table says which and why.
+- [A grammar from music to picture](https://korczis.github.io/blog/a-grammar-from-music-to-picture/) (2026-11-23): Every mode of a music visualiser had its own idea of loud, bright and on the beat. One shared mapping gives them a common language and the same limits.
+- [One paragraph on sixty pages](https://korczis.github.io/blog/one-paragraph-on-sixty-pages/) (2026-11-22): A reference book on the web repeated 94 paragraphs across its pages. Moving each into one shared template had to leave every page the same, byte for byte.
+- [The locomotive that could run but not be bought](https://korczis.github.io/blog/the-locomotive-without-power/) (2026-11-21): A transport bot picked the fastest engine that can run on the rail. Once electric engines appeared, it could buy none, and finished lines stood empty.
+- [Agents that leave records, not messages](https://korczis.github.io/blog/agents-that-leave-records/) (2026-11-20): Several agents in one repository need more than a chat. Typed, signed records with an owner, a revision and an expiry answer what is still true.
+- [A count that agrees with its word](https://korczis.github.io/blog/a-count-that-agrees-with-its-word/) (2026-11-19): Generated pages get a plural wrong the day the data drops to one. A gate over the built site reads the text and refuses it, in English and in Czech.
 
 ## Pages
 
@@ -138,7 +163,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 - [Services](https://korczis.github.io/services/): Due diligence, M&A, digital investigation, forensics and reputation: the problem each service solves, its method, its skills and the evidence.
 - [Skills](https://korczis.github.io/skills/): Every skill my services draw on, defined, with the public work that shows it, the client use cases and the technologies behind it.
 - [Stack](https://korczis.github.io/stack/): The tools and practices behind every project, and how this site itself is built, checked and deployed.
-- [Work](https://korczis.github.io/work/): All 212 original repositories on GitHub and GitLab since 2012, each with its own page: 53 active in the last 48 months, the rest as dated archive.
+- [Work](https://korczis.github.io/work/): All 211 original repositories on GitHub and GitLab since 2012, each with its own page: 52 active in the last 48 months, the rest as dated archive.
 - [Tomáš Korčák (cs)](https://korczis.github.io/cs/): Software, který svou práci dokládá: AI agenti, kteří prokazují výsledky, poctivé přístroje v prohlížeči, ověřitelné znalosti.
 
 ## AI engineering
@@ -204,7 +229,6 @@ Websites and web applications: single-page apps, Phoenix and Elm frontends, land
 
 Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search. https://korczis.github.io/projects/tools/
 
-- [Gists search](https://github.com/korczis/gists-search): Catalogue, enrichment and search over a mirror of my gists. Live: https://korczis.github.io/gists-search/
 - [json2csv](https://github.com/korczis/json2csv): Easy to use tool for converting JSON to CSV.
 - [csv2psql](https://github.com/korczis/csv2psql): CSV into SQL statements for PostgreSQL. Live: https://korczis.github.io/csv2psql/
 

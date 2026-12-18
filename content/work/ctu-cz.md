@@ -3,7 +3,7 @@
 title = "ctu-cz"
 description = "Otevrena data ceskeho telekomunikacniho uradu. Archive, 2020; data and gis."
 template = "work.html"
-weight = 63
+weight = 62
 updated = "2020-05-15T09:52:45Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "JavaScript", "HTML", "Rust"]
 repo = "ctu-cz"
 seo_title = "ctu-cz: Data and GIS in JavaScript, 2020 · Tomas Korcak"
 og_title = "ctu-cz: Otevrena data ceskeho telekomunikacniho uradu (2020)"
-og_description = "ctu-cz: Data and GIS in JavaScript, HTML and Rust, 2020, archive. Source on GitHub. 1 star."
+og_description = "Otevrena data ceskeho telekomunikacniho uradu. ctu-cz: Data and GIS in JavaScript, HTML and Rust, 2020, archive. Source on GitHub. 1 star."
 og_image = "og/work-ctu-cz.png"
 schema = "project"
 keywords = ["ctu-cz", "Data and GIS", "JavaScript", "HTML", "Rust", "2020", "GitHub", "Tomas Korcak", "korczis"]

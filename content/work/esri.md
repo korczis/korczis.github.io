@@ -3,7 +3,7 @@
 title = "esri"
 description = "Framework for working with ESRI datasets. Archive, 2014; data and gis."
 template = "work.html"
-weight = 178
+weight = 177
 updated = "2014-08-23T08:27:14Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "Ruby"]
 repo = "esri"
 seo_title = "esri: Data and GIS in Ruby, 2014 · Tomas Korcak"
 og_title = "esri: Framework for working with ESRI datasets (2014)"
-og_description = "esri: Data and GIS in Ruby, 2014, archive. Source on GitHub and GitLab. 1 star."
+og_description = "Framework for working with ESRI datasets. esri: Data and GIS in Ruby, 2014, archive. Source on GitHub and GitLab. 1 star."
 og_image = "og/work-esri.png"
 schema = "project"
 keywords = ["esri", "Data and GIS", "Ruby", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

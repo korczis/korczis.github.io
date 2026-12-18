@@ -3,7 +3,7 @@
 title = "generator-microscratch"
 description = "Yeoman generator of microscratch based projects. Archive, 2014; tools."
 template = "work.html"
-weight = 200
+weight = 199
 updated = "2014-02-02T22:16:59Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "JavaScript"]
 repo = "generator-microscratch"
 seo_title = "generator-microscratch: Tools in JavaScript, 2014 · Tomas Korcak"
 og_title = "generator-microscratch: Yeoman generator of microscratch based projects (2014)"
-og_description = "generator-microscratch: Tools in JavaScript, 2014, archive. Source on GitHub and GitLab."
+og_description = "Yeoman generator of microscratch based projects. generator-microscratch: Tools in JavaScript, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-generator-microscratch.png"
 schema = "project"
 keywords = ["generator-microscratch", "Tools", "JavaScript", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

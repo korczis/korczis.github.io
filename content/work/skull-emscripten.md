@@ -3,7 +3,7 @@
 title = "skull-emscripten"
 description = "Emscripten Skull. Archive, 2014; learning and experiments."
 template = "work.html"
-weight = 173
+weight = 172
 updated = "2014-11-03T17:47:56Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments"]
 repo = "skull-emscripten"
 seo_title = "skull-emscripten: Emscripten Skull, 2014 · Tomas Korcak"
 og_title = "skull-emscripten: Emscripten Skull (2014)"
-og_description = "skull-emscripten: Learning and experiments in C++, 2014, archive. Source on GitHub and GitLab."
+og_description = "Emscripten Skull. skull-emscripten: Learning and experiments in C++, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-skull-emscripten.png"
 schema = "project"
 keywords = ["skull-emscripten", "Learning and experiments", "C++", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

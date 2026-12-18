@@ -3,7 +3,7 @@
 title = "js-libp2p-umbrella"
 description = "Umbrella repository for j2-libp2p and relavant modules"
 template = "work.html"
-weight = 84
+weight = 83
 updated = "2018-05-03T14:08:25Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "js-libp2p-umbrella"
 seo_title = "js-libp2p-umbrella: Tools, 2018 · Tomas Korcak"
 og_title = "js-libp2p-umbrella: Umbrella repository for j2-libp2p and relavant modules (2018)"
-og_description = "js-libp2p-umbrella: Tools, 2018, archive. Source on GitHub and GitLab."
+og_description = "Umbrella repository for j2-libp2p and relavant modules. js-libp2p-umbrella: Tools, 2018, archive. Source on GitHub and GitLab."
 og_image = "og/work-js-libp2p-umbrella.png"
 schema = "project"
 keywords = ["js-libp2p-umbrella", "Tools", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "Kompendium"
 description = "A defensive taxonomy of epistemic and cognitive manipulation (Czech)."
 template = "work.html"
-weight = 16
+weight = 17
 updated = "2026-12-15T15:35:48Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Knowledge", "Elixir", "JavaScript", "Python"]
 repo = "kompendium-epistemicke-anihilace"
 seo_title = "Kompendium: Knowledge in Elixir, 2026 · Tomas Korcak"
 og_title = "Kompendium: A defensive taxonomy of epistemic and cognitive manipulation (Czech)"
-og_description = "Kompendium: Knowledge in Elixir, JavaScript and Python, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
+og_description = "A defensive taxonomy of epistemic and cognitive manipulation (Czech). Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-kompendium-epistemicke-anihilace.png"
 schema = "project"
 keywords = ["Kompendium", "kompendium-epistemicke-anihilace", "Knowledge", "Elixir", "JavaScript", "Python", "czech", "epistemology", "flowbite", "majordomus", "manipulation", "2026", "GitHub", "Tomas Korcak", "korczis"]

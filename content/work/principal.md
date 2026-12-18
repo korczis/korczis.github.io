@@ -3,7 +3,7 @@
 title = "principal"
 description = "The one who orchestrates all the folks in the circus ..."
 template = "work.html"
-weight = 191
+weight = 190
 updated = "2014-06-24T09:13:27Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "principal"
 seo_title = "principal: Tools, 2014 · Tomas Korcak"
 og_title = "principal: The one who orchestrates all the folks in the circus  (2014)"
-og_description = "principal: Tools, 2014, archive. Source on GitHub and GitLab."
+og_description = "The one who orchestrates all the folks in the circus . principal: Tools, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-principal.png"
 schema = "project"
 keywords = ["principal", "Tools", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

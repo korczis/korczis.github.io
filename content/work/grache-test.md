@@ -3,7 +3,7 @@
 title = "grache-test"
 description = "Test project for grache. Archive, 2015; learning and experiments."
 template = "work.html"
-weight = 167
+weight = 166
 updated = "2015-02-24T15:24:41Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments", "Ruby", "Shell"]
 repo = "grache-test"
 seo_title = "grache-test: Test project for grache, 2015 · Tomas Korcak"
 og_title = "grache-test: Test project for grache (2015)"
-og_description = "grache-test: Learning and experiments in Ruby and Shell, 2015, archive. Source on GitHub and GitLab."
+og_description = "Test project for grache. grache-test: Learning and experiments in Ruby and Shell, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-grache-test.png"
 schema = "project"
 keywords = ["grache-test", "Learning and experiments", "Ruby", "Shell", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

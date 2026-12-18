@@ -3,7 +3,7 @@
 title = "job-processor"
 description = "This is a simple web service built with Elixir, Plug, and Cowboy that processes job tasks with dependencies and generates execution order and bash scripts."
 template = "work.html"
-weight = 45
+weight = 44
 updated = "2024-08-01T11:50:56Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Tools", "Elixir"]
 [extra]
 repo = "job-processor"
 seo_title = "job-processor: Tools in Elixir, 2024 · Tomas Korcak"
-og_title = "job-processor: This is a simple web service built with Elixir, Plug, and Cowboy that…"
-og_description = "job-processor: Tools in Elixir, 2024, active in the last 48 months. Source on GitLab."
+og_title = "job-processor: This is a simple web service built with Elixir, Plug"
+og_description = "This is a simple web service built with Elixir, Plug, and Cowboy that processes job tasks with dependencies and generates execution order and bash scripts."
 og_image = "og/work-job-processor.png"
 schema = "project"
 keywords = ["job-processor", "Tools", "Elixir", "2024", "GitLab", "Tomas Korcak", "korczis"]

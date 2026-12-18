@@ -3,7 +3,7 @@
 title = "microscratch"
 description = "Light Weight Web Framework using node.js, mongo, sockets, ember.js ..."
 template = "work.html"
-weight = 172
+weight = 171
 updated = "2015-01-01T15:12:37Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Web", "JavaScript", "CSS"]
 [extra]
 repo = "microscratch"
 seo_title = "microscratch: Web in JavaScript, 2014–2015 · Tomas Korcak"
-og_title = "microscratch: Light Weight Web Framework using node.js, mongo, sockets,… (2014–2015)"
-og_description = "microscratch: Web in JavaScript and CSS, 2014–2015, archive. Source on GitHub and GitLab."
+og_title = "microscratch: Light Weight Web Framework using node.js, mongo, sockets (2014–2015)"
+og_description = "Light Weight Web Framework using node.js, mongo, sockets, ember.js . microscratch: Web in JavaScript and CSS, 2014–2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-microscratch.png"
 schema = "project"
 keywords = ["microscratch", "Web", "JavaScript", "CSS", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

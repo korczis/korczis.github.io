@@ -16,8 +16,8 @@ kind = "language"
 definition = "A functional language and proof assistant: programs and the mathematical proofs that they are correct, checked by the machine."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["services/digital-forensics.md", "work/algoglyph.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "tailwind-css"]
+pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "services/digital-forensics.md", "skills/interactive-visualisation.md", "work/algoglyph.md", "work/grand-finale.md"]
+related = ["github-pages", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "playwright", "rhai"]
 og_title = "Lean: glossary"
 og_image = "og/glossary-lean.png"
 keywords = ["Lean", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Lean in 1 public repository, from 2026 to 2026.
+I have written Lean in 2 public repositories, from 2026 to 2026.
 
-What it was for: [Science and visualisation](@/projects/science.md) (1).
+What it was for: [Science and visualisation](@/projects/science.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.
 
-1 of these projects runs as a live site.
+2 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Lean: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Lean to the repositories and to the other languages and technologies they use together.

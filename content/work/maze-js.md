@@ -3,7 +3,7 @@
 title = "maze-js"
 description = "Maze. Archive, 2016; science and visualisation. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 118
+weight = 117
 updated = "2016-11-18T15:50:18Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Science and visualisation"]
 repo = "maze-js"
 seo_title = "maze-js: Maze, 2016 · Tomas Korcak"
 og_title = "maze-js: Maze (2016)"
-og_description = "maze-js: Science and visualisation, 2016, archive. Source on GitHub and GitLab."
+og_description = "Maze. maze-js: Science and visualisation, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-maze-js.png"
 schema = "project"
 keywords = ["maze-js", "Science and visualisation", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

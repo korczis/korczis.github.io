@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A system that runs containers across a cluster: scheduling, scaling, networking and rollouts declared as resources."
 aliases = ["k8s", "kubectl", "kube-aws"]
 reference = { title = "Kubernetes documentation", url = "https://kubernetes.io/docs/concepts/overview/" }
-pages = ["skills/data-room.md", "skills/insolvency-monitoring.md", "skills/knowledge-graph.md", "skills/m-and-a-screening.md", "skills/risk-scoring.md", "work/apollon.md", "work/cluster-kubernetes.md", "work/cluster.md", "work/k8s-orbis-pictus.md", "_index.md"]
-related = ["dockerfile", "alpine-js", "claude-api", "fastapi", "flowbite-pro", "github-actions", "html", "javascript"]
+pages = ["skills/data-room.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/risk-scoring.md", "work/apollon.md", "work/cluster-kubernetes.md", "work/cluster.md", "work/k8s-orbis-pictus.md", "_index.md"]
+related = ["dockerfile", "alpine-js", "claude-api", "commit", "fastapi", "flowbite-pro", "github-actions", "html"]
 og_title = "Kubernetes: glossary"
 og_image = "og/glossary-kubernetes.png"
 keywords = ["Kubernetes", "Technology", "Glossary", "Tomas Korcak"]

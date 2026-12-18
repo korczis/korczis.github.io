@@ -3,7 +3,7 @@
 title = "kpmap-ruby"
 description = "korczis implementation of (p)map. Archive, 2017; data and gis."
 template = "work.html"
-weight = 112
+weight = 111
 updated = "2017-02-02T23:21:05Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS"]
 repo = "kpmap-ruby"
 seo_title = "kpmap-ruby: korczis implementation of (p)map, 2017 · Tomas Korcak"
 og_title = "kpmap-ruby: korczis implementation of (p)map (2017)"
-og_description = "kpmap-ruby: Data and GIS, 2017, archive. Source on GitHub and GitLab."
+og_description = "korczis implementation of (p)map. kpmap-ruby: Data and GIS, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-kpmap-ruby.png"
 schema = "project"
 keywords = ["kpmap-ruby", "Data and GIS", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

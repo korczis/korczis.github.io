@@ -1,12 +1,12 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-17T22:27:53Z",
+ "generated_at": "2026-12-18T07:42:03Z",
  "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
  "counts": {
-  "github": 458,
+  "github": 457,
   "gitlab": 416,
-  "merged": 508,
-  "own": 212,
+  "merged": 507,
+  "own": 211,
   "forks": 251,
   "mirrors": 36,
   "empty": 3,
@@ -15,10 +15,14 @@
   "mirrors_measured": 20,
   "supervised": 17
  },
- "dropped": [],
+ "dropped": [
+  {
+   "now": "gone"
+  }
+ ],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-17T22:27:53Z",
+  "measured_at": "2026-12-18T07:42:03Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +64,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-17T22:15:09Z",
+   "pushed_at": "2026-12-18T05:02:35Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -274,7 +278,7 @@
    "hosts": {
     "github": "https://github.com/korczis/astronomists"
    },
-   "site": null,
+   "site": "https://korczis.github.io/astronomists/",
    "supervised": false,
    "category": "tools",
    "curated": false
@@ -674,11 +678,11 @@
   {
    "name": "csv2psql",
    "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-   "language": "Ruby",
+   "language": "JavaScript",
    "topics": [],
    "stars": 5,
    "created_at": "2014-08-31T00:01:40Z",
-   "pushed_at": "2026-12-13T22:07:54Z",
+   "pushed_at": "2026-12-18T00:14:32Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1141,24 +1145,6 @@
    "curated": false
   },
   {
-   "name": "gists-search",
-   "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-   "language": "Python",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-08-27T20:23:18Z",
-   "pushed_at": "2026-12-13T22:07:45Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/gists-search"
-   },
-   "site": "https://korczis.github.io/gists-search/",
-   "supervised": false,
-   "category": "tools",
-   "curated": true
-  },
-  {
    "name": "github-extractor",
    "description": "Extracts Data From Github",
    "language": "JavaScript",
@@ -1350,8 +1336,8 @@
   },
   {
    "name": "grand-finale",
-   "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "JavaScript",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
    "topics": [
     "dead-mans-switch",
     "majordomus",
@@ -1360,13 +1346,13 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-17T22:13:30Z",
+   "pushed_at": "2026-12-18T07:13:52Z",
    "archived": false,
    "share": 1,
    "hosts": {
     "github": "https://github.com/korczis/grand-finale"
    },
-   "site": null,
+   "site": "https://korczis.github.io/grand-finale/en/",
    "supervised": true,
    "category": "security",
    "curated": true
@@ -1454,9 +1440,9 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-17T22:06:18Z",
+   "pushed_at": "2026-12-18T06:52:39Z",
    "archived": false,
-   "share": 0.94,
+   "share": 0.95,
    "hosts": {
     "github": "https://github.com/korczis/homenet-public"
    },
@@ -1705,9 +1691,9 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-17T22:06:41Z",
+   "pushed_at": "2026-12-18T06:41:22Z",
    "archived": false,
-   "share": 0.87,
+   "share": 0.88,
    "hosts": {
     "github": "https://github.com/korczis/korczis.github.io"
    },
@@ -1992,11 +1978,11 @@
   {
    "name": "maze-rs",
    "description": "Maze for Programmers (Rust)",
-   "language": "Rust",
+   "language": "JavaScript",
    "topics": [],
    "stars": 8,
    "created_at": "2016-11-11T16:45:18Z",
-   "pushed_at": "2026-12-16T21:41:23Z",
+   "pushed_at": "2026-12-18T00:14:23Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2536,13 +2522,13 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-17T21:58:43Z",
+   "pushed_at": "2026-12-18T07:10:20Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
     "github": "https://github.com/korczis/prismatic-majordomus"
    },
-   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "site": "https://majordomus.dev",
    "supervised": true,
    "category": "ai",
    "curated": true
@@ -3500,7 +3486,7 @@
    "hosts": {
     "github": "https://github.com/korczis/vomaste.cz"
    },
-   "site": null,
+   "site": "https://korczis.github.io/vomaste.cz/",
    "supervised": false,
    "category": "tools",
    "curated": false
@@ -4506,36 +4492,30 @@
   }
  ],
  "by_category": {
-  "science": 14,
   "security": 7,
-  "web": 15,
-  "systems": 18,
   "ai": 6,
+  "systems": 18,
+  "web": 15,
+  "science": 14,
+  "tools": 61,
   "media": 8,
   "data": 49,
   "knowledge": 6,
-  "tools": 62,
   "libraries": 6,
   "learning": 21
  },
  "categories": {
-  "science": {
-   "repos": 14,
-   "sites": 5,
-   "top_language": "JavaScript",
-   "since": "2014"
-  },
   "security": {
    "repos": 7,
-   "sites": 2,
-   "top_language": "JavaScript",
+   "sites": 3,
+   "top_language": "Rust",
    "since": "2014"
   },
-  "web": {
-   "repos": 15,
-   "sites": 1,
-   "top_language": "JavaScript",
-   "since": "2014"
+  "ai": {
+   "repos": 6,
+   "sites": 3,
+   "top_language": "Rust",
+   "since": "2025"
   },
   "systems": {
    "repos": 18,
@@ -4543,11 +4523,23 @@
    "top_language": "Shell",
    "since": "2013"
   },
-  "ai": {
-   "repos": 6,
-   "sites": 3,
-   "top_language": "Rust",
-   "since": "2025"
+  "web": {
+   "repos": 15,
+   "sites": 1,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "science": {
+   "repos": 14,
+   "sites": 5,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "tools": {
+   "repos": 61,
+   "sites": 4,
+   "top_language": "JavaScript",
+   "since": "2012"
   },
   "media": {
    "repos": 8,
@@ -4567,12 +4559,6 @@
    "top_language": "Swift",
    "since": "2013"
   },
-  "tools": {
-   "repos": 62,
-   "sites": 3,
-   "top_language": "Elixir",
-   "since": "2012"
-  },
   "libraries": {
    "repos": 6,
    "sites": 0,
@@ -4589,7 +4575,7 @@
  "languages": [
   {
    "name": "JavaScript",
-   "repos": 48
+   "repos": 49
   },
   {
    "name": "Elixir",
@@ -4597,7 +4583,7 @@
   },
   {
    "name": "Ruby",
-   "repos": 20
+   "repos": 19
   },
   {
    "name": "Rust",
@@ -4612,11 +4598,11 @@
    "repos": 6
   },
   {
-   "name": "Python",
-   "repos": 6
+   "name": "HTML",
+   "repos": 5
   },
   {
-   "name": "HTML",
+   "name": "Python",
    "repos": 5
   },
   {
@@ -4699,11 +4685,11 @@
    "Shell": 1
   },
   "2014": {
-   "Ruby": 8,
+   "JavaScript": 8,
    "HTML": 1,
+   "Ruby": 7,
    "CMake": 1,
    "C++": 4,
-   "JavaScript": 7,
    "CSS": 1,
    "C": 1,
    "Shell": 2,
@@ -4723,10 +4709,10 @@
    "JavaScript": 1
   },
   "2016": {
-   "Rust": 5,
-   "JavaScript": 7,
+   "JavaScript": 8,
    "Elixir": 3,
    "Ruby": 2,
+   "Rust": 4,
    "R": 1,
    "Haskell": 1
   },
@@ -4783,32 +4769,32 @@
    "Dockerfile": 1
   },
   "2026": {
+   "Rust": 3,
+   "JavaScript": 8,
    "TypeScript": 2,
-   "JavaScript": 9,
-   "Rust": 2,
    "Elixir": 3,
    "HTML": 2,
    "C": 1,
-   "Python": 4
+   "Python": 3
   }
  },
  "skills": {
   "languages": [
    {
     "name": "JavaScript",
-    "repos": 48,
+    "repos": 49,
     "evidence": [
      {
-      "name": "grand-finale",
-      "url": "https://github.com/korczis/grand-finale"
+      "name": "homenet-public",
+      "url": "https://github.com/korczis/homenet-public"
      },
      {
       "name": "korczis.github.io",
       "url": "https://github.com/korczis/korczis.github.io"
      },
      {
-      "name": "homenet-public",
-      "url": "https://github.com/korczis/homenet-public"
+      "name": "csv2psql",
+      "url": "https://github.com/korczis/csv2psql"
      }
     ]
    },
@@ -4832,12 +4818,8 @@
    },
    {
     "name": "Ruby",
-    "repos": 20,
+    "repos": 19,
     "evidence": [
-     {
-      "name": "csv2psql",
-      "url": "https://github.com/korczis/csv2psql"
-     },
      {
       "name": "gdc-dumpator",
       "url": "https://github.com/korczis/gdc-dumpator"
@@ -4845,6 +4827,10 @@
      {
       "name": "zeman-ucet",
       "url": "https://github.com/korczis/zeman-ucet"
+     },
+     {
+      "name": "cluster",
+      "url": "https://github.com/korczis/cluster"
      }
     ]
    },
@@ -4853,16 +4839,16 @@
     "repos": 13,
     "evidence": [
      {
+      "name": "grand-finale",
+      "url": "https://github.com/korczis/grand-finale"
+     },
+     {
       "name": "prismatic-majordomus",
       "url": "https://github.com/korczis/prismatic-majordomus"
      },
      {
       "name": "sig",
       "url": "https://github.com/korczis/sig"
-     },
-     {
-      "name": "maze-rs",
-      "url": "https://github.com/korczis/maze-rs"
      }
     ]
    },
@@ -4903,24 +4889,6 @@
     ]
    },
    {
-    "name": "Python",
-    "repos": 6,
-    "evidence": [
-     {
-      "name": "data-atlas",
-      "url": "https://github.com/korczis/data-atlas"
-     },
-     {
-      "name": "astronomists",
-      "url": "https://github.com/korczis/astronomists"
-     },
-     {
-      "name": "gists-search",
-      "url": "https://github.com/korczis/gists-search"
-     }
-    ]
-   },
-   {
     "name": "HTML",
     "repos": 5,
     "evidence": [
@@ -4935,6 +4903,24 @@
      {
       "name": "ApolloCrawler-github-io",
       "url": "https://gitlab.com/korczis/ApolloCrawler-github-io"
+     }
+    ]
+   },
+   {
+    "name": "Python",
+    "repos": 5,
+    "evidence": [
+     {
+      "name": "data-atlas",
+      "url": "https://github.com/korczis/data-atlas"
+     },
+     {
+      "name": "astronomists",
+      "url": "https://github.com/korczis/astronomists"
+     },
+     {
+      "name": "openttd-prismatic-bridge",
+      "url": "https://gitlab.com/korczis/openttd-prismatic-bridge"
      }
     ]
    },
@@ -5466,18 +5452,25 @@
  },
  "recent": {
   "size": 100,
-  "from": "2019-01-20T22:31:23Z",
-  "to": "2026-12-17T22:15:09Z",
+  "from": "2018-12-04T11:45:51Z",
+  "to": "2026-12-18T07:13:52Z",
   "mix": {
-   "science": {
-    "TypeScript": 2,
-    "Rust": 1,
-    "JavaScript": 2,
-    "Elixir": 1
-   },
    "security": {
-    "JavaScript": 2,
+    "Rust": 1,
+    "JavaScript": 1,
     "HTML": 1
+   },
+   "ai": {
+    "Rust": 2,
+    "JavaScript": 1,
+    "Elixir": 1,
+    "Unspecified": 2
+   },
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 5,
+    "Unspecified": 2
    },
    "web": {
     "JavaScript": 2,
@@ -5485,17 +5478,21 @@
     "HTML": 2,
     "Elixir": 1
    },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 4,
-    "Unspecified": 2
+   "science": {
+    "TypeScript": 2,
+    "JavaScript": 3,
+    "Elixir": 1
    },
-   "ai": {
-    "Rust": 2,
-    "JavaScript": 1,
-    "Elixir": 1,
-    "Unspecified": 2
+   "tools": {
+    "JavaScript": 3,
+    "Elixir": 8,
+    "Python": 2,
+    "TypeScript": 2,
+    "Unspecified": 10,
+    "TeX": 1,
+    "Just": 1,
+    "OpenSCAD": 1,
+    "Shell": 1
    },
    "media": {
     "JavaScript": 2,
@@ -5517,18 +5514,6 @@
     "Swift": 2,
     "Unspecified": 1
    },
-   "tools": {
-    "Elixir": 8,
-    "Python": 3,
-    "JavaScript": 2,
-    "Ruby": 1,
-    "TypeScript": 2,
-    "Unspecified": 10,
-    "TeX": 1,
-    "Just": 1,
-    "OpenSCAD": 1,
-    "Shell": 1
-   },
    "libraries": {
     "Elixir": 1
    },
@@ -5539,40 +5524,9 @@
  },
  "repos": [
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-17T22:15:09Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
    "name": "grand-finale",
-   "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "JavaScript",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
    "topics": [
     "dead-mans-switch",
     "majordomus",
@@ -5581,66 +5535,15 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-17T22:13:30Z",
+   "pushed_at": "2026-12-18T07:13:52Z",
    "archived": false,
    "share": 1,
    "hosts": {
     "github": "https://github.com/korczis/grand-finale"
    },
-   "site": null,
+   "site": "https://korczis.github.io/grand-finale/en/",
    "supervised": true,
    "category": "security",
-   "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-17T22:06:41Z",
-   "archived": false,
-   "share": 0.87,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-17T22:06:18Z",
-   "archived": false,
-   "share": 0.94,
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
    "curated": true
   },
   {
@@ -5670,15 +5573,135 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-17T21:58:43Z",
+   "pushed_at": "2026-12-18T07:10:20Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
     "github": "https://github.com/korczis/prismatic-majordomus"
    },
-   "site": "https://korczis.github.io/prismatic-majordomus/",
+   "site": "https://majordomus.dev",
    "supervised": true,
    "category": "ai",
+   "curated": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-18T06:52:39Z",
+   "archived": false,
+   "share": 0.95,
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
+   "curated": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-18T06:41:22Z",
+   "archived": false,
+   "share": 0.88,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-18T05:02:35Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "csv2psql",
+   "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 5,
+   "created_at": "2014-08-31T00:01:40Z",
+   "pushed_at": "2026-12-18T00:14:32Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/csv2psql",
+    "gitlab": "https://gitlab.com/korczis/csv2psql"
+   },
+   "site": "https://korczis.github.io/csv2psql/",
+   "supervised": false,
+   "category": "tools",
+   "curated": true
+  },
+  {
+   "name": "maze-rs",
+   "description": "Maze for Programmers (Rust)",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 8,
+   "created_at": "2016-11-11T16:45:18Z",
+   "pushed_at": "2026-12-18T00:14:23Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/maze-rs",
+    "gitlab": "https://gitlab.com/korczis/maze-rs"
+   },
+   "site": "https://korczis.github.io/maze-rs/",
+   "supervised": false,
+   "category": "science",
    "curated": true
   },
   {
@@ -5722,25 +5745,6 @@
    "site": "https://korczis.github.io/sonic-playground/",
    "supervised": true,
    "category": "media",
-   "curated": true
-  },
-  {
-   "name": "maze-rs",
-   "description": "Maze for Programmers (Rust)",
-   "language": "Rust",
-   "topics": [],
-   "stars": 8,
-   "created_at": "2016-11-11T16:45:18Z",
-   "pushed_at": "2026-12-16T21:41:23Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/maze-rs",
-    "gitlab": "https://gitlab.com/korczis/maze-rs"
-   },
-   "site": "https://korczis.github.io/maze-rs/",
-   "supervised": false,
-   "category": "science",
    "curated": true
   },
   {
@@ -6057,7 +6061,7 @@
    "hosts": {
     "github": "https://github.com/korczis/astronomists"
    },
-   "site": null,
+   "site": "https://korczis.github.io/astronomists/",
    "supervised": false,
    "category": "tools",
    "curated": false
@@ -6075,7 +6079,7 @@
    "hosts": {
     "github": "https://github.com/korczis/vomaste.cz"
    },
-   "site": null,
+   "site": "https://korczis.github.io/vomaste.cz/",
    "supervised": false,
    "category": "tools",
    "curated": false
@@ -6097,43 +6101,6 @@
    "site": "https://korczis.github.io/u-tygra/",
    "supervised": true,
    "category": "web",
-   "curated": true
-  },
-  {
-   "name": "csv2psql",
-   "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-   "language": "Ruby",
-   "topics": [],
-   "stars": 5,
-   "created_at": "2014-08-31T00:01:40Z",
-   "pushed_at": "2026-12-13T22:07:54Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/csv2psql",
-    "gitlab": "https://gitlab.com/korczis/csv2psql"
-   },
-   "site": "https://korczis.github.io/csv2psql/",
-   "supervised": false,
-   "category": "tools",
-   "curated": true
-  },
-  {
-   "name": "gists-search",
-   "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-   "language": "Python",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-08-27T20:23:18Z",
-   "pushed_at": "2026-12-13T22:07:45Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/gists-search"
-   },
-   "site": "https://korczis.github.io/gists-search/",
-   "supervised": false,
-   "category": "tools",
    "curated": true
   },
   {

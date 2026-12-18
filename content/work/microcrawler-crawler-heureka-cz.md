@@ -3,7 +3,7 @@
 title = "microcrawler-crawler-heureka-cz"
 description = "Heureka Crawler. Archive, 2017; data and gis. An archived project by Tomas Korcak, 2017."
 template = "work.html"
-weight = 111
+weight = 110
 updated = "2017-02-21T17:50:35Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "JavaScript"]
 repo = "microcrawler-crawler-heureka-cz"
 seo_title = "microcrawler-crawler-heureka-cz, 2017 · Tomas Korcak"
 og_title = "microcrawler-crawler-heureka-cz: Heureka Crawler (2017)"
-og_description = "microcrawler-crawler-heureka-cz: Data and GIS in JavaScript, 2017, archive. Source on GitLab."
+og_description = "Heureka Crawler. microcrawler-crawler-heureka-cz: Data and GIS in JavaScript, 2017, archive. Source on GitLab."
 og_image = "og/work-microcrawler-crawler-heureka-cz.png"
 schema = "project"
 keywords = ["microcrawler-crawler-heureka-cz", "Data and GIS", "JavaScript", "2017", "GitLab", "Tomas Korcak", "korczis"]

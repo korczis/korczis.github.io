@@ -3,7 +3,7 @@
 title = "twitter-analysis"
 description = "Twitter Analysis. Archive, 2019; tools. An archived project by Tomas Korcak, 2019."
 template = "work.html"
-weight = 72
+weight = 71
 updated = "2019-05-03T14:18:45Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "twitter-analysis"
 seo_title = "twitter-analysis: Twitter Analysis, 2019 · Tomas Korcak"
 og_title = "twitter-analysis: Twitter Analysis (2019)"
-og_description = "twitter-analysis: Tools, 2019, archive. Source on GitHub and GitLab."
+og_description = "Twitter Analysis. twitter-analysis: Tools, 2019, archive. Source on GitHub and GitLab."
 og_image = "og/work-twitter-analysis.png"
 schema = "project"
 keywords = ["twitter-analysis", "Tools", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "Crisis map"
 description = "Incident reports, normalised, geocoded and mapped."
 template = "work.html"
-weight = 10
+weight = 11
 updated = "2026-12-16T12:11:42Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "Elixir", "JavaScript", "CSS"]
 repo = "crisis-map"
 seo_title = "Crisis map: Data and GIS in Elixir, 2026 · Tomas Korcak"
 og_title = "Crisis map: Incident reports, normalised, geocoded and mapped"
-og_description = "Crisis map: Data and GIS in Elixir, JavaScript and CSS, 2026, active in the last 12 months. Source on GitHub. Live site."
+og_description = "Incident reports, normalised, geocoded and mapped. Live site. Crisis map: Data and GIS in Elixir, JavaScript and CSS, 2026, active in the last 12 months."
 og_image = "og/work-crisis-map.png"
 schema = "project"
 keywords = ["Crisis map", "crisis-map", "Data and GIS", "Elixir", "JavaScript", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "reflex"
 description = ".NET Reflection tools. Archive, 2012; tools. An archived project by Tomas Korcak, 2012."
 template = "work.html"
-weight = 211
+weight = 210
 updated = "2012-08-19T23:40:52Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "reflex"
 seo_title = "reflex: .NET Reflection tools, 2012 · Tomas Korcak"
 og_title = "reflex: .NET Reflection tools (2012)"
-og_description = "reflex: Tools in C#, 2012, archive. Source on GitHub and GitLab."
+og_description = ".NET Reflection tools. reflex: Tools in C#, 2012, archive. Source on GitHub and GitLab."
 og_image = "og/work-reflex.png"
 schema = "project"
 keywords = ["reflex", "Tools", "C#", "2012", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

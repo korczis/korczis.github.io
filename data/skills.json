@@ -16,12 +16,12 @@
     {
       "id": "github-pages",
       "name": "GitHub Pages",
-      "repos": 27
+      "repos": 26
     },
     {
       "id": "github-actions",
       "name": "GitHub Actions",
-      "repos": 25
+      "repos": 24
     },
     {
       "id": "tailwind-css",
@@ -39,14 +39,14 @@
       "repos": 23
     },
     {
-      "id": "playwright",
-      "name": "Playwright",
-      "repos": 22
-    },
-    {
       "id": "postgresql",
       "name": "PostgreSQL",
       "repos": 22
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "repos": 21
     },
     {
       "id": "flowbite-pro",
@@ -299,11 +299,6 @@
       "repos": 4
     },
     {
-      "id": "meilisearch",
-      "name": "Meilisearch",
-      "repos": 4
-    },
-    {
       "id": "nominatim",
       "name": "Nominatim",
       "repos": 4
@@ -391,6 +386,11 @@
     {
       "id": "libp2p",
       "name": "libp2p",
+      "repos": 3
+    },
+    {
+      "id": "meilisearch",
+      "name": "Meilisearch",
       "repos": 3
     },
     {
@@ -516,11 +516,6 @@
     {
       "id": "fly-io",
       "name": "Fly.io",
-      "repos": 2
-    },
-    {
-      "id": "github-api",
-      "name": "GitHub API",
       "repos": 2
     },
     {
@@ -829,6 +824,11 @@
       "repos": 1
     },
     {
+      "id": "github-api",
+      "name": "GitHub API",
+      "repos": 1
+    },
+    {
       "id": "graphviz",
       "name": "Graphviz",
       "repos": 1
@@ -964,10 +964,10 @@
       "name": "JavaScript",
       "kind": "language",
       "counts": {
-        "repos": 88,
-        "primary": 48,
-        "sites": 22,
-        "work": 88,
+        "repos": 87,
+        "primary": 49,
+        "sites": 24,
+        "work": 87,
         "engagements": 2
       },
       "first": 2013,
@@ -979,7 +979,7 @@
         },
         {
           "key": "tools",
-          "n": 19
+          "n": 18
         },
         {
           "key": "web",
@@ -1031,7 +1031,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": 8.4,
           "via": [
@@ -1066,31 +1066,64 @@
           ]
         },
         {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": true,
+          "share": 73.2,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "GitHub Actions",
+            "GitHub Pages",
+            "Playwright"
+          ]
+        },
+        {
           "name": "grand-finale",
           "title": "Grand Finale",
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "category": "security",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-17",
-          "primary": true,
-          "share": 51,
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": 18.7,
           "via": [
-            "primary",
             "code"
           ],
           "supervised": true,
           "uses": [
+            "Rust",
             "JavaScript",
             "HTML",
-            "CSS",
+            "Lean",
+            "Python",
             "Shell",
-            "Rust",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -1109,9 +1142,9 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": true,
-          "share": 67.1,
+          "share": 70.9,
           "via": [
             "primary",
             "code"
@@ -1146,9 +1179,9 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": true,
-          "share": 66.3,
+          "share": 66.8,
           "via": [
             "primary",
             "code"
@@ -1177,18 +1210,53 @@
           ]
         },
         {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": true,
+          "share": 62.7,
+          "via": [
+            "primary",
+            "code",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": 4.1,
           "via": [
@@ -1298,39 +1366,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Python",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "maze-rs",
-          "title": "maze-rs",
-          "url": "https://github.com/korczis/maze-rs",
-          "work": true,
-          "slug": "maze-rs",
-          "site": "https://korczis.github.io/maze-rs/",
-          "category": "science",
-          "description": "Maze for Programmers (Rust)",
-          "summary": "Maze generation algorithms from the book, in Rust.",
-          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
-          "created": "2016-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": 9.2,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "clap",
-            "serde",
-            "rand",
-            "env_logger",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -1596,7 +1631,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -1931,7 +1966,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -1962,38 +1997,6 @@
           ]
         },
         {
-          "name": "csv2psql",
-          "title": "csv2psql",
-          "url": "https://github.com/korczis/csv2psql",
-          "work": true,
-          "slug": "csv2psql",
-          "site": "https://korczis.github.io/csv2psql/",
-          "category": "tools",
-          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
-          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
-          "created": "2014-08-31",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": 7.2,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Ruby",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "PostgreSQL",
-            "GLI",
-            "RSpec",
-            "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
-          ]
-        },
-        {
           "name": "dispatcher",
           "title": "dispatcher",
           "url": "https://gitlab.com/korczis/dispatcher",
@@ -2020,39 +2023,6 @@
             "ESLint",
             "Prettier",
             "GitLab CI"
-          ]
-        },
-        {
-          "name": "gists-search",
-          "title": "Gists search",
-          "url": "https://github.com/korczis/gists-search",
-          "work": true,
-          "slug": "gists-search",
-          "site": "https://korczis.github.io/gists-search/",
-          "category": "tools",
-          "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-          "summary": "A searchable index over a mirror of my GitHub gists.",
-          "summary_cs": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-          "created": "2026-08-27",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": 30.8,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "Just",
-            "Shell",
-            "Meilisearch",
-            "GitHub API",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -3912,7 +3882,7 @@
       "counts": {
         "repos": 11,
         "primary": 4,
-        "sites": 8,
+        "sites": 9,
         "work": 11,
         "engagements": 1
       },
@@ -3961,7 +3931,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": true,
           "share": 73.8,
           "via": [
@@ -4011,9 +3981,9 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
-          "share": 32.3,
+          "share": 28.6,
           "via": [
             "code",
             "files"
@@ -4210,7 +4180,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -4464,7 +4434,7 @@
       "kind": "language",
       "counts": {
         "repos": 27,
-        "primary": 20,
+        "primary": 19,
         "sites": 2,
         "work": 27,
         "engagements": 0
@@ -4514,21 +4484,20 @@
           "summary": "Turns CSV into insert or update statements for PostgreSQL.",
           "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
           "created": "2014-08-31",
-          "pushed": "2026-12-13",
-          "primary": true,
-          "share": 73.4,
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": 16.7,
           "via": [
-            "primary",
             "code",
             "stack",
             "files"
           ],
           "supervised": false,
           "uses": [
-            "Ruby",
-            "CSS",
             "JavaScript",
+            "Ruby",
             "HTML",
+            "CSS",
             "PostgreSQL",
             "GLI",
             "RSpec",
@@ -7050,7 +7019,7 @@
       "counts": {
         "repos": 38,
         "primary": 13,
-        "sites": 8,
+        "sites": 9,
         "work": 38,
         "engagements": 0
       },
@@ -7115,7 +7084,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": 13.2,
           "via": [
@@ -7156,30 +7125,68 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "category": "security",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-17",
-          "primary": false,
-          "share": null,
+          "pushed": "2026-12-18",
+          "primary": true,
+          "share": 57,
           "via": [
+            "primary",
+            "code",
             "stack",
             "topic"
           ],
           "supervised": true,
           "uses": [
+            "Rust",
             "JavaScript",
             "HTML",
-            "CSS",
+            "Lean",
+            "Python",
             "Shell",
-            "Rust",
             "Rhai",
             "WebAssembly",
             "Zola",
             "Majordomus"
+          ]
+        },
+        {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": 28.2,
+          "via": [
+            "code",
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -7188,13 +7195,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": true,
           "share": 60.8,
           "via": [
@@ -7227,41 +7234,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "maze-rs",
-          "title": "maze-rs",
-          "url": "https://github.com/korczis/maze-rs",
-          "work": true,
-          "slug": "maze-rs",
-          "site": "https://korczis.github.io/maze-rs/",
-          "category": "science",
-          "description": "Maze for Programmers (Rust)",
-          "summary": "Maze generation algorithms from the book, in Rust.",
-          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
-          "created": "2016-11-11",
-          "pushed": "2026-12-16",
-          "primary": true,
-          "share": 89.8,
-          "via": [
-            "primary",
-            "code",
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "clap",
-            "serde",
-            "rand",
-            "env_logger",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -8356,8 +8328,8 @@
       "kind": "language",
       "counts": {
         "repos": 22,
-        "primary": 6,
-        "sites": 10,
+        "primary": 5,
+        "sites": 11,
         "work": 22,
         "engagements": 2
       },
@@ -8373,11 +8345,11 @@
           "n": 4
         },
         {
-          "key": "tools",
-          "n": 4
+          "key": "data",
+          "n": 3
         },
         {
-          "key": "data",
+          "key": "tools",
           "n": 3
         },
         {
@@ -8389,15 +8361,47 @@
           "n": 2
         },
         {
-          "key": "ai",
-          "n": 1
+          "key": "security",
+          "n": 2
         },
         {
-          "key": "security",
+          "key": "ai",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": 1.8,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Python",
+            "Shell",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
         {
           "name": "majordomus-reel",
           "title": "Majordomus reel",
@@ -8571,7 +8575,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -8791,41 +8795,6 @@
             "Just",
             "Tailwind CSS",
             "Flowbite Pro",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "gists-search",
-          "title": "Gists search",
-          "url": "https://github.com/korczis/gists-search",
-          "work": true,
-          "slug": "gists-search",
-          "site": "https://korczis.github.io/gists-search/",
-          "category": "tools",
-          "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-          "summary": "A searchable index over a mirror of my GitHub gists.",
-          "summary_cs": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-          "created": "2026-08-27",
-          "pushed": "2026-12-13",
-          "primary": true,
-          "share": 54.3,
-          "via": [
-            "primary",
-            "code",
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "Just",
-            "Shell",
-            "Meilisearch",
-            "GitHub API",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -9206,21 +9175,21 @@
       "name": "Shell",
       "kind": "language",
       "counts": {
-        "repos": 47,
+        "repos": 46,
         "primary": 13,
-        "sites": 11,
-        "work": 47,
+        "sites": 13,
+        "work": 46,
         "engagements": 1
       },
       "first": 2013,
       "last": 2026,
       "categories": [
         {
-          "key": "tools",
-          "n": 11
+          "key": "systems",
+          "n": 10
         },
         {
-          "key": "systems",
+          "key": "tools",
           "n": 10
         },
         {
@@ -9267,25 +9236,26 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "category": "security",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
-          "share": 1.7,
+          "share": 1.2,
           "via": [
             "code"
           ],
           "supervised": true,
           "uses": [
+            "Rust",
             "JavaScript",
             "HTML",
-            "CSS",
+            "Lean",
+            "Python",
             "Shell",
-            "Rust",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -9304,7 +9274,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": 1,
           "via": [
@@ -9339,13 +9309,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": 29.6,
           "via": [
@@ -9546,7 +9516,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -9774,7 +9744,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -9800,39 +9770,6 @@
             "esbuild",
             "Playwright",
             "Just",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "gists-search",
-          "title": "Gists search",
-          "url": "https://github.com/korczis/gists-search",
-          "work": true,
-          "slug": "gists-search",
-          "site": "https://korczis.github.io/gists-search/",
-          "category": "tools",
-          "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-          "summary": "A searchable index over a mirror of my GitHub gists.",
-          "summary_cs": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-          "created": "2026-08-27",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": 1.2,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "Just",
-            "Shell",
-            "Meilisearch",
-            "GitHub API",
-            "Playwright",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -10817,10 +10754,10 @@
       "name": "HTML",
       "kind": "language",
       "counts": {
-        "repos": 45,
+        "repos": 44,
         "primary": 5,
-        "sites": 20,
-        "work": 45,
+        "sites": 22,
+        "work": 44,
         "engagements": 2
       },
       "first": 2014,
@@ -10836,7 +10773,7 @@
         },
         {
           "key": "tools",
-          "n": 8
+          "n": 7
         },
         {
           "key": "media",
@@ -10876,7 +10813,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": 1.5,
           "via": [
@@ -10911,30 +10848,63 @@
           ]
         },
         {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": 6.3,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "GitHub Actions",
+            "GitHub Pages",
+            "Playwright"
+          ]
+        },
+        {
           "name": "grand-finale",
           "title": "Grand Finale",
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "category": "security",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
-          "share": 45,
+          "share": 11,
           "via": [
             "code"
           ],
           "supervised": true,
           "uses": [
+            "Rust",
             "JavaScript",
             "HTML",
-            "CSS",
+            "Lean",
+            "Python",
             "Shell",
-            "Rust",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -10953,9 +10923,9 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
-          "share": 31.3,
+          "share": 30.9,
           "via": [
             "code"
           ],
@@ -10983,18 +10953,51 @@
           ]
         },
         {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": 5.5,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": 3.7,
           "via": [
@@ -11103,38 +11106,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Python",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "maze-rs",
-          "title": "maze-rs",
-          "url": "https://github.com/korczis/maze-rs",
-          "work": true,
-          "slug": "maze-rs",
-          "site": "https://korczis.github.io/maze-rs/",
-          "category": "science",
-          "description": "Maze for Programmers (Rust)",
-          "summary": "Maze generation algorithms from the book, in Rust.",
-          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
-          "created": "2016-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": 1,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "clap",
-            "serde",
-            "rand",
-            "env_logger",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -11347,7 +11318,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -11680,7 +11651,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -11706,70 +11677,6 @@
             "esbuild",
             "Playwright",
             "Just",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "csv2psql",
-          "title": "csv2psql",
-          "url": "https://github.com/korczis/csv2psql",
-          "work": true,
-          "slug": "csv2psql",
-          "site": "https://korczis.github.io/csv2psql/",
-          "category": "tools",
-          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
-          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
-          "created": "2014-08-31",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": 2.4,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Ruby",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "PostgreSQL",
-            "GLI",
-            "RSpec",
-            "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
-          ]
-        },
-        {
-          "name": "gists-search",
-          "title": "Gists search",
-          "url": "https://github.com/korczis/gists-search",
-          "work": true,
-          "slug": "gists-search",
-          "site": "https://korczis.github.io/gists-search/",
-          "category": "tools",
-          "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-          "summary": "A searchable index over a mirror of my GitHub gists.",
-          "summary_cs": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-          "created": "2026-08-27",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": 7.5,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "Just",
-            "Shell",
-            "Meilisearch",
-            "GitHub API",
-            "Playwright",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -12443,7 +12350,7 @@
       "counts": {
         "repos": 30,
         "primary": 4,
-        "sites": 9,
+        "sites": 12,
         "work": 30,
         "engagements": 0
       },
@@ -12463,11 +12370,15 @@
           "n": 5
         },
         {
-          "key": "security",
-          "n": 3
+          "key": "media",
+          "n": 2
         },
         {
-          "key": "media",
+          "key": "science",
+          "n": 2
+        },
+        {
+          "key": "security",
           "n": 2
         },
         {
@@ -12477,42 +12388,72 @@
         {
           "key": "libraries",
           "n": 1
-        },
-        {
-          "key": "science",
-          "n": 1
         }
       ],
       "repos": [
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "url": "https://github.com/korczis/grand-finale",
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
           "work": true,
-          "slug": "grand-finale",
-          "site": null,
-          "category": "security",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
-          "created": "2026-12-17",
-          "pushed": "2026-12-17",
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
           "primary": false,
-          "share": 2.3,
+          "share": 3,
           "via": [
             "code"
           ],
-          "supervised": true,
+          "supervised": false,
           "uses": [
             "JavaScript",
+            "Ruby",
             "HTML",
             "CSS",
-            "Shell",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "GitHub Actions",
+            "GitHub Pages",
+            "Playwright"
+          ]
+        },
+        {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": 2.7,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
             "Rust",
-            "Rhai",
-            "WebAssembly",
-            "Zola",
-            "Majordomus"
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -12638,7 +12579,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -12857,7 +12798,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -12884,38 +12825,6 @@
             "Playwright",
             "Just",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "csv2psql",
-          "title": "csv2psql",
-          "url": "https://github.com/korczis/csv2psql",
-          "work": true,
-          "slug": "csv2psql",
-          "site": "https://korczis.github.io/csv2psql/",
-          "category": "tools",
-          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
-          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
-          "created": "2014-08-31",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": 17,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Ruby",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "PostgreSQL",
-            "GLI",
-            "RSpec",
-            "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
           ]
         },
         {
@@ -15754,7 +15663,7 @@
       "counts": {
         "repos": 20,
         "primary": 0,
-        "sites": 17,
+        "sites": 18,
         "work": 20,
         "engagements": 1
       },
@@ -15811,7 +15720,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -15859,7 +15768,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -15895,7 +15804,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -15931,13 +15840,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -16304,7 +16213,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -16626,7 +16535,7 @@
       "counts": {
         "repos": 24,
         "primary": 0,
-        "sites": 17,
+        "sites": 19,
         "work": 24,
         "engagements": 1
       },
@@ -16683,7 +16592,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -16730,7 +16639,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -16766,7 +16675,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -16802,13 +16711,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -17129,7 +17038,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -17428,7 +17337,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -17620,7 +17529,7 @@
       "counts": {
         "repos": 15,
         "primary": 0,
-        "sites": 13,
+        "sites": 14,
         "work": 15,
         "engagements": 1
       },
@@ -17673,7 +17582,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -17721,7 +17630,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -17757,13 +17666,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -18049,7 +17958,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -18340,7 +18249,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -18376,7 +18285,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -18411,13 +18320,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -18586,7 +18495,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -18633,7 +18542,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -18670,7 +18579,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -18706,13 +18615,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -19163,7 +19072,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -19201,7 +19110,7 @@
       "counts": {
         "repos": 9,
         "primary": 0,
-        "sites": 7,
+        "sites": 8,
         "work": 9,
         "engagements": 0
       },
@@ -19246,7 +19155,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -19294,7 +19203,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -19330,13 +19239,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -19534,7 +19443,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -19613,7 +19522,7 @@
       "counts": {
         "repos": 13,
         "primary": 0,
-        "sites": 8,
+        "sites": 11,
         "work": 13,
         "engagements": 0
       },
@@ -19652,13 +19561,13 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "category": "security",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -19667,11 +19576,12 @@
           ],
           "supervised": true,
           "uses": [
+            "Rust",
             "JavaScript",
             "HTML",
-            "CSS",
+            "Lean",
+            "Python",
             "Shell",
-            "Rust",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -19690,7 +19600,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -19726,13 +19636,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -19855,7 +19765,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -20048,7 +19958,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -20150,7 +20060,7 @@
       "counts": {
         "repos": 7,
         "primary": 0,
-        "sites": 5,
+        "sites": 6,
         "work": 7,
         "engagements": 1
       },
@@ -20195,7 +20105,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -20235,13 +20145,13 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "category": "security",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -20249,11 +20159,12 @@
           ],
           "supervised": true,
           "uses": [
+            "Rust",
             "JavaScript",
             "HTML",
-            "CSS",
+            "Lean",
+            "Python",
             "Shell",
-            "Rust",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -20272,7 +20183,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -20514,13 +20425,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -20841,7 +20752,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -20887,7 +20798,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -20918,13 +20829,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -21239,7 +21150,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -21359,6 +21270,39 @@
       ],
       "repos": [
         {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "GitHub Actions",
+            "GitHub Pages",
+            "Playwright"
+          ]
+        },
+        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -21463,39 +21407,6 @@
             "PostgreSQL",
             "Cowboy",
             "webpack"
-          ]
-        },
-        {
-          "name": "csv2psql",
-          "title": "csv2psql",
-          "url": "https://github.com/korczis/csv2psql",
-          "work": true,
-          "slug": "csv2psql",
-          "site": "https://korczis.github.io/csv2psql/",
-          "category": "tools",
-          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
-          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
-          "created": "2014-08-31",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Ruby",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "PostgreSQL",
-            "GLI",
-            "RSpec",
-            "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
           ]
         },
         {
@@ -22428,10 +22339,10 @@
       "name": "GitHub Pages",
       "kind": "technology",
       "counts": {
-        "repos": 27,
+        "repos": 26,
         "primary": 0,
-        "sites": 23,
-        "work": 27,
+        "sites": 24,
+        "work": 26,
         "engagements": 0
       },
       "first": 2014,
@@ -22442,11 +22353,11 @@
           "n": 5
         },
         {
-          "key": "tools",
-          "n": 5
+          "key": "media",
+          "n": 4
         },
         {
-          "key": "media",
+          "key": "tools",
           "n": 4
         },
         {
@@ -22487,7 +22398,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -22522,6 +22433,38 @@
           ]
         },
         {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "GitHub Actions",
+            "GitHub Pages",
+            "Playwright"
+          ]
+        },
+        {
           "name": "homenet-public",
           "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
@@ -22533,7 +22476,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -22569,7 +22512,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -22600,18 +22543,51 @@
           ]
         },
         {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -22719,38 +22695,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Python",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "maze-rs",
-          "title": "maze-rs",
-          "url": "https://github.com/korczis/maze-rs",
-          "work": true,
-          "slug": "maze-rs",
-          "site": "https://korczis.github.io/maze-rs/",
-          "category": "science",
-          "description": "Maze for Programmers (Rust)",
-          "summary": "Maze generation algorithms from the book, in Rust.",
-          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
-          "created": "2016-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "clap",
-            "serde",
-            "rand",
-            "env_logger",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -23007,7 +22951,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -23306,7 +23250,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -23332,70 +23276,6 @@
             "esbuild",
             "Playwright",
             "Just",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "csv2psql",
-          "title": "csv2psql",
-          "url": "https://github.com/korczis/csv2psql",
-          "work": true,
-          "slug": "csv2psql",
-          "site": "https://korczis.github.io/csv2psql/",
-          "category": "tools",
-          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
-          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
-          "created": "2014-08-31",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Ruby",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "PostgreSQL",
-            "GLI",
-            "RSpec",
-            "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
-          ]
-        },
-        {
-          "name": "gists-search",
-          "title": "Gists search",
-          "url": "https://github.com/korczis/gists-search",
-          "work": true,
-          "slug": "gists-search",
-          "site": "https://korczis.github.io/gists-search/",
-          "category": "tools",
-          "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-          "summary": "A searchable index over a mirror of my GitHub gists.",
-          "summary_cs": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-          "created": "2026-08-27",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "Just",
-            "Shell",
-            "Meilisearch",
-            "GitHub API",
-            "Playwright",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -23650,7 +23530,7 @@
       "counts": {
         "repos": 5,
         "primary": 0,
-        "sites": 4,
+        "sites": 5,
         "work": 5,
         "engagements": 0
       },
@@ -23683,7 +23563,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": 1.5,
           "via": [
@@ -23724,13 +23604,13 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "category": "security",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -23738,11 +23618,12 @@
           ],
           "supervised": true,
           "uses": [
+            "Rust",
             "JavaScript",
             "HTML",
-            "CSS",
+            "Lean",
+            "Python",
             "Shell",
-            "Rust",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -23755,13 +23636,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -24543,10 +24424,10 @@
       "name": "Just",
       "kind": "language",
       "counts": {
-        "repos": 6,
+        "repos": 5,
         "primary": 1,
         "sites": 4,
-        "work": 6,
+        "work": 5,
         "engagements": 0
       },
       "first": 2025,
@@ -24554,7 +24435,7 @@
       "categories": [
         {
           "key": "tools",
-          "n": 3
+          "n": 2
         },
         {
           "key": "data",
@@ -24686,7 +24567,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -24712,39 +24593,6 @@
             "esbuild",
             "Playwright",
             "Just",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "gists-search",
-          "title": "Gists search",
-          "url": "https://github.com/korczis/gists-search",
-          "work": true,
-          "slug": "gists-search",
-          "site": "https://korczis.github.io/gists-search/",
-          "category": "tools",
-          "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-          "summary": "A searchable index over a mirror of my GitHub gists.",
-          "summary_cs": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-          "created": "2026-08-27",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": 6.3,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "Just",
-            "Shell",
-            "Meilisearch",
-            "GitHub API",
-            "Playwright",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         },
@@ -25405,7 +25253,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -25451,7 +25299,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -25481,13 +25329,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -25798,7 +25646,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -25993,7 +25841,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -26025,10 +25873,10 @@
       "name": "Playwright",
       "kind": "technology",
       "counts": {
-        "repos": 22,
+        "repos": 21,
         "primary": 0,
-        "sites": 19,
-        "work": 22,
+        "sites": 20,
+        "work": 21,
         "engagements": 1
       },
       "first": 2014,
@@ -26040,7 +25888,7 @@
         },
         {
           "key": "tools",
-          "n": 4
+          "n": 3
         },
         {
           "key": "ai",
@@ -26084,7 +25932,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -26119,6 +25967,38 @@
           ]
         },
         {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "GitHub Actions",
+            "GitHub Pages",
+            "Playwright"
+          ]
+        },
+        {
           "name": "homenet-public",
           "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
@@ -26130,7 +26010,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -26166,7 +26046,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -26193,6 +26073,39 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -26232,38 +26145,6 @@
             "Alpine.js",
             "Playwright",
             "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "maze-rs",
-          "title": "maze-rs",
-          "url": "https://github.com/korczis/maze-rs",
-          "work": true,
-          "slug": "maze-rs",
-          "site": "https://korczis.github.io/maze-rs/",
-          "category": "science",
-          "description": "Maze for Programmers (Rust)",
-          "summary": "Maze generation algorithms from the book, in Rust.",
-          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
-          "created": "2016-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "clap",
-            "serde",
-            "rand",
-            "env_logger",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -26519,7 +26400,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -26819,7 +26700,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -26845,70 +26726,6 @@
             "esbuild",
             "Playwright",
             "Just",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "csv2psql",
-          "title": "csv2psql",
-          "url": "https://github.com/korczis/csv2psql",
-          "work": true,
-          "slug": "csv2psql",
-          "site": "https://korczis.github.io/csv2psql/",
-          "category": "tools",
-          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
-          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
-          "created": "2014-08-31",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Ruby",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "PostgreSQL",
-            "GLI",
-            "RSpec",
-            "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
-          ]
-        },
-        {
-          "name": "gists-search",
-          "title": "Gists search",
-          "url": "https://github.com/korczis/gists-search",
-          "work": true,
-          "slug": "gists-search",
-          "site": "https://korczis.github.io/gists-search/",
-          "category": "tools",
-          "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-          "summary": "A searchable index over a mirror of my GitHub gists.",
-          "summary_cs": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-          "created": "2026-08-27",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "Just",
-            "Shell",
-            "Meilisearch",
-            "GitHub API",
-            "Playwright",
-            "GitHub Actions",
             "GitHub Pages"
           ]
         }
@@ -27098,10 +26915,10 @@
       "name": "GitHub Actions",
       "kind": "technology",
       "counts": {
-        "repos": 25,
+        "repos": 24,
         "primary": 0,
         "sites": 20,
-        "work": 25,
+        "work": 24,
         "engagements": 1
       },
       "first": 2014,
@@ -27112,11 +26929,11 @@
           "n": 5
         },
         {
-          "key": "tools",
-          "n": 5
+          "key": "media",
+          "n": 4
         },
         {
-          "key": "media",
+          "key": "tools",
           "n": 4
         },
         {
@@ -27157,7 +26974,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -27192,6 +27009,38 @@
           ]
         },
         {
+          "name": "csv2psql",
+          "title": "csv2psql",
+          "url": "https://github.com/korczis/csv2psql",
+          "work": true,
+          "slug": "csv2psql",
+          "site": "https://korczis.github.io/csv2psql/",
+          "category": "tools",
+          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
+          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
+          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
+          "created": "2014-08-31",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Ruby",
+            "HTML",
+            "CSS",
+            "PostgreSQL",
+            "GLI",
+            "RSpec",
+            "GitHub Actions",
+            "GitHub Pages",
+            "Playwright"
+          ]
+        },
+        {
           "name": "homenet-public",
           "title": "homenet",
           "url": "https://github.com/korczis/homenet-public",
@@ -27203,7 +27052,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -27239,7 +27088,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -27269,18 +27118,51 @@
           ]
         },
         {
+          "name": "maze-rs",
+          "title": "maze-rs",
+          "url": "https://github.com/korczis/maze-rs",
+          "work": true,
+          "slug": "maze-rs",
+          "site": "https://korczis.github.io/maze-rs/",
+          "category": "science",
+          "description": "Maze for Programmers (Rust)",
+          "summary": "Maze generation algorithms from the book, in Rust.",
+          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
+          "created": "2016-11-11",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Rust",
+            "HTML",
+            "CSS",
+            "clap",
+            "serde",
+            "rand",
+            "env_logger",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -27388,38 +27270,6 @@
             "Tailwind CSS",
             "Flowbite Pro",
             "Python",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "maze-rs",
-          "title": "maze-rs",
-          "url": "https://github.com/korczis/maze-rs",
-          "work": true,
-          "slug": "maze-rs",
-          "site": "https://korczis.github.io/maze-rs/",
-          "category": "science",
-          "description": "Maze for Programmers (Rust)",
-          "summary": "Maze generation algorithms from the book, in Rust.",
-          "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
-          "created": "2016-11-11",
-          "pushed": "2026-12-16",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "clap",
-            "serde",
-            "rand",
-            "env_logger",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -27675,7 +27525,7 @@
           "url": "https://github.com/korczis/astronomists",
           "work": true,
           "slug": "astronomists",
-          "site": null,
+          "site": "https://korczis.github.io/astronomists/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -27891,70 +27741,6 @@
             "GitLab CI",
             "GitHub Pages",
             "GitLab Pages"
-          ]
-        },
-        {
-          "name": "csv2psql",
-          "title": "csv2psql",
-          "url": "https://github.com/korczis/csv2psql",
-          "work": true,
-          "slug": "csv2psql",
-          "site": "https://korczis.github.io/csv2psql/",
-          "category": "tools",
-          "description": "Tool for transforming CSV into SQL statements for insert or update into DB",
-          "summary": "Turns CSV into insert or update statements for PostgreSQL.",
-          "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
-          "created": "2014-08-31",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Ruby",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "PostgreSQL",
-            "GLI",
-            "RSpec",
-            "GitHub Actions",
-            "GitHub Pages",
-            "Playwright"
-          ]
-        },
-        {
-          "name": "gists-search",
-          "title": "Gists search",
-          "url": "https://github.com/korczis/gists-search",
-          "work": true,
-          "slug": "gists-search",
-          "site": "https://korczis.github.io/gists-search/",
-          "category": "tools",
-          "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-          "summary": "A searchable index over a mirror of my GitHub gists.",
-          "summary_cs": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-          "created": "2026-08-27",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "Just",
-            "Shell",
-            "Meilisearch",
-            "GitHub API",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -29139,10 +28925,10 @@
       "name": "Meilisearch",
       "kind": "technology",
       "counts": {
-        "repos": 4,
+        "repos": 3,
         "primary": 0,
-        "sites": 1,
-        "work": 4,
+        "sites": 0,
+        "work": 3,
         "engagements": 0
       },
       "first": 2024,
@@ -29150,7 +28936,7 @@
       "categories": [
         {
           "key": "tools",
-          "n": 3
+          "n": 2
         },
         {
           "key": "data",
@@ -29158,38 +28944,6 @@
         }
       ],
       "repos": [
-        {
-          "name": "gists-search",
-          "title": "Gists search",
-          "url": "https://github.com/korczis/gists-search",
-          "work": true,
-          "slug": "gists-search",
-          "site": "https://korczis.github.io/gists-search/",
-          "category": "tools",
-          "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-          "summary": "A searchable index over a mirror of my GitHub gists.",
-          "summary_cs": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-          "created": "2026-08-27",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "Just",
-            "Shell",
-            "Meilisearch",
-            "GitHub API",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
         {
           "name": "prism",
           "title": "prism",
@@ -29296,10 +29050,10 @@
       "name": "Lean",
       "kind": "language",
       "counts": {
-        "repos": 1,
+        "repos": 2,
         "primary": 0,
-        "sites": 1,
-        "work": 1,
+        "sites": 2,
+        "work": 2,
         "engagements": 0
       },
       "first": 2026,
@@ -29307,6 +29061,10 @@
       "categories": [
         {
           "key": "science",
+          "n": 1
+        },
+        {
+          "key": "security",
           "n": 1
         }
       ],
@@ -29323,7 +29081,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": 1.1,
           "via": [
@@ -29356,6 +29114,38 @@
             "WebMCP",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-18",
+          "primary": false,
+          "share": 9.7,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Python",
+            "Shell",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
           ]
         }
       ],
@@ -29900,7 +29690,7 @@
       "counts": {
         "repos": 42,
         "primary": 0,
-        "sites": 5,
+        "sites": 6,
         "work": 42,
         "engagements": 0
       },
@@ -29953,7 +29743,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -30185,7 +29975,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -38046,7 +37836,7 @@
           "summary": "Turns CSV into insert or update statements for PostgreSQL.",
           "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
           "created": "2014-08-31",
-          "pushed": "2026-12-13",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -38054,10 +37844,10 @@
           ],
           "supervised": false,
           "uses": [
-            "Ruby",
-            "CSS",
             "JavaScript",
+            "Ruby",
             "HTML",
+            "CSS",
             "PostgreSQL",
             "GLI",
             "RSpec",
@@ -38195,7 +37985,7 @@
           "summary": "Turns CSV into insert or update statements for PostgreSQL.",
           "summary_cs": "Převádí CSV na příkazy insert nebo update pro PostgreSQL.",
           "created": "2014-08-31",
-          "pushed": "2026-12-13",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -38203,10 +37993,10 @@
           ],
           "supervised": false,
           "uses": [
-            "Ruby",
-            "CSS",
             "JavaScript",
+            "Ruby",
             "HTML",
+            "CSS",
             "PostgreSQL",
             "GLI",
             "RSpec",
@@ -38367,7 +38157,7 @@
           "summary": "Maze generation algorithms from the book, in Rust.",
           "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
           "created": "2016-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -38375,9 +38165,10 @@
           ],
           "supervised": false,
           "uses": [
-            "Rust",
             "JavaScript",
+            "Rust",
             "HTML",
+            "CSS",
             "clap",
             "serde",
             "rand",
@@ -38564,7 +38355,7 @@
           "summary": "Maze generation algorithms from the book, in Rust.",
           "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
           "created": "2016-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -38572,9 +38363,10 @@
           ],
           "supervised": false,
           "uses": [
-            "Rust",
             "JavaScript",
+            "Rust",
             "HTML",
+            "CSS",
             "clap",
             "serde",
             "rand",
@@ -39414,13 +39206,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -40170,7 +39962,7 @@
       "counts": {
         "repos": 4,
         "primary": 0,
-        "sites": 2,
+        "sites": 3,
         "work": 4,
         "engagements": 0
       },
@@ -40197,13 +39989,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -40283,7 +40075,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -40640,7 +40432,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -40686,7 +40478,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -42305,7 +42097,7 @@
           "summary": "Maze generation algorithms from the book, in Rust.",
           "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
           "created": "2016-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -42313,9 +42105,10 @@
           ],
           "supervised": false,
           "uses": [
-            "Rust",
             "JavaScript",
+            "Rust",
             "HTML",
+            "CSS",
             "clap",
             "serde",
             "rand",
@@ -43440,7 +43233,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -43486,7 +43279,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -45056,13 +44849,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -45351,7 +45144,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -46255,57 +46048,21 @@
       "name": "GitHub API",
       "kind": "technology",
       "counts": {
-        "repos": 2,
+        "repos": 1,
         "primary": 0,
-        "sites": 1,
-        "work": 2,
+        "sites": 0,
+        "work": 1,
         "engagements": 0
       },
       "first": 2014,
-      "last": 2026,
+      "last": 2014,
       "categories": [
         {
           "key": "data",
           "n": 1
-        },
-        {
-          "key": "tools",
-          "n": 1
         }
       ],
       "repos": [
-        {
-          "name": "gists-search",
-          "title": "Gists search",
-          "url": "https://github.com/korczis/gists-search",
-          "work": true,
-          "slug": "gists-search",
-          "site": "https://korczis.github.io/gists-search/",
-          "category": "tools",
-          "description": "Catalogue, enrichment and search for a mirror of korczis's GitHub gists",
-          "summary": "A searchable index over a mirror of my GitHub gists.",
-          "summary_cs": "Prohledávatelný index nad zrcadlem mých GitHub gistů.",
-          "created": "2026-08-27",
-          "pushed": "2026-12-13",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "Just",
-            "Shell",
-            "Meilisearch",
-            "GitHub API",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
         {
           "name": "github-extractor",
           "title": "github-extractor",
@@ -46526,7 +46283,7 @@
       "counts": {
         "repos": 4,
         "primary": 0,
-        "sites": 2,
+        "sites": 3,
         "work": 4,
         "engagements": 0
       },
@@ -46563,7 +46320,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -46674,7 +46431,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -46790,7 +46547,7 @@
       "counts": {
         "repos": 4,
         "primary": 0,
-        "sites": 2,
+        "sites": 3,
         "work": 4,
         "engagements": 0
       },
@@ -46823,7 +46580,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -46938,7 +46695,7 @@
           "url": "https://github.com/korczis/vomaste.cz",
           "work": true,
           "slug": "vomaste-cz",
-          "site": null,
+          "site": "https://korczis.github.io/vomaste.cz/",
           "category": "tools",
           "description": null,
           "summary": null,
@@ -47832,7 +47589,7 @@
       "counts": {
         "repos": 7,
         "primary": 0,
-        "sites": 6,
+        "sites": 7,
         "work": 7,
         "engagements": 0
       },
@@ -47869,7 +47626,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -47909,13 +47666,13 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": null,
+          "site": "https://korczis.github.io/grand-finale/en/",
           "category": "security",
-          "description": "A deterministic, verifiable dead man's switch: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -47923,11 +47680,12 @@
           ],
           "supervised": true,
           "uses": [
+            "Rust",
             "JavaScript",
             "HTML",
-            "CSS",
+            "Lean",
+            "Python",
             "Shell",
-            "Rust",
             "Rhai",
             "WebAssembly",
             "Zola",
@@ -47940,13 +47698,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -48781,7 +48539,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -49162,7 +48920,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -50252,7 +50010,7 @@
           "summary": "Maze generation algorithms from the book, in Rust.",
           "summary_cs": "Algoritmy generování bludišť z knihy, v Rustu.",
           "created": "2016-11-11",
-          "pushed": "2026-12-16",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -50260,9 +50018,10 @@
           ],
           "supervised": false,
           "uses": [
-            "Rust",
             "JavaScript",
+            "Rust",
             "HTML",
+            "CSS",
             "clap",
             "serde",
             "rand",
@@ -50883,13 +50642,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [
@@ -51073,13 +50832,13 @@
           "url": "https://github.com/korczis/prismatic-majordomus",
           "work": true,
           "slug": "prismatic-majordomus",
-          "site": "https://korczis.github.io/prismatic-majordomus/",
+          "site": "https://majordomus.dev",
           "category": "ai",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-17",
+          "pushed": "2026-12-18",
           "primary": false,
           "share": null,
           "via": [

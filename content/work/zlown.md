@@ -3,7 +3,7 @@
 title = "zlown"
 description = "Rogue and Evil Access Point. Archive, 2016; security and osint."
 template = "work.html"
-weight = 144
+weight = 143
 updated = "2016-02-18T12:59:33Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Security and OSINT", "Ruby", "Shell"]
 repo = "zlown"
 seo_title = "zlown: Rogue and Evil Access Point, 2016 · Tomas Korcak"
 og_title = "zlown: Rogue and Evil Access Point (2016)"
-og_description = "zlown: Security and OSINT in Ruby and Shell, 2016, archive. Source on GitHub and GitLab. 1 star."
+og_description = "Rogue and Evil Access Point. zlown: Security and OSINT in Ruby and Shell, 2016, archive. Source on GitHub and GitLab. 1 star."
 og_image = "og/work-zlown.png"
 schema = "project"
 keywords = ["zlown", "Security and OSINT", "Ruby", "Shell", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

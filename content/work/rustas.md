@@ -3,7 +3,7 @@
 title = "rustas"
 description = "Rust - Assembler, Mathematics, GPU and many others"
 template = "work.html"
-weight = 88
+weight = 87
 updated = "2018-03-08T21:01:44Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Science and visualisation", "Rust"]
 repo = "rustas"
 seo_title = "rustas: Science and visualisation in Rust, 2018 · Tomas Korcak"
 og_title = "rustas: Rust - Assembler, Mathematics, GPU and many others (2018)"
-og_description = "rustas: Science and visualisation in Rust, 2018, archive. Source on GitHub and GitLab. 1 star."
+og_description = "Rust - Assembler, Mathematics, GPU and many others. rustas: Science and visualisation in Rust, 2018, archive. Source on GitHub and GitLab. 1 star."
 og_image = "og/work-rustas.png"
 schema = "project"
 keywords = ["rustas", "Science and visualisation", "Rust", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 8 March 2018; its late
 
 Its source is on [GitHub](https://github.com/korczis/rustas) and [GitLab](https://gitlab.com/korczis/rustas).
 
-Related work in [Science and visualisation](@/projects/science.md): [graph-flow](@/work/graph-flow.md) (2017), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [waveglass](@/work/waveglass.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016–2026).
+Related work in [Science and visualisation](@/projects/science.md): [graph-flow](@/work/graph-flow.md) (2017), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026), [waveglass](@/work/waveglass.md) (2026) and [algoglyph](@/work/algoglyph.md) (2026).
 
 Its dossier, inferred from its files, relates it to [in-rust-we-trust](@/work/in-rust-we-trust.md).
 

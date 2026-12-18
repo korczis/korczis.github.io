@@ -4,18 +4,18 @@ title = "Nástroje"
 description = "Malé, ostré nástroje pro příkazovou řádku a indexy: převody dat, CSV do SQL, hledání v gistech."
 template = "category.html"
 weight = 11
-updated = "2026-12-15T03:44:29Z"
+updated = "2026-12-18T00:14:32Z"
 
 [taxonomies]
-tags = ["Nástroje", "Gists search", "json2csv", "csv2psql", "kanec"]
+tags = ["Nástroje", "json2csv", "csv2psql", "kanec", "astronomists"]
 
 [extra]
 category = "tools"
-og_title = "Nástroje: 62 repozitářů."
+og_title = "Nástroje: 61 repozitářů."
 og_image = "og/cs-category-tools.png"
 schema = "collection"
-terms = ["open-source", "elixir", "javascript", "ruby", "rust", "python", "shell", "typescript", "csharp", "cpp", "just", "openscad", "swift", "tex", "postgresql", "repository"]
-keywords = ["Nástroje", "Gists search", "json2csv", "csv2psql", "kanec", "astronomists", "vomaste.cz", "the-psycho", "simple_geocoder", "job-processor", "Tomáš Korčák"]
+terms = ["open-source", "javascript", "elixir", "ruby", "rust", "python", "shell", "typescript", "csharp", "cpp", "just", "openscad", "swift", "tex", "postgresql", "repository"]
+keywords = ["Nástroje", "json2csv", "csv2psql", "kanec", "astronomists", "vomaste.cz", "the-psycho", "simple_geocoder", "job-processor", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Malé, ostré nástroje pro příkazovou řádku a indexy: převody dat, CSV do SQL, hledání v gistech.
 
-Kategorie má 62 repozitářů; nejčastějšími jazyky jsou [Elixir](@/glossary/elixir.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Ruby](@/glossary/ruby.cs.md), [Rust](@/glossary/rust.cs.md) a [Python](@/glossary/python.cs.md). Vybrané projekty: **Gists search**, **json2csv** a **csv2psql**.
+Kategorie má 61 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [Elixir](@/glossary/elixir.cs.md), [Ruby](@/glossary/ruby.cs.md), [Rust](@/glossary/rust.cs.md) a [Python](@/glossary/python.cs.md). Vybrané projekty: **json2csv** a **csv2psql**.
 
 Klíčový pojem: [Open source](@/glossary/open-source.cs.md).
 

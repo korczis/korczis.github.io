@@ -3,7 +3,7 @@
 title = "haskell-world"
 description = "Haskell Mathematics. Archive, 2016; science and visualisation."
 template = "work.html"
-weight = 143
+weight = 142
 updated = "2016-04-09T00:01:56Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Science and visualisation", "Haskell", "Shell"]
 repo = "haskell-world"
 seo_title = "haskell-world: Haskell Mathematics, 2016 · Tomas Korcak"
 og_title = "haskell-world: Haskell Mathematics (2016)"
-og_description = "haskell-world: Science and visualisation in Haskell and Shell, 2016, archive. Source on GitHub and GitLab."
+og_description = "Haskell Mathematics. haskell-world: Science and visualisation in Haskell and Shell, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-haskell-world.png"
 schema = "project"
 keywords = ["haskell-world", "Science and visualisation", "Haskell", "Shell", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "json2csv"
 description = "Snadno použitelný převod JSON na CSV. Archiv, 2014–2015; nástroje."
 template = "work.html"
-weight = 150
+weight = 149
 updated = "2015-09-18T22:36:20Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Nástroje", "Ruby"]
 repo = "json2csv"
 seo_title = "json2csv: Nástroje, Ruby, 2014–2015 · Tomáš Korčák"
 og_title = "json2csv: Snadno použitelný převod JSON na CSV (2014–2015)"
-og_description = "json2csv: Nástroje, Ruby, 2014–2015, archiv. Zdrojový kód: GitHub a GitLab. 34 hvězd."
+og_description = "Snadno použitelný převod JSON na CSV. json2csv: Nástroje, Ruby, 2014–2015, archiv. Zdrojový kód: GitHub a GitLab. 34 hvězd."
 og_image = "og/cs-work-json2csv.png"
 schema = "project"
 keywords = ["json2csv", "Nástroje", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]

@@ -3,7 +3,7 @@
 title = "Oscilla"
 description = "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu."
 template = "work.html"
-weight = 19
+weight = 20
 updated = "2026-12-15T14:29:26Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Věda a vizualizace", "JavaScript", "HTML", "CSS"]
 repo = "oscilla"
 seo_title = "Oscilla: Věda a vizualizace, JavaScript, 2026 · Tomáš Korčák"
 og_title = "Oscilla: Akustická laboratoř v prohlížeči bez instalace"
-og_description = "Oscilla: Věda a vizualizace, JavaScript, HTML a CSS, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. 2 hvězdy. Živý web. Pod dohledem Majordomu."
+og_description = "Akustická laboratoř v prohlížeči bez instalace. Živý web. Oscilla: Věda a vizualizace, JavaScript, HTML a CSS, 2026, aktivní za posledních 12 měsíců. 2 hvězdy."
 og_image = "og/cs-work-oscilla.png"
 schema = "project"
 keywords = ["Oscilla", "Věda a vizualizace", "JavaScript", "HTML", "CSS", "acoustics", "audio", "dsp", "education", "signal-processing", "2026", "GitHub", "Tomáš Korčák", "korczis"]
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/oscilla).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [waveglass](@/work/waveglass.cs.md) (2026), [maze](@/work/maze.cs.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [maze-rs](@/work/maze-rs.cs.md) (2016–2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [waveglass](@/work/waveglass.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [maze](@/work/maze.cs.md) (2016) a [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [waveglass](@/work/waveglass.cs.md).
 

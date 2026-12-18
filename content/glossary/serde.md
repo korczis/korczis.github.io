@@ -17,7 +17,7 @@ definition = "Rust's framework for serialising and deserialising data structures
 aliases = ["serde_json"]
 reference = { title = "serde", url = "https://serde.rs/" }
 pages = ["work/maze-rs.md", "work/rocksdb-indexer.md", "work/sli2dli.md", "work/wims.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "csv", "data-visualisation"]
+related = ["commit", "open-source", "repository", "rust", "clap", "env-logger", "css", "csv"]
 og_title = "serde: glossary"
 og_image = "og/glossary-serde.png"
 keywords = ["serde", "Technology", "Glossary", "Tomas Korcak"]

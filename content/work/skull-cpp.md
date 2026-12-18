@@ -3,7 +3,7 @@
 title = "skull-cpp"
 description = "C++ Skull. Archive, 2014–2015; learning and experiments."
 template = "work.html"
-weight = 155
+weight = 154
 updated = "2015-07-24T13:54:50Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Learning and experiments", "CMake", "Makefile"]
 repo = "skull-cpp"
 seo_title = "skull-cpp: C++ Skull, 2014–2015 · Tomas Korcak"
 og_title = "skull-cpp: C++ Skull (2014–2015)"
-og_description = "skull-cpp: Learning and experiments in CMake, Makefile and C++, 2014–2015, archive. Source on GitHub and GitLab."
+og_description = "C++ Skull. skull-cpp: Learning and experiments in CMake, Makefile and C++, 2014–2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-skull-cpp.png"
 schema = "project"
 keywords = ["skull-cpp", "Learning and experiments", "CMake", "Makefile", "C++", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

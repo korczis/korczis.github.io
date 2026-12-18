@@ -33,6 +33,14 @@ lead to its work page, is a dead end on a page meant to be read onward.
 - **Templates link through the content tree**: `@/` links in Markdown (Zola checks them),
   `get_page`/`get_section` with `lang=` in templates (a lookup without the language silently falls
   back to the default language), and the glossary for every term.
+- **Linked both ways, measured on the build** (fleet rule `fleet.entity-pages-are-linked-both-ways`,
+  proposed 2026-12-18 with grand-finale as its template). Every page in `sitemap.xml` is reached
+  from the `<main>` of at least `min_in` other pages and leads from its own `<main>` to at least
+  `min_out` (`data/link-graph.json`; the navigation, sidebar and footer prove nothing). A page
+  under the floor fails gate `link-graph` unless the policy's `exempt` names it with a reason,
+  and an exception that now passes fails too, so the list only shrinks. A page without `<main>` is
+  refused by name. Measured on 2026-12-18: 32 tag pages were reached only from the tag index, until
+  `templates/partials/article.html` gave every page its tags in its content (1234 of 1234 pass).
 - **One language per tree.** Every internal link on a `/cs/` page stays under `/cs/`, except
   shared assets (scripts, styles, images, schemas, `llms*.txt`, the sitemap).
 - **Every hire role links its evidence.** /hire/ and /cs/hire/ link, for each `cv.hire.roles`

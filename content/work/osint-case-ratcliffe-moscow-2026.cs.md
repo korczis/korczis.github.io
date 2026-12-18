@@ -3,7 +3,7 @@
 title = "osint-case-ratcliffe-moscow-2026"
 description = "osint-case-ratcliffe-moscow-2026: projekt z kategorie Bezpečnost a OSINT, hlavní jazyk HTML, poslední commit 15. prosince 2026."
 template = "work.html"
-weight = 12
+weight = 13
 updated = "2026-12-15T19:31:47Z"
 
 [taxonomies]
@@ -13,12 +13,12 @@ tags = ["Bezpečnost a OSINT", "HTML", "JavaScript", "Python"]
 repo = "osint-case-ratcliffe-moscow-2026"
 seo_title = "osint-case-ratcliffe-moscow-2026, 2026 · Tomáš Korčák"
 og_title = "osint-case-ratcliffe-moscow-2026: Bezpečnost a OSINT, HTML"
-og_description = "osint-case-ratcliffe-moscow-2026: Bezpečnost a OSINT, HTML, JavaScript a Python, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. 1 hvězda. Živý web."
+og_description = "Živý web. osint-case-ratcliffe-moscow-2026: Bezpečnost a OSINT, HTML, JavaScript a Python, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. 1 hvězda."
 og_image = "og/cs-work-osint-case-ratcliffe-moscow-2026.png"
 schema = "project"
 keywords = ["osint-case-ratcliffe-moscow-2026", "Bezpečnost a OSINT", "HTML", "JavaScript", "Python", "claude-code", "intelligence-analysis", "open-source-intelligence", "osint", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["html", "javascript", "python", "css", "shell", "just", "claude-code", "jq", "nodejs", "tailwind-css", "flowbite-pro", "alpine-js", "playwright", "axe-core", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
-related_work = ["data-atlas", "gists-search", "prismatic-site", "vomaste.cz"]
+related_work = ["data-atlas", "prismatic-site", "vomaste.cz"]
 
 [[extra.viz]]
 id = "architecture"
@@ -49,7 +49,7 @@ Zdrojový kód: [GitHub](https://github.com/korczis/osint-case-ratcliffe-moscow-
 
 Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Prismatic site](@/work/prismatic-site.cs.md) (2026), [Grand Finale](@/work/grand-finale.cs.md) (2026), [magic](@/work/magic.cs.md) (2017) a [zlown](@/work/zlown.cs.md) (2016).
 
-Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md), [Gists search](@/work/gists-search.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
+Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [Data Atlas](@/work/data-atlas.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 
 Za související ho označují dossiery projektů [Prismatic site](@/work/prismatic-site.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 

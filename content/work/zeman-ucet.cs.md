@@ -3,7 +3,7 @@
 title = "zeman-ucet"
 description = "zeman-ucet: archivní projekt z kategorie Nástroje, hlavní jazyk Ruby, 2017; poslední commit 7. října 2017."
 template = "work.html"
-weight = 93
+weight = 92
 updated = "2017-10-07T19:59:48Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/zeman-ucet) a [GitLab](https://gitlab.com/korczis/zeman-ucet).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [gdc-dumpator](@/work/gdc-dumpator.cs.md) (2017), [bcnode-old](@/work/bcnode-old.cs.md) (2018), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) (2018) a [home](@/work/home.cs.md) (2019).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [csv2psql](@/work/csv2psql.cs.md) (2014–2026), [gdc-dumpator](@/work/gdc-dumpator.cs.md) (2017), [bcnode-old](@/work/bcnode-old.cs.md) (2018) a [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) (2018).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [csv2psql](@/work/csv2psql.cs.md), [czech-stats](@/work/czech-stats.cs.md), [json2csv](@/work/json2csv.cs.md) a [zaas](@/work/zaas.cs.md).
 

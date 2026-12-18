@@ -48,9 +48,12 @@ const gitlab = gitlabClient();
 
 // A description that says it is someone else's code marks a mirror even when the copy's own
 // history was squashed into the owner's commits (osmocom-bb: "Mirror of git://...").
-// Not when the copy is of the owner's own data (gists-search: "a mirror of <login>'s gists").
+// Not when the copy is of the owner's own data ("a mirror of <login>'s gists").
 const MIRROR = new RegExp(`\\b(mirror of|mirrored from|cloned from|just cloned|leaked|repository from|fork of|copy of|import of)\\b(?!\\s+(?:${[me.github, me.gitlab, 'my'].join('|')})\\b)`, 'i');
 const curatedCategory = new Map(catalogue.projects.map((p) => [p.repo.toLowerCase(), p.category]));
+// The live address the catalogue declares (an English entry page, a custom domain) outranks the one
+// the forge reports; check-data judges that it answers, check-live that every work page links to it.
+const curatedSite = new Map(catalogue.projects.filter((p) => p.url).map((p) => [p.repo.toLowerCase(), p.url]));
 
 // Curated projects keep their curated category; every other repository is scored against the
 // declared rules (data/projects.toml [inference], scripts/lib/repos.mjs).
@@ -227,6 +230,7 @@ function derive(allRepos, fetchedCounts, generatedAt, dropped, supervision) {
   for (const r of repos) {
     r.category = infer(r);
     r.curated = curated.has(r.name.toLowerCase());
+    r.site = curatedSite.get(r.name.toLowerCase()) ?? r.site;
   }
   repos.sort((a, b) => b.pushed_at.localeCompare(a.pushed_at));
   const years = {};

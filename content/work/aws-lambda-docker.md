@@ -3,7 +3,7 @@
 title = "aws-lambda-docker"
 description = "Example how to run Docker image using AWS Lambda. Archive, 2018; systems and infrastructure."
 template = "work.html"
-weight = 81
+weight = 80
 updated = "2018-12-04T11:45:37Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure", "Shell", "Dockerfile"]
 repo = "aws-lambda-docker"
 seo_title = "aws-lambda-docker, 2018 · Tomas Korcak"
 og_title = "aws-lambda-docker: Example how to run Docker image using AWS Lambda (2018)"
-og_description = "aws-lambda-docker: Systems and infrastructure in Shell and Dockerfile, 2018, archive. Source on GitHub and GitLab."
+og_description = "Example how to run Docker image using AWS Lambda. aws-lambda-docker: Systems and infrastructure in Shell and Dockerfile, 2018, archive. Source on GitHub and GitLab."
 og_image = "og/work-aws-lambda-docker.png"
 schema = "project"
 keywords = ["aws-lambda-docker", "Systems and infrastructure", "Shell", "Dockerfile", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

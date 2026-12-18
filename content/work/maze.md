@@ -3,7 +3,7 @@
 title = "maze"
 description = "Maze Web Application. Archive, 2016; science and visualisation."
 template = "work.html"
-weight = 117
+weight = 116
 updated = "2016-11-20T16:22:24Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Science and visualisation", "JavaScript", "Elixir", "HTML"]
 repo = "maze"
 seo_title = "maze: Maze Web Application, 2016 · Tomas Korcak"
 og_title = "maze: Maze Web Application (2016)"
-og_description = "maze: Science and visualisation in JavaScript, Elixir and HTML, 2016, archive. Source on GitHub and GitLab."
+og_description = "Maze Web Application. maze: Science and visualisation in JavaScript, Elixir and HTML, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-maze.png"
 schema = "project"
 keywords = ["maze", "Science and visualisation", "JavaScript", "Elixir", "HTML", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 18 November 2016; its 
 
 Its source is on [GitHub](https://github.com/korczis/maze) and [GitLab](https://gitlab.com/korczis/maze).
 
-Related work in [Science and visualisation](@/projects/science.md): [Oscilla](@/work/oscilla.md) (2026), [waveglass](@/work/waveglass.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016–2026).
+Related work in [Science and visualisation](@/projects/science.md): [Oscilla](@/work/oscilla.md) (2026), [waveglass](@/work/waveglass.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Prismatic BoxER](@/work/prismatic-boxer.md) (2026).
 
 Its dossier, inferred from its files, relates it to [gooddata-graphql](@/work/gooddata-graphql.md), [maze-js](@/work/maze-js.md) and [maze-rs](@/work/maze-rs.md).
 

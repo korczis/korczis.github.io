@@ -3,7 +3,7 @@
 title = "microcrawler-ng"
 description = "Microcrawler. Archive, 2016; data and gis. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 145
+weight = 144
 updated = "2016-01-20T18:40:03Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "JavaScript"]
 repo = "microcrawler-ng"
 seo_title = "microcrawler-ng: Microcrawler, 2016 · Tomas Korcak"
 og_title = "microcrawler-ng: Microcrawler (2016)"
-og_description = "microcrawler-ng: Data and GIS in JavaScript, 2016, archive. Source on GitHub and GitLab."
+og_description = "Microcrawler. microcrawler-ng: Data and GIS in JavaScript, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-microcrawler-ng.png"
 schema = "project"
 keywords = ["microcrawler-ng", "Data and GIS", "JavaScript", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "3d-print"
 description = "3D Print stuff. Archive, 2021; tools. An archived project by Tomas Korcak, 2021."
 template = "work.html"
-weight = 62
+weight = 61
 updated = "2021-03-04T02:46:59Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "OpenSCAD"]
 repo = "3d-print"
 seo_title = "3d-print: 3D Print stuff, 2021 · Tomas Korcak"
 og_title = "3d-print: 3D Print stuff (2021)"
-og_description = "3d-print: Tools in OpenSCAD, 2021, archive. Source on GitHub."
+og_description = "3D Print stuff. 3d-print: Tools in OpenSCAD, 2021, archive. Source on GitHub."
 og_image = "og/work-3d-print.png"
 schema = "project"
 keywords = ["3d-print", "Tools", "OpenSCAD", "2021", "GitHub", "Tomas Korcak", "korczis"]

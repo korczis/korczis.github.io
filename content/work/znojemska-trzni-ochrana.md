@@ -3,7 +3,7 @@
 title = "znojemska-trzni-ochrana"
 description = "znojemska-trzni-ochrana: a project in AI engineering, main language JavaScript, last commit on 15 December 2026."
 template = "work.html"
-weight = 11
+weight = 12
 updated = "2026-12-15T21:40:56Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["AI engineering", "JavaScript", "HTML", "CSS"]
 repo = "znojemska-trzni-ochrana"
 seo_title = "znojemska-trzni-ochrana: AI engineering, 2026 · Tomas Korcak"
 og_title = "znojemska-trzni-ochrana: AI engineering in JavaScript"
-og_description = "znojemska-trzni-ochrana: AI engineering in JavaScript, HTML and CSS, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
+og_description = "Live site. znojemska-trzni-ochrana: AI engineering in JavaScript, HTML and CSS, 2026, active in the last 12 months. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-znojemska-trzni-ochrana.png"
 schema = "project"
 keywords = ["znojemska-trzni-ochrana", "AI engineering", "JavaScript", "HTML", "CSS", "2026", "GitHub", "Tomas Korcak", "korczis"]

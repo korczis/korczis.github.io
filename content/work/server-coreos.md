@@ -3,7 +3,7 @@
 title = "server-coreos"
 description = "CoreOS based immutable server. Archive, 2019; systems and infrastructure."
 template = "work.html"
-weight = 76
+weight = 75
 updated = "2019-02-17T00:18:18Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure"]
 repo = "server-coreos"
 seo_title = "server-coreos: CoreOS based immutable server, 2019 · Tomas Korcak"
 og_title = "server-coreos: CoreOS based immutable server (2019)"
-og_description = "server-coreos: Systems and infrastructure, 2019, archive. Source on GitHub and GitLab."
+og_description = "CoreOS based immutable server. server-coreos: Systems and infrastructure, 2019, archive. Source on GitHub and GitLab."
 og_image = "og/work-server-coreos.png"
 schema = "project"
 keywords = ["server-coreos", "Systems and infrastructure", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

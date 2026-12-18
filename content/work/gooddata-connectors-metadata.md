@@ -3,7 +3,7 @@
 title = "gooddata_connectors_metadata"
 description = "The gem for accessing metadata for gooddata connector infrastructure"
 template = "work.html"
-weight = 170
+weight = 169
 updated = "2015-01-21T09:43:32Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Data and GIS", "Ruby"]
 [extra]
 repo = "gooddata_connectors_metadata"
 seo_title = "gooddata_connectors_metadata, 2014–2015 · Tomas Korcak"
-og_title = "gooddata_connectors_metadata: The gem for accessing metadata for gooddata… (2014–2015)"
-og_description = "gooddata_connectors_metadata: Data and GIS in Ruby, 2014–2015, archive. Source on GitHub and GitLab."
+og_title = "gooddata_connectors_metadata: Data and GIS in Ruby (2014–2015)"
+og_description = "The gem for accessing metadata for gooddata connector infrastructure. gooddata_connectors_metadata: Data and GIS in Ruby, 2014–2015, archive."
 og_image = "og/work-gooddata-connectors-metadata.png"
 schema = "project"
 keywords = ["gooddata_connectors_metadata", "Data and GIS", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

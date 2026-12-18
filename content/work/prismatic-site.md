@@ -3,7 +3,7 @@
 title = "Prismatic site"
 description = "The public site of an OSINT platform, every page mined from its own source."
 template = "work.html"
-weight = 24
+weight = 25
 updated = "2026-12-14T20:45:02Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Security and OSINT", "JavaScript", "HTML", "Shell"]
 repo = "prismatic-site"
 seo_title = "Prismatic site: Security and OSINT, 2026 · Tomas Korcak"
 og_title = "Prismatic site: The public site of an OSINT platform, every page mined from its own source"
-og_description = "Prismatic site: Security and OSINT in JavaScript, HTML and Shell, 2026, active in the last 12 months. Source on GitHub. Live site. Supervised by Majordomus."
+og_description = "The public site of an OSINT platform, every page mined from its own source. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-prismatic-site.png"
 schema = "project"
 keywords = ["Prismatic site", "prismatic-site", "Security and OSINT", "JavaScript", "HTML", "Shell", "due-diligence", "echarts", "elixir", "flowbite", "majordomus", "osint", "2026", "GitHub", "Tomas Korcak", "korczis"]

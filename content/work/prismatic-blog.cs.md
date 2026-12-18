@@ -3,7 +3,7 @@
 title = "prismatic-blog"
 description = "prismatic-blog: projekt z kategorie Média a umění, hlavní jazyk Dockerfile, poslední commit 14. března 2025."
 template = "work.html"
-weight = 40
+weight = 39
 updated = "2025-03-14T02:08:36Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Média a umění", "Dockerfile"]
 repo = "prismatic-blog"
 seo_title = "prismatic-blog: Média a umění, Dockerfile, 2025 · Tomáš Korčák"
 og_title = "prismatic-blog: Média a umění, Dockerfile"
-og_description = "prismatic-blog: Média a umění, Dockerfile, 2025, aktivní za posledních 24 měsíců. Zdrojový kód: GitHub. Živý web."
+og_description = "Živý web. prismatic-blog: Média a umění, Dockerfile, 2025, aktivní za posledních 24 měsíců. Zdrojový kód: GitHub."
 og_image = "og/cs-work-prismatic-blog.png"
 schema = "project"
 keywords = ["prismatic-blog", "Média a umění", "Dockerfile", "2025", "GitHub", "Tomáš Korčák", "korczis"]

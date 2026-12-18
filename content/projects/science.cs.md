@@ -4,7 +4,7 @@ title = "Věda a vizualizace"
 description = "Poctivé přístroje a kreslené algoritmy v prohlížeči: akustika, fyzika, řazení, bludiště, každý údaj změřený."
 template = "category.html"
 weight = 2
-updated = "2026-12-17T22:15:09Z"
+updated = "2026-12-18T05:02:35Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "Oscilla", "Prismatic BoxER", "algoglyph", "waveglass"]
@@ -14,7 +14,7 @@ category = "science"
 og_title = "Věda a vizualizace: 14 repozitářů."
 og_image = "og/cs-category-science.png"
 schema = "collection"
-terms = ["data-visualisation", "javascript", "rust", "cpp", "typescript", "elixir", "haskell", "python", "web-audio", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
+terms = ["data-visualisation", "javascript", "cpp", "rust", "typescript", "elixir", "haskell", "python", "web-audio", "mediapipe", "webassembly", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "repository"]
 keywords = ["Věda a vizualizace", "Oscilla", "Prismatic BoxER", "algoglyph", "waveglass", "maze-rs", "big-png", "distance-calculator", "rustas", "graph-flow", "maze", "maze-js", "haskell-world", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Poctivé přístroje a kreslené algoritmy v prohlížeči: akustika, fyzika, řazení, bludiště, každý údaj změřený.
 
-Kategorie má 14 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [Rust](@/glossary/rust.cs.md), [C++](@/glossary/cpp.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Elixir](@/glossary/elixir.cs.md). Vybrané projekty: **Oscilla**, **Prismatic BoxER**, **algoglyph**, **waveglass**, **maze-rs** a **big-png**.
+Kategorie má 14 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [C++](@/glossary/cpp.cs.md), [Rust](@/glossary/rust.cs.md), [TypeScript](@/glossary/typescript.cs.md) a [Elixir](@/glossary/elixir.cs.md). Vybrané projekty: **Oscilla**, **Prismatic BoxER**, **algoglyph**, **waveglass**, **maze-rs** a **big-png**.
 
 Klíčový pojem: [Vizualizace dat](@/glossary/data-visualisation.cs.md).
 

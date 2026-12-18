@@ -8,7 +8,7 @@
 //        node scripts/build-site-json.mjs --check   exit 1 if the committed file is stale
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { CHECK, ROOT, config as siteConfig, contentPages, identity, isDefault, languages, readJson, readToml, report, slug } from './lib/derive.mjs';
+import { CHECK, ROOT, config as siteConfig, contentPages, identity, isDefault, languages, readJson, readToml, report, searchTitle, slug } from './lib/derive.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs({ '--check': true }, { derived: true });
@@ -38,7 +38,7 @@ const pages = contentPages().map((page) => {
   return {
     url: urlOf(page, fm),
     lang: page.lang,
-    title: fm.extra?.seo_title ?? (fm.title ? `${fm.title} · ${config.title}` : config.title),
+    title: searchTitle(fm, me.nameIn(page.lang)),
     description: fm.description,
     type: fm.extra?.schema ?? null,
     // A category page names its category; a work page is in its repository's.

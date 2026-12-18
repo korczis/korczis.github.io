@@ -3,7 +3,7 @@
 title = "microcrawler-js"
 description = "Scrapping made easy. Archive, 2016; data and gis. An archived project by Tomas Korcak, 2016."
 template = "work.html"
-weight = 127
+weight = 126
 updated = "2016-09-03T23:05:17Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "JavaScript", "Shell", "Dockerfile"]
 repo = "microcrawler-js"
 seo_title = "microcrawler-js: Scrapping made easy, 2016 · Tomas Korcak"
 og_title = "microcrawler-js: Scrapping made easy (2016)"
-og_description = "microcrawler-js: Data and GIS in JavaScript, Shell and Dockerfile, 2016, archive. Source on GitLab."
+og_description = "Scrapping made easy. microcrawler-js: Data and GIS in JavaScript, Shell and Dockerfile, 2016, archive. Source on GitLab."
 og_image = "og/work-microcrawler-js.png"
 schema = "project"
 keywords = ["microcrawler-js", "Data and GIS", "JavaScript", "Shell", "Dockerfile", "2016", "GitLab", "Tomas Korcak", "korczis"]

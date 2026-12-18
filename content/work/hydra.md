@@ -3,7 +3,7 @@
 title = "hydra"
 description = "Modular wrapper and interface for pool of orchestrated Google Chrome instances"
 template = "work.html"
-weight = 66
+weight = 65
 updated = "2019-12-20T21:40:11Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Libraries", "Elixir", "CSS", "JavaScript"]
 [extra]
 repo = "hydra"
 seo_title = "hydra: Libraries in Elixir, 2019 · Tomas Korcak"
-og_title = "hydra: Modular wrapper and interface for pool of orchestrated Google Chrome… (2019)"
-og_description = "hydra: Libraries in Elixir, CSS and JavaScript, 2019, archive. Source on GitLab. 1 star."
+og_title = "hydra: Libraries in Elixir (2019)"
+og_description = "Modular wrapper and interface for pool of orchestrated Google Chrome instances. hydra: Libraries in Elixir, CSS and JavaScript, 2019, archive. Source on GitLab."
 og_image = "og/work-hydra.png"
 schema = "project"
 keywords = ["hydra", "Libraries", "Elixir", "CSS", "JavaScript", "2019", "GitLab", "Tomas Korcak", "korczis"]

@@ -3,7 +3,7 @@
 title = "algorithms"
 description = "Algorithms implementation. Archive, 2014; science and visualisation."
 template = "work.html"
-weight = 179
+weight = 178
 updated = "2014-08-23T08:22:39Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Science and visualisation"]
 repo = "algorithms"
 seo_title = "algorithms: Algorithms implementation, 2014 · Tomas Korcak"
 og_title = "algorithms: Algorithms implementation (2014)"
-og_description = "algorithms: Science and visualisation in C++ and C, 2014, archive. Source on GitHub and GitLab."
+og_description = "Algorithms implementation. algorithms: Science and visualisation in C++ and C, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-algorithms.png"
 schema = "project"
 keywords = ["algorithms", "Science and visualisation", "C++", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

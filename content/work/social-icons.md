@@ -3,7 +3,7 @@
 title = "social-icons"
 description = "Social Networks icons from Devise Example. Archive, 2013; systems and infrastructure."
 template = "work.html"
-weight = 207
+weight = 206
 updated = "2013-04-14T19:59:26Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure"]
 repo = "social-icons"
 seo_title = "social-icons: Systems and infrastructure, 2013 · Tomas Korcak"
 og_title = "social-icons: Social Networks icons from Devise Example (2013)"
-og_description = "social-icons: Systems and infrastructure, 2013, archive. Source on GitHub and GitLab. 1 star."
+og_description = "Social Networks icons from Devise Example. social-icons: Systems and infrastructure, 2013, archive. Source on GitHub and GitLab. 1 star."
 og_image = "og/work-social-icons.png"
 schema = "project"
 keywords = ["social-icons", "Systems and infrastructure", "2013", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

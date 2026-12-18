@@ -17,7 +17,7 @@ definition = "Logger pro Rust nastavovaný proměnnou prostředí RUST_LOG."
 aliases = []
 reference = { title = "env_logger documentation", url = "https://docs.rs/env_logger/" }
 pages = ["work/graph-flow.cs.md", "work/maze-rs.cs.md", "work/rocksdb-indexer.cs.md", "work/wims.cs.md"]
-related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "gis"]
+related = ["commit", "open-source", "repository", "rust", "clap", "serde", "data-visualisation", "css"]
 og_title = "env_logger: slovník"
 og_image = "og/cs-glossary-env-logger.png"
 keywords = ["env_logger", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A portable binary instruction format that runs compiled code from C, C++, Rust and others in the browser at near-native speed."
 aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
-pages = ["projects/ai.md", "projects/science.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md"]
-related = ["javascript", "repository", "rust", "alpine-js", "apache-echarts", "flowbite-pro", "html", "commit"]
+pages = ["blog/guess-first-then-run-both.md", "blog/one-wrong-bit-makes-two.md", "blog/read-the-punch-before-the-filter.md", "projects/ai.md", "projects/science.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md"]
+related = ["rust", "javascript", "repository", "alpine-js", "apache-echarts", "flowbite-pro", "html", "commit"]
 og_title = "WebAssembly: glossary"
 og_image = "og/glossary-webassembly.png"
 keywords = ["WebAssembly", "Technology", "Glossary", "Tomas Korcak"]
@@ -46,6 +46,6 @@ What it was for: [Science and visualisation](@/projects/science.md) (3), [AI eng
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
-6 of these projects run as live sites.
+7 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses WebAssembly: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links WebAssembly to the repositories and to the other languages and technologies they use together.

@@ -3,7 +3,7 @@
 title = "bcnode-extra-scripts"
 description = "BC Extra Scripts (DX). Archive, 2018; tools. An archived project by Tomas Korcak, 2018."
 template = "work.html"
-weight = 82
+weight = 81
 updated = "2018-06-24T03:57:31Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Shell"]
 repo = "bcnode-extra-scripts"
 seo_title = "bcnode-extra-scripts: BC Extra Scripts (DX), 2018 · Tomas Korcak"
 og_title = "bcnode-extra-scripts: BC Extra Scripts (DX) (2018)"
-og_description = "bcnode-extra-scripts: Tools in Shell, 2018, archive. Source on GitHub and GitLab."
+og_description = "BC Extra Scripts (DX). bcnode-extra-scripts: Tools in Shell, 2018, archive. Source on GitHub and GitLab."
 og_image = "og/work-bcnode-extra-scripts.png"
 schema = "project"
 keywords = ["bcnode-extra-scripts", "Tools", "Shell", "2018", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

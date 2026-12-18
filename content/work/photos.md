@@ -3,7 +3,7 @@
 title = "photos"
 description = "My Photos. Archive, 2014; tools. An archived project by Tomas Korcak, 2014."
 template = "work.html"
-weight = 190
+weight = 189
 updated = "2014-07-04T05:15:44Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools"]
 repo = "photos"
 seo_title = "photos: My Photos, 2014 · Tomas Korcak"
 og_title = "photos: My Photos (2014)"
-og_description = "photos: Tools, 2014, archive. Source on GitHub and GitLab."
+og_description = "My Photos. photos: Tools, 2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-photos.png"
 schema = "project"
 keywords = ["photos", "Tools", "2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

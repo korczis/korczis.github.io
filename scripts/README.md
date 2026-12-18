@@ -35,16 +35,19 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-glossary.mjs` | Every page is also an article (rule project.pages-are-articles) |
 | `check-i18n.mjs` | Gate for rule project.i18n-everywhere |
 | `check-landing.mjs` | Gate for rule project.landing-contract over the built landing (public/index.html and every language's twin, or SITE_DIR) |
+| `check-link-graph.mjs` | node --test scripts/check-link-graph.mjs |
 | `check-live.mjs` | Every live project, reached as a reader reaches it, in a real browser (Playwright) |
 | `check-local-ui.mjs` | Proves in a real browser what the local Majordomus UI does with this repository's intents (issue I0004) |
 | `check-mesh.mjs` | The mesh declaration opens this repository's servers to the owner's fleet |
 | `check-nda.mjs` | NDA gate |
 | `check-numerals.mjs` | Number agreement over the built site (rule project.numerals-agree) |
 | `check-pool.mjs` | Tests of the worker pool the browser audit walks its pages with (scripts/lib/pool.mjs) |
+| `check-pre-push.mjs` | Tests of the pre-push hook (.githooks/pre-push) in a scratch repository, with majordomus and npm replaced by recorders |
 | `check-profile.mjs` | Profile gate over the built site (rule project.hire-surfaces) |
 | `check-quality.mjs` | Tests of the quality ratchet (scripts/quality.mjs, rule project.quality-ratchet), offline, on the fixtures in scripts/fixtures/quality/ (a data/ tree and a built site) |
 | `check-refusals.mjs` | Every gate is proven against the build it must refuse (rule project.new-code-tested) |
 | `check-seo.mjs` | SEO gate over the built site (rule project.seo-derived) |
+| `check-spotlight.mjs` | Tests of the landing's spotlight measurement (scripts/spotlight.mjs) on recorded answers, no network |
 | `check-viz-layer.mjs` | Gate for rules project.viz-component-layer and project.viz-ergonomics, static (no browser) |
 | `check-work-pages.mjs` | Every original repository has its own page, complete (rule project.every-repository-page) |
 | `coverage.mjs` | New code is tested (rule project.new-code-tested) |
@@ -57,10 +60,12 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `fetch-recent.mjs` | Derives data/recent.json |
 | `gates.mjs` | The one list of the repository's gates |
 | `indexnow.mjs` | Tells the IndexNow engines which pages changed (rule project.bot-discoverability) |
+| `link-graph.mjs` | The link-graph gate of the built site (fleet rule fleet.entity-pages-are-linked-both-ways, here under rule project.everything-interlinked |
 | `lint-commits.sh` | Conventional Commits gate, shared by the commit-msg hook and CI |
 | `lundra-runner.sh` | Registers a dedicated self-hosted runner for this repository on lundra, the way algoglyph's ADR 0003 does |
 | `mine-experience.mjs` | Derives data/experience.json |
 | `new-post.mjs` | Starts a blog post in every language of the site (rule project.blog-bilingual) |
 | `quality.mjs` | The quality ratchet (rule project.quality-ratchet) |
+| `spotlight.mjs` | The landing's spotlight, measured |
 | `vendor.mjs` | Copies the pinned browser bundles and the Inter font out of node_modules so the site self-hosts them (no CDN) |
 | `verify-all.sh` | Runs locally every gate of the one manifest (scripts/gates.mjs |

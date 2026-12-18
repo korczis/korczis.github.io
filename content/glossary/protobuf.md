@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Google's language-neutral binary serialisation format, with schemas in .proto files compiled to code."
 aliases = ["protobuf"]
 reference = { title = "Protocol Buffers documentation", url = "https://protobuf.dev/" }
-pages = ["skills/chain-of-custody.md", "work/astudo.md", "work/bcnode-old.md", "work/the-scratch.md"]
+pages = ["blog/waiting-for-the-right-newline.md", "skills/chain-of-custody.md", "work/astudo.md", "work/bcnode-old.md", "work/the-scratch.md"]
 related = ["javascript", "commit", "dockerfile", "grpc", "open-source", "repository", "rust", "babel"]
 og_title = "Protocol Buffers: glossary"
 og_image = "og/glossary-protobuf.png"

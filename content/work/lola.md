@@ -3,7 +3,7 @@
 title = "lola"
 description = "Loader & Launcher of Modular NodeJS Apps. Archive, 2013–2014; tools."
 template = "work.html"
-weight = 202
+weight = 201
 updated = "2014-01-03T14:43:03Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "JavaScript"]
 repo = "lola"
 seo_title = "lola: Tools in JavaScript, 2013–2014 · Tomas Korcak"
 og_title = "lola: Loader & Launcher of Modular NodeJS Apps (2013–2014)"
-og_description = "lola: Tools in JavaScript, 2013–2014, archive. Source on GitHub and GitLab."
+og_description = "Loader & Launcher of Modular NodeJS Apps. lola: Tools in JavaScript, 2013–2014, archive. Source on GitHub and GitLab."
 og_image = "og/work-lola.png"
 schema = "project"
 keywords = ["lola", "Tools", "JavaScript", "2013–2014", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

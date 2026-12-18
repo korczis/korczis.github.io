@@ -3,7 +3,7 @@
 title = "apollon"
 description = "Your own personal cluster built on top of the cloud."
 template = "work.html"
-weight = 166
+weight = 165
 updated = "2015-02-25T17:37:45Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure", "Ruby"]
 repo = "apollon"
 seo_title = "apollon: Systems and infrastructure, 2014–2015 · Tomas Korcak"
 og_title = "apollon: Your own personal cluster built on top of the cloud (2014–2015)"
-og_description = "apollon: Systems and infrastructure in Ruby, 2014–2015, archive. Source on GitHub and GitLab. 4 stars. Live site."
+og_description = "Your own personal cluster built on top of the cloud. Live site. apollon: Systems and infrastructure in Ruby, 2014–2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-apollon.png"
 schema = "project"
 keywords = ["apollon", "Systems and infrastructure", "Ruby", "2014–2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

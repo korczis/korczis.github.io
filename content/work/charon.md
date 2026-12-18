@@ -3,7 +3,7 @@
 title = "charon"
 description = "Ferryman who carries other people connections to other side. Operation Area? Wi-Fi!"
 template = "work.html"
-weight = 135
+weight = 134
 updated = "2016-07-10T01:23:43Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Tools", "Rust", "Makefile"]
 repo = "charon"
 seo_title = "charon: Tools in Rust, 2016 · Tomas Korcak"
 og_title = "charon: Ferryman who carries other people connections to other side (2016)"
-og_description = "charon: Tools in Rust and Makefile, 2016, archive. Source on GitHub and GitLab."
+og_description = "Ferryman who carries other people connections to other side. charon: Tools in Rust and Makefile, 2016, archive. Source on GitHub and GitLab."
 og_image = "og/work-charon.png"
 schema = "project"
 keywords = ["charon", "Tools", "Rust", "Makefile", "2016", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

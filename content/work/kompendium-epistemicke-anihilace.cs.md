@@ -3,7 +3,7 @@
 title = "Kompendium"
 description = "Kniha, web a wiki: mechanismy, detekční signatury, obrana a zotavení, propojené do grafu, který můžete prozkoumat."
 template = "work.html"
-weight = 16
+weight = 17
 updated = "2026-12-15T15:35:48Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Znalosti", "Elixir", "JavaScript", "Python"]
 repo = "kompendium-epistemicke-anihilace"
 seo_title = "Kompendium: Znalosti, Elixir, 2026 · Tomáš Korčák"
 og_title = "Kompendium: Defenzivní taxonomie epistemické a kognitivní manipulace"
-og_description = "Kompendium: Znalosti, Elixir, JavaScript a Python, 2026, aktivní za posledních 12 měsíců. Zdrojový kód: GitHub. Živý web. Pod dohledem Majordomu."
+og_description = "Defenzivní taxonomie epistemické a kognitivní manipulace. Živý web. Kompendium: Znalosti, Elixir, JavaScript a Python, 2026, aktivní za posledních 12 měsíců."
 og_image = "og/cs-work-kompendium-epistemicke-anihilace.png"
 schema = "project"
 keywords = ["Kompendium", "kompendium-epistemicke-anihilace", "Znalosti", "Elixir", "JavaScript", "Python", "czech", "epistemology", "flowbite", "majordomus", "manipulation", "2026", "GitHub", "Tomáš Korčák", "korczis"]

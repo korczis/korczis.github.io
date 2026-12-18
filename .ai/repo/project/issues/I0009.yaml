@@ -10,6 +10,8 @@ scope:
   - ".github/workflows"
   - "scripts"
 depends_on: ["I0008"]
+serves:
+  - "merged-deployed-verified-enforced#a-small-change-lands-within-the-hour"
 acceptance_criteria:
   - "A merge whose tree equals a green head deploys without a second Validate job, and the deploy log names the source run and its tree."
   - "A merge whose tree differs, or whose source artifact is missing or expired, runs the full CI before it deploys. A fixture test covers each branch."

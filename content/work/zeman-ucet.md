@@ -3,7 +3,7 @@
 title = "zeman-ucet"
 description = "Zpravy pro prijemce ze Zemanova transparentniho uctu na predvolebni kampan"
 template = "work.html"
-weight = 93
+weight = 92
 updated = "2017-10-07T19:59:48Z"
 
 [taxonomies]
@@ -12,8 +12,8 @@ tags = ["Tools", "Ruby", "R", "Shell"]
 [extra]
 repo = "zeman-ucet"
 seo_title = "zeman-ucet: Tools in Ruby, 2017 · Tomas Korcak"
-og_title = "zeman-ucet: Zpravy pro prijemce ze Zemanova transparentniho uctu na predvolebni… (2017)"
-og_description = "zeman-ucet: Tools in Ruby, R and Shell, 2017, archive. Source on GitHub and GitLab. 2 stars."
+og_title = "zeman-ucet: Tools in Ruby (2017)"
+og_description = "Zpravy pro prijemce ze Zemanova transparentniho uctu na predvolebni kampan. zeman-ucet: Tools in Ruby, R and Shell, 2017, archive. Source on GitHub and GitLab."
 og_image = "og/work-zeman-ucet.png"
 schema = "project"
 keywords = ["zeman-ucet", "Tools", "Ruby", "Shell", "czech-republic", "nokogiri", "prezident", "transparentni-ucet", "zeman", "2017", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 3 September 2017; its 
 
 Its source is on [GitHub](https://github.com/korczis/zeman-ucet) and [GitLab](https://gitlab.com/korczis/zeman-ucet).
 
-Related work in [Tools](@/projects/tools.md): [gdc-dumpator](@/work/gdc-dumpator.md) (2017), [bcnode-old](@/work/bcnode-old.md) (2018), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018) and [home](@/work/home.md) (2019).
+Related work in [Tools](@/projects/tools.md): [csv2psql](@/work/csv2psql.md) (2014–2026), [gdc-dumpator](@/work/gdc-dumpator.md) (2017), [bcnode-old](@/work/bcnode-old.md) (2018) and [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) (2018).
 
 Its dossier, inferred from its files, relates it to [csv2psql](@/work/csv2psql.md), [czech-stats](@/work/czech-stats.md), [json2csv](@/work/json2csv.md) and [zaas](@/work/zaas.md).
 

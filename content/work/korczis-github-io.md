@@ -3,8 +3,8 @@
 title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus."
 template = "work.html"
-weight = 4
-updated = "2026-12-17T22:06:38Z"
+weight = 3
+updated = "2026-12-18T06:18:42Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Shell"]
@@ -13,12 +13,12 @@ tags = ["Web", "JavaScript", "HTML", "Shell"]
 repo = "korczis.github.io"
 seo_title = "korczis.github.io: Web in JavaScript, 2024–2026 · Tomas Korcak"
 og_title = "korczis.github.io: Tomas Korcak (korczis): software that proves its work"
-og_description = "korczis.github.io: Web in JavaScript, HTML and Shell, 2024–2026, active in the last 12 months. Source on GitHub. Supervised by Majordomus."
+og_description = "Tomas Korcak (korczis): software that proves its work. korczis.github.io: Web in JavaScript, HTML and Shell, 2024–2026, active in the last 12 months."
 og_image = "og/work-korczis-github-io.png"
 schema = "project"
 keywords = ["korczis.github.io", "Web", "JavaScript", "HTML", "Shell", "accessibility", "ai-agents", "alpinejs", "chartjs", "cytoscape", "echarts", "2024–2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "shell", "css", "typescript", "zola", "tera", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "d3", "p5-js", "nodejs", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "astronomists", "bubbler", "catharsis-as-a-service", "gists-search", "homenet-public", "kompendium-epistemicke-anihilace", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-blog", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site", "sig", "sonic-playground", "u-tygra", "vomaste.cz"]
+related_work = ["algoglyph", "astronomists", "bubbler", "catharsis-as-a-service", "homenet-public", "kompendium-epistemicke-anihilace", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-blog", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site", "sig", "sonic-playground", "u-tygra", "vomaste.cz"]
 
 [[extra.viz]]
 id = "architecture"
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.3 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
+**korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.8 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 17 December 2026. It reads “<span data-verbatim>Merge pull request \#84 from korczis/perf/audit-parallel</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 18 December 2026. It reads “<span data-verbatim>Merge pull request \#96 from korczis/feature/social-cards</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitHub](https://github.com/korczis/korczis.github.io).
 
@@ -49,6 +49,6 @@ Related work in [Web](@/projects/web.md): [U Tygra](@/work/u-tygra.md) (2024–2
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [homenet](@/work/homenet-public.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis-github-com](@/work/korczis-github-com.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md) and [U Tygra](@/work/u-tygra.md).
 
-The dossiers of [algoglyph](@/work/algoglyph.md), [astronomists](@/work/astronomists.md), [bubbler](@/work/bubbler.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Gists search](@/work/gists-search.md), [homenet](@/work/homenet-public.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis-com](@/work/korczis-com.md), [korczis-github-com](@/work/korczis-github-com.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [prismatic-blog](@/work/prismatic-blog.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md) name it as related.
+The dossiers of [algoglyph](@/work/algoglyph.md), [astronomists](@/work/astronomists.md), [bubbler](@/work/bubbler.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [homenet](@/work/homenet-public.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis-com](@/work/korczis-com.md), [korczis-github-com](@/work/korczis-github-com.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [prismatic-blog](@/work/prismatic-blog.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

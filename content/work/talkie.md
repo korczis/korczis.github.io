@@ -3,7 +3,7 @@
 title = "talkie"
 description = "node.js TTS application. Archive, 2015; media and art."
 template = "work.html"
-weight = 163
+weight = 162
 updated = "2015-03-12T15:11:41Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Media and art"]
 repo = "talkie"
 seo_title = "talkie: node.js TTS application, 2015 · Tomas Korcak"
 og_title = "talkie: node.js TTS application (2015)"
-og_description = "talkie: Media and art, 2015, archive. Source on GitHub and GitLab."
+og_description = "node.js TTS application. talkie: Media and art, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-talkie.png"
 schema = "project"
 keywords = ["talkie", "Media and art", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

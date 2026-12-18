@@ -3,7 +3,7 @@
 title = "server-atomic"
 description = "Server powered by Project Atomic. Archive, 2019; systems and infrastructure."
 template = "work.html"
-weight = 77
+weight = 76
 updated = "2019-02-12T05:51:00Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Systems and infrastructure", "Shell"]
 repo = "server-atomic"
 seo_title = "server-atomic: Systems and infrastructure, 2019 · Tomas Korcak"
 og_title = "server-atomic: Server powered by Project Atomic (2019)"
-og_description = "server-atomic: Systems and infrastructure in Shell, 2019, archive. Source on GitHub and GitLab."
+og_description = "Server powered by Project Atomic. server-atomic: Systems and infrastructure in Shell, 2019, archive. Source on GitHub and GitLab."
 og_image = "og/work-server-atomic.png"
 schema = "project"
 keywords = ["server-atomic", "Systems and infrastructure", "Shell", "2019", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

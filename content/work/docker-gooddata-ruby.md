@@ -3,7 +3,7 @@
 title = "docker-gooddata-ruby"
 description = "Dockerized GoodData Ruby. Archive, 2015; data and gis."
 template = "work.html"
-weight = 156
+weight = 155
 updated = "2015-07-21T15:51:46Z"
 
 [taxonomies]
@@ -13,7 +13,7 @@ tags = ["Data and GIS", "Ruby", "Shell"]
 repo = "docker-gooddata-ruby"
 seo_title = "docker-gooddata-ruby: Data and GIS in Ruby, 2015 · Tomas Korcak"
 og_title = "docker-gooddata-ruby: Dockerized GoodData Ruby (2015)"
-og_description = "docker-gooddata-ruby: Data and GIS in Ruby and Shell, 2015, archive. Source on GitHub and GitLab."
+og_description = "Dockerized GoodData Ruby. docker-gooddata-ruby: Data and GIS in Ruby and Shell, 2015, archive. Source on GitHub and GitLab."
 og_image = "og/work-docker-gooddata-ruby.png"
 schema = "project"
 keywords = ["docker-gooddata-ruby", "Data and GIS", "Ruby", "Shell", "2015", "GitHub", "GitLab", "Tomas Korcak", "korczis"]

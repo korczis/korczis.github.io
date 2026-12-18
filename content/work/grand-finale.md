@@ -3,21 +3,21 @@
 title = "Grand Finale"
 description = "Actions you authorize in advance, run after loss of contact, simulated end to end."
 template = "work.html"
-weight = 3
-updated = "2026-12-17T22:13:09Z"
+weight = 2
+updated = "2026-12-18T06:33:03Z"
 
 [taxonomies]
-tags = ["Security and OSINT", "JavaScript", "HTML", "CSS"]
+tags = ["Security and OSINT", "Rust", "JavaScript", "HTML"]
 
 [extra]
 repo = "grand-finale"
-seo_title = "Grand Finale: Security and OSINT, 2026 · Tomas Korcak"
-og_title = "Grand Finale: Actions you authorize in advance, run after loss of contact, simulated…"
-og_description = "Grand Finale: Security and OSINT in JavaScript, HTML and CSS, 2026, active in the last 12 months. Source on GitHub. Supervised by Majordomus."
+seo_title = "Grand Finale: Security and OSINT in Rust, 2026 · Tomas Korcak"
+og_title = "Grand Finale: Actions you authorize in advance, run after loss of contact"
+og_description = "Actions you authorize in advance, run after loss of contact, simulated end to end. Live site. Source on GitHub. Supervised by Majordomus."
 og_image = "og/work-grand-finale.png"
 schema = "project"
-keywords = ["Grand Finale", "grand-finale", "Security and OSINT", "JavaScript", "HTML", "CSS", "dead-mans-switch", "majordomus", "rust", "zola", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "html", "css", "shell", "rust", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+keywords = ["Grand Finale", "grand-finale", "Security and OSINT", "Rust", "JavaScript", "HTML", "dead-mans-switch", "majordomus", "zola", "2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["rust", "javascript", "html", "lean", "python", "shell", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,14 +29,16 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (51 %), with [HTML](@/glossary/html.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
+**Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (57 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 17 December 2026. It reads “<span data-verbatim>docs(ai): decompose the owner's product vision and atlas specification into .ai records</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 18 December 2026. It reads “<span data-verbatim>Merge pull request \#93 from korczis/feature/about-page</span>”. That places it among the projects active in the last 12 months.
 
-It is built with [Rust](@/glossary/rust.md), [Rhai](@/glossary/rhai.md), [WebAssembly](@/glossary/webassembly.md) and [Zola](@/glossary/zola.md).
+It is built with [Rhai](@/glossary/rhai.md), [WebAssembly](@/glossary/webassembly.md) and [Zola](@/glossary/zola.md).
+
+It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/grand-finale/en/>.
 
 Its source is on [GitHub](https://github.com/korczis/grand-finale).
 
 Related work in [Security and OSINT](@/projects/security.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026), [Prismatic site](@/work/prismatic-site.md) (2026), [magic](@/work/magic.md) (2017) and [zlown](@/work/zlown.md) (2016).
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 5 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
