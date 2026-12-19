@@ -43,9 +43,7 @@ list = "connectors"
 by = "status"
 
 # Scenarios a visitor can replay in the browser (the Rust engine compiled to WebAssembly).
-# Its sitemap still names its pages at the old Pages address, which redirects to ifever.dev;
-# source and prefix follow the sitemap, not the domain.
 [[facts]]
 id = "scenarios"
-source = "https://korczis.github.io/grand-finale/sitemap.xml"
-prefix = "https://korczis.github.io/grand-finale/en/simulate/"
+source = "https://ifever.dev/sitemap.xml"
+prefix = "https://ifever.dev/en/simulate/"
