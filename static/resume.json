@@ -216,6 +216,15 @@
    ]
   },
   {
+   "name": "C",
+   "url": "https://korczis.github.io/glossary/c/",
+   "keywords": [
+    "masscan",
+    "prismatic-flipperzero",
+    "skull-c"
+   ]
+  },
+  {
    "name": "C#",
    "url": "https://korczis.github.io/glossary/csharp/",
    "keywords": [
@@ -231,14 +240,6 @@
     "ReadingPhoneNumbersInRealTime",
     "MinervaEye",
     "bc-apple"
-   ]
-  },
-  {
-   "name": "C",
-   "url": "https://korczis.github.io/glossary/c/",
-   "keywords": [
-    "prismatic-flipperzero",
-    "skull-c"
    ]
   },
   {
@@ -355,6 +356,17 @@
    ]
   },
   {
+   "name": "MCP",
+   "url": "https://korczis.github.io/glossary/mcp/",
+   "keywords": [
+    "Majordomus",
+    "homenet",
+    "masscan surfaces",
+    "Crisis map",
+    "SIG"
+   ]
+  },
+  {
    "name": "Zola",
    "url": "https://korczis.github.io/glossary/zola/",
    "keywords": [
@@ -363,16 +375,6 @@
     "Prismatic site",
     "Grand Finale",
     "U Tygra"
-   ]
-  },
-  {
-   "name": "MCP",
-   "url": "https://korczis.github.io/glossary/mcp/",
-   "keywords": [
-    "Majordomus",
-    "homenet",
-    "Crisis map",
-    "SIG"
    ]
   },
   {
@@ -430,6 +432,13 @@
    ]
   },
   {
+   "name": "GraphQL",
+   "url": "https://korczis.github.io/glossary/graphql/",
+   "keywords": [
+    "masscan surfaces"
+   ]
+  },
+  {
    "name": "MediaPipe",
    "url": "https://korczis.github.io/glossary/mediapipe/",
    "keywords": [
@@ -448,6 +457,13 @@
    "url": "https://korczis.github.io/glossary/nodejs/",
    "keywords": [
     "Prismatic site"
+   ]
+  },
+  {
+   "name": "OpenAPI",
+   "url": "https://korczis.github.io/glossary/openapi/",
+   "keywords": [
+    "masscan surfaces"
    ]
   },
   {
@@ -600,6 +616,18 @@
    ]
   },
   {
+   "name": "masscan surfaces",
+   "description": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+   "url": "https://korczis.github.io/masscan/",
+   "keywords": [
+    "C",
+    "Rust",
+    "MCP",
+    "GraphQL",
+    "OpenAPI"
+   ]
+  },
+  {
    "name": "Crisis map",
    "description": "Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.",
    "url": "https://korczis.github.io/crisis-map/",
@@ -651,7 +679,7 @@
   {
    "name": "Grand Finale",
    "description": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-   "url": "https://korczis.github.io/grand-finale/en/",
+   "url": "https://ifever.dev/en/",
    "keywords": [
     "Rust",
     "Rhai",
@@ -719,6 +747,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-19T15:59:07Z"
+  "lastModified": "2026-12-19T18:13:21Z"
  }
 }

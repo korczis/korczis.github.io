@@ -11,17 +11,17 @@
     {
       "id": "nodejs",
       "name": "Node.js",
-      "repos": 42
+      "repos": 43
     },
     {
       "id": "github-pages",
       "name": "GitHub Pages",
-      "repos": 26
+      "repos": 27
     },
     {
       "id": "github-actions",
       "name": "GitHub Actions",
-      "repos": 24
+      "repos": 25
     },
     {
       "id": "tailwind-css",
@@ -39,29 +39,29 @@
       "repos": 23
     },
     {
+      "id": "playwright",
+      "name": "Playwright",
+      "repos": 22
+    },
+    {
       "id": "postgresql",
       "name": "PostgreSQL",
       "repos": 22
     },
     {
-      "id": "playwright",
-      "name": "Playwright",
-      "repos": 21
-    },
-    {
       "id": "flowbite-pro",
       "name": "Flowbite Pro",
-      "repos": 20
+      "repos": 21
     },
     {
       "id": "alpine-js",
       "name": "Alpine.js",
-      "repos": 15
+      "repos": 16
     },
     {
       "id": "apache-echarts",
       "name": "Apache ECharts",
-      "repos": 13
+      "repos": 14
     },
     {
       "id": "axe-core",
@@ -91,7 +91,7 @@
     {
       "id": "mcp",
       "name": "MCP",
-      "repos": 9
+      "repos": 10
     },
     {
       "id": "p5-js",
@@ -121,6 +121,11 @@
     {
       "id": "express",
       "name": "Express",
+      "repos": 8
+    },
+    {
+      "id": "openapi",
+      "name": "OpenAPI",
       "repos": 8
     },
     {
@@ -154,11 +159,6 @@
       "repos": 7
     },
     {
-      "id": "openapi",
-      "name": "OpenAPI",
-      "repos": 7
-    },
-    {
       "id": "rabbitmq",
       "name": "RabbitMQ",
       "repos": 7
@@ -176,6 +176,11 @@
     {
       "id": "clap",
       "name": "clap",
+      "repos": 6
+    },
+    {
+      "id": "graphql",
+      "name": "GraphQL",
       "repos": 6
     },
     {
@@ -211,11 +216,6 @@
     {
       "id": "gli",
       "name": "GLI",
-      "repos": 5
-    },
-    {
-      "id": "graphql",
-      "name": "GraphQL",
       "repos": 5
     },
     {
@@ -256,6 +256,11 @@
     {
       "id": "absinthe",
       "name": "Absinthe",
+      "repos": 4
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
       "repos": 4
     },
     {
@@ -336,11 +341,6 @@
     {
       "id": "dotnet",
       "name": ".NET",
-      "repos": 3
-    },
-    {
-      "id": "claude-code",
-      "name": "Claude Code",
       "repos": 3
     },
     {
@@ -456,6 +456,11 @@
     {
       "id": "webgl",
       "name": "WebGL",
+      "repos": 3
+    },
+    {
+      "id": "webmcp",
+      "name": "WebMCP",
       "repos": 3
     },
     {
@@ -671,11 +676,6 @@
     {
       "id": "web-workers",
       "name": "Web Workers",
-      "repos": 2
-    },
-    {
-      "id": "webmcp",
-      "name": "WebMCP",
       "repos": 2
     },
     {
@@ -964,10 +964,10 @@
       "name": "JavaScript",
       "kind": "language",
       "counts": {
-        "repos": 87,
+        "repos": 88,
         "primary": 49,
-        "sites": 24,
-        "work": 87,
+        "sites": 25,
+        "work": 88,
         "engagements": 2
       },
       "first": 2013,
@@ -994,11 +994,11 @@
           "n": 6
         },
         {
-          "key": "learning",
-          "n": 4
+          "key": "security",
+          "n": 5
         },
         {
-          "key": "security",
+          "key": "learning",
           "n": 4
         },
         {
@@ -1108,7 +1108,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "category": "security",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
@@ -1116,7 +1116,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-19",
           "primary": false,
-          "share": 26.6,
+          "share": 26.8,
           "via": [
             "code"
           ],
@@ -1208,6 +1208,44 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": 20.8,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -7014,13 +7052,13 @@
       "name": "Rust",
       "kind": "language",
       "counts": {
-        "repos": 38,
+        "repos": 39,
         "primary": 13,
-        "sites": 9,
-        "work": 38,
+        "sites": 10,
+        "work": 39,
         "engagements": 0
       },
-      "first": 2016,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
@@ -7040,6 +7078,10 @@
           "n": 3
         },
         {
+          "key": "security",
+          "n": 3
+        },
+        {
           "key": "web",
           "n": 3
         },
@@ -7053,10 +7095,6 @@
         },
         {
           "key": "media",
-          "n": 2
-        },
-        {
-          "key": "security",
           "n": 2
         },
         {
@@ -7159,7 +7197,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "category": "security",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
@@ -7167,7 +7205,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-19",
           "primary": true,
-          "share": 57,
+          "share": 56.9,
           "via": [
             "primary",
             "code",
@@ -7184,6 +7222,47 @@
             "WebAssembly",
             "Zola",
             "Majordomus"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": 12.6,
+          "via": [
+            "code",
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -10781,7 +10860,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "category": "security",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
@@ -10789,7 +10868,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-19",
           "primary": false,
-          "share": 8.9,
+          "share": 8.8,
           "via": [
             "code"
           ],
@@ -13278,21 +13357,21 @@
       "name": "C",
       "kind": "language",
       "counts": {
-        "repos": 8,
-        "primary": 2,
-        "sites": 1,
-        "work": 8,
+        "repos": 9,
+        "primary": 3,
+        "sites": 2,
+        "work": 9,
         "engagements": 0
       },
       "first": 2014,
       "last": 2026,
       "categories": [
         {
-          "key": "learning",
-          "n": 2
+          "key": "security",
+          "n": 3
         },
         {
-          "key": "security",
+          "key": "learning",
           "n": 2
         },
         {
@@ -13313,6 +13392,47 @@
         }
       ],
       "repos": [
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": true,
+          "share": 65.2,
+          "via": [
+            "primary",
+            "code",
+            "stack",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "prismatic-flipperzero",
           "title": "Prismatic Pocket",
@@ -15548,13 +15668,13 @@
       "name": "Flowbite Pro",
       "kind": "technology",
       "counts": {
-        "repos": 20,
+        "repos": 21,
         "primary": 0,
-        "sites": 18,
-        "work": 20,
+        "sites": 19,
+        "work": 21,
         "engagements": 1
       },
-      "first": 2024,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
@@ -15570,11 +15690,11 @@
           "n": 3
         },
         {
-          "key": "knowledge",
-          "n": 2
+          "key": "security",
+          "n": 3
         },
         {
-          "key": "security",
+          "key": "knowledge",
           "n": 2
         },
         {
@@ -15754,6 +15874,44 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -17412,13 +17570,13 @@
       "name": "Alpine.js",
       "kind": "technology",
       "counts": {
-        "repos": 15,
+        "repos": 16,
         "primary": 0,
-        "sites": 14,
-        "work": 15,
+        "sites": 15,
+        "work": 16,
         "engagements": 1
       },
-      "first": 2024,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
@@ -17431,7 +17589,7 @@
         },
         {
           "key": "security",
-          "n": 2
+          "n": 3
         },
         {
           "key": "web",
@@ -17578,6 +17736,44 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -18090,13 +18286,13 @@
       "name": "Cytoscape.js",
       "kind": "technology",
       "counts": {
-        "repos": 5,
+        "repos": 6,
         "primary": 0,
-        "sites": 4,
-        "work": 5,
+        "sites": 5,
+        "work": 6,
         "engagements": 0
       },
-      "first": 2024,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
@@ -18109,6 +18305,10 @@
         },
         {
           "key": "media",
+          "n": 1
+        },
+        {
+          "key": "security",
           "n": 1
         },
         {
@@ -18195,6 +18395,44 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -18327,13 +18565,13 @@
       "name": "Apache ECharts",
       "kind": "technology",
       "counts": {
-        "repos": 13,
+        "repos": 14,
         "primary": 0,
-        "sites": 12,
-        "work": 13,
+        "sites": 13,
+        "work": 14,
         "engagements": 0
       },
-      "first": 2024,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
@@ -18354,7 +18592,7 @@
         },
         {
           "key": "security",
-          "n": 1
+          "n": 2
         },
         {
           "key": "systems",
@@ -18489,6 +18727,44 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -19477,7 +19753,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "category": "security",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
@@ -20022,7 +20298,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "category": "security",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
@@ -20270,13 +20546,13 @@
       "name": "OpenAPI",
       "kind": "technology",
       "counts": {
-        "repos": 7,
+        "repos": 8,
         "primary": 0,
-        "sites": 7,
-        "work": 7,
+        "sites": 8,
+        "work": 8,
         "engagements": 0
       },
-      "first": 2026,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
@@ -20290,9 +20566,53 @@
         {
           "key": "science",
           "n": 2
+        },
+        {
+          "key": "security",
+          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -20587,13 +20907,13 @@
       "name": "MCP",
       "kind": "technology",
       "counts": {
-        "repos": 9,
+        "repos": 10,
         "primary": 0,
-        "sites": 9,
-        "work": 9,
+        "sites": 10,
+        "work": 10,
         "engagements": 0
       },
-      "first": 2026,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
@@ -20607,6 +20927,10 @@
         {
           "key": "data",
           "n": 2
+        },
+        {
+          "key": "security",
+          "n": 1
         },
         {
           "key": "systems",
@@ -20692,6 +21016,46 @@
             "Cytoscape.js",
             "Mermaid",
             "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -20997,18 +21361,22 @@
       "name": "WebMCP",
       "kind": "technology",
       "counts": {
-        "repos": 2,
+        "repos": 3,
         "primary": 0,
-        "sites": 2,
-        "work": 2,
+        "sites": 3,
+        "work": 3,
         "engagements": 0
       },
-      "first": 2026,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
           "key": "science",
           "n": 2
+        },
+        {
+          "key": "security",
+          "n": 1
         }
       ],
       "repos": [
@@ -21054,6 +21422,45 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -22213,10 +22620,10 @@
       "name": "GitHub Pages",
       "kind": "technology",
       "counts": {
-        "repos": 26,
+        "repos": 27,
         "primary": 0,
-        "sites": 24,
-        "work": 26,
+        "sites": 25,
+        "work": 27,
         "engagements": 0
       },
       "first": 2014,
@@ -22239,6 +22646,10 @@
           "n": 3
         },
         {
+          "key": "security",
+          "n": 3
+        },
+        {
           "key": "web",
           "n": 3
         },
@@ -22248,10 +22659,6 @@
         },
         {
           "key": "knowledge",
-          "n": 2
-        },
-        {
-          "key": "security",
           "n": 2
         },
         {
@@ -22417,6 +22824,44 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -23477,7 +23922,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "category": "security",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
@@ -25744,10 +26189,10 @@
       "name": "Playwright",
       "kind": "technology",
       "counts": {
-        "repos": 21,
+        "repos": 22,
         "primary": 0,
-        "sites": 20,
-        "work": 21,
+        "sites": 21,
+        "work": 22,
         "engagements": 1
       },
       "first": 2014,
@@ -25756,6 +26201,10 @@
         {
           "key": "science",
           "n": 5
+        },
+        {
+          "key": "security",
+          "n": 3
         },
         {
           "key": "tools",
@@ -25775,10 +26224,6 @@
         },
         {
           "key": "media",
-          "n": 2
-        },
-        {
-          "key": "security",
           "n": 2
         },
         {
@@ -25947,6 +26392,44 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -26785,10 +27268,10 @@
       "name": "GitHub Actions",
       "kind": "technology",
       "counts": {
-        "repos": 24,
+        "repos": 25,
         "primary": 0,
-        "sites": 20,
-        "work": 24,
+        "sites": 21,
+        "work": 25,
         "engagements": 1
       },
       "first": 2014,
@@ -26812,7 +27295,7 @@
         },
         {
           "key": "security",
-          "n": 2
+          "n": 3
         },
         {
           "key": "systems",
@@ -26988,6 +27471,44 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -28991,7 +29512,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "category": "security",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
@@ -28999,7 +29520,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-19",
           "primary": false,
-          "share": 5.4,
+          "share": 5.3,
           "via": [
             "code"
           ],
@@ -29555,10 +30076,10 @@
       "name": "Node.js",
       "kind": "technology",
       "counts": {
-        "repos": 42,
+        "repos": 43,
         "primary": 0,
-        "sites": 6,
-        "work": 42,
+        "sites": 7,
+        "work": 43,
         "engagements": 0
       },
       "first": 2013,
@@ -29577,15 +30098,15 @@
           "n": 4
         },
         {
+          "key": "security",
+          "n": 4
+        },
+        {
           "key": "web",
           "n": 4
         },
         {
           "key": "media",
-          "n": 3
-        },
-        {
-          "key": "security",
           "n": 3
         },
         {
@@ -29636,6 +30157,44 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -34362,14 +34921,14 @@
       "name": "GraphQL",
       "kind": "technology",
       "counts": {
-        "repos": 5,
+        "repos": 6,
         "primary": 0,
-        "sites": 0,
-        "work": 5,
+        "sites": 1,
+        "work": 6,
         "engagements": 0
       },
-      "first": 2016,
-      "last": 2018,
+      "first": 2014,
+      "last": 2026,
       "categories": [
         {
           "key": "tools",
@@ -34384,11 +34943,55 @@
           "n": 1
         },
         {
+          "key": "security",
+          "n": 1
+        },
+        {
           "key": "web",
           "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "the-scratch",
           "title": "the-scratch",
@@ -47529,7 +48132,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "work": true,
           "slug": "grand-finale",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "category": "security",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
@@ -50478,13 +51081,13 @@
       "name": "Claude Code",
       "kind": "technology",
       "counts": {
-        "repos": 3,
+        "repos": 4,
         "primary": 0,
-        "sites": 2,
-        "work": 3,
+        "sites": 3,
+        "work": 4,
         "engagements": 0
       },
-      "first": 2026,
+      "first": 2014,
       "last": 2026,
       "categories": [
         {
@@ -50493,10 +51096,48 @@
         },
         {
           "key": "security",
-          "n": 1
+          "n": 2
         }
       ],
       "repos": [
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "url": "https://github.com/korczis/masscan",
+          "work": true,
+          "slug": "masscan",
+          "site": "https://korczis.github.io/masscan/",
+          "category": "security",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "summary": "A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page.",
+          "summary_cs": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+          "created": "2014-09-26",
+          "pushed": "2026-12-19",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "C",
+            "JavaScript",
+            "Rust",
+            "MCP",
+            "GraphQL",
+            "OpenAPI",
+            "Claude Code",
+            "WebMCP",
+            "Node.js",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",

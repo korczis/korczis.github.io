@@ -171,6 +171,26 @@ export async function measureShare({ contributors, isOwner, previous = null, ret
   }
 }
 
+// Who wrote what a fork adds to its upstream: the commits of GitHub's comparison of the two default
+// branches, read page by page, counted per author. The upstream's own history is nobody's share here.
+export async function addedBy(fetchPage) {
+  const counts = new Map();
+  for (const c of await paginate(async (page) => (await fetchPage(page))?.commits ?? [])) {
+    const who = { login: c.author?.login, name: c.commit?.author?.name };
+    const key = who.login ?? who.name ?? '';
+    counts.set(key, { ...who, count: (counts.get(key)?.count ?? 0) + 1 });
+  }
+  return [...counts.values()];
+}
+
+// Whether an absolute link leads to a page of this site, where only an @/ link is checked by Zola. The
+// site of another project (a repository's own Pages) stands on the same host and is no page here.
+export function linksHome(target, host, sites) {
+  const bare = (url) => url.replace(/^https?:\/\//, '').replace(/[/#?]*$/, '');
+  const under = (root) => bare(target) === bare(root) || bare(target).startsWith(`${bare(root)}/`);
+  return under(host) && !sites.some((site) => bare(site) !== bare(host) && under(site));
+}
+
 // The primary language of a GitLab project from /projects/:id/languages ({ Ruby: 66.7, ... }).
 export function primaryLanguage(languages) {
   const top = Object.entries(languages ?? {}).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];

@@ -27,7 +27,7 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-12-19T15:59:07Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-12-19T18:13:21Z.
 
 - [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 49 original repositories; evidence: [korczis.github.io](https://github.com/korczis/korczis.github.io), [homenet-public](https://github.com/korczis/homenet-public), [oscilla](https://github.com/korczis/oscilla)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 25 original repositories; evidence: [crisis-map](https://github.com/korczis/crisis-map), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [kanec](https://github.com/korczis/kanec)
@@ -40,9 +40,9 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [CSS](https://korczis.github.io/glossary/css/): primary language of 4 original repositories; evidence: [korczis.gitlab.io](https://gitlab.com/korczis/korczis.gitlab.io), [korczis-github-com](https://gitlab.com/korczis/korczis-github-com), [nestravenkam](https://github.com/korczis/nestravenkam)
 - [Dockerfile](https://korczis.github.io/glossary/dockerfile/): primary language of 4 original repositories; evidence: [docks](https://gitlab.com/korczis/docks), [prismatic-blog](https://github.com/korczis/prismatic-blog), [gh-exec-3000](https://github.com/korczis/gh-exec-3000)
 - [TypeScript](https://korczis.github.io/glossary/typescript/): primary language of 4 original repositories; evidence: [algoglyph](https://github.com/korczis/algoglyph), [prismatic-boxer](https://github.com/korczis/prismatic-boxer), [dispatcher](https://gitlab.com/korczis/dispatcher)
+- [C](https://korczis.github.io/glossary/c/): primary language of 3 original repositories; evidence: [masscan](https://github.com/korczis/masscan), [prismatic-flipperzero](https://github.com/korczis/prismatic-flipperzero), [skull-c](https://github.com/korczis/skull-c)
 - [C#](https://korczis.github.io/glossary/csharp/): primary language of 3 original repositories; evidence: [cs-benchmark](https://github.com/korczis/cs-benchmark), [Rocnikac4](https://github.com/korczis/Rocnikac4), [reflex](https://github.com/korczis/reflex)
 - [Swift](https://korczis.github.io/glossary/swift/): primary language of 3 original repositories; evidence: [ReadingPhoneNumbersInRealTime](https://github.com/korczis/ReadingPhoneNumbersInRealTime), [MinervaEye](https://github.com/korczis/MinervaEye), [bc-apple](https://github.com/korczis/bc-apple)
-- [C](https://korczis.github.io/glossary/c/): primary language of 2 original repositories; evidence: [prismatic-flipperzero](https://github.com/korczis/prismatic-flipperzero), [skull-c](https://github.com/korczis/skull-c)
 - [Haskell](https://korczis.github.io/glossary/haskell/): primary language of 2 original repositories; evidence: [haskell-world](https://github.com/korczis/haskell-world), [skull-haskell](https://github.com/korczis/skull-haskell)
 - [ApacheConf](https://korczis.github.io/glossary/apacheconf/): primary language of 1 original repository; evidence: [pavian.eu](https://github.com/korczis/pavian.eu)
 - [CMake](https://korczis.github.io/glossary/cmake/): primary language of 1 original repository; evidence: [skull-cpp](https://github.com/korczis/skull-cpp)
@@ -57,8 +57,8 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [Apache ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 6 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [waveglass](https://github.com/korczis/waveglass), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
 - [Flowbite Pro](https://korczis.github.io/glossary/flowbite-pro/): in the stack of 6 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [waveglass](https://github.com/korczis/waveglass), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
 - [Alpine.js](https://korczis.github.io/glossary/alpine-js/): in the stack of 5 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [U Tygra](https://github.com/korczis/u-tygra)
+- [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 5 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [homenet](https://github.com/korczis/homenet-public), [masscan surfaces](https://github.com/korczis/masscan), [Crisis map](https://github.com/korczis/crisis-map), [SIG](https://github.com/korczis/sig)
 - [Zola](https://korczis.github.io/glossary/zola/): in the stack of 5 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [Kompendium](https://github.com/korczis/kompendium-epistemicke-anihilace), [Prismatic site](https://github.com/korczis/prismatic-site), [Grand Finale](https://github.com/korczis/grand-finale), [U Tygra](https://github.com/korczis/u-tygra)
-- [MCP](https://korczis.github.io/glossary/mcp/): in the stack of 4 curated projects; evidence: [Majordomus](https://github.com/korczis/prismatic-majordomus), [homenet](https://github.com/korczis/homenet-public), [Crisis map](https://github.com/korczis/crisis-map), [SIG](https://github.com/korczis/sig)
 - [WebAssembly](https://korczis.github.io/glossary/webassembly/): in the stack of 4 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [waveglass](https://github.com/korczis/waveglass), [SIG](https://github.com/korczis/sig), [Grand Finale](https://github.com/korczis/grand-finale)
 - [p5.js](https://korczis.github.io/glossary/p5-js/): in the stack of 2 curated projects; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer), [algoglyph](https://github.com/korczis/algoglyph)
 - [Rhai](https://korczis.github.io/glossary/rhai/): in the stack of 2 curated projects; evidence: [SIG](https://github.com/korczis/sig), [Grand Finale](https://github.com/korczis/grand-finale)
@@ -66,9 +66,11 @@ Measured from every original public repository on GitHub and GitLab, derived 202
 - [ECharts](https://korczis.github.io/glossary/apache-echarts/): in the stack of 1 curated project; evidence: [homenet](https://github.com/korczis/homenet-public)
 - [Firebase](https://korczis.github.io/glossary/firebase/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [Flipper Zero](https://korczis.github.io/glossary/flipper-zero/): in the stack of 1 curated project; evidence: [Prismatic Pocket](https://github.com/korczis/prismatic-flipperzero)
+- [GraphQL](https://korczis.github.io/glossary/graphql/): in the stack of 1 curated project; evidence: [masscan surfaces](https://github.com/korczis/masscan)
 - [MediaPipe](https://korczis.github.io/glossary/mediapipe/): in the stack of 1 curated project; evidence: [Prismatic BoxER](https://github.com/korczis/prismatic-boxer)
 - [Next.js](https://korczis.github.io/glossary/nextjs/): in the stack of 1 curated project; evidence: [homenet](https://github.com/korczis/homenet-public)
 - [Node.js](https://korczis.github.io/glossary/nodejs/): in the stack of 1 curated project; evidence: [Prismatic site](https://github.com/korczis/prismatic-site)
+- [OpenAPI](https://korczis.github.io/glossary/openapi/): in the stack of 1 curated project; evidence: [masscan surfaces](https://github.com/korczis/masscan)
 - [Playwright](https://korczis.github.io/glossary/playwright/): in the stack of 1 curated project; evidence: [U Tygra](https://github.com/korczis/u-tygra)
 - [PostGIS](https://korczis.github.io/glossary/postgis/): in the stack of 1 curated project; evidence: [Crisis map](https://github.com/korczis/crisis-map)
 - [PostgreSQL](https://korczis.github.io/glossary/postgresql/): in the stack of 1 curated project; evidence: [csv2psql](https://github.com/korczis/csv2psql)
@@ -119,6 +121,7 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 
 Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
 
+- [Every flag of masscan, typed](https://korczis.github.io/blog/every-flag-of-masscan-typed/) (2026-12-18): A fork that gives a port scanner's whole command line an HTTP API, MCP, WebMCP and GraphQL from one contract, checked against its C source.
 - [The thirty-two pages nobody could reach](https://korczis.github.io/blog/the-pages-nobody-could-reach/) (2026-12-18): No link on this site was broken, yet 32 pages were nearly unreachable. A link checker asks where links lead. Nobody had asked where they come from.
 - [Unknown is not silence](https://korczis.github.io/blog/unknown-is-not-silence/) (2026-12-17): A plan that acts when you stop responding has to tell your silence from its own deafness. A week counts only if somebody was listening all along.
 - [The maze that filtered itself to a halt](https://korczis.github.io/blog/the-maze-that-filtered-itself-slow/) (2026-12-16): Wilson's algorithm draws every possible maze with equal chance. One tidy line made a million cells hopeless, and shuffling once put it right.
@@ -167,7 +170,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 - [Services](https://korczis.github.io/services/): Due diligence, M&A, digital investigation, forensics and reputation: the problem each service solves, its method, its skills and the evidence.
 - [Skills](https://korczis.github.io/skills/): Every skill my services draw on, defined, with the public work that shows it, the client use cases and the technologies behind it.
 - [Stack](https://korczis.github.io/stack/): The tools and practices behind every project, and how this site itself is built, checked and deployed.
-- [Work](https://korczis.github.io/work/): All 211 original repositories on GitHub and GitLab since 2012, each with its own page: 52 active in the last 48 months, the rest as dated archive.
+- [Work](https://korczis.github.io/work/): All 212 original repositories on GitHub and GitLab since 2012, each with its own page: 53 active in the last 48 months, the rest as dated archive.
 - [Tomáš Korčák (cs)](https://korczis.github.io/cs/): Software, který svou práci dokládá: AI agenti, kteří prokazují výsledky, poctivé přístroje v prohlížeči, ověřitelné znalosti.
 
 ## AI engineering
@@ -214,8 +217,9 @@ Work made from code: a promo reel rendered end to end, a music blog, and a digit
 
 Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them. https://korczis.github.io/projects/security/
 
+- [masscan surfaces](https://github.com/korczis/masscan): The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL. Live: https://korczis.github.io/masscan/
 - [Prismatic site](https://github.com/korczis/prismatic-site): The public site of an OSINT platform, every page mined from its own source. Live: https://korczis.github.io/prismatic-site/
-- [Grand Finale](https://github.com/korczis/grand-finale): Actions you authorize in advance, run after loss of contact, simulated end to end. Live: https://korczis.github.io/grand-finale/en/
+- [Grand Finale](https://github.com/korczis/grand-finale): Actions you authorize in advance, run after loss of contact, simulated end to end. Live: https://ifever.dev/en/
 
 ## Systems and infrastructure
 

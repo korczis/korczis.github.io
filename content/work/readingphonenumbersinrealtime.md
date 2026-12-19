@@ -3,7 +3,7 @@
 title = "ReadingPhoneNumbersInRealTime"
 description = "Analyze and filter phone numbers from text recognized in live capture, building evidence over time."
 template = "work.html"
-weight = 58
+weight = 59
 updated = "2021-08-12T04:53:59Z"
 
 [taxonomies]

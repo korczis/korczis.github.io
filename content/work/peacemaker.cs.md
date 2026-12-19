@@ -3,7 +3,7 @@
 title = "peacemaker"
 description = "peacemaker: archivní projekt z kategorie Bezpečnost a OSINT, hlavní jazyk C++, 2014; poslední commit 23. srpna 2014."
 template = "work.html"
-weight = 176
+weight = 177
 updated = "2014-08-23T09:40:31Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/peacemaker) a [GitLab](https://gitlab.com/korczis/peacemaker).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [magic](@/work/magic.cs.md) (2017), [ratnet](@/work/ratnet.cs.md) (2014), [zlown](@/work/zlown.cs.md) (2016) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [magic](@/work/magic.cs.md) (2017), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [ratnet](@/work/ratnet.cs.md) (2014) a [zlown](@/work/zlown.cs.md) (2016).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [charon](@/work/charon.cs.md), [inspectors](@/work/inspectors.cs.md), [ratnet](@/work/ratnet.cs.md) a [skull-cpp](@/work/skull-cpp.cs.md).
 

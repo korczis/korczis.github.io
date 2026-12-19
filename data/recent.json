@@ -1,11 +1,11 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-19T15:59:08Z",
+ "generated_at": "2026-12-19T18:13:21Z",
  "window_days": 1461,
  "periods": [
   {
    "months": 12,
-   "repos": 31
+   "repos": 32
   },
   {
    "months": 24,
@@ -18,8 +18,219 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 5,
+ "asked": 0,
  "repos": [
+  {
+   "name": "korczis.github.io",
+   "period": 12,
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-19T17:47:03Z",
+   "last_commit": "2026-12-19T16:01:55Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
+   "commits": [
+    {
+     "at": "2026-12-19T16:01:55Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/feec06b5838d6f3b4621139487c72f0d954fdfe4"
+    },
+    {
+     "at": "2026-12-19T08:28:08Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/36e90e9c62507d5ef1ed0dfdfd191b4214e66da6"
+    },
+    {
+     "at": "2026-12-19T05:18:41Z",
+     "message": "Merge pull request #116 from korczis/fix/refresh-installs-the-browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7c6dad592f21097b5e81d4ff6734cf68cc9c0c53"
+    },
+    {
+     "at": "2026-12-19T04:35:32Z",
+     "message": "fix(ci): the refresh sets up the browser its refusals gate drives",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f2a503ef521f20ccfbb69be1b703994ddc6d89a3"
+    },
+    {
+     "at": "2026-12-19T04:11:56Z",
+     "message": "Merge pull request #115 from korczis/fix/spotlight-image-is-ours",
+     "url": "https://github.com/korczis/korczis.github.io/commit/44b9a52e0351d4b9dddc2f8e0e02701dd6770c5e"
+    },
+    {
+     "at": "2026-12-19T02:28:30Z",
+     "message": "feat(landing): the proof says every route is opened in a browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9f58310052e4ef1fe00948b5d0e0901fc00ddf08"
+    },
+    {
+     "at": "2026-12-19T02:27:37Z",
+     "message": "feat(gates): no JPEG anywhere, and one browser test for every route",
+     "url": "https://github.com/korczis/korczis.github.io/commit/227c7c781c27c91de1b3d5b91d9c58de92d1de93"
+    },
+    {
+     "at": "2026-12-19T02:25:56Z",
+     "message": "fix(ui): nothing on a page is wider than a phone at 390 px",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b9b99f0bade00ab0c02c70a27037245bd6fa1ec0"
+    },
+    {
+     "at": "2026-12-19T01:27:31Z",
+     "message": "chore(merge): every page's own social card, from #112",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f6be9cdbe048a646661f164a58737b80e65432c7"
+    },
+    {
+     "at": "2026-12-19T01:11:44Z",
+     "message": "fix(spotlight): the landing shows its own PNG copy of the project's card",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c33a62aac269a34a7b8d8107945ed26005d12ad8"
+    },
+    {
+     "at": "2026-12-18T19:25:20Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/05f0439a2664389394228a02d1586df32e4dee3e"
+    },
+    {
+     "at": "2026-12-18T14:14:22Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/09c206e907f619012fc7b13d2dfd3e7a50830fb7"
+    },
+    {
+     "at": "2026-12-18T12:01:44Z",
+     "message": "Merge pull request #105 from korczis/feature/phone-reading-size",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ebbc4020bd44defd930bac3f4421fb3d9ca093eb"
+    },
+    {
+     "at": "2026-12-18T11:39:59Z",
+     "message": "Merge pull request #111 from korczis/feature/boundary-proven",
+     "url": "https://github.com/korczis/korczis.github.io/commit/08c8917fea422d4f9b5b87db61a5514e5ecf9b5f"
+    },
+    {
+     "at": "2026-12-18T11:31:36Z",
+     "message": "chore(quality): every indexable page has a card of its own, the bar is 100 %",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7ff5cd1d17d2e9e569166cfedf478839319ab2ce"
+    },
+    {
+     "at": "2026-12-18T11:31:13Z",
+     "message": "chore(merge): the boundary test and the new landing from #111",
+     "url": "https://github.com/korczis/korczis.github.io/commit/09abe04c3b0c32f40eec53972b570b54ec9aba3f"
+    },
+    {
+     "at": "2026-12-18T11:26:52Z",
+     "message": "refactor(audit): the page measures every control, the script judges the size",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a96f26a5869f87fb2cd2d6668db30556ae21619a"
+    },
+    {
+     "at": "2026-12-18T11:23:53Z",
+     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
+     "url": "https://github.com/korczis/korczis.github.io/commit/1abfdae33a8138d2a6c8827f8b14af971d672018"
+    },
+    {
+     "at": "2026-12-18T11:19:17Z",
+     "message": "test(audit): the planted console error has a page no other case uses",
+     "url": "https://github.com/korczis/korczis.github.io/commit/45b65a3b6c9749f6616947ff90fc071da0714190"
+    },
+    {
+     "at": "2026-12-18T11:17:23Z",
+     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
+     "url": "https://github.com/korczis/korczis.github.io/commit/85ac2654bcc70b53efac426f380754901752411a"
+    },
+    {
+     "at": "2026-12-18T11:17:16Z",
+     "message": "Merge origin/master into feature/boundary-proven",
+     "url": "https://github.com/korczis/korczis.github.io/commit/0b9d52175ed40fc7c3692d3a68027dd242507731"
+    },
+    {
+     "at": "2026-12-18T11:15:23Z",
+     "message": "chore(merge): master with the audit fix of #107",
+     "url": "https://github.com/korczis/korczis.github.io/commit/bd8f662c7b92858e54a5827ff5f574256d43152f"
+    },
+    {
+     "at": "2026-12-18T11:12:07Z",
+     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7aa3538f842c7a78be026fe70e51f3b5119446b1"
+    },
+    {
+     "at": "2026-12-18T11:11:18Z",
+     "message": "feat(og): every page gets a card of its own, the tag pages too",
+     "url": "https://github.com/korczis/korczis.github.io/commit/53f42a2c56b889db4f3acf37558c3de82ec9d67d"
+    },
+    {
+     "at": "2026-12-18T11:10:24Z",
+     "message": "Merge feature/landing-selected-work into feature/boundary-proven",
+     "url": "https://github.com/korczis/korczis.github.io/commit/fd28c2c7fd61c9f963235a4360f91619974ced7e"
+    },
+    {
+     "at": "2026-12-18T11:10:23Z",
+     "message": "Merge feature/readable-work-pages into feature/landing-selected-work",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9538806538a0aa0e3c5b9ca892cc59a1bd8fa213"
+    },
+    {
+     "at": "2026-12-18T11:09:51Z",
+     "message": "Merge fix/audit-foreign-denied into feature/readable-work-pages",
+     "url": "https://github.com/korczis/korczis.github.io/commit/485e094a086f4d96a7ac16989aa44bccc5453a2d"
+    },
+    {
+     "at": "2026-12-18T11:08:15Z",
+     "message": "Merge pull request #107 from korczis/fix/audit-foreign-denied",
+     "url": "https://github.com/korczis/korczis.github.io/commit/198d1e537a6700f331433936252828f85d270849"
+    },
+    {
+     "at": "2026-12-18T11:08:14Z",
+     "message": "fix(audit): a page a check closes keeps its coverage",
+     "url": "https://github.com/korczis/korczis.github.io/commit/64acffce9d5c265ddac6e3cae8e8c4165e615b6f"
+    },
+    {
+     "at": "2026-12-18T11:03:55Z",
+     "message": "fix(test): a scratch repository never inherits the calling hook's git",
+     "url": "https://github.com/korczis/korczis.github.io/commit/540e03b87d66d5f4a39048332b0b7a57dbee4a93"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 69.1
+    },
+    {
+     "name": "HTML",
+     "share": 28.7
+    },
+    {
+     "name": "Shell",
+     "share": 0.9
+    },
+    {
+     "name": "CSS",
+     "share": 0.8
+    },
+    {
+     "name": "TypeScript",
+     "share": 0.5
+    }
+   ],
+   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "curated": false,
+   "stars": 0,
+   "supervised": true
+  },
   {
    "name": "prismatic-majordomus",
    "period": 12,
@@ -27,7 +238,7 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-19T15:37:54Z",
+   "pushed_at": "2026-12-19T17:30:03Z",
    "last_commit": "2026-12-19T15:37:51Z",
    "last_message": "Merge pull request #3701 from korczis/fix/I5262-case-545-accepts-a-later-git-read",
    "commits": [
@@ -247,7 +458,7 @@
    "category": "security",
    "language": "Rust",
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-19T15:40:22Z",
+   "pushed_at": "2026-12-19T17:55:30Z",
    "last_commit": "2026-12-19T15:21:38Z",
    "last_message": "Merge pull request #168 from korczis/fix/site-on-ifever-dev",
    "commits": [
@@ -405,19 +616,19 @@
    "languages": [
     {
      "name": "Rust",
-     "share": 57
+     "share": 56.9
     },
     {
      "name": "JavaScript",
-     "share": 26.6
+     "share": 26.8
     },
     {
      "name": "HTML",
-     "share": 8.9
+     "share": 8.8
     },
     {
      "name": "Lean",
-     "share": 5.4
+     "share": 5.3
     },
     {
      "name": "Python",
@@ -440,7 +651,7 @@
    "hosts": {
     "github": "https://github.com/korczis/grand-finale"
    },
-   "site": "https://korczis.github.io/grand-finale/en/",
+   "site": "https://ifever.dev/en/",
    "curated": true,
    "stars": 0,
    "supervised": true
@@ -452,7 +663,7 @@
    "category": "science",
    "language": "TypeScript",
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-19T14:50:57Z",
+   "pushed_at": "2026-12-19T17:37:24Z",
    "last_commit": "2026-12-19T14:30:12Z",
    "last_message": "Merge pull request #147 from korczis/fix/browser-gate-finishes",
    "commits": [
@@ -851,214 +1062,217 @@
    "supervised": false
   },
   {
-   "name": "korczis.github.io",
+   "name": "masscan",
    "period": 12,
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "category": "web",
-   "language": "JavaScript",
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-19T15:14:07Z",
-   "last_commit": "2026-12-19T08:28:08Z",
-   "last_message": "chore(data): refresh the snapshot and the index",
+   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+   "category": "security",
+   "language": "C",
+   "created_at": "2014-09-26T00:05:33Z",
+   "pushed_at": "2026-12-19T17:57:41Z",
+   "last_commit": "2026-12-19T10:37:06Z",
+   "last_message": "Merge pull request #9 from korczis/fix/until-ends-on-its-own-clock",
    "commits": [
     {
-     "at": "2026-12-19T08:28:08Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/36e90e9c62507d5ef1ed0dfdfd191b4214e66da6"
+     "at": "2026-12-19T10:37:06Z",
+     "message": "Merge pull request #9 from korczis/fix/until-ends-on-its-own-clock",
+     "url": "https://github.com/korczis/masscan/commit/17361bab8d25df05ebd909bc2924ec78fa5c8068"
     },
     {
-     "at": "2026-12-19T05:18:41Z",
-     "message": "Merge pull request #116 from korczis/fix/refresh-installs-the-browser",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7c6dad592f21097b5e81d4ff6734cf68cc9c0c53"
+     "at": "2026-12-19T06:34:05Z",
+     "message": "fix(site): GraphiQL is called ready once its query editor holds the query",
+     "url": "https://github.com/korczis/masscan/commit/daed35cab8a47dcecd1288c76e0ff0bcda8b531d"
     },
     {
-     "at": "2026-12-19T04:35:32Z",
-     "message": "fix(ci): the refresh sets up the browser its refusals gate drives",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f2a503ef521f20ccfbb69be1b703994ddc6d89a3"
+     "at": "2026-12-19T06:29:45Z",
+     "message": "fix(tests): a wait stops once its timer fires, so an answered look never reads as hung",
+     "url": "https://github.com/korczis/masscan/commit/16666608531d936f16d5365ab14b23c58cc296d8"
     },
     {
-     "at": "2026-12-19T04:11:56Z",
-     "message": "Merge pull request #115 from korczis/fix/spotlight-image-is-ours",
-     "url": "https://github.com/korczis/korczis.github.io/commit/44b9a52e0351d4b9dddc2f8e0e02701dd6770c5e"
+     "at": "2026-12-19T04:11:31Z",
+     "message": "Merge pull request #7 from korczis/feature/readme-showcase",
+     "url": "https://github.com/korczis/masscan/commit/748b458df00efa4d06c1a5a919eb8354769392e7"
     },
     {
-     "at": "2026-12-19T02:28:30Z",
-     "message": "feat(landing): the proof says every route is opened in a browser",
-     "url": "https://github.com/korczis/korczis.github.io/commit/9f58310052e4ef1fe00948b5d0e0901fc00ddf08"
+     "at": "2026-12-19T00:14:39Z",
+     "message": "test(site): the broken-quote check reads a chart, whatever file comes first",
+     "url": "https://github.com/korczis/masscan/commit/b81900e00dae95ec6e3a7add0d51330379c37879"
     },
     {
-     "at": "2026-12-19T02:27:37Z",
-     "message": "feat(gates): no JPEG anywhere, and one browser test for every route",
-     "url": "https://github.com/korczis/korczis.github.io/commit/227c7c781c27c91de1b3d5b91d9c58de92d1de93"
+     "at": "2026-12-19T00:11:31Z",
+     "message": "docs(readme): the README plays, explains and proves itself, and the wiki follows it",
+     "url": "https://github.com/korczis/masscan/commit/e655cc20dd1bf07f72c68633ed87a6067490e89d"
     },
     {
-     "at": "2026-12-19T02:25:56Z",
-     "message": "fix(ui): nothing on a page is wider than a phone at 390 px",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b9b99f0bade00ab0c02c70a27037245bd6fa1ec0"
+     "at": "2026-12-18T23:43:15Z",
+     "message": "Merge pull request #2 from korczis/feature/derived-surfaces",
+     "url": "https://github.com/korczis/masscan/commit/7dad5c57c6acb7ae895e7461a46c6ef95cd9edf7"
     },
     {
-     "at": "2026-12-19T01:27:31Z",
-     "message": "chore(merge): every page's own social card, from #112",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f6be9cdbe048a646661f164a58737b80e65432c7"
+     "at": "2026-12-18T23:41:05Z",
+     "message": "docs(readme): the path of a request is readable on a phone",
+     "url": "https://github.com/korczis/masscan/commit/70378d798d0291018fe2817f73902e26656f1eed"
     },
     {
-     "at": "2026-12-19T01:11:44Z",
-     "message": "fix(spotlight): the landing shows its own PNG copy of the project's card",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c33a62aac269a34a7b8d8107945ed26005d12ad8"
+     "at": "2026-12-18T23:39:58Z",
+     "message": "merge: the results of CI on 7e68d17 into the new README",
+     "url": "https://github.com/korczis/masscan/commit/62d96fc32f697385d386369ce6677218a7b714d5"
     },
     {
-     "at": "2026-12-18T19:25:20Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/05f0439a2664389394228a02d1586df32e4dee3e"
+     "at": "2026-12-18T23:38:18Z",
+     "message": "docs(generated): the results of CI on 7e68d17",
+     "url": "https://github.com/korczis/masscan/commit/bb31188e6a4c3b2f1348a02e4d08744ad9bf064f"
     },
     {
-     "at": "2026-12-18T14:14:22Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/09c206e907f619012fc7b13d2dfd3e7a50830fb7"
+     "at": "2026-12-18T23:23:52Z",
+     "message": "docs(readme): the landing page shows the fork, with pictures drawn from its data",
+     "url": "https://github.com/korczis/masscan/commit/bc462ecca5f7fa111f56fd234a860227aa0fdbbe"
     },
     {
-     "at": "2026-12-18T12:01:44Z",
-     "message": "Merge pull request #105 from korczis/feature/phone-reading-size",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ebbc4020bd44defd930bac3f4421fb3d9ca093eb"
+     "at": "2026-12-18T23:15:56Z",
+     "message": "fix(surfaces): port 8642 by default, and every shown command is masscand",
+     "url": "https://github.com/korczis/masscan/commit/7e68d172a985559c35494364a260313b6553e4a8"
     },
     {
-     "at": "2026-12-18T11:39:59Z",
-     "message": "Merge pull request #111 from korczis/feature/boundary-proven",
-     "url": "https://github.com/korczis/korczis.github.io/commit/08c8917fea422d4f9b5b87db61a5514e5ecf9b5f"
+     "at": "2026-12-18T23:04:20Z",
+     "message": "fix(install): the reader's shell starts the new masscan, and every shown command is run as shown",
+     "url": "https://github.com/korczis/masscan/commit/70d5da76df1c40d880f7d2484241f079c23628b5"
     },
     {
-     "at": "2026-12-18T11:31:36Z",
-     "message": "chore(quality): every indexable page has a card of its own, the bar is 100 %",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7ff5cd1d17d2e9e569166cfedf478839319ab2ce"
+     "at": "2026-12-18T22:42:30Z",
+     "message": "test(install): the command every page shows is run for real before it is published",
+     "url": "https://github.com/korczis/masscan/commit/0f544d04ee8bffce4113b07fb7c1926f579e8d5c"
     },
     {
-     "at": "2026-12-18T11:31:13Z",
-     "message": "chore(merge): the boundary test and the new landing from #111",
-     "url": "https://github.com/korczis/korczis.github.io/commit/09abe04c3b0c32f40eec53972b570b54ec9aba3f"
+     "at": "2026-12-18T22:37:03Z",
+     "message": "fix(docs): the figures of the README are pictures, and the latency is not split",
+     "url": "https://github.com/korczis/masscan/commit/8a4eb0914aa6981d434706998300d8e0d0e44ef5"
     },
     {
-     "at": "2026-12-18T11:26:52Z",
-     "message": "refactor(audit): the page measures every control, the script judges the size",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a96f26a5869f87fb2cd2d6668db30556ae21619a"
+     "at": "2026-12-18T22:07:31Z",
+     "message": "docs: the first results from CI, and every document filled from them",
+     "url": "https://github.com/korczis/masscan/commit/1843c2e9c4a3c7f220bfac9a3d205c983795d31d"
     },
     {
-     "at": "2026-12-18T11:23:53Z",
-     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
-     "url": "https://github.com/korczis/korczis.github.io/commit/1abfdae33a8138d2a6c8827f8b14af971d672018"
+     "at": "2026-12-18T21:47:59Z",
+     "message": "fix(site): the landing page says once what the example session is",
+     "url": "https://github.com/korczis/masscan/commit/d11655ae2dfc6f7f432d3d65307e0b6a9e9b0015"
     },
     {
-     "at": "2026-12-18T11:19:17Z",
-     "message": "test(audit): the planted console error has a page no other case uses",
-     "url": "https://github.com/korczis/korczis.github.io/commit/45b65a3b6c9749f6616947ff90fc071da0714190"
+     "at": "2026-12-18T21:31:28Z",
+     "message": "fix(site): the coverage of the server counts each line once",
+     "url": "https://github.com/korczis/masscan/commit/011e48c3b16c93552b7c69ed42e3391cd8fcc975"
     },
     {
-     "at": "2026-12-18T11:17:23Z",
-     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
-     "url": "https://github.com/korczis/korczis.github.io/commit/85ac2654bcc70b53efac426f380754901752411a"
+     "at": "2026-12-18T21:31:02Z",
+     "message": "fix(ci): the list of test suites is written once",
+     "url": "https://github.com/korczis/masscan/commit/2c492d5fd9e421d22f1d8368fad4d1953ea052f8"
     },
     {
-     "at": "2026-12-18T11:17:16Z",
-     "message": "Merge origin/master into feature/boundary-proven",
-     "url": "https://github.com/korczis/korczis.github.io/commit/0b9d52175ed40fc7c3692d3a68027dd242507731"
+     "at": "2026-12-18T21:27:12Z",
+     "message": "merge: the site that shows what the fork does, from feature/pages-showcase",
+     "url": "https://github.com/korczis/masscan/commit/be1fb9684993ff4aef4441faf5359e7952cc978b"
     },
     {
-     "at": "2026-12-18T11:15:23Z",
-     "message": "chore(merge): master with the audit fix of #107",
-     "url": "https://github.com/korczis/korczis.github.io/commit/bd8f662c7b92858e54a5827ff5f574256d43152f"
+     "at": "2026-12-18T21:24:54Z",
+     "message": "merge: the WebMCP example, and the session is called an example",
+     "url": "https://github.com/korczis/masscan/commit/e4bbe63f90b49e686b7ab29e4d528dbebcd318fb"
     },
     {
-     "at": "2026-12-18T11:12:07Z",
-     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7aa3538f842c7a78be026fe70e51f3b5119446b1"
+     "at": "2026-12-18T21:07:55Z",
+     "message": "fix(core): --hello smbv1 asks for SMBv1",
+     "url": "https://github.com/korczis/masscan/commit/e7ecd2bf3cf98953ecb5a9f26fcc033856aaf881"
     },
     {
-     "at": "2026-12-18T11:11:18Z",
-     "message": "feat(og): every page gets a card of its own, the tag pages too",
-     "url": "https://github.com/korczis/korczis.github.io/commit/53f42a2c56b889db4f3acf37558c3de82ec9d67d"
+     "at": "2026-12-18T21:03:25Z",
+     "message": "test(examples): a command copied from a page hands the shell one value",
+     "url": "https://github.com/korczis/masscan/commit/4a4e103e7adbc9d01c39f26a00668538b93f2b80"
     },
     {
-     "at": "2026-12-18T11:10:24Z",
-     "message": "Merge feature/landing-selected-work into feature/boundary-proven",
-     "url": "https://github.com/korczis/korczis.github.io/commit/fd28c2c7fd61c9f963235a4360f91619974ced7e"
+     "at": "2026-12-18T20:58:11Z",
+     "message": "fix(site): the source map repair has the two functions it calls",
+     "url": "https://github.com/korczis/masscan/commit/12313949321f0648ba299de043f02e657d6f77c0"
     },
     {
-     "at": "2026-12-18T11:10:23Z",
-     "message": "Merge feature/readable-work-pages into feature/landing-selected-work",
-     "url": "https://github.com/korczis/korczis.github.io/commit/9538806538a0aa0e3c5b9ca892cc59a1bd8fa213"
+     "at": "2026-12-18T20:54:49Z",
+     "message": "fix(examples): the WebMCP example counts no tools while they are being offered",
+     "url": "https://github.com/korczis/masscan/commit/3f8d3d4d90819262415b108ce9480a8f66991376"
     },
     {
-     "at": "2026-12-18T11:09:51Z",
-     "message": "Merge fix/audit-foreign-denied into feature/readable-work-pages",
-     "url": "https://github.com/korczis/korczis.github.io/commit/485e094a086f4d96a7ac16989aa44bccc5453a2d"
+     "at": "2026-12-18T20:49:17Z",
+     "message": "fix(site): a map of a script names no folder of the machine",
+     "url": "https://github.com/korczis/masscan/commit/29397161e23a95e1baaae42bca2827ab6899618e"
     },
     {
-     "at": "2026-12-18T11:08:15Z",
-     "message": "Merge pull request #107 from korczis/fix/audit-foreign-denied",
-     "url": "https://github.com/korczis/korczis.github.io/commit/198d1e537a6700f331433936252828f85d270849"
+     "at": "2026-12-18T20:47:45Z",
+     "message": "fix(site): the copy button no longer lies on the code on a phone",
+     "url": "https://github.com/korczis/masscan/commit/daeea8e2538b908f05c3309c981a326210e1a9fd"
     },
     {
-     "at": "2026-12-18T11:08:14Z",
-     "message": "fix(audit): a page a check closes keeps its coverage",
-     "url": "https://github.com/korczis/korczis.github.io/commit/64acffce9d5c265ddac6e3cae8e8c4165e615b6f"
+     "at": "2026-12-18T20:41:09Z",
+     "message": "merge: what the first run under a real systemd found",
+     "url": "https://github.com/korczis/masscan/commit/257188425a899aaa5885769ee6418ac2b742a9dc"
     },
     {
-     "at": "2026-12-18T11:03:55Z",
-     "message": "fix(test): a scratch repository never inherits the calling hook's git",
-     "url": "https://github.com/korczis/korczis.github.io/commit/540e03b87d66d5f4a39048332b0b7a57dbee4a93"
+     "at": "2026-12-18T20:40:22Z",
+     "message": "fix(site): a flow chart follows the width and keeps what was chosen",
+     "url": "https://github.com/korczis/masscan/commit/cb147cd1f7254fe35f6be93c533cc9e5466a3172"
     },
     {
-     "at": "2026-12-18T11:00:20Z",
-     "message": "test(nda): a made-up forbidden name is refused in every kind of published file",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c8e607aeca055114e43d2d7f848df47bb3049bc8"
+     "at": "2026-12-18T20:31:47Z",
+     "message": "test(service): what the first run under a real systemd found",
+     "url": "https://github.com/korczis/masscan/commit/b48c81846bfcf8de8be39fa3d832e515c917d305"
     }
    ],
    "languages": [
     {
+     "name": "C",
+     "share": 65.2
+    },
+    {
      "name": "JavaScript",
-     "share": 69.1
+     "share": 20.8
+    },
+    {
+     "name": "Rust",
+     "share": 12.6
     },
     {
      "name": "HTML",
-     "share": 28.7
+     "share": 0.6
     },
     {
      "name": "Shell",
-     "share": 0.9
+     "share": 0.6
     },
     {
      "name": "CSS",
-     "share": 0.8
-    },
-    {
-     "name": "TypeScript",
-     "share": 0.5
+     "share": 0.3
     }
    ],
-   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
+   "readme": "Website · Tutorial · In Claude Code · Plan a scan · Documents · Wiki",
    "readme_shared": false,
    "description_shared": false,
    "topics": [
-    "accessibility",
     "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
+    "claude-code",
+    "graphql",
+    "masscan",
+    "mcp",
+    "mcp-server",
+    "network-security",
+    "openapi",
+    "port-scanner",
+    "rust",
+    "webmcp"
    ],
    "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
+    "github": "https://github.com/korczis/masscan",
+    "gitlab": "https://gitlab.com/korczis/masscan"
    },
-   "site": null,
-   "curated": false,
-   "stars": 0,
+   "fork_of": "robertdavidgraham/masscan",
+   "site": "https://korczis.github.io/masscan/",
+   "curated": true,
+   "stars": 1,
    "supervised": true
   },
   {

@@ -106,6 +106,28 @@
     {% </card> %}
   </div>
 
+  {#- The project's own screens (data/screens.json, measured from the list its data/projects.toml
+      entry names by scripts/screens.mjs): both modes are copies this site serves, and the page's
+      theme picks one. A project that publishes none shows nothing here. #}
+  {%- set sc = load_data(path="data/screens.json") -%}
+  {%- if sc.projects[r.name] is defined and sc.projects[r.name].screens | length > 0 %}
+  {% <card labelledby="screens-title"> %}
+    <h2 id="screens-title" class="text-xl font-bold leading-none text-gray-900 dark:text-white">{{ trans(key="screens_title", lang=lang) | safe }}</h2>
+    <p class="mt-2 text-gray-600 dark:text-gray-400">{{ trans(key="screens_lead", lang=lang) | safe }}</p>
+    <div class="mt-4 grid grid-cols-1 gap-6 lg:grid-cols-2" data-screens="{{ sc.projects[r.name].screens | length }}">
+      {%- for s in sc.projects[r.name].screens %}
+      <figure>
+        <a class="block overflow-hidden rounded-lg border border-gray-200 shadow-sm hover:shadow-md dark:border-gray-700" href="{{ get_url(path=s.light) }}">
+          <img class="h-auto w-full dark:hidden" src="{{ get_url(path=s.light) }}" alt="{{ s.alt }}" width="{{ s.width }}" height="{{ s.height }}" loading="lazy" decoding="async">
+          <img class="hidden h-auto w-full dark:block" src="{{ get_url(path=s.dark) }}" alt="{{ s.alt }}" width="{{ s.width }}" height="{{ s.height }}" loading="lazy" decoding="async">
+        </a>
+        <figcaption class="mt-2 text-sm text-gray-600 dark:text-gray-400">{{ s.alt }}</figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  {% </card> %}
+  {%- endif %}
+
   {#- The dossier: what an agent inferred from the repository's own files (data/dossiers/<repo>.json),
       labelled as inferred with the commit, date and confidence it was read at, and the files at that
       commit as its source (rule project.dossiers-inferred). A repository may have none yet. Each

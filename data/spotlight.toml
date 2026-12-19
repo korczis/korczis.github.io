@@ -18,32 +18,32 @@
 #     prefix   an XML sitemap: count the <loc> pages under this URL (the prefix itself excluded)
 repo = "grand-finale"
 
-revision = "https://korczis.github.io/grand-finale/revision.txt"
+revision = "https://ifever.dev/revision.txt"
 since = 2026-12-18
 announce_days = 30
 
 [home]
-en = "https://korczis.github.io/grand-finale/en/"
-cs = "https://korczis.github.io/grand-finale/"
+en = "https://ifever.dev/en/"
+cs = "https://ifever.dev/"
 
 [cta]
-en = "https://korczis.github.io/grand-finale/en/simulate/"
-cs = "https://korczis.github.io/grand-finale/simulace/"
+en = "https://ifever.dev/en/simulate/"
+cs = "https://ifever.dev/simulace/"
 
 [atlas]
-en = "https://korczis.github.io/grand-finale/en/connectors/"
-cs = "https://korczis.github.io/grand-finale/konektory/"
+en = "https://ifever.dev/en/connectors/"
+cs = "https://ifever.dev/konektory/"
 
 # Connectors by their derived status (simulated, proposed): Grand Finale derives each status from
 # its engine and its fixtures, so the count says what runs, not what is planned.
 [[facts]]
 id = "connectors"
-source = "https://korczis.github.io/grand-finale/data/connectors.json"
+source = "https://ifever.dev/data/connectors.json"
 list = "connectors"
 by = "status"
 
 # Scenarios a visitor can replay in the browser (the Rust engine compiled to WebAssembly).
 [[facts]]
 id = "scenarios"
-source = "https://korczis.github.io/grand-finale/sitemap.xml"
-prefix = "https://korczis.github.io/grand-finale/en/simulate/"
+source = "https://ifever.dev/sitemap.xml"
+prefix = "https://ifever.dev/en/simulate/"

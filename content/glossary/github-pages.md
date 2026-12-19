@@ -16,7 +16,7 @@ kind = "technology"
 definition = "GitHub's hosting for static websites, deployed from a repository; this site and most project sites live there."
 aliases = ["github-pages"]
 reference = { title = "GitHub Pages documentation", url = "https://docs.github.com/en/pages" }
-pages = ["interfaces.md", "production.md", "services/_index.md", "skills/_index.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/geospatial-analysis.md", "skills/interactive-visualisation.md", "skills/llm-agents.md", "skills/narrative-analysis.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "stack.md", "work/algoglyph.md", "work/apollon.md", "work/astronomists.md", "work/bubbler.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/grand-finale.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/maze-rs.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-blog.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
+pages = ["interfaces.md", "production.md", "services/_index.md", "skills/_index.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/geospatial-analysis.md", "skills/interactive-visualisation.md", "skills/llm-agents.md", "skills/narrative-analysis.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "stack.md", "work/algoglyph.md", "work/apollon.md", "work/astronomists.md", "work/bubbler.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-com.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/maze-rs.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-blog.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
 related = ["javascript", "html", "github-actions", "flowbite-pro", "playwright", "commit", "repository", "open-source"]
 og_title = "GitHub Pages: glossary"
 og_image = "og/glossary-github-pages.png"
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GitHub Pages is part of 26 of my public repositories, from 2014 to 2026.
+GitHub Pages is part of 27 of my public repositories, from 2014 to 2026.
 
 What it was for: [Science and visualisation](@/projects/science.md) (5), [Media and art](@/projects/media.md) (4), [Tools](@/projects/tools.md) (4) and [AI engineering](@/projects/ai.md) (3).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Catharsis as a Service](@/work/catharsis-as-a-service.md): A Sig Nihl / Prismatic digital artifact; [homenet](@/work/homenet-public.md): DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.
 
-24 of these projects run as live sites.
+25 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses GitHub Pages: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links GitHub Pages to the repositories and to the other languages and technologies they use together.

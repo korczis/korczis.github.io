@@ -16,8 +16,8 @@ kind = "language"
 definition = "A functional language and proof assistant: programs and the mathematical proofs that they are correct, checked by the machine."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "services/digital-forensics.md", "skills/interactive-visualisation.md", "work/algoglyph.md", "work/grand-finale.md"]
-related = ["github-pages", "html", "javascript", "rhai", "rust", "alpine-js", "audit-trail", "commit"]
+pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md"]
+related = ["rhai", "rust", "audit-trail", "commit", "html", "javascript", "open-source", "repository"]
 og_title = "Lean: glossary"
 og_image = "og/glossary-lean.png"
 keywords = ["Lean", "Programming language", "Glossary", "Tomas Korcak"]

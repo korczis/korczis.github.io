@@ -16,8 +16,8 @@ kind = "language"
 definition = "The small, fast systems language beneath operating systems and most other languages."
 aliases = []
 reference = { title = "C (Wikipedia)", url = "https://en.wikipedia.org/wiki/C_(programming_language)" }
-pages = ["projects/knowledge.md", "projects/learning.md", "skills/infrastructure-osint.md", "work/algorithms.md", "work/happ.md", "work/icave.md", "work/magic.md", "work/nosqlight.md", "work/peacemaker.md", "work/prismatic-flipperzero.md", "work/skull-c.md"]
-related = ["repository", "commit", "open-source", "cmake", "cpp", "travis-ci", "elixir", "javascript"]
+pages = ["projects/knowledge.md", "projects/learning.md", "projects/security.md", "skills/infrastructure-osint.md", "skills/knowledge-graph.md", "work/algorithms.md", "work/happ.md", "work/icave.md", "work/magic.md", "work/masscan.md", "work/nosqlight.md", "work/peacemaker.md", "work/prismatic-flipperzero.md", "work/skull-c.md"]
+related = ["repository", "commit", "open-source", "cpp", "cmake", "javascript", "apache-echarts", "flowbite-pro"]
 og_title = "C: glossary"
 og_image = "og/glossary-c.png"
 keywords = ["C (programming language)", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written C in 8 public repositories, from 2014 to 2026; in 2 of them it is the main language.
+I have written C in 9 public repositories, from 2014 to 2026; in 3 of them it is the main language.
 
-What it was for: [Learning and experiments](@/projects/learning.md) (2), [Security and OSINT](@/projects/security.md) (2), [Data and GIS](@/projects/data.md) (1) and [Knowledge](@/projects/knowledge.md) (1).
+What it was for: [Security and OSINT](@/projects/security.md) (3), [Learning and experiments](@/projects/learning.md) (2), [Data and GIS](@/projects/data.md) (1) and [Knowledge](@/projects/knowledge.md) (1).
 
-Most recently: [Prismatic Pocket](@/work/prismatic-flipperzero.md): Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache; [happ](@/work/happ.md): Playground App created during my Hospital Stay; [magic](@/work/magic.md): All the magic happens here!.
+Most recently: [masscan surfaces](@/work/masscan.md): A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page; [Prismatic Pocket](@/work/prismatic-flipperzero.md): Articles, marker detectors, source grading, scorecards, crisis simulations and spaced-repetition quizzes, offline on a 128x64 screen. A deterministic compiler builds the pack; a bounds-checked C core reads it through a 2 KiB cache; [happ](@/work/happ.md): Playground App created during my Hospital Stay.
 
-1 of these projects runs as a live site.
+2 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses C: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links C to the repositories and to the other languages and technologies they use together.

@@ -8,7 +8,8 @@
 //   - every language and technology the measured data names (repositories' languages, curated
 //     stacks, the mined engagements' technologies; scripts/lib/skills.mjs) has a term, so every
 //     one has its own page with its evidence.
-import { ROOT, contentPages, identity } from './lib/derive.mjs';
+import { ROOT, contentPages, identity, readJson } from './lib/derive.mjs';
+import { linksHome } from './lib/repos.mjs';
 import { loadGlossary } from './lib/terms.mjs';
 import { loadSources, measuredNames, renderedTerms } from './lib/skills.mjs';
 import { cliArgs } from './lib/cli.mjs';
@@ -37,6 +38,8 @@ for (const [name, from] of measuredNames(sources)) {
 const used = new Set();
 let pages = 0;
 // A link to this site written as an absolute URL (or a bare /glossary/ path) escapes Zola's checks.
+// Another project's site on the same host is no page of this one.
+const sites = readJson('data/index.json').repos.map((r) => r.site).filter(Boolean);
 const SELF = new RegExp(`\\]\\((https?:\\/\\/${me.host.replace(/\./g, '\\.')}[^)]*|\\/glossary\\/[^)]*)\\)`, 'g');
 for (const { path: rel, fm, body: text } of contentPages()) {
   if (!fm) { findings.push(`${rel}: no TOML front matter, so no article or terms can be checked`); continue; }
@@ -51,6 +54,7 @@ for (const { path: rel, fm, body: text } of contentPages()) {
     used.add(id);
   }
   for (const [, target] of body.matchAll(SELF)) {
+    if (/^https?:/.test(target) && !linksHome(target, me.host, sites)) continue;
     findings.push(`${rel}: link ${target} should be an @/ link, so Zola checks it`);
   }
 }

@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Webový framework v Pythonu pro HTTP API, typovaný modely Pydantic, které validují požadavky a generují popis OpenAPI."
 aliases = []
 reference = { title = "FastAPI documentation", url = "https://fastapi.tiangolo.com/" }
-pages = ["skills/ai-transformation.cs.md", "skills/data-room.cs.md", "skills/document-extraction.cs.md", "skills/entity-resolution.cs.md", "skills/insolvency-monitoring.cs.md", "skills/knowledge-graph.cs.md", "skills/m-and-a-screening.cs.md", "skills/market-intelligence.cs.md", "skills/risk-scoring.cs.md", "work/openttd-prismatic-bridge.cs.md", "_index.cs.md"]
+pages = ["skills/ai-transformation.cs.md", "skills/data-room.cs.md", "skills/document-extraction.cs.md", "skills/entity-resolution.cs.md", "skills/insolvency-monitoring.cs.md", "skills/m-and-a-screening.cs.md", "skills/market-intelligence.cs.md", "skills/risk-scoring.cs.md", "work/openttd-prismatic-bridge.cs.md", "_index.cs.md"]
 related = ["alpine-js", "claude-api", "dockerfile", "flowbite-pro", "html", "javascript", "skill", "github-actions"]
 og_title = "FastAPI: slovník"
 og_image = "og/cs-glossary-fastapi.png"

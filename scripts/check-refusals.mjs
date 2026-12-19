@@ -134,8 +134,8 @@ const CASES = [
   {
     id: 'work-pages-live-site',
     gate: ['scripts/check-work-pages.mjs'],
-    site: { 'work/grand-finale/index.html': (html) => html.replaceAll('href="https://korczis.github.io/grand-finale/en/"', 'href="https://korczis.github.io/grand-finale/"') },
-    expect: ['work/grand-finale/', 'does not link the live site https://korczis.github.io/grand-finale/en/'],
+    site: { 'work/grand-finale/index.html': (html) => html.replaceAll('href="https://ifever.dev/en/"', 'href="https://ifever.dev/"') },
+    expect: ['work/grand-finale/', 'does not link the live site https://ifever.dev/en/'],
   },
   {
     id: 'work-pages-no-dossier',
