@@ -10,7 +10,8 @@
 //
 // usage: node scripts/check-derive.mjs     exit 0 when every assertion holds, 1 with each failure
 import { spawnSync } from 'node:child_process';
-import { readFileSync, readdirSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT, clip, cutAtWord, finished, identity, languages, permalink, plural, readToml, roleNoun, searchTitle, slug, t } from './lib/derive.mjs';
 import { addedBy, droppedSince, inferCategory, linksHome, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, publicRepo, ruleFindings, words } from './lib/repos.mjs';
@@ -70,6 +71,45 @@ const added = await addedBy(async (page) => (page === 1 ? { commits: [
 ] } : null));
 check('a fork counts the commits it adds, per author', added, [{ login: me.github, name: 'x', count: 2 }, { login: undefined, name: 'Petr Novak', count: 1 }]);
 check('a fork that adds nothing has no share', (await measureShare({ contributors: () => addedBy(async () => ({ commits: [] })), isOwner })).share, null);
+
+// The whole measurement, against a `gh` and a `glab` that answer from a table and know nothing else:
+// a declared fork is listed by the commits it adds, another fork is counted, an original is listed.
+const declared = readToml('data/projects.toml').projects.find((p) => p.fork_of);
+const repo = (name, fork) => ({
+  name, fork, private: false, html_url: `https://github.com/${me.github}/${name}`, homepage: null, has_pages: false, description: name,
+  language: 'C', topics: [], stargazers_count: 0, created_at: '2020-01-01T00:00:00Z', pushed_at: '2020-01-02T00:00:00Z', archived: false, default_branch: 'trunk',
+});
+const by = (login) => ({ author: { login }, commit: { author: { name: login } } });
+function measure(commits) {
+  const bin = mkdtempSync(join(tmpdir(), 'forge-'));
+  try {
+    const owner = `repos/${me.github}`;
+    writeFileSync(join(bin, 'answers.json'), JSON.stringify({
+      [`users/${me.github}/repos?type=owner&per_page=100&page=1`]: [repo('an-original', false), repo(declared.repo, true), repo('another-fork', true)],
+      [`${owner}/an-original/contributors?per_page=100&anon=1&page=1`]: [{ login: me.github, contributions: 3 }, { login: 'someone', contributions: 1 }],
+      [`${owner}/${declared.repo}/compare/${declared.fork_of.split('/')[0]}:trunk...trunk?per_page=100&page=1`]: { commits },
+      [`users/${me.gitlab}/projects?visibility=public&per_page=100&page=1`]: [],
+    }));
+    writeFileSync(join(bin, 'answer.mjs'), `import { readFileSync } from 'node:fs';
+      const path = process.argv.at(-1); const answers = JSON.parse(readFileSync(new URL('answers.json', import.meta.url), 'utf8'));
+      if (path === 'status') process.exit(0);
+      if (!(path in answers)) { console.error('gh: Not Found (HTTP 404) ' + path); process.exit(1); }
+      process.stdout.write(JSON.stringify(answers[path]));`);
+    for (const name of ['gh', 'glab']) writeFileSync(join(bin, name), `#!/bin/sh\nexec '${process.execPath}' '${join(bin, 'answer.mjs')}' "$@"\n`, { mode: 0o755 });
+    const run = spawnSync(process.execPath, [join(ROOT, 'scripts/fetch-index.mjs'), '--stdout'], { encoding: 'utf8', timeout: 60000, maxBuffer: 64 * 1024 * 1024, env: { ...process.env, PATH: `${bin}:${process.env.PATH}` } });
+    if (run.status !== 0) throw new Error(`fetch-index --stdout ended with ${run.status}: ${run.stderr}`);
+    const { repos, counts } = JSON.parse(run.stdout);
+    return { listed: repos.map((r) => [r.name, r.share, r.fork_of ?? null]).sort(), forks: counts.forks, mirrors: counts.mirrors_measured };
+  } finally {
+    rmSync(bin, { recursive: true, force: true });
+  }
+}
+const stored = readFileSync(join(ROOT, 'data/index.json'), 'utf8');
+check('a declared fork is listed by what it adds, another fork is only counted', measure([by(me.github), by(me.github), by('someone')]),
+  { listed: [['an-original', 0.75, null], [declared.repo, 0.67, declared.fork_of]].sort(), forks: 1, mirrors: 0 });
+check('a declared fork whose additions are mostly someone else\'s is not listed', measure([by(me.github), by('someone'), by('someone')]),
+  { listed: [['an-original', 0.75, null]], forks: 1, mirrors: 1 });
+check('--stdout leaves the stored index as it was', readFileSync(join(ROOT, 'data/index.json'), 'utf8') === stored, true);
 
 // A link into this site must be one Zola checks; the site of another project on this host is not one.
 const sites = ['https://x.github.io/scanner/', 'https://x.github.io/', 'https://other.example/'];

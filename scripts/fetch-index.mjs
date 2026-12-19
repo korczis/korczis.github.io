@@ -13,6 +13,7 @@
 //        node scripts/fetch-index.mjs --derive [--check] re-apply the rules to the stored index offline
 //        node scripts/fetch-index.mjs --probe            re-check the stored sites
 //        node scripts/fetch-index.mjs --supervision      re-ask the stored repositories for supervision
+//        node scripts/fetch-index.mjs --stdout           measure and print, data/index.json stays as it is
 import { execFile } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -23,7 +24,7 @@ import { GitLabBudgetError, gitlabClient } from './lib/gitlab.mjs';
 import { addedBy, droppedSince, inferCategory, measureShare, ownerMatcher, paginate, primaryLanguage } from './lib/repos.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
-cliArgs({ '--probe': true, '--derive': true, '--check': true, '--supervision': true });
+cliArgs({ '--probe': true, '--derive': true, '--check': true, '--supervision': true, '--stdout': true });
 
 const run = promisify(execFile);
 // Only the derivation can be checked offline; refuse before anything reaches the network.
@@ -77,9 +78,13 @@ async function githubRepos(stored) {
     let measured = { share: null, state: 'measured' };
     const upstream = r.fork ? upstreamOf.get(r.name.toLowerCase()) : null;
     if (!r.fork || upstream) {
+      const repo = `repos/${me.github}/${r.name}`;
+      const adds = upstream && `${repo}/compare/${upstream.split('/')[0]}:${r.default_branch}...${r.default_branch}`;
       measured = await measureShare({
-        contributors: async () => (upstream ? await addedBy((page) => gh(`repos/${me.github}/${r.name}/compare/${upstream.split('/')[0]}:${r.default_branch}...${r.default_branch}?per_page=100&page=${page}`)) : await paginate((page) => gh(`repos/${me.github}/${r.name}/contributors?per_page=100&anon=1&page=${page}`), { maxPages: CONTRIBUTOR_PAGES }))
-          .map((c) => ({ login: c.login, name: c.name, count: c.count ?? c.contributions })),
+        contributors: upstream
+          ? () => addedBy((page) => gh(`${adds}?per_page=100&page=${page}`))
+          : async () => (await paginate((page) => gh(`${repo}/contributors?per_page=100&anon=1&page=${page}`), { maxPages: CONTRIBUTOR_PAGES }))
+            .map((c) => ({ login: c.login, name: c.name, count: c.contributions })),
         isOwner,
         previous: known.get(r.name.toLowerCase())?.share,
       });
@@ -423,6 +428,10 @@ if (process.argv.includes('--check')) {
     process.exit(1);
   }
   console.log(`data/index.json: ${index.counts.own} original repositories, current against data/projects.toml`);
+  process.exit(0);
+}
+if (process.argv.includes('--stdout')) {
+  await new Promise((done) => process.stdout.write(text, done));
   process.exit(0);
 }
 writeFileSync(TARGET, text);
