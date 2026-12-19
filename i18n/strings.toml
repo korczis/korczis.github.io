@@ -801,6 +801,14 @@ cs = "Vybraný"
 en = "What it is"
 cs = "Co to je"
 
+[screens_title]
+en = "How it looks"
+cs = "Jak to vypadá"
+
+[screens_lead]
+en = "The project's own screens, as its browser tests photographed them at its last deploy, in the theme you read this page in."
+cs = "Vlastní obrazovky projektu, jak je vyfotily jeho testy v prohlížeči při posledním nasazení, v motivu, ve kterém čtete tuto stránku."
+
 [from_the_readme]
 en = "From the README,"
 cs = "Z README,"

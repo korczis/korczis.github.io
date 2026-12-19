@@ -52,6 +52,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-quality.mjs` | Tests of the quality ratchet (scripts/quality.mjs, rule project.quality-ratchet), offline, on the fixtures in scripts/fixtures/quality/ (a data/ tree and a built site) |
 | `check-refusals.mjs` | Every gate is proven against the build it must refuse (rule project.new-code-tested) |
 | `check-routes.mjs` | Tests of the route derivation and its judgement (scripts/routes.mjs, rule project.every-route-tested) on scratch builds |
+| `check-screens.mjs` | Tests of the screens measurement (scripts/screens.mjs) on recorded answers, no network |
 | `check-seo.mjs` | SEO gate over the built site (rule project.seo-derived) |
 | `check-services.mjs` | Tests of the services model (scripts/lib/services.mjs) on small fixtures |
 | `check-spotlight.mjs` | Tests of the landing's spotlight measurement (scripts/spotlight.mjs) on recorded answers, no network |
@@ -76,6 +77,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `pictures.mjs` | Every picture of this site is a PNG or an SVG this site serves itself, never a JPEG |
 | `quality.mjs` | The quality ratchet (rule project.quality-ratchet) |
 | `routes.mjs` | Every route of the built site, derived for the browser suite in tests/e2e |
+| `screens.mjs` | Measures the screens a project publishes and copies them here, so its work page shows the project's own interface in light and in dark (rule project.data-measured |
 | `spotlight.mjs` | The landing's spotlight, measured |
 | `vendor.mjs` | Copies the pinned browser bundles and the Inter font out of node_modules so the site self-hosts them (no CDN) |
 | `verify-all.sh` | Runs locally every gate of the one manifest (scripts/gates.mjs |
