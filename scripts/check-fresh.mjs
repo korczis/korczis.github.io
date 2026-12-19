@@ -16,7 +16,7 @@ if (!(MAX_HOURS > 0)) {
   console.error(`✗ MAX_HOURS must be a positive number of hours, not ${process.env.MAX_HOURS}`);
   process.exit(2);
 }
-const FILES = ['data/github.json', 'data/index.json', 'data/recent.json', 'data/spotlight.json', 'data/integrations.json'];
+const FILES = ['data/github.json', 'data/index.json', 'data/recent.json', 'data/spotlight.json', 'data/screens.json', 'data/integrations.json'];
 const findings = [];
 for (const file of FILES) {
   const { generated_at: at } = JSON.parse(readFileSync(join(ROOT, file), 'utf8'));

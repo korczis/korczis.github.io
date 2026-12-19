@@ -403,8 +403,8 @@ id = "fork"
 term = "Fork"
 term_cs = "Fork"
 kind = "concept"
-definition = "A copy of someone else's repository under your account; forks are counted on this site but never shown as the owner's work."
-definition_cs = "Kopie cizího repozitáře pod vlastním účtem; forky se tu počítají, ale nikdy se nevydávají za vlastníkovu práci."
+definition = "A copy of someone else's repository under your account. This site lists a fork only when it extends its upstream, names it, and counts only what the fork adds."
+definition_cs = "Kopie cizího repozitáře pod vlastním účtem. Tento web vypíše fork jen tehdy, když svůj upstream rozšiřuje a jmenuje, a počítá jen to, co přidal."
 reference = { title = "GitHub Docs: about forks", url = "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks" }
 
 [[terms]]

@@ -12,6 +12,10 @@
 #   url         the live site, if any (checked by `npm run data`)
 #   stack       technologies, as shown on the card and as edges in the ecosystem graph
 #   featured    shown on the home page
+#   fork_of     only for a fork the owner extends: its upstream as "owner/name". It must be the
+#               parent GitHub names. The fork is then listed, judged by the commits it adds to the
+#               upstream, and every page about it says whose project it extends. A fork without this
+#               field is counted and never listed (rule project.data-measured)
 #
 # Majordomus supervision is never typed here: it is measured (rule project.data-measured).
 
@@ -306,6 +310,27 @@ stack = ["Next.js", "React", "ECharts", "MCP"]
 featured = false
 
 [[projects]]
+repo = "masscan"
+fork_of = "robertdavidgraham/masscan"
+name = "masscan surfaces"
+tagline = "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL."
+summary = """A fork of Robert Graham's masscan that scans as the original does. One contract, checked \
+against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP \
+tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one \
+process that systemd can keep running. The \
+operator sets the network and the rate, long scans are jobs with events, and each operation has its \
+tests, example, benchmark and page."""
+category = "security"
+url = "https://korczis.github.io/masscan/"
+verify = "What a reader gets"
+# The screens its browser tests photograph in light and dark (scripts/screens.mjs copies them).
+screens = "https://korczis.github.io/masscan/figures/screens.json"
+tagline_cs = "Skener portů masscan, každá funkce typovaně přes HTTP, MCP, WebMCP a GraphQL."
+summary_cs = "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku."
+stack = ["C", "Rust", "MCP", "GraphQL", "OpenAPI"]
+featured = true
+
+[[projects]]
 repo = "crisis-map"
 name = "Crisis map"
 tagline = "Incident reports, normalised, geocoded and mapped."
@@ -387,9 +412,10 @@ do; a deterministic Rust engine with Rhai policies evaluates the plan against si
 Loss of contact is a workflow condition, never a declaration of death, and every real effect is \
 inert: it is simulated, never executed."""
 category = "security"
-# The English pages; the Czech ones are at the root. Its Pages workflow's `verify` job runs the
-# Playwright suite against the commit production serves.
-url = "https://korczis.github.io/grand-finale/en/"
+# The English pages, on its own domain since 2026-12-19 (the old Pages address redirects there);
+# the Czech ones are at the root. Its Pages workflow's `verify` job runs the Playwright suite
+# against the commit production serves.
+url = "https://ifever.dev/en/"
 verify = "verify"
 tagline_cs = "Akce schválené předem, spuštěné po ztrátě kontaktu, celé simulované."
 summary_cs = "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede."

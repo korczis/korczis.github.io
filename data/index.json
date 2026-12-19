@@ -1,24 +1,24 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-19T15:59:07Z",
- "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
+ "generated_at": "2026-12-19T18:13:21Z",
+ "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
   "gitlab": 416,
   "merged": 507,
-  "own": 211,
-  "forks": 251,
+  "own": 212,
+  "forks": 250,
   "mirrors": 36,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 17
+  "supervised": 18
  },
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-19T15:59:07Z",
+  "measured_at": "2026-12-19T18:13:21Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-19T14:50:57Z",
+   "pushed_at": "2026-12-19T17:37:24Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,13 +1342,13 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-19T15:40:22Z",
+   "pushed_at": "2026-12-19T17:55:30Z",
    "archived": false,
    "share": 1,
    "hosts": {
     "github": "https://github.com/korczis/grand-finale"
    },
-   "site": "https://korczis.github.io/grand-finale/en/",
+   "site": "https://ifever.dev/en/",
    "supervised": true,
    "category": "security",
    "curated": true
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-19T15:14:07Z",
+   "pushed_at": "2026-12-19T17:47:03Z",
    "archived": false,
    "share": 0.89,
    "hosts": {
@@ -1932,6 +1932,38 @@
    "supervised": false,
    "category": "data",
    "curated": false
+  },
+  {
+   "name": "masscan",
+   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+   "language": "C",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "graphql",
+    "masscan",
+    "mcp",
+    "mcp-server",
+    "network-security",
+    "openapi",
+    "port-scanner",
+    "rust",
+    "webmcp"
+   ],
+   "stars": 1,
+   "created_at": "2014-09-26T00:05:33Z",
+   "pushed_at": "2026-12-19T17:57:41Z",
+   "archived": false,
+   "share": 1,
+   "fork_of": "robertdavidgraham/masscan",
+   "hosts": {
+    "github": "https://github.com/korczis/masscan",
+    "gitlab": "https://gitlab.com/korczis/masscan"
+   },
+   "site": "https://korczis.github.io/masscan/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
   },
   {
    "name": "maze",
@@ -2518,7 +2550,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-19T15:37:54Z",
+   "pushed_at": "2026-12-19T17:30:03Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -4488,10 +4520,10 @@
   }
  ],
  "by_category": {
-  "security": 7,
-  "ai": 6,
+  "security": 8,
   "web": 15,
   "science": 14,
+  "ai": 6,
   "systems": 18,
   "media": 8,
   "tools": 61,
@@ -4502,16 +4534,10 @@
  },
  "categories": {
   "security": {
-   "repos": 7,
-   "sites": 3,
+   "repos": 8,
+   "sites": 4,
    "top_language": "Rust",
    "since": "2014"
-  },
-  "ai": {
-   "repos": 6,
-   "sites": 3,
-   "top_language": "Rust",
-   "since": "2025"
   },
   "web": {
    "repos": 15,
@@ -4524,6 +4550,12 @@
    "sites": 5,
    "top_language": "JavaScript",
    "since": "2014"
+  },
+  "ai": {
+   "repos": 6,
+   "sites": 3,
+   "top_language": "Rust",
+   "since": "2025"
   },
   "systems": {
    "repos": 18,
@@ -4614,16 +4646,16 @@
    "repos": 4
   },
   {
+   "name": "C",
+   "repos": 3
+  },
+  {
    "name": "C#",
    "repos": 3
   },
   {
    "name": "Swift",
    "repos": 3
-  },
-  {
-   "name": "C",
-   "repos": 2
   },
   {
    "name": "Haskell",
@@ -4681,13 +4713,13 @@
    "Shell": 1
   },
   "2014": {
+   "C": 2,
    "JavaScript": 8,
    "HTML": 1,
    "Ruby": 7,
    "CMake": 1,
    "C++": 4,
    "CSS": 1,
-   "C": 1,
    "Shell": 2,
    "Java": 1,
    "Makefile": 1,
@@ -4975,6 +5007,24 @@
     ]
    },
    {
+    "name": "C",
+    "repos": 3,
+    "evidence": [
+     {
+      "name": "masscan",
+      "url": "https://github.com/korczis/masscan"
+     },
+     {
+      "name": "prismatic-flipperzero",
+      "url": "https://github.com/korczis/prismatic-flipperzero"
+     },
+     {
+      "name": "skull-c",
+      "url": "https://github.com/korczis/skull-c"
+     }
+    ]
+   },
+   {
     "name": "C#",
     "repos": 3,
     "evidence": [
@@ -5007,20 +5057,6 @@
      {
       "name": "bc-apple",
       "url": "https://github.com/korczis/bc-apple"
-     }
-    ]
-   },
-   {
-    "name": "C",
-    "repos": 2,
-    "evidence": [
-     {
-      "name": "prismatic-flipperzero",
-      "url": "https://github.com/korczis/prismatic-flipperzero"
-     },
-     {
-      "name": "skull-c",
-      "url": "https://github.com/korczis/skull-c"
      }
     ]
    },
@@ -5227,6 +5263,32 @@
     ]
    },
    {
+    "name": "MCP",
+    "projects": 5,
+    "evidence": [
+     {
+      "name": "Majordomus",
+      "repo": "prismatic-majordomus"
+     },
+     {
+      "name": "homenet",
+      "repo": "homenet-public"
+     },
+     {
+      "name": "masscan surfaces",
+      "repo": "masscan"
+     },
+     {
+      "name": "Crisis map",
+      "repo": "crisis-map"
+     },
+     {
+      "name": "SIG",
+      "repo": "sig"
+     }
+    ]
+   },
+   {
     "name": "Zola",
     "projects": 5,
     "evidence": [
@@ -5249,28 +5311,6 @@
      {
       "name": "U Tygra",
       "repo": "u-tygra"
-     }
-    ]
-   },
-   {
-    "name": "MCP",
-    "projects": 4,
-    "evidence": [
-     {
-      "name": "Majordomus",
-      "repo": "prismatic-majordomus"
-     },
-     {
-      "name": "homenet",
-      "repo": "homenet-public"
-     },
-     {
-      "name": "Crisis map",
-      "repo": "crisis-map"
-     },
-     {
-      "name": "SIG",
-      "repo": "sig"
      }
     ]
    },
@@ -5365,6 +5405,16 @@
     ]
    },
    {
+    "name": "GraphQL",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "masscan surfaces",
+      "repo": "masscan"
+     }
+    ]
+   },
+   {
     "name": "MediaPipe",
     "projects": 1,
     "evidence": [
@@ -5391,6 +5441,16 @@
      {
       "name": "Prismatic site",
       "repo": "prismatic-site"
+     }
+    ]
+   },
+   {
+    "name": "OpenAPI",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "masscan surfaces",
+      "repo": "masscan"
      }
     ]
    },
@@ -5448,19 +5508,14 @@
  },
  "recent": {
   "size": 100,
-  "from": "2018-12-04T11:45:51Z",
-  "to": "2026-12-19T15:40:22Z",
+  "from": "2019-01-20T22:31:23Z",
+  "to": "2026-12-19T17:57:41Z",
   "mix": {
    "security": {
+    "C": 1,
     "Rust": 1,
     "JavaScript": 1,
     "HTML": 1
-   },
-   "ai": {
-    "Rust": 2,
-    "JavaScript": 1,
-    "Elixir": 1,
-    "Unspecified": 2
    },
    "web": {
     "JavaScript": 2,
@@ -5473,10 +5528,16 @@
     "JavaScript": 3,
     "Elixir": 1
    },
+   "ai": {
+    "Rust": 2,
+    "JavaScript": 1,
+    "Elixir": 1,
+    "Unspecified": 2
+   },
    "systems": {
     "JavaScript": 1,
     "Dockerfile": 3,
-    "Shell": 5,
+    "Shell": 4,
     "Unspecified": 2
    },
    "media": {
@@ -5520,6 +5581,38 @@
  },
  "repos": [
   {
+   "name": "masscan",
+   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+   "language": "C",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "graphql",
+    "masscan",
+    "mcp",
+    "mcp-server",
+    "network-security",
+    "openapi",
+    "port-scanner",
+    "rust",
+    "webmcp"
+   ],
+   "stars": 1,
+   "created_at": "2014-09-26T00:05:33Z",
+   "pushed_at": "2026-12-19T17:57:41Z",
+   "archived": false,
+   "share": 1,
+   "fork_of": "robertdavidgraham/masscan",
+   "hosts": {
+    "github": "https://github.com/korczis/masscan",
+    "gitlab": "https://gitlab.com/korczis/masscan"
+   },
+   "site": "https://korczis.github.io/masscan/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
    "name": "grand-finale",
    "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
    "language": "Rust",
@@ -5531,53 +5624,15 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-19T15:40:22Z",
+   "pushed_at": "2026-12-19T17:55:30Z",
    "archived": false,
    "share": 1,
    "hosts": {
     "github": "https://github.com/korczis/grand-finale"
    },
-   "site": "https://korczis.github.io/grand-finale/en/",
+   "site": "https://ifever.dev/en/",
    "supervised": true,
    "category": "security",
-   "curated": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "stars": 1,
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-19T15:37:54Z",
-   "archived": false,
-   "share": 0.99,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://majordomus.dev",
-   "supervised": true,
-   "category": "ai",
    "curated": true
   },
   {
@@ -5602,7 +5657,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-19T15:14:07Z",
+   "pushed_at": "2026-12-19T17:47:03Z",
    "archived": false,
    "share": 0.89,
    "hosts": {
@@ -5633,7 +5688,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-19T14:50:57Z",
+   "pushed_at": "2026-12-19T17:37:24Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5642,6 +5697,44 @@
    "site": "https://korczis.github.io/algoglyph/",
    "supervised": true,
    "category": "science",
+   "curated": true
+  },
+  {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "stars": 1,
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-19T17:30:03Z",
+   "archived": false,
+   "share": 0.99,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://majordomus.dev",
+   "supervised": true,
+   "category": "ai",
    "curated": true
   },
   {

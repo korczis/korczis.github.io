@@ -360,6 +360,40 @@
       ]
     },
     {
+      "id": "screens-lib",
+      "name": "A project's screens are copied in both modes from its own list, a list not served yet shows none, and a list, screen or picture that is wrong is refused; every line of scripts/screens.mjs run",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "screens-data",
+      "name": "data/screens.json measures the lists data/projects.toml names, and every picture it records is a PNG this site holds",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "integrations",
       "name": "A relation between projects is proven by a line of public source or shown nowhere; every line of scripts/integrations.mjs run",
       "rule": "project.data-measured",

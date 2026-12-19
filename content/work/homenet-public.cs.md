@@ -3,7 +3,7 @@
 title = "homenet"
 description = "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert"
 template = "work.html"
-weight = 4
+weight = 5
 updated = "2026-12-19T11:41:34Z"
 
 [taxonomies]
@@ -18,7 +18,7 @@ og_image = "og/cs-work-homenet-public.png"
 schema = "project"
 keywords = ["homenet", "homenet-public", "Systémy a infrastruktura", "JavaScript", "TypeScript", "CSS", "2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "typescript", "css", "shell", "nextjs", "react", "apache-echarts", "mcp", "tailwind-css", "flowbite-pro", "cytoscape-js", "mermaid", "vitest", "playwright", "github-actions", "github-pages", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "korczis.github.io", "prismatic-majordomus"]
+related_work = ["algoglyph", "korczis.github.io", "masscan", "prismatic-majordomus"]
 
 [[extra.viz]]
 id = "architecture"
@@ -53,6 +53,6 @@ Související práce v kategorii [Systémy a infrastruktura](@/projects/systems.
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
-Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [masscan surfaces](@/work/masscan.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

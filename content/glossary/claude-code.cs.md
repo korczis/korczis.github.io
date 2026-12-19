@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Agentní nástroj Anthropicu pro programování: čte repozitář, upravuje soubory a spouští příkazy z terminálu nebo IDE."
 aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
-pages = ["skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "skills/orchestration.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "skill", "axe-core", "claude-api"]
+pages = ["skills/knowledge-graph.cs.md", "skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "skills/orchestration.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "javascript", "skill", "claude-api", "html", "apache-echarts"]
 og_title = "Claude Code: slovník"
 og_image = "og/cs-glossary-claude-code.png"
 keywords = ["Claude Code", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Claude Code je součástí 3 mých veřejných repozitářů, od roku 2026 do 2026.
+Claude Code je součástí 4 mých veřejných repozitářů, od roku 2014 do 2026.
 
-K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
+K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
 
-Naposledy: [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md); [llm](@/work/llm.cs.md).
+Naposledy: [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md).
 
-2 z těchto projektů běží jako živé weby.
+3 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Claude Code používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Claude Code s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

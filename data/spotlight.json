@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T15:59:09.402Z",
+  "generated_at": "2026-12-19T18:55:23.922Z",
   "repo": "grand-finale",
-  "revision": "50df6f8f463331abcb7306a0c56203ffaf2b026f",
+  "revision": "fae0009a3c1b78b8c8207b6d7f9f94fee07db2ba",
   "announce_until": "2027-01-17",
   "home": {
-    "en": "https://korczis.github.io/grand-finale/en/",
-    "cs": "https://korczis.github.io/grand-finale/"
+    "en": "https://ifever.dev/en/",
+    "cs": "https://ifever.dev/"
   },
   "cta": {
-    "en": "https://korczis.github.io/grand-finale/en/simulate/",
-    "cs": "https://korczis.github.io/grand-finale/simulace/"
+    "en": "https://ifever.dev/en/simulate/",
+    "cs": "https://ifever.dev/simulace/"
   },
   "image": {
     "en": "/spotlight/en.png",

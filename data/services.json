@@ -710,13 +710,13 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 9,
+          "n": 10,
           "declared": true
         },
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 3,
+          "n": 2,
           "declared": true
         },
         {
@@ -728,7 +728,7 @@
         {
           "id": "cytoscape-js",
           "name": "Cytoscape.js",
-          "n": 0,
+          "n": 1,
           "declared": true
         }
       ],
@@ -779,6 +779,18 @@
           "site": null,
           "pushed": "2025-12-20",
           "skill": "web-automation"
+        },
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "score": 3.3,
+          "slug": "masscan",
+          "url": "https://github.com/korczis/masscan",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "category": "security",
+          "site": "https://korczis.github.io/masscan/",
+          "pushed": "2026-12-19",
+          "skill": "knowledge-graph"
         },
         {
           "name": "data-atlas",
@@ -1066,7 +1078,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 25
+          "n": 26
         },
         {
           "id": "html",
@@ -1081,27 +1093,27 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 10
+          "n": 11
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 9
+          "n": 10
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 9
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 9
+          "n": 10
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 7
+          "n": 8
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "n": 8
         },
         {
           "id": "shell",
@@ -1124,11 +1136,6 @@
           "n": 6
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 5
-        },
-        {
           "id": "cheerio",
           "name": "Cheerio",
           "n": 4
@@ -1136,6 +1143,11 @@
         {
           "id": "dockerfile",
           "name": "Dockerfile",
+          "n": 4
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 4
         },
         {
@@ -1352,7 +1364,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "pushed": "2026-12-19",
           "skill": "audit-trail"
         },
@@ -3044,7 +3056,7 @@
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 4,
+          "n": 5,
           "declared": true
         },
         {
@@ -3076,6 +3088,18 @@
         "audit-trail"
       ],
       "repos": [
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "score": 4.8,
+          "slug": "masscan",
+          "url": "https://github.com/korczis/masscan",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "category": "security",
+          "site": "https://korczis.github.io/masscan/",
+          "pushed": "2026-12-19",
+          "skill": "llm-agents"
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -3168,7 +3192,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "pushed": "2026-12-19",
           "skill": "audit-trail"
         },
@@ -3329,7 +3353,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 28
+          "n": 29
         },
         {
           "id": "html",
@@ -3339,6 +3363,21 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 22
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 21
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 21
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
           "n": 21
         },
         {
@@ -3347,24 +3386,9 @@
           "n": 21
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 20
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 20
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 20
-        },
-        {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 17
+          "n": 18
         },
         {
           "id": "shell",
@@ -3377,13 +3401,18 @@
           "n": 15
         },
         {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 10
+        },
+        {
           "id": "axe-core",
           "name": "axe-core",
           "n": 10
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
+          "id": "rust",
+          "name": "Rust",
           "n": 9
         },
         {
@@ -3392,18 +3421,13 @@
           "n": 8
         },
         {
-          "id": "rust",
-          "name": "Rust",
-          "n": 8
-        },
-        {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 6
         },
         {
-          "id": "fastapi",
-          "name": "FastAPI",
+          "id": "claude-code",
+          "name": "Claude Code",
           "n": 5
         }
       ],
@@ -3501,13 +3525,13 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 15,
+          "n": 16,
           "declared": true
         },
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 11,
+          "n": 12,
           "declared": true
         },
         {
@@ -3525,7 +3549,7 @@
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 28,
+          "n": 29,
           "declared": true
         }
       ],
@@ -3563,6 +3587,18 @@
           "skill": "policy-as-code"
         },
         {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "score": 4.8,
+          "slug": "masscan",
+          "url": "https://github.com/korczis/masscan",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "category": "security",
+          "site": "https://korczis.github.io/masscan/",
+          "pushed": "2026-12-19",
+          "skill": "llm-agents"
+        },
+        {
           "name": "sig",
           "title": "SIG",
           "score": 4.8,
@@ -3582,7 +3618,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "pushed": "2026-12-19",
           "skill": "policy-as-code"
         },
@@ -3824,7 +3860,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 35
+          "n": 36
         },
         {
           "id": "html",
@@ -3834,27 +3870,27 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 29
+          "n": 30
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
+          "n": 29
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 28
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
           "n": 28
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
           "n": 28
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 27
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 27
         },
         {
           "id": "shell",
@@ -3864,7 +3900,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 19
+          "n": 20
         },
         {
           "id": "axe-core",
@@ -3879,7 +3915,7 @@
         {
           "id": "openapi",
           "name": "OpenAPI",
-          "n": 10
+          "n": 11
         },
         {
           "id": "python",
@@ -3887,13 +3923,13 @@
           "n": 10
         },
         {
-          "id": "nodejs",
-          "name": "Node.js",
-          "n": 4
+          "id": "claude-code",
+          "name": "Claude Code",
+          "n": 5
         },
         {
-          "id": "typescript",
-          "name": "TypeScript",
+          "id": "nodejs",
+          "name": "Node.js",
           "n": 4
         },
         {
@@ -3996,7 +4032,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 1,
+          "n": 4,
           "declared": true
         },
         {
@@ -4026,7 +4062,7 @@
         {
           "id": "zola",
           "name": "Zola",
-          "n": 2,
+          "n": 0,
           "declared": true
         }
       ],
@@ -4038,6 +4074,18 @@
         "decision-support"
       ],
       "repos": [
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "score": 4.3,
+          "slug": "masscan",
+          "url": "https://github.com/korczis/masscan",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "category": "security",
+          "site": "https://korczis.github.io/masscan/",
+          "pushed": "2026-12-19",
+          "skill": "interactive-visualisation"
+        },
         {
           "name": "crisis-map",
           "title": "Crisis map",
@@ -4154,7 +4202,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "pushed": "2026-12-19",
           "skill": "interactive-visualisation"
         },
@@ -4359,7 +4407,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 26
+          "n": 28
         },
         {
           "id": "html",
@@ -4367,28 +4415,33 @@
           "n": 16
         },
         {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 12
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 11
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 11
+        },
+        {
           "id": "nodejs",
           "name": "Node.js",
           "n": 11
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 10
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 9
         },
         {
           "id": "dockerfile",
           "name": "Dockerfile",
-          "n": 9
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
           "n": 9
         },
         {
@@ -4397,8 +4450,8 @@
           "n": 9
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 8
         },
         {
@@ -4407,33 +4460,28 @@
           "n": 8
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 6
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 6
-        },
-        {
           "id": "elixir",
           "name": "Elixir",
           "n": 5
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 5
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
+          "id": "python",
+          "name": "Python",
           "n": 5
         },
         {
           "id": "cheerio",
           "name": "Cheerio",
+          "n": 4
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 4
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
           "n": 4
         }
       ],
@@ -5723,7 +5771,19 @@
         "digital-investigation",
         "interactive-data-products"
       ],
-      "repos": [],
+      "repos": [
+        {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "score": 3.3,
+          "slug": "masscan",
+          "url": "https://github.com/korczis/masscan",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "category": "security",
+          "site": "https://korczis.github.io/masscan/",
+          "pushed": "2026-12-19"
+        }
+      ],
       "engagements": [
         {
           "id": "e2",
@@ -5746,11 +5806,51 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
+          "n": 2
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 2
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 2
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 2
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 2
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 1
+        },
+        {
+          "id": "c",
+          "name": "C",
           "n": 1
         },
         {
           "id": "claude-api",
           "name": "Claude API",
+          "n": 1
+        },
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "n": 1
+        },
+        {
+          "id": "cytoscape-js",
+          "name": "Cytoscape.js",
           "n": 1
         },
         {
@@ -5764,13 +5864,13 @@
           "n": 1
         },
         {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 1
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
+          "id": "graphql",
+          "name": "GraphQL",
           "n": 1
         },
         {
@@ -5779,48 +5879,8 @@
           "n": 1
         },
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 1
-        },
-        {
           "id": "kubernetes",
           "name": "Kubernetes",
-          "n": 1
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 1
-        },
-        {
-          "id": "openai-api",
-          "name": "OpenAI API",
-          "n": 1
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 1
-        },
-        {
-          "id": "postgresql",
-          "name": "PostgreSQL",
-          "n": 1
-        },
-        {
-          "id": "pydantic",
-          "name": "Pydantic",
-          "n": 1
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 1
-        },
-        {
-          "id": "react",
-          "name": "React",
           "n": 1
         }
       ]
@@ -6138,7 +6198,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "pushed": "2026-12-19"
         },
         {
@@ -6431,6 +6491,17 @@
       ],
       "repos": [
         {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "score": 4.8,
+          "slug": "masscan",
+          "url": "https://github.com/korczis/masscan",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "category": "security",
+          "site": "https://korczis.github.io/masscan/",
+          "pushed": "2026-12-19"
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "score": 3.5,
@@ -6530,36 +6601,36 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 7
+          "n": 8
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 7
+          "n": 8
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 7
+          "n": 8
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 7
+          "n": 8
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 6
-        },
-        {
-          "id": "html",
-          "name": "HTML",
-          "n": 6
+          "n": 7
         },
         {
           "id": "playwright",
           "name": "Playwright",
+          "n": 7
+        },
+        {
+          "id": "html",
+          "name": "HTML",
           "n": 6
         },
         {
@@ -6568,8 +6639,28 @@
           "n": 6
         },
         {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 5
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
+          "n": 5
+        },
+        {
+          "id": "openapi",
+          "name": "OpenAPI",
+          "n": 5
+        },
+        {
           "id": "python",
           "name": "Python",
+          "n": 5
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
           "n": 5
         },
         {
@@ -6578,33 +6669,13 @@
           "n": 5
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 4
-        },
-        {
           "id": "axe-core",
           "name": "axe-core",
           "n": 4
         },
         {
-          "id": "mcp",
-          "name": "MCP",
-          "n": 4
-        },
-        {
-          "id": "openapi",
-          "name": "OpenAPI",
-          "n": 4
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
-          "n": 4
-        },
-        {
-          "id": "typescript",
-          "name": "TypeScript",
+          "id": "claude-code",
+          "name": "Claude Code",
           "n": 4
         }
       ]
@@ -7917,7 +7988,7 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "pushed": "2026-12-19"
         },
         {
@@ -8123,6 +8194,17 @@
       ],
       "repos": [
         {
+          "name": "masscan",
+          "title": "masscan surfaces",
+          "score": 4.3,
+          "slug": "masscan",
+          "url": "https://github.com/korczis/masscan",
+          "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+          "category": "security",
+          "site": "https://korczis.github.io/masscan/",
+          "pushed": "2026-12-19"
+        },
+        {
           "name": "algoglyph",
           "title": "algoglyph",
           "score": 2.6,
@@ -8163,40 +8245,60 @@
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
+          "site": "https://ifever.dev/en/",
           "pushed": "2026-12-19"
         }
       ],
       "engagements": [],
       "technologies": [
         {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 5
+        },
+        {
           "id": "html",
           "name": "HTML",
           "n": 4
         },
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 4
-        },
-        {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 2
+          "n": 3
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 2
+          "n": 3
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 2
+          "n": 3
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
+          "n": 3
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 3
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
+          "n": 3
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 2
+        },
+        {
+          "id": "graphql",
+          "name": "GraphQL",
           "n": 2
         },
         {
@@ -8210,13 +8312,13 @@
           "n": 2
         },
         {
-          "id": "p5-js",
-          "name": "p5.js",
+          "id": "mcp",
+          "name": "MCP",
           "n": 2
         },
         {
-          "id": "playwright",
-          "name": "Playwright",
+          "id": "p5-js",
+          "name": "p5.js",
           "n": 2
         },
         {
@@ -8225,28 +8327,8 @@
           "n": 2
         },
         {
-          "id": "rust",
-          "name": "Rust",
-          "n": 2
-        },
-        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 2
-        },
-        {
-          "id": "typescript",
-          "name": "TypeScript",
-          "n": 2
-        },
-        {
-          "id": "webassembly",
-          "name": "WebAssembly",
-          "n": 2
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
           "n": 2
         }
       ]

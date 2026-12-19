@@ -240,6 +240,7 @@ function article(r, curated, lang) {
     created: date(r.created_at, lang), last: date(lastAt(r), lang), message,
     period: r.period, years: years(r), window: periods.at(-1),
   }));
+  if (r.fork_of) p.push(tl(glossary, 'derive_work_fork', lang, { upstream: r.fork_of }));
   const stack = (curated?.stack ?? []).filter((n) => glossary.byName.has(n.toLowerCase()) && !langs.some((l) => l.name === n));
   if (stack.length) p.push(t('derive_work_stack', lang, { list: listing(stack.map((n) => nameLink(glossary, n, lang)), lang) }));
   if (r.site) {

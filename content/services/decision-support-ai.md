@@ -32,9 +32,9 @@ It draws on these skills: [LLM agents](@/skills/llm-agents.md), [Decision suppor
 
 It is built with [Elixir](@/glossary/elixir.md), [MCP](@/glossary/mcp.md), [Claude API](@/glossary/claude-api.md), [Ollama](@/glossary/ollama.md) and [Phoenix](@/glossary/phoenix.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md) and [GitHub Pages](@/glossary/github-pages.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [GitHub Pages](@/glossary/github-pages.md).
 
-18 public repositories show its skills.
+19 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

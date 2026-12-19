@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Derives data/index.json: every public repository of the owner (zola.toml [extra]) on GitHub and
 // GitLab, with authorship measured from contributors, hosts merged by name, and a category inferred
-// from the rules in data/projects.toml. Only original work is listed; forks and mirrors
+// from the rules in data/projects.toml. Only original work is listed (a fork only when the
+// catalogue names its upstream, judged by the commits it adds); other forks and mirrors
 // (repositories where someone else wrote most of the commits) are counted, never shown as the
 // owner's work. A contributor list that cannot be read keeps the last measurement.
 // Every original repository is also asked, on every forge it is on (scripts/lib/forge.mjs),
@@ -12,6 +13,7 @@
 //        node scripts/fetch-index.mjs --derive [--check] re-apply the rules to the stored index offline
 //        node scripts/fetch-index.mjs --probe            re-check the stored sites
 //        node scripts/fetch-index.mjs --supervision      re-ask the stored repositories for supervision
+//        node scripts/fetch-index.mjs --stdout           measure and print, data/index.json stays as it is
 import { execFile } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -19,10 +21,10 @@ import { promisify } from 'node:util';
 import { ROOT, identity, pool, readToml } from './lib/derive.mjs';
 import { forges } from './lib/forge.mjs';
 import { GitLabBudgetError, gitlabClient } from './lib/gitlab.mjs';
-import { droppedSince, inferCategory, measureShare, ownerMatcher, paginate, primaryLanguage } from './lib/repos.mjs';
+import { addedBy, droppedSince, inferCategory, measureShare, ownerMatcher, paginate, primaryLanguage } from './lib/repos.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
-cliArgs({ '--probe': true, '--derive': true, '--check': true, '--supervision': true });
+cliArgs({ '--probe': true, '--derive': true, '--check': true, '--supervision': true, '--stdout': true });
 
 const run = promisify(execFile);
 // Only the derivation can be checked offline; refuse before anything reaches the network.
@@ -55,6 +57,9 @@ const curatedCategory = new Map(catalogue.projects.map((p) => [p.repo.toLowerCas
 // the forge reports; check-data judges that it answers, check-live that every work page links to it.
 const curatedSite = new Map(catalogue.projects.filter((p) => p.url).map((p) => [p.repo.toLowerCase(), p.url]));
 
+// The forks the catalogue declares, by name, with their upstream ("owner/name").
+const upstreamOf = new Map(catalogue.projects.filter((p) => p.fork_of).map((p) => [p.repo.toLowerCase(), p.fork_of]));
+
 // Curated projects keep their curated category; every other repository is scored against the
 // declared rules (data/projects.toml [inference], scripts/lib/repos.mjs).
 function infer(repo) {
@@ -71,10 +76,15 @@ async function githubRepos(stored) {
   let kept = 0;
   const list = await pool(pages.filter((r) => !r.private), async (r) => {
     let measured = { share: null, state: 'measured' };
-    if (!r.fork) {
+    const upstream = r.fork ? upstreamOf.get(r.name.toLowerCase()) : null;
+    if (!r.fork || upstream) {
+      const repo = `repos/${me.github}/${r.name}`;
+      const adds = upstream && `${repo}/compare/${upstream.split('/')[0]}:${r.default_branch}...${r.default_branch}`;
       measured = await measureShare({
-        contributors: async () => (await paginate((page) => gh(`repos/${me.github}/${r.name}/contributors?per_page=100&anon=1&page=${page}`), { maxPages: CONTRIBUTOR_PAGES }))
-          .map((c) => ({ login: c.login, name: c.name, count: c.contributions })),
+        contributors: upstream
+          ? () => addedBy((page) => gh(`${adds}?per_page=100&page=${page}`))
+          : async () => (await paginate((page) => gh(`${repo}/contributors?per_page=100&anon=1&page=${page}`), { maxPages: CONTRIBUTOR_PAGES }))
+            .map((c) => ({ login: c.login, name: c.name, count: c.contributions })),
         isOwner,
         previous: known.get(r.name.toLowerCase())?.share,
       });
@@ -93,7 +103,8 @@ async function githubRepos(stored) {
       created_at: r.created_at,
       pushed_at: r.pushed_at,
       archived: r.archived,
-      fork: r.fork,
+      fork: r.fork && !upstream,
+      ...(upstream ? { fork_of: upstream } : {}),
       share: measured.share,
       state: measured.state,
     };
@@ -296,7 +307,7 @@ function derive(allRepos, fetchedCounts, generatedAt, dropped, supervision) {
   return {
     schema: 'korczis-hub-index/v1',
     generated_at: generatedAt,
-    rule: 'original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed',
+    rule: 'original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed',
     counts,
     // Measured at the last fetch: repositories that were original before and are not now.
     ...(dropped ? { dropped } : {}),
@@ -396,6 +407,7 @@ if (process.argv.includes('--probe')) {
       pushed_at: r.pushed_at,
       archived: r.archived,
       share: Math.round(r.share * 100) / 100,
+      ...(r.fork_of ? { fork_of: r.fork_of } : {}),
       hosts: r.hosts,
       site: r.pages || r.homepage || null,
     });
@@ -416,6 +428,10 @@ if (process.argv.includes('--check')) {
     process.exit(1);
   }
   console.log(`data/index.json: ${index.counts.own} original repositories, current against data/projects.toml`);
+  process.exit(0);
+}
+if (process.argv.includes('--stdout')) {
+  await new Promise((done) => process.stdout.write(text, done));
   process.exit(0);
 }
 writeFileSync(TARGET, text);

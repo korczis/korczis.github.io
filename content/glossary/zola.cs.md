@@ -17,7 +17,7 @@ definition = "Generátor statických webů v jedné binárce v Rustu: dovnitř M
 aliases = []
 reference = { title = "getzola.org", url = "https://www.getzola.org/documentation/getting-started/overview/" }
 pages = ["_index.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/one-paragraph-on-sixty-pages.cs.md", "blog/the-build-nobody-tested.cs.md", "projects/ai.cs.md", "projects/knowledge.cs.md", "projects/security.cs.md", "projects/web.cs.md", "services/interactive-data-products.cs.md", "stack.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/korczis-gitlab-io.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["repository", "commit", "flowbite-pro", "html", "javascript", "github-pages", "open-source", "alpine-js"]
+related = ["repository", "commit", "flowbite-pro", "html", "javascript", "open-source", "alpine-js", "css"]
 og_title = "Zola: slovník"
 og_image = "og/cs-glossary-zola.png"
 keywords = ["Zola", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Anthropic's agentic coding tool: it reads a repository, edits files and runs commands from the terminal or the IDE."
 aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
-pages = ["skills/media-forensics.md", "skills/narrative-analysis.md", "skills/orchestration.md", "work/osint-case-ratcliffe-moscow-2026.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "skill", "axe-core", "claude-api"]
+pages = ["skills/knowledge-graph.md", "skills/media-forensics.md", "skills/narrative-analysis.md", "skills/orchestration.md", "work/osint-case-ratcliffe-moscow-2026.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "javascript", "skill", "claude-api", "html", "apache-echarts"]
 og_title = "Claude Code: glossary"
 og_image = "og/glossary-claude-code.png"
 keywords = ["Claude Code", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Claude Code is part of 3 of my public repositories, from 2026 to 2026.
+Claude Code is part of 4 of my public repositories, from 2014 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (2) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (2) and [Security and OSINT](@/projects/security.md) (2).
 
-Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md): Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit; [llm](@/work/llm.md): Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in Elixir/Ecto.
+Most recently: [masscan surfaces](@/work/masscan.md): A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md): Open-source intelligence assessment of the CIA Director's unannounced Moscow visit (2026-08-25) — maintained with Claude Code skills; reusable OSINT case toolkit.
 
-2 of these projects run as live sites.
+3 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Claude Code: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Claude Code to the repositories and to the other languages and technologies they use together.

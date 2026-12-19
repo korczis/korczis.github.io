@@ -3,8 +3,8 @@
  "encoder": "pngquant 16 --speed 1 --strip --nofs",
  "images": {
   "about": {
-   "svg": "0b5e6bafe49d071d",
-   "png": "a0b64e763690d078",
+   "svg": "7b55d3c25490f3ca",
+   "png": "9ecbf5082a6757f5",
    "by": "pngquant 3.0.3"
   },
   "blog": {
@@ -50,6 +50,11 @@
   "blog-daily-bilingual-blog": {
    "svg": "25f9a885de8566ff",
    "png": "d5f00afdb83970d6",
+   "by": "pngquant 3.0.3"
+  },
+  "blog-every-flag-of-masscan-typed": {
+   "svg": "03c04159241bfc2e",
+   "png": "c77a6440b31fcdb7",
    "by": "pngquant 3.0.3"
   },
   "blog-guess-first-then-run-both": {
@@ -213,8 +218,8 @@
    "by": "pngquant 3.0.3"
   },
   "category-security": {
-   "svg": "5d27c736cb9465b2",
-   "png": "26a8a42882bf3372",
+   "svg": "5c387f117c771634",
+   "png": "e97acea8d0b529c1",
    "by": "pngquant 3.0.3"
   },
   "category-systems": {
@@ -233,8 +238,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-about": {
-   "svg": "6b6900686f469647",
-   "png": "9937514a80b9e45d",
+   "svg": "f0aafa95b8408839",
+   "png": "e8bd756937b602e0",
    "by": "pngquant 3.0.3"
   },
   "cs-blog": {
@@ -280,6 +285,11 @@
   "cs-blog-daily-bilingual-blog": {
    "svg": "6d3950ad3c07712e",
    "png": "ed53c9fecfbb9cfe",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-every-flag-of-masscan-typed": {
+   "svg": "2cd60a69d64ba14b",
+   "png": "c0b2ed2f7a2549eb",
    "by": "pngquant 3.0.3"
   },
   "cs-blog-guess-first-then-run-both": {
@@ -443,8 +453,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-security": {
-   "svg": "6c894dd1389ac8f7",
-   "png": "96d93172cb04bcb9",
+   "svg": "db60bc0e950387de",
+   "png": "4cb31219ae6208d8",
    "by": "pngquant 3.0.3"
   },
   "cs-category-systems": {
@@ -943,8 +953,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-fork": {
-   "svg": "4813cf08f5ce17b0",
-   "png": "86457463f24605e2",
+   "svg": "95b7d833c0bc58e8",
+   "png": "862969cec36b4ae8",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-front-matter": {
@@ -1898,8 +1908,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-hire": {
-   "svg": "e88e14ccb16e35ca",
-   "png": "348093b56783906a",
+   "svg": "4d759ed51898eac7",
+   "png": "ed0bf49d851fac06",
    "by": "pngquant 3.0.3"
   },
   "cs-hire-machines": {
@@ -1908,8 +1918,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-home": {
-   "svg": "172516d9abd5859f",
-   "png": "20abf94ed8d6c798",
+   "svg": "9a4ff2dbc3db77f2",
+   "png": "774f975a193e1a1a",
    "by": "pngquant 3.0.3"
   },
   "cs-interfaces": {
@@ -1923,8 +1933,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-projects": {
-   "svg": "e491e01913eaab47",
-   "png": "466284f2e2f8aa18",
+   "svg": "ba10246f9e979f06",
+   "png": "ee21f31cc4256552",
    "by": "pngquant 3.0.3"
   },
   "cs-quality": {
@@ -2223,8 +2233,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-bezpecnost-a-osint": {
-   "svg": "af05ae8524801be4",
-   "png": "cb95a6252256e0ee",
+   "svg": "3588e3b3c53e9d18",
+   "png": "ee267da635f5bb4c",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-blog": {
@@ -2342,6 +2352,11 @@
    "png": "7ebbe8fe5ce49597",
    "by": "pngquant 3.0.3"
   },
+  "cs-tag-graphql": {
+   "svg": "33ac8074d7cf3977",
+   "png": "8542fe47f6ba6bf4",
+   "by": "pngquant 3.0.3"
+  },
   "cs-tag-happ": {
    "svg": "74aaf1c077c9c5d8",
    "png": "30a08d03d6c9f4e0",
@@ -2398,8 +2413,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-javascript": {
-   "svg": "fb2e3d99208e6879",
-   "png": "16e7066053195ee8",
+   "svg": "36b50b7266247fd0",
+   "png": "29df5f1eb476707c",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-json2csv": {
@@ -2452,11 +2467,6 @@
    "png": "6b24377d1e10143b",
    "by": "pngquant 3.0.3"
   },
-  "cs-tag-magic": {
-   "svg": "7311ab1fa0fbec74",
-   "png": "c7af551b3f04bccd",
-   "by": "pngquant 3.0.3"
-  },
   "cs-tag-majordomus": {
    "svg": "0665f1ff13820188",
    "png": "47daa5e9cef4edee",
@@ -2475,6 +2485,16 @@
   "cs-tag-mapovani-regulatorni-shody": {
    "svg": "2421b6b1fca90bf2",
    "png": "dabe9600dc76d881",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-tag-masscan-surfaces": {
+   "svg": "e05de70849295b8a",
+   "png": "4b12cb3bbafc8f0e",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-tag-mcp": {
+   "svg": "16dac7889f8bed4f",
+   "png": "d55ced0b9c8b3586",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-media-a-umeni": {
@@ -2500,6 +2520,11 @@
   "cs-tag-objective-c": {
    "svg": "f2880c84d3cce710",
    "png": "62f9dd965ba2eb5f",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-tag-openapi": {
+   "svg": "5b9979c67ad56d37",
+   "png": "fe5b7558755db737",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-openscad": {
@@ -2613,8 +2638,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-rust": {
-   "svg": "e746d38ef79f12f2",
-   "png": "5f3026c17e2cc042",
+   "svg": "faf0efa2d1c96334",
+   "png": "1783f3e831fe3e0b",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-rustler-test": {
@@ -2788,8 +2813,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work": {
-   "svg": "90ccf2272d37a23b",
-   "png": "d5ecd6bdda17dddd",
+   "svg": "70e92b427f8b51ac",
+   "png": "9ff2184d54378175",
    "by": "pngquant 3.0.3"
   },
   "cs-work-3d-print": {
@@ -3330,6 +3355,11 @@
   "cs-work-marketing-ideas": {
    "svg": "57bc5967fa9766ad",
    "png": "fb11df35271f0489",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-work-masscan": {
+   "svg": "76773fdc839280d9",
+   "png": "657a901dcf0951e2",
    "by": "pngquant 3.0.3"
   },
   "cs-work-maze": {
@@ -4328,8 +4358,8 @@
    "by": "pngquant 3.0.3"
   },
   "glossary-fork": {
-   "svg": "981b4e900c4d34bd",
-   "png": "a5c5ef0728ab45b1",
+   "svg": "c8b129d9226d008d",
+   "png": "84c48742a06a6af0",
    "by": "pngquant 3.0.3"
   },
   "glossary-front-matter": {
@@ -5283,8 +5313,8 @@
    "by": "pngquant 3.0.3"
   },
   "hire": {
-   "svg": "e1bf3166ab48ca7c",
-   "png": "fb5edfebd380cb81",
+   "svg": "8b59b28452a36849",
+   "png": "f1314992091bd737",
    "by": "pngquant 3.0.3"
   },
   "hire-machines": {
@@ -5293,8 +5323,8 @@
    "by": "pngquant 3.0.3"
   },
   "home": {
-   "svg": "7b93a4f798a59734",
-   "png": "72e4c24e8b4ec859",
+   "svg": "87dceb6c7295e070",
+   "png": "ce0292b56f7140e8",
    "by": "pngquant 3.0.3"
   },
   "interfaces": {
@@ -5308,8 +5338,8 @@
    "by": "pngquant 3.0.3"
   },
   "projects": {
-   "svg": "06fceeb2885de0e1",
-   "png": "36a1905af8aac091",
+   "svg": "3ea4dee4887691fe",
+   "png": "f8ad135f7d202b7d",
    "by": "pngquant 3.0.3"
   },
   "quality": {
@@ -5752,6 +5782,11 @@
    "png": "3a6bca7f859eac6f",
    "by": "pngquant 3.0.3"
   },
+  "tag-graphql": {
+   "svg": "7df28289de3365fa",
+   "png": "39ee7cb12aed0873",
+   "by": "pngquant 3.0.3"
+  },
   "tag-happ": {
    "svg": "b90348f8bbbc9133",
    "png": "33ead89aa1fddd80",
@@ -5803,8 +5838,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-javascript": {
-   "svg": "9b1b5029afbf1106",
-   "png": "9915b0ebfb4c0a72",
+   "svg": "8a0dd93966276a51",
+   "png": "aa3f1065d984bfe2",
    "by": "pngquant 3.0.3"
   },
   "tag-json2csv": {
@@ -5872,11 +5907,6 @@
    "png": "437442a259f87e32",
    "by": "pngquant 3.0.3"
   },
-  "tag-magic": {
-   "svg": "537084ab29d7e3c2",
-   "png": "c89208472d575bc6",
-   "by": "pngquant 3.0.3"
-  },
   "tag-majordomus": {
    "svg": "90acf51cc176f697",
    "png": "c0cbee9f3f583c69",
@@ -5890,6 +5920,16 @@
   "tag-makefile": {
    "svg": "e47cef4043537dc3",
    "png": "a3d19fa0c7e6cb7b",
+   "by": "pngquant 3.0.3"
+  },
+  "tag-masscan-surfaces": {
+   "svg": "94ae88e60b54f57c",
+   "png": "74f1289a8e08a19a",
+   "by": "pngquant 3.0.3"
+  },
+  "tag-mcp": {
+   "svg": "f9bed4f52f6a3f6b",
+   "png": "b4ea6b7ad48cf978",
    "by": "pngquant 3.0.3"
   },
   "tag-media-and-art": {
@@ -5910,6 +5950,11 @@
   "tag-objective-c": {
    "svg": "1e5c98e6b4a50d0f",
    "png": "71f7f338e825f0a2",
+   "by": "pngquant 3.0.3"
+  },
+  "tag-openapi": {
+   "svg": "6ec6f19288f7ee56",
+   "png": "99a79775c7cc082b",
    "by": "pngquant 3.0.3"
   },
   "tag-openscad": {
@@ -6008,8 +6053,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-rust": {
-   "svg": "645064815c2d2ac1",
-   "png": "d5f5ce4e2f45800d",
+   "svg": "9b2073a915d45a01",
+   "png": "23e24aab96fd2b51",
    "by": "pngquant 3.0.3"
   },
   "tag-rustler-test": {
@@ -6033,8 +6078,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-security-and-osint": {
-   "svg": "e825b34bbfe81f23",
-   "png": "554c5ad062db9eeb",
+   "svg": "8d577ae598f474e6",
+   "png": "1fe4a7d439f236fb",
    "by": "pngquant 3.0.3"
   },
   "tag-server-archlinux": {
@@ -6173,8 +6218,8 @@
    "by": "pngquant 3.0.3"
   },
   "work": {
-   "svg": "6c3c7c5059eabae0",
-   "png": "4dbacb25444609a6",
+   "svg": "1b8d917293228292",
+   "png": "cd25c2afb7ae98eb",
    "by": "pngquant 3.0.3"
   },
   "work-3d-print": {
@@ -6715,6 +6760,11 @@
   "work-marketing-ideas": {
    "svg": "ba62718b9a1648b8",
    "png": "b6d7f1449f5d646b",
+   "by": "pngquant 3.0.3"
+  },
+  "work-masscan": {
+   "svg": "09a9b211ad77b7c3",
+   "png": "dbc91b9d1d9a19d7",
    "by": "pngquant 3.0.3"
   },
   "work-maze": {

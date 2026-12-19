@@ -3,7 +3,7 @@
 title = "Majordomus"
 description = "AI agents say the work is done; Majordomus makes them prove it."
 template = "work.html"
-weight = 1
+weight = 2
 updated = "2026-12-19T15:37:51Z"
 
 [taxonomies]
@@ -18,7 +18,7 @@ og_image = "og/work-prismatic-majordomus.png"
 schema = "project"
 keywords = ["Majordomus", "prismatic-majordomus", "AI engineering", "Rust", "Shell", "JavaScript", "agentic-ai", "ai", "ai-agents", "ai-governance", "claude-code", "cli", "2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["rust", "shell", "javascript", "html", "css", "python", "mcp", "zola", "webassembly", "git", "yaml", "json-schema", "openapi", "rhai", "tailwind-css", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "mermaid", "p5-js", "github-actions", "github-pages", "ai-agent", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "catharsis-as-a-service", "crisis-map", "data-atlas", "homenet-public", "kompendium-epistemicke-anihilace", "korczis.github.io", "llm", "majordomus-reel", "oscilla", "prismatic", "prismatic-boxer", "prismatic-flipperzero", "prismatic-site", "sig", "sonic-playground", "u-tygra", "waveglass", "znojemska-trzni-ochrana"]
+related_work = ["algoglyph", "catharsis-as-a-service", "crisis-map", "data-atlas", "homenet-public", "kompendium-epistemicke-anihilace", "korczis.github.io", "llm", "majordomus-reel", "masscan", "oscilla", "prismatic", "prismatic-boxer", "prismatic-flipperzero", "prismatic-site", "sig", "sonic-playground", "u-tygra", "waveglass", "znojemska-trzni-ochrana"]
 
 [[extra.viz]]
 id = "architecture"
@@ -55,6 +55,6 @@ The source of these projects proves that they build on it: [SIG](@/work/sig.md) 
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Data Atlas](@/work/data-atlas.md), [homenet](@/work/homenet-public.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [U Tygra](@/work/u-tygra.md), [waveglass](@/work/waveglass.md) and [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md).
 
-The dossiers of [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Crisis map](@/work/crisis-map.md), [Data Atlas](@/work/data-atlas.md), [homenet](@/work/homenet-public.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [llm](@/work/llm.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [prismatic](@/work/prismatic.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [U Tygra](@/work/u-tygra.md), [waveglass](@/work/waveglass.md) and [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) name it as related.
+The dossiers of [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [Crisis map](@/work/crisis-map.md), [Data Atlas](@/work/data-atlas.md), [homenet](@/work/homenet-public.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis.github.io](@/work/korczis-github-io.md), [llm](@/work/llm.md), [Majordomus reel](@/work/majordomus-reel.md), [masscan surfaces](@/work/masscan.md), [Oscilla](@/work/oscilla.md), [prismatic](@/work/prismatic.md), [Prismatic BoxER](@/work/prismatic-boxer.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [U Tygra](@/work/u-tygra.md), [waveglass](@/work/waveglass.md) and [znojemska-trzni-ochrana](@/work/znojemska-trzni-ochrana.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,8 +3,8 @@
 title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus."
 template = "work.html"
-weight = 5
-updated = "2026-12-19T08:28:08Z"
+weight = 1
+updated = "2026-12-19T16:01:55Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Shell"]
@@ -18,7 +18,7 @@ og_image = "og/work-korczis-github-io.png"
 schema = "project"
 keywords = ["korczis.github.io", "Web", "JavaScript", "HTML", "Shell", "accessibility", "ai-agents", "alpinejs", "chartjs", "cytoscape", "echarts", "2024–2026", "GitHub", "Tomas Korcak", "korczis"]
 terms = ["javascript", "html", "shell", "css", "typescript", "zola", "tera", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "d3", "p5-js", "nodejs", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "astronomists", "bubbler", "catharsis-as-a-service", "homenet-public", "kompendium-epistemicke-anihilace", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-blog", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site", "sig", "sonic-playground", "u-tygra", "vomaste.cz"]
+related_work = ["algoglyph", "astronomists", "bubbler", "catharsis-as-a-service", "homenet-public", "kompendium-epistemicke-anihilace", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "majordomus-reel", "masscan", "oscilla", "prismatic-blog", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site", "sig", "sonic-playground", "u-tygra", "vomaste.cz"]
 
 [[extra.viz]]
 id = "architecture"
@@ -49,6 +49,6 @@ Related work in [Web](@/projects/web.md): [U Tygra](@/work/u-tygra.md) (2024–2
 
 Its dossier, inferred from its files, relates it to [algoglyph](@/work/algoglyph.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [homenet](@/work/homenet-public.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis-github-com](@/work/korczis-github-com.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md) and [U Tygra](@/work/u-tygra.md).
 
-The dossiers of [algoglyph](@/work/algoglyph.md), [astronomists](@/work/astronomists.md), [bubbler](@/work/bubbler.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [homenet](@/work/homenet-public.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis-com](@/work/korczis-com.md), [korczis-github-com](@/work/korczis-github-com.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [Majordomus reel](@/work/majordomus-reel.md), [Oscilla](@/work/oscilla.md), [prismatic-blog](@/work/prismatic-blog.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md) name it as related.
+The dossiers of [algoglyph](@/work/algoglyph.md), [astronomists](@/work/astronomists.md), [bubbler](@/work/bubbler.md), [Catharsis as a Service](@/work/catharsis-as-a-service.md), [homenet](@/work/homenet-public.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.md), [korczis-com](@/work/korczis-com.md), [korczis-github-com](@/work/korczis-github-com.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.md), [Majordomus reel](@/work/majordomus-reel.md), [masscan surfaces](@/work/masscan.md), [Oscilla](@/work/oscilla.md), [prismatic-blog](@/work/prismatic-blog.md), [Prismatic Pocket](@/work/prismatic-flipperzero.md), [Majordomus](@/work/prismatic-majordomus.md), [Prismatic site](@/work/prismatic-site.md), [SIG](@/work/sig.md), [Sonic Playground](@/work/sonic-playground.md), [U Tygra](@/work/u-tygra.md) and [vomaste.cz](@/work/vomaste-cz.md) name it as related.
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

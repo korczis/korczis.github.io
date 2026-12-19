@@ -53,7 +53,8 @@ for (const [index, p] of (catalogue.projects ?? []).entries()) {
     fail(where, 'not in data/github.json; run npm run data');
     continue;
   }
-  if (measured.fork) fail(where, 'is a fork; the hub shows original work only');
+  if (measured.fork && !p.fork_of) fail(where, 'is a fork; the hub shows original work only, or a fork whose upstream fork_of names');
+  if (p.fork_of && measured.fork_of !== p.fork_of) fail(where, `fork_of is ${p.fork_of}, but GitHub names ${measured.fork_of ?? 'no parent'}`);
   if (!['active', 'maintained', 'dormant'].includes(measured.activity)) {
     fail(where, `activity ${measured.activity} is not inferred; run npm run data`);
   }

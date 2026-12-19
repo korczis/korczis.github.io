@@ -3,7 +3,7 @@
 title = "Data Atlas"
 description = "Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce."
 template = "work.html"
-weight = 17
+weight = 18
 updated = "2026-12-15T15:58:51Z"
 
 [taxonomies]
