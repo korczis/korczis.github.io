@@ -1,12 +1,12 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-19T08:25:43.738Z",
+  "measured_at": "2026-12-19T15:59:27.853Z",
   "max_gaps": 1,
   "totals": {
     "live": 19,
     "deploy": {
-      "current": 17,
-      "deploying": 2,
+      "current": 15,
+      "deploying": 4,
       "stale": 0,
       "hand": 0,
       "none": 0,
@@ -14,9 +14,9 @@
     },
     "verify": {
       "verified": 17,
-      "verifying": 1,
+      "verifying": 0,
       "gap": 1,
-      "failed": 0,
+      "failed": 1,
       "unrun": 0,
       "undeclared": 0
     }
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "25668f227264bb66cfe1675964696844d3c4d340",
+      "head": "da89801bb0ebb24d1742dcd52d41faef54e8604e",
       "served": "178d68a3808195d45abc1417a2619582e9cf9a19",
       "deploy": {
         "state": "deploying",
-        "detail": "production 178d68a3, trunk master 25668f22: 25 commit(s) ahead, undeployed since 2026-12-18T23:48:04Z (8 h)",
+        "detail": "production 178d68a3, trunk master da89801b: 35 commit(s) ahead, undeployed since 2026-12-18T23:48:04Z (16 h)",
         "failing": false
       },
       "verify": {
@@ -91,11 +91,11 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "0887038fb07480dd7c9e1fd9849a28c1c0463817",
+      "head": "4189948dc619788978909a32f4dc5a637f3f89b2",
       "served": "0887038fb07480dd7c9e1fd9849a28c1c0463817",
       "deploy": {
-        "state": "current",
-        "detail": "production 0887038f (revision.txt), trunk main 0887038f",
+        "state": "deploying",
+        "detail": "production 0887038f (revision.txt), trunk main 4189948d: 24 commit(s) ahead, undeployed since 2026-12-19T14:30:12Z (1 h)",
         "failing": false
       },
       "verify": {
@@ -196,11 +196,11 @@
       "repo": "homenet-public",
       "source": "https://github.com/korczis/homenet-public",
       "trunk": "main",
-      "head": "563a6fd186ee64c3f17c8ed5d3fcd06a2ba6d0c0",
+      "head": "be29b7c51317a11e807d41553c743536d972ab58",
       "served": "563a6fd186ee64c3f17c8ed5d3fcd06a2ba6d0c0",
       "deploy": {
-        "state": "current",
-        "detail": "production 563a6fd1 (revision.txt), trunk main 563a6fd1",
+        "state": "deploying",
+        "detail": "production 563a6fd1 (revision.txt), trunk main be29b7c5: 1 commit(s) ahead, undeployed since 2026-12-19T11:41:34Z (4 h)",
         "failing": false
       },
       "verify": {
@@ -322,19 +322,19 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "50df6f8f463331abcb7306a0c56203ffaf2b026f",
-      "served": "1a6c1b56d16255f66debd42c36ce90550b735762",
+      "head": "fae0009a3c1b78b8c8207b6d7f9f94fee07db2ba",
+      "served": "50df6f8f463331abcb7306a0c56203ffaf2b026f",
       "deploy": {
         "state": "deploying",
-        "detail": "production 1a6c1b56, trunk main 50df6f8f: 21 commit(s) ahead, undeployed since 2026-12-19T06:56:27Z (1 h)",
+        "detail": "production 50df6f8f, trunk main fae0009a: 17 commit(s) ahead, undeployed since 2026-12-19T10:37:09Z (5 h)",
         "failing": false
       },
       "verify": {
-        "state": "verifying",
-        "detail": "verify (1 job, run 50455620589) on the served 1a6c1b56: still running",
+        "state": "failed",
+        "detail": "verify (1 job, run 50461704372) on the served 50df6f8f: verify failure",
         "job": "verify",
-        "run": "https://github.com/korczis/grand-finale/actions/runs/50455620589",
-        "failing": false
+        "run": "https://github.com/korczis/grand-finale/actions/runs/50461704372",
+        "failing": true
       }
     },
     {

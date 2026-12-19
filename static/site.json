@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-19T13:50:34Z",
-  "index": "2026-12-19T14:00:03Z"
+  "snapshot": "2026-12-19T15:53:32Z",
+  "index": "2026-12-19T18:05:07Z"
  },
  "pages": [
   {
@@ -6911,14 +6911,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
+    "korczis.github.io",
+    "prismatic-majordomus",
     "grand-finale",
+    "algoglyph",
     "homenet-public",
     "masscan",
-    "korczis.github.io",
     "oscilla",
-    "prismatic-majordomus",
-    "csv2psql",
-    "maze-rs"
+    "csv2psql"
    ]
   },
   {
@@ -16557,14 +16557,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
+    "korczis.github.io",
+    "prismatic-majordomus",
     "grand-finale",
+    "algoglyph",
     "homenet-public",
     "masscan",
-    "korczis.github.io",
     "oscilla",
-    "prismatic-majordomus",
-    "csv2psql",
-    "maze-rs"
+    "csv2psql"
    ]
   },
   {
@@ -21120,24 +21120,24 @@
  ],
  "repositories": [
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
+   "name": "masscan",
+   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+   "language": "C",
+   "category": "security",
+   "page": "https://korczis.github.io/work/masscan/",
    "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+    "en": "https://korczis.github.io/work/masscan/",
+    "cs": "https://korczis.github.io/cs/work/masscan/"
    },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-19T13:27:21Z",
-   "last_commit": "2026-12-17T22:15:09Z",
+   "github": "https://github.com/korczis/masscan",
+   "gitlab": "https://gitlab.com/korczis/masscan",
+   "site": "https://korczis.github.io/masscan/",
+   "created": "2014-09-26T00:05:33Z",
+   "active": "2026-12-19T17:57:41Z",
+   "last_commit": "2026-12-19T10:37:06Z",
    "period": 12,
    "archive": false,
-   "stars": 0,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -21154,32 +21154,53 @@
    "gitlab": null,
    "site": "https://ifever.dev/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-19T13:10:31Z",
-   "last_commit": "2026-12-19T11:57:25Z",
+   "active": "2026-12-19T17:55:30Z",
+   "last_commit": "2026-12-19T15:21:38Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
   },
   {
-   "name": "masscan",
-   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
-   "language": "C",
-   "category": "security",
-   "page": "https://korczis.github.io/work/masscan/",
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
    "pages": {
-    "en": "https://korczis.github.io/work/masscan/",
-    "cs": "https://korczis.github.io/cs/work/masscan/"
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
    },
-   "github": "https://github.com/korczis/masscan",
-   "gitlab": "https://gitlab.com/korczis/masscan",
-   "site": "https://korczis.github.io/masscan/",
-   "created": "2014-09-26T00:05:33Z",
-   "active": "2026-12-19T13:05:41Z",
-   "last_commit": "2026-12-19T10:37:06Z",
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-19T17:47:03Z",
+   "last_commit": "2026-12-19T16:01:55Z",
    "period": 12,
    "archive": false,
-   "stars": 1,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-19T17:37:24Z",
+   "last_commit": "2026-12-19T14:30:12Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -21196,8 +21217,8 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-19T12:25:26Z",
-   "last_commit": "2026-12-18T23:48:04Z",
+   "active": "2026-12-19T17:30:03Z",
+   "last_commit": "2026-12-19T15:37:51Z",
    "period": 12,
    "archive": false,
    "stars": 1,
@@ -21223,27 +21244,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-19T08:30:48Z",
-   "last_commit": "2026-12-19T08:28:08Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "oscilla",
@@ -25598,8 +25598,8 @@
    },
    "path": "Cargo.toml",
    "line": 20,
-   "commit": "50df6f8f463331abcb7306a0c56203ffaf2b026f",
-   "proof": "https://github.com/korczis/grand-finale/blob/50df6f8f463331abcb7306a0c56203ffaf2b026f/Cargo.toml#L20"
+   "commit": "fae0009a3c1b78b8c8207b6d7f9f94fee07db2ba",
+   "proof": "https://github.com/korczis/grand-finale/blob/fae0009a3c1b78b8c8207b6d7f9f94fee07db2ba/Cargo.toml#L20"
   },
   {
    "id": "sig-service-algoglyph",
@@ -25668,8 +25668,8 @@
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
    "line": 50,
-   "commit": "0887038fb07480dd7c9e1fd9849a28c1c0463817",
-   "proof": "https://github.com/korczis/algoglyph/blob/0887038fb07480dd7c9e1fd9849a28c1c0463817/crates/algoglyph-kernels/Cargo.toml#L50"
+   "commit": "4189948dc619788978909a32f4dc5a637f3f89b2",
+   "proof": "https://github.com/korczis/algoglyph/blob/4189948dc619788978909a32f4dc5a637f3f89b2/crates/algoglyph-kernels/Cargo.toml#L50"
   }
  ],
  "counts": {

@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-github/v1",
-  "generated_at": "2026-12-19T13:50:34Z",
+  "generated_at": "2026-12-19T15:53:32Z",
   "profile": {
     "login": "korczis",
     "name": "Tomas Korcak",
@@ -8,11 +8,11 @@
     "created_at": "2010-08-23T11:35:31Z",
     "email": "korczis@gmail.com",
     "hireable": true,
-    "followers": 148,
+    "followers": 149,
     "public_repos": 206
   },
   "contributions": {
-    "total": 42459,
+    "total": 42500,
     "from": "2025-12-14",
     "to": "2026-12-19",
     "days": [
@@ -1482,23 +1482,23 @@
       ],
       [
         "2026-12-15",
-        338
+        342
       ],
       [
         "2026-12-16",
-        193
+        213
       ],
       [
         "2026-12-17",
-        86
+        88
       ],
       [
         "2026-12-18",
-        911
+        912
       ],
       [
         "2026-12-19",
-        122
+        136
       ]
     ]
   },
@@ -1566,7 +1566,7 @@
       "language": "Rust",
       "license": "MIT",
       "created_at": "2026-09-03T20:24:57Z",
-      "pushed_at": "2026-12-19T12:25:26Z",
+      "pushed_at": "2026-12-19T15:37:54Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1611,7 +1611,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "created_at": "2026-11-11T18:09:38Z",
-      "pushed_at": "2026-12-19T13:27:21Z",
+      "pushed_at": "2026-12-19T14:50:57Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1695,22 +1695,6 @@
       "live": true,
       "supervised": false
     },
-    "masscan": {
-      "stars": 1,
-      "forks": 0,
-      "language": "C",
-      "license": "AGPL-3.0",
-      "created_at": "2014-09-26T00:05:33Z",
-      "pushed_at": "2026-12-19T13:05:41Z",
-      "activity": "active",
-      "archived": false,
-      "fork": true,
-      "fork_of": "robertdavidgraham/masscan",
-      "visibility": "public",
-      "live_status": 200,
-      "live": true,
-      "supervised": true
-    },
     "crisis-map": {
       "stars": 0,
       "forks": 0,
@@ -1792,7 +1776,7 @@
       "language": "Rust",
       "license": "MIT",
       "created_at": "2026-12-17T21:40:03Z",
-      "pushed_at": "2026-12-19T13:10:31Z",
+      "pushed_at": "2026-12-19T15:40:22Z",
       "activity": "active",
       "archived": false,
       "fork": false,
@@ -1912,7 +1896,6 @@
     "u-tygra",
     "maze-rs",
     "big-png",
-    "masscan",
     "csv2psql",
     "json2csv"
   ],

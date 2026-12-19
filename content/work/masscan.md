@@ -3,7 +3,7 @@
 title = "masscan surfaces"
 description = "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL."
 template = "work.html"
-weight = 3
+weight = 6
 updated = "2026-12-19T10:37:06Z"
 
 [taxonomies]

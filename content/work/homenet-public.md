@@ -3,7 +3,7 @@
 title = "homenet"
 description = "A home and lab network generated from one inventory, published pseudonymised."
 template = "work.html"
-weight = 2
+weight = 5
 updated = "2026-12-19T11:41:34Z"
 
 [taxonomies]
