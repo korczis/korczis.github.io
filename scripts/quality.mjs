@@ -55,8 +55,8 @@ const EPS = 1e-9;
 // | live.answering     | up     | warn | 0         | the project sites are served elsewhere       |
 // | seo.jsonld         | up     | hard | 0         | JSON-LD comes from front matter and templates|
 // | og.present         | up     | hard | 0         | every card is rendered here (npm run og)     |
-// | og.own             | up     | warn | 0         | tag pages share the home card; new languages |
-// |                    |        |      |           | in the index add tag pages                   |
+// | og.own             | up     | warn | 0         | 404 shares the home card, every page else has|
+// |                    |        |      |           | its own (gate og-site refuses a shared one)  |
 // | i18n.parity        | up     | hard | 0         | every page is written here in every language |
 // | pages.total        | up     | warn | 0         | the index decides how many pages exist       |
 export const METRICS = [
@@ -83,7 +83,7 @@ export const METRICS = [
   { id: 'og.present', better: 'up', gate: 'hard', unit: 'share', tolerance: 0, margin: 0,
     why: 'Every Open Graph card is rendered here from front matter (npm run og).' },
   { id: 'og.own', better: 'up', gate: 'warn', unit: 'share', tolerance: 0, margin: 0,
-    why: 'Tag pages share the home card, and a new language in the index adds tag pages.' },
+    why: 'Every indexable page has a card of its own; only pages outside the sitemap may share one.' },
   { id: 'i18n.parity', better: 'up', gate: 'hard', unit: 'share', tolerance: 0, margin: 0,
     why: 'Every page is written or generated here in every language of the site.' },
   { id: 'pages.total', better: 'up', gate: 'warn', unit: 'count', tolerance: 0, margin: 0,

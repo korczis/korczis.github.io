@@ -1,0 +1,10 @@
+# Pictures this site shows from another host (rule project.pictures-are-png, gate no-jpeg-site):
+# third-party content only, such as a badge or a picture of a README copied from another
+# repository. Every other picture is a PNG (or an SVG) this site serves itself. Each host carries
+# the reason it is needed; scripts/pictures.mjs --site refuses a picture on an unlisted host, an
+# entry without a reason and an entry no page needs any longer, so this list only shrinks.
+#
+#   [hosts."img.example.org"]
+#   reason = "<why a page shows a picture from there>"
+
+[hosts]

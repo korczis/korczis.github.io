@@ -117,6 +117,12 @@ jobs:
         run: node scripts/gates.mjs run --ci --keep-going
       - name: Stamp the revision
         run: printf '%s\n' "$GITHUB_SHA" > public/revision.txt
+      # One browser test per route of the build this run uploads and deploys (tests/e2e, rule
+      # project.every-route-tested): answered from public/ at the address it was built for, every
+      # other host refused. The last line gives the count and the time it took.
+      - name: Every route in a browser (tests/e2e, the build that deploys)
+        if: ${{ !cancelled() }}
+        run: npm run --silent test:e2e
       # The same audit as npm run verify: its own build on a free port, the server stopped by a trap.
       # With COVERAGE_DIR it records the browser's coverage of static/js for the next step.
       - name: Accessibility, layout, visuals and links (axe-core WCAG 2.2 AA, CLS, overflow)

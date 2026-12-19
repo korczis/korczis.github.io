@@ -57,7 +57,10 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
   yet, and proof points whose every figure (scenarios, connectors by derived status, the served
   commit and its date) and whose image (its URL and pixel size, lazy, with an alt naming where it
   leads) come from `data/spotlight.json`, measured from the project's own production by
-  `scripts/spotlight.mjs` and refused when a fact measures nothing. At most two buttons: the
+  `scripts/spotlight.mjs` and refused when a fact measures nothing. The image is this site's own PNG
+  copy of the project's card (`static/spotlight/<lang>.png`, named through `get_url` and served by
+  this build; rule `project.pictures-are-png`): on 2026-12-19 the project moved its card, the
+  address the landing named answered 404 and the picture was dead in both languages. At most two buttons: the
   hands-on proof first, the code second. The hero announces it with one chip at the top of the hero's figures column,
   leading to `#spotlight`, only until `announce_until` (`since` plus `announce_days` of the toml):
   the availability stays the hero's one pill. The research behind it is in
@@ -70,7 +73,10 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
   no value of a `home_*`, `case_*`, `body_*`, `skills_*`, `proven_*` or `instruments_*` key in
   `i18n/` holds a digit outside a `{placeholder}` (rule `project.data-measured`). The employer cards
   are exactly the `data/cv.toml` roles that carry a `url`, grouped by organisation, so an anonymised
-  organisation is left out by structure (rule `project.nda-never-named`).
+  organisation is left out by structure (rule `project.nda-never-named`). `#proven` states how
+  the page is checked from the same data: the gates of `data/gates.json`, the rules in force of
+  `static/ai.json`, and the routes a browser test opens before each deploy with the pages that have
+  a preview picture of their own, from `data/routes.json` (rule `project.every-route-tested`).
 - **Owner facts from one file.** Availability, roles, rate, start, work authorization, relocation,
   time zone and overlap come only from `data/cv.toml [hire]` (ADR 0004, ADR 0007 and its addendum);
   a fact it does not state is not rendered.

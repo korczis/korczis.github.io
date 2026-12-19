@@ -21,6 +21,7 @@
 {%- set gl = load_data(path="data/glossary.toml") -%}
 {%- set ai = load_data(path="static/ai.json") -%}
 {%- set gates = load_data(path="data/gates.json") -%}
+{%- set rt = load_data(path="data/routes.json") -%}
 {%- set slugs = load_data(path="data/role-slugs.json", required=false) -%}
 {%- set xp = load_data(path="data/experience.json", required=false) -%}
 {%- set xd = config.default_language %}{% if lang is defined %}{% set xd = lang %}{% endif -%}
@@ -201,7 +202,9 @@
   {#- Spotlight: the one project data/spotlight.toml names (owner decision 2026-12-18), Flowbite Pro
       feature-sections/image-with-cta. Its words are i18n spotlight_*; every figure, the image and
       its size, the served commit and the measurement date are measured from the project's own
-      production into data/spotlight.json (scripts/spotlight.mjs). Its name, tagline and work page
+      production into data/spotlight.json (scripts/spotlight.mjs). The image is this site's own copy
+      (static/spotlight/<lang>.png), addressed through get_url like every other local picture, so
+      the project moving its card cannot leave a hole here. Its name, tagline and work page
       come from data/projects.toml and the work section. The phase tag and the honest line say what
       does not run yet (.ai/repo/knowledge/curated/landing-conversion.md, Spotlight). #}
   {%- set spot = load_data(path="data/spotlight.json") %}
@@ -256,7 +259,7 @@
         </div>
       </div>
       <a href="{{ sp_cta }}" class="group block min-w-0 overflow-hidden rounded-lg border border-gray-200 shadow-sm focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-700 dark:focus:ring-primary-800" data-spotlight-visual>
-        <img src="{{ sp_img }}" width="{{ sp_size.width }}" height="{{ sp_size.height }}" loading="lazy" decoding="async" alt="{{ trans(key="spotlight_image_alt", lang=lang) | replace(from="{name}", to=sp.name) }}" class="h-auto w-full motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.02]">
+        <img src="{{ get_url(path=sp_img) }}" width="{{ sp_size.width }}" height="{{ sp_size.height }}" loading="lazy" decoding="async" alt="{{ trans(key="spotlight_image_alt", lang=lang) | replace(from="{name}", to=sp.name) }}" class="h-auto w-full motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.02]">
       </a>
     </div>
   </section>
@@ -591,7 +594,7 @@
   {%- set wcag_term = get_page(path="glossary/wcag" ~ xl ~ ".md") %}{% set mj_term = get_page(path="glossary/majordomus" ~ xl ~ ".md") %}
   <section id="proven" class="{{ chapter }}" aria-labelledby="proven-title">
     {{ <card_head id="proven-title" title={trans(key="proven_title", lang=lang)} lead={trans(key="proven_lead", lang=lang)} /> }}
-    <dl class="mb-6 grid grid-cols-1 gap-6 md:grid-cols-3">
+    <dl class="mb-6 grid grid-cols-1 gap-6 md:grid-cols-2">
       <div>
         <dt class="mb-2 flex items-center gap-2 font-semibold text-gray-900 dark:text-white"><span class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="graph" class="h-4 w-4" /> }}</span><a href="{{ base }}stack/#data" class="tap hover:underline">{{ trans(key="proven_measured", lang=lang) }}</a></dt>
         <dd class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="proven_measured_text", lang=lang) | replace(from="{date}", to=as_of) }}</dd>
@@ -603,6 +606,12 @@
       <div>
         <dt class="mb-2 flex items-center gap-2 font-semibold text-gray-900 dark:text-white"><span class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="shield" class="h-4 w-4" /> }}</span><a href="{{ base }}interfaces/" class="tap hover:underline">{{ trans(key="proven_supervised", lang=lang) }}</a></dt>
         <dd class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="proven_supervised_text", lang=lang) | replace(from="{n}", to=ai.counts.kinds.rule ~ "") }} <a href="{{ mj_term.permalink }}" class="{{ link }}">Majordomus</a></dd>
+      </div>
+      {#- Every route in a browser (rule project.every-route-tested): the counts are data/routes.json's,
+          written by scripts/routes.mjs from the build, never typed. #}
+      <div>
+        <dt class="mb-2 flex items-center gap-2 font-semibold text-gray-900 dark:text-white"><span class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="computer" class="h-4 w-4" /> }}</span><a href="{{ config.extra.repo_url }}/tree/master/tests/e2e" class="tap hover:underline">{{ trans(key="proven_routes", lang=lang) }}</a></dt>
+        <dd class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="proven_routes_text", lang=lang) | replace(from="{routes}", to=rt.routes ~ "") | replace(from="{cards}", to=rt.cards ~ "") | replace(from="{pages}", to=rt.pages ~ "") }}</dd>
       </div>
     </dl>
     {%- set gth = "px-4 py-3" %}
@@ -674,7 +683,7 @@
               {%- if r.last_message %}
               <p class="mt-3 text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="home_latest_commit", lang=lang) }}</p>
               {%- if r.commits | length > 0 and r.commits[0].url %}
-              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-verbatim><a href="{{ r.commits[0].url }}" class="tap hover:underline" data-latest-commit>{{ r.last_message }}</a></p>
+              <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-verbatim><a href="{{ r.commits[0].url }}" class="tap wrap-anywhere hover:underline" data-latest-commit>{{ r.last_message }}</a></p>
               {%- else %}
               <p class="mt-1 break-words font-mono text-sm text-gray-900 dark:text-white" data-latest-commit data-verbatim>{{ r.last_message }}</p>
               {%- endif %}

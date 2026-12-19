@@ -80,6 +80,10 @@ export const GATES = [
   { id: 'articles', name: 'Every page is an article with glossary terms; every term is used', run: ['node', 'scripts/check-glossary.mjs'], ci: true, rule: 'project.pages-are-articles' },
   { id: 'llms', name: 'llms.txt is current', run: ['node', 'scripts/build-llms.mjs', '--check'], ci: true, rule: 'project.data-measured' },
   { id: 'resume', name: 'resume.json is derived and valid JSON Resume', run: ['node', 'scripts/build-resume.mjs', '--check'], ci: true, lands: 'W1C', rule: 'project.hire-surfaces' },
+  { id: 'no-jpeg-lib', name: 'A JPEG by its name or first bytes, a text naming one, and a picture of a page that is a JPEG, dead, another repository\'s or on an unlisted host are refused on scratch trees; every line of scripts/pictures.mjs run', run: ['node', '--test', '--experimental-test-coverage', '--test-coverage-include=scripts/pictures.mjs', '--test-coverage-lines=100', 'scripts/check-pictures.mjs'], ci: true, rule: 'project.pictures-are-png' },
+  { id: 'no-jpeg', name: 'No JPEG anywhere: no tracked file is one by its name or first bytes, and no template, style, script, data, text or test names one', run: ['node', 'scripts/pictures.mjs'], ci: true, rule: 'project.pictures-are-png' },
+  { id: 'routes-lib', name: 'The routes are derived from the build (its sitemap, the pages it leaves out, the not-found page in every language) and every defect a route\'s browser test must name is named; every line of scripts/routes.mjs run', run: ['node', '--test', '--experimental-test-coverage', '--test-coverage-include=scripts/routes.mjs', '--test-coverage-lines=100', 'scripts/check-routes.mjs'], ci: true, rule: 'project.every-route-tested' },
+  { id: 'og-lib', name: 'A shared or missing social card and a repeated title with description are refused on fixture sites; every line of scripts/lib/og-site.mjs run', run: ['node', '--test', '--experimental-test-coverage', '--test-coverage-include=scripts/lib/og-site.mjs', '--test-coverage-lines=100', 'scripts/check-og.mjs'], ci: true, rule: 'project.seo-derived' },
   { id: 'og', name: 'Open Graph images are current, within their byte budget, renderable by the refresh', run: ['node', 'scripts/build-og.mjs', '--check'], ci: true, rule: 'project.seo-derived' },
   { id: 'site-json', name: 'site.json is current', run: ['node', 'scripts/build-site-json.mjs', '--check'], ci: true, rule: 'project.front-matter-contract' },
   { id: 'interfaces', name: 'ai.json follows .ai/ and openapi.json the published files', run: ['node', 'scripts/build-interfaces.mjs', '--check'], ci: true, rule: 'project.data-measured' },
@@ -88,6 +92,9 @@ export const GATES = [
   { id: 'seo', name: 'SEO derived from front matter (titles, descriptions, OG, JSON-LD, sitemap)', run: ['node', 'scripts/check-seo.mjs'], ci: true, needs: 'build', rule: 'project.seo-derived' },
   { id: 'work-pages', name: 'Every original repository has its own complete page (en, cs: SEO, OG, hreflang, JSON-LD on every forge)', run: ['node', 'scripts/check-work-pages.mjs'], ci: true, needs: 'build', rule: 'project.every-repository-page' },
   { id: 'profile', name: 'One positioning from the hire headline; every page links /hire/', run: ['node', 'scripts/check-profile.mjs'], ci: true, needs: 'build', lands: 'W1A', rule: 'project.hire-surfaces' },
+  { id: 'og-site', name: 'Every built page names a card of its own that draws its address', run: ['node', 'scripts/build-og.mjs', '--check', '--site', 'public'], ci: true, needs: 'build', rule: 'project.seo-derived' },
+  { id: 'no-jpeg-site', name: 'Every picture a built page names (img, source, poster, CSS, og:image, twitter:image) is a PNG or SVG this build serves, or on a host data/pictures.toml lists with its reason; no JPEG in the build', run: ['node', 'scripts/pictures.mjs', '--site', 'public'], ci: true, needs: 'build', rule: 'project.pictures-are-png' },
+  { id: 'routes', name: 'Every route of the build has exactly one browser test (playwright test --list against the sitemap, the pages it leaves out and 404.html), and data/routes.json counts this build', run: ['node', 'scripts/routes.mjs', '--check'], ci: true, needs: 'build', rule: 'project.every-route-tested' },
   { id: 'twins', name: 'Every declared markdown twin is the page as a reader extracts it', run: ['node', 'scripts/build-twins.mjs', '--check'], ci: true, needs: 'build', rule: 'project.bot-discoverability' },
   { id: 'discoverability', name: 'Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity', run: ['node', 'scripts/check-discoverability.mjs', '--check'], ci: true, needs: 'build', rule: 'project.bot-discoverability' },
   { id: 'mesh', name: 'The mesh declaration trusts the fleet, publishes no address and loads', run: ['node', 'scripts/check-mesh.mjs'], ci: true, rule: 'project.mesh-fleet' },
@@ -113,6 +120,8 @@ export const GATES = [
 export const ONLINE = [
   { id: 'audit', name: 'Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links', run: ['scripts/verify-all.sh', '--audit-only'],
     script: 'scripts/audit-ui.mjs', where: 'npm run verify; ci.yml validate; pages.yml and monitor.yml against production', rule: 'project.ui-quality-gate' },
+  { id: 'e2e', name: 'Every route in a real browser at 390 px, one test each: its status, one h1 and one main, no console error or failed request, every picture loaded, no overflow, the complete head with a PNG card of its own', run: ['npm', 'run', '--silent', 'test:e2e'],
+    script: 'tests/e2e/routes.spec.mjs', where: 'ci.yml validate on the build it deploys, before the deploy; pages.yml verify against production', rule: 'project.every-route-tested' },
   { id: 'live', name: 'Every live project is reached from its work page in a browser; its served revision.txt is judged against its trunk', run: ['node', 'scripts/check-live.mjs'],
     where: 'pages.yml after deploy; monitor.yml daily with --commits', rule: 'project.data-measured' },
   { id: 'deployed', name: 'Every live project serves its trunk (not behind it past the grace) and passed the production browser check it declares, or names why it has none', run: ['node', 'scripts/deployed.mjs'], where: 'monitor.yml daily', rule: 'project.deployed-is-current' },
@@ -138,7 +147,7 @@ const TOOLS = () => {
     ['rsvg-convert', 'librsvg', '`npm run og` / `npm run derive`: renders the Open Graph PNGs'],
     ['pngquant', '2.x (Ubuntu, the refresh) or 3.x', '`npm run og` / `npm run derive`: quantises the Open Graph PNGs (32 colours; the version is recorded per card in `data/og.json`)'],
     ['gh, glab', 'authenticated', '`npm run data`, `index`, `recent`, `refresh`: measuring GitHub and GitLab'],
-    ['Chromium headless shell', `playwright-core ${playwright}`, 'the browser audit: `npx playwright-core install chromium-headless-shell`'],
+    ['Chromium headless shell', `playwright-core ${playwright}`, 'the browser audit and `npm run test:e2e`: `npx playwright-core install chromium-headless-shell`'],
   ];
 };
 
@@ -353,7 +362,9 @@ function parity() {
   // 5. Online gates run where they say (the audit through verify-all.sh, so its server is one).
   const workflows = sites.filter((s) => s.startsWith('.github/workflows/')).map(read).join('\n');
   for (const g of ONLINE) {
-    const pattern = g.id === 'audit' ? /scripts\/verify-all\.sh --audit-only|scripts\/audit-ui\.mjs/ : new RegExp(scriptOf(g.run).replace(/[.]/g, '\\.'));
+    // A gate without a script of scripts/ (the browser suite, npm run test:e2e) is found by its command.
+    const command = (scriptOf(g.run) ?? g.run.join(' ')).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const pattern = g.id === 'audit' ? /scripts\/verify-all\.sh --audit-only|scripts\/audit-ui\.mjs/ : new RegExp(command);
     if (!pattern.test(workflows)) findings.push(`online gate ${g.id} runs in no workflow`);
   }
   for (const f of findings) console.error(`✗ ${f}`);

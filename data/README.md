@@ -24,11 +24,13 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `link-graph.json` |  |
 | `nav.toml` | The site's navigation, once |
 | `og.json` |  |
+| `pictures.toml` | Pictures this site shows from another host (rule project.pictures-are-png, gate no-jpeg-site) |
 | `production.json` |  |
 | `projects.toml` | Curated catalogue of the projects this hub shows |
 | `quality.json` |  |
 | `recent.json` |  |
 | `role-slugs.json` |  |
+| `routes.json` |  |
 | `services.json` |  |
 | `services.toml` | What Tomas Korcak offers |
 | `site.toml` | Words of the site that are content, not interface |
