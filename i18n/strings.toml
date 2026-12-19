@@ -481,8 +481,8 @@ cs = "Zobrazené projekty:"
 en = "Repositories shown:"
 cs = "Zobrazené repozitáře:"
 [index_rule]
-en = "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed"
-cs = "původní = autor napsal aspoň polovinu uvedených commitů; forky a zrcadla se počítají, ale nevypisují"
+en = "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed"
+cs = "původní = autor napsal aspoň polovinu uvedených commitů; fork se vypíše, jen když katalog pojmenuje jeho upstream, a posuzuje se podle commitů, které přidal; ostatní forky a zrcadla se počítají, ale nevypisují"
 
 [clear_filters]
 en = "Clear filters"
@@ -533,8 +533,8 @@ en = "Stars, languages, update dates, live status and Majordomus supervision mea
 cs = "Hvězdy, jazyky, data aktualizace, živost webu a dohled Majordomu změřeny dne"
 
 [active_means_pushed_within_45_days]
-en = ". Active means pushed within 45 days of the snapshot, Maintained within a year, Archive older. Only original, public work is listed; forks and mirrors are not."
-cs = ". Aktivní znamená push do 45 dnů od snímku, Udržovaný do roka, Archiv starší. Vypsaná je jen původní veřejná práce; forky a mirrory ne."
+en = ". Active means pushed within 45 days of the snapshot, Maintained within a year, Archive older. Only original, public work is listed, and a fork only with its upstream named; other forks and mirrors are not."
+cs = ". Aktivní znamená push do 45 dnů od snímku, Udržovaný do roka, Archiv starší. Vypsaná je jen původní veřejná práce a fork jen s pojmenovaným upstreamem; ostatní forky a mirrory ne."
 
 [close_details]
 en = "Close details"
@@ -868,8 +868,8 @@ en = "original repositories"
 cs = "původních repozitářů"
 
 [kpi_original_note]
-en = "GitHub and GitLab; forks and mirrors not counted"
-cs = "GitHub a GitLab; forky a mirrory se nepočítají"
+en = "GitHub and GitLab; a fork only when it extends its upstream"
+cs = "GitHub a GitLab; fork jen tehdy, když upstream rozšiřuje"
 
 [kpi_contributions]
 en = "contributions, 12 months"

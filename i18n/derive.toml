@@ -98,12 +98,12 @@ en = """
 
 This page holds every original project, each with its own page. A project is recent by the date of its last [[commit|commit]] on the default branch, never by when its host last saw activity, and falls into one of the periods of {periods} months; a project whose last commit is older than {max} months is archive, dated by its first and last year, never hidden.
 
-Every project has its own page with a derived article, measured facts, its source on each forge, related work and the concepts it builds on. [[fork|Forks]] and [[mirror|mirrors]] are left out: this is the owner's own work only."""
+Every project has its own page with a derived article, measured facts, its source on each forge, related work and the concepts it builds on. [[mirror|Mirrors]] are left out, and a [[fork|fork]] is here only when it extends a named upstream, for what it adds: this is the owner's own work only."""
 cs = """
 
 Tato stránka drží každý vlastní projekt, každý s vlastní stránkou. Projekt je nedávný podle data svého posledního [[commit|commitu]] ve výchozí větvi, ne podle toho, kdy na hostingu naposledy něco proběhlo, a řadí se do jednoho z období {periods} měsíců; projekt, jehož poslední commit je starší než {max} měsíců, patří do archivu, datovaný prvním a posledním rokem, nikdy skrytý.
 
-Každý projekt má vlastní stránku s odvozeným článkem, změřenými fakty, zdrojem na každém hostingu, související prací a pojmy, na kterých stojí. [[fork|Forky]] a [[mirror|mirrory]] tu nejsou: jde jen o vlastní práci."""
+Každý projekt má vlastní stránku s odvozeným článkem, změřenými fakty, zdrojem na každém hostingu, související prací a pojmy, na kterých stojí. [[mirror|Mirrory]] tu nejsou a [[fork|fork]] jen tehdy, když rozšiřuje pojmenovaný upstream, a to za to, co přidal: jde jen o vlastní práci."""
 
 [derive_work_description_fallback]
 en = "{text}. Active in the last {period} months; {lower}."
@@ -140,6 +140,10 @@ cs = " Zní „<span data-verbatim>{message}</span>“."
 [derive_work_history]
 en = "The [[repository|repository]] was created on {created}; its latest [[commit|commit]] is from {last}.{message} That places it among the projects active in the last {period} months."
 cs = "[[repository]] vznikl {created}; poslední [[commit|commit]] je z {last}.{message} Patří tak mezi projekty aktivní za posledních {period} měsíců."
+
+[derive_work_fork]
+en = "It is a [[fork|fork]] of [{upstream}](https://github.com/{upstream}), whose authors wrote the project it extends. Only what this fork adds counts as work here."
+cs = "Je to [[fork|fork]] projektu [{upstream}](https://github.com/{upstream}); původní projekt napsali jeho autoři. Za práci se tu počítá jen to, co přidal tento fork."
 
 [derive_work_stack]
 en = "It is built with {list}."

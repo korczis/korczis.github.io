@@ -382,8 +382,8 @@ en = "Original means {name} wrote at least half of the commits."
 cs = "Původní znamená, že {name} napsal aspoň polovinu commitů."
 
 [body_counted]
-en = "Forks and mirrors: counted, never shown as own work"
-cs = "Forky a zrcadla: započtené, nikdy ne jako vlastní práce"
+en = "Other forks and mirrors: counted, never shown as own work"
+cs = "Ostatní forky a zrcadla: započtené, nikdy ne jako vlastní práce"
 
 [body_counted_rest]
 en = "Empty and hidden: counted, not listed"

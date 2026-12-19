@@ -37,10 +37,13 @@ stale silently; a measured snapshot with a date stays honest even when it ages.
   calendar, languages, per-project facts (stars, language, push date, live HTTP status,
   supervision) and the Majordomus release from `majordomus.dev/build.json`, with `generated_at`.
 - Every page that shows a figure shows the snapshot date; `/stack/#data` names each source.
-- Only original public work is listed: no forks, no mirrors.
+- Only original public work is listed: no mirrors, and no forks but the ones `fork_of` in
+  `data/projects.toml` declares with their upstream (owner order 2026-12-18, for `masscan`). Such a
+  fork is judged by the commits it adds to the upstream, GitHub must name the same parent, and its
+  page says whose project it extends.
 - `npm run index` (`scripts/fetch-index.mjs`, through the `gh` and `glab` CLIs) writes
   `data/index.json`: every public repository on GitHub and GitLab, merged by name. A repository is
-  listed as original only when it is not a fork, the owner wrote at least half of its listed
+  listed as original only when it is not a fork (or a declared one), the owner wrote at least half of its listed
   commits, its description does not say it is someone else's code, and it is not on the
   owner-curated `[index] mirrors` or `hidden` lists in `data/projects.toml`. Everything else is
   counted and the counts are shown. Its category is inferred from the declarative `keywords` and
@@ -68,7 +71,7 @@ stale silently; a measured snapshot with a date stays honest even when it ages.
 # Failure behaviour
 
 `scripts/check-data.mjs` exits 1 on a malformed catalogue, a project missing from the snapshot,
-a fork, a private repository, a dead live URL, a hand-typed Majordomus, a listed repository with
+an undeclared fork or one with another parent, a private repository, a dead live URL, a hand-typed Majordomus, a listed repository with
 no supervision answer, an index measured for another marker, or a curated project whose
 supervision differs between `data/github.json` and `data/index.json`; `build-llms.mjs --check`
 exits 1 on a stale `llms.txt`.

@@ -69,6 +69,7 @@ function row(r, detail, now) {
     description_shared: false,
     topics: r.topics ?? [],
     hosts: r.hosts,
+    ...(r.fork_of ? { fork_of: r.fork_of } : {}),
     site: r.site,
     curated: r.curated,
     stars: r.stars,

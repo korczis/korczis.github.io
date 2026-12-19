@@ -151,6 +151,7 @@ async function project(entry) {
       activity: activity(repo.pushed_at),
       archived: repo.archived,
       fork: repo.fork,
+      ...(repo.fork ? { fork_of: repo.parent?.full_name ?? null } : {}),
       visibility: repo.visibility,
       live_status: status,
       live: status === null ? null : status >= 200 && status < 400,

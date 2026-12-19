@@ -13,7 +13,7 @@ import { spawnSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, clip, cutAtWord, finished, identity, languages, permalink, plural, readToml, roleNoun, searchTitle, slug, t } from './lib/derive.mjs';
-import { droppedSince, inferCategory, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, publicRepo, ruleFindings, words } from './lib/repos.mjs';
+import { addedBy, droppedSince, inferCategory, linksHome, matchKind, measureShare, ownerMatcher, paginate, primaryLanguage, publicRepo, ruleFindings, words } from './lib/repos.mjs';
 import { batch, judge, refreshSubjects, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
 import { hireLead } from './lib/hire.mjs';
 import { majordomusPin } from './lib/pins.mjs';
@@ -62,6 +62,22 @@ check('paginate stops at maxPages', (await paginate(async () => pages[0], { perP
 const list = all.map((c) => ({ login: c.login, name: c.name, count: c.contributions }));
 const measured = await measureShare({ contributors: async () => list, isOwner });
 check('share over every contributor', [measured.state, Math.round(measured.share * 1000) / 1000], ['measured', Math.round((524 / 736) * 1000) / 1000]);
+
+// A declared fork is judged by what it adds: the upstream's history is nobody's share.
+const added = await addedBy(async (page) => (page === 1 ? { commits: [
+  { author: { login: me.github }, commit: { author: { name: 'x' } } }, { author: { login: me.github }, commit: { author: { name: 'x' } } },
+  { author: null, commit: { author: { name: 'Petr Novak' } } },
+] } : null));
+check('a fork counts the commits it adds, per author', added, [{ login: me.github, name: 'x', count: 2 }, { login: undefined, name: 'Petr Novak', count: 1 }]);
+check('a fork that adds nothing has no share', (await measureShare({ contributors: () => addedBy(async () => ({ commits: [] })), isOwner })).share, null);
+
+// A link into this site must be one Zola checks; the site of another project on this host is not one.
+const sites = ['https://x.github.io/scanner/', 'https://x.github.io/', 'https://other.example/'];
+for (const [target, home] of [
+  ['https://x.github.io/work/scanner/', true], ['http://x.github.io', true], ['https://x.github.io/#top', true],
+  ['https://x.github.io/scanner/', false], ['https://x.github.io/scanner', false], ['https://x.github.io/scanner/docs/#a', false],
+  ['https://x.github.io/scanner-two/', true], ['https://x.github.io.evil.example/', false], ['https://other.example/a', false],
+]) check(`${target} ${home ? 'is a page of this site' : 'is not a page of this site'}`, linksHome(target, 'x.github.io', sites), home);
 
 // An unreadable list keeps the last measurement; without one it is an error, never "empty".
 const failing = async () => { throw new Error('HTTP 502'); };
