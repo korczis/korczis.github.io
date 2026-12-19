@@ -68,6 +68,40 @@ const CASES = [
     expect: ['#instruments shows [refused-repository', 'the title links https://korczis.github.io/work/, not its page'],
   },
   {
+    id: 'landing-spotlight-picture',
+    gate: ['scripts/check-landing.mjs'],
+    site: { 'index.html': (html) => html.replace('<img src="https://korczis.github.io/spotlight/en.png"', '<img src="https://korczis.github.io/grand-finale/social/en/page-home.png"') },
+    expect: ['#spotlight shows https://korczis.github.io/grand-finale/social/en/page-home.png, not the measured Open Graph image https://korczis.github.io/spotlight/en.png'],
+  },
+  {
+    id: 'pictures-dead',
+    gate: ['scripts/pictures.mjs', '--site', '{work}/site'],
+    site: { 'about/index.html': (html) => html.replace('</main>', '<img src="https://korczis.github.io/og/not-built.png" alt=""></main>') },
+    expect: ['about/index.html: img src https://korczis.github.io/og/not-built.png is not a file this build serves', 'FAIL'],
+  },
+  {
+    // The counts move with the build: a page dropped from the sitemap is no longer indexable.
+    id: 'routes-stale',
+    gate: ['scripts/routes.mjs', '--check', '--site', '{work}/site'],
+    site: { 'sitemap.xml': (xml) => xml.replace(/<url>\s*<loc>https:\/\/korczis\.github\.io\/about\/<\/loc>[\s\S]*?<\/url>/, '') },
+    expect: ['data/routes.json does not count this build: run node scripts/routes.mjs --write, then build again'],
+  },
+  {
+    // The browser suite itself, on one route of the real build with defects put in.
+    id: 'e2e-route',
+    gate: ['node_modules/@playwright/test/cli.js', 'test', '-c', 'tests/e2e', '--grep', ' /about/$', '--reporter=line'],
+    // Without coverage (empty, which Node does not overwrite): Playwright loads scripts/routes.mjs
+    // through its own transform, so offsets it recorded would not be the file's (see listTests).
+    env: { BASE_URL: '', NODE_V8_COVERAGE: '' },
+    site: {
+      'about/index.html': (html) => html
+        .replace('<meta property="og:image" content="https://korczis.github.io/og/about.png">', '<meta property="og:image" content="https://korczis.github.io/og/home.png">')
+        .replace('</main>', '<h1>A second title</h1><img src="https://korczis.github.io/og/not-built.png" alt=""><div style="width:2000px">wide</div></main>'),
+    },
+    expect: ['the picture https://korczis.github.io/og/not-built.png does not load', '2 rendered h1 elements, not one',
+      'px wider than the phone viewport', 'og:image https://korczis.github.io/og/home.png is not this page\'s own: 1 other page(s) name it too', '1 failed'],
+  },
+  {
     id: 'seo-abstract',
     gate: ['scripts/check-seo.mjs'],
     site: { [page(dossiers[0])]: (html) => editJsonLd(html, (ld) => walk(ld, (n) => { if (n.abstract !== undefined) delete n.subjectOf; })) },

@@ -666,6 +666,57 @@
       ]
     },
     {
+      "id": "no-jpeg-lib",
+      "name": "A JPEG by its name or first bytes, a text naming one, and a picture of a page that is a JPEG, dead, another repository's or on an unlisted host are refused on scratch trees; every line of scripts/pictures.mjs run",
+      "rule": "project.pictures-are-png",
+      "rule_file": ".ai/repo/rules/project/pictures-are-png.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "no-jpeg",
+      "name": "No JPEG anywhere: no tracked file is one by its name or first bytes, and no template, style, script, data, text or test names one",
+      "rule": "project.pictures-are-png",
+      "rule_file": ".ai/repo/rules/project/pictures-are-png.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "routes-lib",
+      "name": "The routes are derived from the build (its sitemap, the pages it leaves out, the not-found page in every language) and every defect a route's browser test must name is named; every line of scripts/routes.mjs run",
+      "rule": "project.every-route-tested",
+      "rule_file": ".ai/repo/rules/project/every-route-tested.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "og-lib",
       "name": "A shared or missing social card and a repeated title with description are refused on fixture sites; every line of scripts/lib/og-site.mjs run",
       "rule": "project.seo-derived",
@@ -823,6 +874,40 @@
       "name": "Every built page names a card of its own that draws its address",
       "rule": "project.seo-derived",
       "rule_file": ".ai/repo/rules/project/seo-derived.v2.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "no-jpeg-site",
+      "name": "Every picture a built page names (img, source, poster, CSS, og:image, twitter:image) is a PNG or SVG this build serves, or on a host data/pictures.toml lists with its reason; no JPEG in the build",
+      "rule": "project.pictures-are-png",
+      "rule_file": ".ai/repo/rules/project/pictures-are-png.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "routes",
+      "name": "Every route of the build has exactly one browser test (playwright test --list against the sitemap, the pages it leaves out and 404.html), and data/routes.json counts this build",
+      "rule": "project.every-route-tested",
+      "rule_file": ".ai/repo/rules/project/every-route-tested.v1.md",
       "ci": true,
       "where": [
         {
@@ -1108,6 +1193,23 @@
         {
           "kind": "online",
           "file": ".github/workflows/monitor.yml"
+        }
+      ]
+    },
+    {
+      "id": "e2e",
+      "name": "Every route in a real browser at 390 px, one test each: its status, one h1 and one main, no console error or failed request, every picture loaded, no overflow, the complete head with a PNG card of its own",
+      "rule": "project.every-route-tested",
+      "rule_file": ".ai/repo/rules/project/every-route-tested.v1.md",
+      "ci": false,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "online",
+          "file": ".github/workflows/pages.yml"
         }
       ]
     },

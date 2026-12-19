@@ -18,12 +18,13 @@ npm run dev          # vendor bundles + CSS once, then tailwind --watch next to 
 npm run derive       # after editing data/, i18n/ or a generator: regenerate every derived page and file
 npm run check        # every gate CI runs, without the browser (node scripts/gates.mjs run --ci)
 npm run verify       # every gate, then the browser audit (-- --fast skips it, -- --from <id> resumes)
+npm run test:e2e     # every route of public/ in a browser, one test each (-- --grep ' /about/$': one)
 ```
 
 `npm run dev -- --port <n>` serves elsewhere; Ctrl-C stops both watchers. Every script answers
 `--help` with its own header and refuses an unknown flag (exit 2); a stale derived file is always
-fixed by `npm run derive`. The browser audit needs the Chromium headless shell once:
-`npx playwright-core install chromium-headless-shell`.
+fixed by `npm run derive`. The browser audit and the route suite need the Chromium headless shell
+once: `npx playwright-core install chromium-headless-shell`.
 
 Prerequisites (generated from the files that pin them):
 
@@ -37,7 +38,7 @@ Prerequisites (generated from the files that pin them):
 | rsvg-convert | librsvg | `npm run og` / `npm run derive`: renders the Open Graph PNGs |
 | pngquant | 2.x (Ubuntu, the refresh) or 3.x | `npm run og` / `npm run derive`: quantises the Open Graph PNGs (32 colours; the version is recorded per card in `data/og.json`) |
 | gh, glab | authenticated | `npm run data`, `index`, `recent`, `refresh`: measuring GitHub and GitLab |
-| Chromium headless shell | playwright-core 1.63.0 | the browser audit: `npx playwright-core install chromium-headless-shell` |
+| Chromium headless shell | playwright-core 1.63.0 | the browser audit and `npm run test:e2e`: `npx playwright-core install chromium-headless-shell` |
 <!-- prerequisites:end -->
 
 ## Layout
@@ -88,6 +89,7 @@ Every directory, and its own README where one can live (rule `project.directorie
 | [`templates/`](templates/README.md) | The Tera 2 templates Zola renders the pages with. |
 | [`templates/partials/`](templates/partials/README.md) | The parts several templates share. |
 | [`test/`](test/README.md) | Shell tests that prove the Majordomus skills of this repository. |
+| [`tests/e2e/`](tests/e2e/README.md) | The browser suite: one Playwright test per route of the built site, derived from the build (rule project.every-route-tested). |
 <!-- directories:end -->
 
 ## Languages
@@ -220,6 +222,22 @@ Pages are front matter over data. Nothing on them is typed, so nothing needs upd
   a bar must never be rewritten by a generator. The refresh builds and runs `--write` before its
   gates, so every scheduled run keeps or raises the bar (rule `project.quality-ratchet`).
 
+- **Test every route in a browser.** `npm run build && npm run test:e2e` opens every route of the
+  build in Chromium at 390 px, one Playwright test per route (`tests/e2e/`, rule
+  `project.every-route-tested`): its status, one `h1` and one `main`, no console error or failed
+  request, every picture loaded, no overflow, and the complete head with a PNG card of its own.
+  The routes are derived from the build (the sitemap, the pages it leaves out, the not-found page
+  in every language), so a new page has its test without a list; `npm run test:e2e -- --grep
+  ' /cs/about/$'` runs one. CI runs the suite on the build it deploys and the deploy's verify job
+  against production. A page added or removed moves the counts the landing shows: `npm run
+  routes` writes `data/routes.json` (gate `routes` refuses it stale), then build again.
+
+- **Show a picture.** Every picture is a PNG or an SVG in this repository, never a JPEG (rule
+  `project.pictures-are-png`; `npm run pictures`, and gate `no-jpeg-site` over the build). A
+  picture of another project is copied here first, as `scripts/spotlight.mjs` copies the
+  spotlight's card to `static/spotlight/<lang>.png`; a picture of another host needs its host and
+  reason in `data/pictures.toml`.
+
 - **Ship a change with its tests.** Every line a change adds or modifies in `scripts/**/*.mjs` or
   `static/js` must run under the tests (rule `project.new-code-tested`). `npm run verify` runs the
   gates under Node's V8 coverage and the browser audit with V8 coverage of every page it opens,
@@ -283,6 +301,9 @@ from it:
 | Every page is an article with glossary terms; every term is used | `node scripts/check-glossary.mjs` | check, verify, CI | `project.pages-are-articles` |
 | llms.txt is current | `node scripts/build-llms.mjs --check` | check, verify, CI | `project.data-measured` |
 | resume.json is derived and valid JSON Resume | `node scripts/build-resume.mjs --check` | check, verify, CI | `project.hire-surfaces` |
+| A JPEG by its name or first bytes, a text naming one, and a picture of a page that is a JPEG, dead, another repository's or on an unlisted host are refused on scratch trees; every line of scripts/pictures.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/pictures.mjs --test-coverage-lines=100 scripts/check-pictures.mjs` | check, verify, CI | `project.pictures-are-png` |
+| No JPEG anywhere: no tracked file is one by its name or first bytes, and no template, style, script, data, text or test names one | `node scripts/pictures.mjs` | check, verify, CI | `project.pictures-are-png` |
+| The routes are derived from the build (its sitemap, the pages it leaves out, the not-found page in every language) and every defect a route's browser test must name is named; every line of scripts/routes.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/routes.mjs --test-coverage-lines=100 scripts/check-routes.mjs` | check, verify, CI | `project.every-route-tested` |
 | A shared or missing social card and a repeated title with description are refused on fixture sites; every line of scripts/lib/og-site.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/lib/og-site.mjs --test-coverage-lines=100 scripts/check-og.mjs` | check, verify, CI | `project.seo-derived` |
 | Open Graph images are current, within their byte budget, renderable by the refresh | `node scripts/build-og.mjs --check` | check, verify, CI | `project.seo-derived` |
 | site.json is current | `node scripts/build-site-json.mjs --check` | check, verify, CI | `project.front-matter-contract` |
@@ -293,6 +314,8 @@ from it:
 | Every original repository has its own complete page (en, cs: SEO, OG, hreflang, JSON-LD on every forge) | `node scripts/check-work-pages.mjs` | check, verify, CI | `project.every-repository-page` |
 | One positioning from the hire headline; every page links /hire/ | `node scripts/check-profile.mjs` | check, verify, CI | `project.hire-surfaces` |
 | Every built page names a card of its own that draws its address | `node scripts/build-og.mjs --check --site public` | check, verify, CI | `project.seo-derived` |
+| Every picture a built page names (img, source, poster, CSS, og:image, twitter:image) is a PNG or SVG this build serves, or on a host data/pictures.toml lists with its reason; no JPEG in the build | `node scripts/pictures.mjs --site public` | check, verify, CI | `project.pictures-are-png` |
+| Every route of the build has exactly one browser test (playwright test --list against the sitemap, the pages it leaves out and 404.html), and data/routes.json counts this build | `node scripts/routes.mjs --check` | check, verify, CI | `project.every-route-tested` |
 | Every declared markdown twin is the page as a reader extracts it | `node scripts/build-twins.mjs --check` | check, verify, CI | `project.bot-discoverability` |
 | Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity | `node scripts/check-discoverability.mjs --check` | check, verify, CI | `project.bot-discoverability` |
 | The mesh declaration trusts the fleet, publishes no address and loads | `node scripts/check-mesh.mjs` | check, verify, CI | `project.mesh-fleet` |
@@ -309,6 +332,7 @@ from it:
 | The local Majordomus UI shows every intent with its stage, starts the next issue and proposes an intent, in a real browser | `node scripts/check-local-ui.mjs` | verify; CI: no |  |
 | Majordomus supervision | `majordomus doctor` | verify; CI: supervision job |  |
 | Browser audit: axe WCAG 2.2 AA, CLS, overflow, visuals, list twins, links | `scripts/verify-all.sh --audit-only` | npm run verify; ci.yml validate; pages.yml and monitor.yml against production | `project.ui-quality-gate` |
+| Every route in a real browser at 390 px, one test each: its status, one h1 and one main, no console error or failed request, every picture loaded, no overflow, the complete head with a PNG card of its own | `npm run --silent test:e2e` | ci.yml validate on the build it deploys, before the deploy; pages.yml verify against production | `project.every-route-tested` |
 | Every live project is reached from its work page in a browser; its served revision.txt is judged against its trunk | `node scripts/check-live.mjs` | pages.yml after deploy; monitor.yml daily with --commits | `project.data-measured` |
 | Every live project serves its trunk (not behind it past the grace) and passed the production browser check it declares, or names why it has none | `node scripts/deployed.mjs` | monitor.yml daily | `project.deployed-is-current` |
 | The measured data is younger than 24 hours | `node scripts/check-fresh.mjs` | monitor.yml daily | `project.data-measured` |
