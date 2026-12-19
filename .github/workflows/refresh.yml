@@ -66,6 +66,9 @@ jobs:
           echo "due=true" >> "$GITHUB_OUTPUT"
       - uses: ./.github/actions/setup
         if: steps.due.outputs.due == 'true'
+        # `npm run check` runs the refusals gate, whose e2e-route case drives a real browser.
+        with:
+          browser: 'true'
       # The refresh commits like anyone else: through the repository's hooks (Majordomus doctor on
       # commit, finish --check on push), never around them. Pinned like CI; the installer verifies
       # the release's SHA-256.
