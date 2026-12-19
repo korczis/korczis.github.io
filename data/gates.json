@@ -666,6 +666,23 @@
       ]
     },
     {
+      "id": "og-lib",
+      "name": "A shared or missing social card and a repeated title with description are refused on fixture sites; every line of scripts/lib/og-site.mjs run",
+      "rule": "project.seo-derived",
+      "rule_file": ".ai/repo/rules/project/seo-derived.v2.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "og",
       "name": "Open Graph images are current, within their byte budget, renderable by the refresh",
       "rule": "project.seo-derived",
@@ -789,6 +806,23 @@
       "name": "One positioning from the hire headline; every page links /hire/",
       "rule": "project.hire-surfaces",
       "rule_file": ".ai/repo/rules/project/hire-surfaces.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "og-site",
+      "name": "Every built page names a card of its own that draws its address",
+      "rule": "project.seo-derived",
+      "rule_file": ".ai/repo/rules/project/seo-derived.v2.md",
       "ci": true,
       "where": [
         {

@@ -72,6 +72,11 @@ route, and search engines treat it so.
   (`searchTitle()` in `scripts/lib/derive.mjs`, the same rule in `templates/partials/seo.html`).
   `check-seo.mjs` refuses a built title that differs from the one `site.json` states. On
   2026-12-18 the services page was "Services" to a search engine.
+- **One card, one page.** Every page of the sitemap names a card no other page uses, tag pages and
+  the tag index included, so a shared link is recognised before it is read. The kind of the page
+  (work, service, skill, term, tag, post) sets the accent and the motif beside the text, and the
+  page's own address seeds the field. `scripts/lib/og-site.mjs` compares the built pages, and a
+  title with a description another page has is refused with them.
 - **A preview is a finished sentence.** A card takes the largest type at which all of its text fits
   above the pills, and `build-og.mjs --check` refuses one whose text is cut, wider than its column
   or into the pills. A project's card is its name, the whole sentence of what it does and the
@@ -92,6 +97,9 @@ role, or a /hire/ h1 without the author; on a JSON-LD `abstract` (an inferred do
 neither is nor is `subjectOf` a CreativeWork whose `creativeWorkStatus` says inferred in the page's
 language, or a description, `og:description` or `twitter:description` that carries a dossier's
 summary (descriptions stay measured; rule `project.dossiers-inferred`).
+`build-og.mjs --check --site public` (gate `og-site`) exits 1 on a page of the sitemap without a
+card, with a card another page names, or with another page's title and description; gate `og-lib`
+proves it on fixtures.
 `build-og.mjs --check` exits 1 on a missing PNG, one stale against its card, not the recorded
 render, without its encoder version, over its byte budget, a file of `static/og` no page names,
 or a renderer the refresh workflow does not install; on a drawn URL that differs from the
@@ -103,5 +111,6 @@ the assertion.
 
 ```sh
 node scripts/build-og.mjs --check
-npm run build && node scripts/check-seo.mjs
+node --test scripts/check-og.mjs
+npm run build && node scripts/check-seo.mjs && node scripts/build-og.mjs --check --site public
 ```

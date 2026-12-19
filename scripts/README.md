@@ -44,6 +44,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-nda.mjs` | NDA gate |
 | `check-noise.mjs` | Unit tests of scripts/lib/noise.mjs, the console errors the browser audit leaves out, on the messages Chrome writes |
 | `check-numerals.mjs` | Number agreement over the built site (rule project.numerals-agree) |
+| `check-og.mjs` | Tests of the social card rules of a built site (scripts/lib/og-site.mjs) on small fixture sites |
 | `check-pool.mjs` | Tests of the worker pool the browser audit walks its pages with (scripts/lib/pool.mjs) |
 | `check-pre-push.mjs` | Tests of the pre-push hook (.githooks/pre-push) in a scratch repository, with majordomus and npm replaced by recorders |
 | `check-profile.mjs` | Profile gate over the built site (rule project.hire-surfaces) |

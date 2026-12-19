@@ -283,6 +283,7 @@ from it:
 | Every page is an article with glossary terms; every term is used | `node scripts/check-glossary.mjs` | check, verify, CI | `project.pages-are-articles` |
 | llms.txt is current | `node scripts/build-llms.mjs --check` | check, verify, CI | `project.data-measured` |
 | resume.json is derived and valid JSON Resume | `node scripts/build-resume.mjs --check` | check, verify, CI | `project.hire-surfaces` |
+| A shared or missing social card and a repeated title with description are refused on fixture sites; every line of scripts/lib/og-site.mjs run | `node --test --experimental-test-coverage --test-coverage-include=scripts/lib/og-site.mjs --test-coverage-lines=100 scripts/check-og.mjs` | check, verify, CI | `project.seo-derived` |
 | Open Graph images are current, within their byte budget, renderable by the refresh | `node scripts/build-og.mjs --check` | check, verify, CI | `project.seo-derived` |
 | site.json is current | `node scripts/build-site-json.mjs --check` | check, verify, CI | `project.front-matter-contract` |
 | ai.json follows .ai/ and openapi.json the published files | `node scripts/build-interfaces.mjs --check` | check, verify, CI | `project.data-measured` |
@@ -291,6 +292,7 @@ from it:
 | SEO derived from front matter (titles, descriptions, OG, JSON-LD, sitemap) | `node scripts/check-seo.mjs` | check, verify, CI | `project.seo-derived` |
 | Every original repository has its own complete page (en, cs: SEO, OG, hreflang, JSON-LD on every forge) | `node scripts/check-work-pages.mjs` | check, verify, CI | `project.every-repository-page` |
 | One positioning from the hire headline; every page links /hire/ | `node scripts/check-profile.mjs` | check, verify, CI | `project.hire-surfaces` |
+| Every built page names a card of its own that draws its address | `node scripts/build-og.mjs --check --site public` | check, verify, CI | `project.seo-derived` |
 | Every declared markdown twin is the page as a reader extracts it | `node scripts/build-twins.mjs --check` | check, verify, CI | `project.bot-discoverability` |
 | Discoverable by answer engines and sourcing tools: crawlers admitted, hire head, JSON-LD parity, reader extraction, llms.txt, twin, resume, one entity | `node scripts/check-discoverability.mjs --check` | check, verify, CI | `project.bot-discoverability` |
 | The mesh declaration trusts the fleet, publishes no address and loads | `node scripts/check-mesh.mjs` | check, verify, CI | `project.mesh-fleet` |
