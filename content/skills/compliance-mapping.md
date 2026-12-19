@@ -13,7 +13,7 @@ skill = "compliance-mapping"
 og_title = "Regulatory compliance mapping: skills"
 og_image = "og/skill-compliance-mapping.png"
 schema = "skill"
-terms = ["skill", "regulatory-compliance", "alpine-js", "axe-core", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "shell", "apache-echarts"]
+terms = ["skill", "regulatory-compliance", "alpine-js", "axe-core", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "apache-echarts", "majordomus"]
 keywords = ["Regulatory compliance mapping", "Sanctions, PEP and beneficial-ownership screening", "External attack surface and cyber-exposure assessment", "Tomas Korcak"]
 
 [[extra.viz]]

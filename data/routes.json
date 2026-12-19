@@ -1,0 +1,16 @@
+{
+  "schema": "korczis-hub-routes/v1",
+  "source": "node scripts/routes.mjs --write, from the built sitemap, the pages it leaves out and 404.html",
+  "routes": 1458,
+  "pages": 1456,
+  "cards": 1456,
+  "kinds": {
+    "indexable": 1302,
+    "noindex": 154,
+    "not-found": 2
+  },
+  "languages": {
+    "cs": 729,
+    "en": 729
+  }
+}

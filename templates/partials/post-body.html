@@ -8,11 +8,13 @@
     other block is put back as it was. The Atom feed and the reader's Markdown keep the code, so the
     text stays whole without JavaScript. scripts/check-blog.mjs parses every block before a build.
     Every code block is focusable (tabindex 0): on a narrow screen it scrolls, and a keyboard must
-    reach what scrolls (WCAG 2.1.1, axe scrollable-region-focusable). -#}
+    reach what scrolls (WCAG 2.1.1, axe scrollable-region-focusable). A table scrolls the same way,
+    in a focusable wrapper of its own, so a wide one never pushes the page sideways on a phone. -#}
 {%- set opener = '<pre><code data-lang="' -%}
 {%- set chunks = page.content | split(pat=opener) -%}
 {%- set_global nfig = 0 -%}
-{{ chunks | first | replace(from="<pre>", to='<pre tabindex="0">') | safe }}
+{%- set wide = '<div class="overflow-x-auto" tabindex="0"><table>' -%}
+{{ chunks | first | replace(from="<pre>", to='<pre tabindex="0">') | replace(from="<table>", to=wide) | replace(from="</table>", to="</table></div>") | safe }}
 {%- for chunk in chunks %}{% if not loop.first %}
 {%- set lang_of = chunk | split(pat='"') | first %}
 {%- if lang_of == "mermaid" or lang_of == "viz" %}
@@ -37,8 +39,8 @@
 {%- set viz_inline = [{"id": fid, "kind": d.kind, "source": d.source, "title": d.title, "lead": d.lead, "span": 3, "height": fh, "literal": true}] %}
 {%- endif %}
 <figure class="not-format my-8">{% include "partials/viz-grid.html" %}</figure>
-{% for piece in pair %}{% if not loop.first %}{% if loop.index > 2 %}</code></pre>{% endif %}{{ piece | replace(from="<pre>", to='<pre tabindex="0">') | safe }}{% endif %}{% endfor %}
+{% for piece in pair %}{% if not loop.first %}{% if loop.index > 2 %}</code></pre>{% endif %}{{ piece | replace(from="<pre>", to='<pre tabindex="0">') | replace(from="<table>", to=wide) | replace(from="</table>", to="</table></div>") | safe }}{% endif %}{% endfor %}
 {%- else %}
-{{ (opener ~ chunk) | replace(from="<pre>", to='<pre tabindex="0">') | safe }}
+{{ (opener ~ chunk) | replace(from="<pre>", to='<pre tabindex="0">') | replace(from="<table>", to=wide) | replace(from="</table>", to="</table></div>") | safe }}
 {%- endif %}
 {%- endif %}{% endfor %}

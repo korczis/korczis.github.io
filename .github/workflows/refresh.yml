@@ -66,6 +66,9 @@ jobs:
           echo "due=true" >> "$GITHUB_OUTPUT"
       - uses: ./.github/actions/setup
         if: steps.due.outputs.due == 'true'
+        # `npm run check` runs the refusals gate, whose e2e-route case drives a real browser.
+        with:
+          browser: 'true'
       # The refresh commits like anyone else: through the repository's hooks (Majordomus doctor on
       # commit, finish --check on push), never around them. Pinned like CI; the installer verifies
       # the release's SHA-256.
@@ -103,10 +106,12 @@ jobs:
       # so this step builds first. --write raises every bar the new data reaches, keeps a warn-only
       # bar that fell (a repository moved, a site went down: a warning, not a failure) and refuses,
       # failing the run with nothing committed, when a hard metric fell below its bar. The gates
-      # below then check the ledger it wrote: every scheduled run keeps or raises the bar.
+      # below then check the ledger it wrote: every scheduled run keeps or raises the bar. The same
+      # build is counted for the landing (scripts/routes.mjs --write, rule project.every-route-tested):
+      # a new page adds a route and its browser test, and data/routes.json follows it.
       - name: Raise the quality bar (build, then scripts/quality.mjs --write)
         if: steps.due.outputs.due == 'true'
-        run: npm run --silent build && node scripts/quality.mjs --write
+        run: npm run --silent build && node scripts/quality.mjs --write && node scripts/routes.mjs --write
       - name: Every gate (scripts/gates.mjs run --ci)
         if: steps.due.outputs.due == 'true'
         env:

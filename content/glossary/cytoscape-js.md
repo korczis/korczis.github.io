@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A library for drawing and analysing graphs (networks of nodes and edges) in the browser."
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
-pages = ["projects/knowledge.md", "services/digital-investigation.md", "stack.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-majordomus.md"]
-related = ["apache-echarts", "flowbite-pro", "github-pages", "repository", "alpine-js", "commit", "open-source", "tailwind-css"]
+pages = ["projects/knowledge.md", "services/digital-investigation.md", "skills/knowledge-graph.md", "stack.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-majordomus.md"]
+related = ["apache-echarts", "flowbite-pro", "alpine-js", "github-pages", "javascript", "repository", "commit", "github-actions"]
 og_title = "Cytoscape.js: glossary"
 og_image = "og/glossary-cytoscape-js.png"
 keywords = ["Cytoscape.js", "Technology", "Glossary", "Tomas Korcak"]

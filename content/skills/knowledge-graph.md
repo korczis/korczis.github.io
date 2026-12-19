@@ -13,7 +13,7 @@ skill = "knowledge-graph"
 og_title = "Knowledge graph: skills"
 og_image = "og/skill-knowledge-graph.png"
 schema = "skill"
-terms = ["skill", "knowledge-graph", "html", "javascript", "majordomus", "python", "alpine-js", "claude-api", "dockerfile", "fastapi", "flowbite-pro", "github-actions"]
+terms = ["skill", "knowledge-graph", "alpine-js", "flowbite-pro", "github-actions", "javascript", "playwright", "apache-echarts", "c", "claude-api", "claude-code", "cytoscape-js"]
 keywords = ["Knowledge graph", "Digital investigation and OSINT dossiers", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [Knowledge graph](@/glossary/knowledge-graph.md).
 
 Services that draw on it: [Digital investigation and OSINT dossiers](@/services/digital-investigation.md) and [Interactive data products and simulators](@/services/interactive-data-products.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Majordomus](@/glossary/majordomus.md), [Python](@/glossary/python.md), [Alpine.js](@/glossary/alpine-js.md), [Claude API](@/glossary/claude-api.md), [Dockerfile](@/glossary/dockerfile.md) and [FastAPI](@/glossary/fastapi.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [JavaScript](@/glossary/javascript.md), [Playwright](@/glossary/playwright.md), [Apache ECharts](@/glossary/apache-echarts.md), [C](@/glossary/c.md) and [Claude API](@/glossary/claude-api.md).
 
-Public work whose own words show it: [grand-finale](https://github.com/korczis/grand-finale).
+Public work whose own words show it: [masscan](https://github.com/korczis/masscan).
 
 It was applied in client work in Real-estate developer; the use cases below give the principle and the intent, without names or numbers.
 

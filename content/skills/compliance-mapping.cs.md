@@ -13,7 +13,7 @@ skill = "compliance-mapping"
 og_title = "Mapování regulatorní shody: dovednosti"
 og_image = "og/cs-skill-compliance-mapping.png"
 schema = "skill"
-terms = ["skill", "regulatory-compliance", "alpine-js", "axe-core", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "shell", "apache-echarts"]
+terms = ["skill", "regulatory-compliance", "alpine-js", "axe-core", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "apache-echarts", "majordomus"]
 keywords = ["Mapování regulatorní shody", "Sankční a PEP prověrky a skuteční majitelé", "Hodnocení vnější útočné plochy a kybernetické expozice", "Tomáš Korčák"]
 
 [[extra.viz]]

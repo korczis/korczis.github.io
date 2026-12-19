@@ -110,7 +110,8 @@ jobs:
     name: Verify production
     needs: deploy
     runs-on: ${{ vars.PAGES_RUNNER || 'ubuntu-latest' }}
-    timeout-minutes: 30
+    # The audit took 12 minutes on 2026-12-18; every route in a browser adds a few more.
+    timeout-minutes: 45
     env:
       BASE_URL: ${{ needs.deploy.outputs.page_url }}
     steps:
@@ -153,6 +154,14 @@ jobs:
       # The public site, in a real browser: the same audit as CI, against production.
       - name: Production in the browser (axe-core WCAG 2.2 AA, CLS, overflow, visuals, links)
         run: SITE_DIR=site node scripts/audit-ui.mjs --shots "$RUNNER_TEMP/shots"
+      # The same browser test of every route CI ran on the artifact, now against production: the
+      # routes are the deployed artifact's, the pages come from the network (tests/e2e, rule
+      # project.every-route-tested).
+      - name: Every route of production in a browser (tests/e2e)
+        if: ${{ !cancelled() }}
+        env:
+          SITE_DIR: site
+        run: npm run --silent test:e2e
       # In a browser, from each project's work page just deployed to its live site; the commit each
       # serves (revision.txt) is judged and printed, and judged as a failure only by the Monitor.
       - name: Every live project is reached from the hub in a browser

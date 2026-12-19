@@ -13,7 +13,7 @@ skill = "knowledge-graph"
 og_title = "Znalostní graf: dovednosti"
 og_image = "og/cs-skill-knowledge-graph.png"
 schema = "skill"
-terms = ["skill", "knowledge-graph", "html", "javascript", "majordomus", "python", "alpine-js", "claude-api", "dockerfile", "fastapi", "flowbite-pro", "github-actions"]
+terms = ["skill", "knowledge-graph", "alpine-js", "flowbite-pro", "github-actions", "javascript", "playwright", "apache-echarts", "c", "claude-api", "claude-code", "cytoscape-js"]
 keywords = ["Znalostní graf", "Digitální vyšetřování a OSINT dossier", "Interaktivní datové produkty a simulátory", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ Pojem, na kterém stojí: [Znalostní graf](@/glossary/knowledge-graph.cs.md).
 
 Služby, které z ní čerpají: [Digitální vyšetřování a OSINT dossier](@/services/digital-investigation.cs.md) a [Interaktivní datové produkty a simulátory](@/services/interactive-data-products.cs.md).
 
-Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Majordomus](@/glossary/majordomus.cs.md), [Python](@/glossary/python.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Claude API](@/glossary/claude-api.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md) a [FastAPI](@/glossary/fastapi.cs.md).
+Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Playwright](@/glossary/playwright.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [C](@/glossary/c.cs.md) a [Claude API](@/glossary/claude-api.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [grand-finale](https://github.com/korczis/grand-finale).
+Veřejná práce, jejíž vlastní slova ji dokládají: [masscan](https://github.com/korczis/masscan).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

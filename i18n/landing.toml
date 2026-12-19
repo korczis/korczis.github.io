@@ -477,6 +477,14 @@ cs = "Pod dohledem"
 en = "This repository runs under Majordomus; rules in force: {n}."
 cs = "Tento repozitář běží pod Majordomem; platná pravidla: {n}."
 
+[proven_routes]
+en = "Opened"
+cs = "Otevřeno"
+
+[proven_routes_text]
+en = "Before each deploy a browser test opens every route of the site at phone width, one test per route, and the same tests run against production after it. Routes: {routes}. Pages with a preview picture of their own: {cards} of {pages}."
+cs = "Před každým nasazením otevře test v prohlížeči každou adresu webu v šířce telefonu, pro každou adresu jeden test, a po nasazení se tytéž testy spustí proti produkci. Adresy: {routes}. Stránky s vlastním náhledovým obrázkem: {cards} z {pages}."
+
 [proven_col_gate]
 en = "Gate"
 cs = "Brána"

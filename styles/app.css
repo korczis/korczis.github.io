@@ -168,6 +168,18 @@
     display: none !important;
   }
 
+  /* A long word (a repository's name, a path, a commit message, a Czech compound) breaks inside its
+     box rather than push the page sideways on a phone: tests/e2e measures the overflow of the pane
+     the page scrolls in, at 390 px (rule project.every-route-tested). A table keeps its words whole
+     and scrolls in its own wrapper instead. */
+  main {
+    overflow-wrap: break-word;
+  }
+
+  main table {
+    overflow-wrap: normal;
+  }
+
   :focus-visible {
     outline: 2px solid var(--color-primary-500);
     outline-offset: 2px;
@@ -326,7 +338,8 @@
    audit-ui.mjs refuses a smaller one. `tap` is for a text link, which keeps its words' spacing and
    wrapping; `tap-box` for a control that is a flex box already (a chip, a badge, an icon button).
    Links inside a sentence stay inline (WCAG 2.5.8's exception). Outside every layer, so both win
-   over the desktop utilities beside them. */
+   over the desktop utilities beside them. A `tap` link is an inline block, never narrower than its
+   longest word: a link that can hold a long token (a commit message) adds wrap-anywhere itself. */
 @media (width < 40rem) {
   .tap {
     display: inline-block;

@@ -1,12 +1,12 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-18T19:24:01.583Z",
+  "measured_at": "2026-12-19T08:25:43.738Z",
   "max_gaps": 1,
   "totals": {
     "live": 19,
     "deploy": {
-      "current": 18,
-      "deploying": 1,
+      "current": 17,
+      "deploying": 2,
       "stale": 0,
       "hand": 0,
       "none": 0,
@@ -14,9 +14,9 @@
     },
     "verify": {
       "verified": 17,
-      "verifying": 0,
+      "verifying": 1,
       "gap": 1,
-      "failed": 1,
+      "failed": 0,
       "unrun": 0,
       "undeclared": 0
     }
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "178d68a3808195d45abc1417a2619582e9cf9a19",
+      "head": "25668f227264bb66cfe1675964696844d3c4d340",
       "served": "178d68a3808195d45abc1417a2619582e9cf9a19",
       "deploy": {
-        "state": "current",
-        "detail": "production 178d68a3, trunk master 178d68a3",
+        "state": "deploying",
+        "detail": "production 178d68a3, trunk master 25668f22: 25 commit(s) ahead, undeployed since 2026-12-18T23:48:04Z (8 h)",
         "failing": false
       },
       "verify": {
@@ -49,19 +49,19 @@
       "repo": "oscilla",
       "source": "https://github.com/korczis/oscilla",
       "trunk": "main",
-      "head": "bb9d275a81a4cb8ca30c7101624db715df0e995f",
-      "served": "bb9d275a81a4cb8ca30c7101624db715df0e995f",
+      "head": "c2c9a57b9c5cfbbfe9b1070aaeaceb1a6aebba6a",
+      "served": "c2c9a57b9c5cfbbfe9b1070aaeaceb1a6aebba6a",
       "deploy": {
         "state": "current",
-        "detail": "production bb9d275a, trunk main bb9d275a",
+        "detail": "production c2c9a57b, trunk main c2c9a57b",
         "failing": false
       },
       "verify": {
-        "state": "failed",
-        "detail": "Public smoke (1 job, run 49563468525) on the served bb9d275a: Public smoke (${{ matrix.browser }}) skipped",
+        "state": "verified",
+        "detail": "Public smoke (3 jobs, run 50442680589) on the served c2c9a57b",
         "job": "Public smoke",
-        "run": "https://github.com/korczis/oscilla/actions/runs/49563468525",
-        "failing": true
+        "run": "https://github.com/korczis/oscilla/actions/runs/50442680589",
+        "failing": false
       }
     },
     {
@@ -322,18 +322,18 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "81ed578e8df46516c01d52dcfbc3bd5f62a99211",
-      "served": "a6a5814e603cd6d4640a952fce1fe5c249460a71",
+      "head": "50df6f8f463331abcb7306a0c56203ffaf2b026f",
+      "served": "1a6c1b56d16255f66debd42c36ce90550b735762",
       "deploy": {
         "state": "deploying",
-        "detail": "production a6a5814e, trunk main 81ed578e: 9 commit(s) ahead, undeployed since 2026-12-18T19:17:14Z (0 h)",
+        "detail": "production 1a6c1b56, trunk main 50df6f8f: 21 commit(s) ahead, undeployed since 2026-12-19T06:56:27Z (1 h)",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "verify (1 job, run 50361509990) on the served a6a5814e",
+        "state": "verifying",
+        "detail": "verify (1 job, run 50455620589) on the served 1a6c1b56: still running",
         "job": "verify",
-        "run": "https://github.com/korczis/grand-finale/actions/runs/50361509990",
+        "run": "https://github.com/korczis/grand-finale/actions/runs/50455620589",
         "failing": false
       }
     },

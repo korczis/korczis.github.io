@@ -4,10 +4,10 @@ title = "masscan surfaces"
 description = "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL."
 template = "work.html"
 weight = 3
-updated = "2026-12-18T23:43:15Z"
+updated = "2026-12-19T10:37:06Z"
 
 [taxonomies]
-tags = ["Security and OSINT", "Makefile"]
+tags = ["Security and OSINT", "JavaScript", "Rust"]
 
 [extra]
 repo = "masscan"
@@ -16,8 +16,8 @@ og_title = "masscan surfaces: The masscan port scanner, every function typed ove
 og_description = "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL. Live site. Source on GitHub and GitLab. Supervised by Majordomus. 1 star."
 og_image = "og/work-masscan.png"
 schema = "project"
-keywords = ["masscan surfaces", "masscan", "Security and OSINT", "Makefile", "2014–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
-terms = ["c", "makefile", "rust", "mcp", "graphql", "openapi", "webmcp", "nodejs", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+keywords = ["masscan surfaces", "masscan", "Security and OSINT", "JavaScript", "Rust", "ai-agents", "claude-code", "graphql", "mcp", "mcp-server", "2014–2026", "GitHub", "GitLab", "Tomas Korcak", "korczis"]
+terms = ["c", "javascript", "rust", "html", "shell", "css", "mcp", "graphql", "openapi", "webmcp", "nodejs", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["homenet-public", "korczis.github.io", "prismatic-majordomus"]
 
 [[extra.viz]]
@@ -39,19 +39,19 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**masscan surfaces** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [C](@/glossary/c.md) (99.8 %), with [Makefile](@/glossary/makefile.md).
+**masscan surfaces** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [C](@/glossary/c.md) (65.2 %), with [JavaScript](@/glossary/javascript.md), [Rust](@/glossary/rust.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 26 September 2014; its latest [commit](@/glossary/commit.md) is from 18 December 2026. It reads “<span data-verbatim>Merge pull request \#2 from korczis/feature/derived-surfaces</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 26 September 2014; its latest [commit](@/glossary/commit.md) is from 19 December 2026. It reads “<span data-verbatim>Merge pull request \#9 from korczis/fix/until-ends-on-its-own-clock</span>”. That places it among the projects active in the last 12 months.
 
 It is a [fork](@/glossary/fork.md) of [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan), whose authors wrote the project it extends. Only what this fork adds counts as work here.
 
-It is built with [Rust](@/glossary/rust.md), [MCP](@/glossary/mcp.md), [GraphQL](@/glossary/graphql.md) and [OpenAPI](@/glossary/openapi.md).
+It is built with [MCP](@/glossary/mcp.md), [GraphQL](@/glossary/graphql.md) and [OpenAPI](@/glossary/openapi.md).
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/masscan/>.
 
 Its source is on [GitHub](https://github.com/korczis/masscan) and [GitLab](https://gitlab.com/korczis/masscan).
 
-Related work in [Security and OSINT](@/projects/security.md): [magic](@/work/magic.md) (2017), [peacemaker](@/work/peacemaker.md) (2014), [Grand Finale](@/work/grand-finale.md) (2026) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [Grand Finale](@/work/grand-finale.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026), [Prismatic site](@/work/prismatic-site.md) (2026) and [magic](@/work/magic.md) (2017).
 
 Its dossier, inferred from its files, relates it to [homenet](@/work/homenet-public.md), [korczis.github.io](@/work/korczis-github-io.md) and [Majordomus](@/work/prismatic-majordomus.md).
 

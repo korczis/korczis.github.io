@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 18 November 2016; its 
 
 Its source is on [GitHub](https://github.com/korczis/maze) and [GitLab](https://gitlab.com/korczis/maze).
 
-Related work in [Science and visualisation](@/projects/science.md): [Oscilla](@/work/oscilla.md) (2026), [waveglass](@/work/waveglass.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Prismatic BoxER](@/work/prismatic-boxer.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [waveglass](@/work/waveglass.md) (2026), [maze-rs](@/work/maze-rs.md) (2016–2026), [Oscilla](@/work/oscilla.md) (2026) and [Prismatic BoxER](@/work/prismatic-boxer.md) (2026).
 
 Its dossier, inferred from its files, relates it to [gooddata-graphql](@/work/gooddata-graphql.md), [maze-js](@/work/maze-js.md) and [maze-rs](@/work/maze-rs.md).
 

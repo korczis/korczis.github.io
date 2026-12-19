@@ -17,7 +17,7 @@ definition = "Dotazovací jazyk pro API, ve kterém si klient řekne přesně o 
 aliases = []
 reference = { title = "GraphQL", url = "https://graphql.org/learn/" }
 pages = ["blog/every-flag-of-masscan-typed.cs.md", "projects/security.cs.md", "skills/interactive-visualisation.cs.md", "work/babel-plugin-transform-graphql.cs.md", "work/gooddata-graphql.cs.md", "work/mapoffacts.cs.md", "work/masscan.cs.md", "work/the-scratch.cs.md", "work/zaas.cs.md"]
-related = ["javascript", "repository", "rust", "commit", "html", "open-source", "absinthe", "elixir"]
+related = ["javascript", "html", "repository", "rust", "commit", "open-source", "absinthe", "elixir"]
 og_title = "GraphQL: slovník"
 og_image = "og/cs-glossary-graphql.png"
 keywords = ["GraphQL", "Technologie", "Slovník", "Tomáš Korčák"]

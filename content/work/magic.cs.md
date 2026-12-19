@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/magic) a [GitLab](https://gitlab.com/korczis/magic).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Grand Finale](@/work/grand-finale.cs.md) (2026), [peacemaker](@/work/peacemaker.cs.md) (2014), [Prismatic site](@/work/prismatic-site.cs.md) (2026) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [Grand Finale](@/work/grand-finale.cs.md) (2026), [peacemaker](@/work/peacemaker.cs.md) (2014) a [Prismatic site](@/work/prismatic-site.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [rustler-test](@/work/rustler-test.cs.md), [rustler\_mix](@/work/rustler-mix.cs.md) a [streamflow](@/work/streamflow.cs.md).
 

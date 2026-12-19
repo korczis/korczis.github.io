@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.0",
- "tree": "e19c0d0e17046e5ce1b504eb98895744091ce2a69738b3f6d7a22b495d06e142",
+ "tree": "b1c0d0e74ea5e8905c9538747da4f048a2f25c43499d97fb567f0c13c3c687a9",
  "counts": {
-  "objects": 190,
+  "objects": 192,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -19,14 +19,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 97,
+   "rule": 99,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 430,
+  "capabilities": 433,
   "mcp_tools": 220,
-  "mcp_resources": 248,
+  "mcp_resources": 250,
   "http_routes": 224
  },
  "objects": [
@@ -1319,6 +1319,14 @@
    "path": ".ai/repo/rules/project/every-repository-page.v1.md"
   },
   {
+   "uri": "majordomus://rule/project.every-route-tested@1",
+   "kind": "rule",
+   "identity": "project.every-route-tested@1",
+   "title": "Every route of the site has its own browser test, run on the build that deploys and on production",
+   "description": "The Playwright suite in tests/e2e derives one test per route from the build (the sitemap, the pages it leaves out, the not-found page in every language); each opens its route in Chromium at 390 px and requires its status, one h1 and one main, no console error or failed request, every picture loaded, no overflow, and the complete head with a PNG card of its own. A gate refuses a route without its test; CI runs the suite on the build it deploys, and the deploy's verify job runs it on production.",
+   "path": ".ai/repo/rules/project/every-route-tested.v1.md"
+  },
+  {
    "uri": "majordomus://rule/project.everything-interlinked@1",
    "kind": "rule",
    "identity": "project.everything-interlinked@1",
@@ -1397,6 +1405,14 @@
    "title": "Every page is also an educational, linked article, described in front matter",
    "description": "Every content page carries a Markdown article body and names the glossary terms it builds on (extra.terms); the glossary (data/glossary.toml) defines each term in both languages with a source; term pages and back-links are derived; a gate refuses a page without an article or terms, an unknown term, an unused term or an unchecked link.",
    "path": ".ai/repo/rules/project/pages-are-articles.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.pictures-are-png@1",
+   "kind": "rule",
+   "identity": "project.pictures-are-png@1",
+   "title": "Every picture is a PNG or an SVG this site serves itself; no JPEG anywhere",
+   "description": "No tracked file is a JPEG and no source names one; every picture a built page names (img, source, poster, CSS, og:image, twitter:image) is a PNG or SVG this build serves, or sits on a host data/pictures.toml lists with its reason; a picture another repository serves is copied here first.",
+   "path": ".ai/repo/rules/project/pictures-are-png.v1.md"
   },
   {
    "uri": "majordomus://rule/project.quality-ratchet@1",

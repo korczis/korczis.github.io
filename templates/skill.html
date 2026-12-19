@@ -22,7 +22,7 @@
     <a href="#tech-title" class="block rounded-lg hover:ring-2 hover:ring-primary-300 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:hover:ring-primary-800">{{ <kpi value={se.technologies | length ~ ""} label={trans(key="service_tech", lang=lang)} /> }}</a>
     <a href="#public-title" class="block rounded-lg hover:ring-2 hover:ring-primary-300 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:hover:ring-primary-800">{{ <kpi value={se.repos | length ~ ""} label={trans(key="service_public", lang=lang)} /> }}</a>
     {%- set dom = xr.domains[c.domain] %}
-    <a href="{{ get_url(path='@/_index.md', lang=lang) }}#xp-cap-{{ key }}" class="block rounded-lg hover:ring-2 hover:ring-primary-300 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:hover:ring-primary-800">{{ <kpi value={dom["name" ~ sfx]} label={trans(key="skill_domain", lang=lang)} /> }}</a>
+    <a href="{{ get_url(path='@/_index.md', lang=lang) }}#xp-cap-{{ key }}" class="block rounded-lg hover:ring-2 hover:ring-primary-300 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:hover:ring-primary-800">{{ <kpi value={dom["name" ~ sfx]} label={trans(key="skill_domain", lang=lang)} words={true} /> }}</a>
   </div>
 
   <div class="grid grid-cols-1 gap-4 xl:grid-cols-3">

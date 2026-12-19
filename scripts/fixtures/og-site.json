@@ -1,0 +1,46 @@
+{
+  "pass": {
+    "pages": [{
+      "path": "/", "image": "/og/home.png", "title": "Home",
+      "description": "The home page."
+    }]
+  },
+  "duplicate-image": {
+    "pages": [
+      { "path": "/one/", "image": "/og/shared.png", "title": "One", "description": "First page." },
+      { "path": "/two/", "image": "/og/shared.png", "title": "Two", "description": "Second page." }
+    ]
+  },
+  "missing-image": {
+    "pages": [{
+      "path": "/missing/", "image": "/og/absent.png", "title": "Missing",
+      "description": "No card file.", "missingImage": true
+    }]
+  },
+  "invalid-image-url": {
+    "pages": [{
+      "path": "/bad-image/", "image": "http://[", "title": "Invalid",
+      "description": "Bad card URL.", "missingImage": true
+    }]
+  },
+  "duplicate-title-description": {
+    "pages": [
+      {
+        "path": "/one/", "image": "/og/one.png", "title": "Same",
+        "description": "Same description."
+      },
+      {
+        "path": "/two/", "image": "/og/two.png", "title": "Same",
+        "description": "Same description."
+      }
+    ]
+  },
+  "missing-sitemap": { "sitemap": false, "pages": [] },
+  "missing-page": {
+    "pages": [{
+      "path": "/absent/", "image": "/og/absent.png", "title": "Absent",
+      "description": "No page file.", "built": false
+    }]
+  },
+  "invalid-url": { "urls": ["not a URL"], "pages": [] }
+}

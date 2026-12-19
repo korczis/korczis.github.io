@@ -4,7 +4,7 @@ title = "Systems and infrastructure"
 description = "Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment."
 template = "category.html"
 weight = 7
-updated = "2026-12-18T11:34:26Z"
+updated = "2026-12-19T11:41:36Z"
 
 [taxonomies]
 tags = ["Systems and infrastructure", "homenet", "docks", "gh-exec-3000", "server-archlinux"]

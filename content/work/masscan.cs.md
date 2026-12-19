@@ -4,10 +4,10 @@ title = "masscan surfaces"
 description = "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál."
 template = "work.html"
 weight = 3
-updated = "2026-12-18T23:43:15Z"
+updated = "2026-12-19T10:37:06Z"
 
 [taxonomies]
-tags = ["Bezpečnost a OSINT", "Makefile"]
+tags = ["Bezpečnost a OSINT", "JavaScript", "Rust"]
 
 [extra]
 repo = "masscan"
@@ -16,8 +16,8 @@ og_title = "masscan surfaces: Skener portů masscan, každá funkce typovaně p�
 og_description = "Skener portů masscan, každá funkce typovaně přes HTTP, MCP, WebMCP a GraphQL. Živý web. Zdrojový kód: GitHub a GitLab. Pod dohledem Majordomu. 1 hvězda."
 og_image = "og/cs-work-masscan.png"
 schema = "project"
-keywords = ["masscan surfaces", "masscan", "Bezpečnost a OSINT", "Makefile", "2014–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
-terms = ["c", "makefile", "rust", "mcp", "graphql", "openapi", "webmcp", "nodejs", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+keywords = ["masscan surfaces", "masscan", "Bezpečnost a OSINT", "JavaScript", "Rust", "ai-agents", "claude-code", "graphql", "mcp", "mcp-server", "2014–2026", "GitHub", "GitLab", "Tomáš Korčák", "korczis"]
+terms = ["c", "javascript", "rust", "html", "shell", "css", "mcp", "graphql", "openapi", "webmcp", "nodejs", "flowbite-pro", "alpine-js", "cytoscape-js", "apache-echarts", "playwright", "github-actions", "github-pages", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = ["homenet-public", "korczis.github.io", "prismatic-majordomus"]
 
 [[extra.viz]]
@@ -39,19 +39,19 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**masscan surfaces** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [C](@/glossary/c.cs.md) (99,8 %), dále [Makefile](@/glossary/makefile.cs.md).
+**masscan surfaces** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [C](@/glossary/c.cs.md) (65,2 %), dále [JavaScript](@/glossary/javascript.cs.md), [Rust](@/glossary/rust.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 26. září 2014; poslední [commit](@/glossary/commit.cs.md) je z 18. prosince 2026. Zní „<span data-verbatim>Merge pull request \#2 from korczis/feature/derived-surfaces</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 26. září 2014; poslední [commit](@/glossary/commit.cs.md) je z 19. prosince 2026. Zní „<span data-verbatim>Merge pull request \#9 from korczis/fix/until-ends-on-its-own-clock</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je to [fork](@/glossary/fork.cs.md) projektu [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan); původní projekt napsali jeho autoři. Za práci se tu počítá jen to, co přidal tento fork.
 
-Je postavený na [Rust](@/glossary/rust.cs.md), [MCP](@/glossary/mcp.cs.md), [GraphQL](@/glossary/graphql.cs.md) a [OpenAPI](@/glossary/openapi.cs.md).
+Je postavený na [MCP](@/glossary/mcp.cs.md), [GraphQL](@/glossary/graphql.cs.md) a [OpenAPI](@/glossary/openapi.cs.md).
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/masscan/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/masscan) a [GitLab](https://gitlab.com/korczis/masscan).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [magic](@/work/magic.cs.md) (2017), [peacemaker](@/work/peacemaker.cs.md) (2014), [Grand Finale](@/work/grand-finale.cs.md) (2026) a [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Grand Finale](@/work/grand-finale.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [Prismatic site](@/work/prismatic-site.cs.md) (2026) a [magic](@/work/magic.cs.md) (2017).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 

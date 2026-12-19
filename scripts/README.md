@@ -44,11 +44,14 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-nda.mjs` | NDA gate |
 | `check-noise.mjs` | Unit tests of scripts/lib/noise.mjs, the console errors the browser audit leaves out, on the messages Chrome writes |
 | `check-numerals.mjs` | Number agreement over the built site (rule project.numerals-agree) |
+| `check-og.mjs` | Tests of the social card rules of a built site (scripts/lib/og-site.mjs) on small fixture sites |
+| `check-pictures.mjs` | Tests of the picture gate (scripts/pictures.mjs, rule project.pictures-are-png) on scratch trees |
 | `check-pool.mjs` | Tests of the worker pool the browser audit walks its pages with (scripts/lib/pool.mjs) |
 | `check-pre-push.mjs` | Tests of the pre-push hook (.githooks/pre-push) in a scratch repository, with majordomus and npm replaced by recorders |
 | `check-profile.mjs` | Profile gate over the built site (rule project.hire-surfaces) |
 | `check-quality.mjs` | Tests of the quality ratchet (scripts/quality.mjs, rule project.quality-ratchet), offline, on the fixtures in scripts/fixtures/quality/ (a data/ tree and a built site) |
 | `check-refusals.mjs` | Every gate is proven against the build it must refuse (rule project.new-code-tested) |
+| `check-routes.mjs` | Tests of the route derivation and its judgement (scripts/routes.mjs, rule project.every-route-tested) on scratch builds |
 | `check-seo.mjs` | SEO gate over the built site (rule project.seo-derived) |
 | `check-services.mjs` | Tests of the services model (scripts/lib/services.mjs) on small fixtures |
 | `check-spotlight.mjs` | Tests of the landing's spotlight measurement (scripts/spotlight.mjs) on recorded answers, no network |
@@ -70,7 +73,9 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `lundra-runner.sh` | Registers a dedicated self-hosted runner for this repository on lundra, the way algoglyph's ADR 0003 does |
 | `mine-experience.mjs` | Derives data/experience.json |
 | `new-post.mjs` | Starts a blog post in every language of the site (rule project.blog-bilingual) |
+| `pictures.mjs` | Every picture of this site is a PNG or an SVG this site serves itself, never a JPEG |
 | `quality.mjs` | The quality ratchet (rule project.quality-ratchet) |
+| `routes.mjs` | Every route of the built site, derived for the browser suite in tests/e2e |
 | `spotlight.mjs` | The landing's spotlight, measured |
 | `vendor.mjs` | Copies the pinned browser bundles and the Inter font out of node_modules so the site self-hosts them (no CDN) |
 | `verify-all.sh` | Runs locally every gate of the one manifest (scripts/gates.mjs |

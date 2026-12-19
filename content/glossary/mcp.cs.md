@@ -17,7 +17,7 @@ definition = "Model Context Protocol: otevřený protokol, kterým AI aplikace p
 aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
 pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "blog/every-flag-of-masscan-typed.cs.md", "hire.cs.md", "interfaces.cs.md", "projects/ai.cs.md", "projects/data.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/geospatial-analysis.cs.md", "skills/llm-agents.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/homenet-public.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["repository", "javascript", "rust", "github-pages", "apache-echarts", "flowbite-pro", "openapi", "ai-agent"]
+related = ["javascript", "repository", "rust", "github-pages", "html", "apache-echarts", "flowbite-pro", "openapi"]
 og_title = "MCP: slovník"
 og_image = "og/cs-glossary-mcp.png"
 keywords = ["MCP", "Technologie", "Slovník", "Tomáš Korčák"]

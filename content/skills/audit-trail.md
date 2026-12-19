@@ -13,7 +13,7 @@ skill = "audit-trail"
 og_title = "Audit trail: skills"
 og_image = "og/skill-audit-trail.png"
 schema = "skill"
-terms = ["skill", "audit-trail", "html", "javascript", "playwright", "github-pages", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions", "shell", "majordomus"]
+terms = ["skill", "audit-trail", "html", "javascript", "playwright", "github-pages", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions", "majordomus", "python"]
 keywords = ["Audit trail", "Digital forensics and evidence preservation", "Decision support and AI agents for analysts", "Governed AI-assisted software delivery", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -33,7 +33,7 @@ Services that draw on it: [Digital forensics and evidence preservation](@/servic
 
 Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Playwright](@/glossary/playwright.md), [GitHub Pages](@/glossary/github-pages.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md) and [GitHub Actions](@/glossary/github-actions.md).
 
-Public work whose own words show it: [korczis.github.io](https://github.com/korczis/korczis.github.io), [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site) and [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service).
+Public work whose own words show it: [korczis.github.io](https://github.com/korczis/korczis.github.io), [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site) and [grand-finale](https://github.com/korczis/grand-finale).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

@@ -1,17 +1,19 @@
 #!/usr/bin/env node
 // Tests of the landing's spotlight measurement (scripts/spotlight.mjs) on recorded answers, no
-// network: the og:image and its PNG size, a JSON list counted by a field, sitemap pages under a prefix, the served
-// commit; a source that answers an error, a fact with no list or prefix, a JSON without the array,
-// and a snapshot with no image, no commit, a fact of 0 or a project the catalogue lacks are each
-// refused, and a refused measurement writes nothing. And its age is bounded: scripts/check-fresh.mjs
-// judges data/spotlight.json with every other measured snapshot.
+// network: the og:image, copied into static/spotlight/ with the size its PNG header states,
+// a JSON list counted by a field, sitemap pages under a prefix, the served commit; while the project
+// serves no PNG the last copy stays; a source that answers an error, a fact with no list or prefix,
+// a JSON without the array, and a snapshot with no image, an image of another site, no commit, a fact
+// of 0 or a project the catalogue lacks are each refused, and a refused measurement writes nothing.
+// And its age is bounded: scripts/check-fresh.mjs judges data/spotlight.json with every other
+// measured snapshot.
 //
 // usage: node scripts/check-spotlight.mjs     run the tests (node:test), exit 1 on a failure
 // The gate (scripts/gates.mjs, spotlight) runs it under node --test with line coverage of
 // scripts/spotlight.mjs at 100 %: a line no test runs fails the gate.
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import test from 'node:test';
@@ -62,6 +64,7 @@ function scratch({ projects = 'p' } = {}) {
 }
 // A PNG header of 1200 x 630 (signature, IHDR length and type, width, height).
 const PNG = new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10, 0, 0, 0, 13, 73, 72, 68, 82, 0, 0, 4, 176, 0, 0, 2, 118]);
+const JPEG = new Uint8Array([255, 216, 255, 224, 0, 4]);
 const getBytes = async () => PNG;
 const get = (answers) => async (url) => {
   if (!(url in answers)) throw new Error(`${url} answered 404`);
@@ -74,12 +77,57 @@ test('measures the image, the facts and the commit, and writes them; --check the
   assert.equal(await main([], { get: get(ANSWERS), getBytes, now: NOW, root }), 0);
   const data = JSON.parse(readFileSync(join(root, 'data/spotlight.json'), 'utf8'));
   assert.deepEqual(data.facts, { connectors: { total: 3, by: { simulated: 2, proposed: 1 } }, scenarios: { total: 1 } });
-  assert.deepEqual(data.image, { en: 'https://x.test/p/en.png', cs: 'https://x.test/p/cs.png' });
-  assert.deepEqual(data.image_size.en, { width: 1200, height: 630 });
+  assert.deepEqual(data.image, { en: '/spotlight/en.png', cs: '/spotlight/cs.png' });
+  assert.deepEqual(data.image_source, { en: 'https://x.test/p/en.png', cs: 'https://x.test/p/cs.png' });
+  assert.deepEqual(data.image_size, { en: { width: 1200, height: 630 }, cs: { width: 1200, height: 630 } });
+  assert.deepEqual(new Uint8Array(readFileSync(join(root, 'static/spotlight/cs.png'))), PNG);
   assert.equal(data.revision, SHA);
   assert.equal(data.generated_at, NOW.toISOString());
   assert.equal(data.announce_until, '2026-12-31');
   assert.equal(await main(['--check'], { root }), 0);
+  rmSync(root, { recursive: true });
+});
+
+test('while the project serves no PNG the last copy stays, and without a copy nothing is written', async () => {
+  const root = scratch();
+  const file = join(root, 'data/spotlight.json');
+  const measured = (bytes, answers = ANSWERS) => main([], { get: get(answers), getBytes: async () => bytes, now: NOW, root });
+  assert.equal(await measured(JPEG), 1);
+  assert.equal(existsSync(file), false);
+  assert.equal(await measured(PNG), 0);
+  const taken = JSON.parse(readFileSync(file, 'utf8')).image_source;
+  // The project moves its card to another address that serves no PNG: the copy and the address it
+  // was taken from stay, and the snapshot never names the new picture.
+  const moved = { ...ANSWERS, [HOME.en]: '<meta property="og:image" content="https://x.test/p/moved-en">' };
+  assert.equal(await measured(JPEG, moved), 0);
+  assert.deepEqual(JSON.parse(readFileSync(file, 'utf8')).image_source, taken);
+  assert.doesNotMatch(readFileSync(file, 'utf8'), /moved-en/);
+  assert.deepEqual(readdirSync(join(root, 'static/spotlight')).sort(), ['cs.png', 'en.png']);
+  assert.equal(await main(['--check'], { root }), 0);
+  // A copy kept from a snapshot that recorded no address names none.
+  writeFileSync(file, JSON.stringify({ ...JSON.parse(readFileSync(file, 'utf8')), image_source: {} }));
+  assert.equal(await measured(JPEG, moved), 0);
+  assert.deepEqual(JSON.parse(readFileSync(file, 'utf8')).image_source, {});
+  rmSync(root, { recursive: true });
+});
+
+test('--check refuses an image of another site, a missing copy and a size that is not its own', async () => {
+  const root = scratch();
+  await main([], { get: get(ANSWERS), getBytes, now: NOW, root });
+  const file = join(root, 'data/spotlight.json');
+  const good = JSON.parse(readFileSync(file, 'utf8'));
+  for (const wrong of [
+    { image: { ...good.image, en: 'https://x.test/p/en.png' } },
+    { image_size: { ...good.image_size, cs: { width: 1200, height: 600 } } },
+    { image_size: undefined },
+  ]) {
+    writeFileSync(file, JSON.stringify({ ...good, ...wrong }));
+    assert.equal(await main(['--check'], { root }), 1);
+  }
+  writeFileSync(file, JSON.stringify(good));
+  assert.equal(await main(['--check'], { root }), 0);
+  rmSync(join(root, 'static/spotlight/en.png'));
+  assert.equal(await main(['--check'], { root }), 1);
   rmSync(root, { recursive: true });
 });
 
@@ -104,8 +152,8 @@ test('--check refuses a snapshot of another project, an unknown project, or edit
   writeFileSync(file, JSON.stringify({ ...good, repo: 'q', generated_at: 'never', announce_until: '2027-01-01', cta: { ...good.cta, cs: 'x' } }));
   assert.equal(await main(['--check'], { root }), 1);
   const conf = { repo: 'p', home: HOME, cta: CTA, facts: [], since: '2026-12-01', announce_days: 30 };
-  assert.deepEqual(validate(conf, good, [{ repo: 'other' }]), ['p is not a project in data/projects.toml']);
-  assert.match(validate(conf, { ...good, image: undefined, home: undefined }, [{ repo: 'p' }]).join('\n'), /no Open Graph image for en/);
+  assert.deepEqual(validate(conf, good, [{ repo: 'other' }], () => PNG), ['p is not a project in data/projects.toml']);
+  assert.match(validate(conf, { ...good, image: undefined, home: undefined }, [{ repo: 'p' }], () => null).join('\n'), /Open Graph image for en \(the landing names none\)/);
   rmSync(root, { recursive: true });
 });
 
@@ -116,6 +164,7 @@ test('a source must answer, a fact needs list or prefix, a JSON list must be an 
   assert.equal(ogImage('<p>no meta</p>'), null);
   assert.equal(pngSize(new Uint8Array([1, 2, 3])), null);
   assert.equal(pngSize(new Uint8Array(24)), null);
+  assert.equal(pngSize(JPEG), null);
   assert.equal(announceUntil({ since: 'never', announce_days: 30 }), null);
   assert.equal(announceUntil({ since: '2026-12-01', announce_days: 0 }), null);
 });

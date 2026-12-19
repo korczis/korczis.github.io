@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T19:23:41.391Z",
+  "generated_at": "2026-12-19T08:25:22.063Z",
   "repo": "grand-finale",
-  "revision": "a6a5814e603cd6d4640a952fce1fe5c249460a71",
+  "revision": "1a6c1b56d16255f66debd42c36ce90550b735762",
   "announce_until": "2027-01-17",
   "home": {
     "en": "https://korczis.github.io/grand-finale/en/",
@@ -12,9 +12,10 @@
     "cs": "https://korczis.github.io/grand-finale/simulace/"
   },
   "image": {
-    "en": "https://korczis.github.io/grand-finale/social/en/page-home.png",
-    "cs": "https://korczis.github.io/grand-finale/social/cs/page-home.png"
+    "en": "/spotlight/en.png",
+    "cs": "/spotlight/cs.png"
   },
+  "image_source": {},
   "image_size": {
     "en": {
       "width": 1200,
@@ -35,7 +36,7 @@
       }
     },
     "scenarios": {
-      "total": 16
+      "total": 17
     }
   }
 }
