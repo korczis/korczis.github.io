@@ -136,6 +136,8 @@ const htmlOf = (file) => {
 };
 
 // --- the spotlight (#spotlight): every figure, the image and its box are data/spotlight.json's -----
+// The image is this site's own PNG copy of the project's card (scripts/spotlight.mjs), named under the
+// site's base and served by this build: a card the project moves can no longer leave a hole here.
 const spotlight = JSON.parse(readFileSync(join(ROOT, 'data/spotlight.json'), 'utf8'));
 function checkSpotlight(rel, lang, main) {
   const at = main.search(/\sid="spotlight"/);
