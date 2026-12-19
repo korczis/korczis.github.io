@@ -77,7 +77,7 @@ test('a refused measurement writes nothing', async () => {
   const cases = [
     { [LIST]: { status: 503, text: '' } },
     { [LIST]: { status: 200, text: '{}' } },
-    { [LIST]: { status: 200, text: JSON.stringify({ screens: [{ name: 'Bad Name', alt: ' ', light: '../x.png', dark: 'x.jpg' }] }) } },
+    { [LIST]: { status: 200, text: JSON.stringify({ screens: [{ name: 'Bad Name', alt: ' ', light: '../x.png', dark: 'x.gif' }] }) } },
   ];
   for (const answers of cases) {
     const root = scratch();
