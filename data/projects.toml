@@ -412,9 +412,10 @@ do; a deterministic Rust engine with Rhai policies evaluates the plan against si
 Loss of contact is a workflow condition, never a declaration of death, and every real effect is \
 inert: it is simulated, never executed."""
 category = "security"
-# The English pages; the Czech ones are at the root. Its Pages workflow's `verify` job runs the
-# Playwright suite against the commit production serves.
-url = "https://korczis.github.io/grand-finale/en/"
+# The English pages, on its own domain since 2026-12-19 (the old Pages address redirects there);
+# the Czech ones are at the root. Its Pages workflow's `verify` job runs the Playwright suite
+# against the commit production serves.
+url = "https://ifever.dev/en/"
 verify = "verify"
 tagline_cs = "Akce schválené předem, spuštěné po ztrátě kontaktu, celé simulované."
 summary_cs = "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede."

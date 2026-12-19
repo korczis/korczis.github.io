@@ -1348,7 +1348,7 @@
    "hosts": {
     "github": "https://github.com/korczis/grand-finale"
    },
-   "site": "https://korczis.github.io/grand-finale/en/",
+   "site": "https://ifever.dev/en/",
    "supervised": true,
    "category": "security",
    "curated": true
@@ -5629,7 +5629,7 @@
    "hosts": {
     "github": "https://github.com/korczis/grand-finale"
    },
-   "site": "https://korczis.github.io/grand-finale/en/",
+   "site": "https://ifever.dev/en/",
    "supervised": true,
    "category": "security",
    "curated": true

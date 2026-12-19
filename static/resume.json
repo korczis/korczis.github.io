@@ -679,7 +679,7 @@
   {
    "name": "Grand Finale",
    "description": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-   "url": "https://korczis.github.io/grand-finale/en/",
+   "url": "https://ifever.dev/en/",
    "keywords": [
     "Rust",
     "Rhai",

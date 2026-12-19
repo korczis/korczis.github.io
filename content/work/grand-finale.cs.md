@@ -17,7 +17,7 @@ og_description = "Akce schválené předem, spuštěné po ztrátě kontaktu, ce
 og_image = "og/cs-work-grand-finale.png"
 schema = "project"
 keywords = ["Grand Finale", "grand-finale", "Bezpečnost a OSINT", "Rust", "JavaScript", "HTML", "dead-mans-switch", "majordomus", "zola", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["rust", "javascript", "html", "lean", "python", "css", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "lean", "python", "css", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -35,7 +35,7 @@ tone = "night"
 
 Je postavený na [Rhai](@/glossary/rhai.cs.md), [WebAssembly](@/glossary/webassembly.cs.md) a [Zola](@/glossary/zola.cs.md).
 
-Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/grand-finale/en/>.
+Běží jako živý web: <https://ifever.dev/en/>.
 
 Zdrojový kód: [GitHub](https://github.com/korczis/grand-finale).
 

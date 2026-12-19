@@ -219,7 +219,7 @@ Open-source intelligence, radio and network security research: cases, proofs of 
 
 - [masscan surfaces](https://github.com/korczis/masscan): The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL. Live: https://korczis.github.io/masscan/
 - [Prismatic site](https://github.com/korczis/prismatic-site): The public site of an OSINT platform, every page mined from its own source. Live: https://korczis.github.io/prismatic-site/
-- [Grand Finale](https://github.com/korczis/grand-finale): Actions you authorize in advance, run after loss of contact, simulated end to end. Live: https://korczis.github.io/grand-finale/en/
+- [Grand Finale](https://github.com/korczis/grand-finale): Actions you authorize in advance, run after loss of contact, simulated end to end. Live: https://ifever.dev/en/
 
 ## Systems and infrastructure
 

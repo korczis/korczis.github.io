@@ -21033,7 +21033,7 @@
    "name": "Grand Finale",
    "repo": "https://github.com/korczis/grand-finale",
    "url": "https://korczis.github.io/projects/?project=grand-finale",
-   "site": "https://korczis.github.io/grand-finale/en/",
+   "site": "https://ifever.dev/en/",
    "category": "security",
    "tagline": "Actions you authorize in advance, run after loss of contact, simulated end to end.",
    "stack": [
@@ -21152,7 +21152,7 @@
    },
    "github": "https://github.com/korczis/grand-finale",
    "gitlab": null,
-   "site": "https://korczis.github.io/grand-finale/en/",
+   "site": "https://ifever.dev/en/",
    "created": "2026-12-17T21:40:03Z",
    "active": "2026-12-19T13:10:31Z",
    "last_commit": "2026-12-19T11:57:25Z",
