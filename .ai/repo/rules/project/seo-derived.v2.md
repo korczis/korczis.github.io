@@ -43,6 +43,11 @@ route, and search engines treat it so.
   has too (a template's README paragraph, a sentence of facts that fits several repositories)
   is not a description.
 - 404 is `noindex`; every indexable page is in `sitemap.xml`.
+- **Every route, read in a browser.** The route suite (`tests/e2e`, rule `project.every-route-tested`)
+  opens every route of the build, and of production after the deploy, and reads its head as a
+  link preview does: every Open Graph and Twitter tag, canonical and `og:url` naming the route, a
+  PNG card of this site of 1200x630 that answers and no other page names, hreflang answered both
+  ways and JSON-LD that parses.
 - **Structured data states only what the page shows.** A list that appears both visibly and in
   JSON-LD is built once and rendered twice: the /hire/ questions and answers come from
   `templates/partials/hire-faq.html`, which renders the visible accordion and the `FAQPage`, so
