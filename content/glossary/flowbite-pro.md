@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A licensed library of interface blocks and an application shell on Tailwind CSS; every page of this site is built from it."
 aliases = ["Flowbite"]
 reference = { title = "Flowbite", url = "https://flowbite.com/" }
-pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "projects/web.md", "services/_index.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/data-integration.md", "skills/data-room.md", "skills/decision-support.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/narrative-analysis.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "skills/risk-scoring.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/openttd-prismatic-bridge.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
-related = ["javascript", "alpine-js", "html", "github-actions", "github-pages", "shell", "tailwind-css", "playwright"]
+pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "projects/web.md", "services/_index.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/data-integration.md", "skills/data-room.md", "skills/decision-support.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/narrative-analysis.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "skills/risk-scoring.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/openttd-prismatic-bridge.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
+related = ["javascript", "alpine-js", "html", "github-actions", "github-pages", "playwright", "tailwind-css", "shell"]
 og_title = "Flowbite Pro: glossary"
 og_image = "og/glossary-flowbite-pro.png"
 keywords = ["Flowbite Pro", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Flowbite Pro is part of 20 of my public repositories, from 2024 to 2026.
+Flowbite Pro is part of 21 of my public repositories, from 2014 to 2026.
 
-What it was for: [Media and art](@/projects/media.md) (4), [Science and visualisation](@/projects/science.md) (4), [AI engineering](@/projects/ai.md) (3) and [Knowledge](@/projects/knowledge.md) (2).
+What it was for: [Media and art](@/projects/media.md) (4), [Science and visualisation](@/projects/science.md) (4), [AI engineering](@/projects/ai.md) (3) and [Security and OSINT](@/projects/security.md) (3).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [homenet](@/work/homenet-public.md): DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.
 
-18 of these projects run as live sites.
+19 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

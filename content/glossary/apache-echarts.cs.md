@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Projekt Apache pro interaktivní grafy: kalendáře, sunbursty, mapy a velké datové sady."
 aliases = ["ECharts", "echarts"]
 reference = { title = "echarts.apache.org", url = "https://echarts.apache.org/en/index.html" }
-pages = ["_index.cs.md", "projects/knowledge.cs.md", "projects/science.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "quality.cs.md", "services/interactive-data-products.cs.md", "skills/compliance-mapping.cs.md", "skills/orchestration.cs.md", "skills/policy-as-code.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+pages = ["_index.cs.md", "projects/knowledge.cs.md", "projects/science.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "quality.cs.md", "services/interactive-data-products.cs.md", "skills/compliance-mapping.cs.md", "skills/interactive-visualisation.cs.md", "skills/llm-agents.cs.md", "skills/orchestration.cs.md", "skills/policy-as-code.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["flowbite-pro", "javascript", "repository", "alpine-js", "github-actions", "github-pages", "html", "commit"]
 og_title = "Apache ECharts: slovník"
 og_image = "og/cs-glossary-apache-echarts.png"
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Apache ECharts je součástí 13 mých veřejných repozitářů, od roku 2024 do 2026.
+Apache ECharts je součástí 14 mých veřejných repozitářů, od roku 2014 do 2026.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (3), [Znalosti](@/projects/knowledge.cs.md) (2) a [Média a umění](@/projects/media.cs.md) (2).
 
 Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP; [korczis.github.io](@/work/korczis-github-io.cs.md).
 
-12 z těchto projektů běží jako živé weby.
+13 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak Apache ECharts používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje Apache ECharts s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

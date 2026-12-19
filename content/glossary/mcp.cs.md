@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Model Context Protocol: otevřený protokol, kterým AI aplikace přistupují k nástrojům a datům."
 aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
-pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "hire.cs.md", "interfaces.cs.md", "projects/ai.cs.md", "projects/data.cs.md", "projects/systems.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/geospatial-analysis.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/homenet-public.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["javascript", "repository", "github-pages", "rust", "ai-agent", "commit", "html", "open-source"]
+pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "blog/every-flag-of-masscan-typed.cs.md", "hire.cs.md", "interfaces.cs.md", "projects/ai.cs.md", "projects/data.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/geospatial-analysis.cs.md", "skills/llm-agents.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/homenet-public.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["repository", "javascript", "rust", "github-pages", "apache-echarts", "flowbite-pro", "openapi", "ai-agent"]
 og_title = "MCP: slovník"
 og_image = "og/cs-glossary-mcp.png"
 keywords = ["MCP", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-MCP je součástí 9 mých veřejných repozitářů, od roku 2026 do 2026.
+MCP je součástí 10 mých veřejných repozitářů, od roku 2014 do 2026.
 
-K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (2) a [Systémy a infrastruktura](@/projects/systems.cs.md) (1).
+K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP; [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.
 
-9 z těchto projektů běží jako živé weby.
+10 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak MCP používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje MCP s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

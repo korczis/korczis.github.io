@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Dotazovací jazyk pro API, ve kterém si klient řekne přesně o pole, která potřebuje, podle typovaného schématu."
 aliases = []
 reference = { title = "GraphQL", url = "https://graphql.org/learn/" }
-pages = ["work/babel-plugin-transform-graphql.cs.md", "work/gooddata-graphql.cs.md", "work/mapoffacts.cs.md", "work/the-scratch.cs.md", "work/zaas.cs.md"]
-related = ["commit", "javascript", "open-source", "repository", "absinthe", "elixir", "html", "phoenix"]
+pages = ["blog/every-flag-of-masscan-typed.cs.md", "projects/security.cs.md", "skills/interactive-visualisation.cs.md", "work/babel-plugin-transform-graphql.cs.md", "work/gooddata-graphql.cs.md", "work/mapoffacts.cs.md", "work/masscan.cs.md", "work/the-scratch.cs.md", "work/zaas.cs.md"]
+related = ["javascript", "repository", "rust", "commit", "html", "open-source", "absinthe", "elixir"]
 og_title = "GraphQL: slovník"
 og_image = "og/cs-glossary-graphql.png"
 keywords = ["GraphQL", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GraphQL je součástí 5 mých veřejných repozitářů, od roku 2016 do 2018.
+GraphQL je součástí 6 mých veřejných repozitářů, od roku 2014 do 2026.
 
-K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1), [Knihovny](@/projects/libraries.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
+K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1), [Knihovny](@/projects/libraries.cs.md) (1) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [the-scratch](@/work/the-scratch.cs.md); [zaas](@/work/zaas.cs.md); [mapoffacts](@/work/mapoffacts.cs.md).
+Naposledy: [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku; [the-scratch](@/work/the-scratch.cs.md); [zaas](@/work/zaas.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak GraphQL používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje GraphQL s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

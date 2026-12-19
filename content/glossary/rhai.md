@@ -17,7 +17,7 @@ definition = "A small scripting language embedded in Rust programs, sandboxed by
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
 pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "blog/a-receptionist-that-cites-and-waits.md", "blog/unknown-is-not-silence.md", "projects/ai.md", "projects/security.md", "work/algoglyph.md", "work/grand-finale.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md"]
-related = ["rust", "webassembly", "javascript", "repository", "html", "alpine-js", "apache-echarts", "commit"]
+related = ["rust", "webassembly", "javascript", "repository", "html", "mcp", "alpine-js", "apache-echarts"]
 og_title = "Rhai: glossary"
 og_image = "og/glossary-rhai.png"
 keywords = ["Rhai", "Technology", "Glossary", "Tomas Korcak"]

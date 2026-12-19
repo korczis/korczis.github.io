@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A query language for APIs in which the client asks for exactly the fields it needs, against a typed schema."
 aliases = []
 reference = { title = "GraphQL", url = "https://graphql.org/learn/" }
-pages = ["work/babel-plugin-transform-graphql.md", "work/gooddata-graphql.md", "work/mapoffacts.md", "work/the-scratch.md", "work/zaas.md"]
-related = ["commit", "javascript", "open-source", "repository", "absinthe", "elixir", "html", "phoenix"]
+pages = ["blog/every-flag-of-masscan-typed.md", "projects/security.md", "skills/interactive-visualisation.md", "work/babel-plugin-transform-graphql.md", "work/gooddata-graphql.md", "work/mapoffacts.md", "work/masscan.md", "work/the-scratch.md", "work/zaas.md"]
+related = ["javascript", "repository", "rust", "commit", "html", "open-source", "absinthe", "elixir"]
 og_title = "GraphQL: glossary"
 og_image = "og/glossary-graphql.png"
 keywords = ["GraphQL", "Technology", "Glossary", "Tomas Korcak"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-GraphQL is part of 5 of my public repositories, from 2016 to 2018.
+GraphQL is part of 6 of my public repositories, from 2014 to 2026.
 
-What it was for: [Tools](@/projects/tools.md) (2), [Data and GIS](@/projects/data.md) (1), [Libraries](@/projects/libraries.md) (1) and [Web](@/projects/web.md) (1).
+What it was for: [Tools](@/projects/tools.md) (2), [Data and GIS](@/projects/data.md) (1), [Libraries](@/projects/libraries.md) (1) and [Security and OSINT](@/projects/security.md) (1).
 
-Most recently: [the-scratch](@/work/the-scratch.md): Single Page Application written in Elm with Elixir/Phoenix Backend; [zaas](@/work/zaas.md): ZaaS - Zeman As A Service; [mapoffacts](@/work/mapoffacts.md).
+Most recently: [masscan surfaces](@/work/masscan.md): A fork of Robert Graham's masscan that scans as the original does. One contract, checked against masscan's C source, gives every option and function a typed HTTP API with Swagger UI, MCP tools, WebMCP tools in the browser, GraphQL with GraphiQL, a web page and a command line, in one process that systemd can keep running. The operator sets the network and the rate, long scans are jobs with events, and each operation has its tests, example, benchmark and page; [the-scratch](@/work/the-scratch.md): Single Page Application written in Elm with Elixir/Phoenix Backend; [zaas](@/work/zaas.md): ZaaS - Zeman As A Service.
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses GraphQL: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links GraphQL to the repositories and to the other languages and technologies they use together.

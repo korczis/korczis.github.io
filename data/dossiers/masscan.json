@@ -1,0 +1,98 @@
+{
+  "schema": "korczis-hub-dossier/v1",
+  "repo": "masscan",
+  "sources": {
+    "github": "https://github.com/korczis/masscan",
+    "gitlab": "https://gitlab.com/korczis/masscan",
+    "commit": "7dad5c57c6acb7ae895e7461a46c6ef95cd9edf7",
+    "read_at": "2026-12-19",
+    "read": [
+      "README.md",
+      "docs/surfaces/fork.md",
+      "docs/surfaces/verification.md",
+      "docs/surfaces/jobs.md",
+      "docs/surfaces/operate.md",
+      "docs/surfaces/service.md",
+      "docs/surfaces/agents.md",
+      ".ai/repo/adrs/0011-one-foreground-service.md",
+      "scripts/install.sh",
+      ".ai/repo/adrs/0009-surfaces-are-derived-from-one-contract.md",
+      ".ai/repo/surface/README.md",
+      "rust/masscand/tests/closure.rs",
+      "rust/masscand/src/policy.rs",
+      "src/main-surfaces.c",
+      "web/site/build.mjs",
+      ".github/workflows/surfaces.yml",
+      ".github/workflows/production.yml"
+    ]
+  },
+  "provenance": "inferred",
+  "kind": "service",
+  "summary": {
+    "en": "A fork of the masscan port scanner that scans as the original does, with some old defects repaired, and puts a typed server in front of it. One contract, compared with masscan's own C source, names every option and function; from it come an HTTP API with OpenAPI and Swagger UI, MCP tools, WebMCP tools that a page registers in Chrome, GraphQL with GraphiQL, a web page and a command line. A public site shows a page for every operation, with its example, tests, benchmark and coverage.",
+    "cs": "Fork skeneru portů masscan, který skenuje stejně jako originál, opravuje v něm několik starých chyb a staví před něj typovaný server. Jeden kontrakt, porovnávaný přímo se zdrojovým kódem masscanu v C, jmenuje každou volbu a funkci. Vzniká z něj HTTP API s OpenAPI a Swagger UI, nástroje MCP, nástroje WebMCP, které stránka registruje v Chromu, GraphQL s GraphiQL, webová stránka a příkazová řádka. Veřejný web má stránku pro každou operaci s příkladem, testy, benchmarkem a pokrytím."
+  },
+  "problem": {
+    "en": "masscan is controlled by a line of text and answers in text, exits with 0 after some errors, and needs the right to send raw packets. A program, an agent or a browser that wants to use it has to guess, and whoever may start it may scan anything. Wrappers written by hand cover only the options their author needed and fall behind the rest.",
+    "cs": "masscan se ovládá řádkem textu, odpovídá textem, po některých chybách končí s kódem 0 a potřebuje právo posílat surové pakety. Program, agent nebo prohlížeč, který ho chce použít, musí hádat, a kdo ho smí spustit, smí skenovat cokoli. Ručně psané obaly pokryjí jen volby, které jejich autor potřeboval, a za zbytkem zaostávají."
+  },
+  "solution": {
+    "en": "A server in Rust reads one contract and generates every surface from it, so an option is declared once and appears typed everywhere. A closure check reads the parser's table in C and the linker's view of the public functions, and fails the build when the contract misses one. Before anything is sent, masscan itself reports the plan it understood and the operator's policy judges that plan: network, rate, budget and time. Scans are jobs with numbered events, a cursor, cancelling and resuming. One process in the foreground serves every chosen surface, and systemd can keep it running. Only the masscan process holds network rights. CI scans a real network between two namespaces, tests the pages in Chrome, publishes the site from its own results and checks production every day.",
+    "cs": "Server v Rustu čte jeden kontrakt a generuje z něj všechna rozhraní, takže se volba deklaruje jednou a typovaně se objeví všude. Kontrola uzávěru čte tabulku parseru v C a pohled linkeru na veřejné funkce a shodí sestavení, když kontraktu něco chybí. Než se cokoli odešle, ohlásí sám masscan plán, který pochopil, a pravidla provozovatele ho posoudí: síť, rychlost, rozpočet i čas. Skeny jsou úlohy s číslovanými událostmi, kurzorem, zrušením a pokračováním. Všechna zvolená rozhraní obsluhuje jeden proces v popředí, o který se může starat systemd. Síťová práva má jen proces masscan. CI skenuje skutečnou síť mezi dvěma jmennými prostory, testuje stránky v Chromu, publikuje web z vlastních výsledků a produkci kontroluje každý den."
+  },
+  "highlights": [
+    {
+      "en": "Every option of the command line is a typed input, an operation, a switch of the operator or a refusal with its reason, checked against masscan's C source.",
+      "cs": "Každá volba příkazové řádky je typovaný vstup, operace, přepínač provozovatele, nebo odmítnutí s důvodem, ověřené proti zdrojovému kódu masscanu v C."
+    },
+    {
+      "en": "One answer on every surface: HTTP, the official MCP client, native WebMCP in Chrome, GraphQL and the command line are compared call by call.",
+      "cs": "Jedna odpověď na každém rozhraní: HTTP, oficiální klient MCP, nativní WebMCP v Chromu, GraphQL a příkazová řádka se porovnávají volání po volání."
+    },
+    {
+      "en": "The policy judges the plan masscan reports, not the words of the request, and nothing is sent until the operator names a network.",
+      "cs": "Pravidla posuzují plán, který ohlásí masscan, ne slova požadavku, a dokud provozovatel nejmenuje síť, nic se neodešle."
+    },
+    {
+      "en": "One line installs both programs into the home directory and connects Claude Code with the network it may scan; the script asks for no administrator.",
+      "cs": "Jeden řádek nainstaluje oba programy do domovského adresáře a připojí Claude Code se sítí, kterou smí skenovat; skript nechce práva správce."
+    },
+    {
+      "en": "Examples from one synchronous call to a resumable asynchronous stream, each run by the tests as it is printed.",
+      "cs": "Příklady od jednoho synchronního volání po asynchronní proud, na který lze navázat; testy je spouštějí tak, jak jsou vytištěné."
+    },
+    {
+      "en": "The public site is built from the results of the run that publishes it, and an operation without a test, example, benchmark or page stops it.",
+      "cs": "Veřejný web se staví z výsledků běhu, který ho publikuje, a operace bez testu, příkladu, benchmarku nebo stránky ho zastaví."
+    }
+  ],
+  "stack": [
+    "C",
+    "Rust",
+    "MCP",
+    "WebMCP",
+    "GraphQL",
+    "OpenAPI",
+    "Node.js",
+    "Flowbite",
+    "Alpine.js",
+    "Cytoscape.js",
+    "Apache ECharts",
+    "Playwright",
+    "GitHub Actions",
+    "GitHub Pages"
+  ],
+  "architecture": {
+    "mermaid": "flowchart LR\n  Contract[(Contract in YAML)] --> Server[masscand in Rust]\n  Source[masscan's C parser] -->|closure check| Contract\n  Http[HTTP and OpenAPI] --> Server\n  Mcp[MCP agents] --> Server\n  Page[Web page and WebMCP] --> Server\n  Graph[GraphQL] --> Server\n  Server --> Policy{Operator's policy}\n  Policy --> Scanner[masscan]\n  Scanner --> Job[(Jobs and events)]\n  Job --> Server\n  Contract --> Site[Public site]",
+    "caption": {
+      "en": "Every surface reaches one server, whose types come from the contract; the operator's policy judges the plan masscan reports, and the records return as events of a job.",
+      "cs": "Všechna rozhraní vedou do jednoho serveru, jehož typy pocházejí z kontraktu; pravidla provozovatele posoudí plán, který ohlásí masscan, a záznamy se vracejí jako události úlohy."
+    }
+  },
+  "related": [
+    "prismatic-majordomus",
+    "homenet-public",
+    "korczis.github.io"
+  ],
+  "confidence": "high"
+}

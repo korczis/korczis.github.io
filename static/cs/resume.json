@@ -216,6 +216,15 @@
    ]
   },
   {
+   "name": "C",
+   "url": "https://korczis.github.io/cs/glossary/c/",
+   "keywords": [
+    "masscan",
+    "prismatic-flipperzero",
+    "skull-c"
+   ]
+  },
+  {
    "name": "C#",
    "url": "https://korczis.github.io/cs/glossary/csharp/",
    "keywords": [
@@ -231,14 +240,6 @@
     "ReadingPhoneNumbersInRealTime",
     "MinervaEye",
     "bc-apple"
-   ]
-  },
-  {
-   "name": "C",
-   "url": "https://korczis.github.io/cs/glossary/c/",
-   "keywords": [
-    "prismatic-flipperzero",
-    "skull-c"
    ]
   },
   {
@@ -355,6 +356,17 @@
    ]
   },
   {
+   "name": "MCP",
+   "url": "https://korczis.github.io/cs/glossary/mcp/",
+   "keywords": [
+    "Majordomus",
+    "homenet",
+    "masscan surfaces",
+    "Crisis map",
+    "SIG"
+   ]
+  },
+  {
    "name": "Zola",
    "url": "https://korczis.github.io/cs/glossary/zola/",
    "keywords": [
@@ -363,16 +375,6 @@
     "Prismatic site",
     "Grand Finale",
     "U Tygra"
-   ]
-  },
-  {
-   "name": "MCP",
-   "url": "https://korczis.github.io/cs/glossary/mcp/",
-   "keywords": [
-    "Majordomus",
-    "homenet",
-    "Crisis map",
-    "SIG"
    ]
   },
   {
@@ -430,6 +432,13 @@
    ]
   },
   {
+   "name": "GraphQL",
+   "url": "https://korczis.github.io/cs/glossary/graphql/",
+   "keywords": [
+    "masscan surfaces"
+   ]
+  },
+  {
    "name": "MediaPipe",
    "url": "https://korczis.github.io/cs/glossary/mediapipe/",
    "keywords": [
@@ -448,6 +457,13 @@
    "url": "https://korczis.github.io/cs/glossary/nodejs/",
    "keywords": [
     "Prismatic site"
+   ]
+  },
+  {
+   "name": "OpenAPI",
+   "url": "https://korczis.github.io/cs/glossary/openapi/",
+   "keywords": [
+    "masscan surfaces"
    ]
   },
   {
@@ -600,6 +616,18 @@
    ]
   },
   {
+   "name": "masscan surfaces",
+   "description": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku.",
+   "url": "https://korczis.github.io/masscan/",
+   "keywords": [
+    "C",
+    "Rust",
+    "MCP",
+    "GraphQL",
+    "OpenAPI"
+   ]
+  },
+  {
    "name": "Crisis map",
    "description": "Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.",
    "url": "https://korczis.github.io/crisis-map/",
@@ -719,6 +747,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-18T19:23:40Z"
+  "lastModified": "2026-12-19T00:01:25Z"
  }
 }

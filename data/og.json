@@ -3,8 +3,8 @@
  "encoder": "pngquant 16 --speed 1 --strip --nofs",
  "images": {
   "about": {
-   "svg": "2dc69e758bedd773",
-   "png": "3bf09f85a35da933",
+   "svg": "31c05232b218a908",
+   "png": "6fc4d1c9913ed8dd",
    "by": "pngquant 3.0.3"
   },
   "blog": {
@@ -50,6 +50,11 @@
   "blog-daily-bilingual-blog": {
    "svg": "1b0ae6a6b21b465c",
    "png": "9527c92fa33c4744",
+   "by": "pngquant 3.0.3"
+  },
+  "blog-every-flag-of-masscan-typed": {
+   "svg": "d61207608331fffe",
+   "png": "53229030f8e1d35a",
    "by": "pngquant 3.0.3"
   },
   "blog-guess-first-then-run-both": {
@@ -213,8 +218,8 @@
    "by": "pngquant 3.0.3"
   },
   "category-security": {
-   "svg": "12c91c748eb95caf",
-   "png": "b1a406c50bae6ab1",
+   "svg": "98b00603901fe1fd",
+   "png": "ecd07cfe5c622453",
    "by": "pngquant 3.0.3"
   },
   "category-systems": {
@@ -233,8 +238,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-about": {
-   "svg": "6bb57a3f10baab78",
-   "png": "1d422a1543454815",
+   "svg": "ea8e10d1ede9af78",
+   "png": "3cc36796468a25c0",
    "by": "pngquant 3.0.3"
   },
   "cs-blog": {
@@ -280,6 +285,11 @@
   "cs-blog-daily-bilingual-blog": {
    "svg": "99c9815d20858243",
    "png": "561c738c41052f61",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-every-flag-of-masscan-typed": {
+   "svg": "c11feaa415a29936",
+   "png": "ff461ce82d1536fd",
    "by": "pngquant 3.0.3"
   },
   "cs-blog-guess-first-then-run-both": {
@@ -443,8 +453,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-security": {
-   "svg": "c25274db0e250150",
-   "png": "f140b76a7ba5cc46",
+   "svg": "2f14ef7b3989e869",
+   "png": "6fe30331955453e6",
    "by": "pngquant 3.0.3"
   },
   "cs-category-systems": {
@@ -943,8 +953,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-fork": {
-   "svg": "4408b66188b35ed8",
-   "png": "ff1f4022c3911b0f",
+   "svg": "ad06de6cf223036a",
+   "png": "409bbd832c2a7baf",
    "by": "pngquant 3.0.3"
   },
   "cs-glossary-front-matter": {
@@ -1898,8 +1908,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-hire": {
-   "svg": "a754065062983da1",
-   "png": "655eb9f82fdd4270",
+   "svg": "a9ac3d5a7a26dd04",
+   "png": "d8d67fdce0cb1c63",
    "by": "pngquant 3.0.3"
   },
   "cs-hire-machines": {
@@ -1908,8 +1918,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-home": {
-   "svg": "addd47aa6cbfa11d",
-   "png": "2e84c790c825279e",
+   "svg": "742d1abb17012827",
+   "png": "491f174b3d34834f",
    "by": "pngquant 3.0.3"
   },
   "cs-interfaces": {
@@ -1923,8 +1933,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-projects": {
-   "svg": "c016fe431989e9f5",
-   "png": "a3716d3cedd80a05",
+   "svg": "4749bbb9fdadfc8b",
+   "png": "57522b6e62ad475e",
    "by": "pngquant 3.0.3"
   },
   "cs-quality": {
@@ -2168,8 +2178,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work": {
-   "svg": "07861cefe79cc71b",
-   "png": "c3d605691d3b675e",
+   "svg": "9b33e6ac70f95114",
+   "png": "5948195697ab3b22",
    "by": "pngquant 3.0.3"
   },
   "cs-work-3d-print": {
@@ -2710,6 +2720,11 @@
   "cs-work-marketing-ideas": {
    "svg": "b1405ec02912cee5",
    "png": "5e950402a53688b4",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-work-masscan": {
+   "svg": "83aabc38062c5bae",
+   "png": "dbb8406e31993c2b",
    "by": "pngquant 3.0.3"
   },
   "cs-work-maze": {
@@ -3708,8 +3723,8 @@
    "by": "pngquant 3.0.3"
   },
   "glossary-fork": {
-   "svg": "19c1ee24d749a537",
-   "png": "54ff663548b0e655",
+   "svg": "43b3f624eeb9af7c",
+   "png": "fd387c852d829fc2",
    "by": "pngquant 3.0.3"
   },
   "glossary-front-matter": {
@@ -4663,8 +4678,8 @@
    "by": "pngquant 3.0.3"
   },
   "hire": {
-   "svg": "c614404fbcf51b34",
-   "png": "edabecc30501a588",
+   "svg": "526182176e09dbbb",
+   "png": "4ad60d85abafb803",
    "by": "pngquant 3.0.3"
   },
   "hire-machines": {
@@ -4673,8 +4688,8 @@
    "by": "pngquant 3.0.3"
   },
   "home": {
-   "svg": "dbb0fd67270b8e53",
-   "png": "95fb72e99574ea07",
+   "svg": "9da19eed0fab9a91",
+   "png": "a0f5baacd18e0479",
    "by": "pngquant 3.0.3"
   },
   "interfaces": {
@@ -4688,8 +4703,8 @@
    "by": "pngquant 3.0.3"
   },
   "projects": {
-   "svg": "d972a383f2c7165a",
-   "png": "4771ee5fe3438b09",
+   "svg": "a2ecb876e7a507b3",
+   "png": "73e78776a0933461",
    "by": "pngquant 3.0.3"
   },
   "quality": {
@@ -4933,8 +4948,8 @@
    "by": "pngquant 3.0.3"
   },
   "work": {
-   "svg": "fd7b027058dcf438",
-   "png": "0bac4bda64d03ea6",
+   "svg": "145c74b388142033",
+   "png": "45533c57365d5e14",
    "by": "pngquant 3.0.3"
   },
   "work-3d-print": {
@@ -5475,6 +5490,11 @@
   "work-marketing-ideas": {
    "svg": "e6f2d7ba325783d0",
    "png": "963cd80a5ead188e",
+   "by": "pngquant 3.0.3"
+  },
+  "work-masscan": {
+   "svg": "706d8cc09cca59f6",
+   "png": "faf5d1b90ecb7e04",
    "by": "pngquant 3.0.3"
   },
   "work-maze": {

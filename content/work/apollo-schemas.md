@@ -3,7 +3,7 @@
 title = "apollo-schemas"
 description = "NoSql Schemas for Apollo. Archive, 2014; data and gis."
 template = "work.html"
-weight = 188
+weight = 189
 updated = "2014-07-10T04:33:45Z"
 
 [taxonomies]

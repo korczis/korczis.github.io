@@ -13,7 +13,7 @@ skill = "interactive-visualisation"
 og_title = "Interaktivní vizualizace: dovednosti"
 og_image = "og/cs-skill-interactive-visualisation.png"
 schema = "skill"
-terms = ["skill", "data-visualisation", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "lean", "majordomus", "p5-js", "playwright"]
+terms = ["skill", "data-visualisation", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "playwright", "rust", "apache-echarts", "graphql"]
 keywords = ["Interaktivní vizualizace", "Interaktivní datové produkty a simulátory", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ Pojem, na kterém stojí: [Vizualizace dat](@/glossary/data-visualisation.cs.md)
 
 Služby, které z ní čerpají: [Interaktivní datové produkty a simulátory](@/services/interactive-data-products.cs.md).
 
-Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Lean](@/glossary/lean.cs.md) a [Majordomus](@/glossary/majordomus.cs.md).
+Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Playwright](@/glossary/playwright.cs.md) a [Rust](@/glossary/rust.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [algoglyph](https://github.com/korczis/algoglyph), [gooddata-graphql](https://github.com/korczis/gooddata-graphql), [astronomists](https://github.com/korczis/astronomists) a [grand-finale](https://github.com/korczis/grand-finale).
+Veřejná práce, jejíž vlastní slova ji dokládají: [grand-finale](https://github.com/korczis/grand-finale), [masscan](https://github.com/korczis/masscan), [algoglyph](https://github.com/korczis/algoglyph) a [gooddata-graphql](https://github.com/korczis/gooddata-graphql).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

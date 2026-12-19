@@ -3,7 +3,7 @@
 title = "Sonic Playground"
 description = "Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita."
 template = "work.html"
-weight = 8
+weight = 9
 updated = "2026-12-16T21:28:25Z"
 
 [taxonomies]

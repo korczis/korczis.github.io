@@ -1,24 +1,24 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-18T19:23:40Z",
- "rule": "original = the owner wrote at least half of the listed commits; forks and mirrors are counted, not listed",
+ "generated_at": "2026-12-19T00:01:25Z",
+ "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
   "gitlab": 416,
   "merged": 507,
-  "own": 211,
-  "forks": 251,
+  "own": 212,
+  "forks": 250,
   "mirrors": 36,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 17
+  "supervised": 18
  },
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-18T19:23:40Z",
+  "measured_at": "2026-12-19T00:01:25Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-18T05:02:35Z",
+   "pushed_at": "2026-12-18T23:51:39Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-18T19:17:14Z",
+   "pushed_at": "2026-12-18T23:50:37Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-18T14:16:39Z",
+   "pushed_at": "2026-12-18T19:26:51Z",
    "archived": false,
    "share": 0.89,
    "hosts": {
@@ -1932,6 +1932,26 @@
    "supervised": false,
    "category": "data",
    "curated": false
+  },
+  {
+   "name": "masscan",
+   "description": "TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.",
+   "language": "C",
+   "topics": [],
+   "stars": 1,
+   "created_at": "2014-09-26T00:05:33Z",
+   "pushed_at": "2026-12-18T23:53:45Z",
+   "archived": false,
+   "share": 1,
+   "fork_of": "robertdavidgraham/masscan",
+   "hosts": {
+    "github": "https://github.com/korczis/masscan",
+    "gitlab": "https://gitlab.com/korczis/masscan"
+   },
+   "site": "https://korczis.github.io/masscan/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
   },
   {
    "name": "maze",
@@ -2518,7 +2538,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-18T18:54:47Z",
+   "pushed_at": "2026-12-18T23:48:09Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -4488,11 +4508,11 @@
   }
  ],
  "by_category": {
-  "security": 7,
+  "security": 8,
+  "science": 14,
   "ai": 6,
   "web": 15,
   "systems": 18,
-  "science": 14,
   "tools": 61,
   "media": 8,
   "data": 49,
@@ -4502,9 +4522,15 @@
  },
  "categories": {
   "security": {
-   "repos": 7,
-   "sites": 3,
+   "repos": 8,
+   "sites": 4,
    "top_language": "Rust",
+   "since": "2014"
+  },
+  "science": {
+   "repos": 14,
+   "sites": 5,
+   "top_language": "JavaScript",
    "since": "2014"
   },
   "ai": {
@@ -4524,12 +4550,6 @@
    "sites": 2,
    "top_language": "Shell",
    "since": "2013"
-  },
-  "science": {
-   "repos": 14,
-   "sites": 5,
-   "top_language": "JavaScript",
-   "since": "2014"
   },
   "tools": {
    "repos": 61,
@@ -4614,16 +4634,16 @@
    "repos": 4
   },
   {
+   "name": "C",
+   "repos": 3
+  },
+  {
    "name": "C#",
    "repos": 3
   },
   {
    "name": "Swift",
    "repos": 3
-  },
-  {
-   "name": "C",
-   "repos": 2
   },
   {
    "name": "Haskell",
@@ -4681,13 +4701,13 @@
    "Shell": 1
   },
   "2014": {
+   "C": 2,
    "JavaScript": 8,
    "HTML": 1,
    "Ruby": 7,
    "CMake": 1,
    "C++": 4,
    "CSS": 1,
-   "C": 1,
    "Shell": 2,
    "Java": 1,
    "Makefile": 1,
@@ -4765,9 +4785,9 @@
    "Dockerfile": 1
   },
   "2026": {
+   "TypeScript": 2,
    "Rust": 3,
    "JavaScript": 8,
-   "TypeScript": 2,
    "Elixir": 3,
    "HTML": 2,
    "C": 1,
@@ -4975,6 +4995,24 @@
     ]
    },
    {
+    "name": "C",
+    "repos": 3,
+    "evidence": [
+     {
+      "name": "masscan",
+      "url": "https://github.com/korczis/masscan"
+     },
+     {
+      "name": "prismatic-flipperzero",
+      "url": "https://github.com/korczis/prismatic-flipperzero"
+     },
+     {
+      "name": "skull-c",
+      "url": "https://github.com/korczis/skull-c"
+     }
+    ]
+   },
+   {
     "name": "C#",
     "repos": 3,
     "evidence": [
@@ -5007,20 +5045,6 @@
      {
       "name": "bc-apple",
       "url": "https://github.com/korczis/bc-apple"
-     }
-    ]
-   },
-   {
-    "name": "C",
-    "repos": 2,
-    "evidence": [
-     {
-      "name": "prismatic-flipperzero",
-      "url": "https://github.com/korczis/prismatic-flipperzero"
-     },
-     {
-      "name": "skull-c",
-      "url": "https://github.com/korczis/skull-c"
      }
     ]
    },
@@ -5227,6 +5251,32 @@
     ]
    },
    {
+    "name": "MCP",
+    "projects": 5,
+    "evidence": [
+     {
+      "name": "Majordomus",
+      "repo": "prismatic-majordomus"
+     },
+     {
+      "name": "homenet",
+      "repo": "homenet-public"
+     },
+     {
+      "name": "masscan surfaces",
+      "repo": "masscan"
+     },
+     {
+      "name": "Crisis map",
+      "repo": "crisis-map"
+     },
+     {
+      "name": "SIG",
+      "repo": "sig"
+     }
+    ]
+   },
+   {
     "name": "Zola",
     "projects": 5,
     "evidence": [
@@ -5249,28 +5299,6 @@
      {
       "name": "U Tygra",
       "repo": "u-tygra"
-     }
-    ]
-   },
-   {
-    "name": "MCP",
-    "projects": 4,
-    "evidence": [
-     {
-      "name": "Majordomus",
-      "repo": "prismatic-majordomus"
-     },
-     {
-      "name": "homenet",
-      "repo": "homenet-public"
-     },
-     {
-      "name": "Crisis map",
-      "repo": "crisis-map"
-     },
-     {
-      "name": "SIG",
-      "repo": "sig"
      }
     ]
    },
@@ -5365,6 +5393,16 @@
     ]
    },
    {
+    "name": "GraphQL",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "masscan surfaces",
+      "repo": "masscan"
+     }
+    ]
+   },
+   {
     "name": "MediaPipe",
     "projects": 1,
     "evidence": [
@@ -5391,6 +5429,16 @@
      {
       "name": "Prismatic site",
       "repo": "prismatic-site"
+     }
+    ]
+   },
+   {
+    "name": "OpenAPI",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "masscan surfaces",
+      "repo": "masscan"
      }
     ]
    },
@@ -5448,13 +5496,19 @@
  },
  "recent": {
   "size": 100,
-  "from": "2018-12-04T11:45:51Z",
-  "to": "2026-12-18T19:17:14Z",
+  "from": "2019-01-20T22:31:23Z",
+  "to": "2026-12-18T23:53:45Z",
   "mix": {
    "security": {
+    "C": 1,
     "Rust": 1,
     "JavaScript": 1,
     "HTML": 1
+   },
+   "science": {
+    "TypeScript": 2,
+    "JavaScript": 3,
+    "Elixir": 1
    },
    "ai": {
     "Rust": 2,
@@ -5471,13 +5525,8 @@
    "systems": {
     "JavaScript": 1,
     "Dockerfile": 3,
-    "Shell": 5,
+    "Shell": 4,
     "Unspecified": 2
-   },
-   "science": {
-    "TypeScript": 2,
-    "JavaScript": 3,
-    "Elixir": 1
    },
    "tools": {
     "JavaScript": 3,
@@ -5520,6 +5569,57 @@
  },
  "repos": [
   {
+   "name": "masscan",
+   "description": "TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.",
+   "language": "C",
+   "topics": [],
+   "stars": 1,
+   "created_at": "2014-09-26T00:05:33Z",
+   "pushed_at": "2026-12-18T23:53:45Z",
+   "archived": false,
+   "share": 1,
+   "fork_of": "robertdavidgraham/masscan",
+   "hosts": {
+    "github": "https://github.com/korczis/masscan",
+    "gitlab": "https://gitlab.com/korczis/masscan"
+   },
+   "site": "https://korczis.github.io/masscan/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-18T23:51:39Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
    "name": "grand-finale",
    "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
    "language": "Rust",
@@ -5531,7 +5631,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-18T19:17:14Z",
+   "pushed_at": "2026-12-18T23:50:37Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5569,7 +5669,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-18T18:54:47Z",
+   "pushed_at": "2026-12-18T23:48:09Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5602,7 +5702,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-18T14:16:39Z",
+   "pushed_at": "2026-12-18T19:26:51Z",
    "archived": false,
    "share": 0.89,
    "hosts": {
@@ -5629,37 +5729,6 @@
    "site": "https://korczis.github.io/homenet-public/",
    "supervised": false,
    "category": "systems",
-   "curated": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-18T05:02:35Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
    "curated": true
   },
   {

@@ -16,8 +16,8 @@ kind = "language"
 definition = "Malý, rychlý systémový jazyk pod operačními systémy i většinou ostatních jazyků."
 aliases = []
 reference = { title = "C (Wikipedia)", url = "https://en.wikipedia.org/wiki/C_(programming_language)" }
-pages = ["projects/knowledge.cs.md", "projects/learning.cs.md", "skills/infrastructure-osint.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/icave.cs.md", "work/magic.cs.md", "work/nosqlight.cs.md", "work/peacemaker.cs.md", "work/prismatic-flipperzero.cs.md", "work/skull-c.cs.md"]
-related = ["repository", "commit", "open-source", "cmake", "cpp", "travis-ci", "elixir", "javascript"]
+pages = ["projects/knowledge.cs.md", "projects/learning.cs.md", "projects/security.cs.md", "skills/infrastructure-osint.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/icave.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/nosqlight.cs.md", "work/peacemaker.cs.md", "work/prismatic-flipperzero.cs.md", "work/skull-c.cs.md"]
+related = ["repository", "commit", "open-source", "cpp", "cmake", "rust", "travis-ci", "apache-echarts"]
 og_title = "C: slovník"
 og_image = "og/cs-glossary-c.png"
 keywords = ["C (programovací jazyk)", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-C jsem psal v 8 veřejných repozitářích, od roku 2014 do 2026; ve 2 z nich je hlavním jazykem.
+C jsem psal v 9 veřejných repozitářích, od roku 2014 do 2026; ve 3 z nich je hlavním jazykem.
 
-K čemu to sloužilo: [Učení a experimenty](@/projects/learning.cs.md) (2), [Bezpečnost a OSINT](@/projects/security.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1) a [Znalosti](@/projects/knowledge.cs.md) (1).
+K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (3), [Učení a experimenty](@/projects/learning.cs.md) (2), [Data a GIS](@/projects/data.cs.md) (1) a [Znalosti](@/projects/knowledge.cs.md) (1).
 
-Naposledy: [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md): Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache; [happ](@/work/happ.cs.md); [magic](@/work/magic.cs.md).
+Naposledy: [masscan surfaces](@/work/masscan.cs.md): Fork programu masscan Roberta Grahama, který skenuje stejně jako originál. Jeden kontrakt, ověřovaný proti zdrojovému kódu masscanu v C, dává každé volbě a funkci typované HTTP API se Swagger UI, nástroje MCP, nástroje WebMCP v prohlížeči, GraphQL s GraphiQL, webovou stránku a příkazovou řádku, vše v jednom procesu, o který se může starat systemd. Síť a rychlost určuje provozovatel, dlouhé skeny jsou úlohy s událostmi a každá operace má své testy, příklad, benchmark a stránku; [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md): Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64. Balíček staví deterministický kompilátor; čte ho jádro v C s kontrolou mezí přes 2 KiB cache; [happ](@/work/happ.cs.md).
 
-1 z těchto projektů běží jako živý web.
+2 z těchto projektů běží jako živé weby.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak C používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje C s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

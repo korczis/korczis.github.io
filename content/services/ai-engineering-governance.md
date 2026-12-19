@@ -32,7 +32,7 @@ It draws on these skills: [Policy as code](@/skills/policy-as-code.md), [LLM age
 
 It is built with [Rust](@/glossary/rust.md), [MCP](@/glossary/mcp.md), [Claude API](@/glossary/claude-api.md), [Majordomus](@/glossary/majordomus.md) and [GitHub Actions](@/glossary/github-actions.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [Playwright](@/glossary/playwright.md) and [Shell](@/glossary/shell.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Pages](@/glossary/github-pages.md), [Alpine.js](@/glossary/alpine-js.md), [Playwright](@/glossary/playwright.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Shell](@/glossary/shell.md).
 
 21 public repositories show its skills.
 

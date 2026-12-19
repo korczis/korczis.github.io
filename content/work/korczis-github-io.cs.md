@@ -3,8 +3,8 @@
 title = "korczis.github.io"
 description = "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 18. prosince 2026."
 template = "work.html"
-weight = 2
-updated = "2026-12-18T14:14:22Z"
+weight = 4
+updated = "2026-12-18T19:25:20Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Shell"]
@@ -18,7 +18,7 @@ og_image = "og/cs-work-korczis-github-io.png"
 schema = "project"
 keywords = ["korczis.github.io", "Web", "JavaScript", "HTML", "Shell", "accessibility", "ai-agents", "alpinejs", "chartjs", "cytoscape", "echarts", "2024–2026", "GitHub", "Tomáš Korčák", "korczis"]
 terms = ["javascript", "html", "shell", "css", "typescript", "zola", "tera", "tailwind-css", "flowbite-pro", "alpine-js", "apache-echarts", "d3", "p5-js", "nodejs", "esbuild", "playwright", "axe-core", "github-actions", "github-pages", "static-site-generator", "repository", "commit", "open-source"]
-related_work = ["algoglyph", "astronomists", "bubbler", "catharsis-as-a-service", "homenet-public", "kompendium-epistemicke-anihilace", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "majordomus-reel", "oscilla", "prismatic-blog", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site", "sig", "sonic-playground", "u-tygra", "vomaste.cz"]
+related_work = ["algoglyph", "astronomists", "bubbler", "catharsis-as-a-service", "homenet-public", "kompendium-epistemicke-anihilace", "korczis-com", "korczis-github-com", "korczis.gitlab.io", "majordomus-reel", "masscan", "oscilla", "prismatic-blog", "prismatic-flipperzero", "prismatic-majordomus", "prismatic-site", "sig", "sonic-playground", "u-tygra", "vomaste.cz"]
 
 [[extra.viz]]
 id = "architecture"
@@ -49,6 +49,6 @@ Související práce v kategorii [Web](@/projects/web.cs.md): [U Tygra](@/work/u
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [homenet](@/work/homenet-public.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis-github-com](@/work/korczis-github-com.cs.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Prismatic site](@/work/prismatic-site.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [U Tygra](@/work/u-tygra.cs.md).
 
-Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [astronomists](@/work/astronomists.cs.md), [bubbler](@/work/bubbler.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [homenet](@/work/homenet-public.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis-com](@/work/korczis-com.cs.md), [korczis-github-com](@/work/korczis-github-com.cs.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [Oscilla](@/work/oscilla.cs.md), [prismatic-blog](@/work/prismatic-blog.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Prismatic site](@/work/prismatic-site.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md), [U Tygra](@/work/u-tygra.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
+Za související ho označují dossiery projektů [algoglyph](@/work/algoglyph.cs.md), [astronomists](@/work/astronomists.cs.md), [bubbler](@/work/bubbler.cs.md), [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md), [homenet](@/work/homenet-public.cs.md), [Kompendium](@/work/kompendium-epistemicke-anihilace.cs.md), [korczis-com](@/work/korczis-com.cs.md), [korczis-github-com](@/work/korczis-github-com.cs.md), [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md), [Majordomus reel](@/work/majordomus-reel.cs.md), [masscan surfaces](@/work/masscan.cs.md), [Oscilla](@/work/oscilla.cs.md), [prismatic-blog](@/work/prismatic-blog.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Prismatic site](@/work/prismatic-site.cs.md), [SIG](@/work/sig.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md), [U Tygra](@/work/u-tygra.cs.md) a [vomaste.cz](@/work/vomaste-cz.cs.md).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

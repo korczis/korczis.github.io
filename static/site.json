@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-18T19:17:51Z",
-  "index": "2026-12-18T19:23:40Z"
+  "snapshot": "2026-12-18T23:54:59Z",
+  "index": "2026-12-19T00:01:25Z"
  },
  "pages": [
   {
@@ -318,6 +318,23 @@
     "Bilingual blog",
     "Atom feed",
     "Mermaid",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/blog/every-flag-of-masscan-typed/",
+   "lang": "en",
+   "title": "Every flag of masscan, typed · Tomas Korcak",
+   "description": "A fork that gives a port scanner's whole command line an HTTP API, MCP, WebMCP and GraphQL from one contract, checked against its C source.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-every-flag-of-masscan-typed.png",
+   "keywords": [
+    "Rust",
+    "MCP",
+    "GraphQL",
+    "OpenAPI",
+    "Security",
     "Tomas Korcak"
    ]
   },
@@ -948,6 +965,23 @@
     "Dvojjazyčný blog",
     "Atom feed",
     "Mermaid",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/every-flag-of-masscan-typed/",
+   "lang": "cs",
+   "title": "Každý přepínač masscanu, typovaně · Tomáš Korčák",
+   "description": "Fork, který dává celé příkazové řádce skeneru portů HTTP API, MCP, WebMCP a GraphQL z jednoho kontraktu, ověřeného proti zdrojovému kódu v C.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-every-flag-of-masscan-typed.png",
+   "keywords": [
+    "Rust",
+    "MCP",
+    "GraphQL",
+    "OpenAPI",
+    "Bezpečnost",
     "Tomáš Korčák"
    ]
   },
@@ -2851,7 +2885,7 @@
    "url": "https://korczis.github.io/cs/glossary/fork/",
    "lang": "cs",
    "title": "Fork (koncept)",
-   "description": "Kopie cizího repozitáře pod vlastním účtem; forky se tu počítají, ale nikdy se nevydávají za vlastníkovu práci.",
+   "description": "Kopie cizího repozitáře pod vlastním účtem. Tento web vypíše fork jen tehdy, když svůj upstream rozšiřuje a jmenuje, a počítá jen to, co přidal.",
    "type": "term",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary-fork.png",
@@ -5982,13 +6016,14 @@
   {
    "url": "https://korczis.github.io/cs/projects/security/",
    "lang": "cs",
-   "title": "Bezpečnost a OSINT: 7 repozitářů · Tomáš Korčák",
+   "title": "Bezpečnost a OSINT: 8 repozitářů · Tomáš Korčák",
    "description": "Zpravodajství z otevřených zdrojů, výzkum rádiové a síťové bezpečnosti: případy, proof of concept a nástroje kolem nich.",
    "type": "collection",
    "category": "security",
    "og_image": "https://korczis.github.io/og/cs-category-security.png",
    "keywords": [
     "Bezpečnost a OSINT",
+    "masscan surfaces",
     "Prismatic site",
     "Grand Finale",
     "osint-case-ratcliffe-moscow-2026",
@@ -6868,8 +6903,8 @@
   {
    "url": "https://korczis.github.io/cs/work/",
    "lang": "cs",
-   "title": "Práce: 211 projektů od roku 2012 · Tomáš Korčák",
-   "description": "211 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 52 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
+   "title": "Práce: 212 projektů od roku 2012 · Tomáš Korčák",
+   "description": "212 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 53 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-work.png",
@@ -6877,13 +6912,13 @@
     "Tomáš Korčák: projekty",
     "korczis",
     "grand-finale",
+    "prismatic-majordomus",
+    "masscan",
     "korczis.github.io",
     "homenet-public",
-    "prismatic-majordomus",
     "csv2psql",
     "maze-rs",
-    "algoglyph",
-    "sonic-playground"
+    "algoglyph"
    ]
   },
   {
@@ -9012,6 +9047,26 @@
     "marketing-ideas",
     "Nástroje",
     "2024",
+    "GitLab",
+    "Tomáš Korčák",
+    "korczis"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/work/masscan/",
+   "lang": "cs",
+   "title": "masscan surfaces: Bezpečnost a OSINT, C, 2014–2026 · Tomáš Korčák",
+   "description": "Fork programu masscan Roberta Grahama, který skenuje stejně jako originál.",
+   "type": "project",
+   "category": "security",
+   "og_image": "https://korczis.github.io/og/cs-work-masscan.png",
+   "keywords": [
+    "masscan surfaces",
+    "masscan",
+    "Bezpečnost a OSINT",
+    "Makefile",
+    "2014–2026",
+    "GitHub",
     "GitLab",
     "Tomáš Korčák",
     "korczis"
@@ -12491,7 +12546,7 @@
    "url": "https://korczis.github.io/glossary/fork/",
    "lang": "en",
    "title": "Fork (concept)",
-   "description": "A copy of someone else's repository under your account; forks are counted on this site but never shown as the owner's work.",
+   "description": "A copy of someone else's repository under your account. This site lists a fork only when it extends its upstream, names it, and counts only what the fork adds.",
    "type": "term",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary-fork.png",
@@ -15601,13 +15656,14 @@
   {
    "url": "https://korczis.github.io/projects/security/",
    "lang": "en",
-   "title": "Security and OSINT: 7 repositories · Tomas Korcak",
+   "title": "Security and OSINT: 8 repositories · Tomas Korcak",
    "description": "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.",
    "type": "collection",
    "category": "security",
    "og_image": "https://korczis.github.io/og/category-security.png",
    "keywords": [
     "Security and OSINT",
+    "masscan surfaces",
     "Prismatic site",
     "Grand Finale",
     "osint-case-ratcliffe-moscow-2026",
@@ -16487,8 +16543,8 @@
   {
    "url": "https://korczis.github.io/work/",
    "lang": "en",
-   "title": "Work: 211 projects since 2012 · Tomas Korcak",
-   "description": "All 211 original repositories on GitHub and GitLab since 2012, each with its own page: 52 active in the last 48 months, the rest as dated archive.",
+   "title": "Work: 212 projects since 2012 · Tomas Korcak",
+   "description": "All 212 original repositories on GitHub and GitLab since 2012, each with its own page: 53 active in the last 48 months, the rest as dated archive.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/work.png",
@@ -16496,13 +16552,13 @@
     "Tomas Korcak projects",
     "korczis",
     "grand-finale",
+    "prismatic-majordomus",
+    "masscan",
     "korczis.github.io",
     "homenet-public",
-    "prismatic-majordomus",
     "csv2psql",
     "maze-rs",
-    "algoglyph",
-    "sonic-playground"
+    "algoglyph"
    ]
   },
   {
@@ -18637,6 +18693,26 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/work/masscan/",
+   "lang": "en",
+   "title": "masscan surfaces: Security and OSINT, 2014–2026 · Tomas Korcak",
+   "description": "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL.",
+   "type": "project",
+   "category": "security",
+   "og_image": "https://korczis.github.io/og/work-masscan.png",
+   "keywords": [
+    "masscan surfaces",
+    "masscan",
+    "Security and OSINT",
+    "Makefile",
+    "2014–2026",
+    "GitHub",
+    "GitLab",
+    "Tomas Korcak",
+    "korczis"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/work/maze-js/",
    "lang": "en",
    "title": "maze-js: Maze, 2016 · Tomas Korcak",
@@ -20698,7 +20774,7 @@
    "name": "Security and OSINT",
    "description": "Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.",
    "url": "https://korczis.github.io/projects/security/",
-   "repositories": 7
+   "repositories": 8
   },
   {
    "key": "systems",
@@ -20863,6 +20939,21 @@
    ]
   },
   {
+   "name": "masscan surfaces",
+   "repo": "https://github.com/korczis/masscan",
+   "url": "https://korczis.github.io/projects/?project=masscan",
+   "site": "https://korczis.github.io/masscan/",
+   "category": "security",
+   "tagline": "The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL.",
+   "stack": [
+    "C",
+    "Rust",
+    "MCP",
+    "GraphQL",
+    "OpenAPI"
+   ]
+  },
+  {
    "name": "Crisis map",
    "repo": "https://github.com/korczis/crisis-map",
    "url": "https://korczis.github.io/projects/?project=crisis-map",
@@ -21017,6 +21108,48 @@
  ],
  "repositories": [
   {
+   "name": "masscan",
+   "description": "TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.",
+   "language": "C",
+   "category": "security",
+   "page": "https://korczis.github.io/work/masscan/",
+   "pages": {
+    "en": "https://korczis.github.io/work/masscan/",
+    "cs": "https://korczis.github.io/cs/work/masscan/"
+   },
+   "github": "https://github.com/korczis/masscan",
+   "gitlab": "https://gitlab.com/korczis/masscan",
+   "site": "https://korczis.github.io/masscan/",
+   "created": "2014-09-26T00:05:33Z",
+   "active": "2026-12-18T23:53:45Z",
+   "last_commit": "2026-12-18T23:43:15Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-18T23:51:39Z",
+   "last_commit": "2026-12-17T22:15:09Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "grand-finale",
    "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
    "language": "Rust",
@@ -21030,8 +21163,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/grand-finale/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-18T19:17:14Z",
-   "last_commit": "2026-12-18T19:17:14Z",
+   "active": "2026-12-18T23:50:37Z",
+   "last_commit": "2026-12-18T23:50:37Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21051,8 +21184,8 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-18T18:54:47Z",
-   "last_commit": "2026-12-18T00:52:44Z",
+   "active": "2026-12-18T23:48:09Z",
+   "last_commit": "2026-12-18T23:48:04Z",
    "period": 12,
    "archive": false,
    "stars": 1,
@@ -21072,8 +21205,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-18T14:16:39Z",
-   "last_commit": "2026-12-18T14:14:22Z",
+   "active": "2026-12-18T19:26:51Z",
+   "last_commit": "2026-12-18T19:25:20Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21099,27 +21232,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-18T05:02:35Z",
-   "last_commit": "2026-12-17T22:15:09Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "csv2psql",
@@ -25552,13 +25664,13 @@
   "github": 457,
   "gitlab": 416,
   "merged": 507,
-  "own": 211,
-  "forks": 251,
+  "own": 212,
+  "forks": 250,
   "mirrors": 36,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
   "mirrors_measured": 20,
-  "supervised": 17
+  "supervised": 18
  }
 }

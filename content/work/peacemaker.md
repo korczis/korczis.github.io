@@ -3,7 +3,7 @@
 title = "peacemaker"
 description = "Packet sniffing and processing engine. Archive, 2014; security and osint."
 template = "work.html"
-weight = 176
+weight = 177
 updated = "2014-08-23T09:40:31Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 8 June 2014; its lates
 
 Its source is on [GitHub](https://github.com/korczis/peacemaker) and [GitLab](https://gitlab.com/korczis/peacemaker).
 
-Related work in [Security and OSINT](@/projects/security.md): [magic](@/work/magic.md) (2017), [ratnet](@/work/ratnet.md) (2014), [zlown](@/work/zlown.md) (2016) and [Prismatic site](@/work/prismatic-site.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [magic](@/work/magic.md) (2017), [masscan surfaces](@/work/masscan.md) (2014–2026), [ratnet](@/work/ratnet.md) (2014) and [zlown](@/work/zlown.md) (2016).
 
 Its dossier, inferred from its files, relates it to [charon](@/work/charon.md), [inspectors](@/work/inspectors.md), [ratnet](@/work/ratnet.md) and [skull-cpp](@/work/skull-cpp.md).
 
