@@ -201,7 +201,9 @@
   {#- Spotlight: the one project data/spotlight.toml names (owner decision 2026-12-18), Flowbite Pro
       feature-sections/image-with-cta. Its words are i18n spotlight_*; every figure, the image and
       its size, the served commit and the measurement date are measured from the project's own
-      production into data/spotlight.json (scripts/spotlight.mjs). Its name, tagline and work page
+      production into data/spotlight.json (scripts/spotlight.mjs). The image is this site's own copy
+      (static/spotlight/<lang>.png), addressed through get_url like every other local picture, so
+      the project moving its card cannot leave a hole here. Its name, tagline and work page
       come from data/projects.toml and the work section. The phase tag and the honest line say what
       does not run yet (.ai/repo/knowledge/curated/landing-conversion.md, Spotlight). #}
   {%- set spot = load_data(path="data/spotlight.json") %}
@@ -256,7 +258,7 @@
         </div>
       </div>
       <a href="{{ sp_cta }}" class="group block min-w-0 overflow-hidden rounded-lg border border-gray-200 shadow-sm focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-700 dark:focus:ring-primary-800" data-spotlight-visual>
-        <img src="{{ sp_img }}" width="{{ sp_size.width }}" height="{{ sp_size.height }}" loading="lazy" decoding="async" alt="{{ trans(key="spotlight_image_alt", lang=lang) | replace(from="{name}", to=sp.name) }}" class="h-auto w-full motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.02]">
+        <img src="{{ get_url(path=sp_img) }}" width="{{ sp_size.width }}" height="{{ sp_size.height }}" loading="lazy" decoding="async" alt="{{ trans(key="spotlight_image_alt", lang=lang) | replace(from="{name}", to=sp.name) }}" class="h-auto w-full motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.02]">
       </a>
     </div>
   </section>

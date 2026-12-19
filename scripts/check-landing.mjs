@@ -154,7 +154,12 @@ function checkSpotlight(rel, lang, main) {
   }
   const img = /<img\b[^>]*>/.exec(section)?.[0] ?? '';
   const size = spotlight.image_size[lang] ?? spotlight.image_size.en;
-  if (!img.includes(`src="${spotlight.image[lang] ?? spotlight.image.en}"`)) fail(rel, '#spotlight does not show the measured Open Graph image');
+  const picture = spotlight.image[lang] ?? spotlight.image.en;
+  // The copy is a local picture, so the page names it under the site's base (get_url), as every
+  // other: a root-relative address breaks under a base with a path.
+  const src = decode(img.match(/\ssrc="([^"]*)"/)?.[1] ?? '');
+  if (src !== `${me.base}${picture}`) fail(rel, `#spotlight shows ${src || 'no image'}, not the measured Open Graph image ${me.base}${picture}`);
+  if (!existsSync(join(SITE, picture))) fail(rel, `#spotlight shows ${picture}, which this site does not serve`);
   if (!img.includes(`width="${size.width}"`) || !img.includes(`height="${size.height}"`)) fail(rel, '#spotlight reserves no box of the image\'s measured size');
   if (!/\sloading="lazy"/.test(img) || !/\salt="[^"]+"/.test(img)) fail(rel, '#spotlight image is not lazy or has no alt');
   if (!section.includes(`href="${spotlight.cta[lang] ?? spotlight.cta.en}"`)) fail(rel, '#spotlight lost its call to action');

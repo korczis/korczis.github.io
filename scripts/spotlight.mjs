@@ -3,15 +3,21 @@
 // sources), reads each source from the project's own production, and writes data/spotlight.json:
 // the served commit, the Open Graph image per language (the og:image of the project's landing) and
 // one measured fact per [[facts]] entry (a JSON list counted by a field, or the pages of a sitemap
-// under a prefix). Nothing the chapter shows is typed: a fact that measures 0, a missing image or
-// an unserved commit is refused and nothing is written, so the landing never shows an empty or
-// stale spotlight. check-fresh bounds the file's age like every other measured snapshot.
+// under a prefix). The image is copied into static/spotlight/ and the landing shows the copy: a
+// project that renames or drops its card cannot leave a hole on this page (2026-12-19: Grand Finale
+// moved its cards from PNG to JPEG and the landing showed none). The copy is a PNG, as every picture
+// of this site (owner order 2026-12-19): while the project serves anything else, the last good copy
+// stays with the address it was taken from (image_source), and the run says so. Nothing the chapter
+// shows is typed: a fact that measures 0, a missing image or an unserved commit is refused and
+// nothing is written, so the landing never shows an empty or stale spotlight. check-fresh bounds the
+// file's age like every other measured snapshot.
 //
 // usage: node scripts/spotlight.mjs           measure and write data/spotlight.json (network)
-//        node scripts/spotlight.mjs --check   validate data/spotlight.json against the toml, offline
+//        node scripts/spotlight.mjs --check   validate data/spotlight.json and its images against the
+//                                             toml, offline
 // The gate (scripts/gates.mjs, spotlight) runs scripts/check-spotlight.mjs with line coverage of
 // this file at 100 %.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'smol-toml';
@@ -20,6 +26,8 @@ import { cliArgs } from './lib/cli.mjs';
 const SELF = fileURLToPath(import.meta.url);
 const ROOT = join(dirname(SELF), '..');
 const LANGS = ['en', 'cs'];
+// Where the copies live: under static/, so the built site serves them at the same path.
+const DIR = '/spotlight';
 
 // The og:image of an HTML page, or null.
 export function ogImage(html) {
@@ -50,8 +58,9 @@ export function measure(fact, text) {
   throw new Error(`${fact.id}: a fact needs either list (JSON) or prefix (sitemap)`);
 }
 
-// What is wrong with a spotlight snapshot, given its toml and data/projects.toml: [] when nothing.
-export function validate(conf, data, projects) {
+// What is wrong with a spotlight snapshot, given its toml, data/projects.toml and file(path) -> the
+// bytes of one of this site's static files or null: [] when nothing.
+export function validate(conf, data, projects, file) {
   const findings = [];
   if (!projects.some((p) => p.repo === conf.repo)) findings.push(`${conf.repo} is not a project in data/projects.toml`);
   if (data.repo !== conf.repo) findings.push(`data/spotlight.json measures ${data.repo}, the toml names ${conf.repo}`);
@@ -59,8 +68,12 @@ export function validate(conf, data, projects) {
   if (Number.isNaN(Date.parse(data.generated_at))) findings.push(`no measurement time (generated_at ${data.generated_at})`);
   if (data.announce_until !== announceUntil(conf)) findings.push(`announce_until ${data.announce_until} is not since + announce_days`);
   for (const lang of LANGS) {
-    if (!/^https:\/\//.test(data.image?.[lang] ?? '')) findings.push(`no Open Graph image for ${lang}`);
-    if (!(data.image_size?.[lang]?.width > 0 && data.image_size[lang].height > 0)) findings.push(`no PNG size for the ${lang} image`);
+    const image = data.image?.[lang];
+    const have = image?.startsWith(`${DIR}/`) ? file(image) : null;
+    const size = have && pngSize(have);
+    const want = data.image_size?.[lang];
+    if (!size) findings.push(`no PNG of the project's Open Graph image for ${lang} (${image ?? 'the landing names none'})`);
+    else if (size.width !== want?.width || size.height !== want?.height) findings.push(`${image} is ${size.width}x${size.height}, not the size data/spotlight.json states`);
     if (data.home?.[lang] !== conf.home[lang] || data.cta?.[lang] !== conf.cta[lang]) findings.push(`home or cta for ${lang} differ from the toml`);
   }
   for (const fact of conf.facts) {
@@ -77,21 +90,38 @@ export function announceUntil(conf) {
   return new Date(since + conf.announce_days * 86400000).toISOString().slice(0, 10);
 }
 
-// Measure the spotlight through get(url) -> text and getBytes(url) -> Uint8Array.
-export async function derive(conf, get, now, getBytes) {
+// Measure the spotlight through get(url) -> text and getBytes(url) -> Uint8Array: the snapshot, and
+// the images it shows as { path: bytes }. kept(path) is the copy this site has, or null; earlier is
+// the snapshot that copy was written with, or null. image_source names where each copy was taken
+// from: this run's address, or, for a copy that stays, the address recorded with it, so the file
+// never names a picture that is no PNG (gate no-jpeg).
+export async function derive(conf, get, now, getBytes, kept, earlier = null) {
   const image = {};
+  const image_source = {};
   const image_size = {};
+  const files = {};
   for (const lang of LANGS) {
-    image[lang] = ogImage(await get(conf.home[lang]));
-    image_size[lang] = image[lang] ? pngSize(await getBytes(image[lang])) : null;
+    const source = ogImage(await get(conf.home[lang]));
+    const path = `${DIR}/${lang}.png`;
+    const served = source ? await getBytes(source) : new Uint8Array();
+    const fresh = pngSize(served) !== null;
+    if (!fresh) console.warn(`! spotlight: ${source ?? conf.home[lang]} is no PNG; the last copy stays`);
+    const bytes = fresh ? served : kept(path);
+    if (!bytes) continue;
+    image[lang] = path;
+    image_size[lang] = pngSize(bytes);
+    files[path] = bytes;
+    const from = fresh ? source : earlier?.image_source?.[lang];
+    if (from) image_source[lang] = from;
   }
   const facts = {};
   for (const fact of conf.facts) facts[fact.id] = measure(fact, await get(fact.source));
   const revision = (await get(conf.revision)).trim();
-  return {
+  const data = {
     generated_at: now.toISOString(), repo: conf.repo, revision, announce_until: announceUntil(conf),
-    home: conf.home, cta: conf.cta, image, image_size, facts,
+    home: conf.home, cta: conf.cta, image, image_source, image_size, facts,
   };
+  return { data, files };
 }
 
 async function fetchOk(url) {
@@ -107,11 +137,20 @@ export async function main(argv, { get = fetchText, getBytes = fetchBytes, now =
   const conf = parse(readFileSync(join(root, 'data/spotlight.toml'), 'utf8'));
   const { projects } = parse(readFileSync(join(root, 'data/projects.toml'), 'utf8'));
   const out = join(root, 'data/spotlight.json');
-  const data = opts.check ? JSON.parse(readFileSync(out, 'utf8')) : await derive(conf, get, now, getBytes);
-  const findings = validate(conf, data, projects);
+  const at = (path) => join(root, 'static', path);
+  const kept = (path) => (existsSync(at(path)) ? readFileSync(at(path)) : null);
+  const earlier = () => (existsSync(out) ? JSON.parse(readFileSync(out, 'utf8')) : null);
+  const { data, files } = opts.check
+    ? { data: JSON.parse(readFileSync(out, 'utf8')), files: null }
+    : await derive(conf, get, now, getBytes, kept, earlier());
+  const findings = validate(conf, data, projects, files ? (path) => files[path] ?? null : kept);
   for (const f of findings) console.error(`✗ spotlight: ${f}`);
   if (findings.length) return 1;
-  if (!opts.check) writeFileSync(out, `${JSON.stringify(data, null, 2)}\n`);
+  if (files) {
+    mkdirSync(at(DIR), { recursive: true });
+    for (const [path, bytes] of Object.entries(files)) writeFileSync(at(path), bytes);
+    writeFileSync(out, `${JSON.stringify(data, null, 2)}\n`);
+  }
   const counts = conf.facts.map((f) => `${f.id} ${data.facts[f.id].total}`).join(', ');
   console.log(`spotlight: ${data.repo} at ${data.revision.slice(0, 8)}, ${counts}${opts.check ? ', PASS' : ''}`);
   return 0;
