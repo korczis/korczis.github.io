@@ -4,7 +4,7 @@ title = "Grand Finale"
 description = "Actions you authorize in advance, run after loss of contact, simulated end to end."
 template = "work.html"
 weight = 1
-updated = "2026-12-18T19:17:14Z"
+updated = "2026-12-19T07:48:15Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Rust", "JavaScript", "HTML"]
@@ -17,7 +17,7 @@ og_description = "Actions you authorize in advance, run after loss of contact, s
 og_image = "og/work-grand-finale.png"
 schema = "project"
 keywords = ["Grand Finale", "grand-finale", "Security and OSINT", "Rust", "JavaScript", "HTML", "dead-mans-switch", "majordomus", "zola", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["rust", "javascript", "html", "lean", "python", "shell", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "lean", "python", "css", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (52.9 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
+**Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (56.8 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 18 December 2026. It reads “<span data-verbatim>Merge pull request \#123 from korczis/feature/rule-decision-explorer</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 19 December 2026. It reads “<span data-verbatim>Merge pull request \#153 from korczis/feature/tables-are-one-component</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rhai](@/glossary/rhai.md), [WebAssembly](@/glossary/webassembly.md) and [Zola](@/glossary/zola.md).
 

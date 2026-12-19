@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-18T19:23:40Z",
+ "generated_at": "2026-12-19T08:25:20Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,7 +18,7 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 3,
+ "asked": 6,
  "repos": [
   {
    "name": "grand-finale",
@@ -27,184 +27,184 @@
    "category": "security",
    "language": "Rust",
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-18T19:17:14Z",
-   "last_commit": "2026-12-18T19:17:14Z",
-   "last_message": "Merge pull request #123 from korczis/feature/rule-decision-explorer",
+   "pushed_at": "2026-12-19T08:19:12Z",
+   "last_commit": "2026-12-19T07:48:15Z",
+   "last_message": "Merge pull request #153 from korczis/feature/tables-are-one-component",
    "commits": [
     {
-     "at": "2026-12-18T19:17:14Z",
-     "message": "Merge pull request #123 from korczis/feature/rule-decision-explorer",
-     "url": "https://github.com/korczis/grand-finale/commit/81ed578e8df46516c01d52dcfbc3bd5f62a99211"
+     "at": "2026-12-19T07:48:15Z",
+     "message": "Merge pull request #153 from korczis/feature/tables-are-one-component",
+     "url": "https://github.com/korczis/grand-finale/commit/50df6f8f463331abcb7306a0c56203ffaf2b026f"
     },
     {
-     "at": "2026-12-18T18:32:14Z",
-     "message": "Merge pull request #125 from korczis/integrate/third-train",
-     "url": "https://github.com/korczis/grand-finale/commit/a6a5814e603cd6d4640a952fce1fe5c249460a71"
+     "at": "2026-12-19T07:44:27Z",
+     "message": "Merge pull request #163 from korczis/feature/role-photographs",
+     "url": "https://github.com/korczis/grand-finale/commit/872f7df00baf3e80de1cf199afcb896197ecf96d"
     },
     {
-     "at": "2026-12-18T18:17:14Z",
-     "message": "merge: the third train into the rule pages, regenerated once",
-     "url": "https://github.com/korczis/grand-finale/commit/8e0623ec45de1ff81d707dc71a5572ba1590ab55"
+     "at": "2026-12-19T06:56:27Z",
+     "message": "Merge pull request #144 from korczis/feature/connector-contract",
+     "url": "https://github.com/korczis/grand-finale/commit/a130c3b07ab32510bdc1d5e3c74dd3419331a8ce"
     },
     {
-     "at": "2026-12-18T17:34:04Z",
-     "message": "Merge pull request #119 from korczis/fix/deploy-needs-every-gate",
-     "url": "https://github.com/korczis/grand-finale/commit/78f724e60bd138fcfaad69343ed97d0a56b8492f"
+     "at": "2026-12-19T06:50:20Z",
+     "message": "Merge remote-tracking branch 'origin/main' into feature/tables-are-one-component",
+     "url": "https://github.com/korczis/grand-finale/commit/45996f53d55f609d469a581aec31ca13175e5806"
     },
     {
-     "at": "2026-12-18T17:05:22Z",
-     "message": "feat(site): the schema of a page's data is one link away (I0079)",
-     "url": "https://github.com/korczis/grand-finale/commit/b7c6e0098b4202e62ba5c8e2487e005c0d2ebbe6"
+     "at": "2026-12-19T06:50:01Z",
+     "message": "feat(site): every role of the guide is a photograph of an invented person (I0452)",
+     "url": "https://github.com/korczis/grand-finale/commit/3722a2244562b5060717d4f4c7c222b9e89fef62"
     },
     {
-     "at": "2026-12-18T16:56:37Z",
-     "message": "fix(site): a proposed rule's page is rendered by a test, and no longer breaks the build (I0173)",
-     "url": "https://github.com/korczis/grand-finale/commit/e7410dde85bb0cfc4a40bcad463bd69b9657001e"
+     "at": "2026-12-19T06:49:24Z",
+     "message": "merge: main into the tables branch; a row is one named type (I0430)",
+     "url": "https://github.com/korczis/grand-finale/commit/f3ce8a5e3cad0d04b90d853a6a9e279b85ba8aa1"
     },
     {
-     "at": "2026-12-18T16:56:14Z",
-     "message": "Merge chore/record-delivered-issues into the third train",
-     "url": "https://github.com/korczis/grand-finale/commit/711ef90a08c8f6d4d49d77996063263900547c87"
+     "at": "2026-12-19T06:40:30Z",
+     "message": "Merge pull request #151 from korczis/feature/defense-photographs",
+     "url": "https://github.com/korczis/grand-finale/commit/1a6c1b56d16255f66debd42c36ce90550b735762"
     },
     {
-     "at": "2026-12-18T16:55:23Z",
-     "message": "Merge feature/audience-opens-its-view into the third train",
-     "url": "https://github.com/korczis/grand-finale/commit/ce19633c17fefd080d0c41f254f15db012b7f16c"
+     "at": "2026-12-19T06:33:24Z",
+     "message": "docs(plan): every role of the guide is a photograph, and a page's card is one in both languages (I0452)",
+     "url": "https://github.com/korczis/grand-finale/commit/10280c0f77de0dd28dcb0dc9e56fb0c2d99a685b"
     },
     {
-     "at": "2026-12-18T16:54:15Z",
-     "message": "Merge fix/early-stand-down-recorded into the third train",
-     "url": "https://github.com/korczis/grand-finale/commit/688baea15269499aeac025d71f79d045fb9a89db"
+     "at": "2026-12-19T05:51:29Z",
+     "message": "merge: main into feature/connector-contract",
+     "url": "https://github.com/korczis/grand-finale/commit/242d396c2fabaf6d1312e1fee6b0b284dd57d1df"
     },
     {
-     "at": "2026-12-18T16:53:40Z",
-     "message": "Merge fix/links-fit-a-finger into the third train",
-     "url": "https://github.com/korczis/grand-finale/commit/090aca3d30096850bf520226d0f617300b7c7f09"
+     "at": "2026-12-19T05:33:44Z",
+     "message": "docs(adr): number the outside-document decision 0024 (I0304)",
+     "url": "https://github.com/korczis/grand-finale/commit/fd470a66d3900393e9937a91a624bef322966290"
     },
     {
-     "at": "2026-12-18T16:53:00Z",
-     "message": "Merge feature/connector-page-contract into the third train",
-     "url": "https://github.com/korczis/grand-finale/commit/e4ceef5f6e7f0e3bde34c2d52d99740fc5b8a430"
+     "at": "2026-12-19T05:31:40Z",
+     "message": "docs(adr): an outside document is never evidence (I0304)",
+     "url": "https://github.com/korczis/grand-finale/commit/8c0724e444cf39f41cd3465662cb5c038dd3afd9"
     },
     {
-     "at": "2026-12-18T16:50:00Z",
-     "message": "chore(plan): record I0057, I0081 and I0204 done, and repair three dependency lines",
-     "url": "https://github.com/korczis/grand-finale/commit/180acdc4b44416c01de3265846257d1058c0b87c"
+     "at": "2026-12-19T04:48:00Z",
+     "message": "merge: main into feature/defense-photographs, so CI judges it with #146 (I0401)",
+     "url": "https://github.com/korczis/grand-finale/commit/f6183eeeb195a0577a4bfe2e6c0d7fb5c5a68489"
     },
     {
-     "at": "2026-12-18T16:38:01Z",
-     "message": "Merge main with #117 and #118 into the early stand-down, its pages regenerated",
-     "url": "https://github.com/korczis/grand-finale/commit/fd3f3478f5bba43d859974220640a631f6c5bacf"
+     "at": "2026-12-19T04:36:29Z",
+     "message": "feat(connect): the contract on the command line and in the browser (I0300)",
+     "url": "https://github.com/korczis/grand-finale/commit/ce217c50cafa6b3ee97a88606acbb0ad9de06241"
     },
     {
-     "at": "2026-12-18T16:36:06Z",
-     "message": "test(engine): a stand-down read in another cycle's hold is told once (I0202)",
-     "url": "https://github.com/korczis/grand-finale/commit/a2371878fc9b93ebcb4a6912f496bc52c1c29d30"
+     "at": "2026-12-19T04:21:49Z",
+     "message": "fix(connect): close the guards an independent review of #144 found open (I0300)",
+     "url": "https://github.com/korczis/grand-finale/commit/907523c9019a5be624d8bbbddf653949f2b4793d"
     },
     {
-     "at": "2026-12-18T16:34:40Z",
-     "message": "fix(site): a page is for an audience only when there is a reason, and the link names the run (I0044)",
-     "url": "https://github.com/korczis/grand-finale/commit/2bd15c365c4a6253f5fc4c49c37bc771aa0e8d37"
+     "at": "2026-12-19T04:20:27Z",
+     "message": "Merge pull request #146 from korczis/fix/hero-picture-fills-the-edge",
+     "url": "https://github.com/korczis/grand-finale/commit/21c1656c8e0e95f863597df5b3df4a12ab6b4928"
     },
     {
-     "at": "2026-12-18T16:32:13Z",
-     "message": "Merge main with #118 into the deploy gates, so that CI tests the tree that lands",
-     "url": "https://github.com/korczis/grand-finale/commit/618ed77f5fd1e576e45c78aa42ff888a487b1465"
+     "at": "2026-12-19T04:11:22Z",
+     "message": "docs(rules): tables are one component, and the plan issue for it (I0430)",
+     "url": "https://github.com/korczis/grand-finale/commit/06ee11bf1cb399cc05ef6bc5cde5561fec2a1453"
     },
     {
-     "at": "2026-12-18T16:31:42Z",
-     "message": "Merge pull request #118 from korczis/fix/claims-say-what-runs",
-     "url": "https://github.com/korczis/grand-finale/commit/effa021ae1b816505231d66d4f2dd09f0d2a92cc"
+     "at": "2026-12-19T04:10:27Z",
+     "message": "test(e2e): the one table in a real browser, gf-table.js gated at 100 % (I0430)",
+     "url": "https://github.com/korczis/grand-finale/commit/cfe584b41a9247e874c1cc49c9add903fe31d1a3"
     },
     {
-     "at": "2026-12-18T16:24:07Z",
-     "message": "fix(site): the translated label of the view link belongs to the generated config (I0044)",
-     "url": "https://github.com/korczis/grand-finale/commit/bb3e16b5403d18e8cdfb67ec94a767442b5f6f1a"
+     "at": "2026-12-19T04:10:26Z",
+     "message": "feat(connect): the Czech connector pages carry their contract state (I0300)",
+     "url": "https://github.com/korczis/grand-finale/commit/9f28dc6ff138402faafc9d0b350172eedc11d006"
     },
     {
-     "at": "2026-12-18T16:23:08Z",
-     "message": "feat(site): each audience opens its scenario in the view it starts with (I0044)",
-     "url": "https://github.com/korczis/grand-finale/commit/4a2852aeed49aaa660bd126a70599e7c85c7eea9"
+     "at": "2026-12-19T04:09:33Z",
+     "message": "feat(site): one data-driven table for every grid of facts (I0430)",
+     "url": "https://github.com/korczis/grand-finale/commit/d9a60a2369839314976135fe2465268520307a52"
     },
     {
-     "at": "2026-12-18T16:10:32Z",
-     "message": "chore(plan): record 8 more issues done, with what a look at production showed",
-     "url": "https://github.com/korczis/grand-finale/commit/128ec4a8fafdf25c2dd840d3a5d72a20556a6721"
+     "at": "2026-12-19T04:09:33Z",
+     "message": "feat(connect): every connector page says where it stands in the contract (I0300)",
+     "url": "https://github.com/korczis/grand-finale/commit/6a69e33d66146652160e18e5075a9fba9e45fd6a"
     },
     {
-     "at": "2026-12-18T16:08:08Z",
-     "message": "fix(engine): a stand-down for a cycle that is not running is named in the trace (I0202)",
-     "url": "https://github.com/korczis/grand-finale/commit/b305031ec692d38ccd33260cb00b162e27e46507"
+     "at": "2026-12-19T03:48:52Z",
+     "message": "build(site): the image manifest gates the build and the Pages self-tests (I0401)",
+     "url": "https://github.com/korczis/grand-finale/commit/d29f4def2747825e024dc7b9bfcc22b0d9594a0a"
     },
     {
-     "at": "2026-12-18T15:56:29Z",
-     "message": "chore(plan): record 26 delivered issues done, each with the tests that passed on production",
-     "url": "https://github.com/korczis/grand-finale/commit/3341ca7dc3922ae7452fc4ce24d5b6bd24eb44cd"
+     "at": "2026-12-19T03:48:14Z",
+     "message": "Merge pull request #145 from korczis/fix/player-is-one-card",
+     "url": "https://github.com/korczis/grand-finale/commit/1cf574d5cd021935b8f967a43e032f89dad4b962"
     },
     {
-     "at": "2026-12-18T15:53:09Z",
-     "message": "fix(site): the links inside an open detail fit a finger too, and no link in a sentence is boxed (I0027)",
-     "url": "https://github.com/korczis/grand-finale/commit/3d7442ef9ab28fcd37ba358033e0079aa4a1128d"
+     "at": "2026-12-19T03:47:43Z",
+     "message": "feat(images): the twenty defense photographs, ready, with every crop (I0401)",
+     "url": "https://github.com/korczis/grand-finale/commit/09ed6e717f5fe24dbd230da093fb0346167a3f59"
     },
     {
-     "at": "2026-12-18T15:40:03Z",
-     "message": "Merge main with the release train (#117, #122) into the delivery records",
-     "url": "https://github.com/korczis/grand-finale/commit/aa3b527b51d9e07780ed84323bb528493151a349"
+     "at": "2026-12-19T03:46:40Z",
+     "message": "fix(images): a README is never a use of a photograph (I0401)",
+     "url": "https://github.com/korczis/grand-finale/commit/958c6484499076046b3a997f18583371168e7465"
     },
     {
-     "at": "2026-12-18T15:39:25Z",
-     "message": "Merge pull request #117 from korczis/integrate/second-train",
-     "url": "https://github.com/korczis/grand-finale/commit/eaf7d868a67b81c630e2e637d6f26e7e4cfa0817"
+     "at": "2026-12-19T03:30:22Z",
+     "message": "feat(site): shared picture part from the image manifest (I0401)",
+     "url": "https://github.com/korczis/grand-finale/commit/6be5867657abf5f683fedb1049170881e6494ede"
     },
     {
-     "at": "2026-12-18T15:38:14Z",
-     "message": "fix(site): a rule names the proof that fails without it, and times its event truly (I0173)",
-     "url": "https://github.com/korczis/grand-finale/commit/2ef2bf17f42804355545b5087b892dae38d5035d"
+     "at": "2026-12-19T03:28:32Z",
+     "message": "feat(images): style contract, image manifest and its validator (I0401)",
+     "url": "https://github.com/korczis/grand-finale/commit/a7890a69d22e07c59bda0e7c37ac0e7c224e3935"
     },
     {
-     "at": "2026-12-18T15:22:38Z",
-     "message": "test(site): a story too short is refused, and the family plan never hands over the letter (I0147, I0150)",
-     "url": "https://github.com/korczis/grand-finale/commit/918df8185d56cca2f51b95db7a5c3822079a7cc7"
+     "at": "2026-12-19T03:08:24Z",
+     "message": "docs(adr): plan semantics 2 for the defensive scenarios, and their plan (M017)",
+     "url": "https://github.com/korczis/grand-finale/commit/d8ad819670a799d4d6fa9c2b050433e1d997b3b8"
     },
     {
-     "at": "2026-12-18T15:20:32Z",
-     "message": "test(site): a connector outside an audience's groups is refused, and a probe states its own limits (I0174, I0149)",
-     "url": "https://github.com/korczis/grand-finale/commit/376336becd1be893c04159249b1910e8bdc571d4"
+     "at": "2026-12-19T02:22:40Z",
+     "message": "merge: main with #139 into the masthead branch (I0235)",
+     "url": "https://github.com/korczis/grand-finale/commit/d18b4bab19dcead4413e3f606200ec9912379a1b"
     },
     {
-     "at": "2026-12-18T15:03:30Z",
-     "message": "Merge pull request #122 from korczis/fix/live-check-reads-once",
-     "url": "https://github.com/korczis/grand-finale/commit/723764658e4983466e5c16a0654f8feda96e9f14"
+     "at": "2026-12-19T02:06:58Z",
+     "message": "docs(rules): the picture of a page's head fills its right edge, from one component (I0235)",
+     "url": "https://github.com/korczis/grand-finale/commit/052a20644e0d8a3cdf7cada1caeb9e9012dedef5"
     },
     {
-     "at": "2026-12-18T14:59:55Z",
-     "message": "fix(site): every link, button and field fits a finger on a phone (I0027)",
-     "url": "https://github.com/korczis/grand-finale/commit/1b07508d9799cf7d63d81350b012ca4b76de7460"
+     "at": "2026-12-19T02:05:34Z",
+     "message": "feat(site): the picture of a page's head fills its right edge and fades under the text (I0235)",
+     "url": "https://github.com/korczis/grand-finale/commit/0d702fcf9dbf004d21a4e7672a50b00556786251"
     }
    ],
    "languages": [
     {
      "name": "Rust",
-     "share": 52.9
+     "share": 56.8
     },
     {
      "name": "JavaScript",
-     "share": 27.1
+     "share": 26.5
     },
     {
      "name": "HTML",
-     "share": 10.4
+     "share": 8.9
     },
     {
      "name": "Lean",
-     "share": 7
+     "share": 5.6
     },
     {
      "name": "Python",
-     "share": 1.1
+     "share": 0.8
     },
     {
-     "name": "Shell",
+     "name": "CSS",
      "share": 0.7
     }
    ],
@@ -232,10 +232,55 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-18T14:16:39Z",
-   "last_commit": "2026-12-18T14:14:22Z",
-   "last_message": "chore(data): refresh the snapshot and the index",
+   "pushed_at": "2026-12-19T05:18:43Z",
+   "last_commit": "2026-12-19T05:18:41Z",
+   "last_message": "Merge pull request #116 from korczis/fix/refresh-installs-the-browser",
    "commits": [
+    {
+     "at": "2026-12-19T05:18:41Z",
+     "message": "Merge pull request #116 from korczis/fix/refresh-installs-the-browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7c6dad592f21097b5e81d4ff6734cf68cc9c0c53"
+    },
+    {
+     "at": "2026-12-19T04:35:32Z",
+     "message": "fix(ci): the refresh sets up the browser its refusals gate drives",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f2a503ef521f20ccfbb69be1b703994ddc6d89a3"
+    },
+    {
+     "at": "2026-12-19T04:11:56Z",
+     "message": "Merge pull request #115 from korczis/fix/spotlight-image-is-ours",
+     "url": "https://github.com/korczis/korczis.github.io/commit/44b9a52e0351d4b9dddc2f8e0e02701dd6770c5e"
+    },
+    {
+     "at": "2026-12-19T02:28:30Z",
+     "message": "feat(landing): the proof says every route is opened in a browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9f58310052e4ef1fe00948b5d0e0901fc00ddf08"
+    },
+    {
+     "at": "2026-12-19T02:27:37Z",
+     "message": "feat(gates): no JPEG anywhere, and one browser test for every route",
+     "url": "https://github.com/korczis/korczis.github.io/commit/227c7c781c27c91de1b3d5b91d9c58de92d1de93"
+    },
+    {
+     "at": "2026-12-19T02:25:56Z",
+     "message": "fix(ui): nothing on a page is wider than a phone at 390 px",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b9b99f0bade00ab0c02c70a27037245bd6fa1ec0"
+    },
+    {
+     "at": "2026-12-19T01:27:31Z",
+     "message": "chore(merge): every page's own social card, from #112",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f6be9cdbe048a646661f164a58737b80e65432c7"
+    },
+    {
+     "at": "2026-12-19T01:11:44Z",
+     "message": "fix(spotlight): the landing shows its own PNG copy of the project's card",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c33a62aac269a34a7b8d8107945ed26005d12ad8"
+    },
+    {
+     "at": "2026-12-18T19:25:20Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/05f0439a2664389394228a02d1586df32e4dee3e"
+    },
     {
      "at": "2026-12-18T14:14:22Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -252,6 +297,11 @@
      "url": "https://github.com/korczis/korczis.github.io/commit/08c8917fea422d4f9b5b87db61a5514e5ecf9b5f"
     },
     {
+     "at": "2026-12-18T11:31:36Z",
+     "message": "chore(quality): every indexable page has a card of its own, the bar is 100 %",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7ff5cd1d17d2e9e569166cfedf478839319ab2ce"
+    },
+    {
      "at": "2026-12-18T11:31:13Z",
      "message": "chore(merge): the boundary test and the new landing from #111",
      "url": "https://github.com/korczis/korczis.github.io/commit/09abe04c3b0c32f40eec53972b570b54ec9aba3f"
@@ -262,9 +312,19 @@
      "url": "https://github.com/korczis/korczis.github.io/commit/a96f26a5869f87fb2cd2d6668db30556ae21619a"
     },
     {
+     "at": "2026-12-18T11:23:53Z",
+     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
+     "url": "https://github.com/korczis/korczis.github.io/commit/1abfdae33a8138d2a6c8827f8b14af971d672018"
+    },
+    {
      "at": "2026-12-18T11:19:17Z",
      "message": "test(audit): the planted console error has a page no other case uses",
      "url": "https://github.com/korczis/korczis.github.io/commit/45b65a3b6c9749f6616947ff90fc071da0714190"
+    },
+    {
+     "at": "2026-12-18T11:17:23Z",
+     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
+     "url": "https://github.com/korczis/korczis.github.io/commit/85ac2654bcc70b53efac426f380754901752411a"
     },
     {
      "at": "2026-12-18T11:17:16Z",
@@ -275,6 +335,16 @@
      "at": "2026-12-18T11:15:23Z",
      "message": "chore(merge): master with the audit fix of #107",
      "url": "https://github.com/korczis/korczis.github.io/commit/bd8f662c7b92858e54a5827ff5f574256d43152f"
+    },
+    {
+     "at": "2026-12-18T11:12:07Z",
+     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7aa3538f842c7a78be026fe70e51f3b5119446b1"
+    },
+    {
+     "at": "2026-12-18T11:11:18Z",
+     "message": "feat(og): every page gets a card of its own, the tag pages too",
+     "url": "https://github.com/korczis/korczis.github.io/commit/53f42a2c56b889db4f3acf37558c3de82ec9d67d"
     },
     {
      "at": "2026-12-18T11:10:24Z",
@@ -315,90 +385,20 @@
      "at": "2026-12-18T10:57:04Z",
      "message": "chore(merge): master with the services in depth and the integrations",
      "url": "https://github.com/korczis/korczis.github.io/commit/7981bf9799e3221e8f8b918fdee3b08ec9bf766c"
-    },
-    {
-     "at": "2026-12-18T10:51:24Z",
-     "message": "chore(merge): the phone reading size without its audit fix",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7f94dbd69f4edb809ddf3f817ecbea2587579aad"
-    },
-    {
-     "at": "2026-12-18T10:50:49Z",
-     "message": "fix(blog): the titles of the older posts are tap targets too",
-     "url": "https://github.com/korczis/korczis.github.io/commit/3ca2b4433431260b57c0348fdd5b0492fa02d67f"
-    },
-    {
-     "at": "2026-12-18T10:50:05Z",
-     "message": "feat(landing): selected work right after the flagships, with its measured state",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ec362db23b5d6cb3065f15afdad13f403a559d36"
-    },
-    {
-     "at": "2026-12-18T10:49:03Z",
-     "message": "Merge feature/phone-reading-size into feature/landing-selected-work",
-     "url": "https://github.com/korczis/korczis.github.io/commit/8f1a8eac3ad5e460f9eaf3398980ec90610c2dee"
-    },
-    {
-     "at": "2026-12-18T10:48:18Z",
-     "message": "Merge pull request #108 from korczis/feature/evidenced-integrations",
-     "url": "https://github.com/korczis/korczis.github.io/commit/9e5be3507a4511490d0c00fff9846acbf2724c4e"
-    },
-    {
-     "at": "2026-12-18T10:44:43Z",
-     "message": "test(audit): an error the site logs itself is refused, planted on the blog's index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/12a53d895931ffbd151f0bdf22aeb9071ff920f7"
-    },
-    {
-     "at": "2026-12-18T10:43:50Z",
-     "message": "Merge origin/master into fix/audit-foreign-denied",
-     "url": "https://github.com/korczis/korczis.github.io/commit/79ad4b0ef58e6f433e4a793155ef727c9ad57d94"
-    },
-    {
-     "at": "2026-12-18T10:40:58Z",
-     "message": "Merge pull request #106 from korczis/feature/services-in-depth",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a82a8e926979401d7b8c7d1383c51056061a5d12"
-    },
-    {
-     "at": "2026-12-18T10:38:51Z",
-     "message": "revert(audit): the refused-request rule lands with #107 instead",
-     "url": "https://github.com/korczis/korczis.github.io/commit/5e4a7a00946ed7ba98d633b9dd22edcc731973a3"
-    },
-    {
-     "at": "2026-12-18T10:37:29Z",
-     "message": "chore(merge): the phone reading size with its audit fix",
-     "url": "https://github.com/korczis/korczis.github.io/commit/362e668774cbc1141215dbfe06e36dec8030a802"
-    },
-    {
-     "at": "2026-12-18T10:35:44Z",
-     "message": "fix(work): a long README is folded to a screen and opens where it is needed",
-     "url": "https://github.com/korczis/korczis.github.io/commit/8c92acff1371de3189540944c2f3fc13dfc1b135"
-    },
-    {
-     "at": "2026-12-18T10:35:11Z",
-     "message": "docs(readme): the gate list names the console-error helper",
-     "url": "https://github.com/korczis/korczis.github.io/commit/5a857c19838ffa4843767ad5ba158deff0819cbd"
-    },
-    {
-     "at": "2026-12-18T10:34:36Z",
-     "message": "feat(ui): every control standing on its own is a 44 px tap target on a phone",
-     "url": "https://github.com/korczis/korczis.github.io/commit/04261645408422ff24bd00e5114e28b72c0a1ed0"
-    },
-    {
-     "at": "2026-12-18T10:33:31Z",
-     "message": "fix(audit): a refused request to another origin is not the site's error",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c2d5d3cecbeea701201b9dfc4da5dfc0b815ca18"
     }
    ],
    "languages": [
     {
      "name": "JavaScript",
-     "share": 67.5
+     "share": 69.1
     },
     {
      "name": "HTML",
-     "share": 30.2
+     "share": 28.7
     },
     {
      "name": "Shell",
-     "share": 1
+     "share": 0.9
     },
     {
      "name": "CSS",
@@ -434,6 +434,432 @@
    "site": null,
    "curated": false,
    "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "oscilla",
+   "period": 12,
+   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "category": "science",
+   "language": "JavaScript",
+   "created_at": "2026-10-01T21:05:33Z",
+   "pushed_at": "2026-12-19T04:20:21Z",
+   "last_commit": "2026-12-19T04:20:19Z",
+   "last_message": "fix(mesh): publish no address in the mesh declaration (#715)",
+   "commits": [
+    {
+     "at": "2026-12-19T04:20:19Z",
+     "message": "fix(mesh): publish no address in the mesh declaration (#715)",
+     "url": "https://github.com/korczis/oscilla/commit/c2c9a57b9c5cfbbfe9b1070aaeaceb1a6aebba6a"
+    },
+    {
+     "at": "2026-12-19T01:46:28Z",
+     "message": "test(mesh): refuse an address or host in a mesh declaration (#715)",
+     "url": "https://github.com/korczis/oscilla/commit/fd4e6c1ba74b29a1fdb92e66068c3a7ad062846b"
+    },
+    {
+     "at": "2026-12-19T01:45:08Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/mesh-no-addresses",
+     "url": "https://github.com/korczis/oscilla/commit/260a6f4a05f6e9037ef0d8952ccd4ac7170b0929"
+    },
+    {
+     "at": "2026-12-15T14:29:26Z",
+     "message": "Merge train 2026-12-15a: #731, #728, #725, #723, #724, #726, #727, #729, #730, #732, #733, #734, #735, #736, #737 (#738)",
+     "url": "https://github.com/korczis/oscilla/commit/bb9d275a81a4cb8ca30c7101624db715df0e995f"
+    },
+    {
+     "at": "2026-12-15T12:21:53Z",
+     "message": "Merge origin/main into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/ff2552428c5e1c2f66c3cdf48b75c25f01da366b"
+    },
+    {
+     "at": "2026-12-15T12:20:47Z",
+     "message": "Merge train 2026-12-14e: #711, #712, #714, #718, #719, #721, #707, #708, #709 (#720)",
+     "url": "https://github.com/korczis/oscilla/commit/b548ed39ea2ded859be6b0067898c4e2757df81d"
+    },
+    {
+     "at": "2026-12-15T12:17:07Z",
+     "message": "Merge #737 (test/r059-about-timeline-fixture) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/f1f368fe9dfd25004f2790f411d218eaa2e638ab"
+    },
+    {
+     "at": "2026-12-15T12:15:22Z",
+     "message": "Merge #736 (test/t035-visibility-abort) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/8dfe0b03344eac89f454b04076ac0db6053f060f"
+    },
+    {
+     "at": "2026-12-15T12:15:22Z",
+     "message": "Merge #735 (chore/c071-expand-focus-legs) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/985da1e2b93fae8f2e1f32d2c2d7df7ff4b01f62"
+    },
+    {
+     "at": "2026-12-15T12:15:22Z",
+     "message": "Merge #734 (test/r043-baseline-first-parent) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/9b1e693f6576e4570324fe3f4ae518d3f361ba1d"
+    },
+    {
+     "at": "2026-12-15T12:13:47Z",
+     "message": "test(about): R059 hold the pre-move About timeline by a committed fixture",
+     "url": "https://github.com/korczis/oscilla/commit/d0ab74b2ea947ba613c385313ff10003d6b52dd9"
+    },
+    {
+     "at": "2026-12-15T12:13:07Z",
+     "message": "test(measure): T035 hiding the page aborts a measurement and stops the live RTA",
+     "url": "https://github.com/korczis/oscilla/commit/4bfada25b0a1368151c07cc10ffaedf6e92ebcde"
+    },
+    {
+     "at": "2026-12-15T12:12:53Z",
+     "message": "chore(plan): C071 expand-focus fails on 2195a7a3 in all six legs",
+     "url": "https://github.com/korczis/oscilla/commit/9461a213a7cf746a84e8bd04b002ef0357ed970b"
+    },
+    {
+     "at": "2026-12-15T12:12:05Z",
+     "message": "test(studio): R043 the patch-contract baseline only falls along the base branch's first-parent chain",
+     "url": "https://github.com/korczis/oscilla/commit/ca96cd76da795a9ab3ad43dffc0db02a77735169"
+    },
+    {
+     "at": "2026-12-15T11:59:37Z",
+     "message": "Merge #733 (test/u077-derived-workspace-ids) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/0598665758fb9b044685b8de1034e8107b568574"
+    },
+    {
+     "at": "2026-12-15T11:50:23Z",
+     "message": "test(browser): U077 the navigation suite's workspace ids are the registry's, held by a unit check",
+     "url": "https://github.com/korczis/oscilla/commit/f022db132760b80a045abf3522b9a200ef1a6443"
+    },
+    {
+     "at": "2026-12-15T11:43:34Z",
+     "message": "Merge #732 (test/k204-knob-typed-entry) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/6f50ba33b77268d235fcd7c11bafb09d79380542"
+    },
+    {
+     "at": "2026-12-15T11:41:29Z",
+     "message": "test(synth): K204 knob typed entry, Escape and out-of-range refusal",
+     "url": "https://github.com/korczis/oscilla/commit/c3651857caec908279f31cdcd91ad440ac0a01ee"
+    },
+    {
+     "at": "2026-12-15T11:39:20Z",
+     "message": "Merge #728 (chore/u094-u002-record) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/d2c21e1ed554f70dcb96b694ba101f67adc62f92"
+    },
+    {
+     "at": "2026-12-15T11:38:32Z",
+     "message": "chore(plan): U002's evidence names its review verdict file (E017)",
+     "url": "https://github.com/korczis/oscilla/commit/0d4d1b361c65bb49c231334e55cc7d0c0a4793bf"
+    },
+    {
+     "at": "2026-12-15T11:36:49Z",
+     "message": "Merge #730 (test/r042-suite-wiring-release) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/870b0eb93a3b327c80d3e1fee3da1c19682a33f0"
+    },
+    {
+     "at": "2026-12-15T11:35:40Z",
+     "message": "Merge #729 (test/k209-instrument-wording) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/ab278109481e56df81661c2e1d2bb1a5e0af0b19"
+    },
+    {
+     "at": "2026-12-15T11:35:23Z",
+     "message": "Merge #727 (chore/e057-chromium-launch-args) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/6c1a60313354ae8c4736bd03250bd19194aaac24"
+    },
+    {
+     "at": "2026-12-15T11:35:23Z",
+     "message": "Merge #726 (test/h010-inspector-waveform-heard) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/9a9e0703e0723dadb2b20ef2e3d6e7fa2a11eb1c"
+    },
+    {
+     "at": "2026-12-15T11:35:23Z",
+     "message": "Merge #724 (test/t034-capture-device-loss) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/483933a309485c85c9f0aa9d0f108bf1d786af22"
+    },
+    {
+     "at": "2026-12-15T11:35:23Z",
+     "message": "Merge #723 (test/k210-vco-width-negatives) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/6b76fc49544cb1a85a2a67891ddf3b1243e0c272"
+    },
+    {
+     "at": "2026-12-15T11:35:23Z",
+     "message": "Merge #725 (chore/c034-recheck) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/1481e5c0711c48d94138ec3b21bd6e6247bf8556"
+    },
+    {
+     "at": "2026-12-15T11:35:23Z",
+     "message": "Merge #728 (chore/u094-u002-record) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/c842f0995c1a83473144bb1eb427f2ecf95e897f"
+    },
+    {
+     "at": "2026-12-15T11:35:14Z",
+     "message": "Merge #731 (chore/plan-train-i-records) into train/2026-12-15a",
+     "url": "https://github.com/korczis/oscilla/commit/10f411761ed67c7d39ba2481f957618721507357"
+    },
+    {
+     "at": "2026-12-15T11:31:18Z",
+     "message": "test(synth): K209 wording fixtures and the negation rules on the shipped Synth sources",
+     "url": "https://github.com/korczis/oscilla/commit/7ec812d4e861934c31b38e492c7a926a4539206c"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 97
+    },
+    {
+     "name": "HTML",
+     "share": 1.9
+    },
+    {
+     "name": "CSS",
+     "share": 1
+    },
+    {
+     "name": "Swift",
+     "share": 0
+    },
+    {
+     "name": "Shell",
+     "share": 0
+    }
+   ],
+   "readme": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "acoustics",
+    "audio",
+    "dsp",
+    "education",
+    "javascript",
+    "signal-processing",
+    "spectrogram",
+    "synthesizer",
+    "web-audio"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/oscilla"
+   },
+   "site": "https://korczis.github.io/oscilla/",
+   "curated": true,
+   "stars": 2,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-majordomus",
+   "period": 12,
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "category": "ai",
+   "language": "Rust",
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-19T07:28:52Z",
+   "last_commit": "2026-12-18T23:48:04Z",
+   "last_message": "Merge pull request #3724 from korczis/fix/the-site-names-the-version-it-serves",
+   "commits": [
+    {
+     "at": "2026-12-18T23:48:04Z",
+     "message": "Merge pull request #3724 from korczis/fix/the-site-names-the-version-it-serves",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/25668f227264bb66cfe1675964696844d3c4d340"
+    },
+    {
+     "at": "2026-12-18T19:46:14Z",
+     "message": "fix(site): the homepage's status line holds its text at every width",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/b42b490c6f74659502fb03652be61d9145822fd8"
+    },
+    {
+     "at": "2026-12-18T18:55:36Z",
+     "message": "merge: the trunk repair with its selection tested",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/5a9275133cf1b534a73f355f5560054997f84732"
+    },
+    {
+     "at": "2026-12-18T18:25:23Z",
+     "message": "test(devcontext): the public selection is run by a test of its own",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/93674b57401c12b9d2168253b5ed7c6859239352"
+    },
+    {
+     "at": "2026-12-18T17:12:51Z",
+     "message": "merge: the trunk repair with its context measurement current again",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/1051b58f09fe83c034665648c566f77f4b74f2cf"
+    },
+    {
+     "at": "2026-12-18T16:58:10Z",
+     "message": "chore(economics): the context selection is measured again at 7cff1cf",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/765fd612270fee85705f6a66705454952f4d837d"
+    },
+    {
+     "at": "2026-12-18T16:11:23Z",
+     "message": "merge: the trunk repair with the economics case inside its bound",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/83e97db17027d919104c1467d1421880549f48ea"
+    },
+    {
+     "at": "2026-12-18T15:48:49Z",
+     "message": "fix(ci): the economics case fits its bound, and case 3045 reads a build line with flags",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7cff1cf16491d0fb9bf297967bd17790732ee0d7"
+    },
+    {
+     "at": "2026-12-18T15:20:39Z",
+     "message": "fix(site): only a page that names a release is asked for its source",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/e3d94d0c247e977a6117ab8fafd74d09415b74c8"
+    },
+    {
+     "at": "2026-12-18T14:15:31Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/738dd776b67d2a60b4474994487dc3c88b262eae"
+    },
+    {
+     "at": "2026-12-18T14:03:12Z",
+     "message": "merge: the repair's head f38a2b0 into the site's version",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/28d1388568384307d42f5fb1e39fbb15b62952e9"
+    },
+    {
+     "at": "2026-12-18T13:45:48Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/f38a2b002d1e48668cefaf22669f1c0bf51262af"
+    },
+    {
+     "at": "2026-12-18T13:33:34Z",
+     "message": "merge: the site builds from committed data, into the repair (#3716)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/84eec199a2cb06c8e2a3f9ff57395b3e8939b857"
+    },
+    {
+     "at": "2026-12-18T13:27:48Z",
+     "message": "fix(ui): the bar is measured from its own corner, not the page's (I5296)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/d5b2fedf65dcca5b6d8c4048616cfee97d875170"
+    },
+    {
+     "at": "2026-12-18T12:50:11Z",
+     "message": "fix(site): the unreleased source stands in a strip above the bar (I5296)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/cfc0c9bc827673845439e75928f5846dc84739db"
+    },
+    {
+     "at": "2026-12-18T11:32:36Z",
+     "message": "merge: the repair's head 2d10a02 into the site's version, derived at this head (I5296)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/f35c92f466102df7ad9d752f85b168fd67eebd55"
+    },
+    {
+     "at": "2026-12-18T10:58:39Z",
+     "message": "chore(derive): the delivery projection at the repair's head (I5294, I5295)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2d10a02871f2b395350d9d3d75810640cc9e46ca"
+    },
+    {
+     "at": "2026-12-18T10:15:20Z",
+     "message": "fix(site): every page names the source it serves beside the stable release (I5296)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/aec23e4ea0a2e8f1eaa2f1189a11488473d16393"
+    },
+    {
+     "at": "2026-12-18T10:00:04Z",
+     "message": "merge: the UI audit's own port and lsof's warnings (I5295) into the repair, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2247a251ad42a4238981201f8253889c5cda26de"
+    },
+    {
+     "at": "2026-12-18T09:28:22Z",
+     "message": "chore(derive): the plan page of I5295 (I5295)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/86b4e11e16e182b0376a9b0511260e27ae099f2f"
+    },
+    {
+     "at": "2026-12-18T09:22:58Z",
+     "message": "fix(ci): a UI audit drives the server it started, and lsof's warnings are no hole (I5295)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/5973edc1dfbacffed32b4ab9417f1d9599db80a5"
+    },
+    {
+     "at": "2026-12-18T09:08:10Z",
+     "message": "fix(mesh): the doctor test not asked for the build host holds on the build host (I5294)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/ceab3efe7a065cf7eaf9476b795933534f696acd"
+    },
+    {
+     "at": "2026-12-18T01:17:23Z",
+     "message": "Merge remote-tracking branch 'origin/master' into fix/a-hand-deploy-builds-from-the-committed-data",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/59a4dd1ee4cbf5b8976cd99a5aa327c25966e57a"
+    },
+    {
+     "at": "2026-12-18T00:52:44Z",
+     "message": "Merge pull request #3596 from korczis/release/bump-v1.5.1",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/178d68a3808195d45abc1417a2619582e9cf9a19"
+    },
+    {
+     "at": "2026-12-17T20:16:07Z",
+     "message": "chore(derive): the delivery projection observes b7a06b3 (I5274)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/00c8578bdb98a1a904f7e8ade8cb18aafe60e6ad"
+    },
+    {
+     "at": "2026-12-17T19:25:00Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/dcaef55f38a816315262fc5e5a0e6a2949dc90aa"
+    },
+    {
+     "at": "2026-12-17T19:19:54Z",
+     "message": "merge: master ced305d061 into release/bump-v1.5.1, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/54b1398d1659ddc6faa122c49345f544b183621b"
+    },
+    {
+     "at": "2026-12-17T19:11:57Z",
+     "message": "fix(site): the site is built from the data as committed wherever it is checked (I5274)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/b7a06b373ded075ca2c43bdab75ea1762ed5af98"
+    },
+    {
+     "at": "2026-12-17T15:22:48Z",
+     "message": "Merge pull request #3710 from korczis/plan/records-supersede-20261217",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/ced305d06185cf747629baddc3242ca62c9f2498"
+    },
+    {
+     "at": "2026-12-17T01:03:36Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/eccbd094ae9493e1be54844cdd805a0672f214f8"
+    }
+   ],
+   "languages": [
+    {
+     "name": "Rust",
+     "share": 60.8
+    },
+    {
+     "name": "Shell",
+     "share": 29.6
+    },
+    {
+     "name": "JavaScript",
+     "share": 4.1
+    },
+    {
+     "name": "HTML",
+     "share": 3.7
+    },
+    {
+     "name": "CSS",
+     "share": 0.6
+    },
+    {
+     "name": "Python",
+     "share": 0.4
+    }
+   ],
+   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://majordomus.dev",
+   "curated": true,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -627,226 +1053,6 @@
    "curated": true,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "prismatic-majordomus",
-   "period": 12,
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "category": "ai",
-   "language": "Rust",
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-18T18:54:47Z",
-   "last_commit": "2026-12-18T00:52:44Z",
-   "last_message": "Merge pull request #3596 from korczis/release/bump-v1.5.1",
-   "commits": [
-    {
-     "at": "2026-12-18T00:52:44Z",
-     "message": "Merge pull request #3596 from korczis/release/bump-v1.5.1",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/178d68a3808195d45abc1417a2619582e9cf9a19"
-    },
-    {
-     "at": "2026-12-17T19:25:00Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/dcaef55f38a816315262fc5e5a0e6a2949dc90aa"
-    },
-    {
-     "at": "2026-12-17T19:19:54Z",
-     "message": "merge: master ced305d061 into release/bump-v1.5.1, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/54b1398d1659ddc6faa122c49345f544b183621b"
-    },
-    {
-     "at": "2026-12-17T15:22:48Z",
-     "message": "Merge pull request #3710 from korczis/plan/records-supersede-20261217",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ced305d06185cf747629baddc3242ca62c9f2498"
-    },
-    {
-     "at": "2026-12-17T01:03:36Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/eccbd094ae9493e1be54844cdd805a0672f214f8"
-    },
-    {
-     "at": "2026-12-17T00:33:25Z",
-     "message": "chore(plan): record seven merged issues DONE (I4652 I4848 I4851 I4966 I5053 I5079 I5147)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/705b3115bba9efea3a2b8d25a06bd9289786b376"
-    },
-    {
-     "at": "2026-12-17T00:09:41Z",
-     "message": "merge: master 82623c4056 into release/bump-v1.5.1, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/5cd0292974ec6ca66e4b0babf229b6989e32a75a"
-    },
-    {
-     "at": "2026-12-16T18:52:55Z",
-     "message": "Merge pull request #3678 from korczis/chore/records-drift-20261215",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/82623c4056b8dcf03607599baf3f6a1527f11acd"
-    },
-    {
-     "at": "2026-12-15T21:18:05Z",
-     "message": "chore(plan): leave seven issues open whose delivering merge never touched their scope",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/b0ffb8a1559777c946375f86c17a24fb538a529a"
-    },
-    {
-     "at": "2026-12-15T18:04:21Z",
-     "message": "chore(plan): leave I4337 open, its intent has a blocking critique finding",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/80d00667e04e597495f233a0364753cba97fe804"
-    },
-    {
-     "at": "2026-12-15T14:22:10Z",
-     "message": "merge: master 8ded34f into records-drift-20261215, derived",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/e2b50447ab5d129cdcd79c6fbbc1f15ca4c421a9"
-    },
-    {
-     "at": "2026-12-15T13:56:19Z",
-     "message": "merge: origin/master 8ded34f7e90 into release/bump-v1.5.1, derived",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/f3b6a61ba4adc464964a731a115e520d36cf3530"
-    },
-    {
-     "at": "2026-12-15T13:08:28Z",
-     "message": "chore(plan): record 28 delivered issues done, each re-proved on master",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/90c3b2bab588c7b7f1024abf00d602f052307f15"
-    },
-    {
-     "at": "2026-12-15T02:18:34Z",
-     "message": "merge: origin/master 82fe48b341d into release/bump-v1.5.1, derived",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/3a2bbc2677b859e0778eaeefda3e09bcccdbfc88"
-    },
-    {
-     "at": "2026-12-14T19:56:14Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/8ded34f7e908a681d0fa43d19e4069003ff4cc35"
-    },
-    {
-     "at": "2026-12-14T19:53:25Z",
-     "message": "chore(offload): proton is listed last until the probe honours a load ceiling",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/278bfe46e7e58c4e5feecd354f36084f441f013d"
-    },
-    {
-     "at": "2026-12-14T19:21:46Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a5d225e67489e397c386a5b709dc94fa216f2776"
-    },
-    {
-     "at": "2026-12-14T19:18:16Z",
-     "message": "chore(offload): proton is the first derive offload host",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/29a3381916cdba38e5e9c12277d0fd4e08094e3a"
-    },
-    {
-     "at": "2026-12-14T17:29:02Z",
-     "message": "Merge pull request #3660 from korczis/chore/evolve-20261214-offload-binary",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/82fe48b341dac8f0a1bd5f1c7e05e3f64c3713f6"
-    },
-    {
-     "at": "2026-12-14T11:03:27Z",
-     "message": "Merge pull request #3659 from korczis/docs/evolve-proton-workstation-20261213",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/fe95810418a83088edb8380767e4ab0d881d6983"
-    },
-    {
-     "at": "2026-12-14T10:58:06Z",
-     "message": "merge: master 27db8e5 into the evolve, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/90cfe4c4436359b99739ad679a463c3e68e93b5c"
-    },
-    {
-     "at": "2026-12-14T10:20:51Z",
-     "message": "Merge pull request #3661 from korczis/chore/evolve-20261213-workstation-lessons",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/27db8e5ebfa00a4187fa6c6c8dc77fd26376e8ba"
-    },
-    {
-     "at": "2026-12-14T05:48:23Z",
-     "message": "chore(derive): refresh the registry after the fixture-path rewording",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/fe57550107c01658a8980b6698f22982029fadd6"
-    },
-    {
-     "at": "2026-12-14T05:36:24Z",
-     "message": "docs(knowledge): name the case's fixture paths by directory, not as files",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/2cd37bb9bec6d88cbaeae2465d7a091e6d62b4b2"
-    },
-    {
-     "at": "2026-12-14T05:32:53Z",
-     "message": "fix(knowledge): the promoted lessons cite only what resolves on master",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/249596ae13ef9e0666c89c30b2aceef308cb705d"
-    },
-    {
-     "at": "2026-12-14T05:28:48Z",
-     "message": "fix(knowledge): leave the capacity lesson's promotion to #3481",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/cdc46a0c4090a0f151840b54dae76d5be4a1f647"
-    },
-    {
-     "at": "2026-12-14T02:46:57Z",
-     "message": "merge: master into chore/evolve-20261213-workstation-lessons, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/6f3b7907b2e5f22319c7deadc4b9fd90e45ec292"
-    },
-    {
-     "at": "2026-12-14T02:26:04Z",
-     "message": "merge: master 653ef6d into the evolve, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/61033899e417ffdca25defb3288dc5f118edb48c"
-    },
-    {
-     "at": "2026-12-14T02:22:57Z",
-     "message": "Merge remote-tracking branch 'origin/master' into docs/evolve-proton-workstation-20261213",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/bd8a93f00a805b63b4183fceadd9d0cdd912ecdd"
-    },
-    {
-     "at": "2026-12-14T00:44:26Z",
-     "message": "Merge pull request #3628 from korczis/chore/mesh-trust-proton",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/653ef6d6637d2ba08e1ea06312f93aef7a8d27fa"
-    }
-   ],
-   "languages": [
-    {
-     "name": "Rust",
-     "share": 60.8
-    },
-    {
-     "name": "Shell",
-     "share": 29.6
-    },
-    {
-     "name": "JavaScript",
-     "share": 4.1
-    },
-    {
-     "name": "HTML",
-     "share": 3.7
-    },
-    {
-     "name": "CSS",
-     "share": 0.6
-    },
-    {
-     "name": "Python",
-     "share": 0.4
-    }
-   ],
-   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://majordomus.dev",
-   "curated": true,
-   "stars": 1,
-   "supervised": true
   },
   {
    "name": "csv2psql",
@@ -1249,7 +1455,7 @@
    "category": "science",
    "language": "TypeScript",
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-18T05:02:35Z",
+   "pushed_at": "2026-12-19T08:19:46Z",
    "last_commit": "2026-12-17T22:15:09Z",
    "last_message": "Merge pull request #145 from korczis/fix/a-late-hash-write-never-pulls-the-reader-back",
    "commits": [
@@ -2738,7 +2944,7 @@
    "category": "media",
    "language": "HTML",
    "created_at": "2026-09-14T09:54:06Z",
-   "pushed_at": "2026-12-15T18:24:15Z",
+   "pushed_at": "2026-12-19T02:03:17Z",
    "last_commit": "2026-12-15T17:08:51Z",
    "last_message": "Merge pull request #9 from korczis/fix/mesh-no-addresses",
    "commits": [
@@ -3755,212 +3961,6 @@
    "site": "https://korczis.github.io/majordomus-reel/",
    "curated": true,
    "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "oscilla",
-   "period": 12,
-   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "category": "science",
-   "language": "JavaScript",
-   "created_at": "2026-10-01T21:05:33Z",
-   "pushed_at": "2026-12-16T12:15:25Z",
-   "last_commit": "2026-12-15T14:29:26Z",
-   "last_message": "Merge train 2026-12-15a: #731, #728, #725, #723, #724, #726, #727, #729, #730, #732, #733, #734, #735, #736, #737 (#738)",
-   "commits": [
-    {
-     "at": "2026-12-15T14:29:26Z",
-     "message": "Merge train 2026-12-15a: #731, #728, #725, #723, #724, #726, #727, #729, #730, #732, #733, #734, #735, #736, #737 (#738)",
-     "url": "https://github.com/korczis/oscilla/commit/bb9d275a81a4cb8ca30c7101624db715df0e995f"
-    },
-    {
-     "at": "2026-12-15T12:21:53Z",
-     "message": "Merge origin/main into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/ff2552428c5e1c2f66c3cdf48b75c25f01da366b"
-    },
-    {
-     "at": "2026-12-15T12:20:47Z",
-     "message": "Merge train 2026-12-14e: #711, #712, #714, #718, #719, #721, #707, #708, #709 (#720)",
-     "url": "https://github.com/korczis/oscilla/commit/b548ed39ea2ded859be6b0067898c4e2757df81d"
-    },
-    {
-     "at": "2026-12-15T12:17:07Z",
-     "message": "Merge #737 (test/r059-about-timeline-fixture) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/f1f368fe9dfd25004f2790f411d218eaa2e638ab"
-    },
-    {
-     "at": "2026-12-15T12:15:22Z",
-     "message": "Merge #736 (test/t035-visibility-abort) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/8dfe0b03344eac89f454b04076ac0db6053f060f"
-    },
-    {
-     "at": "2026-12-15T12:15:22Z",
-     "message": "Merge #735 (chore/c071-expand-focus-legs) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/985da1e2b93fae8f2e1f32d2c2d7df7ff4b01f62"
-    },
-    {
-     "at": "2026-12-15T12:15:22Z",
-     "message": "Merge #734 (test/r043-baseline-first-parent) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/9b1e693f6576e4570324fe3f4ae518d3f361ba1d"
-    },
-    {
-     "at": "2026-12-15T12:13:47Z",
-     "message": "test(about): R059 hold the pre-move About timeline by a committed fixture",
-     "url": "https://github.com/korczis/oscilla/commit/d0ab74b2ea947ba613c385313ff10003d6b52dd9"
-    },
-    {
-     "at": "2026-12-15T12:13:07Z",
-     "message": "test(measure): T035 hiding the page aborts a measurement and stops the live RTA",
-     "url": "https://github.com/korczis/oscilla/commit/4bfada25b0a1368151c07cc10ffaedf6e92ebcde"
-    },
-    {
-     "at": "2026-12-15T12:12:53Z",
-     "message": "chore(plan): C071 expand-focus fails on 2195a7a3 in all six legs",
-     "url": "https://github.com/korczis/oscilla/commit/9461a213a7cf746a84e8bd04b002ef0357ed970b"
-    },
-    {
-     "at": "2026-12-15T12:12:05Z",
-     "message": "test(studio): R043 the patch-contract baseline only falls along the base branch's first-parent chain",
-     "url": "https://github.com/korczis/oscilla/commit/ca96cd76da795a9ab3ad43dffc0db02a77735169"
-    },
-    {
-     "at": "2026-12-15T11:59:37Z",
-     "message": "Merge #733 (test/u077-derived-workspace-ids) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/0598665758fb9b044685b8de1034e8107b568574"
-    },
-    {
-     "at": "2026-12-15T11:50:23Z",
-     "message": "test(browser): U077 the navigation suite's workspace ids are the registry's, held by a unit check",
-     "url": "https://github.com/korczis/oscilla/commit/f022db132760b80a045abf3522b9a200ef1a6443"
-    },
-    {
-     "at": "2026-12-15T11:43:34Z",
-     "message": "Merge #732 (test/k204-knob-typed-entry) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/6f50ba33b77268d235fcd7c11bafb09d79380542"
-    },
-    {
-     "at": "2026-12-15T11:41:29Z",
-     "message": "test(synth): K204 knob typed entry, Escape and out-of-range refusal",
-     "url": "https://github.com/korczis/oscilla/commit/c3651857caec908279f31cdcd91ad440ac0a01ee"
-    },
-    {
-     "at": "2026-12-15T11:39:20Z",
-     "message": "Merge #728 (chore/u094-u002-record) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/d2c21e1ed554f70dcb96b694ba101f67adc62f92"
-    },
-    {
-     "at": "2026-12-15T11:38:32Z",
-     "message": "chore(plan): U002's evidence names its review verdict file (E017)",
-     "url": "https://github.com/korczis/oscilla/commit/0d4d1b361c65bb49c231334e55cc7d0c0a4793bf"
-    },
-    {
-     "at": "2026-12-15T11:36:49Z",
-     "message": "Merge #730 (test/r042-suite-wiring-release) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/870b0eb93a3b327c80d3e1fee3da1c19682a33f0"
-    },
-    {
-     "at": "2026-12-15T11:35:40Z",
-     "message": "Merge #729 (test/k209-instrument-wording) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/ab278109481e56df81661c2e1d2bb1a5e0af0b19"
-    },
-    {
-     "at": "2026-12-15T11:35:23Z",
-     "message": "Merge #727 (chore/e057-chromium-launch-args) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/6c1a60313354ae8c4736bd03250bd19194aaac24"
-    },
-    {
-     "at": "2026-12-15T11:35:23Z",
-     "message": "Merge #726 (test/h010-inspector-waveform-heard) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/9a9e0703e0723dadb2b20ef2e3d6e7fa2a11eb1c"
-    },
-    {
-     "at": "2026-12-15T11:35:23Z",
-     "message": "Merge #724 (test/t034-capture-device-loss) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/483933a309485c85c9f0aa9d0f108bf1d786af22"
-    },
-    {
-     "at": "2026-12-15T11:35:23Z",
-     "message": "Merge #723 (test/k210-vco-width-negatives) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/6b76fc49544cb1a85a2a67891ddf3b1243e0c272"
-    },
-    {
-     "at": "2026-12-15T11:35:23Z",
-     "message": "Merge #725 (chore/c034-recheck) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/1481e5c0711c48d94138ec3b21bd6e6247bf8556"
-    },
-    {
-     "at": "2026-12-15T11:35:23Z",
-     "message": "Merge #728 (chore/u094-u002-record) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/c842f0995c1a83473144bb1eb427f2ecf95e897f"
-    },
-    {
-     "at": "2026-12-15T11:35:14Z",
-     "message": "Merge #731 (chore/plan-train-i-records) into train/2026-12-15a",
-     "url": "https://github.com/korczis/oscilla/commit/10f411761ed67c7d39ba2481f957618721507357"
-    },
-    {
-     "at": "2026-12-15T11:31:18Z",
-     "message": "test(synth): K209 wording fixtures and the negation rules on the shipped Synth sources",
-     "url": "https://github.com/korczis/oscilla/commit/7ec812d4e861934c31b38e492c7a926a4539206c"
-    },
-    {
-     "at": "2026-12-15T11:31:17Z",
-     "message": "test(release): the suite wiring check requires test:release or a named allowlist",
-     "url": "https://github.com/korczis/oscilla/commit/175455903ba88399a328d34b6bd950b2c7af38ab"
-    },
-    {
-     "at": "2026-12-15T11:27:33Z",
-     "message": "chore(plan): U094 U002's record matches what shipped in #274",
-     "url": "https://github.com/korczis/oscilla/commit/0f69a3f2932981471ace3f57e1eac3a7abd8f15a"
-    },
-    {
-     "at": "2026-12-15T11:24:50Z",
-     "message": "chore(test): one exported Chromium launch-argument list for every capture",
-     "url": "https://github.com/korczis/oscilla/commit/4cb8fb6e7a4e97f6ca4f65df1fd469bb4a4193b2"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 97
-    },
-    {
-     "name": "HTML",
-     "share": 1.9
-    },
-    {
-     "name": "CSS",
-     "share": 1
-    },
-    {
-     "name": "Swift",
-     "share": 0
-    },
-    {
-     "name": "Shell",
-     "share": 0
-    }
-   ],
-   "readme": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "acoustics",
-    "audio",
-    "dsp",
-    "education",
-    "javascript",
-    "signal-processing",
-    "spectrogram",
-    "synthesizer",
-    "web-audio"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/oscilla"
-   },
-   "site": "https://korczis.github.io/oscilla/",
-   "curated": true,
-   "stars": 2,
    "supervised": true
   },
   {

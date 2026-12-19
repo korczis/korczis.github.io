@@ -16,7 +16,7 @@ kind = "technology"
 definition = "An accessibility testing engine that checks rendered pages against WCAG rules; this site's browser audit runs it."
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
-pages = ["skills/compliance-mapping.md", "skills/narrative-analysis.md", "skills/registry-intelligence.md", "skills/web-automation.md", "work/algoglyph.md", "work/crisis-map.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
+pages = ["skills/compliance-mapping.md", "skills/narrative-analysis.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "skills/web-automation.md", "work/algoglyph.md", "work/crisis-map.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
 related = ["html", "javascript", "alpine-js", "flowbite-pro", "github-pages", "github-actions", "playwright", "commit"]
 og_title = "axe-core: glossary"
 og_image = "og/glossary-axe-core.png"
@@ -44,7 +44,7 @@ axe-core is part of 13 of my public repositories, from 2024 to 2026.
 
 What it was for: [Science and visualisation](@/projects/science.md) (4), [AI engineering](@/projects/ai.md) (2), [Security and OSINT](@/projects/security.md) (2) and [Web](@/projects/web.md) (2).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Oscilla](@/work/oscilla.md): Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.
 
 12 of these projects run as live sites.
 

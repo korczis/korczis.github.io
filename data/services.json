@@ -100,7 +100,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "entity-resolution"
         },
         {
@@ -873,7 +873,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "entity-resolution"
         },
         {
@@ -1309,18 +1309,6 @@
           "skill": "media-forensics"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 3.8,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-18",
-          "skill": "audit-trail"
-        },
-        {
           "name": "gooddata-fs",
           "title": "gooddata-fs",
           "score": 3,
@@ -1331,6 +1319,18 @@
           "site": null,
           "pushed": "2016-07-15",
           "skill": "media-forensics"
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 2.8,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-19",
+          "skill": "audit-trail"
         },
         {
           "name": "sig",
@@ -1357,6 +1357,18 @@
           "skill": "audit-trail"
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2.6,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-19",
+          "skill": "audit-trail"
+        },
+        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "score": 2.6,
@@ -1365,7 +1377,7 @@
           "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
           "category": "media",
           "site": "https://korczis.github.io/catharsis-as-a-service/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-19",
           "skill": "audit-trail"
         },
         {
@@ -1389,7 +1401,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "audit-trail"
         },
         {
@@ -1483,12 +1495,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 11
+          "n": 12
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 10
+          "n": 11
         },
         {
           "id": "playwright",
@@ -1521,9 +1533,9 @@
           "n": 7
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 7
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 6
         },
         {
           "id": "nodejs",
@@ -1536,28 +1548,28 @@
           "n": 6
         },
         {
+          "id": "rust",
+          "name": "Rust",
+          "n": 6
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 6
+        },
+        {
           "id": "axe-core",
           "name": "axe-core",
           "n": 5
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "zola",
+          "name": "Zola",
           "n": 5
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 4
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 4
-        },
-        {
-          "id": "zola",
-          "name": "Zola",
           "n": 4
         }
       ],
@@ -2033,13 +2045,13 @@
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 3.8,
+          "score": 2.8,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "compliance-mapping"
         },
         {
@@ -2075,7 +2087,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "entity-resolution"
         },
         {
@@ -2175,11 +2187,6 @@
           "n": 4
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 4
-        },
-        {
           "id": "nodejs",
           "name": "Node.js",
           "n": 3
@@ -2187,6 +2194,11 @@
         {
           "id": "python",
           "name": "Python",
+          "n": 3
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 3
         },
         {
@@ -2349,7 +2361,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "entity-resolution"
         },
         {
@@ -2361,7 +2373,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "orchestration"
         },
         {
@@ -2634,18 +2646,6 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 3.8,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-18",
-          "skill": "compliance-mapping"
-        },
-        {
           "name": "microcrawler-js",
           "title": "microcrawler-js",
           "score": 3.6,
@@ -2656,6 +2656,18 @@
           "site": null,
           "pushed": "2025-12-20",
           "skill": "web-automation"
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 2.8,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-19",
+          "skill": "compliance-mapping"
         },
         {
           "name": "sig",
@@ -2897,11 +2909,6 @@
           "n": 6
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 6
-        },
-        {
           "id": "axe-core",
           "name": "axe-core",
           "n": 5
@@ -2914,6 +2921,11 @@
         {
           "id": "playwright",
           "name": "Playwright",
+          "n": 5
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 5
         },
         {
@@ -3089,18 +3101,6 @@
       ],
       "repos": [
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 3.8,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-18",
-          "skill": "audit-trail"
-        },
-        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "score": 3.5,
@@ -3109,7 +3109,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "llm-agents"
         },
         {
@@ -3137,6 +3137,18 @@
           "skill": "llm-agents"
         },
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 2.8,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-19",
+          "skill": "audit-trail"
+        },
+        {
           "name": "sig",
           "title": "SIG",
           "score": 2.8,
@@ -3161,6 +3173,18 @@
           "skill": "llm-agents"
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2.6,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-19",
+          "skill": "audit-trail"
+        },
+        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "score": 2.6,
@@ -3169,7 +3193,7 @@
           "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
           "category": "media",
           "site": "https://korczis.github.io/catharsis-as-a-service/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-19",
           "skill": "audit-trail"
         },
         {
@@ -3229,7 +3253,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "audit-trail"
         },
         {
@@ -3329,12 +3353,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 27
+          "n": 28
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 26
+          "n": 27
         },
         {
           "id": "flowbite-pro",
@@ -3362,13 +3386,13 @@
           "n": 20
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 18
-        },
-        {
           "id": "github-pages",
           "name": "GitHub Pages",
+          "n": 17
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 17
         },
         {
@@ -3389,17 +3413,17 @@
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 7
+          "n": 8
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
+          "n": 8
         },
         {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 6
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 5
         },
         {
           "id": "fastapi",
@@ -3501,7 +3525,7 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 4,
+          "n": 8,
           "declared": true
         },
         {
@@ -3519,7 +3543,7 @@
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 12,
+          "n": 13,
           "declared": true
         },
         {
@@ -3577,26 +3601,26 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "score": 3.8,
+          "score": 3.6,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "policy-as-code"
         },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 3.8,
+          "score": 3.6,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-18",
-          "skill": "audit-trail"
+          "pushed": "2026-12-19",
+          "skill": "policy-as-code"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -3619,7 +3643,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "llm-agents"
         },
         {
@@ -3679,7 +3703,7 @@
           "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
           "category": "media",
           "site": "https://korczis.github.io/catharsis-as-a-service/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-19",
           "skill": "audit-trail"
         },
         {
@@ -3715,7 +3739,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "audit-trail"
         },
         {
@@ -3824,12 +3848,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 33
+          "n": 34
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 31
+          "n": 32
         },
         {
           "id": "flowbite-pro",
@@ -3859,7 +3883,7 @@
         {
           "id": "shell",
           "name": "Shell",
-          "n": 24
+          "n": 22
         },
         {
           "id": "apache-echarts",
@@ -3867,19 +3891,19 @@
           "n": 18
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 17
-        },
-        {
           "id": "axe-core",
           "name": "axe-core",
           "n": 16
         },
         {
+          "id": "python",
+          "name": "Python",
+          "n": 16
+        },
+        {
           "id": "zola",
           "name": "Zola",
-          "n": 12
+          "n": 13
         },
         {
           "id": "openapi",
@@ -3897,8 +3921,8 @@
           "n": 4
         },
         {
-          "id": "css",
-          "name": "CSS",
+          "id": "dockerfile",
+          "name": "Dockerfile",
           "n": 3
         }
       ],
@@ -3996,7 +4020,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 1,
+          "n": 0,
           "declared": true
         },
         {
@@ -4026,7 +4050,7 @@
         {
           "id": "zola",
           "name": "Zola",
-          "n": 0,
+          "n": 2,
           "declared": true
         }
       ],
@@ -4095,7 +4119,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18",
+          "pushed": "2026-12-19",
           "skill": "interactive-visualisation"
         },
         {
@@ -4149,14 +4173,14 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "score": 2,
+          "score": 2.3,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-18",
-          "skill": "interactive-visualisation"
+          "pushed": "2026-12-19",
+          "skill": "data-integration"
         },
         {
           "name": "docks",
@@ -4359,12 +4383,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 26
+          "n": 27
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 16
+          "n": 17
         },
         {
           "id": "nodejs",
@@ -4402,11 +4426,6 @@
           "n": 8
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 8
-        },
-        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
           "n": 8
@@ -4417,13 +4436,18 @@
           "n": 6
         },
         {
-          "id": "elixir",
-          "name": "Elixir",
-          "n": 5
-        },
-        {
           "id": "majordomus",
           "name": "Majordomus",
+          "n": 6
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "n": 6
+        },
+        {
+          "id": "elixir",
+          "name": "Elixir",
           "n": 5
         },
         {
@@ -5610,7 +5634,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         }
       ],
       "engagements": [
@@ -5966,6 +5990,17 @@
           "pushed": "2025-12-20"
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2.3,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-19"
+        },
+        {
           "name": "lethe.it",
           "title": "lethe.it",
           "score": 2,
@@ -6010,7 +6045,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 13
+          "n": 14
         },
         {
           "id": "nodejs",
@@ -6023,13 +6058,18 @@
           "n": 4
         },
         {
+          "id": "html",
+          "name": "HTML",
+          "n": 4
+        },
+        {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 3
         },
         {
-          "id": "html",
-          "name": "HTML",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 3
         },
         {
@@ -6058,11 +6098,6 @@
           "n": 2
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 2
-        },
-        {
           "id": "playwright",
           "name": "Playwright",
           "n": 2
@@ -6078,14 +6113,14 @@
           "n": 2
         },
         {
-          "id": "typescript",
-          "name": "TypeScript",
+          "id": "rhai",
+          "name": "Rhai",
           "n": 2
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 1
+          "id": "rust",
+          "name": "Rust",
+          "n": 2
         }
       ]
     },
@@ -6101,13 +6136,13 @@
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 3.8,
+          "score": 2.8,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         },
         {
           "name": "sig",
@@ -6132,6 +6167,17 @@
           "pushed": "2026-12-16"
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2.6,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://korczis.github.io/grand-finale/en/",
+          "pushed": "2026-12-19"
+        },
+        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "score": 2.6,
@@ -6140,7 +6186,7 @@
           "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
           "category": "media",
           "site": "https://korczis.github.io/catharsis-as-a-service/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-19"
         },
         {
           "name": "llm",
@@ -6162,7 +6208,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         },
         {
           "name": "data-atlas",
@@ -6223,12 +6269,12 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 9
+          "n": 10
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 9
+          "n": 10
         },
         {
           "id": "playwright",
@@ -6261,18 +6307,23 @@
           "n": 6
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 6
-        },
-        {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 5
+          "n": 6
         },
         {
           "id": "python",
           "name": "Python",
+          "n": 5
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 5
+        },
+        {
+          "id": "zola",
+          "name": "Zola",
           "n": 5
         },
         {
@@ -6291,14 +6342,9 @@
           "n": 4
         },
         {
-          "id": "zola",
-          "name": "Zola",
+          "id": "rust",
+          "name": "Rust",
           "n": 4
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 3
         }
       ]
     },
@@ -6440,7 +6486,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         },
         {
           "name": "osint-case-ratcliffe-moscow-2026",
@@ -6748,7 +6794,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         }
       ],
       "engagements": [
@@ -7722,13 +7768,13 @@
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
-          "score": 3.8,
+          "score": 2.8,
           "slug": "korczis-github-io",
           "url": "https://github.com/korczis/korczis.github.io",
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         },
         {
           "name": "sig",
@@ -7807,11 +7853,6 @@
           "n": 4
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 4
-        },
-        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
           "n": 3
@@ -7824,6 +7865,11 @@
         {
           "id": "nodejs",
           "name": "Node.js",
+          "n": 3
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 3
         },
         {
@@ -7902,13 +7948,13 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "score": 3.8,
+          "score": 3.6,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         },
         {
           "name": "korczis.github.io",
@@ -7919,7 +7965,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -7941,7 +7987,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         },
         {
           "name": "data-atlas",
@@ -7974,7 +8020,7 @@
           "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
           "category": "media",
           "site": "https://korczis.github.io/catharsis-as-a-service/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-19"
         },
         {
           "name": "prismatic-boxer",
@@ -8058,24 +8104,19 @@
           "n": 9
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 9
-        },
-        {
           "id": "axe-core",
           "name": "axe-core",
+          "n": 8
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 8
         },
         {
           "id": "zola",
           "name": "Zola",
           "n": 8
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 7
         },
         {
           "id": "majordomus",
@@ -8090,6 +8131,11 @@
         {
           "id": "openapi",
           "name": "OpenAPI",
+          "n": 6
+        },
+        {
+          "id": "python",
+          "name": "Python",
           "n": 6
         }
       ]
@@ -8110,7 +8156,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         },
         {
           "name": "gooddata-graphql",
@@ -8143,7 +8189,7 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-18"
+          "pushed": "2026-12-19"
         }
       ],
       "engagements": [],
@@ -8199,11 +8245,6 @@
           "n": 2
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 2
-        },
-        {
           "id": "rhai",
           "name": "Rhai",
           "n": 2
@@ -8226,6 +8267,11 @@
         {
           "id": "webassembly",
           "name": "WebAssembly",
+          "n": 2
+        },
+        {
+          "id": "zola",
+          "name": "Zola",
           "n": 2
         }
       ]

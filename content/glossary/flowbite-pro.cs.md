@@ -17,7 +17,7 @@ definition = "Licencovaná knihovna bloků rozhraní a aplikační shell nad Tai
 aliases = ["Flowbite"]
 reference = { title = "Flowbite", url = "https://flowbite.com/" }
 pages = ["_index.cs.md", "projects/knowledge.cs.md", "projects/science.cs.md", "projects/security.cs.md", "projects/web.cs.md", "services/_index.cs.md", "skills/_index.cs.md", "skills/ai-transformation.cs.md", "skills/audit-trail.cs.md", "skills/compliance-mapping.cs.md", "skills/data-integration.cs.md", "skills/data-room.cs.md", "skills/decision-support.cs.md", "skills/entity-resolution.cs.md", "skills/insolvency-monitoring.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "skills/m-and-a-screening.cs.md", "skills/market-intelligence.cs.md", "skills/narrative-analysis.cs.md", "skills/orchestration.cs.md", "skills/osint-investigation.cs.md", "skills/policy-as-code.cs.md", "skills/registry-intelligence.cs.md", "skills/risk-scoring.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/catharsis-as-a-service.cs.md", "work/crisis-map.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/openttd-prismatic-bridge.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["javascript", "alpine-js", "html", "github-actions", "github-pages", "shell", "tailwind-css", "playwright"]
+related = ["javascript", "alpine-js", "html", "github-actions", "github-pages", "tailwind-css", "playwright", "shell"]
 og_title = "Flowbite Pro: slovník"
 og_image = "og/cs-glossary-flowbite-pro.png"
 keywords = ["Flowbite Pro", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ Flowbite Pro je součástí 20 mých veřejných repozitářů, od roku 2024 do 
 
 K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (4), [Věda a vizualizace](@/projects/science.cs.md) (4), [Inženýrství AI](@/projects/ai.cs.md) (3) a [Znalosti](@/projects/knowledge.cs.md) (2).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP; [korczis.github.io](@/work/korczis-github-io.cs.md).
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md): Digitální artefakt Sig Nihl / Prismatic; [korczis.github.io](@/work/korczis-github-io.cs.md).
 
 18 z těchto projektů běží jako živé weby.
 

@@ -3,7 +3,7 @@
 title = "Prismatic Pocket"
 description = "Články, detektory markerů, hodnocení zdrojů, skórovací karty, krizové simulace a kvízy s opakováním v intervalech, offline na displeji 128x64."
 template = "work.html"
-weight = 18
+weight = 19
 updated = "2026-12-15T15:35:42Z"
 
 [taxonomies]

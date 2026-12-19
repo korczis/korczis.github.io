@@ -13,7 +13,7 @@ skill = "policy-as-code"
 og_title = "Pravidla jako kód: dovednosti"
 og_image = "og/cs-skill-policy-as-code.png"
 schema = "skill"
-terms = ["skill", "policy-as-code", "javascript", "github-pages", "html", "flowbite-pro", "tailwind-css", "github-actions", "playwright", "alpine-js", "apache-echarts", "shell"]
+terms = ["skill", "policy-as-code", "javascript", "github-pages", "html", "flowbite-pro", "tailwind-css", "github-actions", "playwright", "alpine-js", "apache-echarts", "axe-core"]
 keywords = ["Pravidla jako kód", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]

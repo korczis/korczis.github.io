@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/zlown) a [GitLab](https://gitlab.com/korczis/zlown).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Prismatic site](@/work/prismatic-site.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [Grand Finale](@/work/grand-finale.cs.md) (2026) a [magic](@/work/magic.cs.md) (2017).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [Prismatic site](@/work/prismatic-site.cs.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [magic](@/work/magic.cs.md) (2017) a [peacemaker](@/work/peacemaker.cs.md) (2014).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [charon](@/work/charon.cs.md).
 

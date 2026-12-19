@@ -3,7 +3,7 @@
 title = "Catharsis as a Service"
 description = "Endpoint pro přechod emočního stavu. Aktivní za posledních 12 měsíců; média a umění."
 template = "work.html"
-weight = 15
+weight = 16
 updated = "2026-12-15T17:08:51Z"
 
 [taxonomies]

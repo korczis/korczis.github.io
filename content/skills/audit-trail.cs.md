@@ -13,7 +13,7 @@ skill = "audit-trail"
 og_title = "Auditní stopa: dovednosti"
 og_image = "og/cs-skill-audit-trail.png"
 schema = "skill"
-terms = ["skill", "audit-trail", "html", "javascript", "playwright", "github-pages", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions", "shell", "majordomus"]
+terms = ["skill", "audit-trail", "html", "javascript", "playwright", "github-pages", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions", "majordomus", "python"]
 keywords = ["Auditní stopa", "Digitální forenzní analýza a zajištění důkazů", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -33,7 +33,7 @@ Služby, které z ní čerpají: [Digitální forenzní analýza a zajištění 
 
 Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Playwright](@/glossary/playwright.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md) a [GitHub Actions](@/glossary/github-actions.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [korczis.github.io](https://github.com/korczis/korczis.github.io), [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site) a [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service).
+Veřejná práce, jejíž vlastní slova ji dokládají: [korczis.github.io](https://github.com/korczis/korczis.github.io), [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site) a [grand-finale](https://github.com/korczis/grand-finale).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí a Finanční a investiční skupina; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

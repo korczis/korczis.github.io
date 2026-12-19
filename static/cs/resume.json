@@ -121,8 +121,8 @@
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
     "korczis.github.io",
-    "homenet-public",
-    "csv2psql"
+    "oscilla",
+    "homenet-public"
    ]
   },
   {
@@ -174,8 +174,8 @@
    "name": "HTML",
    "url": "https://korczis.github.io/cs/glossary/html/",
    "keywords": [
-    "osint-case-ratcliffe-moscow-2026",
     "catharsis-as-a-service",
+    "osint-case-ratcliffe-moscow-2026",
     "ApolloCrawler-github-io"
    ]
   },
@@ -719,6 +719,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-18T19:23:40Z"
+  "lastModified": "2026-12-19T08:25:20Z"
  }
 }
