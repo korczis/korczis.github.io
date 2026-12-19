@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-19T18:05:07Z",
+ "generated_at": "2026-12-19T18:13:21Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-19T18:05:07Z",
+  "measured_at": "2026-12-19T18:13:21Z",
   "kept": 0
  },
  "all_repos": [

@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-19T15:53:32Z",
-  "index": "2026-12-19T18:05:07Z"
+  "snapshot": "2026-12-19T18:06:02Z",
+  "index": "2026-12-19T18:13:21Z"
  },
  "pages": [
   {
@@ -25598,8 +25598,8 @@
    },
    "path": "Cargo.toml",
    "line": 20,
-   "commit": "fae0009a3c1b78b8c8207b6d7f9f94fee07db2ba",
-   "proof": "https://github.com/korczis/grand-finale/blob/fae0009a3c1b78b8c8207b6d7f9f94fee07db2ba/Cargo.toml#L20"
+   "commit": "089b4ec7d654ddbbe38063f4973ef3d144a2ea13",
+   "proof": "https://github.com/korczis/grand-finale/blob/089b4ec7d654ddbbe38063f4973ef3d144a2ea13/Cargo.toml#L20"
   },
   {
    "id": "sig-service-algoglyph",
