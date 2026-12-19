@@ -28,7 +28,7 @@
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 1,
+          "n": 2,
           "declared": true
         },
         {
@@ -40,7 +40,7 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 9,
+          "n": 8,
           "declared": true
         }
       ],
@@ -90,18 +90,6 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "decision-support"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-19",
-          "skill": "entity-resolution"
         },
         {
           "name": "gooddata-graphql",
@@ -163,26 +151,16 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 14
+          "n": 13
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 14
+          "n": 13
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 9
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 8
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
           "n": 8
         },
         {
@@ -191,9 +169,19 @@
           "n": 8
         },
         {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 7
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 7
+        },
+        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 8
+          "n": 6
         },
         {
           "id": "dockerfile",
@@ -206,24 +194,24 @@
           "n": 5
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 5
-        },
-        {
           "id": "shell",
           "name": "Shell",
           "n": 5
         },
         {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 4
-        },
-        {
           "id": "css",
           "name": "CSS",
           "n": 4
+        },
+        {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 4
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
+          "n": 3
         },
         {
           "id": "claude-api",
@@ -236,9 +224,9 @@
           "n": 3
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 3
+          "id": "kubernetes",
+          "name": "Kubernetes",
+          "n": 2
         }
       ],
       "related": [
@@ -722,13 +710,13 @@
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 10,
+          "n": 9,
           "declared": true
         },
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 2,
+          "n": 3,
           "declared": true
         },
         {
@@ -863,18 +851,6 @@
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-16",
           "skill": "osint-investigation"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-19",
-          "skill": "entity-resolution"
         },
         {
           "name": "streamflow",
@@ -1090,12 +1066,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 26
+          "n": 25
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 15
+          "n": 14
         },
         {
           "id": "nodejs",
@@ -1105,17 +1081,17 @@
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 11
+          "n": 10
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 10
+          "n": 9
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 10
+          "n": 9
         },
         {
           "id": "python",
@@ -1125,16 +1101,6 @@
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 8
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 8
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
           "n": 7
         },
         {
@@ -1143,14 +1109,24 @@
           "n": 7
         },
         {
+          "id": "axe-core",
+          "name": "axe-core",
+          "n": 6
+        },
+        {
           "id": "css",
           "name": "CSS",
           "n": 6
         },
         {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 6
+        },
+        {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 6
+          "n": 5
         },
         {
           "id": "cheerio",
@@ -1309,6 +1285,18 @@
           "skill": "media-forensics"
         },
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.5,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-19",
+          "skill": "audit-trail"
+        },
+        {
           "name": "gooddata-fs",
           "title": "gooddata-fs",
           "score": 3,
@@ -1391,18 +1379,6 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "media-forensics"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-19",
-          "skill": "audit-trail"
         },
         {
           "name": "data-atlas",
@@ -2023,7 +1999,7 @@
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 1,
+          "n": 2,
           "declared": true
         },
         {
@@ -2042,6 +2018,18 @@
         "compliance-mapping"
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.3,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-19",
+          "skill": "compliance-mapping"
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -2077,18 +2065,6 @@
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-16",
           "skill": "compliance-mapping"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-19",
-          "skill": "entity-resolution"
         },
         {
           "name": "u-tygra",
@@ -2177,13 +2153,13 @@
           "n": 5
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 5
-        },
-        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
+          "n": 4
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
           "n": 4
         },
         {
@@ -2207,8 +2183,8 @@
           "n": 3
         },
         {
-          "id": "zola",
-          "name": "Zola",
+          "id": "typescript",
+          "name": "TypeScript",
           "n": 3
         }
       ],
@@ -2327,7 +2303,7 @@
         {
           "id": "postgresql",
           "name": "PostgreSQL",
-          "n": 2,
+          "n": 3,
           "declared": true
         }
       ],
@@ -2351,18 +2327,6 @@
           "site": "https://korczis.github.io/crisis-map/",
           "pushed": "2026-12-16",
           "skill": "registry-intelligence"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-19",
-          "skill": "entity-resolution"
         },
         {
           "name": "prismatic-majordomus",
@@ -2446,32 +2410,27 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 10
+          "n": 9
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 8
+          "n": 7
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 7
+          "n": 6
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 7
+          "n": 6
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 7
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 5
+          "n": 6
         },
         {
           "id": "claude-api",
@@ -2489,8 +2448,8 @@
           "n": 4
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "playwright",
+          "name": "Playwright",
           "n": 4
         },
         {
@@ -2499,24 +2458,29 @@
           "n": 4
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 4
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
+          "id": "kubernetes",
+          "name": "Kubernetes",
           "n": 3
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 2
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 3
         },
         {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 2
+          "id": "openai-api",
+          "name": "OpenAI API",
+          "n": 3
+        },
+        {
+          "id": "pydantic",
+          "name": "Pydantic",
+          "n": 3
+        },
+        {
+          "id": "react",
+          "name": "React",
+          "n": 3
         },
         {
           "id": "bootstrap",
@@ -2656,6 +2620,18 @@
           "site": null,
           "pushed": "2025-12-20",
           "skill": "web-automation"
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.3,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-19",
+          "skill": "compliance-mapping"
         },
         {
           "name": "korczis.github.io",
@@ -2881,7 +2857,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 18
+          "n": 19
         },
         {
           "id": "nodejs",
@@ -2891,36 +2867,41 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 7
+          "n": 8
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 6
+          "n": 7
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 6
+          "n": 7
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 6
+          "n": 7
         },
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 5
+          "n": 6
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 5
+          "n": 6
         },
         {
           "id": "playwright",
           "name": "Playwright",
+          "n": 6
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 5
         },
         {
@@ -2929,33 +2910,28 @@
           "n": 5
         },
         {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 4
+        },
+        {
           "id": "cheerio",
           "name": "Cheerio",
           "n": 4
         },
         {
-          "id": "css",
-          "name": "CSS",
-          "n": 4
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 4
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 3
-        },
-        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 3
+          "n": 4
         },
         {
           "id": "tera",
           "name": "Tera",
+          "n": 3
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
           "n": 3
         }
       ],
@@ -3113,6 +3089,18 @@
           "skill": "llm-agents"
         },
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.5,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-19",
+          "skill": "audit-trail"
+        },
+        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "score": 3,
@@ -3243,18 +3231,6 @@
           "site": "https://korczis.github.io/crisis-map/",
           "pushed": "2026-12-16",
           "skill": "decision-support"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-19",
-          "skill": "audit-trail"
         },
         {
           "name": "data-atlas",
@@ -3525,13 +3501,13 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 8,
+          "n": 15,
           "declared": true
         },
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 10,
+          "n": 11,
           "declared": true
         },
         {
@@ -3543,13 +3519,13 @@
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 13,
+          "n": 14,
           "declared": true
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 27,
+          "n": 28,
           "declared": true
         }
       ],
@@ -3601,7 +3577,7 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "score": 3.6,
+          "score": 3.8,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
@@ -3619,6 +3595,18 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
+          "pushed": "2026-12-19",
+          "skill": "policy-as-code"
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.6,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
           "pushed": "2026-12-19",
           "skill": "policy-as-code"
         },
@@ -3731,18 +3719,6 @@
           "skill": "llm-agents"
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-19",
-          "skill": "audit-trail"
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "score": 2,
@@ -3848,37 +3824,37 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 34
+          "n": 35
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 32
+          "n": 33
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 28
+          "n": 29
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 27
+          "n": 28
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 27
+          "n": 28
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 26
+          "n": 27
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 26
+          "n": 27
         },
         {
           "id": "shell",
@@ -3888,17 +3864,12 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 18
+          "n": 19
         },
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 16
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 16
+          "n": 17
         },
         {
           "id": "zola",
@@ -3908,6 +3879,11 @@
         {
           "id": "openapi",
           "name": "OpenAPI",
+          "n": 10
+        },
+        {
+          "id": "python",
+          "name": "Python",
           "n": 10
         },
         {
@@ -4020,7 +3996,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 0,
+          "n": 1,
           "declared": true
         },
         {
@@ -4173,14 +4149,14 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "score": 2.3,
+          "score": 2,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://korczis.github.io/grand-finale/en/",
           "pushed": "2026-12-19",
-          "skill": "data-integration"
+          "skill": "interactive-visualisation"
         },
         {
           "name": "docks",
@@ -4383,12 +4359,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 27
+          "n": 26
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 17
+          "n": 16
         },
         {
           "id": "nodejs",
@@ -4436,11 +4412,6 @@
           "n": 6
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 6
-        },
-        {
           "id": "python",
           "name": "Python",
           "n": 6
@@ -4448,6 +4419,11 @@
         {
           "id": "elixir",
           "name": "Elixir",
+          "n": 5
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 5
         },
         {
@@ -5624,19 +5600,7 @@
         "compliance-screening",
         "continuous-monitoring"
       ],
-      "repos": [
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-19"
-        }
-      ],
+      "repos": [],
       "engagements": [
         {
           "id": "e2",
@@ -5673,36 +5637,11 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 3
+          "n": 2
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 3
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 2
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 2
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 2
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 2
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
           "n": 2
         },
         {
@@ -5711,23 +5650,8 @@
           "n": 2
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 2
-        },
-        {
-          "id": "typescript",
-          "name": "TypeScript",
-          "n": 2
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 1
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
+          "id": "alpine-js",
+          "name": "Alpine.js",
           "n": 1
         },
         {
@@ -5746,8 +5670,48 @@
           "n": 1
         },
         {
-          "id": "github-pages",
-          "name": "GitHub Pages",
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 1
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 1
+        },
+        {
+          "id": "kubernetes",
+          "name": "Kubernetes",
+          "n": 1
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 1
+        },
+        {
+          "id": "openai-api",
+          "name": "OpenAI API",
+          "n": 1
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 1
+        },
+        {
+          "id": "postgresql",
+          "name": "PostgreSQL",
+          "n": 1
+        },
+        {
+          "id": "pydantic",
+          "name": "Pydantic",
+          "n": 1
+        },
+        {
+          "id": "react",
+          "name": "React",
           "n": 1
         }
       ]
@@ -5990,17 +5954,6 @@
           "pushed": "2025-12-20"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 2.3,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://korczis.github.io/grand-finale/en/",
-          "pushed": "2026-12-19"
-        },
-        {
           "name": "lethe.it",
           "title": "lethe.it",
           "score": 2,
@@ -6045,7 +5998,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 14
+          "n": 13
         },
         {
           "id": "nodejs",
@@ -6058,18 +6011,13 @@
           "n": 4
         },
         {
-          "id": "html",
-          "name": "HTML",
-          "n": 4
-        },
-        {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 3
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
+          "id": "html",
+          "name": "HTML",
           "n": 3
         },
         {
@@ -6098,6 +6046,11 @@
           "n": 2
         },
         {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 2
+        },
+        {
           "id": "playwright",
           "name": "Playwright",
           "n": 2
@@ -6113,14 +6066,14 @@
           "n": 2
         },
         {
-          "id": "rhai",
-          "name": "Rhai",
+          "id": "typescript",
+          "name": "TypeScript",
           "n": 2
         },
         {
-          "id": "rust",
-          "name": "Rust",
-          "n": 2
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 1
         }
       ]
     },
@@ -6133,6 +6086,17 @@
         "ai-engineering-governance"
       ],
       "repos": [
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.5,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-19"
+        },
         {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
@@ -6198,17 +6162,6 @@
           "category": "ai",
           "site": null,
           "pushed": "2026-12-13"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-19"
         },
         {
           "name": "data-atlas",
@@ -7766,6 +7719,17 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.3,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-19"
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "score": 2.8,
@@ -7815,52 +7779,57 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 4
+          "n": 5
         },
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 4
+          "n": 5
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 4
+          "n": 5
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 4
+          "n": 5
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 4
+          "n": 5
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 4
+          "n": 5
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 4
+          "n": 5
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 4
+          "n": 5
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 3
+          "n": 4
         },
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 3
+          "n": 4
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 4
         },
         {
           "id": "nodejs",
@@ -7873,24 +7842,19 @@
           "n": 3
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
+          "id": "tera",
+          "name": "Tera",
           "n": 3
         },
         {
-          "id": "tera",
-          "name": "Tera",
+          "id": "typescript",
+          "name": "TypeScript",
           "n": 3
         },
         {
           "id": "zola",
           "name": "Zola",
           "n": 3
-        },
-        {
-          "id": "css",
-          "name": "CSS",
-          "n": 2
         }
       ]
     },
@@ -7948,7 +7912,7 @@
         {
           "name": "grand-finale",
           "title": "Grand Finale",
-          "score": 3.6,
+          "score": 3.8,
           "slug": "grand-finale",
           "url": "https://github.com/korczis/grand-finale",
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
@@ -7965,6 +7929,17 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
+          "pushed": "2026-12-19"
+        },
+        {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.6,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
           "pushed": "2026-12-19"
         },
         {
@@ -8061,52 +8036,52 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 14
+          "n": 15
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 13
+          "n": 14
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 13
+          "n": 14
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 12
+          "n": 13
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 12
+          "n": 13
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 11
+          "n": 12
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 11
+          "n": 12
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 10
+          "n": 11
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 9
+          "n": 10
         },
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 8
+          "n": 9
         },
         {
           "id": "shell",
@@ -8121,21 +8096,21 @@
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 6
+          "n": 7
         },
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 6
+          "n": 7
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
+          "n": 7
         },
         {
           "id": "openapi",
           "name": "OpenAPI",
-          "n": 6
-        },
-        {
-          "id": "python",
-          "name": "Python",
           "n": 6
         }
       ]

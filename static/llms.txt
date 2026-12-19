@@ -27,9 +27,9 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-12-19T08:25:20Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-12-19T15:59:07Z.
 
-- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 49 original repositories; evidence: [korczis.github.io](https://github.com/korczis/korczis.github.io), [oscilla](https://github.com/korczis/oscilla), [homenet-public](https://github.com/korczis/homenet-public)
+- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 49 original repositories; evidence: [korczis.github.io](https://github.com/korczis/korczis.github.io), [homenet-public](https://github.com/korczis/homenet-public), [oscilla](https://github.com/korczis/oscilla)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 25 original repositories; evidence: [crisis-map](https://github.com/korczis/crisis-map), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [kanec](https://github.com/korczis/kanec)
 - [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 19 original repositories; evidence: [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet), [cluster](https://github.com/korczis/cluster)
 - [Rust](https://korczis.github.io/glossary/rust/): primary language of 13 original repositories; evidence: [grand-finale](https://github.com/korczis/grand-finale), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig)
