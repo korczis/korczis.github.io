@@ -352,6 +352,11 @@ function parity() {
   const ci = jobs(read('.github/workflows/ci.yml'));
   if (!/node scripts\/gates\.mjs run --ci\b/.test(ci.validate ?? '')) findings.push('ci.yml job validate must run node scripts/gates.mjs run --ci: CI would not run the ci: true gates');
   if (!/npm run --silent check\b|node scripts\/gates\.mjs run\b/.test(read('.github/workflows/refresh.yml'))) findings.push('refresh.yml must run npm run check before it commits');
+  // The refusals gate drives a real browser (its e2e-route case), so every workflow that runs the
+  // gates sets one up; without it the refresh failed every night on a missing executable.
+  for (const [file, text] of [['ci.yml job validate', ci.validate ?? ''], ['refresh.yml', read('.github/workflows/refresh.yml')]]) {
+    if (!/uses: \.\/\.github\/actions\/setup\s*\n(?:\s+(?:if|#).*\n)*\s+with:\s*\n\s+browser: 'true'/.test(text)) findings.push(`${file} must set up the browser (./.github/actions/setup with browser: 'true'): the refusals gate runs one`);
+  }
   // 4. Every gate runs in CI: ci: true through validate; ci: false in the job it names, or says why not.
   for (const g of GATES.filter((x) => !x.ci)) {
     if (!g.why) findings.push(`gate ${g.id} is ci: false without a why`);
