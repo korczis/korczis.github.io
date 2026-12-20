@@ -1,12 +1,12 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-20T06:50:15.790Z",
+  "measured_at": "2026-12-20T13:55:37.816Z",
   "max_gaps": 1,
   "totals": {
     "live": 20,
     "deploy": {
-      "current": 19,
-      "deploying": 0,
+      "current": 18,
+      "deploying": 1,
       "stale": 1,
       "hand": 0,
       "none": 0,
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "da89801bb0ebb24d1742dcd52d41faef54e8604e",
+      "head": "581422c729d23601628647107c4ae998459138d8",
       "served": "178d68a3808195d45abc1417a2619582e9cf9a19",
       "deploy": {
         "state": "stale",
-        "detail": "production 178d68a3, trunk master da89801b: 35 commit(s) ahead, undeployed since 2026-12-18T23:48:04Z (31 h)",
+        "detail": "production 178d68a3, trunk master 581422c7: 45 commit(s) ahead, undeployed since 2026-12-18T23:48:04Z (38 h)",
         "failing": true
       },
       "verify": {
@@ -196,11 +196,11 @@
       "repo": "homenet-public",
       "source": "https://github.com/korczis/homenet-public",
       "trunk": "main",
-      "head": "0630758f6837e68c8e4c69c49a54b1e08d7d384f",
+      "head": "255e9f527c4b201c1a4b44597ebb19ef1f1ca1c7",
       "served": "0630758f6837e68c8e4c69c49a54b1e08d7d384f",
       "deploy": {
-        "state": "current",
-        "detail": "production 0630758f (revision.txt), trunk main 0630758f",
+        "state": "deploying",
+        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (3 h)",
         "failing": false
       },
       "verify": {

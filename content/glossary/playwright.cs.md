@@ -44,7 +44,7 @@ Playwright je součástí 22 mých veřejných repozitářů, od roku 2014 do 20
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (5), [Bezpečnost a OSINT](@/projects/security.cs.md) (3), [Nástroje](@/projects/tools.cs.md) (3) a [Inženýrství AI](@/projects/ai.cs.md) (2).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md): Digitální artefakt Sig Nihl / Prismatic.
+Naposledy: [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP; [korczis.github.io](@/work/korczis-github-io.cs.md); [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.
 
 21 z těchto projektů běží jako živé weby.
 

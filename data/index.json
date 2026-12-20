@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-20T06:49:52Z",
+ "generated_at": "2026-12-20T13:55:23Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-20T06:49:52Z",
+  "measured_at": "2026-12-20T13:55:23Z",
   "kept": 0
  },
  "all_repos": [
@@ -1436,9 +1436,9 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-19T23:56:18Z",
+   "pushed_at": "2026-12-20T10:51:32Z",
    "archived": false,
-   "share": 0.92,
+   "share": 0.9,
    "hosts": {
     "github": "https://github.com/korczis/homenet-public"
    },
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-20T01:25:10Z",
+   "pushed_at": "2026-12-20T06:55:23Z",
    "archived": false,
    "share": 0.89,
    "hosts": {
@@ -2550,7 +2550,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-20T06:40:03Z",
+   "pushed_at": "2026-12-20T13:29:56Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -4521,9 +4521,9 @@
  ],
  "by_category": {
   "ai": 6,
-  "security": 8,
-  "web": 15,
   "systems": 18,
+  "web": 15,
+  "security": 8,
   "science": 14,
   "media": 8,
   "tools": 61,
@@ -4539,11 +4539,11 @@
    "top_language": "Rust",
    "since": "2025"
   },
-  "security": {
-   "repos": 8,
-   "sites": 4,
-   "top_language": "Rust",
-   "since": "2014"
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
   },
   "web": {
    "repos": 15,
@@ -4551,11 +4551,11 @@
    "top_language": "JavaScript",
    "since": "2014"
   },
-  "systems": {
-   "repos": 18,
-   "sites": 2,
-   "top_language": "Shell",
-   "since": "2013"
+  "security": {
+   "repos": 8,
+   "sites": 4,
+   "top_language": "Rust",
+   "since": "2014"
   },
   "science": {
    "repos": 14,
@@ -4813,12 +4813,12 @@
     "repos": 49,
     "evidence": [
      {
-      "name": "korczis.github.io",
-      "url": "https://github.com/korczis/korczis.github.io"
-     },
-     {
       "name": "homenet-public",
       "url": "https://github.com/korczis/homenet-public"
+     },
+     {
+      "name": "korczis.github.io",
+      "url": "https://github.com/korczis/korczis.github.io"
      },
      {
       "name": "oscilla",
@@ -5509,7 +5509,7 @@
  "recent": {
   "size": 100,
   "from": "2019-01-20T22:31:23Z",
-  "to": "2026-12-20T06:40:03Z",
+  "to": "2026-12-20T13:29:56Z",
   "mix": {
    "ai": {
     "Rust": 2,
@@ -5517,11 +5517,11 @@
     "Elixir": 1,
     "Unspecified": 2
    },
-   "security": {
-    "Rust": 1,
-    "C": 1,
+   "systems": {
     "JavaScript": 1,
-    "HTML": 1
+    "Dockerfile": 3,
+    "Shell": 4,
+    "Unspecified": 2
    },
    "web": {
     "JavaScript": 2,
@@ -5529,11 +5529,11 @@
     "HTML": 2,
     "Elixir": 1
    },
-   "systems": {
+   "security": {
+    "Rust": 1,
+    "C": 1,
     "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 4,
-    "Unspecified": 2
+    "HTML": 1
    },
    "science": {
     "TypeScript": 2,
@@ -5607,7 +5607,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-20T06:40:03Z",
+   "pushed_at": "2026-12-20T13:29:56Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5619,26 +5619,21 @@
    "curated": true
   },
   {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "topics": [
-    "dead-mans-switch",
-    "majordomus",
-    "rust",
-    "zola"
-   ],
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
    "stars": 0,
-   "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-20T03:10:03Z",
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-20T10:51:32Z",
    "archived": false,
-   "share": 1,
+   "share": 0.9,
    "hosts": {
-    "github": "https://github.com/korczis/grand-finale"
+    "github": "https://github.com/korczis/homenet-public"
    },
-   "site": "https://ifever.dev/en/",
-   "supervised": true,
-   "category": "security",
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
    "curated": true
   },
   {
@@ -5663,7 +5658,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-20T01:25:10Z",
+   "pushed_at": "2026-12-20T06:55:23Z",
    "archived": false,
    "share": 0.89,
    "hosts": {
@@ -5675,21 +5670,26 @@
    "curated": false
   },
   {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "topics": [
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola"
+   ],
    "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-19T23:56:18Z",
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2026-12-20T03:10:03Z",
    "archived": false,
-   "share": 0.92,
+   "share": 1,
    "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
+    "github": "https://github.com/korczis/grand-finale"
    },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
+   "site": "https://ifever.dev/en/",
+   "supervised": true,
+   "category": "security",
    "curated": true
   },
   {

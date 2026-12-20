@@ -3,8 +3,8 @@
 title = "homenet"
 description = "A home and lab network generated from one inventory, published pseudonymised."
 template = "work.html"
-weight = 3
-updated = "2026-12-19T23:56:16Z"
+weight = 2
+updated = "2026-12-20T10:51:31Z"
 
 [taxonomies]
 tags = ["Systems and infrastructure", "JavaScript", "TypeScript", "CSS"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **homenet** is a project in [Systems and infrastructure](@/projects/systems.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (72.8 %), with [TypeScript](@/glossary/typescript.md), [CSS](@/glossary/css.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 19 December 2026. It reads “<span data-verbatim>chore(export): publish homenet 1694722</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 20 December 2026. It reads “<span data-verbatim>chore(ecosystem): daily refresh of the public ecosystem snapshot</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Next.js](@/glossary/nextjs.md), [React](@/glossary/react.md), [ECharts](@/glossary/apache-echarts.md) and [MCP](@/glossary/mcp.md).
 

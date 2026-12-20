@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-20T06:43:57Z",
-  "index": "2026-12-20T06:49:52Z"
+  "snapshot": "2026-12-20T13:49:36Z",
+  "index": "2026-12-20T13:55:23Z"
  },
  "pages": [
   {
@@ -6911,11 +6911,11 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "grand-finale",
-    "korczis.github.io",
-    "homenet-public",
-    "algoglyph",
     "prismatic-majordomus",
+    "homenet-public",
+    "korczis.github.io",
+    "grand-finale",
+    "algoglyph",
     "masscan",
     "oscilla",
     "csv2psql"
@@ -16557,11 +16557,11 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "grand-finale",
-    "korczis.github.io",
-    "homenet-public",
-    "algoglyph",
     "prismatic-majordomus",
+    "homenet-public",
+    "korczis.github.io",
+    "grand-finale",
+    "algoglyph",
     "masscan",
     "oscilla",
     "csv2psql"
@@ -21133,11 +21133,53 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-20T06:40:03Z",
-   "last_commit": "2026-12-19T15:37:51Z",
+   "active": "2026-12-20T13:29:56Z",
+   "last_commit": "2026-12-20T12:42:24Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "category": "systems",
+   "page": "https://korczis.github.io/work/homenet-public/",
+   "pages": {
+    "en": "https://korczis.github.io/work/homenet-public/",
+    "cs": "https://korczis.github.io/cs/work/homenet-public/"
+   },
+   "github": "https://github.com/korczis/homenet-public",
+   "gitlab": null,
+   "site": "https://korczis.github.io/homenet-public/",
+   "created": "2026-12-13T16:00:05Z",
+   "active": "2026-12-20T10:51:32Z",
+   "last_commit": "2026-12-20T10:51:31Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-20T06:55:23Z",
+   "last_commit": "2026-12-20T06:52:41Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -21160,48 +21202,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-20T01:25:10Z",
-   "last_commit": "2026-12-20T01:22:58Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "category": "systems",
-   "page": "https://korczis.github.io/work/homenet-public/",
-   "pages": {
-    "en": "https://korczis.github.io/work/homenet-public/",
-    "cs": "https://korczis.github.io/cs/work/homenet-public/"
-   },
-   "github": "https://github.com/korczis/homenet-public",
-   "gitlab": null,
-   "site": "https://korczis.github.io/homenet-public/",
-   "created": "2026-12-13T16:00:05Z",
-   "active": "2026-12-19T23:56:18Z",
-   "last_commit": "2026-12-19T23:56:16Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "masscan",

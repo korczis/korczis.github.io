@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-20T06:49:52Z",
+ "generated_at": "2026-12-20T13:55:24Z",
  "window_days": 1461,
  "periods": [
   {
@@ -20,6 +20,629 @@
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
  "asked": 3,
  "repos": [
+  {
+   "name": "prismatic-majordomus",
+   "period": 12,
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "category": "ai",
+   "language": "Rust",
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-20T13:29:56Z",
+   "last_commit": "2026-12-20T12:42:24Z",
+   "last_message": "Merge pull request #3734 from korczis/fix/I5330-the-cwd-probe-starts-lsof-through-the-busy-retry",
+   "commits": [
+    {
+     "at": "2026-12-20T12:42:24Z",
+     "message": "Merge pull request #3734 from korczis/fix/I5330-the-cwd-probe-starts-lsof-through-the-busy-retry",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/581422c729d23601628647107c4ae998459138d8"
+    },
+    {
+     "at": "2026-12-20T08:20:10Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/5a16e3e3d9f63de6b108d57f3f1293d9eb9820bc"
+    },
+    {
+     "at": "2026-12-20T07:52:11Z",
+     "message": "merge: master a4156864c9, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2dd20a7bfa1834d43a75e6462da6e70effc3a6cb"
+    },
+    {
+     "at": "2026-12-20T06:52:29Z",
+     "message": "Merge pull request #3626 from korczis/fix/I5161-the-adr-identity-lock-holds-on-a-saturated-runner",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a4156864c9e39d21236728e0602ebd299d0020a6"
+    },
+    {
+     "at": "2026-12-20T05:22:31Z",
+     "message": "chore(derive): the delivery projection observes I5330 at its head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/634a3f87ebd3ef9fc82c4673ab2c49ab280580f7"
+    },
+    {
+     "at": "2026-12-20T04:52:22Z",
+     "message": "fix(lease): the working-directory probe starts lsof through the busy retry (I5330)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/14a96c3e1986009a3a2cd1a786bbd5ff5a6f8b95"
+    },
+    {
+     "at": "2026-12-20T01:06:20Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/73a1734075c20c6b167bfdb881039f6dc299cd6d"
+    },
+    {
+     "at": "2026-12-20T00:13:57Z",
+     "message": "merge: master da89801bb0 into the I5161 branch, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/273a8c6d6480095701eb32baae99b55e4a92769e"
+    },
+    {
+     "at": "2026-12-19T15:37:51Z",
+     "message": "Merge pull request #3701 from korczis/fix/I5262-case-545-accepts-a-later-git-read",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/da89801bb0ebb24d1742dcd52d41faef54e8604e"
+    },
+    {
+     "at": "2026-12-19T06:17:17Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a1bac76de988d894e8873031b87f5e1ce833c16f"
+    },
+    {
+     "at": "2026-12-19T06:05:38Z",
+     "message": "merge: master 25668f2272 into fix/I5262-case-545-accepts-a-later-git-read, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/02e5520ae12200a22d98bba3fb7f9e109e7f7b88"
+    },
+    {
+     "at": "2026-12-18T23:48:04Z",
+     "message": "Merge pull request #3724 from korczis/fix/the-site-names-the-version-it-serves",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/25668f227264bb66cfe1675964696844d3c4d340"
+    },
+    {
+     "at": "2026-12-18T19:46:14Z",
+     "message": "fix(site): the homepage's status line holds its text at every width",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/b42b490c6f74659502fb03652be61d9145822fd8"
+    },
+    {
+     "at": "2026-12-18T18:55:36Z",
+     "message": "merge: the trunk repair with its selection tested",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/5a9275133cf1b534a73f355f5560054997f84732"
+    },
+    {
+     "at": "2026-12-18T18:25:23Z",
+     "message": "test(devcontext): the public selection is run by a test of its own",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/93674b57401c12b9d2168253b5ed7c6859239352"
+    },
+    {
+     "at": "2026-12-18T17:12:51Z",
+     "message": "merge: the trunk repair with its context measurement current again",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/1051b58f09fe83c034665648c566f77f4b74f2cf"
+    },
+    {
+     "at": "2026-12-18T16:58:10Z",
+     "message": "chore(economics): the context selection is measured again at 7cff1cf",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/765fd612270fee85705f6a66705454952f4d837d"
+    },
+    {
+     "at": "2026-12-18T16:11:23Z",
+     "message": "merge: the trunk repair with the economics case inside its bound",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/83e97db17027d919104c1467d1421880549f48ea"
+    },
+    {
+     "at": "2026-12-18T15:48:49Z",
+     "message": "fix(ci): the economics case fits its bound, and case 3045 reads a build line with flags",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7cff1cf16491d0fb9bf297967bd17790732ee0d7"
+    },
+    {
+     "at": "2026-12-18T15:20:39Z",
+     "message": "fix(site): only a page that names a release is asked for its source",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/e3d94d0c247e977a6117ab8fafd74d09415b74c8"
+    },
+    {
+     "at": "2026-12-18T14:15:31Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/738dd776b67d2a60b4474994487dc3c88b262eae"
+    },
+    {
+     "at": "2026-12-18T14:03:12Z",
+     "message": "merge: the repair's head f38a2b0 into the site's version",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/28d1388568384307d42f5fb1e39fbb15b62952e9"
+    },
+    {
+     "at": "2026-12-18T13:45:48Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/f38a2b002d1e48668cefaf22669f1c0bf51262af"
+    },
+    {
+     "at": "2026-12-18T13:33:34Z",
+     "message": "merge: the site builds from committed data, into the repair (#3716)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/84eec199a2cb06c8e2a3f9ff57395b3e8939b857"
+    },
+    {
+     "at": "2026-12-18T13:27:48Z",
+     "message": "fix(ui): the bar is measured from its own corner, not the page's (I5296)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/d5b2fedf65dcca5b6d8c4048616cfee97d875170"
+    },
+    {
+     "at": "2026-12-18T12:50:11Z",
+     "message": "fix(site): the unreleased source stands in a strip above the bar (I5296)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/cfc0c9bc827673845439e75928f5846dc84739db"
+    },
+    {
+     "at": "2026-12-18T11:32:36Z",
+     "message": "merge: the repair's head 2d10a02 into the site's version, derived at this head (I5296)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/f35c92f466102df7ad9d752f85b168fd67eebd55"
+    },
+    {
+     "at": "2026-12-18T10:58:39Z",
+     "message": "chore(derive): the delivery projection at the repair's head (I5294, I5295)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2d10a02871f2b395350d9d3d75810640cc9e46ca"
+    },
+    {
+     "at": "2026-12-18T10:15:20Z",
+     "message": "fix(site): every page names the source it serves beside the stable release (I5296)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/aec23e4ea0a2e8f1eaa2f1189a11488473d16393"
+    },
+    {
+     "at": "2026-12-18T10:00:04Z",
+     "message": "merge: the UI audit's own port and lsof's warnings (I5295) into the repair, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2247a251ad42a4238981201f8253889c5cda26de"
+    }
+   ],
+   "languages": [
+    {
+     "name": "Rust",
+     "share": 60.8
+    },
+    {
+     "name": "Shell",
+     "share": 29.6
+    },
+    {
+     "name": "JavaScript",
+     "share": 4.1
+    },
+    {
+     "name": "HTML",
+     "share": 3.7
+    },
+    {
+     "name": "CSS",
+     "share": 0.6
+    },
+    {
+     "name": "Python",
+     "share": 0.4
+    }
+   ],
+   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://majordomus.dev",
+   "curated": true,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "homenet-public",
+   "period": 12,
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "category": "systems",
+   "language": "JavaScript",
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-20T10:51:32Z",
+   "last_commit": "2026-12-20T10:51:31Z",
+   "last_message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
+   "commits": [
+    {
+     "at": "2026-12-20T10:51:31Z",
+     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
+     "url": "https://github.com/korczis/homenet-public/commit/255e9f527c4b201c1a4b44597ebb19ef1f1ca1c7"
+    },
+    {
+     "at": "2026-12-19T23:56:16Z",
+     "message": "chore(export): publish homenet 1694722",
+     "url": "https://github.com/korczis/homenet-public/commit/0630758f6837e68c8e4c69c49a54b1e08d7d384f"
+    },
+    {
+     "at": "2026-12-19T20:53:38Z",
+     "message": "chore(export): publish homenet 9d00439",
+     "url": "https://github.com/korczis/homenet-public/commit/8e2a5cc5aa440d9dd16f3a426089a3c01781cbdc"
+    },
+    {
+     "at": "2026-12-19T11:41:34Z",
+     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
+     "url": "https://github.com/korczis/homenet-public/commit/be29b7c51317a11e807d41553c743536d972ab58"
+    },
+    {
+     "at": "2026-12-18T11:34:23Z",
+     "message": "chore(export): publish homenet 24dda52",
+     "url": "https://github.com/korczis/homenet-public/commit/563a6fd186ee64c3f17c8ed5d3fcd06a2ba6d0c0"
+    },
+    {
+     "at": "2026-12-18T11:20:37Z",
+     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
+     "url": "https://github.com/korczis/homenet-public/commit/e90af386a86d5690be902b2fd8d209ebab8d9dea"
+    },
+    {
+     "at": "2026-12-18T09:14:28Z",
+     "message": "chore(export): publish homenet 8a9880d",
+     "url": "https://github.com/korczis/homenet-public/commit/d9e1e99ae5dabe6b1dd1fc2df106b189bc947dfa"
+    },
+    {
+     "at": "2026-12-18T06:52:37Z",
+     "message": "chore(export): publish homenet 58603b5",
+     "url": "https://github.com/korczis/homenet-public/commit/7d76e8a8517951188fecea8e498e833d880507a1"
+    },
+    {
+     "at": "2026-12-18T04:44:20Z",
+     "message": "chore(export): publish homenet 7bbc871",
+     "url": "https://github.com/korczis/homenet-public/commit/2c141bc105d88a27f87d292ea35bd1e4e96f0c34"
+    },
+    {
+     "at": "2026-12-18T04:18:19Z",
+     "message": "chore(export): publish homenet 60001c9",
+     "url": "https://github.com/korczis/homenet-public/commit/453ba82e470543e0d1bf190a6fd62474b160ce1a"
+    },
+    {
+     "at": "2026-12-18T03:01:13Z",
+     "message": "chore(export): publish homenet d277b6b",
+     "url": "https://github.com/korczis/homenet-public/commit/70bb5f326ee5e347125cee0ef987fa8574c3c19b"
+    },
+    {
+     "at": "2026-12-18T02:26:33Z",
+     "message": "chore(export): publish homenet 7cea493",
+     "url": "https://github.com/korczis/homenet-public/commit/5352303c2e191df42e48c0147982d966e9ae356a"
+    },
+    {
+     "at": "2026-12-18T01:08:55Z",
+     "message": "chore(export): publish homenet 093df77",
+     "url": "https://github.com/korczis/homenet-public/commit/51b48fd5ef3e6841661be9bc61fb2fe88eb36ba6"
+    },
+    {
+     "at": "2026-12-18T00:49:01Z",
+     "message": "chore(export): publish homenet e3bef73",
+     "url": "https://github.com/korczis/homenet-public/commit/b0d65c9810f5d96bd18fd3e92875b00687337357"
+    },
+    {
+     "at": "2026-12-18T00:22:10Z",
+     "message": "chore(export): publish homenet d089841",
+     "url": "https://github.com/korczis/homenet-public/commit/e1aba6747006be20b5f406abe286f49cf1e3bec1"
+    },
+    {
+     "at": "2026-12-17T23:35:27Z",
+     "message": "chore(export): publish homenet da3a637",
+     "url": "https://github.com/korczis/homenet-public/commit/8690b397d172fa3dfceb87fd5aaaed64e056cf22"
+    },
+    {
+     "at": "2026-12-17T22:28:36Z",
+     "message": "chore(export): publish homenet e031687",
+     "url": "https://github.com/korczis/homenet-public/commit/6b69f3116d8daaa627d95837458ea49fd467844e"
+    },
+    {
+     "at": "2026-12-17T22:06:16Z",
+     "message": "chore(export): publish homenet f5b2788",
+     "url": "https://github.com/korczis/homenet-public/commit/c5636514cb8bdc2ddf73128dd9a1cb2f92f21639"
+    },
+    {
+     "at": "2026-12-17T21:20:29Z",
+     "message": "chore(export): publish homenet d4da3fb",
+     "url": "https://github.com/korczis/homenet-public/commit/d60cb3c32c9b33a457ea42fa70219b7828d1704a"
+    },
+    {
+     "at": "2026-12-17T21:13:26Z",
+     "message": "chore(export): publish homenet 537487f",
+     "url": "https://github.com/korczis/homenet-public/commit/376a68576c5dded9c6c247d705305ea3b6f5c98d"
+    },
+    {
+     "at": "2026-12-17T20:13:59Z",
+     "message": "chore(export): publish homenet 53e64ae",
+     "url": "https://github.com/korczis/homenet-public/commit/c5789ec005bff1bddee8904a85c84972c8490fcd"
+    },
+    {
+     "at": "2026-12-17T19:43:06Z",
+     "message": "chore(export): publish homenet 66822d0",
+     "url": "https://github.com/korczis/homenet-public/commit/06abd3c203402a528bb9723d09119467ffa5f965"
+    },
+    {
+     "at": "2026-12-17T19:18:38Z",
+     "message": "chore(export): publish homenet c61d955",
+     "url": "https://github.com/korczis/homenet-public/commit/6f2e929207a6597d583c3311e2d6d6ae7075f7c4"
+    },
+    {
+     "at": "2026-12-16T01:30:49Z",
+     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
+     "url": "https://github.com/korczis/homenet-public/commit/373bf2282ba08904bc9bea86d035583ea2085832"
+    },
+    {
+     "at": "2026-12-15T17:40:52Z",
+     "message": "chore(export): publish homenet ca80f37",
+     "url": "https://github.com/korczis/homenet-public/commit/d6d83b018fe34c1ba4326111bd84a5ec243319db"
+    },
+    {
+     "at": "2026-12-15T12:13:42Z",
+     "message": "chore(export): publish homenet eb3d674",
+     "url": "https://github.com/korczis/homenet-public/commit/5c9a816aeae1563c268e5071886df4f666d1af2e"
+    },
+    {
+     "at": "2026-12-15T11:20:40Z",
+     "message": "chore(export): publish homenet 0bd2a61",
+     "url": "https://github.com/korczis/homenet-public/commit/27afec5ca93954ae498ead273aac276055f884ed"
+    },
+    {
+     "at": "2026-12-15T00:26:32Z",
+     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
+     "url": "https://github.com/korczis/homenet-public/commit/7372f00eb5f70dd9cf5eb9662a2cee74f9786429"
+    },
+    {
+     "at": "2026-12-14T20:54:10Z",
+     "message": "chore(export): publish homenet 35da4cd",
+     "url": "https://github.com/korczis/homenet-public/commit/88dac4ccf150028c46429328cdacb546780ccdd6"
+    },
+    {
+     "at": "2026-12-14T20:04:44Z",
+     "message": "chore(export): publish homenet 150b917",
+     "url": "https://github.com/korczis/homenet-public/commit/9efdc90d03e85538b1ad3c020d34e6eaca8bde2a"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 72.8
+    },
+    {
+     "name": "TypeScript",
+     "share": 26.7
+    },
+    {
+     "name": "CSS",
+     "share": 0.3
+    },
+    {
+     "name": "Shell",
+     "share": 0.2
+    }
+   ],
+   "readme": "A home network kept as code. 11 machines, 19 links, 2 DNS resolvers, 4 metrics agents, 10 architecture decisions and 42 binding resolutions, all described once and everything else derived.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [],
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "curated": true,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "korczis.github.io",
+   "period": 12,
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-20T06:55:23Z",
+   "last_commit": "2026-12-20T06:52:41Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
+   "commits": [
+    {
+     "at": "2026-12-20T06:52:41Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f3f5fe80b2562a4a8dc549783f96e2128c093cc0"
+    },
+    {
+     "at": "2026-12-20T01:22:58Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/24e4598a4bf9925d1037164fc011c36d0a244d80"
+    },
+    {
+     "at": "2026-12-19T22:27:55Z",
+     "message": "Merge pull request #114 from korczis/feature/masscan-entry",
+     "url": "https://github.com/korczis/korczis.github.io/commit/70a6f83bd480043fe8c9cc8a336751f093a6bc06"
+    },
+    {
+     "at": "2026-12-19T18:55:36Z",
+     "message": "fix(spotlight): Grand Finale's scenarios are counted from ifever.dev's own sitemap",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a6d7d1e172635e8ec50a3f29e8892a165d298fb7"
+    },
+    {
+     "at": "2026-12-19T18:13:45Z",
+     "message": "chore(data): the catalogue measured again after the merge, masscan in it",
+     "url": "https://github.com/korczis/korczis.github.io/commit/fc6094ccb7df0ce1627f8df3fbc3ba0d81666c02"
+    },
+    {
+     "at": "2026-12-19T18:05:25Z",
+     "message": "chore(data): master merged into the masscan entry, every derived file derived again",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8d78a162eba061a5af9cb73b9eb5f20f5156ded4"
+    },
+    {
+     "at": "2026-12-19T17:30:10Z",
+     "message": "fix(work): Grand Finale is served at ifever.dev, its dossier and spotlight say so",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b66dfaa96dce6da3e2330b917d2caf2decad64e7"
+    },
+    {
+     "at": "2026-12-19T16:01:55Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/feec06b5838d6f3b4621139487c72f0d954fdfe4"
+    },
+    {
+     "at": "2026-12-19T15:12:37Z",
+     "message": "test(screens): the refused picture is a GIF, so the test names no JPEG",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b0bf09fabfe7d8c69819ea96d949e0d7fb8183d1"
+    },
+    {
+     "at": "2026-12-19T15:10:51Z",
+     "message": "feat(work): a project's own screens show on its page, in light and in dark",
+     "url": "https://github.com/korczis/korczis.github.io/commit/214f153a14f276c5f47da7d6106a8a8a762efc5f"
+    },
+    {
+     "at": "2026-12-19T14:05:35Z",
+     "message": "chore(data): master merged into the masscan entry, measured again",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f7db4929a4e4dfe18943a1184aed7c29ab0d9e9a"
+    },
+    {
+     "at": "2026-12-19T08:28:08Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/36e90e9c62507d5ef1ed0dfdfd191b4214e66da6"
+    },
+    {
+     "at": "2026-12-19T05:18:41Z",
+     "message": "Merge pull request #116 from korczis/fix/refresh-installs-the-browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7c6dad592f21097b5e81d4ff6734cf68cc9c0c53"
+    },
+    {
+     "at": "2026-12-19T04:35:32Z",
+     "message": "fix(ci): the refresh sets up the browser its refusals gate drives",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f2a503ef521f20ccfbb69be1b703994ddc6d89a3"
+    },
+    {
+     "at": "2026-12-19T04:11:56Z",
+     "message": "Merge pull request #115 from korczis/fix/spotlight-image-is-ours",
+     "url": "https://github.com/korczis/korczis.github.io/commit/44b9a52e0351d4b9dddc2f8e0e02701dd6770c5e"
+    },
+    {
+     "at": "2026-12-19T02:28:30Z",
+     "message": "feat(landing): the proof says every route is opened in a browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9f58310052e4ef1fe00948b5d0e0901fc00ddf08"
+    },
+    {
+     "at": "2026-12-19T02:27:37Z",
+     "message": "feat(gates): no JPEG anywhere, and one browser test for every route",
+     "url": "https://github.com/korczis/korczis.github.io/commit/227c7c781c27c91de1b3d5b91d9c58de92d1de93"
+    },
+    {
+     "at": "2026-12-19T02:25:56Z",
+     "message": "fix(ui): nothing on a page is wider than a phone at 390 px",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b9b99f0bade00ab0c02c70a27037245bd6fa1ec0"
+    },
+    {
+     "at": "2026-12-19T01:27:31Z",
+     "message": "chore(merge): every page's own social card, from #112",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f6be9cdbe048a646661f164a58737b80e65432c7"
+    },
+    {
+     "at": "2026-12-19T01:11:44Z",
+     "message": "fix(spotlight): the landing shows its own PNG copy of the project's card",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c33a62aac269a34a7b8d8107945ed26005d12ad8"
+    },
+    {
+     "at": "2026-12-19T00:13:39Z",
+     "message": "test(data): the whole measurement runs against stand-in forge commands",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f3a9ee0e280d0fe762e7b0601c9ef7dac9d71f5d"
+    },
+    {
+     "at": "2026-12-19T00:10:15Z",
+     "message": "feat(work): the masscan fork has its page, its dossier and a post in both languages",
+     "url": "https://github.com/korczis/korczis.github.io/commit/43af78d17418084208c83ab81577cf358ad5d41e"
+    },
+    {
+     "at": "2026-12-19T00:09:41Z",
+     "message": "feat(data): a declared fork is listed and judged by the commits it adds",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ce1731671508ba8147363db582f104146b066968"
+    },
+    {
+     "at": "2026-12-18T19:25:20Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/05f0439a2664389394228a02d1586df32e4dee3e"
+    },
+    {
+     "at": "2026-12-18T14:14:22Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/09c206e907f619012fc7b13d2dfd3e7a50830fb7"
+    },
+    {
+     "at": "2026-12-18T12:01:44Z",
+     "message": "Merge pull request #105 from korczis/feature/phone-reading-size",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ebbc4020bd44defd930bac3f4421fb3d9ca093eb"
+    },
+    {
+     "at": "2026-12-18T11:39:59Z",
+     "message": "Merge pull request #111 from korczis/feature/boundary-proven",
+     "url": "https://github.com/korczis/korczis.github.io/commit/08c8917fea422d4f9b5b87db61a5514e5ecf9b5f"
+    },
+    {
+     "at": "2026-12-18T11:31:36Z",
+     "message": "chore(quality): every indexable page has a card of its own, the bar is 100 %",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7ff5cd1d17d2e9e569166cfedf478839319ab2ce"
+    },
+    {
+     "at": "2026-12-18T11:31:13Z",
+     "message": "chore(merge): the boundary test and the new landing from #111",
+     "url": "https://github.com/korczis/korczis.github.io/commit/09abe04c3b0c32f40eec53972b570b54ec9aba3f"
+    },
+    {
+     "at": "2026-12-18T11:26:52Z",
+     "message": "refactor(audit): the page measures every control, the script judges the size",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a96f26a5869f87fb2cd2d6668db30556ae21619a"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 69.4
+    },
+    {
+     "name": "HTML",
+     "share": 28.4
+    },
+    {
+     "name": "Shell",
+     "share": 0.9
+    },
+    {
+     "name": "CSS",
+     "share": 0.8
+    },
+    {
+     "name": "TypeScript",
+     "share": 0.5
+    }
+   ],
+   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "curated": false,
+   "stars": 0,
+   "supervised": true
+  },
   {
    "name": "grand-finale",
    "period": 12,
@@ -224,409 +847,6 @@
    "curated": true,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "period": 12,
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "category": "web",
-   "language": "JavaScript",
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-20T01:25:10Z",
-   "last_commit": "2026-12-20T01:22:58Z",
-   "last_message": "chore(data): refresh the snapshot and the index",
-   "commits": [
-    {
-     "at": "2026-12-20T01:22:58Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/24e4598a4bf9925d1037164fc011c36d0a244d80"
-    },
-    {
-     "at": "2026-12-19T22:27:55Z",
-     "message": "Merge pull request #114 from korczis/feature/masscan-entry",
-     "url": "https://github.com/korczis/korczis.github.io/commit/70a6f83bd480043fe8c9cc8a336751f093a6bc06"
-    },
-    {
-     "at": "2026-12-19T18:55:36Z",
-     "message": "fix(spotlight): Grand Finale's scenarios are counted from ifever.dev's own sitemap",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a6d7d1e172635e8ec50a3f29e8892a165d298fb7"
-    },
-    {
-     "at": "2026-12-19T18:13:45Z",
-     "message": "chore(data): the catalogue measured again after the merge, masscan in it",
-     "url": "https://github.com/korczis/korczis.github.io/commit/fc6094ccb7df0ce1627f8df3fbc3ba0d81666c02"
-    },
-    {
-     "at": "2026-12-19T18:05:25Z",
-     "message": "chore(data): master merged into the masscan entry, every derived file derived again",
-     "url": "https://github.com/korczis/korczis.github.io/commit/8d78a162eba061a5af9cb73b9eb5f20f5156ded4"
-    },
-    {
-     "at": "2026-12-19T17:30:10Z",
-     "message": "fix(work): Grand Finale is served at ifever.dev, its dossier and spotlight say so",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b66dfaa96dce6da3e2330b917d2caf2decad64e7"
-    },
-    {
-     "at": "2026-12-19T16:01:55Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/feec06b5838d6f3b4621139487c72f0d954fdfe4"
-    },
-    {
-     "at": "2026-12-19T15:12:37Z",
-     "message": "test(screens): the refused picture is a GIF, so the test names no JPEG",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b0bf09fabfe7d8c69819ea96d949e0d7fb8183d1"
-    },
-    {
-     "at": "2026-12-19T15:10:51Z",
-     "message": "feat(work): a project's own screens show on its page, in light and in dark",
-     "url": "https://github.com/korczis/korczis.github.io/commit/214f153a14f276c5f47da7d6106a8a8a762efc5f"
-    },
-    {
-     "at": "2026-12-19T14:05:35Z",
-     "message": "chore(data): master merged into the masscan entry, measured again",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f7db4929a4e4dfe18943a1184aed7c29ab0d9e9a"
-    },
-    {
-     "at": "2026-12-19T08:28:08Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/36e90e9c62507d5ef1ed0dfdfd191b4214e66da6"
-    },
-    {
-     "at": "2026-12-19T05:18:41Z",
-     "message": "Merge pull request #116 from korczis/fix/refresh-installs-the-browser",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7c6dad592f21097b5e81d4ff6734cf68cc9c0c53"
-    },
-    {
-     "at": "2026-12-19T04:35:32Z",
-     "message": "fix(ci): the refresh sets up the browser its refusals gate drives",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f2a503ef521f20ccfbb69be1b703994ddc6d89a3"
-    },
-    {
-     "at": "2026-12-19T04:11:56Z",
-     "message": "Merge pull request #115 from korczis/fix/spotlight-image-is-ours",
-     "url": "https://github.com/korczis/korczis.github.io/commit/44b9a52e0351d4b9dddc2f8e0e02701dd6770c5e"
-    },
-    {
-     "at": "2026-12-19T02:28:30Z",
-     "message": "feat(landing): the proof says every route is opened in a browser",
-     "url": "https://github.com/korczis/korczis.github.io/commit/9f58310052e4ef1fe00948b5d0e0901fc00ddf08"
-    },
-    {
-     "at": "2026-12-19T02:27:37Z",
-     "message": "feat(gates): no JPEG anywhere, and one browser test for every route",
-     "url": "https://github.com/korczis/korczis.github.io/commit/227c7c781c27c91de1b3d5b91d9c58de92d1de93"
-    },
-    {
-     "at": "2026-12-19T02:25:56Z",
-     "message": "fix(ui): nothing on a page is wider than a phone at 390 px",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b9b99f0bade00ab0c02c70a27037245bd6fa1ec0"
-    },
-    {
-     "at": "2026-12-19T01:27:31Z",
-     "message": "chore(merge): every page's own social card, from #112",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f6be9cdbe048a646661f164a58737b80e65432c7"
-    },
-    {
-     "at": "2026-12-19T01:11:44Z",
-     "message": "fix(spotlight): the landing shows its own PNG copy of the project's card",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c33a62aac269a34a7b8d8107945ed26005d12ad8"
-    },
-    {
-     "at": "2026-12-19T00:13:39Z",
-     "message": "test(data): the whole measurement runs against stand-in forge commands",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f3a9ee0e280d0fe762e7b0601c9ef7dac9d71f5d"
-    },
-    {
-     "at": "2026-12-19T00:10:15Z",
-     "message": "feat(work): the masscan fork has its page, its dossier and a post in both languages",
-     "url": "https://github.com/korczis/korczis.github.io/commit/43af78d17418084208c83ab81577cf358ad5d41e"
-    },
-    {
-     "at": "2026-12-19T00:09:41Z",
-     "message": "feat(data): a declared fork is listed and judged by the commits it adds",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ce1731671508ba8147363db582f104146b066968"
-    },
-    {
-     "at": "2026-12-18T19:25:20Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/05f0439a2664389394228a02d1586df32e4dee3e"
-    },
-    {
-     "at": "2026-12-18T14:14:22Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/09c206e907f619012fc7b13d2dfd3e7a50830fb7"
-    },
-    {
-     "at": "2026-12-18T12:01:44Z",
-     "message": "Merge pull request #105 from korczis/feature/phone-reading-size",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ebbc4020bd44defd930bac3f4421fb3d9ca093eb"
-    },
-    {
-     "at": "2026-12-18T11:39:59Z",
-     "message": "Merge pull request #111 from korczis/feature/boundary-proven",
-     "url": "https://github.com/korczis/korczis.github.io/commit/08c8917fea422d4f9b5b87db61a5514e5ecf9b5f"
-    },
-    {
-     "at": "2026-12-18T11:31:36Z",
-     "message": "chore(quality): every indexable page has a card of its own, the bar is 100 %",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7ff5cd1d17d2e9e569166cfedf478839319ab2ce"
-    },
-    {
-     "at": "2026-12-18T11:31:13Z",
-     "message": "chore(merge): the boundary test and the new landing from #111",
-     "url": "https://github.com/korczis/korczis.github.io/commit/09abe04c3b0c32f40eec53972b570b54ec9aba3f"
-    },
-    {
-     "at": "2026-12-18T11:26:52Z",
-     "message": "refactor(audit): the page measures every control, the script judges the size",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a96f26a5869f87fb2cd2d6668db30556ae21619a"
-    },
-    {
-     "at": "2026-12-18T11:23:53Z",
-     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
-     "url": "https://github.com/korczis/korczis.github.io/commit/1abfdae33a8138d2a6c8827f8b14af971d672018"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 69.4
-    },
-    {
-     "name": "HTML",
-     "share": 28.4
-    },
-    {
-     "name": "Shell",
-     "share": 0.9
-    },
-    {
-     "name": "CSS",
-     "share": 0.8
-    },
-    {
-     "name": "TypeScript",
-     "share": 0.5
-    }
-   ],
-   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "curated": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "homenet-public",
-   "period": 12,
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "category": "systems",
-   "language": "JavaScript",
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-19T23:56:18Z",
-   "last_commit": "2026-12-19T23:56:16Z",
-   "last_message": "chore(export): publish homenet 1694722",
-   "commits": [
-    {
-     "at": "2026-12-19T23:56:16Z",
-     "message": "chore(export): publish homenet 1694722",
-     "url": "https://github.com/korczis/homenet-public/commit/0630758f6837e68c8e4c69c49a54b1e08d7d384f"
-    },
-    {
-     "at": "2026-12-19T20:53:38Z",
-     "message": "chore(export): publish homenet 9d00439",
-     "url": "https://github.com/korczis/homenet-public/commit/8e2a5cc5aa440d9dd16f3a426089a3c01781cbdc"
-    },
-    {
-     "at": "2026-12-19T11:41:34Z",
-     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
-     "url": "https://github.com/korczis/homenet-public/commit/be29b7c51317a11e807d41553c743536d972ab58"
-    },
-    {
-     "at": "2026-12-18T11:34:23Z",
-     "message": "chore(export): publish homenet 24dda52",
-     "url": "https://github.com/korczis/homenet-public/commit/563a6fd186ee64c3f17c8ed5d3fcd06a2ba6d0c0"
-    },
-    {
-     "at": "2026-12-18T11:20:37Z",
-     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
-     "url": "https://github.com/korczis/homenet-public/commit/e90af386a86d5690be902b2fd8d209ebab8d9dea"
-    },
-    {
-     "at": "2026-12-18T09:14:28Z",
-     "message": "chore(export): publish homenet 8a9880d",
-     "url": "https://github.com/korczis/homenet-public/commit/d9e1e99ae5dabe6b1dd1fc2df106b189bc947dfa"
-    },
-    {
-     "at": "2026-12-18T06:52:37Z",
-     "message": "chore(export): publish homenet 58603b5",
-     "url": "https://github.com/korczis/homenet-public/commit/7d76e8a8517951188fecea8e498e833d880507a1"
-    },
-    {
-     "at": "2026-12-18T04:44:20Z",
-     "message": "chore(export): publish homenet 7bbc871",
-     "url": "https://github.com/korczis/homenet-public/commit/2c141bc105d88a27f87d292ea35bd1e4e96f0c34"
-    },
-    {
-     "at": "2026-12-18T04:18:19Z",
-     "message": "chore(export): publish homenet 60001c9",
-     "url": "https://github.com/korczis/homenet-public/commit/453ba82e470543e0d1bf190a6fd62474b160ce1a"
-    },
-    {
-     "at": "2026-12-18T03:01:13Z",
-     "message": "chore(export): publish homenet d277b6b",
-     "url": "https://github.com/korczis/homenet-public/commit/70bb5f326ee5e347125cee0ef987fa8574c3c19b"
-    },
-    {
-     "at": "2026-12-18T02:26:33Z",
-     "message": "chore(export): publish homenet 7cea493",
-     "url": "https://github.com/korczis/homenet-public/commit/5352303c2e191df42e48c0147982d966e9ae356a"
-    },
-    {
-     "at": "2026-12-18T01:08:55Z",
-     "message": "chore(export): publish homenet 093df77",
-     "url": "https://github.com/korczis/homenet-public/commit/51b48fd5ef3e6841661be9bc61fb2fe88eb36ba6"
-    },
-    {
-     "at": "2026-12-18T00:49:01Z",
-     "message": "chore(export): publish homenet e3bef73",
-     "url": "https://github.com/korczis/homenet-public/commit/b0d65c9810f5d96bd18fd3e92875b00687337357"
-    },
-    {
-     "at": "2026-12-18T00:22:10Z",
-     "message": "chore(export): publish homenet d089841",
-     "url": "https://github.com/korczis/homenet-public/commit/e1aba6747006be20b5f406abe286f49cf1e3bec1"
-    },
-    {
-     "at": "2026-12-17T23:35:27Z",
-     "message": "chore(export): publish homenet da3a637",
-     "url": "https://github.com/korczis/homenet-public/commit/8690b397d172fa3dfceb87fd5aaaed64e056cf22"
-    },
-    {
-     "at": "2026-12-17T22:28:36Z",
-     "message": "chore(export): publish homenet e031687",
-     "url": "https://github.com/korczis/homenet-public/commit/6b69f3116d8daaa627d95837458ea49fd467844e"
-    },
-    {
-     "at": "2026-12-17T22:06:16Z",
-     "message": "chore(export): publish homenet f5b2788",
-     "url": "https://github.com/korczis/homenet-public/commit/c5636514cb8bdc2ddf73128dd9a1cb2f92f21639"
-    },
-    {
-     "at": "2026-12-17T21:20:29Z",
-     "message": "chore(export): publish homenet d4da3fb",
-     "url": "https://github.com/korczis/homenet-public/commit/d60cb3c32c9b33a457ea42fa70219b7828d1704a"
-    },
-    {
-     "at": "2026-12-17T21:13:26Z",
-     "message": "chore(export): publish homenet 537487f",
-     "url": "https://github.com/korczis/homenet-public/commit/376a68576c5dded9c6c247d705305ea3b6f5c98d"
-    },
-    {
-     "at": "2026-12-17T20:13:59Z",
-     "message": "chore(export): publish homenet 53e64ae",
-     "url": "https://github.com/korczis/homenet-public/commit/c5789ec005bff1bddee8904a85c84972c8490fcd"
-    },
-    {
-     "at": "2026-12-17T19:43:06Z",
-     "message": "chore(export): publish homenet 66822d0",
-     "url": "https://github.com/korczis/homenet-public/commit/06abd3c203402a528bb9723d09119467ffa5f965"
-    },
-    {
-     "at": "2026-12-17T19:18:38Z",
-     "message": "chore(export): publish homenet c61d955",
-     "url": "https://github.com/korczis/homenet-public/commit/6f2e929207a6597d583c3311e2d6d6ae7075f7c4"
-    },
-    {
-     "at": "2026-12-16T01:30:49Z",
-     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
-     "url": "https://github.com/korczis/homenet-public/commit/373bf2282ba08904bc9bea86d035583ea2085832"
-    },
-    {
-     "at": "2026-12-15T17:40:52Z",
-     "message": "chore(export): publish homenet ca80f37",
-     "url": "https://github.com/korczis/homenet-public/commit/d6d83b018fe34c1ba4326111bd84a5ec243319db"
-    },
-    {
-     "at": "2026-12-15T12:13:42Z",
-     "message": "chore(export): publish homenet eb3d674",
-     "url": "https://github.com/korczis/homenet-public/commit/5c9a816aeae1563c268e5071886df4f666d1af2e"
-    },
-    {
-     "at": "2026-12-15T11:20:40Z",
-     "message": "chore(export): publish homenet 0bd2a61",
-     "url": "https://github.com/korczis/homenet-public/commit/27afec5ca93954ae498ead273aac276055f884ed"
-    },
-    {
-     "at": "2026-12-15T00:26:32Z",
-     "message": "chore(ecosystem): daily refresh of the public ecosystem snapshot",
-     "url": "https://github.com/korczis/homenet-public/commit/7372f00eb5f70dd9cf5eb9662a2cee74f9786429"
-    },
-    {
-     "at": "2026-12-14T20:54:10Z",
-     "message": "chore(export): publish homenet 35da4cd",
-     "url": "https://github.com/korczis/homenet-public/commit/88dac4ccf150028c46429328cdacb546780ccdd6"
-    },
-    {
-     "at": "2026-12-14T20:04:44Z",
-     "message": "chore(export): publish homenet 150b917",
-     "url": "https://github.com/korczis/homenet-public/commit/9efdc90d03e85538b1ad3c020d34e6eaca8bde2a"
-    },
-    {
-     "at": "2026-12-14T17:56:06Z",
-     "message": "chore(export): publish homenet 097efd9",
-     "url": "https://github.com/korczis/homenet-public/commit/e3ea4a47e9e003e11917b88740969b4f6e7ed95a"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 72.8
-    },
-    {
-     "name": "TypeScript",
-     "share": 26.7
-    },
-    {
-     "name": "CSS",
-     "share": 0.3
-    },
-    {
-     "name": "Shell",
-     "share": 0.2
-    }
-   ],
-   "readme": "A home network kept as code. 11 machines, 19 links, 2 DNS resolvers, 4 metrics agents, 10 architecture decisions and 42 binding resolutions, all described once and everything else derived.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [],
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "curated": true,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "algoglyph",
@@ -839,226 +1059,6 @@
    "site": "https://korczis.github.io/algoglyph/",
    "curated": true,
    "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "period": 12,
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "category": "ai",
-   "language": "Rust",
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-20T06:40:03Z",
-   "last_commit": "2026-12-19T15:37:51Z",
-   "last_message": "Merge pull request #3701 from korczis/fix/I5262-case-545-accepts-a-later-git-read",
-   "commits": [
-    {
-     "at": "2026-12-19T15:37:51Z",
-     "message": "Merge pull request #3701 from korczis/fix/I5262-case-545-accepts-a-later-git-read",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/da89801bb0ebb24d1742dcd52d41faef54e8604e"
-    },
-    {
-     "at": "2026-12-19T06:17:17Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a1bac76de988d894e8873031b87f5e1ce833c16f"
-    },
-    {
-     "at": "2026-12-19T06:05:38Z",
-     "message": "merge: master 25668f2272 into fix/I5262-case-545-accepts-a-later-git-read, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/02e5520ae12200a22d98bba3fb7f9e109e7f7b88"
-    },
-    {
-     "at": "2026-12-18T23:48:04Z",
-     "message": "Merge pull request #3724 from korczis/fix/the-site-names-the-version-it-serves",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/25668f227264bb66cfe1675964696844d3c4d340"
-    },
-    {
-     "at": "2026-12-18T19:46:14Z",
-     "message": "fix(site): the homepage's status line holds its text at every width",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/b42b490c6f74659502fb03652be61d9145822fd8"
-    },
-    {
-     "at": "2026-12-18T18:55:36Z",
-     "message": "merge: the trunk repair with its selection tested",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/5a9275133cf1b534a73f355f5560054997f84732"
-    },
-    {
-     "at": "2026-12-18T18:25:23Z",
-     "message": "test(devcontext): the public selection is run by a test of its own",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/93674b57401c12b9d2168253b5ed7c6859239352"
-    },
-    {
-     "at": "2026-12-18T17:12:51Z",
-     "message": "merge: the trunk repair with its context measurement current again",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/1051b58f09fe83c034665648c566f77f4b74f2cf"
-    },
-    {
-     "at": "2026-12-18T16:58:10Z",
-     "message": "chore(economics): the context selection is measured again at 7cff1cf",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/765fd612270fee85705f6a66705454952f4d837d"
-    },
-    {
-     "at": "2026-12-18T16:11:23Z",
-     "message": "merge: the trunk repair with the economics case inside its bound",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/83e97db17027d919104c1467d1421880549f48ea"
-    },
-    {
-     "at": "2026-12-18T15:48:49Z",
-     "message": "fix(ci): the economics case fits its bound, and case 3045 reads a build line with flags",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/7cff1cf16491d0fb9bf297967bd17790732ee0d7"
-    },
-    {
-     "at": "2026-12-18T15:20:39Z",
-     "message": "fix(site): only a page that names a release is asked for its source",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/e3d94d0c247e977a6117ab8fafd74d09415b74c8"
-    },
-    {
-     "at": "2026-12-18T14:15:31Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/738dd776b67d2a60b4474994487dc3c88b262eae"
-    },
-    {
-     "at": "2026-12-18T14:03:12Z",
-     "message": "merge: the repair's head f38a2b0 into the site's version",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/28d1388568384307d42f5fb1e39fbb15b62952e9"
-    },
-    {
-     "at": "2026-12-18T13:45:48Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/f38a2b002d1e48668cefaf22669f1c0bf51262af"
-    },
-    {
-     "at": "2026-12-18T13:33:34Z",
-     "message": "merge: the site builds from committed data, into the repair (#3716)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/84eec199a2cb06c8e2a3f9ff57395b3e8939b857"
-    },
-    {
-     "at": "2026-12-18T13:27:48Z",
-     "message": "fix(ui): the bar is measured from its own corner, not the page's (I5296)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/d5b2fedf65dcca5b6d8c4048616cfee97d875170"
-    },
-    {
-     "at": "2026-12-18T12:50:11Z",
-     "message": "fix(site): the unreleased source stands in a strip above the bar (I5296)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/cfc0c9bc827673845439e75928f5846dc84739db"
-    },
-    {
-     "at": "2026-12-18T11:32:36Z",
-     "message": "merge: the repair's head 2d10a02 into the site's version, derived at this head (I5296)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/f35c92f466102df7ad9d752f85b168fd67eebd55"
-    },
-    {
-     "at": "2026-12-18T10:58:39Z",
-     "message": "chore(derive): the delivery projection at the repair's head (I5294, I5295)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/2d10a02871f2b395350d9d3d75810640cc9e46ca"
-    },
-    {
-     "at": "2026-12-18T10:15:20Z",
-     "message": "fix(site): every page names the source it serves beside the stable release (I5296)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/aec23e4ea0a2e8f1eaa2f1189a11488473d16393"
-    },
-    {
-     "at": "2026-12-18T10:00:04Z",
-     "message": "merge: the UI audit's own port and lsof's warnings (I5295) into the repair, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/2247a251ad42a4238981201f8253889c5cda26de"
-    },
-    {
-     "at": "2026-12-18T09:28:22Z",
-     "message": "chore(derive): the plan page of I5295 (I5295)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/86b4e11e16e182b0376a9b0511260e27ae099f2f"
-    },
-    {
-     "at": "2026-12-18T09:22:58Z",
-     "message": "fix(ci): a UI audit drives the server it started, and lsof's warnings are no hole (I5295)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/5973edc1dfbacffed32b4ab9417f1d9599db80a5"
-    },
-    {
-     "at": "2026-12-18T09:08:10Z",
-     "message": "fix(mesh): the doctor test not asked for the build host holds on the build host (I5294)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ceab3efe7a065cf7eaf9476b795933534f696acd"
-    },
-    {
-     "at": "2026-12-18T02:30:36Z",
-     "message": "merge: master 178d68a380 into fix/I5262-case-545-accepts-a-later-git-read, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ae3728518cb04ac0a7db1bd96770c919707585b9"
-    },
-    {
-     "at": "2026-12-18T01:17:23Z",
-     "message": "Merge remote-tracking branch 'origin/master' into fix/a-hand-deploy-builds-from-the-committed-data",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/59a4dd1ee4cbf5b8976cd99a5aa327c25966e57a"
-    },
-    {
-     "at": "2026-12-18T00:52:44Z",
-     "message": "Merge pull request #3596 from korczis/release/bump-v1.5.1",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/178d68a3808195d45abc1417a2619582e9cf9a19"
-    },
-    {
-     "at": "2026-12-17T20:16:07Z",
-     "message": "chore(derive): the delivery projection observes b7a06b3 (I5274)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/00c8578bdb98a1a904f7e8ade8cb18aafe60e6ad"
-    },
-    {
-     "at": "2026-12-17T19:44:23Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a9a6224fcbb08724c0cd620b550214758d31f9c3"
-    }
-   ],
-   "languages": [
-    {
-     "name": "Rust",
-     "share": 60.8
-    },
-    {
-     "name": "Shell",
-     "share": 29.6
-    },
-    {
-     "name": "JavaScript",
-     "share": 4.1
-    },
-    {
-     "name": "HTML",
-     "share": 3.7
-    },
-    {
-     "name": "CSS",
-     "share": 0.6
-    },
-    {
-     "name": "Python",
-     "share": 0.4
-    }
-   ],
-   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://majordomus.dev",
-   "curated": true,
-   "stars": 1,
    "supervised": true
   },
   {
