@@ -1333,18 +1333,6 @@
           "skill": "media-forensics"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3.6,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-20",
-          "skill": "audit-trail"
-        },
-        {
           "name": "gooddata-fs",
           "title": "gooddata-fs",
           "score": 3,
@@ -1378,6 +1366,18 @@
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-16",
+          "skill": "audit-trail"
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2.6,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2026-12-20",
           "skill": "audit-trail"
         },
         {
@@ -2385,7 +2385,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-19",
+          "pushed": "2026-12-20",
           "skill": "orchestration"
         },
         {
@@ -3125,18 +3125,6 @@
           "skill": "llm-agents"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3.6,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-20",
-          "skill": "audit-trail"
-        },
-        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "score": 3.5,
@@ -3145,7 +3133,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-19",
+          "pushed": "2026-12-20",
           "skill": "llm-agents"
         },
         {
@@ -3195,6 +3183,18 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "llm-agents"
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2.6,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2026-12-20",
+          "skill": "audit-trail"
         },
         {
           "name": "algoglyph",
@@ -3623,18 +3623,6 @@
           "skill": "policy-as-code"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3.6,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-20",
-          "skill": "audit-trail"
-        },
-        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "score": 3.6,
@@ -3643,7 +3631,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-19",
+          "pushed": "2026-12-20",
           "skill": "policy-as-code"
         },
         {
@@ -3667,7 +3655,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-19",
+          "pushed": "2026-12-20",
           "skill": "llm-agents"
         },
         {
@@ -3729,6 +3717,18 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "llm-agents"
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2.6,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2026-12-20",
+          "skill": "policy-as-code"
         },
         {
           "name": "catharsis-as-a-service",
@@ -4135,18 +4135,6 @@
           "skill": "data-integration"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-20",
-          "skill": "interactive-visualisation"
-        },
-        {
           "name": "prismatic-site",
           "title": "Prismatic site",
           "score": 3,
@@ -4216,6 +4204,18 @@
           "category": "data",
           "site": null,
           "pushed": "2016-12-19",
+          "skill": "interactive-visualisation"
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2026-12-20",
           "skill": "interactive-visualisation"
         },
         {
@@ -6181,17 +6181,6 @@
       ],
       "repos": [
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3.6,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-20"
-        },
-        {
           "name": "sig",
           "title": "SIG",
           "score": 2.8,
@@ -6212,6 +6201,17 @@
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-16"
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2.6,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2026-12-20"
         },
         {
           "name": "algoglyph",
@@ -6533,7 +6533,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-19"
+          "pushed": "2026-12-20"
         },
         {
           "name": "osint-case-ratcliffe-moscow-2026",
@@ -6841,7 +6841,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-19"
+          "pushed": "2026-12-20"
         }
       ],
       "engagements": [
@@ -8012,7 +8012,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-19"
+          "pushed": "2026-12-20"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -8037,17 +8037,6 @@
           "pushed": "2026-12-19"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-20"
-        },
-        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "score": 3,
@@ -8056,7 +8045,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-19"
+          "pushed": "2026-12-20"
         },
         {
           "name": "data-atlas",
@@ -8079,6 +8068,17 @@
           "category": "knowledge",
           "site": "https://korczis.github.io/prismatic-flipperzero/",
           "pushed": "2026-12-15"
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2.6,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2026-12-20"
         },
         {
           "name": "catharsis-as-a-service",
@@ -8239,17 +8239,6 @@
           "pushed": "2026-12-19"
         },
         {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "score": 3,
-          "slug": "grand-finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "category": "security",
-          "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-20"
-        },
-        {
           "name": "gooddata-graphql",
           "title": "gooddata-graphql",
           "score": 2.6,
@@ -8270,6 +8259,17 @@
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
           "pushed": "2026-12-15"
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2026-12-20"
         }
       ],
       "engagements": [],

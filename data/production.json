@@ -1,12 +1,12 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-20T01:20:57.617Z",
+  "measured_at": "2026-12-20T06:50:15.790Z",
   "max_gaps": 1,
   "totals": {
     "live": 20,
     "deploy": {
-      "current": 18,
-      "deploying": 1,
+      "current": 19,
+      "deploying": 0,
       "stale": 1,
       "hand": 0,
       "none": 0,
@@ -32,7 +32,7 @@
       "served": "178d68a3808195d45abc1417a2619582e9cf9a19",
       "deploy": {
         "state": "stale",
-        "detail": "production 178d68a3, trunk master da89801b: 35 commit(s) ahead, undeployed since 2026-12-18T23:48:04Z (25 h)",
+        "detail": "production 178d68a3, trunk master da89801b: 35 commit(s) ahead, undeployed since 2026-12-18T23:48:04Z (31 h)",
         "failing": true
       },
       "verify": {
@@ -343,18 +343,18 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "c78286284286528b460ec7e320f98f2b17efab23",
-      "served": "e3de97d3e5e31c1d3721cf4cdcefb54dd49814e5",
+      "head": "9e0053e4655c5696672e90f29b036074f0799407",
+      "served": "9e0053e4655c5696672e90f29b036074f0799407",
       "deploy": {
-        "state": "deploying",
-        "detail": "production e3de97d3, trunk main c7828628: 38 commit(s) ahead, undeployed since 2026-12-19T23:06:24Z (2 h)",
+        "state": "current",
+        "detail": "production 9e0053e4, trunk main 9e0053e4",
         "failing": false
       },
       "verify": {
         "state": "failed",
-        "detail": "verify (1 job, run 50546952421) on the served e3de97d3: verify cancelled",
+        "detail": "verify (1 job, run 50571946596) on the served 9e0053e4: verify failure",
         "job": "verify",
-        "run": "https://github.com/korczis/grand-finale/actions/runs/50546952421",
+        "run": "https://github.com/korczis/grand-finale/actions/runs/50571946596",
         "failing": true
       }
     },

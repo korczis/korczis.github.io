@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-20T01:20:38Z",
+ "generated_at": "2026-12-20T06:49:52Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,7 +18,7 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 6,
+ "asked": 3,
  "repos": [
   {
    "name": "grand-finale",
@@ -27,10 +27,30 @@
    "category": "security",
    "language": "Rust",
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-20T00:55:16Z",
-   "last_commit": "2026-12-20T00:52:40Z",
-   "last_message": "Merge pull request #142 from korczis/fix/cards-are-png",
+   "pushed_at": "2026-12-20T03:10:03Z",
+   "last_commit": "2026-12-20T02:44:49Z",
+   "last_message": "Merge pull request #171 from korczis/fix/pages-base-is-https",
    "commits": [
+    {
+     "at": "2026-12-20T02:44:49Z",
+     "message": "Merge pull request #171 from korczis/fix/pages-base-is-https",
+     "url": "https://github.com/korczis/grand-finale/commit/9e0053e4655c5696672e90f29b036074f0799407"
+    },
+    {
+     "at": "2026-12-20T02:05:47Z",
+     "message": "Merge pull request #159 from korczis/fix/social-card-version",
+     "url": "https://github.com/korczis/grand-finale/commit/452632eb9efbb27122c44d8abc9fc8412f270e51"
+    },
+    {
+     "at": "2026-12-20T01:35:11Z",
+     "message": "merge: origin/main (c7828628, #142 #167 #175) into fix/pages-base-is-https (I0490)",
+     "url": "https://github.com/korczis/grand-finale/commit/80289097f79dbdd687cc588c955cbe155ff87a4f"
+    },
+    {
+     "at": "2026-12-20T00:54:43Z",
+     "message": "merge: main into fix/social-card-version, the versioned card is the PNG (I0470)",
+     "url": "https://github.com/korczis/grand-finale/commit/6ba60895d04344864cddcce00ba7443364258b4a"
+    },
     {
      "at": "2026-12-20T00:52:40Z",
      "message": "Merge pull request #142 from korczis/fix/cards-are-png",
@@ -45,6 +65,11 @@
      "at": "2026-12-19T23:57:16Z",
      "message": "Merge pull request #175 from korczis/fix/out-of-order-entry-keeps-round-position",
      "url": "https://github.com/korczis/grand-finale/commit/ca47dd65c8d14503e334bce978a444ee5688df76"
+    },
+    {
+     "at": "2026-12-19T23:25:47Z",
+     "message": "merge: origin/main (8997aabf, #140 #143 #172) into fix/pages-base-is-https (I0490)",
+     "url": "https://github.com/korczis/grand-finale/commit/253e031b3fec442d95244f5ca24ac3e19894cfa3"
     },
     {
      "at": "2026-12-19T23:06:24Z",
@@ -82,6 +107,11 @@
      "url": "https://github.com/korczis/grand-finale/commit/52ce9bda95a9e8c0207a242de69fb5a46815dbf7"
     },
     {
+     "at": "2026-12-19T21:40:34Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/pages-base-is-https",
+     "url": "https://github.com/korczis/grand-finale/commit/0e90fadee5bcdb896773f21c92fda03cead50c4f"
+    },
+    {
      "at": "2026-12-19T21:07:33Z",
      "message": "Merge pull request #174 from korczis/fix/no-injected-scripts",
      "url": "https://github.com/korczis/grand-finale/commit/90450b16575096ecce4a44e6ef98e85ebe6566f1"
@@ -117,6 +147,11 @@
      "url": "https://github.com/korczis/grand-finale/commit/dab6fcc31ffe7459a26acdd3b794a8e2660cb111"
     },
     {
+     "at": "2026-12-19T19:39:22Z",
+     "message": "test(site): the author page's project links are compared where they lead (I0490)",
+     "url": "https://github.com/korczis/grand-finale/commit/cb5c283c4d15770857c8adbef9eefe48b4bf51d2"
+    },
+    {
      "at": "2026-12-19T19:38:03Z",
      "message": "fix(engine): an entry refused as out of order never counts in a round's evidence position, so it cannot change an announcement (I0494)",
      "url": "https://github.com/korczis/grand-finale/commit/ae74eb32521ed2b3c81241ac2636b716b4aa1e9d"
@@ -127,6 +162,16 @@
      "url": "https://github.com/korczis/grand-finale/commit/a5741824b1d28c6fea8602bc2721867c7c4f1f7a"
     },
     {
+     "at": "2026-12-19T19:28:29Z",
+     "message": "Merge remote-tracking branch 'origin/main' into fix/pages-base-is-https",
+     "url": "https://github.com/korczis/grand-finale/commit/08653c8c60408d4c3f11cf6a85a0eaa8080a8f24"
+    },
+    {
+     "at": "2026-12-19T19:27:33Z",
+     "message": "style(xtask): the case-link test as rustfmt writes it (I0490)",
+     "url": "https://github.com/korczis/grand-finale/commit/8b697e91a50e4a08e85162a8bcd86126cd383380"
+    },
+    {
      "at": "2026-12-19T19:16:19Z",
      "message": "fix(sim): a divided view disagrees also with a round that announces position 0, and the position's cost is stated (I0493)",
      "url": "https://github.com/korczis/grand-finale/commit/e57254e12609e3ca5295e10a8c204122b50d8d19"
@@ -135,65 +180,20 @@
      "at": "2026-12-19T18:53:48Z",
      "message": "Merge origin/main (469f21e6, with #164 and #165) into feature/capability-registry (I0480)",
      "url": "https://github.com/korczis/grand-finale/commit/46655223d04516ab86c0b4927847f8d71b3fba97"
-    },
-    {
-     "at": "2026-12-19T18:51:57Z",
-     "message": "chore(site): the pages and simulations show the traces and engine lines of the closed-second position (I0493)",
-     "url": "https://github.com/korczis/grand-finale/commit/6acb2608b3f2abf21a165f28e5f2f2fb5b580c81"
-    },
-    {
-     "at": "2026-12-19T18:50:36Z",
-     "message": "fix(engine): a round's evidence position counts only the seconds before it opened, so its announcement never changes (I0493)",
-     "url": "https://github.com/korczis/grand-finale/commit/359328cfeed348a531c660a7659d4f6624f7804f"
-    },
-    {
-     "at": "2026-12-19T18:49:58Z",
-     "message": "docs(knowledge): the owner's answer on a round's evidence position, verbatim (I0493)",
-     "url": "https://github.com/korczis/grand-finale/commit/f9c09f31a4026a7d59ee27cce768f331911fb005"
-    },
-    {
-     "at": "2026-12-19T18:39:47Z",
-     "message": "Merge pull request #165 from korczis/feature/about-the-author",
-     "url": "https://github.com/korczis/grand-finale/commit/469f21e6b9ce927725166020ebdd85be45ef88b6"
-    },
-    {
-     "at": "2026-12-19T18:39:45Z",
-     "message": "docs(plan): I0233 covers the masthead size test, whose unsupported picture is now a GIF (I0233)",
-     "url": "https://github.com/korczis/grand-finale/commit/1f1d3467177e3f7b519088a4510335059d08677f"
-    },
-    {
-     "at": "2026-12-19T18:38:58Z",
-     "message": "test(site): an unsupported picture in a refusal test is a GIF, so no source names a JPEG (I0233)",
-     "url": "https://github.com/korczis/grand-finale/commit/8c33091a3e2f44533b1f39684a9ffb5fa6d917ad"
-    },
-    {
-     "at": "2026-12-19T18:20:28Z",
-     "message": "Merge pull request #164 from korczis/feature/response-proofs",
-     "url": "https://github.com/korczis/grand-finale/commit/b4a4e385475b302a09d4f32fd7d09a81fc7a46d1"
-    },
-    {
-     "at": "2026-12-19T18:18:29Z",
-     "message": "chore(site): the rule pages cite the engine lines of the merged branch (I0232)",
-     "url": "https://github.com/korczis/grand-finale/commit/41385c3b54620ddc47670fee8008f4cc70df84f8"
-    },
-    {
-     "at": "2026-12-19T18:17:00Z",
-     "message": "Merge #140 (8547759f, with main 089b4ec7) into fix/unread-statement-is-named (I0232)",
-     "url": "https://github.com/korczis/grand-finale/commit/0cdfeb802f0f4327c0098f4d1002f9bef89cdb70"
     }
    ],
    "languages": [
     {
      "name": "Rust",
-     "share": 58.6
+     "share": 58.3
     },
     {
      "name": "JavaScript",
-     "share": 25.9
+     "share": 26.4
     },
     {
      "name": "HTML",
-     "share": 8.2
+     "share": 8.1
     },
     {
      "name": "Lean",
@@ -222,6 +222,217 @@
    },
    "site": "https://ifever.dev/en/",
    "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "period": 12,
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-20T01:25:10Z",
+   "last_commit": "2026-12-20T01:22:58Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
+   "commits": [
+    {
+     "at": "2026-12-20T01:22:58Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/24e4598a4bf9925d1037164fc011c36d0a244d80"
+    },
+    {
+     "at": "2026-12-19T22:27:55Z",
+     "message": "Merge pull request #114 from korczis/feature/masscan-entry",
+     "url": "https://github.com/korczis/korczis.github.io/commit/70a6f83bd480043fe8c9cc8a336751f093a6bc06"
+    },
+    {
+     "at": "2026-12-19T18:55:36Z",
+     "message": "fix(spotlight): Grand Finale's scenarios are counted from ifever.dev's own sitemap",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a6d7d1e172635e8ec50a3f29e8892a165d298fb7"
+    },
+    {
+     "at": "2026-12-19T18:13:45Z",
+     "message": "chore(data): the catalogue measured again after the merge, masscan in it",
+     "url": "https://github.com/korczis/korczis.github.io/commit/fc6094ccb7df0ce1627f8df3fbc3ba0d81666c02"
+    },
+    {
+     "at": "2026-12-19T18:05:25Z",
+     "message": "chore(data): master merged into the masscan entry, every derived file derived again",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8d78a162eba061a5af9cb73b9eb5f20f5156ded4"
+    },
+    {
+     "at": "2026-12-19T17:30:10Z",
+     "message": "fix(work): Grand Finale is served at ifever.dev, its dossier and spotlight say so",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b66dfaa96dce6da3e2330b917d2caf2decad64e7"
+    },
+    {
+     "at": "2026-12-19T16:01:55Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/feec06b5838d6f3b4621139487c72f0d954fdfe4"
+    },
+    {
+     "at": "2026-12-19T15:12:37Z",
+     "message": "test(screens): the refused picture is a GIF, so the test names no JPEG",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b0bf09fabfe7d8c69819ea96d949e0d7fb8183d1"
+    },
+    {
+     "at": "2026-12-19T15:10:51Z",
+     "message": "feat(work): a project's own screens show on its page, in light and in dark",
+     "url": "https://github.com/korczis/korczis.github.io/commit/214f153a14f276c5f47da7d6106a8a8a762efc5f"
+    },
+    {
+     "at": "2026-12-19T14:05:35Z",
+     "message": "chore(data): master merged into the masscan entry, measured again",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f7db4929a4e4dfe18943a1184aed7c29ab0d9e9a"
+    },
+    {
+     "at": "2026-12-19T08:28:08Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/36e90e9c62507d5ef1ed0dfdfd191b4214e66da6"
+    },
+    {
+     "at": "2026-12-19T05:18:41Z",
+     "message": "Merge pull request #116 from korczis/fix/refresh-installs-the-browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7c6dad592f21097b5e81d4ff6734cf68cc9c0c53"
+    },
+    {
+     "at": "2026-12-19T04:35:32Z",
+     "message": "fix(ci): the refresh sets up the browser its refusals gate drives",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f2a503ef521f20ccfbb69be1b703994ddc6d89a3"
+    },
+    {
+     "at": "2026-12-19T04:11:56Z",
+     "message": "Merge pull request #115 from korczis/fix/spotlight-image-is-ours",
+     "url": "https://github.com/korczis/korczis.github.io/commit/44b9a52e0351d4b9dddc2f8e0e02701dd6770c5e"
+    },
+    {
+     "at": "2026-12-19T02:28:30Z",
+     "message": "feat(landing): the proof says every route is opened in a browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9f58310052e4ef1fe00948b5d0e0901fc00ddf08"
+    },
+    {
+     "at": "2026-12-19T02:27:37Z",
+     "message": "feat(gates): no JPEG anywhere, and one browser test for every route",
+     "url": "https://github.com/korczis/korczis.github.io/commit/227c7c781c27c91de1b3d5b91d9c58de92d1de93"
+    },
+    {
+     "at": "2026-12-19T02:25:56Z",
+     "message": "fix(ui): nothing on a page is wider than a phone at 390 px",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b9b99f0bade00ab0c02c70a27037245bd6fa1ec0"
+    },
+    {
+     "at": "2026-12-19T01:27:31Z",
+     "message": "chore(merge): every page's own social card, from #112",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f6be9cdbe048a646661f164a58737b80e65432c7"
+    },
+    {
+     "at": "2026-12-19T01:11:44Z",
+     "message": "fix(spotlight): the landing shows its own PNG copy of the project's card",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c33a62aac269a34a7b8d8107945ed26005d12ad8"
+    },
+    {
+     "at": "2026-12-19T00:13:39Z",
+     "message": "test(data): the whole measurement runs against stand-in forge commands",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f3a9ee0e280d0fe762e7b0601c9ef7dac9d71f5d"
+    },
+    {
+     "at": "2026-12-19T00:10:15Z",
+     "message": "feat(work): the masscan fork has its page, its dossier and a post in both languages",
+     "url": "https://github.com/korczis/korczis.github.io/commit/43af78d17418084208c83ab81577cf358ad5d41e"
+    },
+    {
+     "at": "2026-12-19T00:09:41Z",
+     "message": "feat(data): a declared fork is listed and judged by the commits it adds",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ce1731671508ba8147363db582f104146b066968"
+    },
+    {
+     "at": "2026-12-18T19:25:20Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/05f0439a2664389394228a02d1586df32e4dee3e"
+    },
+    {
+     "at": "2026-12-18T14:14:22Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/09c206e907f619012fc7b13d2dfd3e7a50830fb7"
+    },
+    {
+     "at": "2026-12-18T12:01:44Z",
+     "message": "Merge pull request #105 from korczis/feature/phone-reading-size",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ebbc4020bd44defd930bac3f4421fb3d9ca093eb"
+    },
+    {
+     "at": "2026-12-18T11:39:59Z",
+     "message": "Merge pull request #111 from korczis/feature/boundary-proven",
+     "url": "https://github.com/korczis/korczis.github.io/commit/08c8917fea422d4f9b5b87db61a5514e5ecf9b5f"
+    },
+    {
+     "at": "2026-12-18T11:31:36Z",
+     "message": "chore(quality): every indexable page has a card of its own, the bar is 100 %",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7ff5cd1d17d2e9e569166cfedf478839319ab2ce"
+    },
+    {
+     "at": "2026-12-18T11:31:13Z",
+     "message": "chore(merge): the boundary test and the new landing from #111",
+     "url": "https://github.com/korczis/korczis.github.io/commit/09abe04c3b0c32f40eec53972b570b54ec9aba3f"
+    },
+    {
+     "at": "2026-12-18T11:26:52Z",
+     "message": "refactor(audit): the page measures every control, the script judges the size",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a96f26a5869f87fb2cd2d6668db30556ae21619a"
+    },
+    {
+     "at": "2026-12-18T11:23:53Z",
+     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
+     "url": "https://github.com/korczis/korczis.github.io/commit/1abfdae33a8138d2a6c8827f8b14af971d672018"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 69.4
+    },
+    {
+     "name": "HTML",
+     "share": 28.4
+    },
+    {
+     "name": "Shell",
+     "share": 0.9
+    },
+    {
+     "name": "CSS",
+     "share": 0.8
+    },
+    {
+     "name": "TypeScript",
+     "share": 0.5
+    }
+   ],
+   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "curated": false,
    "stars": 0,
    "supervised": true
   },
@@ -416,217 +627,6 @@
    "curated": true,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "korczis.github.io",
-   "period": 12,
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "category": "web",
-   "language": "JavaScript",
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-19T22:27:57Z",
-   "last_commit": "2026-12-19T22:27:55Z",
-   "last_message": "Merge pull request #114 from korczis/feature/masscan-entry",
-   "commits": [
-    {
-     "at": "2026-12-19T22:27:55Z",
-     "message": "Merge pull request #114 from korczis/feature/masscan-entry",
-     "url": "https://github.com/korczis/korczis.github.io/commit/70a6f83bd480043fe8c9cc8a336751f093a6bc06"
-    },
-    {
-     "at": "2026-12-19T18:55:36Z",
-     "message": "fix(spotlight): Grand Finale's scenarios are counted from ifever.dev's own sitemap",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a6d7d1e172635e8ec50a3f29e8892a165d298fb7"
-    },
-    {
-     "at": "2026-12-19T18:13:45Z",
-     "message": "chore(data): the catalogue measured again after the merge, masscan in it",
-     "url": "https://github.com/korczis/korczis.github.io/commit/fc6094ccb7df0ce1627f8df3fbc3ba0d81666c02"
-    },
-    {
-     "at": "2026-12-19T18:05:25Z",
-     "message": "chore(data): master merged into the masscan entry, every derived file derived again",
-     "url": "https://github.com/korczis/korczis.github.io/commit/8d78a162eba061a5af9cb73b9eb5f20f5156ded4"
-    },
-    {
-     "at": "2026-12-19T17:30:10Z",
-     "message": "fix(work): Grand Finale is served at ifever.dev, its dossier and spotlight say so",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b66dfaa96dce6da3e2330b917d2caf2decad64e7"
-    },
-    {
-     "at": "2026-12-19T16:01:55Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/feec06b5838d6f3b4621139487c72f0d954fdfe4"
-    },
-    {
-     "at": "2026-12-19T15:12:37Z",
-     "message": "test(screens): the refused picture is a GIF, so the test names no JPEG",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b0bf09fabfe7d8c69819ea96d949e0d7fb8183d1"
-    },
-    {
-     "at": "2026-12-19T15:10:51Z",
-     "message": "feat(work): a project's own screens show on its page, in light and in dark",
-     "url": "https://github.com/korczis/korczis.github.io/commit/214f153a14f276c5f47da7d6106a8a8a762efc5f"
-    },
-    {
-     "at": "2026-12-19T14:05:35Z",
-     "message": "chore(data): master merged into the masscan entry, measured again",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f7db4929a4e4dfe18943a1184aed7c29ab0d9e9a"
-    },
-    {
-     "at": "2026-12-19T08:28:08Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/36e90e9c62507d5ef1ed0dfdfd191b4214e66da6"
-    },
-    {
-     "at": "2026-12-19T05:18:41Z",
-     "message": "Merge pull request #116 from korczis/fix/refresh-installs-the-browser",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7c6dad592f21097b5e81d4ff6734cf68cc9c0c53"
-    },
-    {
-     "at": "2026-12-19T04:35:32Z",
-     "message": "fix(ci): the refresh sets up the browser its refusals gate drives",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f2a503ef521f20ccfbb69be1b703994ddc6d89a3"
-    },
-    {
-     "at": "2026-12-19T04:11:56Z",
-     "message": "Merge pull request #115 from korczis/fix/spotlight-image-is-ours",
-     "url": "https://github.com/korczis/korczis.github.io/commit/44b9a52e0351d4b9dddc2f8e0e02701dd6770c5e"
-    },
-    {
-     "at": "2026-12-19T02:28:30Z",
-     "message": "feat(landing): the proof says every route is opened in a browser",
-     "url": "https://github.com/korczis/korczis.github.io/commit/9f58310052e4ef1fe00948b5d0e0901fc00ddf08"
-    },
-    {
-     "at": "2026-12-19T02:27:37Z",
-     "message": "feat(gates): no JPEG anywhere, and one browser test for every route",
-     "url": "https://github.com/korczis/korczis.github.io/commit/227c7c781c27c91de1b3d5b91d9c58de92d1de93"
-    },
-    {
-     "at": "2026-12-19T02:25:56Z",
-     "message": "fix(ui): nothing on a page is wider than a phone at 390 px",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b9b99f0bade00ab0c02c70a27037245bd6fa1ec0"
-    },
-    {
-     "at": "2026-12-19T01:27:31Z",
-     "message": "chore(merge): every page's own social card, from #112",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f6be9cdbe048a646661f164a58737b80e65432c7"
-    },
-    {
-     "at": "2026-12-19T01:11:44Z",
-     "message": "fix(spotlight): the landing shows its own PNG copy of the project's card",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c33a62aac269a34a7b8d8107945ed26005d12ad8"
-    },
-    {
-     "at": "2026-12-19T00:13:39Z",
-     "message": "test(data): the whole measurement runs against stand-in forge commands",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f3a9ee0e280d0fe762e7b0601c9ef7dac9d71f5d"
-    },
-    {
-     "at": "2026-12-19T00:10:15Z",
-     "message": "feat(work): the masscan fork has its page, its dossier and a post in both languages",
-     "url": "https://github.com/korczis/korczis.github.io/commit/43af78d17418084208c83ab81577cf358ad5d41e"
-    },
-    {
-     "at": "2026-12-19T00:09:41Z",
-     "message": "feat(data): a declared fork is listed and judged by the commits it adds",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ce1731671508ba8147363db582f104146b066968"
-    },
-    {
-     "at": "2026-12-18T19:25:20Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/05f0439a2664389394228a02d1586df32e4dee3e"
-    },
-    {
-     "at": "2026-12-18T14:14:22Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/09c206e907f619012fc7b13d2dfd3e7a50830fb7"
-    },
-    {
-     "at": "2026-12-18T12:01:44Z",
-     "message": "Merge pull request #105 from korczis/feature/phone-reading-size",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ebbc4020bd44defd930bac3f4421fb3d9ca093eb"
-    },
-    {
-     "at": "2026-12-18T11:39:59Z",
-     "message": "Merge pull request #111 from korczis/feature/boundary-proven",
-     "url": "https://github.com/korczis/korczis.github.io/commit/08c8917fea422d4f9b5b87db61a5514e5ecf9b5f"
-    },
-    {
-     "at": "2026-12-18T11:31:36Z",
-     "message": "chore(quality): every indexable page has a card of its own, the bar is 100 %",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7ff5cd1d17d2e9e569166cfedf478839319ab2ce"
-    },
-    {
-     "at": "2026-12-18T11:31:13Z",
-     "message": "chore(merge): the boundary test and the new landing from #111",
-     "url": "https://github.com/korczis/korczis.github.io/commit/09abe04c3b0c32f40eec53972b570b54ec9aba3f"
-    },
-    {
-     "at": "2026-12-18T11:26:52Z",
-     "message": "refactor(audit): the page measures every control, the script judges the size",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a96f26a5869f87fb2cd2d6668db30556ae21619a"
-    },
-    {
-     "at": "2026-12-18T11:23:53Z",
-     "message": "Merge feature/boundary-proven into feature/social-cards-per-page",
-     "url": "https://github.com/korczis/korczis.github.io/commit/1abfdae33a8138d2a6c8827f8b14af971d672018"
-    },
-    {
-     "at": "2026-12-18T11:19:17Z",
-     "message": "test(audit): the planted console error has a page no other case uses",
-     "url": "https://github.com/korczis/korczis.github.io/commit/45b65a3b6c9749f6616947ff90fc071da0714190"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 69.4
-    },
-    {
-     "name": "HTML",
-     "share": 28.4
-    },
-    {
-     "name": "Shell",
-     "share": 0.9
-    },
-    {
-     "name": "CSS",
-     "share": 0.8
-    },
-    {
-     "name": "TypeScript",
-     "share": 0.5
-    }
-   ],
-   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "curated": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "algoglyph",
@@ -848,7 +848,7 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-19T23:19:11Z",
+   "pushed_at": "2026-12-20T06:40:03Z",
    "last_commit": "2026-12-19T15:37:51Z",
    "last_message": "Merge pull request #3701 from korczis/fix/I5262-case-545-accepts-a-later-git-read",
    "commits": [

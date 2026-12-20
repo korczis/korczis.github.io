@@ -27,12 +27,12 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-12-20T01:20:38Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-12-20T06:49:52Z.
 
-- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 49 original repositories; evidence: [homenet-public](https://github.com/korczis/homenet-public), [korczis.github.io](https://github.com/korczis/korczis.github.io), [oscilla](https://github.com/korczis/oscilla)
+- [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 49 original repositories; evidence: [korczis.github.io](https://github.com/korczis/korczis.github.io), [homenet-public](https://github.com/korczis/homenet-public), [oscilla](https://github.com/korczis/oscilla)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 25 original repositories; evidence: [crisis-map](https://github.com/korczis/crisis-map), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace), [kanec](https://github.com/korczis/kanec)
 - [Ruby](https://korczis.github.io/glossary/ruby/): primary language of 19 original repositories; evidence: [gdc-dumpator](https://github.com/korczis/gdc-dumpator), [zeman-ucet](https://github.com/korczis/zeman-ucet), [cluster](https://github.com/korczis/cluster)
-- [Rust](https://korczis.github.io/glossary/rust/): primary language of 13 original repositories; evidence: [grand-finale](https://github.com/korczis/grand-finale), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [sig](https://github.com/korczis/sig)
+- [Rust](https://korczis.github.io/glossary/rust/): primary language of 13 original repositories; evidence: [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [grand-finale](https://github.com/korczis/grand-finale), [sig](https://github.com/korczis/sig)
 - [Shell](https://korczis.github.io/glossary/shell/): primary language of 13 original repositories; evidence: [microcrawler](https://gitlab.com/korczis/microcrawler), [home](https://github.com/korczis/home), [server-archlinux](https://github.com/korczis/server-archlinux)
 - [C++](https://korczis.github.io/glossary/cpp/): primary language of 6 original repositories; evidence: [happ](https://github.com/korczis/happ), [algorithms-ruby](https://github.com/korczis/algorithms-ruby), [iCave](https://github.com/korczis/iCave)
 - [HTML](https://korczis.github.io/glossary/html/): primary language of 5 original repositories; evidence: [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026), [ApolloCrawler-github-io](https://gitlab.com/korczis/ApolloCrawler-github-io)

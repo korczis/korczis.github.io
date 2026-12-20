@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-20T01:15:04Z",
-  "index": "2026-12-20T01:20:38Z"
+  "snapshot": "2026-12-20T06:43:57Z",
+  "index": "2026-12-20T06:49:52Z"
  },
  "pages": [
   {
@@ -6912,8 +6912,8 @@
     "Tomáš Korčák: projekty",
     "korczis",
     "grand-finale",
-    "homenet-public",
     "korczis.github.io",
+    "homenet-public",
     "algoglyph",
     "prismatic-majordomus",
     "masscan",
@@ -8765,7 +8765,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 19. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 20. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -16558,8 +16558,8 @@
     "Tomas Korcak projects",
     "korczis",
     "grand-finale",
-    "homenet-public",
     "korczis.github.io",
+    "homenet-public",
     "algoglyph",
     "prismatic-majordomus",
     "masscan",
@@ -21120,6 +21120,27 @@
  ],
  "repositories": [
   {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+   },
+   "github": "https://github.com/korczis/prismatic-majordomus",
+   "gitlab": null,
+   "site": "https://majordomus.dev",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-20T06:40:03Z",
+   "last_commit": "2026-12-19T15:37:51Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
    "name": "grand-finale",
    "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
    "language": "Rust",
@@ -21133,8 +21154,29 @@
    "gitlab": null,
    "site": "https://ifever.dev/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-20T00:55:16Z",
-   "last_commit": "2026-12-20T00:52:40Z",
+   "active": "2026-12-20T03:10:03Z",
+   "last_commit": "2026-12-20T02:44:49Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-20T01:25:10Z",
+   "last_commit": "2026-12-20T01:22:58Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21162,27 +21204,6 @@
    "supervised": false
   },
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
-   },
-   "github": "https://github.com/korczis/prismatic-majordomus",
-   "gitlab": null,
-   "site": "https://majordomus.dev",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-19T23:19:11Z",
-   "last_commit": "2026-12-19T15:37:51Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
-  },
-  {
    "name": "masscan",
    "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
    "language": "C",
@@ -21201,27 +21222,6 @@
    "period": 12,
    "archive": false,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-19T22:27:57Z",
-   "last_commit": "2026-12-19T22:27:55Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -25598,8 +25598,8 @@
    },
    "path": "Cargo.toml",
    "line": 21,
-   "commit": "c78286284286528b460ec7e320f98f2b17efab23",
-   "proof": "https://github.com/korczis/grand-finale/blob/c78286284286528b460ec7e320f98f2b17efab23/Cargo.toml#L21"
+   "commit": "9e0053e4655c5696672e90f29b036074f0799407",
+   "proof": "https://github.com/korczis/grand-finale/blob/9e0053e4655c5696672e90f29b036074f0799407/Cargo.toml#L21"
   },
   {
    "id": "sig-service-algoglyph",

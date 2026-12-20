@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T01:20:39.442Z",
+  "generated_at": "2026-12-20T06:49:53.561Z",
   "repo": "grand-finale",
-  "revision": "e3de97d3e5e31c1d3721cf4cdcefb54dd49814e5",
+  "revision": "9e0053e4655c5696672e90f29b036074f0799407",
   "announce_until": "2027-01-17",
   "home": {
     "en": "https://ifever.dev/en/",
@@ -15,7 +15,10 @@
     "en": "/spotlight/en.png",
     "cs": "/spotlight/cs.png"
   },
-  "image_source": {},
+  "image_source": {
+    "en": "https://ifever.dev/social/en/page-home.png?v=857d2d45f90b6f9d",
+    "cs": "https://ifever.dev/social/cs/page-home.png?v=fd911eee977492ec"
+  },
   "image_size": {
     "en": {
       "width": 1200,

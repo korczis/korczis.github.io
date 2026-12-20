@@ -120,8 +120,8 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
-    "homenet-public",
     "korczis.github.io",
+    "homenet-public",
     "oscilla"
    ]
   },
@@ -147,8 +147,8 @@
    "name": "Rust",
    "url": "https://korczis.github.io/cs/glossary/rust/",
    "keywords": [
-    "grand-finale",
     "prismatic-majordomus",
+    "grand-finale",
     "sig"
    ]
   },
@@ -747,6 +747,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-20T01:20:38Z"
+  "lastModified": "2026-12-20T06:49:52Z"
  }
 }
