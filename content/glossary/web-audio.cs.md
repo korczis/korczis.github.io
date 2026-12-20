@@ -44,7 +44,7 @@ Web Audio je součástí 4 mých veřejných repozitářů, od roku 2026 do 2026
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (3) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu; [Prismatic BoxER](@/work/prismatic-boxer.cs.md): Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.
+Naposledy: [Prismatic BoxER](@/work/prismatic-boxer.cs.md): Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení; [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu; [Sonic Playground](@/work/sonic-playground.cs.md): Ručně vybíraný hudební blog postavený na Phoenixu a Elixiru s tématem Kita.
 
 4 z těchto projektů běží jako živé weby.
 

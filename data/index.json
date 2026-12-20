@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-20T13:55:23Z",
+ "generated_at": "2026-12-20T22:45:04Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-20T13:55:23Z",
+  "measured_at": "2026-12-20T22:45:04Z",
   "kept": 0
  },
  "all_repos": [
@@ -1687,9 +1687,9 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-20T06:55:23Z",
+   "pushed_at": "2026-12-20T13:59:20Z",
    "archived": false,
-   "share": 0.89,
+   "share": 0.88,
    "hosts": {
     "github": "https://github.com/korczis/korczis.github.io"
    },
@@ -2494,7 +2494,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-16T19:16:11Z",
+   "pushed_at": "2026-12-20T18:59:28Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2550,7 +2550,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-20T13:29:56Z",
+   "pushed_at": "2026-12-20T22:11:37Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -4521,10 +4521,10 @@
  ],
  "by_category": {
   "ai": 6,
-  "systems": 18,
-  "web": 15,
-  "security": 8,
   "science": 14,
+  "web": 15,
+  "systems": 18,
+  "security": 8,
   "media": 8,
   "tools": 61,
   "data": 49,
@@ -4539,11 +4539,11 @@
    "top_language": "Rust",
    "since": "2025"
   },
-  "systems": {
-   "repos": 18,
-   "sites": 2,
-   "top_language": "Shell",
-   "since": "2013"
+  "science": {
+   "repos": 14,
+   "sites": 5,
+   "top_language": "JavaScript",
+   "since": "2014"
   },
   "web": {
    "repos": 15,
@@ -4551,16 +4551,16 @@
    "top_language": "JavaScript",
    "since": "2014"
   },
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
+  },
   "security": {
    "repos": 8,
    "sites": 4,
    "top_language": "Rust",
-   "since": "2014"
-  },
-  "science": {
-   "repos": 14,
-   "sites": 5,
-   "top_language": "JavaScript",
    "since": "2014"
   },
   "media": {
@@ -4798,8 +4798,8 @@
   },
   "2026": {
    "Rust": 3,
-   "JavaScript": 8,
    "TypeScript": 2,
+   "JavaScript": 8,
    "HTML": 2,
    "Elixir": 3,
    "C": 1,
@@ -4813,12 +4813,12 @@
     "repos": 49,
     "evidence": [
      {
-      "name": "homenet-public",
-      "url": "https://github.com/korczis/homenet-public"
-     },
-     {
       "name": "korczis.github.io",
       "url": "https://github.com/korczis/korczis.github.io"
+     },
+     {
+      "name": "homenet-public",
+      "url": "https://github.com/korczis/homenet-public"
      },
      {
       "name": "oscilla",
@@ -4993,12 +4993,12 @@
     "repos": 4,
     "evidence": [
      {
-      "name": "algoglyph",
-      "url": "https://github.com/korczis/algoglyph"
-     },
-     {
       "name": "prismatic-boxer",
       "url": "https://github.com/korczis/prismatic-boxer"
+     },
+     {
+      "name": "algoglyph",
+      "url": "https://github.com/korczis/algoglyph"
      },
      {
       "name": "dispatcher",
@@ -5509,7 +5509,7 @@
  "recent": {
   "size": 100,
   "from": "2019-01-20T22:31:23Z",
-  "to": "2026-12-20T13:29:56Z",
+  "to": "2026-12-20T22:11:37Z",
   "mix": {
    "ai": {
     "Rust": 2,
@@ -5517,11 +5517,10 @@
     "Elixir": 1,
     "Unspecified": 2
    },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 4,
-    "Unspecified": 2
+   "science": {
+    "TypeScript": 2,
+    "JavaScript": 3,
+    "Elixir": 1
    },
    "web": {
     "JavaScript": 2,
@@ -5529,16 +5528,17 @@
     "HTML": 2,
     "Elixir": 1
    },
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 4,
+    "Unspecified": 2
+   },
    "security": {
     "Rust": 1,
     "C": 1,
     "JavaScript": 1,
     "HTML": 1
-   },
-   "science": {
-    "TypeScript": 2,
-    "JavaScript": 3,
-    "Elixir": 1
    },
    "media": {
     "HTML": 1,
@@ -5607,7 +5607,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-20T13:29:56Z",
+   "pushed_at": "2026-12-20T22:11:37Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5619,21 +5619,28 @@
    "curated": true
   },
   {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "topics": [
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "typescript"
+   ],
    "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-20T10:51:32Z",
+   "created_at": "2026-12-06T16:52:20Z",
+   "pushed_at": "2026-12-20T18:59:28Z",
    "archived": false,
-   "share": 0.9,
+   "share": 1,
    "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
+    "github": "https://github.com/korczis/prismatic-boxer"
    },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "supervised": true,
+   "category": "science",
    "curated": true
   },
   {
@@ -5658,9 +5665,9 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-20T06:55:23Z",
+   "pushed_at": "2026-12-20T13:59:20Z",
    "archived": false,
-   "share": 0.89,
+   "share": 0.88,
    "hosts": {
     "github": "https://github.com/korczis/korczis.github.io"
    },
@@ -5668,6 +5675,24 @@
    "supervised": true,
    "category": "web",
    "curated": false
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-20T10:51:32Z",
+   "archived": false,
+   "share": 0.9,
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
+   "curated": true
   },
   {
    "name": "grand-finale",
@@ -5880,31 +5905,6 @@
    "site": "https://korczis.github.io/sonic-playground/",
    "supervised": true,
    "category": "media",
-   "curated": true
-  },
-  {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "topics": [
-    "boxing",
-    "fitness",
-    "github-pages",
-    "mediapipe",
-    "pose-estimation",
-    "typescript"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-16T19:16:11Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-boxer"
-   },
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "supervised": true,
-   "category": "science",
    "curated": true
   },
   {
