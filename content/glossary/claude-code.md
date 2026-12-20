@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Anthropic's agentic coding tool: it reads a repository, edits files and runs commands from the terminal or the IDE."
 aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
-pages = ["skills/knowledge-graph.md", "skills/media-forensics.md", "skills/narrative-analysis.md", "skills/orchestration.md", "work/osint-case-ratcliffe-moscow-2026.md"]
-related = ["alpine-js", "flowbite-pro", "github-actions", "javascript", "skill", "claude-api", "html", "apache-echarts"]
+pages = ["skills/media-forensics.md", "skills/narrative-analysis.md", "skills/orchestration.md", "work/osint-case-ratcliffe-moscow-2026.md"]
+related = ["alpine-js", "flowbite-pro", "github-actions", "html", "javascript", "skill", "axe-core", "claude-api"]
 og_title = "Claude Code: glossary"
 og_image = "og/glossary-claude-code.png"
 keywords = ["Claude Code", "Technology", "Glossary", "Tomas Korcak"]

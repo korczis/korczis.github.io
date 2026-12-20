@@ -16,8 +16,8 @@ kind = "language"
 definition = "The small, fast systems language beneath operating systems and most other languages."
 aliases = []
 reference = { title = "C (Wikipedia)", url = "https://en.wikipedia.org/wiki/C_(programming_language)" }
-pages = ["projects/knowledge.md", "projects/learning.md", "projects/security.md", "skills/infrastructure-osint.md", "skills/knowledge-graph.md", "work/algorithms.md", "work/happ.md", "work/icave.md", "work/magic.md", "work/masscan.md", "work/nosqlight.md", "work/peacemaker.md", "work/prismatic-flipperzero.md", "work/skull-c.md"]
-related = ["repository", "commit", "open-source", "cpp", "cmake", "javascript", "apache-echarts", "flowbite-pro"]
+pages = ["projects/knowledge.md", "projects/learning.md", "projects/security.md", "skills/infrastructure-osint.md", "work/algorithms.md", "work/happ.md", "work/icave.md", "work/magic.md", "work/masscan.md", "work/nosqlight.md", "work/peacemaker.md", "work/prismatic-flipperzero.md", "work/skull-c.md"]
+related = ["repository", "commit", "open-source", "cpp", "cmake", "javascript", "rust", "travis-ci"]
 og_title = "C: glossary"
 og_image = "og/glossary-c.png"
 keywords = ["C (programming language)", "Programming language", "Glossary", "Tomas Korcak"]

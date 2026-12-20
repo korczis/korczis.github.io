@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-19T18:06:02Z",
-  "index": "2026-12-19T18:13:21Z"
+  "snapshot": "2026-12-20T01:15:04Z",
+  "index": "2026-12-20T01:20:38Z"
  },
  "pages": [
   {
@@ -6911,11 +6911,11 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "korczis.github.io",
-    "prismatic-majordomus",
     "grand-finale",
-    "algoglyph",
     "homenet-public",
+    "korczis.github.io",
+    "algoglyph",
+    "prismatic-majordomus",
     "masscan",
     "oscilla",
     "csv2psql"
@@ -16557,11 +16557,11 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "korczis.github.io",
-    "prismatic-majordomus",
     "grand-finale",
-    "algoglyph",
     "homenet-public",
+    "korczis.github.io",
+    "algoglyph",
+    "prismatic-majordomus",
     "masscan",
     "oscilla",
     "csv2psql"
@@ -21120,27 +21120,6 @@
  ],
  "repositories": [
   {
-   "name": "masscan",
-   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
-   "language": "C",
-   "category": "security",
-   "page": "https://korczis.github.io/work/masscan/",
-   "pages": {
-    "en": "https://korczis.github.io/work/masscan/",
-    "cs": "https://korczis.github.io/cs/work/masscan/"
-   },
-   "github": "https://github.com/korczis/masscan",
-   "gitlab": "https://gitlab.com/korczis/masscan",
-   "site": "https://korczis.github.io/masscan/",
-   "created": "2014-09-26T00:05:33Z",
-   "active": "2026-12-19T17:57:41Z",
-   "last_commit": "2026-12-19T10:37:06Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
-  },
-  {
    "name": "grand-finale",
    "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
    "language": "Rust",
@@ -21154,11 +21133,74 @@
    "gitlab": null,
    "site": "https://ifever.dev/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-19T17:55:30Z",
-   "last_commit": "2026-12-19T15:21:38Z",
+   "active": "2026-12-20T00:55:16Z",
+   "last_commit": "2026-12-20T00:52:40Z",
    "period": 12,
    "archive": false,
    "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "category": "systems",
+   "page": "https://korczis.github.io/work/homenet-public/",
+   "pages": {
+    "en": "https://korczis.github.io/work/homenet-public/",
+    "cs": "https://korczis.github.io/cs/work/homenet-public/"
+   },
+   "github": "https://github.com/korczis/homenet-public",
+   "gitlab": null,
+   "site": "https://korczis.github.io/homenet-public/",
+   "created": "2026-12-13T16:00:05Z",
+   "active": "2026-12-19T23:56:18Z",
+   "last_commit": "2026-12-19T23:56:16Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+   },
+   "github": "https://github.com/korczis/prismatic-majordomus",
+   "gitlab": null,
+   "site": "https://majordomus.dev",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-19T23:19:11Z",
+   "last_commit": "2026-12-19T15:37:51Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "masscan",
+   "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
+   "language": "C",
+   "category": "security",
+   "page": "https://korczis.github.io/work/masscan/",
+   "pages": {
+    "en": "https://korczis.github.io/work/masscan/",
+    "cs": "https://korczis.github.io/cs/work/masscan/"
+   },
+   "github": "https://github.com/korczis/masscan",
+   "gitlab": "https://gitlab.com/korczis/masscan",
+   "site": "https://korczis.github.io/masscan/",
+   "created": "2014-09-26T00:05:33Z",
+   "active": "2026-12-19T22:46:22Z",
+   "last_commit": "2026-12-19T10:37:06Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -21175,8 +21217,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-19T17:47:03Z",
-   "last_commit": "2026-12-19T16:01:55Z",
+   "active": "2026-12-19T22:27:57Z",
+   "last_commit": "2026-12-19T22:27:55Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21196,54 +21238,12 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-19T17:37:24Z",
-   "last_commit": "2026-12-19T14:30:12Z",
+   "active": "2026-12-19T20:11:53Z",
+   "last_commit": "2026-12-19T19:31:00Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
-   },
-   "github": "https://github.com/korczis/prismatic-majordomus",
-   "gitlab": null,
-   "site": "https://majordomus.dev",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-19T17:30:03Z",
-   "last_commit": "2026-12-19T15:37:51Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "category": "systems",
-   "page": "https://korczis.github.io/work/homenet-public/",
-   "pages": {
-    "en": "https://korczis.github.io/work/homenet-public/",
-    "cs": "https://korczis.github.io/cs/work/homenet-public/"
-   },
-   "github": "https://github.com/korczis/homenet-public",
-   "gitlab": null,
-   "site": "https://korczis.github.io/homenet-public/",
-   "created": "2026-12-13T16:00:05Z",
-   "active": "2026-12-19T11:41:36Z",
-   "last_commit": "2026-12-19T11:41:34Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "oscilla",
@@ -25597,9 +25597,9 @@
     "cs": "Kroky simulovaného plánu řadí topologické třídění z AlgoGlyphu."
    },
    "path": "Cargo.toml",
-   "line": 20,
-   "commit": "089b4ec7d654ddbbe38063f4973ef3d144a2ea13",
-   "proof": "https://github.com/korczis/grand-finale/blob/089b4ec7d654ddbbe38063f4973ef3d144a2ea13/Cargo.toml#L20"
+   "line": 21,
+   "commit": "c78286284286528b460ec7e320f98f2b17efab23",
+   "proof": "https://github.com/korczis/grand-finale/blob/c78286284286528b460ec7e320f98f2b17efab23/Cargo.toml#L21"
   },
   {
    "id": "sig-service-algoglyph",
@@ -25668,8 +25668,8 @@
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
    "line": 50,
-   "commit": "4189948dc619788978909a32f4dc5a637f3f89b2",
-   "proof": "https://github.com/korczis/algoglyph/blob/4189948dc619788978909a32f4dc5a637f3f89b2/crates/algoglyph-kernels/Cargo.toml#L50"
+   "commit": "9a2a72ead52bca8ea6c2951b11b86720fb9ecf92",
+   "proof": "https://github.com/korczis/algoglyph/blob/9a2a72ead52bca8ea6c2951b11b86720fb9ecf92/crates/algoglyph-kernels/Cargo.toml#L50"
   }
  ],
  "counts": {

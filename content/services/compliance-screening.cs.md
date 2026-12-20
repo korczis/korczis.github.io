@@ -34,7 +34,7 @@ Je postavená na: [Elixir](@/glossary/elixir.cs.md), [PostgreSQL](@/glossary/pos
 
 Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Playwright](@/glossary/playwright.cs.md), [Majordomus](@/glossary/majordomus.cs.md) a [axe-core](@/glossary/axe-core.cs.md).
 
-Její dovednosti dokládá 5 veřejných repozitářů.
+Její dovednosti dokládají 4 veřejné repozitáře.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

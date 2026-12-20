@@ -1,13 +1,13 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-19T15:59:27.853Z",
+  "measured_at": "2026-12-20T01:20:57.617Z",
   "max_gaps": 1,
   "totals": {
-    "live": 19,
+    "live": 20,
     "deploy": {
-      "current": 15,
-      "deploying": 4,
-      "stale": 0,
+      "current": 18,
+      "deploying": 1,
+      "stale": 1,
       "hand": 0,
       "none": 0,
       "unknown": 0
@@ -16,7 +16,7 @@
       "verified": 17,
       "verifying": 0,
       "gap": 1,
-      "failed": 1,
+      "failed": 2,
       "unrun": 0,
       "undeclared": 0
     }
@@ -31,9 +31,9 @@
       "head": "da89801bb0ebb24d1742dcd52d41faef54e8604e",
       "served": "178d68a3808195d45abc1417a2619582e9cf9a19",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 178d68a3, trunk master da89801b: 35 commit(s) ahead, undeployed since 2026-12-18T23:48:04Z (16 h)",
-        "failing": false
+        "state": "stale",
+        "detail": "production 178d68a3, trunk master da89801b: 35 commit(s) ahead, undeployed since 2026-12-18T23:48:04Z (25 h)",
+        "failing": true
       },
       "verify": {
         "state": "gap",
@@ -91,19 +91,19 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "4189948dc619788978909a32f4dc5a637f3f89b2",
-      "served": "0887038fb07480dd7c9e1fd9849a28c1c0463817",
+      "head": "9a2a72ead52bca8ea6c2951b11b86720fb9ecf92",
+      "served": "9a2a72ead52bca8ea6c2951b11b86720fb9ecf92",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 0887038f (revision.txt), trunk main 4189948d: 24 commit(s) ahead, undeployed since 2026-12-19T14:30:12Z (1 h)",
+        "state": "current",
+        "detail": "production 9a2a72ea (revision.txt), trunk main 9a2a72ea",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 50170723876) on the served 0887038f",
+        "state": "failed",
+        "detail": "Verify production (1 job, run 50530141327) on the served 9a2a72ea: Verify production / Verify production failure",
         "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/50170723876",
-        "failing": false
+        "run": "https://github.com/korczis/algoglyph/actions/runs/50530141327",
+        "failing": true
       }
     },
     {
@@ -196,18 +196,39 @@
       "repo": "homenet-public",
       "source": "https://github.com/korczis/homenet-public",
       "trunk": "main",
-      "head": "be29b7c51317a11e807d41553c743536d972ab58",
-      "served": "563a6fd186ee64c3f17c8ed5d3fcd06a2ba6d0c0",
+      "head": "0630758f6837e68c8e4c69c49a54b1e08d7d384f",
+      "served": "0630758f6837e68c8e4c69c49a54b1e08d7d384f",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 563a6fd1 (revision.txt), trunk main be29b7c5: 1 commit(s) ahead, undeployed since 2026-12-19T11:41:34Z (4 h)",
+        "state": "current",
+        "detail": "production 0630758f (revision.txt), trunk main 0630758f",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 50286824841) on the served 563a6fd1",
+        "detail": "Verify production (1 job, run 50556447780) on the served 0630758f",
         "job": "Verify production",
-        "run": "https://github.com/korczis/homenet-public/actions/runs/50286824841",
+        "run": "https://github.com/korczis/homenet-public/actions/runs/50556447780",
+        "failing": false
+      }
+    },
+    {
+      "name": "masscan surfaces",
+      "url": "https://korczis.github.io/masscan/",
+      "repo": "masscan",
+      "source": "https://github.com/korczis/masscan",
+      "trunk": "master",
+      "head": "17361bab8d25df05ebd909bc2924ec78fa5c8068",
+      "served": "17361bab8d25df05ebd909bc2924ec78fa5c8068",
+      "deploy": {
+        "state": "current",
+        "detail": "production 17361bab (revision.txt), trunk master 17361bab",
+        "failing": false
+      },
+      "verify": {
+        "state": "verified",
+        "detail": "What a reader gets (1 job, run 50477117566) on the served 17361bab",
+        "job": "What a reader gets",
+        "run": "https://github.com/korczis/masscan/actions/runs/50477117566",
         "failing": false
       }
     },
@@ -318,22 +339,22 @@
     },
     {
       "name": "Grand Finale",
-      "url": "https://korczis.github.io/grand-finale/en/",
+      "url": "https://ifever.dev/en/",
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "fae0009a3c1b78b8c8207b6d7f9f94fee07db2ba",
-      "served": "50df6f8f463331abcb7306a0c56203ffaf2b026f",
+      "head": "c78286284286528b460ec7e320f98f2b17efab23",
+      "served": "e3de97d3e5e31c1d3721cf4cdcefb54dd49814e5",
       "deploy": {
         "state": "deploying",
-        "detail": "production 50df6f8f, trunk main fae0009a: 17 commit(s) ahead, undeployed since 2026-12-19T10:37:09Z (5 h)",
+        "detail": "production e3de97d3, trunk main c7828628: 38 commit(s) ahead, undeployed since 2026-12-19T23:06:24Z (2 h)",
         "failing": false
       },
       "verify": {
         "state": "failed",
-        "detail": "verify (1 job, run 50461704372) on the served 50df6f8f: verify failure",
+        "detail": "verify (1 job, run 50546952421) on the served e3de97d3: verify cancelled",
         "job": "verify",
-        "run": "https://github.com/korczis/grand-finale/actions/runs/50461704372",
+        "run": "https://github.com/korczis/grand-finale/actions/runs/50546952421",
         "failing": true
       }
     },

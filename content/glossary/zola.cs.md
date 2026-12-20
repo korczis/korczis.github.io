@@ -44,7 +44,7 @@ Zola je součástí 13 mých veřejných repozitářů, od roku 2024 do 2026.
 
 K čemu to sloužilo: [Média a umění](@/projects/media.cs.md) (3), [Web](@/projects/web.cs.md) (3), [Inženýrství AI](@/projects/ai.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
 
-Naposledy: [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md): Digitální artefakt Sig Nihl / Prismatic; [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede; [korczis.github.io](@/work/korczis-github-io.cs.md).
+Naposledy: [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede; [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md): Digitální artefakt Sig Nihl / Prismatic; [korczis.github.io](@/work/korczis-github-io.cs.md).
 
 11 z těchto projektů běží jako živé weby.
 

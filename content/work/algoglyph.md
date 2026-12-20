@@ -4,7 +4,7 @@ title = "algoglyph"
 description = "Algorithms and physics drawn as glyphs. Active in the last 12 months; science and visualisation."
 template = "work.html"
 weight = 4
-updated = "2026-12-19T14:30:12Z"
+updated = "2026-12-19T19:31:00Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "TypeScript", "Rust", "JavaScript"]
@@ -17,7 +17,7 @@ og_description = "Algorithms and physics drawn as glyphs. Live site. algoglyph: 
 og_image = "og/work-algoglyph.png"
 schema = "project"
 keywords = ["algoglyph", "Science and visualisation", "TypeScript", "Rust", "JavaScript", "algorithms", "alpinejs", "creative-coding", "data-visualization", "flowbite", "generative-art", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["typescript", "rust", "javascript", "html", "rhai", "lean", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "mermaid", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "mcp", "webmcp", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+terms = ["typescript", "rust", "javascript", "rhai", "html", "lean", "p5-js", "apache-echarts", "alpine-js", "flowbite-pro", "three-js", "mermaid", "vite", "tailwind-css", "vitest", "playwright", "axe-core", "webassembly", "mcp", "webmcp", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["homenet-public", "korczis.github.io", "majordomus-reel", "oscilla", "prismatic-boxer", "prismatic-majordomus", "sig", "sonic-playground", "waveglass", "znojemska-trzni-ochrana"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (73.7 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [HTML](@/glossary/html.md).
+**algoglyph** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [TypeScript](@/glossary/typescript.md) (73.5 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [Rhai](@/glossary/rhai.md).
 
-The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 19 December 2026. It reads “<span data-verbatim>Merge pull request \#147 from korczis/fix/browser-gate-finishes</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 11 November 2026; its latest [commit](@/glossary/commit.md) is from 19 December 2026. It reads “<span data-verbatim>Merge pull request \#148 from korczis/feature/topological-sort-complete</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [p5.js](@/glossary/p5-js.md), [Apache ECharts](@/glossary/apache-echarts.md), [Alpine.js](@/glossary/alpine-js.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

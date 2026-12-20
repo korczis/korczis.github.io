@@ -33,7 +33,7 @@ Services that draw on it: [Digital forensics and evidence preservation](@/servic
 
 Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Playwright](@/glossary/playwright.md), [GitHub Pages](@/glossary/github-pages.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md) and [GitHub Actions](@/glossary/github-actions.md).
 
-Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph), [korczis.github.io](https://github.com/korczis/korczis.github.io), [sig](https://github.com/korczis/sig) and [prismatic-site](https://github.com/korczis/prismatic-site).
+Public work whose own words show it: [grand-finale](https://github.com/korczis/grand-finale), [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site) and [algoglyph](https://github.com/korczis/algoglyph).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-19T18:13:21Z",
+ "generated_at": "2026-12-20T01:20:38Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-19T18:13:21Z",
+  "measured_at": "2026-12-20T01:20:38Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-19T17:37:24Z",
+   "pushed_at": "2026-12-19T20:11:53Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-19T17:55:30Z",
+   "pushed_at": "2026-12-20T00:55:16Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1436,9 +1436,9 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-19T11:41:36Z",
+   "pushed_at": "2026-12-19T23:56:18Z",
    "archived": false,
-   "share": 0.91,
+   "share": 0.92,
    "hosts": {
     "github": "https://github.com/korczis/homenet-public"
    },
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-19T17:47:03Z",
+   "pushed_at": "2026-12-19T22:27:57Z",
    "archived": false,
    "share": 0.89,
    "hosts": {
@@ -1952,7 +1952,7 @@
    ],
    "stars": 1,
    "created_at": "2014-09-26T00:05:33Z",
-   "pushed_at": "2026-12-19T17:57:41Z",
+   "pushed_at": "2026-12-19T22:46:22Z",
    "archived": false,
    "share": 1,
    "fork_of": "robertdavidgraham/masscan",
@@ -2550,7 +2550,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-19T17:30:03Z",
+   "pushed_at": "2026-12-19T23:19:11Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -4521,10 +4521,10 @@
  ],
  "by_category": {
   "security": 8,
+  "systems": 18,
+  "ai": 6,
   "web": 15,
   "science": 14,
-  "ai": 6,
-  "systems": 18,
   "media": 8,
   "tools": 61,
   "data": 49,
@@ -4539,6 +4539,18 @@
    "top_language": "Rust",
    "since": "2014"
   },
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
+  },
+  "ai": {
+   "repos": 6,
+   "sites": 3,
+   "top_language": "Rust",
+   "since": "2025"
+  },
   "web": {
    "repos": 15,
    "sites": 1,
@@ -4550,18 +4562,6 @@
    "sites": 5,
    "top_language": "JavaScript",
    "since": "2014"
-  },
-  "ai": {
-   "repos": 6,
-   "sites": 3,
-   "top_language": "Rust",
-   "since": "2025"
-  },
-  "systems": {
-   "repos": 18,
-   "sites": 2,
-   "top_language": "Shell",
-   "since": "2013"
   },
   "media": {
    "repos": 8,
@@ -4798,8 +4798,8 @@
   },
   "2026": {
    "Rust": 3,
-   "TypeScript": 2,
    "JavaScript": 8,
+   "TypeScript": 2,
    "HTML": 2,
    "Elixir": 3,
    "C": 1,
@@ -4813,12 +4813,12 @@
     "repos": 49,
     "evidence": [
      {
-      "name": "korczis.github.io",
-      "url": "https://github.com/korczis/korczis.github.io"
-     },
-     {
       "name": "homenet-public",
       "url": "https://github.com/korczis/homenet-public"
+     },
+     {
+      "name": "korczis.github.io",
+      "url": "https://github.com/korczis/korczis.github.io"
      },
      {
       "name": "oscilla",
@@ -5509,13 +5509,25 @@
  "recent": {
   "size": 100,
   "from": "2019-01-20T22:31:23Z",
-  "to": "2026-12-19T17:57:41Z",
+  "to": "2026-12-20T00:55:16Z",
   "mix": {
    "security": {
-    "C": 1,
     "Rust": 1,
+    "C": 1,
     "JavaScript": 1,
     "HTML": 1
+   },
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 4,
+    "Unspecified": 2
+   },
+   "ai": {
+    "Rust": 2,
+    "JavaScript": 1,
+    "Elixir": 1,
+    "Unspecified": 2
    },
    "web": {
     "JavaScript": 2,
@@ -5527,18 +5539,6 @@
     "TypeScript": 2,
     "JavaScript": 3,
     "Elixir": 1
-   },
-   "ai": {
-    "Rust": 2,
-    "JavaScript": 1,
-    "Elixir": 1,
-    "Unspecified": 2
-   },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 4,
-    "Unspecified": 2
    },
    "media": {
     "HTML": 1,
@@ -5581,6 +5581,85 @@
  },
  "repos": [
   {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "topics": [
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2026-12-20T00:55:16Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/grand-finale"
+   },
+   "site": "https://ifever.dev/en/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-19T23:56:18Z",
+   "archived": false,
+   "share": 0.92,
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
+   "curated": true
+  },
+  {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "stars": 1,
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-19T23:19:11Z",
+   "archived": false,
+   "share": 0.99,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://majordomus.dev",
+   "supervised": true,
+   "category": "ai",
+   "curated": true
+  },
+  {
    "name": "masscan",
    "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
    "language": "C",
@@ -5599,7 +5678,7 @@
    ],
    "stars": 1,
    "created_at": "2014-09-26T00:05:33Z",
-   "pushed_at": "2026-12-19T17:57:41Z",
+   "pushed_at": "2026-12-19T22:46:22Z",
    "archived": false,
    "share": 1,
    "fork_of": "robertdavidgraham/masscan",
@@ -5608,29 +5687,6 @@
     "gitlab": "https://gitlab.com/korczis/masscan"
    },
    "site": "https://korczis.github.io/masscan/",
-   "supervised": true,
-   "category": "security",
-   "curated": true
-  },
-  {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "topics": [
-    "dead-mans-switch",
-    "majordomus",
-    "rust",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-19T17:55:30Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/grand-finale"
-   },
-   "site": "https://ifever.dev/en/",
    "supervised": true,
    "category": "security",
    "curated": true
@@ -5657,7 +5713,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-19T17:47:03Z",
+   "pushed_at": "2026-12-19T22:27:57Z",
    "archived": false,
    "share": 0.89,
    "hosts": {
@@ -5688,7 +5744,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-19T17:37:24Z",
+   "pushed_at": "2026-12-19T20:11:53Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5697,62 +5753,6 @@
    "site": "https://korczis.github.io/algoglyph/",
    "supervised": true,
    "category": "science",
-   "curated": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "stars": 1,
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-19T17:30:03Z",
-   "archived": false,
-   "share": 0.99,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://majordomus.dev",
-   "supervised": true,
-   "category": "ai",
-   "curated": true
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-19T11:41:36Z",
-   "archived": false,
-   "share": 0.91,
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
    "curated": true
   },
   {

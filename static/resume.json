@@ -120,8 +120,8 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "korczis.github.io",
     "homenet-public",
+    "korczis.github.io",
     "oscilla"
    ]
   },
@@ -747,6 +747,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-19T18:13:21Z"
+  "lastModified": "2026-12-20T01:20:38Z"
  }
 }
