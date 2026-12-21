@@ -50,10 +50,10 @@
     "post": "node scripts/new-post.mjs"
   },
   "devDependencies": {
-    "@fontsource-variable/inter": "5.3.1",
-    "@playwright/test": "1.63.0",
+    "@fontsource-variable/inter": "5.3.2",
+    "@playwright/test": "1.66.1",
     "@tailwindcss/cli": "4.3.5",
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "alpinejs": "3.17.6",
     "axe-core": "4.14.1",
     "d3": "7.9.2",
@@ -62,7 +62,7 @@
     "esbuild": "0.28.2",
     "flowbite": "5.0.0",
     "flowbite-typography": "1.0.5",
-    "marked": "18.4.1",
+    "marked": "18.4.2",
     "p5": "2.3.4",
     "playwright-core": "1.63.0",
     "smol-toml": "1.9.1",
