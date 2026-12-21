@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-21T09:28:48Z",
-  "index": "2026-12-21T09:34:31Z"
+  "snapshot": "2026-12-21T19:25:57Z",
+  "index": "2026-12-21T19:31:33Z"
  },
  "pages": [
   {
@@ -6066,8 +6066,8 @@
     "Nástroje",
     "json2csv",
     "csv2psql",
-    "kanec",
     "astronomists",
+    "kanec",
     "vomaste.cz",
     "the-psycho",
     "simple_geocoder",
@@ -8765,7 +8765,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 20. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 21. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -15712,8 +15712,8 @@
     "Tools",
     "json2csv",
     "csv2psql",
-    "kanec",
     "astronomists",
+    "kanec",
     "vomaste.cz",
     "the-psycho",
     "simple_geocoder",
@@ -21133,12 +21133,33 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-21T09:11:02Z",
-   "last_commit": "2026-12-21T02:12:37Z",
+   "active": "2026-12-21T19:25:21Z",
+   "last_commit": "2026-12-21T19:12:36Z",
    "period": 12,
    "archive": false,
    "stars": 1,
    "supervised": true
+  },
+  {
+   "name": "astronomists",
+   "description": null,
+   "language": "Python",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/astronomists/",
+   "pages": {
+    "en": "https://korczis.github.io/work/astronomists/",
+    "cs": "https://korczis.github.io/cs/work/astronomists/"
+   },
+   "github": "https://github.com/korczis/astronomists",
+   "gitlab": null,
+   "site": "https://korczis.github.io/astronomists/",
+   "created": "2026-06-15T09:04:31Z",
+   "active": "2026-12-21T15:43:24Z",
+   "last_commit": "2026-12-14T21:08:35Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
   },
   {
    "name": "korczis.github.io",
@@ -21154,8 +21175,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-21T06:56:47Z",
-   "last_commit": "2026-12-20T22:47:52Z",
+   "active": "2026-12-21T09:40:04Z",
+   "last_commit": "2026-12-21T09:37:21Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21179,7 +21200,7 @@
    "last_commit": "2026-12-15T18:12:56Z",
    "period": 12,
    "archive": false,
-   "stars": 0,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -21597,27 +21618,6 @@
    "created": "2019-05-30T00:53:52Z",
    "active": "2026-12-15T03:44:29Z",
    "last_commit": "2026-12-14T21:21:13Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "astronomists",
-   "description": null,
-   "language": "Python",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/astronomists/",
-   "pages": {
-    "en": "https://korczis.github.io/work/astronomists/",
-    "cs": "https://korczis.github.io/cs/work/astronomists/"
-   },
-   "github": "https://github.com/korczis/astronomists",
-   "gitlab": null,
-   "site": "https://korczis.github.io/astronomists/",
-   "created": "2026-06-15T09:04:31Z",
-   "active": "2026-12-15T02:16:09Z",
-   "last_commit": "2026-12-14T21:08:35Z",
    "period": 12,
    "archive": false,
    "stars": 0,

@@ -183,8 +183,8 @@
    "name": "Python",
    "url": "https://korczis.github.io/glossary/python/",
    "keywords": [
-    "data-atlas",
     "astronomists",
+    "data-atlas",
     "openttd-prismatic-bridge"
    ]
   },
@@ -747,6 +747,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-21T09:34:31Z"
+  "lastModified": "2026-12-21T19:31:33Z"
  }
 }

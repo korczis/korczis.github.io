@@ -3301,7 +3301,7 @@
           "description": null,
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-21",
           "skill": "llm-agents"
         },
         {
@@ -3811,7 +3811,7 @@
           "description": null,
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-21",
           "skill": "llm-agents"
         },
         {
@@ -4371,7 +4371,7 @@
           "description": null,
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-21",
           "skill": "interactive-visualisation"
         },
         {
@@ -6558,6 +6558,17 @@
           "pushed": "2026-12-13"
         },
         {
+          "name": "astronomists",
+          "title": "astronomists",
+          "score": 2.3,
+          "slug": "astronomists",
+          "url": "https://github.com/korczis/astronomists",
+          "description": null,
+          "category": "tools",
+          "site": "https://korczis.github.io/astronomists/",
+          "pushed": "2026-12-21"
+        },
+        {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
           "score": 2.3,
@@ -6578,17 +6589,6 @@
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
           "pushed": "2026-12-16"
-        },
-        {
-          "name": "astronomists",
-          "title": "astronomists",
-          "score": 2.3,
-          "slug": "astronomists",
-          "url": "https://github.com/korczis/astronomists",
-          "description": null,
-          "category": "tools",
-          "site": "https://korczis.github.io/astronomists/",
-          "pushed": "2026-12-15"
         },
         {
           "name": "sig",
@@ -8258,7 +8258,7 @@
           "description": null,
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
-          "pushed": "2026-12-15"
+          "pushed": "2026-12-21"
         },
         {
           "name": "grand-finale",
