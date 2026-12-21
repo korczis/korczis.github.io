@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-20T22:45:04Z",
+ "generated_at": "2026-12-21T09:34:32Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,8 +18,228 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 3,
+ "asked": 2,
  "repos": [
+  {
+   "name": "prismatic-majordomus",
+   "period": 12,
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "category": "ai",
+   "language": "Rust",
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-21T09:11:02Z",
+   "last_commit": "2026-12-21T02:12:37Z",
+   "last_message": "Merge pull request #3036 from korczis/fix/I4593-offload-stubs-start-through-the-busy-retry",
+   "commits": [
+    {
+     "at": "2026-12-21T02:12:37Z",
+     "message": "Merge pull request #3036 from korczis/fix/I4593-offload-stubs-start-through-the-busy-retry",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/ccd607570c3f72bdab625dae54126ec52df27fd2"
+    },
+    {
+     "at": "2026-12-20T15:12:01Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/c8aeafcec554f9a9deeeb1cec3d70e9a63da0c98"
+    },
+    {
+     "at": "2026-12-20T14:44:42Z",
+     "message": "merge: master 581422c729, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/40eb8b99a430bfcfda498b52aefaaf9bcc45499e"
+    },
+    {
+     "at": "2026-12-20T12:42:24Z",
+     "message": "Merge pull request #3734 from korczis/fix/I5330-the-cwd-probe-starts-lsof-through-the-busy-retry",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/581422c729d23601628647107c4ae998459138d8"
+    },
+    {
+     "at": "2026-12-20T09:00:12Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/28ed28d09cb030f0c9861c96acf8405514e90692"
+    },
+    {
+     "at": "2026-12-20T08:44:17Z",
+     "message": "merge: master a4156864c9, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/5dbae71db8bed4412875fbbe7cf3ec1427652e97"
+    },
+    {
+     "at": "2026-12-20T08:20:10Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/5a16e3e3d9f63de6b108d57f3f1293d9eb9820bc"
+    },
+    {
+     "at": "2026-12-20T07:52:11Z",
+     "message": "merge: master a4156864c9, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/2dd20a7bfa1834d43a75e6462da6e70effc3a6cb"
+    },
+    {
+     "at": "2026-12-20T06:52:29Z",
+     "message": "Merge pull request #3626 from korczis/fix/I5161-the-adr-identity-lock-holds-on-a-saturated-runner",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a4156864c9e39d21236728e0602ebd299d0020a6"
+    },
+    {
+     "at": "2026-12-20T05:22:31Z",
+     "message": "chore(derive): the delivery projection observes I5330 at its head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/634a3f87ebd3ef9fc82c4673ab2c49ab280580f7"
+    },
+    {
+     "at": "2026-12-20T04:52:22Z",
+     "message": "fix(lease): the working-directory probe starts lsof through the busy retry (I5330)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/14a96c3e1986009a3a2cd1a786bbd5ff5a6f8b95"
+    },
+    {
+     "at": "2026-12-20T03:27:42Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/b5891ab90aaa2fccd65fe43ab5874c2b908ac39a"
+    },
+    {
+     "at": "2026-12-20T03:11:36Z",
+     "message": "merge: master da89801bb0 into fix/I4593-offload-stubs-start-through-the-busy-retry, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/96d5ef3f06ec0392f6e5082a00e1948d585c41c3"
+    },
+    {
+     "at": "2026-12-20T01:06:20Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/73a1734075c20c6b167bfdb881039f6dc299cd6d"
+    },
+    {
+     "at": "2026-12-20T00:13:57Z",
+     "message": "merge: master da89801bb0 into the I5161 branch, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/273a8c6d6480095701eb32baae99b55e4a92769e"
+    },
+    {
+     "at": "2026-12-19T15:37:51Z",
+     "message": "Merge pull request #3701 from korczis/fix/I5262-case-545-accepts-a-later-git-read",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/da89801bb0ebb24d1742dcd52d41faef54e8604e"
+    },
+    {
+     "at": "2026-12-19T06:17:17Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a1bac76de988d894e8873031b87f5e1ce833c16f"
+    },
+    {
+     "at": "2026-12-19T06:05:38Z",
+     "message": "merge: master 25668f2272 into fix/I5262-case-545-accepts-a-later-git-read, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/02e5520ae12200a22d98bba3fb7f9e109e7f7b88"
+    },
+    {
+     "at": "2026-12-18T23:48:04Z",
+     "message": "Merge pull request #3724 from korczis/fix/the-site-names-the-version-it-serves",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/25668f227264bb66cfe1675964696844d3c4d340"
+    },
+    {
+     "at": "2026-12-18T19:46:14Z",
+     "message": "fix(site): the homepage's status line holds its text at every width",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/b42b490c6f74659502fb03652be61d9145822fd8"
+    },
+    {
+     "at": "2026-12-18T18:55:36Z",
+     "message": "merge: the trunk repair with its selection tested",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/5a9275133cf1b534a73f355f5560054997f84732"
+    },
+    {
+     "at": "2026-12-18T18:25:23Z",
+     "message": "test(devcontext): the public selection is run by a test of its own",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/93674b57401c12b9d2168253b5ed7c6859239352"
+    },
+    {
+     "at": "2026-12-18T17:12:51Z",
+     "message": "merge: the trunk repair with its context measurement current again",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/1051b58f09fe83c034665648c566f77f4b74f2cf"
+    },
+    {
+     "at": "2026-12-18T16:58:10Z",
+     "message": "chore(economics): the context selection is measured again at 7cff1cf",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/765fd612270fee85705f6a66705454952f4d837d"
+    },
+    {
+     "at": "2026-12-18T16:11:23Z",
+     "message": "merge: the trunk repair with the economics case inside its bound",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/83e97db17027d919104c1467d1421880549f48ea"
+    },
+    {
+     "at": "2026-12-18T15:48:49Z",
+     "message": "fix(ci): the economics case fits its bound, and case 3045 reads a build line with flags",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7cff1cf16491d0fb9bf297967bd17790732ee0d7"
+    },
+    {
+     "at": "2026-12-18T15:20:39Z",
+     "message": "fix(site): only a page that names a release is asked for its source",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/e3d94d0c247e977a6117ab8fafd74d09415b74c8"
+    },
+    {
+     "at": "2026-12-18T14:15:31Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/738dd776b67d2a60b4474994487dc3c88b262eae"
+    },
+    {
+     "at": "2026-12-18T14:03:12Z",
+     "message": "merge: the repair's head f38a2b0 into the site's version",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/28d1388568384307d42f5fb1e39fbb15b62952e9"
+    },
+    {
+     "at": "2026-12-18T13:45:48Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/f38a2b002d1e48668cefaf22669f1c0bf51262af"
+    }
+   ],
+   "languages": [
+    {
+     "name": "Rust",
+     "share": 60.8
+    },
+    {
+     "name": "Shell",
+     "share": 29.6
+    },
+    {
+     "name": "JavaScript",
+     "share": 4.1
+    },
+    {
+     "name": "HTML",
+     "share": 3.7
+    },
+    {
+     "name": "CSS",
+     "share": 0.6
+    },
+    {
+     "name": "Python",
+     "share": 0.4
+    }
+   ],
+   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://majordomus.dev",
+   "curated": true,
+   "stars": 1,
+   "supervised": true
+  },
   {
    "name": "korczis.github.io",
    "period": 12,
@@ -27,10 +247,15 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-20T13:59:20Z",
-   "last_commit": "2026-12-20T13:57:25Z",
+   "pushed_at": "2026-12-21T06:56:47Z",
+   "last_commit": "2026-12-20T22:47:52Z",
    "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-12-20T22:47:52Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/956d1af60baed0615c5e01716f8217297dc7200d"
+    },
     {
      "at": "2026-12-20T13:57:25Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -175,11 +400,6 @@
      "at": "2026-12-18T11:31:36Z",
      "message": "chore(quality): every indexable page has a card of its own, the bar is 100 %",
      "url": "https://github.com/korczis/korczis.github.io/commit/7ff5cd1d17d2e9e569166cfedf478839319ab2ce"
-    },
-    {
-     "at": "2026-12-18T11:31:13Z",
-     "message": "chore(merge): the boundary test and the new landing from #111",
-     "url": "https://github.com/korczis/korczis.github.io/commit/09abe04c3b0c32f40eec53972b570b54ec9aba3f"
     }
    ],
    "languages": [
@@ -229,226 +449,6 @@
    "site": null,
    "curated": false,
    "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "period": 12,
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "category": "ai",
-   "language": "Rust",
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-20T22:11:37Z",
-   "last_commit": "2026-12-20T12:42:24Z",
-   "last_message": "Merge pull request #3734 from korczis/fix/I5330-the-cwd-probe-starts-lsof-through-the-busy-retry",
-   "commits": [
-    {
-     "at": "2026-12-20T12:42:24Z",
-     "message": "Merge pull request #3734 from korczis/fix/I5330-the-cwd-probe-starts-lsof-through-the-busy-retry",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/581422c729d23601628647107c4ae998459138d8"
-    },
-    {
-     "at": "2026-12-20T08:20:10Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/5a16e3e3d9f63de6b108d57f3f1293d9eb9820bc"
-    },
-    {
-     "at": "2026-12-20T07:52:11Z",
-     "message": "merge: master a4156864c9, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/2dd20a7bfa1834d43a75e6462da6e70effc3a6cb"
-    },
-    {
-     "at": "2026-12-20T06:52:29Z",
-     "message": "Merge pull request #3626 from korczis/fix/I5161-the-adr-identity-lock-holds-on-a-saturated-runner",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a4156864c9e39d21236728e0602ebd299d0020a6"
-    },
-    {
-     "at": "2026-12-20T05:22:31Z",
-     "message": "chore(derive): the delivery projection observes I5330 at its head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/634a3f87ebd3ef9fc82c4673ab2c49ab280580f7"
-    },
-    {
-     "at": "2026-12-20T04:52:22Z",
-     "message": "fix(lease): the working-directory probe starts lsof through the busy retry (I5330)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/14a96c3e1986009a3a2cd1a786bbd5ff5a6f8b95"
-    },
-    {
-     "at": "2026-12-20T01:06:20Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/73a1734075c20c6b167bfdb881039f6dc299cd6d"
-    },
-    {
-     "at": "2026-12-20T00:13:57Z",
-     "message": "merge: master da89801bb0 into the I5161 branch, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/273a8c6d6480095701eb32baae99b55e4a92769e"
-    },
-    {
-     "at": "2026-12-19T15:37:51Z",
-     "message": "Merge pull request #3701 from korczis/fix/I5262-case-545-accepts-a-later-git-read",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/da89801bb0ebb24d1742dcd52d41faef54e8604e"
-    },
-    {
-     "at": "2026-12-19T06:17:17Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a1bac76de988d894e8873031b87f5e1ce833c16f"
-    },
-    {
-     "at": "2026-12-19T06:05:38Z",
-     "message": "merge: master 25668f2272 into fix/I5262-case-545-accepts-a-later-git-read, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/02e5520ae12200a22d98bba3fb7f9e109e7f7b88"
-    },
-    {
-     "at": "2026-12-18T23:48:04Z",
-     "message": "Merge pull request #3724 from korczis/fix/the-site-names-the-version-it-serves",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/25668f227264bb66cfe1675964696844d3c4d340"
-    },
-    {
-     "at": "2026-12-18T19:46:14Z",
-     "message": "fix(site): the homepage's status line holds its text at every width",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/b42b490c6f74659502fb03652be61d9145822fd8"
-    },
-    {
-     "at": "2026-12-18T18:55:36Z",
-     "message": "merge: the trunk repair with its selection tested",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/5a9275133cf1b534a73f355f5560054997f84732"
-    },
-    {
-     "at": "2026-12-18T18:25:23Z",
-     "message": "test(devcontext): the public selection is run by a test of its own",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/93674b57401c12b9d2168253b5ed7c6859239352"
-    },
-    {
-     "at": "2026-12-18T17:12:51Z",
-     "message": "merge: the trunk repair with its context measurement current again",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/1051b58f09fe83c034665648c566f77f4b74f2cf"
-    },
-    {
-     "at": "2026-12-18T16:58:10Z",
-     "message": "chore(economics): the context selection is measured again at 7cff1cf",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/765fd612270fee85705f6a66705454952f4d837d"
-    },
-    {
-     "at": "2026-12-18T16:11:23Z",
-     "message": "merge: the trunk repair with the economics case inside its bound",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/83e97db17027d919104c1467d1421880549f48ea"
-    },
-    {
-     "at": "2026-12-18T15:48:49Z",
-     "message": "fix(ci): the economics case fits its bound, and case 3045 reads a build line with flags",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/7cff1cf16491d0fb9bf297967bd17790732ee0d7"
-    },
-    {
-     "at": "2026-12-18T15:20:39Z",
-     "message": "fix(site): only a page that names a release is asked for its source",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/e3d94d0c247e977a6117ab8fafd74d09415b74c8"
-    },
-    {
-     "at": "2026-12-18T14:15:31Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/738dd776b67d2a60b4474994487dc3c88b262eae"
-    },
-    {
-     "at": "2026-12-18T14:03:12Z",
-     "message": "merge: the repair's head f38a2b0 into the site's version",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/28d1388568384307d42f5fb1e39fbb15b62952e9"
-    },
-    {
-     "at": "2026-12-18T13:45:48Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/f38a2b002d1e48668cefaf22669f1c0bf51262af"
-    },
-    {
-     "at": "2026-12-18T13:33:34Z",
-     "message": "merge: the site builds from committed data, into the repair (#3716)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/84eec199a2cb06c8e2a3f9ff57395b3e8939b857"
-    },
-    {
-     "at": "2026-12-18T13:27:48Z",
-     "message": "fix(ui): the bar is measured from its own corner, not the page's (I5296)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/d5b2fedf65dcca5b6d8c4048616cfee97d875170"
-    },
-    {
-     "at": "2026-12-18T12:50:11Z",
-     "message": "fix(site): the unreleased source stands in a strip above the bar (I5296)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/cfc0c9bc827673845439e75928f5846dc84739db"
-    },
-    {
-     "at": "2026-12-18T11:32:36Z",
-     "message": "merge: the repair's head 2d10a02 into the site's version, derived at this head (I5296)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/f35c92f466102df7ad9d752f85b168fd67eebd55"
-    },
-    {
-     "at": "2026-12-18T10:58:39Z",
-     "message": "chore(derive): the delivery projection at the repair's head (I5294, I5295)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/2d10a02871f2b395350d9d3d75810640cc9e46ca"
-    },
-    {
-     "at": "2026-12-18T10:15:20Z",
-     "message": "fix(site): every page names the source it serves beside the stable release (I5296)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/aec23e4ea0a2e8f1eaa2f1189a11488473d16393"
-    },
-    {
-     "at": "2026-12-18T10:00:04Z",
-     "message": "merge: the UI audit's own port and lsof's warnings (I5295) into the repair, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/2247a251ad42a4238981201f8253889c5cda26de"
-    }
-   ],
-   "languages": [
-    {
-     "name": "Rust",
-     "share": 60.8
-    },
-    {
-     "name": "Shell",
-     "share": 29.6
-    },
-    {
-     "name": "JavaScript",
-     "share": 4.1
-    },
-    {
-     "name": "HTML",
-     "share": 3.7
-    },
-    {
-     "name": "CSS",
-     "share": 0.6
-    },
-    {
-     "name": "Python",
-     "share": 0.4
-    }
-   ],
-   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://majordomus.dev",
-   "curated": true,
-   "stars": 1,
    "supervised": true
   },
   {
