@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-22T09:20:08Z",
+ "generated_at": "2026-12-22T17:06:56Z",
  "window_days": 1461,
  "periods": [
   {
@@ -21,13 +21,224 @@
  "asked": 3,
  "repos": [
   {
+   "name": "korczis.github.io",
+   "period": 12,
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "category": "web",
+   "language": "JavaScript",
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-22T09:25:38Z",
+   "last_commit": "2026-12-22T09:22:55Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
+   "commits": [
+    {
+     "at": "2026-12-22T09:22:55Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/3ffe0bc79412b3dca7413a7b12422ade7d29a27b"
+    },
+    {
+     "at": "2026-12-22T01:47:34Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/bdac9f055d1df199e47d588d71b8ceba1e89188a"
+    },
+    {
+     "at": "2026-12-21T19:34:33Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/bc037acf2f1628d6ad7b101cf3b510d075fcbe75"
+    },
+    {
+     "at": "2026-12-21T09:37:21Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/0a54ccb085f4ebab262afb9c2ebe6ba7e4b75482"
+    },
+    {
+     "at": "2026-12-20T22:47:52Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/956d1af60baed0615c5e01716f8217297dc7200d"
+    },
+    {
+     "at": "2026-12-20T13:57:25Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7c68a4150178aead3019482c018bacd4f43f4792"
+    },
+    {
+     "at": "2026-12-20T06:52:41Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f3f5fe80b2562a4a8dc549783f96e2128c093cc0"
+    },
+    {
+     "at": "2026-12-20T01:22:58Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/24e4598a4bf9925d1037164fc011c36d0a244d80"
+    },
+    {
+     "at": "2026-12-19T22:27:55Z",
+     "message": "Merge pull request #114 from korczis/feature/masscan-entry",
+     "url": "https://github.com/korczis/korczis.github.io/commit/70a6f83bd480043fe8c9cc8a336751f093a6bc06"
+    },
+    {
+     "at": "2026-12-19T18:55:36Z",
+     "message": "fix(spotlight): Grand Finale's scenarios are counted from ifever.dev's own sitemap",
+     "url": "https://github.com/korczis/korczis.github.io/commit/a6d7d1e172635e8ec50a3f29e8892a165d298fb7"
+    },
+    {
+     "at": "2026-12-19T18:13:45Z",
+     "message": "chore(data): the catalogue measured again after the merge, masscan in it",
+     "url": "https://github.com/korczis/korczis.github.io/commit/fc6094ccb7df0ce1627f8df3fbc3ba0d81666c02"
+    },
+    {
+     "at": "2026-12-19T18:05:25Z",
+     "message": "chore(data): master merged into the masscan entry, every derived file derived again",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8d78a162eba061a5af9cb73b9eb5f20f5156ded4"
+    },
+    {
+     "at": "2026-12-19T17:30:10Z",
+     "message": "fix(work): Grand Finale is served at ifever.dev, its dossier and spotlight say so",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b66dfaa96dce6da3e2330b917d2caf2decad64e7"
+    },
+    {
+     "at": "2026-12-19T16:01:55Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/feec06b5838d6f3b4621139487c72f0d954fdfe4"
+    },
+    {
+     "at": "2026-12-19T15:12:37Z",
+     "message": "test(screens): the refused picture is a GIF, so the test names no JPEG",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b0bf09fabfe7d8c69819ea96d949e0d7fb8183d1"
+    },
+    {
+     "at": "2026-12-19T15:10:51Z",
+     "message": "feat(work): a project's own screens show on its page, in light and in dark",
+     "url": "https://github.com/korczis/korczis.github.io/commit/214f153a14f276c5f47da7d6106a8a8a762efc5f"
+    },
+    {
+     "at": "2026-12-19T14:05:35Z",
+     "message": "chore(data): master merged into the masscan entry, measured again",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f7db4929a4e4dfe18943a1184aed7c29ab0d9e9a"
+    },
+    {
+     "at": "2026-12-19T08:28:08Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/36e90e9c62507d5ef1ed0dfdfd191b4214e66da6"
+    },
+    {
+     "at": "2026-12-19T05:18:41Z",
+     "message": "Merge pull request #116 from korczis/fix/refresh-installs-the-browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/7c6dad592f21097b5e81d4ff6734cf68cc9c0c53"
+    },
+    {
+     "at": "2026-12-19T04:35:32Z",
+     "message": "fix(ci): the refresh sets up the browser its refusals gate drives",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f2a503ef521f20ccfbb69be1b703994ddc6d89a3"
+    },
+    {
+     "at": "2026-12-19T04:11:56Z",
+     "message": "Merge pull request #115 from korczis/fix/spotlight-image-is-ours",
+     "url": "https://github.com/korczis/korczis.github.io/commit/44b9a52e0351d4b9dddc2f8e0e02701dd6770c5e"
+    },
+    {
+     "at": "2026-12-19T02:28:30Z",
+     "message": "feat(landing): the proof says every route is opened in a browser",
+     "url": "https://github.com/korczis/korczis.github.io/commit/9f58310052e4ef1fe00948b5d0e0901fc00ddf08"
+    },
+    {
+     "at": "2026-12-19T02:27:37Z",
+     "message": "feat(gates): no JPEG anywhere, and one browser test for every route",
+     "url": "https://github.com/korczis/korczis.github.io/commit/227c7c781c27c91de1b3d5b91d9c58de92d1de93"
+    },
+    {
+     "at": "2026-12-19T02:25:56Z",
+     "message": "fix(ui): nothing on a page is wider than a phone at 390 px",
+     "url": "https://github.com/korczis/korczis.github.io/commit/b9b99f0bade00ab0c02c70a27037245bd6fa1ec0"
+    },
+    {
+     "at": "2026-12-19T01:27:31Z",
+     "message": "chore(merge): every page's own social card, from #112",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f6be9cdbe048a646661f164a58737b80e65432c7"
+    },
+    {
+     "at": "2026-12-19T01:11:44Z",
+     "message": "fix(spotlight): the landing shows its own PNG copy of the project's card",
+     "url": "https://github.com/korczis/korczis.github.io/commit/c33a62aac269a34a7b8d8107945ed26005d12ad8"
+    },
+    {
+     "at": "2026-12-19T00:13:39Z",
+     "message": "test(data): the whole measurement runs against stand-in forge commands",
+     "url": "https://github.com/korczis/korczis.github.io/commit/f3a9ee0e280d0fe762e7b0601c9ef7dac9d71f5d"
+    },
+    {
+     "at": "2026-12-19T00:10:15Z",
+     "message": "feat(work): the masscan fork has its page, its dossier and a post in both languages",
+     "url": "https://github.com/korczis/korczis.github.io/commit/43af78d17418084208c83ab81577cf358ad5d41e"
+    },
+    {
+     "at": "2026-12-19T00:09:41Z",
+     "message": "feat(data): a declared fork is listed and judged by the commits it adds",
+     "url": "https://github.com/korczis/korczis.github.io/commit/ce1731671508ba8147363db582f104146b066968"
+    },
+    {
+     "at": "2026-12-18T19:25:20Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/05f0439a2664389394228a02d1586df32e4dee3e"
+    }
+   ],
+   "languages": [
+    {
+     "name": "JavaScript",
+     "share": 69.4
+    },
+    {
+     "name": "HTML",
+     "share": 28.4
+    },
+    {
+     "name": "Shell",
+     "share": 0.9
+    },
+    {
+     "name": "CSS",
+     "share": 0.8
+    },
+    {
+     "name": "TypeScript",
+     "share": 0.5
+    }
+   ],
+   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "curated": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "algoglyph",
    "period": 12,
    "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
    "category": "science",
    "language": "TypeScript",
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-22T08:10:37Z",
+   "pushed_at": "2026-12-22T16:08:05Z",
    "last_commit": "2026-12-22T07:28:23Z",
    "last_message": "Merge pull request #119 from korczis/feature/batch-ir-graphs-01",
    "commits": [
@@ -240,10 +451,25 @@
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-22T08:52:49Z",
-   "last_commit": "2026-12-22T04:33:17Z",
-   "last_message": "Merge pull request #3753 from korczis/release/record-v1.5.1",
+   "pushed_at": "2026-12-22T16:49:59Z",
+   "last_commit": "2026-12-22T05:56:01Z",
+   "last_message": "chore(integration): top of #3609 #3103 #3717 on master 33d8b9d, derived on macbook-2",
    "commits": [
+    {
+     "at": "2026-12-22T05:56:01Z",
+     "message": "chore(integration): top of #3609 #3103 #3717 on master 33d8b9d, derived on macbook-2",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a4d11b9b7453e6cf51aeea451587c1d544b6027b"
+    },
+    {
+     "at": "2026-12-22T05:33:06Z",
+     "message": "merge: #3103 decision/openttd-94-releases-v1-2-0-20261122 into the batch1 top, derived on imac",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/d024cd9942734d06dc17ec53a30fec6c07c78b6d"
+    },
+    {
+     "at": "2026-12-22T05:09:32Z",
+     "message": "merge: #3609 plan/records-sweep-20261211 into the batch1 top, derived on lundra",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7a4524f864bb24384930500111d93fe4c815b52b"
+    },
     {
      "at": "2026-12-22T04:33:17Z",
      "message": "Merge pull request #3753 from korczis/release/record-v1.5.1",
@@ -255,9 +481,29 @@
      "url": "https://github.com/korczis/prismatic-majordomus/commit/1d0a25373ec702c46fe52f8b5d68fe7f21ab10f9"
     },
     {
+     "at": "2026-12-22T00:36:40Z",
+     "message": "merge: master baa84356e5 into the 2026-12-11 records sweep, derived on lundra",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/39f8249677855dfc4260f4e07663da7b9a7a5622"
+    },
+    {
+     "at": "2026-12-22T00:30:27Z",
+     "message": "merge: master baa84356e5 into the openttd-94 v1.2.0 releases decision, derived on macbook-2",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/baf93b751e03c65d842b5f95e658e500df125f17"
+    },
+    {
+     "at": "2026-12-22T00:24:18Z",
+     "message": "merge: master baa84356e5 into the 12-17 static-site and advisor lessons, derived on imac",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/9a90e86db2d767eb568760f146261fb587feac7b"
+    },
+    {
      "at": "2026-12-21T23:48:29Z",
      "message": "Merge pull request #3747 from korczis/fix/I5334-a-trunk-commit-is-not-refused-for-a-later-commits-deploy",
      "url": "https://github.com/korczis/prismatic-majordomus/commit/baa84356e5d22841fce89c6dd8c137447f95a44b"
+    },
+    {
+     "at": "2026-12-21T22:00:32Z",
+     "message": "chore(plan): record the observatory's lost headroom (I5335)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/4dbd108060e5079be07d1ac2894b8a232b9b0b74"
     },
     {
      "at": "2026-12-21T20:00:08Z",
@@ -265,9 +511,24 @@
      "url": "https://github.com/korczis/prismatic-majordomus/commit/6b0a69ae93361693d43721cf835892167ced31b2"
     },
     {
+     "at": "2026-12-21T19:49:28Z",
+     "message": "merge: master 0016791cb2 into the 2026-12-17 evolve, derived on imac",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/26c54b37b757aa1951f24c82bd1c2e4b6740fdc0"
+    },
+    {
      "at": "2026-12-21T19:48:21Z",
      "message": "merge: master 0016791cb2, derived once",
      "url": "https://github.com/korczis/prismatic-majordomus/commit/3f16baaaa8651ce3203639fb5f31d3bbac837159"
+    },
+    {
+     "at": "2026-12-21T19:47:50Z",
+     "message": "merge: master 0016791cb2 into the openttd-94 decision, derived on macbook-2",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/1fe0495b104c993c0d781e8d470963c11b14f771"
+    },
+    {
+     "at": "2026-12-21T19:46:17Z",
+     "message": "merge: master 0016791cb2 into the records sweep, derived on lundra",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/dc1be3d890a40d928d9472d3c956c3cba5bb4ca8"
     },
     {
      "at": "2026-12-21T19:12:36Z",
@@ -275,9 +536,29 @@
      "url": "https://github.com/korczis/prismatic-majordomus/commit/0016791cb291fdb2a4e78cd23c61613dffe2c0b4"
     },
     {
+     "at": "2026-12-21T18:48:32Z",
+     "message": "chore(plan): I4343's observation has never run on lundra; record what it owes (I4343)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a4b49768fb745feb7e46d065a3610af2964a74e3"
+    },
+    {
      "at": "2026-12-21T17:52:08Z",
      "message": "chore(derive): observe the head",
      "url": "https://github.com/korczis/prismatic-majordomus/commit/ce569f03794155bd990110fa16ebbb40385754bf"
+    },
+    {
+     "at": "2026-12-21T17:40:02Z",
+     "message": "merge: master 4eac9e4 into the 2026-12-17 evolve, derived on macbook-2",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/ba5f08c4cbcb633e6ebb826cdbfb68d2528ec565"
+    },
+    {
+     "at": "2026-12-21T17:38:10Z",
+     "message": "merge: master 4eac9e4 into the openttd-94 decision, with the owner's answers of 2026-12-19",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a504ff67babc4655878d2552ee5033053fdc1bc1"
+    },
+    {
+     "at": "2026-12-21T17:18:35Z",
+     "message": "merge: master 4eac9e4 into the records sweep; I5161 I5327 I5330 I4593 done, I3076 I5244 folded",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/32a2ddca2d7a780165ed3ee323a92c007e249e7a"
     },
     {
      "at": "2026-12-21T16:36:05Z",
@@ -323,76 +604,6 @@
      "at": "2026-12-21T09:52:43Z",
      "message": "Merge pull request #3731 from korczis/fix/a-landing-is-judged-by-the-time-github-was-read",
      "url": "https://github.com/korczis/prismatic-majordomus/commit/9ce3f90e5dfcc1d3d0a37a18ebe6d31dff70289d"
-    },
-    {
-     "at": "2026-12-21T06:56:27Z",
-     "message": "fix(pages-check): a head off the trunk is not refused for the trunk's deploy",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ead39a8cf18ab1b4ffc6175d9bc7a3c003bca16c"
-    },
-    {
-     "at": "2026-12-21T02:45:56Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/64c1e50e4a09fead39ea9abb9f45e40dd20d0ff3"
-    },
-    {
-     "at": "2026-12-21T02:34:10Z",
-     "message": "merge: master ccd607570c, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/bc3305386235a2ccf3612064f4bf81ce0ac021d2"
-    },
-    {
-     "at": "2026-12-21T02:12:37Z",
-     "message": "Merge pull request #3036 from korczis/fix/I4593-offload-stubs-start-through-the-busy-retry",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ccd607570c3f72bdab625dae54126ec52df27fd2"
-    },
-    {
-     "at": "2026-12-20T19:21:26Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/924508e8289cd5a48f911be7d47090a31bebcf6b"
-    },
-    {
-     "at": "2026-12-20T18:40:03Z",
-     "message": "merge: master 581422c729, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/3a66ed0dc984f55a2074110df641c05170a0d1d5"
-    },
-    {
-     "at": "2026-12-20T17:28:46Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/be6369f9d222d2b25d04d9112d755d208fa86062"
-    },
-    {
-     "at": "2026-12-20T16:48:06Z",
-     "message": "merge: master 581422c729, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ea85c3d8c6b30c1a1187821e5859755ee11dddd2"
-    },
-    {
-     "at": "2026-12-20T15:12:01Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/c8aeafcec554f9a9deeeb1cec3d70e9a63da0c98"
-    },
-    {
-     "at": "2026-12-20T14:44:42Z",
-     "message": "merge: master 581422c729, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/40eb8b99a430bfcfda498b52aefaaf9bcc45499e"
-    },
-    {
-     "at": "2026-12-20T14:30:30Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/5c5e5b3f4798988f80bc4e322703add27f026d57"
-    },
-    {
-     "at": "2026-12-20T14:13:51Z",
-     "message": "merge: master 581422c729, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/1314587b87dacc4e490149dddf5bdbf1d4c1c0bf"
-    },
-    {
-     "at": "2026-12-20T12:42:24Z",
-     "message": "Merge pull request #3734 from korczis/fix/I5330-the-cwd-probe-starts-lsof-through-the-busy-retry",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/581422c729d23601628647107c4ae998459138d8"
-    },
-    {
-     "at": "2026-12-20T12:09:20Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a88eac3e8b5f47c647e44f3cf08d65097a232f8e"
     }
    ],
    "languages": [
@@ -451,217 +662,6 @@
    "site": "https://majordomus.dev",
    "curated": true,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "period": 12,
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "category": "web",
-   "language": "JavaScript",
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-22T01:49:50Z",
-   "last_commit": "2026-12-22T01:47:34Z",
-   "last_message": "chore(data): refresh the snapshot and the index",
-   "commits": [
-    {
-     "at": "2026-12-22T01:47:34Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/bdac9f055d1df199e47d588d71b8ceba1e89188a"
-    },
-    {
-     "at": "2026-12-21T19:34:33Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/bc037acf2f1628d6ad7b101cf3b510d075fcbe75"
-    },
-    {
-     "at": "2026-12-21T09:37:21Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/0a54ccb085f4ebab262afb9c2ebe6ba7e4b75482"
-    },
-    {
-     "at": "2026-12-20T22:47:52Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/956d1af60baed0615c5e01716f8217297dc7200d"
-    },
-    {
-     "at": "2026-12-20T13:57:25Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7c68a4150178aead3019482c018bacd4f43f4792"
-    },
-    {
-     "at": "2026-12-20T06:52:41Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f3f5fe80b2562a4a8dc549783f96e2128c093cc0"
-    },
-    {
-     "at": "2026-12-20T01:22:58Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/24e4598a4bf9925d1037164fc011c36d0a244d80"
-    },
-    {
-     "at": "2026-12-19T22:27:55Z",
-     "message": "Merge pull request #114 from korczis/feature/masscan-entry",
-     "url": "https://github.com/korczis/korczis.github.io/commit/70a6f83bd480043fe8c9cc8a336751f093a6bc06"
-    },
-    {
-     "at": "2026-12-19T18:55:36Z",
-     "message": "fix(spotlight): Grand Finale's scenarios are counted from ifever.dev's own sitemap",
-     "url": "https://github.com/korczis/korczis.github.io/commit/a6d7d1e172635e8ec50a3f29e8892a165d298fb7"
-    },
-    {
-     "at": "2026-12-19T18:13:45Z",
-     "message": "chore(data): the catalogue measured again after the merge, masscan in it",
-     "url": "https://github.com/korczis/korczis.github.io/commit/fc6094ccb7df0ce1627f8df3fbc3ba0d81666c02"
-    },
-    {
-     "at": "2026-12-19T18:05:25Z",
-     "message": "chore(data): master merged into the masscan entry, every derived file derived again",
-     "url": "https://github.com/korczis/korczis.github.io/commit/8d78a162eba061a5af9cb73b9eb5f20f5156ded4"
-    },
-    {
-     "at": "2026-12-19T17:30:10Z",
-     "message": "fix(work): Grand Finale is served at ifever.dev, its dossier and spotlight say so",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b66dfaa96dce6da3e2330b917d2caf2decad64e7"
-    },
-    {
-     "at": "2026-12-19T16:01:55Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/feec06b5838d6f3b4621139487c72f0d954fdfe4"
-    },
-    {
-     "at": "2026-12-19T15:12:37Z",
-     "message": "test(screens): the refused picture is a GIF, so the test names no JPEG",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b0bf09fabfe7d8c69819ea96d949e0d7fb8183d1"
-    },
-    {
-     "at": "2026-12-19T15:10:51Z",
-     "message": "feat(work): a project's own screens show on its page, in light and in dark",
-     "url": "https://github.com/korczis/korczis.github.io/commit/214f153a14f276c5f47da7d6106a8a8a762efc5f"
-    },
-    {
-     "at": "2026-12-19T14:05:35Z",
-     "message": "chore(data): master merged into the masscan entry, measured again",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f7db4929a4e4dfe18943a1184aed7c29ab0d9e9a"
-    },
-    {
-     "at": "2026-12-19T08:28:08Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/36e90e9c62507d5ef1ed0dfdfd191b4214e66da6"
-    },
-    {
-     "at": "2026-12-19T05:18:41Z",
-     "message": "Merge pull request #116 from korczis/fix/refresh-installs-the-browser",
-     "url": "https://github.com/korczis/korczis.github.io/commit/7c6dad592f21097b5e81d4ff6734cf68cc9c0c53"
-    },
-    {
-     "at": "2026-12-19T04:35:32Z",
-     "message": "fix(ci): the refresh sets up the browser its refusals gate drives",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f2a503ef521f20ccfbb69be1b703994ddc6d89a3"
-    },
-    {
-     "at": "2026-12-19T04:11:56Z",
-     "message": "Merge pull request #115 from korczis/fix/spotlight-image-is-ours",
-     "url": "https://github.com/korczis/korczis.github.io/commit/44b9a52e0351d4b9dddc2f8e0e02701dd6770c5e"
-    },
-    {
-     "at": "2026-12-19T02:28:30Z",
-     "message": "feat(landing): the proof says every route is opened in a browser",
-     "url": "https://github.com/korczis/korczis.github.io/commit/9f58310052e4ef1fe00948b5d0e0901fc00ddf08"
-    },
-    {
-     "at": "2026-12-19T02:27:37Z",
-     "message": "feat(gates): no JPEG anywhere, and one browser test for every route",
-     "url": "https://github.com/korczis/korczis.github.io/commit/227c7c781c27c91de1b3d5b91d9c58de92d1de93"
-    },
-    {
-     "at": "2026-12-19T02:25:56Z",
-     "message": "fix(ui): nothing on a page is wider than a phone at 390 px",
-     "url": "https://github.com/korczis/korczis.github.io/commit/b9b99f0bade00ab0c02c70a27037245bd6fa1ec0"
-    },
-    {
-     "at": "2026-12-19T01:27:31Z",
-     "message": "chore(merge): every page's own social card, from #112",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f6be9cdbe048a646661f164a58737b80e65432c7"
-    },
-    {
-     "at": "2026-12-19T01:11:44Z",
-     "message": "fix(spotlight): the landing shows its own PNG copy of the project's card",
-     "url": "https://github.com/korczis/korczis.github.io/commit/c33a62aac269a34a7b8d8107945ed26005d12ad8"
-    },
-    {
-     "at": "2026-12-19T00:13:39Z",
-     "message": "test(data): the whole measurement runs against stand-in forge commands",
-     "url": "https://github.com/korczis/korczis.github.io/commit/f3a9ee0e280d0fe762e7b0601c9ef7dac9d71f5d"
-    },
-    {
-     "at": "2026-12-19T00:10:15Z",
-     "message": "feat(work): the masscan fork has its page, its dossier and a post in both languages",
-     "url": "https://github.com/korczis/korczis.github.io/commit/43af78d17418084208c83ab81577cf358ad5d41e"
-    },
-    {
-     "at": "2026-12-19T00:09:41Z",
-     "message": "feat(data): a declared fork is listed and judged by the commits it adds",
-     "url": "https://github.com/korczis/korczis.github.io/commit/ce1731671508ba8147363db582f104146b066968"
-    },
-    {
-     "at": "2026-12-18T19:25:20Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/05f0439a2664389394228a02d1586df32e4dee3e"
-    },
-    {
-     "at": "2026-12-18T14:14:22Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/09c206e907f619012fc7b13d2dfd3e7a50830fb7"
-    }
-   ],
-   "languages": [
-    {
-     "name": "JavaScript",
-     "share": 69.4
-    },
-    {
-     "name": "HTML",
-     "share": 28.4
-    },
-    {
-     "name": "Shell",
-     "share": 0.9
-    },
-    {
-     "name": "CSS",
-     "share": 0.8
-    },
-    {
-     "name": "TypeScript",
-     "share": 0.5
-    }
-   ],
-   "readme": "What GitHub reads: the workflows, the shared setup action, Dependabot and the commit-lint list.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "curated": false,
-   "stars": 0,
    "supervised": true
   },
   {

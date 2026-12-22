@@ -32,7 +32,7 @@ Podpora rozhodování a AI agenti pro analytiky ve zkratce: formulovat otázku j
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [MCP](@/glossary/mcp.cs.md), [Claude API](@/glossary/claude-api.cs.md), [Ollama](@/glossary/ollama.cs.md) a [Phoenix](@/glossary/phoenix.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Playwright](@/glossary/playwright.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Shell](@/glossary/shell.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Playwright](@/glossary/playwright.cs.md) a [Shell](@/glossary/shell.cs.md).
 
 Její dovednosti dokládá 17 veřejných repozitářů.
 

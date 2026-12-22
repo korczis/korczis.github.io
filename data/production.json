@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-22T09:20:28.957Z",
+  "measured_at": "2026-12-22T17:07:22.488Z",
   "max_gaps": 1,
   "totals": {
     "live": 20,
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "33d8b9d84832bea0d1d9a3c7a1245c9fc8dbf261",
-      "served": "33d8b9d84832bea0d1d9a3c7a1245c9fc8dbf261",
+      "head": "a4d11b9b7453e6cf51aeea451587c1d544b6027b",
+      "served": "a4d11b9b7453e6cf51aeea451587c1d544b6027b",
       "deploy": {
         "state": "current",
-        "detail": "production 33d8b9d8, trunk master 33d8b9d8",
+        "detail": "production a4d11b9b, trunk master a4d11b9b",
         "failing": false
       },
       "verify": {
@@ -200,7 +200,7 @@
       "served": "0630758f6837e68c8e4c69c49a54b1e08d7d384f",
       "deploy": {
         "state": "stale",
-        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (46 h)",
+        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (54 h)",
         "failing": true
       },
       "verify": {

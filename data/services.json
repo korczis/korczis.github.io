@@ -92,6 +92,18 @@
           "skill": "decision-support"
         },
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 2.3,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-22",
+          "skill": "decision-support"
+        },
+        {
           "name": "grand-finale",
           "title": "Grand Finale",
           "score": 2,
@@ -163,16 +175,26 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 14
+          "n": 15
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 14
+          "n": 15
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 9
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 8
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 8
         },
         {
@@ -181,18 +203,13 @@
           "n": 8
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 7
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 7
-        },
-        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
+          "n": 7
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 6
         },
         {
@@ -206,18 +223,13 @@
           "n": 5
         },
         {
-          "id": "shell",
-          "name": "Shell",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 5
         },
         {
           "id": "css",
           "name": "CSS",
-          "n": 4
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
           "n": 4
         },
         {
@@ -231,14 +243,14 @@
           "n": 3
         },
         {
-          "id": "leaflet",
-          "name": "Leaflet",
-          "n": 3
-        },
-        {
           "id": "majordomus",
           "name": "Majordomus",
           "n": 3
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 2
         }
       ],
       "related": [
@@ -448,6 +460,18 @@
           "skill": "decision-support"
         },
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 2.3,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-22",
+          "skill": "decision-support"
+        },
+        {
           "name": "crisis-map",
           "title": "Crisis map",
           "score": 2.3,
@@ -521,16 +545,26 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 14
+          "n": 15
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 14
+          "n": 15
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
+          "n": 10
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 9
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 9
         },
         {
@@ -542,16 +576,6 @@
           "id": "python",
           "name": "Python",
           "n": 9
-        },
-        {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 8
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 8
         },
         {
           "id": "dockerfile",
@@ -566,6 +590,11 @@
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
+          "n": 7
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
           "n": 6
         },
         {
@@ -574,9 +603,9 @@
           "n": 5
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 5
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 4
         },
         {
           "id": "kubernetes",
@@ -591,11 +620,6 @@
         {
           "id": "openai-api",
           "name": "OpenAI API",
-          "n": 4
-        },
-        {
-          "id": "pydantic",
-          "name": "Pydantic",
           "n": 4
         }
       ],
@@ -1758,6 +1782,18 @@
           "skill": "decision-support"
         },
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 2.3,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-22",
+          "skill": "decision-support"
+        },
+        {
           "name": "grand-finale",
           "title": "Grand Finale",
           "score": 2,
@@ -1862,22 +1898,32 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 18
+          "n": 19
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 16
+          "n": 17
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 11
+          "n": 12
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 11
+          "n": 12
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 10
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 10
         },
         {
           "id": "playwright",
@@ -1890,24 +1936,14 @@
           "n": 10
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 9
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 9
-        },
-        {
           "id": "shell",
           "name": "Shell",
-          "n": 9
+          "n": 10
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 8
+          "n": 9
         },
         {
           "id": "axe-core",
@@ -3341,27 +3377,32 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 27
+          "n": 28
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 25
+          "n": 26
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 20
+          "n": 21
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 19
+          "n": 20
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 19
+          "n": 20
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 20
         },
         {
           "id": "playwright",
@@ -3369,19 +3410,14 @@
           "n": 19
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 19
-        },
-        {
           "id": "shell",
           "name": "Shell",
-          "n": 17
+          "n": 18
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 16
+          "n": 17
         },
         {
           "id": "python",
@@ -3389,14 +3425,14 @@
           "n": 15
         },
         {
-          "id": "rust",
-          "name": "Rust",
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
           "n": 8
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 6
+          "id": "rust",
+          "name": "Rust",
+          "n": 8
         },
         {
           "id": "axe-core",
@@ -4020,7 +4056,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 5,
+          "n": 7,
           "declared": true
         },
         {
@@ -4181,6 +4217,18 @@
           "site": null,
           "pushed": "2016-12-19",
           "skill": "interactive-visualisation"
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 2.3,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-22",
+          "skill": "decision-support"
         },
         {
           "name": "grand-finale",
@@ -4395,12 +4443,22 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 29
+          "n": 30
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 17
+          "n": 18
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 13
+        },
+        {
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
+          "n": 13
         },
         {
           "id": "playwright",
@@ -4408,19 +4466,9 @@
           "n": 13
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
-          "n": 12
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 12
-        },
-        {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 11
+          "n": 12
         },
         {
           "id": "nodejs",
@@ -4430,17 +4478,17 @@
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 10
+          "n": 11
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 9
+          "n": 10
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 9
+          "n": 10
         },
         {
           "id": "dockerfile",
@@ -5192,6 +5240,17 @@
           "pushed": "2026-12-13"
         },
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 2.3,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-22"
+        },
+        {
           "name": "crisis-map",
           "title": "Crisis map",
           "score": 2.3,
@@ -5250,27 +5309,37 @@
         {
           "id": "html",
           "name": "HTML",
-          "n": 6
+          "n": 7
         },
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 6
+          "n": 7
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 4
+          "n": 5
         },
         {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
-          "n": 4
+          "n": 5
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 3
+          "n": 4
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 4
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 4
         },
         {
           "id": "elixir",
@@ -5278,8 +5347,8 @@
           "n": 3
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
+          "id": "github-pages",
+          "name": "GitHub Pages",
           "n": 3
         },
         {
@@ -5293,9 +5362,9 @@
           "n": 3
         },
         {
-          "id": "shell",
-          "name": "Shell",
-          "n": 3
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 2
         },
         {
           "id": "axe-core",
@@ -5315,16 +5384,6 @@
         {
           "id": "fastapi",
           "name": "FastAPI",
-          "n": 2
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 2
-        },
-        {
-          "id": "leaflet",
-          "name": "Leaflet",
           "n": 2
         }
       ]
