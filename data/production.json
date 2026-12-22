@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-22T01:45:23.737Z",
+  "measured_at": "2026-12-22T09:20:28.957Z",
   "max_gaps": 1,
   "totals": {
     "live": 20,
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "baa84356e5d22841fce89c6dd8c137447f95a44b",
-      "served": "baa84356e5d22841fce89c6dd8c137447f95a44b",
+      "head": "33d8b9d84832bea0d1d9a3c7a1245c9fc8dbf261",
+      "served": "33d8b9d84832bea0d1d9a3c7a1245c9fc8dbf261",
       "deploy": {
         "state": "current",
-        "detail": "production baa84356, trunk master baa84356",
+        "detail": "production 33d8b9d8, trunk master 33d8b9d8",
         "failing": false
       },
       "verify": {
@@ -91,18 +91,18 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "e1d306f4a871f56e795d487bb60ddfda39544e88",
-      "served": "e1d306f4a871f56e795d487bb60ddfda39544e88",
+      "head": "efdff6f0bf94a86f31497cdbe0954ec965d072ae",
+      "served": "efdff6f0bf94a86f31497cdbe0954ec965d072ae",
       "deploy": {
         "state": "current",
-        "detail": "production e1d306f4 (revision.txt), trunk main e1d306f4",
+        "detail": "production efdff6f0 (revision.txt), trunk main efdff6f0",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 50900000720) on the served e1d306f4",
+        "detail": "Verify production (1 job, run 51000470288) on the served efdff6f0",
         "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/50900000720",
+        "run": "https://github.com/korczis/algoglyph/actions/runs/51000470288",
         "failing": false
       }
     },
@@ -200,7 +200,7 @@
       "served": "0630758f6837e68c8e4c69c49a54b1e08d7d384f",
       "deploy": {
         "state": "stale",
-        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (38 h)",
+        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (46 h)",
         "failing": true
       },
       "verify": {

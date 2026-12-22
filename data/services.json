@@ -759,13 +759,13 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "score": 4.6,
+          "score": 4.9,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-21",
+          "pushed": "2026-12-22",
           "skill": "knowledge-graph"
         },
         {
@@ -2087,7 +2087,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-21",
+          "pushed": "2026-12-22",
           "skill": "compliance-mapping"
         },
         {
@@ -2702,7 +2702,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-21",
+          "pushed": "2026-12-22",
           "skill": "compliance-mapping"
         },
         {
@@ -3607,7 +3607,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-21",
+          "pushed": "2026-12-22",
           "skill": "policy-as-code"
         },
         {
@@ -3643,7 +3643,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-21",
+          "pushed": "2026-12-22",
           "skill": "policy-as-code"
         },
         {
@@ -4065,13 +4065,13 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "score": 5.6,
+          "score": 5.9,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-21",
+          "pushed": "2026-12-22",
           "skill": "interactive-visualisation"
         },
         {
@@ -5774,13 +5774,13 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "score": 4.6,
+          "score": 4.9,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-21"
+          "pushed": "2026-12-22"
         },
         {
           "name": "masscan",
@@ -7819,7 +7819,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-21"
+          "pushed": "2026-12-22"
         },
         {
           "name": "u-tygra",
@@ -7977,7 +7977,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-21"
+          "pushed": "2026-12-22"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -8010,7 +8010,7 @@
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-21"
+          "pushed": "2026-12-22"
         },
         {
           "name": "data-atlas",
@@ -8184,13 +8184,13 @@
         {
           "name": "algoglyph",
           "title": "algoglyph",
-          "score": 5.6,
+          "score": 5.9,
           "slug": "algoglyph",
           "url": "https://github.com/korczis/algoglyph",
           "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
           "category": "science",
           "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-21"
+          "pushed": "2026-12-22"
         },
         {
           "name": "masscan",
