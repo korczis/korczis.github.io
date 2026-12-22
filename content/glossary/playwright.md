@@ -44,7 +44,7 @@ Playwright is part of 22 of my public repositories, from 2014 to 2026.
 
 What it was for: [Science and visualisation](@/projects/science.md) (5), [Security and OSINT](@/projects/security.md) (3), [Tools](@/projects/tools.md) (3) and [AI engineering](@/projects/ai.md) (2).
 
-Most recently: [astronomists](@/work/astronomists.md); [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [homenet](@/work/homenet-public.md): DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [astronomists](@/work/astronomists.md); [Catharsis as a Service](@/work/catharsis-as-a-service.md): A Sig Nihl / Prismatic digital artifact.
 
 21 of these projects run as live sites.
 

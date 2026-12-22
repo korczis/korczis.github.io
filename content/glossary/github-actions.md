@@ -17,7 +17,7 @@ definition = "GitHub's continuous integration: workflows of jobs that build, tes
 aliases = []
 reference = { title = "GitHub Actions documentation", url = "https://docs.github.com/en/actions" }
 pages = ["blog/ask-git-before-the-api.md", "blog/the-build-nobody-tested.md", "blog/the-checker-that-read-another-source.md", "blog/the-gate-that-demanded-the-leak.md", "blog/three-programs-called-awk.md", "production.md", "quality.md", "services/_index.md", "services/ai-engineering-governance.md", "skills/_index.md", "skills/ai-transformation.md", "skills/audit-trail.md", "skills/compliance-mapping.md", "skills/data-integration.md", "skills/data-room.md", "skills/decision-support.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/narrative-analysis.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "skills/registry-intelligence.md", "skills/risk-scoring.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/csv2psql.md", "work/el-magico-cache.md", "work/gh-exec-3000.md", "work/homenet-public.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/maze-rs.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-blog.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/prismatic.md", "work/sig.md", "work/sonic-playground.md", "work/u-tygra.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md", "_index.md"]
-related = ["javascript", "html", "flowbite-pro", "alpine-js", "github-pages", "playwright", "shell", "commit"]
+related = ["javascript", "html", "flowbite-pro", "alpine-js", "github-pages", "shell", "playwright", "commit"]
 og_title = "GitHub Actions: glossary"
 og_image = "og/glossary-github-actions.png"
 keywords = ["GitHub Actions", "Technology", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ GitHub Actions is part of 25 of my public repositories, from 2014 to 2026.
 
 What it was for: [Science and visualisation](@/projects/science.md) (5), [Media and art](@/projects/media.md) (4), [Tools](@/projects/tools.md) (4) and [AI engineering](@/projects/ai.md) (3).
 
-Most recently: [astronomists](@/work/astronomists.md); [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [astronomists](@/work/astronomists.md).
 
 21 of these projects run as live sites.
 

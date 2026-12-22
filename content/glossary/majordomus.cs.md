@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Vlastníkova dohledová vrstva pro práci s AI: jedna politika pro každého agenta, vymezené úkoly a dokončení, která musí být doložena."
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
-pages = ["about.cs.md", "blog/agents-that-leave-records.cs.md", "blog/an-installer-that-runs-what-it-installs.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/the-checker-that-read-another-source.cs.md", "blog/the-lock-that-forgot-who-was-alive.cs.md", "blog/three-programs-called-awk.cs.md", "blog/when-silence-means-consent.cs.md", "hire.cs.md", "interfaces.cs.md", "production.cs.md", "quality.cs.md", "services/ai-engineering-governance.cs.md", "skills/audit-trail.cs.md", "skills/compliance-mapping.cs.md", "skills/data-room.cs.md", "skills/insolvency-monitoring.cs.md", "skills/knowledge-graph.cs.md", "skills/risk-scoring.cs.md", "stack.cs.md", "_index.cs.md"]
-related = ["github-actions", "alpine-js", "blog", "flowbite-pro", "javascript", "ai-agent", "github-pages", "html"]
+pages = ["about.cs.md", "blog/agents-that-leave-records.cs.md", "blog/an-installer-that-runs-what-it-installs.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/the-checker-that-read-another-source.cs.md", "blog/the-lock-that-forgot-who-was-alive.cs.md", "blog/three-programs-called-awk.cs.md", "blog/when-silence-means-consent.cs.md", "hire.cs.md", "interfaces.cs.md", "production.cs.md", "quality.cs.md", "services/ai-engineering-governance.cs.md", "skills/compliance-mapping.cs.md", "skills/data-room.cs.md", "skills/insolvency-monitoring.cs.md", "skills/knowledge-graph.cs.md", "skills/risk-scoring.cs.md", "stack.cs.md", "_index.cs.md"]
+related = ["github-actions", "blog", "ai-agent", "alpine-js", "flowbite-pro", "javascript", "rust", "github-pages"]
 og_title = "Majordomus: slovník"
 og_image = "og/cs-glossary-majordomus.png"
 keywords = ["Majordomus", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ Majordomus je součástí 7 mých veřejných repozitářů, od roku 2024 do 202
 
 K čemu to sloužilo: [Bezpečnost a OSINT](@/projects/security.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1), [Znalosti](@/projects/knowledge.cs.md) (1) a [Média a umění](@/projects/media.cs.md) (1).
 
-Naposledy: [korczis.github.io](@/work/korczis-github-io.cs.md); [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede; [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [korczis.github.io](@/work/korczis-github-io.cs.md); [Grand Finale](@/work/grand-finale.cs.md): Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.
 
 6 z těchto projektů běží jako živé weby.
 

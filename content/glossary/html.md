@@ -44,7 +44,7 @@ I have written HTML in 44 public repositories, from 2014 to 2026; in 5 of them i
 
 What it was for: [Data and GIS](@/projects/data.md) (9), [Web](@/projects/web.md) (9), [Tools](@/projects/tools.md) (7) and [Media and art](@/projects/media.md) (5).
 
-Most recently: [astronomists](@/work/astronomists.md); [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
+Most recently: [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model; [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [astronomists](@/work/astronomists.md).
 
 22 of these projects run as live sites.
 

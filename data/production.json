@@ -1,22 +1,22 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-21T19:31:54.701Z",
+  "measured_at": "2026-12-22T01:45:23.737Z",
   "max_gaps": 1,
   "totals": {
     "live": 20,
     "deploy": {
-      "current": 18,
-      "deploying": 1,
+      "current": 19,
+      "deploying": 0,
       "stale": 1,
       "hand": 0,
       "none": 0,
       "unknown": 0
     },
     "verify": {
-      "verified": 17,
+      "verified": 18,
       "verifying": 0,
       "gap": 1,
-      "failed": 2,
+      "failed": 1,
       "unrun": 0,
       "undeclared": 0
     }
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "0016791cb291fdb2a4e78cd23c61613dffe2c0b4",
-      "served": "4eac9e44e5b584f689e8f3c1f7333461b4b119eb",
+      "head": "baa84356e5d22841fce89c6dd8c137447f95a44b",
+      "served": "baa84356e5d22841fce89c6dd8c137447f95a44b",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 4eac9e44, trunk master 0016791c: 20 commit(s) ahead, undeployed since 2026-12-21T19:12:36Z (0 h)",
+        "state": "current",
+        "detail": "production baa84356, trunk master baa84356",
         "failing": false
       },
       "verify": {
@@ -91,19 +91,19 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "9a2a72ead52bca8ea6c2951b11b86720fb9ecf92",
-      "served": "9a2a72ead52bca8ea6c2951b11b86720fb9ecf92",
+      "head": "e1d306f4a871f56e795d487bb60ddfda39544e88",
+      "served": "e1d306f4a871f56e795d487bb60ddfda39544e88",
       "deploy": {
         "state": "current",
-        "detail": "production 9a2a72ea (revision.txt), trunk main 9a2a72ea",
+        "detail": "production e1d306f4 (revision.txt), trunk main e1d306f4",
         "failing": false
       },
       "verify": {
-        "state": "failed",
-        "detail": "Verify production (1 job, run 50530141327) on the served 9a2a72ea: Verify production / Verify production failure",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 50900000720) on the served e1d306f4",
         "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/50530141327",
-        "failing": true
+        "run": "https://github.com/korczis/algoglyph/actions/runs/50900000720",
+        "failing": false
       }
     },
     {
@@ -200,7 +200,7 @@
       "served": "0630758f6837e68c8e4c69c49a54b1e08d7d384f",
       "deploy": {
         "state": "stale",
-        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (32 h)",
+        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (38 h)",
         "failing": true
       },
       "verify": {

@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-21T19:25:57Z",
-  "index": "2026-12-21T19:31:33Z"
+  "snapshot": "2026-12-22T01:39:22Z",
+  "index": "2026-12-22T01:45:04Z"
  },
  "pages": [
   {
@@ -6912,10 +6912,10 @@
     "Tomáš Korčák: projekty",
     "korczis",
     "prismatic-majordomus",
+    "algoglyph",
     "korczis.github.io",
     "homenet-public",
     "grand-finale",
-    "algoglyph",
     "masscan",
     "oscilla",
     "csv2psql"
@@ -16558,10 +16558,10 @@
     "Tomas Korcak projects",
     "korczis",
     "prismatic-majordomus",
+    "algoglyph",
     "korczis.github.io",
     "homenet-public",
     "grand-finale",
-    "algoglyph",
     "masscan",
     "oscilla",
     "csv2psql"
@@ -21133,11 +21133,74 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-21T19:25:21Z",
-   "last_commit": "2026-12-21T19:12:36Z",
+   "active": "2026-12-22T01:15:46Z",
+   "last_commit": "2026-12-21T23:48:29Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-21T21:16:44Z",
+   "last_commit": "2026-12-21T21:11:01Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "catharsis-as-a-service",
+   "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
+   "language": "HTML",
+   "category": "media",
+   "page": "https://korczis.github.io/work/catharsis-as-a-service/",
+   "pages": {
+    "en": "https://korczis.github.io/work/catharsis-as-a-service/",
+    "cs": "https://korczis.github.io/cs/work/catharsis-as-a-service/"
+   },
+   "github": "https://github.com/korczis/catharsis-as-a-service",
+   "gitlab": null,
+   "site": "https://korczis.github.io/catharsis-as-a-service/",
+   "created": "2026-09-14T09:54:06Z",
+   "active": "2026-12-21T19:48:37Z",
+   "last_commit": "2026-12-15T17:08:51Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-21T19:37:19Z",
+   "last_commit": "2026-12-21T19:34:33Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -21160,27 +21223,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-21T09:40:04Z",
-   "last_commit": "2026-12-21T09:37:21Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "prismatic-boxer",
@@ -21267,27 +21309,6 @@
    "supervised": true
   },
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-19T20:11:53Z",
-   "last_commit": "2026-12-19T19:31:00Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "oscilla",
    "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
    "language": "JavaScript",
@@ -21306,27 +21327,6 @@
    "period": 12,
    "archive": false,
    "stars": 2,
-   "supervised": true
-  },
-  {
-   "name": "catharsis-as-a-service",
-   "description": "Catharsis as a Service™ — emotional state transition endpoint. A Sig Nihl / Prismatic digital artifact.",
-   "language": "HTML",
-   "category": "media",
-   "page": "https://korczis.github.io/work/catharsis-as-a-service/",
-   "pages": {
-    "en": "https://korczis.github.io/work/catharsis-as-a-service/",
-    "cs": "https://korczis.github.io/cs/work/catharsis-as-a-service/"
-   },
-   "github": "https://github.com/korczis/catharsis-as-a-service",
-   "gitlab": null,
-   "site": "https://korczis.github.io/catharsis-as-a-service/",
-   "created": "2026-09-14T09:54:06Z",
-   "active": "2026-12-19T02:03:17Z",
-   "last_commit": "2026-12-15T17:08:51Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -25667,9 +25667,9 @@
     "cs": "Generátory bludišť jsou přepsané z maze-rs; AlgoGlyph na něm nezávisí."
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
-   "line": 50,
-   "commit": "9a2a72ead52bca8ea6c2951b11b86720fb9ecf92",
-   "proof": "https://github.com/korczis/algoglyph/blob/9a2a72ead52bca8ea6c2951b11b86720fb9ecf92/crates/algoglyph-kernels/Cargo.toml#L50"
+   "line": 55,
+   "commit": "e1d306f4a871f56e795d487bb60ddfda39544e88",
+   "proof": "https://github.com/korczis/algoglyph/blob/e1d306f4a871f56e795d487bb60ddfda39544e88/crates/algoglyph-kernels/Cargo.toml#L55"
   }
  ],
  "counts": {

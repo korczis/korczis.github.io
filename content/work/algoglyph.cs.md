@@ -3,8 +3,8 @@
 title = "algoglyph"
 description = "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem."
 template = "work.html"
-weight = 5
-updated = "2026-12-19T19:31:00Z"
+weight = 2
+updated = "2026-12-21T21:11:01Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "TypeScript", "Rust", "JavaScript"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**algoglyph** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [TypeScript](@/glossary/typescript.cs.md) (73,5 %), dále [Rust](@/glossary/rust.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Rhai](@/glossary/rhai.cs.md).
+**algoglyph** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [TypeScript](@/glossary/typescript.cs.md) (73 %), dále [Rust](@/glossary/rust.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Rhai](@/glossary/rhai.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 11. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 19. prosince 2026. Zní „<span data-verbatim>Merge pull request \#148 from korczis/feature/topological-sort-complete</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 11. listopadu 2026; poslední [commit](@/glossary/commit.cs.md) je z 21. prosince 2026. Zní „<span data-verbatim>Merge pull request \#149 from korczis/feature/geofence-kernel</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [p5.js](@/glossary/p5-js.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
