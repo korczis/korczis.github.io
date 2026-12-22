@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-22T17:06:56Z",
+ "generated_at": "2026-12-22T23:13:55Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,8 +18,221 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 3,
+ "asked": 4,
  "repos": [
+  {
+   "name": "algoglyph",
+   "period": 12,
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "category": "science",
+   "language": "TypeScript",
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-22T21:51:07Z",
+   "last_commit": "2026-12-22T21:51:07Z",
+   "last_message": "Merge pull request #154 from korczis/integration/train-a",
+   "commits": [
+    {
+     "at": "2026-12-22T21:51:07Z",
+     "message": "Merge pull request #154 from korczis/integration/train-a",
+     "url": "https://github.com/korczis/algoglyph/commit/abfdcb33907987cf6b37d410394ee9163ffd84e8"
+    },
+    {
+     "at": "2026-12-22T18:31:32Z",
+     "message": "fix(ci): the train's red browser and doctrine checks, by cause",
+     "url": "https://github.com/korczis/algoglyph/commit/df7f839eb7c7ae292704f0f52fbad77246f5bffd"
+    },
+    {
+     "at": "2026-12-22T13:47:44Z",
+     "message": "fix(contract): the browser walk steps through the example's run, not the last exercise's",
+     "url": "https://github.com/korczis/algoglyph/commit/11c84b35927b24b2249446492e65f90066d6c106"
+    },
+    {
+     "at": "2026-12-22T13:38:33Z",
+     "message": "fix(browse): Back from a livebook returns to the reader's place on the landing",
+     "url": "https://github.com/korczis/algoglyph/commit/8df25e7ee201ee529165ca8df358f07e6903f174"
+    },
+    {
+     "at": "2026-12-22T13:25:35Z",
+     "message": "fix(browse): a followed link opens a list at its top, and main deploys from hosted runners",
+     "url": "https://github.com/korczis/algoglyph/commit/98aea22b8a8104e9f3e45719cca5f69800fe22a5"
+    },
+    {
+     "at": "2026-12-22T08:09:26Z",
+     "message": "ci(contract): the CLI parity runs of the MCP proof go side by side",
+     "url": "https://github.com/korczis/algoglyph/commit/e65a080a06591ee51764232c6e91f1fe73185f73"
+    },
+    {
+     "at": "2026-12-22T07:55:54Z",
+     "message": "fix(ci): the MCP routes check keeps its connection through the native runs",
+     "url": "https://github.com/korczis/algoglyph/commit/a5c80fed8057e16407326b661535deddbe717483"
+    },
+    {
+     "at": "2026-12-22T07:50:09Z",
+     "message": "fix(contract): repair what the merged packages broke in each other",
+     "url": "https://github.com/korczis/algoglyph/commit/f4766bcc122fa85503d0430063565ed44ebc7df9"
+    },
+    {
+     "at": "2026-12-22T07:41:03Z",
+     "message": "test(contract): the browser walk reads the caption of every trace step",
+     "url": "https://github.com/korczis/algoglyph/commit/e7d34b339a1bb77c169be735e0784ccb22414f2a"
+    },
+    {
+     "at": "2026-12-22T07:40:01Z",
+     "message": "chore(catalogue): derive every generated file for the merged packages",
+     "url": "https://github.com/korczis/algoglyph/commit/5f1356a08cfa912230c4825c543c3981f8a286be"
+    },
+    {
+     "at": "2026-12-22T07:35:26Z",
+     "message": "chore(merge): feature/union-find-entity-merge-package into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/663eb627e0fa1d279a9b87d82bf8ef36bfcbba76"
+    },
+    {
+     "at": "2026-12-22T07:34:20Z",
+     "message": "chore(merge): feature/merkle-tree-package into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/e419fdd5599f1914f150f69647d647b193830796"
+    },
+    {
+     "at": "2026-12-22T07:33:14Z",
+     "message": "chore(merge): feature/huffman-coding-package into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/7fd7ec47d17e2b750a607cd641ca7d71f1f01f9f"
+    },
+    {
+     "at": "2026-12-22T07:32:09Z",
+     "message": "chore(merge): feature/ach-matrix-package into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/bb90f5541d62f0eb50a538703cdaf3a85be4e1e7"
+    },
+    {
+     "at": "2026-12-22T07:31:04Z",
+     "message": "chore(merge): feature/infer-result-leaf-nullability-from-cases into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/0c9af3ad3f96fd623c11654d3c520145980c5770"
+    },
+    {
+     "at": "2026-12-22T07:29:59Z",
+     "message": "chore(merge): fix/replace-serde-yaml into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/41162c012d40fc6f66e139a605e06afba4874a2e"
+    },
+    {
+     "at": "2026-12-22T07:28:55Z",
+     "message": "chore(merge): main into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/6ffdb2af7ea106ccd972d7f7eb2590f0478cd4c5"
+    },
+    {
+     "at": "2026-12-22T07:28:23Z",
+     "message": "Merge pull request #119 from korczis/feature/batch-ir-graphs-01",
+     "url": "https://github.com/korczis/algoglyph/commit/efdff6f0bf94a86f31497cdbe0954ec965d072ae"
+    },
+    {
+     "at": "2026-12-21T22:02:01Z",
+     "message": "feat(runtime): infer each result leaf's nullability from every example (I017)",
+     "url": "https://github.com/korczis/algoglyph/commit/4bda751c0549c806803a8b8259ef52df91bc5e5e"
+    },
+    {
+     "at": "2026-12-21T22:01:11Z",
+     "message": "chore(merge): #107 feature/browse-redesign into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/f2e346e6e68c3fe0c84ff31cc262167f8de2f768"
+    },
+    {
+     "at": "2026-12-21T21:58:55Z",
+     "message": "perf(algorithms): union-find-entity-merge compares two similarities, not a copied list (IR-strings-09)",
+     "url": "https://github.com/korczis/algoglyph/commit/ba388437fd6f81114fc42111280061be573256e9"
+    },
+    {
+     "at": "2026-12-21T21:57:50Z",
+     "message": "chore(merge): #105 feature/contract-insertion-sort into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/8feaa408850a14cd2713c5d7df82cf884553d601"
+    },
+    {
+     "at": "2026-12-21T21:56:38Z",
+     "message": "feat(algorithms): merkle-tree as a Rhai package with a Lean proof (IR-systems-06)",
+     "url": "https://github.com/korczis/algoglyph/commit/07052f0f75c4f4e4629361b6cf351196f85a5954"
+    },
+    {
+     "at": "2026-12-21T21:55:36Z",
+     "message": "feat(algorithms): union-find-entity-merge as a Rhai package with a Lean proof (IR-strings-09)",
+     "url": "https://github.com/korczis/algoglyph/commit/3adc5386c61185b41a817b606cfdbe7acddb1a26"
+    },
+    {
+     "at": "2026-12-21T21:54:41Z",
+     "message": "feat(algorithms): ach-matrix as a Rhai package with a Lean proof (IR-inference-14)",
+     "url": "https://github.com/korczis/algoglyph/commit/0d5f60a158b7d850ebf85ae9a4c0f46d7d57585b"
+    },
+    {
+     "at": "2026-12-21T21:51:57Z",
+     "message": "feat(algorithms): Huffman coding as a Rhai package with its Lean proof (IR-strings-08)",
+     "url": "https://github.com/korczis/algoglyph/commit/b69a656970627e8b7d3774bf9aa2277fc38e27bb"
+    },
+    {
+     "at": "2026-12-21T21:48:30Z",
+     "message": "chore(merge): #120 feature/contract-selection-sort into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/a34981ee1a8ff983b1990d45840fc935f4d35c21"
+    },
+    {
+     "at": "2026-12-21T21:42:39Z",
+     "message": "chore(merge): #140 feature/contract-25 into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/2263e279cc6edebfa1c0046113fe84da9e646dd7"
+    },
+    {
+     "at": "2026-12-21T21:38:34Z",
+     "message": "chore(merge): #143 feature/geometry-and-space-rhai-packages-batch-1 into the integration train",
+     "url": "https://github.com/korczis/algoglyph/commit/01a7fea38e9fa830f1c92e76cec5de342ff3c85d"
+    },
+    {
+     "at": "2026-12-21T21:37:45Z",
+     "message": "build(cli): parse YAML with serde-saphyr instead of serde_yaml (#139)",
+     "url": "https://github.com/korczis/algoglyph/commit/5062123ec0ed98598ec9f229c29cf7d4bc353330"
+    }
+   ],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "share": 68.8
+    },
+    {
+     "name": "Rust",
+     "share": 12.3
+    },
+    {
+     "name": "JavaScript",
+     "share": 9.9
+    },
+    {
+     "name": "Lean",
+     "share": 4.3
+    },
+    {
+     "name": "Rhai",
+     "share": 2.9
+    },
+    {
+     "name": "HTML",
+     "share": 1.4
+    }
+   ],
+   "readme": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js simulations whose every number is measured from the running state.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "curated": true,
+   "stars": 0,
+   "supervised": true
+  },
   {
    "name": "korczis.github.io",
    "period": 12,
@@ -27,10 +240,15 @@
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-22T09:25:38Z",
-   "last_commit": "2026-12-22T09:22:55Z",
+   "pushed_at": "2026-12-22T17:12:46Z",
+   "last_commit": "2026-12-22T17:10:01Z",
    "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-12-22T17:10:01Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/8ac96b72ab24d5056cd52a856b3d4ed8631e01f8"
+    },
     {
      "at": "2026-12-22T09:22:55Z",
      "message": "chore(data): refresh the snapshot and the index",
@@ -175,11 +393,6 @@
      "at": "2026-12-19T00:09:41Z",
      "message": "feat(data): a declared fork is listed and judged by the commits it adds",
      "url": "https://github.com/korczis/korczis.github.io/commit/ce1731671508ba8147363db582f104146b066968"
-    },
-    {
-     "at": "2026-12-18T19:25:20Z",
-     "message": "chore(data): refresh the snapshot and the index",
-     "url": "https://github.com/korczis/korczis.github.io/commit/05f0439a2664389394228a02d1586df32e4dee3e"
     }
    ],
    "languages": [
@@ -232,226 +445,13 @@
    "supervised": true
   },
   {
-   "name": "algoglyph",
-   "period": 12,
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "category": "science",
-   "language": "TypeScript",
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-22T16:08:05Z",
-   "last_commit": "2026-12-22T07:28:23Z",
-   "last_message": "Merge pull request #119 from korczis/feature/batch-ir-graphs-01",
-   "commits": [
-    {
-     "at": "2026-12-22T07:28:23Z",
-     "message": "Merge pull request #119 from korczis/feature/batch-ir-graphs-01",
-     "url": "https://github.com/korczis/algoglyph/commit/efdff6f0bf94a86f31497cdbe0954ec965d072ae"
-    },
-    {
-     "at": "2026-12-21T21:15:39Z",
-     "message": "Merge origin/main into feature/batch-ir-graphs-01",
-     "url": "https://github.com/korczis/algoglyph/commit/ea7eeb741990c61c31415c1706a193d5953103d8"
-    },
-    {
-     "at": "2026-12-21T21:11:01Z",
-     "message": "Merge pull request #149 from korczis/feature/geofence-kernel",
-     "url": "https://github.com/korczis/algoglyph/commit/e1d306f4a871f56e795d487bb60ddfda39544e88"
-    },
-    {
-     "at": "2026-12-19T20:10:36Z",
-     "message": "fix(facts): the Rhai checks may take a million operations on one file",
-     "url": "https://github.com/korczis/algoglyph/commit/4d1d9cbc08109af6572e8868e16167a5f057cffd"
-    },
-    {
-     "at": "2026-12-19T19:52:17Z",
-     "message": "Merge origin/main into feature/batch-ir-graphs-01",
-     "url": "https://github.com/korczis/algoglyph/commit/ee04425817dffcfcfab2fa7f6478bca6c8804cba"
-    },
-    {
-     "at": "2026-12-19T19:36:33Z",
-     "message": "test(contract): the browser check plants a request its validator lets through",
-     "url": "https://github.com/korczis/algoglyph/commit/a4e670d9ae4bd00ed39029f938e0704067860803"
-    },
-    {
-     "at": "2026-12-19T19:31:00Z",
-     "message": "Merge pull request #148 from korczis/feature/topological-sort-complete",
-     "url": "https://github.com/korczis/algoglyph/commit/9a2a72ead52bca8ea6c2951b11b86720fb9ecf92"
-    },
-    {
-     "at": "2026-12-19T14:49:41Z",
-     "message": "Merge origin/main into feature/batch-ir-graphs-01",
-     "url": "https://github.com/korczis/algoglyph/commit/d7f12a5acb0de7d3d29759ab7e49279cb49919d9"
-    },
-    {
-     "at": "2026-12-19T14:30:12Z",
-     "message": "Merge pull request #147 from korczis/fix/browser-gate-finishes",
-     "url": "https://github.com/korczis/algoglyph/commit/4189948dc619788978909a32f4dc5a637f3f89b2"
-    },
-    {
-     "at": "2026-12-19T11:41:10Z",
-     "message": "fix(contract): the browser cases check reads each row without its Use button and the refused requests",
-     "url": "https://github.com/korczis/algoglyph/commit/f507fae81d24452e0fee820381c4990d2f466256"
-    },
-    {
-     "at": "2026-12-19T08:10:03Z",
-     "message": "chore(merge): the microphone check's fix from feature/topological-sort-complete",
-     "url": "https://github.com/korczis/algoglyph/commit/212822737d3d9a2ebfa477db7490241315ef9569"
-    },
-    {
-     "at": "2026-12-19T08:09:05Z",
-     "message": "chore(merge): the microphone check's fix from fix/browser-gate-finishes (IR-graphs-02)",
-     "url": "https://github.com/korczis/algoglyph/commit/fbedb6fb53f83006da1c5127ed8a822be44dbcdf"
-    },
-    {
-     "at": "2026-12-19T08:06:53Z",
-     "message": "fix(audit): the microphone check waits in the page, at 8x, for an answer it releases",
-     "url": "https://github.com/korczis/algoglyph/commit/db2b1a0ad869a1853aa745f95f82402621df8f6b"
-    },
-    {
-     "at": "2026-12-19T07:48:13Z",
-     "message": "chore(docs): the capability matrix counts the cases view test",
-     "url": "https://github.com/korczis/algoglyph/commit/b99251378c855b818e5a84fc898d9fccdab8dca0"
-    },
-    {
-     "at": "2026-12-19T06:50:48Z",
-     "message": "chore(i18n): the geofence READMEs carry the contract digest of the new cases",
-     "url": "https://github.com/korczis/algoglyph/commit/6084a388c22d1d403d8c4932969864d0ee4b45d3"
-    },
-    {
-     "at": "2026-12-19T06:32:12Z",
-     "message": "feat(contract): a negative control per case, refused requests and a Use button in the panel",
-     "url": "https://github.com/korczis/algoglyph/commit/9c1442122a0b19ef588c65e6f7a92d22f8c59642"
-    },
-    {
-     "at": "2026-12-18T23:47:19Z",
-     "message": "chore(coverage): the matrix of the three packages together",
-     "url": "https://github.com/korczis/algoglyph/commit/c29782bddb10c3c25642c4ece7ae6adff13f6082"
-    },
-    {
-     "at": "2026-12-18T23:43:43Z",
-     "message": "chore: the geofence package beside topological sort and the One Euro filter",
-     "url": "https://github.com/korczis/algoglyph/commit/2d90d0e178900856f8cd581af858233f1154d5ad"
-    },
-    {
-     "at": "2026-12-18T23:41:53Z",
-     "message": "feat(geometry): the signed margin to a geofence as a whole package with its plate",
-     "url": "https://github.com/korczis/algoglyph/commit/9020bddc847d5fcf8ecc4f355b24e2477b5e26a7"
-    },
-    {
-     "at": "2026-12-18T23:19:24Z",
-     "message": "chore: the One Euro package beside topological sort (IR-signals-09)",
-     "url": "https://github.com/korczis/algoglyph/commit/50702e672d042d5210f0fbb8e344d8dff26a7f80"
-    },
-    {
-     "at": "2026-12-18T23:17:11Z",
-     "message": "chore: merge the browser gate's repair under the two packages (IR-graphs-02)",
-     "url": "https://github.com/korczis/algoglyph/commit/9ecbd51b6ccbd11860b6aaa7c4146359f805768a"
-    },
-    {
-     "at": "2026-12-18T23:12:52Z",
-     "message": "ci(browser): Chromium's libraries come from Ubuntu's own archive",
-     "url": "https://github.com/korczis/algoglyph/commit/45c9949c808801fe9d055ddeaa1fdbfc05732857"
-    },
-    {
-     "at": "2026-12-18T23:10:26Z",
-     "message": "fix(audit): the audit's own server keeps its connections, and every API link is read",
-     "url": "https://github.com/korczis/algoglyph/commit/9ccc30d053dc06d1e97ef5eae06938a7e64fed01"
-    },
-    {
-     "at": "2026-12-18T22:56:54Z",
-     "message": "chore(derive): coverage, inventory, plan and README for the one euro package (IR-signals-09)",
-     "url": "https://github.com/korczis/algoglyph/commit/0de987030cf3fd4b7b7535ee69de28c32bb5cf9b"
-    },
-    {
-     "at": "2026-12-18T22:56:15Z",
-     "message": "chore(derive): the ledger, proofs list, coverage and plan after topological-sort (IR-graphs-02)",
-     "url": "https://github.com/korczis/algoglyph/commit/acad711c1501c165cc46cb1bc356be040a4f7e9c"
-    },
-    {
-     "at": "2026-12-18T22:55:28Z",
-     "message": "docs(i18n): one euro filter in English and Czech (IR-signals-09)",
-     "url": "https://github.com/korczis/algoglyph/commit/ba08790edfd18ef3adbc106ff2fc687e807d6894"
-    },
-    {
-     "at": "2026-12-18T22:54:48Z",
-     "message": "docs(topological-sort): English and Czech documents (IR-graphs-02)",
-     "url": "https://github.com/korczis/algoglyph/commit/8e5e1cf750ef749b01c8d7ec70883ed0d67e5457"
-    },
-    {
-     "at": "2026-12-18T22:54:01Z",
-     "message": "feat(contract): one euro filter as a Rhai package judged by a weighted sum (IR-signals-09)",
-     "url": "https://github.com/korczis/algoglyph/commit/11f5e31ea7a80af78d540a2b92da1b9d78f18864"
-    },
-    {
-     "at": "2026-12-18T22:52:50Z",
-     "message": "test(topological-sort): hold the script to the oracle and to the Rust topo_order (IR-graphs-02)",
-     "url": "https://github.com/korczis/algoglyph/commit/0e4e68043dacb55e8f6820e54500e5ec585e49ea"
-    },
-    {
-     "at": "2026-12-18T22:50:22Z",
-     "message": "feat(lean): bound the one euro filter's outputs by its samples (IR-signals-09)",
-     "url": "https://github.com/korczis/algoglyph/commit/c244155ecd14bd47ebb46e92efe1c9be97dba757"
-    }
-   ],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "share": 72.6
-    },
-    {
-     "name": "Rust",
-     "share": 13.2
-    },
-    {
-     "name": "JavaScript",
-     "share": 8.7
-    },
-    {
-     "name": "Rhai",
-     "share": 2
-    },
-    {
-     "name": "Lean",
-     "share": 1.6
-    },
-    {
-     "name": "HTML",
-     "share": 1.5
-    }
-   ],
-   "readme": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js simulations whose every number is measured from the running state.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "curated": true,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "prismatic-majordomus",
    "period": 12,
    "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "category": "ai",
    "language": "Rust",
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-22T16:49:59Z",
+   "pushed_at": "2026-12-22T22:57:02Z",
    "last_commit": "2026-12-22T05:56:01Z",
    "last_message": "chore(integration): top of #3609 #3103 #3717 on master 33d8b9d, derived on macbook-2",
    "commits": [
@@ -2951,7 +2951,7 @@
    "category": "science",
    "language": "TypeScript",
    "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-20T18:59:28Z",
+   "pushed_at": "2026-12-22T18:41:44Z",
    "last_commit": "2026-12-15T18:12:56Z",
    "last_message": "Merge pull request #145 from korczis/fix/mesh-no-addresses",
    "commits": [

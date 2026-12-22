@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:06:59.457Z",
+  "generated_at": "2026-12-22T23:13:58.143Z",
   "integrations": [
     {
       "id": "waveglass-library-algoglyph",
@@ -109,9 +109,9 @@
       },
       "path": "crates/algoglyph-kernels/Cargo.toml",
       "contains": "ported from github.com/korczis/maze-rs",
-      "commit": "efdff6f0bf94a86f31497cdbe0954ec965d072ae",
-      "line": 55,
-      "url": "https://github.com/korczis/algoglyph/blob/efdff6f0bf94a86f31497cdbe0954ec965d072ae/crates/algoglyph-kernels/Cargo.toml#L55"
+      "commit": "abfdcb33907987cf6b37d410394ee9163ffd84e8",
+      "line": 71,
+      "url": "https://github.com/korczis/algoglyph/blob/abfdcb33907987cf6b37d410394ee9163ffd84e8/crates/algoglyph-kernels/Cargo.toml#L71"
     }
   ]
 }

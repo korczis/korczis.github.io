@@ -16,8 +16,8 @@ kind = "language"
 definition = "JavaScript with static types, checked before the code runs and compiled to plain JavaScript."
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
-pages = ["projects/science.md", "projects/tools.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/homenet-public.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]
-related = ["repository", "javascript", "open-source", "commit", "flowbite-pro", "github-actions", "github-pages", "apache-echarts"]
+pages = ["projects/science.md", "projects/tools.md", "skills/entity-resolution.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/homenet-public.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]
+related = ["javascript", "repository", "open-source", "commit", "flowbite-pro", "github-actions", "github-pages", "html"]
 og_title = "TypeScript: glossary"
 og_image = "og/glossary-typescript.png"
 keywords = ["TypeScript", "Programming language", "Glossary", "Tomas Korcak"]
@@ -44,7 +44,7 @@ I have written TypeScript in 11 public repositories, from 2019 to 2026; in 4 of 
 
 What it was for: [Tools](@/projects/tools.md) (3), [Media and art](@/projects/media.md) (2), [Science and visualisation](@/projects/science.md) (2) and [AI engineering](@/projects/ai.md) (1).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [astronomists](@/work/astronomists.md); [homenet](@/work/homenet-public.md): DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device; [astronomists](@/work/astronomists.md).
 
 9 of these projects run as live sites.
 

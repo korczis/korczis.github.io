@@ -13,7 +13,7 @@ skill = "compliance-mapping"
 og_title = "Regulatory compliance mapping: skills"
 og_image = "og/skill-compliance-mapping.png"
 schema = "skill"
-terms = ["skill", "regulatory-compliance", "alpine-js", "axe-core", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "apache-echarts", "majordomus"]
+terms = ["skill", "regulatory-compliance", "alpine-js", "axe-core", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "shell", "apache-echarts"]
 keywords = ["Regulatory compliance mapping", "Sanctions, PEP and beneficial-ownership screening", "External attack surface and cyber-exposure assessment", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -33,6 +33,6 @@ Services that draw on it: [Sanctions, PEP and beneficial-ownership screening](@/
 
 Practised with: [Alpine.js](@/glossary/alpine-js.md), [axe-core](@/glossary/axe-core.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [GitHub Pages](@/glossary/github-pages.md), [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md) and [Playwright](@/glossary/playwright.md).
 
-Public work whose own words show it: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site), [algoglyph](https://github.com/korczis/algoglyph) and [u-tygra](https://github.com/korczis/u-tygra).
+Public work whose own words show it: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site) and [u-tygra](https://github.com/korczis/u-tygra).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.
