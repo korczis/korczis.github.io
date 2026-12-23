@@ -1,6 +1,6 @@
 +++
-title = "Proč by měl mít tvůj čas větší hodnotu než můj?"
-description = "Měli jsme domluvený čas. Esej o zpoždění jako nákladu přeneseném na druhého a o tom, co zjistily pokusy s pozdě zahájenými schůzkami."
+title = "Chodit pozdě je projev neúcty"
+description = "Aneb proč si, kurva, myslíš, že tvůj čas má větší hodnotu než můj? Esej o zpoždění, respektu a o tom, co naměřily pokusy."
 date = "2026-12-23"
 template = "post.html"
 
@@ -8,7 +8,7 @@ template = "post.html"
 tags = ["Esej", "Schůzky"]
 
 [extra]
-og_title = "Proč by měl mít tvůj čas větší hodnotu než můj?"
+og_title = "Chodit pozdě je projev neúcty"
 og_image = "og/cs-blog-why-would-your-time-be-worth-more.png"
 schema = "post"
 terms = ["blog", "source-criticism"]
@@ -16,13 +16,13 @@ keywords = ["Esej", "Schůzky", "Dochvilnost", "Respekt", "Tomáš Korčák"]
 +++
 Den každého z nás má 24 hodin. Přesně 1 440 minut, bez ohledu na stav konta, společenské postavení, počet sledujících na Instagramu nebo patologicky přebujelý pocit vlastní důležitosti. Nikdo z nás nedostal od vesmíru prémiové předplatné na čas.
 
-Přesto se někteří lidé chovají, jako by jejich čas byl vzácná komodita, zatímco čas ostatních je veřejně dostupný, bezplatný a nevyčerpatelný přírodní zdroj.
+Přesto se někteří jedinci chovají, jako by jejich čas byl vzácná komodita, zatímco čas ostatních je veřejně dostupný, bezplatný a nevyčerpatelný přírodní zdroj.
 
 ## Domluvili jsme se na 10:00
 
 Ne na 10:15. Ne na 10:30. Ne na dobu, kdy se ti podaří dokončit všechny ostatní, zjevně důležitější aktivity tvého mimořádně významného života. Na 10:00.
 
-Je to poměrně jednoduchý koncept. Tak jednoduchý, že ho lidstvo zvládalo dávno před vynálezem chytrých telefonů, GPS, digitálních kalendářů a umělé inteligence.
+Je to poměrně jednoduchý koncept. Tak jednoduchý, že ho lidstvo zvládalo dávno před vynálezem chytrých telefonů, GPS, digitálních kalendářů a umělé inteligence. A přesto jsme v jednadvacátém století.
 
 Mám čekat? Proč? Jsou tvoje plány důležitější než moje? Je tvých patnáct minut hodnotnějších než mých patnáct minut? Kdy přesně jsme se na této asymetrii dohodli? Byl jsem u toho? Podepsal jsem něco?
 
@@ -34,13 +34,15 @@ Je to respekt k druhému člověku.
 
 Když se s tebou na něčem domluvím, přizpůsobím tomu svůj den. Odložím práci. Odmítnu jinou schůzku. Naplánuju cestu. Vyhradím ti část svého života.
 
-Neohlášeným zpožděním mi pak sděluješ, že moje příprava, moje závazky a moje rozhodnutí jsou podružné vůči těm tvým. Nemusíš to dělat vědomě a většinou to asi vědomě neděláš. Pro toho, kdo čeká, je výsledek stejný: přenesl jsi náklady své organizace času na někoho jiného, bez jeho souhlasu.
+Ty mi pak neohlášeným zpožděním sdělíš, že moje příprava, moje závazky a moje rozhodnutí jsou podružné vůči těm tvým. Nemusíš to dělat vědomě. Výsledek je stejný.
+
+Přenesl jsi náklady vlastní neschopnosti organizovat si čas na někoho jiného. Bez jeho souhlasu.
 
 A ještě očekáváš, že se na tebe bude usmívat. Fascinující společenská konvence.
 
 ## Co zjistily pokusy
 
-Nejde jen o mou osobní averzi vůči bezohlednosti. Pozdě zahájené schůzky někdo opravdu změřil.
+Psychologie má k tomuhle cirkusu také co říct. Nejde totiž jen o mou osobní averzi vůči bezohlednosti.
 
 [Allen, Lehmann-Willenbrock a Rogelberg](https://doi.org/10.1002/job.2276) rozdělili skupiny náhodně na ty, které začaly včas, o pět minut později a o deset minut později. Lišila se spokojenost účastníků i to, jak efektivní jim schůzka připadala. Lišil se ale i výsledek, který na dojmech nestojí: počet, kvalita a proveditelnost nápadů, se kterými skupina přišla.
 

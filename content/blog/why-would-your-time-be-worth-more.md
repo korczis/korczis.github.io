@@ -1,6 +1,6 @@
 +++
-title = "Why would your time be worth more than mine?"
-description = "We had agreed on a time. An essay on lateness as a cost moved to someone else, and on what experiments with late meetings found."
+title = "Being late is a sign of disrespect"
+description = "Or: what the fuck makes you think your time is worth more than mine? An essay on lateness, respect and what the experiments measured."
 date = "2026-12-23"
 template = "post.html"
 
@@ -8,7 +8,7 @@ template = "post.html"
 tags = ["Essay", "Meetings"]
 
 [extra]
-og_title = "Why would your time be worth more than mine?"
+og_title = "Being late is a sign of disrespect"
 og_image = "og/blog-why-would-your-time-be-worth-more.png"
 schema = "post"
 terms = ["blog", "source-criticism"]
@@ -16,13 +16,13 @@ keywords = ["Essay", "Meetings", "Punctuality", "Respect", "Tomas Korcak"]
 +++
 Every one of us gets 24 hours in a day. Exactly 1,440 minutes, whatever your bank balance, your social standing, your follower count on Instagram or your pathologically overgrown sense of your own importance. The universe has sold nobody a premium subscription to time.
 
-And yet some people behave as if their time were a rare commodity, while everyone else's is a public, free and inexhaustible natural resource.
+And yet certain individuals behave as if their time were a rare commodity, while everyone else's is a public, free and inexhaustible natural resource.
 
 ## We agreed on 10:00
 
 Not 10:15. Not 10:30. Not whenever you manage to finish all the other, evidently more important activities of your exceptionally significant life. 10:00.
 
-It is a fairly simple concept. So simple that humanity managed it long before smartphones, GPS, digital calendars and artificial intelligence.
+It is a fairly simple concept. So simple that humanity managed it long before smartphones, GPS, digital calendars and artificial intelligence. And yet here we are, in the twenty-first century.
 
 Am I supposed to wait? Why? Are your plans more important than mine? Are your fifteen minutes worth more than my fifteen minutes? When exactly did we agree on this asymmetry? Was I there? Did I sign anything?
 
@@ -34,13 +34,15 @@ It is respect for another person.
 
 When I arrange something with you, I shape my day around it. I put work aside. I turn down another meeting. I plan the journey. I set aside a part of my life for you.
 
-By turning up late without a word, you tell me that my preparation, my commitments and my decisions come second to yours. You need not do it consciously, and mostly you probably don't. For the person waiting, the result is the same: you have moved the cost of organising your time onto someone else, without their consent.
+Then you turn up late without a word and tell me that my preparation, my commitments and my decisions come second to yours. You need not do it consciously. The result is the same.
+
+You have moved the cost of your own inability to organise your time onto someone else. Without their consent.
 
 And you still expect them to smile at you. A fascinating social convention.
 
 ## What the experiments found
 
-This is not only my personal aversion to thoughtlessness. People have actually measured meetings that start late.
+Psychology has something to say about this circus too. It is not only my personal aversion to thoughtlessness.
 
 [Allen, Lehmann-Willenbrock and Rogelberg](https://doi.org/10.1002/job.2276) randomly assigned groups to start on time, five minutes late or ten minutes late. Participants differed in how satisfied they were and how effective the meeting seemed to them. But so did a result that does not rest on impressions: the number, quality and feasibility of the ideas each group produced.
 
