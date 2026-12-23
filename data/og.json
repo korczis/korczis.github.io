@@ -162,6 +162,11 @@
    "png": "1e5f6c9ff204331c",
    "by": "pngquant 3.0.3"
   },
+  "blog-why-would-your-time-be-worth-more": {
+   "svg": "b74fc278783764be",
+   "png": "250f0642f39a208b",
+   "by": "pngquant 3.0.3"
+  },
   "blog-withheld-until-it-is-safe": {
    "svg": "81c5b48437da8e35",
    "png": "0d882c832ffaa93e",
@@ -395,6 +400,11 @@
   "cs-blog-when-the-docstring-is-wrong": {
    "svg": "e900cd945751d65b",
    "png": "f2ea73cb693f7cf9",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-blog-why-would-your-time-be-worth-more": {
+   "svg": "2a297d19dad80c02",
+   "png": "31d45539e8da09d5",
    "by": "pngquant 3.0.3"
   },
   "cs-blog-withheld-until-it-is-safe": {
@@ -2327,6 +2337,11 @@
    "png": "c8f8f5cb6b48960e",
    "by": "pngquant 3.0.3"
   },
+  "cs-tag-esej": {
+   "svg": "de14106d5c86a97e",
+   "png": "c4c21b1817cc2a68",
+   "by": "pngquant 3.0.3"
+  },
   "cs-tag-forenzni-analyza-webu-a-medii": {
    "svg": "fc0df842b900f7dc",
    "png": "6d4236350601ba6a",
@@ -2650,6 +2665,11 @@
   "cs-tag-sankcni-a-pep-proverky": {
    "svg": "8fe6bc83c193e9d9",
    "png": "3659a55e0ad47cb4",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-tag-schuzky": {
+   "svg": "4e88f7fd62ef2a04",
+   "png": "89ec2318c5b198d8",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-scss": {
@@ -5752,6 +5772,11 @@
    "png": "baa883830e8b2b83",
    "by": "pngquant 3.0.3"
   },
+  "tag-essay": {
+   "svg": "3dc191cd344cfb11",
+   "png": "887ce20cb19776b0",
+   "by": "pngquant 3.0.3"
+  },
   "tag-financial-statement-analysis": {
    "svg": "58bfbbdfb4e32675",
    "png": "ed647bad72b90ce2",
@@ -5935,6 +5960,11 @@
   "tag-media-and-art": {
    "svg": "bb347a2f2936f556",
    "png": "3341d098ee0b03e3",
+   "by": "pngquant 3.0.3"
+  },
+  "tag-meetings": {
+   "svg": "34cec2d0d6d42515",
+   "png": "27edef304bc9b679",
    "by": "pngquant 3.0.3"
   },
   "tag-minervaeye": {
