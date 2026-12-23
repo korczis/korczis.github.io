@@ -179,6 +179,12 @@ const CASES = [
     expect: ['✗ robots: '],
   },
   {
+    id: 'discoverability-project-sitemap',
+    gate: ['scripts/check-discoverability.mjs', '--check'],
+    site: { 'robots.txt': (t) => t.replace(/^Sitemap: \S+\/algoglyph\/sitemap\.xml$/m, '') },
+    expect: ['✗ robots: robots.txt names the project sitemaps none'],
+  },
+  {
     id: 'discoverability-no-build',
     gate: ['scripts/check-discoverability.mjs', '--check'],
     env: { SITE_DIR: '{work}/no-build' },

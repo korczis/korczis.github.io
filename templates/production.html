@@ -45,7 +45,8 @@
           <tr id="p-{{ p.repo }}" data-deploy="{{ p.deploy.state }}" data-verify="{{ p.verify.state }}" class="border-t border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800">
             <th scope="row" class="{{ td }} font-medium text-gray-900 dark:text-white">
               <a class="tap {{ link }}" href="{{ p.url }}">{{ p.name }}</a>
-              <p class="mt-1 text-xs font-normal"><a class="tap {{ link }}" href="{{ p.source }}">{{ trans(key="prod_source", lang=lang) }}: <code class="{{ code }}">{{ p.repo }}</code></a></p>
+              {#- mt-2: the two links' centres stand 24 px apart (WCAG 2.5.8), whatever their widths #}
+              <p class="mt-2 text-xs font-normal"><a class="tap {{ link }}" href="{{ p.source }}">{{ trans(key="prod_source", lang=lang) }}: <code class="{{ code }}">{{ p.repo }}</code></a></p>
             </th>
             <td class="{{ td }} whitespace-nowrap">
               {{ <badge label={trans(key="prod_deploy_" ~ p.deploy.state, lang=lang)} tone={ui.production.deploy[p.deploy.state]} dot={true} /> }}

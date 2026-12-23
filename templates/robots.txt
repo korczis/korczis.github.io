@@ -22,3 +22,7 @@ Allow: /
 {%- endif %}{% endfor %}
 
 Sitemap: {{ get_url(path="sitemap.xml") }}
+{%- set pr = load_data(path="data/projects.toml") %}
+{%- for p in pr.projects %}{% if p.sitemap %}
+Sitemap: {{ p.url }}sitemap.xml
+{%- endif %}{% endfor %}

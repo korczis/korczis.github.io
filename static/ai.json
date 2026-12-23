@@ -2,8 +2,8 @@
  "schema": "korczis-hub-ai/v1",
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
- "majordomus": "1.5.0",
- "tree": "b1c0d0e74ea5e8905c9538747da4f048a2f25c43499d97fb567f0c13c3c687a9",
+ "majordomus": "1.5.1",
+ "tree": "c9d3905f6ba3ebdde8c15d68167863be5be9908dc35f9aea0f655efc1b31eb75",
  "counts": {
   "objects": 192,
   "kinds": {

@@ -44,6 +44,7 @@ for (const [index, p] of (catalogue.projects ?? []).entries()) {
   if (!(p.category in categories)) fail(where, `unknown category ${p.category}`);
   if ((p.tagline ?? '').length > LIMITS.ogTitle.max) fail(where, `tagline is ${p.tagline.length} > ${LIMITS.ogTitle.max} characters (og_title's limit)`);
   if (p.url && !/^https:\/\//.test(p.url)) fail(where, `url is not https: ${p.url}`);
+  if (p.sitemap && !p.url?.endsWith('/')) fail(where, 'sitemap needs a url that ends in /: robots.txt names <url>sitemap.xml');
   if (!Array.isArray(p.stack) || p.stack.length === 0) fail(where, 'stack must be a non-empty list');
   if ((p.stack ?? []).includes('Majordomus')) {
     fail(where, 'Majordomus supervision is measured (data/github.json), never listed in stack');

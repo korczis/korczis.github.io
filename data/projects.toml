@@ -10,6 +10,8 @@
 #   summary     two or three sentences, plain words, no superlatives
 #   category    one of the [categories] keys below
 #   url         the live site, if any (checked by `npm run data`)
+#   sitemap     true when the live site serves its own sitemap.xml: robots.txt then names it, because a
+#               crawler reads robots.txt only at the root of the host, never under a project's path
 #   stack       technologies, as shown on the card and as edges in the ecosystem graph
 #   featured    shown on the home page
 #   fork_of     only for a fork the owner extends: its upstream as "owner/name". It must be the
@@ -234,6 +236,7 @@ summary = """Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos,
 gravity in 2D and 3D, each with measured readouts and a tested core."""
 category = "science"
 url = "https://korczis.github.io/algoglyph/"
+sitemap = true
 verify = "Verify production"
 tagline_cs = "Algoritmy a fyzika kreslené jako glyfy."
 summary_cs = "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem."
