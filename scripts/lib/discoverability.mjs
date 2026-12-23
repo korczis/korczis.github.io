@@ -133,6 +133,10 @@ export function measure({ site = join(ROOT, 'public'), root = ROOT } = {}) {
         `${c.ua} (${c.vendor}) is ${named.has(c.ua.toLowerCase()) ? `refused ${refused.join(', ')}` : 'not named in robots.txt'}`);
     }
     robots.assert(parsed.sitemaps.includes(`${me.base}/sitemap.xml`), `robots.txt names no Sitemap ${me.base}/sitemap.xml`);
+    // a project's own sitemap is read only when the robots.txt of the host root names it
+    const projectMaps = parsed.sitemaps.filter((s) => s !== `${me.base}/sitemap.xml`).sort();
+    const own = readToml('data/projects.toml').projects.filter((p) => p.sitemap).map((p) => `${p.url}sitemap.xml`).sort();
+    robots.assert(projectMaps.join() === own.join(), `robots.txt names the project sitemaps ${projectMaps.join(', ') || 'none'}, data/projects.toml says ${own.join(', ') || 'none'}`);
     robots.assert(rtext.includes(`${me.base}/llms.txt`), 'robots.txt does not point at llms.txt');
     numbers.admitted = crawlers.crawlers.length - robots.findings.filter((f) => / \(.*\) is /.test(f)).length;
   }

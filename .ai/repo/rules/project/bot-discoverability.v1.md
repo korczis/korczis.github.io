@@ -30,7 +30,8 @@ is what a person sees. The strategies and their sources are the curated note
 
 - **Crawler access.** `data/crawlers.toml` lists every agent by its vendor-documented token, kind
   and vendor page, with the day it was `verified`. `templates/robots.txt` renders one group per
-  vendor with `Allow: /`, names the sitemap and llms.txt; no rule may refuse a listed agent a path
+  vendor with `Allow: /`, names the sitemap, llms.txt and the sitemap of every project whose
+  `data/projects.toml` entry says `sitemap = true` (a crawler reads robots.txt only at the host root); no rule may refuse a listed agent a path
   of its `paths` (RFC 9309 evaluation).
 - **Real dates.** A sitemap `lastmod` comes from a page's derived `updated`, a tag's newest page,
   or, on the pages that present the owner, the measurement they show; a page with no known date
