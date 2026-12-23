@@ -121,7 +121,7 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 
 Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
 
-- [Why would your time be worth more than mine?](https://korczis.github.io/blog/why-would-your-time-be-worth-more/) (2026-12-23): We had agreed on a time. An essay on lateness as a cost moved to someone else, and on what experiments with late meetings found.
+- [Being late is a sign of disrespect](https://korczis.github.io/blog/why-would-your-time-be-worth-more/) (2026-12-23): Or: what the fuck makes you think your time is worth more than mine? An essay on lateness, respect and what the experiments measured.
 - [Every flag of masscan, typed](https://korczis.github.io/blog/every-flag-of-masscan-typed/) (2026-12-18): A fork that gives a port scanner's whole command line an HTTP API, MCP, WebMCP and GraphQL from one contract, checked against its C source.
 - [The thirty-two pages nobody could reach](https://korczis.github.io/blog/the-pages-nobody-could-reach/) (2026-12-18): No link on this site was broken, yet 32 pages were nearly unreachable. A link checker asks where links lead. Nobody had asked where they come from.
 - [Unknown is not silence](https://korczis.github.io/blog/unknown-is-not-silence/) (2026-12-17): A plan that acts when you stop responding has to tell your silence from its own deafness. A week counts only if somebody was listening all along.
