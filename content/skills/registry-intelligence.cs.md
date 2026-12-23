@@ -13,7 +13,7 @@ skill = "registry-intelligence"
 og_title = "Rejstříkové zpravodajství: dovednosti"
 og_image = "og/cs-skill-registry-intelligence.png"
 schema = "skill"
-terms = ["skill", "public-registry", "html", "javascript", "alpine-js", "axe-core", "css", "ecto", "elixir", "flowbite-pro", "github-actions", "github-pages"]
+terms = ["skill", "public-registry", "alpine-js", "axe-core", "css", "ecto", "elixir", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
 keywords = ["Rejstříkové zpravodajství", "Due diligence firem a protistran", "Digitální vyšetřování a OSINT dossier", "Monitoring insolvencí, sporů a změn v rejstřících", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ Pojem, na kterém stojí: [Veřejný rejstřík](@/glossary/public-registry.cs.m
 
 Služby, které z ní čerpají: [Due diligence firem a protistran](@/services/due-diligence.cs.md), [Digitální vyšetřování a OSINT dossier](@/services/digital-investigation.cs.md) a [Monitoring insolvencí, sporů a změn v rejstřících](@/services/continuous-monitoring.cs.md).
 
-Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [axe-core](@/glossary/axe-core.cs.md), [CSS](@/glossary/css.cs.md), [Ecto](@/glossary/ecto.cs.md), [Elixir](@/glossary/elixir.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
+Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [axe-core](@/glossary/axe-core.cs.md), [CSS](@/glossary/css.cs.md), [Ecto](@/glossary/ecto.cs.md), [Elixir](@/glossary/elixir.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md) a [GitHub Pages](@/glossary/github-pages.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [crisis-map](https://github.com/korczis/crisis-map) a [grand-finale](https://github.com/korczis/grand-finale).
+Veřejná práce, jejíž vlastní slova ji dokládají: [crisis-map](https://github.com/korczis/crisis-map).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

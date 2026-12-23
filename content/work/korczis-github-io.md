@@ -4,7 +4,7 @@ title = "korczis.github.io"
 description = "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus."
 template = "work.html"
 weight = 2
-updated = "2026-12-22T17:10:01Z"
+updated = "2026-12-23T12:42:07Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "HTML", "Shell"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **korczis.github.io** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (69.4 %), with [HTML](@/glossary/html.md), [Shell](@/glossary/shell.md) and [CSS](@/glossary/css.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 22 December 2026. It reads “<span data-verbatim>chore(data): refresh the snapshot and the index</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2024; its latest [commit](@/glossary/commit.md) is from 23 December 2026. It reads “<span data-verbatim>Merge pull request \#120 from korczis/feature/post-being-late</span>”. That places it among the projects active in the last 12 months.
 
 Its source is on [GitHub](https://github.com/korczis/korczis.github.io).
 

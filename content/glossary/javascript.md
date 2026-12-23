@@ -44,7 +44,7 @@ I have written JavaScript in 88 public repositories, from 2013 to 2026; in 49 of
 
 What it was for: [Data and GIS](@/projects/data.md) (26), [Tools](@/projects/tools.md) (18), [Web](@/projects/web.md) (12) and [Science and visualisation](@/projects/science.md) (7).
 
-Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [korczis.github.io](@/work/korczis-github-io.md): Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus; [Prismatic BoxER](@/work/prismatic-boxer.md): A training diary that watches through the camera: pose recognition runs in the browser (MediaPipe with a Rust WebAssembly kernel), names form faults and keeps one record per training. No frame leaves the device.
+Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [kanec](@/work/kanec.md).
 
 25 of these projects run as live sites.
 

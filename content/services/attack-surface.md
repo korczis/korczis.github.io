@@ -33,9 +33,9 @@ It draws on these skills: [Infrastructure OSINT](@/skills/infrastructure-osint.m
 
 It is built with [Elixir](@/glossary/elixir.md), [PostgreSQL](@/glossary/postgresql.md) and [Phoenix](@/glossary/phoenix.md).
 
-The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [Node.js](@/glossary/nodejs.md), [HTML](@/glossary/html.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Shell](@/glossary/shell.md) and [axe-core](@/glossary/axe-core.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [Node.js](@/glossary/nodejs.md), [HTML](@/glossary/html.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [axe-core](@/glossary/axe-core.md) and [GitHub Pages](@/glossary/github-pages.md).
 
-17 public repositories show its skills.
+18 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer, as Architect, Lead engineer, AI engineer and Data engineer; the use cases describe the principle and the intent, never a client, person, date or number.
 

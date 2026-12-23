@@ -33,7 +33,7 @@ Services that draw on it: [Digital forensics and evidence preservation](@/servic
 
 Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Playwright](@/glossary/playwright.md), [GitHub Pages](@/glossary/github-pages.md), [Python](@/glossary/python.md), [Shell](@/glossary/shell.md), [Tailwind CSS](@/glossary/tailwind-css.md) and [Alpine.js](@/glossary/alpine-js.md).
 
-Public work whose own words show it: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site), [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service) and [grand-finale](https://github.com/korczis/grand-finale).
+Public work whose own words show it: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site), [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service) and [llm](https://gitlab.com/korczis/llm).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

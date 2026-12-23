@@ -13,7 +13,7 @@ skill = "registry-intelligence"
 og_title = "Registry intelligence: skills"
 og_image = "og/skill-registry-intelligence.png"
 schema = "skill"
-terms = ["skill", "public-registry", "html", "javascript", "alpine-js", "axe-core", "css", "ecto", "elixir", "flowbite-pro", "github-actions", "github-pages"]
+terms = ["skill", "public-registry", "alpine-js", "axe-core", "css", "ecto", "elixir", "flowbite-pro", "github-actions", "github-pages", "html", "javascript"]
 keywords = ["Registry intelligence", "Corporate and counterparty due diligence", "Digital investigation and OSINT dossiers", "Insolvency, litigation and register change monitoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ The concept behind it: [Public registry](@/glossary/public-registry.md).
 
 Services that draw on it: [Corporate and counterparty due diligence](@/services/due-diligence.md), [Digital investigation and OSINT dossiers](@/services/digital-investigation.md) and [Insolvency, litigation and register change monitoring](@/services/continuous-monitoring.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [axe-core](@/glossary/axe-core.md), [CSS](@/glossary/css.md), [Ecto](@/glossary/ecto.md), [Elixir](@/glossary/elixir.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
+Practised with: [Alpine.js](@/glossary/alpine-js.md), [axe-core](@/glossary/axe-core.md), [CSS](@/glossary/css.md), [Ecto](@/glossary/ecto.md), [Elixir](@/glossary/elixir.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md) and [GitHub Pages](@/glossary/github-pages.md).
 
-Public work whose own words show it: [crisis-map](https://github.com/korczis/crisis-map) and [grand-finale](https://github.com/korczis/grand-finale).
+Public work whose own words show it: [crisis-map](https://github.com/korczis/crisis-map).
 
 How to read this page: the definition is the experience vocabulary's; the services, technologies, public [repositories](@/glossary/repository.md) and use cases are derived and each links to its page.

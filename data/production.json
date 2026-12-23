@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-22T23:14:12.889Z",
+  "measured_at": "2026-12-23T18:24:08.298Z",
   "max_gaps": 1,
   "totals": {
     "live": 20,
@@ -28,11 +28,11 @@
       "repo": "prismatic-majordomus",
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
-      "head": "a4d11b9b7453e6cf51aeea451587c1d544b6027b",
-      "served": "a4d11b9b7453e6cf51aeea451587c1d544b6027b",
+      "head": "267dbc8b19816e696d83320bf4e9448ee2fa6e7f",
+      "served": "267dbc8b19816e696d83320bf4e9448ee2fa6e7f",
       "deploy": {
         "state": "current",
-        "detail": "production a4d11b9b, trunk master a4d11b9b",
+        "detail": "production 267dbc8b, trunk master 267dbc8b",
         "failing": false
       },
       "verify": {
@@ -91,18 +91,18 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "abfdcb33907987cf6b37d410394ee9163ffd84e8",
-      "served": "efdff6f0bf94a86f31497cdbe0954ec965d072ae",
+      "head": "47d0821a8512979654ad9cbea0048165a39890a4",
+      "served": "47d0821a8512979654ad9cbea0048165a39890a4",
       "deploy": {
-        "state": "deploying",
-        "detail": "production efdff6f0 (revision.txt), trunk main abfdcb33: 167 commit(s) ahead, undeployed since 2026-12-22T21:51:07Z (1 h)",
+        "state": "current",
+        "detail": "production 47d0821a (revision.txt), trunk main 47d0821a",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 51000470288) on the served efdff6f0",
+        "detail": "Verify production (1 job, run 51262854157) on the served 47d0821a",
         "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/51000470288",
+        "run": "https://github.com/korczis/algoglyph/actions/runs/51262854157",
         "failing": false
       }
     },
@@ -200,7 +200,7 @@
       "served": "0630758f6837e68c8e4c69c49a54b1e08d7d384f",
       "deploy": {
         "state": "stale",
-        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (60 h)",
+        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (79 h)",
         "failing": true
       },
       "verify": {
@@ -343,11 +343,11 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "9e0053e4655c5696672e90f29b036074f0799407",
+      "head": "6a4a5c331095fe4fb6359ea2f6cbf5d46197107c",
       "served": "9e0053e4655c5696672e90f29b036074f0799407",
       "deploy": {
-        "state": "current",
-        "detail": "production 9e0053e4, trunk main 9e0053e4",
+        "state": "deploying",
+        "detail": "production 9e0053e4, trunk main 6a4a5c33: 19 commit(s) ahead, undeployed since 2026-12-23T17:54:26Z (0 h)",
         "failing": false
       },
       "verify": {

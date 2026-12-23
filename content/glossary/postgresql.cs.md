@@ -44,7 +44,7 @@ PostgreSQL je součástí 22 mých veřejných repozitářů, od roku 2012 do 20
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (8), [Data a GIS](@/projects/data.cs.md) (5), [Učení a experimenty](@/projects/learning.cs.md) (3) a [Systémy a infrastruktura](@/projects/systems.cs.md) (3).
 
-Naposledy: [csv2psql](@/work/csv2psql.cs.md): Převádí CSV na příkazy insert nebo update pro PostgreSQL; [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [Data Atlas](@/work/data-atlas.cs.md): Datové sady, katastr, doprava, dálkový průzkum a prostorová analytika na jedné prohledávatelné stránce.
+Naposledy: [kanec](@/work/kanec.cs.md); [csv2psql](@/work/csv2psql.cs.md): Převádí CSV na příkazy insert nebo update pro PostgreSQL; [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI.
 
 3 z těchto projektů běží jako živé weby.
 

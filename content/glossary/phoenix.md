@@ -44,7 +44,7 @@ Phoenix is part of 23 of my public repositories, from 2016 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (9), [Web](@/projects/web.md) (4), [Data and GIS](@/projects/data.md) (3) and [Learning and experiments](@/projects/learning.md) (2).
 
-Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [kanec](@/work/kanec.md); [korczis.gitlab.io](@/work/korczis-gitlab-io.md).
+Most recently: [kanec](@/work/kanec.md); [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [korczis.gitlab.io](@/work/korczis-gitlab-io.md).
 
 1 of these projects runs as a live site.
 

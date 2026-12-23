@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-22T23:13:54Z",
+ "generated_at": "2026-12-23T18:23:48Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-22T23:13:54Z",
+  "measured_at": "2026-12-23T18:23:48Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-22T21:51:07Z",
+   "pushed_at": "2026-12-23T09:47:34Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-20T03:10:03Z",
+   "pushed_at": "2026-12-23T18:03:40Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1625,7 +1625,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2019-05-30T00:53:52Z",
-   "pushed_at": "2026-12-15T03:44:29Z",
+   "pushed_at": "2026-12-23T06:19:32Z",
    "archived": false,
    "share": 0.52,
    "hosts": {
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-22T17:12:46Z",
+   "pushed_at": "2026-12-23T12:42:10Z",
    "archived": false,
    "share": 0.88,
    "hosts": {
@@ -2550,7 +2550,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-22T22:57:02Z",
+   "pushed_at": "2026-12-23T17:53:35Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -4520,30 +4520,30 @@
   }
  ],
  "by_category": {
-  "ai": 6,
-  "science": 14,
-  "web": 15,
-  "media": 8,
-  "tools": 61,
-  "systems": 18,
   "security": 8,
+  "ai": 6,
+  "web": 15,
+  "science": 14,
+  "tools": 61,
+  "media": 8,
+  "systems": 18,
   "data": 49,
   "knowledge": 6,
   "libraries": 6,
   "learning": 21
  },
  "categories": {
+  "security": {
+   "repos": 8,
+   "sites": 4,
+   "top_language": "Rust",
+   "since": "2014"
+  },
   "ai": {
    "repos": 6,
    "sites": 3,
    "top_language": "Rust",
    "since": "2025"
-  },
-  "science": {
-   "repos": 14,
-   "sites": 5,
-   "top_language": "JavaScript",
-   "since": "2014"
   },
   "web": {
    "repos": 15,
@@ -4551,11 +4551,11 @@
    "top_language": "JavaScript",
    "since": "2014"
   },
-  "media": {
-   "repos": 8,
-   "sites": 4,
+  "science": {
+   "repos": 14,
+   "sites": 5,
    "top_language": "JavaScript",
-   "since": "2015"
+   "since": "2014"
   },
   "tools": {
    "repos": 61,
@@ -4563,17 +4563,17 @@
    "top_language": "JavaScript",
    "since": "2012"
   },
+  "media": {
+   "repos": 8,
+   "sites": 4,
+   "top_language": "JavaScript",
+   "since": "2015"
+  },
   "systems": {
    "repos": 18,
    "sites": 2,
    "top_language": "Shell",
    "since": "2013"
-  },
-  "security": {
-   "repos": 8,
-   "sites": 4,
-   "top_language": "Rust",
-   "since": "2014"
   },
   "data": {
    "repos": 49,
@@ -4831,16 +4831,16 @@
     "repos": 25,
     "evidence": [
      {
+      "name": "kanec",
+      "url": "https://github.com/korczis/kanec"
+     },
+     {
       "name": "crisis-map",
       "url": "https://github.com/korczis/crisis-map"
      },
      {
       "name": "kompendium-epistemicke-anihilace",
       "url": "https://github.com/korczis/kompendium-epistemicke-anihilace"
-     },
-     {
-      "name": "kanec",
-      "url": "https://github.com/korczis/kanec"
      }
     ]
    },
@@ -4867,12 +4867,12 @@
     "repos": 13,
     "evidence": [
      {
-      "name": "prismatic-majordomus",
-      "url": "https://github.com/korczis/prismatic-majordomus"
-     },
-     {
       "name": "grand-finale",
       "url": "https://github.com/korczis/grand-finale"
+     },
+     {
+      "name": "prismatic-majordomus",
+      "url": "https://github.com/korczis/prismatic-majordomus"
      },
      {
       "name": "sig",
@@ -5509,24 +5509,41 @@
  "recent": {
   "size": 100,
   "from": "2019-01-20T22:31:23Z",
-  "to": "2026-12-22T22:57:02Z",
+  "to": "2026-12-23T18:03:40Z",
   "mix": {
+   "security": {
+    "Rust": 1,
+    "C": 1,
+    "JavaScript": 1,
+    "HTML": 1
+   },
    "ai": {
     "Rust": 2,
     "JavaScript": 1,
     "Elixir": 1,
     "Unspecified": 2
    },
-   "science": {
-    "TypeScript": 2,
-    "JavaScript": 3,
-    "Elixir": 1
-   },
    "web": {
     "JavaScript": 2,
     "CSS": 3,
     "HTML": 2,
     "Elixir": 1
+   },
+   "science": {
+    "TypeScript": 2,
+    "JavaScript": 3,
+    "Elixir": 1
+   },
+   "tools": {
+    "Elixir": 8,
+    "Python": 2,
+    "JavaScript": 3,
+    "TypeScript": 2,
+    "Unspecified": 10,
+    "TeX": 1,
+    "Just": 1,
+    "OpenSCAD": 1,
+    "Shell": 1
    },
    "media": {
     "HTML": 1,
@@ -5535,28 +5552,11 @@
     "Dockerfile": 1,
     "Elixir": 1
    },
-   "tools": {
-    "Python": 2,
-    "JavaScript": 3,
-    "Elixir": 8,
-    "TypeScript": 2,
-    "Unspecified": 10,
-    "TeX": 1,
-    "Just": 1,
-    "OpenSCAD": 1,
-    "Shell": 1
-   },
    "systems": {
     "JavaScript": 1,
     "Dockerfile": 3,
     "Shell": 4,
     "Unspecified": 2
-   },
-   "security": {
-    "Rust": 1,
-    "C": 1,
-    "JavaScript": 1,
-    "HTML": 1
    },
    "data": {
     "Elixir": 5,
@@ -5580,6 +5580,29 @@
   }
  },
  "repos": [
+  {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "topics": [
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2026-12-23T18:03:40Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/grand-finale"
+   },
+   "site": "https://ifever.dev/en/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
   {
    "name": "prismatic-majordomus",
    "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
@@ -5607,7 +5630,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-22T22:57:02Z",
+   "pushed_at": "2026-12-23T17:53:35Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5617,6 +5640,39 @@
    "supervised": true,
    "category": "ai",
    "curated": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-23T12:42:10Z",
+   "archived": false,
+   "share": 0.88,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
   },
   {
    "name": "algoglyph",
@@ -5638,7 +5694,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-22T21:51:07Z",
+   "pushed_at": "2026-12-23T09:47:34Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5648,6 +5704,25 @@
    "supervised": true,
    "category": "science",
    "curated": true
+  },
+  {
+   "name": "kanec",
+   "description": null,
+   "language": "Elixir",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2019-05-30T00:53:52Z",
+   "pushed_at": "2026-12-23T06:19:32Z",
+   "archived": false,
+   "share": 0.52,
+   "hosts": {
+    "github": "https://github.com/korczis/kanec",
+    "gitlab": "https://gitlab.com/korczis/kanec"
+   },
+   "site": null,
+   "supervised": false,
+   "category": "tools",
+   "curated": false
   },
   {
    "name": "prismatic-boxer",
@@ -5673,39 +5748,6 @@
    "supervised": true,
    "category": "science",
    "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-22T17:12:46Z",
-   "archived": false,
-   "share": 0.88,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
   },
   {
    "name": "catharsis-as-a-service",
@@ -5759,29 +5801,6 @@
    "site": "https://korczis.github.io/homenet-public/",
    "supervised": false,
    "category": "systems",
-   "curated": true
-  },
-  {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "topics": [
-    "dead-mans-switch",
-    "majordomus",
-    "rust",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-20T03:10:03Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/grand-finale"
-   },
-   "site": "https://ifever.dev/en/",
-   "supervised": true,
-   "category": "security",
    "curated": true
   },
   {
@@ -6135,25 +6154,6 @@
    "supervised": true,
    "category": "data",
    "curated": true
-  },
-  {
-   "name": "kanec",
-   "description": null,
-   "language": "Elixir",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2019-05-30T00:53:52Z",
-   "pushed_at": "2026-12-15T03:44:29Z",
-   "archived": false,
-   "share": 0.52,
-   "hosts": {
-    "github": "https://github.com/korczis/kanec",
-    "gitlab": "https://gitlab.com/korczis/kanec"
-   },
-   "site": null,
-   "supervised": false,
-   "category": "tools",
-   "curated": false
   },
   {
    "name": "vomaste.cz",

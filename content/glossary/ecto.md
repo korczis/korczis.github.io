@@ -44,7 +44,7 @@ Ecto is part of 8 of my public repositories, from 2017 to 2026.
 
 What it was for: [Tools](@/projects/tools.md) (3), [Web](@/projects/web.md) (2), [AI engineering](@/projects/ai.md) (1) and [Data and GIS](@/projects/data.md) (1).
 
-Most recently: [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [kanec](@/work/kanec.md); [llm](@/work/llm.md): Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in Elixir/Ecto.
+Most recently: [kanec](@/work/kanec.md); [Crisis map](@/work/crisis-map.md): Reports geocoded through a local Nominatim, stored as PostGIS geography and served from one capability registry: LiveView, REST, OpenAPI, MCP and CLI; [llm](@/work/llm.md): Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed, searchable evidence layer built in Elixir/Ecto.
 
 1 of these projects runs as a live site.
 

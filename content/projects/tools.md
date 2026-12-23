@@ -4,10 +4,10 @@ title = "Tools"
 description = "Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search."
 template = "category.html"
 weight = 11
-updated = "2026-12-21T15:43:24Z"
+updated = "2026-12-23T06:19:32Z"
 
 [taxonomies]
-tags = ["Tools", "json2csv", "csv2psql", "astronomists", "kanec"]
+tags = ["Tools", "json2csv", "csv2psql", "kanec", "astronomists"]
 
 [extra]
 category = "tools"
@@ -15,7 +15,7 @@ og_title = "Tools: 61 repositories."
 og_image = "og/category-tools.png"
 schema = "collection"
 terms = ["open-source", "javascript", "elixir", "ruby", "rust", "python", "shell", "typescript", "csharp", "cpp", "just", "openscad", "swift", "tex", "postgresql", "repository"]
-keywords = ["Tools", "json2csv", "csv2psql", "astronomists", "kanec", "vomaste.cz", "the-psycho", "simple_geocoder", "job-processor", "Tomas Korcak"]
+keywords = ["Tools", "json2csv", "csv2psql", "kanec", "astronomists", "vomaste.cz", "the-psycho", "simple_geocoder", "job-processor", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"

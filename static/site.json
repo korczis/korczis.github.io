@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-22T23:07:43Z",
-  "index": "2026-12-22T23:13:54Z"
+  "snapshot": "2026-12-23T18:17:54Z",
+  "index": "2026-12-23T18:23:48Z"
  },
  "pages": [
   {
@@ -6098,8 +6098,8 @@
     "Nástroje",
     "json2csv",
     "csv2psql",
-    "astronomists",
     "kanec",
+    "astronomists",
     "vomaste.cz",
     "the-psycho",
     "simple_geocoder",
@@ -6943,11 +6943,11 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "algoglyph",
+    "grand-finale",
     "korczis.github.io",
     "prismatic-majordomus",
+    "algoglyph",
     "homenet-public",
-    "grand-finale",
     "masscan",
     "oscilla",
     "csv2psql"
@@ -8797,7 +8797,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 22. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 23. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -15744,8 +15744,8 @@
     "Tools",
     "json2csv",
     "csv2psql",
-    "astronomists",
     "kanec",
+    "astronomists",
     "vomaste.cz",
     "the-psycho",
     "simple_geocoder",
@@ -16589,11 +16589,11 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "algoglyph",
+    "grand-finale",
     "korczis.github.io",
     "prismatic-majordomus",
+    "algoglyph",
     "homenet-public",
-    "grand-finale",
     "masscan",
     "oscilla",
     "csv2psql"
@@ -21152,6 +21152,27 @@
  ],
  "repositories": [
   {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "category": "security",
+   "page": "https://korczis.github.io/work/grand-finale/",
+   "pages": {
+    "en": "https://korczis.github.io/work/grand-finale/",
+    "cs": "https://korczis.github.io/cs/work/grand-finale/"
+   },
+   "github": "https://github.com/korczis/grand-finale",
+   "gitlab": null,
+   "site": "https://ifever.dev/en/",
+   "created": "2026-12-17T21:40:03Z",
+   "active": "2026-12-23T18:03:40Z",
+   "last_commit": "2026-12-23T17:54:26Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
    "name": "prismatic-majordomus",
    "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "language": "Rust",
@@ -21165,11 +21186,32 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-22T22:57:02Z",
-   "last_commit": "2026-12-22T05:56:01Z",
+   "active": "2026-12-23T17:53:35Z",
+   "last_commit": "2026-12-23T06:43:58Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-23T12:42:10Z",
+   "last_commit": "2026-12-23T12:42:07Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -21186,12 +21228,33 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-22T21:51:07Z",
-   "last_commit": "2026-12-22T21:51:07Z",
+   "active": "2026-12-23T09:47:34Z",
+   "last_commit": "2026-12-23T06:08:47Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
+  },
+  {
+   "name": "kanec",
+   "description": null,
+   "language": "Elixir",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/kanec/",
+   "pages": {
+    "en": "https://korczis.github.io/work/kanec/",
+    "cs": "https://korczis.github.io/cs/work/kanec/"
+   },
+   "github": "https://github.com/korczis/kanec",
+   "gitlab": "https://gitlab.com/korczis/kanec",
+   "site": null,
+   "created": "2019-05-30T00:53:52Z",
+   "active": "2026-12-23T06:19:32Z",
+   "last_commit": "2026-12-14T21:21:13Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
   },
   {
    "name": "prismatic-boxer",
@@ -21212,27 +21275,6 @@
    "period": 12,
    "archive": false,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-22T17:12:46Z",
-   "last_commit": "2026-12-22T17:10:01Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -21297,27 +21339,6 @@
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/grand-finale/",
-   "pages": {
-    "en": "https://korczis.github.io/work/grand-finale/",
-    "cs": "https://korczis.github.io/cs/work/grand-finale/"
-   },
-   "github": "https://github.com/korczis/grand-finale",
-   "gitlab": null,
-   "site": "https://ifever.dev/en/",
-   "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-20T03:10:03Z",
-   "last_commit": "2026-12-20T02:44:49Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "masscan",
@@ -21633,27 +21654,6 @@
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "kanec",
-   "description": null,
-   "language": "Elixir",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/kanec/",
-   "pages": {
-    "en": "https://korczis.github.io/work/kanec/",
-    "cs": "https://korczis.github.io/cs/work/kanec/"
-   },
-   "github": "https://github.com/korczis/kanec",
-   "gitlab": "https://gitlab.com/korczis/kanec",
-   "site": null,
-   "created": "2019-05-30T00:53:52Z",
-   "active": "2026-12-15T03:44:29Z",
-   "last_commit": "2026-12-14T21:21:13Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "vomaste.cz",
@@ -25629,9 +25629,9 @@
     "cs": "Kroky simulovaného plánu řadí topologické třídění z AlgoGlyphu."
    },
    "path": "Cargo.toml",
-   "line": 21,
-   "commit": "9e0053e4655c5696672e90f29b036074f0799407",
-   "proof": "https://github.com/korczis/grand-finale/blob/9e0053e4655c5696672e90f29b036074f0799407/Cargo.toml#L21"
+   "line": 23,
+   "commit": "6a4a5c331095fe4fb6359ea2f6cbf5d46197107c",
+   "proof": "https://github.com/korczis/grand-finale/blob/6a4a5c331095fe4fb6359ea2f6cbf5d46197107c/Cargo.toml#L23"
   },
   {
    "id": "sig-service-algoglyph",
@@ -25699,9 +25699,9 @@
     "cs": "Generátory bludišť jsou přepsané z maze-rs; AlgoGlyph na něm nezávisí."
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
-   "line": 71,
-   "commit": "abfdcb33907987cf6b37d410394ee9163ffd84e8",
-   "proof": "https://github.com/korczis/algoglyph/blob/abfdcb33907987cf6b37d410394ee9163ffd84e8/crates/algoglyph-kernels/Cargo.toml#L71"
+   "line": 74,
+   "commit": "47d0821a8512979654ad9cbea0048165a39890a4",
+   "proof": "https://github.com/korczis/algoglyph/blob/47d0821a8512979654ad9cbea0048165a39890a4/crates/algoglyph-kernels/Cargo.toml#L74"
   }
  ],
  "counts": {

@@ -13,7 +13,7 @@ skill = "entity-resolution"
 og_title = "Entity resolution: skills"
 og_image = "og/skill-entity-resolution.png"
 schema = "skill"
-terms = ["skill", "record-linkage", "html", "javascript", "alpine-js", "flowbite-pro", "github-actions", "majordomus", "playwright", "python", "tailwind-css", "typescript"]
+terms = ["skill", "record-linkage", "html", "javascript", "python", "alpine-js", "claude-api", "dockerfile", "fastapi", "flowbite-pro", "github-actions", "kubernetes"]
 keywords = ["Entity resolution", "Corporate and counterparty due diligence", "Digital investigation and OSINT dossiers", "Sanctions, PEP and beneficial-ownership screening", "Insolvency, litigation and register change monitoring", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,7 @@ The concept behind it: [Entity resolution](@/glossary/record-linkage.md).
 
 Services that draw on it: [Corporate and counterparty due diligence](@/services/due-diligence.md), [Digital investigation and OSINT dossiers](@/services/digital-investigation.md), [Sanctions, PEP and beneficial-ownership screening](@/services/compliance-screening.md) and [Insolvency, litigation and register change monitoring](@/services/continuous-monitoring.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Majordomus](@/glossary/majordomus.md), [Playwright](@/glossary/playwright.md) and [Python](@/glossary/python.md).
-
-Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Python](@/glossary/python.md), [Alpine.js](@/glossary/alpine-js.md), [Claude API](@/glossary/claude-api.md), [Dockerfile](@/glossary/dockerfile.md), [FastAPI](@/glossary/fastapi.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

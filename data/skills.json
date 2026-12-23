@@ -1031,9 +1031,9 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
-          "share": 9.9,
+          "share": 10.8,
           "via": [
             "code"
           ],
@@ -1066,6 +1066,67 @@
           ]
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": 26.4,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
+        {
+          "name": "kanec",
+          "title": "kanec",
+          "url": "https://github.com/korczis/kanec",
+          "work": true,
+          "slug": "kanec",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2019-05-30",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": 8.9,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "CSS",
+            "JavaScript",
+            "HTML",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Cowboy",
+            "webpack"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -1077,7 +1138,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": true,
           "share": 69.4,
           "via": [
@@ -1104,6 +1165,51 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": 4.1,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -1147,51 +1253,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": 4.1,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -1265,36 +1326,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "work": true,
-          "slug": "grand-finale",
-          "site": "https://ifever.dev/en/",
-          "category": "security",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
-          "created": "2026-12-17",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": 26.4,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Rhai",
-            "WebAssembly",
-            "Zola",
-            "Majordomus"
           ]
         },
         {
@@ -1767,37 +1798,6 @@
             "Tailwind CSS",
             "Playwright",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "kanec",
-          "title": "kanec",
-          "url": "https://github.com/korczis/kanec",
-          "work": true,
-          "slug": "kanec",
-          "site": null,
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2019-05-30",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 8.9,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Cowboy",
-            "webpack"
           ]
         },
         {
@@ -3966,9 +3966,9 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": true,
-          "share": 68.8,
+          "share": 68.2,
           "via": [
             "primary",
             "code",
@@ -5317,6 +5317,39 @@
       ],
       "repos": [
         {
+          "name": "kanec",
+          "title": "kanec",
+          "url": "https://github.com/korczis/kanec",
+          "work": true,
+          "slug": "kanec",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2019-05-30",
+          "pushed": "2026-12-23",
+          "primary": true,
+          "share": 60.6,
+          "via": [
+            "primary",
+            "code",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "CSS",
+            "JavaScript",
+            "HTML",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Cowboy",
+            "webpack"
+          ]
+        },
+        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -5439,39 +5472,6 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "kanec",
-          "title": "kanec",
-          "url": "https://github.com/korczis/kanec",
-          "work": true,
-          "slug": "kanec",
-          "site": null,
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2019-05-30",
-          "pushed": "2026-12-15",
-          "primary": true,
-          "share": 60.6,
-          "via": [
-            "primary",
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Cowboy",
-            "webpack"
           ]
         },
         {
@@ -7119,9 +7119,9 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
-          "share": 12.3,
+          "share": 12.1,
           "via": [
             "code",
             "files"
@@ -7150,6 +7150,88 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-23",
+          "primary": true,
+          "share": 58.3,
+          "via": [
+            "primary",
+            "code",
+            "stack",
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": true,
+          "share": 60.7,
+          "via": [
+            "primary",
+            "code",
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -7200,55 +7282,6 @@
           ]
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": true,
-          "share": 60.8,
-          "via": [
-            "primary",
-            "code",
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "url": "https://github.com/korczis/catharsis-as-a-service",
@@ -7283,39 +7316,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "work": true,
-          "slug": "grand-finale",
-          "site": "https://ifever.dev/en/",
-          "category": "security",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
-          "created": "2026-12-17",
-          "pushed": "2026-12-20",
-          "primary": true,
-          "share": 58.3,
-          "via": [
-            "primary",
-            "code",
-            "stack",
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Rhai",
-            "WebAssembly",
-            "Zola",
-            "Majordomus"
           ]
         },
         {
@@ -9284,9 +9284,9 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
-          "share": 29.6,
+          "share": 29.7,
           "via": [
             "code",
             "files"
@@ -10782,9 +10782,9 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
-          "share": 1.4,
+          "share": 1.2,
           "via": [
             "code"
           ],
@@ -10817,6 +10817,67 @@
           ]
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": 8.1,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
+        {
+          "name": "kanec",
+          "title": "kanec",
+          "url": "https://github.com/korczis/kanec",
+          "work": true,
+          "slug": "kanec",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2019-05-30",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": 5.1,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "CSS",
+            "JavaScript",
+            "HTML",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Cowboy",
+            "webpack"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -10828,7 +10889,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": 28.4,
           "via": [
@@ -10868,7 +10929,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": 3.7,
           "via": [
@@ -10973,36 +11034,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "work": true,
-          "slug": "grand-finale",
-          "site": "https://ifever.dev/en/",
-          "category": "security",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
-          "created": "2026-12-17",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": 8.1,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Rhai",
-            "WebAssembly",
-            "Zola",
-            "Majordomus"
           ]
         },
         {
@@ -11385,37 +11416,6 @@
             "Tailwind CSS",
             "Playwright",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "kanec",
-          "title": "kanec",
-          "url": "https://github.com/korczis/kanec",
-          "work": true,
-          "slug": "kanec",
-          "site": null,
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2019-05-30",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 5.1,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Cowboy",
-            "webpack"
           ]
         },
         {
@@ -12358,6 +12358,37 @@
       ],
       "repos": [
         {
+          "name": "kanec",
+          "title": "kanec",
+          "url": "https://github.com/korczis/kanec",
+          "work": true,
+          "slug": "kanec",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2019-05-30",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": 25.3,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "CSS",
+            "JavaScript",
+            "HTML",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Cowboy",
+            "webpack"
+          ]
+        },
+        {
           "name": "astronomists",
           "title": "astronomists",
           "url": "https://github.com/korczis/astronomists",
@@ -12609,37 +12640,6 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "kanec",
-          "title": "kanec",
-          "url": "https://github.com/korczis/kanec",
-          "work": true,
-          "slug": "kanec",
-          "site": null,
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2019-05-30",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": 25.3,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Cowboy",
-            "webpack"
           ]
         },
         {
@@ -15727,7 +15727,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -15775,7 +15775,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -15802,6 +15802,51 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -15846,51 +15891,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -16636,7 +16636,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -16683,7 +16683,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -16710,6 +16710,51 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -16753,51 +16798,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -17625,7 +17625,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -17673,7 +17673,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -17700,6 +17700,51 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -17744,51 +17789,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -18333,7 +18333,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -18373,7 +18373,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -18616,7 +18616,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -18663,7 +18663,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -18690,6 +18690,51 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -18734,51 +18779,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -19230,7 +19230,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -19312,7 +19312,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -19360,7 +19360,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -19387,6 +19387,51 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -19431,51 +19476,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -19712,6 +19712,37 @@
       ],
       "repos": [
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -19723,7 +19754,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -19764,7 +19795,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -19868,37 +19899,6 @@
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "work": true,
-          "slug": "grand-finale",
-          "site": "https://ifever.dev/en/",
-          "category": "security",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
-          "created": "2026-12-17",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Rhai",
-            "WebAssembly",
-            "Zola",
-            "Majordomus"
           ]
         },
         {
@@ -20258,7 +20258,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -20293,6 +20293,36 @@
           ]
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -20304,7 +20334,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -20330,36 +20360,6 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "work": true,
-          "slug": "grand-finale",
-          "site": "https://ifever.dev/en/",
-          "category": "security",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
-          "created": "2026-12-17",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "topic"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Rhai",
-            "WebAssembly",
-            "Zola",
-            "Majordomus"
           ]
         },
         {
@@ -20574,6 +20574,51 @@
       ],
       "repos": [
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-boxer",
           "title": "Prismatic BoxER",
           "url": "https://github.com/korczis/prismatic-boxer",
@@ -20614,51 +20659,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -20950,7 +20950,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -20980,6 +20980,53 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -21025,53 +21072,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -21392,7 +21392,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -21551,6 +21551,37 @@
       ],
       "repos": [
         {
+          "name": "kanec",
+          "title": "kanec",
+          "url": "https://github.com/korczis/kanec",
+          "work": true,
+          "slug": "kanec",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2019-05-30",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "CSS",
+            "JavaScript",
+            "HTML",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Cowboy",
+            "webpack"
+          ]
+        },
+        {
           "name": "csv2psql",
           "title": "csv2psql",
           "url": "https://github.com/korczis/csv2psql",
@@ -21657,37 +21688,6 @@
             "Tailwind CSS",
             "Playwright",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "kanec",
-          "title": "kanec",
-          "url": "https://github.com/korczis/kanec",
-          "work": true,
-          "slug": "kanec",
-          "site": null,
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2019-05-30",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Cowboy",
-            "webpack"
           ]
         },
         {
@@ -22679,7 +22679,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -22725,7 +22725,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -22752,6 +22752,51 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -22796,51 +22841,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -23881,7 +23881,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": 2.9,
           "via": [
@@ -23912,6 +23912,81 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -23957,81 +24032,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "work": true,
-          "slug": "grand-finale",
-          "site": "https://ifever.dev/en/",
-          "category": "security",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
-          "created": "2026-12-17",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Rhai",
-            "WebAssembly",
-            "Zola",
-            "Majordomus"
           ]
         },
         {
@@ -25569,7 +25569,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -25615,7 +25615,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -26248,7 +26248,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -26294,7 +26294,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -27327,7 +27327,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -27373,7 +27373,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -27399,6 +27399,51 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -27442,51 +27487,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -28501,6 +28501,37 @@
       ],
       "repos": [
         {
+          "name": "kanec",
+          "title": "kanec",
+          "url": "https://github.com/korczis/kanec",
+          "work": true,
+          "slug": "kanec",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2019-05-30",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "CSS",
+            "JavaScript",
+            "HTML",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Cowboy",
+            "webpack"
+          ]
+        },
+        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -28539,37 +28570,6 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "kanec",
-          "title": "kanec",
-          "url": "https://github.com/korczis/kanec",
-          "work": true,
-          "slug": "kanec",
-          "site": null,
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2019-05-30",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Cowboy",
-            "webpack"
           ]
         },
         {
@@ -29471,9 +29471,9 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
-          "share": 4.3,
+          "share": 4.2,
           "via": [
             "code",
             "files"
@@ -29518,7 +29518,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-20",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": 5.3,
           "via": [
@@ -30131,7 +30131,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -32577,7 +32577,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2019-05-30",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -34177,6 +34177,37 @@
       ],
       "repos": [
         {
+          "name": "kanec",
+          "title": "kanec",
+          "url": "https://github.com/korczis/kanec",
+          "work": true,
+          "slug": "kanec",
+          "site": null,
+          "category": "tools",
+          "description": null,
+          "summary": null,
+          "summary_cs": null,
+          "created": "2019-05-30",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "Elixir",
+            "CSS",
+            "JavaScript",
+            "HTML",
+            "Phoenix",
+            "Ecto",
+            "PostgreSQL",
+            "Cowboy",
+            "webpack"
+          ]
+        },
+        {
           "name": "crisis-map",
           "title": "Crisis map",
           "url": "https://github.com/korczis/crisis-map",
@@ -34215,37 +34246,6 @@
             "axe-core",
             "GitHub Actions",
             "GitHub Pages"
-          ]
-        },
-        {
-          "name": "kanec",
-          "title": "kanec",
-          "url": "https://github.com/korczis/kanec",
-          "work": true,
-          "slug": "kanec",
-          "site": null,
-          "category": "tools",
-          "description": null,
-          "summary": null,
-          "summary_cs": null,
-          "created": "2019-05-30",
-          "pushed": "2026-12-15",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "Elixir",
-            "CSS",
-            "JavaScript",
-            "HTML",
-            "Phoenix",
-            "Ecto",
-            "PostgreSQL",
-            "Cowboy",
-            "webpack"
           ]
         },
         {
@@ -34635,7 +34635,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2019-05-30",
-          "pushed": "2026-12-15",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -39681,7 +39681,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -40464,7 +40464,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -40901,7 +40901,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -40947,7 +40947,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -43701,7 +43701,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -45323,7 +45323,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -45612,7 +45612,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -46788,7 +46788,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -47047,7 +47047,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -48092,7 +48092,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -48122,6 +48122,81 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "work": true,
+          "slug": "grand-finale",
+          "site": "https://ifever.dev/en/",
+          "category": "security",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
+          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
+          "created": "2026-12-17",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "JavaScript",
+            "HTML",
+            "Lean",
+            "Rhai",
+            "WebAssembly",
+            "Zola",
+            "Majordomus"
+          ]
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "work": true,
+          "slug": "prismatic-majordomus",
+          "site": "https://majordomus.dev",
+          "category": "ai",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
+          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
+          "created": "2026-09-03",
+          "pushed": "2026-12-23",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "Rust",
+            "Shell",
+            "JavaScript",
+            "HTML",
+            "MCP",
+            "Zola",
+            "Claude Code",
+            "LLM",
+            "Mermaid",
+            "WebAssembly",
+            "Git",
+            "YAML",
+            "JSON Schema",
+            "OpenAPI",
+            "Rhai",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Alpine.js",
+            "Cytoscape.js",
+            "Apache ECharts",
+            "p5.js",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -48168,81 +48243,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "work": true,
-          "slug": "prismatic-majordomus",
-          "site": "https://majordomus.dev",
-          "category": "ai",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
-          "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
-          "created": "2026-09-03",
-          "pushed": "2026-12-22",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "Shell",
-            "JavaScript",
-            "HTML",
-            "MCP",
-            "Zola",
-            "Claude Code",
-            "LLM",
-            "Mermaid",
-            "WebAssembly",
-            "Git",
-            "YAML",
-            "JSON Schema",
-            "OpenAPI",
-            "Rhai",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Alpine.js",
-            "Cytoscape.js",
-            "Apache ECharts",
-            "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "grand-finale",
-          "title": "Grand Finale",
-          "url": "https://github.com/korczis/grand-finale",
-          "work": true,
-          "slug": "grand-finale",
-          "site": "https://ifever.dev/en/",
-          "category": "security",
-          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-          "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
-          "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
-          "created": "2026-12-17",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack"
-          ],
-          "supervised": true,
-          "uses": [
-            "Rust",
-            "JavaScript",
-            "HTML",
-            "Lean",
-            "Rhai",
-            "WebAssembly",
-            "Zola",
-            "Majordomus"
           ]
         },
         {
@@ -49003,7 +49003,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -49384,7 +49384,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -51112,7 +51112,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [
@@ -51340,7 +51340,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-22",
+          "pushed": "2026-12-23",
           "primary": false,
           "share": null,
           "via": [

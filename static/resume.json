@@ -129,9 +129,9 @@
    "name": "Elixir",
    "url": "https://korczis.github.io/glossary/elixir/",
    "keywords": [
+    "kanec",
     "crisis-map",
-    "kompendium-epistemicke-anihilace",
-    "kanec"
+    "kompendium-epistemicke-anihilace"
    ]
   },
   {
@@ -147,8 +147,8 @@
    "name": "Rust",
    "url": "https://korczis.github.io/glossary/rust/",
    "keywords": [
-    "prismatic-majordomus",
     "grand-finale",
+    "prismatic-majordomus",
     "sig"
    ]
   },
@@ -747,6 +747,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-22T23:13:54Z"
+  "lastModified": "2026-12-23T18:23:48Z"
  }
 }

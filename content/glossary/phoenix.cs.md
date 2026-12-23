@@ -44,7 +44,7 @@ Phoenix je součástí 23 mých veřejných repozitářů, od roku 2016 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (9), [Web](@/projects/web.cs.md) (4), [Data a GIS](@/projects/data.cs.md) (3) a [Učení a experimenty](@/projects/learning.cs.md) (2).
 
-Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [kanec](@/work/kanec.cs.md); [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md).
+Naposledy: [kanec](@/work/kanec.cs.md); [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [korczis.gitlab.io](@/work/korczis-gitlab-io.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

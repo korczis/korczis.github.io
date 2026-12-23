@@ -44,7 +44,7 @@ Ecto je součástí 8 mých veřejných repozitářů, od roku 2017 do 2026.
 
 K čemu to sloužilo: [Nástroje](@/projects/tools.cs.md) (3), [Web](@/projects/web.cs.md) (2), [Inženýrství AI](@/projects/ai.cs.md) (1) a [Data a GIS](@/projects/data.cs.md) (1).
 
-Naposledy: [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [kanec](@/work/kanec.cs.md); [llm](@/work/llm.cs.md).
+Naposledy: [kanec](@/work/kanec.cs.md); [Crisis map](@/work/crisis-map.cs.md): Hlášení geokódovaná přes lokální Nominatim, uložená jako PostGIS geografie a servírovaná z jednoho registru schopností: LiveView, REST, OpenAPI, MCP a CLI; [llm](@/work/llm.cs.md).
 
 1 z těchto projektů běží jako živý web.
 
