@@ -3,7 +3,7 @@
 title = "Majordomus"
 description = "AI agents say the work is done; Majordomus makes them prove it."
 template = "work.html"
-weight = 3
+weight = 4
 updated = "2026-12-23T21:10:27Z"
 
 [taxonomies]

@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/algorithms-ruby) a [GitLab](https://gitlab.com/korczis/algorithms-ruby).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algorithms](@/work/algorithms.cs.md) (2014), [haskell-world](@/work/haskell-world.cs.md) (2016), [maze](@/work/maze.cs.md) (2016) a [waveglass](@/work/waveglass.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algorithms](@/work/algorithms.cs.md) (2014), [haskell-world](@/work/haskell-world.cs.md) (2016), [maze](@/work/maze.cs.md) (2016) a [maze-rs](@/work/maze-rs.cs.md) (2016–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algorithms](@/work/algorithms.cs.md), [rustler-test](@/work/rustler-test.cs.md), [skull-cpp](@/work/skull-cpp.cs.md) a [skull-ruby](@/work/skull-ruby.cs.md).
 

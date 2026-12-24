@@ -1,12 +1,12 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-24T11:50:48.409Z",
+  "measured_at": "2026-12-24T19:05:33.493Z",
   "max_gaps": 1,
   "totals": {
     "live": 20,
     "deploy": {
-      "current": 19,
-      "deploying": 0,
+      "current": 18,
+      "deploying": 1,
       "stale": 1,
       "hand": 0,
       "none": 0,
@@ -112,18 +112,18 @@
       "repo": "waveglass",
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
-      "head": "ba8055ceb58ba04ec42583152472c502c7e03021",
-      "served": "ba8055ceb58ba04ec42583152472c502c7e03021",
+      "head": "0a183533b55ddc23abae2da8713f89eec2cbdf03",
+      "served": "0a183533b55ddc23abae2da8713f89eec2cbdf03",
       "deploy": {
         "state": "current",
-        "detail": "production ba8055ce (revision.txt), trunk main ba8055ce",
+        "detail": "production 0a183533 (revision.txt), trunk main 0a183533",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 49855399403) on the served ba8055ce",
+        "detail": "Verify production (1 job, run 51646407878) on the served 0a183533",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/49855399403",
+        "run": "https://github.com/korczis/waveglass/actions/runs/51646407878",
         "failing": false
       }
     },
@@ -200,7 +200,7 @@
       "served": "0630758f6837e68c8e4c69c49a54b1e08d7d384f",
       "deploy": {
         "state": "stale",
-        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (96 h)",
+        "detail": "production 0630758f (revision.txt), trunk main 255e9f52: 1 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (104 h)",
         "failing": true
       },
       "verify": {
@@ -343,11 +343,11 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "cf34e1707127bf1c7bc3c36492fc2e3002be22cb",
+      "head": "bd8a4f17816c7835e37fcb0def26253f003c65a6",
       "served": "cf34e1707127bf1c7bc3c36492fc2e3002be22cb",
       "deploy": {
-        "state": "current",
-        "detail": "production cf34e170, trunk main cf34e170",
+        "state": "deploying",
+        "detail": "production cf34e170, trunk main bd8a4f17: 3 commit(s) ahead, undeployed since 2026-12-24T19:02:55Z (0 h)",
         "failing": false
       },
       "verify": {

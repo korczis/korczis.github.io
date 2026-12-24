@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/haskell-world) a [GitLab](https://gitlab.com/korczis/haskell-world).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.cs.md) (2015), [waveglass](@/work/waveglass.cs.md) (2026) a [maze-rs](@/work/maze-rs.cs.md) (2016–2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze](@/work/maze.cs.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.cs.md) (2015), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
 
 Za související ho označují dossiery projektů [happ](@/work/happ.cs.md) a [skull-haskell](@/work/skull-haskell.cs.md).
 

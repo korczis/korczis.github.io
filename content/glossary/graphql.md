@@ -16,8 +16,8 @@ kind = "technology"
 definition = "A query language for APIs in which the client asks for exactly the fields it needs, against a typed schema."
 aliases = []
 reference = { title = "GraphQL", url = "https://graphql.org/learn/" }
-pages = ["blog/every-flag-of-masscan-typed.md", "projects/security.md", "skills/interactive-visualisation.md", "work/babel-plugin-transform-graphql.md", "work/gooddata-graphql.md", "work/mapoffacts.md", "work/masscan.md", "work/the-scratch.md", "work/zaas.md"]
-related = ["javascript", "html", "repository", "rust", "commit", "open-source", "absinthe", "elixir"]
+pages = ["blog/every-flag-of-masscan-typed.md", "projects/security.md", "work/babel-plugin-transform-graphql.md", "work/gooddata-graphql.md", "work/mapoffacts.md", "work/masscan.md", "work/the-scratch.md", "work/zaas.md"]
+related = ["javascript", "repository", "commit", "html", "open-source", "rust", "absinthe", "elixir"]
 og_title = "GraphQL: glossary"
 og_image = "og/glossary-graphql.png"
 keywords = ["GraphQL", "Technology", "Glossary", "Tomas Korcak"]
