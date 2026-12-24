@@ -1,0 +1,15 @@
+{
+ "version": "1.0",
+ "type": "rich",
+ "title": "PF 2027: see you on time",
+ "author_name": "Sig Nihl",
+ "author_url": "https://korczis.github.io/pf/",
+ "provider_name": "korczis.github.io",
+ "provider_url": "https://korczis.github.io/",
+ "thumbnail_url": "https://korczis.github.io/pf/wide-en.png",
+ "thumbnail_width": 2400,
+ "thumbnail_height": 1260,
+ "width": 600,
+ "height": 315,
+ "html": "<iframe src=\"https://korczis.github.io/pf/embed-en.svg\" width=\"600\" height=\"315\" title=\"PF 2027: see you on time\" style=\"border:0;max-width:100%\" loading=\"lazy\"></iframe>"
+}

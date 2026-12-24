@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Portable Network Graphics: a lossless raster image format made of chunks, with DEFLATE compression and an alpha channel."
 aliases = []
 reference = { title = "W3C: PNG specification", url = "https://www.w3.org/TR/png/" }
-pages = ["work/big-png.md", "work/social-icons.md"]
-related = ["commit", "open-source", "repository", "data-visualisation", "python"]
+pages = ["pf.md", "work/big-png.md", "work/social-icons.md"]
+related = ["commit", "open-source", "repository", "ai-agent", "data-visualisation", "majordomus", "open-graph", "python"]
 og_title = "PNG: glossary"
 og_image = "og/glossary-png.png"
 keywords = ["PNG", "Technology", "Glossary", "Tomas Korcak"]

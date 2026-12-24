@@ -1017,6 +1017,68 @@ async function checkFrames(browser) {
   return { findings, visuals };
 }
 
+// The New Year card (/pf/) with motion on, as a visitor meets it: the sky moves; a firework under the
+// pointer names its project, a click opens that project's work page; an hour late nobody is left and
+// the list is empty; the theme can turn while it plays; the link is copied; and in its season the
+// landing shows the card under the hero, leading here.
+async function checkGreeting(browser) {
+  const findings = [];
+  const pf = JSON.parse(readFileSync(join(ROOT, 'data/pf.json'), 'utf8'));
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, permissions: ['clipboard-read', 'clipboard-write'] });
+  const page = await context.newPage();
+  page.on('pageerror', (e) => findings.push(`page error: ${e.message}`));
+  const ready = async (query = '') => {
+    await page.goto(`${BASE}pf/${query}`, { waitUntil: 'load' });
+    const box = page.locator('[data-viz="fireworks"]');
+    await box.scrollIntoViewIfNeeded();
+    await page.waitForFunction((el) => el.dataset.vizState === 'ready', await box.elementHandle(), { timeout: 15000 });
+    return box;
+  };
+  let box = await ready('?sky.late=60');
+  await box.locator('xpath=ancestor::section[1]//details[@data-viz-list]/summary').click();
+  if (await page.locator('main [data-viz-list] li').count()) findings.push('an hour late, the sky still lists fireworks');
+  box = await ready();
+  const shot = () => box.locator('canvas').evaluate((c) => c.toDataURL());
+  const before = await shot();
+  await page.waitForFunction(([c, was]) => c.toDataURL() !== was, [await box.locator('canvas').elementHandle(), before], { timeout: 10000 })
+    .catch(() => findings.push('the sky does not move'));
+  await page.evaluate(() => document.dispatchEvent(new Event('dark-mode')));
+  // The first firework found under a moving pointer, walked over the box in steps.
+  const area = await box.boundingBox();
+  let name = '';
+  for (let y = 60; y < area.height && !name; y += 30) {
+    for (let x = 20; x < area.width - 200 && !name; x += 30) {
+      await page.mouse.move(area.x + x, area.y + y);
+      name = await box.evaluate((b) => b.querySelector('.viz-tip.is-on b')?.textContent ?? '');
+    }
+  }
+  const project = pf.fireworks.find((f) => f.name === name);
+  if (!project) findings.push(`no firework names a live project under the pointer ("${name}")`);
+  // Shift opens it in a new tab, as a link would; this page stays, and its coverage with it.
+  const tab = context.waitForEvent('page', { timeout: 10000 }).catch(() => null);
+  await page.keyboard.down('Shift');
+  await page.mouse.down();
+  await page.mouse.up();
+  await page.keyboard.up('Shift');
+  const opened = await tab;
+  await opened?.waitForLoadState();
+  if (!opened?.url().includes('/work/')) findings.push(`a click on ${name} did not open its work page (${opened?.url() ?? 'nothing opened'})`);
+  box = await ready();
+  await box.hover();
+  await page.mouse.move(2, 2);
+  if (await box.locator('.viz-tip.is-on').count()) findings.push('the tooltip stays after the pointer left');
+  await page.locator('[data-copy-to-clipboard-target="pf-link"]').click();
+  const copied = await page.evaluate(() => navigator.clipboard.readText());
+  if (!copied.endsWith('/pf/')) findings.push(`the copied link is "${copied}"`);
+  const today = new Date().toISOString().slice(0, 10);
+  const season = today >= pf.from && today <= pf.until;
+  await page.goto(BASE, { waitUntil: 'load' });
+  const shown = await page.locator('[data-pf] a[href$="/pf/"]').count() > 0;
+  if (shown !== season) findings.push(`the landing ${shown ? 'shows' : 'hides'} the card on ${today}; its season is ${pf.from} to ${pf.until}`);
+  await context.close();
+  return findings;
+}
+
 // The pointer on the charts (rule project.viz-ergonomics), with the mouse a visitor moves: on the
 // home's graph of the latest activity a ringed (marked) repository's tooltip names it and says it is
 // among the latest, and an edge's names both its ends; on /quality/ the ratchet's axis tooltip names
@@ -1733,6 +1795,12 @@ try {
     } else {
       console.log(`ok   frames: ${visuals} visuals maximize to the viewport, redraw, restore with Escape, deep-link, and round-trip every parameter; tooltips and clicks answer the pointer`);
     }
+  }
+  if (!ONLY || ONLY.test('greeting')) {
+    const greeting = await checkGreeting(browser).catch((error) => [`threw: ${error.message.split('\n')[0]}`]);
+    failed += greeting.length ? 1 : 0;
+    console.log(greeting.length ? 'FAIL New Year card (/pf/)' : 'ok   greeting: the sky plays, names and opens its projects, empties an hour late; the link copies; the landing shows the card in season');
+    for (const f of greeting) console.log(`     ${f}`);
   }
   if (!ONLY || ONLY.test('flow')) {
     const { findings: flow, checked } = await checkFlow(browser).catch((error) => ({ findings: [`threw: ${error.message.split('\n')[0]}`], checked: [] }));

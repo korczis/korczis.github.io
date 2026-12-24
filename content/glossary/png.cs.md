@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Portable Network Graphics: bezztrátový rastrový formát obrázků složený z bloků, s kompresí DEFLATE a alfa kanálem."
 aliases = []
 reference = { title = "W3C: PNG specification", url = "https://www.w3.org/TR/png/" }
-pages = ["work/big-png.cs.md", "work/social-icons.cs.md"]
-related = ["commit", "open-source", "repository", "data-visualisation", "python"]
+pages = ["pf.cs.md", "work/big-png.cs.md", "work/social-icons.cs.md"]
+related = ["commit", "open-source", "repository", "ai-agent", "data-visualisation", "majordomus", "open-graph", "python"]
 og_title = "PNG: slovník"
 og_image = "og/cs-glossary-png.png"
 keywords = ["PNG", "Technologie", "Slovník", "Tomáš Korčák"]

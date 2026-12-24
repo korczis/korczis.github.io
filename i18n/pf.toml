@@ -1,0 +1,134 @@
+# The New Year card (/pf/, templates/pf.html, static/js/viz/fireworks.js) and its card on the landing.
+# The words of the picture and of the page's head are in data/pf.toml.
+
+[nav_pf]
+en = "New Year card"
+cs = "Péefko"
+
+[hint_pf]
+en = "Pour féliciter: generated art to share, download and embed"
+cs = "Pour féliciter: generovaná ilustrace ke sdílení, stažení a vložení"
+
+[pf_open]
+en = "Open the card"
+cs = "Otevřít přání"
+
+[pf_share]
+en = "Share it"
+cs = "Poslat dál"
+
+[pf_landing_title]
+en = "Pour féliciter {year}"
+cs = "Pour féliciter {year}"
+
+[pf_landing_lead]
+en = "May done mean done and ten mean ten. He has been here since two minutes to."
+cs = "Ať hotovo znamená hotovo a deset znamená deset. On je tu už od za dvě minuty deset."
+
+[pf_download_full]
+en = "Download in full size"
+cs = "Stáhnout v plné velikosti"
+
+[pf_sky_title]
+en = "How late are you?"
+cs = "O kolik jdete pozdě?"
+
+[pf_sky_lead]
+en = "Every firework is one of my live projects; click it to open its page. Arrive late and you miss part of the show."
+cs = "Každý ohňostroj je jeden můj živý projekt, kliknutím otevřete jeho stránku. Kdo přijde pozdě, o část přijde."
+
+[js_pf_late]
+en = "You arrive"
+cs = "Přicházíte"
+
+[js_pf_sharp]
+en = "at ten sharp"
+cs = "přesně v deset"
+
+[js_pf_minutes]
+en = "{n} min late"
+cs = "{n} min pozdě"
+
+[js_pf_missed]
+en = "Everybody has gone home."
+cs = "Všichni už šli domů."
+
+[js_pf_tempo]
+en = "Tempo"
+cs = "Tempo"
+
+[pf_resolutions_title]
+en = "Resolutions for {year}"
+cs = "Předsevzetí na rok {year}"
+
+[pf_resolutions_lead]
+en = "Not mine. Yours."
+cs = "Ne moje. Vaše."
+
+[pf_share_title]
+en = "Send it to someone who is always late"
+cs = "Pošlete to někomu, kdo chodí pozdě"
+
+[pf_share_lead]
+en = "The preview comes with the link."
+cs = "Náhled se k odkazu přidá sám."
+
+[pf_share_text]
+en = "PF {year}. See you at ten. Not at ten fifteen."
+cs = "PF {year}. Sejdeme se v deset. Ne v deset patnáct."
+
+[pf_link_label]
+en = "Link to this card"
+cs = "Odkaz na přání"
+
+[pf_copy]
+en = "Copy"
+cs = "Zkopírovat"
+
+[pf_download_title]
+en = "Download"
+cs = "Ke stažení"
+
+[pf_download_lead]
+en = "PNG in high resolution. Print it, post it, hang it over the meeting room door."
+cs = "PNG ve vysokém rozlišení. Vytisknout, poslat, pověsit nad dveře zasedačky."
+
+[pf_format_wide]
+en = "Link and mail"
+cs = "Odkaz a e-mail"
+
+[pf_format_square]
+en = "Post"
+cs = "Příspěvek"
+
+[pf_format_story]
+en = "Story"
+cs = "Story"
+
+[pf_format_wallpaper]
+en = "Wallpaper"
+cs = "Tapeta"
+
+[pf_embed_title]
+en = "Put it on your site"
+cs = "Vložit na web"
+
+[pf_embed_lead]
+en = "The embed follows this page: next year it wishes the next year."
+cs = "Vložené přání se řídí touto stránkou: příští rok bude přát ten další."
+
+[pf_embed_html]
+en = "HTML"
+cs = "HTML"
+
+[pf_embed_markdown]
+en = "Markdown"
+cs = "Markdown"
+
+[pf_embed_preview]
+en = "Preview of the embed"
+cs = "Náhled vloženého přání"
+
+[pf_pixels]
+en = "{w} × {h} px"
+cs = "{w} × {h} px"

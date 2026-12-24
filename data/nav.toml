@@ -198,6 +198,17 @@ footer = true
 footer_group = "evidence"
 palette = false
 
+[[nav]]
+key = "nav_pf"
+path = "/pf/"
+icon = "star"
+badge = ""
+hint = "hint_pf"
+sidebar = true
+footer = true
+footer_group = "work"
+palette = true
+
 # The topbar's interfaces menu (templates/partials/navbar.html): the site's machine interfaces,
 # one tile each. `path` is under the language prefix when it starts with "/" and names a page;
 # `file` is a published file (never language-prefixed); `swagger` opens static/openapi.json in

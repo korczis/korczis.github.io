@@ -21,6 +21,7 @@ The Tera 2 templates Zola renders the pages with.
 | `index.html` | The landing (rule project.landing-contract) |
 | `interfaces.html` | Everything below is derived |
 | `palette.json` | The command palette's index, one per language (/palette.json, /cs/palette.json) |
+| `pf.html` | oEmbed discovery (https://oembed.com) |
 | `post.html` | One blog post (content/blog/&lt;slug>.md and its translation |
 | `production.html` | Every live project's production |
 | `projects.html` | Visuals after the summary, before the lists (one slot on every page) |

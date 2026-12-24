@@ -64,6 +64,7 @@ import {
   readToml, report, slug, t,
 } from './lib/derive.mjs';
 import { cliArgs } from './lib/cli.mjs';
+import { cardArt } from './lib/pf.mjs';
 import { checkBuiltCard, checkSiteMetadata } from './lib/og-site.mjs';
 
 const opts = cliArgs({ '--check': true, '--site': '<dir>' }, { derived: true });
@@ -253,8 +254,11 @@ function taxonomyPages(pages) {
     })];
 }
 
+// The New Year card (template pf.html): its right side is the greeting's own picture (scripts/lib/pf.mjs).
+const greeting = readJson('data/pf.json');
 function motifOf(page, path) {
   const fm = page.fm;
+  if (fm.template === 'pf.html') return { kind: 'greeting', data: { list: greeting.fireworks, year: greeting.year } };
   const schema = fm.extra.schema;
   let kind = schema;
   if (schema === 'project') kind = 'repository';
@@ -368,10 +372,10 @@ function svg(card) {
   const panelMarks = box.panel ? panelSvg(box.panel) : '';
   // Above the measured panel where there is one, else larger, in the middle of the free right side.
   const drawn = motifSvg(card, seed, accent);
-  const motif = box.panel ? drawn : `<g transform="translate(-236 130) scale(1.2)">${drawn}</g>`;
+  const motif = box.panel || card.kind === 'greeting' ? drawn : `<g transform="translate(-236 130) scale(1.2)">${drawn}</g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xml:lang="${lang}">
 <rect width="${W}" height="${H}" fill="${COLOURS.page}"/>
-<g fill="none" stroke="${COLOURS.glyph}" stroke-width="2" stroke-linecap="round">${glyphField(seed)}</g>
+<g fill="none" stroke="${COLOURS.glyph}" stroke-width="2" stroke-linecap="round">${card.kind === 'greeting' ? '' : glyphField(seed)}</g>
 <rect x="0" y="0" width="8" height="${H}" fill="${accent}"/>
 ${motif}
 <g font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif">
@@ -394,6 +398,7 @@ function motifSvg(card, seed, accent) {
   const y = 92;
   const kind = card.kind;
   const data = card.motifData ?? {};
+  if (kind === 'greeting') return cardArt(data);
   const line = `fill="none" stroke="${accent}" stroke-width="5" `
     + 'stroke-linecap="round" stroke-linejoin="round"';
   if (kind === 'post') {

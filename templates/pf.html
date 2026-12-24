@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block head %}
+{%- set pfl = lang | default(value=config.default_language) %}
+  {#- oEmbed discovery (https://oembed.com): a site that is given this address can embed the card. #}
+  <link rel="alternate" type="application/json+oembed" href="{{ get_url(path='pf/oembed-' ~ pfl ~ '.json') }}" title="{{ page.title }}">
+{% endblock head %}
+
+{% block content %}
+{#- The New Year card (/pf/): the picture, a sky the visitor can be late for, the resolutions, and
+    every way to send it on. The year, the pictures and their sizes are data/pf.json, written by
+    scripts/build-pf.mjs; the words are data/pf.toml and i18n/pf.toml. Flowbite Pro blocks: hero with
+    an image, feature cards, social buttons, input group with a copy button. -#}
+{%- set sfx = "" %}{% if lang is defined and lang != config.default_language %}{% set sfx = "_" ~ lang %}{% endif -%}
+{%- set xl = "" %}{% if lang is defined and lang != config.default_language %}{% set xl = "." ~ lang %}{% endif -%}
+{%- set l = lang | default(value=config.default_language) -%}
+{%- set pf = load_data(path="data/pf.json") -%}
+{%- set conf = load_data(path="data/pf.toml") -%}
+{%- set year = pf.year ~ "" -%}
+{%- set pics = pf.pictures[l] -%}
+{%- set alt = conf.art["alt" ~ sfx] | replace(from="{year}", to=year) -%}
+{%- set url = page.permalink -%}
+{%- set said = trans(key="pf_share_text", lang=lang) | replace(from="{year}", to=year) -%}
+{%- set eu = url | urlencode_strict -%}
+{%- set et = said | urlencode_strict -%}
+{{ <page_header title={page.title} lead={page.description} lang={lang} /> }}
+
+<div class="space-y-4 px-4 pt-6">
+  <section class="overflow-hidden rounded-lg bg-white shadow dark:bg-gray-800" aria-label="{{ page.title }}">
+    <picture>
+      <source media="(max-width: 639px)" srcset="{{ get_url(path=pics.square.path) }}" width="{{ pics.square.width }}" height="{{ pics.square.height }}">
+      <img src="{{ get_url(path=pics.wide.path) }}" width="{{ pics.wide.width }}" height="{{ pics.wide.height }}" fetchpriority="high" alt="{{ alt }}" class="block h-auto w-full">
+    </picture>
+    <div class="flex flex-wrap items-center gap-3 p-4 sm:p-6">
+      {{ <button label={trans(key="pf_share", lang=lang)} href="#share" icon="link" /> }}
+      {{ <button label={trans(key="pf_download_full", lang=lang)} href={get_url(path=pics.wallpaper.path)} variant="secondary" icon="external" attrs={'download="pf-' ~ year ~ '.png"'} /> }}
+      {{ <button label={trans(key="pf_embed_title", lang=lang)} href="#embed" variant="secondary" icon="code" /> }}
+    </div>
+  </section>
+
+  {% include "partials/viz-grid.html" %}
+
+  {% <card labelledby="resolutions-title"> %}
+    {{ <card_head id="resolutions-title" title={trans(key="pf_resolutions_title", lang=lang) | replace(from="{year}", to=year)} lead={trans(key="pf_resolutions_lead", lang=lang)} /> }}
+    <ol class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
+      {%- for r in conf.resolutions %}
+      {%- if r.repo is defined %}{% set to = "work/" ~ (r.repo | slugify) ~ xl ~ ".md" %}{% else %}{% set to = r.page | replace(from=".md", to=xl ~ ".md") %}{% endif %}
+      {%- set target = get_page(path=to) %}
+      <li class="flex">
+        <a href="{{ target.permalink }}" class="flex w-full flex-col rounded-lg border border-gray-200 p-4 hover:bg-gray-50 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-primary-800">
+          <span class="text-lg font-bold text-gray-900 dark:text-white">{{ r["title" ~ sfx] }}</span>
+          <span class="mt-1 flex-1 text-gray-700 dark:text-gray-300">{{ r["text" ~ sfx] }}</span>
+          <span class="mt-3 text-sm font-medium text-primary-700 dark:text-primary-400">{{ target.title }}</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ol>
+  {% </card> %}
+
+  {% <card labelledby="share"> %}
+    {{ <card_head id="share" title={trans(key="pf_share_title", lang=lang)} lead={trans(key="pf_share_lead", lang=lang)} /> }}
+    <ul class="mb-4 flex flex-wrap gap-2">
+      {%- for s in [["LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=" ~ eu], ["X", "https://x.com/intent/post?text=" ~ et ~ "&url=" ~ eu], ["Facebook", "https://www.facebook.com/sharer/sharer.php?u=" ~ eu], ["Bluesky", "https://bsky.app/intent/compose?text=" ~ et ~ "%20" ~ eu], ["WhatsApp", "https://wa.me/?text=" ~ et ~ "%20" ~ eu], ["Telegram", "https://t.me/share/url?url=" ~ eu ~ "&text=" ~ et], ["E-mail", "mailto:?subject=" ~ (page.title | urlencode_strict) ~ "&body=" ~ et ~ "%20" ~ eu]] %}
+      <li>{{ <button label={s[0]} href={s[1]} variant="secondary" attrs='rel="noopener"' /> }}</li>
+      {%- endfor %}
+    </ul>
+    <div class="max-w-2xl">{% set field = ["pf-link", trans(key="pf_link_label", lang=lang), url] %}{% include "partials/copy-field.html" %}</div>
+  {% </card> %}
+
+  {% <card labelledby="download"> %}
+    {{ <card_head id="download" title={trans(key="pf_download_title", lang=lang)} lead={trans(key="pf_download_lead", lang=lang)} /> }}
+    <ul class="grid grid-cols-2 gap-3 lg:grid-cols-4">
+      {%- for f in ["wide", "square", "story", "wallpaper"] %}
+      {%- set p = pics[f] %}
+      <li class="flex">
+        <a href="{{ get_url(path=p.path) }}" download="pf-{{ year }}-{{ f }}.png" class="flex w-full flex-col rounded-lg border border-gray-200 p-3 hover:bg-gray-50 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-primary-800">
+          <img src="{{ get_url(path=p.path) }}" width="{{ p.width }}" height="{{ p.height }}" loading="lazy" decoding="async" alt="" class="mb-3 h-40 w-full object-contain">
+          <span class="font-semibold text-gray-900 dark:text-white">{{ trans(key="pf_format_" ~ f, lang=lang) }}</span>
+          <span class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="pf_pixels", lang=lang) | replace(from="{w}", to=p.width ~ "") | replace(from="{h}", to=p.height ~ "") }}</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  {% </card> %}
+
+  {% <card labelledby="embed"> %}
+    {{ <card_head id="embed" title={trans(key="pf_embed_title", lang=lang)} lead={trans(key="pf_embed_lead", lang=lang)} /> }}
+    {%- set src = get_url(path="pf/embed-" ~ l ~ ".svg") %}
+    <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+      <div class="min-w-0 space-y-4">
+        {%- set field = ["pf-embed-html", trans(key="pf_embed_html", lang=lang), '<iframe src="' ~ src ~ '" width="600" height="315" title="' ~ page.title ~ '" style="border:0;max-width:100%" loading="lazy"></iframe>'] %}{% include "partials/copy-field.html" %}
+        {%- set field = ["pf-embed-md", trans(key="pf_embed_markdown", lang=lang), "[![" ~ page.title ~ "](" ~ get_url(path=pics.wide.path) ~ ")](" ~ url ~ ")"] %}{% include "partials/copy-field.html" %}
+      </div>
+      <iframe src="{{ src }}" width="600" height="315" title="{{ trans(key="pf_embed_preview", lang=lang) }}" loading="lazy" class="aspect-[1200/630] h-auto w-full max-w-[600px] rounded-lg border-0"></iframe>
+    </div>
+  {% </card> %}
+</div>
+{% endblock content %}
+
+{% block scripts %}<script src="{{ get_url(path='js/components/clipboard.js', cachebust=true) }}" defer></script>{% endblock scripts %}
