@@ -3587,18 +3587,6 @@
           "skill": "policy-as-code"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-23",
-          "skill": "policy-as-code"
-        },
-        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "score": 3,
@@ -3681,6 +3669,18 @@
           "site": "https://korczis.github.io/waveglass/",
           "pushed": "2026-12-16",
           "skill": "llm-agents"
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 2,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-24",
+          "skill": "policy-as-code"
         },
         {
           "name": "crisis-map",
@@ -7921,17 +7921,6 @@
           "pushed": "2026-12-15"
         },
         {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 3,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-23"
-        },
-        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "score": 3,
@@ -7963,6 +7952,17 @@
           "category": "media",
           "site": "https://korczis.github.io/catharsis-as-a-service/",
           "pushed": "2026-12-21"
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 2,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-24"
         },
         {
           "name": "prismatic-boxer",

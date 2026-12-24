@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-24T03:37:02Z",
+ "generated_at": "2026-12-24T11:50:31Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 457,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-24T03:37:02Z",
+  "measured_at": "2026-12-24T11:50:31Z",
   "kept": 0
  },
  "all_repos": [
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-23T18:27:41Z",
+   "pushed_at": "2026-12-24T03:41:07Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -2550,7 +2550,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-24T01:58:06Z",
+   "pushed_at": "2026-12-24T03:48:32Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -4520,9 +4520,9 @@
   }
  ],
  "by_category": {
-  "security": 8,
   "ai": 6,
   "web": 15,
+  "security": 8,
   "science": 14,
   "tools": 61,
   "media": 8,
@@ -4533,12 +4533,6 @@
   "learning": 21
  },
  "categories": {
-  "security": {
-   "repos": 8,
-   "sites": 4,
-   "top_language": "Rust",
-   "since": "2014"
-  },
   "ai": {
    "repos": 6,
    "sites": 3,
@@ -4549,6 +4543,12 @@
    "repos": 15,
    "sites": 1,
    "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "security": {
+   "repos": 8,
+   "sites": 4,
+   "top_language": "Rust",
    "since": "2014"
   },
   "science": {
@@ -4867,12 +4867,12 @@
     "repos": 13,
     "evidence": [
      {
-      "name": "grand-finale",
-      "url": "https://github.com/korczis/grand-finale"
-     },
-     {
       "name": "prismatic-majordomus",
       "url": "https://github.com/korczis/prismatic-majordomus"
+     },
+     {
+      "name": "grand-finale",
+      "url": "https://github.com/korczis/grand-finale"
      },
      {
       "name": "sig",
@@ -5509,14 +5509,8 @@
  "recent": {
   "size": 100,
   "from": "2019-01-20T22:31:23Z",
-  "to": "2026-12-24T02:43:47Z",
+  "to": "2026-12-24T03:48:32Z",
   "mix": {
-   "security": {
-    "Rust": 1,
-    "C": 1,
-    "JavaScript": 1,
-    "HTML": 1
-   },
    "ai": {
     "Rust": 2,
     "JavaScript": 1,
@@ -5528,6 +5522,12 @@
     "CSS": 3,
     "HTML": 2,
     "Elixir": 1
+   },
+   "security": {
+    "Rust": 1,
+    "C": 1,
+    "JavaScript": 1,
+    "HTML": 1
    },
    "science": {
     "TypeScript": 2,
@@ -5581,29 +5581,6 @@
  },
  "repos": [
   {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "topics": [
-    "dead-mans-switch",
-    "majordomus",
-    "rust",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-24T02:43:47Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/grand-finale"
-   },
-   "site": "https://ifever.dev/en/",
-   "supervised": true,
-   "category": "security",
-   "curated": true
-  },
-  {
    "name": "prismatic-majordomus",
    "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "language": "Rust",
@@ -5630,7 +5607,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-24T01:58:06Z",
+   "pushed_at": "2026-12-24T03:48:32Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5663,7 +5640,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-23T18:27:41Z",
+   "pushed_at": "2026-12-24T03:41:07Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -5673,6 +5650,29 @@
    "supervised": true,
    "category": "web",
    "curated": false
+  },
+  {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "topics": [
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2026-12-24T02:43:47Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/grand-finale"
+   },
+   "site": "https://ifever.dev/en/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
   },
   {
    "name": "algoglyph",

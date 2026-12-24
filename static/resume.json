@@ -147,8 +147,8 @@
    "name": "Rust",
    "url": "https://korczis.github.io/glossary/rust/",
    "keywords": [
-    "grand-finale",
     "prismatic-majordomus",
+    "grand-finale",
     "sig"
    ]
   },
@@ -747,6 +747,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-24T03:37:02Z"
+  "lastModified": "2026-12-24T11:50:31Z"
  }
 }

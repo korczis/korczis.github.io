@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-24T03:31:20Z",
-  "index": "2026-12-24T03:37:02Z"
+  "snapshot": "2026-12-24T11:44:51Z",
+  "index": "2026-12-24T11:50:31Z"
  },
  "pages": [
   {
@@ -6943,9 +6943,9 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
+    "korczis.github.io",
     "grand-finale",
     "prismatic-majordomus",
-    "korczis.github.io",
     "algoglyph",
     "homenet-public",
     "masscan",
@@ -8797,7 +8797,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 23. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 24. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -16589,9 +16589,9 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
+    "korczis.github.io",
     "grand-finale",
     "prismatic-majordomus",
-    "korczis.github.io",
     "algoglyph",
     "homenet-public",
     "masscan",
@@ -21152,27 +21152,6 @@
  ],
  "repositories": [
   {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/grand-finale/",
-   "pages": {
-    "en": "https://korczis.github.io/work/grand-finale/",
-    "cs": "https://korczis.github.io/cs/work/grand-finale/"
-   },
-   "github": "https://github.com/korczis/grand-finale",
-   "gitlab": null,
-   "site": "https://ifever.dev/en/",
-   "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-24T02:43:47Z",
-   "last_commit": "2026-12-24T02:43:47Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
    "name": "prismatic-majordomus",
    "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
    "language": "Rust",
@@ -21186,7 +21165,7 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-24T01:58:06Z",
+   "active": "2026-12-24T03:48:32Z",
    "last_commit": "2026-12-23T21:10:27Z",
    "period": 12,
    "archive": false,
@@ -21207,8 +21186,29 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-23T18:27:41Z",
-   "last_commit": "2026-12-23T18:25:44Z",
+   "active": "2026-12-24T03:41:07Z",
+   "last_commit": "2026-12-24T03:39:12Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "category": "security",
+   "page": "https://korczis.github.io/work/grand-finale/",
+   "pages": {
+    "en": "https://korczis.github.io/work/grand-finale/",
+    "cs": "https://korczis.github.io/cs/work/grand-finale/"
+   },
+   "github": "https://github.com/korczis/grand-finale",
+   "gitlab": null,
+   "site": "https://ifever.dev/en/",
+   "created": "2026-12-17T21:40:03Z",
+   "active": "2026-12-24T02:43:47Z",
+   "last_commit": "2026-12-24T02:43:47Z",
    "period": 12,
    "archive": false,
    "stars": 0,
