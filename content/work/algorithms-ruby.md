@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 2 March 2015; its late
 
 Its source is on [GitHub](https://github.com/korczis/algorithms-ruby) and [GitLab](https://gitlab.com/korczis/algorithms-ruby).
 
-Related work in [Science and visualisation](@/projects/science.md): [algorithms](@/work/algorithms.md) (2014), [haskell-world](@/work/haskell-world.md) (2016), [maze](@/work/maze.md) (2016) and [waveglass](@/work/waveglass.md) (2026).
+Related work in [Science and visualisation](@/projects/science.md): [algorithms](@/work/algorithms.md) (2014), [haskell-world](@/work/haskell-world.md) (2016), [maze](@/work/maze.md) (2016) and [maze-rs](@/work/maze-rs.md) (2016–2026).
 
 Its dossier, inferred from its files, relates it to [algorithms](@/work/algorithms.md), [rustler-test](@/work/rustler-test.md), [skull-cpp](@/work/skull-cpp.md) and [skull-ruby](@/work/skull-ruby.md).
 

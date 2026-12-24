@@ -3,8 +3,8 @@
 title = "Grand Finale"
 description = "Actions you authorize in advance, run after loss of contact, simulated end to end."
 template = "work.html"
-weight = 2
-updated = "2026-12-24T02:43:47Z"
+weight = 1
+updated = "2026-12-24T19:02:55Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Rust", "JavaScript", "HTML"]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (57.6 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
+**Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (57.1 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 24 December 2026. It reads “<span data-verbatim>Merge pull request \#181 from korczis/feature/algoglyph-every-node-judged</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 24 December 2026. It reads “<span data-verbatim>Merge pull request \#182 from korczis/feature/algoglyph-in-the-browser</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rhai](@/glossary/rhai.md), [WebAssembly](@/glossary/webassembly.md) and [Zola](@/glossary/zola.md).
 

@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-24T11:44:51Z",
-  "index": "2026-12-24T11:50:31Z"
+  "snapshot": "2026-12-24T18:59:22Z",
+  "index": "2026-12-24T19:05:13Z"
  },
  "pages": [
   {
@@ -6960,14 +6960,14 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "korczis.github.io",
     "grand-finale",
+    "waveglass",
+    "korczis.github.io",
     "prismatic-majordomus",
     "algoglyph",
     "homenet-public",
     "masscan",
-    "oscilla",
-    "csv2psql"
+    "oscilla"
    ]
   },
   {
@@ -16623,14 +16623,14 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "korczis.github.io",
     "grand-finale",
+    "waveglass",
+    "korczis.github.io",
     "prismatic-majordomus",
     "algoglyph",
     "homenet-public",
     "masscan",
-    "oscilla",
-    "csv2psql"
+    "oscilla"
    ]
   },
   {
@@ -21186,63 +21186,21 @@
  ],
  "repositories": [
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "category": "ai",
-   "page": "https://korczis.github.io/work/prismatic-majordomus/",
-   "pages": {
-    "en": "https://korczis.github.io/work/prismatic-majordomus/",
-    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
-   },
-   "github": "https://github.com/korczis/prismatic-majordomus",
-   "gitlab": null,
-   "site": "https://majordomus.dev",
-   "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-24T03:48:32Z",
-   "last_commit": "2026-12-23T21:10:27Z",
-   "period": 12,
-   "archive": false,
-   "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "category": "science",
+   "page": "https://korczis.github.io/work/waveglass/",
    "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+    "en": "https://korczis.github.io/work/waveglass/",
+    "cs": "https://korczis.github.io/cs/work/waveglass/"
    },
-   "github": "https://github.com/korczis/korczis.github.io",
+   "github": "https://github.com/korczis/waveglass",
    "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-24T03:41:07Z",
-   "last_commit": "2026-12-24T03:39:12Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
-   "category": "security",
-   "page": "https://korczis.github.io/work/grand-finale/",
-   "pages": {
-    "en": "https://korczis.github.io/work/grand-finale/",
-    "cs": "https://korczis.github.io/cs/work/grand-finale/"
-   },
-   "github": "https://github.com/korczis/grand-finale",
-   "gitlab": null,
-   "site": "https://ifever.dev/en/",
-   "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-24T02:43:47Z",
-   "last_commit": "2026-12-24T02:43:47Z",
+   "site": "https://korczis.github.io/waveglass/",
+   "created": "2026-12-13T20:59:22Z",
+   "active": "2026-12-24T18:44:40Z",
+   "last_commit": "2026-12-24T18:44:40Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21262,11 +21220,74 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-23T09:47:34Z",
+   "active": "2026-12-24T15:32:42Z",
    "last_commit": "2026-12-23T06:08:47Z",
    "period": 12,
    "archive": false,
    "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "category": "security",
+   "page": "https://korczis.github.io/work/grand-finale/",
+   "pages": {
+    "en": "https://korczis.github.io/work/grand-finale/",
+    "cs": "https://korczis.github.io/cs/work/grand-finale/"
+   },
+   "github": "https://github.com/korczis/grand-finale",
+   "gitlab": null,
+   "site": "https://ifever.dev/en/",
+   "created": "2026-12-17T21:40:03Z",
+   "active": "2026-12-24T14:35:20Z",
+   "last_commit": "2026-12-24T19:02:55Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-24T11:56:00Z",
+   "last_commit": "2026-12-24T11:53:16Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "category": "ai",
+   "page": "https://korczis.github.io/work/prismatic-majordomus/",
+   "pages": {
+    "en": "https://korczis.github.io/work/prismatic-majordomus/",
+    "cs": "https://korczis.github.io/cs/work/prismatic-majordomus/"
+   },
+   "github": "https://github.com/korczis/prismatic-majordomus",
+   "gitlab": null,
+   "site": "https://majordomus.dev",
+   "created": "2026-09-03T20:24:57Z",
+   "active": "2026-12-24T03:48:32Z",
+   "last_commit": "2026-12-23T21:10:27Z",
+   "period": 12,
+   "archive": false,
+   "stars": 1,
    "supervised": true
   },
   {
@@ -21495,27 +21516,6 @@
    "created": "2026-11-12T00:48:36Z",
    "active": "2026-12-16T21:43:06Z",
    "last_commit": "2026-12-16T21:28:25Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/waveglass/",
-   "pages": {
-    "en": "https://korczis.github.io/work/waveglass/",
-    "cs": "https://korczis.github.io/cs/work/waveglass/"
-   },
-   "github": "https://github.com/korczis/waveglass",
-   "gitlab": null,
-   "site": "https://korczis.github.io/waveglass/",
-   "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-16T17:14:09Z",
-   "last_commit": "2026-12-16T17:09:30Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -25650,8 +25650,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 19,
-   "commit": "ba8055ceb58ba04ec42583152472c502c7e03021",
-   "proof": "https://github.com/korczis/waveglass/blob/ba8055ceb58ba04ec42583152472c502c7e03021/native/Cargo.toml#L19"
+   "commit": "0a183533b55ddc23abae2da8713f89eec2cbdf03",
+   "proof": "https://github.com/korczis/waveglass/blob/0a183533b55ddc23abae2da8713f89eec2cbdf03/native/Cargo.toml#L19"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -25664,8 +25664,8 @@
    },
    "path": "Cargo.toml",
    "line": 23,
-   "commit": "cf34e1707127bf1c7bc3c36492fc2e3002be22cb",
-   "proof": "https://github.com/korczis/grand-finale/blob/cf34e1707127bf1c7bc3c36492fc2e3002be22cb/Cargo.toml#L23"
+   "commit": "bd8a4f17816c7835e37fcb0def26253f003c65a6",
+   "proof": "https://github.com/korczis/grand-finale/blob/bd8a4f17816c7835e37fcb0def26253f003c65a6/Cargo.toml#L23"
   },
   {
    "id": "sig-service-algoglyph",

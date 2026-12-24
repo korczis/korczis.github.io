@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 6 April 2016; its late
 
 Its source is on [GitHub](https://github.com/korczis/haskell-world) and [GitLab](https://gitlab.com/korczis/haskell-world).
 
-Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.md) (2015), [waveglass](@/work/waveglass.md) (2026) and [maze-rs](@/work/maze-rs.md) (2016–2026).
+Related work in [Science and visualisation](@/projects/science.md): [maze](@/work/maze.md) (2016), [algorithms-ruby](@/work/algorithms-ruby.md) (2015), [maze-rs](@/work/maze-rs.md) (2016–2026) and [Oscilla](@/work/oscilla.md) (2026).
 
 The dossiers of [happ](@/work/happ.md) and [skull-haskell](@/work/skull-haskell.md) name it as related.
 
