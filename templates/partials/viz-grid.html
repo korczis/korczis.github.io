@@ -108,6 +108,9 @@
        {"projects": {{ vcat.projects | json_encode | safe }}, "measured": {{ vgh.projects | json_encode | safe }},
        "hub": {% if vgh.majordomus.notes_url is defined %}{{ vgh.majordomus.notes_url | split(pat="/") | nth(n=4) | json_encode | safe }}{% else %}null{% endif %},
        "categories": { {%- for key, c in vcat.categories %}{{ key | json_encode | safe }}: {{ c["name" ~ vsfx] | json_encode | safe }}{% if not loop.last %}, {% endif %}{% endfor -%} }}
+      {%- elif v.source == "catalogue.live" %}{% set vpf = load_data(path="data/pf.json") -%}
+       {#- The live projects as the New Year card draws them (data/pf.json, scripts/build-pf.mjs). -#}
+       {"fireworks": {{ vpf.fireworks | json_encode | safe }}, "categories": { {%- for key, c in vcat.categories %}{{ key | json_encode | safe }}: {{ c["name" ~ vsfx] | json_encode | safe }}{% if not loop.last %}, {% endif %}{% endfor -%} }}
       {%- elif v.source == "tags.all" %}{"items": [{% for t in terms %}{"name": {{ t.name | json_encode | safe }}, "value": {{ t.pages | length }}, "url": {{ t.permalink | json_encode | safe }}}{% if not loop.last %}, {% endif %}{% endfor %}], "unit": "js_n_pages"}
       {%- elif v.source == "tags.together" %}{% set vtags = get_taxonomy(kind="tags", lang=lang) -%}
        {"focus": {{ term.name | json_encode | safe }}, "unit": "js_n_pages_together", "urls": { {%- for t in vtags.items %}{{ t.name | json_encode | safe }}: {{ t.permalink | json_encode | safe }}{% if not loop.last %}, {% endif %}{% endfor -%} },

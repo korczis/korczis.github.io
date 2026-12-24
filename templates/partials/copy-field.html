@@ -1,0 +1,18 @@
+{#- A read-only field with Flowbite's copy button, its tooltip and a polite status. The including
+    template sets field = [id, label, value]; static/js/components/clipboard.js gives the feedback. -#}
+{%- set btn = "absolute end-0 top-1/2 inline-flex h-11 w-11 sm:end-2 sm:h-8 sm:w-8 -translate-y-1/2 items-center justify-center rounded-lg text-gray-600 hover:bg-gray-100 hover:text-primary-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white dark:focus:ring-gray-700" -%}
+<div>
+  <label for="{{ field[0] }}" class="mb-2 block text-sm font-medium text-gray-900 dark:text-white">{{ field[1] }}</label>
+  <div class="relative">
+    <input id="{{ field[0] }}" type="text" readonly value="{{ field[2] }}" class="block w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-3 pe-12 font-mono text-xs text-gray-900 focus:border-primary-500 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:focus:border-primary-500 dark:focus:ring-primary-500">
+    <button type="button" data-js data-copy-to-clipboard-target="{{ field[0] }}" data-tooltip-target="tip-{{ field[0] }}" data-copy-tooltip="tip-{{ field[0] }}" class="{{ btn }}">
+      <span class="sr-only" data-copy-default>{{ trans(key="pf_copy", lang=lang) }}: {{ field[1] }}</span>
+      <span class="sr-only hidden" data-copy-success>{{ trans(key="js_copied", lang=lang) }}</span>
+      <span data-copy-default>{{ <icon name="clipboard" class="h-4 w-4" /> }}</span>
+      <span data-copy-success class="hidden text-green-700 dark:text-green-400">{{ <icon name="check" class="h-4 w-4" /> }}</span>
+    </button>
+    <span class="sr-only" aria-live="polite" data-copy-status></span>
+  </div>
+  {%- set field_tip = '<span data-copy-default>' ~ trans(key="pf_copy", lang=lang) ~ '</span><span data-copy-success class="hidden">' ~ trans(key="js_copied", lang=lang) ~ '</span>' %}
+  {{ <tooltip id={"tip-" ~ field[0]} text={field_tip} /> }}
+</div>

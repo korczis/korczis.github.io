@@ -1,0 +1,80 @@
+# The New Year card, /pf/ (scripts/build-pf.mjs, scripts/lib/pf.mjs): only what no data can give, the
+# season's days and the words, in every language. The year, the fireworks (one per live project of
+# data/projects.toml), the pages, the pictures and the embeds are derived from here; {year} is the
+# year wished.
+#
+#   month                     the month the card starts wishing the coming year
+#   until_month, until_day    the last day the landing shows it; /pf/ itself stays
+month = 11
+until_month = 1
+until_day = 31
+
+title = "PF {year}: see you on time"
+title_cs = "PF {year}: sejdeme se včas"
+seo_title = "PF {year}: see you on time · Tomas Korcak"
+seo_title_cs = "PF {year}: sejdeme se včas · Tomáš Korčák"
+description = "Pour féliciter {year} from Sig Nihl and a majordomus who has been waiting since ten sharp. Generated art to share, download and embed."
+description_cs = "Pour féliciter {year} od Sig Nihl a majordoma, který čeká od deseti. Generovaná ilustrace ke sdílení, stažení a vložení na web."
+og_title = "PF {year}. See you at ten. Sharp."
+og_title_cs = "PF {year}. Sejdeme se v deset. Přesně."
+og_description = "Wishing you a year in which done means done and ten means ten. Yours, Sig Nihl."
+og_description_cs = "Přeju rok, ve kterém hotovo znamená hotovo a deset znamená deset. Váš Sig Nihl."
+keywords = ["PF", "pour féliciter", "New Year card", "generative art", "Sig Nihl", "Majordomus"]
+keywords_cs = ["PF", "pour féliciter", "novoroční přání", "generativní umění", "Sig Nihl", "Majordomus"]
+article_title = "Why the majordomus looks like that"
+article_title_cs = "Proč se majordomus tváří takhle"
+
+# What is written into the picture.
+[art]
+eyebrow = "POUR FÉLICITER"
+eyebrow_cs = "POUR FÉLICITER"
+lines = ["See you at ten.", "Not at ten fifteen."]
+lines_cs = ["Sejdeme se v deset.", "Ne v deset patnáct."]
+alt = "A majordomus with a monocle and two glasses on a tray waits before a clock at ten sharp; fireworks over a night city, {year}"
+alt_cs = "Majordomus s monoklem a dvěma sklenkami na podnosu čeká před hodinami, které ukazují přesně deset; nad nočním městem ohňostroj, {year}"
+
+[body]
+text = """
+We agreed on ten o'clock. He was there at two minutes to. That is the whole joke, and also the whole [essay on being late](@/blog/why-would-your-time-be-worth-more.md) it comes from.
+
+The majordomus is a relative of [Majordomus](@/glossary/majordomus.md), the tool that asks an [AI agent](@/glossary/ai-agent.md) for proof when it says the work is done. He asks people the same thing, only with a tray in his hand. He does not argue. He looks at the clock.
+
+Nobody drew the picture by hand. A script draws it from the data of this site: every firework is one of my projects that is live right now, coloured by its category, and the year follows the calendar. When a project goes live, the sky gets another firework; when the year turns, so does the card. The preview you see when you share this page comes from the same script, as an [Open Graph](@/glossary/open-graph.md) card.
+"""
+text_cs = """
+Domluvili jsme se na desátou. On tam byl za dvě minuty deset. To je celý vtip a zároveň celá [esej o chození pozdě](@/blog/why-would-your-time-be-worth-more.cs.md), ze které pochází.
+
+Majordomus je příbuzný [Majordoma](@/glossary/majordomus.cs.md), nástroje, který po [AI agentovi](@/glossary/ai-agent.cs.md) chce důkaz, když tvrdí, že má hotovo. Po lidech chce totéž, jen u toho drží podnos. Nehádá se. Dívá se na hodiny.
+
+Obrázek nikdo nekreslil ručně. Kreslí ho skript z dat tohoto webu: každý ohňostroj je jeden můj projekt, který právě běží, barvu má podle kategorie a rok se řídí kalendářem. Když přibude živý projekt, přibude na nebi ohňostroj, a když se překlopí rok, překlopí se i přání. Náhled, který uvidíte při sdílení, dělá stejný skript jako kartu [Open Graph](@/glossary/open-graph.cs.md).
+"""
+
+# The resolutions under the picture, each leading to the page that takes it seriously: page is a
+# content path in the default language, or repo a project of the catalogue (its work page).
+[[resolutions]]
+page = "blog/why-would-your-time-be-worth-more.md"
+title = "Ten means ten"
+title_cs = "Deset znamená deset"
+text = "Traffic is not an act of God. It was there yesterday as well."
+text_cs = "Dopravní zácpa není zásah vyšší moci. Včera tam byla taky."
+
+[[resolutions]]
+repo = "prismatic-majordomus"
+title = "Done means done"
+title_cs = "Hotovo znamená hotovo"
+text = "Not \"it works on my machine\". Your machine is not invited to the party."
+text_cs = "Ne „u mě to funguje“. Tvůj počítač na večírek pozvaný není."
+
+[[resolutions]]
+repo = "sig"
+title = "Ask, then assume"
+title_cs = "Nejdřív se zeptat, pak předpokládat"
+text = "The receptionist answers with a source. Try it in your next meeting."
+text_cs = "Recepční odpovídá se zdrojem. Zkuste to na příští poradě."
+
+[[resolutions]]
+repo = "catharsis-as-a-service"
+title = "Rage responsibly"
+title_cs = "Vztekat se zodpovědně"
+text = "There is an endpoint for that. It is always up, unlike your patience."
+text_cs = "Je na to endpoint. Na rozdíl od vaší trpělivosti má výdrž."

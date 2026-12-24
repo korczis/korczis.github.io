@@ -1,0 +1,250 @@
+{
+ "schema": "korczis-hub-pf/v1",
+ "year": 2027,
+ "from": "2026-11-01",
+ "until": "2027-01-31",
+ "fireworks": [
+  {
+   "repo": "prismatic-majordomus",
+   "name": "Majordomus",
+   "category": "ai",
+   "url": "https://majordomus.dev",
+   "colour": "#60a5fa"
+  },
+  {
+   "repo": "oscilla",
+   "name": "Oscilla",
+   "category": "science",
+   "url": "https://korczis.github.io/oscilla/",
+   "colour": "#34d399"
+  },
+  {
+   "repo": "prismatic-boxer",
+   "name": "Prismatic BoxER",
+   "category": "science",
+   "url": "https://korczis.github.io/prismatic-boxer/",
+   "colour": "#34d399"
+  },
+  {
+   "repo": "algoglyph",
+   "name": "algoglyph",
+   "category": "science",
+   "url": "https://korczis.github.io/algoglyph/",
+   "colour": "#34d399"
+  },
+  {
+   "repo": "waveglass",
+   "name": "waveglass",
+   "category": "science",
+   "url": "https://korczis.github.io/waveglass/",
+   "colour": "#34d399"
+  },
+  {
+   "repo": "kompendium-epistemicke-anihilace",
+   "name": "Kompendium",
+   "category": "knowledge",
+   "url": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
+   "colour": "#f472b6"
+  },
+  {
+   "repo": "data-atlas",
+   "name": "Data Atlas",
+   "category": "data",
+   "url": "https://korczis.github.io/data-atlas/",
+   "colour": "#fbbf24"
+  },
+  {
+   "repo": "majordomus-reel",
+   "name": "Majordomus reel",
+   "category": "media",
+   "url": "https://korczis.github.io/majordomus-reel/",
+   "colour": "#a78bfa"
+  },
+  {
+   "repo": "homenet-public",
+   "name": "homenet",
+   "category": "systems",
+   "url": "https://korczis.github.io/homenet-public/",
+   "colour": "#22d3ee"
+  },
+  {
+   "repo": "masscan",
+   "name": "masscan surfaces",
+   "category": "security",
+   "url": "https://korczis.github.io/masscan/",
+   "colour": "#fb7185"
+  },
+  {
+   "repo": "crisis-map",
+   "name": "Crisis map",
+   "category": "data",
+   "url": "https://korczis.github.io/crisis-map/",
+   "colour": "#fbbf24"
+  },
+  {
+   "repo": "catharsis-as-a-service",
+   "name": "Catharsis as a Service",
+   "category": "media",
+   "url": "https://korczis.github.io/catharsis-as-a-service/",
+   "colour": "#a78bfa"
+  },
+  {
+   "repo": "sonic-playground",
+   "name": "Sonic Playground",
+   "category": "media",
+   "url": "https://korczis.github.io/sonic-playground/",
+   "colour": "#a78bfa"
+  },
+  {
+   "repo": "prismatic-site",
+   "name": "Prismatic site",
+   "category": "security",
+   "url": "https://korczis.github.io/prismatic-site/",
+   "colour": "#fb7185"
+  },
+  {
+   "repo": "sig",
+   "name": "SIG",
+   "category": "ai",
+   "url": "https://korczis.github.io/sig/",
+   "colour": "#60a5fa"
+  },
+  {
+   "repo": "grand-finale",
+   "name": "Grand Finale",
+   "category": "security",
+   "url": "https://ifever.dev/en/",
+   "colour": "#fb7185"
+  },
+  {
+   "repo": "prismatic-flipperzero",
+   "name": "Prismatic Pocket",
+   "category": "knowledge",
+   "url": "https://korczis.github.io/prismatic-flipperzero/",
+   "colour": "#f472b6"
+  },
+  {
+   "repo": "u-tygra",
+   "name": "U Tygra",
+   "category": "web",
+   "url": "https://korczis.github.io/u-tygra/",
+   "colour": "#f97316"
+  },
+  {
+   "repo": "maze-rs",
+   "name": "maze-rs",
+   "category": "science",
+   "url": "https://korczis.github.io/maze-rs/",
+   "colour": "#34d399"
+  },
+  {
+   "repo": "csv2psql",
+   "name": "csv2psql",
+   "category": "tools",
+   "url": "https://korczis.github.io/csv2psql/",
+   "colour": "#f472b6"
+  }
+ ],
+ "pictures": {
+  "en": {
+   "wide": {
+    "path": "pf/wide-en.png",
+    "width": 2400,
+    "height": 1260,
+    "bytes": 93371,
+    "drawn": {
+     "width": 1200,
+     "height": 630
+    },
+    "svg": "bf6e82924fb71249",
+    "png": "92491c89a1069d92"
+   },
+   "square": {
+    "path": "pf/square-en.png",
+    "width": 2160,
+    "height": 2160,
+    "bytes": 110018,
+    "drawn": {
+     "width": 1080,
+     "height": 1080
+    },
+    "svg": "96c22c11c74cba67",
+    "png": "90bce0fac130076d"
+   },
+   "story": {
+    "path": "pf/story-en.png",
+    "width": 2160,
+    "height": 3840,
+    "bytes": 146954,
+    "drawn": {
+     "width": 1080,
+     "height": 1920
+    },
+    "svg": "e69dd8ec50a925e4",
+    "png": "9ea19fe1ff056286"
+   },
+   "wallpaper": {
+    "path": "pf/wallpaper-en.png",
+    "width": 3840,
+    "height": 2160,
+    "bytes": 161448,
+    "drawn": {
+     "width": 1920,
+     "height": 1080
+    },
+    "svg": "74bde70242ecb07e",
+    "png": "bc8ac8abb7d4bcd1"
+   }
+  },
+  "cs": {
+   "wide": {
+    "path": "pf/wide-cs.png",
+    "width": 2400,
+    "height": 1260,
+    "bytes": 95473,
+    "drawn": {
+     "width": 1200,
+     "height": 630
+    },
+    "svg": "db4365923f8e97e8",
+    "png": "9716bb1882f3cafa"
+   },
+   "square": {
+    "path": "pf/square-cs.png",
+    "width": 2160,
+    "height": 2160,
+    "bytes": 113059,
+    "drawn": {
+     "width": 1080,
+     "height": 1080
+    },
+    "svg": "db4ea38f9399ca2c",
+    "png": "fc12a9946148328f"
+   },
+   "story": {
+    "path": "pf/story-cs.png",
+    "width": 2160,
+    "height": 3840,
+    "bytes": 149110,
+    "drawn": {
+     "width": 1080,
+     "height": 1920
+    },
+    "svg": "bf2a81bf174f0e1b",
+    "png": "0c5545db542798e6"
+   },
+   "wallpaper": {
+    "path": "pf/wallpaper-cs.png",
+    "width": 3840,
+    "height": 2160,
+    "bytes": 165605,
+    "drawn": {
+     "width": 1920,
+     "height": 1080
+    },
+    "svg": "b38e4a431d28d659",
+    "png": "178c3c258190fa30"
+   }
+  }
+ }
+}

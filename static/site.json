@@ -5868,6 +5868,23 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/pf/",
+   "lang": "cs",
+   "title": "PF 2027: sejdeme se včas · Tomáš Korčák",
+   "description": "Pour féliciter 2027 od Sig Nihl a majordoma, který čeká od deseti. Generovaná ilustrace ke sdílení, stažení a vložení na web.",
+   "type": "page",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-pf.png",
+   "keywords": [
+    "PF",
+    "pour féliciter",
+    "novoroční přání",
+    "generativní umění",
+    "Sig Nihl",
+    "Majordomus"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/production/",
    "lang": "cs",
    "title": "Produkce: nasazené verze ověřené v prohlížeči · Tomáš Korčák",
@@ -15511,6 +15528,23 @@
     "Majordomus",
     ".ai",
     "llms.txt"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/pf/",
+   "lang": "en",
+   "title": "PF 2027: see you on time · Tomas Korcak",
+   "description": "Pour féliciter 2027 from Sig Nihl and a majordomus who has been waiting since ten sharp. Generated art to share, download and embed.",
+   "type": "page",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/pf.png",
+   "keywords": [
+    "PF",
+    "pour féliciter",
+    "New Year card",
+    "generative art",
+    "Sig Nihl",
+    "Majordomus"
    ]
   },
   {

@@ -199,6 +199,27 @@
     </div>
   </section>
 
+  {#- The New Year card, only in its season (data/pf.json from, until, derived by
+      scripts/build-pf.mjs): the picture and a link to /pf/. Under the hero, so the first screen stays
+      the hero's; no chapter of the contract, and gone after the season. #}
+  {%- set pf = load_data(path="data/pf.json") %}
+  {%- set pf_today = now() | date(format="%Y-%m-%d") %}
+  {%- if pf_today >= pf.from and pf_today <= pf.until %}
+  {%- set pf_conf = load_data(path="data/pf.toml") %}
+  {%- set pf_pic = pf.pictures[lang | default(value=config.default_language)].wide %}
+  {%- set pf_page = get_page(path="pf" ~ xl ~ ".md") %}
+  <section class="overflow-hidden rounded-lg bg-white shadow dark:bg-gray-800" aria-labelledby="pf-title" data-pf>
+    <div class="grid grid-cols-1 lg:grid-cols-2 lg:items-center">
+      <a href="{{ pf_page.permalink }}" class="block focus:outline-none focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-800"><img src="{{ get_url(path=pf_pic.path) }}" width="{{ pf_pic.width }}" height="{{ pf_pic.height }}" loading="lazy" decoding="async" alt="{{ pf_conf.art["alt" ~ sfx] | replace(from="{year}", to=pf.year ~ "") }}" class="block h-auto w-full"></a>
+      <div class="p-6 sm:p-8">
+        <h2 id="pf-title" class="text-2xl font-extrabold leading-tight tracking-tight text-gray-900 dark:text-white sm:text-3xl">{{ trans(key="pf_landing_title", lang=lang) | replace(from="{year}", to=pf.year ~ "") }}</h2>
+        <p class="mb-5 mt-3 text-lg text-gray-700 dark:text-gray-300">{{ trans(key="pf_landing_lead", lang=lang) }}</p>
+        {{ <button label={trans(key="pf_open", lang=lang)} href={pf_page.permalink} icon_after="arrow-right" /> }}
+      </div>
+    </div>
+  </section>
+  {%- endif %}
+
   {#- Spotlight: the one project data/spotlight.toml names (owner decision 2026-12-18), Flowbite Pro
       feature-sections/image-with-cta. Its words are i18n spotlight_*; every figure, the image and
       its size, the served commit and the measurement date are measured from the project's own

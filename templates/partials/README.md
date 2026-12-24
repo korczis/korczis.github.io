@@ -9,6 +9,7 @@ The parts several templates share.
 | `article.html` | Every page is also an article |
 | `catalogue.html` | The catalogue grid and its toolbar (Flowbite Pro table header, adapted), shared by /projects/ and every category page |
 | `catalogue_kpis.html` | Measured KPIs of a catalogue scope (all, or one category) |
+| `copy-field.html` | A read-only field with Flowbite's copy button, its tooltip and a polite status |
 | `experience-data.html` | The experience simulator's data (static/js/viz/experience.js), in the page's language |
 | `experience.html` | Experience |
 | `footer.html` | Flowbite Pro application shell |

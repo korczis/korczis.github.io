@@ -785,6 +785,40 @@
       ]
     },
     {
+      "id": "pf-lib",
+      "name": "The New Year card turns with its season, draws every live project and refuses a stale or foreign file; every line of scripts/lib/pf.mjs run",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "pf",
+      "name": "The New Year card, its pictures and embeds are current",
+      "rule": "project.data-measured",
+      "rule_file": ".ai/repo/rules/project/data-measured.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "site-json",
       "name": "site.json is current",
       "rule": "project.front-matter-contract",

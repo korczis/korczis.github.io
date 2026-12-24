@@ -24,6 +24,8 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `link-graph.json` |  |
 | `nav.toml` | The site's navigation, once |
 | `og.json` |  |
+| `pf.json` |  |
+| `pf.toml` | The New Year card, /pf/ (scripts/build-pf.mjs, scripts/lib/pf.mjs) |
 | `pictures.toml` | Pictures this site shows from another host (rule project.pictures-are-png, gate no-jpeg-site) |
 | `production.json` |  |
 | `projects.toml` | Curated catalogue of the projects this hub shows |

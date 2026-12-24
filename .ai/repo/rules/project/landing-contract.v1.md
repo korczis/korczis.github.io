@@ -65,6 +65,10 @@ and what was tried and dropped, is in `.ai/repo/knowledge/curated/landing-conver
   leading to `#spotlight`, only until `announce_until` (`since` plus `announce_days` of the toml):
   the availability stays the hero's one pill. The research behind it is in
   `.ai/repo/knowledge/curated/landing-conversion.md` (Spotlight).
+- **The New Year card, in season.** Between `from` and `until` of `data/pf.json` (derived by
+  `scripts/build-pf.mjs` from `data/pf.toml`) a card right under the hero shows the greeting's picture
+  and leads to `/pf/`. It is no chapter: it carries no chapter id, the hero keeps the first screen, and
+  a build outside the season leaves it out (`scripts/audit-ui.mjs`, greeting).
 - **Everything links.** Every `<a>` in `<main>` has an href that resolves to a built file or is an
   external URL; every in-page and cross-page fragment the page uses (`#terms-*`, `#role-*`,
   `/hire/#role-*`, `/about/#cv-*`, `#faq-*`) names an element of its target (rule
