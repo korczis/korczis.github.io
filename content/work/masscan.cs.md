@@ -51,7 +51,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/masscan) a [GitLab](https://gitlab.com/korczis/masscan).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [Grand Finale](@/work/grand-finale.cs.md) (2026), [Prismatic site](@/work/prismatic-site.cs.md) (2026) a [magic](@/work/magic.cs.md) (2017).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [Prismatic site](@/work/prismatic-site.cs.md) (2026), [Grand Finale](@/work/grand-finale.cs.md) (2026) a [magic](@/work/magic.cs.md) (2017).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [homenet](@/work/homenet-public.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 

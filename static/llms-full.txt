@@ -27,7 +27,7 @@ Tomas Korcak is available for hire: Staff engineer for AI agent infrastructure, 
 
 ## Skills
 
-Measured from every original public repository on GitHub and GitLab, derived 2026-12-23T18:23:48Z.
+Measured from every original public repository on GitHub and GitLab, derived 2026-12-24T03:37:02Z.
 
 - [JavaScript](https://korczis.github.io/glossary/javascript/): primary language of 49 original repositories; evidence: [korczis.github.io](https://github.com/korczis/korczis.github.io), [homenet-public](https://github.com/korczis/homenet-public), [oscilla](https://github.com/korczis/oscilla)
 - [Elixir](https://korczis.github.io/glossary/elixir/): primary language of 25 original repositories; evidence: [kanec](https://github.com/korczis/kanec), [crisis-map](https://github.com/korczis/crisis-map), [kompendium-epistemicke-anihilace](https://github.com/korczis/kompendium-epistemicke-anihilace)
@@ -607,7 +607,7 @@ A: Below in the public evidence: each project has a page with its source, and th
 ## Every original repository
 
 > 212 repositories on GitHub and GitLab where the owner wrote at least half of the commits,
-> derived 2026-12-23T18:23:48Z. Forks and mirrors (286) are not listed.
+> derived 2026-12-24T03:37:02Z. Forks and mirrors (286) are not listed.
 
 ### AI engineering (6)
 

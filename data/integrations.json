@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:23:51.728Z",
+  "generated_at": "2026-12-24T03:37:05.428Z",
   "integrations": [
     {
       "id": "waveglass-library-algoglyph",
@@ -29,9 +29,9 @@
       },
       "path": "Cargo.toml",
       "contains": "algoglyph-kernels = { git = \"https://github.com/korczis/algoglyph\"",
-      "commit": "6a4a5c331095fe4fb6359ea2f6cbf5d46197107c",
+      "commit": "cf34e1707127bf1c7bc3c36492fc2e3002be22cb",
       "line": 23,
-      "url": "https://github.com/korczis/grand-finale/blob/6a4a5c331095fe4fb6359ea2f6cbf5d46197107c/Cargo.toml#L23"
+      "url": "https://github.com/korczis/grand-finale/blob/cf34e1707127bf1c7bc3c36492fc2e3002be22cb/Cargo.toml#L23"
     },
     {
       "id": "sig-service-algoglyph",

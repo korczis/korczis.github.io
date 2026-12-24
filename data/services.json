@@ -94,13 +94,13 @@
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
-          "score": 2.3,
+          "score": 2,
           "slug": "prismatic-majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-23",
+          "pushed": "2026-12-24",
           "skill": "decision-support"
         },
         {
@@ -448,18 +448,6 @@
           "skill": "decision-support"
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "score": 2.3,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://majordomus.dev",
-          "pushed": "2026-12-23",
-          "skill": "decision-support"
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "score": 2.3,
@@ -469,6 +457,18 @@
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
           "pushed": "2026-12-16",
+          "skill": "decision-support"
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 2,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-24",
           "skill": "decision-support"
         },
         {
@@ -1748,13 +1748,13 @@
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
-          "score": 2.3,
+          "score": 2,
           "slug": "prismatic-majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-23",
+          "pushed": "2026-12-24",
           "skill": "decision-support"
         },
         {
@@ -2349,7 +2349,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-23",
+          "pushed": "2026-12-24",
           "skill": "orchestration"
         },
         {
@@ -3097,7 +3097,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-23",
+          "pushed": "2026-12-24",
           "skill": "llm-agents"
         },
         {
@@ -3539,6 +3539,18 @@
           "skill": "policy-as-code"
         },
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 5,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-24",
+          "skill": "policy-as-code"
+        },
+        {
           "name": "masscan",
           "title": "masscan surfaces",
           "score": 4.8,
@@ -3560,18 +3572,6 @@
           "category": "ai",
           "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-16",
-          "skill": "policy-as-code"
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "score": 4,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://majordomus.dev",
-          "pushed": "2026-12-23",
           "skill": "policy-as-code"
         },
         {
@@ -4123,18 +4123,6 @@
           "skill": "interactive-visualisation"
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "score": 2.3,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://majordomus.dev",
-          "pushed": "2026-12-23",
-          "skill": "decision-support"
-        },
-        {
           "name": "grand-finale",
           "title": "Grand Finale",
           "score": 2,
@@ -4143,8 +4131,20 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-23",
+          "pushed": "2026-12-24",
           "skill": "interactive-visualisation"
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 2,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-24",
+          "skill": "decision-support"
         },
         {
           "name": "docks",
@@ -5144,17 +5144,6 @@
           "pushed": "2026-12-13"
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "score": 2.3,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://majordomus.dev",
-          "pushed": "2026-12-23"
-        },
-        {
           "name": "crisis-map",
           "title": "Crisis map",
           "score": 2.3,
@@ -5164,6 +5153,17 @@
           "category": "data",
           "site": "https://korczis.github.io/crisis-map/",
           "pushed": "2026-12-16"
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 2,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-24"
         },
         {
           "name": "gooddata-graphql",
@@ -6439,7 +6439,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-23"
+          "pushed": "2026-12-24"
         },
         {
           "name": "osint-case-ratcliffe-moscow-2026",
@@ -6747,7 +6747,7 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
-          "pushed": "2026-12-23"
+          "pushed": "2026-12-24"
         }
       ],
       "engagements": [
@@ -7877,6 +7877,17 @@
           "pushed": "2026-12-16"
         },
         {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 5,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-24"
+        },
+        {
           "name": "sig",
           "title": "SIG",
           "score": 4.8,
@@ -7897,17 +7908,6 @@
           "category": "web",
           "site": "https://korczis.github.io/u-tygra/",
           "pushed": "2026-12-14"
-        },
-        {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "score": 4,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://majordomus.dev",
-          "pushed": "2026-12-23"
         },
         {
           "name": "kompendium-epistemicke-anihilace",
@@ -8142,7 +8142,7 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
-          "pushed": "2026-12-23"
+          "pushed": "2026-12-24"
         }
       ],
       "engagements": [],

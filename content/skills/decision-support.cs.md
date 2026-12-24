@@ -33,7 +33,7 @@ Služby, které z ní čerpají: [Due diligence firem a protistran](@/services/d
 
 Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Shell](@/glossary/shell.cs.md) a [Elixir](@/glossary/elixir.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-site](https://github.com/korczis/prismatic-site), [openttd-prismatic-bridge](https://gitlab.com/korczis/openttd-prismatic-bridge), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus) a [crisis-map](https://github.com/korczis/crisis-map).
+Veřejná práce, jejíž vlastní slova ji dokládají: [prismatic-site](https://github.com/korczis/prismatic-site), [openttd-prismatic-bridge](https://gitlab.com/korczis/openttd-prismatic-bridge), [crisis-map](https://github.com/korczis/crisis-map) a [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí a Finanční a investiční skupina; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-recent/v2",
- "generated_at": "2026-12-23T18:23:48Z",
+ "generated_at": "2026-12-24T03:37:02Z",
  "window_days": 1461,
  "periods": [
   {
@@ -18,7 +18,7 @@
  ],
  "archive": 159,
  "rule": "every original repository of data/index.json; a repository is recent when its default branch has a commit in the window, archive otherwise; host activity dates are ignored",
- "asked": 5,
+ "asked": 3,
  "repos": [
   {
    "name": "grand-finale",
@@ -27,10 +27,30 @@
    "category": "security",
    "language": "Rust",
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-23T18:03:40Z",
-   "last_commit": "2026-12-23T17:54:26Z",
-   "last_message": "Merge pull request #179 from korczis/feature/algorithms-live-in-algoglyph",
+   "pushed_at": "2026-12-24T02:43:47Z",
+   "last_commit": "2026-12-24T02:43:47Z",
+   "last_message": "Merge pull request #181 from korczis/feature/algoglyph-every-node-judged",
    "commits": [
+    {
+     "at": "2026-12-24T02:43:47Z",
+     "message": "Merge pull request #181 from korczis/feature/algoglyph-every-node-judged",
+     "url": "https://github.com/korczis/grand-finale/commit/cf34e1707127bf1c7bc3c36492fc2e3002be22cb"
+    },
+    {
+     "at": "2026-12-24T01:57:02Z",
+     "message": "feat(ci): every use of an AlgoGlyph algorithm is judged by its own oracle (I0500, I0495)",
+     "url": "https://github.com/korczis/grand-finale/commit/3efcf06886bcd53b74816571deb57a529933a3a0"
+    },
+    {
+     "at": "2026-12-24T00:07:49Z",
+     "message": "Merge pull request #180 from korczis/feature/safe-routes-second-opinion",
+     "url": "https://github.com/korczis/grand-finale/commit/ec109dbb8f1465a89711000ab038e97fffbb9764"
+    },
+    {
+     "at": "2026-12-23T18:03:06Z",
+     "message": "feat(plan): hand over invariant S1 as a question for AlgoGlyph's server (I0499)",
+     "url": "https://github.com/korczis/grand-finale/commit/328cf08fc1437ae066051adc3486b5b08b40953c"
+    },
     {
      "at": "2026-12-23T17:54:26Z",
      "message": "Merge pull request #179 from korczis/feature/algorithms-live-in-algoglyph",
@@ -160,44 +180,24 @@
      "at": "2026-12-19T20:37:12Z",
      "message": "Merge fix/older-exports-stay-readable (60636ea8, which carries main 469f21e6) into fix/unread-statement-is-named (I0232)",
      "url": "https://github.com/korczis/grand-finale/commit/aa89c4bf993a3f79ebb35073302a221073b71fef"
-    },
-    {
-     "at": "2026-12-19T20:32:26Z",
-     "message": "Merge origin/main (469f21e6) into fix/older-exports-stay-readable (I0231)",
-     "url": "https://github.com/korczis/grand-finale/commit/60636ea8b3a659dca5295400bbb52e8135677d8a"
-    },
-    {
-     "at": "2026-12-19T20:23:34Z",
-     "message": "fix(formal): the Lean ingest gives an out-of-order entry no receive time, as the engine does (I0494)",
-     "url": "https://github.com/korczis/grand-finale/commit/9230b6ac7d0f6df7a765c42bbc84c517f22d1fcb"
-    },
-    {
-     "at": "2026-12-19T20:19:06Z",
-     "message": "fix(site): every page refuses a script or a request it did not ship (I0495)",
-     "url": "https://github.com/korczis/grand-finale/commit/dab6fcc31ffe7459a26acdd3b794a8e2660cb111"
-    },
-    {
-     "at": "2026-12-19T19:39:22Z",
-     "message": "test(site): the author page's project links are compared where they lead (I0490)",
-     "url": "https://github.com/korczis/grand-finale/commit/cb5c283c4d15770857c8adbef9eefe48b4bf51d2"
     }
    ],
    "languages": [
     {
      "name": "Rust",
-     "share": 58.3
+     "share": 57.6
     },
     {
      "name": "JavaScript",
-     "share": 26.4
+     "share": 27.3
     },
     {
      "name": "HTML",
-     "share": 8.1
+     "share": 8
     },
     {
      "name": "Lean",
-     "share": 5.3
+     "share": 5.2
     },
     {
      "name": "Python",
@@ -226,16 +226,241 @@
    "supervised": true
   },
   {
+   "name": "prismatic-majordomus",
+   "period": 12,
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "category": "ai",
+   "language": "Rust",
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-24T01:58:06Z",
+   "last_commit": "2026-12-23T21:10:27Z",
+   "last_message": "fix(tests): the scroll-region probe looks again at a region the page hid late",
+   "commits": [
+    {
+     "at": "2026-12-23T21:10:27Z",
+     "message": "fix(tests): the scroll-region probe looks again at a region the page hid late",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/50e0040c980194102c8ca296088ff7e7250ec097"
+    },
+    {
+     "at": "2026-12-23T20:11:35Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/c6618108fddbccf7e2ab840c0743b440254f47fb"
+    },
+    {
+     "at": "2026-12-23T20:06:07Z",
+     "message": "fix(tests): a dirty site build and a fleet pack no longer change a verdict (I4521)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/37c03fd28c14f219cc69ace9744b82bb90bc3540"
+    },
+    {
+     "at": "2026-12-23T17:22:50Z",
+     "message": "fix(site): the homepage and README say what they count and call (I3117) (I3765) (I3766)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/8d00183d9fbef8fb18abbc1c7b8f6fe45c8a5203"
+    },
+    {
+     "at": "2026-12-23T16:03:37Z",
+     "message": "merge: master 267dbc8b1981, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/9c48a43acfe40d659255c1b6b532156dfc01db35"
+    },
+    {
+     "at": "2026-12-23T06:43:58Z",
+     "message": "merge: master 74f17d767e74, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/267dbc8b19816e696d83320bf4e9448ee2fa6e7f"
+    },
+    {
+     "at": "2026-12-23T02:05:29Z",
+     "message": "fix(plan): I5272 names the files it adds, not whole directories (I5341)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/8f098aebe9486f430ba913882969b221eb45d68f"
+    },
+    {
+     "at": "2026-12-23T00:45:56Z",
+     "message": "docs(ci): a rust lane needs native Linux, measured on an emulated runner (I5341)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/c3f1b593e9b54dfe6a01b6bdb7e2c6225e713255"
+    },
+    {
+     "at": "2026-12-22T23:20:49Z",
+     "message": "fix(ci): rust lanes get their own runner variable, an accepted collision a real run (I5341)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7642236a908181b0367e6497cb4666d857572dae"
+    },
+    {
+     "at": "2026-12-22T21:21:45Z",
+     "message": "fix(gates): the wait-loop findings name their command, and the footer check reads the component",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/d732082a3b4e34cc778267826818d0aef7439e5c"
+    },
+    {
+     "at": "2026-12-22T20:45:41Z",
+     "message": "fix(gates): derived merges, shell waits and dirty-build links are refused (I3775) (I4584) (I4298)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/50d384db7df2de8a81386175cad2b89d33618aed"
+    },
+    {
+     "at": "2026-12-22T19:23:24Z",
+     "message": "fix(session): finish names uncommitted work, and a nested session is a guest (I4628) (I3061)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/9917d24e8ac98ef6a638bef601413d8aceee44dc"
+    },
+    {
+     "at": "2026-12-22T17:21:15Z",
+     "message": "chore(plan): record eight delivered issues done on master a4d11b9",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/e85bd9b3c3eef4ab29d2088d69f3a53b923811e3"
+    },
+    {
+     "at": "2026-12-22T13:52:04Z",
+     "message": "fix(evidence): preserve tracked file names in gate and obligation checks",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/74f17d767e74d8e339791220bc58926c96a4a574"
+    },
+    {
+     "at": "2026-12-22T05:56:01Z",
+     "message": "chore(integration): top of #3609 #3103 #3717 on master 33d8b9d, derived on macbook-2",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/a4d11b9b7453e6cf51aeea451587c1d544b6027b"
+    },
+    {
+     "at": "2026-12-22T05:33:06Z",
+     "message": "merge: #3103 decision/openttd-94-releases-v1-2-0-20261122 into the batch1 top, derived on imac",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/d024cd9942734d06dc17ec53a30fec6c07c78b6d"
+    },
+    {
+     "at": "2026-12-22T05:09:32Z",
+     "message": "merge: #3609 plan/records-sweep-20261211 into the batch1 top, derived on lundra",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/7a4524f864bb24384930500111d93fe4c815b52b"
+    },
+    {
+     "at": "2026-12-22T04:33:17Z",
+     "message": "Merge pull request #3753 from korczis/release/record-v1.5.1",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/33d8b9d84832bea0d1d9a3c7a1245c9fc8dbf261"
+    },
+    {
+     "at": "2026-12-22T04:03:10Z",
+     "message": "chore(release): record v1.5.1 and the metadata it publishes",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/1d0a25373ec702c46fe52f8b5d68fe7f21ab10f9"
+    },
+    {
+     "at": "2026-12-22T00:36:40Z",
+     "message": "merge: master baa84356e5 into the 2026-12-11 records sweep, derived on lundra",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/39f8249677855dfc4260f4e07663da7b9a7a5622"
+    },
+    {
+     "at": "2026-12-22T00:30:27Z",
+     "message": "merge: master baa84356e5 into the openttd-94 v1.2.0 releases decision, derived on macbook-2",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/baf93b751e03c65d842b5f95e658e500df125f17"
+    },
+    {
+     "at": "2026-12-22T00:24:18Z",
+     "message": "merge: master baa84356e5 into the 12-17 static-site and advisor lessons, derived on imac",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/9a90e86db2d767eb568760f146261fb587feac7b"
+    },
+    {
+     "at": "2026-12-21T23:48:29Z",
+     "message": "Merge pull request #3747 from korczis/fix/I5334-a-trunk-commit-is-not-refused-for-a-later-commits-deploy",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/baa84356e5d22841fce89c6dd8c137447f95a44b"
+    },
+    {
+     "at": "2026-12-21T22:00:32Z",
+     "message": "chore(plan): record the observatory's lost headroom (I5335)",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/4dbd108060e5079be07d1ac2894b8a232b9b0b74"
+    },
+    {
+     "at": "2026-12-21T20:00:08Z",
+     "message": "chore(derive): observe the head",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/6b0a69ae93361693d43721cf835892167ced31b2"
+    },
+    {
+     "at": "2026-12-21T19:49:28Z",
+     "message": "merge: master 0016791cb2 into the 2026-12-17 evolve, derived on imac",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/26c54b37b757aa1951f24c82bd1c2e4b6740fdc0"
+    },
+    {
+     "at": "2026-12-21T19:48:21Z",
+     "message": "merge: master 0016791cb2, derived once",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/3f16baaaa8651ce3203639fb5f31d3bbac837159"
+    },
+    {
+     "at": "2026-12-21T19:47:50Z",
+     "message": "merge: master 0016791cb2 into the openttd-94 decision, derived on macbook-2",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/1fe0495b104c993c0d781e8d470963c11b14f771"
+    },
+    {
+     "at": "2026-12-21T19:46:17Z",
+     "message": "merge: master 0016791cb2 into the records sweep, derived on lundra",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/dc1be3d890a40d928d9472d3c956c3cba5bb4ca8"
+    },
+    {
+     "at": "2026-12-21T19:12:36Z",
+     "message": "Merge pull request #3713 from korczis/fix/I5270-resume-keeps-the-passed-jobs",
+     "url": "https://github.com/korczis/prismatic-majordomus/commit/0016791cb291fdb2a4e78cd23c61613dffe2c0b4"
+    }
+   ],
+   "languages": [
+    {
+     "name": "Rust",
+     "share": 60.6
+    },
+    {
+     "name": "Shell",
+     "share": 29.8
+    },
+    {
+     "name": "JavaScript",
+     "share": 4.1
+    },
+    {
+     "name": "HTML",
+     "share": 3.7
+    },
+    {
+     "name": "CSS",
+     "share": 0.6
+    },
+    {
+     "name": "Python",
+     "share": 0.4
+    }
+   ],
+   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
+   "readme_shared": false,
+   "description_shared": false,
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://majordomus.dev",
+   "curated": true,
+   "stars": 1,
+   "supervised": true
+  },
+  {
    "name": "korczis.github.io",
    "period": 12,
    "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
    "category": "web",
    "language": "JavaScript",
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-23T12:42:10Z",
-   "last_commit": "2026-12-23T12:42:07Z",
-   "last_message": "Merge pull request #120 from korczis/feature/post-being-late",
+   "pushed_at": "2026-12-23T18:27:41Z",
+   "last_commit": "2026-12-23T18:25:44Z",
+   "last_message": "chore(data): refresh the snapshot and the index",
    "commits": [
+    {
+     "at": "2026-12-23T18:25:44Z",
+     "message": "chore(data): refresh the snapshot and the index",
+     "url": "https://github.com/korczis/korczis.github.io/commit/d1eba643f3279b41e9cc303d1f2d11ca3fdf7b8d"
+    },
     {
      "at": "2026-12-23T12:42:07Z",
      "message": "Merge pull request #120 from korczis/feature/post-being-late",
@@ -380,11 +605,6 @@
      "at": "2026-12-19T04:35:32Z",
      "message": "fix(ci): the refresh sets up the browser its refusals gate drives",
      "url": "https://github.com/korczis/korczis.github.io/commit/f2a503ef521f20ccfbb69be1b703994ddc6d89a3"
-    },
-    {
-     "at": "2026-12-19T04:11:56Z",
-     "message": "Merge pull request #115 from korczis/fix/spotlight-image-is-ours",
-     "url": "https://github.com/korczis/korczis.github.io/commit/44b9a52e0351d4b9dddc2f8e0e02701dd6770c5e"
     }
    ],
    "languages": [
@@ -434,226 +654,6 @@
    "site": null,
    "curated": false,
    "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "prismatic-majordomus",
-   "period": 12,
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "category": "ai",
-   "language": "Rust",
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-23T17:53:35Z",
-   "last_commit": "2026-12-23T06:43:58Z",
-   "last_message": "merge: master 74f17d767e74, derived once",
-   "commits": [
-    {
-     "at": "2026-12-23T06:43:58Z",
-     "message": "merge: master 74f17d767e74, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/267dbc8b19816e696d83320bf4e9448ee2fa6e7f"
-    },
-    {
-     "at": "2026-12-23T02:05:29Z",
-     "message": "fix(plan): I5272 names the files it adds, not whole directories (I5341)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/8f098aebe9486f430ba913882969b221eb45d68f"
-    },
-    {
-     "at": "2026-12-23T00:45:56Z",
-     "message": "docs(ci): a rust lane needs native Linux, measured on an emulated runner (I5341)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/c3f1b593e9b54dfe6a01b6bdb7e2c6225e713255"
-    },
-    {
-     "at": "2026-12-22T23:20:49Z",
-     "message": "fix(ci): rust lanes get their own runner variable, an accepted collision a real run (I5341)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/7642236a908181b0367e6497cb4666d857572dae"
-    },
-    {
-     "at": "2026-12-22T19:23:24Z",
-     "message": "fix(session): finish names uncommitted work, and a nested session is a guest (I4628) (I3061)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/9917d24e8ac98ef6a638bef601413d8aceee44dc"
-    },
-    {
-     "at": "2026-12-22T17:21:15Z",
-     "message": "chore(plan): record eight delivered issues done on master a4d11b9",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/e85bd9b3c3eef4ab29d2088d69f3a53b923811e3"
-    },
-    {
-     "at": "2026-12-22T13:52:04Z",
-     "message": "fix(evidence): preserve tracked file names in gate and obligation checks",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/74f17d767e74d8e339791220bc58926c96a4a574"
-    },
-    {
-     "at": "2026-12-22T05:56:01Z",
-     "message": "chore(integration): top of #3609 #3103 #3717 on master 33d8b9d, derived on macbook-2",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a4d11b9b7453e6cf51aeea451587c1d544b6027b"
-    },
-    {
-     "at": "2026-12-22T05:33:06Z",
-     "message": "merge: #3103 decision/openttd-94-releases-v1-2-0-20261122 into the batch1 top, derived on imac",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/d024cd9942734d06dc17ec53a30fec6c07c78b6d"
-    },
-    {
-     "at": "2026-12-22T05:09:32Z",
-     "message": "merge: #3609 plan/records-sweep-20261211 into the batch1 top, derived on lundra",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/7a4524f864bb24384930500111d93fe4c815b52b"
-    },
-    {
-     "at": "2026-12-22T04:33:17Z",
-     "message": "Merge pull request #3753 from korczis/release/record-v1.5.1",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/33d8b9d84832bea0d1d9a3c7a1245c9fc8dbf261"
-    },
-    {
-     "at": "2026-12-22T04:03:10Z",
-     "message": "chore(release): record v1.5.1 and the metadata it publishes",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/1d0a25373ec702c46fe52f8b5d68fe7f21ab10f9"
-    },
-    {
-     "at": "2026-12-22T00:36:40Z",
-     "message": "merge: master baa84356e5 into the 2026-12-11 records sweep, derived on lundra",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/39f8249677855dfc4260f4e07663da7b9a7a5622"
-    },
-    {
-     "at": "2026-12-22T00:30:27Z",
-     "message": "merge: master baa84356e5 into the openttd-94 v1.2.0 releases decision, derived on macbook-2",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/baf93b751e03c65d842b5f95e658e500df125f17"
-    },
-    {
-     "at": "2026-12-22T00:24:18Z",
-     "message": "merge: master baa84356e5 into the 12-17 static-site and advisor lessons, derived on imac",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/9a90e86db2d767eb568760f146261fb587feac7b"
-    },
-    {
-     "at": "2026-12-21T23:48:29Z",
-     "message": "Merge pull request #3747 from korczis/fix/I5334-a-trunk-commit-is-not-refused-for-a-later-commits-deploy",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/baa84356e5d22841fce89c6dd8c137447f95a44b"
-    },
-    {
-     "at": "2026-12-21T22:00:32Z",
-     "message": "chore(plan): record the observatory's lost headroom (I5335)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/4dbd108060e5079be07d1ac2894b8a232b9b0b74"
-    },
-    {
-     "at": "2026-12-21T20:00:08Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/6b0a69ae93361693d43721cf835892167ced31b2"
-    },
-    {
-     "at": "2026-12-21T19:49:28Z",
-     "message": "merge: master 0016791cb2 into the 2026-12-17 evolve, derived on imac",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/26c54b37b757aa1951f24c82bd1c2e4b6740fdc0"
-    },
-    {
-     "at": "2026-12-21T19:48:21Z",
-     "message": "merge: master 0016791cb2, derived once",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/3f16baaaa8651ce3203639fb5f31d3bbac837159"
-    },
-    {
-     "at": "2026-12-21T19:47:50Z",
-     "message": "merge: master 0016791cb2 into the openttd-94 decision, derived on macbook-2",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/1fe0495b104c993c0d781e8d470963c11b14f771"
-    },
-    {
-     "at": "2026-12-21T19:46:17Z",
-     "message": "merge: master 0016791cb2 into the records sweep, derived on lundra",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/dc1be3d890a40d928d9472d3c956c3cba5bb4ca8"
-    },
-    {
-     "at": "2026-12-21T19:12:36Z",
-     "message": "Merge pull request #3713 from korczis/fix/I5270-resume-keeps-the-passed-jobs",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/0016791cb291fdb2a4e78cd23c61613dffe2c0b4"
-    },
-    {
-     "at": "2026-12-21T18:48:32Z",
-     "message": "chore(plan): I4343's observation has never run on lundra; record what it owes (I4343)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a4b49768fb745feb7e46d065a3610af2964a74e3"
-    },
-    {
-     "at": "2026-12-21T17:52:08Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ce569f03794155bd990110fa16ebbb40385754bf"
-    },
-    {
-     "at": "2026-12-21T17:40:02Z",
-     "message": "merge: master 4eac9e4 into the 2026-12-17 evolve, derived on macbook-2",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/ba5f08c4cbcb633e6ebb826cdbfb68d2528ec565"
-    },
-    {
-     "at": "2026-12-21T17:38:10Z",
-     "message": "merge: master 4eac9e4 into the openttd-94 decision, with the owner's answers of 2026-12-19",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/a504ff67babc4655878d2552ee5033053fdc1bc1"
-    },
-    {
-     "at": "2026-12-21T17:18:35Z",
-     "message": "merge: master 4eac9e4 into the records sweep; I5161 I5327 I5330 I4593 done, I3076 I5244 folded",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/32a2ddca2d7a780165ed3ee323a92c007e249e7a"
-    },
-    {
-     "at": "2026-12-21T16:36:05Z",
-     "message": "fix(pages-check): a trunk commit is not refused for a later commit's deploy (I5334)",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/b28fc9623be83c6ff4b40014ebf1e9130a640e3d"
-    },
-    {
-     "at": "2026-12-21T15:50:20Z",
-     "message": "chore(derive): observe the head",
-     "url": "https://github.com/korczis/prismatic-majordomus/commit/0751318f8d15b27112ca01167e317ffdb4a728e7"
-    }
-   ],
-   "languages": [
-    {
-     "name": "Rust",
-     "share": 60.7
-    },
-    {
-     "name": "Shell",
-     "share": 29.7
-    },
-    {
-     "name": "JavaScript",
-     "share": 4.1
-    },
-    {
-     "name": "HTML",
-     "share": 3.7
-    },
-    {
-     "name": "CSS",
-     "share": 0.6
-    },
-    {
-     "name": "Python",
-     "share": 0.4
-    }
-   ],
-   "readme": "Your AI agents say the work is done. Majordomus makes them prove it.",
-   "readme_shared": false,
-   "description_shared": false,
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
-   },
-   "site": "https://majordomus.dev",
-   "curated": true,
-   "stars": 1,
    "supervised": true
   },
   {
