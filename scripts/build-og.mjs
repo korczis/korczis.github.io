@@ -16,6 +16,8 @@
 //   - a panel beside the text: what the project is built with (the catalogue's stack, else its
 //     measured languages), or on the owner's pages and the project list three measured figures.
 //     Shares and commit counts stay off it, so a refresh redraws a card only when a fact changes;
+//   - on a blog post the picture of its own text in place of the panel (its flowchart, table, code or
+//     outline, scripts/lib/post-art.mjs), and as pills its day and topics;
 //   - the pills, in the card's language from i18n: a measured fact of the page on every card (on a
 //     work page the repository's state from data/recent.json: supervised by Majordomus, active
 //     within its period, or archive with its years; on every other page the site's own
@@ -60,12 +62,15 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import {
-  CHECK, PROFILE_SCHEMAS, ROOT, clip, contentPages, cutAtWord, defaultLanguage, identity, isDefault, limits, ogPrefix, permalink, readJson,
+  CHECK, PROFILE_SCHEMAS, ROOT, contentPages, cutAtWord, defaultLanguage, identity, isDefault, limits, ogPrefix, permalink, readJson,
   readToml, report, slug, t,
 } from './lib/derive.mjs';
 import { cliArgs } from './lib/cli.mjs';
+import { escape, measure, unescape, wrap } from './lib/card-text.mjs';
+import { draw } from './lib/post-art.mjs';
 import { cardArt } from './lib/pf.mjs';
 import { checkBuiltCard, checkSiteMetadata } from './lib/og-site.mjs';
+import { postOf } from './lib/posts.mjs';
 
 const opts = cliArgs({ '--check': true, '--site': '<dir>' }, { derived: true });
 if (opts.site && !CHECK) {
@@ -107,61 +112,10 @@ const TITLE_TOP = 230;
 const TITLE = { sizes: [[84, 1], [66, 2], [58, 3], [50, 3], [44, 4], [40, 4]], lead: 8 }; // [size, lines]
 const DESC = { sizes: [32, 30, 28, 26, 24, 22], lead: 10, gap: 22, maxLines: 6 };
 const PANEL = { left: 856, top: 190, width: 264, pad: 28, rows: 4, head: 84, name: 52, figure: 70 };
+const FIGURE = { left: 840, top: 152, width: 304, height: 432, pad: 20 }; // a post's own picture
 const PILL = { top: 540, height: 44, pad: 24, gap: 12, size: 20 };
 const GAP = 26;
 const DESCENT = 0.24; // below the baseline, as a share of the font size
-
-const escape = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const unescape = (s) => s.replace(/&quot;/g, '"').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&');
-
-// Text width at a font size: the advance widths of Helvetica (per 1000 units of the em), the face
-// librsvg falls back to when Inter is not installed, widened for bold and by a margin for Inter,
-// which runs a little wider. Accented letters take their base letter's width.
-const ADVANCE = {
-  ' ': 278, a: 556, b: 556, c: 500, d: 556, e: 556, f: 278, g: 556, h: 556, i: 222, j: 222, k: 500, l: 222, m: 833,
-  n: 556, o: 556, p: 556, q: 556, r: 333, s: 500, t: 278, u: 556, v: 500, w: 722, x: 500, y: 500, z: 500,
-  A: 667, B: 667, C: 722, D: 722, E: 667, F: 611, G: 778, H: 722, I: 278, J: 500, K: 667, L: 556, M: 833, N: 722,
-  O: 778, P: 667, Q: 778, R: 722, S: 667, T: 611, U: 722, V: 667, W: 944, X: 667, Y: 667, Z: 611,
-  '.': 278, ',': 278, ':': 278, ';': 278, '!': 278, '?': 556, "'": 191, '"': 355, '(': 333, ')': 333, '-': 333,
-  '–': 556, '—': 1000, '·': 278, '…': 1000, '&': 667, '/': 278, '+': 584, '#': 556, '@': 1015, '%': 889,
-};
-function measure(text, size, weight = 400) {
-  const bold = weight >= 700 ? 1.04 : weight >= 600 ? 1.05 : 1;
-  let units = 0;
-  for (const ch of text.normalize('NFD').replace(/\p{M}/gu, '')) units += ADVANCE[ch] ?? (/\d/.test(ch) ? 556 : 600);
-  return (units / 1000) * size * bold * 1.06;
-}
-
-// Lines of whole words within a width; when the text needs more than maxLines, the last line is
-// clipped between words with the shared clip(). Returns the lines and whether the text was cut.
-function wrap(text, { size, weight, width, maxLines }) {
-  const fits = (s) => measure(s, size, weight) <= width;
-  // A word wider than the column (a long repository name) may break after its own hyphens, dots
-  // and underscores; every other word stays whole.
-  const words = text.split(/\s+/).filter(Boolean).flatMap((w) => (fits(w) ? [{ word: w, gap: ' ' }]
-    : w.split(/(?<=[-._])/).map((word, i) => ({ word, gap: i ? '' : ' ' }))));
-  const lines = [];
-  let line = '';
-  let used = 0;
-  for (const [i, { word, gap }] of words.entries()) {
-    const next = line ? `${line}${gap}${word}` : word;
-    if (fits(next) || !line) {
-      line = next;
-      used = i + 1;
-      continue;
-    }
-    if (lines.length === maxLines - 1) break;
-    lines.push(line);
-    line = word;
-    used = i + 1;
-  }
-  if (used < words.length) {
-    lines.push(clip(words.slice(used).reduce((s, { word, gap }) => `${s}${gap}${word}`, line), width, { measure: (s) => measure(s, size, weight) }));
-    return { lines, cut: true };
-  }
-  if (line) lines.push(line);
-  return { lines, cut: false };
-}
 
 // The fact a card's badge states, in its language (see the header): the repository's state on a
 // work page, the site's own supervision on every other page.
@@ -265,7 +219,8 @@ function motifOf(page, path) {
   else if (schema === 'collection' && fm.extra.category) kind = 'category';
   else if (schema === 'tag-list') kind = 'tag';
   else if (!COLOURS.accents[kind]) kind = 'page';
-  if (kind === 'post') return { kind, data: { date: fm.date, tags: fm.taxonomies?.tags ?? [] } };
+  // A blog post shows what it holds: the figure of its own text (scripts/lib/post-art.mjs).
+  if (kind === 'post') return { kind, data: postOf(page) };
   if (kind === 'term') return { kind, data: { termKind: fm.extra.kind } };
   if (kind === 'category') {
     // The number the category page itself states: its original repositories (data/index.json).
@@ -286,16 +241,27 @@ function motifOf(page, path) {
 const CHROME = {
   badge: (lang, card) => factOf(card.repo, lang), available: (lang) => t('hero_hire', lang), live: (lang) => t('og_pill_live', lang),
 };
+const pillWidth = (text) => Math.ceil(measure(text, PILL.size, 600) + 2 * PILL.pad);
 function pills(card, lang = card.lang) {
   const list = [];
   if (hire.available && PROFILE_SCHEMAS.includes(card.schema)) {
     list.push({ key: 'available', text: CHROME.available(lang, card), fill: COLOURS.open, ink: COLOURS.openInk });
   }
   if (repoOf.get(card.repo)?.site) list.push({ key: 'live', text: CHROME.live(lang), fill: COLOURS.open, ink: COLOURS.openInk });
-  list.push({ key: 'badge', text: CHROME.badge(lang, card), fill: COLOURS.soft, ink: COLOURS.pill });
+  // A post's facts are its day and its topics, as many as fit beside its figure.
+  if (card.kind === 'post') {
+    const { day, tags } = card.motifData;
+    list.push({ key: 'day', text: day, fill: COLOURS.soft, ink: COLOURS.pill });
+    let room = TEXT_RIGHT - X - pillWidth(day);
+    for (const tag of tags) {
+      room -= pillWidth(tag) + PILL.gap;
+      if (room < 0) break;
+      list.push({ key: 'tag', text: tag, fill: COLOURS.panel, ink: COLOURS.ink });
+    }
+  } else list.push({ key: 'badge', text: CHROME.badge(lang, card), fill: COLOURS.soft, ink: COLOURS.pill });
   let x = X;
   return list.map((p) => {
-    const w = Math.ceil(measure(p.text, PILL.size, 600) + 2 * PILL.pad);
+    const w = pillWidth(p.text);
     const placed = { ...p, x, w };
     x += w + PILL.gap;
     return placed;
@@ -358,7 +324,7 @@ function svg(card) {
   const seed = [...`${name}:${card.motifData?.termKind ?? ''}`]
     .reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
   const box = layout(card);
-  const accent = COLOURS.accents[card.kind] ?? COLOURS.accents.page;
+  const accent = card.kind === 'post' ? card.motifData.accent : COLOURS.accents[card.kind] ?? COLOURS.accents.page;
   const titleText = box.title.lines
     .map((l, i) => `<text x="${X}" y="${TITLE_TOP + i * box.title.step}" font-size="${box.title.size}" font-weight="800" fill="${COLOURS.ink}">${escape(l)}</text>`)
     .join('');
@@ -372,7 +338,7 @@ function svg(card) {
   const panelMarks = box.panel ? panelSvg(box.panel) : '';
   // Above the measured panel where there is one, else larger, in the middle of the free right side.
   const drawn = motifSvg(card, seed, accent);
-  const motif = box.panel || card.kind === 'greeting' ? drawn : `<g transform="translate(-236 130) scale(1.2)">${drawn}</g>`;
+  const motif = box.panel || ['greeting', 'post'].includes(card.kind) ? drawn : `<g transform="translate(-236 130) scale(1.2)">${drawn}</g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xml:lang="${lang}">
 <rect width="${W}" height="${H}" fill="${COLOURS.page}"/>
 <g fill="none" stroke="${COLOURS.glyph}" stroke-width="2" stroke-linecap="round">${card.kind === 'greeting' ? '' : glyphField(seed)}</g>
@@ -392,6 +358,18 @@ ${panelMarks}
 `;
 }
 
+// A post's figure in its frame, under its own title; an outline's title is the post's, already there.
+function postSvg(figure, accent) {
+  const { left: x, top: y, width: w, height: h, pad } = FIGURE;
+  const title = figure.kind === 'outline' ? '' : figure.title;
+  const head = title ? wrap(title, { size: 17, weight: 600, width: w - 2 * pad, maxLines: 2 }).lines : [];
+  const skip = head.length ? 14 + head.length * 21 : 0;
+  const box = { x: x + pad, y: y + pad + skip, w: w - 2 * pad, h: h - 2 * pad - skip };
+  return `<g font-family="Inter, Helvetica Neue, Helvetica, Arial, sans-serif"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16" fill="${COLOURS.page}" stroke="${COLOURS.edge}" stroke-width="2"/>`
+    + head.map((l, i) => `<text x="${box.x}" y="${y + pad + 15 + i * 21}" font-size="17" font-weight="600" fill="${COLOURS.muted}">${escape(l)}</text>`).join('')
+    + `${draw(figure, box, accent)}</g>`;
+}
+
 // A compact, data-derived mark occupies only the right side above the measured panel.
 function motifSvg(card, seed, accent) {
   const x = 896;
@@ -399,20 +377,9 @@ function motifSvg(card, seed, accent) {
   const kind = card.kind;
   const data = card.motifData ?? {};
   if (kind === 'greeting') return cardArt(data);
+  if (kind === 'post') return postSvg(data.figure, accent);
   const line = `fill="none" stroke="${accent}" stroke-width="5" `
     + 'stroke-linecap="round" stroke-linejoin="round"';
-  if (kind === 'post') {
-    const date = String(data.date ?? '').replace(/\D/g, '').slice(-6).padStart(6, '0');
-    const marks = [...date].map((d, i) => `<rect x="${x + 56 + i * 36}" `
-      + `y="${y + 22 + Number(d) * 4}" width="14" height="${48 - Number(d) * 4}" `
-      + `rx="4" fill="${accent}" opacity="0.82"/>`).join('');
-    const tagMarks = (data.tags ?? []).slice(0, 5).map((tag, i) => {
-      const offset = [...tag].reduce((sum, char) => sum + char.charCodeAt(0), i) % 12;
-      return `<circle cx="${x + 16 + i * 15}" cy="${y + 12 + offset}" r="3" fill="${accent}"/>`;
-    }).join('');
-    return `<g ${line}><rect x="${x}" y="${y}" width="268" height="92" rx="15"/>`
-      + `<path d="M${x} ${y + 25}h268"/>${marks}${tagMarks}</g>`;
-  }
   if (kind === 'term') {
     const points = [0, 1, 2, 3].map((i) => [x + 28 + i * 66, y + 34 + ((seed >>> (i * 3)) % 27)]);
     const path = points.map(([px, py], i) => `${i ? 'L' : 'M'}${px} ${py}`).join('');

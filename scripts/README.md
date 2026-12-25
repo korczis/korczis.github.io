@@ -16,6 +16,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `build-llms.mjs` | Derives static/llms.txt and static/llms-full.txt (https://llmstxt.org) from zola.toml, the front matter of the top-level pages, data/projects.toml and data/index.json, so a language model reading the site gets the same catalogue a person sees, in plain Markdown |
 | `build-og.mjs` | Derives the Open Graph images (1200x630) from each page's front matter |
 | `build-pf.mjs` | Derives the New Year card, /pf/ in every language |
+| `build-posts.mjs` | Derives what the site shows of its blog besides the text (rule project.blog-pictures), all of it from content/blog/ through scripts/lib/posts.mjs |
 | `build-readmes.mjs` | Describes every directory in Markdown (rule project.directories-described) |
 | `build-resume.mjs` | Derives the owner's CV as JSON Resume 1.0.0 (https://jsonresume.org/schema), one file per language |
 | `build-services.mjs` | Derives the services and the skills |
@@ -49,6 +50,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-pf.mjs` | Tests of the New Year card (scripts/lib/pf.mjs) on a scratch tree, with a renderer that writes only a PNG header |
 | `check-pictures.mjs` | Tests of the picture gate (scripts/pictures.mjs, rule project.pictures-are-png) on scratch trees |
 | `check-pool.mjs` | Tests of the worker pool the browser audit walks its pages with (scripts/lib/pool.mjs) |
+| `check-posts.mjs` | Tests of the pictures of the blog posts (rule project.blog-pictures) |
 | `check-pre-push.mjs` | Tests of the pre-push hook (.githooks/pre-push) in a scratch repository, with majordomus and npm replaced by recorders |
 | `check-profile.mjs` | Profile gate over the built site (rule project.hire-surfaces) |
 | `check-quality.mjs` | Tests of the quality ratchet (scripts/quality.mjs, rule project.quality-ratchet), offline, on the fixtures in scripts/fixtures/quality/ (a data/ tree and a built site) |

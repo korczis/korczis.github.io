@@ -19,4 +19,6 @@ Every post is written in English and in Czech, under the same date, and carries 
 
 The posts dated 19 November to 18 December 2026, except the one of 3 December, were written together on 18 December 2026, looking back. Each stands under the day its change landed and links the commit it tells about, so the story can be checked against the source. Client work never appears here.
 
+Every post has a picture of its own, and nobody draws it: it is the post's own diagram, table, code or outline, so it changes when the text does. A link to the post shows the same picture.
+
 To follow the blog, subscribe to the [Atom feed](@/glossary/web-feed.md) of your language.

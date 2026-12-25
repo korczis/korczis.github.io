@@ -5,7 +5,7 @@
     page), the latest post featured (blog-sections/featured-post), the next ones as cover cards
     (blog-sections/cards-image) and the rest as a dated archive by year, so the page stays one
     screen of covers however many posts there are. Newest first (section sort_by = "date"). The
-    feed card names the Atom feed of this language. #}
+    feed card names the Atom feed and the JSON Feed of this language. #}
 {% block content %}
 {%- set lp = "" %}{% if lang is defined and lang != config.default_language %}{% set lp = "/" ~ lang %}{% endif -%}
 {%- set bs = load_data(path="data/site.toml") -%}
@@ -33,7 +33,10 @@
     {% <card labelledby="follow-title"> %}
       {{ <card_head id="follow-title" title={trans(key="blog_subscribe", lang=lang)} lead={trans(key="blog_subscribe_lead", lang=lang)} /> }}
       <p class="tabular mb-4 text-sm text-gray-600 dark:text-gray-400">{{ <count n={posts | length} key="blog_posts" lang={lang} /> }}</p>
-      {{ <button label={trans(key="blog_feed", lang=lang)} href={get_url(path="atom.xml", lang=lang)} icon="rss" /> }}
+      <div class="flex flex-wrap gap-3">
+        {{ <button label={trans(key="blog_feed", lang=lang)} href={get_url(path="atom.xml", lang=lang)} icon="rss" /> }}
+        {{ <button label={trans(key="blog_json_feed", lang=lang)} href={config.base_url ~ lp ~ "/feed.json"} variant="secondary" /> }}
+      </div>
     {% </card> %}
   </div>
 

@@ -103,3 +103,67 @@ cs = "Identifikátory kontrol"
 [blog_no_rule]
 en = "No rule (housekeeping)"
 cs = "Bez pravidla (údržba)"
+
+# The picture of a post (scripts/lib/post-art.mjs), said in words for a reader who does not see it.
+[figure_flow]
+en = "Flowchart"
+cs = "Vývojový diagram"
+[figure_bars]
+en = "Chart"
+cs = "Graf"
+[figure_pairs]
+en = "Table"
+cs = "Tabulka"
+[figure_code]
+en = "Code"
+cs = "Kód"
+[figure_outline]
+en = "Outline"
+cs = "Osnova"
+[figure_more]
+en = "and {count} more"
+cs = "a další: {count}"
+[figure_intro]
+en = "Introduction"
+cs = "Úvod"
+
+# Where a post leads and what leads to it (data/posts.json), and how it is passed on.
+[posts_about]
+en = "What this post is about"
+cs = "O čem článek je"
+[posts_about_lead]
+en = "The projects it tells of and the changes behind it, from its own links."
+cs = "Projekty, o kterých vypráví, a změny za ním, podle jeho vlastních odkazů."
+[posts_commit]
+en = "Commit {hash} in {repo}"
+cs = "Commit {hash} v {repo}"
+[posts_of_project]
+en = "Written about this project"
+cs = "Napsáno o tomto projektu"
+[posts_of_project_lead]
+en = "Blog posts that link this project, newest first."
+cs = "Články blogu, které na projekt odkazují, od nejnovějšího."
+[posts_latest_home]
+en = "From the blog"
+cs = "Z blogu"
+[posts_latest_home_lead]
+en = "The newest posts, each with a picture drawn from its own diagram, table, code or outline."
+cs = "Nejnovější články, každý s obrázkem z vlastního diagramu, tabulky, kódu nebo osnovy."
+[posts_share]
+en = "Share this post"
+cs = "Sdílet článek"
+[posts_share_lead]
+en = "This is the card a link to this post shows."
+cs = "Takto se odkaz na článek ukáže."
+[posts_link]
+en = "Link"
+cs = "Odkaz"
+[posts_card]
+en = "Open the card"
+cs = "Otevřít kartu"
+[blog_json_feed]
+en = "JSON Feed"
+cs = "JSON Feed"
+[blog_reading]
+en = "Reading time"
+cs = "Doba čtení"

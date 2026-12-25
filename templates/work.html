@@ -180,6 +180,23 @@
 
   {%- include "partials/integrations.html" %}
 
+  {#- The posts whose text links this project (data/posts.json, scripts/build-posts.mjs). #}
+  {%- set pd = load_data(path="data/posts.json") %}{% set wslug = r.name | slugify %}
+  {%- if pd.works[wslug] is defined %}
+  <section aria-labelledby="posts-title" data-project-posts>
+    <div class="mb-3">
+      <h2 id="posts-title" class="text-xl font-bold text-gray-900 dark:text-white">{{ trans(key="posts_of_project", lang=lang) }}</h2>
+      <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ trans(key="posts_of_project_lead", lang=lang) }}</p>
+    </div>
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-2 2xl:grid-cols-3">
+      {%- set pxl = "" %}{% if lang != config.default_language %}{% set pxl = "." ~ lang %}{% endif %}
+      {%- for ps in pd.works[wslug] %}
+      {{ <post_card p={get_page(path="blog/" ~ ps ~ pxl ~ ".md")} lang={lang} /> }}
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
+
   {#- The README, live: the repository's own README as its forge serves it now, rendered in the browser
       (static/js/components/readme.js), so this page is as current as the repository. The excerpt
       above is the measured fallback for readers and crawlers without JavaScript. #}

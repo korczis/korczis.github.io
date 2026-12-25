@@ -6,6 +6,7 @@ What the scripts share, so none keeps its own copy.
 
 | File | What it is |
 | --- | --- |
+| `card-text.mjs` | How wide a text is and where its lines break on a picture drawn without a browser |
 | `cli.mjs` | The command-line contract every script in scripts/ shares, so none of them can be misread |
 | `derive.mjs` | What every generator and gate of the site shares, so none keeps its own copy (audit F10) |
 | `discoverability.mjs` | The discoverability of the site to answer engines, crawlers and sourcing tools, measured per channel on a built site (rule project.bot-discoverability) |
@@ -24,6 +25,8 @@ What the scripts share, so none keeps its own copy.
 | `pins.mjs` | The majordomus every workflow installs |
 | `plain.mjs` | Text measured from a host is shown as text |
 | `pool.mjs` | Runs one function over many items on a fixed number of workers, for the browser audit's page walks (scripts/audit-ui.mjs) |
+| `post-art.mjs` | The picture of a blog post, derived from the post's own text (rule project.blog-pictures) |
+| `posts.mjs` | The blog as data, derived from its Markdown (rule project.blog-pictures) |
 | `repos.mjs` | Rules over repository records, pure and offline so the gates and unit checks can run them |
 | `scratch.mjs` | The environment for git in a scratch repository that a test makes (scripts/check-boundary.mjs, scripts/check-pre-push.mjs, scripts/coverage.mjs) |
 | `services.mjs` | What the owner offers (data/services.toml |
