@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.1",
- "tree": "ead44516b11ddac34b8626f0cf7c5ad04bf28e476b4dbd0eb6d39a1366569ef0",
+ "tree": "510a76f95c1d04d3d5381a252081ac5c48c85672e94f58ac8e738aa9723793a2",
  "counts": {
-  "objects": 196,
+  "objects": 197,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -13,7 +13,7 @@
    "document": 10,
    "intent": 2,
    "issue": 10,
-   "knowledge": 16,
+   "knowledge": 17,
    "mesh-declaration": 1,
    "milestone": 5,
    "policy": 1,
@@ -24,9 +24,9 @@
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 437,
+  "capabilities": 438,
   "mcp_tools": 220,
-  "mcp_resources": 254,
+  "mcp_resources": 255,
   "http_routes": 224
  },
  "objects": [
@@ -541,6 +541,14 @@
    "title": "The owner's answer of 2026-11-22: the fleet mesh is copied into every supervised repository now, and one fleet trust list is filed as a Majordomus issue",
    "description": "Before changing .ai/repo/mesh/mesh.yaml (trust.allow, rendezvous endpoints, the Tailscale provider) here or in another supervised repository of the owner's workspace.",
    "path": ".ai/repo/knowledge/curated/owner-decisions-2026-11-22.md"
+  },
+  {
+   "uri": "majordomus://knowledge/owner-decisions-2026-12-25",
+   "kind": "knowledge",
+   "identity": "owner-decisions-2026-12-25",
+   "title": "The owner's answer of 2026-12-25: nette-benchmark adds only Docker to the resume, not Nette or PHP",
+   "description": "Before a catalogue entry adds a skill to resume.json, or before marking Nette or PHP as claimed in the glossary.",
+   "path": ".ai/repo/knowledge/curated/owner-decisions-2026-12-25.md"
   },
   {
    "uri": "majordomus://knowledge/p5-async-setup",
