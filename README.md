@@ -182,7 +182,7 @@ Pages are front matter over data. Nothing on them is typed, so nothing needs upd
   the text, then `npm run derive` (the post's picture and cards, the feeds, the glossary's lists) and
   `npm run check`. No picture is made by hand: the post's own flowchart, table, code or outline is
   drawn (`scripts/lib/post-art.mjs`, rule `project.blog-pictures`); `npm run posts` redraws the
-  covers alone and `node scripts/check-posts.mjs --bench` measures the drawing.
+  covers alone and `node --test scripts/check-posts.mjs` prints how long the drawing takes.
   The `blog` gate refuses a post missing a language, with dates, tag counts or terms that differ, or
   with a draft left (rule `project.blog-bilingual`). Posts appear on /blog/, their tag pages, the
   glossary, the palette, `llms.txt` and the Atom feeds `/atom.xml` and `/cs/atom.xml`.
