@@ -3,7 +3,7 @@
 title = "Blog"
 description = "A series of dated posts, newest first, each one a short article on a single subject; here every post exists in English and Czech and is tagged."
 template = "term.html"
-weight = 244
+weight = 246
 
 [taxonomies]
 tags = ["Glossary", "Concept"]

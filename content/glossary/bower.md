@@ -3,7 +3,7 @@
 title = "Bower"
 description = "An early package manager for front-end libraries, since superseded by npm and bundlers."
 template = "term.html"
-weight = 56
+weight = 57
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

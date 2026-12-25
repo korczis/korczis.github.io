@@ -3,7 +3,7 @@
 title = "Handlebars"
 description = "A logic-less templating language that fills HTML templates from data with {{expressions}}."
 template = "term.html"
-weight = 124
+weight = 125
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

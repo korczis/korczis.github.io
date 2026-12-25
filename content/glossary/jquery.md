@@ -3,7 +3,7 @@
 title = "jQuery"
 description = "A JavaScript library that made DOM manipulation, events and AJAX uniform across browsers."
 template = "term.html"
-weight = 134
+weight = 135
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

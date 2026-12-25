@@ -3,7 +3,7 @@
 title = "AVFoundation"
 description = "Framework Applu pro časová média: snímání z kamery, přehrávání, nahrávání a úpravy zvuku a videa."
 template = "term.html"
-weight = 49
+weight = 50
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

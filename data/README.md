@@ -31,8 +31,12 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `production.json` |  |
 | `projects.toml` | Curated catalogue of the projects this hub shows |
 | `quality.json` |  |
+| `quality.json` |  |
+| `quality.json` |  |
 | `recent.json` |  |
 | `role-slugs.json` |  |
+| `routes.json` |  |
+| `routes.json` |  |
 | `routes.json` |  |
 | `screens.json` |  |
 | `services.json` |  |

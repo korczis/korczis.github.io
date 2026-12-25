@@ -3,7 +3,7 @@
 title = "libpcap"
 description = "Knihovna v C pro zachytávání paketů, na které stojí tcpdump a Wireshark: čte surový síťový provoz a filtruje ho výrazy BPF."
 template = "term.html"
-weight = 143
+weight = 144
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

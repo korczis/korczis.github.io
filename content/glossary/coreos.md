@@ -3,7 +3,7 @@
 title = "CoreOS"
 description = "A minimal Linux distribution built to run containers, with automatic updates and etcd for cluster configuration."
 template = "term.html"
-weight = 68
+weight = 69
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

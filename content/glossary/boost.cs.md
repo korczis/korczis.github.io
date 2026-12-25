@@ -3,7 +3,7 @@
 title = "Boost"
 description = "Recenzované knihovny pro C++ pro kontejnery, algoritmy, souběžnost a další; několik z nich se stalo součástí standardu."
 template = "term.html"
-weight = 54
+weight = 55
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

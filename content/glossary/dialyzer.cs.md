@@ -3,7 +3,7 @@
 title = "Dialyzer"
 description = "Nástroj statické analýzy z Erlang/OTP, který pomocí success typingu nachází typové chyby a mrtvý kód."
 template = "term.html"
-weight = 79
+weight = 80
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

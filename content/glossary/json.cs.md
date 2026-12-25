@@ -3,7 +3,7 @@
 title = "JSON"
 description = "Textový formát pro strukturovaná data (objekty, pole, řetězce, čísla), který čte a zapisuje téměř každý jazyk."
 template = "term.html"
-weight = 135
+weight = 136
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

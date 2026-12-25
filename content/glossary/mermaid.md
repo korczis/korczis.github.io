@@ -3,7 +3,7 @@
 title = "Mermaid"
 description = "A text language for diagrams (flowcharts, sequences, state machines) rendered from Markdown-like source."
 template = "term.html"
-weight = 24
+weight = 25
 
 [taxonomies]
 tags = ["Glossary", "Programming language"]

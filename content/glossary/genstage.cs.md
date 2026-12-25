@@ -3,7 +3,7 @@
 title = "GenStage"
 description = "Chování v Elixiru pro producenty a konzumenty, kteří si předávají události se zpětným tlakem; stojí na něm Broadway a Flow."
 template = "term.html"
-weight = 107
+weight = 108
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

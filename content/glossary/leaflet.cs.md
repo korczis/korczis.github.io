@@ -3,7 +3,7 @@
 title = "Leaflet"
 description = "Malá JavaScriptová knihovna pro interaktivní mapy: dlaždicové vrstvy, značky, popupy a GeoJSON v prohlížeči."
 template = "term.html"
-weight = 141
+weight = 142
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

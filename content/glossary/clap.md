@@ -3,7 +3,7 @@
 title = "clap"
 description = "Rust's command-line argument parser: subcommands, flags, validation and generated help from a typed definition."
 template = "term.html"
-weight = 62
+weight = 63
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

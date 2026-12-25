@@ -3,7 +3,7 @@
 title = "Brunch"
 description = "Rychlý front-endový build nástroj řízený konvencemi; Phoenix ho používal pro assety před esbuildem."
 template = "term.html"
-weight = 58
+weight = 59
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

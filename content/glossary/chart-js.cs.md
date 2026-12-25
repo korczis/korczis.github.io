@@ -3,7 +3,7 @@
 title = "Chart.js"
 description = "Lehká knihovna pro běžné grafy (sloupce, čáry, prstence) na plátně HTML."
 template = "term.html"
-weight = 60
+weight = 61
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

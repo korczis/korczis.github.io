@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
-    "waveglass",
-    "korczis.github.io",
-    "homenet-public"
+    "nette-benchmark",
+    "oscilla",
+    "waveglass"
    ]
   },
   {
@@ -404,10 +404,10 @@
    ]
   },
   {
-   "name": "Cytoscape.js",
-   "url": "https://korczis.github.io/cs/glossary/cytoscape-js/",
+   "name": "Docker",
+   "url": "https://korczis.github.io/cs/glossary/dockerfile/",
    "keywords": [
-    "Kompendium"
+    "Nette benchmark"
    ]
   },
   {
@@ -711,6 +711,16 @@
    ]
   },
   {
+   "name": "Nette benchmark",
+   "description": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku.",
+   "url": "https://korczis.github.io/nette-benchmark/",
+   "keywords": [
+    "PHP",
+    "Nette",
+    "Docker"
+   ]
+  },
+  {
    "name": "json2csv",
    "description": "Malý převodník pro příkazovou řádku v Ruby.",
    "url": "https://github.com/korczis/json2csv",
@@ -747,6 +757,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-24T19:05:13Z"
+  "lastModified": "2026-12-25T11:14:55Z"
  }
 }

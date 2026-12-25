@@ -3,7 +3,7 @@
 title = "PHP"
 description = "Skriptovací jazyk určený pro web, který na serveru generuje stránky."
 template = "term.html"
-weight = 28
+weight = 29
 
 [taxonomies]
 tags = ["Slovník", "Programovací jazyk"]
@@ -16,8 +16,8 @@ kind = "language"
 definition = "Skriptovací jazyk určený pro web, který na serveru generuje stránky."
 aliases = []
 reference = { title = "php.net", url = "https://www.php.net/" }
-pages = ["work/docks.cs.md"]
-related = ["commit", "couchbase", "dockerfile", "elasticsearch", "mongodb", "nominatim", "open-source", "postgis"]
+pages = ["projects/web.cs.md", "work/docks.cs.md", "work/nette-benchmark.cs.md"]
+related = ["dockerfile", "repository", "commit", "javascript", "nette", "open-source", "shell", "static-site-generator"]
 og_title = "PHP: slovník"
 og_image = "og/cs-glossary-php.png"
 keywords = ["PHP", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-PHP jsem psal v 1 veřejném repozitáři, od roku 2019 do 2025.
+PHP jsem psal ve 2 veřejných repozitářích, od roku 2019 do 2026.
 
-K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (1).
+K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 
-Naposledy: [docks](@/work/docks.cs.md).
+Naposledy: [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku; [docks](@/work/docks.cs.md).
+
+1 z těchto projektů běží jako živý web.
 
 Jak číst doklady: každý [repozitář](@/glossary/repository.cs.md) níže je změřený z GitHubu a GitLabu (každých 6 hodin) a říká, jak PHP používá: jako hlavní jazyk, měřeným podílem kódu, v deklarovaném stacku nebo jako téma. Graf referencí spojuje PHP s repozitáři a s dalšími jazyky a technologiemi, které spolu používají.

@@ -3,7 +3,7 @@
 title = "jq"
 description = "A command-line processor that filters and transforms JSON with a small functional language."
 template = "term.html"
-weight = 133
+weight = 134
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

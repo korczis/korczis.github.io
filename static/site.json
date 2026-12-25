@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-24T18:59:22Z",
-  "index": "2026-12-24T19:05:13Z"
+  "snapshot": "2026-12-25T10:57:42Z",
+  "index": "2026-12-25T11:14:55Z"
  },
  "pages": [
   {
@@ -1485,8 +1485,8 @@
   {
    "url": "https://korczis.github.io/cs/glossary/",
    "lang": "cs",
-   "title": "Slovník: 286 pojmů, definovaných a se zdroji · Tomáš Korčák",
-   "description": "286 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
+   "title": "Slovník: 288 pojmů, definovaných a se zdroji · Tomáš Korčák",
+   "description": "288 pojmů, kterými se web vysvětluje: jazyky, technologie a koncepty, každý definovaný, se zdrojem a s odkazem na stránky, které ho používají.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-glossary.png",
@@ -3668,6 +3668,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/glossary/latte/",
+   "lang": "cs",
+   "title": "Latte (programovací jazyk)",
+   "description": "Šablonovací jazyk frameworku Nette. Šablony kompiluje do PHP a každou vypsanou hodnotu ošetřuje podle toho, kde v HTML stojí.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-latte.png",
+   "keywords": [
+    "Latte",
+    "Programovací jazyk",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/glossary/leaflet/",
    "lang": "cs",
    "title": "Leaflet (technologie)",
@@ -4011,6 +4026,21 @@
    "keywords": [
     "Monte Carlo simulation",
     "Koncept",
+    "Slovník",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/glossary/nette/",
+   "lang": "cs",
+   "title": "Nette (technologie)",
+   "description": "PHP framework z Česka pro webové aplikace vykreslované na serveru: presentery odpovídají na požadavky, kontejner propojuje služby a stránky vykresluje Latte.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-glossary-nette.png",
+   "keywords": [
+    "Nette",
+    "Technologie",
     "Slovník",
     "Tomáš Korčák"
    ]
@@ -6157,7 +6187,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/web/",
    "lang": "cs",
-   "title": "Web: 15 repozitářů · Tomáš Korčák",
+   "title": "Web: 16 repozitářů · Tomáš Korčák",
    "description": "Weby a webové aplikace: single-page aplikace, frontendy v Phoenixu a Elmu, landing pages a weby přátel.",
    "type": "collection",
    "category": "web",
@@ -6165,6 +6195,7 @@
    "keywords": [
     "Web",
     "U Tygra",
+    "Nette benchmark",
     "korczis.github.io",
     "korczis.gitlab.io",
     "ApolloCrawler-github-io",
@@ -6982,22 +7013,22 @@
   {
    "url": "https://korczis.github.io/cs/work/",
    "lang": "cs",
-   "title": "Práce: 212 projektů od roku 2012 · Tomáš Korčák",
-   "description": "212 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 53 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
+   "title": "Práce: 213 projektů od roku 2012 · Tomáš Korčák",
+   "description": "213 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 54 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-work.png",
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
+    "nette-benchmark",
+    "algoglyph",
     "grand-finale",
     "waveglass",
-    "korczis.github.io",
     "prismatic-majordomus",
-    "algoglyph",
+    "korczis.github.io",
     "homenet-public",
-    "masscan",
-    "oscilla"
+    "masscan"
    ]
   },
   {
@@ -9663,6 +9694,27 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/cs/work/nette-benchmark/",
+   "lang": "cs",
+   "title": "Nette benchmark: Web, JavaScript, 2026 · Tomáš Korčák",
+   "description": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly.",
+   "type": "project",
+   "category": "web",
+   "og_image": "https://korczis.github.io/og/cs-work-nette-benchmark.png",
+   "keywords": [
+    "Nette benchmark",
+    "nette-benchmark",
+    "Web",
+    "JavaScript",
+    "Latte",
+    "PHP",
+    "2026",
+    "GitHub",
+    "Tomáš Korčák",
+    "korczis"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/cs/work/node-proxy-upload/",
    "lang": "cs",
    "title": "node-proxy-upload: Učení a experimenty, 2016 · Tomáš Korčák",
@@ -11180,8 +11232,8 @@
   {
    "url": "https://korczis.github.io/glossary/",
    "lang": "en",
-   "title": "Glossary: 286 terms, defined and sourced · Tomas Korcak",
-   "description": "The 286 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
+   "title": "Glossary: 288 terms, defined and sourced · Tomas Korcak",
+   "description": "The 288 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.",
    "type": "glossary",
    "category": null,
    "og_image": "https://korczis.github.io/og/glossary.png",
@@ -13348,6 +13400,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/glossary/latte/",
+   "lang": "en",
+   "title": "Latte (programming language)",
+   "description": "The template language of the Nette framework. It compiles templates to PHP and escapes every printed value according to where in the HTML it stands.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-latte.png",
+   "keywords": [
+    "Latte",
+    "Programming language",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/glossary/leaflet/",
    "lang": "en",
    "title": "Leaflet (technology)",
@@ -13689,6 +13756,21 @@
    "keywords": [
     "Monte Carlo simulation",
     "Concept",
+    "Glossary",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/glossary/nette/",
+   "lang": "en",
+   "title": "Nette (technology)",
+   "description": "A PHP framework from the Czech Republic for server-rendered web applications: presenters answer requests, a container wires the services and Latte renders the pages.",
+   "type": "term",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/glossary-nette.png",
+   "keywords": [
+    "Nette",
+    "Technology",
     "Glossary",
     "Tomas Korcak"
    ]
@@ -15820,7 +15902,7 @@
   {
    "url": "https://korczis.github.io/projects/web/",
    "lang": "en",
-   "title": "Web: 15 repositories · Tomas Korcak",
+   "title": "Web: 16 repositories · Tomas Korcak",
    "description": "Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.",
    "type": "collection",
    "category": "web",
@@ -15828,6 +15910,7 @@
    "keywords": [
     "Web",
     "U Tygra",
+    "Nette benchmark",
     "korczis.github.io",
     "korczis.gitlab.io",
     "ApolloCrawler-github-io",
@@ -16645,22 +16728,22 @@
   {
    "url": "https://korczis.github.io/work/",
    "lang": "en",
-   "title": "Work: 212 projects since 2012 · Tomas Korcak",
-   "description": "All 212 original repositories on GitHub and GitLab since 2012, each with its own page: 53 active in the last 48 months, the rest as dated archive.",
+   "title": "Work: 213 projects since 2012 · Tomas Korcak",
+   "description": "All 213 original repositories on GitHub and GitLab since 2012, each with its own page: 54 active in the last 48 months, the rest as dated archive.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/work.png",
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
+    "nette-benchmark",
+    "algoglyph",
     "grand-finale",
     "waveglass",
-    "korczis.github.io",
     "prismatic-majordomus",
-    "algoglyph",
+    "korczis.github.io",
     "homenet-public",
-    "masscan",
-    "oscilla"
+    "masscan"
    ]
   },
   {
@@ -19326,6 +19409,27 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/work/nette-benchmark/",
+   "lang": "en",
+   "title": "Nette benchmark: Web in JavaScript, 2026 · Tomas Korcak",
+   "description": "What rendering a page on every request costs, measured instead of argued.",
+   "type": "project",
+   "category": "web",
+   "og_image": "https://korczis.github.io/og/work-nette-benchmark.png",
+   "keywords": [
+    "Nette benchmark",
+    "nette-benchmark",
+    "Web",
+    "JavaScript",
+    "Latte",
+    "PHP",
+    "2026",
+    "GitHub",
+    "Tomas Korcak",
+    "korczis"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/work/node-proxy-upload/",
    "lang": "en",
    "title": "node-proxy-upload: Learning and experiments, 2016 · Tomas Korcak",
@@ -20896,7 +21000,7 @@
    "name": "Web",
    "description": "Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.",
    "url": "https://korczis.github.io/projects/web/",
-   "repositories": 15
+   "repositories": 16
   },
   {
    "key": "libraries",
@@ -21169,6 +21273,19 @@
    ]
   },
   {
+   "name": "Nette benchmark",
+   "repo": "https://github.com/korczis/nette-benchmark",
+   "url": "https://korczis.github.io/projects/?project=nette-benchmark",
+   "site": "https://korczis.github.io/nette-benchmark/",
+   "category": "web",
+   "tagline": "What rendering a page on every request costs, measured instead of argued.",
+   "stack": [
+    "PHP",
+    "Nette",
+    "Docker"
+   ]
+  },
+  {
    "name": "json2csv",
    "repo": "https://github.com/korczis/json2csv",
    "url": "https://korczis.github.io/projects/?project=json2csv",
@@ -21216,24 +21333,45 @@
  ],
  "repositories": [
   {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "name": "nette-benchmark",
+   "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
    "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/waveglass/",
+   "category": "web",
+   "page": "https://korczis.github.io/work/nette-benchmark/",
    "pages": {
-    "en": "https://korczis.github.io/work/waveglass/",
-    "cs": "https://korczis.github.io/cs/work/waveglass/"
+    "en": "https://korczis.github.io/work/nette-benchmark/",
+    "cs": "https://korczis.github.io/cs/work/nette-benchmark/"
    },
-   "github": "https://github.com/korczis/waveglass",
+   "github": "https://github.com/korczis/nette-benchmark",
    "gitlab": null,
-   "site": "https://korczis.github.io/waveglass/",
-   "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-24T18:44:40Z",
-   "last_commit": "2026-12-24T18:44:40Z",
+   "site": "https://korczis.github.io/nette-benchmark/",
+   "created": "2026-12-24T19:11:25Z",
+   "active": "2026-12-25T11:03:09Z",
+   "last_commit": "2026-12-25T11:03:09Z",
    "period": 12,
    "archive": false,
    "stars": 0,
+   "supervised": false
+  },
+  {
+   "name": "oscilla",
+   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/oscilla/",
+   "pages": {
+    "en": "https://korczis.github.io/work/oscilla/",
+    "cs": "https://korczis.github.io/cs/work/oscilla/"
+   },
+   "github": "https://github.com/korczis/oscilla",
+   "gitlab": null,
+   "site": "https://korczis.github.io/oscilla/",
+   "created": "2026-10-01T21:05:33Z",
+   "active": "2026-12-25T11:00:39Z",
+   "last_commit": "2026-12-19T04:20:19Z",
+   "period": 12,
+   "archive": false,
+   "stars": 2,
    "supervised": true
   },
   {
@@ -21250,8 +21388,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-24T15:32:42Z",
-   "last_commit": "2026-12-23T06:08:47Z",
+   "active": "2026-12-25T10:59:54Z",
+   "last_commit": "2026-12-25T10:59:54Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21271,29 +21409,29 @@
    "gitlab": null,
    "site": "https://ifever.dev/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-24T14:35:20Z",
-   "last_commit": "2026-12-24T19:02:55Z",
+   "active": "2026-12-25T10:41:20Z",
+   "last_commit": "2026-12-25T10:41:20Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
   },
   {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "category": "science",
+   "page": "https://korczis.github.io/work/waveglass/",
    "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+    "en": "https://korczis.github.io/work/waveglass/",
+    "cs": "https://korczis.github.io/cs/work/waveglass/"
    },
-   "github": "https://github.com/korczis/korczis.github.io",
+   "github": "https://github.com/korczis/waveglass",
    "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-24T11:56:00Z",
-   "last_commit": "2026-12-24T11:53:16Z",
+   "site": "https://korczis.github.io/waveglass/",
+   "created": "2026-12-13T20:59:22Z",
+   "active": "2026-12-25T10:40:12Z",
+   "last_commit": "2026-12-25T10:40:12Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21313,11 +21451,32 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-24T03:48:32Z",
-   "last_commit": "2026-12-23T21:10:27Z",
+   "active": "2026-12-25T09:54:40Z",
+   "last_commit": "2026-12-25T00:26:02Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-24T19:48:25Z",
+   "last_commit": "2026-12-24T19:48:22Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -21444,27 +21603,6 @@
    "period": 12,
    "archive": false,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "oscilla",
-   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/oscilla/",
-   "pages": {
-    "en": "https://korczis.github.io/work/oscilla/",
-    "cs": "https://korczis.github.io/cs/work/oscilla/"
-   },
-   "github": "https://github.com/korczis/oscilla",
-   "gitlab": null,
-   "site": "https://korczis.github.io/oscilla/",
-   "created": "2026-10-01T21:05:33Z",
-   "active": "2026-12-19T04:20:21Z",
-   "last_commit": "2026-12-19T04:20:19Z",
-   "period": 12,
-   "archive": false,
-   "stars": 2,
    "supervised": true
   },
   {
@@ -25769,10 +25907,10 @@
   }
  ],
  "counts": {
-  "github": 457,
+  "github": 458,
   "gitlab": 416,
-  "merged": 507,
-  "own": 212,
+  "merged": 508,
+  "own": 213,
   "forks": 250,
   "mirrors": 36,
   "empty": 3,

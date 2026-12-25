@@ -3,7 +3,7 @@
 title = "Smarty"
 description = "A template engine for PHP that keeps presentation apart from application logic."
 template = "term.html"
-weight = 37
+weight = 38
 
 [taxonomies]
 tags = ["Glossary", "Programming language"]

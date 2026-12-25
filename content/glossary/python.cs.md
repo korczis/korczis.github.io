@@ -3,7 +3,7 @@
 title = "Python"
 description = "Univerzální jazyk ceněný pro čitelnost, běžný v práci s daty a ve skriptování."
 template = "term.html"
-weight = 31
+weight = 32
 
 [taxonomies]
 tags = ["Slovník", "Programovací jazyk"]
@@ -16,8 +16,8 @@ kind = "language"
 definition = "Univerzální jazyk ceněný pro čitelnost, běžný v práci s daty a ve skriptování."
 aliases = ["Python 2"]
 reference = { title = "python.org", url = "https://www.python.org/about/" }
-pages = ["cases/financial-group.cs.md", "projects/data.cs.md", "projects/knowledge.cs.md", "projects/media.cs.md", "projects/science.cs.md", "projects/tools.cs.md", "services/_index.cs.md", "skills/_index.cs.md", "skills/audit-trail.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/entity-resolution.cs.md", "skills/m-and-a-screening.cs.md", "skills/osint-investigation.cs.md", "work/apollo-box.cs.md", "work/astronomists.cs.md", "work/aws-lambda-docker.cs.md", "work/big-png.cs.md", "work/catharsis-as-a-service.cs.md", "work/data-atlas.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/docker-dstk.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/kuzu-ex.cs.md", "work/majordomus-reel.cs.md", "work/openttd-prismatic-bridge.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/pdf-renderer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic.cs.md", "work/server-nixos.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/waveglass.cs.md", "work/zdeny-docker.cs.md", "_index.cs.md"]
-related = ["repository", "javascript", "html", "shell", "open-source", "commit", "flowbite-pro", "tailwind-css"]
+pages = ["cases/financial-group.cs.md", "projects/data.cs.md", "projects/knowledge.cs.md", "projects/media.cs.md", "projects/science.cs.md", "projects/tools.cs.md", "services/_index.cs.md", "skills/_index.cs.md", "skills/audit-trail.cs.md", "skills/decision-support.cs.md", "skills/document-extraction.cs.md", "skills/due-diligence.cs.md", "skills/entity-resolution.cs.md", "skills/m-and-a-screening.cs.md", "skills/market-intelligence.cs.md", "skills/osint-investigation.cs.md", "work/apollo-box.cs.md", "work/astronomists.cs.md", "work/aws-lambda-docker.cs.md", "work/big-png.cs.md", "work/catharsis-as-a-service.cs.md", "work/data-atlas.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/docker-dstk.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/kuzu-ex.cs.md", "work/majordomus-reel.cs.md", "work/nette-benchmark.cs.md", "work/openttd-prismatic-bridge.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/pdf-renderer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic.cs.md", "work/server-nixos.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/waveglass.cs.md", "work/zdeny-docker.cs.md", "_index.cs.md"]
+related = ["javascript", "repository", "shell", "html", "open-source", "commit", "flowbite-pro", "alpine-js"]
 og_title = "Python: slovník"
 og_image = "og/cs-glossary-python.png"
 keywords = ["Python", "Programovací jazyk", "Slovník", "Tomáš Korčák"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Python jsem psal v 21 veřejných repozitářích, od roku 2014 do 2026; v 5 z nich je hlavním jazykem.
+Python jsem psal v 22 veřejných repozitářích, od roku 2014 do 2026; v 5 z nich je hlavním jazykem.
 
 K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (5), [Média a umění](@/projects/media.cs.md) (4), [Data a GIS](@/projects/data.cs.md) (3) a [Nástroje](@/projects/tools.cs.md) (3).
 
-Naposledy: [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [astronomists](@/work/astronomists.cs.md); [Catharsis as a Service](@/work/catharsis-as-a-service.cs.md): Digitální artefakt Sig Nihl / Prismatic.
+Naposledy: [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [astronomists](@/work/astronomists.cs.md).
 
-10 z těchto projektů běží jako živé weby.
+11 z těchto projektů běží jako živé weby.
 
 Používal jsem ho také v klientské práci pod dohodami o mlčenlivosti. Role: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce. Co se řešilo: Agenti s LLM, Podpora rozhodování, Transformace s AI, Auditní stopa a OSINT šetření. Případy užití níže popisují princip a záměr této práce; žádný klient, osoba, datum ani číslo nejsou uvedeny.
 

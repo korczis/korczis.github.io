@@ -3,7 +3,7 @@
 title = "Claude Code"
 description = "Agentní nástroj Anthropicu pro programování: čte repozitář, upravuje soubory a spouští příkazy z terminálu nebo IDE."
 template = "term.html"
-weight = 64
+weight = 65
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

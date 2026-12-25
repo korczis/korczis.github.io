@@ -3,7 +3,7 @@
 title = "Arch Linux"
 description = "Minimalistická linuxová distribuce s průběžnými vydáními, konfigurovaná ručně, se správcem balíčků pacman."
 template = "term.html"
-weight = 48
+weight = 49
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

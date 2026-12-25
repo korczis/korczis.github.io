@@ -13,7 +13,7 @@ skill = "decision-support"
 og_title = "Decision support: skills"
 og_image = "og/skill-decision-support.png"
 schema = "skill"
-terms = ["skill", "decision-support-system", "html", "javascript", "flowbite-pro", "tailwind-css", "alpine-js", "github-actions", "shell", "elixir", "github-pages", "playwright"]
+terms = ["skill", "decision-support-system", "html", "javascript", "flowbite-pro", "tailwind-css", "alpine-js", "elixir", "github-actions", "playwright", "python", "shell"]
 keywords = ["Decision support", "Corporate and counterparty due diligence", "M&A pre-deal screening and analysis", "Reputation intelligence and adverse-media monitoring", "Decision support and AI agents for analysts", "Interactive data products and simulators", "Tomas Korcak"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ The concept behind it: [Decision support system](@/glossary/decision-support-sys
 
 Services that draw on it: [Corporate and counterparty due diligence](@/services/due-diligence.md), [M&A pre-deal screening and analysis](@/services/m-and-a.md), [Reputation intelligence and adverse-media monitoring](@/services/reputation-intelligence.md), [Decision support and AI agents for analysts](@/services/decision-support-ai.md) and [Interactive data products and simulators](@/services/interactive-data-products.md).
 
-Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Shell](@/glossary/shell.md) and [Elixir](@/glossary/elixir.md).
+Practised with: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Tailwind CSS](@/glossary/tailwind-css.md), [Alpine.js](@/glossary/alpine-js.md), [Elixir](@/glossary/elixir.md), [GitHub Actions](@/glossary/github-actions.md) and [Playwright](@/glossary/playwright.md).
 
-Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site), [openttd-prismatic-bridge](https://gitlab.com/korczis/openttd-prismatic-bridge), [crisis-map](https://github.com/korczis/crisis-map) and [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus).
+Public work whose own words show it: [prismatic-site](https://github.com/korczis/prismatic-site), [openttd-prismatic-bridge](https://gitlab.com/korczis/openttd-prismatic-bridge), [crisis-map](https://github.com/korczis/crisis-map) and [gooddata-graphql](https://github.com/korczis/gooddata-graphql).
 
 It was applied in client work in Real-estate developer and Financial and investment group; the use cases below give the principle and the intent, without names or numbers.
 

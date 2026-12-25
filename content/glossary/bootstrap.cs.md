@@ -3,7 +3,7 @@
 title = "Bootstrap"
 description = "CSS framework s responzivní mřížkou a hotovými komponentami pro rychlou stavbu webových stránek."
 template = "term.html"
-weight = 55
+weight = 56
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]
