@@ -49,7 +49,7 @@ if (process.argv[1] === import.meta.filename) {
     read: (path) => readFileSync(join(ROOT, path), 'utf8'),
     scripts: Object.keys(JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')).scripts),
     exists: (path) => existsSync(join(ROOT, path)),
-    url: identity().repoUrl('korczis.github.io'),
+    url: identity().repoUrl(identity().host),
   });
   for (const page of pages) {
     if (texts.get(page.file) === page.text) continue;

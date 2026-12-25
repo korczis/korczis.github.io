@@ -57,7 +57,7 @@ export function figureOf(body, { lang = 'en', title = '', intro = title } = {}) 
 }
 ```
 
-[`scripts/lib/post-art.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/post-art.mjs)
+[`scripts/lib/post-art.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/post-art.mjs): `export function figureOf`
 <!-- /code -->
 
 The function returns data, not a drawing. A figure of kind `bars` holds labels and values. That matters twice later: the same data gives the picture's text alternative, and two posts can be compared by what they say.
@@ -80,7 +80,7 @@ export function describe(figure) {
 }
 ```
 
-[`scripts/lib/post-art.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/post-art.mjs)
+[`scripts/lib/post-art.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/post-art.mjs): `export function describe`
 <!-- /code -->
 
 ## Step three: draw it

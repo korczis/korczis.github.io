@@ -83,7 +83,7 @@ fn floors(kind) {
 }
 ```
 
-[`data/page-depth.rhai`](https://github.com/korczis/korczis.github.io/blob/master/data/page-depth.rhai)
+[`data/page-depth.rhai`](https://github.com/korczis/korczis.github.io/blob/master/data/page-depth.rhai): `fn floors(kind)`
 <!-- /code -->
 
 Každý druh stránky má vlastní práh, pod nejchudší stránkou v den, kdy vznikl. Nový druh začíná na prvním řádku. Psané stránky stojí těsně nad prahem. Stránky vzniklé z měření mají asi čtvrtinu rezervy, protože repozitář změřený dnes v noci ještě žádný text nemá a nesmí kvůli tomu zastavit obnovu dat. Pravidlo zní, že se prahy jen zvyšují.
@@ -110,7 +110,7 @@ pub unsafe extern "C" fn measure_page(at: *const u8, len: usize) -> Answer {
 }
 ```
 
-[`crates/page-depth/src/wasm.rs`](https://github.com/korczis/korczis.github.io/blob/master/crates/page-depth/src/wasm.rs)
+[`crates/page-depth/src/wasm.rs`](https://github.com/korczis/korczis.github.io/blob/master/crates/page-depth/src/wasm.rs): `pub unsafe extern "C" fn measure_page`
 <!-- /code -->
 
 Tohle volá ukázka nahoře. Upravte pravidla, změřte libovolnou stránku webu a uvidíte, co by řekla brána. Spor o práh se pak vede o číslo, které vidí obě strany.
@@ -130,7 +130,7 @@ theorem repeated_run_is_worth_nothing (k s : Nat) (site : List (List α)) (page 
   exact absurd (h.2 x hx hj) (Nat.not_le.mpr hs)
 ```
 
-[`crates/page-depth/lean/PageDepth.lean`](https://github.com/korczis/korczis.github.io/blob/master/crates/page-depth/lean/PageDepth.lean)
+[`crates/page-depth/lean/PageDepth.lean`](https://github.com/korczis/korczis.github.io/blob/master/crates/page-depth/lean/PageDepth.lean): `theorem repeated_run_is_worth_nothing`
 <!-- /code -->
 
 Čtěte jen to, co stojí před `:= by`. Pro každý web, každou stránku a každé okno `x` na více než `s` stránkách: slovo na místě `j` uvnitř toho okna není vlastní. Jiná věta říká, že přidaná stránka nikdy nezvýší počet u jiné, takže vydáváním dalších stránek nikdo nic nezíská.

@@ -34,7 +34,7 @@ test('a block is the function, the statement or the line it begins with', () => 
 test('a lesson takes the code as the file has it, and taking it twice changes nothing', async () => {
   const marked = (inner) => `Text\n\n<!-- code: x.zz :: export function f -->\n${inner}<!-- /code -->\nmore`;
   const once = embed(marked(''), () => FILE, 'https://a.test/r');
-  assert.match(once, /```text\nexport function f\(x\) \{[\s\S]*?\n\}\n```\n\n\[`x\.zz`\]\(https:\/\/a\.test\/r\/blob\/master\/x\.zz\)\n<!-- \/code -->\nmore$/);
+  assert.match(once, /```text\nexport function f\(x\) \{[\s\S]*?\n\}\n```\n\n\[`x\.zz`\]\(https:\/\/a\.test\/r\/blob\/master\/x\.zz\): `export function f`\n<!-- \/code -->\nmore$/);
   await check(fc.asyncProperty(fc.string().filter((s) => !s.includes('<!--')), async (old) => {
     assert.equal(embed(marked(`${old}\n`), () => FILE, 'https://a.test/r'), once);
     assert.equal(embed(once, () => FILE, 'https://a.test/r'), once);

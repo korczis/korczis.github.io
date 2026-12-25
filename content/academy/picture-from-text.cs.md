@@ -57,7 +57,7 @@ export function figureOf(body, { lang = 'en', title = '', intro = title } = {}) 
 }
 ```
 
-[`scripts/lib/post-art.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/post-art.mjs)
+[`scripts/lib/post-art.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/post-art.mjs): `export function figureOf`
 <!-- /code -->
 
 Funkce vrací data, ne kresbu. Předloha druhu `bars` obsahuje popisky a hodnoty. To se později hodí dvakrát: ze stejných dat vznikne textový popis a dva články lze porovnat podle toho, co říkají.
@@ -80,7 +80,7 @@ export function describe(figure) {
 }
 ```
 
-[`scripts/lib/post-art.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/post-art.mjs)
+[`scripts/lib/post-art.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/post-art.mjs): `export function describe`
 <!-- /code -->
 
 ## Krok třetí: nakreslete to

@@ -9,19 +9,7 @@
   {{ <card_head id="demo-title" title={trans(key="demo_" ~ demo ~ "_title", lang=lang)} lead={trans(key="demo_" ~ demo ~ "_lead", lang=lang)} /> }}
   <noscript><p class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="demo_picture_noscript", lang=lang) }}</p></noscript>
   {%- if demo == "picture" %}
-  <template x-ref="sample">{% if lang == "cs" %}## Trasa
-
-| Mapa | Kroky |
-| --- | --- |
-| Bludiště | 219 |
-| Město | 84 |
-| Louka | 17 |{% else %}## The route
-
-| Map | Steps |
-| --- | --- |
-| Maze | 219 |
-| Town | 84 |
-| Meadow | 17 |{% endif %}</template>
+  <template x-ref="sample">{{ trans(key="demo_picture_sample", lang=lang) }}</template>
   <div class="grid grid-cols-1 gap-4 xl:grid-cols-2">
     <div>
       <label for="demo-text" class="mb-2 block text-sm font-medium text-gray-900 dark:text-white">{{ trans(key="demo_picture_text", lang=lang) }}</label>

@@ -126,3 +126,7 @@ cs = "délka"
 [demo_property_limit]
 en = "limit"
 cs = "limit"
+
+[demo_picture_sample]
+en = "## The route\n\n| Map | Steps |\n| --- | --- |\n| Maze | 219 |\n| Town | 84 |\n| Meadow | 17 |"
+cs = "## Trasa\n\n| Mapa | Kroky |\n| --- | --- |\n| Bludiště | 219 |\n| Město | 84 |\n| Louka | 17 |"

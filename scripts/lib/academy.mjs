@@ -33,7 +33,7 @@ export function embed(text, read, url) {
   if (count('<!-- code:') !== whole || count('<!-- /code -->') !== whole) throw new Error('a code marker without its pair');
   return text.replace(MARK, (_, path, start) => {
     const code = blockOf(read(path), start);
-    return `<!-- code: ${path} :: ${start} -->\n\`\`\`${TONGUE[path.split('.').pop()] ?? 'text'}\n${code}\n\`\`\`\n\n[\`${path}\`](${url}/blob/master/${path})\n<!-- /code -->`;
+    return `<!-- code: ${path} :: ${start} -->\n\`\`\`${TONGUE[path.split('.').pop()] ?? 'text'}\n${code}\n\`\`\`\n\n[\`${path}\`](${url}/blob/master/${path}): \`${start}\`\n<!-- /code -->`;
   });
 }
 

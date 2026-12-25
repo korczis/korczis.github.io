@@ -64,7 +64,7 @@ export function property(cut, { seed, runs, max = 20 }) {
 }
 ```
 
-[`scripts/lib/demos.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/demos.mjs)
+[`scripts/lib/demos.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/demos.mjs): `export function property`
 <!-- /code -->
 
 Co zbude, leží přesně na hranici a obvykle samo pojmenuje chybu. Náhodná čísla vznikají ze semínka. Zapište ho do hlášení a selhání zopakuje kdokoli.
@@ -85,7 +85,7 @@ export async function report(cut, { awaited, ...options }) {
 }
 ```
 
-[`scripts/lib/demos.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/demos.mjs)
+[`scripts/lib/demos.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/demos.mjs): `export async function report`
 <!-- /code -->
 
 Vyzkoušejte v ukázce všechny čtyři kombinace. Tři z nich mluví pravdu. Čtvrtá chybu má, najde ji, a přesto projde.

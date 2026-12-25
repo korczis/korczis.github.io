@@ -14,7 +14,8 @@ import { cliArgs } from './lib/cli.mjs';
 
 const ROOT = join(import.meta.dirname, '..');
 const RUNS = /^(?:\.github\/|\.githooks\/|scripts\/|tests?\/|crates\/|package\.json$|(?:justfile|Makefile)$)/;
-const CALL = /(?:^|[\s"'`(|&;$=/])(?:python[\d.]*|pip3?|uvx?|pytest)(?=[\s"'`;)]|$)/;
+// uv is also a Czech ending in a list of words, so in quotes alone it counts only as what a call runs.
+const CALL = /(?:^|[\s"'`(|&;$=/])(?:(?:python[\d.]*|pip3?|pytest)(?=[\s"'`;)]|$)|uvx?(?=\s))|[([]["'`]uvx?["'`]/;
 const HOSTED = /\bsetup-python@|\b(?:container|image):\s*["']?(?:\S+\/)?python\b/;
 const SELF = 'scripts/check-languages.mjs';
 
@@ -50,6 +51,8 @@ if (process.env.NODE_TEST_CONTEXT) {
     for (const line of ['  - uses: actions/setup-python@v5', '    container: python:3.12', "    image: 'ghcr.io/x/python:3'"]) assert.equal(of({ '.github/workflows/x.yml': line }).length, 1, line);
     assert.equal(of({ 'test/cases/a.sh': 'python3 x', justfile: '  pip install y' }).length, 2);
     assert.equal(of({ 'scripts/x': '#!/usr/bin/env python3' }).length, 1);
+    for (const line of ["spawn('uv', ['run'])", 'uv sync', '"x": "uvx y"']) assert.equal(of({ 'scripts/x.mjs': line }).length, 1, line);
+    assert.deepEqual(of({ 'scripts/x.mjs': "const ENDINGS = ['ova', 'uv', 'ovo'];" }), []);
     assert.equal(of({ 'package.json': '"x": "pip install y"' }).length, 1);
   });
   test('a crate needs tests and a proof, a proof is closed', () => {

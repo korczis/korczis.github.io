@@ -64,7 +64,7 @@ export function property(cut, { seed, runs, max = 20 }) {
 }
 ```
 
-[`scripts/lib/demos.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/demos.mjs)
+[`scripts/lib/demos.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/demos.mjs): `export function property`
 <!-- /code -->
 
 What remains sits exactly on the boundary, and usually names the defect by itself. The random numbers come from a seed. Write the seed into the report and anyone can repeat the failure.
@@ -85,7 +85,7 @@ export async function report(cut, { awaited, ...options }) {
 }
 ```
 
-[`scripts/lib/demos.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/demos.mjs)
+[`scripts/lib/demos.mjs`](https://github.com/korczis/korczis.github.io/blob/master/scripts/lib/demos.mjs): `export async function report`
 <!-- /code -->
 
 Try all four combinations in the demonstration. Three of them tell the truth. The fourth has the defect, finds it, and still passes.

@@ -83,7 +83,7 @@ fn floors(kind) {
 }
 ```
 
-[`data/page-depth.rhai`](https://github.com/korczis/korczis.github.io/blob/master/data/page-depth.rhai)
+[`data/page-depth.rhai`](https://github.com/korczis/korczis.github.io/blob/master/data/page-depth.rhai): `fn floors(kind)`
 <!-- /code -->
 
 Each kind has a floor of its own, under its thinnest page on the day it was set; a new kind starts from the first line. Written pages stand close to their floor. Pages made from measurements keep about a quarter of room, because a repository measured tonight has no text yet and must not stop the nightly refresh. The rule is that floors only rise.
@@ -110,7 +110,7 @@ pub unsafe extern "C" fn measure_page(at: *const u8, len: usize) -> Answer {
 }
 ```
 
-[`crates/page-depth/src/wasm.rs`](https://github.com/korczis/korczis.github.io/blob/master/crates/page-depth/src/wasm.rs)
+[`crates/page-depth/src/wasm.rs`](https://github.com/korczis/korczis.github.io/blob/master/crates/page-depth/src/wasm.rs): `pub unsafe extern "C" fn measure_page`
 <!-- /code -->
 
 This is what the demonstration above calls. Edit the policy, measure any page of the site, and you see what the gate would say. An argument about a floor is then about a number both sides can see.
@@ -130,7 +130,7 @@ theorem repeated_run_is_worth_nothing (k s : Nat) (site : List (List α)) (page 
   exact absurd (h.2 x hx hj) (Nat.not_le.mpr hs)
 ```
 
-[`crates/page-depth/lean/PageDepth.lean`](https://github.com/korczis/korczis.github.io/blob/master/crates/page-depth/lean/PageDepth.lean)
+[`crates/page-depth/lean/PageDepth.lean`](https://github.com/korczis/korczis.github.io/blob/master/crates/page-depth/lean/PageDepth.lean): `theorem repeated_run_is_worth_nothing`
 <!-- /code -->
 
 Read only what stands before `:= by`. For every site, every page and every window `x` on more than `s` pages: a word at `j` inside that window is not own. Another theorem says that adding a page never raises the count of another, so nobody gains by publishing more.

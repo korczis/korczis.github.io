@@ -5,7 +5,7 @@
 //
 // usage: node scripts/serve.mjs --free-port              print a port that is free now
 //        node scripts/serve.mjs --dir <site> --port <n>  serve until it is stopped; 0 picks a port
-import { createReadStream } from 'node:fs';
+import { createReadStream, statSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { extname } from 'node:path';
 import { cliArgs } from './lib/cli.mjs';
@@ -26,7 +26,10 @@ export function serve(site, port = 0) {
       if (!url) return res.writeHead(400).end();
       const a = answer(site, base, url.href);
       if (a.location) return res.writeHead(a.status, { location: a.location }).end();
-      res.writeHead(a.status, { 'content-type': TYPES[extname(a.path)] ?? 'application/octet-stream' });
+      // The length lets the audit weigh a page; a site without a 404 page answers one without a body.
+      const size = a.path ? statSync(a.path, { throwIfNoEntry: false })?.size : undefined;
+      if (size === undefined) return res.writeHead(a.status).end();
+      res.writeHead(a.status, { 'content-type': TYPES[extname(a.path)] ?? 'application/octet-stream', 'content-length': size });
       return createReadStream(a.path).on('error', () => res.end()).pipe(res);
     });
     server.once('error', fail).listen(port, '127.0.0.1', () => done({ server, port: server.address().port }));

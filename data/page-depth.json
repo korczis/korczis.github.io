@@ -47,7 +47,7 @@
       },
       "own": {
         "least": 345,
-        "median": 1048
+        "median": 1054
       },
       "sections": {
         "least": 8,
@@ -59,7 +59,7 @@
       },
       "words": {
         "least": 425,
-        "median": 1144
+        "median": 1150
       }
     }
   },
