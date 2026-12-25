@@ -47,6 +47,11 @@ jobs:
       - name: Every declared integration is still proven (data/integrations.toml)
         if: ${{ !cancelled() }}
         run: node scripts/integrations.mjs --check --strict
+      # A language only the measurement found has no term yet: a warning in the refresh, so the data
+      # lands (on 2026-12-25 one new repository's Latte stopped it), and red here until it has one.
+      - name: Every measured language has its glossary term (data/glossary.toml)
+        if: ${{ !cancelled() }}
+        run: node scripts/check-glossary.mjs --strict
       # The daily dossier agent keeps up (.ai/repo/workflows/daily-dossiers.md); judged here, never
       # in the refresh, so a late re-mining never stops the data from landing.
       - name: The dossiers are re-mined (stale_budget, stale_max_days)
