@@ -25,13 +25,6 @@ jobs:
       - uses: ./.github/actions/setup
         with:
           zola: 'false'
-          browser: 'true'
-      # In a browser, from each project's work page on production to its live site, as a reader
-      # goes; a served revision.txt that is stale or unknown fails here as well.
-      - name: Every live project is reached from the hub in a browser and serves its trunk
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        run: node scripts/check-live.mjs --commits
       # Merged is not shipped: a live project whose production is behind its trunk past the grace
       # fails here (rule project.deployed-is-current; u-tygra served a March build into December).
       - name: Every live project serves its trunk (scripts/deployed.mjs)
@@ -67,14 +60,40 @@ jobs:
     env:
       BASE_URL: https://korczis.github.io/
     steps:
+      # The site is judged against the data it was built from: the commit production serves, never
+      # the trunk's tip. With a deploy waiting for a runner the tip is ahead, and every newer row
+      # read as a defect of the site (2026-12-25: 20 rows of /production/ and one 404).
+      - name: Read the commit production serves
+        id: served
+        run: |
+          commit="$(curl -fsS --retry 3 "${BASE_URL}revision.txt?nocache=${GITHUB_RUN_ID}")"
+          [[ "$commit" =~ ^[0-9a-f]{40}$ ]] || { echo "production names no commit in revision.txt" >&2; exit 1; }
+          echo "commit=$commit" | tee -a "$GITHUB_OUTPUT"
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.served.outputs.commit }}
       - uses: ./.github/actions/setup
         with:
           browser: 'true'
+      # In a browser, from each project's work page on production to its live site, as a reader
+      # goes; a served revision.txt that is stale or unknown fails here as well.
+      - name: Every live project is reached from the hub in a browser and serves its trunk
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/check-live.mjs --commits
       - name: Build the site the link check reads
         run: npm run build
+      # A site redeployed during the audit was judged by neither commit's data: that reading is void,
+      # and the deploy's own verify job (pages.yml) audits the new one.
       - name: Production in the browser (axe-core WCAG 2.2 AA, CLS, overflow, visuals, links)
-        run: SITE_DIR=public node scripts/audit-ui.mjs --shots "$RUNNER_TEMP/shots"
+        if: ${{ !cancelled() && steps.served.outcome == 'success' }}
+        env:
+          SERVED: ${{ steps.served.outputs.commit }}
+        run: |
+          SITE_DIR=public node scripts/audit-ui.mjs --shots "$RUNNER_TEMP/shots" && exit 0
+          now="$(curl -fsS --retry 3 "${BASE_URL}revision.txt?nocache=${GITHUB_RUN_ID}-after")"
+          [ "$now" != "$SERVED" ] || exit 1
+          echo "::warning::void: production moved from $SERVED to $now during the audit; pages.yml verifies $now"
       - name: Upload screenshots
         if: always()
         uses: actions/upload-artifact@v7

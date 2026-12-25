@@ -278,6 +278,14 @@ for (const lang of languages()) {
   check(`hire lead (${lang}) while not available`, hireLead(lang, { ...cv, hire: { ...cv.hire, available: false } }), null);
 }
 
+// The Monitor judges production by the commit it serves: read before the checkout, checked out, and
+// read again when the audit fails, so a deploy under way is never a defect of the site.
+{
+  const job = readFileSync(join(ROOT, '.github/workflows/monitor.yml'), 'utf8').split(/\n  production:\n/)[1] ?? '';
+  const order = ['id: served', 'actions/checkout@', 'ref: ${{ steps.served.outputs.commit }}', 'check-live.mjs --commits', 'audit-ui.mjs', '[ "$now" != "$SERVED" ] || exit 1'].map((s) => job.indexOf(s));
+  check('the Monitor checks out what production serves before it judges it', order.every((at, i) => at >= 0 && at > (order[i - 1] ?? -1)), true);
+}
+
 // The majordomus pin (scripts/lib/pins.mjs): one version read from both workflows, refused when
 // they differ or one pins none; the real tree agrees with itself.
 const PINS = join(ROOT, 'scripts/fixtures/pins');
