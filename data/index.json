@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-25T11:14:55Z",
+ "generated_at": "2026-12-25T13:26:40Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 458,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-25T11:14:55Z",
+  "measured_at": "2026-12-25T13:26:40Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-25T10:59:54Z",
+   "pushed_at": "2026-12-25T13:15:03Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-25T10:41:20Z",
+   "pushed_at": "2026-12-25T13:20:36Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1436,9 +1436,9 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-20T10:51:32Z",
+   "pushed_at": "2026-12-25T12:23:24Z",
    "archived": false,
-   "share": 0.9,
+   "share": 0.88,
    "hosts": {
     "github": "https://github.com/korczis/homenet-public"
    },
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-24T19:48:25Z",
+   "pushed_at": "2026-12-25T13:04:50Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -2196,7 +2196,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-24T19:11:25Z",
-   "pushed_at": "2026-12-25T11:03:09Z",
+   "pushed_at": "2026-12-25T13:21:24Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2262,7 +2262,7 @@
    ],
    "stars": 2,
    "created_at": "2026-10-01T21:05:33Z",
-   "pushed_at": "2026-12-25T11:00:39Z",
+   "pushed_at": "2026-12-25T13:11:26Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2568,7 +2568,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-25T09:54:40Z",
+   "pushed_at": "2026-12-25T13:18:23Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -3572,7 +3572,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-25T10:40:12Z",
+   "pushed_at": "2026-12-25T13:15:15Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4539,12 +4539,12 @@
  ],
  "by_category": {
   "web": 16,
-  "science": 14,
   "security": 8,
   "ai": 6,
+  "science": 14,
+  "systems": 18,
   "tools": 61,
   "media": 8,
-  "systems": 18,
   "data": 49,
   "knowledge": 6,
   "libraries": 6,
@@ -4554,12 +4554,6 @@
   "web": {
    "repos": 16,
    "sites": 2,
-   "top_language": "JavaScript",
-   "since": "2014"
-  },
-  "science": {
-   "repos": 14,
-   "sites": 5,
    "top_language": "JavaScript",
    "since": "2014"
   },
@@ -4575,6 +4569,18 @@
    "top_language": "Rust",
    "since": "2025"
   },
+  "science": {
+   "repos": 14,
+   "sites": 5,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
+  },
   "tools": {
    "repos": 61,
    "sites": 4,
@@ -4586,12 +4592,6 @@
    "sites": 4,
    "top_language": "JavaScript",
    "since": "2015"
-  },
-  "systems": {
-   "repos": 18,
-   "sites": 2,
-   "top_language": "Shell",
-   "since": "2013"
   },
   "data": {
    "repos": 49,
@@ -4816,8 +4816,8 @@
   },
   "2026": {
    "JavaScript": 9,
-   "TypeScript": 2,
    "Rust": 3,
+   "TypeScript": 2,
    "HTML": 2,
    "Python": 3,
    "Elixir": 3,
@@ -4835,12 +4835,12 @@
       "url": "https://github.com/korczis/nette-benchmark"
      },
      {
-      "name": "oscilla",
-      "url": "https://github.com/korczis/oscilla"
-     },
-     {
       "name": "waveglass",
       "url": "https://github.com/korczis/waveglass"
+     },
+     {
+      "name": "oscilla",
+      "url": "https://github.com/korczis/oscilla"
      }
     ]
    },
@@ -5557,17 +5557,12 @@
  "recent": {
   "size": 100,
   "from": "2019-01-29T06:47:27Z",
-  "to": "2026-12-25T11:03:09Z",
+  "to": "2026-12-25T13:21:24Z",
   "mix": {
    "web": {
     "JavaScript": 3,
     "CSS": 3,
     "HTML": 2
-   },
-   "science": {
-    "JavaScript": 3,
-    "TypeScript": 2,
-    "Elixir": 1
    },
    "security": {
     "Rust": 1,
@@ -5579,6 +5574,17 @@
     "Rust": 2,
     "JavaScript": 1,
     "Elixir": 1,
+    "Unspecified": 2
+   },
+   "science": {
+    "JavaScript": 3,
+    "TypeScript": 2,
+    "Elixir": 1
+   },
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 4,
     "Unspecified": 2
    },
    "tools": {
@@ -5598,12 +5604,6 @@
     "Python": 1,
     "Dockerfile": 1,
     "Elixir": 1
-   },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 4,
-    "Unspecified": 2
    },
    "data": {
     "Elixir": 5,
@@ -5634,7 +5634,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-24T19:11:25Z",
-   "pushed_at": "2026-12-25T11:03:09Z",
+   "pushed_at": "2026-12-25T13:21:24Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5643,65 +5643,6 @@
    "site": "https://korczis.github.io/nette-benchmark/",
    "supervised": false,
    "category": "web",
-   "curated": true
-  },
-  {
-   "name": "oscilla",
-   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "language": "JavaScript",
-   "topics": [
-    "acoustics",
-    "audio",
-    "dsp",
-    "education",
-    "javascript",
-    "signal-processing",
-    "spectrogram",
-    "synthesizer",
-    "web-audio"
-   ],
-   "stars": 2,
-   "created_at": "2026-10-01T21:05:33Z",
-   "pushed_at": "2026-12-25T11:00:39Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/oscilla"
-   },
-   "site": "https://korczis.github.io/oscilla/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-25T10:59:54Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
    "curated": true
   },
   {
@@ -5716,7 +5657,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-25T10:41:20Z",
+   "pushed_at": "2026-12-25T13:20:36Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5725,33 +5666,6 @@
    "site": "https://ifever.dev/en/",
    "supervised": true,
    "category": "security",
-   "curated": true
-  },
-  {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "topics": [
-    "echarts",
-    "fm-radio",
-    "hackrf",
-    "mcp",
-    "sdr",
-    "soapysdr",
-    "software-defined-radio",
-    "webaudio"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-25T10:40:12Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/waveglass"
-   },
-   "site": "https://korczis.github.io/waveglass/",
-   "supervised": true,
-   "category": "science",
    "curated": true
   },
   {
@@ -5781,7 +5695,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-25T09:54:40Z",
+   "pushed_at": "2026-12-25T13:18:23Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5790,6 +5704,92 @@
    "site": "https://majordomus.dev",
    "supervised": true,
    "category": "ai",
+   "curated": true
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "topics": [
+    "echarts",
+    "fm-radio",
+    "hackrf",
+    "mcp",
+    "sdr",
+    "soapysdr",
+    "software-defined-radio",
+    "webaudio"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-13T20:59:22Z",
+   "pushed_at": "2026-12-25T13:15:15Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/waveglass"
+   },
+   "site": "https://korczis.github.io/waveglass/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-25T13:15:03Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "oscilla",
+   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "language": "JavaScript",
+   "topics": [
+    "acoustics",
+    "audio",
+    "dsp",
+    "education",
+    "javascript",
+    "signal-processing",
+    "spectrogram",
+    "synthesizer",
+    "web-audio"
+   ],
+   "stars": 2,
+   "created_at": "2026-10-01T21:05:33Z",
+   "pushed_at": "2026-12-25T13:11:26Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/oscilla"
+   },
+   "site": "https://korczis.github.io/oscilla/",
+   "supervised": true,
+   "category": "science",
    "curated": true
   },
   {
@@ -5814,7 +5814,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-24T19:48:25Z",
+   "pushed_at": "2026-12-25T13:04:50Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -5824,6 +5824,24 @@
    "supervised": true,
    "category": "web",
    "curated": false
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-25T12:23:24Z",
+   "archived": false,
+   "share": 0.88,
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
+   "curated": true
   },
   {
    "name": "kanec",
@@ -5904,24 +5922,6 @@
    "supervised": false,
    "category": "tools",
    "curated": false
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-20T10:51:32Z",
-   "archived": false,
-   "share": 0.9,
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
-   "curated": true
   },
   {
    "name": "masscan",

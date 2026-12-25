@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-25T10:57:42Z",
-  "index": "2026-12-25T11:14:55Z"
+  "snapshot": "2026-12-25T13:21:10Z",
+  "index": "2026-12-25T13:26:40Z"
  },
  "pages": [
   {
@@ -6992,12 +6992,12 @@
     "Tomáš Korčák: projekty",
     "korczis",
     "nette-benchmark",
-    "algoglyph",
-    "grand-finale",
     "waveglass",
-    "prismatic-majordomus",
     "korczis.github.io",
     "homenet-public",
+    "algoglyph",
+    "grand-finale",
+    "prismatic-majordomus",
     "masscan"
    ]
   },
@@ -8845,7 +8845,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 24. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 25. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -16707,12 +16707,12 @@
     "Tomas Korcak projects",
     "korczis",
     "nette-benchmark",
-    "algoglyph",
-    "grand-finale",
     "waveglass",
-    "prismatic-majordomus",
     "korczis.github.io",
     "homenet-public",
+    "algoglyph",
+    "grand-finale",
+    "prismatic-majordomus",
     "masscan"
    ]
   },
@@ -21316,54 +21316,12 @@
    "gitlab": null,
    "site": "https://korczis.github.io/nette-benchmark/",
    "created": "2026-12-24T19:11:25Z",
-   "active": "2026-12-25T11:03:09Z",
-   "last_commit": "2026-12-25T11:03:09Z",
+   "active": "2026-12-25T13:21:24Z",
+   "last_commit": "2026-12-25T13:22:55Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": false
-  },
-  {
-   "name": "oscilla",
-   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/oscilla/",
-   "pages": {
-    "en": "https://korczis.github.io/work/oscilla/",
-    "cs": "https://korczis.github.io/cs/work/oscilla/"
-   },
-   "github": "https://github.com/korczis/oscilla",
-   "gitlab": null,
-   "site": "https://korczis.github.io/oscilla/",
-   "created": "2026-10-01T21:05:33Z",
-   "active": "2026-12-25T11:00:39Z",
-   "last_commit": "2026-12-19T04:20:19Z",
-   "period": 12,
-   "archive": false,
-   "stars": 2,
-   "supervised": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-25T10:59:54Z",
-   "last_commit": "2026-12-25T10:59:54Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
   },
   {
    "name": "grand-finale",
@@ -21379,29 +21337,8 @@
    "gitlab": null,
    "site": "https://ifever.dev/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-25T10:41:20Z",
+   "active": "2026-12-25T13:20:36Z",
    "last_commit": "2026-12-25T10:41:20Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "waveglass",
-   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-   "language": "JavaScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/waveglass/",
-   "pages": {
-    "en": "https://korczis.github.io/work/waveglass/",
-    "cs": "https://korczis.github.io/cs/work/waveglass/"
-   },
-   "github": "https://github.com/korczis/waveglass",
-   "gitlab": null,
-   "site": "https://korczis.github.io/waveglass/",
-   "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-25T10:40:12Z",
-   "last_commit": "2026-12-25T10:40:12Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21421,11 +21358,74 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-25T09:54:40Z",
-   "last_commit": "2026-12-25T00:26:02Z",
+   "active": "2026-12-25T13:18:23Z",
+   "last_commit": "2026-12-25T04:06:51Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "waveglass",
+   "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/waveglass/",
+   "pages": {
+    "en": "https://korczis.github.io/work/waveglass/",
+    "cs": "https://korczis.github.io/cs/work/waveglass/"
+   },
+   "github": "https://github.com/korczis/waveglass",
+   "gitlab": null,
+   "site": "https://korczis.github.io/waveglass/",
+   "created": "2026-12-13T20:59:22Z",
+   "active": "2026-12-25T13:15:15Z",
+   "last_commit": "2026-12-25T13:15:15Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-25T13:15:03Z",
+   "last_commit": "2026-12-25T11:24:56Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "oscilla",
+   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "language": "JavaScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/oscilla/",
+   "pages": {
+    "en": "https://korczis.github.io/work/oscilla/",
+    "cs": "https://korczis.github.io/cs/work/oscilla/"
+   },
+   "github": "https://github.com/korczis/oscilla",
+   "gitlab": null,
+   "site": "https://korczis.github.io/oscilla/",
+   "created": "2026-10-01T21:05:33Z",
+   "active": "2026-12-25T13:11:26Z",
+   "last_commit": "2026-12-19T04:20:19Z",
+   "period": 12,
+   "archive": false,
+   "stars": 2,
    "supervised": true
   },
   {
@@ -21442,12 +21442,33 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-24T19:48:25Z",
-   "last_commit": "2026-12-24T19:48:22Z",
+   "active": "2026-12-25T13:04:50Z",
+   "last_commit": "2026-12-25T13:04:47Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "category": "systems",
+   "page": "https://korczis.github.io/work/homenet-public/",
+   "pages": {
+    "en": "https://korczis.github.io/work/homenet-public/",
+    "cs": "https://korczis.github.io/cs/work/homenet-public/"
+   },
+   "github": "https://github.com/korczis/homenet-public",
+   "gitlab": null,
+   "site": "https://korczis.github.io/homenet-public/",
+   "created": "2026-12-13T16:00:05Z",
+   "active": "2026-12-25T12:23:24Z",
+   "last_commit": "2026-12-25T12:23:23Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
   },
   {
    "name": "kanec",
@@ -21528,27 +21549,6 @@
    "created": "2026-06-15T09:04:31Z",
    "active": "2026-12-21T15:43:24Z",
    "last_commit": "2026-12-14T21:08:35Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "category": "systems",
-   "page": "https://korczis.github.io/work/homenet-public/",
-   "pages": {
-    "en": "https://korczis.github.io/work/homenet-public/",
-    "cs": "https://korczis.github.io/cs/work/homenet-public/"
-   },
-   "github": "https://github.com/korczis/homenet-public",
-   "gitlab": null,
-   "site": "https://korczis.github.io/homenet-public/",
-   "created": "2026-12-13T16:00:05Z",
-   "active": "2026-12-20T10:51:32Z",
-   "last_commit": "2026-12-20T10:51:31Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -25788,8 +25788,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 19,
-   "commit": "0a183533b55ddc23abae2da8713f89eec2cbdf03",
-   "proof": "https://github.com/korczis/waveglass/blob/0a183533b55ddc23abae2da8713f89eec2cbdf03/native/Cargo.toml#L19"
+   "commit": "6775eb6da812e65a5d0cd614a3881d30222ac755",
+   "proof": "https://github.com/korczis/waveglass/blob/6775eb6da812e65a5d0cd614a3881d30222ac755/native/Cargo.toml#L19"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -25802,8 +25802,8 @@
    },
    "path": "Cargo.toml",
    "line": 23,
-   "commit": "bd8a4f17816c7835e37fcb0def26253f003c65a6",
-   "proof": "https://github.com/korczis/grand-finale/blob/bd8a4f17816c7835e37fcb0def26253f003c65a6/Cargo.toml#L23"
+   "commit": "14972884e633c2f284804066d5ff9fffd0b0b555",
+   "proof": "https://github.com/korczis/grand-finale/blob/14972884e633c2f284804066d5ff9fffd0b0b555/Cargo.toml#L23"
   },
   {
    "id": "sig-service-algoglyph",
@@ -25871,9 +25871,9 @@
     "cs": "Generátory bludišť jsou přepsané z maze-rs; AlgoGlyph na něm nezávisí."
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
-   "line": 74,
-   "commit": "47d0821a8512979654ad9cbea0048165a39890a4",
-   "proof": "https://github.com/korczis/algoglyph/blob/47d0821a8512979654ad9cbea0048165a39890a4/crates/algoglyph-kernels/Cargo.toml#L74"
+   "line": 78,
+   "commit": "91e235731c838116070d276e5a57ec92f78ab544",
+   "proof": "https://github.com/korczis/algoglyph/blob/91e235731c838116070d276e5a57ec92f78ab544/crates/algoglyph-kernels/Cargo.toml#L78"
   }
  ],
  "counts": {

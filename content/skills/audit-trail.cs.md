@@ -13,7 +13,7 @@ skill = "audit-trail"
 og_title = "Auditní stopa: dovednosti"
 og_image = "og/cs-skill-audit-trail.png"
 schema = "skill"
-terms = ["skill", "audit-trail", "javascript", "html", "playwright", "python", "shell", "github-pages", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions"]
+terms = ["skill", "audit-trail", "html", "javascript", "playwright", "github-pages", "python", "shell", "tailwind-css", "alpine-js", "flowbite-pro", "github-actions"]
 keywords = ["Auditní stopa", "Digitální forenzní analýza a zajištění důkazů", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,7 +31,7 @@ Pojem, na kterém stojí: [Auditní stopa](@/glossary/audit-trail.cs.md).
 
 Služby, které z ní čerpají: [Digitální forenzní analýza a zajištění důkazů](@/services/digital-forensics.cs.md), [Podpora rozhodování a AI agenti pro analytiky](@/services/decision-support-ai.cs.md) a [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
+Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Playwright](@/glossary/playwright.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
 
 Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site), [grand-finale](https://github.com/korczis/grand-finale) a [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service).
 
