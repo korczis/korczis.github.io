@@ -366,8 +366,8 @@
         "median": 3
       },
       "own": {
-        "least": 1154,
-        "median": 1269
+        "least": 1165,
+        "median": 1281
       },
       "sections": {
         "least": 8,
@@ -378,8 +378,8 @@
         "median": 20
       },
       "words": {
-        "least": 1238,
-        "median": 1365
+        "least": 1249,
+        "median": 1377
       }
     }
   },

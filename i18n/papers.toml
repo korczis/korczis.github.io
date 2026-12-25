@@ -183,6 +183,10 @@ cs = "Sestavit feedy všech jazyků"
 en = "Run a property on a thousand random texts"
 cs = "Zkusit vlastnost na tisíci náhodných textů"
 
+[bench_ratchet]
+en = "Compare a thousand findings with their list"
+cs = "Porovnat tisíc nálezů s jejich seznamem"
+
 [bench_tags]
 en = "Derive the profile of every tag"
 cs = "Odvodit profil každého štítku"

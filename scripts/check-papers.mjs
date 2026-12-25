@@ -131,6 +131,12 @@ test('a benchmark over its budget, without a reading or missing from the ledger 
   assert.equal(n, 5);
 });
 
+test('every benchmark of the ledger has its name in every language, which /quality/ shows', () => {
+  const read = (path) => readFileSync(join(import.meta.dirname, '..', path), 'utf8');
+  const names = read('i18n/papers.toml');
+  for (const { id } of JSON.parse(read('data/bench.json')).benches) assert.match(names, new RegExp(`^\\[bench_${id}\\]\nen = ".+"\ncs = ".+"$`, 'm'), id);
+});
+
 test('a term is explained: a note of no term and a text missing or short are refused, by name', async () => {
   const text = (n) => Array(n).fill('word').join(' ');
   const note = (n) => ({ how: text(n), how_cs: text(n), limits: text(n), limits_cs: text(n) });
