@@ -120,6 +120,8 @@ how to read it, and ends with **Concepts on this page**, the glossary terms it b
   the glossary's `DefinedTermSet`.
 - **The gate:** `scripts/check-glossary.mjs` fails on a page without an article or terms, on an
   unknown or unused term, and on a term without a source (rule `project.pages-are-articles`).
+  A language that only the measurement found, in a new repository, is a warning there, so the
+  six-hourly refresh still lands; the daily monitor (`--strict`) fails until it has a term.
 
 ## How the site stays current
 

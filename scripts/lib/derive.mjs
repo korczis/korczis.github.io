@@ -9,7 +9,7 @@
 //   permalink(), urlOf()                a content page's URL as Zola makes it (path, language)
 //   roleNoun(), PROFILE_SCHEMAS         the owner's role noun, and the pages that present the owner
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'smol-toml';
 import { loadStrings } from './strings.mjs';
@@ -21,7 +21,8 @@ export const CHECK = process.argv.includes('--check');
 export const HINT = 'run npm run derive';
 
 export const readToml = (rel) => parse(readFileSync(join(ROOT, rel), 'utf8'));
-export const readJson = (rel) => JSON.parse(readFileSync(join(ROOT, rel), 'utf8'));
+// An absolute path is read as it is (a gate handed a planted copy), any other from the repository.
+export const readJson = (rel) => JSON.parse(readFileSync(resolve(ROOT, rel), 'utf8'));
 export const q = (s) => JSON.stringify(s);
 
 let configCache = null;

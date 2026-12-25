@@ -52,6 +52,18 @@ const broken = (d, mermaid) => JSON.stringify({ ...d.data, architecture: { ...d.
 // put: { file: text } }, copied from data/dossiers otherwise), its environment, the exit status it
 // must give (1 unless said) and the texts its output must hold.
 const CASES = [
+  // A language only the measurement found: the refresh lands with a warning, the monitor refuses it.
+  {
+    id: 'glossary-measured-language-warns',
+    gate: ['scripts/check-glossary.mjs', '--recent', '{unknown}'],
+    status: 0,
+    expect: ['Unheardof (data/recent.json', 'has no term in data/glossary.toml', 'PASS'],
+  },
+  {
+    id: 'glossary-measured-language-strict',
+    gate: ['scripts/check-glossary.mjs', '--strict', '--recent', '{unknown}'],
+    expect: ['✗ Unheardof (data/recent.json', 'glossary: 1 finding(s), FAIL'],
+  },
   {
     id: 'landing-latest',
     gate: ['scripts/check-landing.mjs'],
@@ -247,6 +259,11 @@ try {
   const skewed = join(work, 'skewed.js');
   writeFileSync(skewed, 'var KorczisFlowchart = { parse: () => ({ nodes: [], edges: [], groups: [] }), layout: () => ({ nodes: [] }),'
     + ' trace: () => ({}), neighbours: () => new Map(), FlowchartError: function FlowchartError() {} };\n');
+  // The measurement with one more language in its first repository, which no glossary term names.
+  const unknown = join(work, 'recent-unknown.json');
+  const recent = JSON.parse(readFileSync(join(ROOT, 'data/recent.json'), 'utf8'));
+  recent.repos[0].languages.push({ name: 'Unheardof', share: 50 });
+  writeFileSync(unknown, JSON.stringify(recent));
   for (const c of CASES) {
     const dir = join(work, `dossiers-${c.id}`);
     if (c.dossiers) {
@@ -265,7 +282,7 @@ try {
       replace(file, now);
       return [file, join(SITE, rel)];
     });
-    const fill = (a) => a.replace('{dossiers}', dir).replace('{skewed}', skewed).replace('{work}', work);
+    const fill = (a) => a.replace('{dossiers}', dir).replace('{skewed}', skewed).replace('{unknown}', unknown).replace('{work}', work);
     const argv = c.gate.map(fill);
     const env = Object.fromEntries(Object.entries(c.env ?? {}).map(([k, v]) => [k, fill(v)]));
     const r = spawnSync(process.execPath, argv, { cwd: ROOT, env: { ...process.env, SITE_DIR: site, ...env }, encoding: 'utf8' });
