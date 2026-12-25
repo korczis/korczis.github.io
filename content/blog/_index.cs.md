@@ -20,4 +20,6 @@ Každý článek je napsaný česky i anglicky, se stejným datem, a nese štít
 
 Příspěvky s daty od 19. listopadu do 18. prosince 2026, kromě toho z 3. prosince, vznikly společně a zpětně 18. prosince 2026. Každý stojí pod dnem, kdy se jeho změna začlenila, a odkazuje na commit, o kterém vypráví, takže se příběh dá ověřit u zdroje. Práce pro klienty se tu neobjevuje.
 
+Každý článek má vlastní obrázek a nikdo ho nekreslí: je to diagram, tabulka, kód nebo osnova toho článku, takže se mění s textem. Stejný obrázek ukáže i odkaz na článek.
+
 Blog můžete sledovat přes [Atom feed](@/glossary/web-feed.cs.md) svého jazyka.

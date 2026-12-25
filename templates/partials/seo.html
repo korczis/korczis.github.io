@@ -42,6 +42,12 @@
 {%- endif -%}
 {%- if fm and fm.extra.schema is defined -%}{%- set schema = fm.extra.schema -%}{%- else -%}{%- set schema = "none" -%}{%- endif -%}
 {%- set url = config.base_url ~ here -%}
+{#- What the card shows, in words: a post's from its own figure (data/posts.json), else its title. -#}
+{%- set img_alt = og_t ~ " " ~ config.extra.author ~ ", " ~ (config.base_url | replace(from="https://", to="")) -%}
+{%- if schema == "post" -%}
+{%- set pdata = load_data(path="data/posts.json") %}{% set post_slug = fm.relative_path | split(pat="/") | last | split(pat=".") | first %}{% set pmeta = pdata.posts[post_slug] -%}
+{%- set img_alt = og_t ~ ". " ~ pmeta.langs[lang].alt -%}
+{%- endif -%}
 {%- set img = config.base_url ~ "/" ~ og_img -%}
 {#- A technical note in the source (ADR 0010): where the page's facts come from and where the
     machine-readable profile is. No instruction, keyword or pitch aimed at a model; what a reader,
@@ -98,7 +104,7 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="{{ og_t }} {{ config.extra.author }}, {{ config.base_url | replace(from='https://', to='') }}">
+  <meta property="og:image:alt" content="{{ img_alt }}">
   {%- if schema == "home" or schema == "profile" or schema == "hire" %}
   {%- set name_parts = config.extra.author | split(pat=" ") %}
   <meta property="profile:first_name" content="{{ name_parts | first }}">
@@ -109,7 +115,14 @@
   <meta name="twitter:title" content="{{ og_t }}">
   <meta name="twitter:description" content="{{ og_d }}">
   <meta name="twitter:image" content="{{ img }}">
-  <meta name="twitter:image:alt" content="{{ og_t }}">
+  <meta name="twitter:image:alt" content="{% if schema == 'post' %}{{ img_alt }}{% else %}{{ og_t }}{% endif %}">
+  {%- if schema == "post" %}
+  {#- The two facts a preview prints under a post (Slack, Discord): its reading time and its topics. #}
+  <meta name="twitter:label1" content="{{ trans(key='blog_reading', lang=lang) }}">
+  <meta name="twitter:data1" content="{{ trans(key='blog_minutes', lang=lang) | replace(from='{n}', to=fm.reading_time ~ '') }}">
+  <meta name="twitter:label2" content="{{ trans(key='blog_topics', lang=lang) }}">
+  <meta name="twitter:data2" content="{{ fm.taxonomies.tags | default(value=[]) | join(sep=', ') }}">
+  {%- endif %}
   <link rel="sitemap" type="application/xml" href="{{ get_url(path='sitemap.xml') }}">
   {#- API discovery (RFC 8631, RFC 9727): the description of the published files, the Majordomus
       layer and the catalogue that names both; scripts/build-interfaces.mjs derives all three. #}
@@ -257,7 +270,10 @@
       "headline": {{ fm.title | json_encode | safe }}, "description": {{ d | json_encode | safe }},
       "datePublished": {{ fm.date | json_encode | safe }}, "dateModified": {% if fm.updated %}{{ fm.updated | json_encode | safe }}{% else %}{{ fm.date | json_encode | safe }}{% endif %},
       "author": {"@id": {{ person | json_encode | safe }}}, "publisher": {"@id": {{ person | json_encode | safe }}},
-      "image": {"@type": "ImageObject", "url": {{ img | json_encode | safe }}, "width": 1200, "height": 630},
+      "image": {"@type": "ImageObject", "url": {{ img | json_encode | safe }}, "width": 1200, "height": 630, "caption": {{ pmeta.langs[lang].alt | json_encode | safe }}},
+      {#- The projects the post links are what it is about; the commits it links are its sources. #}
+      {%- if pmeta.works | length > 0 %} "about": [{% for w in pmeta.works %}{"@type": "SoftwareSourceCode", "@id": {{ (config.base_url ~ lp ~ "/work/" ~ w ~ "/#code") | json_encode | safe }}, "url": {{ (config.base_url ~ lp ~ "/work/" ~ w ~ "/") | json_encode | safe }}, "name": {{ w | json_encode | safe }}}{% if not loop.last %}, {% endif %}{% endfor %}],{% endif %}
+      {%- if pmeta.commits | length > 0 %} "citation": [{% for c in pmeta.commits %}{{ c | json_encode | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],{% endif %}
       "inLanguage": {{ lang | default(value=config.default_language) | json_encode | safe }},
       {%- if fm.taxonomies.tags is defined %} "keywords": {{ fm.taxonomies.tags | join(sep=", ") | json_encode | safe }},{% endif %}
       "wordCount": {{ fm.word_count }}, "timeRequired": {{ ("PT" ~ fm.reading_time ~ "M") | json_encode | safe }},

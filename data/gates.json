@@ -632,6 +632,40 @@
       ]
     },
     {
+      "id": "posts-lib",
+      "name": "A post's picture is drawn from its own text: properties over generated posts, each defect refused, drawn within its budget; every line of the drawing and the blog data run",
+      "rule": "project.blog-pictures",
+      "rule_file": ".ai/repo/rules/project/blog-pictures.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "posts",
+      "name": "Every post has its own picture, alt text and feed entry in every language, current with its text",
+      "rule": "project.blog-pictures",
+      "rule_file": ".ai/repo/rules/project/blog-pictures.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "glossary",
       "name": "Glossary pages are current",
       "rule": "project.pages-are-articles",

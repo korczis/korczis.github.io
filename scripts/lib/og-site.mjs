@@ -49,6 +49,7 @@ export function checkSiteMetadata(site) {
   if (!existsSync(sitemap)) return [`${sitemap}: built sitemap is missing`];
   const urls = [...readFileSync(sitemap, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)]
     .map((match) => decode(match[1].trim()));
+  if (!urls.length) return [`${sitemap}: the sitemap names no page, so no card was judged`];
   const pages = [];
   const findings = [];
   for (const url of urls) {

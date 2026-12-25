@@ -36,6 +36,7 @@
   <link rel="alternate" type="application/json" title="{{ trans(key="the_site_as_data", lang=lang) }}" href="{{ get_url(path='site.json') }}">
   {#- The blog's Atom feed in this language (templates/atom.xml), discoverable from every page. #}
   <link rel="alternate" type="application/atom+xml" title="{{ trans(key="blog_feed_title", lang=lang) | replace(from="{name}", to=config.extra.author) }}" href="{{ get_url(path='atom.xml', lang=lang) }}">
+  <link rel="alternate" type="application/feed+json" title="{{ trans(key="blog_feed_title", lang=lang) | replace(from="{name}", to=config.extra.author) }}" href="{{ config.base_url }}{% if lang is defined and lang != config.default_language %}/{{ lang }}{% endif %}/feed.json">
   <script>
     // Before the first paint: JavaScript is on, and the theme is the stored choice or the system's.
     (function () {

@@ -728,6 +728,22 @@
         {%- set viz_ids = ["related"] %}{% set viz_bare = true %}{% include "partials/viz-grid.html" %}
       </div>
     </div>
+    {#- The newest posts (data/site.toml [blog] landing), each with the picture of its own text. #}
+    {%- if lang == config.default_language %}{% set hb = get_section(path="blog/_index.md") %}{% else %}{% set hb = get_section(path="blog/_index." ~ lang ~ ".md") %}{% endif %}
+    <div data-latest-posts>
+      <div class="mb-3 flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h3 class="text-xl font-bold text-gray-900 dark:text-white">{{ trans(key="posts_latest_home", lang=lang) }}</h3>
+          <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ trans(key="posts_latest_home_lead", lang=lang) }}</p>
+        </div>
+        <a href="{{ hb.permalink }}" class="tap font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="blog_all", lang=lang) }}</a>
+      </div>
+      <div class="grid grid-cols-1 gap-4 lg:grid-cols-3">
+        {%- for p in hb.pages %}{% if loop.index <= site.blog.landing %}
+        {{ <post_card p={p} lang={ld} level="h4" /> }}
+        {%- endif %}{% endfor %}
+      </div>
+    </div>
   </section>
 
   {#- 13. Shipping now: the pulse of the last weeks (the page's only live GitHub poller). The newest

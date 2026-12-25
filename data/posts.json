@@ -1,0 +1,979 @@
+{
+ "schema": "korczis-hub-posts/v1",
+ "posts": {
+  "the-property-nobody-waited-for": {
+   "date": "2026-12-25",
+   "works": [],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/korczis.github.io/commit/48f3e471"
+   ],
+   "figure": "pairs",
+   "accent": "#60a5fa",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-property-nobody-waited-for/",
+     "title": "Vlastnost, na kterou nikdo nečekal",
+     "cover": "covers/cs-the-property-nobody-waited-for.svg",
+     "card": "og/cs-blog-the-property-nobody-waited-for.png",
+     "alt": "Tabulka: Vložená chyba → Předtím · Potom. Uzly širší než obrázek: prošla · odmítnuta; Uříznuté popisky: prošla · odmítnuta; Sloupec dlouhý jako odmocnina čísla: odmítnuta · odmítnuta."
+    },
+    "en": {
+     "path": "/blog/the-property-nobody-waited-for/",
+     "title": "The property nobody waited for",
+     "cover": "covers/the-property-nobody-waited-for.svg",
+     "card": "og/blog-the-property-nobody-waited-for.png",
+     "alt": "Table: Planted defect → Before · After. Nodes wider than the picture: passed · refused; Labels cut short: passed · refused; A bar as long as the root of its number: refused · refused."
+    }
+   }
+  },
+  "why-would-your-time-be-worth-more": {
+   "date": "2026-12-23",
+   "works": [],
+   "posts": [],
+   "commits": [],
+   "figure": "outline",
+   "accent": "#f97316",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/why-would-your-time-be-worth-more/",
+     "title": "Chodit pozdě je projev neúcty",
+     "cover": "covers/cs-why-would-your-time-be-worth-more.svg",
+     "card": "og/cs-blog-why-would-your-time-be-worth-more.png",
+     "alt": "Osnova: Chodit pozdě je projev neúcty. Úvod; Domluvili jsme se na 10:00; Dochvilnost není posedlost časem; Co zjistily pokusy; Drobná ekonomie lidské bezohlednosti; Vyhovuje ti to?; Měna, kterou nejde vydělat zpátky; Co z výzkumu neplyne; Zdroje."
+    },
+    "en": {
+     "path": "/blog/why-would-your-time-be-worth-more/",
+     "title": "Being late is a sign of disrespect",
+     "cover": "covers/why-would-your-time-be-worth-more.svg",
+     "card": "og/blog-why-would-your-time-be-worth-more.png",
+     "alt": "Outline: Being late is a sign of disrespect. Introduction; We agreed on 10:00; Punctuality is not an obsession with time; What the experiments found; The small economics of thoughtlessness; Does that work for you?; A currency you cannot earn back; and 2 more."
+    }
+   }
+  },
+  "every-flag-of-masscan-typed": {
+   "date": "2026-12-18",
+   "works": [
+    "masscan"
+   ],
+   "posts": [],
+   "commits": [],
+   "figure": "flow",
+   "accent": "#a3e635",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/every-flag-of-masscan-typed/",
+     "title": "Každý přepínač masscanu, typovaně",
+     "cover": "covers/cs-every-flag-of-masscan-typed.svg",
+     "card": "og/cs-blog-every-flag-of-masscan-typed.png",
+     "alt": "Vývojový diagram: Od parseru v C k pěti rozhraním. Zdrojový kód masscanu v C; Nic nechybí?; Jeden kontrakt; Server v Rustu; HTTP a OpenAPI; Nástroje MCP; WebMCP v prohlížeči; GraphQL; Příkazová řádka; Reference, příklady, web."
+    },
+    "en": {
+     "path": "/blog/every-flag-of-masscan-typed/",
+     "title": "Every flag of masscan, typed",
+     "cover": "covers/every-flag-of-masscan-typed.svg",
+     "card": "og/blog-every-flag-of-masscan-typed.png",
+     "alt": "Flowchart: From a C parser to five surfaces. masscan's C source; Nothing missing?; One contract; Server in Rust; HTTP and OpenAPI; MCP tools; WebMCP in the browser; GraphQL; Command line; Reference, examples, site."
+    }
+   }
+  },
+  "the-pages-nobody-could-reach": {
+   "date": "2026-12-18",
+   "works": [
+    "korczis-github-io",
+    "grand-finale"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/korczis.github.io/commit/3ce1e37a"
+   ],
+   "figure": "outline",
+   "accent": "#a78bfa",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-pages-nobody-could-reach/",
+     "title": "Dvaatřicet stránek, kam nikdo nedošel",
+     "cover": "covers/cs-the-pages-nobody-could-reach.svg",
+     "card": "og/cs-blog-the-pages-nobody-could-reach.png",
+     "alt": "Osnova: Dvaatřicet stránek, kam nikdo nedošel. Úvod; Dvě různé otázky; Co se počítá jako odkaz; Dvaatřicet z jednoho opomenutí; Kontrola musí umět selhat; Zkuste to na svém."
+    },
+    "en": {
+     "path": "/blog/the-pages-nobody-could-reach/",
+     "title": "The thirty-two pages nobody could reach",
+     "cover": "covers/the-pages-nobody-could-reach.svg",
+     "card": "og/blog-the-pages-nobody-could-reach.png",
+     "alt": "Outline: The thirty-two pages nobody could reach. Introduction; Two different questions; What counts as a link; Thirty-two from one omission; The check must be able to fail; Try it on yours."
+    }
+   }
+  },
+  "unknown-is-not-silence": {
+   "date": "2026-12-17",
+   "works": [
+    "grand-finale"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/grand-finale/commit/a1c45e7"
+   ],
+   "figure": "flow",
+   "accent": "#a3e635",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/unknown-is-not-silence/",
+     "title": "Nevím není totéž co ticho",
+     "cover": "covers/cs-unknown-is-not-silence.svg",
+     "card": "og/cs-blog-unknown-is-not-silence.png",
+     "alt": "Vývojový diagram: Co znamená prázdný záznam. Žádná známka života; Kanály zdravé?; Ticho; Neznámo; Plán se pozastaví; Okno uplynulo?; Zeptat se přátel; Čekat dál."
+    },
+    "en": {
+     "path": "/blog/unknown-is-not-silence/",
+     "title": "Unknown is not silence",
+     "cover": "covers/unknown-is-not-silence.svg",
+     "card": "og/blog-unknown-is-not-silence.png",
+     "alt": "Flowchart: What an empty log means. No sign of life; Channels healthy?; Silence; Unknown; The plan pauses; Window over?; Ask the friends; Keep waiting."
+    }
+   }
+  },
+  "the-maze-that-filtered-itself-slow": {
+   "date": "2026-12-16",
+   "works": [
+    "maze-rs"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/maze-rs/commit/75fc3d5",
+    "https://github.com/korczis/maze-rs/commit/0209789"
+   ],
+   "figure": "code",
+   "accent": "#a3e635",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-maze-that-filtered-itself-slow/",
+     "title": "Bludiště, které se zfiltrovalo k zastavení",
+     "cover": "covers/cs-the-maze-that-filtered-itself-slow.svg",
+     "card": "og/cs-blog-the-maze-that-filtered-itself-slow.png",
+     "alt": "Kód: Úhledný řádek. remaining.retain(|cell| !in_maze(cell));."
+    },
+    "en": {
+     "path": "/blog/the-maze-that-filtered-itself-slow/",
+     "title": "The maze that filtered itself to a halt",
+     "cover": "covers/the-maze-that-filtered-itself-slow.svg",
+     "card": "og/blog-the-maze-that-filtered-itself-slow.png",
+     "alt": "Code: The tidy line. remaining.retain(|cell| !in_maze(cell));."
+    }
+   }
+  },
+  "the-gate-that-demanded-the-leak": {
+   "date": "2026-12-15",
+   "works": [
+    "korczis-github-io"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/korczis.github.io/commit/cf41dd9a"
+   ],
+   "figure": "outline",
+   "accent": "#fb7185",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-gate-that-demanded-the-leak/",
+     "title": "Kontrola, která si únik vynucovala",
+     "cover": "covers/cs-the-gate-that-demanded-the-leak.svg",
+     "card": "og/cs-blog-the-gate-that-demanded-the-leak.png",
+     "alt": "Osnova: Kontrola, která si únik vynucovala. Úvod; Dvě pravidla, jeden soubor; Obrátit ji; Odmítne, co má?; Když se pravidlo mění."
+    },
+    "en": {
+     "path": "/blog/the-gate-that-demanded-the-leak/",
+     "title": "The gate that demanded the leak",
+     "cover": "covers/the-gate-that-demanded-the-leak.svg",
+     "card": "og/blog-the-gate-that-demanded-the-leak.png",
+     "alt": "Outline: The gate that demanded the leak. Introduction; Two rules, one file; Turn it round; Does it refuse what it should?; When a rule changes."
+    }
+   }
+  },
+  "one-wrong-bit-makes-two": {
+   "date": "2026-12-14",
+   "works": [
+    "algoglyph"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/algoglyph/commit/93fff5de"
+   ],
+   "figure": "bars",
+   "accent": "#60a5fa",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/one-wrong-bit-makes-two/",
+     "title": "Jeden špatný bit udělá dva",
+     "cover": "covers/cs-one-wrong-bit-makes-two.svg",
+     "card": "og/cs-blog-one-wrong-bit-makes-two.png",
+     "alt": "Graf: Vadné bloky dřív / Teď. první: 60 / 1; druhá: 172 / 40; třetí: 22 / 0."
+    },
+    "en": {
+     "path": "/blog/one-wrong-bit-makes-two/",
+     "title": "One wrong bit makes two",
+     "cover": "covers/one-wrong-bit-makes-two.svg",
+     "card": "og/blog-one-wrong-bit-makes-two.png",
+     "alt": "Chart: Bad blocks before / After. first: 60 / 1; second: 172 / 40; third: 22 / 0."
+    }
+   }
+  },
+  "wait-for-the-thing-not-the-time": {
+   "date": "2026-12-13",
+   "works": [
+    "oscilla"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/oscilla/commit/c5991fc94",
+    "https://github.com/korczis/oscilla/commit/57f551e14"
+   ],
+   "figure": "pairs",
+   "accent": "#f97316",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/wait-for-the-thing-not-the-time/",
+     "title": "Čekejte na věc, ne na čas",
+     "cover": "covers/cs-wait-for-the-thing-not-the-time.svg",
+     "card": "og/cs-blog-wait-for-the-thing-not-the-time.png",
+     "alt": "Tabulka: Co pauza zakrývala → Na co test čeká teď. Otevření hlubokého odkazu: na oznámení, které stránka vydá; Přepnutí na světlý motiv: na motiv a konec barevných přechodů; Návrat v historii: na pracoviště, které jmenuje adresa; Nové načtení: na načtený dokument; a další: 1."
+    },
+    "en": {
+     "path": "/blog/wait-for-the-thing-not-the-time/",
+     "title": "Wait for the thing, not the time",
+     "cover": "covers/wait-for-the-thing-not-the-time.svg",
+     "card": "og/blog-wait-for-the-thing-not-the-time.png",
+     "alt": "Table: The sleep was covering → The test now waits for. A deep link being opened: the announcement the page makes; A switch to the light theme: the theme, and the end of its colour transitions; Going back in history: the workspace the address names; and 2 more."
+    }
+   }
+  },
+  "a-receptionist-that-cites-and-waits": {
+   "date": "2026-12-12",
+   "works": [
+    "sig"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/sig/commit/34071b9",
+    "https://github.com/korczis/sig/commit/83d8d99"
+   ],
+   "figure": "flow",
+   "accent": "#a78bfa",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/a-receptionist-that-cites-and-waits/",
+     "title": "Recepční, která cituje a čeká",
+     "cover": "covers/cs-a-receptionist-that-cites-and-waits.svg",
+     "card": "og/cs-blog-a-receptionist-that-cites-and-waits.png",
+     "alt": "Vývojový diagram: Od otázky ke konceptu. Otázka; Dotaz do znalostí; Smí ven?; Odmítnuto s důvodem; Fakty se soubory; Je nějaký fakt?; Běh selže; Koncept podle šablony; K odeslání, approved: false; Rozhodne člověk."
+    },
+    "en": {
+     "path": "/blog/a-receptionist-that-cites-and-waits/",
+     "title": "A receptionist that cites and waits",
+     "cover": "covers/a-receptionist-that-cites-and-waits.svg",
+     "card": "og/blog-a-receptionist-that-cites-and-waits.png",
+     "alt": "Flowchart: From a question to a draft. Question; Ask the knowledge base; Allowed?; Refused, with the reason; Facts with files; Any fact?; The run fails; Draft from the template; Outbox, approved: false; A person decides."
+    }
+   }
+  },
+  "ask-git-before-the-api": {
+   "date": "2026-12-11",
+   "works": [
+    "korczis-github-io"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/korczis.github.io/commit/7106c00b"
+   ],
+   "figure": "pairs",
+   "accent": "#a78bfa",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/ask-git-before-the-api/",
+     "title": "Než se zeptáte API, zeptejte se gitu",
+     "cover": "covers/cs-ask-git-before-the-api.svg",
+     "card": "og/cs-blog-ask-git-before-the-api.png",
+     "alt": "Tabulka: Stav projektu → Dřív · Teď. Aktuální: dotaz na API · žádný dotaz na API; Pozadu za zdrojem: dotaz na API · dotaz na API."
+    },
+    "en": {
+     "path": "/blog/ask-git-before-the-api/",
+     "title": "Ask git before you ask the API",
+     "cover": "covers/ask-git-before-the-api.svg",
+     "card": "og/blog-ask-git-before-the-api.png",
+     "alt": "Table: State of a project → Before · Now. Up to date: API request · no API request; Behind its source: API request · API request."
+    }
+   }
+  },
+  "a-proof-with-a-hole-is-a-goal": {
+   "date": "2026-12-10",
+   "works": [
+    "algoglyph"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/algoglyph/commit/b4d921cf"
+   ],
+   "figure": "flow",
+   "accent": "#22d3ee",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/a-proof-with-a-hole-is-a-goal/",
+     "title": "Důkaz s dírou je teprve cíl",
+     "cover": "covers/cs-a-proof-with-a-hole-is-a-goal.svg",
+     "card": "og/cs-blog-a-proof-with-a-hole-is-a-goal.png",
+     "alt": "Vývojový diagram: Kdy se algoritmus počítá za podložený. Položka katalogu; Běží?; Seznam úkolů; Soubor v Leanu?; Má díru?; Podložený."
+    },
+    "en": {
+     "path": "/blog/a-proof-with-a-hole-is-a-goal/",
+     "title": "A proof with a hole in it is a goal",
+     "cover": "covers/a-proof-with-a-hole-is-a-goal.svg",
+     "card": "og/blog-a-proof-with-a-hole-is-a-goal.png",
+     "alt": "Flowchart: When an algorithm counts as backed. Catalogue entry; Runs?; To-do list; Lean file?; Any hole?; Backed."
+    }
+   }
+  },
+  "perfect-recall-on-five-punches": {
+   "date": "2026-12-09",
+   "works": [
+    "prismatic-boxer"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/prismatic-boxer/commit/40961322"
+   ],
+   "figure": "bars",
+   "accent": "#f97316",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/perfect-recall-on-five-punches/",
+     "title": "Stoprocentní úspěšnost na pěti úderech",
+     "cover": "covers/cs-perfect-recall-on-five-punches.svg",
+     "card": "og/cs-blog-perfect-recall-on-five-punches.png",
+     "alt": "Graf: Podíl. 5 z 5: 100 %; 20 z 20: 100 %; 100 ze 100: 100 %; 18 z 20: 90 %."
+    },
+    "en": {
+     "path": "/blog/perfect-recall-on-five-punches/",
+     "title": "Perfect recall on five punches",
+     "cover": "covers/perfect-recall-on-five-punches.svg",
+     "card": "og/blog-perfect-recall-on-five-punches.png",
+     "alt": "Chart: Share. 5 of 5: 100 %; 20 of 20: 100 %; 100 of 100: 100 %; 18 of 20: 90 %."
+    }
+   }
+  },
+  "read-the-punch-before-the-filter": {
+   "date": "2026-12-08",
+   "works": [
+    "prismatic-boxer"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/prismatic-boxer/commit/08ecc21c"
+   ],
+   "figure": "flow",
+   "accent": "#a3e635",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/read-the-punch-before-the-filter/",
+     "title": "Úder čtěte před filtrem",
+     "cover": "covers/cs-read-the-punch-before-the-filter.svg",
+     "card": "og/cs-blog-read-the-punch-before-the-filter.png",
+     "alt": "Vývojový diagram: Dvojí čtení jednoho okamžiku. Snímek z kamery; Model pózy; Údery; Filtr One Euro; Kryt, postoj, nohy; Hodnocení úderu; Trenér."
+    },
+    "en": {
+     "path": "/blog/read-the-punch-before-the-filter/",
+     "title": "Read the punch before the filter",
+     "cover": "covers/read-the-punch-before-the-filter.svg",
+     "card": "og/blog-read-the-punch-before-the-filter.png",
+     "alt": "Flowchart: Two readings of one moment. Camera frame; Pose model; Punches; One Euro filter; Guard, stance, footwork; Grade of the punch; Coach."
+    }
+   }
+  },
+  "six-push-ups-counted-as-fifteen": {
+   "date": "2026-12-07",
+   "works": [
+    "algoglyph"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/algoglyph/commit/aa43cb4a"
+   ],
+   "figure": "bars",
+   "accent": "#34d399",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/six-push-ups-counted-as-fifteen/",
+     "title": "Šest kliků, napočítáno patnáct",
+     "cover": "covers/cs-six-push-ups-counted-as-fifteen.svg",
+     "card": "og/cs-blog-six-push-ups-counted-as-fifteen.png",
+     "alt": "Graf: Napočítáno ze 6. Jedna čára: 15; Jedna čára, vyhlazeno: 9; Dvě čáry, 50° od sebe: 6; Dvě čáry, 2° od sebe: 9."
+    },
+    "en": {
+     "path": "/blog/six-push-ups-counted-as-fifteen/",
+     "title": "Six push-ups counted as fifteen",
+     "cover": "covers/six-push-ups-counted-as-fifteen.svg",
+     "card": "og/blog-six-push-ups-counted-as-fifteen.png",
+     "alt": "Chart: Counts for 6 done. One line: 15; One line, smoothed: 9; Two lines, 50° apart: 6; Two lines, 2° apart: 9."
+    }
+   }
+  },
+  "guess-first-then-run-both": {
+   "date": "2026-12-06",
+   "works": [
+    "algoglyph"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/algoglyph/commit/3a4660a0"
+   ],
+   "figure": "bars",
+   "accent": "#a3e635",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/guess-first-then-run-both/",
+     "title": "Nejdřív hádejte, pak spusťte obojí",
+     "cover": "covers/cs-guess-first-then-run-both.svg",
+     "card": "og/cs-blog-guess-first-then-run-both.png",
+     "alt": "Graf: Dijkstra / A*. Zeď s průchodem stranou: 219 / 125; Průchod na přímé spojnici: 187 / 17; Zavřená zeď, cesta neexistuje: 130 / 130; Vypnutý odhad: 219 / 219."
+    },
+    "en": {
+     "path": "/blog/guess-first-then-run-both/",
+     "title": "Guess first, then run both",
+     "cover": "covers/guess-first-then-run-both.svg",
+     "card": "og/blog-guess-first-then-run-both.png",
+     "alt": "Chart: Dijkstra / A*. A wall with a passage off to the side: 219 / 125; The passage on the straight line: 187 / 17; The wall closed, no path: 130 / 130; The estimate switched off: 219 / 219."
+    }
+   }
+  },
+  "when-silence-means-consent": {
+   "date": "2026-12-05",
+   "works": [
+    "prismatic-majordomus"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/prismatic-majordomus/commit/bace40eaa71a"
+   ],
+   "figure": "flow",
+   "accent": "#f97316",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/when-silence-means-consent/",
+     "title": "Kdy mlčení znamená souhlas a kdy ne",
+     "cover": "covers/cs-when-silence-means-consent.svg",
+     "card": "og/cs-blog-when-silence-means-consent.png",
+     "alt": "Vývojový diagram: Kdo rozhoduje, když agent uvázne. Práce uvázla; Je tu příkaz?; Provést; Co chybí?; Zeptat se vlastníka; Udělat práci; Návrh všem, 10 minut; Dohodnout se; Pokračovat."
+    },
+    "en": {
+     "path": "/blog/when-silence-means-consent/",
+     "title": "When silence means consent, and when not",
+     "cover": "covers/when-silence-means-consent.svg",
+     "card": "og/blog-when-silence-means-consent.png",
+     "alt": "Flowchart: Who decides when an agent is stuck. Work is stuck; Order on record?; Carry it out; What is missing?; Ask the owner; Do the work; Proposal to all, 10 minutes; Settle it; Go on."
+    }
+   }
+  },
+  "the-font-nobody-had-ever-seen": {
+   "date": "2026-12-04",
+   "works": [
+    "sonic-playground"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/sonic-playground/commit/1635d8f4",
+    "https://github.com/korczis/sonic-playground/commit/310ff5d9"
+   ],
+   "figure": "bars",
+   "accent": "#34d399",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-font-nobody-had-ever-seen/",
+     "title": "Písmo, které nikdo nikdy neviděl",
+     "cover": "covers/cs-the-font-nobody-had-ever-seen.svg",
+     "card": "og/cs-blog-the-font-nobody-had-ever-seen.png",
+     "alt": "Graf: Velikost. Celé variabilní písmo: 352 240 bajtů; Výběr: 113 924 bajtů."
+    },
+    "en": {
+     "path": "/blog/the-font-nobody-had-ever-seen/",
+     "title": "The font nobody had ever seen",
+     "cover": "covers/the-font-nobody-had-ever-seen.svg",
+     "card": "og/blog-the-font-nobody-had-ever-seen.png",
+     "alt": "Chart: Size. Full variable font: 352 240 bytes; Subset: 113 924 bytes."
+    }
+   }
+  },
+  "daily-bilingual-blog": {
+   "date": "2026-12-03",
+   "works": [],
+   "posts": [],
+   "commits": [],
+   "figure": "flow",
+   "accent": "#22d3ee",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/daily-bilingual-blog/",
+     "title": "Denní blog česky i anglicky, pod kontrolami webu",
+     "cover": "covers/cs-daily-bilingual-blog.svg",
+     "card": "og/cs-blog-daily-bilingual-blog.png",
+     "alt": "Vývojový diagram: Od jednoho příkazu ke čtenáři. npm run post; Koncepty česky a anglicky; Napsané texty; npm run derive; Open Graph; Seznamy ve slovníku; llms.txt; npm run check; Opravit a spustit znovu; Hook před pushem; CI; master; GitHub Pages; a další: 5."
+    },
+    "en": {
+     "path": "/blog/daily-bilingual-blog/",
+     "title": "A daily bilingual blog under the site's gates",
+     "cover": "covers/daily-bilingual-blog.svg",
+     "card": "og/blog-daily-bilingual-blog.png",
+     "alt": "Flowchart: From one command to a reader. npm run post; Drafts in English and Czech; The texts written; npm run derive; Open Graph; Glossary lists; llms.txt; npm run check; Fix and run again; Pre-push hook; CI; master; GitHub Pages; and 5 more."
+    }
+   }
+  },
+  "withheld-until-it-is-safe": {
+   "date": "2026-12-02",
+   "works": [
+    "sonic-playground"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/sonic-playground/commit/f7a91edd"
+   ],
+   "figure": "bars",
+   "accent": "#a3e635",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/withheld-until-it-is-safe/",
+     "title": "Staženo, dokud to nebude bezpečné",
+     "cover": "covers/cs-withheld-until-it-is-safe.svg",
+     "card": "og/cs-blog-withheld-until-it-is-safe.png",
+     "alt": "Graf: Místní bliknutí za vteřinu / Bliknutí celé plochy za vteřinu. Běh 1: 3 / 3,5; Běh 2: 2,5 / 3,5; Běh 3: 2,5 / 2,5."
+    },
+    "en": {
+     "path": "/blog/withheld-until-it-is-safe/",
+     "title": "Withheld until it is safe",
+     "cover": "covers/withheld-until-it-is-safe.svg",
+     "card": "og/blog-withheld-until-it-is-safe.png",
+     "alt": "Chart: Local flashes a second / Whole-field flashes a second. Run 1: 3 / 3.5; Run 2: 2.5 / 3.5; Run 3: 2.5 / 2.5."
+    }
+   }
+  },
+  "three-programs-called-awk": {
+   "date": "2026-12-01",
+   "works": [
+    "prismatic-majordomus"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/prismatic-majordomus/commit/54dfc235acba"
+   ],
+   "figure": "code",
+   "accent": "#34d399",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/three-programs-called-awk/",
+     "title": "Tři programy jménem awk",
+     "cover": "covers/cs-three-programs-called-awk.svg",
+     "card": "og/cs-blog-three-programs-called-awk.png",
+     "alt": "Kód: Jedno jméno, víc programů. line ~ /^ {0,3}(=+|-+)[ \\t]*$/."
+    },
+    "en": {
+     "path": "/blog/three-programs-called-awk/",
+     "title": "Three programs called awk",
+     "cover": "covers/three-programs-called-awk.svg",
+     "card": "og/blog-three-programs-called-awk.png",
+     "alt": "Code: One name, several programs. line ~ /^ {0,3}(=+|-+)[ \\t]*$/."
+    }
+   }
+  },
+  "the-build-nobody-tested": {
+   "date": "2026-11-30",
+   "works": [
+    "u-tygra"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/u-tygra/commit/d0ae9c9"
+   ],
+   "figure": "flow",
+   "accent": "#22d3ee",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-build-nobody-tested/",
+     "title": "Sestavení, které nikdo netestoval",
+     "cover": "covers/cs-the-build-nobody-tested.svg",
+     "card": "og/cs-blog-the-build-nobody-tested.png",
+     "alt": "Vývojový diagram: Jedna verze pro všechny. .zola-version; Hook před commitem; Testy v CI; Nasazení na GitHub Pages; Nasazení zrcadla na GitLabu; Commit odmítnut."
+    },
+    "en": {
+     "path": "/blog/the-build-nobody-tested/",
+     "title": "The build that nobody had tested",
+     "cover": "covers/the-build-nobody-tested.svg",
+     "card": "og/blog-the-build-nobody-tested.png",
+     "alt": "Flowchart: One pin for everyone. .zola-version; Pre-commit hook; Tests in CI; Deploy to GitHub Pages; Deploy of the GitLab mirror; Commit refused."
+    }
+   }
+  },
+  "an-installer-that-runs-what-it-installs": {
+   "date": "2026-11-29",
+   "works": [
+    "prismatic-majordomus"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/prismatic-majordomus/commit/6b014b567219"
+   ],
+   "figure": "flow",
+   "accent": "#34d399",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/an-installer-that-runs-what-it-installs/",
+     "title": "Instalátor, který spustí, co instaluje",
+     "cover": "covers/cs-an-installer-that-runs-what-it-installs.svg",
+     "card": "og/cs-blog-an-installer-that-runs-what-it-installs.png",
+     "alt": "Vývojový diagram: Vyzkoušet dřív než nainstalovat. Stáhnout sestavení pro glibc; Ověřeno?; Nic se neinstaluje; Běží tady?; Nainstalovat; Stáhnout sestavení pro musl; Spustí se?."
+    },
+    "en": {
+     "path": "/blog/an-installer-that-runs-what-it-installs/",
+     "title": "An installer that runs what it installs",
+     "cover": "covers/an-installer-that-runs-what-it-installs.svg",
+     "card": "og/blog-an-installer-that-runs-what-it-installs.png",
+     "alt": "Flowchart: Try it before it is installed. Download the glibc build; Verified?; Nothing installed; Starts here?; Install; Download the musl build; Starts?."
+    }
+   }
+  },
+  "waiting-for-the-right-newline": {
+   "date": "2026-11-28",
+   "works": [
+    "prismatic-flipperzero"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/prismatic-flipperzero/commit/ea87232"
+   ],
+   "figure": "code",
+   "accent": "#60a5fa",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/waiting-for-the-right-newline/",
+     "title": "Čekání na ten správný konec řádku",
+     "cover": "covers/cs-waiting-for-the-right-newline.svg",
+     "card": "og/cs-blog-waiting-for-the-right-newline.png",
+     "alt": "Kód: Čekání na ten správný konec řádku. unsupported wire type 4."
+    },
+    "en": {
+     "path": "/blog/waiting-for-the-right-newline/",
+     "title": "Waiting for the right newline",
+     "cover": "covers/waiting-for-the-right-newline.svg",
+     "card": "og/blog-waiting-for-the-right-newline.png",
+     "alt": "Code: Waiting for the right newline. unsupported wire type 4."
+    }
+   }
+  },
+  "the-lock-that-forgot-who-was-alive": {
+   "date": "2026-11-27",
+   "works": [
+    "prismatic-majordomus"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/prismatic-majordomus/commit/cb00b23fef32"
+   ],
+   "figure": "flow",
+   "accent": "#a3e635",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-lock-that-forgot-who-was-alive/",
+     "title": "Zámek, který zapomněl, kdo žije",
+     "cover": "covers/cs-the-lock-that-forgot-who-was-alive.svg",
+     "card": "og/cs-blog-the-lock-that-forgot-who-was-alive.png",
+     "alt": "Vývojový diagram: Jak byl živý držitel prohlášen za mrtvého. Držitel vezme zámek; Zapíše pid a čas startu; Oprava hodin; Čas startu přepočítán; Stejný start?; Držitel prohlášen za mrtvého; Dva držitelé."
+    },
+    "en": {
+     "path": "/blog/the-lock-that-forgot-who-was-alive/",
+     "title": "The lock that forgot who was alive",
+     "cover": "covers/the-lock-that-forgot-who-was-alive.svg",
+     "card": "og/blog-the-lock-that-forgot-who-was-alive.png",
+     "alt": "Flowchart: How a living holder was declared dead. Holder takes the lock; Writes pid and boot time; Clock corrected; Boot time recomputed; Same boot?; Holder judged dead; Two holders."
+    }
+   }
+  },
+  "the-checker-that-read-another-source": {
+   "date": "2026-11-26",
+   "works": [
+    "prismatic-majordomus"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/prismatic-majordomus/commit/6c773ada06a6"
+   ],
+   "figure": "flow",
+   "accent": "#f97316",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-checker-that-read-another-source/",
+     "title": "Kontrola, která četla jiný zdroj",
+     "cover": "covers/cs-the-checker-that-read-another-source.svg",
+     "card": "og/cs-blog-the-checker-that-read-another-source.png",
+     "alt": "Vývojový diagram: Jedna stránka, dvě čtení. Sestavení; Čerstvé čtení; Repozitář; Uložená projekce; Stránka; Kontrola; Nasazení odmítnuto."
+    },
+    "en": {
+     "path": "/blog/the-checker-that-read-another-source/",
+     "title": "The checker that read another source",
+     "cover": "covers/the-checker-that-read-another-source.svg",
+     "card": "og/blog-the-checker-that-read-another-source.png",
+     "alt": "Flowchart: One page, two readings. Build; Fresh reading; Repository; Committed projection; Page; Checker; Deploy refused."
+    }
+   }
+  },
+  "when-the-docstring-is-wrong": {
+   "date": "2026-11-25",
+   "works": [
+    "prismatic-flipperzero"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/prismatic-flipperzero/commit/30d303a"
+   ],
+   "figure": "bars",
+   "accent": "#60a5fa",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/when-the-docstring-is-wrong/",
+     "title": "Když se v počtech mýlí dokumentace",
+     "cover": "covers/cs-when-the-docstring-is-wrong.svg",
+     "card": "og/cs-blog-when-the-docstring-is-wrong.png",
+     "alt": "Graf: Jistota / Šance násobí. první: 0,8 / 4; druhý: 0,7 / 2,333; třetí: 0,9 / 9."
+    },
+    "en": {
+     "path": "/blog/when-the-docstring-is-wrong/",
+     "title": "When the documentation gets the maths wrong",
+     "cover": "covers/when-the-docstring-is-wrong.svg",
+     "card": "og/blog-when-the-docstring-is-wrong.png",
+     "alt": "Chart: Confidence / Multiplies the odds by. first: 0.8 / 4; second: 0.7 / 2.333; third: 0.9 / 9."
+    }
+   }
+  },
+  "the-sound-that-survives-a-page": {
+   "date": "2026-11-24",
+   "works": [
+    "oscilla"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/oscilla/commit/a6d667252"
+   ],
+   "figure": "pairs",
+   "accent": "#f97316",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-sound-that-survives-a-page/",
+     "title": "Zvuk, který přežije změnu stránky",
+     "cover": "covers/cs-the-sound-that-survives-a-page.svg",
+     "card": "og/cs-blog-the-sound-that-survives-a-page.png",
+     "alt": "Tabulka: Vlastník → Při odchodu. Měření, referenční úroveň: zastaví se, pokud nejdete na jinou měřicí stránku; Tón, sekvence, studio: hraje dál; Syntezátor, držené noty: hrají dál; Mikrofon laboratoře: zůstává zapnutý."
+    },
+    "en": {
+     "path": "/blog/the-sound-that-survives-a-page/",
+     "title": "The sound that survives a change of page",
+     "cover": "covers/the-sound-that-survives-a-page.svg",
+     "card": "og/blog-the-sound-that-survives-a-page.png",
+     "alt": "Table: Owner → On leaving. Measurement, reference level: stops, unless you go to another measuring page; Tone, sequence, studio: plays on; Synthesiser, held notes: play on; Laboratory microphone: stays on."
+    }
+   }
+  },
+  "a-grammar-from-music-to-picture": {
+   "date": "2026-11-23",
+   "works": [
+    "sonic-playground"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/sonic-playground/commit/2af9e198"
+   ],
+   "figure": "pairs",
+   "accent": "#60a5fa",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/a-grammar-from-music-to-picture/",
+     "title": "Gramatika od hudby k obrazu",
+     "cover": "covers/cs-a-grammar-from-music-to-picture.svg",
+     "card": "og/cs-blog-a-grammar-from-music-to-picture.png",
+     "alt": "Tabulka: V hudbě → V obraze. Tónina: Odstín, umístěný na kvintovém kruhu; Jak zřetelně jedna tónina zní: Sytost; Jas barvy zvuku: Světlost; Doba a takt: Pulzy a lehké předjímání; Kopák, virbl, činely: Silný, střední a rozptýlený důraz; a další: 1."
+    },
+    "en": {
+     "path": "/blog/a-grammar-from-music-to-picture/",
+     "title": "A grammar from music to picture",
+     "cover": "covers/a-grammar-from-music-to-picture.svg",
+     "card": "og/blog-a-grammar-from-music-to-picture.png",
+     "alt": "Table: In the music → In the picture. Key: Hue, placed on the circle of fifths; How clearly one key sounds: Saturation; Brightness of the timbre: Lightness; Beat and bar: Pulses, and a slight anticipation; and 2 more."
+    }
+   }
+  },
+  "one-paragraph-on-sixty-pages": {
+   "date": "2026-11-22",
+   "works": [
+    "kompendium-epistemicke-anihilace"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/kompendium-epistemicke-anihilace/commit/f601b1a5"
+   ],
+   "figure": "outline",
+   "accent": "#22d3ee",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/one-paragraph-on-sixty-pages/",
+     "title": "Jeden odstavec na šedesáti stránkách",
+     "cover": "covers/cs-one-paragraph-on-sixty-pages.svg",
+     "card": "og/cs-blog-one-paragraph-on-sixty-pages.png",
+     "alt": "Osnova: Jeden odstavec na šedesáti stránkách. Úvod; Nejdřív otázka pro redakci; Důkaz po bajtech; Co nástroj odmítl; Kdy se to hodí."
+    },
+    "en": {
+     "path": "/blog/one-paragraph-on-sixty-pages/",
+     "title": "One paragraph on sixty pages",
+     "cover": "covers/one-paragraph-on-sixty-pages.svg",
+     "card": "og/blog-one-paragraph-on-sixty-pages.png",
+     "alt": "Outline: One paragraph on sixty pages. Introduction; An editor's question first; Proof by bytes; What the tool refused to do; When to reach for this."
+    }
+   }
+  },
+  "the-locomotive-without-power": {
+   "date": "2026-11-21",
+   "works": [],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/OpenTTD/commit/05aa9a18c3"
+   ],
+   "figure": "bars",
+   "accent": "#f97316",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-locomotive-without-power/",
+     "title": "Lokomotiva, která jede, ale koupit nejde",
+     "cover": "covers/cs-the-locomotive-without-power.svg",
+     "card": "og/cs-blog-the-locomotive-without-power.png",
+     "alt": "Graf: Změna hodnoty firmy. Přehrávka 1: +27,5 %; Přehrávka 2: −5,2 %; Přehrávka 3: −4,2 %; Přehrávka 4: −5,7 %; Přehrávka 5, 6, 7: 0."
+    },
+    "en": {
+     "path": "/blog/the-locomotive-without-power/",
+     "title": "The locomotive that could run but not be bought",
+     "cover": "covers/the-locomotive-without-power.svg",
+     "card": "og/blog-the-locomotive-without-power.png",
+     "alt": "Chart: Change in company value. Replay 1: +27.5 %; Replay 2: −5.2 %; Replay 3: −4.2 %; Replay 4: −5.7 %; Replay 5, 6, 7: 0."
+    }
+   }
+  },
+  "agents-that-leave-records": {
+   "date": "2026-11-20",
+   "works": [
+    "prismatic-majordomus"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/prismatic-majordomus/commit/92b817cabd60",
+    "https://github.com/korczis/prismatic-majordomus/commit/b127de10b342"
+   ],
+   "figure": "flow",
+   "accent": "#f97316",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/agents-that-leave-records/",
+     "title": "Agenti, kteří nechávají záznamy, ne zprávy",
+     "cover": "covers/cs-agents-that-leave-records.svg",
+     "card": "og/cs-blog-agents-that-leave-records.png",
+     "alt": "Vývojový diagram: Život koordinačního záznamu. Agent zapíše záznam; Přijetí; Odmítnuto s důvodem; Podepsaný žurnál; Složení stavu; Platné záznamy; Zastaralé, s důvodem; Konflikty."
+    },
+    "en": {
+     "path": "/blog/agents-that-leave-records/",
+     "title": "Agents that leave records, not messages",
+     "cover": "covers/agents-that-leave-records.svg",
+     "card": "og/blog-agents-that-leave-records.png",
+     "alt": "Flowchart: The life of a coordination record. Agent writes a record; Admission; Refused with a reason; Signed journal; Fold; Current records; Stale, with the reason; Conflicts."
+    }
+   }
+  },
+  "a-count-that-agrees-with-its-word": {
+   "date": "2026-11-19",
+   "works": [
+    "korczis-github-io"
+   ],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/korczis.github.io/commit/cd94bf50"
+   ],
+   "figure": "outline",
+   "accent": "#34d399",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/a-count-that-agrees-with-its-word/",
+     "title": "Počet, který ladí se svým slovem",
+     "cover": "covers/cs-a-count-that-agrees-with-its-word.svg",
+     "card": "og/cs-blog-a-count-that-agrees-with-its-word.png",
+     "alt": "Osnova: Počet, který ladí se svým slovem. Úvod; Kontrolovat stránku, ne šablonu; Co bylo potřeba vynechat; Dvě cesty k opravě."
+    },
+    "en": {
+     "path": "/blog/a-count-that-agrees-with-its-word/",
+     "title": "A count that agrees with its word",
+     "cover": "covers/a-count-that-agrees-with-its-word.svg",
+     "card": "og/blog-a-count-that-agrees-with-its-word.png",
+     "alt": "Outline: A count that agrees with its word. Introduction; Check the page, not the template; What had to be left out; Two ways to fix a finding."
+    }
+   }
+  }
+ },
+ "works": {
+  "algoglyph": [
+   "one-wrong-bit-makes-two",
+   "a-proof-with-a-hole-is-a-goal",
+   "six-push-ups-counted-as-fifteen",
+   "guess-first-then-run-both"
+  ],
+  "grand-finale": [
+   "the-pages-nobody-could-reach",
+   "unknown-is-not-silence"
+  ],
+  "kompendium-epistemicke-anihilace": [
+   "one-paragraph-on-sixty-pages"
+  ],
+  "korczis-github-io": [
+   "the-pages-nobody-could-reach",
+   "the-gate-that-demanded-the-leak",
+   "ask-git-before-the-api",
+   "a-count-that-agrees-with-its-word"
+  ],
+  "masscan": [
+   "every-flag-of-masscan-typed"
+  ],
+  "maze-rs": [
+   "the-maze-that-filtered-itself-slow"
+  ],
+  "oscilla": [
+   "wait-for-the-thing-not-the-time",
+   "the-sound-that-survives-a-page"
+  ],
+  "prismatic-boxer": [
+   "perfect-recall-on-five-punches",
+   "read-the-punch-before-the-filter"
+  ],
+  "prismatic-flipperzero": [
+   "waiting-for-the-right-newline",
+   "when-the-docstring-is-wrong"
+  ],
+  "prismatic-majordomus": [
+   "when-silence-means-consent",
+   "three-programs-called-awk",
+   "an-installer-that-runs-what-it-installs",
+   "the-lock-that-forgot-who-was-alive",
+   "the-checker-that-read-another-source",
+   "agents-that-leave-records"
+  ],
+  "sig": [
+   "a-receptionist-that-cites-and-waits"
+  ],
+  "sonic-playground": [
+   "the-font-nobody-had-ever-seen",
+   "withheld-until-it-is-safe",
+   "a-grammar-from-music-to-picture"
+  ],
+  "u-tygra": [
+   "the-build-nobody-tested"
+  ]
+ }
+}

@@ -3,8 +3,9 @@
 {#- One blog post (content/blog/<slug>.md and its translation; rule project.blog-bilingual), the
     Flowbite Pro publisher article (blog-templates/right-sidebar) inside the application shell: the
     byline (author, dates, reading time, the post in the other language), the tags, the cover (the
-    post's Open Graph card), the body as Publisher prose; beside it the table of contents and the
-    feed. Under it the related posts (most shared tags first, then the newest; data/site.toml
+    picture of the post's own text, data/posts.json), the body as Publisher prose; beside it the
+    table of contents and what the post is about (the projects, posts and commits it links); under it
+    the card a shared link shows with the ways to share it, and the feeds. Under it the related posts (most shared tags first, then the newest; data/site.toml
     [blog] related) and the older and newer post. The concepts card follows from
     partials/article.html, which leaves the body to this template. #}
 {% block content %}
@@ -13,6 +14,8 @@
 {%- set blog_url = get_url(path="@/blog/_index.md", lang=lang) -%}
 {%- if lang == config.default_language %}{% set bsec = get_section(path="blog/_index.md") %}{% else %}{% set bsec = get_section(path="blog/_index." ~ lang ~ ".md") %}{% endif -%}
 {%- if lang == config.default_language %}{% set aname = config.extra.author %}{% else %}{% set aname = config.extra.author_native %}{% endif -%}
+{%- set pd = load_data(path="data/posts.json") %}{% set pslug = page.relative_path | split(pat="/") | last | split(pat=".") | first %}{% set pm = pd.posts[pslug] -%}
+{%- set xl = "" %}{% if lang != config.default_language %}{% set xl = "." ~ lang %}{% endif -%}
 {{ <page_header title={page.title} lead={page.description} parent={trans(key="nav_blog", lang=lang)} parent_url={blog_url} lang={lang} icon="pencil" /> }}
 
 <div class="space-y-4 px-4 pt-6">
@@ -39,7 +42,7 @@
         {%- endfor %}
       </ul>
       {%- endif %}
-      <img src="{{ get_url(path=page.extra.og_image) }}" alt="" width="1200" height="630" fetchpriority="high" class="mb-8 aspect-[1200/630] w-full rounded-lg bg-gray-900 object-cover">
+      <img src="{{ get_url(path=pm.langs[lang].cover, cachebust=true) }}" alt="{{ pm.langs[lang].alt }}" width="1200" height="630" fetchpriority="high" data-post-cover class="mb-8 aspect-[1200/630] w-full rounded-lg bg-gray-900 object-cover">
       <div class="format format-blue max-w-none dark:format-invert lg:format-lg">{% include "partials/post-body.html" %}</div>
     </article>
 
@@ -61,15 +64,51 @@
           </ol>
         {% </card> %}
         {%- endif %}
-        {% <card labelledby="follow-title"> %}
-          {{ <card_head id="follow-title" title={trans(key="blog_subscribe", lang=lang)} lead={trans(key="blog_subscribe_lead", lang=lang)} /> }}
-          <div class="flex flex-wrap gap-3">
-            {{ <button label={trans(key="blog_feed", lang=lang)} href={get_url(path="atom.xml", lang=lang)} icon="rss" /> }}
-            {{ <button label={trans(key="blog_all", lang=lang)} href={blog_url} variant="secondary" /> }}
-          </div>
+        {%- if pm.works | length > 0 or pm.posts | length > 0 or pm.commits | length > 0 %}
+        {% <card labelledby="about-post-title"> %}
+          {{ <card_head id="about-post-title" title={trans(key="posts_about", lang=lang)} lead={trans(key="posts_about_lead", lang=lang)} /> }}
+          <ul class="space-y-3 text-sm" data-post-about>
+            {%- for w in pm.works %}{% set wp = get_page(path="work/" ~ w ~ xl ~ ".md") %}
+            <li class="flex gap-2"><span class="mt-0.5 shrink-0 text-gray-600 dark:text-gray-400">{{ <icon name="cube" class="h-4 w-4" /> }}</span><span class="min-w-0"><a class="tap font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ wp.permalink }}">{{ wp.title }}</a><span class="mt-0.5 line-clamp-2 block text-gray-600 dark:text-gray-400">{{ wp.description }}</span></span></li>
+            {%- endfor %}
+            {%- for o in pm.posts %}{% set op = get_page(path="blog/" ~ o ~ xl ~ ".md") %}
+            <li class="flex gap-2"><span class="mt-0.5 shrink-0 text-gray-600 dark:text-gray-400">{{ <icon name="pencil" class="h-4 w-4" /> }}</span><a class="tap font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ op.permalink }}">{{ op.title }}</a></li>
+            {%- endfor %}
+            {%- for c in pm.commits %}{% set cp = c | split(pat="/") %}
+            <li class="flex gap-2"><span class="mt-0.5 shrink-0 text-gray-600 dark:text-gray-400">{{ <icon name="code" class="h-4 w-4" /> }}</span><a class="tap min-w-0 break-words text-primary-700 hover:underline dark:text-primary-400" href="{{ c }}">{{ trans(key="posts_commit", lang=lang) | replace(from="{hash}", to=cp | last | truncate(length=8, end="")) | replace(from="{repo}", to=cp[4]) }}</a></li>
+            {%- endfor %}
+          </ul>
         {% </card> %}
+        {%- endif %}
       </div>
     </aside>
+  </div>
+
+    {#- The social card itself, so the author and the reader see what a shared link shows. #}
+    {%- set eu = page.permalink | urlencode_strict %}{% set et = page.title | urlencode_strict %}
+    <div class="grid grid-cols-1 gap-4 print:hidden xl:grid-cols-3">
+    {% <card cls="xl:col-span-2" labelledby="share-post-title"> %}
+      {{ <card_head id="share-post-title" title={trans(key="posts_share", lang=lang)} lead={trans(key="posts_share_lead", lang=lang)} /> }}
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+      <a href="{{ get_url(path=page.extra.og_image) }}" class="block self-start rounded-lg focus:outline-none focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-800" data-post-card><img src="{{ get_url(path=page.extra.og_image) }}" alt="{{ trans(key="posts_card", lang=lang) }}: {{ page.title }}" width="1200" height="630" loading="lazy" decoding="async" class="aspect-[1200/630] w-full rounded-lg bg-gray-900"></a>
+      <div class="min-w-0">
+      <ul class="mb-4 flex flex-wrap gap-2">
+        {%- for s in [["LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=" ~ eu], ["X", "https://x.com/intent/post?text=" ~ et ~ "&url=" ~ eu], ["Bluesky", "https://bsky.app/intent/compose?text=" ~ et ~ "%20" ~ eu], ["E-mail", "mailto:?subject=" ~ et ~ "&body=" ~ eu]] %}
+        <li>{{ <button label={s[0]} href={s[1]} variant="secondary" attrs='rel="noopener"' /> }}</li>
+        {%- endfor %}
+      </ul>
+      {% set field = ["post-link", trans(key="posts_link", lang=lang), page.permalink] %}{% include "partials/copy-field.html" %}
+      </div>
+      </div>
+    {% </card> %}
+    {% <card labelledby="follow-title"> %}
+      {{ <card_head id="follow-title" title={trans(key="blog_subscribe", lang=lang)} lead={trans(key="blog_subscribe_lead", lang=lang)} /> }}
+      <div class="flex flex-wrap gap-3">
+        {{ <button label={trans(key="blog_feed", lang=lang)} href={get_url(path="atom.xml", lang=lang)} icon="rss" /> }}
+        {{ <button label={trans(key="blog_json_feed", lang=lang)} href={config.base_url ~ lp ~ "/feed.json"} variant="secondary" /> }}
+        {{ <button label={trans(key="blog_all", lang=lang)} href={blog_url} variant="secondary" /> }}
+      </div>
+    {% </card> %}
   </div>
 
   {#- Related posts: the most shared tags first (5 or more count as 5), newest first within a

@@ -1,0 +1,982 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Blog: Tomáš Korčák",
+ "description": "Krátké články o důkazech, AI agentech a nástrojích za tímto webem, česky i anglicky",
+ "home_page_url": "https://korczis.github.io/cs/blog/",
+ "feed_url": "https://korczis.github.io/cs/feed.json",
+ "language": "cs",
+ "icon": "https://korczis.github.io/og/cs-blog.png",
+ "authors": [
+  {
+   "name": "Tomáš Korčák",
+   "url": "https://korczis.github.io/cs/about/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://korczis.github.io/cs/blog/the-property-nobody-waited-for/",
+   "url": "https://korczis.github.io/cs/blog/the-property-nobody-waited-for/",
+   "language": "cs",
+   "title": "Vlastnost, na kterou nikdo nečekal",
+   "summary": "Každý článek si tu kreslí obrázek z vlastního textu. Testy vlastností prošly hned napoprvé a s nimi i většina schválně vložených chyb.",
+   "content_text": "Každý článek si tu kreslí obrázek z vlastního textu. Testy vlastností prošly hned napoprvé a s nimi i většina schválně vložených chyb.",
+   "image": "https://korczis.github.io/og/cs-blog-the-property-nobody-waited-for.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-property-nobody-waited-for.svg",
+   "date_published": "2026-12-25T00:00:00Z",
+   "tags": [
+    "Testování",
+    "JavaScript",
+    "Web"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Tabulka: Vložená chyba → Předtím · Potom. Uzly širší než obrázek: prošla · odmítnuta; Uříznuté popisky: prošla · odmítnuta; Sloupec dlouhý jako odmocnina čísla: odmítnuta · odmítnuta.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/48f3e471"
+    ],
+    "works": [],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-property-nobody-waited-for/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/why-would-your-time-be-worth-more/",
+   "url": "https://korczis.github.io/cs/blog/why-would-your-time-be-worth-more/",
+   "language": "cs",
+   "title": "Chodit pozdě je projev neúcty",
+   "summary": "Aneb proč si, kurva, myslíš, že tvůj čas má větší hodnotu než můj? Esej o zpoždění, respektu a o tom, co naměřily pokusy.",
+   "content_text": "Aneb proč si, kurva, myslíš, že tvůj čas má větší hodnotu než můj? Esej o zpoždění, respektu a o tom, co naměřily pokusy.",
+   "image": "https://korczis.github.io/og/cs-blog-why-would-your-time-be-worth-more.png",
+   "banner_image": "https://korczis.github.io/covers/cs-why-would-your-time-be-worth-more.svg",
+   "date_published": "2026-12-23T00:00:00Z",
+   "tags": [
+    "Esej",
+    "Schůzky"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "outline",
+    "image_alt": "Osnova: Chodit pozdě je projev neúcty. Úvod; Domluvili jsme se na 10:00; Dochvilnost není posedlost časem; Co zjistily pokusy; Drobná ekonomie lidské bezohlednosti; Vyhovuje ti to?; Měna, kterou nejde vydělat zpátky; Co z výzkumu neplyne; Zdroje.",
+    "commits": [],
+    "works": [],
+    "translations": {
+     "en": "https://korczis.github.io/blog/why-would-your-time-be-worth-more/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/every-flag-of-masscan-typed/",
+   "url": "https://korczis.github.io/cs/blog/every-flag-of-masscan-typed/",
+   "language": "cs",
+   "title": "Každý přepínač masscanu, typovaně",
+   "summary": "Fork, který dává celé příkazové řádce skeneru portů HTTP API, MCP, WebMCP a GraphQL z jednoho kontraktu, ověřeného proti zdrojovému kódu v C.",
+   "content_text": "Fork, který dává celé příkazové řádce skeneru portů HTTP API, MCP, WebMCP a GraphQL z jednoho kontraktu, ověřeného proti zdrojovému kódu v C.",
+   "image": "https://korczis.github.io/og/cs-blog-every-flag-of-masscan-typed.png",
+   "banner_image": "https://korczis.github.io/covers/cs-every-flag-of-masscan-typed.svg",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "Rust",
+    "MCP",
+    "GraphQL",
+    "OpenAPI",
+    "Bezpečnost a OSINT"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Od parseru v C k pěti rozhraním. Zdrojový kód masscanu v C; Nic nechybí?; Jeden kontrakt; Server v Rustu; HTTP a OpenAPI; Nástroje MCP; WebMCP v prohlížeči; GraphQL; Příkazová řádka; Reference, příklady, web.",
+    "commits": [],
+    "works": [
+     "https://korczis.github.io/cs/work/masscan/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/every-flag-of-masscan-typed/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/the-pages-nobody-could-reach/",
+   "url": "https://korczis.github.io/cs/blog/the-pages-nobody-could-reach/",
+   "language": "cs",
+   "title": "Dvaatřicet stránek, kam nikdo nedošel",
+   "summary": "Na webu nebyl jediný rozbitý odkaz, a přesto bylo 32 stránek skoro nedostupných. Kontrola se ptá, kam odkazy vedou. Odkud, se neptal nikdo.",
+   "content_text": "Na webu nebyl jediný rozbitý odkaz, a přesto bylo 32 stránek skoro nedostupných. Kontrola se ptá, kam odkazy vedou. Odkud, se neptal nikdo.",
+   "image": "https://korczis.github.io/og/cs-blog-the-pages-nobody-could-reach.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-pages-nobody-could-reach.svg",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "Web",
+    "JavaScript",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "outline",
+    "image_alt": "Osnova: Dvaatřicet stránek, kam nikdo nedošel. Úvod; Dvě různé otázky; Co se počítá jako odkaz; Dvaatřicet z jednoho opomenutí; Kontrola musí umět selhat; Zkuste to na svém.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/3ce1e37a"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/korczis-github-io/",
+     "https://korczis.github.io/cs/work/grand-finale/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-pages-nobody-could-reach/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/unknown-is-not-silence/",
+   "url": "https://korczis.github.io/cs/blog/unknown-is-not-silence/",
+   "language": "cs",
+   "title": "Nevím není totéž co ticho",
+   "summary": "Plán, který jedná, když se přestanete ozývat, musí rozeznat vaše ticho od vlastní hluchoty. Týden se počítá, jen když celou dobu někdo poslouchal.",
+   "content_text": "Plán, který jedná, když se přestanete ozývat, musí rozeznat vaše ticho od vlastní hluchoty. Týden se počítá, jen když celou dobu někdo poslouchal.",
+   "image": "https://korczis.github.io/og/cs-blog-unknown-is-not-silence.png",
+   "banner_image": "https://korczis.github.io/covers/cs-unknown-is-not-silence.svg",
+   "date_published": "2026-12-17T00:00:00Z",
+   "tags": [
+    "Systémy a infrastruktura",
+    "Grand Finale",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Co znamená prázdný záznam. Žádná známka života; Kanály zdravé?; Ticho; Neznámo; Plán se pozastaví; Okno uplynulo?; Zeptat se přátel; Čekat dál.",
+    "commits": [
+     "https://github.com/korczis/grand-finale/commit/a1c45e7"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/grand-finale/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/unknown-is-not-silence/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/the-maze-that-filtered-itself-slow/",
+   "url": "https://korczis.github.io/cs/blog/the-maze-that-filtered-itself-slow/",
+   "language": "cs",
+   "title": "Bludiště, které se zfiltrovalo k zastavení",
+   "summary": "Wilsonův algoritmus losuje každé možné bludiště se stejnou šancí. Jeden úhledný řádek ho na milionu políček zadusil a stačilo jednou zamíchat.",
+   "content_text": "Wilsonův algoritmus losuje každé možné bludiště se stejnou šancí. Jeden úhledný řádek ho na milionu políček zadusil a stačilo jednou zamíchat.",
+   "image": "https://korczis.github.io/og/cs-blog-the-maze-that-filtered-itself-slow.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-maze-that-filtered-itself-slow.svg",
+   "date_published": "2026-12-16T00:00:00Z",
+   "tags": [
+    "Věda a vizualizace",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "code",
+    "image_alt": "Kód: Úhledný řádek. remaining.retain(|cell| !in_maze(cell));.",
+    "commits": [
+     "https://github.com/korczis/maze-rs/commit/75fc3d5",
+     "https://github.com/korczis/maze-rs/commit/0209789"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/maze-rs/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-maze-that-filtered-itself-slow/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/the-gate-that-demanded-the-leak/",
+   "url": "https://korczis.github.io/cs/blog/the-gate-that-demanded-the-leak/",
+   "language": "cs",
+   "title": "Kontrola, která si únik vynucovala",
+   "summary": "Oprava odstranila z veřejného repozitáře adresy privátní sítě a sestavení ji odmítlo: starší kontrola totiž vyžadovala, aby tam aspoň jedna byla.",
+   "content_text": "Oprava odstranila z veřejného repozitáře adresy privátní sítě a sestavení ji odmítlo: starší kontrola totiž vyžadovala, aby tam aspoň jedna byla.",
+   "image": "https://korczis.github.io/og/cs-blog-the-gate-that-demanded-the-leak.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-gate-that-demanded-the-leak.svg",
+   "date_published": "2026-12-15T00:00:00Z",
+   "tags": [
+    "Bezpečnost a OSINT",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "outline",
+    "image_alt": "Osnova: Kontrola, která si únik vynucovala. Úvod; Dvě pravidla, jeden soubor; Obrátit ji; Odmítne, co má?; Když se pravidlo mění.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/cf41dd9a"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/korczis-github-io/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-gate-that-demanded-the-leak/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/one-wrong-bit-makes-two/",
+   "url": "https://korczis.github.io/cs/blog/one-wrong-bit-makes-two/",
+   "language": "cs",
+   "title": "Jeden špatný bit udělá dva",
+   "summary": "Stanice na FM posílají vedle hudby pramínek dat se svým jménem. Chyby v něm chodí po sousedních dvojicích a dekodér, který to ví, ztratí mnohem méně.",
+   "content_text": "Stanice na FM posílají vedle hudby pramínek dat se svým jménem. Chyby v něm chodí po sousedních dvojicích a dekodér, který to ví, ztratí mnohem méně.",
+   "image": "https://korczis.github.io/og/cs-blog-one-wrong-bit-makes-two.png",
+   "banner_image": "https://korczis.github.io/covers/cs-one-wrong-bit-makes-two.svg",
+   "date_published": "2026-12-14T00:00:00Z",
+   "tags": [
+    "Věda a vizualizace",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Graf: Vadné bloky dřív / Teď. první: 60 / 1; druhá: 172 / 40; třetí: 22 / 0.",
+    "commits": [
+     "https://github.com/korczis/algoglyph/commit/93fff5de"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/algoglyph/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/one-wrong-bit-makes-two/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/wait-for-the-thing-not-the-time/",
+   "url": "https://korczis.github.io/cs/blog/wait-for-the-thing-not-the-time/",
+   "language": "cs",
+   "title": "Čekejte na věc, ne na čas",
+   "summary": "„Počkej 300 ms“ je v testu prohlížeče odhad cizího počítače. Pevné pauzy se změnily v otázky na stránku a dluh smí už jen klesat.",
+   "content_text": "„Počkej 300 ms“ je v testu prohlížeče odhad cizího počítače. Pevné pauzy se změnily v otázky na stránku a dluh smí už jen klesat.",
+   "image": "https://korczis.github.io/og/cs-blog-wait-for-the-thing-not-the-time.png",
+   "banner_image": "https://korczis.github.io/covers/cs-wait-for-the-thing-not-the-time.svg",
+   "date_published": "2026-12-13T00:00:00Z",
+   "tags": [
+    "Testování",
+    "JavaScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Tabulka: Co pauza zakrývala → Na co test čeká teď. Otevření hlubokého odkazu: na oznámení, které stránka vydá; Přepnutí na světlý motiv: na motiv a konec barevných přechodů; Návrat v historii: na pracoviště, které jmenuje adresa; Nové načtení: na načtený dokument; a další: 1.",
+    "commits": [
+     "https://github.com/korczis/oscilla/commit/c5991fc94",
+     "https://github.com/korczis/oscilla/commit/57f551e14"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/oscilla/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/wait-for-the-thing-not-the-time/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/a-receptionist-that-cites-and-waits/",
+   "url": "https://korczis.github.io/cs/blog/a-receptionist-that-cites-and-waits/",
+   "language": "cs",
+   "title": "Recepční, která cituje a čeká",
+   "summary": "Asistent, který skládá odpovědi z vašich souborů, je umí zdvořile vynést. Tenhle u každého faktu cituje soubor, zná publikum a nic neodesílá.",
+   "content_text": "Asistent, který skládá odpovědi z vašich souborů, je umí zdvořile vynést. Tenhle u každého faktu cituje soubor, zná publikum a nic neodesílá.",
+   "image": "https://korczis.github.io/og/cs-blog-a-receptionist-that-cites-and-waits.png",
+   "banner_image": "https://korczis.github.io/covers/cs-a-receptionist-that-cites-and-waits.svg",
+   "date_published": "2026-12-12T00:00:00Z",
+   "tags": [
+    "Inženýrství AI",
+    "SIG",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Od otázky ke konceptu. Otázka; Dotaz do znalostí; Smí ven?; Odmítnuto s důvodem; Fakty se soubory; Je nějaký fakt?; Běh selže; Koncept podle šablony; K odeslání, approved: false; Rozhodne člověk.",
+    "commits": [
+     "https://github.com/korczis/sig/commit/34071b9",
+     "https://github.com/korczis/sig/commit/83d8d99"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/sig/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/a-receptionist-that-cites-and-waits/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/ask-git-before-the-api/",
+   "url": "https://korczis.github.io/cs/blog/ask-git-before-the-api/",
+   "language": "cs",
+   "title": "Než se zeptáte API, zeptejte se gitu",
+   "summary": "Noční kontrola se kvůli každému webu ptala sdíleného API s limitem, i když se nic nezměnilo. Jeden příkaz gitu odpoví na totéž a nic nestojí.",
+   "content_text": "Noční kontrola se kvůli každému webu ptala sdíleného API s limitem, i když se nic nezměnilo. Jeden příkaz gitu odpoví na totéž a nic nestojí.",
+   "image": "https://korczis.github.io/og/cs-blog-ask-git-before-the-api.png",
+   "banner_image": "https://korczis.github.io/covers/cs-ask-git-before-the-api.svg",
+   "date_published": "2026-12-11T00:00:00Z",
+   "tags": [
+    "Nástroje",
+    "JavaScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Tabulka: Stav projektu → Dřív · Teď. Aktuální: dotaz na API · žádný dotaz na API; Pozadu za zdrojem: dotaz na API · dotaz na API.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/7106c00b"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/korczis-github-io/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/ask-git-before-the-api/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/a-proof-with-a-hole-is-a-goal/",
+   "url": "https://korczis.github.io/cs/blog/a-proof-with-a-hole-is-a-goal/",
+   "language": "cs",
+   "title": "Důkaz s dírou je teprve cíl",
+   "summary": "Katalog měl algoritmus za dokázaný, když u něj ležel soubor s důkazem. V některých stálo „sorry“, což v Leanu znamená „doplním později“. Počet klesl.",
+   "content_text": "Katalog měl algoritmus za dokázaný, když u něj ležel soubor s důkazem. V některých stálo „sorry“, což v Leanu znamená „doplním později“. Počet klesl.",
+   "image": "https://korczis.github.io/og/cs-blog-a-proof-with-a-hole-is-a-goal.png",
+   "banner_image": "https://korczis.github.io/covers/cs-a-proof-with-a-hole-is-a-goal.svg",
+   "date_published": "2026-12-10T00:00:00Z",
+   "tags": [
+    "Věda a vizualizace",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Kdy se algoritmus počítá za podložený. Položka katalogu; Běží?; Seznam úkolů; Soubor v Leanu?; Má díru?; Podložený.",
+    "commits": [
+     "https://github.com/korczis/algoglyph/commit/b4d921cf"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/algoglyph/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/a-proof-with-a-hole-is-a-goal/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/perfect-recall-on-five-punches/",
+   "url": "https://korczis.github.io/cs/blog/perfect-recall-on-five-punches/",
+   "language": "cs",
+   "title": "Stoprocentní úspěšnost na pěti úderech",
+   "summary": "Najít vše v hrstce pokusů je 100 % a skoro to nic nedokazuje. Interval z roku 1927 řekne, jakou to má cenu, a prázdná třída výsledek nedostane.",
+   "content_text": "Najít vše v hrstce pokusů je 100 % a skoro to nic nedokazuje. Interval z roku 1927 řekne, jakou to má cenu, a prázdná třída výsledek nedostane.",
+   "image": "https://korczis.github.io/og/cs-blog-perfect-recall-on-five-punches.png",
+   "banner_image": "https://korczis.github.io/covers/cs-perfect-recall-on-five-punches.svg",
+   "date_published": "2026-12-09T00:00:00Z",
+   "tags": [
+    "Věda a vizualizace",
+    "TypeScript",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Graf: Podíl. 5 z 5: 100 %; 20 z 20: 100 %; 100 ze 100: 100 %; 18 z 20: 90 %.",
+    "commits": [
+     "https://github.com/korczis/prismatic-boxer/commit/40961322"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/prismatic-boxer/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/perfect-recall-on-five-punches/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/read-the-punch-before-the-filter/",
+   "url": "https://korczis.github.io/cs/blog/read-the-punch-before-the-filter/",
+   "language": "cs",
+   "title": "Úder čtěte před filtrem",
+   "summary": "Filtr, který uklidní chvění kamery, zploštil i to nejrychlejší v obraze. Pomohlo dvojí čtení téhož okamžiku, ne lepší ladění.",
+   "content_text": "Filtr, který uklidní chvění kamery, zploštil i to nejrychlejší v obraze. Pomohlo dvojí čtení téhož okamžiku, ne lepší ladění.",
+   "image": "https://korczis.github.io/og/cs-blog-read-the-punch-before-the-filter.png",
+   "banner_image": "https://korczis.github.io/covers/cs-read-the-punch-before-the-filter.svg",
+   "date_published": "2026-12-08T00:00:00Z",
+   "tags": [
+    "Věda a vizualizace",
+    "TypeScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Dvojí čtení jednoho okamžiku. Snímek z kamery; Model pózy; Údery; Filtr One Euro; Kryt, postoj, nohy; Hodnocení úderu; Trenér.",
+    "commits": [
+     "https://github.com/korczis/prismatic-boxer/commit/08ecc21c"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/prismatic-boxer/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/read-the-punch-before-the-filter/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/six-push-ups-counted-as-fifteen/",
+   "url": "https://korczis.github.io/cs/blog/six-push-ups-counted-as-fifteen/",
+   "language": "cs",
+   "title": "Šest kliků, napočítáno patnáct",
+   "summary": "Kamera měří loket a počítadlo hlídá jedinou čáru. Šum ji překračuje znovu a znovu. Dvojice čar a paměť, nápad z roku 1938, počítají správně.",
+   "content_text": "Kamera měří loket a počítadlo hlídá jedinou čáru. Šum ji překračuje znovu a znovu. Dvojice čar a paměť, nápad z roku 1938, počítají správně.",
+   "image": "https://korczis.github.io/og/cs-blog-six-push-ups-counted-as-fifteen.png",
+   "banner_image": "https://korczis.github.io/covers/cs-six-push-ups-counted-as-fifteen.svg",
+   "date_published": "2026-12-07T00:00:00Z",
+   "tags": [
+    "Věda a vizualizace",
+    "TypeScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Graf: Napočítáno ze 6. Jedna čára: 15; Jedna čára, vyhlazeno: 9; Dvě čáry, 50° od sebe: 6; Dvě čáry, 2° od sebe: 9.",
+    "commits": [
+     "https://github.com/korczis/algoglyph/commit/aa43cb4a"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/algoglyph/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/six-push-ups-counted-as-fifteen/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/guess-first-then-run-both/",
+   "url": "https://korczis.github.io/cs/blog/guess-first-then-run-both/",
+   "language": "cs",
+   "title": "Nejdřív hádejte, pak spusťte obojí",
+   "summary": "Dijkstra, nebo A*? Interaktivní pokus se před spuštěním zeptá na váš tip. Na jedné mapě A* ušetří skoro půlku práce, na jiné vůbec nic.",
+   "content_text": "Dijkstra, nebo A*? Interaktivní pokus se před spuštěním zeptá na váš tip. Na jedné mapě A* ušetří skoro půlku práce, na jiné vůbec nic.",
+   "image": "https://korczis.github.io/og/cs-blog-guess-first-then-run-both.png",
+   "banner_image": "https://korczis.github.io/covers/cs-guess-first-then-run-both.svg",
+   "date_published": "2026-12-06T00:00:00Z",
+   "tags": [
+    "Věda a vizualizace",
+    "TypeScript",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Graf: Dijkstra / A*. Zeď s průchodem stranou: 219 / 125; Průchod na přímé spojnici: 187 / 17; Zavřená zeď, cesta neexistuje: 130 / 130; Vypnutý odhad: 219 / 219.",
+    "commits": [
+     "https://github.com/korczis/algoglyph/commit/3a4660a0"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/algoglyph/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/guess-first-then-run-both/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/when-silence-means-consent/",
+   "url": "https://korczis.github.io/cs/blog/when-silence-means-consent/",
+   "language": "cs",
+   "title": "Kdy mlčení znamená souhlas a kdy ne",
+   "summary": "Agenti hodinu čekali na kolegu, který neodpovídal, a vlastník musel příkaz opakovat. Nové pravidlo přesně říká, o čem smí rozhodnout mlčení.",
+   "content_text": "Agenti hodinu čekali na kolegu, který neodpovídal, a vlastník musel příkaz opakovat. Nové pravidlo přesně říká, o čem smí rozhodnout mlčení.",
+   "image": "https://korczis.github.io/og/cs-blog-when-silence-means-consent.png",
+   "banner_image": "https://korczis.github.io/covers/cs-when-silence-means-consent.svg",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "Inženýrství AI",
+    "Majordomus"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Kdo rozhoduje, když agent uvázne. Práce uvázla; Je tu příkaz?; Provést; Co chybí?; Zeptat se vlastníka; Udělat práci; Návrh všem, 10 minut; Dohodnout se; Pokračovat.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/bace40eaa71a"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/when-silence-means-consent/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/the-font-nobody-had-ever-seen/",
+   "url": "https://korczis.github.io/cs/blog/the-font-nobody-had-ever-seen/",
+   "language": "cs",
+   "title": "Písmo, které nikdo nikdy neviděl",
+   "summary": "Web měl Inter první v seznamu písem, ale nikdy ho neposílal, takže ho nikdo neviděl. Správné nasazení chtělo třetinu bajtů a vyladěnou náhradu.",
+   "content_text": "Web měl Inter první v seznamu písem, ale nikdy ho neposílal, takže ho nikdo neviděl. Správné nasazení chtělo třetinu bajtů a vyladěnou náhradu.",
+   "image": "https://korczis.github.io/og/cs-blog-the-font-nobody-had-ever-seen.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-font-nobody-had-ever-seen.svg",
+   "date_published": "2026-12-04T00:00:00Z",
+   "tags": [
+    "Web",
+    "CSS"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Graf: Velikost. Celé variabilní písmo: 352 240 bajtů; Výběr: 113 924 bajtů.",
+    "commits": [
+     "https://github.com/korczis/sonic-playground/commit/1635d8f4",
+     "https://github.com/korczis/sonic-playground/commit/310ff5d9"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/sonic-playground/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-font-nobody-had-ever-seen/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/daily-bilingual-blog/",
+   "url": "https://korczis.github.io/cs/blog/daily-bilingual-blog/",
+   "language": "cs",
+   "title": "Denní blog česky i anglicky, pod kontrolami webu",
+   "summary": "Proč má tento web blog, jak se článek jediným příkazem založí česky i anglicky a které kontroly musí projít, než se zveřejní.",
+   "content_text": "Proč má tento web blog, jak se článek jediným příkazem založí česky i anglicky a které kontroly musí projít, než se zveřejní.",
+   "image": "https://korczis.github.io/og/cs-blog-daily-bilingual-blog.png",
+   "banner_image": "https://korczis.github.io/covers/cs-daily-bilingual-blog.svg",
+   "date_published": "2026-12-03T00:00:00Z",
+   "tags": [
+    "Blog",
+    "Zola",
+    "Majordomus"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Od jednoho příkazu ke čtenáři. npm run post; Koncepty česky a anglicky; Napsané texty; npm run derive; Open Graph; Seznamy ve slovníku; llms.txt; npm run check; Opravit a spustit znovu; Hook před pushem; CI; master; GitHub Pages; a další: 5.",
+    "commits": [],
+    "works": [],
+    "translations": {
+     "en": "https://korczis.github.io/blog/daily-bilingual-blog/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/withheld-until-it-is-safe/",
+   "url": "https://korczis.github.io/cs/blog/withheld-until-it-is-safe/",
+   "language": "cs",
+   "title": "Staženo, dokud to nebude bezpečné",
+   "summary": "Režim vizualizéru blikal při výchozím nastavení až 3,5krát za vteřinu, tedy nad limitem přístupnosti. Nejdřív se stáhl, opravovat se bude potom.",
+   "content_text": "Režim vizualizéru blikal při výchozím nastavení až 3,5krát za vteřinu, tedy nad limitem přístupnosti. Nejdřív se stáhl, opravovat se bude potom.",
+   "image": "https://korczis.github.io/og/cs-blog-withheld-until-it-is-safe.png",
+   "banner_image": "https://korczis.github.io/covers/cs-withheld-until-it-is-safe.svg",
+   "date_published": "2026-12-02T00:00:00Z",
+   "tags": [
+    "Média a umění",
+    "JavaScript",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Graf: Místní bliknutí za vteřinu / Bliknutí celé plochy za vteřinu. Běh 1: 3 / 3,5; Běh 2: 2,5 / 3,5; Běh 3: 2,5 / 2,5.",
+    "commits": [
+     "https://github.com/korczis/sonic-playground/commit/f7a91edd"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/sonic-playground/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/withheld-until-it-is-safe/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/three-programs-called-awk/",
+   "url": "https://korczis.github.io/cs/blog/three-programs-called-awk/",
+   "language": "cs",
+   "title": "Tři programy jménem awk",
+   "summary": "Kontrola odkazů procházela na notebooku a na sestavovacím serveru padala. Obojí byl awk, jen pokaždé jiný. Pomohla kontrola, která konstrukci zakáže.",
+   "content_text": "Kontrola odkazů procházela na notebooku a na sestavovacím serveru padala. Obojí byl awk, jen pokaždé jiný. Pomohla kontrola, která konstrukci zakáže.",
+   "image": "https://korczis.github.io/og/cs-blog-three-programs-called-awk.png",
+   "banner_image": "https://korczis.github.io/covers/cs-three-programs-called-awk.svg",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "Systémy a infrastruktura",
+    "Shell",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "code",
+    "image_alt": "Kód: Jedno jméno, víc programů. line ~ /^ {0,3}(=+|-+)[ \\t]*$/.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/54dfc235acba"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/three-programs-called-awk/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/the-build-nobody-tested/",
+   "url": "https://korczis.github.io/cs/blog/the-build-nobody-tested/",
+   "language": "cs",
+   "title": "Sestavení, které nikdo netestoval",
+   "summary": "Na notebooku prošlo všech 190 testů a první hlídané nasazení web odmítlo. Různé verze jednoho nástroje stavěly různé weby.",
+   "content_text": "Na notebooku prošlo všech 190 testů a první hlídané nasazení web odmítlo. Různé verze jednoho nástroje stavěly různé weby.",
+   "image": "https://korczis.github.io/og/cs-blog-the-build-nobody-tested.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-build-nobody-tested.svg",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "Web",
+    "Testování",
+    "Zola"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Jedna verze pro všechny. .zola-version; Hook před commitem; Testy v CI; Nasazení na GitHub Pages; Nasazení zrcadla na GitLabu; Commit odmítnut.",
+    "commits": [
+     "https://github.com/korczis/u-tygra/commit/d0ae9c9"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/u-tygra/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-build-nobody-tested/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/an-installer-that-runs-what-it-installs/",
+   "url": "https://korczis.github.io/cs/blog/an-installer-that-runs-what-it-installs/",
+   "language": "cs",
+   "title": "Instalátor, který spustí, co instaluje",
+   "summary": "Instalátor ohlásil na staré ARM desce úspěch a nechal tam program, který se nespustí. Kontrolní součet dokládá, co dorazilo, ne že to tu poběží.",
+   "content_text": "Instalátor ohlásil na staré ARM desce úspěch a nechal tam program, který se nespustí. Kontrolní součet dokládá, co dorazilo, ne že to tu poběží.",
+   "image": "https://korczis.github.io/og/cs-blog-an-installer-that-runs-what-it-installs.png",
+   "banner_image": "https://korczis.github.io/covers/cs-an-installer-that-runs-what-it-installs.svg",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "Systémy a infrastruktura",
+    "Shell"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Vyzkoušet dřív než nainstalovat. Stáhnout sestavení pro glibc; Ověřeno?; Nic se neinstaluje; Běží tady?; Nainstalovat; Stáhnout sestavení pro musl; Spustí se?.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/6b014b567219"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/an-installer-that-runs-what-it-installs/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/waiting-for-the-right-newline/",
+   "url": "https://korczis.github.io/cs/blog/waiting-for-the-right-newline/",
+   "language": "cs",
+   "title": "Čekání na ten správný konec řádku",
+   "summary": "Snímání obrazovky přes USB občas spadlo s hláškou „unsupported wire type 4“. Protokol byl v pořádku, program jen začal poslouchat o řádek dřív.",
+   "content_text": "Snímání obrazovky přes USB občas spadlo s hláškou „unsupported wire type 4“. Protokol byl v pořádku, program jen začal poslouchat o řádek dřív.",
+   "image": "https://korczis.github.io/og/cs-blog-waiting-for-the-right-newline.png",
+   "banner_image": "https://korczis.github.io/covers/cs-waiting-for-the-right-newline.svg",
+   "date_published": "2026-11-28T00:00:00Z",
+   "tags": [
+    "Nástroje",
+    "Python",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "code",
+    "image_alt": "Kód: Čekání na ten správný konec řádku. unsupported wire type 4.",
+    "commits": [
+     "https://github.com/korczis/prismatic-flipperzero/commit/ea87232"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/prismatic-flipperzero/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/waiting-for-the-right-newline/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/the-lock-that-forgot-who-was-alive/",
+   "url": "https://korczis.github.io/cs/blog/the-lock-that-forgot-who-was-alive/",
+   "language": "cs",
+   "title": "Zámek, který zapomněl, kdo žije",
+   "summary": "Zámek si pamatoval, kdy počítač nastartoval. Na macOS se ten čas posune s každou opravou hodin, a živý proces najednou vypadal dávno mrtvý.",
+   "content_text": "Zámek si pamatoval, kdy počítač nastartoval. Na macOS se ten čas posune s každou opravou hodin, a živý proces najednou vypadal dávno mrtvý.",
+   "image": "https://korczis.github.io/og/cs-blog-the-lock-that-forgot-who-was-alive.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-lock-that-forgot-who-was-alive.svg",
+   "date_published": "2026-11-27T00:00:00Z",
+   "tags": [
+    "Systémy a infrastruktura",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Jak byl živý držitel prohlášen za mrtvého. Držitel vezme zámek; Zapíše pid a čas startu; Oprava hodin; Čas startu přepočítán; Stejný start?; Držitel prohlášen za mrtvého; Dva držitelé.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/cb00b23fef32"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-lock-that-forgot-who-was-alive/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/the-checker-that-read-another-source/",
+   "url": "https://korczis.github.io/cs/blog/the-checker-that-read-another-source/",
+   "language": "cs",
+   "title": "Kontrola, která četla jiný zdroj",
+   "summary": "Každé nasazení padalo, protože stránka a její kontrola napočítaly něco jiného. Obě čísla byla správná. Každé se četlo z jiného souboru.",
+   "content_text": "Každé nasazení padalo, protože stránka a její kontrola napočítaly něco jiného. Obě čísla byla správná. Každé se četlo z jiného souboru.",
+   "image": "https://korczis.github.io/og/cs-blog-the-checker-that-read-another-source.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-checker-that-read-another-source.svg",
+   "date_published": "2026-11-26T00:00:00Z",
+   "tags": [
+    "Majordomus",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Jedna stránka, dvě čtení. Sestavení; Čerstvé čtení; Repozitář; Uložená projekce; Stránka; Kontrola; Nasazení odmítnuto.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/6c773ada06a6"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-checker-that-read-another-source/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/when-the-docstring-is-wrong/",
+   "url": "https://korczis.github.io/cs/blog/when-the-docstring-is-wrong/",
+   "language": "cs",
+   "title": "Když se v počtech mýlí dokumentace",
+   "summary": "Při přenosu bayesovské kalkulačky do kapesního zařízení dal kód 0,988 a jeho dokumentace 0,976. Kdo má pravdu, rozhodne trocha ručního počítání.",
+   "content_text": "Při přenosu bayesovské kalkulačky do kapesního zařízení dal kód 0,988 a jeho dokumentace 0,976. Kdo má pravdu, rozhodne trocha ručního počítání.",
+   "image": "https://korczis.github.io/og/cs-blog-when-the-docstring-is-wrong.png",
+   "banner_image": "https://korczis.github.io/covers/cs-when-the-docstring-is-wrong.svg",
+   "date_published": "2026-11-25T00:00:00Z",
+   "tags": [
+    "Bezpečnost a OSINT",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Graf: Jistota / Šance násobí. první: 0,8 / 4; druhý: 0,7 / 2,333; třetí: 0,9 / 9.",
+    "commits": [
+     "https://github.com/korczis/prismatic-flipperzero/commit/30d303a"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/prismatic-flipperzero/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/when-the-docstring-is-wrong/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/the-sound-that-survives-a-page/",
+   "url": "https://korczis.github.io/cs/blog/the-sound-that-survives-a-page/",
+   "language": "cs",
+   "title": "Zvuk, který přežije změnu stránky",
+   "summary": "V akustické laboratoři v prohlížeči každý odchod ze stránky vše umlčel. Teď tón hraje dál a zastaví se jen měření. Co a proč, říká jedna tabulka.",
+   "content_text": "V akustické laboratoři v prohlížeči každý odchod ze stránky vše umlčel. Teď tón hraje dál a zastaví se jen měření. Co a proč, říká jedna tabulka.",
+   "image": "https://korczis.github.io/og/cs-blog-the-sound-that-survives-a-page.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-sound-that-survives-a-page.svg",
+   "date_published": "2026-11-24T00:00:00Z",
+   "tags": [
+    "Věda a vizualizace",
+    "JavaScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Tabulka: Vlastník → Při odchodu. Měření, referenční úroveň: zastaví se, pokud nejdete na jinou měřicí stránku; Tón, sekvence, studio: hraje dál; Syntezátor, držené noty: hrají dál; Mikrofon laboratoře: zůstává zapnutý.",
+    "commits": [
+     "https://github.com/korczis/oscilla/commit/a6d667252"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/oscilla/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-sound-that-survives-a-page/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/a-grammar-from-music-to-picture/",
+   "url": "https://korczis.github.io/cs/blog/a-grammar-from-music-to-picture/",
+   "language": "cs",
+   "title": "Gramatika od hudby k obrazu",
+   "summary": "Každý režim hudebního vizualizéru měl vlastní představu o tom, co je hlasité, jasné a v rytmu. Společné mapování jim dalo řeč i stejné meze.",
+   "content_text": "Každý režim hudebního vizualizéru měl vlastní představu o tom, co je hlasité, jasné a v rytmu. Společné mapování jim dalo řeč i stejné meze.",
+   "image": "https://korczis.github.io/og/cs-blog-a-grammar-from-music-to-picture.png",
+   "banner_image": "https://korczis.github.io/covers/cs-a-grammar-from-music-to-picture.svg",
+   "date_published": "2026-11-23T00:00:00Z",
+   "tags": [
+    "Média a umění",
+    "JavaScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Tabulka: V hudbě → V obraze. Tónina: Odstín, umístěný na kvintovém kruhu; Jak zřetelně jedna tónina zní: Sytost; Jas barvy zvuku: Světlost; Doba a takt: Pulzy a lehké předjímání; Kopák, virbl, činely: Silný, střední a rozptýlený důraz; a další: 1.",
+    "commits": [
+     "https://github.com/korczis/sonic-playground/commit/2af9e198"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/sonic-playground/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/a-grammar-from-music-to-picture/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/one-paragraph-on-sixty-pages/",
+   "url": "https://korczis.github.io/cs/blog/one-paragraph-on-sixty-pages/",
+   "language": "cs",
+   "title": "Jeden odstavec na šedesáti stránkách",
+   "summary": "Webová příručka opakovala 94 odstavců napříč stránkami. Přesun každého do jedné sdílené šablony nesměl na žádné stránce změnit ani bajt.",
+   "content_text": "Webová příručka opakovala 94 odstavců napříč stránkami. Přesun každého do jedné sdílené šablony nesměl na žádné stránce změnit ani bajt.",
+   "image": "https://korczis.github.io/og/cs-blog-one-paragraph-on-sixty-pages.png",
+   "banner_image": "https://korczis.github.io/covers/cs-one-paragraph-on-sixty-pages.svg",
+   "date_published": "2026-11-22T00:00:00Z",
+   "tags": [
+    "Znalosti",
+    "Python"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "outline",
+    "image_alt": "Osnova: Jeden odstavec na šedesáti stránkách. Úvod; Nejdřív otázka pro redakci; Důkaz po bajtech; Co nástroj odmítl; Kdy se to hodí.",
+    "commits": [
+     "https://github.com/korczis/kompendium-epistemicke-anihilace/commit/f601b1a5"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/kompendium-epistemicke-anihilace/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/one-paragraph-on-sixty-pages/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/the-locomotive-without-power/",
+   "url": "https://korczis.github.io/cs/blog/the-locomotive-without-power/",
+   "language": "cs",
+   "title": "Lokomotiva, která jede, ale koupit nejde",
+   "summary": "Dopravní bot vybíral nejrychlejší lokomotivu, která na trati jede. S příchodem elektrických nekoupil žádnou a hotové tratě zůstaly prázdné.",
+   "content_text": "Dopravní bot vybíral nejrychlejší lokomotivu, která na trati jede. S příchodem elektrických nekoupil žádnou a hotové tratě zůstaly prázdné.",
+   "image": "https://korczis.github.io/og/cs-blog-the-locomotive-without-power.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-locomotive-without-power.svg",
+   "date_published": "2026-11-21T00:00:00Z",
+   "tags": [
+    "Učení a experimenty",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Graf: Změna hodnoty firmy. Přehrávka 1: +27,5 %; Přehrávka 2: −5,2 %; Přehrávka 3: −4,2 %; Přehrávka 4: −5,7 %; Přehrávka 5, 6, 7: 0.",
+    "commits": [
+     "https://github.com/korczis/OpenTTD/commit/05aa9a18c3"
+    ],
+    "works": [],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-locomotive-without-power/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/agents-that-leave-records/",
+   "url": "https://korczis.github.io/cs/blog/agents-that-leave-records/",
+   "language": "cs",
+   "title": "Agenti, kteří nechávají záznamy, ne zprávy",
+   "summary": "Několika agentům v jednom repozitáři chat nestačí. Typované a podepsané záznamy s autorem, revizí a platností říkají, co z toho ještě platí.",
+   "content_text": "Několika agentům v jednom repozitáři chat nestačí. Typované a podepsané záznamy s autorem, revizí a platností říkají, co z toho ještě platí.",
+   "image": "https://korczis.github.io/og/cs-blog-agents-that-leave-records.png",
+   "banner_image": "https://korczis.github.io/covers/cs-agents-that-leave-records.svg",
+   "date_published": "2026-11-20T00:00:00Z",
+   "tags": [
+    "Inženýrství AI",
+    "Majordomus",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Vývojový diagram: Život koordinačního záznamu. Agent zapíše záznam; Přijetí; Odmítnuto s důvodem; Podepsaný žurnál; Složení stavu; Platné záznamy; Zastaralé, s důvodem; Konflikty.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/92b817cabd60",
+     "https://github.com/korczis/prismatic-majordomus/commit/b127de10b342"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/agents-that-leave-records/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/cs/blog/a-count-that-agrees-with-its-word/",
+   "url": "https://korczis.github.io/cs/blog/a-count-that-agrees-with-its-word/",
+   "language": "cs",
+   "title": "Počet, který ladí se svým slovem",
+   "summary": "Generovaná stránka jednou splete tvar slova za číslem. Kontrola nad sestaveným webem čte text jako čtenář a takovou větu odmítne, česky i anglicky.",
+   "content_text": "Generovaná stránka jednou splete tvar slova za číslem. Kontrola nad sestaveným webem čte text jako čtenář a takovou větu odmítne, česky i anglicky.",
+   "image": "https://korczis.github.io/og/cs-blog-a-count-that-agrees-with-its-word.png",
+   "banner_image": "https://korczis.github.io/covers/cs-a-count-that-agrees-with-its-word.svg",
+   "date_published": "2026-11-19T00:00:00Z",
+   "tags": [
+    "Web",
+    "JavaScript",
+    "Testování"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "outline",
+    "image_alt": "Osnova: Počet, který ladí se svým slovem. Úvod; Kontrolovat stránku, ne šablonu; Co bylo potřeba vynechat; Dvě cesty k opravě.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/cd94bf50"
+    ],
+    "works": [
+     "https://korczis.github.io/cs/work/korczis-github-io/"
+    ],
+    "translations": {
+     "en": "https://korczis.github.io/blog/a-count-that-agrees-with-its-word/"
+    }
+   }
+  }
+ ]
+}

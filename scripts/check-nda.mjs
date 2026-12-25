@@ -2,12 +2,13 @@
 // NDA gate: no name under a confidentiality agreement may reach this public repository or the
 // site built from it. The names are never in the repository (scripts/lib/nda.mjs says where they
 // come from); this gate scans, case-insensitively, as whole words and in their Czech case forms,
-// as written and with entities, \u escapes and percent-encoding decoded:
+// as written and with entities, string escapes and percent-encoding decoded:
 //   - every tracked text file, and every untracked file git would add (binaries and the vendor
 //     bundles are skipped);
 //   - the built site, when given a directory (--site public), every file of any size;
 //   - the path of each of those files, since a path is published as an address;
 //   - every commit message and the branch name in origin/master..HEAD.
+// The words of a name may be parted by a line break, markup or the hyphen of a path.
 // It prints only "<file>:<line> matches a denylisted name", never the name.
 //
 // With no denylist it skips locally (exit 0), but fails in CI (CI set), because there a missing

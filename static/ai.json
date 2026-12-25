@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.1",
- "tree": "1fcd68ee01ab77ae95bee649c2119bb80be26424c7be39af933aa0c51dfd446b",
+ "tree": "ead44516b11ddac34b8626f0cf7c5ad04bf28e476b4dbd0eb6d39a1366569ef0",
  "counts": {
-  "objects": 192,
+  "objects": 196,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -13,20 +13,20 @@
    "document": 10,
    "intent": 2,
    "issue": 10,
-   "knowledge": 13,
+   "knowledge": 16,
    "mesh-declaration": 1,
    "milestone": 5,
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 99,
+   "rule": 100,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 433,
+  "capabilities": 437,
   "mcp_tools": 220,
-  "mcp_resources": 250,
+  "mcp_resources": 254,
   "http_routes": 224
  },
  "objects": [
@@ -511,6 +511,14 @@
    "path": ".ai/repo/knowledge/curated/gitlab-token-secret.md"
   },
   {
+   "uri": "majordomus://knowledge/landing-a-stack-of-small-changes",
+   "kind": "knowledge",
+   "identity": "landing-a-stack-of-small-changes",
+   "title": "Small stacked pull requests land through the top one; the derived files are regenerated, never merged by hand",
+   "description": "Before splitting a large change of the hub into several pull requests, or when a pull request shows DIRTY and no check runs.",
+   "path": ".ai/repo/knowledge/curated/landing-a-stack-of-small-changes.md"
+  },
+  {
    "uri": "majordomus://knowledge/landing-conversion",
    "kind": "knowledge",
    "identity": "landing-conversion",
@@ -573,6 +581,22 @@
    "title": "Chart and graph mount points take their size from width and height; grid items need min-w-0",
    "description": "When a visual (Cytoscape, ECharts, Chart.js, p5) is added or its card layout changes.",
    "path": ".ai/repo/knowledge/curated/viz-mount-sizing.md"
+  },
+  {
+   "uri": "majordomus://knowledge/what-a-green-gate-does-not-see",
+   "kind": "knowledge",
+   "identity": "what-a-green-gate-does-not-see",
+   "title": "After 62 green gates an independent review found nine defects: what each gate was blind to",
+   "description": "Before writing or trusting a gate of this site: which kinds of defect passed every gate, and the planted defect that now refuses each.",
+   "path": ".ai/repo/knowledge/curated/what-a-green-gate-does-not-see.md"
+  },
+  {
+   "uri": "majordomus://knowledge/working-on-the-hub-from-a-loaded-workstation",
+   "kind": "knowledge",
+   "identity": "working-on-the-hub-from-a-loaded-workstation",
+   "title": "Pinned tools, inherited git variables, a loaded host: what makes a local run of the gates lie",
+   "description": "Before running the gates, the audit or a scratch repository of the hub on a workstation shared by several sessions.",
+   "path": ".ai/repo/knowledge/curated/working-on-the-hub-from-a-loaded-workstation.md"
   },
   {
    "uri": "majordomus://mesh-declaration/mesh",
@@ -1261,6 +1285,14 @@
    "title": "Every blog post exists in every language, dated and tagged alike, with no draft left; it is linked everywhere it belongs",
    "description": "content/blog/ holds the blog, newest first; each post is <slug>.md plus a translation per language with the same date, the same number of tags (paired by position), the same glossary terms (blog always), template post.html, schema post and the Open Graph card og/<prefix>blog-<slug>.png; scripts/new-post.mjs starts a post and scripts/check-blog.mjs refuses a missing language, a mismatch a cross-language link, a leftover DRAFT: or a block that does not parse.",
    "path": ".ai/repo/rules/project/blog-bilingual.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.blog-pictures@1",
+   "kind": "rule",
+   "identity": "project.blog-pictures@1",
+   "title": "Every blog post has its own picture, drawn from its own text, and links both ways to what it is about",
+   "description": "A post's cover, social card, alt text, preview labels and feed entry are derived from its Markdown by scripts/lib/post-art.mjs and scripts/lib/posts.mjs (its flowchart, else its table, code or outline); no picture is made, chosen or named by hand, no two posts of a language share one, and a project a post links shows that post on its own page.",
+   "path": ".ai/repo/rules/project/blog-pictures.v1.md"
   },
   {
    "uri": "majordomus://rule/project.bot-discoverability@1",

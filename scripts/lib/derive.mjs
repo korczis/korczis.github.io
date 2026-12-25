@@ -142,16 +142,20 @@ export function clip(text, max, { min = 0, pad = '', measure = null } = {}) {
 }
 
 // The longest finished part of a text within max characters: the whole of it, else up to its last
-// sentence end, else up to its last comma, semicolon, colon or dash; null when neither leaves min
-// characters. A preview must not stop in the middle of a thought (rule project.seo-derived).
+// sentence end, else up to its last comma, semicolon, colon or dash, closed with a full stop; null
+// when neither leaves min characters. A preview must not stop in the middle of a thought (rule project.seo-derived).
 export function finished(text, max, min = 0) {
   if (text.length <= max) return text;
   const room = text.slice(0, max + 1);
   const part = room.match(/^(.*[.!?])\s/)?.[1];
   if (part?.length >= min) return part;
   const phrase = room.match(/^(.*\S)\s*[,;:–—]\s/)?.[1];
-  return phrase?.length >= min ? phrase : null;
+  return phrase?.length >= min ? closed(phrase) : null;
 }
+
+// Whether a description ends as a sentence does: a search result or a shared link shows it alone.
+export const ended = (text) => /[.!?…]["”“)]?$/.test(text);
+export const closed = (text) => (ended(text) ? text : `${text.replace(/[\s,;:–—-]+$/, '')}.`);
 
 // A page's search title (<title>): its seo_title, else its title with the site's name. A bare name
 // ("Services") tells a searcher nothing, so when the sharing title opens with it and says more, that

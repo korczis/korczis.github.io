@@ -94,16 +94,18 @@
 {{ <badge label={trans(key=st.label, lang=lang)} tone={st.tone} dot={dot} /> }}
 {%- endcomponent %}
 
-{#- What a live project's production serves and whether a browser checked it, with the day it was
-    measured (data/production.json, rule project.deployed-is-current): the commit links the commit, the
-    check its run. A project without a measured production renders nothing. -#}
+{#- What a live project's production serves, how that stands to its trunk and whether a browser
+    checked it, each state in words and not by its colour alone, with the day it was measured
+    (data/production.json, rule project.deployed-is-current): the commit links the commit, a check
+    that ran links its run. A project without a measured production renders nothing. -#}
 {% component production_state(repo: string, lang: string) %}
 {%- set pd = load_data(path="data/production.json") -%}
 {%- set ui = load_data(path="data/ui.toml") -%}
 {%- for p in pd.projects %}{% if p.repo == repo and p.served %}
 <p class="relative z-10 flex flex-wrap items-center gap-2 text-xs text-gray-600 dark:text-gray-400" data-production="{{ repo }}">
-  {{ <badge label={trans(key="prod_state_serves", lang=lang) | replace(from="{commit}", to=p.served | truncate(length=8, end=""))} tone={ui.production.deploy[p.deploy.state]} dot={true} href={p.source ~ "/commit/" ~ p.served} /> }}
-  {% if p.verify.run %}{{ <badge label={trans(key="prod_state_check", lang=lang) | replace(from="{state}", to=trans(key="prod_verify_" ~ p.verify.state, lang=lang))} tone={ui.production.verify[p.verify.state]} dot={true} href={p.verify.run} /> }}{% endif %}
+  {{ <badge label={trans(key="prod_state_serves", lang=lang) | replace(from="{commit}", to=p.served | truncate(length=8, end="")) | replace(from="{state}", to=trans(key="prod_deploy_" ~ p.deploy.state, lang=lang))} tone={ui.production.deploy[p.deploy.state]} dot={true} href={p.source ~ "/commit/" ~ p.served} /> }}
+  {% if p.verify.run %}{% set run = p.verify.run %}{% else %}{% set run = "" %}{% endif -%}
+  {{ <badge label={trans(key="prod_state_check", lang=lang) | replace(from="{state}", to=trans(key="prod_verify_" ~ p.verify.state, lang=lang))} tone={ui.production.verify[p.verify.state]} dot={true} href={run} /> }}
   <time datetime="{{ pd.measured_at }}" class="tabular">{{ trans(key="prod_state_measured", lang=lang) | replace(from="{date}", to=pd.measured_at | date(format=trans(key="fmt_date_short", lang=lang), locale=trans(key="date_locale", lang=lang))) }}</time>
 </p>
 {%- endif %}{% endfor %}
@@ -364,13 +366,14 @@
 <time datetime="{{ date | truncate(length=10, end='') }}">{{ trans(key="derive_date", lang=lang) | replace(from="{day}", to=(dp[2] | int) ~ "") | replace(from="{month}", to=months_l[(dp[1] | int) - 1]) | replace(from="{year}", to=dp[0]) }}</time>
 {%- endcomponent %}
 
-{#- A blog post as a card (Flowbite Pro publisher blog-sections/cards-image, featured-post): its Open
-    Graph card as the cover, the date and reading time, the title (its link stretched over the card,
+{#- A blog post as a card (Flowbite Pro publisher blog-sections/cards-image, featured-post): the
+    picture of its own text as the cover (data/posts.json, scripts/build-posts.mjs), the date and reading time, the title (its link stretched over the card,
     as evidence_card does), the description and the tags, each a link to its tag page above the
     stretched link. `featured` lays it out wide, cover beside the text, the cover loaded eagerly. -#}
 {% component post_card(p, lang: string, featured: bool = false, level: string = "h3") %}
+{%- set pd = load_data(path="data/posts.json") %}{% set pslug = p.relative_path | split(pat="/") | last | split(pat=".") | first -%}
 <article class="group relative flex min-w-0 flex-col overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm hover:shadow-lg focus-within:ring-4 focus-within:ring-primary-300 dark:border-gray-700 dark:bg-gray-800 dark:focus-within:ring-primary-800{% if featured %} lg:flex-row{% endif %}">
-  <img src="{{ get_url(path=p.extra.og_image) }}" alt="" width="1200" height="630" {% if featured %}fetchpriority="high"{% else %}loading="lazy" decoding="async"{% endif %} class="aspect-[1200/630] w-full bg-gray-900 object-cover object-left{% if featured %} lg:w-1/2 lg:shrink-0{% endif %}">
+  <img src="{{ get_url(path=pd.posts[pslug].langs[lang].cover, cachebust=true) }}" alt="" width="1200" height="630" {% if featured %}fetchpriority="high"{% else %}loading="lazy" decoding="async"{% endif %} class="aspect-[1200/630] w-full bg-gray-900 object-contain{% if featured %} lg:w-1/2 lg:shrink-0{% endif %}">
   <div class="flex min-w-0 flex-1 flex-col p-5{% if featured %} lg:p-8{% endif %}">
     <p class="tabular flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-gray-600 dark:text-gray-400">
       <span class="inline-flex items-center gap-1.5">{{ <icon name="calendar" class="h-4 w-4" /> }}{{ <post_date date={p.date} lang={lang} /> }}</span>

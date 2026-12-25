@@ -1,0 +1,982 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Blog of Tomas Korcak",
+ "description": "Short posts on evidence, AI agents and the tools behind this site, in English and Czech",
+ "home_page_url": "https://korczis.github.io/blog/",
+ "feed_url": "https://korczis.github.io/feed.json",
+ "language": "en",
+ "icon": "https://korczis.github.io/og/blog.png",
+ "authors": [
+  {
+   "name": "Tomas Korcak",
+   "url": "https://korczis.github.io/about/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://korczis.github.io/blog/the-property-nobody-waited-for/",
+   "url": "https://korczis.github.io/blog/the-property-nobody-waited-for/",
+   "language": "en",
+   "title": "The property nobody waited for",
+   "summary": "Every post here now draws its picture from its own text. Its property tests passed at once, and most of the defects planted to test them passed too.",
+   "content_text": "Every post here now draws its picture from its own text. Its property tests passed at once, and most of the defects planted to test them passed too.",
+   "image": "https://korczis.github.io/og/blog-the-property-nobody-waited-for.png",
+   "banner_image": "https://korczis.github.io/covers/the-property-nobody-waited-for.svg",
+   "date_published": "2026-12-25T00:00:00Z",
+   "tags": [
+    "Testing",
+    "JavaScript",
+    "Web"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Table: Planted defect → Before · After. Nodes wider than the picture: passed · refused; Labels cut short: passed · refused; A bar as long as the root of its number: refused · refused.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/48f3e471"
+    ],
+    "works": [],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-property-nobody-waited-for/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/why-would-your-time-be-worth-more/",
+   "url": "https://korczis.github.io/blog/why-would-your-time-be-worth-more/",
+   "language": "en",
+   "title": "Being late is a sign of disrespect",
+   "summary": "Or: what the fuck makes you think your time is worth more than mine? An essay on lateness, respect and what the experiments measured.",
+   "content_text": "Or: what the fuck makes you think your time is worth more than mine? An essay on lateness, respect and what the experiments measured.",
+   "image": "https://korczis.github.io/og/blog-why-would-your-time-be-worth-more.png",
+   "banner_image": "https://korczis.github.io/covers/why-would-your-time-be-worth-more.svg",
+   "date_published": "2026-12-23T00:00:00Z",
+   "tags": [
+    "Essay",
+    "Meetings"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "outline",
+    "image_alt": "Outline: Being late is a sign of disrespect. Introduction; We agreed on 10:00; Punctuality is not an obsession with time; What the experiments found; The small economics of thoughtlessness; Does that work for you?; A currency you cannot earn back; and 2 more.",
+    "commits": [],
+    "works": [],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/why-would-your-time-be-worth-more/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/every-flag-of-masscan-typed/",
+   "url": "https://korczis.github.io/blog/every-flag-of-masscan-typed/",
+   "language": "en",
+   "title": "Every flag of masscan, typed",
+   "summary": "A fork that gives a port scanner's whole command line an HTTP API, MCP, WebMCP and GraphQL from one contract, checked against its C source.",
+   "content_text": "A fork that gives a port scanner's whole command line an HTTP API, MCP, WebMCP and GraphQL from one contract, checked against its C source.",
+   "image": "https://korczis.github.io/og/blog-every-flag-of-masscan-typed.png",
+   "banner_image": "https://korczis.github.io/covers/every-flag-of-masscan-typed.svg",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "Rust",
+    "MCP",
+    "GraphQL",
+    "OpenAPI",
+    "Security and OSINT"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: From a C parser to five surfaces. masscan's C source; Nothing missing?; One contract; Server in Rust; HTTP and OpenAPI; MCP tools; WebMCP in the browser; GraphQL; Command line; Reference, examples, site.",
+    "commits": [],
+    "works": [
+     "https://korczis.github.io/work/masscan/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/every-flag-of-masscan-typed/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/the-pages-nobody-could-reach/",
+   "url": "https://korczis.github.io/blog/the-pages-nobody-could-reach/",
+   "language": "en",
+   "title": "The thirty-two pages nobody could reach",
+   "summary": "No link on this site was broken, yet 32 pages were nearly unreachable. A link checker asks where links lead. Nobody had asked where they come from.",
+   "content_text": "No link on this site was broken, yet 32 pages were nearly unreachable. A link checker asks where links lead. Nobody had asked where they come from.",
+   "image": "https://korczis.github.io/og/blog-the-pages-nobody-could-reach.png",
+   "banner_image": "https://korczis.github.io/covers/the-pages-nobody-could-reach.svg",
+   "date_published": "2026-12-18T00:00:00Z",
+   "tags": [
+    "Web",
+    "JavaScript",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "outline",
+    "image_alt": "Outline: The thirty-two pages nobody could reach. Introduction; Two different questions; What counts as a link; Thirty-two from one omission; The check must be able to fail; Try it on yours.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/3ce1e37a"
+    ],
+    "works": [
+     "https://korczis.github.io/work/korczis-github-io/",
+     "https://korczis.github.io/work/grand-finale/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-pages-nobody-could-reach/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/unknown-is-not-silence/",
+   "url": "https://korczis.github.io/blog/unknown-is-not-silence/",
+   "language": "en",
+   "title": "Unknown is not silence",
+   "summary": "A plan that acts when you stop responding has to tell your silence from its own deafness. A week counts only if somebody was listening all along.",
+   "content_text": "A plan that acts when you stop responding has to tell your silence from its own deafness. A week counts only if somebody was listening all along.",
+   "image": "https://korczis.github.io/og/blog-unknown-is-not-silence.png",
+   "banner_image": "https://korczis.github.io/covers/unknown-is-not-silence.svg",
+   "date_published": "2026-12-17T00:00:00Z",
+   "tags": [
+    "Systems and infrastructure",
+    "Grand Finale",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: What an empty log means. No sign of life; Channels healthy?; Silence; Unknown; The plan pauses; Window over?; Ask the friends; Keep waiting.",
+    "commits": [
+     "https://github.com/korczis/grand-finale/commit/a1c45e7"
+    ],
+    "works": [
+     "https://korczis.github.io/work/grand-finale/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/unknown-is-not-silence/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/the-maze-that-filtered-itself-slow/",
+   "url": "https://korczis.github.io/blog/the-maze-that-filtered-itself-slow/",
+   "language": "en",
+   "title": "The maze that filtered itself to a halt",
+   "summary": "Wilson's algorithm draws every possible maze with equal chance. One tidy line made a million cells hopeless, and shuffling once put it right.",
+   "content_text": "Wilson's algorithm draws every possible maze with equal chance. One tidy line made a million cells hopeless, and shuffling once put it right.",
+   "image": "https://korczis.github.io/og/blog-the-maze-that-filtered-itself-slow.png",
+   "banner_image": "https://korczis.github.io/covers/the-maze-that-filtered-itself-slow.svg",
+   "date_published": "2026-12-16T00:00:00Z",
+   "tags": [
+    "Science and visualisation",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "code",
+    "image_alt": "Code: The tidy line. remaining.retain(|cell| !in_maze(cell));.",
+    "commits": [
+     "https://github.com/korczis/maze-rs/commit/75fc3d5",
+     "https://github.com/korczis/maze-rs/commit/0209789"
+    ],
+    "works": [
+     "https://korczis.github.io/work/maze-rs/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-maze-that-filtered-itself-slow/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/the-gate-that-demanded-the-leak/",
+   "url": "https://korczis.github.io/blog/the-gate-that-demanded-the-leak/",
+   "language": "en",
+   "title": "The gate that demanded the leak",
+   "summary": "A fix took private network addresses out of a public repository, and the build refused it: an older check required at least one address to be there.",
+   "content_text": "A fix took private network addresses out of a public repository, and the build refused it: an older check required at least one address to be there.",
+   "image": "https://korczis.github.io/og/blog-the-gate-that-demanded-the-leak.png",
+   "banner_image": "https://korczis.github.io/covers/the-gate-that-demanded-the-leak.svg",
+   "date_published": "2026-12-15T00:00:00Z",
+   "tags": [
+    "Security and OSINT",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "outline",
+    "image_alt": "Outline: The gate that demanded the leak. Introduction; Two rules, one file; Turn it round; Does it refuse what it should?; When a rule changes.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/cf41dd9a"
+    ],
+    "works": [
+     "https://korczis.github.io/work/korczis-github-io/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-gate-that-demanded-the-leak/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/one-wrong-bit-makes-two/",
+   "url": "https://korczis.github.io/blog/one-wrong-bit-makes-two/",
+   "language": "en",
+   "title": "One wrong bit makes two",
+   "summary": "FM stations send their name in a trickle of data next to the music. Errors there come in neighbouring pairs, and a decoder that knows it loses far less.",
+   "content_text": "FM stations send their name in a trickle of data next to the music. Errors there come in neighbouring pairs, and a decoder that knows it loses far less.",
+   "image": "https://korczis.github.io/og/blog-one-wrong-bit-makes-two.png",
+   "banner_image": "https://korczis.github.io/covers/one-wrong-bit-makes-two.svg",
+   "date_published": "2026-12-14T00:00:00Z",
+   "tags": [
+    "Science and visualisation",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Chart: Bad blocks before / After. first: 60 / 1; second: 172 / 40; third: 22 / 0.",
+    "commits": [
+     "https://github.com/korczis/algoglyph/commit/93fff5de"
+    ],
+    "works": [
+     "https://korczis.github.io/work/algoglyph/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/one-wrong-bit-makes-two/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/wait-for-the-thing-not-the-time/",
+   "url": "https://korczis.github.io/blog/wait-for-the-thing-not-the-time/",
+   "language": "en",
+   "title": "Wait for the thing, not the time",
+   "summary": "\"Sleep 300 ms\" in a browser test is a guess about the computer it runs on. Fixed sleeps became questions about the page, and the debt may only shrink.",
+   "content_text": "\"Sleep 300 ms\" in a browser test is a guess about the computer it runs on. Fixed sleeps became questions about the page, and the debt may only shrink.",
+   "image": "https://korczis.github.io/og/blog-wait-for-the-thing-not-the-time.png",
+   "banner_image": "https://korczis.github.io/covers/wait-for-the-thing-not-the-time.svg",
+   "date_published": "2026-12-13T00:00:00Z",
+   "tags": [
+    "Testing",
+    "JavaScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Table: The sleep was covering → The test now waits for. A deep link being opened: the announcement the page makes; A switch to the light theme: the theme, and the end of its colour transitions; Going back in history: the workspace the address names; and 2 more.",
+    "commits": [
+     "https://github.com/korczis/oscilla/commit/c5991fc94",
+     "https://github.com/korczis/oscilla/commit/57f551e14"
+    ],
+    "works": [
+     "https://korczis.github.io/work/oscilla/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/wait-for-the-thing-not-the-time/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/a-receptionist-that-cites-and-waits/",
+   "url": "https://korczis.github.io/blog/a-receptionist-that-cites-and-waits/",
+   "language": "en",
+   "title": "A receptionist that cites and waits",
+   "summary": "An assistant that drafts replies from your files can leak them politely. This one cites a file for every fact, keeps to its audience and never sends.",
+   "content_text": "An assistant that drafts replies from your files can leak them politely. This one cites a file for every fact, keeps to its audience and never sends.",
+   "image": "https://korczis.github.io/og/blog-a-receptionist-that-cites-and-waits.png",
+   "banner_image": "https://korczis.github.io/covers/a-receptionist-that-cites-and-waits.svg",
+   "date_published": "2026-12-12T00:00:00Z",
+   "tags": [
+    "AI engineering",
+    "SIG",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: From a question to a draft. Question; Ask the knowledge base; Allowed?; Refused, with the reason; Facts with files; Any fact?; The run fails; Draft from the template; Outbox, approved: false; A person decides.",
+    "commits": [
+     "https://github.com/korczis/sig/commit/34071b9",
+     "https://github.com/korczis/sig/commit/83d8d99"
+    ],
+    "works": [
+     "https://korczis.github.io/work/sig/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/a-receptionist-that-cites-and-waits/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/ask-git-before-the-api/",
+   "url": "https://korczis.github.io/blog/ask-git-before-the-api/",
+   "language": "en",
+   "title": "Ask git before you ask the API",
+   "summary": "A nightly check asked a shared, limited API about every live site, even when nothing had changed. One git command answers the same question for free.",
+   "content_text": "A nightly check asked a shared, limited API about every live site, even when nothing had changed. One git command answers the same question for free.",
+   "image": "https://korczis.github.io/og/blog-ask-git-before-the-api.png",
+   "banner_image": "https://korczis.github.io/covers/ask-git-before-the-api.svg",
+   "date_published": "2026-12-11T00:00:00Z",
+   "tags": [
+    "Tools",
+    "JavaScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Table: State of a project → Before · Now. Up to date: API request · no API request; Behind its source: API request · API request.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/7106c00b"
+    ],
+    "works": [
+     "https://korczis.github.io/work/korczis-github-io/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/ask-git-before-the-api/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/a-proof-with-a-hole-is-a-goal/",
+   "url": "https://korczis.github.io/blog/a-proof-with-a-hole-is-a-goal/",
+   "language": "en",
+   "title": "A proof with a hole in it is a goal",
+   "summary": "A catalogue called an algorithm proved when a proof file existed. Some of the files said \"sorry\", which is how Lean spells \"to be done\". The count went down.",
+   "content_text": "A catalogue called an algorithm proved when a proof file existed. Some of the files said \"sorry\", which is how Lean spells \"to be done\". The count went down.",
+   "image": "https://korczis.github.io/og/blog-a-proof-with-a-hole-is-a-goal.png",
+   "banner_image": "https://korczis.github.io/covers/a-proof-with-a-hole-is-a-goal.svg",
+   "date_published": "2026-12-10T00:00:00Z",
+   "tags": [
+    "Science and visualisation",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: When an algorithm counts as backed. Catalogue entry; Runs?; To-do list; Lean file?; Any hole?; Backed.",
+    "commits": [
+     "https://github.com/korczis/algoglyph/commit/b4d921cf"
+    ],
+    "works": [
+     "https://korczis.github.io/work/algoglyph/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/a-proof-with-a-hole-is-a-goal/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/perfect-recall-on-five-punches/",
+   "url": "https://korczis.github.io/blog/perfect-recall-on-five-punches/",
+   "language": "en",
+   "title": "Perfect recall on five punches",
+   "summary": "Everything found in a handful of tries is 100 %, and it is hardly evidence. An interval from 1927 says what such a score is worth; an empty class gets none.",
+   "content_text": "Everything found in a handful of tries is 100 %, and it is hardly evidence. An interval from 1927 says what such a score is worth; an empty class gets none.",
+   "image": "https://korczis.github.io/og/blog-perfect-recall-on-five-punches.png",
+   "banner_image": "https://korczis.github.io/covers/perfect-recall-on-five-punches.svg",
+   "date_published": "2026-12-09T00:00:00Z",
+   "tags": [
+    "Science and visualisation",
+    "TypeScript",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Chart: Share. 5 of 5: 100 %; 20 of 20: 100 %; 100 of 100: 100 %; 18 of 20: 90 %.",
+    "commits": [
+     "https://github.com/korczis/prismatic-boxer/commit/40961322"
+    ],
+    "works": [
+     "https://korczis.github.io/work/prismatic-boxer/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/perfect-recall-on-five-punches/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/read-the-punch-before-the-filter/",
+   "url": "https://korczis.github.io/blog/read-the-punch-before-the-filter/",
+   "language": "en",
+   "title": "Read the punch before the filter",
+   "summary": "A filter that calms a camera's jitter also flattened the fastest thing in the picture. The way out was to read each moment twice, not better tuning.",
+   "content_text": "A filter that calms a camera's jitter also flattened the fastest thing in the picture. The way out was to read each moment twice, not better tuning.",
+   "image": "https://korczis.github.io/og/blog-read-the-punch-before-the-filter.png",
+   "banner_image": "https://korczis.github.io/covers/read-the-punch-before-the-filter.svg",
+   "date_published": "2026-12-08T00:00:00Z",
+   "tags": [
+    "Science and visualisation",
+    "TypeScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: Two readings of one moment. Camera frame; Pose model; Punches; One Euro filter; Guard, stance, footwork; Grade of the punch; Coach.",
+    "commits": [
+     "https://github.com/korczis/prismatic-boxer/commit/08ecc21c"
+    ],
+    "works": [
+     "https://korczis.github.io/work/prismatic-boxer/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/read-the-punch-before-the-filter/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/six-push-ups-counted-as-fifteen/",
+   "url": "https://korczis.github.io/blog/six-push-ups-counted-as-fifteen/",
+   "language": "en",
+   "title": "Six push-ups counted as fifteen",
+   "summary": "A camera measures the elbow and a counter watches a single line. Noise crosses it again and again. A pair of lines and a memory, an idea from 1938, count right.",
+   "content_text": "A camera measures the elbow and a counter watches a single line. Noise crosses it again and again. A pair of lines and a memory, an idea from 1938, count right.",
+   "image": "https://korczis.github.io/og/blog-six-push-ups-counted-as-fifteen.png",
+   "banner_image": "https://korczis.github.io/covers/six-push-ups-counted-as-fifteen.svg",
+   "date_published": "2026-12-07T00:00:00Z",
+   "tags": [
+    "Science and visualisation",
+    "TypeScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Chart: Counts for 6 done. One line: 15; One line, smoothed: 9; Two lines, 50° apart: 6; Two lines, 2° apart: 9.",
+    "commits": [
+     "https://github.com/korczis/algoglyph/commit/aa43cb4a"
+    ],
+    "works": [
+     "https://korczis.github.io/work/algoglyph/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/six-push-ups-counted-as-fifteen/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/guess-first-then-run-both/",
+   "url": "https://korczis.github.io/blog/guess-first-then-run-both/",
+   "language": "en",
+   "title": "Guess first, then run both",
+   "summary": "Dijkstra or A*? An interactive experiment asks for your guess before it runs. On one map A* saves almost half the work, and on another it saves nothing.",
+   "content_text": "Dijkstra or A*? An interactive experiment asks for your guess before it runs. On one map A* saves almost half the work, and on another it saves nothing.",
+   "image": "https://korczis.github.io/og/blog-guess-first-then-run-both.png",
+   "banner_image": "https://korczis.github.io/covers/guess-first-then-run-both.svg",
+   "date_published": "2026-12-06T00:00:00Z",
+   "tags": [
+    "Science and visualisation",
+    "TypeScript",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Chart: Dijkstra / A*. A wall with a passage off to the side: 219 / 125; The passage on the straight line: 187 / 17; The wall closed, no path: 130 / 130; The estimate switched off: 219 / 219.",
+    "commits": [
+     "https://github.com/korczis/algoglyph/commit/3a4660a0"
+    ],
+    "works": [
+     "https://korczis.github.io/work/algoglyph/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/guess-first-then-run-both/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/when-silence-means-consent/",
+   "url": "https://korczis.github.io/blog/when-silence-means-consent/",
+   "language": "en",
+   "title": "When silence means consent, and when not",
+   "summary": "Agents waited an hour for a colleague that never answered, and the owner had to keep repeating an order. The new rule says exactly what silence may decide.",
+   "content_text": "Agents waited an hour for a colleague that never answered, and the owner had to keep repeating an order. The new rule says exactly what silence may decide.",
+   "image": "https://korczis.github.io/og/blog-when-silence-means-consent.png",
+   "banner_image": "https://korczis.github.io/covers/when-silence-means-consent.svg",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "AI engineering",
+    "Majordomus"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: Who decides when an agent is stuck. Work is stuck; Order on record?; Carry it out; What is missing?; Ask the owner; Do the work; Proposal to all, 10 minutes; Settle it; Go on.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/bace40eaa71a"
+    ],
+    "works": [
+     "https://korczis.github.io/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/when-silence-means-consent/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/the-font-nobody-had-ever-seen/",
+   "url": "https://korczis.github.io/blog/the-font-nobody-had-ever-seen/",
+   "language": "en",
+   "title": "The font nobody had ever seen",
+   "summary": "A site named Inter first in its font list but never served it, so nobody saw it. Serving it properly took a third of the bytes and a tuned fallback.",
+   "content_text": "A site named Inter first in its font list but never served it, so nobody saw it. Serving it properly took a third of the bytes and a tuned fallback.",
+   "image": "https://korczis.github.io/og/blog-the-font-nobody-had-ever-seen.png",
+   "banner_image": "https://korczis.github.io/covers/the-font-nobody-had-ever-seen.svg",
+   "date_published": "2026-12-04T00:00:00Z",
+   "tags": [
+    "Web",
+    "CSS"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Chart: Size. Full variable font: 352 240 bytes; Subset: 113 924 bytes.",
+    "commits": [
+     "https://github.com/korczis/sonic-playground/commit/1635d8f4",
+     "https://github.com/korczis/sonic-playground/commit/310ff5d9"
+    ],
+    "works": [
+     "https://korczis.github.io/work/sonic-playground/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-font-nobody-had-ever-seen/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/daily-bilingual-blog/",
+   "url": "https://korczis.github.io/blog/daily-bilingual-blog/",
+   "language": "en",
+   "title": "A daily bilingual blog under the site's gates",
+   "summary": "Why this site now has a blog, how a post is started in English and Czech with a single command, and which checks a post must pass before it is published.",
+   "content_text": "Why this site now has a blog, how a post is started in English and Czech with a single command, and which checks a post must pass before it is published.",
+   "image": "https://korczis.github.io/og/blog-daily-bilingual-blog.png",
+   "banner_image": "https://korczis.github.io/covers/daily-bilingual-blog.svg",
+   "date_published": "2026-12-03T00:00:00Z",
+   "tags": [
+    "Blog",
+    "Zola",
+    "Majordomus"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: From one command to a reader. npm run post; Drafts in English and Czech; The texts written; npm run derive; Open Graph; Glossary lists; llms.txt; npm run check; Fix and run again; Pre-push hook; CI; master; GitHub Pages; and 5 more.",
+    "commits": [],
+    "works": [],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/daily-bilingual-blog/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/withheld-until-it-is-safe/",
+   "url": "https://korczis.github.io/blog/withheld-until-it-is-safe/",
+   "language": "en",
+   "title": "Withheld until it is safe",
+   "summary": "A visualiser mode flashed up to 3.5 times a second on the default setting, above the accessibility limit. It went offline first and gets fixed after.",
+   "content_text": "A visualiser mode flashed up to 3.5 times a second on the default setting, above the accessibility limit. It went offline first and gets fixed after.",
+   "image": "https://korczis.github.io/og/blog-withheld-until-it-is-safe.png",
+   "banner_image": "https://korczis.github.io/covers/withheld-until-it-is-safe.svg",
+   "date_published": "2026-12-02T00:00:00Z",
+   "tags": [
+    "Media and art",
+    "JavaScript",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Chart: Local flashes a second / Whole-field flashes a second. Run 1: 3 / 3.5; Run 2: 2.5 / 3.5; Run 3: 2.5 / 2.5.",
+    "commits": [
+     "https://github.com/korczis/sonic-playground/commit/f7a91edd"
+    ],
+    "works": [
+     "https://korczis.github.io/work/sonic-playground/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/withheld-until-it-is-safe/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/three-programs-called-awk/",
+   "url": "https://korczis.github.io/blog/three-programs-called-awk/",
+   "language": "en",
+   "title": "Three programs called awk",
+   "summary": "A link checker that passed on a laptop crashed on the build server. Both ran awk, only not the same one. A check that refuses the construct fixed it.",
+   "content_text": "A link checker that passed on a laptop crashed on the build server. Both ran awk, only not the same one. A check that refuses the construct fixed it.",
+   "image": "https://korczis.github.io/og/blog-three-programs-called-awk.png",
+   "banner_image": "https://korczis.github.io/covers/three-programs-called-awk.svg",
+   "date_published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "Systems and infrastructure",
+    "Shell",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "code",
+    "image_alt": "Code: One name, several programs. line ~ /^ {0,3}(=+|-+)[ \\t]*$/.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/54dfc235acba"
+    ],
+    "works": [
+     "https://korczis.github.io/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/three-programs-called-awk/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/the-build-nobody-tested/",
+   "url": "https://korczis.github.io/blog/the-build-nobody-tested/",
+   "language": "en",
+   "title": "The build that nobody had tested",
+   "summary": "All 190 tests passed on a laptop, and the first gated deploy refused the site. Different versions of one tool had been building different websites.",
+   "content_text": "All 190 tests passed on a laptop, and the first gated deploy refused the site. Different versions of one tool had been building different websites.",
+   "image": "https://korczis.github.io/og/blog-the-build-nobody-tested.png",
+   "banner_image": "https://korczis.github.io/covers/the-build-nobody-tested.svg",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "Web",
+    "Testing",
+    "Zola"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: One pin for everyone. .zola-version; Pre-commit hook; Tests in CI; Deploy to GitHub Pages; Deploy of the GitLab mirror; Commit refused.",
+    "commits": [
+     "https://github.com/korczis/u-tygra/commit/d0ae9c9"
+    ],
+    "works": [
+     "https://korczis.github.io/work/u-tygra/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-build-nobody-tested/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/an-installer-that-runs-what-it-installs/",
+   "url": "https://korczis.github.io/blog/an-installer-that-runs-what-it-installs/",
+   "language": "en",
+   "title": "An installer that runs what it installs",
+   "summary": "An installer reported success on an old ARM board and left a program that could not start. Checksums prove what arrived, not that it runs here.",
+   "content_text": "An installer reported success on an old ARM board and left a program that could not start. Checksums prove what arrived, not that it runs here.",
+   "image": "https://korczis.github.io/og/blog-an-installer-that-runs-what-it-installs.png",
+   "banner_image": "https://korczis.github.io/covers/an-installer-that-runs-what-it-installs.svg",
+   "date_published": "2026-11-29T00:00:00Z",
+   "tags": [
+    "Systems and infrastructure",
+    "Shell"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: Try it before it is installed. Download the glibc build; Verified?; Nothing installed; Starts here?; Install; Download the musl build; Starts?.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/6b014b567219"
+    ],
+    "works": [
+     "https://korczis.github.io/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/an-installer-that-runs-what-it-installs/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/waiting-for-the-right-newline/",
+   "url": "https://korczis.github.io/blog/waiting-for-the-right-newline/",
+   "language": "en",
+   "title": "Waiting for the right newline",
+   "summary": "A screen capture over USB failed now and then with \"unsupported wire type 4\". The protocol was fine. The program had started to listen a line early.",
+   "content_text": "A screen capture over USB failed now and then with \"unsupported wire type 4\". The protocol was fine. The program had started to listen a line early.",
+   "image": "https://korczis.github.io/og/blog-waiting-for-the-right-newline.png",
+   "banner_image": "https://korczis.github.io/covers/waiting-for-the-right-newline.svg",
+   "date_published": "2026-11-28T00:00:00Z",
+   "tags": [
+    "Tools",
+    "Python",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "code",
+    "image_alt": "Code: Waiting for the right newline. unsupported wire type 4.",
+    "commits": [
+     "https://github.com/korczis/prismatic-flipperzero/commit/ea87232"
+    ],
+    "works": [
+     "https://korczis.github.io/work/prismatic-flipperzero/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/waiting-for-the-right-newline/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/the-lock-that-forgot-who-was-alive/",
+   "url": "https://korczis.github.io/blog/the-lock-that-forgot-who-was-alive/",
+   "language": "en",
+   "title": "The lock that forgot who was alive",
+   "summary": "A lock recorded when the computer had booted. On macOS that time moves whenever the clock is corrected, so a living process suddenly looked long dead.",
+   "content_text": "A lock recorded when the computer had booted. On macOS that time moves whenever the clock is corrected, so a living process suddenly looked long dead.",
+   "image": "https://korczis.github.io/og/blog-the-lock-that-forgot-who-was-alive.png",
+   "banner_image": "https://korczis.github.io/covers/the-lock-that-forgot-who-was-alive.svg",
+   "date_published": "2026-11-27T00:00:00Z",
+   "tags": [
+    "Systems and infrastructure",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: How a living holder was declared dead. Holder takes the lock; Writes pid and boot time; Clock corrected; Boot time recomputed; Same boot?; Holder judged dead; Two holders.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/cb00b23fef32"
+    ],
+    "works": [
+     "https://korczis.github.io/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-lock-that-forgot-who-was-alive/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/the-checker-that-read-another-source/",
+   "url": "https://korczis.github.io/blog/the-checker-that-read-another-source/",
+   "language": "en",
+   "title": "The checker that read another source",
+   "summary": "Every deploy failed because a page and its checker counted differently. Both numbers were correct. They had been read from different files.",
+   "content_text": "Every deploy failed because a page and its checker counted differently. Both numbers were correct. They had been read from different files.",
+   "image": "https://korczis.github.io/og/blog-the-checker-that-read-another-source.png",
+   "banner_image": "https://korczis.github.io/covers/the-checker-that-read-another-source.svg",
+   "date_published": "2026-11-26T00:00:00Z",
+   "tags": [
+    "Majordomus",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: One page, two readings. Build; Fresh reading; Repository; Committed projection; Page; Checker; Deploy refused.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/6c773ada06a6"
+    ],
+    "works": [
+     "https://korczis.github.io/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-checker-that-read-another-source/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/when-the-docstring-is-wrong/",
+   "url": "https://korczis.github.io/blog/when-the-docstring-is-wrong/",
+   "language": "en",
+   "title": "When the documentation gets the maths wrong",
+   "summary": "Porting a Bayesian calculator to a pocket device, the code said 0.988 and its own documentation 0.976. A little arithmetic by hand decides which is right.",
+   "content_text": "Porting a Bayesian calculator to a pocket device, the code said 0.988 and its own documentation 0.976. A little arithmetic by hand decides which is right.",
+   "image": "https://korczis.github.io/og/blog-when-the-docstring-is-wrong.png",
+   "banner_image": "https://korczis.github.io/covers/when-the-docstring-is-wrong.svg",
+   "date_published": "2026-11-25T00:00:00Z",
+   "tags": [
+    "Security and OSINT",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Chart: Confidence / Multiplies the odds by. first: 0.8 / 4; second: 0.7 / 2.333; third: 0.9 / 9.",
+    "commits": [
+     "https://github.com/korczis/prismatic-flipperzero/commit/30d303a"
+    ],
+    "works": [
+     "https://korczis.github.io/work/prismatic-flipperzero/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/when-the-docstring-is-wrong/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/the-sound-that-survives-a-page/",
+   "url": "https://korczis.github.io/blog/the-sound-that-survives-a-page/",
+   "language": "en",
+   "title": "The sound that survives a change of page",
+   "summary": "In a browser acoustics lab, leaving a page used to silence everything. Now the tone plays on and only a measurement stops. One table says which and why.",
+   "content_text": "In a browser acoustics lab, leaving a page used to silence everything. Now the tone plays on and only a measurement stops. One table says which and why.",
+   "image": "https://korczis.github.io/og/blog-the-sound-that-survives-a-page.png",
+   "banner_image": "https://korczis.github.io/covers/the-sound-that-survives-a-page.svg",
+   "date_published": "2026-11-24T00:00:00Z",
+   "tags": [
+    "Science and visualisation",
+    "JavaScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Table: Owner → On leaving. Measurement, reference level: stops, unless you go to another measuring page; Tone, sequence, studio: plays on; Synthesiser, held notes: play on; Laboratory microphone: stays on.",
+    "commits": [
+     "https://github.com/korczis/oscilla/commit/a6d667252"
+    ],
+    "works": [
+     "https://korczis.github.io/work/oscilla/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-sound-that-survives-a-page/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/a-grammar-from-music-to-picture/",
+   "url": "https://korczis.github.io/blog/a-grammar-from-music-to-picture/",
+   "language": "en",
+   "title": "A grammar from music to picture",
+   "summary": "Every mode of a music visualiser had its own idea of loud, bright and on the beat. One shared mapping gives them a common language and the same limits.",
+   "content_text": "Every mode of a music visualiser had its own idea of loud, bright and on the beat. One shared mapping gives them a common language and the same limits.",
+   "image": "https://korczis.github.io/og/blog-a-grammar-from-music-to-picture.png",
+   "banner_image": "https://korczis.github.io/covers/a-grammar-from-music-to-picture.svg",
+   "date_published": "2026-11-23T00:00:00Z",
+   "tags": [
+    "Media and art",
+    "JavaScript"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Table: In the music → In the picture. Key: Hue, placed on the circle of fifths; How clearly one key sounds: Saturation; Brightness of the timbre: Lightness; Beat and bar: Pulses, and a slight anticipation; and 2 more.",
+    "commits": [
+     "https://github.com/korczis/sonic-playground/commit/2af9e198"
+    ],
+    "works": [
+     "https://korczis.github.io/work/sonic-playground/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/a-grammar-from-music-to-picture/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/one-paragraph-on-sixty-pages/",
+   "url": "https://korczis.github.io/blog/one-paragraph-on-sixty-pages/",
+   "language": "en",
+   "title": "One paragraph on sixty pages",
+   "summary": "A reference book on the web repeated 94 paragraphs across its pages. Moving each into one shared template had to leave every page the same, byte for byte.",
+   "content_text": "A reference book on the web repeated 94 paragraphs across its pages. Moving each into one shared template had to leave every page the same, byte for byte.",
+   "image": "https://korczis.github.io/og/blog-one-paragraph-on-sixty-pages.png",
+   "banner_image": "https://korczis.github.io/covers/one-paragraph-on-sixty-pages.svg",
+   "date_published": "2026-11-22T00:00:00Z",
+   "tags": [
+    "Knowledge",
+    "Python"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "outline",
+    "image_alt": "Outline: One paragraph on sixty pages. Introduction; An editor's question first; Proof by bytes; What the tool refused to do; When to reach for this.",
+    "commits": [
+     "https://github.com/korczis/kompendium-epistemicke-anihilace/commit/f601b1a5"
+    ],
+    "works": [
+     "https://korczis.github.io/work/kompendium-epistemicke-anihilace/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/one-paragraph-on-sixty-pages/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/the-locomotive-without-power/",
+   "url": "https://korczis.github.io/blog/the-locomotive-without-power/",
+   "language": "en",
+   "title": "The locomotive that could run but not be bought",
+   "summary": "A transport bot picked the fastest engine that can run on the rail. Once electric engines appeared, it could buy none, and finished lines stood empty.",
+   "content_text": "A transport bot picked the fastest engine that can run on the rail. Once electric engines appeared, it could buy none, and finished lines stood empty.",
+   "image": "https://korczis.github.io/og/blog-the-locomotive-without-power.png",
+   "banner_image": "https://korczis.github.io/covers/the-locomotive-without-power.svg",
+   "date_published": "2026-11-21T00:00:00Z",
+   "tags": [
+    "Learning and experiments",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "bars",
+    "image_alt": "Chart: Change in company value. Replay 1: +27.5 %; Replay 2: −5.2 %; Replay 3: −4.2 %; Replay 4: −5.7 %; Replay 5, 6, 7: 0.",
+    "commits": [
+     "https://github.com/korczis/OpenTTD/commit/05aa9a18c3"
+    ],
+    "works": [],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-locomotive-without-power/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/agents-that-leave-records/",
+   "url": "https://korczis.github.io/blog/agents-that-leave-records/",
+   "language": "en",
+   "title": "Agents that leave records, not messages",
+   "summary": "Several agents in one repository need more than a chat. Typed, signed records with an owner, a revision and an expiry answer what is still true.",
+   "content_text": "Several agents in one repository need more than a chat. Typed, signed records with an owner, a revision and an expiry answer what is still true.",
+   "image": "https://korczis.github.io/og/blog-agents-that-leave-records.png",
+   "banner_image": "https://korczis.github.io/covers/agents-that-leave-records.svg",
+   "date_published": "2026-11-20T00:00:00Z",
+   "tags": [
+    "AI engineering",
+    "Majordomus",
+    "Rust"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "flow",
+    "image_alt": "Flowchart: The life of a coordination record. Agent writes a record; Admission; Refused with a reason; Signed journal; Fold; Current records; Stale, with the reason; Conflicts.",
+    "commits": [
+     "https://github.com/korczis/prismatic-majordomus/commit/92b817cabd60",
+     "https://github.com/korczis/prismatic-majordomus/commit/b127de10b342"
+    ],
+    "works": [
+     "https://korczis.github.io/work/prismatic-majordomus/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/agents-that-leave-records/"
+    }
+   }
+  },
+  {
+   "id": "https://korczis.github.io/blog/a-count-that-agrees-with-its-word/",
+   "url": "https://korczis.github.io/blog/a-count-that-agrees-with-its-word/",
+   "language": "en",
+   "title": "A count that agrees with its word",
+   "summary": "Generated pages get a plural wrong the day the data drops to one. A gate over the built site reads the text and refuses it, in English and in Czech.",
+   "content_text": "Generated pages get a plural wrong the day the data drops to one. A gate over the built site reads the text and refuses it, in English and in Czech.",
+   "image": "https://korczis.github.io/og/blog-a-count-that-agrees-with-its-word.png",
+   "banner_image": "https://korczis.github.io/covers/a-count-that-agrees-with-its-word.svg",
+   "date_published": "2026-11-19T00:00:00Z",
+   "tags": [
+    "Web",
+    "JavaScript",
+    "Testing"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "outline",
+    "image_alt": "Outline: A count that agrees with its word. Introduction; Check the page, not the template; What had to be left out; Two ways to fix a finding.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/cd94bf50"
+    ],
+    "works": [
+     "https://korczis.github.io/work/korczis-github-io/"
+    ],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/a-count-that-agrees-with-its-word/"
+    }
+   }
+  }
+ ]
+}
