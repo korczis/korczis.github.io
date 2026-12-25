@@ -7,7 +7,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import * as fc from 'fast-check';
-import { lessons } from './build-academy.mjs';
+import { lessons, settle } from './build-academy.mjs';
 import { blockOf, commandsMissing, embed } from './lib/academy.mjs';
 import { cliArgs } from './lib/cli.mjs';
 import { clip } from './lib/clip.mjs';
@@ -66,6 +66,15 @@ test('an incomplete lesson is refused by name', () => {
   assert.deepEqual(run(page('academy/a.md', 'en', whole), page('academy/a.cs.md', 'cs', { ...whole, demo: 'depth' })), ['academy/a: order, demonstration, tasks or terms differ between languages']);
   const bare = run(page('academy/a.md', 'en', {}, 'npm run gone'), page('academy/a.cs.md', 'cs', {}, '<!-- code: f.js :: nowhere -->\n<!-- /code -->')).join('\n');
   for (const said of [/no demonstration/, /fewer than three tasks/, /teaches no code/, /npm run gone/, /begins 0 lines/]) assert.match(bare, said);
+});
+
+test('a lesson whose code moved on is written, or named when only checking', () => {
+  const pages = [{ rel: 'academy/a.md', file: 'a', text: 'old' }, { rel: 'academy/b.md', file: 'b', text: 'same' }];
+  const texts = new Map([['a', 'new'], ['b', 'same']]);
+  const written = [];
+  assert.deepEqual(settle(pages, texts, (...at) => written.push(at)), []);
+  assert.deepEqual(written, [['a', 'new']]);
+  assert.deepEqual(settle(pages, texts, null), ["academy/a.md: its code is not the repository's any more"]);
 });
 
 test('the picture demonstration draws what the blog would', () => {

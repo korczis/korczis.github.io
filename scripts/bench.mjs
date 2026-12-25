@@ -65,15 +65,18 @@ function registry() {
   ];
 }
 
+// The ledger /quality/ shows: each benchmark with what it took and its share of the budget.
+export function save(file, benches, now) {
+  const rows = benches.map(({ id, budget, code }) => ({ id, budget, code, ms: now[id], share: Math.round((100 * now[id]) / budget) }));
+  writeFileSync(file, `${JSON.stringify({ schema: 'korczis-hub-bench/v1', measured_at: new Date().toISOString(), benches: rows }, null, 2)}\n`);
+}
+
 if (process.argv[1] === import.meta.filename) {
   const opts = cliArgs({ '--check': true, '--write': true });
   const benches = registry();
   const now = Object.fromEntries(benches.map((b) => [b.id, Number(b.measure().toPrecision(3))]));
   for (const b of benches) console.log(`${b.id.padEnd(12)} ${String(now[b.id]).padStart(8)} ms   budget ${b.budget} ms`);
-  if (opts.write) {
-    const rows = benches.map(({ id, budget, code }) => ({ id, budget, code, ms: now[id], share: Math.round((100 * now[id]) / budget) }));
-    writeFileSync(LEDGER, `${JSON.stringify({ schema: 'korczis-hub-bench/v1', measured_at: new Date().toISOString(), benches: rows }, null, 2)}\n`);
-  }
+  if (opts.write) save(LEDGER, benches, now);
   const findings = judge(existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : null, benches, now);
   for (const f of findings) console.error(`✗ bench: ${f}`);
   if (opts.check || opts.write) {

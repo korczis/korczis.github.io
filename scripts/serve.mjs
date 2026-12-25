@@ -43,7 +43,8 @@ if (process.argv[1] === import.meta.filename) {
     server.close();
     console.log(port);
   } else if (opts.dir) {
-    const { port } = await serve(opts.dir, Number(opts.port ?? 0));
+    const { server, port } = await serve(opts.dir, Number(opts.port ?? 0));
+    process.once('SIGTERM', () => { server.close(); server.closeAllConnections(); });
     console.log(`serving ${opts.dir} at http://127.0.0.1:${port}/`);
   } else {
     console.error('serve: name --dir <site> or --free-port; run with --help');

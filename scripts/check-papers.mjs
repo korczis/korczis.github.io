@@ -5,13 +5,15 @@
 //
 // usage: node --test scripts/check-papers.mjs
 import assert from 'node:assert/strict';
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { spawn, spawnSync } from 'node:child_process';
+import { once } from 'node:events';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { connect } from 'node:net';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test, { after } from 'node:test';
 import * as fc from 'fast-check';
-import { judge, median } from './bench.mjs';
+import { judge, median, save } from './bench.mjs';
 import { cliArgs } from './lib/cli.mjs';
 import { kindOf, profiles } from './lib/tags.mjs';
 import { NOTE_WORDS, noteFindings } from './lib/terms.mjs';
@@ -82,6 +84,35 @@ test('the server answers as GitHub Pages does', async () => {
   assert.equal((await get('/gone'))[2], '');
   await assert.rejects(serve(dir, port), /EADDRINUSE/);
   server.close();
+});
+
+test('the server runs as a program: it says its address, stops when told, and refuses to guess a site', async () => {
+  const program = join(import.meta.dirname, 'serve.mjs');
+  const site = join(dir, 'whole');
+  mkdirSync(site);
+  writeFileSync(join(site, 'index.html'), 'home');
+  const child = spawn(process.execPath, [program, '--dir', site], { stdio: ['ignore', 'pipe', 'inherit'] });
+  const [said] = await once(child.stdout, 'data');
+  const home = await fetch(String(said).match(/http:\S+/)[0]).then((a) => a.text()).finally(() => child.kill('SIGTERM'));
+  assert.deepEqual(await once(child, 'exit'), [0, null]);
+  assert.equal(home, 'home');
+  const bare = spawnSync(process.execPath, [program], { encoding: 'utf8' });
+  assert.equal(bare.status, 2);
+  assert.match(bare.stderr, /name --dir <site> or --free-port/);
+});
+
+test('the core is refused by name when its compiler is not there', () => {
+  const r = spawnSync(process.execPath, [join(import.meta.dirname, 'check-core.mjs')], { encoding: 'utf8', env: { ...process.env, PATH: '' } });
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /✗ core: rustc --print sysroot/);
+});
+
+test('the ledger holds each benchmark with its share of the budget', () => {
+  const file = join(dir, 'bench.json');
+  save(file, [{ id: 'a', budget: 8, code: 'a.mjs' }], { a: 2 });
+  const { schema, measured_at: at, benches } = JSON.parse(readFileSync(file, 'utf8'));
+  assert.deepEqual([schema, benches], ['korczis-hub-bench/v1', [{ id: 'a', budget: 8, code: 'a.mjs', ms: 2, share: 25 }]]);
+  assert.ok(Date.now() - Date.parse(at) < 60000);
 });
 
 test('a benchmark over its budget, without a reading or missing from the ledger is refused', () => {

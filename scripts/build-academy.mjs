@@ -42,6 +42,13 @@ export function lessons(pages, langs, { read, scripts, exists, url }) {
   return { findings, texts };
 }
 
+// Writes every lesson whose code has moved on, or, with nothing to write by, names it.
+export function settle(pages, texts, write) {
+  const moved = pages.filter((page) => texts.get(page.file) !== page.text);
+  if (write) for (const page of moved) write(page.file, texts.get(page.file));
+  return write ? [] : moved.map((page) => `${page.rel}: its code is not the repository's any more`);
+}
+
 if (process.argv[1] === import.meta.filename) {
   cliArgs({ '--check': true }, { derived: true });
   const pages = contentPages().filter((p) => p.rel.startsWith('academy/'));
@@ -51,10 +58,6 @@ if (process.argv[1] === import.meta.filename) {
     exists: (path) => existsSync(join(ROOT, path)),
     url: identity().repoUrl(identity().host),
   });
-  for (const page of pages) {
-    if (texts.get(page.file) === page.text) continue;
-    if (CHECK) findings.push(`${page.rel}: its code is not the repository's any more`);
-    else writeFileSync(page.file, texts.get(page.file));
-  }
+  findings.push(...settle(pages, texts, CHECK ? null : writeFileSync));
   report(findings, `academy: ${(pages.length / languages().length) - 1} lessons in every language, their code ${CHECK ? 'current' : 'written'}`);
 }
