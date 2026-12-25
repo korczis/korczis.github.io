@@ -318,6 +318,16 @@
           "type": "string",
           "minLength": 20
         },
+        "how": {
+          "type": "string",
+          "minLength": 60,
+          "description": "How the term works (data/glossary-notes.toml)"
+        },
+        "limits": {
+          "type": "string",
+          "minLength": 60,
+          "description": "Where the term stops (data/glossary-notes.toml)"
+        },
         "aliases": {
           "type": "array",
           "items": {
