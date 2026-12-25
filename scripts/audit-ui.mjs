@@ -1755,7 +1755,8 @@ async function writeCoverage() {
 // does not render), and within the first data/discoverability.toml [extractor] budget characters come
 // the h1, the lead sentence (scripts/lib/hire.mjs), the availability and the first [extractor] proof
 // evidence links. And nothing is hidden: every text of <main> is rendered, except an answer inside
-// a closed disclosure (<details>) and a screen-reader label (.sr-only) of a visible control.
+// a closed disclosure (<details>), a screen-reader label (.sr-only) of a visible control and the
+// tooltip of a visible button, when it is as short as a label (40 characters).
 async function checkHireReader(browser) {
   const findings = [];
   const cv = parse(readFileSync(join(ROOT, 'data/cv.toml'), 'utf8'));
@@ -1776,6 +1777,10 @@ async function checkHireReader(browser) {
         const walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT);
         const parts = [];
         const hidden = [];
+        const labelTip = (el) => {
+          const tip = el.closest('[role="tooltip"][id]');
+          return tip && tip.textContent.trim().length <= 40 && document.querySelector(`button[data-tooltip-target="${tip.id}"]`)?.checkVisibility();
+        };
         let lastBlock = null;
         for (let n = walker.nextNode(); n; n = walker.nextNode()) {
           const el = n.parentElement;
@@ -1787,7 +1792,7 @@ async function checkHireReader(browser) {
             let hider = el;
             while (hider !== main && getComputedStyle(hider).display !== 'none') hider = hider.parentElement;
             const responsive = [...hider.classList].some((c) => /^(sm|md|lg|xl|2xl):(hidden|block|inline|inline-block|flex|inline-flex|grid|table|table-cell|table-row|table-header-group|contents)$/.test(c));
-            if (!responsive && !el.closest('details:not([open])') && !el.closest('.sr-only')) hidden.push(`${el.tagName.toLowerCase()} "${n.nodeValue.trim().slice(0, 40)}"`);
+            if (!responsive && !el.closest('details:not([open])') && !el.closest('.sr-only') && !labelTip(el)) hidden.push(`${el.tagName.toLowerCase()} "${n.nodeValue.trim().slice(0, 40)}"`);
             continue;
           }
           let b = el;
