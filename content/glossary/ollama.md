@@ -14,6 +14,8 @@ seo_title = "Ollama (technology)"
 term = "ollama"
 kind = "technology"
 definition = "A runtime that serves open language models on local hardware, so sensitive material never leaves the machine."
+how = "A command downloads a model in a compressed form, where each weight takes a few bits instead of sixteen, and a local server answers over HTTP. It places as many layers as fit on the graphics card and computes the rest on the processor."
+limits = "Compression costs some quality, and models that fit a laptop are weaker than the large hosted ones. The default context is short, and a longer text is cut without a loud warning. For many users at once a server such as vLLM is faster."
 aliases = []
 reference = { title = "Ollama", url = "https://ollama.com/" }
 pages = ["services/decision-support-ai.md", "services/reputation-intelligence.md"]

@@ -14,6 +14,8 @@ seo_title = "Bower (technology)"
 term = "bower"
 kind = "technology"
 definition = "An early package manager for front-end libraries, since superseded by npm and bundlers."
+how = "A file listed the wanted packages, and the tool downloaded each straight from its git repository into one folder. Only a single version of a library was allowed, so two packages that disagreed made it ask which to take."
+limits = "It joined nothing: the page still had to load each file in the right order. Its own authors advise moving to npm or Yarn. A bower.json found today marks a project whose front end has not been touched for years."
 aliases = []
 reference = { title = "Bower", url = "https://bower.io/" }
 pages = ["skills/change-monitoring.md", "work/generator-microscratch.md", "work/korczis-com.md", "work/microcrawler-couchapp.md", "work/microscratch.md", "work/pavian-eu.md", "work/web-spa.md"]

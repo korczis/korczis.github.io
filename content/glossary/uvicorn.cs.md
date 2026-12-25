@@ -14,6 +14,8 @@ seo_title = "Uvicorn (technologie)"
 term = "uvicorn"
 kind = "technology"
 definition = "ASGI webový server pro Python, který servíruje asynchronní aplikace jako FastAPI a Starlette."
+how = "Server běží ve smyčce událostí, čte zprávy HTTP nebo WebSocketu a každou předá aplikaci jako asynchronní volání se dvěma kanály, pro příjem a odeslání. Této dohodě se říká ASGI, takže tu beze změny poběží každý framework, který ji umí."
+limits = "Jeden proces využije jedno jádro, takže v provozu jich běží několik. Blokující volání v asynchronní obsluze zastaví všechny ostatní požadavky daného procesu. TLS a statické soubory obvykle řeší proxy před ním."
 aliases = []
 reference = { title = "Uvicorn", url = "https://www.uvicorn.org/" }
 pages = ["work/openttd-prismatic-bridge.cs.md"]

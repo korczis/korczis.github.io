@@ -14,6 +14,8 @@ seo_title = "Due diligence (koncept)"
 term = "due-diligence"
 kind = "concept"
 definition = "Prověrka firmy, osoby nebo majetku před rozhodnutím, například před akvizicí nebo investicí: kdo ji vlastní, co drží, co dluží a co se může pokazit."
+how = "Nejdřív se dohodne rozsah, pak se stejné otázky položí dokumentům, rejstříkům i lidem a odpovědi se porovnají. Každé zjištění dostane váhu a důsledek: nižší cenu, záruku, podmínku, nebo odstoupení."
+limits = "Času je málo a prodávající vybírá, co ukáže, takže zpráva musí vypsat, co vidět nebylo. Popisuje jeden den; do podpisu se věci mění. Snižuje pravděpodobnost překvapení, nikdy ji neodstraní."
 aliases = []
 reference = { title = "Due diligence (Wikipedia)", url = "https://en.wikipedia.org/wiki/Due_diligence" }
 pages = ["_index.cs.md", "cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "hire.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/due-diligence.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

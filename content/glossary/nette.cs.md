@@ -14,6 +14,8 @@ seo_title = "Nette (technologie)"
 term = "nette"
 kind = "technology"
 definition = "PHP framework z Česka pro webové aplikace vykreslované na serveru: presentery odpovídají na požadavky, kontejner propojuje služby a stránky vykresluje Latte."
+how = "Adresa se přeloží na presenter a akci, presenter připraví data a šablona je vykreslí. Formulář je objekt, který vstup kontroluje v prohlížeči a znovu na serveru. Pojmenované části stránky lze překreslit bez načtení celku."
+limits = "Většina komunity a velká část rad je česká, takže zahraniční tým najde méně lidí i odpovědí. Vestavěnou vrstvu nad databází srovnatelnou s Doctrine nemá. Na rozhraní bez stránek stačí menší framework."
 aliases = []
 reference = { title = "Nette documentation", url = "https://doc.nette.org/en/" }
 pages = ["projects/web.cs.md", "work/nette-benchmark.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Arch Linux (technologie)"
 term = "arch-linux"
 kind = "technology"
 definition = "Minimalistická linuxová distribuce s průběžnými vydáními, konfigurovaná ručně, se správcem balíčků pacman."
+how = "Vydání neexistují: balíčky se aktualizují stále a jeden příkaz přivede celý systém k dnešku. Instalace znamená složit ho ručně, od oddílů po zavaděč, podle wiki, která slouží i uživatelům jiných systémů."
+limits = "Aktualizovat jen část se nepodporuje a po delší přestávce může aktualizace vyžadovat ruční kroky ohlášené v novinkách. Balíčky z uživatelského repozitáře jsou recepty od cizích lidí a před použitím se mají číst. Na server, o který se nikdo nestará, se nehodí."
 aliases = []
 reference = { title = "ArchWiki", url = "https://wiki.archlinux.org/" }
 pages = ["skills/ai-transformation.cs.md", "work/server-archlinux.cs.md"]

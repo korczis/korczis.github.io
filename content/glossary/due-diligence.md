@@ -14,6 +14,8 @@ seo_title = "Due diligence (concept)"
 term = "due-diligence"
 kind = "concept"
 definition = "The investigation of a company, a person or an asset before a decision such as an acquisition or an investment: who owns it, what it holds, what it owes and what could go wrong."
+how = "The scope is agreed first, then documents, registers and people are asked the same questions, and answers are compared. Each finding gets its weight and a consequence: a lower price, a warranty, a condition, or walking away."
+limits = "Time is short and the seller chooses what to show, so the report must list what was not seen. It describes one day; things change before the signature. It lowers the chance of a surprise and never removes it."
 aliases = []
 reference = { title = "Due diligence (Wikipedia)", url = "https://en.wikipedia.org/wiki/Due_diligence" }
 pages = ["_index.md", "cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "hire.md", "projects/security.md", "services/_index.md", "services/due-diligence.md", "services/m-and-a.md", "skills/_index.md", "skills/due-diligence.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

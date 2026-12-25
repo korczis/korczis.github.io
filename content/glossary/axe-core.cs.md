@@ -14,6 +14,8 @@ seo_title = "axe-core (technologie)"
 term = "axe-core"
 kind = "technology"
 definition = "Engine pro testování přístupnosti, který kontroluje vykreslené stránky podle pravidel WCAG; spouští ho browser audit tohoto webu."
+how = "Skript se vloží do hotové stránky a prochází prvky se sadou pravidel, třeba že obrázek má text nebo že barvy mají dost kontrastu. Vrátí porušení, splněné případy a ty, které rozhodnout neumí, každé s prvkem a radou."
+limits = "Snaží se nehlásit plané poplachy, takže v nejistotě mlčí. Zda je popis pravdivý nebo pořadí dává smysl, nepozná. Stránku vidí jen v aktuálním stavu; nabídku je třeba před kontrolou otevřít."
 aliases = []
 reference = { title = "axe-core on GitHub", url = "https://github.com/dequelabs/axe-core" }
 pages = ["skills/compliance-mapping.cs.md", "skills/narrative-analysis.cs.md", "skills/policy-as-code.cs.md", "skills/registry-intelligence.cs.md", "skills/web-automation.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/oscilla.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/u-tygra.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]

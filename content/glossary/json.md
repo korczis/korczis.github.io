@@ -14,6 +14,8 @@ seo_title = "JSON (technology)"
 term = "json"
 kind = "technology"
 definition = "A text format for structured data (objects, arrays, strings, numbers) that nearly every language reads and writes."
+how = "Six kinds of value are enough: object, array, text, number, true or false, and null. Objects and arrays nest without limit. The grammar fits one page, which is why every language has a reader, and text is always Unicode."
+limits = "There are no comments, dates or binary data. Large whole numbers lose digits in JavaScript, so identifiers are better sent as text. A repeated key is read differently by different programs, and a huge file must usually be read whole."
 aliases = []
 reference = { title = "RFC 8259: The JSON Data Interchange Format", url = "https://www.rfc-editor.org/rfc/rfc8259" }
 pages = ["blog/the-checker-that-read-another-source.md", "blog/the-pages-nobody-could-reach.md", "work/apollo-schemas.md", "work/bubbler.md", "work/gdc-dumpator.md", "work/jetel-modules.md", "work/nosqlight.md", "work/zeman-ucet.md"]

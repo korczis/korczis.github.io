@@ -14,6 +14,8 @@ seo_title = "pytest (technology)"
 term = "pytest"
 kind = "technology"
 definition = "The Python test framework where a test is a plain function with a plain assert, extended by fixtures and plugins."
+how = "Tests are found by their names. A plain assert is rewritten on import so that a failure shows the values on both sides. A fixture is a function whose result is passed in by the name of a parameter, and it cleans up after the test when it yields."
+limits = "Fixtures from distant files make it hard to see where a value comes from. A fixture shared by the whole session lets one test influence another. Parallel runs and coverage come from plugins."
 aliases = []
 reference = { title = "pytest documentation", url = "https://docs.pytest.org/" }
 pages = ["work/catharsis-as-a-service.md", "work/openttd-prismatic-bridge.md"]

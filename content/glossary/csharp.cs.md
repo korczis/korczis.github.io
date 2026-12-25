@@ -14,6 +14,8 @@ seo_title = "C# (programovací jazyk)"
 term = "csharp"
 kind = "language"
 definition = "Objektově orientovaný jazyk Microsoftu pro .NET."
+how = "Zdroj se přeloží do mezikódu a běhové prostředí z něj udělá strojový kód, při prvním použití nebo předem. Paměť uvolňuje garbage collector. Dotazy nad kolekcemi jsou součástí jazyka a await rozdělí metodu kolem každého čekání."
+limits = "Na chybějící hodnoty se jen upozorňuje, a to pouze se zapnutou kontrolou. Blokující čekání na asynchronní volání umí program zaseknout. Nejstarší knihovny stále běží jen na frameworku pro Windows."
 aliases = []
 reference = { title = "C# documentation", url = "https://learn.microsoft.com/en-us/dotnet/csharp/" }
 pages = ["projects/learning.cs.md", "projects/tools.cs.md", "skills/market-intelligence.cs.md", "work/cs-benchmark.cs.md", "work/reflex.cs.md", "work/rocnikac4.cs.md"]

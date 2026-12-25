@@ -14,6 +14,8 @@ seo_title = "Google Test (technologie)"
 term = "google-test"
 kind = "technology"
 definition = "Testovací framework Googlu pro C++: testovací případy, fixtury, aserce a mocky (s Google Mock)."
+how = "Makra zaregistrují každý test při startu programu, takže je jeden spustitelný soubor všechny obsahuje i vypíše. EXPECT chybu zapíše a pokračuje, ASSERT test ukončí. Třída fixture připraví společné objekty a jedno tělo testu může projít seznam hodnot."
+limits = "Mocky potřebují virtuální funkce nebo šablony, takže s nimi musí návrh počítat. Překlad citelně prodlouží. Chyby paměti, které zrovna nezpůsobí pád, nevidí; ty najdou sanitizery spuštěné spolu s ním."
 aliases = []
 reference = { title = "GoogleTest user's guide", url = "https://google.github.io/googletest/" }
 pages = ["work/algorithms.cs.md", "work/peacemaker.cs.md"]

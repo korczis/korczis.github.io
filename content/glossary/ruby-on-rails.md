@@ -14,6 +14,8 @@ seo_title = "Ruby on Rails (technology)"
 term = "ruby-on-rails"
 kind = "technology"
 definition = "The Ruby web framework of convention over configuration: Active Record, routing, migrations and generators."
+how = "Names join the parts: a table orders has a class Order, which its controller and views follow. Classes read the columns from the database while running. Migrations record each change of the tables, and generators write the usual files."
+limits = "Much happens unseen, and a newcomer cannot find where. Reading related records in a loop sends a query for each. Callbacks in models grow into chains nobody dares to touch. Moving over several major versions at once is a project of its own."
 aliases = ["Rails"]
 reference = { title = "Ruby on Rails guides", url = "https://guides.rubyonrails.org/" }
 pages = ["work/gooddata-rails-app.md"]

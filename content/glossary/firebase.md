@@ -14,6 +14,8 @@ seo_title = "Firebase (technology)"
 term = "firebase"
 kind = "technology"
 definition = "Google's application platform: a document database (Firestore), authentication and hosting, with security rules that decide who may read and write each document."
+how = "The application talks to the database straight from the browser or phone and is told about every change. Since no server stands between, rules written beside the data decide on each read and write from the identity of the user and the content."
+limits = "A loose rule makes everything public, so rules need tests of their own. Queries are simple, without general joins, and each document read is billed. Leaving means rewriting, because data and logic follow its shape."
 aliases = ["Cloud Firestore", "Firestore"]
 reference = { title = "Firebase documentation", url = "https://firebase.google.com/docs" }
 pages = ["projects/web.md", "work/u-tygra.md"]

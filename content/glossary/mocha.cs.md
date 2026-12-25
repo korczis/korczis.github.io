@@ -14,6 +14,8 @@ seo_title = "Mocha (technologie)"
 term = "mocha"
 kind = "technology"
 definition = "Testovací framework JavaScriptu pro Node.js i prohlížeč, se sadami describe/it a asynchronními testy."
+how = "Sady a testy se nejdřív zaregistrují a pak běží jeden po druhém. Na test, který vrací promise nebo přijímá callback, se počká. Háčky běží před testem či sadou a po nich a reportéry určují, jak se výsledek vypíše."
+limits = "Jen spouští testy: tvrzení, mocky a pokrytí dodávají jiné balíčky. Testy v jednom procesu sdílejí globální proměnné, takže pořadí umí chybu schovat. Šipkové funkce ztratí přístup k jeho kontextu, a tím i k nastavení časového limitu."
 aliases = []
 reference = { title = "Mocha", url = "https://mochajs.org/" }
 pages = ["work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/generator-microscratch.cs.md", "work/generator-the-scratch.cs.md", "work/microcrawler-browser.cs.md"]

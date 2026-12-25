@@ -14,6 +14,8 @@ seo_title = "RocksDB (technology)"
 term = "rocksdb"
 kind = "technology"
 definition = "An embedded key-value store on a log-structured merge tree, tuned for fast storage and heavy write loads."
+how = "Writes go to a log and a sorted table in memory, which is saved as an immutable file when full. Background work merges the files into levels, dropping what was overwritten. A read looks from the newest to the oldest and skips files by a Bloom filter."
+limits = "One value is written to the disk many times as levels merge. There are dozens of settings, and the defaults suit few. It stores bytes under a key: no queries, no network, and one process that writes."
 aliases = []
 reference = { title = "RocksDB wiki", url = "https://github.com/facebook/rocksdb/wiki" }
 pages = ["skills/chain-of-custody.md", "work/bcnode-old.md", "work/rocksdb-indexer.md"]

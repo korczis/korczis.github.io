@@ -14,6 +14,8 @@ seo_title = "Integrace dat (koncept)"
 term = "data-integration"
 kind = "concept"
 definition = "Spojení dat z mnoha zdrojů (rejstříků, API, souborů) do jednoho jednotného pohledu, kde si každý záznam pamatuje, odkud pochází."
+how = "Konektor pro každý zdroj data stáhne a uchová originál, mapování je přejmenuje a převede a párování najde záznamy o téže věci. Kde se zdroje liší, vybere hodnotu uvedené pravidlo a ostatní zůstanou vidět."
+limits = "Zdroje se mění bez ohlášení, takže každý konektor potřebuje test, který pozná prázdnou nebo divnou odpověď. Dvě pole stejného jména mohou znamenat různé věci. Spojený pohled je tak čerstvý jako nejpomalejší zdroj a má to říct."
 aliases = []
 reference = { title = "Data integration (Wikipedia)", url = "https://en.wikipedia.org/wiki/Data_integration" }
 pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/interactive-data-products.cs.md", "skills/_index.cs.md", "skills/data-integration.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

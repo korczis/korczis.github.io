@@ -14,6 +14,8 @@ seo_title = "Phoenix (technology)"
 term = "phoenix"
 kind = "technology"
 definition = "Elixir's web framework; LiveView renders interactive pages on the server and pushes only the changes over a socket."
+how = "A request passes through a pipeline of plugs to a controller or a live view. A live view is a process on the server that holds the state of one page; when it changes, only the changed values travel over a socket and are put into the page."
+limits = "A live page needs a connection, so it suits neither offline use nor instant reactions such as dragging, which take a script. Each open page holds memory on the server. A deployment reconnects everyone, and forms must survive it."
 aliases = ["Phoenix LiveView", "LiveView", "phoenix_live_view", "Phoenix LiveDashboard"]
 reference = { title = "Phoenix Framework", url = "https://www.phoenixframework.org/" }
 pages = ["services/attack-surface.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "services/due-diligence.md", "services/m-and-a.md", "services/reputation-intelligence.md", "work/astudo.md", "work/corvidae.md", "work/crisis-map.md", "work/czech-stats.md", "work/dj-schnapps.md", "work/edna.md", "work/gooddata-graphql.md", "work/happ.md", "work/hydra.md", "work/kanec.md", "work/korczis-gitlab-io.md", "work/magic.md", "work/mapoffacts.md", "work/maze.md", "work/mindscape.md", "work/prismatic.md", "work/rest-hello-world-benchmark.md", "work/test-elixir.md", "work/the-psycho.md", "work/the-scratch.md", "work/tosh.md", "work/web-spa.md", "work/zaas.md"]

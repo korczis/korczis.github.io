@@ -14,6 +14,8 @@ seo_title = "Mongoose (technology)"
 term = "mongoose"
 kind = "technology"
 definition = "An object-document mapper for MongoDB in Node.js, with schemas, validation and queries."
+how = "A schema gives documents the shape the database does not demand. Models built from it validate before saving, run hooks around operations, and populate follows a stored identifier with a second query, much like a join done in the application."
+limits = "The rules hold only for writes that pass through it; another program can store anything. Some update methods skip validation unless told. Full documents carry overhead, so a read of many rows should ask for plain objects."
 aliases = []
 reference = { title = "Mongoose", url = "https://mongoosejs.com/docs/" }
 pages = ["work/apollocrawler-com.md", "work/craftsmen.md", "work/lethe-it.md"]

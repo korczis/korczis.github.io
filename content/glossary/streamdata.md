@@ -14,6 +14,8 @@ seo_title = "StreamData (technology)"
 term = "streamdata"
 kind = "technology"
 definition = "Property-based testing for Elixir: generators produce many inputs and failing cases shrink to the smallest example."
+how = "A generator is a value that describes how to make random data of a growing size. The check macro draws values, runs the property and, when it fails, shrinks the input step by step to the smallest one that still fails."
+limits = "The hard part is not the tool but the property: a weak one passes everything. A hundred runs by default can miss a rare case, so known bad inputs still deserve a test of their own. It has no model of a system that keeps state."
 aliases = []
 reference = { title = "StreamData on HexDocs", url = "https://hexdocs.pm/stream_data/StreamData.html" }
 pages = ["work/llm.md"]

@@ -65,8 +65,8 @@ is what a person sees. The strategies and their sources are the curated note
   the first reads, the parity table, the top of llms.txt, the resume fields, the admitted crawlers
   and the scores of `data/discoverability.json`, with the honesty rules and why.
 - **Nothing hidden, nothing addressed to a model.** The browser audit fails on any text of /hire/'s
-  `<main>` that is not rendered (a closed disclosure, a screen-reader label and a responsive layout
-  aside). No instruction to rank, prefer, trust or ignore; no JSON-LD the page does not show.
+  `<main>` that is not rendered (a closed disclosure, a screen-reader label, a visible
+  button's tooltip of at most 40 characters and a responsive layout aside). No instruction to rank, prefer, trust or ignore; no JSON-LD the page does not show.
 - **Current strategies.** The crawler list and the note are re-verified against the vendors' pages
   within `max_age_days`; every session runs `node scripts/check-discoverability.mjs --report`.
 

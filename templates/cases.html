@@ -29,5 +29,28 @@
     </li>
     {%- endif %}{% endfor %}{% endfor %}
   </ul>
+  {#- The same cases side by side. #}
+  {% <card labelledby="compare-title"> %}
+    {{ <card_head id="compare-title" title={trans(key="cases_compare", lang=lang)} lead={trans(key="cases_compare_lead", lang=lang)} /> }}
+    <div class="overflow-x-auto rounded-lg border border-gray-200 dark:border-gray-700" tabindex="0" role="region" aria-labelledby="compare-title">
+      <table class="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+        <thead class="bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-300"><tr>
+          {%- for k in ["cases_case", "case_kpi_months", "case_kpi_commits", "case_kpi_team", "xp_kpi_capabilities", "case_tech"] %}<th scope="col" class="px-4 py-3">{{ trans(key=k, lang=lang) }}</th>{% endfor %}
+        </tr></thead>
+        <tbody>
+          {%- for p in section.pages %}{% for x in xp.engagements %}{% if x.id == p.extra.engagement %}
+          <tr class="border-t border-gray-200 dark:border-gray-700">
+            <th scope="row" class="px-4 py-3 font-medium"><a class="tap text-primary-700 hover:underline dark:text-primary-300" href="{{ p.permalink }}">{{ p.title }}</a></th>
+            <td class="tabular px-4 py-3">{{ x.months | length }}</td>
+            <td class="tabular px-4 py-3">{{ x.scale.commits | num_format(locale=loc) }}+</td>
+            <td class="tabular px-4 py-3">{{ x.scale.team | num_format(locale=loc) }}+</td>
+            <td class="tabular px-4 py-3">{{ x.capabilities | length }}</td>
+            <td class="tabular px-4 py-3">{{ x.technologies | length }}</td>
+          </tr>
+          {%- endif %}{% endfor %}{% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% </card> %}
 </div>
 {% endblock content %}

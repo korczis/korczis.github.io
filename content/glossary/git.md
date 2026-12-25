@@ -14,6 +14,8 @@ seo_title = "Git (technology)"
 term = "git"
 kind = "technology"
 definition = "The distributed version-control system: every clone holds the full history of commits, branches and tags."
+how = "Files, folders and commits are objects stored under the hash of their content, and a branch is a file with one such hash. Merging compares two versions with their common ancestor. What one removes by mistake usually stays for weeks in a local log."
+limits = "Large binary files burden it, and a permission for part of a repository does not exist. Rewriting shared history takes others' work apart. A merge without a conflict only means that different lines changed; the result can still be broken."
 aliases = ["Git submodules"]
 reference = { title = "Git documentation", url = "https://git-scm.com/doc" }
 pages = ["blog/ask-git-before-the-api.md", "blog/the-build-nobody-tested.md", "blog/the-lock-that-forgot-who-was-alive.md", "work/datasciencecoursera.md", "work/generator-the-scratch.md", "work/prismatic-majordomus.md", "work/skull.md", "work/zdeny-docker.md"]

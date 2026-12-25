@@ -14,6 +14,8 @@ seo_title = "Mirror (concept)"
 term = "mirror"
 kind = "concept"
 definition = "A repository that copies another project's code; here a repository counts as original only when the owner wrote at least half of its commits."
+how = "A scheduled job or a hook copies all branches and tags from one place to another, so the same history can be read when the first is down or on another forge. The commits keep their names, which makes the two easy to compare."
+limits = "It copies mistakes and deletions too, so it is no backup by itself. Issues and reviews usually stay behind. Work committed directly to the mirror is overwritten by the next copy."
 aliases = []
 reference = { title = "Git: mirroring a repository", url = "https://docs.github.com/en/repositories/creating-and-managing-repositories/duplicating-a-repository" }
 pages = ["_index.md", "repositories/_index.md", "work/_index.md"]

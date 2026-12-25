@@ -14,6 +14,8 @@ seo_title = "Entity resolution (concept)"
 term = "record-linkage"
 kind = "concept"
 definition = "Finding the records, across sources, that refer to the same company or person, by shared identifiers first and by similar names and addresses second."
+how = "Comparing every pair is too much, so records are first grouped by a rough key such as a postcode. Within a group each field gives evidence for or against a match, weighted by how rare the value is, and the sum decides: a match, not a match, or a person looks."
+limits = "A false match joins two people into one and is worse than a missed one, because every later step inherits it. The rough key hides pairs it separates. Two thresholds and a record of the reasons keep a decision reversible."
 aliases = ["record linkage"]
 reference = { title = "Record linkage (Wikipedia)", url = "https://en.wikipedia.org/wiki/Record_linkage" }
 pages = ["cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/digital-investigation.md", "services/due-diligence.md", "skills/_index.md", "skills/entity-resolution.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

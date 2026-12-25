@@ -14,6 +14,8 @@ seo_title = "StreamData (technologie)"
 term = "streamdata"
 kind = "technology"
 definition = "Testování vlastností pro Elixir: generátory vytvářejí mnoho vstupů a selhávající případy se zmenšují na nejmenší příklad."
+how = "Generátor je hodnota, která popisuje, jak vyrobit náhodná data rostoucí velikosti. Makro check losuje hodnoty, spouští vlastnost a při selhání vstup krok za krokem zmenšuje, až zbyde nejmenší, který ještě selže."
+limits = "Těžká část není nástroj, ale vlastnost: slabá projde vždy. Výchozí stovka běhů může minout vzácný případ, takže známé špatné vstupy si dál zaslouží vlastní test. Modelování systému se stavem nenabízí."
 aliases = []
 reference = { title = "StreamData on HexDocs", url = "https://hexdocs.pm/stream_data/StreamData.html" }
 pages = ["work/llm.cs.md"]

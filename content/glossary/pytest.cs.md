@@ -14,6 +14,8 @@ seo_title = "pytest (technologie)"
 term = "pytest"
 kind = "technology"
 definition = "Testovací framework pro Python, kde test je obyčejná funkce s obyčejným assertem, rozšířená o fixtury a pluginy."
+how = "Testy se hledají podle jmen. Obyčejný assert se při importu přepíše tak, aby selhání ukázalo hodnoty na obou stranách. Fixture je funkce, jejíž výsledek se předá podle jména parametru, a s yieldem po testu uklidí."
+limits = "U fixtures ze vzdálených souborů se těžko hledá, odkud hodnota pochází. Fixture sdílená celým během dovolí, aby jeden test ovlivnil druhý. Souběžné spouštění a měření pokrytí dodávají doplňky."
 aliases = []
 reference = { title = "pytest documentation", url = "https://docs.pytest.org/" }
 pages = ["work/catharsis-as-a-service.cs.md", "work/openttd-prismatic-bridge.cs.md"]

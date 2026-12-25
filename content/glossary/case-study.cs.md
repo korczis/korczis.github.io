@@ -14,6 +14,8 @@ seo_title = "Případová studie (koncept)"
 term = "case-study"
 kind = "concept"
 definition = "Popis jedné zakázky: kontext, role, co bylo dodáno, v jakém rozsahu a s jakými doklady, včetně mezí toho, co lze zveřejnit."
+how = "Popis má pevné pořadí: situace, otázka, co se udělalo, co se změnilo a jak to víme. Čísla se měří přímo z práce. Při závazku mlčenlivosti je klient popsaný jen oborem a čísla se zaokrouhlují dolů."
+limits = "Jeden případ dokazuje, že něco bylo jednou možné, ne že to funguje vždy. Které případy se vyprávějí, vybírá autor. Co nejde jmenovat, to čtenář ani neověří, a stránka to musí přiznat."
 aliases = []
 reference = { title = "Wikipedia: Case study", url = "https://en.wikipedia.org/wiki/Case_study" }
 pages = ["cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md"]

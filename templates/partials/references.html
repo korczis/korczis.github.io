@@ -1,0 +1,58 @@
+{#- What makes a page checkable, on every page and derived (rule project.pages-are-papers):
+    1. "References": the source of every concept the page builds on, from the glossary (a page's
+       extra.terms, a term's related terms, a tag's builds_on in data/tags.json); a number leads to
+       the source, the term beside it to its own page.
+    2. "Cite and check this page": the citation, BibTeX, the file the page is made from, its history
+       and the day of the data. crates/page-depth reads data-cite and leaves this card out of
+       the page's own text, so it can never make a thin page look deep. -#}
+{%- set rfm = false %}{% if page is defined %}{% set rfm = page %}{% elif section is defined %}{% set rfm = section %}{% endif -%}
+{%- set rlp = "" %}{% if lang is defined and lang != config.default_language %}{% set rlp = "." ~ lang %}{% endif -%}
+{%- set_global rids = [] %}{% set_global rtitle = "" %}{% set_global rurl = "" %}{% set_global rfile = "" -%}
+{%- if rfm %}
+  {%- set_global rtitle = rfm.title %}{% set_global rurl = rfm.permalink %}{% set_global rfile = "content/" ~ rfm.relative_path %}
+  {%- if rfm.extra.terms is defined %}{% set_global rids = rfm.extra.terms %}{% elif rfm.extra.related is defined and rfm.extra.term is defined %}{% set_global rids = rfm.extra.related %}{% endif %}
+{%- elif term is defined %}
+  {%- set tg = load_data(path="data/tags.json") %}
+  {%- set_global rtitle = trans(key="tags", lang=lang) ~ ": " ~ term.name %}{% set_global rurl = term.permalink %}{% set_global rfile = "data/tags.json" %}
+  {%- if tg[lang][term.name] is defined %}{% set_global rids = tg[lang][term.name].builds_on %}{% endif %}
+{%- elif terms is defined and current_url is defined %}
+  {%- set_global rtitle = trans(key="tags", lang=lang) %}{% set_global rurl = current_url %}{% set_global rfile = "data/tags.json" %}
+  {#- The index explains front matter, so its references are those of the terms beside it. #}
+  {%- set rfront = get_page(path="glossary/front-matter" ~ rlp ~ ".md") %}
+  {%- set_global rids = rfront.extra.related %}
+{%- endif -%}
+{%- if rurl != "" %}
+{%- set rgh = load_data(path="data/github.json") -%}
+{%- set rday = rgh.generated_at | truncate(length=10, end="") -%}
+{%- if rfm and rfm.updated is defined and rfm.updated %}{% set_global rday = rfm.updated | truncate(length=10, end="") %}{% elif rfm and rfm.date is defined and rfm.date %}{% set_global rday = rfm.date | truncate(length=10, end="") %}{% endif -%}
+{%- set ryear = rday | truncate(length=4, end="") -%}
+{%- set rname = config.extra.author %}{% if lang != config.default_language %}{% set rname = config.extra.author_native %}{% endif -%}
+{%- set rlink = "font-medium text-primary-700 hover:underline dark:text-primary-300" -%}
+<div class="grid grid-cols-1 gap-4 px-4 pb-4 pt-4 print:hidden xl:grid-cols-2">
+  {%- if rids | length > 0 %}
+  {% <card labelledby="references-title" attrs="data-references"> %}
+    {{ <card_head id="references-title" title={trans(key="references", lang=lang)} lead={trans(key="references_lead", lang=lang)} /> }}
+    <ol class="list-decimal space-y-2 pl-5 text-sm text-gray-600 dark:text-gray-400">
+      {%- for id in rids %}{% if loop.index <= 12 %}
+      {%- set rp = get_page(path="glossary/" ~ id ~ rlp ~ ".md") %}
+      <li><a class="tap {{ rlink }}" href="{{ rp.extra.reference.url }}" rel="noopener">{{ rp.extra.reference.title }}</a>. <a class="tap underline hover:no-underline" href="{{ rp.permalink }}">{{ rp.title }}</a></li>
+      {%- endif %}{% endfor %}
+    </ol>
+  {% </card> %}
+  {%- endif %}
+  {% <card labelledby="cite-title" attrs={'data-colophon data-cite="' ~ rurl ~ '"'}> %}
+    {{ <card_head id="cite-title" title={trans(key="cite_title", lang=lang)} lead={trans(key="cite_lead", lang=lang)} /> }}
+    {%- set field = ["cite-text", trans(key="cite_label", lang=lang), rname ~ " (" ~ ryear ~ "). " ~ rtitle ~ ". " ~ rurl] %}{% include "partials/copy-field.html" %}
+    <details class="mt-3">
+      <summary class="inline-flex min-h-11 cursor-pointer items-center text-sm font-medium text-primary-700 hover:underline dark:text-primary-400">BibTeX</summary>
+      <pre class="mt-2 overflow-x-auto rounded-lg bg-gray-50 p-3 font-mono text-xs text-gray-900 dark:bg-gray-900 dark:text-gray-100" tabindex="0">{{ "@online{korcak" ~ ryear ~ "-" ~ (rtitle | slugify) ~ ",\n  author  = {" ~ rname ~ "},\n  title   = {" ~ rtitle ~ "},\n  year    = {" ~ ryear ~ "},\n  url     = {" ~ rurl ~ "},\n  urldate = {" ~ rday ~ "}\n}" }}</pre>
+    </details>
+    <ul class="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+      <li><a class="tap {{ rlink }}" href="{{ config.extra.repo_url }}/blob/master/{{ rfile }}">{{ trans(key="cite_source", lang=lang) }}</a></li>
+      <li><a class="tap {{ rlink }}" href="{{ config.extra.repo_url }}/commits/master/{{ rfile }}">{{ trans(key="cite_history", lang=lang) }}</a></li>
+      <li><a class="tap {{ rlink }}" href="{{ get_url(path='@/quality.md', lang=lang) }}">{{ trans(key="cite_checks", lang=lang) }}</a></li>
+    </ul>
+    <p class="mt-3 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="cite_day", lang=lang) }} <time datetime="{{ rday }}">{{ rday | date(format=trans(key="fmt_date_long", lang=lang), locale=trans(key="date_locale", lang=lang)) }}</time></p>
+  {% </card> %}
+</div>
+{%- endif -%}

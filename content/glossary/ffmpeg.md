@@ -14,6 +14,8 @@ seo_title = "FFmpeg (technology)"
 term = "ffmpeg"
 kind = "technology"
 definition = "The command-line toolkit and libraries for recording, converting and streaming audio and video in almost any format."
+how = "Input is taken apart into streams, decoded to frames, passed through a graph of filters, encoded again and packed into a container. When only the container changes, the streams can be copied untouched, which is fast and loses nothing."
+limits = "The place of an option on the command line changes its meaning, which is the usual source of mistakes. Every lossy encoding costs quality again. Some codecs carry patents, and the licence of a build depends on the parts compiled in."
 aliases = ["ffmpeg"]
 reference = { title = "FFmpeg documentation", url = "https://ffmpeg.org/documentation.html" }
 pages = ["work/majordomus-reel.md"]

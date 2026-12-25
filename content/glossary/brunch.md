@@ -14,6 +14,8 @@ seo_title = "Brunch (technology)"
 term = "brunch"
 kind = "technology"
 definition = "A fast front-end build tool driven by conventions; Phoenix used it for assets before esbuild."
+how = "It watches a folder with a known layout, hands each file to a plugin by its extension and joins the results into the files a short configuration names. While it runs, only what changed is compiled again."
+limits = "Development has practically stopped, and its plugins have aged with it. Phoenix moved first to webpack and then to esbuild. Meeting it today means maintaining an older project, and replacing it is usually a small job."
 aliases = []
 reference = { title = "Brunch", url = "https://brunch.io/" }
 pages = ["work/gooddata-graphql.md", "work/maze.md"]

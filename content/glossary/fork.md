@@ -14,6 +14,8 @@ seo_title = "Fork (concept)"
 term = "fork"
 kind = "concept"
 definition = "A copy of someone else's repository under your account. This site lists a fork only when it extends its upstream, names it, and counts only what the fork adds."
+how = "The copy keeps the whole history and remembers where it came from, so changes can travel both ways: a proposal goes to the original, and its news are merged into the copy. The forge stores shared objects only once."
+limits = "Most forks hold no change of their own and say nothing about their owner's work. One that drifts for long is hard to merge back. On GitHub, commits pushed to a fork can stay reachable from the original after the fork is deleted."
 aliases = []
 reference = { title = "GitHub Docs: about forks", url = "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks" }
 pages = ["_index.md", "blog/every-flag-of-masscan-typed.md", "repositories/_index.md", "work/_index.md"]

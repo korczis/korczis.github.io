@@ -14,6 +14,8 @@ seo_title = "clap (technology)"
 term = "clap"
 kind = "technology"
 definition = "Rust's command-line argument parser: subcommands, flags, validation and generated help from a typed definition."
+how = "A struct with annotations describes the arguments, and a macro writes the parser during compilation. An option becomes an optional field, a list a vector, a set of commands an enum. Comments on the fields become the help, and a misspelt flag gets a suggestion."
+limits = "It adds seconds to compilation and hundreds of kilobytes to the program. A small tool may prefer lexopt or plain reading of arguments. Rules between several options can be written, but soon read worse than a check in code."
 aliases = []
 reference = { title = "clap documentation", url = "https://docs.rs/clap/" }
 pages = ["skills/change-monitoring.md", "work/charon.md", "work/graph-flow.md", "work/maze-rs.md", "work/sli2dli.md", "work/streamflow.md", "work/wims.md"]

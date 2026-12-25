@@ -14,6 +14,8 @@ seo_title = "Arch Linux (technology)"
 term = "arch-linux"
 kind = "technology"
 definition = "A minimal, rolling-release Linux distribution configured by hand, with the pacman package manager."
+how = "There are no releases: packages are updated all the time and one command brings the whole system to today. Installing means putting it together by hand, from partitions to the boot loader, along a wiki that serves users of other systems as well."
+limits = "Updating only a part is not supported, and after a long break an update may need manual steps announced in the news. Packages of the user repository are recipes from strangers to be read before use. For a server left alone it is a poor choice."
 aliases = []
 reference = { title = "ArchWiki", url = "https://wiki.archlinux.org/" }
 pages = ["skills/ai-transformation.md", "work/server-archlinux.md"]

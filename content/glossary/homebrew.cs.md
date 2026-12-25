@@ -14,6 +14,8 @@ seo_title = "Homebrew (technologie)"
 term = "homebrew"
 kind = "technology"
 definition = "Správce balíčků pro macOS (a Linux): formule a casky, které instalují nástroje příkazové řádky a aplikace."
+how = "Formule je krátký soubor v Ruby s adresou, kontrolním součtem a kroky sestavení. Obvykle se ale stáhne hotové sestavení, rozbalí do vlastní složky a dostupným ho udělají odkazy ve společné složce. Soubor umí vypsat vše, co má stroj mít."
+limits = "Instaluje nejnovější verzi a starou se získává těžko, takže na přesné verze se projekt spoléhat nemá. Aktualizace může vzít knihovnu, kterou používal jiný program. Cizí zdroje spouštějí kód lidí, které nikdo neprověřil."
 aliases = []
 reference = { title = "Homebrew documentation", url = "https://docs.brew.sh/" }
 pages = ["work/bcnode-extra-scripts.cs.md", "work/home.cs.md"]

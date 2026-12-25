@@ -14,6 +14,8 @@ seo_title = "DigitalOcean (technology)"
 term = "digitalocean"
 kind = "technology"
 definition = "A cloud provider of virtual machines (droplets), managed databases and Kubernetes with simple pricing."
+how = "A droplet is a virtual machine created in about a minute from an image, through a web page, an API or Terraform. Around it stand managed databases, object storage compatible with S3, load balancers and a platform that deploys straight from a repository."
+limits = "There are fewer services and regions than at the largest clouds, and finer control of access came late. A droplet is yours to patch and back up. A machine that is switched off is still billed; only destroying it stops the cost."
 aliases = []
 reference = { title = "DigitalOcean documentation", url = "https://docs.digitalocean.com/" }
 pages = ["work/apollon.md"]

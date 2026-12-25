@@ -14,7 +14,10 @@ updates:
       # Pinned to the Chromium build already cached on the owner's Mac (1.63.0 = Chromium 1243,
       # shared with Kompendium); a bump downloads another browser locally. Raise it by hand,
       # together with the sibling repositories.
+      # @playwright/test moves with it: a newer runner looks for a browser CI does not install.
       - dependency-name: playwright-core
+        update-types: ['version-update:semver-minor', 'version-update:semver-major']
+      - dependency-name: '@playwright/test'
         update-types: ['version-update:semver-minor', 'version-update:semver-major']
       # p5 2.4.0 fetches its friendly-error translations on every load: `./<language>.json` beside
       # the page (a 404 on every page with a sketch, which the browser audit fails), then

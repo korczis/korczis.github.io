@@ -14,6 +14,8 @@ seo_title = "YAML (technology)"
 term = "yaml"
 kind = "technology"
 definition = "A human-readable data format of indented maps and lists, used for configuration, CI pipelines and front matter."
+how = "Indentation gives the structure, a dash starts a list item and a colon joins a key with its value. A block can be named with an anchor and used again elsewhere. Nearly every JSON document is also valid YAML."
+limits = "Values without quotes are guessed: older parsers read the country code NO as false, and a version 1.10 becomes the number 1.1. One wrong space changes the meaning without an error. Loading an untrusted file needs the safe mode of the library."
 aliases = []
 reference = { title = "YAML specification", url = "https://yaml.org/spec/" }
 pages = ["blog/the-gate-that-demanded-the-leak.md", "work/prismatic-majordomus.md"]

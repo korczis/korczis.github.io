@@ -14,6 +14,8 @@ seo_title = "OpenAPI (technology)"
 term = "openapi"
 kind = "technology"
 definition = "A standard, language-neutral description of an HTTP interface: its paths, operations and data, readable by people and tools such as Swagger UI."
+how = "One YAML or JSON file lists addresses, methods, parameters and the shape of each answer, with shapes written once and referred to. From it tools generate documentation, clients and tests, or a server checks each request against it."
+limits = "A description written by hand drifts away from the code, so it is better derived from it or tested against it. It says what a call looks like, not the order in which calls make sense. Streaming interfaces fit it poorly."
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
 pages = ["blog/every-flag-of-masscan-typed.md", "interfaces.md", "projects/security.md", "services/compliance-screening.md", "skills/geospatial-analysis.md", "work/crisis-map.md", "work/data-atlas.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]

@@ -14,6 +14,8 @@ seo_title = "XML (technology)"
 term = "xml"
 kind = "technology"
 definition = "The Extensible Markup Language: a tree of tagged elements and attributes, the exchange format of feeds, office documents and older APIs."
+how = "Elements nest in one tree, and attributes describe them. Namespaces let vocabularies from different authors meet in one document. A schema can state exactly what may stand where, and XPath addresses any part of the tree."
+limits = "It is wordy, and whether a fact is an attribute or an element is a matter of taste. A parser that follows external entities can be made to read files of the server, so that must be off. For plain data between programs JSON is lighter."
 aliases = []
 reference = { title = "W3C: Extensible Markup Language (XML)", url = "https://www.w3.org/XML/" }
 pages = ["work/rocnikac4.md", "work/solr-core-minimal.md"]

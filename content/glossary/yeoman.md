@@ -14,6 +14,8 @@ seo_title = "Yeoman (technology)"
 term = "yeoman"
 kind = "technology"
 definition = "A scaffolding tool for web projects: generators that create a project's files, build setup and conventions from a template."
+how = "A generator is an npm package that asks questions, fills templates with the answers and writes the files. When a file already exists, it shows the difference and asks before overwriting. Generators can call each other, so a large one is built from small ones."
+limits = "It helps once, at the start: a project does not follow later improvements of its template. Many generators are abandoned and create outdated setups. Most frameworks now bring a create command of their own."
 aliases = []
 reference = { title = "Yeoman", url = "https://yeoman.io/" }
 pages = ["work/generator-microscratch.md", "work/generator-the-scratch.md"]

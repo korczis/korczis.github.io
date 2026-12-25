@@ -14,6 +14,8 @@ seo_title = "Meilisearch (technology)"
 term = "meilisearch"
 kind = "technology"
 definition = "A fast open-source search engine with typo tolerance and filters, used for full-text search over collected evidence."
+how = "Documents are sent over HTTP and indexed in the background. A search accepts a few typing errors, matches the beginning of the last word and sorts by an ordered list of rules: how many words match, how many errors, how close together. It can add search by meaning."
+limits = "It is made for quick search by people, not for analysing logs. The index lives on one machine. Filters work only on fields declared in advance, and Czech word forms are matched mostly by their beginning."
 aliases = []
 reference = { title = "Meilisearch documentation", url = "https://www.meilisearch.com/docs" }
 pages = ["services/digital-investigation.md", "services/due-diligence.md", "work/comtesse.md", "work/meili-rsex.md", "work/prism.md"]

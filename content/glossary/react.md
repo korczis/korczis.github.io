@@ -14,6 +14,8 @@ seo_title = "React (technology)"
 term = "react"
 kind = "technology"
 definition = "A JavaScript library for user interfaces built from components that re-render from state."
+how = "A component is a function from data to a description of the screen. When its state changes it runs again, the new description is compared with the old one, and only differences reach the page. Hooks keep state between the runs, by their order."
+limits = "Effects are the usual source of mistakes: they run too often or read an old value. Routing, forms and data loading come from elsewhere. For a page that mostly shows text, the script costs more than it brings."
 aliases = ["React.js"]
 reference = { title = "react.dev", url = "https://react.dev/learn" }
 pages = ["projects/systems.md", "work/gooddata-graphql.md", "work/gooddata-proxy.md", "work/homenet-public.md", "work/maze.md", "work/microscratch-react.md", "_index.md"]

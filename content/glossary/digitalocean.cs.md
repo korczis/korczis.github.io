@@ -14,6 +14,8 @@ seo_title = "DigitalOcean (technologie)"
 term = "digitalocean"
 kind = "technology"
 definition = "Poskytovatel cloudu s virtuálními stroji (droplety), spravovanými databázemi a Kubernetes za jednoduché ceny."
+how = "Droplet je virtuální stroj, který vznikne asi za minutu z obrazu, přes web, API nebo Terraform. Kolem něj jsou spravované databáze, objektové úložiště slučitelné s S3, rozkládání zátěže a platforma, která nasazuje přímo z repozitáře."
+limits = "Služeb a oblastí je méně než u největších cloudů a jemnější řízení přístupu přišlo pozdě. O aktualizace a zálohy dropletu se staráte sami. Vypnutý stroj se dál účtuje, náklady zastaví až jeho zrušení."
 aliases = []
 reference = { title = "DigitalOcean documentation", url = "https://docs.digitalocean.com/" }
 pages = ["work/apollon.cs.md"]

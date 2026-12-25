@@ -1,0 +1,49 @@
+{#- The depth of every page and the benchmarks, on /quality/ (rules project.pages-are-papers,
+    project.rust-core). The tables are data/page-depth.json and data/bench.json, written by the gate
+    and the benchmarks; the laboratory runs the gate's own code in the browser
+    (static/js/components/page-depth.js) with a policy the reader may change. -#}
+{%- set dp = load_data(path="data/page-depth.json") -%}
+{%- set bn = load_data(path="data/bench.json") -%}
+{%- set parts = ["words", "own", "sections", "sources", "figures"] -%}
+{%- set wrap = "relative overflow-x-auto rounded-lg border border-gray-200 dark:border-gray-700" -%}
+{%- set thead = "bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-300" -%}
+{%- set row = "border-t border-gray-200 dark:border-gray-700" -%}
+{%- set dlink = "font-medium text-primary-700 hover:underline dark:text-primary-400" -%}
+{% <card labelledby="depth-title" attrs='id="depth"'> %}
+  {{ <card_head id="depth-title" title={trans(key="depth_title", lang=lang)} lead={trans(key="depth_lead", lang=lang)} action={trans(key="depth_policy", lang=lang)} href={source ~ "data/page-depth.rhai"} /> }}
+  <div class="{{ wrap }}" tabindex="0" role="region" aria-labelledby="depth-title">
+    <table class="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+      <thead class="{{ thead }}"><tr>
+        <th scope="col" class="{{ th }}">{{ trans(key="depth_kind", lang=lang) }}</th>
+        <th scope="col" class="{{ th }} text-right">{{ trans(key="depth_pages", lang=lang) }}</th>
+        {%- for p in parts %}<th scope="col" class="{{ th }} text-right">{{ trans(key="depth_part_" ~ p, lang=lang) }}</th>{% endfor %}
+      </tr></thead>
+      <tbody>
+        {%- for kind, k in dp %}
+        <tr class="{{ row }}">
+          <th scope="row" class="{{ td }} font-medium text-gray-900 dark:text-white">{% if kind == "home" %}/{% else %}/{{ kind }}/{% endif %}</th>
+          <td class="{{ td }} tabular text-right">{{ k.pages }}</td>
+          {%- for p in parts %}<td class="{{ td }} tabular whitespace-nowrap text-right"><span class="font-semibold text-gray-900 dark:text-white">{{ k.parts[p].least }}</span> <span class="text-xs">≥ {{ k.floors[p] }}</span></td>{% endfor %}
+        </tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="mt-4 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="depth_note", lang=lang) }}</p>
+{% </card> %}
+
+{% include "partials/depth-lab.html" %}
+
+{% <card labelledby="bench-title" attrs='id="benchmarks"'> %}
+  {{ <card_head id="bench-title" title={trans(key="bench_title", lang=lang)} lead={trans(key="bench_lead", lang=lang)} action={trans(key="bench_code", lang=lang)} href={source ~ "scripts/bench.mjs"} /> }}
+  <ul class="grid grid-cols-1 gap-x-8 gap-y-4 md:grid-cols-2">
+    {%- for b in bn.benches %}{% set w = b.share %}{% if w < 1 %}{% set w = 1 %}{% endif %}
+    {%- set f_ms = b.ms ~ "" %}{% if lang != config.default_language %}{% set f_ms = f_ms | replace(from=".", to=",") %}{% endif %}
+    <li>
+      <div class="mb-1 flex justify-between gap-3 text-sm"><a class="tap {{ dlink }}" href="{{ source }}{{ b.code }}">{{ trans(key="bench_" ~ b.id, lang=lang) }}</a><span class="tabular whitespace-nowrap text-gray-900 dark:text-white">{{ f_ms }} ms <span class="text-gray-600 dark:text-gray-400">/ {{ b.budget }} ms</span></span></div>
+      <div class="h-1.5 rounded-full bg-gray-200 dark:bg-gray-700"><div class="h-1.5 rounded-full bg-primary-600 dark:bg-primary-500" style="width:{{ w }}%"></div></div>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p class="mt-4 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="cite_day", lang=lang) }} <time datetime="{{ bn.measured_at }}">{{ bn.measured_at | date(format=trans(key="fmt_date_long", lang=lang), locale=trans(key="date_locale", lang=lang)) }}</time></p>
+{% </card> %}

@@ -14,6 +14,8 @@ seo_title = "Auditní stopa (koncept)"
 term = "audit-trail"
 kind = "concept"
 definition = "Chronologický záznam o tom, kdo co udělal a na základě jakých podkladů, uchovaný proto, aby šlo práci později ověřit a zrekonstruovat."
+how = "Každá akce přidá záznam, kdo, co, kdy a na jakém základě, a nic se nikdy neupravuje ani nemaže. Když každý záznam nese i otisk předchozího, pozdější změna řetěz přeruší a je vidět."
+limits = "Zaznamená, co systém viděl, takže práce udělaná jinde chybí. Záznam, který nikdo nečte, nic nenajde. Často obsahuje osobní údaje a potřebuje vlastní meze přístupu a stáří."
 aliases = []
 reference = { title = "Audit trail (Wikipedia)", url = "https://en.wikipedia.org/wiki/Audit_trail" }
 pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "blog/unknown-is-not-silence.cs.md", "cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "services/digital-forensics.cs.md", "skills/_index.cs.md", "skills/audit-trail.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

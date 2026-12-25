@@ -14,6 +14,8 @@ seo_title = "Data integration (concept)"
 term = "data-integration"
 kind = "concept"
 definition = "Combining data from many sources (registers, APIs, files) into one consistent view, with each record keeping where it came from."
+how = "A connector per source fetches the data and keeps the original, a mapping renames and converts it, and a matching step finds records about the same thing. Where sources disagree, a stated rule picks the value and the others stay visible."
+limits = "Sources change without notice, so every connector needs a test that notices an empty or odd answer. Two fields with one name can mean different things. The joined view is as fresh as its slowest source, and should say so."
 aliases = []
 reference = { title = "Data integration (Wikipedia)", url = "https://en.wikipedia.org/wiki/Data_integration" }
 pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/interactive-data-products.md", "skills/_index.md", "skills/data-integration.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

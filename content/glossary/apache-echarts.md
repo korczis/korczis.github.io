@@ -14,6 +14,8 @@ seo_title = "Apache ECharts (technology)"
 term = "apache-echarts"
 kind = "technology"
 definition = "An Apache project for interactive charts: calendars, sunbursts, maps and large data sets."
+how = "One options object describes the whole chart: data, axes, series and how they look. Passing a new object makes the library find the differences and animate between them. It draws on a canvas or as SVG, and series can share one data set."
+limits = "The full bundle is about a megabyte, so only the needed parts should be loaded, and only when the chart is near. There are hundreds of options, and a misspelt one is ignored. A picture on a canvas needs a table beside it for some readers."
 aliases = ["ECharts", "echarts"]
 reference = { title = "echarts.apache.org", url = "https://echarts.apache.org/en/index.html" }
 pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "projects/systems.md", "quality.md", "services/interactive-data-products.md", "skills/compliance-mapping.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/orchestration.md", "skills/policy-as-code.md", "stack.md", "work/algoglyph.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]

@@ -14,6 +14,8 @@ seo_title = "GenStage (technology)"
 term = "genstage"
 kind = "technology"
 definition = "Elixir behaviours for producer and consumer stages that exchange events with back-pressure; Broadway and Flow build on it."
+how = "Demand flows upwards: a consumer asks for a number of events and a producer may send at most that many. A slow consumer therefore slows the source instead of drowning in messages. Stages in the middle both consume and produce."
+limits = "Events live in memory and are gone when a stage crashes, so anything that must survive needs a queue outside. Writing stages by hand takes care. For reading from a broker Broadway is the shorter way, for computing over data Flow."
 aliases = []
 reference = { title = "GenStage on HexDocs", url = "https://hexdocs.pm/gen_stage/GenStage.html" }
 pages = ["work/prismatic.md"]

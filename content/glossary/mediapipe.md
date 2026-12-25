@@ -14,6 +14,8 @@ seo_title = "MediaPipe (technology)"
 term = "mediapipe"
 kind = "technology"
 definition = "Google's on-device machine-learning pipelines; its Pose Landmarker finds 33 body landmarks in a camera frame, in the browser through WebAssembly and the GPU."
+how = "A task joins small models with the code around them. For a pose, one model finds the person and a second places the landmarks inside that crop; in the next frame the first step is skipped and the previous position is followed."
+limits = "Depth is estimated from one camera and is the least reliable coordinate. Hidden limbs are guessed, with a visibility score that should be read. Landmarks tremble between frames, so they need a filter before anything is measured."
 aliases = ["Pose Landmarker", "BlazePose"]
 reference = { title = "MediaPipe Pose Landmarker", url = "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker" }
 pages = ["blog/read-the-punch-before-the-filter.md", "blog/six-push-ups-counted-as-fifteen.md", "projects/science.md", "work/prismatic-boxer.md"]

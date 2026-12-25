@@ -14,6 +14,8 @@ seo_title = "Fluentd (technology)"
 term = "fluentd"
 kind = "technology"
 definition = "A log collector that unifies logging: it gathers events from many sources, buffers them and routes them to stores."
+how = "Every event has a time, a tag and a record in JSON. Rules match the tag and decide where it goes. Events are gathered in a buffer in memory or on disk and sent in blocks, and when the receiver fails, the attempt repeats after growing pauses."
+limits = "A block can be sent twice, so the store must cope with duplicates. A full buffer either stops the source or drops events, and that is your choice to make. On small devices its lighter relative Fluent Bit is used."
 aliases = []
 reference = { title = "Fluentd documentation", url = "https://docs.fluentd.org/" }
 pages = ["work/cluster-kubernetes.md"]

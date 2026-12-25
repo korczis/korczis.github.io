@@ -14,6 +14,8 @@ seo_title = "Ueberauth (technology)"
 term = "ueberauth"
 kind = "technology"
 definition = "An authentication framework for Elixir with strategies for OAuth providers."
+how = "It splits signing in into two steps: a request that sends the user to the provider and a callback that receives the answer. Each provider is a separate strategy package, and all of them return the same structure, so the application handles one shape."
+limits = "It establishes who the person is and stops there. Sessions, tokens and permissions are the application's work, often done with Guardian or Phoenix's own generator. The quality of a strategy depends on whoever maintains that package."
 aliases = []
 reference = { title = "Ueberauth documentation", url = "https://hexdocs.pm/ueberauth/" }
 pages = ["work/mapoffacts.md", "work/the-scratch.md", "work/web-spa.md"]

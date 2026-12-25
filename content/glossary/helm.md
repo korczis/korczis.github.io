@@ -14,6 +14,8 @@ seo_title = "Helm (technology)"
 term = "helm"
 kind = "technology"
 definition = "The package manager for Kubernetes: charts that template, version and install sets of cluster resources."
+how = "A chart is a folder of templates and default values. Installing fills the templates with your values, sends the result to the cluster and records it as a numbered release, so an upgrade that went wrong can be rolled back to the previous number."
+limits = "Templates produce YAML as text, so one wrong indent breaks the output. A rollback restores resources, not the data inside a database. A change made by hand in the cluster is not noticed; tools such as Argo CD watch for that."
 aliases = []
 reference = { title = "Helm documentation", url = "https://helm.sh/docs/" }
 pages = ["work/cluster-kubernetes.md"]

@@ -14,6 +14,8 @@ seo_title = "Ember.js (technologie)"
 term = "ember-js"
 kind = "technology"
 definition = "Framework JavaScriptu pro rozsáhlé jednostránkové aplikace s konvencemi pro routování, data a šablony."
+how = "Adresa vybere route, ta načte data a šablona je ukáže. O propojení rozhodují jména, takže projekt vypadá všude stejně. Sledovaná pole říkají, co překreslit, a nástroj příkazové řádky sestavuje, testuje a aktualizuje."
+limits = "Než něco funguje, je třeba naučit se jeho zvyky. Komunita je dnes malá a lidé se hledají hůř. Silný je u aplikace udržované deset let, ne u malého prvku na stránce."
 aliases = ["Ember", "Ember Data"]
 reference = { title = "Ember.js Guides", url = "https://guides.emberjs.com/" }
 pages = ["skills/change-monitoring.cs.md", "work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/lethe-it.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md"]

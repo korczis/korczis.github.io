@@ -14,10 +14,12 @@ seo_title = "Lean (programming language)"
 term = "lean"
 kind = "language"
 definition = "A functional language and proof assistant: programs and the mathematical proofs that they are correct, checked by the machine."
+how = "A statement is a type and its proof a value of that type, so checking a proof means checking a type. A person writes steps called tactics, which build the value, and a small kernel verifies it. Whoever does not trust the tactics needs to trust only the kernel."
+limits = "It proves what was stated, and a badly stated theorem is proved just as firmly. The proof concerns a model; that the running program matches it is another claim, supported by tests. Proofs take much longer than the code they speak about."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["blog/a-proof-with-a-hole-is-a-goal.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md"]
-related = ["rhai", "rust", "audit-trail", "commit", "html", "javascript", "open-source", "repository"]
+pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md"]
+related = ["rhai", "rust", "webassembly", "javascript", "audit-trail", "commit", "github-actions", "html"]
 og_title = "Lean: glossary"
 og_image = "og/glossary-lean.png"
 keywords = ["Lean", "Programming language", "Glossary", "Tomas Korcak"]

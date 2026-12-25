@@ -14,6 +14,8 @@ seo_title = "Swift (programming language)"
 term = "swift"
 kind = "language"
 definition = "Apple's language for iOS and macOS applications."
+how = "Values such as structs are copied, classes are shared, and memory is freed by counting references when the last one goes. An optional type says that a value may be missing and makes the code deal with it. Since version 6 the compiler can check that threads do not share data unsafely."
+limits = "Two objects that point at each other are never freed unless one reference is weak. Long expressions can defeat the type checker. It runs on Linux and Windows too, yet most libraries assume Apple's systems."
 aliases = []
 reference = { title = "swift.org", url = "https://www.swift.org/documentation/" }
 pages = ["projects/knowledge.md", "projects/tools.md", "work/bc-apple.md", "work/happ.md", "work/minervaeye.md", "work/oscilla.md", "work/readingphonenumbersinrealtime.md"]

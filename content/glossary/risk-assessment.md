@@ -14,6 +14,8 @@ seo_title = "Risk assessment (concept)"
 term = "risk-assessment"
 kind = "concept"
 definition = "Identifying risks, estimating how likely and how severe each is, and ranking them so the work starts with what matters most."
+how = "What could happen is listed together with its causes, then likelihood and impact are estimated, by words or by numbers, and compared with what is acceptable. Each risk gets an owner and one of four answers: avoid, reduce, pass on, or accept."
+limits = "Coloured tables hide how uncertain an estimate is, and multiplying ranks is not arithmetic. Rare and severe events have little history to learn from. A list made once and never reopened is only a document."
 aliases = []
 reference = { title = "ISO 31000: risk management", url = "https://www.iso.org/iso-31000-risk-management.html" }
 pages = ["blog/unknown-is-not-silence.md", "blog/when-the-docstring-is-wrong.md", "blog/withheld-until-it-is-safe.md", "cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/due-diligence.md", "services/m-and-a.md", "skills/_index.md", "skills/risk-scoring.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

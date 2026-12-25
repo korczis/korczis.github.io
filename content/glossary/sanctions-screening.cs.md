@@ -14,6 +14,8 @@ seo_title = "Sankční prověrka (koncept)"
 term = "sanctions-screening"
 kind = "concept"
 definition = "Kontrola osob a firem proti sankčním seznamům a politicky exponovaným osobám před obchodním vztahem, jak vyžadují pravidla proti praní peněz."
+how = "Jména se porovnávají se seznamy EU, OSN, USA a dalších, s tolerancí k pravopisu, pořadí jmen a přepisu. Nález se pak potvrdí nebo vyloučí podle data narození, státní příslušnosti či identifikačního čísla. Protože se seznamy mění, prověřují se i známí klienti znovu."
+limits = "Volné porovnání zavalí lidi planými poplachy, přísné mine přepsané jméno. Na firmu mimo seznam se sankce mohou vztahovat i tak, když ji z poloviny vlastní osoba ze seznamu. Čistý výsledek potřebuje datum a verzi seznamů."
 aliases = []
 reference = { title = "OpenSanctions documentation", url = "https://www.opensanctions.org/docs/" }
 pages = ["services/_index.cs.md", "services/compliance-screening.cs.md", "skills/_index.cs.md", "skills/sanctions-screening.cs.md"]

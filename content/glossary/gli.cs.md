@@ -14,6 +14,8 @@ seo_title = "GLI (technologie)"
 term = "gli"
 kind = "technology"
 definition = "Knihovna Ruby pro stavbu aplikací příkazové řádky ve stylu gitu, s příkazy, přepínači a nápovědou."
+how = "Program popíše příkazy, přepínače a volby v blocích, každý s větou nápovědy. Před příkazem knihovna přečte argumenty a soubor s nastavením, pak blok spustí a výjimku převede na hlášení a návratový kód."
+limits = "Uživatel potřebuje Ruby ve správné verzi, a to je na předání takového nástroje to těžší. Program s jediným příkazem je jednodušší s OptionParserem ze standardní knihovny. U nových nástrojů se snáz instaluje jeden soubor v Go nebo Rustu."
 aliases = []
 reference = { title = "GLI on GitHub", url = "https://github.com/davetron5000/gli" }
 pages = ["work/apollon.cs.md", "work/cluster.cs.md", "work/csv2psql.cs.md", "work/esri.cs.md", "work/grache.cs.md"]

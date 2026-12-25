@@ -14,6 +14,8 @@ seo_title = "Google Test (technology)"
 term = "google-test"
 kind = "technology"
 definition = "Google's C++ testing framework: test cases, fixtures, assertions and mocks (with Google Mock)."
+how = "Macros register each test when the program starts, so one binary holds and lists them all. EXPECT records a failure and goes on, ASSERT stops the test. A fixture class prepares shared objects, and one test body can run over a list of values."
+limits = "Mocks need virtual functions or templates, so the design has to allow for them. Compiling it adds noticeable time. Memory errors that happen not to crash are invisible to it; sanitizers run beside it find those."
 aliases = []
 reference = { title = "GoogleTest user's guide", url = "https://google.github.io/googletest/" }
 pages = ["work/algorithms.md", "work/peacemaker.md"]

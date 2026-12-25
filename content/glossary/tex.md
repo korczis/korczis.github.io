@@ -14,6 +14,8 @@ seo_title = "TeX (programming language)"
 term = "tex"
 kind = "language"
 definition = "A typesetting language for documents and mathematics; LaTeX is the macro package most documents are written in."
+how = "Text is built from boxes joined by stretchable spaces, and line breaks are chosen for a whole paragraph at once so that spacing is even. Commands are macros that expand to simpler ones. References are written to a file and read in the next run."
+limits = "Error messages point at the wrong place. Placing a picture exactly where one wants it is a struggle, and packages clash. For a letter it is too much; Typst offers similar quality with a simpler language."
 aliases = ["LaTeX"]
 reference = { title = "LaTeX project", url = "https://www.latex-project.org/about/" }
 pages = ["projects/tools.md", "work/corvidae.md"]

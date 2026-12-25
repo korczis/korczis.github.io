@@ -14,6 +14,8 @@ seo_title = "fail2ban (technologie)"
 term = "fail2ban"
 kind = "technology"
 definition = "Démon pro prevenci průniků: čte logy serveru a blokuje adresy, které opakovaně selhávají při přihlášení."
+how = "Jail spojuje tři věci: sledovaný záznam, vzor, který pozná nepovedený pokus, a akci. Když jedna adresa v daném čase selže příliš často, akce ji přidá do firewallu a po uplynutí trestu ji zase odebere."
+limits = "Útok rozložený na tisíce adres zůstane u každé pod limitem. Změna formátu záznamu vzor tiše vyřadí. Klíče místo hesel odstraní důvod většiny těchto pokusů."
 aliases = []
 reference = { title = "fail2ban on GitHub", url = "https://github.com/fail2ban/fail2ban" }
 pages = ["work/server-ansible.cs.md", "work/server-atomic.cs.md"]

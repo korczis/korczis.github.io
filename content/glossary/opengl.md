@@ -14,6 +14,8 @@ seo_title = "OpenGL (technology)"
 term = "opengl"
 kind = "technology"
 definition = "The cross-platform graphics API for 2D and 3D rendering on the GPU, with shaders written in GLSL."
+how = "Points go to the card in buffers, one small program places each on the screen and another colours every pixel in between. The interface is a large set of switches: one sets the state and then asks to draw. The driver turns it all into orders for the card."
+limits = "A forgotten switch affects something elsewhere, and a mistake often shows only a black window. Development ended with version 4.6 in 2017, and Apple calls it obsolete. Vulkan and Metal are faster and need far more code."
 aliases = []
 reference = { title = "Khronos: OpenGL", url = "https://www.khronos.org/opengl/" }
 pages = ["work/happ.md", "work/haskell-world.md"]

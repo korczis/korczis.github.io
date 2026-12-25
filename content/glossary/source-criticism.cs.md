@@ -14,6 +14,8 @@ seo_title = "Kritika zdrojů (koncept)"
 term = "source-criticism"
 kind = "concept"
 definition = "Posouzení zdroje dřív, než se mu uvěří: kdo ho vytvořil, kdy, jak a proč a zda se shodují nezávislé zdroje."
+how = "Dvě otázky se drží odděleně: jak spolehlivý je zdroj obecně a jak věrohodné je toto tvrzení. Zkoumá se původ, účel, vzdálenost od události a závislost na jiných a výsledek se zapíše jako známka vedle tvrzení."
+limits = "Spolehlivý zdroj se může mýlit a špatný mít pravdu, takže známka nikdy nenahradí ověření. Shoda znamená málo, když všichni citují tutéž zprávu. Oblíbené zdroje lidé soudí mírněji a psaná stupnice to jen tlumí."
 aliases = []
 reference = { title = "Wikipedia: source criticism", url = "https://en.wikipedia.org/wiki/Source_criticism" }
 pages = ["blog/a-receptionist-that-cites-and-waits.cs.md", "blog/perfect-recall-on-five-punches.cs.md", "blog/when-the-docstring-is-wrong.cs.md", "blog/why-would-your-time-be-worth-more.cs.md", "services/_index.cs.md", "services/digital-forensics.cs.md", "services/due-diligence.cs.md", "services/reputation-intelligence.cs.md", "skills/_index.cs.md", "skills/source-reliability.cs.md"]

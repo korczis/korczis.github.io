@@ -8,6 +8,9 @@ inputs:
   zola:
     description: Install Zola (false for jobs that only run Node scripts)
     default: 'true'
+  lean:
+    description: Install the Lean compiler pinned by lean-toolchain (the proofs gate)
+    default: 'false'
   browser:
     description: Install the Chromium headless shell for scripts/audit-ui.mjs
     default: 'false'
@@ -40,6 +43,51 @@ runs:
         tar -xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP/zola"
         echo "$RUNNER_TEMP/zola" >> "$GITHUB_PATH"
         "$RUNNER_TEMP/zola/zola" --version
+
+    # The Rust core (crates/): the toolchain rust-toolchain.toml pins, its build kept per lockfile, so
+    # only a change of the crates compiles them again.
+    - name: Cache the Rust core
+      if: inputs.zola == 'true'
+      uses: actions/cache@v6
+      with:
+        path: |
+          ~/.cargo/registry
+          target
+        key: rust-core-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('rust-toolchain.toml', 'Cargo.lock', 'crates/**/*.rs') }}
+        restore-keys: rust-core-${{ runner.os }}-${{ runner.arch }}-
+    - name: Install the Rust toolchain
+      if: inputs.zola == 'true'
+      shell: bash
+      run: |
+        rustup toolchain install
+        cargo --version
+
+    # Lean is over 600 MB to fetch, so it is unpacked once and cached by its version.
+    - name: Cache Lean
+      if: inputs.lean == 'true'
+      id: lean
+      uses: actions/cache@v6
+      with:
+        path: ~/.lean-pinned
+        key: lean-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}
+    - name: Install Lean
+      if: inputs.lean == 'true'
+      shell: bash
+      env:
+        # Digest of lean-<version>-linux.tar.zst for the version in lean-toolchain.
+        LEAN_SHA256: dd354d8f12414de3ca9c53290c70c38f4272bd6d6c9b659da24fd3438873bea1
+      run: |
+        version="$(sed 's/.*:v//' lean-toolchain | tr -d '[:space:]')"
+        if [ ! -x "$HOME/.lean-pinned/bin/lean" ]; then
+          archive="$RUNNER_TEMP/lean.tar.zst"
+          curl -fsSL --retry 3 -o "$archive" "https://github.com/leanprover/lean4/releases/download/v${version}/lean-${version}-linux.tar.zst"
+          echo "${LEAN_SHA256}  $archive" | sha256sum --check --strict
+          mkdir -p "$HOME/.lean-pinned"
+          tar --zstd -xf "$archive" -C "$HOME/.lean-pinned" --strip-components=1
+          rm "$archive"
+        fi
+        echo "$HOME/.lean-pinned/bin" >> "$GITHUB_PATH"
+        "$HOME/.lean-pinned/bin/lean" --version
 
     # The browser build belongs to the playwright-core version, so that version is the cache key:
     # a bump downloads once, every other run restores it.

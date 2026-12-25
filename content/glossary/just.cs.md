@@ -14,6 +14,8 @@ seo_title = "Just (programovací jazyk)"
 term = "just"
 kind = "language"
 definition = "Spouštěč příkazů: pojmenované recepty v souboru justfile, jako make bez buildovací logiky; vstupní bod většiny těchto repozitářů."
+how = "Recept má jméno, případné parametry a řádky, které předá shellu. Může záviset na jiných receptech a komentář nad ním se stane nápovědou v seznamu. Soubor se najde z kterékoli složky projektu."
+limits = "Na soubory se nedívá, takže všechno běží pokaždé. Každý řádek spustí nový shell, pokud recept není skript, takže se změna složky zapomene. Musí se nainstalovat, kdežto make už obvykle na stroji je."
 aliases = ["justfile"]
 reference = { title = "just manual", url = "https://just.systems/man/en/" }
 pages = ["projects/tools.cs.md", "work/comtesse.cs.md", "work/data-atlas.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-flipperzero.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]

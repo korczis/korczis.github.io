@@ -14,6 +14,8 @@ seo_title = "SCSS (programovací jazyk)"
 term = "scss"
 kind = "language"
 definition = "CSS s proměnnými, vnořováním a mixiny, kompilované nástrojem Sass do běžného CSS."
+how = "Překladač nahradí proměnné hodnotami, vnořená pravidla rozvine na úplné selektory a mixiny vloží tam, kde se použijí. Soubory se načítají jako moduly s vlastními jmény. Prohlížeč dostane jen výsledné CSS."
+limits = "Proměnné po překladu zmizí, takže motiv přepínaný čtenářem potřebuje vlastní proměnné CSS. Hluboké vnoření dělá selektory, které se těžko přebíjejí. CSS má dnes vnořování i proměnné samo a důvod přidávat nástroj slábne."
 aliases = ["Sass"]
 reference = { title = "Sass documentation", url = "https://sass-lang.com/documentation/" }
 pages = ["work/gooddata-rails-app.cs.md", "work/korczis-gitlab-io.cs.md", "work/microscratch.cs.md"]

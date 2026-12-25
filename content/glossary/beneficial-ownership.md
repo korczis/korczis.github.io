@@ -14,6 +14,8 @@ seo_title = "Beneficial ownership (concept)"
 term = "beneficial-ownership"
 kind = "concept"
 definition = "The natural person who ultimately owns or controls a company, often behind layers of other companies; registers and chains of shareholdings reveal them."
+how = "Shares are followed upwards, company by company, multiplying the percentages along each path and adding the paths that end with the same person. European rules start from 25 percent, but control can also come from votes, a contract or the right to appoint directors."
+limits = "Registers record what was declared, and a nominee or a trust can stand where the owner should be. Access to them differs by country and has narrowed since a 2022 ruling of the EU Court of Justice. A missing owner is a finding to explain, not an empty field."
 aliases = []
 reference = { title = "FATF: beneficial ownership", url = "https://www.fatf-gafi.org/en/topics/beneficial-ownership.html" }
 pages = ["services/_index.md", "services/compliance-screening.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "skills/_index.md", "skills/ownership-analysis.md"]

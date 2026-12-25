@@ -14,6 +14,8 @@ seo_title = "Virtuální datová místnost (koncept)"
 term = "virtual-data-room"
 kind = "concept"
 definition = "Zabezpečené online úložiště, kde se dokumenty transakce sdílejí se stranami, které je smějí vidět, a každý přístup se zaznamená."
+how = "Prodávající strana roztřídí dokumenty podle dohodnutého seznamu a každé skupině čtenářů dá vlastní práva: vidět, tisknout, nebo ani jedno. Stránky nesou jméno čtenáře jako vodoznak, otázky a odpovědi běží na stejném místě a záznam říká, kdo co otevřel."
+limits = "Ukazuje, co se prodávající rozhodl nahrát; na to, co chybí, je třeba se zeptat. Vodoznak od vyfocení obrazovky odradí, ale nezabrání mu. Konečný stav se má archivovat, protože pozdější spory stojí na tom, co kupující mohl vědět."
 aliases = ["data room"]
 reference = { title = "Virtual data room (Wikipedia)", url = "https://en.wikipedia.org/wiki/Virtual_data_room" }
 pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/data-room.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

@@ -11,11 +11,26 @@ import { suffix, t } from './derive.mjs';
 
 export function loadGlossary(root) {
   const { terms } = parse(readFileSync(join(root, 'data/glossary.toml'), 'utf8'));
+  // How a term works and where it stops: written apart, so the list of terms stays readable.
+  const notes = parse(readFileSync(join(root, 'data/glossary-notes.toml'), 'utf8'));
+  for (const t of terms) Object.assign(t, notes[t.id]);
   const byName = new Map();
   for (const t of terms) for (const name of [t.term, t.id, ...(t.aliases ?? [])]) byName.set(name.toLowerCase(), t.id);
   const byCategory = new Map();
   for (const t of terms) for (const c of t.categories ?? []) byCategory.set(c, [...(byCategory.get(c) ?? []), t.id]);
-  return { terms, byId: new Map(terms.map((t) => [t.id, t])), byName, byCategory };
+  return { terms, notes, byId: new Map(terms.map((t) => [t.id, t])), byName, byCategory };
+}
+
+// What keeps a term from being explained: a note of no term, or a text missing or too short.
+export const NOTE_WORDS = 20;
+export function noteFindings(ids, notes) {
+  const at = 'data/glossary-notes.toml';
+  const strangers = Object.keys(notes).filter((id) => !ids.includes(id)).map((id) => `${at}: ${id} is no term of data/glossary.toml`);
+  const short = ids.flatMap((id) => ['how', 'how_cs', 'limits', 'limits_cs']
+    .map((field) => [field, (notes[id]?.[field] ?? '').split(/\s+/).filter(Boolean).length])
+    .filter(([, words]) => words < NOTE_WORDS)
+    .map(([field, words]) => `${at}: ${id} has ${words} words in ${field}, at least ${NOTE_WORDS}: say how it works and where it stops`));
+  return [...strangers, ...short];
 }
 
 // A site served by GitHub Pages (<login>.github.io), the one test every generator shares.

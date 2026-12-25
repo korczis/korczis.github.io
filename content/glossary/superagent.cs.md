@@ -14,6 +14,8 @@ seo_title = "superagent (technologie)"
 term = "superagent"
 kind = "technology"
 definition = "Malý HTTP klient pro Node.js a prohlížeče se zřetězitelným API pro požadavky, hlavičky a odpovědi."
+how = "Volání začne metodou a adresou, pak se řetězí parametry, hlavičky a tělo a await celý řetěz odešle. Odpověď se rozebere podle typu obsahu. Stav 400 a vyšší se vyhodí jako chyba. Doplňky přidají ukládání nebo předpony."
+limits = "Prohlížeče i Node mají dnes vestavěný fetch, takže důvodů přidávat klienta je méně. Časový limit není, dokud ho nenastavíte. V testech se s ním dál často setkáte, stojí na něm knihovna supertest."
 aliases = []
 reference = { title = "superagent documentation", url = "https://ladjs.github.io/superagent/" }
 pages = ["work/microcrawler-js.cs.md", "work/microcrawler-ng.cs.md"]

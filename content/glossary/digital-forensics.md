@@ -14,6 +14,8 @@ seo_title = "Digital forensics (concept)"
 term = "digital-forensics"
 kind = "concept"
 definition = "Recovering and examining digital evidence so that what it shows, and how it was obtained, holds up when challenged."
+how = "A copy of the medium is made with writing blocked, and its hash proves that it is exact. Work is done on the copy: deleted files, logs and times are recovered and put into one timeline, and every step is noted so that another expert can repeat it."
+limits = "Encryption and modern storage that clears deleted blocks can leave nothing to find. Clocks are wrong and can be changed on purpose. It shows what a device did; who sat at it is a separate question."
 aliases = []
 reference = { title = "NIST: digital forensics", url = "https://www.nist.gov/digital-evidence" }
 pages = ["services/_index.md", "services/digital-forensics.md", "services/digital-investigation.md", "skills/_index.md", "skills/media-forensics.md"]

@@ -14,6 +14,8 @@ seo_title = "ExDoc (technologie)"
 term = "exdoc"
 kind = "technology"
 definition = "Generátor dokumentace pro Elixir: z dokumentace modulů a průvodců dělá HTML a EPUB dokumentaci na HexDocs."
+how = "Čte dokumentaci uloženou v přeložených modulech, takže zveřejní to, co odpovídá sestavenému kódu. Jména v obrácených apostrofech se změní v odkazy, i mezi balíčky. Vedle reference stojí návody v Markdownu a hledá se v obojím."
+limits = "Ukáže, co někdo napsal: funkce bez dokumentace je v seznamu bez pomoci. Příklady zůstanou pravdivé, jen když je spouštějí doctesty. Odkazy na soukromý balíček veřejného čtenáře nikam nedovedou."
 aliases = []
 reference = { title = "ExDoc on HexDocs", url = "https://hexdocs.pm/ex_doc/readme.html" }
 pages = ["work/distance-calculator.cs.md", "work/job-processor.cs.md"]

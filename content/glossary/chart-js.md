@@ -14,6 +14,8 @@ seo_title = "Chart.js (technology)"
 term = "chart-js"
 kind = "technology"
 definition = "A light library for common charts (bars, lines, doughnuts) on an HTML canvas."
+how = "A configuration names the type, the data sets and the scales. The library measures its container, draws on a canvas and answers the pointer with tooltips. Parts are registered one by one, so unused chart types stay out of the bundle."
+limits = "It covers the common shapes; networks, maps and hierarchies belong to other libraries. Tens of thousands of points need thinning first. The canvas gives nothing to a screen reader unless a text is written."
 aliases = []
 reference = { title = "chartjs.org", url = "https://www.chartjs.org/docs/latest/" }
 pages = ["stack.md"]

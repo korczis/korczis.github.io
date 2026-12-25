@@ -14,6 +14,8 @@ seo_title = "Orchestrace (koncept)"
 term = "orchestration"
 kind = "concept"
 definition = "Koordinace mnoha automatických kroků, služeb nebo agentů (fronty, workflow, plány), aby běžely ve správném pořadí a zotavily se, když jeden selže."
+how = "Práce se popíše jako kroky se závislostmi a jedna součást drží stav každého: čeká, běží, hotovo, selhalo. Spustí, co je připravené, nepovedené po rostoucí pauze zopakuje a po vlastním restartu pokračuje z uloženého stavu."
+limits = "Opakování je bezpečné, jen když krok může bez škody proběhnout dvakrát. Koordinátor je další věc, která může selhat. Kroky, které jdou prostě za sebou, potřebují skript, ne orchestrátor."
 aliases = []
 reference = { title = "Orchestration in computing (Wikipedia)", url = "https://en.wikipedia.org/wiki/Orchestration_(computing)" }
 pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "blog/when-silence-means-consent.cs.md", "cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "services/continuous-monitoring.cs.md", "services/decision-support-ai.cs.md", "skills/_index.cs.md", "skills/orchestration.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

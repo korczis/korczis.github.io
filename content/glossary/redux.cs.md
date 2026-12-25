@@ -14,6 +14,8 @@ seo_title = "Redux (technologie)"
 term = "redux"
 kind = "technology"
 definition = "Předvídatelný kontejner stavu: celý stav v jednom storu, měněný jen akcemi přes čisté funkce reducerů."
+how = "Komponenta pošle akci, obyčejný objekt, který říká, co se stalo. Reducer vezme starý stav a akci a vrátí nový stav, aniž by změnil ten starý. Protože každá změna projde jedním místem, lze ji zapsat, přehrát i vrátit."
+limits = "Malé aplikace platí obřadností za problémy, které nemají; hodně z ní odstraní oficiální Redux Toolkit. Data, která patří serveru, lépe drží knihovna určená k jejich ukládání. Stav, který používá jedna komponenta, může zůstat v ní."
 aliases = []
 reference = { title = "Redux documentation", url = "https://redux.js.org/" }
 pages = ["work/gooddata-graphql.cs.md", "work/maze.cs.md"]

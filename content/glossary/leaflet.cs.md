@@ -14,6 +14,8 @@ seo_title = "Leaflet (technologie)"
 term = "leaflet"
 kind = "technology"
 definition = "Malá JavaScriptová knihovna pro interaktivní mapy: dlaždicové vrstvy, značky, popupy a GeoJSON v prohlížeči."
+how = "Mapa je mřížka čtvercových obrázků stažených pro viditelnou oblast a přiblížení. Značky, čáry a tvary jsou vrstvy kreslené nad dlaždicemi v SVG nebo na plátno a každá může nést bublinu a reagovat na kliknutí."
+limits = "Mapová data nemá: dlaždice dodává poskytovatel s vlastními podmínkami a limity. Otáčení, náklon a plynulé vektorové mapy jsou doménou MapLibre. Tisíce značek je třeba shlukovat, jinak se stránka zpomalí."
 aliases = []
 reference = { title = "Leaflet documentation", url = "https://leafletjs.com/reference.html" }
 pages = ["work/crisis-map.cs.md", "work/openttd-prismatic-bridge.cs.md"]

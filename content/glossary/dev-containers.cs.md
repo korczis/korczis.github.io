@@ -14,6 +14,8 @@ seo_title = "Dev Containers (technologie)"
 term = "dev-containers"
 kind = "technology"
 definition = "Specifikace vývojového prostředí v kontejneru, popsaného souborem devcontainer.json, které otevírají editory i CI."
+how = "Soubor jmenuje obraz nebo Dockerfile, přidané součásti, rozšíření editoru a příkazy po vytvoření. Editor kontejner spustí, projekt do něj připojí a pracuje uvnitř, takže překladače i knihovny mají všichni stejné."
+limits = "Na macOS a Windows je připojená složka pro tisíce malých souborů pomalá. Bez pevných verzí si každý sestaví trochu jiné prostředí. Na grafické karty, telefony a zařízení USB se zevnitř dostává těžko."
 aliases = []
 reference = { title = "Development Containers", url = "https://containers.dev/" }
 pages = ["work/prismatic-blog.cs.md"]

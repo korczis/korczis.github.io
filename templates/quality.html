@@ -66,5 +66,7 @@
     </div>
     <p class="mt-4 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="quality_written_by", lang=lang) | safe }} <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ source }}{{ qscript }}"><code class="{{ code }}">{{ qscript }}</code></a> · <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ source }}{{ qrule }}"><code class="{{ code }}">{{ qrule | split(pat="/") | last }}</code></a></p>
   {% </card> %}
+
+  {%- include "partials/quality-depth.html" %}
 </div>
 {% endblock content %}
