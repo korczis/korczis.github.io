@@ -712,7 +712,7 @@
   },
   {
    "name": "Nette benchmark",
-   "description": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku.",
+   "description": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
    "url": "https://korczis.github.io/nette-benchmark/",
    "keywords": [
     "PHP",
