@@ -4099,6 +4099,18 @@
           "skill": "data-integration"
         },
         {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "score": 3,
+          "slug": "nette-benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "category": "web",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "pushed": "2026-12-25",
+          "skill": "interactive-visualisation"
+        },
+        {
           "name": "grand-finale",
           "title": "Grand Finale",
           "score": 3,
@@ -4180,18 +4192,6 @@
           "category": "data",
           "site": null,
           "pushed": "2016-12-19",
-          "skill": "interactive-visualisation"
-        },
-        {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 2,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25",
           "skill": "interactive-visualisation"
         },
         {
@@ -8193,6 +8193,17 @@
           "pushed": "2026-12-25"
         },
         {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "score": 3,
+          "slug": "nette-benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "category": "web",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "pushed": "2026-12-25"
+        },
+        {
           "name": "grand-finale",
           "title": "Grand Finale",
           "score": 3,
@@ -8224,17 +8235,6 @@
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
           "pushed": "2026-12-21"
-        },
-        {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 2,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25"
         }
       ],
       "engagements": [],

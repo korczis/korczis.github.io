@@ -238,20 +238,20 @@
         "median": 17
       },
       "own": {
-        "least": 10758,
-        "median": 10809
+        "least": 10812,
+        "median": 10863
       },
       "sections": {
         "least": 6,
         "median": 6
       },
       "sources": {
-        "least": 199,
-        "median": 199
+        "least": 200,
+        "median": 200
       },
       "words": {
-        "least": 10899,
-        "median": 10946
+        "least": 10953,
+        "median": 11000
       }
     }
   },
