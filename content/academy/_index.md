@@ -23,17 +23,18 @@ A tutorial starts to age on the day it is published. The code moves on, the page
 
 ## Who it is for
 
-You write software and can read [JavaScript](@/glossary/javascript.md). The last lesson adds [Rust](@/glossary/rust.md), [Rhai](@/glossary/rhai.md) and [Lean](@/glossary/lean.md); you need to know none of them, because each is explained where it appears. Take the lessons in order the first time: each one ends with the question the next one answers.
+You write software and can read [JavaScript](@/glossary/javascript.md). The third lesson adds [Rust](@/glossary/rust.md), [Rhai](@/glossary/rhai.md) and [Lean](@/glossary/lean.md); you need to know none of them, because each is explained where it appears. Take the lessons in order the first time: each one ends with the question the next one answers.
 
 ## What connects them
 
-One idea in three sizes. First a file that is made from its source instead of by hand. Then a test you have seen fail. Then a rule whose meaning is proved, not only tried.
+One idea in four sizes. First a file that is made from its source instead of by hand. Then a test you have seen fail. Then a rule whose meaning is proved, not only tried. Last, a way to bring such a rule to a project that does not meet it yet.
 
 | Lesson | You try | You can say afterwards |
 | --- | --- | --- |
 | A picture nobody draws | a text that becomes its own picture | this file cannot be out of date |
 | A test that can fail | a defect the test misses until you make it wait | I have seen this check refuse |
 | A floor you can prove | a page measured by rules you may change | I know what this number means |
+| A list that only shrinks | an old debt that a gate lets fall and never grow | this rule holds from today |
 
 The [blog](@/blog/_index.md) tells what went wrong on the way, [the quality page](@/quality.md) shows every check with its last result, and [the interfaces](@/interfaces.md) serve the same data to a program.
 

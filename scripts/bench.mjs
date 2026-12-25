@@ -17,7 +17,7 @@ import { cover, draw } from './lib/post-art.mjs';
 import { feed, isPost, postOf, posts } from './lib/posts.mjs';
 import { profiles } from './lib/tags.mjs';
 import { ask } from './lib/core.mjs';
-import { CUTS, property } from './lib/demos.mjs';
+import { CUTS, property, ratchet } from './lib/demos.mjs';
 
 const ROOT = join(import.meta.dirname, '..');
 const LEDGER = join(ROOT, 'data/bench.json');
@@ -54,12 +54,15 @@ function registry() {
   const sample = Object.entries(JSON.parse(readFileSync(join(ROOT, 'public/depth.json'), 'utf8'))).filter((_, i) => i % 40 === 0).map(([path, own]) => ({
     path, lang: path.startsWith('/cs/') ? 'cs' : 'en', own, site: identity().base, html: readFileSync(join(ROOT, 'public', path, 'index.html'), 'utf8'), policy,
   }));
+  // Two lists of a thousand lines that share half of them.
+  const [found, tolerated] = [0, 500].map((from) => Array.from({ length: 1000 }, (_, i) => `page-${from + i}: name`));
   return [
     { id: 'post_figure', budget: 2, code: 'scripts/lib/post-art.mjs', measure: () => median(() => blog.map(postOf), 15) / blog.length },
     { id: 'post_cover', budget: 2, code: 'scripts/lib/post-art.mjs', measure: () => median(() => read.map((p) => cover(p.figure, { accent: p.accent, lang: p.lang, title: p.alt })), 15) / read.length },
     { id: 'post_card', budget: 2, code: 'scripts/lib/post-art.mjs', measure: () => median(() => read.map((p) => draw(p.figure, { x: 860, y: 172, w: 264, h: 392 }, p.accent)), 15) / read.length },
     { id: 'feed', budget: 5, code: 'scripts/lib/posts.mjs', measure: () => median(() => languages().map((l) => feed(list, l, identity())), 7) },
     { id: 'property', budget: 50, code: 'scripts/lib/demos.mjs', measure: () => median(() => property(CUTS.right, { seed: 1, runs: 1000 }), 7) },
+    { id: 'ratchet', budget: 50, code: 'scripts/lib/demos.mjs', measure: () => median(() => ratchet(found, tolerated), 7) },
     { id: 'tags', budget: 100, code: 'scripts/lib/tags.mjs', measure: () => median(() => profiles(pages, languages()), 7) },
     { id: 'depth_page', budget: 20, code: 'crates/page-depth/src/lib.rs', measure: () => median(() => sample.forEach((request) => { const { error } = ask(core, request); if (error) throw new Error(`depth_page: ${error}`); }), 5) / sample.length },
   ];

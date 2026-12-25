@@ -1137,6 +1137,19 @@ async function checkAcademy(browser) {
         await run();
         await expect('without the defect the test does not pass', () => says(true, false));
       }
+      if (await page.locator('[data-demo="ratchet"]').count()) {
+        const says = (ok, added, stale) => page.waitForFunction((want) => {
+          const seen = (at) => document.querySelector(at)?.checkVisibility() ?? null;
+          return JSON.stringify([seen('[data-demo-result] > p > span'), seen('[data-demo-added]'), seen('[data-demo-stale]')]) === JSON.stringify(want);
+        }, [ok, added, stale], { timeout: 10000 });
+        await expect('an entry nobody finds is not refused', () => says(false, false, true));
+        await page.locator('[data-demo] button').click();
+        await expect('the list written back does not pass', () => says(true, false, false));
+        await page.locator('#demo-found').fill('about: Contact\nnew: finding');
+        await expect('a new finding is not refused', () => says(false, true, true));
+        await page.locator('[data-demo] button').click();
+        await expect('writing the list back excuses a new finding', () => says(false, true, false));
+      }
       if (await page.locator('#depth-lab').count()) {
         const lab = page.locator('#depth-lab');
         const measure = async (path) => {

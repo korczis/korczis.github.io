@@ -130,3 +130,39 @@ cs = "limit"
 [demo_picture_sample]
 en = "## The route\n\n| Map | Steps |\n| --- | --- |\n| Maze | 219 |\n| Town | 84 |\n| Meadow | 17 |"
 cs = "## Trasa\n\n| Mapa | Kroky |\n| --- | --- |\n| Bludiště | 219 |\n| Město | 84 |\n| Louka | 17 |"
+
+[demo_ratchet_title]
+en = "A list that may only shrink"
+cs = "Seznam, který se smí jen zkracovat"
+
+[demo_ratchet_lead]
+en = "One finding per line. Change either side and read what the gate says."
+cs = "Na každém řádku jeden nález. Změňte kteroukoli stranu a čtěte, co brána říká."
+
+[demo_ratchet_found]
+en = "What the gate finds now"
+cs = "Co brána najde teď"
+
+[demo_ratchet_tolerated]
+en = "What the list still tolerates"
+cs = "Co seznam ještě toleruje"
+
+[demo_ratchet_passed]
+en = "The gate lets it through."
+cs = "Brána to pustí."
+
+[demo_ratchet_refused]
+en = "The gate refuses."
+cs = "Brána to odmítne."
+
+[demo_ratchet_added]
+en = "New findings, to be fixed:"
+cs = "Nové nálezy, které se musí opravit:"
+
+[demo_ratchet_stale]
+en = "Entries nobody finds any more, to be removed:"
+cs = "Položky, které už nikdo nenašel a musí zmizet:"
+
+[demo_ratchet_write]
+en = "Write the list back"
+cs = "Zapsat seznam zpět"

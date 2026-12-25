@@ -107,7 +107,8 @@
           "enum": [
             "picture",
             "property",
-            "depth"
+            "depth",
+            "ratchet"
           ],
           "description": "Lessons only: the demonstration of templates/partials/academy-demo.html."
         },

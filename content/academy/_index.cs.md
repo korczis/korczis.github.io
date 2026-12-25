@@ -23,17 +23,18 @@ Tutoriál začne stárnout v den, kdy vyjde. Kód jde dál, stránka drží star
 
 ## Pro koho to je
 
-Píšete software a přečtete [JavaScript](@/glossary/javascript.cs.md). Poslední lekce přidává [Rust](@/glossary/rust.cs.md), [Rhai](@/glossary/rhai.cs.md) a [Lean](@/glossary/lean.cs.md). Znát je nemusíte, každý se vysvětlí tam, kde se objeví. Napoprvé jděte popořadě: každá lekce končí otázkou, na kterou odpovídá ta další.
+Píšete software a přečtete [JavaScript](@/glossary/javascript.cs.md). Třetí lekce přidává [Rust](@/glossary/rust.cs.md), [Rhai](@/glossary/rhai.cs.md) a [Lean](@/glossary/lean.cs.md). Znát je nemusíte, každý se vysvětlí tam, kde se objeví. Napoprvé jděte popořadě: každá lekce končí otázkou, na kterou odpovídá ta další.
 
 ## Co je spojuje
 
-Jedna myšlenka ve třech velikostech. Nejdřív soubor, který vzniká ze svého zdroje, ne ručně. Potom test, který jste viděli selhat. A nakonec pravidlo, jehož význam je dokázaný, ne jen vyzkoušený.
+Jedna myšlenka ve čtyřech velikostech. Nejdřív soubor, který vzniká ze svého zdroje, ne ručně. Potom test, který jste viděli selhat. Potom pravidlo, jehož význam je dokázaný, ne jen vyzkoušený. A nakonec způsob, jak takové pravidlo zavést v projektu, který ho zatím nesplňuje.
 
 | Lekce | Vyzkoušíte | Pak můžete říct |
 | --- | --- | --- |
 | Obrázek, který nikdo nekreslí | text, ze kterého vznikne jeho obrázek | tento soubor nemůže zastarat |
 | Test, který umí selhat | chybu, kterou test mine, dokud nezačne čekat | viděl jsem tuto kontrolu odmítnout |
 | Práh, který se dá dokázat | měření stránky podle pravidel, která si změníte | vím, co to číslo znamená |
+| Seznam, který se jen zkracuje | starý dluh, který brána nechá klesat a nikdy růst | toto pravidlo platí ode dneška |
 
 [Blog](@/blog/_index.cs.md) vypráví, co se cestou pokazilo, [stránka o kvalitě](@/quality.cs.md) ukazuje každou kontrolu s jejím posledním výsledkem a [rozhraní](@/interfaces.cs.md) podávají stejná data programu.
 
