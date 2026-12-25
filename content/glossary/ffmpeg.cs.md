@@ -3,7 +3,7 @@
 title = "FFmpeg"
 description = "Nástroje příkazové řádky a knihovny pro nahrávání, převod a streamování zvuku a videa téměř v jakémkoli formátu."
 template = "term.html"
-weight = 98
+weight = 99
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

@@ -3,7 +3,7 @@
 title = "Flipper Zero"
 description = "A pocket multi-tool for radio protocols and hardware with a 128x64 screen; its firmware runs third-party apps written in C."
 template = "term.html"
-weight = 102
+weight = 103
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

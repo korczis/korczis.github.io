@@ -3,7 +3,7 @@
 title = "CouchDB"
 description = "Dokumentová databáze Apache: JSON dokumenty přes HTTP, pohledy MapReduce a replikace multi-master."
 template = "term.html"
-weight = 70
+weight = 71
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

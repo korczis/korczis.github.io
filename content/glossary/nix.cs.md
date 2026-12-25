@@ -3,7 +3,7 @@
 title = "Nix"
 description = "Jazyk a správce balíčků pro reprodukovatelnou, deklarativní konfiguraci systému."
 template = "term.html"
-weight = 25
+weight = 26
 
 [taxonomies]
 tags = ["Slovník", "Programovací jazyk"]

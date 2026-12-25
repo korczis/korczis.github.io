@@ -3,7 +3,7 @@
 title = "Django"
 description = "Webový framework pro Python, který přináší ORM, migrace, administraci a šablony."
 template = "term.html"
-weight = 81
+weight = 82
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

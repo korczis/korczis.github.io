@@ -32,9 +32,9 @@ Due diligence firem a protistran ve zkratce: rozpoznat totožnost subjektu, soub
 
 Je postavená na: [Elixir](@/glossary/elixir.cs.md), [Phoenix](@/glossary/phoenix.cs.md), [PostgreSQL](@/glossary/postgresql.cs.md), [Meilisearch](@/glossary/meilisearch.cs.md) a [Playwright](@/glossary/playwright.cs.md).
 
-Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Python](@/glossary/python.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Shell](@/glossary/shell.cs.md).
+Technologie za ní, změřené z práce, která tyto dovednosti dokládá: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Python](@/glossary/python.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Dockerfile](@/glossary/dockerfile.cs.md).
 
-Její dovednosti dokládá 6 veřejných repozitářů.
+Její dovednosti dokládá 5 veřejných repozitářů.
 
 Byla dodána v klientské práci pod dohodami o mlčenlivosti, v odvětví: Developer nemovitostí a Finanční a investiční skupina, v roli: Architekt, Vedoucí inženýr, Inženýr AI, Datový inženýr, Analytik šetření a Poradce; případy užití popisují princip a záměr, nikdy klienta, osobu, datum ani číslo.
 

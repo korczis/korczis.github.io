@@ -3,7 +3,7 @@
 title = "fleet"
 description = "Distribuovaný init systém CoreOS: plánoval jednotky systemd napříč clusterem strojů, předchůdce plánování v Kubernetes."
 template = "term.html"
-weight = 101
+weight = 102
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

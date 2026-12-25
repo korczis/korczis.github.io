@@ -3,7 +3,7 @@
 title = "Axon"
 description = "Neural networks for Elixir on Nx: model definition, training loops and inference."
 template = "term.html"
-weight = 52
+weight = 53
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -3,7 +3,7 @@
 title = "rand"
 description = "Standardní crate Rustu pro náhodná čísla: generátory, rozdělení a generátory s volitelným seedem, například ChaCha, takže stejný seed dá vždy stejnou posloupnost."
 template = "term.html"
-weight = 188
+weight = 190
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

@@ -32,7 +32,7 @@ It draws on these skills: [M&A screening](@/skills/m-and-a-screening.md), [Due d
 
 It is built with [Elixir](@/glossary/elixir.md), [Phoenix](@/glossary/phoenix.md), [PostgreSQL](@/glossary/postgresql.md) and [Monte Carlo simulation](@/glossary/monte-carlo-simulation.md).
 
-The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md), [Python](@/glossary/python.md) and [Dockerfile](@/glossary/dockerfile.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Python](@/glossary/python.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [Alpine.js](@/glossary/alpine-js.md), [Dockerfile](@/glossary/dockerfile.md), [GitHub Actions](@/glossary/github-actions.md) and [Playwright](@/glossary/playwright.md).
 
 7 public repositories show its skills.
 

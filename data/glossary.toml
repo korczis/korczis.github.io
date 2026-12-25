@@ -1073,6 +1073,7 @@ reference = { title = "smarty.net", url = "https://www.smarty.net/" }
 id = "php"
 term = "PHP"
 kind = "language"
+claimed = false
 definition = "A scripting language made for the web, run on the server to produce pages."
 definition_cs = "Skriptovací jazyk určený pro web, který na serveru generuje stránky."
 reference = { title = "php.net", url = "https://www.php.net/" }
@@ -2457,3 +2458,21 @@ aliases = ["Atom", "RSS", "Atom feed"]
 definition = "A machine-readable list of a site's newest entries that a feed reader polls, so readers follow the site without visiting it; this blog publishes one Atom feed per language."
 definition_cs = "Strojově čitelný seznam nejnovějších záznamů webu, který čtečka pravidelně stahuje, takže čtenář web sleduje, aniž by ho navštěvoval; tento blog vydává jeden Atom feed pro každý jazyk."
 reference = { title = "RFC 4287: The Atom Syndication Format", url = "https://www.rfc-editor.org/rfc/rfc4287" }
+
+[[terms]]
+id = "nette"
+term = "Nette"
+kind = "technology"
+claimed = false
+definition = "A PHP framework from the Czech Republic for server-rendered web applications: presenters answer requests, a container wires the services and Latte renders the pages."
+definition_cs = "PHP framework z Česka pro webové aplikace vykreslované na serveru: presentery odpovídají na požadavky, kontejner propojuje služby a stránky vykresluje Latte."
+reference = { title = "Nette documentation", url = "https://doc.nette.org/en/" }
+
+[[terms]]
+id = "latte"
+term = "Latte"
+kind = "language"
+claimed = false
+definition = "The template language of the Nette framework. It compiles templates to PHP and escapes every printed value according to where in the HTML it stands."
+definition_cs = "Šablonovací jazyk frameworku Nette. Šablony kompiluje do PHP a každou vypsanou hodnotu ošetřuje podle toho, kde v HTML stojí."
+reference = { title = "Latte documentation", url = "https://latte.nette.org/en/" }

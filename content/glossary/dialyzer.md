@@ -3,7 +3,7 @@
 title = "Dialyzer"
 description = "The static analysis tool of Erlang/OTP that finds type errors and dead code through success typing."
 template = "term.html"
-weight = 79
+weight = 80
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

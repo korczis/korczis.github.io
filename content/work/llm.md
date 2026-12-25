@@ -3,7 +3,7 @@
 title = "llm"
 description = "Local-first, provider-agnostic archive of AI conversations (ChatGPT, Claude, Gemini, Codex) — immutable, content-addressed"
 template = "work.html"
-weight = 28
+weight = 29
 updated = "2026-08-21T13:01:31Z"
 
 [taxonomies]

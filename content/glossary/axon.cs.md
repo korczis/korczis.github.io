@@ -3,7 +3,7 @@
 title = "Axon"
 description = "Neuronové sítě pro Elixir nad Nx: definice modelů, trénovací smyčky a inference."
 template = "term.html"
-weight = 52
+weight = 53
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

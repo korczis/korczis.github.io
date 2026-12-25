@@ -3,7 +3,7 @@
 title = "Dev Containers"
 description = "A specification for a development environment in a container, described by devcontainer.json and opened by editors and CI."
 template = "term.html"
-weight = 78
+weight = 79
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

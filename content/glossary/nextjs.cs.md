@@ -3,7 +3,7 @@
 title = "Next.js"
 description = "Framework pro React, který stránky renderuje předem; statický export jsou obyčejné soubory, které obslouží jakýkoli hosting bez vlastního serveru."
 template = "term.html"
-weight = 156
+weight = 158
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

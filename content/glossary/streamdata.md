@@ -3,7 +3,7 @@
 title = "StreamData"
 description = "Property-based testing for Elixir: generators produce many inputs and failing cases shrink to the smallest example."
 template = "term.html"
-weight = 206
+weight = 208
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

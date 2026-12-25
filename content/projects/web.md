@@ -4,18 +4,18 @@ title = "Web"
 description = "Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends."
 template = "category.html"
 weight = 8
-updated = "2026-12-24T11:56:00Z"
+updated = "2026-12-25T11:03:09Z"
 
 [taxonomies]
-tags = ["Web", "U Tygra", "korczis.github.io", "korczis.gitlab.io", "ApolloCrawler-github-io"]
+tags = ["Web", "U Tygra", "Nette benchmark", "korczis.github.io", "korczis.gitlab.io"]
 
 [extra]
 category = "web"
-og_title = "Web: 15 repositories."
+og_title = "Web: 16 repositories."
 og_image = "og/category-web.png"
 schema = "collection"
-terms = ["static-site-generator", "javascript", "css", "html", "apacheconf", "elixir", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "repository"]
-keywords = ["Web", "U Tygra", "korczis.github.io", "korczis.gitlab.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "nestravenkam", "Tomas Korcak"]
+terms = ["static-site-generator", "javascript", "css", "html", "apacheconf", "elixir", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "php", "nette", "dockerfile", "repository"]
+keywords = ["Web", "U Tygra", "Nette benchmark", "korczis.github.io", "korczis.gitlab.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "nestravenkam", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
 
-The category holds 15 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md), [HTML](@/glossary/html.md), [ApacheConf](@/glossary/apacheconf.md) and [Elixir](@/glossary/elixir.md). Featured: **U Tygra**.
+The category holds 16 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md), [HTML](@/glossary/html.md), [ApacheConf](@/glossary/apacheconf.md) and [Elixir](@/glossary/elixir.md). Featured: **U Tygra** and **Nette benchmark**.
 
 Key concept: [Static site generator](@/glossary/static-site-generator.md).
 

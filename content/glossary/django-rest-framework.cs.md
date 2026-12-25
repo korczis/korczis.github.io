@@ -3,7 +3,7 @@
 title = "Django REST Framework"
 description = "Sada nástrojů nad Djangem pro webová API: serializéry, viewsety, autentizace a procházitelné API."
 template = "term.html"
-weight = 82
+weight = 83
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

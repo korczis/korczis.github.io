@@ -3,7 +3,7 @@
 title = "MediaPipe"
 description = "Google's on-device machine-learning pipelines; its Pose Landmarker finds 33 body landmarks in a camera frame, in the browser through WebAssembly and the GPU."
 template = "term.html"
-weight = 149
+weight = 150
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

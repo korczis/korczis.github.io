@@ -3,7 +3,7 @@
 title = "Ollama"
 description = "Běhové prostředí, které servíruje otevřené jazykové modely na vlastním hardwaru, takže citlivý materiál neopustí stroj."
 template = "term.html"
-weight = 163
+weight = 165
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

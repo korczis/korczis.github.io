@@ -32,9 +32,9 @@ It draws on these skills: [Sanctions and PEP screening](@/skills/sanctions-scree
 
 It is built with [Elixir](@/glossary/elixir.md), [PostgreSQL](@/glossary/postgresql.md) and [OpenAPI](@/glossary/openapi.md).
 
-The technologies behind it, measured from the work that shows those skills: [HTML](@/glossary/html.md), [JavaScript](@/glossary/javascript.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md), [Majordomus](@/glossary/majordomus.md) and [axe-core](@/glossary/axe-core.md).
+The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Playwright](@/glossary/playwright.md), [Majordomus](@/glossary/majordomus.md) and [axe-core](@/glossary/axe-core.md).
 
-4 public repositories show its skills.
+5 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer and Financial and investment group, as Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor; the use cases describe the principle and the intent, never a client, person, date or number.
 

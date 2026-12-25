@@ -3,7 +3,7 @@
 title = "Smarty"
 description = "Šablonovací systém pro PHP, který odděluje prezentaci od aplikační logiky."
 template = "term.html"
-weight = 37
+weight = 38
 
 [taxonomies]
 tags = ["Slovník", "Programovací jazyk"]

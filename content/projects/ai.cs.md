@@ -4,7 +4,7 @@ title = "Inženýrství AI"
 description = "Dohled nad AI agenty pro programování: jedna politika pro každý nástroj, vymezené úkoly a práce, která projde jen doložená."
 template = "category.html"
 weight = 1
-updated = "2026-12-24T03:48:32Z"
+updated = "2026-12-25T09:54:40Z"
 
 [taxonomies]
 tags = ["Inženýrství AI", "Majordomus", "SIG", "znojemska-trzni-ochrana", "llm"]

@@ -3,7 +3,7 @@
 title = "Koa"
 description = "Minimalistický webový framework pro Node.js od autorů Expressu, postavený na asynchronních middlewarech."
 template = "term.html"
-weight = 138
+weight = 139
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

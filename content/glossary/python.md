@@ -3,7 +3,7 @@
 title = "Python"
 description = "A general-purpose language valued for readability, common in data work and scripting."
 template = "term.html"
-weight = 31
+weight = 32
 
 [taxonomies]
 tags = ["Glossary", "Programming language"]
@@ -16,8 +16,8 @@ kind = "language"
 definition = "A general-purpose language valued for readability, common in data work and scripting."
 aliases = ["Python 2"]
 reference = { title = "python.org", url = "https://www.python.org/about/" }
-pages = ["cases/financial-group.md", "projects/data.md", "projects/knowledge.md", "projects/media.md", "projects/science.md", "projects/tools.md", "services/_index.md", "skills/_index.md", "skills/audit-trail.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/m-and-a-screening.md", "skills/osint-investigation.md", "work/apollo-box.md", "work/astronomists.md", "work/aws-lambda-docker.md", "work/big-png.md", "work/catharsis-as-a-service.md", "work/data-atlas.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/kuzu-ex.md", "work/majordomus-reel.md", "work/openttd-prismatic-bridge.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/pdf-renderer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic.md", "work/server-nixos.md", "work/sig.md", "work/sonic-playground.md", "work/waveglass.md", "work/zdeny-docker.md", "_index.md"]
-related = ["repository", "javascript", "html", "shell", "open-source", "commit", "flowbite-pro", "tailwind-css"]
+pages = ["cases/financial-group.md", "projects/data.md", "projects/knowledge.md", "projects/media.md", "projects/science.md", "projects/tools.md", "services/_index.md", "skills/_index.md", "skills/audit-trail.md", "skills/decision-support.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/osint-investigation.md", "work/apollo-box.md", "work/astronomists.md", "work/aws-lambda-docker.md", "work/big-png.md", "work/catharsis-as-a-service.md", "work/data-atlas.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md", "work/grand-finale.md", "work/kompendium-epistemicke-anihilace.md", "work/kuzu-ex.md", "work/majordomus-reel.md", "work/nette-benchmark.md", "work/openttd-prismatic-bridge.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/pdf-renderer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic.md", "work/server-nixos.md", "work/sig.md", "work/sonic-playground.md", "work/waveglass.md", "work/zdeny-docker.md", "_index.md"]
+related = ["javascript", "repository", "shell", "html", "open-source", "commit", "flowbite-pro", "alpine-js"]
 og_title = "Python: glossary"
 og_image = "og/glossary-python.png"
 keywords = ["Python", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Python in 21 public repositories, from 2014 to 2026; in 5 of them it is the main language.
+I have written Python in 22 public repositories, from 2014 to 2026; in 5 of them it is the main language.
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (5), [Media and art](@/projects/media.md) (4), [Data and GIS](@/projects/data.md) (3) and [Tools](@/projects/tools.md) (3).
 
-Most recently: [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [astronomists](@/work/astronomists.md); [Catharsis as a Service](@/work/catharsis-as-a-service.md): A Sig Nihl / Prismatic digital artifact.
+Most recently: [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result; [waveglass](@/work/waveglass.md): Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools; [astronomists](@/work/astronomists.md).
 
-10 of these projects run as live sites.
+11 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer, Data engineer, Investigator and Advisor. What was solved: LLM agents, Decision support, AI transformation, Audit trail and OSINT investigation. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

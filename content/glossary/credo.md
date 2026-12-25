@@ -3,7 +3,7 @@
 title = "Credo"
 description = "A static analysis tool for Elixir focused on consistency and teaching: it flags readability, design and refactoring issues."
 template = "term.html"
-weight = 72
+weight = 73
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

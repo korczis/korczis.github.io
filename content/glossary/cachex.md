@@ -3,7 +3,7 @@
 title = "Cachex"
 description = "An in-memory caching library for Elixir on ETS, with expiration, limits, hooks and transactions."
 template = "term.html"
-weight = 59
+weight = 60
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

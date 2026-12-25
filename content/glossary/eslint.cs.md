@@ -3,7 +3,7 @@
 title = "ESLint"
 description = "Konfigurovatelný linter, který hledá chyby a vynucuje styl v kódu JavaScriptu a TypeScriptu."
 template = "term.html"
-weight = 91
+weight = 92
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

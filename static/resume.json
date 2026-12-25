@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "waveglass",
-    "korczis.github.io",
-    "homenet-public"
+    "nette-benchmark",
+    "oscilla",
+    "waveglass"
    ]
   },
   {
@@ -404,10 +404,10 @@
    ]
   },
   {
-   "name": "Cytoscape.js",
-   "url": "https://korczis.github.io/glossary/cytoscape-js/",
+   "name": "Docker",
+   "url": "https://korczis.github.io/glossary/dockerfile/",
    "keywords": [
-    "Kompendium"
+    "Nette benchmark"
    ]
   },
   {
@@ -711,6 +711,16 @@
    ]
   },
   {
+   "name": "Nette benchmark",
+   "description": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result.",
+   "url": "https://korczis.github.io/nette-benchmark/",
+   "keywords": [
+    "PHP",
+    "Nette",
+    "Docker"
+   ]
+  },
+  {
    "name": "json2csv",
    "description": "A small Ruby command-line converter.",
    "url": "https://github.com/korczis/json2csv",
@@ -747,6 +757,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-24T19:05:13Z"
+  "lastModified": "2026-12-25T11:14:55Z"
  }
 }

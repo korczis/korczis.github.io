@@ -3,7 +3,7 @@
 title = "Prettier"
 description = "An opinionated code formatter for JavaScript, CSS, Markdown and more: one style, no debate."
 template = "term.html"
-weight = 180
+weight = 182
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

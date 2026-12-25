@@ -456,6 +456,21 @@ stack = ["Zola", "Alpine.js", "Flowbite Pro", "Firebase", "Playwright"]
 featured = false
 
 [[projects]]
+repo = "nette-benchmark"
+name = "Nette benchmark"
+tagline = "What rendering a page on every request costs, measured instead of argued."
+summary = """A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a \
+response cache and static files, on several machines with intervals. With a paper, the raw data, a \
+JSON API and the correction of its own first result."""
+category = "web"
+url = "https://korczis.github.io/nette-benchmark/"
+verify = "Verify production in a browser"
+tagline_cs = "Kolik stojí vykreslit stránku při každém požadavku: změřeno, ne odhadnuto."
+summary_cs = "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku."
+stack = ["PHP", "Nette", "Docker"]
+featured = false
+
+[[projects]]
 repo = "json2csv"
 name = "json2csv"
 tagline = "Easy to use tool for converting JSON to CSV."

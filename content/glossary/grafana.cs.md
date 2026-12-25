@@ -3,7 +3,7 @@
 title = "Grafana"
 description = "Dashboard pro pozorovatelnost nad metrikami, logy a trasami z mnoha datových zdrojů."
 template = "term.html"
-weight = 117
+weight = 118
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

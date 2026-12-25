@@ -3,7 +3,7 @@
 title = "Dramatiq"
 description = "Knihovna pro úlohy na pozadí v Pythonu nad RabbitMQ nebo Redisem, s opakováním a omezením rychlosti."
 template = "term.html"
-weight = 83
+weight = 84
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

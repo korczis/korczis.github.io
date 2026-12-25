@@ -3,7 +3,7 @@
 title = "GLI"
 description = "Knihovna Ruby pro stavbu aplikací příkazové řádky ve stylu gitu, s příkazy, přepínači a nápovědou."
 template = "term.html"
-weight = 115
+weight = 116
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

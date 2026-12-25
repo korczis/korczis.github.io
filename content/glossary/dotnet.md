@@ -3,7 +3,7 @@
 title = ".NET"
 description = "Microsoft's runtime and libraries for C# and other languages, across Windows, Linux and macOS."
 template = "term.html"
-weight = 43
+weight = 44
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
