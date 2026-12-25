@@ -3,7 +3,7 @@
 title = "Babel"
 description = "Kompilátor JavaScriptu, který přepisuje moderní syntaxi do kódu, kterému rozumějí starší prohlížeče a běhová prostředí."
 template = "term.html"
-weight = 53
+weight = 54
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

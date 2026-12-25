@@ -3,7 +3,7 @@
 title = "RabbitMQ"
 description = "Message broker, který směruje zprávy mezi producenty a konzumenty přes exchange a fronty (AMQP)."
 template = "term.html"
-weight = 187
+weight = 189
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

@@ -1,12 +1,12 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-24T19:05:13Z",
+ "generated_at": "2026-12-25T13:26:40Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
-  "github": 457,
+  "github": 458,
   "gitlab": 416,
-  "merged": 507,
-  "own": 212,
+  "merged": 508,
+  "own": 213,
   "forks": 250,
   "mirrors": 36,
   "empty": 3,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-24T19:05:13Z",
+  "measured_at": "2026-12-25T13:26:40Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-24T15:32:42Z",
+   "pushed_at": "2026-12-25T13:15:03Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-24T14:35:20Z",
+   "pushed_at": "2026-12-25T13:20:36Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1436,9 +1436,9 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-20T10:51:32Z",
+   "pushed_at": "2026-12-25T12:23:24Z",
    "archived": false,
-   "share": 0.9,
+   "share": 0.88,
    "hosts": {
     "github": "https://github.com/korczis/homenet-public"
    },
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-24T11:56:00Z",
+   "pushed_at": "2026-12-25T13:04:50Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -2190,6 +2190,24 @@
    "curated": false
   },
   {
+   "name": "nette-benchmark",
+   "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-24T19:11:25Z",
+   "pushed_at": "2026-12-25T13:21:24Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/nette-benchmark"
+   },
+   "site": "https://korczis.github.io/nette-benchmark/",
+   "supervised": false,
+   "category": "web",
+   "curated": true
+  },
+  {
    "name": "node-proxy-upload",
    "description": "Simple example how to upload multipart files via node http proxy",
    "language": "JavaScript",
@@ -2244,7 +2262,7 @@
    ],
    "stars": 2,
    "created_at": "2026-10-01T21:05:33Z",
-   "pushed_at": "2026-12-19T04:20:21Z",
+   "pushed_at": "2026-12-25T13:11:26Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -2550,7 +2568,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-24T03:48:32Z",
+   "pushed_at": "2026-12-25T13:18:23Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -3554,7 +3572,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-24T18:44:40Z",
+   "pushed_at": "2026-12-25T13:15:15Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4520,22 +4538,22 @@
   }
  ],
  "by_category": {
-  "science": 14,
+  "web": 16,
   "security": 8,
-  "web": 15,
   "ai": 6,
+  "science": 14,
+  "systems": 18,
   "tools": 61,
   "media": 8,
-  "systems": 18,
   "data": 49,
   "knowledge": 6,
   "libraries": 6,
   "learning": 21
  },
  "categories": {
-  "science": {
-   "repos": 14,
-   "sites": 5,
+  "web": {
+   "repos": 16,
+   "sites": 2,
    "top_language": "JavaScript",
    "since": "2014"
   },
@@ -4545,17 +4563,23 @@
    "top_language": "Rust",
    "since": "2014"
   },
-  "web": {
-   "repos": 15,
-   "sites": 1,
-   "top_language": "JavaScript",
-   "since": "2014"
-  },
   "ai": {
    "repos": 6,
    "sites": 3,
    "top_language": "Rust",
    "since": "2025"
+  },
+  "science": {
+   "repos": 14,
+   "sites": 5,
+   "top_language": "JavaScript",
+   "since": "2014"
+  },
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
   },
   "tools": {
    "repos": 61,
@@ -4568,12 +4592,6 @@
    "sites": 4,
    "top_language": "JavaScript",
    "since": "2015"
-  },
-  "systems": {
-   "repos": 18,
-   "sites": 2,
-   "top_language": "Shell",
-   "since": "2013"
   },
   "data": {
    "repos": 49,
@@ -4603,7 +4621,7 @@
  "languages": [
   {
    "name": "JavaScript",
-   "repos": 49
+   "repos": 50
   },
   {
    "name": "Elixir",
@@ -4797,9 +4815,9 @@
    "Dockerfile": 1
   },
   "2026": {
-   "JavaScript": 8,
-   "TypeScript": 2,
+   "JavaScript": 9,
    "Rust": 3,
+   "TypeScript": 2,
    "HTML": 2,
    "Python": 3,
    "Elixir": 3,
@@ -4810,19 +4828,19 @@
   "languages": [
    {
     "name": "JavaScript",
-    "repos": 49,
+    "repos": 50,
     "evidence": [
+     {
+      "name": "nette-benchmark",
+      "url": "https://github.com/korczis/nette-benchmark"
+     },
      {
       "name": "waveglass",
       "url": "https://github.com/korczis/waveglass"
      },
      {
-      "name": "korczis.github.io",
-      "url": "https://github.com/korczis/korczis.github.io"
-     },
-     {
-      "name": "homenet-public",
-      "url": "https://github.com/korczis/homenet-public"
+      "name": "oscilla",
+      "url": "https://github.com/korczis/oscilla"
      }
     ]
    },
@@ -5375,6 +5393,16 @@
     ]
    },
    {
+    "name": "Docker",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "Nette benchmark",
+      "repo": "nette-benchmark"
+     }
+    ]
+   },
+   {
     "name": "ECharts",
     "projects": 1,
     "evidence": [
@@ -5425,6 +5453,16 @@
     ]
    },
    {
+    "name": "Nette",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "Nette benchmark",
+      "repo": "nette-benchmark"
+     }
+    ]
+   },
+   {
     "name": "Next.js",
     "projects": 1,
     "evidence": [
@@ -5451,6 +5489,16 @@
      {
       "name": "masscan surfaces",
       "repo": "masscan"
+     }
+    ]
+   },
+   {
+    "name": "PHP",
+    "projects": 1,
+    "evidence": [
+     {
+      "name": "Nette benchmark",
+      "repo": "nette-benchmark"
      }
     ]
    },
@@ -5508,13 +5556,13 @@
  },
  "recent": {
   "size": 100,
-  "from": "2019-01-20T22:31:23Z",
-  "to": "2026-12-24T18:44:40Z",
+  "from": "2019-01-29T06:47:27Z",
+  "to": "2026-12-25T13:21:24Z",
   "mix": {
-   "science": {
+   "web": {
     "JavaScript": 3,
-    "TypeScript": 2,
-    "Elixir": 1
+    "CSS": 3,
+    "HTML": 2
    },
    "security": {
     "Rust": 1,
@@ -5522,16 +5570,21 @@
     "JavaScript": 1,
     "HTML": 1
    },
-   "web": {
-    "JavaScript": 2,
-    "CSS": 3,
-    "HTML": 2,
-    "Elixir": 1
-   },
    "ai": {
     "Rust": 2,
     "JavaScript": 1,
     "Elixir": 1,
+    "Unspecified": 2
+   },
+   "science": {
+    "JavaScript": 3,
+    "TypeScript": 2,
+    "Elixir": 1
+   },
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 4,
     "Unspecified": 2
    },
    "tools": {
@@ -5551,12 +5604,6 @@
     "Python": 1,
     "Dockerfile": 1,
     "Elixir": 1
-   },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 4,
-    "Unspecified": 2
    },
    "data": {
     "Elixir": 5,
@@ -5581,6 +5628,85 @@
  },
  "repos": [
   {
+   "name": "nette-benchmark",
+   "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-24T19:11:25Z",
+   "pushed_at": "2026-12-25T13:21:24Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/nette-benchmark"
+   },
+   "site": "https://korczis.github.io/nette-benchmark/",
+   "supervised": false,
+   "category": "web",
+   "curated": true
+  },
+  {
+   "name": "grand-finale",
+   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+   "language": "Rust",
+   "topics": [
+    "dead-mans-switch",
+    "majordomus",
+    "rust",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-17T21:40:03Z",
+   "pushed_at": "2026-12-25T13:20:36Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/grand-finale"
+   },
+   "site": "https://ifever.dev/en/",
+   "supervised": true,
+   "category": "security",
+   "curated": true
+  },
+  {
+   "name": "prismatic-majordomus",
+   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+   "language": "Rust",
+   "topics": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-governance",
+    "claude-code",
+    "cli",
+    "codex",
+    "continuous-integration",
+    "developer-tools",
+    "devops",
+    "gemini",
+    "llm",
+    "llmops",
+    "mcp",
+    "mermaid",
+    "model-context-protocol",
+    "multi-agent",
+    "policy-as-code",
+    "rust"
+   ],
+   "stars": 1,
+   "created_at": "2026-09-03T20:24:57Z",
+   "pushed_at": "2026-12-25T13:18:23Z",
+   "archived": false,
+   "share": 0.99,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-majordomus"
+   },
+   "site": "https://majordomus.dev",
+   "supervised": true,
+   "category": "ai",
+   "curated": true
+  },
+  {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
@@ -5596,7 +5722,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-24T18:44:40Z",
+   "pushed_at": "2026-12-25T13:15:15Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5627,7 +5753,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-24T15:32:42Z",
+   "pushed_at": "2026-12-25T13:15:03Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5639,26 +5765,31 @@
    "curated": true
   },
   {
-   "name": "grand-finale",
-   "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
-   "language": "Rust",
+   "name": "oscilla",
+   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+   "language": "JavaScript",
    "topics": [
-    "dead-mans-switch",
-    "majordomus",
-    "rust",
-    "zola"
+    "acoustics",
+    "audio",
+    "dsp",
+    "education",
+    "javascript",
+    "signal-processing",
+    "spectrogram",
+    "synthesizer",
+    "web-audio"
    ],
-   "stars": 0,
-   "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-24T14:35:20Z",
+   "stars": 2,
+   "created_at": "2026-10-01T21:05:33Z",
+   "pushed_at": "2026-12-25T13:11:26Z",
    "archived": false,
    "share": 1,
    "hosts": {
-    "github": "https://github.com/korczis/grand-finale"
+    "github": "https://github.com/korczis/oscilla"
    },
-   "site": "https://ifever.dev/en/",
+   "site": "https://korczis.github.io/oscilla/",
    "supervised": true,
-   "category": "security",
+   "category": "science",
    "curated": true
   },
   {
@@ -5683,7 +5814,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-24T11:56:00Z",
+   "pushed_at": "2026-12-25T13:04:50Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -5695,41 +5826,21 @@
    "curated": false
   },
   {
-   "name": "prismatic-majordomus",
-   "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-   "language": "Rust",
-   "topics": [
-    "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-governance",
-    "claude-code",
-    "cli",
-    "codex",
-    "continuous-integration",
-    "developer-tools",
-    "devops",
-    "gemini",
-    "llm",
-    "llmops",
-    "mcp",
-    "mermaid",
-    "model-context-protocol",
-    "multi-agent",
-    "policy-as-code",
-    "rust"
-   ],
-   "stars": 1,
-   "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-24T03:48:32Z",
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-25T12:23:24Z",
    "archived": false,
-   "share": 0.99,
+   "share": 0.88,
    "hosts": {
-    "github": "https://github.com/korczis/prismatic-majordomus"
+    "github": "https://github.com/korczis/homenet-public"
    },
-   "site": "https://majordomus.dev",
-   "supervised": true,
-   "category": "ai",
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
    "curated": true
   },
   {
@@ -5813,24 +5924,6 @@
    "curated": false
   },
   {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-20T10:51:32Z",
-   "archived": false,
-   "share": 0.9,
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
-   "curated": true
-  },
-  {
    "name": "masscan",
    "description": "masscan with a typed server in front: HTTP, MCP, WebMCP, GraphQL and a web page for programs, agents and browsers. Nothing is sent to a network its operator has not named.",
    "language": "C",
@@ -5860,34 +5953,6 @@
    "site": "https://korczis.github.io/masscan/",
    "supervised": true,
    "category": "security",
-   "curated": true
-  },
-  {
-   "name": "oscilla",
-   "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-   "language": "JavaScript",
-   "topics": [
-    "acoustics",
-    "audio",
-    "dsp",
-    "education",
-    "javascript",
-    "signal-processing",
-    "spectrogram",
-    "synthesizer",
-    "web-audio"
-   ],
-   "stars": 2,
-   "created_at": "2026-10-01T21:05:33Z",
-   "pushed_at": "2026-12-19T04:20:21Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/oscilla"
-   },
-   "site": "https://korczis.github.io/oscilla/",
-   "supervised": true,
-   "category": "science",
    "curated": true
   },
   {

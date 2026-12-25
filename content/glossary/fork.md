@@ -3,7 +3,7 @@
 title = "Fork"
 description = "A copy of someone else's repository under your account. This site lists a fork only when it extends its upstream, names it, and counts only what the fork adds."
 template = "term.html"
-weight = 257
+weight = 259
 
 [taxonomies]
 tags = ["Glossary", "Concept"]

@@ -964,10 +964,10 @@
       "name": "JavaScript",
       "kind": "language",
       "counts": {
-        "repos": 88,
-        "primary": 49,
-        "sites": 25,
-        "work": 88,
+        "repos": 89,
+        "primary": 50,
+        "sites": 26,
+        "work": 89,
         "engagements": 2
       },
       "first": 2013,
@@ -983,7 +983,7 @@
         },
         {
           "key": "web",
-          "n": 12
+          "n": 13
         },
         {
           "key": "science",
@@ -1031,7 +1031,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": 10.8,
           "via": [
@@ -1077,9 +1077,9 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
-          "share": 27.9,
+          "share": 28.4,
           "via": [
             "code"
           ],
@@ -1096,6 +1096,43 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": true,
+          "share": 72.8,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -1107,9 +1144,9 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": true,
-          "share": 69.4,
+          "share": 69.6,
           "via": [
             "primary",
             "code"
@@ -1137,6 +1174,76 @@
           ]
         },
         {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": true,
+          "share": 42.1,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "PHP",
+            "Shell",
+            "Dockerfile",
+            "Python",
+            "Nette"
+          ]
+        },
+        {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": true,
+          "share": 97,
+          "via": [
+            "primary",
+            "code",
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -1148,9 +1255,9 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
-          "share": 4.1,
+          "share": 4.2,
           "via": [
             "code"
           ],
@@ -1193,9 +1300,9 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": true,
-          "share": 77.4,
+          "share": 70.9,
           "via": [
             "primary",
             "code",
@@ -1375,43 +1482,6 @@
           ]
         },
         {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": true,
-          "share": 72.8,
-          "via": [
-            "primary",
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "masscan",
           "title": "masscan surfaces",
           "url": "https://github.com/korczis/masscan",
@@ -1445,46 +1515,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": true,
-          "share": 97,
-          "via": [
-            "primary",
-            "code",
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -3966,9 +3996,9 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": true,
-          "share": 68.2,
+          "share": 67.8,
           "via": [
             "primary",
             "code",
@@ -4000,6 +4030,43 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 26.7,
+          "via": [
+            "code",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -4083,43 +4150,6 @@
             "Flowbite Pro",
             "Alpine.js",
             "p5.js",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": 26.7,
-          "via": [
-            "code",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
             "Playwright",
             "GitHub Actions",
             "GitHub Pages"
@@ -7119,9 +7149,9 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
-          "share": 12.1,
+          "share": 12.6,
           "via": [
             "code",
             "files"
@@ -7166,9 +7196,9 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": true,
-          "share": 57.1,
+          "share": 56.7,
           "via": [
             "primary",
             "code",
@@ -7199,9 +7229,9 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": true,
-          "share": 60.6,
+          "share": 61.3,
           "via": [
             "primary",
             "code",
@@ -7248,7 +7278,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -8401,10 +8431,10 @@
       "name": "Python",
       "kind": "language",
       "counts": {
-        "repos": 21,
+        "repos": 22,
         "primary": 5,
-        "sites": 10,
-        "work": 21,
+        "sites": 11,
+        "work": 22,
         "engagements": 2
       },
       "first": 2014,
@@ -8441,9 +8471,42 @@
         {
           "key": "security",
           "n": 1
+        },
+        {
+          "key": "web",
+          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 1.5,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "PHP",
+            "Shell",
+            "Dockerfile",
+            "Python",
+            "Nette"
+          ]
+        },
         {
           "name": "waveglass",
           "title": "waveglass",
@@ -8456,9 +8519,9 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
-          "share": 12.5,
+          "share": 19.8,
           "via": [
             "code",
             "stack",
@@ -9217,10 +9280,10 @@
       "name": "Shell",
       "kind": "language",
       "counts": {
-        "repos": 44,
+        "repos": 45,
         "primary": 13,
-        "sites": 12,
-        "work": 44,
+        "sites": 13,
+        "work": 45,
         "engagements": 1
       },
       "first": 2013,
@@ -9259,19 +9322,48 @@
           "n": 2
         },
         {
+          "key": "web",
+          "n": 2
+        },
+        {
           "key": "libraries",
           "n": 1
         },
         {
           "key": "science",
           "n": 1
-        },
-        {
-          "key": "web",
-          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 6.2,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "PHP",
+            "Shell",
+            "Dockerfile",
+            "Python",
+            "Nette"
+          ]
+        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -9284,9 +9376,9 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
-          "share": 29.8,
+          "share": 29.2,
           "via": [
             "code",
             "files"
@@ -10782,7 +10874,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": 1.2,
           "via": [
@@ -10828,7 +10920,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": 8,
           "via": [
@@ -10858,9 +10950,9 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
-          "share": 28.4,
+          "share": 28.2,
           "via": [
             "code"
           ],
@@ -10887,6 +10979,42 @@
           ]
         },
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 1.9,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -10898,9 +11026,9 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
-          "share": 3.7,
+          "share": 3.5,
           "via": [
             "code"
           ],
@@ -10943,9 +11071,9 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
-          "share": 9,
+          "share": 7.6,
           "via": [
             "code"
           ],
@@ -11075,42 +11203,6 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": 1.9,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -12358,6 +12450,42 @@
       ],
       "repos": [
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 1,
+          "via": [
+            "code"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "kanec",
           "title": "kanec",
           "url": "https://github.com/korczis/kanec",
@@ -12456,42 +12584,6 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": 1,
-          "via": [
-            "code"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -14521,10 +14613,10 @@
       "name": "Dockerfile",
       "kind": "language",
       "counts": {
-        "repos": 32,
+        "repos": 33,
         "primary": 4,
-        "sites": 3,
-        "work": 32,
+        "sites": 4,
+        "work": 33,
         "engagements": 1
       },
       "first": 2014,
@@ -14543,11 +14635,11 @@
           "n": 6
         },
         {
-          "key": "learning",
-          "n": 2
+          "key": "web",
+          "n": 3
         },
         {
-          "key": "web",
+          "key": "learning",
           "n": 2
         },
         {
@@ -14564,6 +14656,36 @@
         }
       ],
       "repos": [
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 2.3,
+          "via": [
+            "code",
+            "stack"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "PHP",
+            "Shell",
+            "Dockerfile",
+            "Python",
+            "Nette"
+          ]
+        },
         {
           "name": "sig",
           "title": "SIG",
@@ -15727,7 +15849,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -15764,6 +15886,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -15775,7 +15933,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -15805,6 +15963,42 @@
           ]
         },
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -15816,7 +16010,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -15861,7 +16055,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -16010,42 +16204,6 @@
           ]
         },
         {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "masscan",
           "title": "masscan surfaces",
           "url": "https://github.com/korczis/masscan",
@@ -16079,42 +16237,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16636,7 +16758,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -16672,6 +16794,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -16683,7 +16841,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -16713,6 +16871,42 @@
           ]
         },
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -16724,7 +16918,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -16769,7 +16963,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -16911,78 +17105,6 @@
             "Flowbite Pro",
             "pytest",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -17625,7 +17747,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -17673,7 +17795,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -17703,6 +17825,42 @@
           ]
         },
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -17714,7 +17872,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -17759,7 +17917,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -17940,42 +18098,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18322,6 +18444,42 @@
       ],
       "repos": [
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -18333,7 +18491,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -18373,7 +18531,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -18402,42 +18560,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18616,7 +18738,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -18652,6 +18774,43 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -18663,7 +18822,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -18704,7 +18863,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -18749,7 +18908,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -18824,43 +18983,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -19230,7 +19352,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -19312,7 +19434,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -19360,7 +19482,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -19390,6 +19512,42 @@
           ]
         },
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -19401,7 +19559,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -19510,42 +19668,6 @@
             "Alpine.js",
             "p5.js",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -19723,7 +19845,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -19754,7 +19876,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -19795,7 +19917,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -20258,7 +20380,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -20304,7 +20426,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -20334,7 +20456,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -20585,7 +20707,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -20630,7 +20752,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -20950,7 +21072,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -20985,6 +21107,43 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -20996,7 +21155,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -21043,7 +21202,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -21116,43 +21275,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -21392,7 +21514,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -21438,7 +21560,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -22449,6 +22571,44 @@
       ],
       "repos": [
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "topic",
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "url": "https://github.com/korczis/waveglass",
@@ -22460,7 +22620,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -22532,44 +22692,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "topic",
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -22679,7 +22801,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -22714,6 +22836,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -22725,7 +22883,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -22755,6 +22913,42 @@
           ]
         },
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -22766,7 +22960,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -22811,7 +23005,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -22959,42 +23153,6 @@
           ]
         },
         {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "masscan",
           "title": "masscan surfaces",
           "url": "https://github.com/korczis/masscan",
@@ -23028,42 +23186,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -23881,7 +24003,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": 2.9,
           "via": [
@@ -23928,7 +24050,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -23958,7 +24080,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -25569,7 +25691,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -25604,6 +25726,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -25615,7 +25773,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -25645,42 +25803,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "p5.js",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -25962,7 +26084,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-20",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -26157,7 +26279,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-20",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -26248,7 +26370,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -26283,6 +26405,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -26294,7 +26452,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -26323,6 +26481,42 @@
           ]
         },
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "url": "https://github.com/korczis/waveglass",
@@ -26334,7 +26528,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -26481,42 +26675,6 @@
           ]
         },
         {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "masscan",
           "title": "masscan surfaces",
           "url": "https://github.com/korczis/masscan",
@@ -26550,42 +26708,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -27327,7 +27449,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -27362,6 +27484,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -27373,7 +27531,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -27402,6 +27560,42 @@
           ]
         },
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
           "url": "https://github.com/korczis/prismatic-majordomus",
@@ -27413,7 +27607,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -27458,7 +27652,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -27605,42 +27799,6 @@
           ]
         },
         {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
           "name": "masscan",
           "title": "masscan surfaces",
           "url": "https://github.com/korczis/masscan",
@@ -27674,42 +27832,6 @@
             "Cytoscape.js",
             "Apache ECharts",
             "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -29471,7 +29593,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": 4.2,
           "via": [
@@ -29518,7 +29640,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": 5.1,
           "via": [
@@ -29922,21 +30044,55 @@
       "name": "PHP",
       "kind": "language",
       "counts": {
-        "repos": 1,
+        "repos": 2,
         "primary": 0,
-        "sites": 0,
-        "work": 1,
+        "sites": 1,
+        "work": 2,
         "engagements": 0
       },
       "first": 2019,
-      "last": 2025,
+      "last": 2026,
       "categories": [
         {
           "key": "systems",
           "n": 1
+        },
+        {
+          "key": "web",
+          "n": 1
         }
       ],
       "repos": [
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 16.3,
+          "via": [
+            "code",
+            "stack"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "PHP",
+            "Shell",
+            "Dockerfile",
+            "Python",
+            "Nette"
+          ]
+        },
         {
           "name": "docks",
           "title": "docks",
@@ -30131,7 +30287,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -39681,7 +39837,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -40464,7 +40620,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -40901,7 +41057,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -40947,7 +41103,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -40976,6 +41132,42 @@
           ]
         },
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "url": "https://github.com/korczis/waveglass",
@@ -40987,7 +41179,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -41059,42 +41251,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -43701,7 +43857,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -43731,6 +43887,42 @@
             "WebAssembly",
             "MCP",
             "WebMCP",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -43776,42 +43968,6 @@
             "OpenAPI",
             "MCP",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-20",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -44225,7 +44381,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -45323,7 +45479,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -45612,7 +45768,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -46788,7 +46944,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -46828,7 +46984,7 @@
           "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
           "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
           "created": "2026-10-01",
-          "pushed": "2026-12-19",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -47047,7 +47203,7 @@
           "summary": null,
           "summary_cs": null,
           "created": "2024-12-24",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -47487,7 +47643,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -48092,7 +48248,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -48138,7 +48294,7 @@
           "summary": "A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed.",
           "summary_cs": "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci. Člověk předem určí, kdy se má ozvat, koho se zeptat, jak to ověřit a co udělat; deterministický engine v Rustu s politikami v Rhai vyhodnotí plán nad podepsanými důkazy. Ztráta kontaktu je podmínka workflow, nikdy prohlášení za mrtvého, a každý skutečný účinek je inertní: simuluje se, nikdy se neprovede.",
           "created": "2026-12-17",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -48168,7 +48324,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -48213,7 +48369,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -49003,7 +49159,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -49384,7 +49540,7 @@
           "summary": "Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core.",
           "summary_cs": "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem.",
           "created": "2026-11-11",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -49633,7 +49789,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -50542,6 +50698,42 @@
       ],
       "repos": [
         {
+          "name": "oscilla",
+          "title": "Oscilla",
+          "url": "https://github.com/korczis/oscilla",
+          "work": true,
+          "slug": "oscilla",
+          "site": "https://korczis.github.io/oscilla/",
+          "category": "science",
+          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
+          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
+          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
+          "created": "2026-10-01",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": true,
+          "uses": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Web Audio",
+            "Web Workers",
+            "Alpine.js",
+            "p5.js",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "esbuild",
+            "Playwright",
+            "axe-core",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "url": "https://github.com/korczis/waveglass",
@@ -50553,7 +50745,7 @@
           "summary": "Spectrum, waterfall and a receiver for a HackRF, with stereo and RDS, demodulated by algoglyph's DSP on the server or, as wasm in a Worker, in your browser. HTTP API and MCP tools.",
           "summary_cs": "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -50580,42 +50772,6 @@
             "Playwright",
             "axe-core",
             "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "oscilla",
-          "title": "Oscilla",
-          "url": "https://github.com/korczis/oscilla",
-          "work": true,
-          "slug": "oscilla",
-          "site": "https://korczis.github.io/oscilla/",
-          "category": "science",
-          "description": "A zero-install, scientifically honest acoustic laboratory in your browser: generate, measure and reproduce sound experiments, and know how far each result can be trusted.",
-          "summary": "Generate, measure and reproduce sound experiments, and know how far each result can be trusted. Every readout carries its uncertainty.",
-          "summary_cs": "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.",
-          "created": "2026-10-01",
-          "pushed": "2026-12-19",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": true,
-          "uses": [
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Web Audio",
-            "Web Workers",
-            "Alpine.js",
-            "p5.js",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "esbuild",
-            "Playwright",
-            "axe-core",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -51112,7 +51268,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -51340,7 +51496,7 @@
           "summary": "One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.",
           "summary_cs": "Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.",
           "created": "2026-09-03",
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "primary": false,
           "share": null,
           "via": [
@@ -51491,6 +51647,108 @@
       "last": null,
       "categories": [],
       "repos": [],
+      "engagements": []
+    },
+    "nette": {
+      "name": "Nette",
+      "kind": "technology",
+      "counts": {
+        "repos": 1,
+        "primary": 0,
+        "sites": 1,
+        "work": 1,
+        "engagements": 0
+      },
+      "first": 2026,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "web",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "PHP",
+            "Shell",
+            "Dockerfile",
+            "Python",
+            "Nette"
+          ]
+        }
+      ],
+      "engagements": []
+    },
+    "latte": {
+      "name": "Latte",
+      "kind": "language",
+      "counts": {
+        "repos": 1,
+        "primary": 0,
+        "sites": 1,
+        "work": 1,
+        "engagements": 0
+      },
+      "first": 2026,
+      "last": 2026,
+      "categories": [
+        {
+          "key": "web",
+          "n": 1
+        }
+      ],
+      "repos": [
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 30.5,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "PHP",
+            "Shell",
+            "Dockerfile",
+            "Python",
+            "Nette"
+          ]
+        }
+      ],
       "engagements": []
     }
   }

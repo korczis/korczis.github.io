@@ -3,7 +3,7 @@
 title = "Meilisearch"
 description = "A fast open-source search engine with typo tolerance and filters, used for full-text search over collected evidence."
 template = "term.html"
-weight = 150
+weight = 151
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

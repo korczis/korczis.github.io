@@ -3,7 +3,7 @@
 title = "Flipper Zero"
 description = "Kapesní multinástroj pro rádiové protokoly a hardware s displejem 128x64; jeho firmware spouští aplikace třetích stran psané v C."
 template = "term.html"
-weight = 102
+weight = 103
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

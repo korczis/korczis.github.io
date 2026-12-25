@@ -92,10 +92,12 @@ function skills() {
     const id = glossary.byName.get(name.toLowerCase());
     return id && termPages.has(id) ? `${me.base}${prefix(lang)}/glossary/${id}/` : null;
   };
+  // A term the owner does not claim (data/glossary.toml claimed = false) is no skill here either.
+  const claimed = (name) => glossary.byId.get(glossary.byName.get(name.toLowerCase()))?.claimed !== false;
   return (lang) => [
     ...index.skills.languages.map((s) => ({ s, keywords: s.evidence.map((e) => e.name) })),
     ...index.skills.technologies.map((s) => ({ s, keywords: s.evidence.map((e) => e.name) })),
-  ].filter(({ s }) => termUrl(s.name, lang))
+  ].filter(({ s }) => termUrl(s.name, lang) && claimed(s.name))
     .map(({ s, keywords }) => ({ name: s.name, url: termUrl(s.name, lang), keywords }));
 }
 const skillsIn = skills();

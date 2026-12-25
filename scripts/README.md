@@ -29,7 +29,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `build-work.mjs` | Derives one Zola page per original repository, content/work/&lt;slug>.md in every language, and the list page, from data/recent.json (which holds every original repository of data/index.json, the one set |
 | `check-academy.mjs` | Tests of the academy (rule project.academy-in-sync) |
 | `check-blog.mjs` | Gate for rule project.blog-bilingual over content/blog/ |
-| `check-boundary.mjs` | Tests of the publication boundary (scripts/check-nda.mjs, scripts/lib/nda.mjs) with a made-up name |
+| `check-boundary.mjs` | Tests of the publication boundary (scripts/check-nda.mjs, scripts/lib/nda.mjs) with made-up names |
 | `check-core.mjs` | Runs the tests of the Rust core (crates/, rule project.rust-core) with every line counted, and refuses a line of crates/*/src no test ran |
 | `check-data.mjs` | Gate for the site's data, offline |
 | `check-deployed.mjs` | Tests of the deployed-is-current check (scripts/deployed.mjs, rule project.deployed-is-current), offline |

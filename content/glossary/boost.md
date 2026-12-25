@@ -3,7 +3,7 @@
 title = "Boost"
 description = "Peer-reviewed C++ libraries for containers, algorithms, concurrency and more; several became part of the standard."
 template = "term.html"
-weight = 54
+weight = 55
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

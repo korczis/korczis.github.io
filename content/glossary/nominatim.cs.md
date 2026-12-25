@@ -3,7 +3,7 @@
 title = "Nominatim"
 description = "Geokodér OpenStreetMap: převádí adresy na souřadnice a souřadnice zpět na adresy."
 template = "term.html"
-weight = 159
+weight = 161
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

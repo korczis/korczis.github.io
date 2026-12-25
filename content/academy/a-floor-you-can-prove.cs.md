@@ -58,7 +58,7 @@ Měření nemá názor. Prahy jsou ve skriptu v jazyce [Rhai](https://rhai.rs/bo
 <!-- code: data/page-depth.rhai :: fn floors(kind) -->
 ```rust
 fn floors(kind) {
-    let paper = #{ words: 150, own: 25, sections: 4, sources: 1, figures: 1 };
+    let paper = #{ words: 120, own: 20, sections: 4, sources: 1, figures: 1 };
     switch kind {
         "home" => paper + #{ words: 6500, own: 5500, sections: 30, sources: 80, figures: 15 },
         "about" => paper + #{ words: 1500, own: 1300, sections: 12, sources: 15 },
@@ -69,15 +69,15 @@ fn floors(kind) {
         "repositories" => paper + #{ words: 3000, own: 2500, sources: 300 },
         "production" => paper + #{ words: 700, own: 600, sources: 50 },
         "pf" => paper + #{ words: 400, own: 330, sections: 8, sources: 10 },
-        "work" => paper + #{ words: 430, own: 65, sections: 8, sources: 5 },
+        "work" => paper + #{ words: 320, own: 50, sections: 6, sources: 4 },
         "blog" => paper + #{ words: 630, own: 400, sections: 8, sources: 4, figures: 5 },
         "academy" => paper + #{ words: 400, own: 330, sections: 8, sources: 7 },
         "services" => paper + #{ words: 850, own: 410, sections: 15, sources: 12 },
-        "skills" => paper + #{ words: 250, own: 30, sections: 6, sources: 2 },
-        "tags" => paper + #{ words: 175, sources: 8 },
+        "skills" => paper + #{ words: 190, own: 22, sections: 5, sources: 2 },
+        "tags" => paper + #{ words: 130, sources: 6 },
         "cases" => paper + #{ words: 400, own: 200, sources: 10 },
-        "projects" => paper + #{ words: 300, own: 95, sources: 11 },
-        "glossary" => paper + #{ own: 28, sections: 5 },
+        "projects" => paper + #{ words: 230, own: 70, sources: 8 },
+        "glossary" => paper + #{ own: 21, sections: 5 },
         _ => paper
     }
 }
@@ -86,7 +86,7 @@ fn floors(kind) {
 [`data/page-depth.rhai`](https://github.com/korczis/korczis.github.io/blob/master/data/page-depth.rhai)
 <!-- /code -->
 
-Každý druh stránky má vlastní práh, kousek pod nejchudší stránkou v den, kdy vznikl. Nový druh začíná na prvním řádku. Pravidlo zní, že se prahy jen zvyšují.
+Každý druh stránky má vlastní práh, pod nejchudší stránkou v den, kdy vznikl. Nový druh začíná na prvním řádku. Psané stránky stojí těsně nad prahem. Stránky vzniklé z měření mají asi čtvrtinu rezervy, protože repozitář změřený dnes v noci ještě žádný text nemá a nesmí kvůli tomu zastavit obnovu dat. Pravidlo zní, že se prahy jen zvyšují.
 
 Jednu věc skript nerozhoduje. Definici ze slovníku cituje každá stránka, která pojem používá, takže by podle litery pravidla byla opakovaným textem všude, i ve slovníku samotném. Takové citace jsou ve stránce označené a počítají se jen té, ze které pocházejí. Stránku lze omluvit, ale jen s napsaným důvodem, a jakmile práh splní, omluva musí zmizet.
 

@@ -3,7 +3,7 @@
 title = "Finch"
 description = "A fast HTTP client for Elixir with connection pools, built on Mint and NimblePool."
 template = "term.html"
-weight = 99
+weight = 100
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

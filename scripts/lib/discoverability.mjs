@@ -258,10 +258,13 @@ export function measure({ site = join(ROOT, 'public'), root = ROOT } = {}) {
   const rs = out.resume;
   const en = out.entity;
   const sameAs = new Set(hirePages[langs[0]]?.person?.sameAs ?? []);
+  const unclaimed = new Set(readToml('data/glossary.toml').terms.filter((g) => g.claimed === false).map((g) => g.term));
   for (const lang of langs) {
     const r = (() => { try { return JSON.parse(read(site, `${prefix(lang)}resume.json`) ?? 'null'); } catch { return null; } })();
     if (!rs.assert(Boolean(r?.basics), `${prefix(lang)}resume.json is not in the build`)) continue;
     rs.assert(r.basics.name === me.nameIn(lang), `${prefix(lang)}resume.json: basics.name "${r.basics.name}" is not ${me.nameIn(lang)}`);
+    const named = (r.skills ?? []).map((s) => s.name).filter((name) => unclaimed.has(name));
+    rs.assert(!named.length, `${prefix(lang)}resume.json: skills the owner does not claim: ${named.join(', ')}`);
     if (hiring) {
       rs.assert(r.basics.label === (local(cv.hire, 'headline', lang) ?? cv.hire.headline), `${prefix(lang)}resume.json: basics.label is not the headline`);
       rs.assert(norm(r.basics.summary) === norm(hirePages[lang]?.lead), `${prefix(lang)}resume.json: basics.summary is not the /hire/ lead sentence`);

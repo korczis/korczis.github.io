@@ -13,7 +13,7 @@ skill = "market-intelligence"
 og_title = "Tržní zpravodajství: dovednosti"
 og_image = "og/cs-skill-market-intelligence.png"
 schema = "skill"
-terms = ["skill", "market-intelligence", "alpine-js", "claude-api", "csharp", "dockerfile", "dotnet", "fastapi", "flowbite-pro", "github-actions", "html", "javascript"]
+terms = ["skill", "market-intelligence", "dockerfile", "javascript", "python", "shell", "alpine-js", "claude-api", "csharp", "dotnet", "fastapi", "flowbite-pro"]
 keywords = ["Tržní zpravodajství", "Prověrka a analýza M&A transakcí", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ Pojem, na kterém stojí: [Tržní zpravodajství](@/glossary/market-intelligenc
 
 Služby, které z ní čerpají: [Prověrka a analýza M&A transakcí](@/services/m-and-a.cs.md).
 
-Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Claude API](@/glossary/claude-api.cs.md), [C#](@/glossary/csharp.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [.NET](@/glossary/dotnet.cs.md), [FastAPI](@/glossary/fastapi.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md) a [GitHub Actions](@/glossary/github-actions.cs.md).
+Praktikovaná s: [Dockerfile](@/glossary/dockerfile.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Claude API](@/glossary/claude-api.cs.md), [C#](@/glossary/csharp.cs.md) a [.NET](@/glossary/dotnet.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [cs-benchmark](https://github.com/korczis/cs-benchmark).
+Veřejná práce, jejíž vlastní slova ji dokládají: [nette-benchmark](https://github.com/korczis/nette-benchmark) a [cs-benchmark](https://github.com/korczis/cs-benchmark).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

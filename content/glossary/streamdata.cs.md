@@ -3,7 +3,7 @@
 title = "StreamData"
 description = "Testování vlastností pro Elixir: generátory vytvářejí mnoho vstupů a selhávající případy se zmenšují na nejmenší příklad."
 template = "term.html"
-weight = 206
+weight = 208
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

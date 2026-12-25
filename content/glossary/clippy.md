@@ -3,7 +3,7 @@
 title = "Clippy"
 description = "The Rust linter: hundreds of lints that catch mistakes and suggest more idiomatic code."
 template = "term.html"
-weight = 65
+weight = 66
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

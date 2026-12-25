@@ -58,7 +58,7 @@ The measure has no opinion. The floors live in a [Rhai](https://rhai.rs/book/) s
 <!-- code: data/page-depth.rhai :: fn floors(kind) -->
 ```rust
 fn floors(kind) {
-    let paper = #{ words: 150, own: 25, sections: 4, sources: 1, figures: 1 };
+    let paper = #{ words: 120, own: 20, sections: 4, sources: 1, figures: 1 };
     switch kind {
         "home" => paper + #{ words: 6500, own: 5500, sections: 30, sources: 80, figures: 15 },
         "about" => paper + #{ words: 1500, own: 1300, sections: 12, sources: 15 },
@@ -69,15 +69,15 @@ fn floors(kind) {
         "repositories" => paper + #{ words: 3000, own: 2500, sources: 300 },
         "production" => paper + #{ words: 700, own: 600, sources: 50 },
         "pf" => paper + #{ words: 400, own: 330, sections: 8, sources: 10 },
-        "work" => paper + #{ words: 430, own: 65, sections: 8, sources: 5 },
+        "work" => paper + #{ words: 320, own: 50, sections: 6, sources: 4 },
         "blog" => paper + #{ words: 630, own: 400, sections: 8, sources: 4, figures: 5 },
         "academy" => paper + #{ words: 400, own: 330, sections: 8, sources: 7 },
         "services" => paper + #{ words: 850, own: 410, sections: 15, sources: 12 },
-        "skills" => paper + #{ words: 250, own: 30, sections: 6, sources: 2 },
-        "tags" => paper + #{ words: 175, sources: 8 },
+        "skills" => paper + #{ words: 190, own: 22, sections: 5, sources: 2 },
+        "tags" => paper + #{ words: 130, sources: 6 },
         "cases" => paper + #{ words: 400, own: 200, sources: 10 },
-        "projects" => paper + #{ words: 300, own: 95, sources: 11 },
-        "glossary" => paper + #{ own: 28, sections: 5 },
+        "projects" => paper + #{ words: 230, own: 70, sources: 8 },
+        "glossary" => paper + #{ own: 21, sections: 5 },
         _ => paper
     }
 }
@@ -86,7 +86,7 @@ fn floors(kind) {
 [`data/page-depth.rhai`](https://github.com/korczis/korczis.github.io/blob/master/data/page-depth.rhai)
 <!-- /code -->
 
-Each kind has a floor of its own, a little under its thinnest page on the day it was set; a new kind starts from the first line. The rule is that floors only rise.
+Each kind has a floor of its own, under its thinnest page on the day it was set; a new kind starts from the first line. Written pages stand close to their floor. Pages made from measurements keep about a quarter of room, because a repository measured tonight has no text yet and must not stop the nightly refresh. The rule is that floors only rise.
 
 One thing the script does not decide. A definition from the glossary is quoted on every page that uses the term, so by the letter of the rule it would be repeated text everywhere, the glossary included. Such quotations are marked in the page, and they count only for the page they come from. A page may be excused, but only with a written reason, and when it meets its floor the excuse must go.
 

@@ -31,10 +31,12 @@ anyone remembering, and the list it checks against cannot live where it would it
   into a pipe). Dependabot runs read their own store, set the same way with `--app dependabot`.
   In CI the gate also fails when it cannot scan the branch's commit messages.
 - A name is refused in every form a reader can get it: as a whole word without regard to case or
-  diacritics, in its Czech case forms, behind HTML character references, `\u` escapes or
-  percent-encoding, in the path of a page or an image, and in a file of any size (until 2026-12-18
-  a file over 8 MB was passed over in silence). `scripts/check-boundary.mjs` (gate `nda-boundary`)
-  plants a made-up name in each kind of published file and requires the refusal.
+  diacritics, in its Czech case, adjective and possessive forms, each word of a longer name in its
+  own, with a line break, markup or a path's hyphen between the words, behind HTML character
+  references, string escapes or percent-encoding, in the path of a page or an image, and in a file
+  of any size (until 2026-12-18 a file over 8 MB was passed over in silence). A form the matcher
+  does not derive goes into the list as a name of its own. `scripts/check-boundary.mjs` (gate `nda-boundary`)
+  plants made-up names in each kind of published file and requires the refusal.
 - A gate's finding names the file and line, never the name it matched; a path that matches is
   reported without the path.
 - An owner's quotation that contains a protected name is recorded with the name replaced by

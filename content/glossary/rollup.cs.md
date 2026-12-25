@@ -3,7 +3,7 @@
 title = "Rollup"
 description = "Bundler JavaScriptových modulů, který tree-shakingem skládá ES moduly do kompaktních balíků, častý u knihoven."
 template = "term.html"
-weight = 196
+weight = 198
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

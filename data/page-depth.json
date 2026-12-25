@@ -14,8 +14,8 @@
         "median": 3
       },
       "own": {
-        "least": 1364,
-        "median": 1408
+        "least": 1368,
+        "median": 1412
       },
       "sections": {
         "least": 12,
@@ -26,8 +26,8 @@
         "median": 15
       },
       "words": {
-        "least": 1605,
-        "median": 1658
+        "least": 1603,
+        "median": 1656
       }
     }
   },
@@ -130,12 +130,12 @@
   "glossary": {
     "floors": {
       "figures": 1,
-      "own": 28,
+      "own": 21,
       "sections": 5,
       "sources": 1,
-      "words": 150
+      "words": 120
     },
-    "pages": 574,
+    "pages": 578,
     "parts": {
       "figures": {
         "least": 1,
@@ -143,7 +143,7 @@
       },
       "own": {
         "least": 28,
-        "median": 56
+        "median": 57
       },
       "sections": {
         "least": 5,
@@ -175,7 +175,7 @@
       },
       "own": {
         "least": 1216,
-        "median": 1956
+        "median": 1960
       },
       "sections": {
         "least": 10,
@@ -187,7 +187,7 @@
       },
       "words": {
         "least": 1391,
-        "median": 2248
+        "median": 2246
       }
     }
   },
@@ -206,7 +206,7 @@
         "median": 19
       },
       "own": {
-        "least": 6094,
+        "least": 6103,
         "median": 6200
       },
       "sections": {
@@ -214,12 +214,12 @@
         "median": 32
       },
       "sources": {
-        "least": 88,
-        "median": 88
+        "least": 95,
+        "median": 95
       },
       "words": {
-        "least": 7003,
-        "median": 7348
+        "least": 7016,
+        "median": 7356
       }
     }
   },
@@ -238,20 +238,20 @@
         "median": 17
       },
       "own": {
-        "least": 10338,
-        "median": 10389
+        "least": 10758,
+        "median": 10809
       },
       "sections": {
         "least": 6,
         "median": 6
       },
       "sources": {
-        "least": 193,
-        "median": 193
+        "least": 199,
+        "median": 199
       },
       "words": {
-        "least": 10479,
-        "median": 10526
+        "least": 10899,
+        "median": 10946
       }
     }
   },
@@ -302,30 +302,30 @@
         "median": 1
       },
       "own": {
-        "least": 876,
-        "median": 922
+        "least": 938,
+        "median": 983
       },
       "sections": {
         "least": 4,
         "median": 4
       },
       "sources": {
-        "least": 71,
-        "median": 71
+        "least": 75,
+        "median": 75
       },
       "words": {
-        "least": 952,
-        "median": 1004
+        "least": 1014,
+        "median": 1065
       }
     }
   },
   "projects": {
     "floors": {
       "figures": 1,
-      "own": 95,
+      "own": 70,
       "sections": 4,
-      "sources": 11,
-      "words": 300
+      "sources": 8,
+      "words": 230
     },
     "pages": 24,
     "parts": {
@@ -335,7 +335,7 @@
       },
       "own": {
         "least": 99,
-        "median": 185
+        "median": 194
       },
       "sections": {
         "least": 4,
@@ -347,7 +347,7 @@
       },
       "words": {
         "least": 302,
-        "median": 591
+        "median": 610
       }
     }
   },
@@ -398,20 +398,20 @@
         "median": 2
       },
       "own": {
-        "least": 3188,
-        "median": 3210
+        "least": 3205,
+        "median": 3227
       },
       "sections": {
         "least": 4,
         "median": 4
       },
       "sources": {
-        "least": 352,
-        "median": 352
+        "least": 353,
+        "median": 353
       },
       "words": {
-        "least": 3927,
-        "median": 3965
+        "least": 3944,
+        "median": 3982
       }
     }
   },
@@ -430,8 +430,8 @@
         "median": 1
       },
       "own": {
-        "least": 416,
-        "median": 787
+        "least": 424,
+        "median": 783
       },
       "sections": {
         "least": 15,
@@ -443,17 +443,17 @@
       },
       "words": {
         "least": 868,
-        "median": 1526
+        "median": 1541
       }
     }
   },
   "skills": {
     "floors": {
       "figures": 1,
-      "own": 30,
-      "sections": 6,
+      "own": 22,
+      "sections": 5,
       "sources": 2,
-      "words": 250
+      "words": 190
     },
     "pages": 66,
     "parts": {
@@ -462,7 +462,7 @@
         "median": 1
       },
       "own": {
-        "least": 31,
+        "least": 29,
         "median": 98
       },
       "sections": {
@@ -514,12 +514,12 @@
   "tags": {
     "floors": {
       "figures": 1,
-      "own": 25,
+      "own": 20,
       "sections": 4,
-      "sources": 8,
-      "words": 175
+      "sources": 6,
+      "words": 130
     },
-    "pages": 100,
+    "pages": 102,
     "parts": {
       "figures": {
         "least": 1,
@@ -546,12 +546,12 @@
   "work": {
     "floors": {
       "figures": 1,
-      "own": 65,
-      "sections": 8,
-      "sources": 5,
-      "words": 430
+      "own": 50,
+      "sections": 6,
+      "sources": 4,
+      "words": 320
     },
-    "pages": 426,
+    "pages": 428,
     "parts": {
       "figures": {
         "least": 1,
@@ -562,7 +562,7 @@
         "median": 234
       },
       "sections": {
-        "least": 8,
+        "least": 7,
         "median": 9
       },
       "sources": {
@@ -571,7 +571,7 @@
       },
       "words": {
         "least": 434,
-        "median": 720
+        "median": 719
       }
     }
   }

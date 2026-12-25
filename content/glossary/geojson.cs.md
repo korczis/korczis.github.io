@@ -3,7 +3,7 @@
 title = "GeoJSON"
 description = "Formát JSON pro geografické prvky: body, linie a polygony s jejich vlastnostmi (RFC 7946)."
 template = "term.html"
-weight = 108
+weight = 109
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

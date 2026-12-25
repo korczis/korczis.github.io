@@ -3,7 +3,7 @@
 title = "Squirrel"
 description = "Malý vložitelný skriptovací jazyk; OpenTTD v něm spouští své AI hráče a herní skripty."
 template = "term.html"
-weight = 38
+weight = 39
 
 [taxonomies]
 tags = ["Slovník", "Programovací jazyk"]

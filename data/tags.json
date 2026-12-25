@@ -8,7 +8,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -138,45 +138,6 @@
     "jquery"
    ]
   },
-  "ApolloCrawler-github-io": {
-   "pages": 1,
-   "projects": 0,
-   "posts": 0,
-   "terms": 0,
-   "others": 1,
-   "newest": {
-    "file": "projects/web.md",
-    "day": "2026-12-24"
-   },
-   "with": [
-    {
-     "name": "U Tygra",
-     "pages": 1
-    },
-    {
-     "name": "Web",
-     "pages": 1
-    },
-    {
-     "name": "korczis.github.io",
-     "pages": 1
-    },
-    {
-     "name": "korczis.gitlab.io",
-     "pages": 1
-    }
-   ],
-   "builds_on": [
-    "alpine-js",
-    "apacheconf",
-    "css",
-    "elixir",
-    "firebase",
-    "flowbite-pro",
-    "html",
-    "javascript"
-   ]
-  },
   "Arduino": {
    "pages": 1,
    "projects": 1,
@@ -303,7 +264,7 @@
    "others": 0,
    "newest": {
     "file": "work/homenet-public.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -753,8 +714,8 @@
     "alpine-js",
     "flowbite-pro",
     "github-actions",
-    "github-pages",
-    "dockerfile"
+    "dockerfile",
+    "github-pages"
    ]
   },
   "Data integration": {
@@ -947,13 +908,13 @@
    ],
    "builds_on": [
     "skill",
-    "html",
     "javascript",
     "alpine-js",
+    "html",
     "flowbite-pro",
-    "github-actions",
     "claude-api",
-    "dockerfile"
+    "dockerfile",
+    "github-actions"
    ]
   },
   "Elixir": {
@@ -1235,16 +1196,16 @@
    ]
   },
   "Glossary": {
-   "pages": 286,
+   "pages": 288,
    "projects": 0,
    "posts": 0,
-   "terms": 286,
+   "terms": 288,
    "others": 0,
    "newest": null,
    "with": [
     {
      "name": "Technology",
-     "pages": 197
+     "pages": 198
     },
     {
      "name": "Concept",
@@ -1252,7 +1213,7 @@
     },
     {
      "name": "Programming language",
-     "pages": 42
+     "pages": 43
     }
    ],
    "builds_on": [
@@ -1274,7 +1235,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -1359,7 +1320,7 @@
    "others": 0,
    "newest": {
     "file": "work/grand-finale.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -1625,8 +1586,8 @@
    ]
   },
   "JavaScript": {
-   "pages": 86,
-   "projects": 78,
+   "pages": 87,
+   "projects": 79,
    "posts": 8,
    "terms": 0,
    "others": 0,
@@ -1657,7 +1618,7 @@
     },
     {
      "name": "Web",
-     "pages": 14
+     "pages": 15
     },
     {
      "name": "Rust",
@@ -1868,6 +1829,41 @@
     "decision-support-system"
    ]
   },
+  "Latte": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/nette-benchmark.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "latte",
+    "commit",
+    "dockerfile",
+    "github-pages",
+    "javascript",
+    "nette",
+    "open-source",
+    "php"
+   ]
+  },
   "Learning and experiments": {
    "pages": 23,
    "projects": 21,
@@ -2076,7 +2072,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -2383,6 +2379,45 @@
     "phoenix"
    ]
   },
+  "Nette benchmark": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/web.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "U Tygra",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    },
+    {
+     "name": "korczis.github.io",
+     "pages": 1
+    },
+    {
+     "name": "korczis.gitlab.io",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apacheconf",
+    "css",
+    "dockerfile",
+    "elixir",
+    "firebase",
+    "flowbite-pro",
+    "html"
+   ]
+  },
   "OSINT investigation": {
    "pages": 1,
    "projects": 0,
@@ -2515,7 +2550,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -2579,18 +2614,26 @@
    ]
   },
   "PHP": {
-   "pages": 1,
-   "projects": 1,
+   "pages": 2,
+   "projects": 2,
    "posts": 0,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/docks.md",
-    "day": "2017-03-05"
+    "file": "work/nette-benchmark.md",
+    "day": "2026-12-25"
    },
    "with": [
     {
      "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Latte",
      "pages": 1
     },
     {
@@ -2600,17 +2643,21 @@
     {
      "name": "Systems and infrastructure",
      "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
     }
    ],
    "builds_on": [
     "php",
     "commit",
-    "couchbase",
     "dockerfile",
-    "elasticsearch",
-    "mongodb",
-    "nominatim",
-    "open-source"
+    "open-source",
+    "repository",
+    "shell",
+    "couchbase",
+    "elasticsearch"
    ]
   },
   "Policy as code": {
@@ -2653,7 +2700,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -2731,7 +2778,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -2763,16 +2810,16 @@
    ]
   },
   "Programming language": {
-   "pages": 42,
+   "pages": 43,
    "projects": 0,
    "posts": 0,
-   "terms": 42,
+   "terms": 43,
    "others": 0,
    "newest": null,
    "with": [
     {
      "name": "Glossary",
-     "pages": 42
+     "pages": 43
     }
    ],
    "builds_on": [
@@ -2794,7 +2841,7 @@
    "others": 0,
    "newest": {
     "file": "work/waveglass.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -2853,8 +2900,8 @@
     "repository",
     "html",
     "javascript",
-    "shell",
-    "tailwind-css"
+    "tailwind-css",
+    "shell"
    ]
   },
   "R": {
@@ -3085,8 +3132,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.md",
-    "day": "2026-12-24"
+    "file": "work/algoglyph.md",
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -3192,7 +3239,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -3267,7 +3314,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -3338,7 +3385,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -3477,7 +3524,7 @@
    "others": 0,
    "newest": {
     "file": "work/korczis-github-io.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -3759,7 +3806,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -3858,16 +3905,16 @@
    ]
   },
   "Technology": {
-   "pages": 197,
+   "pages": 198,
    "projects": 0,
    "posts": 0,
-   "terms": 197,
+   "terms": 198,
    "others": 0,
    "newest": null,
    "with": [
     {
      "name": "Glossary",
-     "pages": 197
+     "pages": 198
     }
    ],
    "builds_on": [
@@ -4070,7 +4117,7 @@
    "others": 0,
    "newest": {
     "file": "work/algoglyph.md",
-    "day": "2026-12-23"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -4137,11 +4184,11 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
-     "name": "ApolloCrawler-github-io",
+     "name": "Nette benchmark",
      "pages": 1
     },
     {
@@ -4161,16 +4208,16 @@
     "alpine-js",
     "apacheconf",
     "css",
+    "dockerfile",
     "elixir",
     "firebase",
     "flowbite-pro",
-    "html",
-    "javascript"
+    "html"
    ]
   },
   "Web": {
-   "pages": 21,
-   "projects": 15,
+   "pages": 22,
+   "projects": 16,
    "posts": 5,
    "terms": 0,
    "others": 1,
@@ -4181,7 +4228,7 @@
    "with": [
     {
      "name": "JavaScript",
-     "pages": 14
+     "pages": 15
     },
     {
      "name": "CSS",
@@ -4212,19 +4259,19 @@
      "pages": 1
     },
     {
-     "name": "ApolloCrawler-github-io",
+     "name": "Latte",
+     "pages": 1
+    },
+    {
+     "name": "Nette benchmark",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
      "pages": 1
     },
     {
      "name": "SCSS",
-     "pages": 1
-    },
-    {
-     "name": "TypeScript",
-     "pages": 1
-    },
-    {
-     "name": "U Tygra",
      "pages": 1
     }
    ],
@@ -4388,7 +4435,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -4544,7 +4591,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -4655,7 +4702,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -4733,7 +4780,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -4886,11 +4933,11 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
-     "name": "ApolloCrawler-github-io",
+     "name": "Nette benchmark",
      "pages": 1
     },
     {
@@ -4910,11 +4957,11 @@
     "alpine-js",
     "apacheconf",
     "css",
+    "dockerfile",
     "elixir",
     "firebase",
     "flowbite-pro",
-    "html",
-    "javascript"
+    "html"
    ]
   },
   "korczis.gitlab.io": {
@@ -4925,11 +4972,11 @@
    "others": 1,
    "newest": {
     "file": "projects/web.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
-     "name": "ApolloCrawler-github-io",
+     "name": "Nette benchmark",
      "pages": 1
     },
     {
@@ -4949,11 +4996,11 @@
     "alpine-js",
     "apacheconf",
     "css",
+    "dockerfile",
     "elixir",
     "firebase",
     "flowbite-pro",
-    "html",
-    "javascript"
+    "html"
    ]
   },
   "kuzu-ex": {
@@ -5003,7 +5050,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -5042,7 +5089,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -5119,7 +5166,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -5233,7 +5280,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -5311,7 +5358,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -5350,7 +5397,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -5554,45 +5601,6 @@
     "jquery"
    ]
   },
-  "ApolloCrawler-github-io": {
-   "pages": 1,
-   "projects": 0,
-   "posts": 0,
-   "terms": 0,
-   "others": 1,
-   "newest": {
-    "file": "projects/web.cs.md",
-    "day": "2026-12-24"
-   },
-   "with": [
-    {
-     "name": "U Tygra",
-     "pages": 1
-    },
-    {
-     "name": "Web",
-     "pages": 1
-    },
-    {
-     "name": "korczis.github.io",
-     "pages": 1
-    },
-    {
-     "name": "korczis.gitlab.io",
-     "pages": 1
-    }
-   ],
-   "builds_on": [
-    "alpine-js",
-    "apacheconf",
-    "css",
-    "elixir",
-    "firebase",
-    "flowbite-pro",
-    "html",
-    "javascript"
-   ]
-  },
   "Arduino": {
    "pages": 1,
    "projects": 1,
@@ -5658,7 +5666,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -5790,7 +5798,7 @@
    "others": 0,
    "newest": {
     "file": "work/homenet-public.cs.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -6072,8 +6080,8 @@
     "alpine-js",
     "flowbite-pro",
     "github-actions",
-    "github-pages",
-    "dockerfile"
+    "dockerfile",
+    "github-pages"
    ]
   },
   "Dockerfile": {
@@ -6234,13 +6242,13 @@
    ],
    "builds_on": [
     "skill",
-    "html",
     "javascript",
     "alpine-js",
+    "html",
     "flowbite-pro",
-    "github-actions",
     "claude-api",
-    "dockerfile"
+    "dockerfile",
+    "github-actions"
    ]
   },
   "Elixir": {
@@ -6485,7 +6493,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -6570,7 +6578,7 @@
    "others": 0,
    "newest": {
     "file": "work/grand-finale.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -6819,7 +6827,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -6903,8 +6911,8 @@
    ]
   },
   "JavaScript": {
-   "pages": 86,
-   "projects": 78,
+   "pages": 87,
+   "projects": 79,
    "posts": 8,
    "terms": 0,
    "others": 0,
@@ -6935,7 +6943,7 @@
     },
     {
      "name": "Web",
-     "pages": 14
+     "pages": 15
     },
     {
      "name": "Rust",
@@ -7130,6 +7138,41 @@
     "change-detection"
    ]
   },
+  "Latte": {
+   "pages": 1,
+   "projects": 1,
+   "posts": 0,
+   "terms": 0,
+   "others": 0,
+   "newest": {
+    "file": "work/nette-benchmark.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "latte",
+    "commit",
+    "dockerfile",
+    "github-pages",
+    "javascript",
+    "nette",
+    "open-source",
+    "php"
+   ]
+  },
   "MCP": {
    "pages": 1,
    "projects": 0,
@@ -7176,7 +7219,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -7494,6 +7537,45 @@
     "mcp"
    ]
   },
+  "Nette benchmark": {
+   "pages": 1,
+   "projects": 0,
+   "posts": 0,
+   "terms": 0,
+   "others": 1,
+   "newest": {
+    "file": "projects/web.cs.md",
+    "day": "2026-12-25"
+   },
+   "with": [
+    {
+     "name": "U Tygra",
+     "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
+    },
+    {
+     "name": "korczis.github.io",
+     "pages": 1
+    },
+    {
+     "name": "korczis.gitlab.io",
+     "pages": 1
+    }
+   ],
+   "builds_on": [
+    "alpine-js",
+    "apacheconf",
+    "css",
+    "dockerfile",
+    "elixir",
+    "firebase",
+    "flowbite-pro",
+    "html"
+   ]
+  },
   "Nástroje": {
    "pages": 64,
    "projects": 61,
@@ -7697,7 +7779,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -7729,18 +7811,26 @@
    ]
   },
   "PHP": {
-   "pages": 1,
-   "projects": 1,
+   "pages": 2,
+   "projects": 2,
    "posts": 0,
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/docks.cs.md",
-    "day": "2017-03-05"
+    "file": "work/nette-benchmark.cs.md",
+    "day": "2026-12-25"
    },
    "with": [
     {
      "name": "Dockerfile",
+     "pages": 1
+    },
+    {
+     "name": "JavaScript",
+     "pages": 1
+    },
+    {
+     "name": "Latte",
      "pages": 1
     },
     {
@@ -7750,17 +7840,21 @@
     {
      "name": "Systémy a infrastruktura",
      "pages": 1
+    },
+    {
+     "name": "Web",
+     "pages": 1
     }
    ],
    "builds_on": [
     "php",
     "commit",
-    "couchbase",
     "dockerfile",
-    "elasticsearch",
-    "mongodb",
-    "nominatim",
-    "open-source"
+    "open-source",
+    "repository",
+    "shell",
+    "couchbase",
+    "elasticsearch"
    ]
   },
   "Podpora rozhodování": {
@@ -7835,7 +7929,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -7913,7 +8007,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -7945,16 +8039,16 @@
    ]
   },
   "Programovací jazyk": {
-   "pages": 42,
+   "pages": 43,
    "projects": 0,
    "posts": 0,
-   "terms": 42,
+   "terms": 43,
    "others": 0,
    "newest": null,
    "with": [
     {
      "name": "Slovník",
-     "pages": 42
+     "pages": 43
     }
    ],
    "builds_on": [
@@ -8056,7 +8150,7 @@
    "others": 0,
    "newest": {
     "file": "work/waveglass.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -8115,8 +8209,8 @@
     "repository",
     "html",
     "javascript",
-    "shell",
-    "tailwind-css"
+    "tailwind-css",
+    "shell"
    ]
   },
   "Případové studie": {
@@ -8347,8 +8441,8 @@
    "terms": 0,
    "others": 0,
    "newest": {
-    "file": "work/grand-finale.cs.md",
-    "day": "2026-12-24"
+    "file": "work/algoglyph.cs.md",
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -8454,7 +8548,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -8550,7 +8644,7 @@
    "others": 0,
    "newest": {
     "file": "work/korczis-github-io.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -8646,16 +8740,16 @@
    ]
   },
   "Slovník": {
-   "pages": 286,
+   "pages": 288,
    "projects": 0,
    "posts": 0,
-   "terms": 286,
+   "terms": 288,
    "others": 0,
    "newest": null,
    "with": [
     {
      "name": "Technologie",
-     "pages": 197
+     "pages": 198
     },
     {
      "name": "Koncept",
@@ -8663,7 +8757,7 @@
     },
     {
      "name": "Programovací jazyk",
-     "pages": 42
+     "pages": 43
     }
    ],
    "builds_on": [
@@ -8932,7 +9026,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -9031,16 +9125,16 @@
    ]
   },
   "Technologie": {
-   "pages": 197,
+   "pages": 198,
    "projects": 0,
    "posts": 0,
-   "terms": 197,
+   "terms": 198,
    "others": 0,
    "newest": null,
    "with": [
     {
      "name": "Slovník",
-     "pages": 197
+     "pages": 198
     }
    ],
    "builds_on": [
@@ -9208,7 +9302,7 @@
    "others": 0,
    "newest": {
     "file": "work/algoglyph.cs.md",
-    "day": "2026-12-23"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -9275,11 +9369,11 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
-     "name": "ApolloCrawler-github-io",
+     "name": "Nette benchmark",
      "pages": 1
     },
     {
@@ -9299,11 +9393,11 @@
     "alpine-js",
     "apacheconf",
     "css",
+    "dockerfile",
     "elixir",
     "firebase",
     "flowbite-pro",
-    "html",
-    "javascript"
+    "html"
    ]
   },
   "Učení a experimenty": {
@@ -9385,7 +9479,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -9449,8 +9543,8 @@
    ]
   },
   "Web": {
-   "pages": 21,
-   "projects": 15,
+   "pages": 22,
+   "projects": 16,
    "posts": 5,
    "terms": 0,
    "others": 1,
@@ -9461,7 +9555,7 @@
    "with": [
     {
      "name": "JavaScript",
-     "pages": 14
+     "pages": 15
     },
     {
      "name": "CSS",
@@ -9492,19 +9586,19 @@
      "pages": 1
     },
     {
-     "name": "ApolloCrawler-github-io",
+     "name": "Latte",
+     "pages": 1
+    },
+    {
+     "name": "Nette benchmark",
+     "pages": 1
+    },
+    {
+     "name": "PHP",
      "pages": 1
     },
     {
      "name": "SCSS",
-     "pages": 1
-    },
-    {
-     "name": "TypeScript",
-     "pages": 1
-    },
-    {
-     "name": "U Tygra",
      "pages": 1
     }
    ],
@@ -9739,7 +9833,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -9895,7 +9989,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -10006,7 +10100,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -10084,7 +10178,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -10237,11 +10331,11 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
-     "name": "ApolloCrawler-github-io",
+     "name": "Nette benchmark",
      "pages": 1
     },
     {
@@ -10261,11 +10355,11 @@
     "alpine-js",
     "apacheconf",
     "css",
+    "dockerfile",
     "elixir",
     "firebase",
     "flowbite-pro",
-    "html",
-    "javascript"
+    "html"
    ]
   },
   "korczis.gitlab.io": {
@@ -10276,11 +10370,11 @@
    "others": 1,
    "newest": {
     "file": "projects/web.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
-     "name": "ApolloCrawler-github-io",
+     "name": "Nette benchmark",
      "pages": 1
     },
     {
@@ -10300,11 +10394,11 @@
     "alpine-js",
     "apacheconf",
     "css",
+    "dockerfile",
     "elixir",
     "firebase",
     "flowbite-pro",
-    "html",
-    "javascript"
+    "html"
    ]
   },
   "kuzu-ex": {
@@ -10354,7 +10448,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -10393,7 +10487,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -10470,7 +10564,7 @@
    "others": 1,
    "newest": {
     "file": "projects/security.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -10584,7 +10678,7 @@
    "others": 1,
    "newest": {
     "file": "projects/systems.cs.md",
-    "day": "2026-12-20"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -10662,7 +10756,7 @@
    "others": 1,
    "newest": {
     "file": "projects/science.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {
@@ -10701,7 +10795,7 @@
    "others": 1,
    "newest": {
     "file": "projects/ai.cs.md",
-    "day": "2026-12-24"
+    "day": "2026-12-25"
    },
    "with": [
     {

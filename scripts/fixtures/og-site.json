@@ -35,6 +35,9 @@
       }
     ]
   },
+  "empty-sitemap": {
+    "pages": []
+  },
   "missing-sitemap": { "sitemap": false, "pages": [] },
   "missing-page": {
     "pages": [{

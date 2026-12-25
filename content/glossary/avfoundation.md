@@ -3,7 +3,7 @@
 title = "AVFoundation"
 description = "Apple's framework for time-based media: camera capture, audio and video playback, recording and editing."
 template = "term.html"
-weight = 49
+weight = 50
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

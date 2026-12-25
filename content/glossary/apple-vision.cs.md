@@ -3,7 +3,7 @@
 title = "Vision, framework Applu pro počítačové vidění"
 description = "Framework Applu pro počítačové vidění přímo v zařízení: rozpoznávání textu, detekce čárových kódů a obličejů, analýza obrazu bez serveru."
 template = "term.html"
-weight = 224
+weight = 226
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

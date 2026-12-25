@@ -3,7 +3,7 @@
 title = "ExUnit"
 description = "Vestavěný testovací framework Elixiru: testovací případy, aserce, asynchronní testy a doctesty."
 template = "term.html"
-weight = 95
+weight = 96
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

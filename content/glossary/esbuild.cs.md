@@ -3,7 +3,7 @@
 title = "esbuild"
 description = "Extrémně rychlý bundler a minifikátor JavaScriptu a CSS napsaný v Go; Phoenix s ním sestavuje své assety."
 template = "term.html"
-weight = 90
+weight = 91
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

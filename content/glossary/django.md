@@ -3,7 +3,7 @@
 title = "Django"
 description = "The Python web framework with an ORM, migrations, an admin and templates included."
 template = "term.html"
-weight = 81
+weight = 82
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

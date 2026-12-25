@@ -3,7 +3,7 @@
 title = "Fork"
 description = "Kopie cizího repozitáře pod vlastním účtem. Tento web vypíše fork jen tehdy, když svůj upstream rozšiřuje a jmenuje, a počítá jen to, co přidal."
 template = "term.html"
-weight = 257
+weight = 259
 
 [taxonomies]
 tags = ["Slovník", "Koncept"]

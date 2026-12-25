@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.1",
- "tree": "10f9459b757ea9d1c10430d9fb24bf1e5c65da13ceca1b80842eff3377d8bdc9",
+ "tree": "124a20fe777df3120ec2ccebf1a448d9cef267dc3a39fbb5fa1e4ad74898ffc1",
  "counts": {
-  "objects": 193,
+  "objects": 199,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -13,20 +13,20 @@
    "document": 10,
    "intent": 2,
    "issue": 10,
-   "knowledge": 13,
+   "knowledge": 16,
    "mesh-declaration": 1,
    "milestone": 5,
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 100,
+   "rule": 103,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 434,
+  "capabilities": 440,
   "mcp_tools": 220,
-  "mcp_resources": 251,
+  "mcp_resources": 257,
   "http_routes": 224
  },
  "objects": [
@@ -511,6 +511,14 @@
    "path": ".ai/repo/knowledge/curated/gitlab-token-secret.md"
   },
   {
+   "uri": "majordomus://knowledge/landing-a-stack-of-small-changes",
+   "kind": "knowledge",
+   "identity": "landing-a-stack-of-small-changes",
+   "title": "Small stacked pull requests land through the top one; the derived files are regenerated, never merged by hand",
+   "description": "Before splitting a large change of the hub into several pull requests, or when a pull request shows DIRTY and no check runs.",
+   "path": ".ai/repo/knowledge/curated/landing-a-stack-of-small-changes.md"
+  },
+  {
    "uri": "majordomus://knowledge/landing-conversion",
    "kind": "knowledge",
    "identity": "landing-conversion",
@@ -573,6 +581,22 @@
    "title": "Chart and graph mount points take their size from width and height; grid items need min-w-0",
    "description": "When a visual (Cytoscape, ECharts, Chart.js, p5) is added or its card layout changes.",
    "path": ".ai/repo/knowledge/curated/viz-mount-sizing.md"
+  },
+  {
+   "uri": "majordomus://knowledge/what-a-green-gate-does-not-see",
+   "kind": "knowledge",
+   "identity": "what-a-green-gate-does-not-see",
+   "title": "After 62 green gates an independent review found nine defects: what each gate was blind to",
+   "description": "Before writing or trusting a gate of this site: which kinds of defect passed every gate, and the planted defect that now refuses each.",
+   "path": ".ai/repo/knowledge/curated/what-a-green-gate-does-not-see.md"
+  },
+  {
+   "uri": "majordomus://knowledge/working-on-the-hub-from-a-loaded-workstation",
+   "kind": "knowledge",
+   "identity": "working-on-the-hub-from-a-loaded-workstation",
+   "title": "Pinned tools, inherited git variables, a loaded host: what makes a local run of the gates lie",
+   "description": "Before running the gates, the audit or a scratch repository of the hub on a workstation shared by several sessions.",
+   "path": ".ai/repo/knowledge/curated/working-on-the-hub-from-a-loaded-workstation.md"
   },
   {
    "uri": "majordomus://mesh-declaration/mesh",
@@ -1255,6 +1279,14 @@
    "path": ".ai/repo/rules/vendor/majordomus/rules/principle-08-verify-outcomes.v1.md"
   },
   {
+   "uri": "majordomus://rule/project.academy-in-sync@1",
+   "kind": "rule",
+   "identity": "project.academy-in-sync@1",
+   "title": "A lesson shows the repository's own code, demonstrates it live and is refused when it drifts",
+   "description": "Every lesson of content/academy/ exists in every language with one order, demonstration and set of tasks; its code blocks are written from the files it names by scripts/build-academy.mjs, and the gate refuses a stale block, a missing place, command or file, and a lesson without a demonstration or tasks.",
+   "path": ".ai/repo/rules/project/academy-in-sync.v1.md"
+  },
+  {
    "uri": "majordomus://rule/project.blog-bilingual@1",
    "kind": "rule",
    "identity": "project.blog-bilingual@1",
@@ -1415,6 +1447,14 @@
    "path": ".ai/repo/rules/project/pages-are-articles.v1.md"
   },
   {
+   "uri": "majordomus://rule/project.pages-are-papers@1",
+   "kind": "rule",
+   "identity": "project.pages-are-papers@1",
+   "title": "No page is a stub; every page has the parts of a paper, measured and never padded",
+   "description": "Every page the sitemap lists has text of its own, sections, a figure or table, sources outside this site and a citation of its own address, each above the floor of its kind in data/page-depth.rhai; crates/page-depth measures them on the built site and text repeated across pages counts for nothing.",
+   "path": ".ai/repo/rules/project/pages-are-papers.v1.md"
+  },
+  {
    "uri": "majordomus://rule/project.pictures-are-png@1",
    "kind": "rule",
    "identity": "project.pictures-are-png@1",
@@ -1429,6 +1469,14 @@
    "title": "The site's measured quality only ratchets up",
    "description": "scripts/quality.mjs measures a set of metrics from the repository's data and the built site, each with the direction that is better, and data/quality.json keeps the bar of each (the best value written); a hard metric below its bar beyond its tolerance, a gain not written, a new or dropped metric or stale definitions fail the quality gate, a metric moved from outside the repository only warns, and the refresh raises the bar before its gates.",
    "path": ".ai/repo/rules/project/quality-ratchet.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.rust-core@1",
+   "kind": "rule",
+   "identity": "project.rust-core@1",
+   "title": "New computation is Rust with its policy in Rhai, tested, benchmarked and proven; no Python",
+   "description": "What the site computes anew lives in crates/ as one core that runs natively in the gates and as WebAssembly on the page that shows it; its policy is a Rhai script; tests, properties, a benchmark with a budget and a Lean proof of what it states come with it; no tracked file is Python and nothing here calls it.",
+   "path": ".ai/repo/rules/project/rust-core.v1.md"
   },
   {
    "uri": "majordomus://rule/project.seo-derived@2",

@@ -3,7 +3,7 @@
 title = "GenStage"
 description = "Elixir behaviours for producer and consumer stages that exchange events with back-pressure; Broadway and Flow build on it."
 template = "term.html"
-weight = 107
+weight = 108
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

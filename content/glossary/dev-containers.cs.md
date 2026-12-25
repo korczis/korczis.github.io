@@ -3,7 +3,7 @@
 title = "Dev Containers"
 description = "Specifikace vývojového prostředí v kontejneru, popsaného souborem devcontainer.json, které otevírají editory i CI."
 template = "term.html"
-weight = 78
+weight = 79
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

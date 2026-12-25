@@ -14,7 +14,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import {
-  ROOT, cadence, clip, finished, identity, isDefault, languages, limits, local, ogPrefix, q, readJson, readToml, report, slug, suffix, t, writeOrCheck,
+  ROOT, cadence, clip, closed, finished, identity, isDefault, languages, limits, local, ogPrefix, q, readJson, readToml, report, slug, suffix, t, writeOrCheck,
 } from './lib/derive.mjs';
 import { REPOSITORY_TERMS, linkedTerms, listing, loadGlossary, mdEscape, nameLink, onGithubPages, termsForRepo, tl } from './lib/terms.mjs';
 import { vizBlock } from './lib/viz.mjs';
@@ -130,7 +130,7 @@ function describe(r, lang) {
   if (shared) vars.text = t('derive_work_named', lang, { name, text: vars.text });
   const text = own && own.length >= min && !shared ? own
     : own ? t(`derive_work_description_fallback${kind}`, lang, vars) : t(`derive_work_description${kind}`, lang, vars);
-  const whole = finished(text, max, min) ?? t(`derive_work_description${kind}`, lang, vars);
+  const whole = finished(closed(text), max, min) ?? t(`derive_work_description${kind}`, lang, vars);
   return clip(whole, max, { min, pad: t(`derive_work_description_pad${kind}`, lang, vars) });
 }
 

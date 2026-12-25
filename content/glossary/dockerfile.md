@@ -16,8 +16,8 @@ kind = "language"
 definition = "The recipe that builds a container image: a base system, files and commands, reproducible anywhere."
 aliases = ["Docker", "docker", "Docker Compose"]
 reference = { title = "Dockerfile reference", url = "https://docs.docker.com/reference/dockerfile/" }
-pages = ["projects/media.md", "projects/systems.md", "skills/ai-transformation.md", "skills/chain-of-custody.md", "skills/data-integration.md", "skills/data-room.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/geospatial-analysis.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/media-forensics.md", "skills/risk-scoring.md", "work/apollon.md", "work/astudo.md", "work/aws-lambda-docker.md", "work/bcnode-extra-scripts.md", "work/bcnode-old.md", "work/docker-conf2015.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md", "work/docker-gooddata-ruby.md", "work/docks.md", "work/el-magico-cache.md", "work/gh-exec-3000.md", "work/gooddata-fs.md", "work/gooddata-graphql.md", "work/happ.md", "work/hydra.md", "work/k8s-orbis-pictus.md", "work/kuzu-ex.md", "work/microcrawler-js.md", "work/microcrawler.md", "work/pdf-renderer.md", "work/prismatic-blog.md", "work/server-ansible.md", "work/server-archlinux.md", "work/server-atomic.md", "work/sig.md", "work/simple-geocoder.md", "work/test-elixir.md", "work/tosh.md", "work/web-spa.md", "work/zaas.md", "work/zdeny-docker.md", "_index.md"]
-related = ["repository", "commit", "open-source", "shell", "javascript", "html", "elixir", "skill"]
+pages = ["projects/media.md", "projects/systems.md", "projects/web.md", "skills/ai-transformation.md", "skills/chain-of-custody.md", "skills/data-integration.md", "skills/data-room.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/entity-resolution.md", "skills/geospatial-analysis.md", "skills/insolvency-monitoring.md", "skills/interactive-visualisation.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/media-forensics.md", "skills/risk-scoring.md", "work/apollon.md", "work/astudo.md", "work/aws-lambda-docker.md", "work/bcnode-extra-scripts.md", "work/bcnode-old.md", "work/docker-conf2015.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md", "work/docker-gooddata-ruby.md", "work/docks.md", "work/el-magico-cache.md", "work/gh-exec-3000.md", "work/gooddata-fs.md", "work/gooddata-graphql.md", "work/happ.md", "work/hydra.md", "work/k8s-orbis-pictus.md", "work/kuzu-ex.md", "work/microcrawler-js.md", "work/microcrawler.md", "work/nette-benchmark.md", "work/pdf-renderer.md", "work/prismatic-blog.md", "work/server-ansible.md", "work/server-archlinux.md", "work/server-atomic.md", "work/sig.md", "work/simple-geocoder.md", "work/test-elixir.md", "work/tosh.md", "work/web-spa.md", "work/zaas.md", "work/zdeny-docker.md", "_index.md"]
+related = ["repository", "commit", "open-source", "javascript", "shell", "html", "elixir", "python"]
 og_title = "Dockerfile: glossary"
 og_image = "og/glossary-dockerfile.png"
 keywords = ["Dockerfile", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,13 +40,13 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written Dockerfile in 32 public repositories, from 2014 to 2026; in 4 of them it is the main language.
+I have written Dockerfile in 33 public repositories, from 2014 to 2026; in 4 of them it is the main language.
 
-What it was for: [Systems and infrastructure](@/projects/systems.md) (12), [Tools](@/projects/tools.md) (7), [Data and GIS](@/projects/data.md) (6) and [Learning and experiments](@/projects/learning.md) (2).
+What it was for: [Systems and infrastructure](@/projects/systems.md) (12), [Tools](@/projects/tools.md) (7), [Data and GIS](@/projects/data.md) (6) and [Web](@/projects/web.md) (3).
 
-Most recently: [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [kuzu-ex](@/work/kuzu-ex.md); [pdf\_renderer](@/work/pdf-renderer.md).
+Most recently: [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result; [SIG](@/work/sig.md): Answers people who ask about the owner and his projects from what each repository records in its Majordomus .ai layer: every fact cites its file, only what the asker may see is read, and a reply is a draft the owner sends. A Rust core ranks the records with BM25, natively and as wasm32, behind a sig CLI with an MCP server and intents in Rhai. Its page answers questions from its public records in the browser and serves them as a JSON API with OpenAPI; [kuzu-ex](@/work/kuzu-ex.md).
 
-3 of these projects run as live sites.
+4 of these projects run as live sites.
 
 I also used it in client work under confidentiality agreements. Roles: Architect, Lead engineer, AI engineer and Data engineer. What was solved: LLM agents, Decision support, AI transformation and Audit trail. The use cases below give the principle and the intent of that work; no client, person, date or number is named.
 

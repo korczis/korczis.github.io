@@ -3,7 +3,7 @@
 title = "KuzuDB"
 description = "An embedded graph database with Cypher queries and columnar storage, built for analytical queries over large graphs."
 template = "term.html"
-weight = 140
+weight = 141
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

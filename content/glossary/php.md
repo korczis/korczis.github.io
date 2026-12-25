@@ -3,7 +3,7 @@
 title = "PHP"
 description = "A scripting language made for the web, run on the server to produce pages."
 template = "term.html"
-weight = 28
+weight = 29
 
 [taxonomies]
 tags = ["Glossary", "Programming language"]
@@ -16,8 +16,8 @@ kind = "language"
 definition = "A scripting language made for the web, run on the server to produce pages."
 aliases = []
 reference = { title = "php.net", url = "https://www.php.net/" }
-pages = ["work/docks.md"]
-related = ["commit", "couchbase", "dockerfile", "elasticsearch", "mongodb", "nominatim", "open-source", "postgis"]
+pages = ["projects/web.md", "work/docks.md", "work/nette-benchmark.md"]
+related = ["dockerfile", "repository", "commit", "javascript", "nette", "open-source", "shell", "static-site-generator"]
 og_title = "PHP: glossary"
 og_image = "og/glossary-php.png"
 keywords = ["PHP", "Programming language", "Glossary", "Tomas Korcak"]
@@ -40,10 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-I have written PHP in 1 public repository, from 2019 to 2025.
+I have written PHP in 2 public repositories, from 2019 to 2026.
 
-What it was for: [Systems and infrastructure](@/projects/systems.md) (1).
+What it was for: [Systems and infrastructure](@/projects/systems.md) (1) and [Web](@/projects/web.md) (1).
 
-Most recently: [docks](@/work/docks.md): Repository containing useful Dockerfile(s).
+Most recently: [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result; [docks](@/work/docks.md): Repository containing useful Dockerfile(s).
+
+1 of these projects runs as a live site.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses PHP: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links PHP to the repositories and to the other languages and technologies they use together.

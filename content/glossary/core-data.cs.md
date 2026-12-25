@@ -3,7 +3,7 @@
 title = "Core Data"
 description = "Framework Applu pro objektový graf aplikace a jeho perzistenci, obvykle v SQLite."
 template = "term.html"
-weight = 67
+weight = 68
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

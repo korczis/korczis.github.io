@@ -3,7 +3,7 @@
 title = "Django REST Framework"
 description = "A toolkit on Django for building web APIs: serializers, viewsets, authentication and a browsable API."
 template = "term.html"
-weight = 82
+weight = 83
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

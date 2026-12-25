@@ -3,7 +3,7 @@
 title = "Absinthe"
 description = "Sada nástrojů GraphQL pro Elixir: schéma v kódu Elixiru, které vyhodnocuje dotazy, mutace a odběry."
 template = "term.html"
-weight = 44
+weight = 45
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

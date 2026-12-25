@@ -3,7 +3,7 @@
 title = "Koa"
 description = "A minimal Node.js web framework from the Express team, built on async middleware."
 template = "term.html"
-weight = 138
+weight = 139
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

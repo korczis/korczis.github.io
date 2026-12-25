@@ -3,7 +3,7 @@
 title = "Helm"
 description = "The package manager for Kubernetes: charts that template, version and install sets of cluster resources."
 template = "term.html"
-weight = 125
+weight = 126
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

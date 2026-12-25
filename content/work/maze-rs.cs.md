@@ -3,7 +3,7 @@
 title = "maze-rs"
 description = "Bludiště pro programátory, v Rustu. Aktivní za posledních 12 měsíců; věda a vizualizace."
 template = "work.html"
-weight = 10
+weight = 11
 updated = "2026-12-18T00:13:09Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/maze-rs) a [GitLab](https://gitlab.com/korczis/maze-rs).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [waveglass](@/work/waveglass.cs.md) (2026), [Oscilla](@/work/oscilla.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [maze](@/work/maze.cs.md) (2016).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Oscilla](@/work/oscilla.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [waveglass](@/work/waveglass.cs.md) (2026) a [maze](@/work/maze.cs.md) (2016).
 
 Zdrojový kód těchto projektů dokládá, že na něm staví: [algoglyph](@/work/algoglyph.cs.md) (přepis, ne závislost).
 

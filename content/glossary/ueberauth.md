@@ -3,7 +3,7 @@
 title = "Ueberauth"
 description = "An authentication framework for Elixir with strategies for OAuth providers."
 template = "term.html"
-weight = 219
+weight = 221
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

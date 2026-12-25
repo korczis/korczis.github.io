@@ -25,13 +25,13 @@ const SITE = process.env.SITE_DIR || join(ROOT, 'public');
 
 const decode = (s) => s.replace(/&nbsp;|&#160;|&#xa0;/gi, ' ').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'")
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
-// A link, list item, cell or button ends its phrase: a count in one never counts the next one's word
+// A link, list item, cell, button or summary ends its phrase: a count in one never counts the next one's word
 // (a tag cloud's "Arduino 1 | astronomers 1").
 const visible = (html) => decode(html
   .replace(/<(script|style|code|pre|svg|template)\b[\s\S]*?<\/\1>/gi, ' ')
   // Quoted text is someone else's words (a commit subject): the site does not phrase it.
   .replace(/<([a-z][a-z0-9]*)\b[^>]*\bdata-verbatim\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
-  .replace(/<\/(a|li|td|th|tr|button|option|dd|dt)>/gi, ' ¶ ')
+  .replace(/<\/(a|li|td|th|tr|button|option|dd|dt|summary)>/gi, ' ¶ ')
   .replace(/<[^>]+>/g, ' '))
   .replace(/[\s  ]+/g, ' ');
 
