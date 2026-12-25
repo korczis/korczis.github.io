@@ -14,6 +14,8 @@ seo_title = "SwiftUI (technologie)"
 term = "swiftui"
 kind = "technology"
 definition = "Deklarativní framework Applu pro uživatelské rozhraní ve Swiftu: pohled je funkcí stavu a framework překreslí, co se změnilo."
+how = "Pohled je malá hodnota, která popisuje obrazovku pro aktuální stav. Když se sledovaný stav změní, tělo se spočítá znovu, porovná s předchozím a nakreslí se jen rozdíly. Modifikátory obalují pohled dalším pohledem, takže záleží na jejich pořadí."
+limits = "Nové funkce vyžadují novou verzi systému, takže podpora starších telefonů znamená obejít se bez nich. Stav na špatném místě překresluje příliš, nebo se ztratí. Některé prvky se stále musí půjčit z UIKitu."
 aliases = []
 reference = { title = "SwiftUI documentation", url = "https://developer.apple.com/documentation/swiftui" }
 pages = ["work/happ.cs.md", "work/minervaeye.cs.md"]

@@ -157,7 +157,7 @@ seo_title = ${q(t.title || t.title_cs ? title : `${title} (${tr(`kind_term_${t.k
 term = ${q(t.id)}
 kind = ${q(t.kind)}
 definition = ${q(definition)}
-aliases = [${(t.aliases ?? []).filter((a) => a !== name).map(q).join(', ')}]
+${t.how ? `how = ${q(local(t, 'how', lang))}\nlimits = ${q(local(t, 'limits', lang))}\n` : ''}aliases = [${(t.aliases ?? []).filter((a) => a !== name).map(q).join(', ')}]
 reference = { title = ${q(t.reference.title)}, url = ${q(t.reference.url)} }
 pages = [${usage.get(t.id)[lang].map(q).join(', ')}]
 related = [${related.map(q).join(', ')}]

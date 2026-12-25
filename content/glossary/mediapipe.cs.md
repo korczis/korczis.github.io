@@ -14,6 +14,8 @@ seo_title = "MediaPipe (technologie)"
 term = "mediapipe"
 kind = "technology"
 definition = "Strojové učení od Googlu, které běží přímo v zařízení; jeho Pose Landmarker najde v obrazu z kamery 33 bodů těla, v prohlížeči přes WebAssembly a GPU."
+how = "Úloha spojuje malé modely s kódem kolem nich. U postoje jeden model najde člověka a druhý v tomto výřezu umístí body; v dalším snímku se první krok přeskočí a sleduje se předchozí poloha."
+limits = "Hloubka se odhaduje z jedné kamery a je nejméně spolehlivou souřadnicí. Zakryté končetiny se domýšlejí a je třeba číst míru viditelnosti. Body se mezi snímky chvějí, takže před měřením potřebují filtr."
 aliases = ["Pose Landmarker", "BlazePose"]
 reference = { title = "MediaPipe Pose Landmarker", url = "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker" }
 pages = ["blog/read-the-punch-before-the-filter.cs.md", "blog/six-push-ups-counted-as-fifteen.cs.md", "projects/science.cs.md", "work/prismatic-boxer.cs.md"]

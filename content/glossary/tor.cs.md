@@ -14,6 +14,8 @@ seo_title = "Tor (technologie)"
 term = "tor"
 kind = "technology"
 definition = "Síť cibulového směrování, která přeposílá provoz přes dobrovolnické uzly a skrývá, kdo s kým komunikuje."
+how = "Klient vybere tři uzly a data zabalí do tří vrstev šifrování. Každý uzel jednu vrstvu odstraní a zná jen své sousedy: první ví, kdo se ptá, poslední, kam data míří, obojí neví žádný. Služby onion zůstávají uvnitř sítě."
+limits = "Skrývá adresu, ne chování: přihlášení nebo nezvyklý prohlížeč člověka prozradí. Poslední uzel vidí nešifrovaný provoz. Kdo sleduje oba konce, umí je spojit podle času, a síť je pomalejší než přímé spojení."
 aliases = []
 reference = { title = "Tor Project support", url = "https://support.torproject.org/" }
 pages = ["work/magicbiz.cs.md"]

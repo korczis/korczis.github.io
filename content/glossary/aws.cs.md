@@ -14,6 +14,8 @@ seo_title = "AWS"
 term = "aws"
 kind = "technology"
 definition = "Cloudová platforma Amazonu: výpočetní kapacita (EC2, Lambda), úložiště (S3), DNS (Route 53) a stovky spravovaných služeb za jedním API."
+how = "Každá služba je rozhraní přes HTTPS a každé volání je podepsané a ověřené podle pravidel, kdo smí co s čím. Oblasti jsou oddělené a každá má několik nezávislých datových center. Platí se podle užití, po sekundách nebo gigabajtech."
+limits = "Zapomenutý zdroj stojí dál a za odesílání dat ven se platí. Pravidla se těžko píší těsně a většina úniků pochází ze špatného nastavení, ne z průniku. Čím víc zvláštních služeb se používá, tím hůř se odchází."
 aliases = ["Amazon Web Services", "AWS EC2", "AWS Route 53", "AWS Lambda", "AWS CLI", "Amazon S3"]
 reference = { title = "AWS documentation", url = "https://docs.aws.amazon.com/" }
 pages = ["work/apollon.cs.md", "work/aws-lambda-docker.cs.md", "work/cluster.cs.md", "work/grache.cs.md", "work/magicbiz.cs.md"]

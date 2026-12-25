@@ -14,6 +14,8 @@ seo_title = "Raspberry Pi (technologie)"
 term = "raspberry-pi"
 kind = "technology"
 definition = "Jednodeskový linuxový počítač velikosti platební karty s piny GPIO, používaný pro hardwarové projekty a malé servery."
+how = "Jeden čip drží procesor, grafiku i řadič paměti a systém startuje z karty nebo disku. Piny vedou digitální signály a jednoduché sběrnice, takže senzor přečte pár řádků kódu. Modely s malým mikrokontrolérem, zvané Pico, běží bez systému."
+limits = "Karty se zápisem opotřebují, takže záznamy patří jinam a zálohy jsou nutné. Piny snesou 3,3 voltu a analogový vstup nemají. Linux neslibuje přesné časování. Slabý zdroj působí závady, které vypadají jako chyby programu."
 aliases = []
 reference = { title = "Raspberry Pi documentation", url = "https://www.raspberrypi.com/documentation/" }
 pages = ["work/malina.cs.md"]

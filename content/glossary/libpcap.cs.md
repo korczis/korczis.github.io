@@ -14,6 +14,8 @@ seo_title = "libpcap (technologie)"
 term = "libpcap"
 kind = "technology"
 definition = "Knihovna v C pro zachytávání paketů, na které stojí tcpdump a Wireshark: čte surový síťový provoz a filtruje ho výrazy BPF."
+how = "Program otevře rozhraní a výraz, třeba port 53, se přeloží na malý filtr, který běží v jádře, takže nezajímavé pakety se vůbec nekopírují. Co projde, předá se s časem nebo uloží do souboru, který čte mnoho nástrojů."
+limits = "Vyžaduje vyšší oprávnění. Na rychlé lince pomalé čtení pakety ztrácí a počet ztrát je třeba číst. Obsah je dnes většinou šifrovaný, takže je vidět, kdo mluví a kolik. Poslouchat na cizí síti vyžaduje souhlas."
 aliases = []
 reference = { title = "tcpdump and libpcap", url = "https://www.tcpdump.org/" }
 pages = ["work/charon.cs.md", "work/peacemaker.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Pydantic (technology)"
 term = "pydantic"
 kind = "technology"
 definition = "Data validation for Python from type hints: models that parse, check and serialise input."
+how = "A model is a class whose annotated fields describe the expected data. Creating an instance checks and converts every value, and a failure lists all the fields that were wrong, not only the first. Since version 2 the validation runs in a core written in Rust."
+limits = "By default it converts where it can, so the text 12 passes as a number; strict mode turns that off. It belongs at the edges of a program, where data arrives. For plain records inside it, standard dataclasses are lighter."
 aliases = []
 reference = { title = "Pydantic documentation", url = "https://docs.pydantic.dev/latest/" }
 pages = ["_index.md"]

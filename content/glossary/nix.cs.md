@@ -14,6 +14,8 @@ seo_title = "Nix (programovací jazyk)"
 term = "nix"
 kind = "language"
 definition = "Jazyk a správce balíčků pro reprodukovatelnou, deklarativní konfiguraci systému."
+how = "Každý balíček se staví odděleně z přiznaných vstupů a ukládá se pod cestu, která obsahuje jejich otisk. Různé verze tak žijí vedle sebe, aktualizace přepne odkaz a návrat ho přepne zpět. Vstupy připíná zámek."
+limits = "Jazyk a jeho chybová hlášení se učí těžko. Programy, které čekají knihovny v obvyklých systémových složkách, se musí upravit. Úložiště zabere hodně místa, dokud se staré generace neuklidí."
 aliases = ["NixOS"]
 reference = { title = "nix.dev", url = "https://nix.dev/" }
 pages = ["work/el-magico-cache.cs.md", "work/server-nixos.cs.md"]

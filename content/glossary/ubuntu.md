@@ -14,6 +14,8 @@ seo_title = "Ubuntu (technology)"
 term = "ubuntu"
 kind = "technology"
 definition = "A Debian-based Linux distribution, common on servers, in containers and in CI runners."
+how = "Packages come from Debian and are frozen for a release. Every second year in April one is given five years of security fixes, which go back into the old versions instead of bringing new ones, so programs keep behaving the same."
+limits = "Versions in a long release grow old, and newer ones are added from other sources. Some programs come as snaps, which start slower and are not to everyone's liking. An image called latest changes under you; name the release."
 aliases = []
 reference = { title = "Ubuntu documentation", url = "https://help.ubuntu.com/" }
 pages = ["blog/an-installer-that-runs-what-it-installs.md", "blog/three-programs-called-awk.md", "work/apollo-box.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md"]

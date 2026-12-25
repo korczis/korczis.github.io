@@ -14,6 +14,8 @@ seo_title = "Logstash (technology)"
 term = "logstash"
 kind = "technology"
 definition = "The ingestion pipeline of the Elastic stack: it reads logs and events, parses and enriches them, and ships them to Elasticsearch or elsewhere."
+how = "A pipeline has three parts: inputs read events, filters take them apart and add to them, outputs send them on. A pattern language called grok turns a line of text into named fields. A queue on disk can hold events when the receiver is down."
+limits = "It runs on the Java machine and takes hundreds of megabytes, so light collectors such as Filebeat stand on the servers. A line that no pattern fits is only tagged as failed; someone must watch the tag. Complex patterns are slow."
 aliases = []
 reference = { title = "Logstash reference", url = "https://www.elastic.co/guide/en/logstash/current/index.html" }
 pages = ["work/server-ansible.md", "work/test-elixir.md"]

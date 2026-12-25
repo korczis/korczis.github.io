@@ -14,6 +14,8 @@ seo_title = "gRPC (technology)"
 term = "grpc"
 kind = "technology"
 definition = "A remote procedure call framework over HTTP/2 with Protocol Buffers contracts, streaming and generated clients in many languages."
+how = "A file describes services, their methods and messages, and a generator writes the client and the skeleton of the server. Calls share one HTTP/2 connection and may stream in either direction. A deadline travels with the call from service to service."
+limits = "A browser cannot speak it directly and needs a proxy. Since the connection stays open, an ordinary load balancer sends everything to one server. For a public interface, plain HTTP with JSON is easier for others to try."
 aliases = []
 reference = { title = "gRPC documentation", url = "https://grpc.io/docs/" }
 pages = ["skills/chain-of-custody.md", "work/astudo.md", "work/bcnode-old.md"]

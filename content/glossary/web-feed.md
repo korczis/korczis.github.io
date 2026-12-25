@@ -14,6 +14,8 @@ seo_title = "Web feed (Atom) (technology)"
 term = "web-feed"
 kind = "technology"
 definition = "A machine-readable list of a site's newest entries that a feed reader polls, so readers follow the site without visiting it; this blog publishes one Atom feed per language."
+how = "A file at a fixed address lists the last entries, each with a lasting identifier, a title, a time and the text. A reader asks for it now and then and shows what it has not seen. A link in the head of the page lets the reader find the feed by itself."
+limits = "Two families exist, RSS and Atom, and RSS is loose about dates and markup. If an identifier changes, everything appears as new. The author learns little about readers, which many of those readers consider an advantage."
 aliases = ["Atom", "RSS", "Atom feed"]
 reference = { title = "RFC 4287: The Atom Syndication Format", url = "https://www.rfc-editor.org/rfc/rfc4287" }
 pages = ["blog/_index.md", "blog/daily-bilingual-blog.md"]

@@ -14,6 +14,8 @@ seo_title = "C++ (programovací jazyk)"
 term = "cpp"
 kind = "language"
 definition = "C s třídami, šablonami a abstrakcemi, které za běhu nic nestojí; tam, kde záleží na rychlosti."
+how = "Objekt při vzniku získá, co potřebuje, a při opuštění bloku to vrátí, takže se paměť, soubory i zámky uklízejí v pořadí. Šablony se doplní při překladu, pro každý použitý typ jedna verze."
+limits = "Patří k největším jazykům a staré i nové postupy v něm žijí vedle sebe. Odkaz na něco, co už zaniklo, se přesto přeloží. Jednotný systém sestavení ani správce balíčků neexistuje a překlad trvá dlouho."
 aliases = ["C++11"]
 reference = { title = "cppreference.com", url = "https://en.cppreference.com/" }
 pages = ["projects/learning.cs.md", "projects/science.cs.md", "projects/security.cs.md", "projects/tools.cs.md", "work/algorithms-ruby.cs.md", "work/algorithms.cs.md", "work/happ.cs.md", "work/icave.cs.md", "work/nosqlight.cs.md", "work/peacemaker.cs.md", "work/skull-cpp.cs.md", "work/skull-emscripten.cs.md"]

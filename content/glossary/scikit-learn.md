@@ -14,6 +14,8 @@ seo_title = "scikit-learn (technology)"
 term = "scikit-learn"
 kind = "technology"
 definition = "The Python library for classical machine learning: classification, regression, clustering and model evaluation."
+how = "Every model has the same two methods: fit learns from data and predict answers for new data. Steps that prepare the data share the pattern, so a pipeline joins them with the model into one object, and cross-validation repeats the whole on different splits."
+limits = "Preparing the data before the split leaks the answer into the test, and the score then lies; the pipeline exists to prevent it. It does not use graphics cards for most models and is no tool for deep networks. A saved model is tied to the version that saved it."
 aliases = []
 reference = { title = "scikit-learn user guide", url = "https://scikit-learn.org/stable/user_guide.html" }
 pages = ["work/docker-datasciencetoolbox.md"]

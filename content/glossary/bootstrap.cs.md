@@ -14,6 +14,8 @@ seo_title = "Bootstrap (technologie)"
 term = "bootstrap"
 kind = "technology"
 definition = "CSS framework s responzivní mřížkou a hotovými komponentami pro rychlou stavbu webových stránek."
+how = "Stránka se dělí na řádky o dvanácti sloupcích a jména tříd říkají, kolik jich část zabere při které šířce. Komponenty jako karty a nabídky jsou třídy nad prostým HTML a malý skript je otevírá a zavírá. Barvy a mezery jsou proměnné."
+limits = "Weby, které nic nezmění, vypadají stejně. Přebíjení stylů vede k závodům selektorů a nepoužitá část se stejně posílá. K vlastnímu návrhu vede snazší cesta přes pomocné třídy nebo moderní CSS."
 aliases = []
 reference = { title = "Bootstrap documentation", url = "https://getbootstrap.com/docs/" }
 pages = ["skills/change-monitoring.cs.md", "work/craftsmen.cs.md", "work/korczis-com.cs.md", "work/lethe-it.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md", "work/pavian-eu.cs.md", "work/web-spa.cs.md"]

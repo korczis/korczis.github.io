@@ -14,6 +14,8 @@ seo_title = "C (programming language)"
 term = "c"
 kind = "language"
 definition = "The small, fast systems language beneath operating systems and most other languages."
+how = "The language is a thin layer over memory: a pointer is an address, an array a row of values, and the programmer allocates and frees. Each file is compiled alone and a linker joins the results, using declarations from header files."
+limits = "Reading past the end of an array is not stopped, and most serious security holes begin that way. What the standard leaves undefined lets the compiler do anything. Sanitizers and fuzzing find part of it; new code often chooses Rust."
 aliases = []
 reference = { title = "C (Wikipedia)", url = "https://en.wikipedia.org/wiki/C_(programming_language)" }
 pages = ["projects/knowledge.md", "projects/learning.md", "projects/security.md", "skills/infrastructure-osint.md", "work/algorithms.md", "work/happ.md", "work/icave.md", "work/magic.md", "work/masscan.md", "work/nosqlight.md", "work/peacemaker.md", "work/prismatic-flipperzero.md", "work/skull-c.md"]

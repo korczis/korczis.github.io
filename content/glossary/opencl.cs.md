@@ -14,6 +14,8 @@ seo_title = "OpenCL (technologie)"
 term = "opencl"
 kind = "technology"
 definition = "Otevřený standard pro paralelní výpočty na GPU, CPU a dalších akcelerátorech, s jádry psanými v dialektu C."
+how = "Program pošle ovladači zdrojový kód jádra a ten ho přeloží pro zařízení, které je k dispozici. Jádro se pak provede pro každý bod mřížky, ve skupinách se společnou rychlou pamětí, a fronty řadí kopírování a výpočty."
+limits = "Kód, který běží všude, je málokdy všude rychlý, takže se ladí pro každé zařízení. Apple ho opustil ve prospěch Metalu a velká část oboru používá CUDA. Kopírování dat na kartu může stát víc, než výpočet ušetří."
 aliases = []
 reference = { title = "Khronos: OpenCL", url = "https://www.khronos.org/opencl/" }
 pages = ["work/magic.cs.md", "work/streamflow.cs.md"]

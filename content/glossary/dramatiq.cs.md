@@ -14,6 +14,8 @@ seo_title = "Dramatiq (technologie)"
 term = "dramatiq"
 kind = "technology"
 definition = "Knihovna pro úlohy na pozadí v Pythonu nad RabbitMQ nebo Redisem, s opakováním a omezením rychlosti."
+how = "Označená funkce se stane aktorem. Zavolání její metody send uloží zprávu do fronty a pracovní proces ji vyzvedne a provede. Zpráva se potvrdí až po dokončení práce, takže ta, která zmizela s havarovaným procesem, přijde znovu."
+limits = "Opakované doručení znamená, že úloha může proběhnout dvakrát, takže musí snést opakování. Výsledky se bez doplňku neukládají. Plánovač pravidelných úloh nemá, tyto zprávy musí posílat něco zvenku."
 aliases = []
 reference = { title = "Dramatiq documentation", url = "https://dramatiq.io/" }
 pages = ["work/pdf-renderer.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Bower (technologie)"
 term = "bower"
 kind = "technology"
 definition = "Raný správce balíčků pro frontendové knihovny, dnes nahrazený npm a bundlery."
+how = "Soubor vypsal požadované balíčky a nástroj každý stáhl přímo z jeho gitového repozitáře do jedné složky. Dovolená byla jen jediná verze knihovny, takže když se dva balíčky neshodly, zeptal se, kterou vzít."
+limits = "Nic nespojoval: stránka musela načíst každý soubor ve správném pořadí. Sami autoři radí přejít na npm nebo Yarn. Soubor bower.json dnes označuje projekt, na jehož front-end roky nikdo nesáhl."
 aliases = []
 reference = { title = "Bower", url = "https://bower.io/" }
 pages = ["skills/change-monitoring.cs.md", "work/generator-microscratch.cs.md", "work/korczis-com.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md", "work/pavian-eu.cs.md", "work/web-spa.cs.md"]

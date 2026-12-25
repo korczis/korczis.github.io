@@ -14,6 +14,8 @@ seo_title = "Prettier (technologie)"
 term = "prettier"
 kind = "technology"
 definition = "Formátovač kódu s pevným názorem pro JavaScript, CSS, Markdown a další: jeden styl, žádné debaty."
+how = "Kód rozebere, původní úpravu zahodí a ze syntaktického stromu ho vypíše znovu tak, aby se řádky vešly do dané šířky. Výsledek závisí jen na kódu a několika volbách, takže dva lidé dostanou stejný soubor."
+limits = "Mění vzhled kódu, nikdy jeho chování, takže hledání chyb zůstává na linteru s vypnutými překrývajícími se pravidly. Voleb je záměrně málo. Zavedení jednou přepíše všechny soubory, a tím rozmaže historii řádků."
 aliases = []
 reference = { title = "Prettier documentation", url = "https://prettier.io/docs/" }
 pages = ["work/dispatcher.cs.md", "work/znojemska-trzni-ochrana.cs.md"]

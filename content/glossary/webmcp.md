@@ -14,6 +14,8 @@ seo_title = "WebMCP (technology)"
 term = "webmcp"
 kind = "technology"
 definition = "A proposed browser API through which a web page registers its own tools, so that an AI agent in the browser can call them in the page instead of reading the screen."
+how = "The page registers functions with a name, a description and a schema of the input, through a new object of the browser. An agent in the same browser sees them and calls one, and the page's own code runs with the visitor's session."
+limits = "It is a proposal, available only for trials, and its form still changes. A page can offer no tool to someone who has not opened it. A call acts with the rights of the person signed in, so anything that changes data should ask them."
 aliases = []
 reference = { title = "WebMCP draft (W3C Web Machine Learning Community Group)", url = "https://github.com/webmachinelearning/webmcp" }
 pages = ["blog/every-flag-of-masscan-typed.md", "work/algoglyph.md", "work/masscan.md", "work/waveglass.md"]

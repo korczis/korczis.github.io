@@ -14,6 +14,8 @@ seo_title = "ExUnit (technology)"
 term = "exunit"
 kind = "technology"
 definition = "Elixir's built-in test framework: test cases, assertions, async tests and doctests."
+how = "Each test runs in a process of its own, so what it starts is cleaned up when it ends. The assert macro sees the whole expression and prints both sides when they differ. Modules marked async run beside each other, and doctests run the examples in the documentation."
+limits = "Async is safe only for tests that share nothing global, such as a named process or an application setting. It has no mocks on purpose; the community passes a behaviour in instead. Generated inputs come from a separate library, StreamData."
 aliases = []
 reference = { title = "ExUnit on HexDocs", url = "https://hexdocs.pm/ex_unit/ExUnit.html" }
 pages = ["work/skull-elixir.md"]

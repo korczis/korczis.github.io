@@ -14,6 +14,8 @@ seo_title = "Reputation risk (concept)"
 term = "reputation-risk"
 kind = "concept"
 definition = "The risk that what is said about an organisation or a person, true or not, costs it trust, customers or value; monitored through adverse media."
+how = "Names and their variants are followed in the news, in registers and on social networks. Each mention is assigned to the right person, judged by its source and seriousness, and compared over time, so that a wave shows apart from ordinary noise."
+limits = "People with the same name are mixed up easily, and the harm falls on the innocent. A count of negative words does not understand irony or a denial. An old, settled case must be told together with how it ended."
 aliases = []
 reference = { title = "Wikipedia: reputational risk", url = "https://en.wikipedia.org/wiki/Reputational_risk" }
 pages = ["services/_index.md", "services/digital-forensics.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/narrative-analysis.md"]

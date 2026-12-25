@@ -14,6 +14,8 @@ seo_title = "systemd (technology)"
 term = "systemd"
 kind = "technology"
 definition = "The init system and service manager of most Linux distributions: units, dependencies, timers, logging (journald)."
+how = "Each thing it manages is a unit described by a short file that says what to start, after what, and what to do when it fails. Every service runs in its own control group, so its children are found and limited together. The journal keeps the output."
+limits = "Order and dependency are two separate settings, and leaving one out makes a start fail only sometimes. It exists only on Linux. Containers usually do without it, because their runtime watches the single process inside."
 aliases = []
 reference = { title = "systemd", url = "https://systemd.io/" }
 pages = ["work/microcrawler.md", "work/waveglass.md", "work/zlown.md"]

@@ -14,6 +14,8 @@ seo_title = ".NET (technology)"
 term = "dotnet"
 kind = "technology"
 definition = "Microsoft's runtime and libraries for C# and other languages, across Windows, Linux and macOS."
+how = "Languages compile to a common intermediate code, and the runtime turns it into machine code, first quickly and later better where it runs often. Libraries come as packages from one public source. A program can carry the runtime with it or be compiled ahead."
+limits = "The old framework for Windows and the present platform share a name and much code, and are not the same. A long-term version is supported for three years, then one must move. Desktop interfaces remain mostly a matter of Windows."
 aliases = ["System.Reflection"]
 reference = { title = ".NET documentation", url = "https://learn.microsoft.com/en-us/dotnet/" }
 pages = ["skills/market-intelligence.md", "work/cs-benchmark.md", "work/reflex.md", "work/rocnikac4.md"]

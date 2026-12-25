@@ -14,6 +14,8 @@ seo_title = "PL/pgSQL (programovací jazyk)"
 term = "plpgsql"
 kind = "language"
 definition = "Procedurální jazyk PostgreSQL: funkce a triggery, které uvnitř databáze spouštějí SQL s proměnnými, cykly a podmínkami."
+how = "Funkce běží uvnitř serveru, u dat, v transakci, která ji zavolala. Plány jejích dotazů se drží po dobu spojení. Jako trigger vidí starý a nový řádek a zápis může změnit nebo odmítnout."
+limits = "Smyčka přes řádky je pomalejší než jeden dotaz, který udělá totéž. Triggery jednají skrytě, takže se pozdější čtenář diví, odkud se hodnota vzala. Verzování, testy a ladění chtějí víc péče než v kódu aplikace."
 aliases = ["PLpgSQL"]
 reference = { title = "PostgreSQL: PL/pgSQL", url = "https://www.postgresql.org/docs/current/plpgsql.html" }
 pages = ["work/data-atlas.cs.md"]

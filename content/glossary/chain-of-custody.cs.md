@@ -14,6 +14,8 @@ seo_title = "Řetězec úschovy (koncept)"
 term = "chain-of-custody"
 kind = "concept"
 definition = "Záznam o tom, kdo důkaz získal, kdy a jak, a čímkoli prošel, aby šlo doložit jeho neporušenost."
+how = "Při zajištění dostane důkaz číslo, popis a u digitálního i otisk. Každé předání podepíšou obě strany s časem a důvodem. Kdo ho později předkládá, může ukázat nepřerušenou linii až k okamžiku nálezu."
+limits = "Dokládá, že se věc nezměnila, ne že byla při zajištění pravdivá. Jediný chybějící záznam může důkaz u soudu připravit o váhu. Webová stránka uložená bez času a otisku začíná mezerou."
 aliases = []
 reference = { title = "NIST CSRC: chain of custody", url = "https://csrc.nist.gov/glossary/term/chain_of_custody" }
 pages = ["services/_index.cs.md", "services/digital-forensics.cs.md", "skills/_index.cs.md", "skills/chain-of-custody.cs.md"]

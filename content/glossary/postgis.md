@@ -14,6 +14,8 @@ seo_title = "PostGIS (technology)"
 term = "postgis"
 kind = "technology"
 definition = "The spatial extension of PostgreSQL: points, shapes and geographic queries in SQL."
+how = "Shapes are stored in columns of their own type, with the coordinate system they belong to. An index over their bounding boxes finds candidates quickly, then exact geometry decides. Queries such as everything within 500 metres become one line of SQL."
+limits = "The geometry type computes on a flat plane, so distances in degrees mean nothing; the geography type measures on the globe and is slower. Mixing coordinate systems is refused only when they are declared. Invalid polygons give errors or wrong areas."
 aliases = []
 reference = { title = "postgis.net", url = "https://postgis.net/" }
 pages = ["projects/data.md", "services/interactive-data-products.md", "skills/geospatial-analysis.md", "work/crisis-map.md", "work/docks.md", "work/esri.md"]

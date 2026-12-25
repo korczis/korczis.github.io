@@ -14,6 +14,8 @@ seo_title = "SCSS (programming language)"
 term = "scss"
 kind = "language"
 definition = "CSS with variables, nesting and mixins, compiled by Sass into plain CSS."
+how = "The compiler replaces variables by values, unfolds nested rules into full selectors and inserts mixins where they are included. Files are loaded as modules with their own names. The browser receives only the resulting CSS."
+limits = "Its variables are gone after compiling, so a theme switched by the reader needs custom properties of CSS. Deep nesting makes selectors hard to override. CSS now has nesting and variables itself, and the reason to add a tool is weaker."
 aliases = ["Sass"]
 reference = { title = "Sass documentation", url = "https://sass-lang.com/documentation/" }
 pages = ["work/gooddata-rails-app.md", "work/korczis-gitlab-io.md", "work/microscratch.md"]

@@ -14,6 +14,8 @@ seo_title = "Django REST Framework (technology)"
 term = "django-rest-framework"
 kind = "technology"
 definition = "A toolkit on Django for building web APIs: serializers, viewsets, authentication and a browsable API."
+how = "A serializer turns a model into JSON and checks what comes back. A viewset groups the usual operations, and a router gives them addresses. Authentication, permissions and throttling are classes attached to a view, run before its code."
+limits = "The short form hides queries: a nested serializer can ask the database once per row unless the view loads the relations first. It works inside Django's request cycle, so a small service without a database is simpler in a lighter framework."
 aliases = []
 reference = { title = "Django REST framework", url = "https://www.django-rest-framework.org/" }
 pages = ["work/pdf-renderer.md"]

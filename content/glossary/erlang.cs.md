@@ -14,6 +14,8 @@ seo_title = "Erlang (programovací jazyk)"
 term = "erlang"
 kind = "language"
 definition = "Jazyk a běhové prostředí z telekomunikací, navržené pro systémy, které musí běžet, i když jejich části selhávají."
+how = "Plánovač dá každému procesu pevný počet kroků a pak přepne, takže nikdo stroj neobsadí. Procesy se propojují a o selhání se dozvědí zprávou. Nový kód lze nahrát za běhu systému."
+limits = "Syntaxe pochází z Prologu a je nezvyklá. Práce s textem je slabá a ekosystém menší než pověst. Uzly clusteru si navzájem zcela věří, takže jejich síť musí být uzavřená."
 aliases = ["OTP", "ETS", "Erlang/OTP", "Erlang NIF", "DETS"]
 reference = { title = "erlang.org", url = "https://www.erlang.org/" }
 pages = ["projects/learning.cs.md", "work/distance-calculator.cs.md", "work/edna.cs.md", "work/el-magico-cache.cs.md", "work/hydra.cs.md", "work/job-processor.cs.md", "work/maze.cs.md", "work/microcrawler-elixir.cs.md", "work/rustler-mix.cs.md", "work/rustler-test.cs.md", "work/simple-geocoder.cs.md", "work/skull-erlang.cs.md"]

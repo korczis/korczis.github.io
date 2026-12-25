@@ -14,6 +14,8 @@ seo_title = "Hodnocení rizik (koncept)"
 term = "risk-assessment"
 kind = "concept"
 definition = "Určení rizik, odhad jejich pravděpodobnosti a závažnosti a jejich seřazení, aby práce začala tím nejdůležitějším."
+how = "Sepíše se, co se může stát a proč, pak se odhadne pravděpodobnost a dopad, slovy nebo čísly, a porovná se s tím, co je přijatelné. Každé riziko dostane vlastníka a jednu ze čtyř odpovědí: vyhnout se, snížit, přenést, nebo přijmout."
+limits = "Barevné tabulky schovají, jak nejistý odhad je, a násobení pořadí není počítání. Vzácné a vážné události mají málo historie, ze které se učit. Seznam, který nikdo znovu neotevře, je jen dokument."
 aliases = []
 reference = { title = "ISO 31000: risk management", url = "https://www.iso.org/iso-31000-risk-management.html" }
 pages = ["blog/unknown-is-not-silence.cs.md", "blog/when-the-docstring-is-wrong.cs.md", "blog/withheld-until-it-is-safe.cs.md", "cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/attack-surface.cs.md", "services/compliance-screening.cs.md", "services/continuous-monitoring.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/risk-scoring.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

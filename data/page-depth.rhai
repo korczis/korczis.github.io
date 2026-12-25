@@ -4,8 +4,8 @@
 // `own` counts no word of a run that stands on more than two pages, so nothing repeated can meet it.
 // Text quoted from another page (`data-quoted`) counts for the page it is from. `sources` are
 // distinct addresses outside this site. A floor is raised when the pages allow it, never lowered.
-// Written pages stand close to their floor. Pages made from measurements (work, glossary, skills,
-// tags, projects) keep about a quarter of room: a repository measured tonight has no text yet, and
+// Written pages stand close to their floor. Pages made from measurements (work, skills, tags,
+// projects) keep about a quarter of room: a repository measured tonight has no text yet, and
 // it must not stop the refresh.
 fn floors(kind) {
     let paper = #{ words: 120, own: 20, sections: 4, sources: 1, figures: 1 };
@@ -27,7 +27,7 @@ fn floors(kind) {
         "tags" => paper + #{ words: 130, sources: 6 },
         "cases" => paper + #{ words: 400, own: 200, sources: 10 },
         "projects" => paper + #{ words: 230, own: 70, sources: 8 },
-        "glossary" => paper + #{ own: 21, sections: 5 },
+        "glossary" => paper + #{ words: 210, own: 95, sections: 5 },
         _ => paper
     }
 }

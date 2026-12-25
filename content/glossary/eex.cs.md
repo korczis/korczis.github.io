@@ -14,6 +14,8 @@ seo_title = "EEx and HEEx (programovací jazyk)"
 term = "eex"
 kind = "language"
 definition = "Vložené šablony Elixiru: EEx vkládá Elixir do textu, HEEx do HTML, které Phoenix LiveView kontroluje a vykresluje."
+how = "Šablona se přeloží na funkci v Elixiru, za běhu se nečte. V HEEx se značky rozebírají, takže nezavřená značka zastaví překlad, hodnoty se ošetří a stálé části se oddělí od proměnlivých, díky čemuž LiveView posílá jen ty druhé."
+limits = "Samotné EEx nic neošetřuje a nesmí vyrábět HTML z toho, co napsal návštěvník. Logika v šabloně se těžko testuje, takže patří do funkce komponenty. Proměnná spočítaná v šabloně vyřadí sledování změn."
 aliases = ["HTML+EEX", "EEx", "HEEx"]
 reference = { title = "Phoenix.Component and HEEx", url = "https://hexdocs.pm/phoenix_live_view/Phoenix.Component.html" }
 pages = ["work/korczis-gitlab-io.cs.md", "work/rustler-mix.cs.md", "work/simple-geocoder.cs.md", "work/the-psycho.cs.md"]

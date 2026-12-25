@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Every page is also an article (rule project.pages-are-articles): it has a Markdown body and names
 // the glossary terms it builds on (extra.terms). This gate checks, from the files alone:
+//   - data/glossary-notes.toml: how every term works and where it stops, in English and Czech;
 //   - data/glossary.toml: unique ids, a kind, a definition in English and Czech, an https source;
 //   - every content page (outside content/glossary/): a non-empty body and at least one term;
 //   - every term a page names exists, and every term is used by at least one page;
@@ -10,7 +11,7 @@
 //     one has its own page with its evidence.
 import { ROOT, contentPages, identity, readJson } from './lib/derive.mjs';
 import { linksHome } from './lib/repos.mjs';
-import { loadGlossary } from './lib/terms.mjs';
+import { loadGlossary, noteFindings } from './lib/terms.mjs';
 import { loadSources, measuredNames, renderedTerms } from './lib/skills.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
@@ -29,6 +30,8 @@ for (const t of g.terms) {
   for (const f of ['term', 'definition', 'definition_cs']) if (!t[f] || t[f].length < (f === 'term' ? 1 : 20)) findings.push(`data/glossary.toml: ${t.id} lacks ${f}`);
   if (!/^https:\/\//.test(t.reference?.url ?? '') || !t.reference?.title) findings.push(`data/glossary.toml: ${t.id} needs a reference with a title and an https url`);
 }
+
+findings.push(...noteFindings(g.terms.map((t) => t.id), g.notes));
 
 const sources = loadSources();
 for (const [name, from] of measuredNames(sources)) {

@@ -14,6 +14,8 @@ seo_title = "Fluentd (technologie)"
 term = "fluentd"
 kind = "technology"
 definition = "Sběrač logů, který sjednocuje logování: sbírá události z mnoha zdrojů, bufferuje je a směruje do úložišť."
+how = "Každá událost má čas, značku a záznam v JSON. Pravidla porovnají značku a rozhodnou, kam půjde. Události se sbírají v bufferu v paměti nebo na disku a posílají po blocích, a když příjemce selže, pokus se po rostoucích pauzách opakuje."
+limits = "Blok se může poslat dvakrát, takže úložiště musí snést duplicity. Plný buffer buď zastaví zdroj, nebo události zahodí, a to je volba na vás. Na malých zařízeních se používá lehčí příbuzný Fluent Bit."
 aliases = []
 reference = { title = "Fluentd documentation", url = "https://docs.fluentd.org/" }
 pages = ["work/cluster-kubernetes.cs.md"]

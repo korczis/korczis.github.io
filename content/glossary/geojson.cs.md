@@ -14,6 +14,8 @@ seo_title = "GeoJSON (technologie)"
 term = "geojson"
 kind = "technology"
 definition = "Formát JSON pro geografické prvky: body, linie a polygony s jejich vlastnostmi (RFC 7946)."
+how = "Prvek spojuje geometrii s libovolnými vlastnostmi a kolekce jich drží mnoho. Souřadnice se píšou nejdřív délka, pak šířka, v systému WGS 84, který používá GPS. Přečte ho každý nástroj, který umí JSON."
+limits = "Prohození obou souřadnic je klasická chyba a body skončí v jiné zemi. Soubory rychle rostou a musí se číst celé; velkým datům slouží lépe dlaždice nebo FlatGeobuf. Nemá styly ani kružnice."
 aliases = []
 reference = { title = "RFC 7946: GeoJSON", url = "https://datatracker.ietf.org/doc/html/rfc7946" }
 pages = ["work/corvidae.cs.md"]

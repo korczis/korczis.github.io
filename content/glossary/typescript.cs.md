@@ -14,6 +14,8 @@ seo_title = "TypeScript (programovací jazyk)"
 term = "typescript"
 kind = "language"
 definition = "JavaScript se statickými typy, kontrolovanými před spuštěním a kompilovanými do běžného JavaScriptu."
+how = "Typy se porovnávají podle tvaru, ne podle jména, a většina se odvodí bez zápisu. Kontrola typ zužuje podle toho, jaké podmínky už platí. Nakonec se typy smažou a běží obyčejný JavaScript."
+limits = "Za běhu data nic nekontroluje, takže odpověď serveru potřebuje vlastní ověření. Typ any kontrolu vypne a šíří se dál. Jazyk kvůli pohodlí některý nesprávný kód záměrně přijme."
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
 pages = ["projects/science.cs.md", "projects/tools.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/dispatcher.cs.md", "work/homenet-public.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/ts-logger.cs.md", "work/u-tygra.cs.md", "_index.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "OpenApiSpex (technologie)"
 term = "open-api-spex"
 kind = "technology"
 definition = "Knihovna pro Elixir, která popisuje API ve Phoenixu v OpenAPI 3, validuje proti tomu popisu požadavky a servíruje specifikaci a Swagger UI."
+how = "Schémata jsou moduly a operace se popisuje vedle akce controlleru. Popis se skládá podle routeru, takže zahrnuje, co skutečně existuje. Plug podle něj kontroluje a převádí příchozí parametry a pomocná funkce v testech porovná odpovědi se schématem."
+limits = "Odpovědi se v provozu nekontrolují, jen v testech, které o to požádají. Zápis je dlouhý a opakuje, co už říkají schémata Ecto. Akce bez popisu vypadne nanejvýš s varováním."
 aliases = []
 reference = { title = "OpenApiSpex on HexDocs", url = "https://hexdocs.pm/open_api_spex/readme.html" }
 pages = ["work/el-magico-cache.cs.md"]

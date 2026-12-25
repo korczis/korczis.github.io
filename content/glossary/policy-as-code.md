@@ -14,6 +14,8 @@ seo_title = "Policy as code (concept)"
 term = "policy-as-code"
 kind = "concept"
 definition = "Rules kept as code beside what they govern, checked automatically on every change instead of read and remembered."
+how = "A rule takes the proposed state as data and answers allow or refuse with a reason. It has tests like any program, is changed by review, and runs in the same place where the change happens: in a hook, in continuous integration or at the door of a cluster."
+limits = "Only what can be read from data can be decided; judgement cannot. A rule without a way to grant an exception gets switched off as a whole. One must also prove that the rule refuses what it should, or it may be passing everything."
 aliases = []
 reference = { title = "Open Policy Agent: policy as code", url = "https://www.openpolicyagent.org/docs/latest/" }
 pages = ["blog/the-gate-that-demanded-the-leak.md", "services/_index.md", "services/ai-engineering-governance.md", "skills/_index.md", "skills/policy-as-code.md"]

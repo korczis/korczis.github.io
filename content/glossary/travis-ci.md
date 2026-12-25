@@ -14,6 +14,8 @@ seo_title = "Travis CI (technology)"
 term = "travis-ci"
 kind = "technology"
 definition = "A hosted continuous-integration service that built and tested open-source repositories on every push, configured by a .travis.yml file."
+how = "A file in the repository named the language, the versions and the commands. For each push the service started a clean machine, ran the phases in order and reported the result to GitHub as a mark beside the commit."
+limits = "Free building of open projects was cut in 2020, and most moved to GitHub Actions. An old configuration file in a repository is today a trace of history, not a running check. A badge may still show a result years old."
 aliases = []
 reference = { title = "Travis CI documentation", url = "https://docs.travis-ci.com/" }
 pages = ["skills/infrastructure-osint.md", "work/algorithms.md", "work/apollocrawler-com.md", "work/charon.md", "work/esri.md", "work/generator-microscratch.md", "work/generator-the-scratch.md", "work/gooddata-connectors-metadata.md", "work/gooddata-ruby-examples.md", "work/grache.md", "work/lola.md", "work/magic.md", "work/peacemaker.md", "work/rustas.md", "work/rustler-test.md", "work/skull-c.md", "work/skull-cpp.md", "work/skull-elixir.md", "work/skull-erlang.md", "work/skull-haskell.md", "work/skull-java.md", "work/skull-nodejs.md", "work/skull-ruby.md", "work/skull.md", "work/web-spa.md"]

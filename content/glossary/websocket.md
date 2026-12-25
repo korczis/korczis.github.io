@@ -14,6 +14,8 @@ seo_title = "WebSocket (technology)"
 term = "websocket"
 kind = "technology"
 definition = "A protocol for a persistent, two-way connection between browser and server over a single TCP socket."
+how = "The connection starts as an HTTP request that asks to be upgraded, and after the server agrees, both sides send framed messages whenever they like. One connection replaces repeated polling, and small messages cost only a few bytes of overhead."
+limits = "Nothing is delivered again after a break: reconnecting and catching up is the application's work. Open connections hold server memory and complicate load balancing. When only the server speaks, server-sent events are simpler."
 aliases = []
 reference = { title = "MDN: The WebSocket API", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API" }
 pages = ["work/openttd-prismatic-bridge.md"]

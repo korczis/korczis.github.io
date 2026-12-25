@@ -14,6 +14,8 @@ seo_title = "Elasticsearch (technologie)"
 term = "elasticsearch"
 kind = "technology"
 definition = "Distribuovaný vyhledávací a analytický engine nad dokumenty v JSON, s fulltextovým vyhledáváním a agregacemi."
+how = "Text se rozloží na výrazy a index u každého drží dokumenty, které ho obsahují. Index se dělí na části rozložené po strojích, dotaz se pošle všem a výsledky se spojí. Řadí se podle toho, jak vzácná a jak častá slova jsou."
+limits = "Nový dokument je vidět asi až po sekundě a pro data, která nejde obnovit, to není hlavní úložiště. Typ pole nelze změnit bez nového indexování. Paměť chce péči a cluster někoho, kdo ho provozuje."
 aliases = []
 reference = { title = "Elasticsearch Guide", url = "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html" }
 pages = ["work/cluster-kubernetes.cs.md", "work/docks.cs.md", "work/happ.cs.md", "work/jetel.cs.md", "work/microcrawler-elixir.cs.md", "work/microcrawler-js.cs.md", "work/server-ansible.cs.md", "work/test-elixir.cs.md"]

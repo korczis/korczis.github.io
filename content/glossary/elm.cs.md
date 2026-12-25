@@ -14,6 +14,8 @@ seo_title = "Elm (programovací jazyk)"
 term = "elm"
 kind = "language"
 definition = "Čistě funkcionální jazyk pro webové frontendy, který se překládá do JavaScriptu a v praxi nemá běhové výjimky."
+how = "Celý program je model, funkce, která ho po zprávě změní, a funkce, která ho vykreslí. Chybějící hodnota i nepovedený požadavek jsou typy, které se musí ošetřit, takže je překladač nepustí dál. Jeho hlášení vysvětlují, co změnit."
+limits = "Poslední vydání je z roku 2019 a jazyk se záměrně vyvíjí pomalu. S JavaScriptem se mluví jen přes porty, zprávami. Jeho architektura žije dál v Reduxu a jinde, kde je po ruce víc knihoven."
 aliases = []
 reference = { title = "elm-lang.org", url = "https://elm-lang.org/" }
 pages = ["work/magic.cs.md", "work/mapoffacts.cs.md", "work/the-scratch.cs.md", "work/web-spa.cs.md", "work/zaas.cs.md"]

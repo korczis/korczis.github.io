@@ -14,6 +14,8 @@ seo_title = "Open Graph (koncept)"
 term = "open-graph"
 kind = "concept"
 definition = "Meta tagy, které sociálním sítím říkají, jak zobrazit náhled odkazu: titulek, popis a obrázek."
+how = "Služba, která dostane odkaz, stáhne stránku, přečte značky meta v hlavičce a z titulku, popisu a obrázku složí kartu. Skripty nespouští, takže značky musí být už v HTML ze serveru. Obrázek mívá 1200 krát 630 bodů."
+limits = "Karty se ukládají, takže po opravě se může několik dní ukazovat starý obrázek. Každá síť ořezává a zkracuje jinak a některé značky úplně ignorují. Adresa obrázku musí být úplná, ne relativní."
 aliases = []
 reference = { title = "ogp.me", url = "https://ogp.me/" }
 pages = ["_index.cs.md", "academy/picture-from-text.cs.md", "blog/daily-bilingual-blog.cs.md", "hire-machines.cs.md", "pf.cs.md", "quality.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Latte (programming language)"
 term = "latte"
 kind = "language"
 definition = "The template language of the Nette framework. It compiles templates to PHP and escapes every printed value according to where in the HTML it stands."
+how = "The compiler understands HTML, so it knows whether a value stands in text, an attribute, a script or an address, and escapes it accordingly. Conditions and loops can be written as attributes of the element they concern. The result is a cached PHP class."
+limits = "The filter that prints a value unchanged switches the protection off and deserves a second look in review. Outside PHP it cannot be used. Templates from users need its sandbox mode, which is not on by itself."
 aliases = []
 reference = { title = "Latte documentation", url = "https://latte.nette.org/en/" }
 pages = ["work/nette-benchmark.md"]

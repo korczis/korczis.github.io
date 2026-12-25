@@ -14,6 +14,8 @@ seo_title = "Pravidla jako kód (koncept)"
 term = "policy-as-code"
 kind = "concept"
 definition = "Pravidla vedená jako kód vedle toho, co řídí, kontrolovaná automaticky při každé změně místo čtení a pamatování."
+how = "Pravidlo vezme navrhovaný stav jako data a odpoví povolit, nebo odmítnout, s důvodem. Má testy jako každý program, mění se po kontrole a běží tam, kde se změna děje: v háčku, v průběžné integraci nebo u vstupu do clusteru."
+limits = "Rozhodnout lze jen to, co se dá přečíst z dat; úsudek ne. Pravidlo bez možnosti výjimky se nakonec vypne celé. Je třeba také doložit, že odmítne, co má, jinak možná propouští všechno."
 aliases = []
 reference = { title = "Open Policy Agent: policy as code", url = "https://www.openpolicyagent.org/docs/latest/" }
 pages = ["blog/the-gate-that-demanded-the-leak.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "skills/_index.cs.md", "skills/policy-as-code.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Jest (technologie)"
 term = "jest"
 kind = "technology"
 definition = "Testovací framework pro JavaScript, který v jednom balíku spojuje aserce, mocky a snapshotové testy."
+how = "Soubory s testy běží souběžně v pracovních procesech a každý má vlastní registr modulů, takže jeden neovlivní druhý. Celý modul lze nahradit mockem. Snapshot uloží vypsaný výsledek a příště ho porovná."
+limits = "Nativní ES moduly stále vyžadují experimentální přepínač a TypeScript transformaci. Velké snapshoty se schvalují bez čtení, a pak netestují nic. Projekty nad Vite obvykle volí Vitest, který má stejné rozhraní."
 aliases = []
 reference = { title = "Jest documentation", url = "https://jestjs.io/docs/getting-started" }
 pages = ["skills/chain-of-custody.cs.md", "work/bcnode-old.cs.md", "work/peg-parser.cs.md"]

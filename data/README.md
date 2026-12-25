@@ -18,6 +18,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `experience.json` |  |
 | `gates.json` |  |
 | `github.json` |  |
+| `glossary-notes.toml` | What a definition leaves out, for the terms of data/glossary.toml |
 | `glossary.toml` | The glossary |
 | `index.json` |  |
 | `integrations.json` |  |

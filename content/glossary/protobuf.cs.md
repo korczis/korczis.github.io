@@ -14,6 +14,8 @@ seo_title = "Protocol Buffers (technologie)"
 term = "protobuf"
 kind = "technology"
 definition = "Binární serializační formát Googlu nezávislý na jazyce, se schématy v souborech .proto kompilovanými do kódu."
+how = "Každé pole má číslo a zapisuje se jen číslo, typ a hodnota, takže zprávy jsou malé. Neznámé číslo se přeskočí, a proto se staré a nové programy domluví. Překladač ze stejného souboru vyrobí třídy pro každý jazyk."
+limits = "Bajty člověk nepřečte a bez schématu se jejich význam jen hádá. Jednou použité číslo se nikdy nesmí dát jinému poli. Chybějící číslo a nula vypadají stejně, pokud pole není označené jako optional."
 aliases = ["protobuf"]
 reference = { title = "Protocol Buffers documentation", url = "https://protobuf.dev/" }
 pages = ["blog/waiting-for-the-right-newline.cs.md", "skills/chain-of-custody.cs.md", "work/astudo.cs.md", "work/bcnode-old.cs.md", "work/the-scratch.cs.md"]

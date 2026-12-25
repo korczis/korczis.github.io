@@ -14,6 +14,8 @@ seo_title = "ExDoc (technology)"
 term = "exdoc"
 kind = "technology"
 definition = "Elixir's documentation generator: it turns module docs and guides into the HTML and EPUB documentation on HexDocs."
+how = "It reads the documentation stored in compiled modules, so what it publishes matches the code that was built. Names in backticks become links, across packages too, and Markdown guides stand beside the reference with one search over both."
+limits = "It shows what someone wrote: a function without documentation is listed without help. Examples stay true only when doctests run them. Links to a private package lead nowhere for a public reader."
 aliases = []
 reference = { title = "ExDoc on HexDocs", url = "https://hexdocs.pm/ex_doc/readme.html" }
 pages = ["work/distance-calculator.md", "work/job-processor.md"]

@@ -14,6 +14,8 @@ seo_title = "Grunt (technology)"
 term = "grunt"
 kind = "technology"
 definition = "An early JavaScript task runner configured by a Gruntfile: concatenation, minification, tests."
+how = "Tasks come from plugins, and one large configuration object tells each which files to read and where to write. A named list of tasks runs in order, every step reading from the disk what the one before it wrote."
+limits = "Writing between the steps makes it slow, and the configuration grows faster than the project. Gulp answered with streams, then bundlers took over most of the work. Today plain npm scripts cover what remains."
 aliases = []
 reference = { title = "Grunt", url = "https://gruntjs.com/" }
 pages = ["work/apollocrawler-com.md", "work/craftsmen.md", "work/microcrawler-couchapp.md"]

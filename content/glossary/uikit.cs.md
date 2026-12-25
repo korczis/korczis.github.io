@@ -14,6 +14,8 @@ seo_title = "UIKit (technologie)"
 term = "uikit"
 kind = "technology"
 definition = "Framework Applu pro uživatelské rozhraní aplikací pro iOS: pohledy, kontrolery, události."
+how = "Obrazovku tvoří strom pohledů, každý controller vlastní jeho část a systém ho volá, když se objeví a zmizí. Dotyky putují řetězcem příjemců, dokud je někdo nezpracuje. Pozice pro každou velikost displeje počítají omezení."
+limits = "Stav a obrazovka se drží v souladu ručně a odtud pochází většina chyb. Všechno musí běžet na hlavním vlákně. Nové obrazovky zvládne s méně kódem SwiftUI, UIKit zůstává tam, kde je potřeba jemná kontrola, a obojí lze míchat."
 aliases = []
 reference = { title = "UIKit documentation", url = "https://developer.apple.com/documentation/uikit" }
 pages = ["work/bc-apple.cs.md", "work/minervaeye.cs.md", "work/readingphonenumbersinrealtime.cs.md"]

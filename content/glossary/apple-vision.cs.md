@@ -14,6 +14,8 @@ seo_title = "Vision, framework Applu pro počítačové vidění"
 term = "apple-vision"
 kind = "technology"
 definition = "Framework Applu pro počítačové vidění přímo v zařízení: rozpoznávání textu, detekce čárových kódů a obličejů, analýza obrazu bez serveru."
+how = "Požadavek popisuje úlohu, třeba rozpoznání textu, a obsluha spustí jeden nebo více požadavků nad obrazem. Výsledkem jsou pozorování s místem v obraze a mírou jistoty. Všechno se počítá přímo v zařízení."
+limits = "Funguje jen na systémech Applu a výsledky se mohou změnit s aktualizací, protože modely přicházejí s ní. Podporované jazyky určuje Apple. Pozná, že je v obraze obličej, ale neřekne čí."
 aliases = []
 reference = { title = "Vision documentation", url = "https://developer.apple.com/documentation/vision" }
 pages = ["work/minervaeye.cs.md", "work/readingphonenumbersinrealtime.cs.md"]

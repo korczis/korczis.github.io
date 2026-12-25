@@ -14,6 +14,8 @@ seo_title = "Handlebars (technology)"
 term = "handlebars"
 kind = "technology"
 definition = "A logic-less templating language that fills HTML templates from data with {{expressions}}."
+how = "A template is compiled to a JavaScript function that takes data and returns text. Values are escaped unless three braces are used. Logic lives in helpers, functions registered under a name, and repeated pieces in partials. Compiling ahead leaves only a small runtime."
+limits = "It produces text and does not track changes, so a live page must replace whole parts. The braces with three signs open the door to injected code. Templates written by strangers must not be compiled at all."
 aliases = []
 reference = { title = "Handlebars", url = "https://handlebarsjs.com/" }
 pages = ["skills/change-monitoring.md", "work/apollocrawler-com.md", "work/craftsmen.md", "work/microcrawler-couchapp.md", "work/microscratch.md"]

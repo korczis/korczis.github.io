@@ -14,6 +14,8 @@ seo_title = "Analýza účetních výkazů (koncept)"
 term = "financial-statement-analysis"
 kind = "concept"
 definition = "Čtení zdraví firmy z rozvahy, výsledovky a cash flow: ukazatele, trendy a to, co neříkají."
+how = "Tři výkazy se čtou společně: zisk, který se nemění v peníze, se ukáže v rozdílu mezi nimi. Poměry zadlužení, likvidity a marže se srovnávají za několik let a s firmami ze stejného oboru. Příloha vysvětluje, co čísla vynechávají."
+limits = "Výkazy popisují minulý rok a přicházejí o měsíce později. Malé firmy zveřejňují zkrácené, často bez auditu. Poměr mimo obvyklé rozmezí je otázka pro vedení, ještě ne odpověď."
 aliases = []
 reference = { title = "IFRS: financial statements", url = "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/" }
 pages = ["services/_index.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/_index.cs.md", "skills/financial-analysis.cs.md"]

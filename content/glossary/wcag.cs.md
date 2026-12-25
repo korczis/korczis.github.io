@@ -14,6 +14,8 @@ seo_title = "WCAG (koncept)"
 term = "wcag"
 kind = "concept"
 definition = "Web Content Accessibility Guidelines; každá stránka tady se před nasazením kontroluje proti WCAG 2.2, úrovni AA."
+how = "Čtyři zásady, že obsah má být vnímatelný, ovladatelný, srozumitelný a robustní, se dělí na ověřitelná kritéria ve třech úrovních. Zákony obvykle jmenují úroveň AA: například kontrast běžného textu alespoň 4,5 ku 1."
+limits = "Programy posoudí jen část, uvádí se třetina až polovina; zda popis dává smysl, pozná člověk. Stránka může splnit každé kritérium, a přesto se používat únavně. Zbytek najde zkoušení s lidmi, kteří na přístupnosti závisí."
 aliases = []
 reference = { title = "W3C: WCAG 2.2", url = "https://www.w3.org/TR/WCAG22/" }
 pages = ["_index.cs.md", "blog/withheld-until-it-is-safe.cs.md", "hire-machines.cs.md"]

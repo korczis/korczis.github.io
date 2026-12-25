@@ -14,6 +14,8 @@ seo_title = "Credo (technologie)"
 term = "credo"
 kind = "technology"
 definition = "Nástroj statické analýzy pro Elixir zaměřený na konzistenci a výuku: upozorňuje na problémy čitelnosti, návrhu a refaktoringu."
+how = "Zdrojový kód rozloží na syntaktický strom a nad ním pustí své kontroly bez překladu. Nálezy řadí podle důležitosti a každý se umí vysvětlit na příkladu. Soubor projektu kontroly zapíná a vypíná a může přidat vlastní."
+limits = "Vidí text kódu, ne jeho typy, takže skutečné typové chyby zůstávají na překladači a Dialyzeru. Úprava zápisu patří formátovači. Ve starém projektu je nejlepší začít přísně jen u změněných souborů."
 aliases = []
 reference = { title = "Credo on HexDocs", url = "https://hexdocs.pm/credo/overview.html" }
 pages = ["work/job-processor.cs.md", "work/kuzu-ex.cs.md"]

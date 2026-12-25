@@ -14,6 +14,8 @@ seo_title = "Rustler (technology)"
 term = "rustler"
 kind = "technology"
 definition = "A library for writing Erlang native functions (NIFs) in Rust, so Elixir code can call fast, memory-safe Rust."
+how = "A macro turns a Rust function into one that Elixir can call and converts the arguments both ways. The crate is compiled together with the project. A panic in Rust becomes an error in Elixir instead of ending the whole machine."
+limits = "A call must finish in about a millisecond, or be sent to a dirty scheduler, because it cannot be interrupted. Copying large data can cost more than the speed gained. Users without Rust need a precompiled file."
 aliases = []
 reference = { title = "Rustler on GitHub", url = "https://github.com/rusterlium/rustler" }
 pages = ["work/astudo.md", "work/gauc-ex.md", "work/korczis-gitlab-io.md", "work/magic.md", "work/meili-rsex.md", "work/rustler-mix.md", "work/rustler-test.md", "work/the-scratch.md", "work/zaas.md"]

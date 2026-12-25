@@ -14,6 +14,8 @@ seo_title = "GitLab Pages (technologie)"
 term = "gitlab-pages"
 kind = "technology"
 definition = "Hosting statických webů od GitLabu, sestavovaný a nasazovaný CI pipeline z repozitáře."
+how = "Úloha v pipeline uloží hotový web do složky a označí ji jako pages, GitLab ji pak zveřejní. Poslouží každý generátor, který běží v kontejneru. Přístup lze omezit na členy projektu."
+limits = "Posílají se jen statické soubory. Adresa projektu uvnitř skupin je dlouhá, pokud se nepřipojí vlastní doména. Sestavení čerpá minuty účtu a nepovedená pipeline nechá venku starou verzi, aniž by to návštěvníci poznali."
 aliases = ["gitlab-pages"]
 reference = { title = "GitLab Pages documentation", url = "https://docs.gitlab.com/user/project/pages/" }
 pages = ["work/korczis-gitlab-io.cs.md", "work/u-tygra.cs.md"]

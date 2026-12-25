@@ -14,6 +14,8 @@ seo_title = "FFmpeg (technologie)"
 term = "ffmpeg"
 kind = "technology"
 definition = "Nástroje příkazové řádky a knihovny pro nahrávání, převod a streamování zvuku a videa téměř v jakémkoli formátu."
+how = "Vstup se rozebere na proudy, dekóduje na snímky, projde grafem filtrů, znovu se zakóduje a zabalí do kontejneru. Když se mění jen kontejner, lze proudy zkopírovat beze změny, což je rychlé a nic se neztratí."
+limits = "Umístění volby na příkazové řádce mění její význam a odtud pochází většina chyb. Každé ztrátové kódování znovu ubírá kvalitu. Na některé kodeky se vztahují patenty a licence sestavení závisí na tom, co obsahuje."
 aliases = ["ffmpeg"]
 reference = { title = "FFmpeg documentation", url = "https://ffmpeg.org/documentation.html" }
 pages = ["work/majordomus-reel.cs.md"]

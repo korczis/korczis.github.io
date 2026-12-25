@@ -14,6 +14,8 @@ seo_title = "Clippy (technology)"
 term = "clippy"
 kind = "technology"
 definition = "The Rust linter: hundreds of lints that catch mistakes and suggest more idiomatic code."
+how = "It runs as a stage of the compiler, so it sees types and not only text. Lints come in groups: those that are almost surely bugs stop the build, others warn about style, complexity or speed. Many carry a fix the tool can apply itself."
+limits = "New releases add lints, so a build that treats warnings as errors needs a pinned toolchain. The pedantic group is noisy by design. It judges the shape of code and says nothing about whether the result is right."
 aliases = []
 reference = { title = "Clippy documentation", url = "https://doc.rust-lang.org/clippy/" }
 pages = ["work/rustas.md"]

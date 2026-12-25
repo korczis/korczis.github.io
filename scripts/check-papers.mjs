@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Tests of what makes every page checkable (rules project.pages-are-papers, project.rust-core): the
-// tag profiles, the local server and the benchmark ledger, with a property for each statement.
+// tag profiles, the explained terms, the local server and the benchmark ledger, with a property for each statement.
 // The depth of a page is tested in crates/page-depth/tests.
 //
 // usage: node --test scripts/check-papers.mjs
@@ -14,6 +14,7 @@ import * as fc from 'fast-check';
 import { judge, median } from './bench.mjs';
 import { cliArgs } from './lib/cli.mjs';
 import { kindOf, profiles } from './lib/tags.mjs';
+import { NOTE_WORDS, noteFindings } from './lib/terms.mjs';
 import { serve } from './serve.mjs';
 
 if (!process.env.NODE_TEST_CONTEXT) cliArgs();
@@ -93,4 +94,17 @@ test('a benchmark over its budget, without a reading or missing from the ledger 
   let n = 0;
   assert.ok(median(() => { n += 1; }, 5) >= 0);
   assert.equal(n, 5);
+});
+
+test('a term is explained: a note of no term and a text missing or short are refused, by name', async () => {
+  const text = (n) => Array(n).fill('word').join(' ');
+  const note = (n) => ({ how: text(n), how_cs: text(n), limits: text(n), limits_cs: text(n) });
+  assert.deepEqual(noteFindings(['rust'], { rust: note(NOTE_WORDS) }), []);
+  assert.deepEqual(noteFindings([], { ghost: note(NOTE_WORDS) }), ['data/glossary-notes.toml: ghost is no term of data/glossary.toml']);
+  assert.equal(noteFindings(['rust'], {}).length, 4);
+  assert.match(noteFindings(['rust'], { rust: { ...note(NOTE_WORDS), limits_cs: text(3) } })[0], /rust has 3 words in limits_cs, at least 20/);
+  await fc.assert(fc.property(fc.array(fc.nat(40), { minLength: 4, maxLength: 4 }), ([how, how_cs, limits, limits_cs]) => {
+    const found = noteFindings(['t'], { t: { how: text(how), how_cs: text(how_cs), limits: text(limits), limits_cs: text(limits_cs) } });
+    return found.length === [how, how_cs, limits, limits_cs].filter((n) => n < NOTE_WORDS).length;
+  }), { seed: 20261225 });
 });

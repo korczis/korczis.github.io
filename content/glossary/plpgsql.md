@@ -14,6 +14,8 @@ seo_title = "PL/pgSQL (programming language)"
 term = "plpgsql"
 kind = "language"
 definition = "PostgreSQL's procedural language: functions and triggers that run SQL with variables, loops and conditions inside the database."
+how = "A function runs inside the server, next to the data, within the transaction that called it. Plans of its queries are kept for the session. As a trigger it sees the old and the new row and can change or refuse the write."
+limits = "A loop over rows is slower than one query that does the same. Triggers act out of sight, so later readers wonder where a value came from. Versions, tests and debugging need more care than in application code."
 aliases = ["PLpgSQL"]
 reference = { title = "PostgreSQL: PL/pgSQL", url = "https://www.postgresql.org/docs/current/plpgsql.html" }
 pages = ["work/data-atlas.md"]

@@ -14,6 +14,8 @@ seo_title = "Plug (technologie)"
 term = "plug"
 kind = "technology"
 definition = "Specifikace skládatelných modulů pro webové aplikace v Elixiru; pipeline požadavků Phoenixu je složená z plugů."
+how = "Plug je funkce, která vezme spojení a vrátí ho změněné: s hlavičkou, s nalezeným uživatelem, s odeslanou odpovědí. Řadí se za sebe a překladač je spojí do jedné funkce. Kterýkoli může řadu zastavit a zbytek se přeskočí."
+limits = "Rozhoduje pořadí a oprávnění umístěné za akcí nic nechrání. Tělo požadavku lze přečíst jen jednou. Volby se často počítají při překladu, takže tajemství přečtené tam zůstane zapečené v sestavení."
 aliases = []
 reference = { title = "Plug documentation", url = "https://hexdocs.pm/plug/" }
 pages = ["work/el-magico-cache.cs.md", "work/job-processor.cs.md", "work/rest-hello-world-benchmark.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Markdown (technology)"
 term = "markdown"
 kind = "technology"
 definition = "A plain-text format whose light marks (headings, lists, links) render as HTML; READMEs and this site's pages are written in it."
+how = "A parser first finds blocks such as paragraphs, lists and code, then marks inside the text. Whatever is not a mark stays as written, and HTML may be put in directly. CommonMark describes the core exactly; tables and task lists are extensions."
+limits = "One file can look different in two places, because each supports other extensions. It has no way to say what a part means beyond its form. HTML from strangers has to be cleaned after rendering."
 aliases = []
 reference = { title = "CommonMark", url = "https://commonmark.org/" }
 pages = ["academy/_index.md", "academy/picture-from-text.md", "blog/_index.md", "blog/daily-bilingual-blog.md", "blog/one-paragraph-on-sixty-pages.md", "blog/three-programs-called-awk.md", "work/books.md", "work/corvidae.md", "work/datasciencecoursera.md", "work/ght.md", "work/ideas.md", "work/marketing-ideas.md", "work/past.md", "work/prismatic-blog.md", "work/reading.md", "work/tinder-nomics.md"]

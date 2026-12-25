@@ -14,6 +14,8 @@ seo_title = "Claude Code (technologie)"
 term = "claude-code"
 kind = "technology"
 definition = "Agentní nástroj Anthropicu pro programování: čte repozitář, upravuje soubory a spouští příkazy z terminálu nebo IDE."
+how = "Model dostane cíl, pokyny uložené v repozitáři a nástroje na čtení, hledání, úpravy a spouštění příkazů. Postupuje po krocích a výsledek každého vidí. Nastavení říká, které akce potřebují souhlas, a háčky spouštějí kontrolu před krokem nebo po něm."
+limits = "Může úlohu posoudit špatně a nedokončenou práci označit za hotovou, takže rozhodují testy a čtenář. V dlouhé relaci se starší podrobnosti shrnují a mohou zmizet; co má vydržet, patří do souboru. Příkazy působí na skutečném stroji."
 aliases = []
 reference = { title = "Claude Code documentation", url = "https://docs.anthropic.com/en/docs/claude-code/overview" }
 pages = ["skills/media-forensics.cs.md", "skills/narrative-analysis.cs.md", "skills/orchestration.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md"]

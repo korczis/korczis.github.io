@@ -14,6 +14,8 @@ seo_title = "Change detection (concept)"
 term = "change-detection"
 kind = "concept"
 definition = "Noticing when a source changes and judging whether the change matters, so an alert means something."
+how = "The source is read at intervals, parts that always differ are removed, such as dates and advertising, and the rest is compared with the stored version. A difference is described in the terms of the subject, a new director rather than a changed line."
+limits = "What changed and changed back between two readings is never seen. A redesign of the page looks like a change of everything. When reading fails, the honest result is unknown, not unchanged."
 aliases = []
 reference = { title = "Wikipedia: change detection", url = "https://en.wikipedia.org/wiki/Change_detection" }
 pages = ["services/_index.md", "services/attack-surface.md", "services/continuous-monitoring.md", "services/digital-investigation.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/change-monitoring.md"]

@@ -14,6 +14,8 @@ seo_title = "Znalostní graf (koncept)"
 term = "knowledge-graph"
 kind = "concept"
 definition = "Znalosti uložené jako subjekty a vztahy mezi nimi, takže dotaz může sledovat vazby (kdo co vlastní, kdo kde sedí) místo spojování tabulek."
+how = "Každý fakt je malé tvrzení: tato věc, tento vztah, ona věc, spolu se zdrojem a časem. Záznamy o jedné entitě se sloučí pod jedním identifikátorem. Otázky jsou vzory k vyhledání, takže řetěz pěti vlastníků je jeden dotaz."
+limits = "Sloučení dvou lidí v jednoho otráví každou cestu, která přes ně vede. Obrázek celého grafu ohromí a nic nevysvětlí; malá odpověď ano. Když jsou data prostá tabulka s málo vazbami, je jednodušší relační databáze."
 aliases = []
 reference = { title = "Knowledge graph (Wikipedia)", url = "https://en.wikipedia.org/wiki/Knowledge_graph" }
 pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/digital-investigation.cs.md", "services/interactive-data-products.cs.md", "skills/_index.cs.md", "skills/knowledge-graph.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Fly.io (technology)"
 term = "fly-io"
 kind = "technology"
 definition = "A platform that runs applications as micro-VMs close to their users, deployed from a Dockerfile."
+how = "The image from a Dockerfile is turned into a small virtual machine that starts in under a second. Every location announces the same address, so a visitor reaches the nearest one. Machines of one application see each other over a private network."
+limits = "A volume lies on one physical machine and is not copied by itself, so a database needs copies and backups. Data in one place and programs in many means slow writes. The platform has had outages, and leaving should stay possible."
 aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
 pages = ["work/el-magico-cache.md", "work/korczis-gitlab-io.md"]

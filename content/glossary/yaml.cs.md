@@ -14,6 +14,8 @@ seo_title = "YAML (technologie)"
 term = "yaml"
 kind = "technology"
 definition = "Lidsky čitelný datový formát odsazených map a seznamů, používaný pro konfiguraci, CI pipeline a front matter."
+how = "Strukturu dává odsazení, pomlčka začíná položku seznamu a dvojtečka spojuje klíč s hodnotou. Blok lze pojmenovat kotvou a použít jinde. Téměř každý dokument JSON je zároveň platný YAML."
+limits = "Hodnoty bez uvozovek se odhadují: starší parsery přečtou kód země NO jako nepravdu a verze 1.10 se změní na číslo 1.1. Jedna mezera navíc změní význam bez chyby. Nedůvěryhodný soubor se musí načítat bezpečným režimem knihovny."
 aliases = []
 reference = { title = "YAML specification", url = "https://yaml.org/spec/" }
 pages = ["blog/the-gate-that-demanded-the-leak.cs.md", "work/prismatic-majordomus.cs.md"]
