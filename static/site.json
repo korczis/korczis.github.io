@@ -575,6 +575,21 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/blog/the-property-nobody-waited-for/",
+   "lang": "en",
+   "title": "The property nobody waited for · Tomas Korcak",
+   "description": "Every post here now draws its picture from its own text. Its property tests passed at once, and most of the defects planted to test them passed too.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/blog-the-property-nobody-waited-for.png",
+   "keywords": [
+    "Testing",
+    "JavaScript",
+    "Web",
+    "Tomas Korcak"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/the-sound-that-survives-a-page/",
    "lang": "en",
    "title": "The sound that survives a change of page · Tomas Korcak",
@@ -1234,6 +1249,21 @@
     "Osiřelé stránky",
     "Vnitřní odkazy",
     "Informační architektura",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/blog/the-property-nobody-waited-for/",
+   "lang": "cs",
+   "title": "Vlastnost, na kterou nikdo nečekal · Tomáš Korčák",
+   "description": "Každý článek si tu kreslí obrázek z vlastního textu. Testy vlastností prošly hned napoprvé a s nimi i většina schválně vložených chyb.",
+   "type": "post",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-blog-the-property-nobody-waited-for.png",
+   "keywords": [
+    "Testování",
+    "JavaScript",
+    "Web",
     "Tomáš Korčák"
    ]
   },

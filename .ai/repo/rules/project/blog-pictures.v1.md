@@ -56,5 +56,5 @@ fails, a line of the drawing is not run, or the median picture takes longer than
 ```sh
 node scripts/build-posts.mjs --check
 node --test scripts/check-posts.mjs
-npm run bench
+node scripts/check-posts.mjs --bench
 ```

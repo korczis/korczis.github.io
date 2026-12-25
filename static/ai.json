@@ -3,9 +3,9 @@
  "description": "The Majordomus layer of korczis/korczis.github.io: every object of .ai/ with its MCP resource URI",
  "source": "majordomus run objects.list, capabilities.list",
  "majordomus": "1.5.1",
- "tree": "e22ca4cae593e61f9a4ba6bd019defba1a66edb73e855e75096518e340df0f63",
+ "tree": "10f9459b757ea9d1c10430d9fb24bf1e5c65da13ceca1b80842eff3377d8bdc9",
  "counts": {
-  "objects": 192,
+  "objects": 193,
   "kinds": {
    "adr": 10,
    "context": 21,
@@ -19,14 +19,14 @@
    "policy": 1,
    "profile": 4,
    "prompt": 4,
-   "rule": 99,
+   "rule": 100,
    "scope": 1,
    "skill": 1,
    "taxonomy": 8
   },
-  "capabilities": 433,
+  "capabilities": 434,
   "mcp_tools": 220,
-  "mcp_resources": 250,
+  "mcp_resources": 251,
   "http_routes": 224
  },
  "objects": [
@@ -1261,6 +1261,14 @@
    "title": "Every blog post exists in every language, dated and tagged alike, with no draft left; it is linked everywhere it belongs",
    "description": "content/blog/ holds the blog, newest first; each post is <slug>.md plus a translation per language with the same date, the same number of tags (paired by position), the same glossary terms (blog always), template post.html, schema post and the Open Graph card og/<prefix>blog-<slug>.png; scripts/new-post.mjs starts a post and scripts/check-blog.mjs refuses a missing language, a mismatch a cross-language link, a leftover DRAFT: or a block that does not parse.",
    "path": ".ai/repo/rules/project/blog-bilingual.v1.md"
+  },
+  {
+   "uri": "majordomus://rule/project.blog-pictures@1",
+   "kind": "rule",
+   "identity": "project.blog-pictures@1",
+   "title": "Every blog post has its own picture, drawn from its own text, and links both ways to what it is about",
+   "description": "A post's cover, social card, alt text, preview labels and feed entry are derived from its Markdown by scripts/lib/post-art.mjs and scripts/lib/posts.mjs (its flowchart, else its table, code or outline); no picture is made, chosen or named by hand, no two posts of a language share one, and a project a post links shows that post on its own page.",
+   "path": ".ai/repo/rules/project/blog-pictures.v1.md"
   },
   {
    "uri": "majordomus://rule/project.bot-discoverability@1",

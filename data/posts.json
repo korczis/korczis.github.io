@@ -1,6 +1,32 @@
 {
  "schema": "korczis-hub-posts/v1",
  "posts": {
+  "the-property-nobody-waited-for": {
+   "date": "2026-12-25",
+   "works": [],
+   "posts": [],
+   "commits": [
+    "https://github.com/korczis/korczis.github.io/commit/48f3e471"
+   ],
+   "figure": "pairs",
+   "accent": "#60a5fa",
+   "langs": {
+    "cs": {
+     "path": "/cs/blog/the-property-nobody-waited-for/",
+     "title": "Vlastnost, na kterou nikdo nečekal",
+     "cover": "covers/cs-the-property-nobody-waited-for.svg",
+     "card": "og/cs-blog-the-property-nobody-waited-for.png",
+     "alt": "Tabulka: Vložená chyba → Předtím · Potom. Uzly širší než obrázek: prošla · odmítnuta; Uříznuté popisky: prošla · odmítnuta; Sloupec dlouhý jako odmocnina čísla: odmítnuta · odmítnuta."
+    },
+    "en": {
+     "path": "/blog/the-property-nobody-waited-for/",
+     "title": "The property nobody waited for",
+     "cover": "covers/the-property-nobody-waited-for.svg",
+     "card": "og/blog-the-property-nobody-waited-for.png",
+     "alt": "Table: Planted defect → Before · After. Nodes wider than the picture: passed · refused; Labels cut short: passed · refused; A bar as long as the root of its number: refused · refused."
+    }
+   }
+  },
   "why-would-your-time-be-worth-more": {
    "date": "2026-12-23",
    "works": [],
