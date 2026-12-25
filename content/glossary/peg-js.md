@@ -14,6 +14,8 @@ seo_title = "PEG.js (technology)"
 term = "peg-js"
 kind = "technology"
 definition = "A parser generator for JavaScript: a grammar in parsing-expression form becomes a fast parser with good error messages."
+how = "A grammar lists rules, and beside each a piece of JavaScript says what to return. Alternatives are tried in order and the first that fits wins, so the grammar is never ambiguous. The output is one function that takes text and gives a value or an error with its place."
+limits = "A shorter alternative placed first hides the longer one, silently. A rule may not begin with itself, so expressions such as subtraction need care. The original is no longer maintained; Peggy continues it."
 aliases = ["Peggy"]
 reference = { title = "Peggy (the maintained PEG.js)", url = "https://peggyjs.org/" }
 pages = ["work/peg-loader.md", "work/peg-parser.md"]

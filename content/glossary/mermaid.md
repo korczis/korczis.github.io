@@ -14,6 +14,8 @@ seo_title = "Mermaid (programming language)"
 term = "mermaid"
 kind = "language"
 definition = "A text language for diagrams (flowcharts, sequences, state machines) rendered from Markdown-like source."
+how = "The text names boxes and arrows, a parser turns it into a graph, and a layout algorithm places everything before it is drawn as SVG. GitHub and GitLab render such a block inside Markdown, so a diagram is reviewed like code."
+limits = "The author does not choose positions, so a large diagram turns into a tangle that has to be split. Versions differ between the places that render it. The library is heavy for a page that shows one small picture."
 aliases = []
 reference = { title = "Mermaid documentation", url = "https://mermaid.js.org/intro/" }
 pages = ["academy/picture-from-text.md", "blog/daily-bilingual-blog.md", "work/algoglyph.md", "work/comtesse.md", "work/homenet-public.md", "work/prismatic-majordomus.md"]

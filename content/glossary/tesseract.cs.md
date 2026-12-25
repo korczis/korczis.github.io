@@ -14,6 +14,8 @@ seo_title = "Tesseract (technologie)"
 term = "tesseract"
 kind = "technology"
 definition = "Open-source OCR engine, který čte text ze skenovaných dokumentů a obrázků v mnoha jazycích."
+how = "Stránka se nejdřív rozdělí na bloky, řádky a slova. Pak rekurentní neuronová síť čte každý řádek jako posloupnost. Znaky a jejich pravděpodobné pořadí dodává natrénovaný soubor pro daný jazyk. Kromě textu umí vrátit polohu a míru jistoty každého slova."
+limits = "Vznikl pro tištěný text. Rukopis, šikmé fotografie a husté tabulky čte špatně, pokud se obraz předem nenarovná a nevyčistí. Míra jistoty není důkaz: číslo, na kterém záleží, se ověřuje proti zdroji."
 aliases = ["OCR"]
 reference = { title = "Tesseract documentation", url = "https://tesseract-ocr.github.io/" }
 pages = ["_index.cs.md"]

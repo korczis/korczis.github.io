@@ -14,6 +14,8 @@ seo_title = "Guardian (technology)"
 term = "guardian"
 kind = "technology"
 definition = "A token-based authentication library for Elixir, most often issuing JSON Web Tokens."
+how = "A module of the application says how a user becomes the subject of a token and how the subject is looked up again. The library signs the token, checks it on each request in the plug pipeline and puts the user where controllers find them."
+limits = "A signed token stays valid until it expires, so signing out needs a record of tokens in a database. Anyone holding the signing key can become any user. For pages rendered by one server, an ordinary session cookie is simpler."
 aliases = []
 reference = { title = "Guardian documentation", url = "https://hexdocs.pm/guardian/" }
 pages = ["work/mapoffacts.md", "work/maze.md", "work/the-scratch.md"]

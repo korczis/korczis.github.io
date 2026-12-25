@@ -14,6 +14,8 @@ seo_title = "Cytoscape.js (technologie)"
 term = "cytoscape-js"
 kind = "technology"
 definition = "Knihovna pro kreslení a analýzu grafů (sítí uzlů a hran) v prohlížeči."
+how = "Uzly a hrany jsou prvky s daty, stylované zápisem podobným CSS. Pozice spočítá rozvržení, nebo přijdou zvenku, a vše se kreslí na plátno. Nad stejným grafem běží i algoritmy, třeba nejkratší cesta nebo centralita."
+limits = "Plátno čtečce obrazovky nic neříká, takže stejný obsah je potřeba i jako seznam. Tisíce prvků s popisky ho zpomalí. Vestavěná rozvržení nejsou pro vrstvené diagramy; ty spočítá ELK."
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
 pages = ["projects/knowledge.cs.md", "services/digital-investigation.cs.md", "stack.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/prismatic-majordomus.cs.md"]

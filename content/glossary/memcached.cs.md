@@ -14,6 +14,8 @@ seo_title = "Memcached (technologie)"
 term = "memcached"
 kind = "technology"
 definition = "Distribuovaná cache klíč–hodnota v paměti, která odlehčuje databázím."
+how = "Klient podle otisku klíče vybere server, takže servery o sobě nemusí vědět. Každý drží hodnoty v paměti v blocích podobné velikosti a při zaplnění zahodí nejdéle nepoužité. Aplikace se nejdřív ptá tady a až potom databáze."
+limits = "Po restartu je všechno pryč a hodnota může zmizet kdykoli. Nemá seznamy, množiny ani dotazy, a proto mnozí volí Redis. Nemá ochranu, na kterou by se dalo spolehnout, a nesmí být dostupný z internetu."
 aliases = []
 reference = { title = "Memcached wiki", url = "https://github.com/memcached/memcached/wiki" }
 pages = ["work/apollo-crawler.cs.md"]

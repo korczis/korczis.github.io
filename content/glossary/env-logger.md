@@ -14,6 +14,8 @@ seo_title = "env_logger (technology)"
 term = "env-logger"
 kind = "technology"
 definition = "A Rust logger configured by the RUST_LOG environment variable."
+how = "Libraries write through the common log interface and do not care who listens. The program starts this logger once, it reads a filter from the environment, such as a level for the whole program and another for one module, and prints matching lines to standard error."
+limits = "Without the variable only errors are shown, so a silent program may just be unconfigured. Lines are plain text without a link between them. An asynchronous service, where work interleaves, is better served by the tracing library."
 aliases = []
 reference = { title = "env_logger documentation", url = "https://docs.rs/env_logger/" }
 pages = ["work/graph-flow.md", "work/maze-rs.md", "work/rocksdb-indexer.md", "work/wims.md"]

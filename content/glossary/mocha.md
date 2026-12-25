@@ -14,6 +14,8 @@ seo_title = "Mocha (technology)"
 term = "mocha"
 kind = "technology"
 definition = "A JavaScript test framework for Node.js and the browser, with describe/it suites and asynchronous tests."
+how = "Suites and tests are registered first and run afterwards one after another. A test that returns a promise, or takes a callback, is waited for. Hooks run before and after each test or suite, and reporters decide how the result is printed."
+limits = "It only runs tests: assertions, mocks and coverage come from other packages. Tests in one process share globals, so order can hide a fault. Arrow functions lose access to its context, and with it to the timeout setting."
 aliases = []
 reference = { title = "Mocha", url = "https://mochajs.org/" }
 pages = ["work/apollocrawler-com.md", "work/craftsmen.md", "work/generator-microscratch.md", "work/generator-the-scratch.md", "work/microcrawler-browser.md"]

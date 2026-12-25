@@ -14,6 +14,8 @@ seo_title = "Tor (technology)"
 term = "tor"
 kind = "technology"
 definition = "The onion-routing network that relays traffic through volunteer nodes to hide who talks to whom."
+how = "The client picks three relays and wraps the data in three layers of encryption. Each relay removes one layer and learns only its neighbours: the first knows who is asking, the last where the traffic goes, none knows both. Onion services stay inside the network."
+limits = "It hides the address, not behaviour: signing in or a distinctive browser gives a person away. The last relay sees traffic that is not encrypted. Someone who watches both ends can match them by timing, and it is slower than a direct connection."
 aliases = []
 reference = { title = "Tor Project support", url = "https://support.torproject.org/" }
 pages = ["work/magicbiz.md"]

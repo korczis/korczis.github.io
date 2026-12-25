@@ -14,6 +14,8 @@ seo_title = "OpenAPI (technologie)"
 term = "openapi"
 kind = "technology"
 definition = "Standardní, na jazyce nezávislý popis HTTP rozhraní: jeho cest, operací a dat, čitelný pro lidi i nástroje jako Swagger UI."
+how = "Jeden soubor YAML nebo JSON vypíše adresy, metody, parametry a tvar každé odpovědi; tvary se píší jednou a odkazuje se na ně. Nástroje z něj vytvoří dokumentaci, klienty i testy, nebo podle něj server ověřuje požadavky."
+limits = "Ručně psaný popis se od kódu vzdálí, takže je lepší ho z kódu odvodit nebo proti němu testovat. Říká, jak volání vypadá, ne v jakém pořadí volání dávají smysl. Proudová rozhraní popisuje špatně."
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
 pages = ["blog/every-flag-of-masscan-typed.cs.md", "interfaces.cs.md", "projects/security.cs.md", "services/compliance-screening.cs.md", "skills/geospatial-analysis.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]

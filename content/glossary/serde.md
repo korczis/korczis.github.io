@@ -14,6 +14,8 @@ seo_title = "serde (technology)"
 term = "serde"
 kind = "technology"
 definition = "Rust's framework for serialising and deserialising data structures to JSON, TOML, YAML and other formats."
+how = "A derive macro writes, at compile time, code that describes the type to a general data model of 29 kinds. Each format is a separate crate that speaks the same model, so one annotation serves JSON, TOML and the rest, without looking types up at run time."
+limits = "The macros add to compile time. Unknown fields are ignored unless forbidden, which hides a typing mistake in a configuration. Error messages for untagged enums say only that nothing matched."
 aliases = ["serde_json"]
 reference = { title = "serde", url = "https://serde.rs/" }
 pages = ["work/maze-rs.md", "work/rocksdb-indexer.md", "work/sli2dli.md", "work/wims.md"]

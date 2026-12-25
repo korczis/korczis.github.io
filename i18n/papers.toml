@@ -230,3 +230,11 @@ cs = "Štítek"
 [tags_col_with]
 en = "Used with"
 cs = "Pojí se s"
+
+[term_how]
+en = "How it works"
+cs = "Jak to funguje"
+
+[term_limits]
+en = "Where it stops"
+cs = "Kde to končí"

@@ -14,6 +14,8 @@ seo_title = "Socket.IO (technology)"
 term = "socket-io"
 kind = "technology"
 definition = "A library for real-time, two-way communication between browser and server, over WebSocket with fallbacks."
+how = "The connection begins with ordinary requests and moves to WebSocket when that works. Messages have names and may ask for a confirmation. Sockets join rooms, and a message to a room reaches all its members; after a break the client connects again by itself."
+limits = "It has a protocol of its own, so an ordinary WebSocket client cannot talk to it. Messages sent during a break are lost unless recovery is set up. With several servers one needs an adapter and requests kept on one machine."
 aliases = ["socket.io"]
 reference = { title = "Socket.IO documentation", url = "https://socket.io/docs/v4/" }
 pages = ["work/apollocrawler-com.md", "work/bc-apple.md", "work/craftsmen.md", "work/lethe-it.md", "work/microscratch.md"]

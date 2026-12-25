@@ -14,6 +14,8 @@ seo_title = "Axon (technologie)"
 term = "axon"
 kind = "technology"
 definition = "Neuronové sítě pro Elixir nad Nx: definice modelů, trénovací smyčky a inference."
+how = "Model je datová struktura, která popisuje vrstvy, ne objekt, který drží váhy. Váhy se předávají dovnitř a vracejí ven, jak se na funkcionální jazyk sluší. Celý výpočet přeloží Nx pro procesor nebo grafickou kartu."
+limits = "Hotových modelů a návodů je mnohem méně než v Pythonu. Pro spuštění známých modelů je kratší cestou nadstavba Bumblebee. Nový výzkum vychází nejdřív pro PyTorch a musí se převést."
 aliases = []
 reference = { title = "Axon on HexDocs", url = "https://hexdocs.pm/axon/Axon.html" }
 pages = ["work/prism.cs.md"]

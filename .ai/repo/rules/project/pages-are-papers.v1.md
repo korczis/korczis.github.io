@@ -34,6 +34,9 @@ them stood nowhere else. Every page passed every gate, because no gate asked how
 - **A quotation is marked.** Text a page shows from another page of the site (a definition, a card's
   description) carries `data-quoted` and counts only for the page it is from. Unmarked, it takes the
   definition away from its own page.
+- **A term is explained.** Beside its definition every term of `data/glossary.toml` says how it works
+  and where it stops, in English and Czech (`data/glossary-notes.toml`); the gate `articles` refuses
+  a term without them.
 - **References are real.** "References" lists where the concepts of the page are defined, from the
   glossary. The citation card links the page's own source, so it is left out of every count.
 - **The policy is a script.** `floors(kind)`, `exempt()` and an optional `extra(page)` in Rhai: a new

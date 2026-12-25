@@ -14,6 +14,8 @@ seo_title = "Vite (technology)"
 term = "vite"
 kind = "technology"
 definition = "A front-end build tool with a dev server on native ES modules and production bundles from Rollup."
+how = "In development it serves source files as native modules and transforms each only when the browser asks, so the start does not depend on the size of the project. Dependencies are bundled once ahead. The production build is a separate, optimised bundle."
+limits = "Because the two modes differ, a fault can appear only in production; the preview command exists to catch it. It strips types without checking them, so the TypeScript compiler still has to run. Very old browsers need a plugin."
 aliases = []
 reference = { title = "Vite guide", url = "https://vite.dev/guide/" }
 pages = ["work/algoglyph.md", "work/prismatic-boxer.md"]

@@ -14,6 +14,8 @@ seo_title = "Poetry (technology)"
 term = "poetry"
 kind = "technology"
 definition = "Dependency management and packaging for Python with a lock file and isolated environments."
+how = "The project file pyproject.toml states what is wanted, the resolver finds versions that fit together, and poetry.lock records the exact result with hashes. Installing from the lock gives every machine the same set, in a virtual environment of its own."
+limits = "Resolving a large tree can be slow, because some packages reveal their dependencies only after download. The lock file is Poetry's own format, so other tools need an export. It manages Python packages, not the interpreter or system libraries."
 aliases = []
 reference = { title = "Poetry documentation", url = "https://python-poetry.org/docs/" }
 pages = ["work/pdf-renderer.md"]

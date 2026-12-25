@@ -14,6 +14,8 @@ seo_title = "GeoJSON (technology)"
 term = "geojson"
 kind = "technology"
 definition = "A JSON format for geographic features: points, lines and polygons with their properties (RFC 7946)."
+how = "A feature joins a geometry with a free set of properties, and a collection holds many of them. Positions are written as longitude first, then latitude, in the WGS 84 system used by GPS. Any tool that reads JSON can read it."
+limits = "Swapping the two coordinates is the classic mistake, and points land in another country. Files grow large and must be read whole; tiles or FlatGeobuf serve big data better. It has no styling and no circles."
 aliases = []
 reference = { title = "RFC 7946: GeoJSON", url = "https://datatracker.ietf.org/doc/html/rfc7946" }
 pages = ["work/corvidae.md"]

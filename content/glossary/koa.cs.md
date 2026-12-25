@@ -14,6 +14,8 @@ seo_title = "Koa (technologie)"
 term = "koa"
 kind = "technology"
 definition = "Minimalistický webový framework pro Node.js od autorů Expressu, postavený na asynchronních middlewarech."
+how = "Každý middleware je asynchronní funkce, která dostane kontext a funkci next. Kód před voláním next běží cestou dovnitř, kód za ním cestou ven. Měření času nebo ošetření chyb se tak vejde na jedno místo kolem všeho ostatního."
+limits = "Jádro nemá směrovač ani čtení těla požadavku; obojí je samostatný balíček, který je třeba vybrat a udržovat. Zapomenuté await před next tiše rozbije pořadí. Ekosystém je menší než u Expressu."
 aliases = []
 reference = { title = "Koa", url = "https://koajs.com/" }
 pages = ["work/brepta.cs.md"]

@@ -120,6 +120,8 @@ how to read it, and ends with **Concepts on this page**, the glossary terms it b
   and Czech, with a source to read further. `npm run glossary` writes `content/glossary/`: one
   page per term and language, listing every page that uses it and the related terms. Both lists
   are derived from front matter.
+  `data/glossary-notes.toml` says how each term works and where it stops, in both languages; the
+  gate `articles` refuses a term without those texts.
 - **Front matter:** `extra.terms` names a page's terms, and `extra.article_title` names its
   article. Generated pages get both from their generator (`scripts/lib/terms.mjs` resolves
   languages, stack and categories to terms by convention). Hand pages write them in `content/`.

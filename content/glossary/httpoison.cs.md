@@ -14,6 +14,8 @@ seo_title = "HTTPoison (technologie)"
 term = "httpoison"
 kind = "technology"
 definition = "HTTP klient pro Elixir postavený na knihovně hackney."
+how = "Obaluje erlangový klient hackney funkcemi pojmenovanými podle metod HTTP a každá vrací dvojici ok, nebo error. Modul si ho může vzít za základ a změnit zpracování adres, hlaviček nebo těla."
+limits = "JSON nedekóduje a odpověď se stavem 500 je stále ok, protože samotný požadavek se povedl. Spojení pocházejí ze společné výchozí zásoby, která se při zátěži může vyčerpat. Nové projekty v Elixiru většinou volí Req."
 aliases = []
 reference = { title = "HTTPoison documentation", url = "https://hexdocs.pm/httpoison/" }
 pages = ["work/gooddata-graphql.cs.md", "work/hydra.cs.md", "work/microcrawler-elixir.cs.md"]

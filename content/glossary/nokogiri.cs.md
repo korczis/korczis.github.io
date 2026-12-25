@@ -14,6 +14,8 @@ seo_title = "Nokogiri (technologie)"
 term = "nokogiri"
 kind = "technology"
 definition = "Parser HTML a XML pro Ruby nad libxml2: dotazy CSS a XPath nad stromem dokumentu, základ většiny scraperů v Ruby."
+how = "Dokument rozebere na strom knihovna v C a objekty v Ruby do něj ukazují. Selektor CSS se přeloží na XPath, takže oba druhy dotazů končí stejně. Rozbité HTML se při čtení opraví a na soubory příliš velké pro strom je proudové čtení."
+limits = "Vidí jen to, co poslal server; obsah přidaný skripty potřebuje prohlížeč. XML se jmennými prostory nevrátí nic, dokud je dotaz nejmenuje. Jako nativní knihovnu je třeba ji aktualizovat, když se najde chyba v parseru pod ní."
 aliases = []
 reference = { title = "Nokogiri", url = "https://nokogiri.org/" }
 pages = ["work/esri.cs.md", "work/zeman-ucet.cs.md"]

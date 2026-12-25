@@ -14,6 +14,8 @@ seo_title = "XSLT (programovací jazyk)"
 term = "xslt"
 kind = "language"
 definition = "Jazyk, který převádí dokumenty XML na jiné XML, HTML nebo text pomocí šablon párovaných se vstupním stromem."
+how = "Procesor prochází vstupní strom a pro každý uzel vybere nejurčitější šablonu, jejíž vzor sedí. Šablona zapíše výstup a řekne, kde pokračovat. Nic se nemění na místě: proměnné se nastaví jednou a opakování řeší porovnávání nebo rekurze."
+limits = "Sama se zapisuje v XML, takže i krátká logika je dlouhá. Volně dostupné procesory většinou končí u verze 1.0, verzi 3.0 umí Saxon. Výrobci prohlížečů ji chtějí odstranit, takže převod patří na server."
 aliases = []
 reference = { title = "W3C XSLT 3.0", url = "https://www.w3.org/TR/xslt-30/" }
 pages = ["projects/data.cs.md", "work/solr-core-minimal.cs.md"]

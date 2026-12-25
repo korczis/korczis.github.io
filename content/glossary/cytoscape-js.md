@@ -14,6 +14,8 @@ seo_title = "Cytoscape.js (technology)"
 term = "cytoscape-js"
 kind = "technology"
 definition = "A library for drawing and analysing graphs (networks of nodes and edges) in the browser."
+how = "Nodes and edges are elements with data, styled by a notation close to CSS. A layout computes positions, or they are given from outside, and everything is drawn on a canvas. Algorithms such as shortest path or centrality run on the same graph."
+limits = "A canvas means nothing to a screen reader, so the same content is needed as a list. Thousands of elements with labels slow it down. The built-in layouts are not made for layered flowcharts; ELK computes those."
 aliases = ["Cytoscape"]
 reference = { title = "js.cytoscape.org", url = "https://js.cytoscape.org/" }
 pages = ["projects/knowledge.md", "services/digital-investigation.md", "stack.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-majordomus.md"]

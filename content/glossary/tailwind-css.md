@@ -14,6 +14,8 @@ seo_title = "Tailwind CSS (technology)"
 term = "tailwind-css"
 kind = "technology"
 definition = "A CSS framework of small utility classes composed in the markup, compiled to only what a page uses."
+how = "The tool scans the source for class names and writes a rule for each one it finds, so the stylesheet stops growing once the vocabulary is used. Prefixes add a condition, such as a screen width, the dark theme or a pointer above."
+limits = "Names glued together at run time are not found, and their styles are missing. Markup grows long, so repeated sets belong in components. It makes consistent choices easy, not good ones."
 aliases = ["tailwindcss"]
 reference = { title = "tailwindcss.com", url = "https://tailwindcss.com/docs" }
 pages = ["services/_index.md", "skills/_index.md", "skills/audit-trail.md", "skills/decision-support.md", "skills/document-extraction.md", "skills/due-diligence.md", "skills/llm-agents.md", "skills/orchestration.md", "skills/osint-investigation.md", "skills/policy-as-code.md", "stack.md", "work/algoglyph.md", "work/astronomists.md", "work/catharsis-as-a-service.md", "work/crisis-map.md", "work/data-atlas.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/korczis-gitlab-io.md", "work/majordomus-reel.md", "work/openttd-prismatic-bridge.md", "work/oscilla.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/prismatic.md", "work/sonic-playground.md", "work/the-psycho.md", "work/u-tygra.md", "work/vomaste-cz.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md", "_index.md"]

@@ -14,6 +14,8 @@ seo_title = "webpack (technology)"
 term = "webpack"
 kind = "technology"
 definition = "A bundler that follows a JavaScript application's imports and packs its modules, styles and assets into files a browser loads."
+how = "From an entry file it builds a graph of everything imported, passing each file through loaders that turn styles or images into modules. Plugins act on the whole. The graph is cut into chunks, some loaded only when the program asks for them."
+limits = "The configuration grows into a thing one is afraid to touch. It is slower than newer tools written in Go or Rust. Rspack offers a compatible replacement, and new projects mostly begin with Vite."
 aliases = []
 reference = { title = "webpack documentation", url = "https://webpack.js.org/concepts/" }
 pages = ["work/bcnode-old.md", "work/czech-stats.md", "work/gooddata-proxy.md", "work/kanec.md", "work/mapoffacts.md", "work/microcrawler-browser.md", "work/peg-loader.md", "work/peg-parser.md", "work/the-scratch.md", "work/tosh.md", "work/web-spa.md"]

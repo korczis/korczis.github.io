@@ -14,6 +14,8 @@ seo_title = "Qt (technology)"
 term = "qt"
 kind = "technology"
 definition = "A cross-platform C++ framework for graphical applications: widgets, QML, signals and slots."
+how = "Objects announce events as signals, and any slot connected to a signal is called when it fires, across threads if needed. A tool called moc generates the code for this before the compiler runs. Interfaces are written with widgets in C++ or declared in QML."
+limits = "It is large, and it brings its own strings, containers and build conventions. The open-source licence has duties a closed product must read carefully, or pay for a commercial one. For one platform only, its native toolkit fits better."
 aliases = []
 reference = { title = "Qt documentation", url = "https://doc.qt.io/" }
 pages = ["work/happ.md"]

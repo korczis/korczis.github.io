@@ -14,6 +14,8 @@ seo_title = "OSINT (concept)"
 term = "osint"
 kind = "concept"
 definition = "Open-source intelligence: knowledge built from publicly available sources, with every claim traceable to its source."
+how = "A question is turned into things that can be looked up, sources are chosen and each answer is saved with its address and time. Findings are then compared between sources that do not copy each other, and what remains uncertain is written down as such."
+limits = "Public does not mean free to use: data protection law still applies to people's data. Two websites repeating one article are a single source. An absence of findings may only show where nobody looked."
 aliases = []
 reference = { title = "OSINT (Wikipedia)", url = "https://en.wikipedia.org/wiki/Open-source_intelligence" }
 pages = ["_index.md", "about.md", "cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "hire.md", "projects/_index.md", "projects/security.md", "services/_index.md", "services/digital-investigation.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/osint-investigation.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

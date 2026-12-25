@@ -14,6 +14,8 @@ seo_title = "WebMCP (technologie)"
 term = "webmcp"
 kind = "technology"
 definition = "Navrhované rozhraní prohlížeče, kterým webová stránka zaregistruje vlastní nástroje, takže je AI agent v prohlížeči může volat přímo ve stránce místo čtení obrazovky."
+how = "Stránka přes nový objekt prohlížeče zaregistruje funkce se jménem, popisem a schématem vstupu. Agent ve stejném prohlížeči je vidí a jednu zavolá a kód stránky proběhne v relaci návštěvníka."
+limits = "Je to návrh dostupný jen na zkoušku a jeho podoba se stále mění. Kdo stránku neotevřel, tomu žádný nástroj nenabídne. Volání má práva přihlášeného člověka, takže co mění data, se ho má zeptat."
 aliases = []
 reference = { title = "WebMCP draft (W3C Web Machine Learning Community Group)", url = "https://github.com/webmachinelearning/webmcp" }
 pages = ["blog/every-flag-of-masscan-typed.cs.md", "work/algoglyph.cs.md", "work/masscan.cs.md", "work/waveglass.cs.md"]

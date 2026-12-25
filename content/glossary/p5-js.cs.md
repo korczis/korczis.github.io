@@ -14,6 +14,8 @@ seo_title = "p5.js (technologie)"
 term = "p5-js"
 kind = "technology"
 definition = "Knihovna pro kreativní programování odvozená z Processingu, pro kreslení a simulace v prohlížeči."
+how = "Funkce setup proběhne jednou a draw pro každý snímek. Kreslicí funkce používají aktuální barvu, tah a transformaci, dokud se nezmění. S pevným semínkem se náhodná čísla i šum opakují, takže obrázek lze přesně zopakovat."
+limits = "Pohodlí se platí rychlostí: mnoho pohyblivých bodů běží rychleji ve WebGL nebo v prostém kódu pro plátno. Kresba, která běží stále, vybíjí baterii, takže se má zastavit mimo obrazovku nebo když si čtenář přeje méně pohybu."
 aliases = ["p5js"]
 reference = { title = "p5js.org", url = "https://p5js.org/" }
 pages = ["projects/science.cs.md", "services/interactive-data-products.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/astronomists.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/oscilla.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sonic-playground.cs.md"]

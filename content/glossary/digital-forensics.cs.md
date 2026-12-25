@@ -14,6 +14,8 @@ seo_title = "Digitální forenzní analýza (koncept)"
 term = "digital-forensics"
 kind = "concept"
 definition = "Získávání a zkoumání digitálních důkazů tak, aby to, co ukazují, i způsob, jak byly získány, obstály při zpochybnění."
+how = "Z média se se zablokovaným zápisem pořídí kopie a její otisk dokáže, že je přesná. Pracuje se na kopii: obnoví se smazané soubory, záznamy a časy, složí se do jedné osy a každý krok se zapíše, aby ho jiný znalec mohl zopakovat."
+limits = "Šifrování a moderní úložiště, která smazané bloky čistí, nemusí nechat nic k nalezení. Hodiny jdou špatně a lze je změnit úmyslně. Ukáže, co dělalo zařízení; kdo u něj seděl, je samostatná otázka."
 aliases = []
 reference = { title = "NIST: digital forensics", url = "https://www.nist.gov/digital-evidence" }
 pages = ["services/_index.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "skills/_index.cs.md", "skills/media-forensics.cs.md"]

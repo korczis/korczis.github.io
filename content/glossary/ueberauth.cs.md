@@ -14,6 +14,8 @@ seo_title = "Ueberauth (technologie)"
 term = "ueberauth"
 kind = "technology"
 definition = "Autentizační framework pro Elixir se strategiemi pro poskytovatele OAuth."
+how = "Přihlášení dělí na dva kroky: požadavek, který uživatele pošle k poskytovateli, a návrat, který přijme odpověď. Každý poskytovatel je samostatný balíček se strategií a všechny vracejí stejnou strukturu, takže aplikace řeší jediný tvar."
+limits = "Zjistí, kdo daný člověk je, a tím končí. Relace, tokeny a oprávnění jsou práce aplikace, často s knihovnou Guardian nebo generátorem z Phoenixu. Kvalita strategie závisí na tom, kdo daný balíček udržuje."
 aliases = []
 reference = { title = "Ueberauth documentation", url = "https://hexdocs.pm/ueberauth/" }
 pages = ["work/mapoffacts.cs.md", "work/the-scratch.cs.md", "work/web-spa.cs.md"]

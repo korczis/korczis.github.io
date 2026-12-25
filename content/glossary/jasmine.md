@@ -14,6 +14,8 @@ seo_title = "Jasmine (technology)"
 term = "jasmine"
 kind = "technology"
 definition = "A behaviour-driven JavaScript test framework with describe/it specs, matchers and spies, without other dependencies."
+how = "A describe block groups specs, each it block holds expectations, and beforeEach prepares a fresh state. A spy replaces a function and records its calls. A fake clock lets a test move time forward without waiting."
+limits = "It brings no bundler, no coverage and no module mocking, so larger projects surround it with other tools. Angular made it widespread; new projects outside Angular usually start with Vitest or Node's own runner."
 aliases = []
 reference = { title = "Jasmine documentation", url = "https://jasmine.github.io/" }
 pages = ["work/lola.md"]

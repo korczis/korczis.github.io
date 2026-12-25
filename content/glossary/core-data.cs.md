@@ -14,6 +14,8 @@ seo_title = "Core Data (technologie)"
 term = "core-data"
 kind = "technology"
 definition = "Framework Applu pro objektový graf aplikace a jeho perzistenci, obvykle v SQLite."
+how = "Soubor modelu popisuje entity a jejich vztahy. Objekty se načítají do kontextu, pracovní plochy, kde změny čekají na uložení, a související objekty se načtou, až když se jich někdo dotkne. Malé změny modelu lze převést automaticky."
+limits = "Objekt patří vláknu svého kontextu a použití jinde poškodí data nebo shodí aplikaci. Je to graf objektů, který se také ukládá, ne databáze pro volné dotazy. Novější vrstvou nad ním je SwiftData; na prosté tabulky stačí samotné SQLite."
 aliases = []
 reference = { title = "Core Data documentation", url = "https://developer.apple.com/documentation/coredata" }
 pages = ["work/minervaeye.cs.md"]

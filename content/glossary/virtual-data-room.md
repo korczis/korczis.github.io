@@ -14,6 +14,8 @@ seo_title = "Virtual data room (concept)"
 term = "virtual-data-room"
 kind = "concept"
 definition = "A secure online repository where the documents of a transaction are shared with the parties allowed to see them, with every access recorded."
+how = "The seller's side sorts documents into an agreed index and gives each group of readers its own rights: to see, to print or neither. Pages carry the reader's name as a watermark, questions and answers run in the same place, and a log records who opened what."
+limits = "It shows what the seller chose to upload; what is missing has to be asked for. A watermark discourages a photograph of the screen and does not prevent it. The final state should be archived, because later disputes turn on what the buyer could have known."
 aliases = ["data room"]
 reference = { title = "Virtual data room (Wikipedia)", url = "https://en.wikipedia.org/wiki/Virtual_data_room" }
 pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/m-and-a.md", "skills/_index.md", "skills/data-room.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

@@ -14,6 +14,8 @@ seo_title = "Ansible (technology)"
 term = "ansible"
 kind = "technology"
 definition = "An agentless automation tool that configures servers over SSH from declarative YAML playbooks."
+how = "A playbook names groups of machines and the state each should be in. For every task a small module is sent over SSH, checks how things are, changes them only when needed and reports back. Running it a second time should therefore change nothing."
+limits = "It keeps no record of what it once made, so removing a line from the playbook removes nothing from the server. A plain shell command breaks the promise of repeating. Going through hundreds of machines is slow; for creating them Terraform fits better."
 aliases = []
 reference = { title = "Ansible documentation", url = "https://docs.ansible.com/" }
 pages = ["skills/ai-transformation.md", "work/k8s-orbis-pictus.md", "work/server-ansible.md", "work/server-archlinux.md", "work/server-atomic.md", "work/server-nixos.md"]

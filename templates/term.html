@@ -14,6 +14,12 @@
     {% <card tag="article" cls="xl:col-span-2" labelledby="definition-title"> %}
       <h2 id="definition-title" class="text-xl font-bold leading-none text-gray-900 dark:text-white">{{ trans(key="definition", lang=lang) }}</h2>
       <p class="mt-3 text-lg leading-relaxed text-gray-700 dark:text-gray-300">{{ page.extra.definition }}</p>
+      {%- if page.extra.how is defined %}
+      <h3 class="mb-2 mt-6 text-base font-semibold text-gray-900 dark:text-white">{{ trans(key="term_how", lang=lang) }}</h3>
+      <p class="leading-relaxed text-gray-700 dark:text-gray-300">{{ page.extra.how }}</p>
+      <h3 class="mb-2 mt-6 text-base font-semibold text-gray-900 dark:text-white">{{ trans(key="term_limits", lang=lang) }}</h3>
+      <p class="leading-relaxed text-gray-700 dark:text-gray-300">{{ page.extra.limits }}</p>
+      {%- endif %}
       {%- if page.extra.aliases | length > 0 %}<p class="mt-3 text-sm text-gray-600 dark:text-gray-400">{{ page.extra.aliases | join(sep=" · ") }}</p>{% endif %}
       <h3 class="mb-2 mt-6 text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="further_reading", lang=lang) }}</h3>
       <a class="tap-box inline-flex items-center {{ link }}" href="{{ page.extra.reference.url }}" rel="noopener">{{ page.extra.reference.title }}{{ <icon name="external" class="ml-1.5 h-4 w-4" /> }}</a>

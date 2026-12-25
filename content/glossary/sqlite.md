@@ -14,6 +14,8 @@ seo_title = "SQLite (technology)"
 term = "sqlite"
 kind = "technology"
 definition = "An embedded SQL database in a single file, with no server: the most widely deployed database engine."
+how = "The library runs inside the program and works on the file directly. A transaction is written to a journal first, so a crash leaves either the old state or the new. In write ahead mode, readers go on while one writer works."
+limits = "There is one writer at a time. The file must not lie on a network drive, where locks are unreliable. Types are loose unless a table is declared strict, and foreign keys are not enforced until switched on."
 aliases = []
 reference = { title = "SQLite documentation", url = "https://www.sqlite.org/docs.html" }
 pages = ["work/apollo-crawler.md", "work/gooddata-rails-app.md", "work/korczis-gitlab-io.md"]

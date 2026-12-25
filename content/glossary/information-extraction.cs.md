@@ -14,6 +14,8 @@ seo_title = "Vytěžování informací (koncept)"
 term = "information-extraction"
 kind = "concept"
 definition = "Převod dokumentů (skenů, PDF, volného textu) na strukturovaná pole, jako jsou jména, data a částky, pomocí OCR a jazykových nebo obrazových modelů."
+how = "Stránka se převede na text s pozicemi a pak vzor, natrénovaný nebo jazykový model najde hledaná pole. Schéma říká, jaký tvar smí každé mít. Každá hodnota si drží odkaz na místo, odkud byla přečtena, takže ji člověk ověří jedním pohledem."
+limits = "Jazykový model vyplní mezeru něčím uvěřitelným, takže prázdné pole musí být dovolená odpověď. Kvalita se měří na odložených dokumentech, pole po poli, ne podle dojmu. Součty a kontrolní číslice zachytí chyby, které žádný model nepřizná."
 aliases = []
 reference = { title = "Information extraction (Wikipedia)", url = "https://en.wikipedia.org/wiki/Information_extraction" }
 pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/decision-support-ai.cs.md", "skills/_index.cs.md", "skills/document-extraction.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

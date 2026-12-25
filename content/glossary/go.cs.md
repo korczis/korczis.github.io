@@ -14,6 +14,8 @@ seo_title = "Go (programovací jazyk)"
 term = "go"
 kind = "language"
 definition = "Kompilovaný jazyk od Googlu s gorutinami a kanály pro souběžnost, používaný pro síťové služby a nástroje příkazové řádky."
+how = "Slovo go spustí funkci vedle ostatních a běhové prostředí jich tisíce rozloží na pár vláken. Kanály si předávají hodnoty. Typ splní rozhraní prostě tím, že má jeho metody, a program se sestaví do jednoho souboru bez dalších nároků."
+limits = "Každá chyba se ošetřuje ručně, takže kód je dlouhý a poctivý. Dvěma funkcím, které píšou do jedné proměnné, překladač nezabrání; detektor je najde, jen když se to stane. Jazyk je záměrně malý a někomu chybí, co vynechal."
 aliases = ["Golang"]
 reference = { title = "The Go Programming Language", url = "https://go.dev/doc/" }
 pages = ["work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/rest-hello-world-benchmark.cs.md"]

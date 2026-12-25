@@ -14,6 +14,8 @@ seo_title = "Nx (technologie)"
 term = "nx"
 kind = "technology"
 definition = "Numerický Elixir: vícerozměrné tenzory s kompilátory pro CPU a GPU, základ strojového učení na BEAM."
+how = "Kód označený defn se neprovádí řádek po řádku: převede se na graf operací a backend, třeba EXLA, ho přeloží pro procesor nebo grafickou kartu. Ze stejného grafu se odvodí gradienty. Tenzory se nikdy nemění na místě."
+limits = "Uvnitř defn je dovolená jen část Elixiru a tvary musí být známé při překladu. Zabudovaný backend je psaný v Elixiru a pomalý, určený ke zkoušení. Většina publikované práce počítá s Pythonem, takže převod chce trpělivost."
 aliases = []
 reference = { title = "Nx on HexDocs", url = "https://hexdocs.pm/nx/Nx.html" }
 pages = ["work/prism.cs.md"]

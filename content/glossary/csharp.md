@@ -14,6 +14,8 @@ seo_title = "C# (programming language)"
 term = "csharp"
 kind = "language"
 definition = "Microsoft's object-oriented language for .NET."
+how = "Source is compiled to an intermediate code that the runtime turns into machine code, on first use or ahead of time. A garbage collector frees memory. Queries over collections are part of the language, and await splits a method around each wait."
+limits = "Missing values are only warned about, and only when the check is on. Blocking on an async call can lock a program up. The oldest libraries still run solely on the Windows framework."
 aliases = []
 reference = { title = "C# documentation", url = "https://learn.microsoft.com/en-us/dotnet/csharp/" }
 pages = ["projects/learning.md", "projects/tools.md", "skills/market-intelligence.md", "work/cs-benchmark.md", "work/reflex.md", "work/rocnikac4.md"]

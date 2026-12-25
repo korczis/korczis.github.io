@@ -14,6 +14,8 @@ seo_title = "Uvicorn (technology)"
 term = "uvicorn"
 kind = "technology"
 definition = "An ASGI web server for Python that serves asynchronous apps such as FastAPI and Starlette."
+how = "The server runs an event loop, reads HTTP or WebSocket messages and passes each to the application as an async call with two channels, receive and send. That contract is ASGI, so any framework that speaks it can run here unchanged."
+limits = "One process uses one core, so production runs several workers. A blocking call in an async handler stops every other request in that worker. TLS and static files are usually left to a proxy in front of it."
 aliases = []
 reference = { title = "Uvicorn", url = "https://www.uvicorn.org/" }
 pages = ["work/openttd-prismatic-bridge.md"]

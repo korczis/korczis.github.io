@@ -14,6 +14,8 @@ seo_title = "Financial statement analysis (concept)"
 term = "financial-statement-analysis"
 kind = "concept"
 definition = "Reading a company's health from its balance sheet, income statement and cash flow: ratios, trends and what they do not say."
+how = "The three statements are read together: profit that does not turn into cash shows in the gap between them. Ratios of debt, liquidity and margin are compared over several years and with companies of the same trade. The notes explain what the numbers leave out."
+limits = "The statements describe a past year and arrive months later. Small companies publish shortened ones, often without an audit. A ratio outside the usual range is a question for the management, not yet an answer."
 aliases = []
 reference = { title = "IFRS: financial statements", url = "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/" }
 pages = ["services/_index.md", "services/due-diligence.md", "services/m-and-a.md", "skills/_index.md", "skills/financial-analysis.md"]

@@ -14,6 +14,8 @@ seo_title = "Ecto (technologie)"
 term = "ecto"
 kind = "technology"
 definition = "Databázová sada nástrojů Elixiru: schémata, changesety ověřující data, skládatelné dotazy a migrace, nejčastěji nad PostgreSQL."
+how = "Schéma spojuje tabulku se strukturou. Changeset drží navržené změny i s chybami a je jedinou cestou dovnitř. Dotazy se píší v Elixiru, kontrolují při překladu a hodnoty jdou jako parametry, takže text uživatele se nikdy nestane SQL."
+limits = "Související data se samy nenačtou; musí se vyžádat, což brání skrytým dotazům a štve začátečníky. Pravidla jako jedinečnost platí, jen když omezení má i databáze. Velmi neobvyklé dotazy skončí jako kusy SQL."
 aliases = []
 reference = { title = "Ecto documentation", url = "https://hexdocs.pm/ecto/" }
 pages = ["skills/media-forensics.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/prismatic.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md"]

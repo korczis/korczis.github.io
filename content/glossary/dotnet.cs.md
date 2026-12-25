@@ -14,6 +14,8 @@ seo_title = ".NET (technologie)"
 term = "dotnet"
 kind = "technology"
 definition = "Běhové prostředí a knihovny Microsoftu pro C# a další jazyky na Windows, Linuxu i macOS."
+how = "Jazyky se překládají do společného mezikódu a běhové prostředí z něj dělá strojový kód, nejdřív rychle a u často běžících částí později lépe. Knihovny jsou balíčky z jednoho veřejného zdroje. Program si může prostředí nést s sebou, nebo se přeloží předem."
+limits = "Starý framework pro Windows a dnešní platforma mají společné jméno i hodně kódu, ale totéž to není. Dlouhodobá verze má podporu tři roky, pak je třeba přejít. Okenní rozhraní zůstávají hlavně věcí Windows."
 aliases = ["System.Reflection"]
 reference = { title = ".NET documentation", url = "https://learn.microsoft.com/en-us/dotnet/" }
 pages = ["skills/market-intelligence.cs.md", "work/cs-benchmark.cs.md", "work/reflex.cs.md", "work/rocnikac4.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Memcached (technology)"
 term = "memcached"
 kind = "technology"
 definition = "A distributed in-memory key-value cache that takes load off databases."
+how = "The client hashes the key to choose a server, so the servers need not know of each other. Each one keeps values in memory in blocks of similar size and drops the least recently used when a class is full. The application asks here first and the database second."
+limits = "Everything is gone after a restart, and a value may vanish at any time. There are no lists, sets or queries, which is why many choose Redis. It has no protection worth relying on and must never be reachable from the internet."
 aliases = []
 reference = { title = "Memcached wiki", url = "https://github.com/memcached/memcached/wiki" }
 pages = ["work/apollo-crawler.md"]

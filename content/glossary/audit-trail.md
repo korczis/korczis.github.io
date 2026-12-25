@@ -14,6 +14,8 @@ seo_title = "Audit trail (concept)"
 term = "audit-trail"
 kind = "concept"
 definition = "A chronological record of who did what and on which evidence, kept so that the work can be checked and retraced later."
+how = "Every action adds an entry that says who, what, when and on what basis, and nothing is ever edited or removed. When each entry also carries a hash of the one before it, a later change breaks the chain and shows."
+limits = "It records what the system saw, so work done elsewhere is missing. A log that nobody reads finds nothing. It often holds personal data and needs its own limits on access and age."
 aliases = []
 reference = { title = "Audit trail (Wikipedia)", url = "https://en.wikipedia.org/wiki/Audit_trail" }
 pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/unknown-is-not-silence.md", "cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "services/digital-forensics.md", "skills/_index.md", "skills/audit-trail.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

@@ -14,6 +14,8 @@ seo_title = "Elixir Flow (technology)"
 term = "elixir-flow"
 kind = "technology"
 definition = "Parallel, partitioned computations over collections and streams in Elixir, on top of GenStage."
+how = "The data is read by several stages at once. A partition step then sends items with the same key to the same stage, so counts and groups can be computed without locks and joined at the end. Windows cut an endless stream into parts."
+limits = "Order is lost as soon as work is divided. For small collections the messages between processes cost more than they save, and Task.async_stream is enough for slow calls. Nothing is stored, so a crash means starting again."
 aliases = []
 reference = { title = "Flow on HexDocs", url = "https://hexdocs.pm/flow/Flow.html" }
 pages = ["work/prismatic.md"]

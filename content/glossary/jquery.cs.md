@@ -14,6 +14,8 @@ seo_title = "jQuery (technologie)"
 term = "jquery"
 kind = "technology"
 definition = "Knihovna JavaScriptu, která sjednotila práci s DOM, událostmi a AJAXem napříč prohlížeči."
+how = "Selektor vrátí sadu prvků a každá metoda působí na celou sadu a zase ji vrátí, takže volání tvoří řetěz. Události lze zachytit na rodiči i pro prvky, které přibudou později. Kdysi skrývala rozdíly mezi prohlížeči."
+limits = "Většinu toho dnes umí prohlížeče samy. Stav končí přímo ve stránce, což s růstem aplikace mate. Staré verze mají známé díry, třeba při vložení cizího HTML. Fungující web její ukvapené odstranění nepotřebuje."
 aliases = []
 reference = { title = "jQuery API Documentation", url = "https://api.jquery.com/" }
 pages = ["work/annasabatova-cz.cs.md", "work/apollo-crawler-extension.cs.md", "work/gooddata-rails-app.cs.md", "work/korczis-com.cs.md", "work/microcrawler-browser.cs.md", "work/nestravenkam.cs.md", "work/pavian-eu.cs.md"]

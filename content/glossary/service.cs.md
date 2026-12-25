@@ -14,6 +14,8 @@ seo_title = "Služba (koncept)"
 term = "service"
 kind = "concept"
 definition = "Něco, co vlastník nabízí klientovi: problém, který řeší, princip, na kterém stojí, postup a to, co se odevzdá."
+how = "Každá služba jmenuje otázku, se kterou klient přichází, dovednosti, ze kterých čerpá, a co na konci dostane. Doklady vedle ní jsou změřené: veřejné repozitáře se stejnými technologiemi a anonymizované případy, kde se stejná práce dělala."
+limits = "Stránka umí ukázat, co se udělalo, ne slíbit, jak dopadne další případ. Práce pro klienty je popsaná jen oborem a metodou, takže část dokladů tu ukázat nejde. Rozsah a cena se domlouvají pro každou zakázku."
 aliases = []
 reference = { title = "Schema.org: Service", url = "https://schema.org/Service" }
 pages = ["services/_index.cs.md", "services/ai-engineering-governance.cs.md", "services/attack-surface.cs.md", "services/compliance-screening.cs.md", "services/continuous-monitoring.cs.md", "services/decision-support-ai.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "services/interactive-data-products.cs.md", "services/m-and-a.cs.md", "services/reputation-intelligence.cs.md", "skills/_index.cs.md"]

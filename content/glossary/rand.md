@@ -14,6 +14,8 @@ seo_title = "rand (technology)"
 term = "rand"
 kind = "technology"
 definition = "Rust's standard crate for random numbers: generators, distributions and seedable generators such as ChaCha, so that a seed always gives the same sequence."
+how = "One trait describes a source of random bits, another turns bits into values: a number in a range, a shuffled list, a draw from a distribution. The ordinary generator of a thread is seeded by the system and is suitable for secrets. A seeded one repeats its sequence."
+limits = "The standard generator may change with a version, so a stored seed then gives other numbers; for lasting repetition name the algorithm. Small fast generators can be predicted. In WebAssembly the source of randomness has to be chosen."
 aliases = []
 reference = { title = "The Rust Rand Book", url = "https://rust-random.github.io/book/" }
 pages = ["blog/the-maze-that-filtered-itself-slow.md", "work/maze-rs.md", "work/skull-rust.md"]

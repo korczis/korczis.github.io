@@ -14,6 +14,8 @@ seo_title = "CoffeeScript (programovací jazyk)"
 term = "coffeescript"
 kind = "language"
 definition = "Malý jazyk se stručnější syntaxí, který se překládá přímo do JavaScriptu."
+how = "Odsazení nahrazuje složené závorky, skoro všechno je výraz s hodnotou a funkce se píší šipkou. Překladač vypíše čitelný JavaScript, takže za běhu nic navíc není."
+limits = "Nejlepší nápady (šipkové funkce, třídy, rozklad hodnot) převzal sám JavaScript a s nimi zmizel důvod ho používat. Nepovinná interpunkce dovolí, aby řádek znamenal něco jiného, než se zdá. V novém kódu ho nahradil TypeScript."
 aliases = []
 reference = { title = "coffeescript.org", url = "https://coffeescript.org/" }
 pages = ["work/gooddata-rails-app.cs.md"]

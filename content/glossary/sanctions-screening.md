@@ -14,6 +14,8 @@ seo_title = "Sanctions screening (concept)"
 term = "sanctions-screening"
 kind = "concept"
 definition = "Checking people and companies against sanctions lists and politically exposed persons before a business relationship, as anti-money-laundering rules require."
+how = "Names are compared with the lists of the EU, the UN, the US and others, allowing for spelling, order of names and transliteration. A hit is then confirmed or dismissed by birth date, nationality or registration number. Because the lists change, known clients are checked again."
+limits = "Loose matching buries people in false alarms, strict matching misses a transliterated name. A company absent from the list may still be covered because a listed person owns half of it. A clean result needs its date and the version of the lists."
 aliases = []
 reference = { title = "OpenSanctions documentation", url = "https://www.opensanctions.org/docs/" }
 pages = ["services/_index.md", "services/compliance-screening.md", "skills/_index.md", "skills/sanctions-screening.md"]

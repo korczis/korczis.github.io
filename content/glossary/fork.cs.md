@@ -14,6 +14,8 @@ seo_title = "Fork (koncept)"
 term = "fork"
 kind = "concept"
 definition = "Kopie cizího repozitáře pod vlastním účtem. Tento web vypíše fork jen tehdy, když svůj upstream rozšiřuje a jmenuje, a počítá jen to, co přidal."
+how = "Kopie si nechá celou historii a pamatuje si, odkud je, takže změny mohou putovat oběma směry: návrh jde do originálu a jeho novinky se slučují do kopie. Společné objekty ukládá server jen jednou."
+limits = "Většina forků nemá žádnou vlastní změnu a o práci svého vlastníka nic neříká. Dlouho odcházející fork se těžko slučuje zpět. Na GitHubu mohou být commity z forku dostupné přes originál i po jeho smazání."
 aliases = []
 reference = { title = "GitHub Docs: about forks", url = "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks" }
 pages = ["_index.cs.md", "blog/every-flag-of-masscan-typed.cs.md", "repositories/_index.cs.md", "work/_index.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Data visualisation (concept)"
 term = "data-visualisation"
 kind = "concept"
 definition = "Turning numbers into pictures people can read at a glance: here spirals, bubbles, streams and graphs, each drawn from measured data."
+how = "Values are tied to marks: position, length, colour, size. People compare positions and lengths most exactly and areas or colours less so, which decides the form. A title that states the finding tells the reader what to look for."
+limits = "A bar chart that does not start at zero exaggerates. Some eight percent of men confuse red and green, so colour alone must not carry the meaning. When there are three numbers, a sentence is better than a picture."
 aliases = []
 reference = { title = "Data visualization (Wikipedia)", url = "https://en.wikipedia.org/wiki/Data_and_information_visualization" }
 pages = ["_index.md", "blog/a-grammar-from-music-to-picture.md", "blog/guess-first-then-run-both.md", "blog/six-push-ups-counted-as-fifteen.md", "projects/_index.md", "projects/media.md", "projects/science.md", "services/_index.md", "services/interactive-data-products.md", "skills/_index.md", "skills/interactive-visualisation.md", "work/algoglyph.md", "work/algorithms-ruby.md", "work/algorithms.md", "work/big-png.md", "work/brepta.md", "work/catharsis-as-a-service.md", "work/distance-calculator.md", "work/dj-schnapps.md", "work/graph-flow.md", "work/haskell-world.md", "work/majordomus-reel.md", "work/maze-js.md", "work/maze-rs.md", "work/maze.md", "work/openttd-prismatic-bridge.md", "work/oscilla.md", "work/prismatic-blog.md", "work/prismatic-boxer.md", "work/rustas.md", "work/sonic-playground.md", "work/talkie.md", "work/waveglass.md"]

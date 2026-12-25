@@ -14,6 +14,8 @@ seo_title = "Ruby (programovací jazyk)"
 term = "ruby"
 kind = "language"
 definition = "Dynamický, expresivní jazyk navržený pro radost programátora; mnoho starších nástrojů tady je v Ruby."
+how = "Všechno je objekt a volání metody je zpráva, na kterou může objekt odpovědět i dynamicky. Bloky předávají metodě kus kódu, a proto se zdejší knihovny čtou jako malé jazyky."
+limits = "Standardní interpret provádí v jednu chvíli jedno vlákno, takže souběžné výpočty potřebují více procesů. Metody vytvořené za běhu se hledáním těžko najdou. Je pomalejší než překládané jazyky, což vadí méně, když čas spotřebuje databáze."
 aliases = ["Bundler", "RubyGems", "Rake", "RVM", "ERB"]
 reference = { title = "ruby-lang.org", url = "https://www.ruby-lang.org/en/about/" }
 pages = ["about.cs.md", "projects/data.cs.md", "projects/learning.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "projects/tools.cs.md", "work/algorithms-ruby.cs.md", "work/apollo-crawler.cs.md", "work/apollon.cs.md", "work/ares.cs.md", "work/cluster.cs.md", "work/codecademy.cs.md", "work/csv2psql.cs.md", "work/docker-dstk.cs.md", "work/docker-gooddata-ruby.cs.md", "work/esri.cs.md", "work/gdc-dumpator.cs.md", "work/gooddata-connectors-metadata.cs.md", "work/gooddata-lcm-tool.cs.md", "work/gooddata-rails-app.cs.md", "work/gooddata-ruby-examples.cs.md", "work/grache-test.cs.md", "work/grache.cs.md", "work/home.cs.md", "work/jetel.cs.md", "work/json2csv.cs.md", "work/kpmap-ruby.cs.md", "work/sandbox.cs.md", "work/skull-ruby.cs.md", "work/skull.cs.md", "work/skype-adapter-client.cs.md", "work/zeman-ucet.cs.md", "work/zlown.cs.md"]

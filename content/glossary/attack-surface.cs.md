@@ -14,6 +14,8 @@ seo_title = "Útočná plocha (koncept)"
 term = "attack-surface"
 kind = "concept"
 definition = "Vše z organizace, na co útočník dosáhne z internetu: domény, servery, služby, certifikáty a uniklé přihlašovací údaje."
+how = "Mapování začne u známých jmen a přes certifikáty, záznamy DNS a rozsahy adres jde k tomu, co dalšího patří témuž vlastníkovi. U každého nálezu se popíše, co tam běží, v jaké verzi a kdo se o to stará. Opakování ukáže, co od té doby přibylo."
+limits = "Nebezpečný je zapomenutý server a ten chybí v každém seznamu. Číst veřejné záznamy je jedna věc; zkoušet cizí stroje vyžaduje souhlas. Dlouhý seznam nálezů nikomu nepomůže, dokud se neseřadí."
 aliases = []
 reference = { title = "OWASP: attack surface analysis", url = "https://cheatsheetseries.owasp.org/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.html" }
 pages = ["blog/the-gate-that-demanded-the-leak.cs.md", "services/_index.cs.md", "services/attack-surface.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "skills/_index.cs.md", "skills/infrastructure-osint.cs.md"]

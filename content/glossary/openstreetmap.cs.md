@@ -14,6 +14,8 @@ seo_title = "OpenStreetMap (technologie)"
 term = "openstreetmap"
 kind = "technology"
 definition = "Svobodná editovatelná mapa světa tvořená dobrovolníky, s otevřenými daty pro geokódování, směrování a dlaždice."
+how = "Mapa zná tři věci: body, čáry přes body a relace, které je sdružují. Co jsou zač, říkají volné štítky, třeba silnice určité třídy. Upravovat může každý s účtem, každá změna se uchová a celou databázi lze stáhnout."
+limits = "Podrobnost závisí na tom, kdo žije poblízku, v jednom městě bohatá, ve vedlejším chudá. Štítky se řídí zvyky, ne pravidly. Licence chce uvést zdroj a upravenou databázi sdílet za stejných podmínek a veřejný server dlaždic není pro velký provoz."
 aliases = []
 reference = { title = "OpenStreetMap wiki", url = "https://wiki.openstreetmap.org/" }
 pages = ["work/simple-geocoder.cs.md"]

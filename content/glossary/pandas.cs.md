@@ -14,6 +14,8 @@ seo_title = "pandas (technologie)"
 term = "pandas"
 kind = "technology"
 definition = "Knihovna Pythonu pro tabulková data: datové rámce k načtení, čištění, spojování, seskupování a sumarizaci datových sad."
+how = "Datový rámec je sada typovaných sloupců se společným indexem řádků. Operace pracují s celými sloupci a dvě tabulky se rovnají podle popisků, ne podle pořadí. Seskupení řádky rozdělí, spočítá každou část a odpovědi složí."
+limits = "Data se musí vejít do paměti, často několikrát. Smyčka přes řádky je pomalá a obvykle znamená přehlédnutou operaci nad sloupcem. Chybějící hodnota umí tiše změnit celá čísla na desetinná. Na větší data se přechází k Polars nebo DuckDB."
 aliases = []
 reference = { title = "pandas documentation", url = "https://pandas.pydata.org/docs/" }
 pages = ["work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md"]

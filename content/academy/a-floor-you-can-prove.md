@@ -77,7 +77,7 @@ fn floors(kind) {
         "tags" => paper + #{ words: 130, sources: 6 },
         "cases" => paper + #{ words: 400, own: 200, sources: 10 },
         "projects" => paper + #{ words: 230, own: 70, sources: 8 },
-        "glossary" => paper + #{ own: 21, sections: 5 },
+        "glossary" => paper + #{ words: 210, own: 95, sections: 5 },
         _ => paper
     }
 }

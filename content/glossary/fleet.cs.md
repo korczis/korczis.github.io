@@ -14,6 +14,8 @@ seo_title = "fleet (technologie)"
 term = "fleet"
 kind = "technology"
 definition = "Distribuovaný init systém CoreOS: plánoval jednotky systemd napříč clusterem strojů, předchůdce plánování v Kubernetes."
+how = "Soubor jednotky systemd se poslal do clusteru s několika řádky navíc, třeba aby neběžel vedle jiného svého druhu. Agent na každém stroji se nabídl, rozhodnutí se zapsalo do etcd a vybraný stroj jednotku spustil."
+limits = "Počítal jednotky, ne paměť či procesory, a nemocné aplikace si nevšiml. Autoři ho ukončili ve prospěch Kubernetes a v roce 2018 odstranili ze systému. Zajímavý je jako historie: stejné myšlenky v setině velikosti."
 aliases = []
 reference = { title = "fleet on GitHub (archived)", url = "https://github.com/coreos/fleet" }
 pages = ["work/apollon.cs.md", "work/microcrawler.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Broadway (technology)"
 term = "broadway"
 kind = "technology"
 definition = "An Elixir library for concurrent, multi-stage data pipelines with back-pressure, batching and graceful failure."
+how = "A producer reads from a source such as RabbitMQ or Kafka, processors handle messages side by side, and batchers group the results for a cheap write. A message is acknowledged after its work is done, and a failed one is marked without stopping the rest."
+limits = "Messages can arrive twice and out of order, so writes must bear a repeat, and order holds only within a partition. It is made for flowing data; a job to run at a given time belongs to a library such as Oban."
 aliases = []
 reference = { title = "Broadway on HexDocs", url = "https://hexdocs.pm/broadway/" }
 pages = ["services/continuous-monitoring.md", "services/digital-investigation.md", "services/reputation-intelligence.md", "work/prismatic.md"]

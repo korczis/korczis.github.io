@@ -14,6 +14,8 @@ seo_title = "HTTPX (technology)"
 term = "httpx"
 kind = "technology"
 definition = "A Python HTTP client with synchronous and asynchronous APIs and HTTP/2 support."
+how = "A client object holds a pool of open connections, so repeated requests to one host skip the handshake. The same interface exists twice, blocking and async, and a client can call a Python web app directly in a test, without a network."
+limits = "Requests time out after five seconds unless told otherwise, and redirects are not followed by default, which surprises people who come from the requests library. HTTP/2 is an optional extra. Retries on a bad response are left to the caller."
 aliases = ["httpx"]
 reference = { title = "HTTPX", url = "https://www.python-httpx.org/" }
 pages = ["work/openttd-prismatic-bridge.md"]

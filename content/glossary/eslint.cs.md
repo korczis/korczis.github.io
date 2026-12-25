@@ -14,6 +14,8 @@ seo_title = "ESLint (technologie)"
 term = "eslint"
 kind = "technology"
 definition = "Konfigurovatelný linter, který hledá chyby a vynucuje styl v kódu JavaScriptu a TypeScriptu."
+how = "Kód se rozebere na strom a každé pravidlo čeká na druhy uzlů, které ho zajímají, a hlásí nálezy, často i s opravou. Nastavení je soubor v JavaScriptu s pravidly pro skupiny souborů. Doplňky přidávají pravidla pro konkrétní framework."
+limits = "Většina pravidel vidí jen jeden soubor. Pravidla, která potřebují typy, běh několikanásobně zpomalí. Pravidlo, které všichni vypínají komentářem, je horší než žádné, a úpravu zápisu je lepší nechat formátovači."
 aliases = []
 reference = { title = "ESLint", url = "https://eslint.org/docs/latest/" }
 pages = ["work/babel-plugin-transform-graphql.cs.md", "work/dispatcher.cs.md", "work/peg-parser.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Solr (technology)"
 term = "solr"
 kind = "technology"
 definition = "Apache's search server on top of Lucene: full-text search, faceting and indexing behind an HTTP API."
+how = "A schema says how each field is broken into words and changed, for example to lower case or to a stem. Lucene keeps the index. In a cluster the collection is split into shards with copies, and ZooKeeper holds the configuration and knows who is alive."
+limits = "Changing the treatment of a field means indexing everything again. ZooKeeper is one more system to run. Elasticsearch won most new projects by an easier beginning, while for text search both rest on the same library."
 aliases = ["Apache Solr"]
 reference = { title = "Apache Solr reference guide", url = "https://solr.apache.org/guide/" }
 pages = ["work/apollocrawler-com.md", "work/craftsmen.md", "work/solr-core-minimal.md"]

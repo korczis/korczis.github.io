@@ -14,6 +14,8 @@ seo_title = "Regulatorní shoda (koncept)"
 term = "regulatory-compliance"
 kind = "concept"
 definition = "Plnění povinností, které ukládá regulace, a schopnost to doložit důkazy, například podle NIS2 pro kybernetickou bezpečnost."
+how = "Předpis se rozloží na jednotlivé povinnosti a každá dostane vlastníka, opatření, které ji plní, a důkaz, že opatření funguje. Důkazy se sbírají při práci a mezera se zapíše s datem, do kdy se zavře."
+limits = "Splnit předpis a být v bezpečí jsou dvě věci; certifikát kryje, co se zkoumalo. Texty nechávají prostor výkladu a ten je prací právníka. Důkazy vyrobené týden před auditem klamou hlavně své autory."
 aliases = []
 reference = { title = "EU NIS2 Directive", url = "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive" }
 pages = ["services/_index.cs.md", "services/attack-surface.cs.md", "services/compliance-screening.cs.md", "skills/_index.cs.md", "skills/compliance-mapping.cs.md"]

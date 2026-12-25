@@ -14,6 +14,8 @@ seo_title = "Cachex (technology)"
 term = "cachex"
 kind = "technology"
 definition = "An in-memory caching library for Elixir on ETS, with expiration, limits, hooks and transactions."
+how = "Entries live in an ETS table, so reading one is a memory lookup without asking any process. An expiry can be set for each entry, a limit removes the oldest ones, and a fetch with a function computes a missing value once for all who wait for it."
+limits = "Memory is not shared between nodes unless distribution is switched on, and a restart empties the cache. A value read from it can be out of date by design. When a few fixed entries are enough, a plain ETS table does without a library."
 aliases = []
 reference = { title = "Cachex on HexDocs", url = "https://hexdocs.pm/cachex/" }
 pages = ["work/gooddata-graphql.md", "work/simple-geocoder.md"]

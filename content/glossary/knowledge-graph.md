@@ -14,6 +14,8 @@ seo_title = "Knowledge graph (concept)"
 term = "knowledge-graph"
 kind = "concept"
 definition = "Knowledge stored as entities and the relations between them, so a question can follow links (who owns what, who sits where) instead of joining tables."
+how = "Each fact is a small statement: this thing, this relation, that thing, with its source and time attached. Records about one entity are merged under a single identifier. Questions become patterns to match, so a chain of five owners is one query."
+limits = "Merging two people into one poisons every path through them. A drawing of the whole graph impresses and explains nothing; a small answer does. When data is a plain table with few links, a relational database is simpler."
 aliases = []
 reference = { title = "Knowledge graph (Wikipedia)", url = "https://en.wikipedia.org/wiki/Knowledge_graph" }
 pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/digital-investigation.md", "services/interactive-data-products.md", "skills/_index.md", "skills/knowledge-graph.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

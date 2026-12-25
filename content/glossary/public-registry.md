@@ -14,6 +14,8 @@ seo_title = "Public registry (concept)"
 term = "public-registry"
 kind = "concept"
 definition = "An official register a state keeps open to the public: companies, insolvencies, property, beneficial owners; the primary source of a due diligence."
+how = "The law says what must be entered, by whom and by when. An entry has a number that identifies the subject across registers, and older states usually remain readable. More and more registers also offer the data to programs."
+limits = "An entry often repeats what was declared, and nobody checked it. Obligations are met late, some never. Countries differ in what is public, so an empty foreign answer may say more about their law than about the company."
 aliases = []
 reference = { title = "Open Ownership: registers", url = "https://www.openownership.org/en/topics/beneficial-ownership-registers/" }
 pages = ["services/_index.md", "services/continuous-monitoring.md", "services/digital-investigation.md", "services/due-diligence.md", "skills/_index.md", "skills/registry-intelligence.md"]

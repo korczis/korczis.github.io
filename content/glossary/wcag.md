@@ -14,6 +14,8 @@ seo_title = "WCAG (concept)"
 term = "wcag"
 kind = "concept"
 definition = "The Web Content Accessibility Guidelines; every page here is checked against WCAG 2.2 level AA before it ships."
+how = "Four principles, that content be perceivable, operable, understandable and robust, are broken into testable criteria with three levels. Level AA is what laws usually name: for example a contrast of at least 4.5 to 1 for ordinary text."
+limits = "Programs can judge only a part, often said to be about a third to a half; whether a description makes sense takes a person. A page can meet every criterion and still be tiring to use. Testing with people who depend on it finds the rest."
 aliases = []
 reference = { title = "W3C: WCAG 2.2", url = "https://www.w3.org/TR/WCAG22/" }
 pages = ["_index.md", "blog/withheld-until-it-is-safe.md", "hire-machines.md"]

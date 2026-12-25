@@ -14,6 +14,8 @@ seo_title = "Absinthe (technology)"
 term = "absinthe"
 kind = "technology"
 definition = "The GraphQL toolkit for Elixir: a schema in Elixir code that resolves queries, mutations and subscriptions."
+how = "Types and fields are declared with macros, and the schema is checked when the project compiles. Each field has a resolver, and middleware wraps the resolvers for authorisation or timing. Subscriptions run over Phoenix channels."
+limits = "A resolver per field invites one database query per row, so lists need batching through Dataloader. A client can ask for something very expensive unless the complexity of a query is limited. For one known client a plain JSON API is less work."
 aliases = []
 reference = { title = "Absinthe documentation", url = "https://hexdocs.pm/absinthe/" }
 pages = ["work/gooddata-graphql.md", "work/mapoffacts.md", "work/the-scratch.md", "work/zaas.md"]
