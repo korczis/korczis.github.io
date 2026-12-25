@@ -12,8 +12,8 @@ tags = ["Věda a vizualizace", "TypeScript", "JavaScript", "Rust"]
 [extra]
 repo = "prismatic-boxer"
 seo_title = "Prismatic BoxER: Věda a vizualizace, 2026 · Tomáš Korčák"
-og_title = "Prismatic BoxER: Zapni kameru: kliky, točení rukama a údery se spočítají a zdiagnostikují"
-og_description = "Zapni kameru: kliky, točení rukama a údery se spočítají a zdiagnostikují. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu. 1 hvězda."
+og_title = "Prismatic BoxER: Zapněte kameru: kliky"
+og_description = "Zapněte kameru: kliky, točení rukama a údery se spočítají a zdiagnostikují. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu. 1 hvězda."
 og_image = "og/cs-work-prismatic-boxer.png"
 schema = "project"
 keywords = ["Prismatic BoxER", "prismatic-boxer", "Věda a vizualizace", "TypeScript", "JavaScript", "Rust", "boxing", "fitness", "github-pages", "mediapipe", "pose-estimation", "2026", "GitHub", "Tomáš Korčák", "korczis"]
