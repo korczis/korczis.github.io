@@ -31,7 +31,10 @@ this repository is stale the day its project moves.
   `stack`, inferred from each repository's files) find in at least `MIN_DOSSIER_REPOS` repositories,
   resolves to a term of `data/glossary.toml` (by id, name or alias). A new
   language in the data is a new term (its definition and reference are the only hand-written
-  words), never an exemption.
+  words), never an exemption. A name a person wrote or mined owes its term in the same change. A
+  language only the measurement found (`index.json`, `recent.json`) does not stop the refresh: the
+  gate warns, pages show it as plain text, and the daily monitor (`check-glossary.mjs --strict`)
+  fails until the term exists. On 2026-12-25 one new repository's Latte held all the data back.
 - **Evidence is derived.** `scripts/lib/skills.mjs` is the one place that decides which repository
   uses a term and how (`primary`, a measured `code` share, `stack`, `topic`, `files` from its
   dossier), the years, the
