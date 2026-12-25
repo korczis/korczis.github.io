@@ -16,6 +16,27 @@
     </ul>
   {% </card> %}
 </section>
+{#- The tags most pages carry, with what each is used with most (data/tags.json). #}
+{%- set tgs = load_data(path="data/tags.json") %}
+<div class="px-4 pb-4">{% <card labelledby="tags-top-title"> %}
+  {{ <card_head id="tags-top-title" title={trans(key="tags_top", lang=lang)} lead={trans(key="tags_top_lead", lang=lang)} /> }}
+  <div class="overflow-x-auto rounded-lg border border-gray-200 dark:border-gray-700" tabindex="0" role="region" aria-labelledby="tags-top-title">
+    <table class="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+      <thead class="bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-300"><tr>
+        {%- for k in ["tags_col_tag", "depth_pages", "tag_kind_projects", "tag_kind_posts", "tags_col_with"] %}<th scope="col" class="px-4 py-3">{{ trans(key=k, lang=lang) }}</th>{% endfor %}
+      </tr></thead>
+      <tbody>
+        {%- for term in terms %}{% if term.pages | length >= 10 and tgs[lang][term.name] is defined %}{% set tp = tgs[lang][term.name] %}
+        <tr class="border-t border-gray-200 align-top dark:border-gray-700">
+          <th scope="row" class="px-4 py-3 font-medium"><a class="tap text-primary-700 hover:underline dark:text-primary-300" href="{{ term.permalink }}">{{ term.name }}</a></th>
+          <td class="tabular px-4 py-3">{{ tp.pages }}</td><td class="tabular px-4 py-3">{{ tp.projects }}</td><td class="tabular px-4 py-3">{{ tp.posts }}</td>
+          <td class="px-4 py-3">{% for w in tp.with %}{% if loop.index <= 3 %}<a class="tap mr-3 text-primary-700 hover:underline dark:text-primary-300" href="{{ get_taxonomy_url(kind='tags', name=w.name, lang=lang) }}">{{ w.name }}</a>{% endif %}{% endfor %}</td>
+        </tr>
+        {%- endif %}{% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% </card> %}</div>
 {#- The article of the tags index (rule project.pages-are-articles): how tags are made and read. #}
 {%- set alp = "" %}{% if lang is defined and lang != config.default_language %}{% set alp = "." ~ lang %}{% endif %}
 {%- set fmp = get_page(path="glossary/front-matter" ~ alp ~ ".md") %}

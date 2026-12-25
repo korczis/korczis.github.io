@@ -51,7 +51,7 @@ jobs:
         env:
           PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
-          expected="$(python3 -c 'import tomllib; print(tomllib.load(open("zola.toml", "rb"))["base_url"])')"
+          expected="$(sed -n 's/^base_url = "\(.*\)"/\1/p' zola.toml | head -1)"
           echo "configure-pages: $PAGES_BASE_URL"
           echo "zola.toml:       $expected"
           test "${PAGES_BASE_URL%/}" = "${expected%/}"

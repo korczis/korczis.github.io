@@ -12,7 +12,7 @@
 {%- set alp = "" %}{% if lang is defined and lang != config.default_language %}{% set alp = "." ~ lang %}{% endif -%}
 {#- A blog post is its body: templates/post.html renders it as the page itself, so here only its
     concepts follow. -#}
-{%- set has_body = afm.content | striptags | trim | length > 0 and not (afm.extra.schema is defined and afm.extra.schema == "post") -%}
+{%- set has_body = afm.content | striptags | trim | length > 0 and not (afm.extra.schema is defined and afm.extra.schema in ["post", "lesson"]) -%}
 {%- set has_terms = afm.extra.terms is defined and afm.extra.terms | length > 0 -%}
 {%- set own_tags = afm.extra.schema is defined and afm.extra.schema in ["post", "project"] -%}
 {%- set has_tags = afm.taxonomies is defined and afm.taxonomies.tags is defined and afm.taxonomies.tags | length > 0 and not own_tags -%}
@@ -34,7 +34,7 @@
       {%- set tp = get_page(path="glossary/" ~ id ~ alp ~ ".md") %}
       <div class="rounded-lg border border-gray-200 p-3 dark:border-gray-700">
         <dt class="flex flex-wrap items-center gap-2"><a class="tap font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ tp.permalink }}">{{ tp.title }}</a>{{ <badge label={trans(key="kind_term_" ~ tp.extra.kind, lang=lang)} /> }}</dt>
-        <dd class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ tp.extra.definition }}</dd>
+        <dd class="mt-1 text-sm text-gray-600 dark:text-gray-400" data-quoted>{{ tp.extra.definition }}</dd>
       </div>
       {%- endif %}{% endfor %}
     </dl>
@@ -46,7 +46,7 @@
       {%- set tp = get_page(path="glossary/" ~ id ~ alp ~ ".md") %}
       <div class="rounded-lg border border-gray-200 p-3 dark:border-gray-700">
         <dt class="flex flex-wrap items-center gap-2"><a class="tap font-semibold text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-300" href="{{ tp.permalink }}">{{ tp.title }}</a>{{ <badge label={trans(key="kind_term_" ~ tp.extra.kind, lang=lang)} /> }}</dt>
-        <dd class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ tp.extra.definition }}</dd>
+        <dd class="mt-1 text-sm text-gray-600 dark:text-gray-400" data-quoted>{{ tp.extra.definition }}</dd>
       </div>
       {%- endif %}{% endfor %}
     </dl>

@@ -42,6 +42,8 @@ const FONT_LICENCE = 'OFL.txt';
 const BUILT = {
   'echarts.min.js': ['scripts/lib/echarts-entry.mjs', null],
   'flowchart.min.js': ['scripts/lib/flowchart.mjs', 'KorczisFlowchart'],
+  // What the academy's demonstrations compute (static/js/components/academy.js).
+  'demos.min.js': ['scripts/lib/demos.mjs', 'KorczisDemos'],
 };
 
 mkdirSync(TARGET, { recursive: true });

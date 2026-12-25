@@ -61,4 +61,6 @@ It would be easy to add the word and move on. The next person who writes a prope
 
 I would do this before trusting any new kind of test. Break the thing it guards, on purpose, and watch it turn red. A test you have only ever seen green has told you nothing yet.
 
+You can reproduce it in [a lesson of the academy](@/academy/property-that-bites.md): switch the defect on, leave the await out, and see the test pass.
+
 The change is [commit 48f3e471](https://github.com/korczis/korczis.github.io/commit/48f3e471). It adds the pictures, their checks and the rule that keeps them in this [Zola](@/glossary/zola.md) site.

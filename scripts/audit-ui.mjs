@@ -1079,6 +1079,77 @@ async function checkGreeting(browser) {
   return findings;
 }
 
+// The academy and the depth laboratory (rules project.academy-in-sync, project.pages-are-papers), used as
+// a reader uses them, in every language: every lesson says its place in the order; the picture follows
+// the typed text and never runs it; the property check passes unawaited over a defect, and says so
+// awaited; the laboratory measures the page it stands on and another one, takes a changed floor, and
+// refuses an address and a policy it cannot judge.
+async function checkAcademy(browser) {
+  const findings = [];
+  for (const prefix of LANGS.map((l) => (l === DEFAULT_LANG ? '' : `${l}/`))) {
+    const context = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
+    const page = await context.newPage();
+    page.on('pageerror', (e) => findings.push(`${prefix}academy: page error: ${e.message}`));
+    const expect = async (what, ask) => {
+      const held = await ask().then((v) => v !== false, () => false);
+      if (!held) findings.push(`${prefix}academy: ${what}`);
+    };
+    await page.goto(`${BASE}${prefix}academy/`, { waitUntil: 'load' });
+    const lessons = await page.locator('[data-lessons] a').evaluateAll((list) => list.map((a) => a.href));
+    for (const [i, href] of lessons.entries()) {
+      await page.goto(BASE + new URL(href).pathname.slice(1), { waitUntil: 'load' });
+      await expect(`lesson ${i + 1} (${href}) does not say its number`, async () => await page.locator('[data-lesson-number]').getAttribute('data-lesson-number') === String(i + 1));
+      if (await page.locator('[data-demo="picture"]').count()) {
+        const drawn = (kind) => page.waitForFunction((k) => document.querySelector('[data-demo-kind]').textContent === k, kind, { timeout: 10000 });
+        await expect('the sample table is not drawn as bars', () => drawn('bars'));
+        await page.locator('#demo-text').fill('| a | b |\n| --- | --- |\n| <img src=x onerror="document.title=1"> | c |');
+        await expect('a table of words is not drawn as pairs', () => drawn('pairs'));
+        await expect('the picture does not show', () => page.waitForFunction(() => document.querySelector('[data-demo] img').naturalWidth > 0, null, { timeout: 10000 }));
+        await expect('the typed text ran', async () => await page.title() !== '1');
+      }
+      if (await page.locator('[data-demo="property"]').count()) {
+        const says = (passed, found) => page.waitForFunction(([p, f]) => {
+          const shown = [...document.querySelectorAll('[data-demo-result] > p > span')].map((e) => e.checkVisibility());
+          return shown[0] === p && shown[3] === f;
+        }, [passed, found], { timeout: 10000 });
+        const run = () => page.locator('[data-demo] button[type="submit"]').click();
+        await run();
+        await expect('unawaited, the test does not pass over the defect it found', () => says(true, true));
+        await page.locator('[name="awaited"]').check();
+        await run();
+        await expect('awaited, the test does not fail on the defect', () => says(false, true));
+        await page.locator('[name="wrong"]').uncheck();
+        await run();
+        await expect('without the defect the test does not pass', () => says(true, false));
+      }
+      if (await page.locator('#depth-lab').count()) {
+        const lab = page.locator('#depth-lab');
+        const measure = async (path) => {
+          await page.locator('#depth-path').fill(path);
+          await lab.locator('button[type="submit"]').click();
+          await page.waitForFunction(() => !document.querySelector('#depth-lab button[type="submit"]').disabled, null, { timeout: 20000 });
+        };
+        const result = () => lab.locator('[data-depth-result] > p').first().innerText({ timeout: 10000 });
+        const error = () => lab.locator('[data-depth-error]').innerText({ timeout: 10000 });
+        await measure('');
+        await expect('the laboratory does not pass the lesson it stands on', async () => await result() === await lab.getAttribute('data-pass'));
+        const policy = await page.locator('#depth-policy').inputValue();
+        await page.locator('#depth-policy').fill(policy.replace(/words: \d+/g, 'words: 99999'));
+        await measure(`/${prefix}quality/`);
+        await expect('a floor raised by the reader is not applied', async () => (await result()).includes('99999'));
+        await page.locator('#depth-policy').fill(policy.replace(/words:/g, 'wrods:'));
+        await measure(`/${prefix}quality/`);
+        await expect('a policy with an unknown part is not refused', async () => (await error()).includes('wrods'));
+        await measure('/no-such-page/');
+        await expect('an unknown page is not refused', async () => await error() === await lab.getAttribute('data-unknown'));
+      }
+    }
+    if (lessons.length < 3) findings.push(`${prefix}academy lists ${lessons.length} lessons`);
+    await context.close();
+  }
+  return findings;
+}
+
 // The pointer on the charts (rule project.viz-ergonomics), with the mouse a visitor moves: on the
 // home's graph of the latest activity a ringed (marked) repository's tooltip names it and says it is
 // among the latest, and an edge's names both its ends; on /quality/ the ratchet's axis tooltip names
@@ -1801,6 +1872,12 @@ try {
     failed += greeting.length ? 1 : 0;
     console.log(greeting.length ? 'FAIL New Year card (/pf/)' : 'ok   greeting: the sky plays, names and opens its projects, empties an hour late; the link copies; the landing shows the card in season');
     for (const f of greeting) console.log(`     ${f}`);
+  }
+  if (!ONLY || ONLY.test('academy')) {
+    const academy = await checkAcademy(browser).catch((error) => [`threw: ${error.message.split('\n')[0]}`]);
+    failed += academy.length ? 1 : 0;
+    console.log(academy.length ? 'FAIL academy' : 'ok   academy: every lesson in order in every language; the picture follows the text, the property check answers both ways, the depth laboratory measures, takes a changed floor and refuses what it cannot judge');
+    for (const f of academy) console.log(`     ${f}`);
   }
   if (!ONLY || ONLY.test('flow')) {
     const { findings: flow, checked } = await checkFlow(browser).catch((error) => ({ findings: [`threw: ${error.message.split('\n')[0]}`], checked: [] }));

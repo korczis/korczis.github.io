@@ -1,0 +1,232 @@
+# The parts every page shares with a paper: references, citation, source (rule project.pages-are-papers).
+[references]
+en = "References"
+cs = "Zdroje"
+
+[references_lead]
+en = "Where the concepts this page builds on are defined, each with its page in the glossary."
+cs = "Kde jsou definované pojmy, na kterých stránka stojí, a u každého jeho stránka ve slovníku."
+
+[cite_title]
+en = "Cite and check this page"
+cs = "Citace a ověření stránky"
+
+[cite_lead]
+en = "A citation, the file the page is made from and every change it went through."
+cs = "Citace, soubor, ze kterého stránka vzniká, a každá její změna."
+
+[cite_label]
+en = "Citation"
+cs = "Citace"
+
+[cite_source]
+en = "Source of this page"
+cs = "Zdroj této stránky"
+
+[cite_history]
+en = "Its history"
+cs = "Její historie"
+
+[cite_checks]
+en = "How the site is checked"
+cs = "Jak se web kontroluje"
+
+[cite_day]
+en = "State of"
+cs = "Stav k"
+
+[tag_numbers]
+en = "{tag} in numbers"
+cs = "{tag} v číslech"
+
+[tag_numbers_lead]
+en = "Pages with this tag, by kind."
+cs = "Stránky s tímto štítkem podle druhu."
+
+[tag_kind_projects]
+en = "Projects"
+cs = "Projekty"
+
+[tag_kind_posts]
+en = "Blog posts"
+cs = "Články blogu"
+
+[tag_kind_terms]
+en = "Glossary terms"
+cs = "Pojmy slovníku"
+
+[tag_kind_others]
+en = "Other pages"
+cs = "Ostatní stránky"
+
+[tag_newest]
+en = "Newest of them"
+cs = "Nejnovější z nich"
+
+[tag_with]
+en = "What {tag} is used with"
+cs = "S čím se {tag} pojí"
+
+[tag_with_lead]
+en = "Tags on the same pages, and how many of the pages carry both."
+cs = "Štítky na stejných stránkách a kolik z těch stránek nese oba."
+
+[depth_title]
+en = "How deep every page is"
+cs = "Jak hluboká je každá stránka"
+
+[depth_lead]
+en = "The thinnest page of each kind against the floor it must stand on. A page below a floor stops the build."
+cs = "Nejtenčí stránka každého druhu proti hranici, kterou musí splnit. Stránka pod hranicí zastaví sestavení."
+
+[depth_policy]
+en = "Policy in Rhai"
+cs = "Politika v Rhai"
+
+[depth_kind]
+en = "Kind"
+cs = "Druh"
+
+[depth_pages]
+en = "Pages"
+cs = "Stránky"
+
+[depth_part_words]
+en = "Words"
+cs = "Slova"
+
+[depth_part_own]
+en = "Own words"
+cs = "Vlastní slova"
+
+[depth_part_sections]
+en = "Sections"
+cs = "Oddíly"
+
+[depth_part_sources]
+en = "Outside sources"
+cs = "Vnější zdroje"
+
+[depth_part_figures]
+en = "Figures"
+cs = "Obrazová část"
+
+[depth_note]
+en = "A word is a page's own when no run of five words over it stands on more than two pages of the language, so repeated text raises nothing. The citation card is left out of every count."
+cs = "Slovo je stránce vlastní, když žádná pětice slov přes něj nestojí na více než dvou stránkách v daném jazyce, takže opakovaný text nic nezvedne. Karta s citací se nepočítá."
+
+[depth_lab_title]
+en = "Measure a page yourself"
+cs = "Změřte stránku sami"
+
+[depth_lab_lead]
+en = "The code of the gate, compiled to WebAssembly, runs here in your browser. Change a floor and measure again."
+cs = "Kód kontroly přeložený do WebAssembly běží tady ve vašem prohlížeči. Změňte hranici a měřte znovu."
+
+[depth_lab_code]
+en = "Rust and Lean source"
+cs = "Zdroj v Rustu a Leanu"
+
+[depth_lab_path]
+en = "Page of this site"
+cs = "Stránka tohoto webu"
+
+[depth_lab_run]
+en = "Measure"
+cs = "Změřit"
+
+[depth_lab_policy]
+en = "Policy"
+cs = "Politika"
+
+[depth_lab_policy_hint]
+en = "Loads with the first measurement."
+cs = "Načte se s prvním měřením."
+
+[depth_unknown]
+en = "No such page in the sitemap of this site."
+cs = "Taková stránka v mapě tohoto webu není."
+
+[depth_pass]
+en = "Meets every floor."
+cs = "Splňuje všechny hranice."
+
+[bench_title]
+en = "Benchmarks"
+cs = "Benchmarky"
+
+[bench_lead]
+en = "The median processor time of what the site computes, against its budget. Over the budget, the gate fails."
+cs = "Medián procesorového času toho, co web počítá, proti limitu. Nad limitem kontrola selže."
+
+[bench_code]
+en = "How it is measured"
+cs = "Jak se měří"
+
+[bench_post_figure]
+en = "Read a post and find its figure"
+cs = "Přečíst článek a najít jeho obrázek"
+
+[bench_post_cover]
+en = "Draw a post's cover"
+cs = "Nakreslit obálku článku"
+
+[bench_post_card]
+en = "Draw a post's social card"
+cs = "Nakreslit kartu článku pro sítě"
+
+[bench_feed]
+en = "Write the feeds of every language"
+cs = "Sestavit feedy všech jazyků"
+
+[bench_property]
+en = "Run a property on a thousand random texts"
+cs = "Zkusit vlastnost na tisíci náhodných textů"
+
+[bench_tags]
+en = "Derive the profile of every tag"
+cs = "Odvodit profil každého štítku"
+
+[bench_depth_page]
+en = "Measure the depth of a page"
+cs = "Změřit hloubku stránky"
+
+[case_evidence]
+en = "Evidence behind each capability"
+cs = "Důkazy za každou schopností"
+
+[case_evidence_lead]
+en = "Commits that show it, compared within this engagement."
+cs = "Commity, které ji dokládají, v porovnání uvnitř této spolupráce."
+
+[case_evidence_caption]
+en = "Counts are rounded down, as everywhere on this page. A commit may show more than one capability."
+cs = "Počty jsou zaokrouhlené dolů jako na celé stránce. Jeden commit může doložit víc schopností."
+
+[cases_compare]
+en = "The cases side by side"
+cs = "Studie vedle sebe"
+
+[cases_compare_lead]
+en = "The measured scale of each engagement, rounded down."
+cs = "Změřený rozsah každé spolupráce, zaokrouhlený dolů."
+
+[cases_case]
+en = "Case study"
+cs = "Případová studie"
+
+[tags_top]
+en = "The tags most pages carry"
+cs = "Štítky, které nese nejvíc stránek"
+
+[tags_top_lead]
+en = "How many pages, of which kind, and the tags they appear with most."
+cs = "Kolik stránek, jakého druhu, a s kterými štítky se objevují nejčastěji."
+
+[tags_col_tag]
+en = "Tag"
+cs = "Štítek"
+
+[tags_col_with]
+en = "Used with"
+cs = "Pojí se s"

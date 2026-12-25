@@ -1,0 +1,578 @@
+{
+  "about": {
+    "floors": {
+      "figures": 1,
+      "own": 1300,
+      "sections": 12,
+      "sources": 15,
+      "words": 1500
+    },
+    "pages": 2,
+    "parts": {
+      "figures": {
+        "least": 3,
+        "median": 3
+      },
+      "own": {
+        "least": 1364,
+        "median": 1408
+      },
+      "sections": {
+        "least": 12,
+        "median": 12
+      },
+      "sources": {
+        "least": 15,
+        "median": 15
+      },
+      "words": {
+        "least": 1605,
+        "median": 1658
+      }
+    }
+  },
+  "academy": {
+    "floors": {
+      "figures": 1,
+      "own": 330,
+      "sections": 8,
+      "sources": 7,
+      "words": 400
+    },
+    "pages": 8,
+    "parts": {
+      "figures": {
+        "least": 1,
+        "median": 1
+      },
+      "own": {
+        "least": 345,
+        "median": 1048
+      },
+      "sections": {
+        "least": 8,
+        "median": 12
+      },
+      "sources": {
+        "least": 7,
+        "median": 8
+      },
+      "words": {
+        "least": 425,
+        "median": 1144
+      }
+    }
+  },
+  "blog": {
+    "floors": {
+      "figures": 5,
+      "own": 400,
+      "sections": 8,
+      "sources": 4,
+      "words": 630
+    },
+    "pages": 68,
+    "parts": {
+      "figures": {
+        "least": 5,
+        "median": 6
+      },
+      "own": {
+        "least": 404,
+        "median": 567
+      },
+      "sections": {
+        "least": 8,
+        "median": 12
+      },
+      "sources": {
+        "least": 4,
+        "median": 9
+      },
+      "words": {
+        "least": 632,
+        "median": 829
+      }
+    }
+  },
+  "cases": {
+    "floors": {
+      "figures": 1,
+      "own": 200,
+      "sections": 4,
+      "sources": 10,
+      "words": 400
+    },
+    "pages": 6,
+    "parts": {
+      "figures": {
+        "least": 1,
+        "median": 1
+      },
+      "own": {
+        "least": 200,
+        "median": 457
+      },
+      "sections": {
+        "least": 4,
+        "median": 9
+      },
+      "sources": {
+        "least": 10,
+        "median": 12
+      },
+      "words": {
+        "least": 409,
+        "median": 806
+      }
+    }
+  },
+  "glossary": {
+    "floors": {
+      "figures": 1,
+      "own": 28,
+      "sections": 5,
+      "sources": 1,
+      "words": 150
+    },
+    "pages": 574,
+    "parts": {
+      "figures": {
+        "least": 1,
+        "median": 3
+      },
+      "own": {
+        "least": 28,
+        "median": 56
+      },
+      "sections": {
+        "least": 5,
+        "median": 9
+      },
+      "sources": {
+        "least": 1,
+        "median": 11
+      },
+      "words": {
+        "least": 158,
+        "median": 382
+      }
+    }
+  },
+  "hire": {
+    "floors": {
+      "figures": 1,
+      "own": 1100,
+      "sections": 10,
+      "sources": 12,
+      "words": 1300
+    },
+    "pages": 4,
+    "parts": {
+      "figures": {
+        "least": 1,
+        "median": 2
+      },
+      "own": {
+        "least": 1216,
+        "median": 1956
+      },
+      "sections": {
+        "least": 10,
+        "median": 11
+      },
+      "sources": {
+        "least": 13,
+        "median": 24
+      },
+      "words": {
+        "least": 1391,
+        "median": 2248
+      }
+    }
+  },
+  "home": {
+    "floors": {
+      "figures": 15,
+      "own": 5500,
+      "sections": 30,
+      "sources": 80,
+      "words": 6500
+    },
+    "pages": 2,
+    "parts": {
+      "figures": {
+        "least": 19,
+        "median": 19
+      },
+      "own": {
+        "least": 6094,
+        "median": 6200
+      },
+      "sections": {
+        "least": 32,
+        "median": 32
+      },
+      "sources": {
+        "least": 88,
+        "median": 88
+      },
+      "words": {
+        "least": 7003,
+        "median": 7348
+      }
+    }
+  },
+  "interfaces": {
+    "floors": {
+      "figures": 1,
+      "own": 8000,
+      "sections": 6,
+      "sources": 150,
+      "words": 8000
+    },
+    "pages": 2,
+    "parts": {
+      "figures": {
+        "least": 17,
+        "median": 17
+      },
+      "own": {
+        "least": 10338,
+        "median": 10389
+      },
+      "sections": {
+        "least": 6,
+        "median": 6
+      },
+      "sources": {
+        "least": 193,
+        "median": 193
+      },
+      "words": {
+        "least": 10479,
+        "median": 10526
+      }
+    }
+  },
+  "pf": {
+    "floors": {
+      "figures": 1,
+      "own": 330,
+      "sections": 8,
+      "sources": 10,
+      "words": 400
+    },
+    "pages": 2,
+    "parts": {
+      "figures": {
+        "least": 6,
+        "median": 6
+      },
+      "own": {
+        "least": 344,
+        "median": 406
+      },
+      "sections": {
+        "least": 8,
+        "median": 8
+      },
+      "sources": {
+        "least": 10,
+        "median": 10
+      },
+      "words": {
+        "least": 413,
+        "median": 480
+      }
+    }
+  },
+  "production": {
+    "floors": {
+      "figures": 1,
+      "own": 600,
+      "sections": 4,
+      "sources": 50,
+      "words": 700
+    },
+    "pages": 2,
+    "parts": {
+      "figures": {
+        "least": 1,
+        "median": 1
+      },
+      "own": {
+        "least": 876,
+        "median": 922
+      },
+      "sections": {
+        "least": 4,
+        "median": 4
+      },
+      "sources": {
+        "least": 71,
+        "median": 71
+      },
+      "words": {
+        "least": 952,
+        "median": 1004
+      }
+    }
+  },
+  "projects": {
+    "floors": {
+      "figures": 1,
+      "own": 95,
+      "sections": 4,
+      "sources": 11,
+      "words": 300
+    },
+    "pages": 24,
+    "parts": {
+      "figures": {
+        "least": 1,
+        "median": 2
+      },
+      "own": {
+        "least": 99,
+        "median": 185
+      },
+      "sections": {
+        "least": 4,
+        "median": 5
+      },
+      "sources": {
+        "least": 11,
+        "median": 27
+      },
+      "words": {
+        "least": 302,
+        "median": 591
+      }
+    }
+  },
+  "quality": {
+    "floors": {
+      "figures": 1,
+      "own": 1000,
+      "sections": 8,
+      "sources": 15,
+      "words": 1100
+    },
+    "pages": 2,
+    "parts": {
+      "figures": {
+        "least": 3,
+        "median": 3
+      },
+      "own": {
+        "least": 1154,
+        "median": 1269
+      },
+      "sections": {
+        "least": 8,
+        "median": 8
+      },
+      "sources": {
+        "least": 20,
+        "median": 20
+      },
+      "words": {
+        "least": 1238,
+        "median": 1365
+      }
+    }
+  },
+  "repositories": {
+    "floors": {
+      "figures": 1,
+      "own": 2500,
+      "sections": 4,
+      "sources": 300,
+      "words": 3000
+    },
+    "pages": 2,
+    "parts": {
+      "figures": {
+        "least": 2,
+        "median": 2
+      },
+      "own": {
+        "least": 3188,
+        "median": 3210
+      },
+      "sections": {
+        "least": 4,
+        "median": 4
+      },
+      "sources": {
+        "least": 352,
+        "median": 352
+      },
+      "words": {
+        "least": 3927,
+        "median": 3965
+      }
+    }
+  },
+  "services": {
+    "floors": {
+      "figures": 1,
+      "own": 410,
+      "sections": 15,
+      "sources": 12,
+      "words": 850
+    },
+    "pages": 24,
+    "parts": {
+      "figures": {
+        "least": 1,
+        "median": 1
+      },
+      "own": {
+        "least": 416,
+        "median": 787
+      },
+      "sections": {
+        "least": 15,
+        "median": 18
+      },
+      "sources": {
+        "least": 12,
+        "median": 29
+      },
+      "words": {
+        "least": 868,
+        "median": 1526
+      }
+    }
+  },
+  "skills": {
+    "floors": {
+      "figures": 1,
+      "own": 30,
+      "sections": 6,
+      "sources": 2,
+      "words": 250
+    },
+    "pages": 66,
+    "parts": {
+      "figures": {
+        "least": 1,
+        "median": 1
+      },
+      "own": {
+        "least": 31,
+        "median": 98
+      },
+      "sections": {
+        "least": 6,
+        "median": 8
+      },
+      "sources": {
+        "least": 2,
+        "median": 13
+      },
+      "words": {
+        "least": 250,
+        "median": 464
+      }
+    }
+  },
+  "stack": {
+    "floors": {
+      "figures": 1,
+      "own": 750,
+      "sections": 8,
+      "sources": 12,
+      "words": 850
+    },
+    "pages": 2,
+    "parts": {
+      "figures": {
+        "least": 2,
+        "median": 2
+      },
+      "own": {
+        "least": 802,
+        "median": 873
+      },
+      "sections": {
+        "least": 8,
+        "median": 8
+      },
+      "sources": {
+        "least": 13,
+        "median": 13
+      },
+      "words": {
+        "least": 904,
+        "median": 993
+      }
+    }
+  },
+  "tags": {
+    "floors": {
+      "figures": 1,
+      "own": 25,
+      "sections": 4,
+      "sources": 8,
+      "words": 175
+    },
+    "pages": 100,
+    "parts": {
+      "figures": {
+        "least": 1,
+        "median": 1
+      },
+      "own": {
+        "least": 26,
+        "median": 65
+      },
+      "sections": {
+        "least": 4,
+        "median": 5
+      },
+      "sources": {
+        "least": 8,
+        "median": 8
+      },
+      "words": {
+        "least": 179,
+        "median": 308
+      }
+    }
+  },
+  "work": {
+    "floors": {
+      "figures": 1,
+      "own": 65,
+      "sections": 8,
+      "sources": 5,
+      "words": 430
+    },
+    "pages": 426,
+    "parts": {
+      "figures": {
+        "least": 1,
+        "median": 2
+      },
+      "own": {
+        "least": 67,
+        "median": 234
+      },
+      "sections": {
+        "least": 8,
+        "median": 9
+      },
+      "sources": {
+        "least": 5,
+        "median": 12
+      },
+      "words": {
+        "least": 434,
+        "median": 720
+      }
+    }
+  }
+}

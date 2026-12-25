@@ -6,6 +6,7 @@ Every interface text in every language, one file per feature. npm run i18n write
 
 | File | What it is |
 | --- | --- |
+| `academy.toml` | The academy (content/academy/, templates/academy.html, lesson.html, partials/academy-demo.html) |
 | `blog.toml` | The blog (content/blog/, templates/blog.html, post.html, atom.xml |
 | `cases.toml` | The case studies (scripts/build-cases.mjs, templates/cases.html, case.html |
 | `derive.toml` | The prose the generators write into derived pages (scripts/build-*.mjs, through t() of scripts/lib/derive.mjs) |
@@ -18,6 +19,7 @@ Every interface text in every language, one file per feature. npm run i18n write
 | `integrations.toml` | The relations between projects that are proven in source (data/integrations.json) |
 | `landing.toml` | Interface texts of the landing page (templates/index.html, rule project.landing-contract) |
 | `latest.toml` | The landing's "Latest activity" chapter (templates/index.html #latest, rule project.landing-contract) |
+| `papers.toml` | The parts every page shares with a paper |
 | `pf.toml` | The New Year card (/pf/, templates/pf.html, static/js/viz/fireworks.js) and its card on the landing |
 | `production.toml` | The production of every live project (/production/, templates/production.html) |
 | `quality.toml` | The quality ratchet (/quality/, templates/quality.html, static/js/viz/ratchet.js) |

@@ -16,8 +16,8 @@ kind = "language"
 definition = "A text language for diagrams (flowcharts, sequences, state machines) rendered from Markdown-like source."
 aliases = []
 reference = { title = "Mermaid documentation", url = "https://mermaid.js.org/intro/" }
-pages = ["blog/daily-bilingual-blog.md", "work/algoglyph.md", "work/comtesse.md", "work/homenet-public.md", "work/prismatic-majordomus.md"]
-related = ["commit", "open-source", "repository", "apache-echarts", "flowbite-pro", "github-actions", "github-pages", "javascript"]
+pages = ["academy/picture-from-text.md", "blog/daily-bilingual-blog.md", "work/algoglyph.md", "work/comtesse.md", "work/homenet-public.md", "work/prismatic-majordomus.md"]
+related = ["commit", "javascript", "open-source", "repository", "apache-echarts", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "Mermaid: glossary"
 og_image = "og/glossary-mermaid.png"
 keywords = ["Mermaid", "Programming language", "Glossary", "Tomas Korcak"]

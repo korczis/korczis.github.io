@@ -8,7 +8,7 @@
 <section class="px-4 pb-4 pt-6" aria-label="{{ term.name }}">
   <div class="grid grid-cols-1 gap-4 md:grid-cols-2 2xl:grid-cols-3">
     {%- for p in term.pages %}
-    {% <link_card href={p.permalink} title={p.title} note={p.description}> %}
+    {% <link_card href={p.permalink} title={p.title} note={p.extra.og_description | default(value=p.description)}> %}
       {%- if p.taxonomies.tags is defined %}
       <span class="mt-3 flex flex-wrap gap-1.5">{% for t in p.taxonomies.tags %}{{ <chip label={t} variant="plain" /> }}{% endfor %}</span>
       {%- endif %}
@@ -16,6 +16,37 @@
     {%- endfor %}
   </div>
 </section>
+{#- The tag in numbers, derived by scripts/build-tags.mjs: its pages by kind and the tags they share
+    it with, each to its own page. #}
+{%- set tgs = load_data(path="data/tags.json") %}
+{%- if tgs[lang][term.name] is defined %}{% set tp = tgs[lang][term.name] %}
+<div class="grid grid-cols-1 gap-4 px-4 pb-4 xl:grid-cols-3">
+  {% <card labelledby="tag-numbers-title"> %}
+    {{ <card_head id="tag-numbers-title" title={trans(key="tag_numbers", lang=lang) | replace(from="{tag}", to=term.name)} lead={trans(key="tag_numbers_lead", lang=lang)} /> }}
+    <dl class="divide-y divide-gray-200 text-sm dark:divide-gray-700">
+      {%- for k in ["projects", "posts", "terms", "others"] %}{% if tp[k] > 0 %}
+      <div class="flex justify-between gap-4 py-2"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="tag_kind_" ~ k, lang=lang) }}</dt><dd class="tabular font-semibold text-gray-900 dark:text-white">{{ tp[k] }}</dd></div>
+      {%- endif %}{% endfor %}
+      {%- if tp.newest %}{% set np = get_page(path=tp.newest.file) %}
+      <div class="py-2"><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="tag_newest", lang=lang) }}</dt><dd class="mt-1"><a class="tap font-medium text-primary-700 hover:underline dark:text-primary-300" href="{{ np.permalink }}">{{ np.title }}</a> · <time class="text-gray-600 dark:text-gray-400" datetime="{{ tp.newest.day }}">{{ tp.newest.day | date(format=trans(key="fmt_date_long", lang=lang), locale=trans(key="date_locale", lang=lang)) }}</time></dd></div>
+      {%- endif %}
+    </dl>
+  {% </card> %}
+  {%- if tp.with | length > 0 %}
+  {% <card cls="xl:col-span-2" labelledby="tag-with-title"> %}
+    {{ <card_head id="tag-with-title" title={trans(key="tag_with", lang=lang) | replace(from="{tag}", to=term.name)} lead={trans(key="tag_with_lead", lang=lang)} /> }}
+    <ul class="grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
+      {%- for w in tp.with %}{% set share = (100 * w.pages / tp.pages) | round %}
+      <li class="text-sm">
+        <div class="mb-1 flex justify-between gap-3"><a class="tap font-medium text-primary-700 hover:underline dark:text-primary-300" href="{{ get_taxonomy_url(kind='tags', name=w.name, lang=lang) }}">{{ w.name }}</a><span class="tabular text-gray-600 dark:text-gray-400">{{ w.pages }} / {{ tp.pages }}</span></div>
+        <div class="h-1.5 rounded-full bg-gray-200 dark:bg-gray-700"><div class="h-1.5 rounded-full bg-primary-600 dark:bg-primary-500" style="width:{{ share }}%"></div></div>
+      </li>
+      {%- endfor %}
+    </ul>
+  {% </card> %}
+  {%- endif %}
+</div>
+{%- endif %}
 {#- The article of a tag page (rule project.pages-are-articles). When the tag names a glossary term
     (by title or alias, matched here, never listed), the term's definition joins it. #}
 {%- set alp = "" %}{% if lang is defined and lang != config.default_language %}{% set alp = "." ~ lang %}{% endif %}
@@ -27,7 +58,7 @@
   <div class="format format-blue dark:format-invert">
     <p>{{ trans(key="tag_article", lang=lang) | replace(from="{tag}", to=term.name) }}</p>
     {%- if gt %}
-    <p><strong>{{ trans(key="in_the_glossary", lang=lang) }}:</strong> {{ gt.extra.definition }} <a class="font-medium text-primary-700 underline hover:no-underline dark:text-primary-300" href="{{ gt.permalink }}">{{ gt.title }}</a></p>
+    <p><strong>{{ trans(key="in_the_glossary", lang=lang) }}:</strong> <span data-quoted>{{ gt.extra.definition }}</span> <a class="font-medium text-primary-700 underline hover:no-underline dark:text-primary-300" href="{{ gt.permalink }}">{{ gt.title }}</a></p>
     {%- endif %}
   </div>
 {% </card> %}</div>

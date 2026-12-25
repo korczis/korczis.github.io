@@ -119,3 +119,8 @@ route at once. A second viewport, axe and the interactions stay in the audit
 - `scripts/check-routes.mjs` (gate `routes-lib`) proves every finding on scratch builds, and gate
   `refusals` runs this suite on a copy of the real build with defects put in.
 """
+
+[[dir]]
+path = "crates"
+what = "The Rust core (rule project.rust-core): what the site computes, one crate each, run natively by the gates and as WebAssembly by the page that shows it, with its tests and its Lean proofs."
+covers = true

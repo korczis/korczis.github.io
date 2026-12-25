@@ -5,7 +5,7 @@
 //   measure(text, size, weight)                      -> width in pixels
 //   wrap(text, { size, weight, width, maxLines })    -> { lines, cut }
 //   escape(text), unescape(text)                     -> a text for, and out of, SVG
-import { clip } from './derive.mjs';
+import { clip } from './clip.mjs';
 
 export const escape = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const unescape = (s) => s.replace(/&quot;/g, '"').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&');

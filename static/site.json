@@ -166,6 +166,76 @@
    ]
   },
   {
+   "url": "https://korczis.github.io/academy/",
+   "lang": "en",
+   "title": "Academy · Tomas Korcak",
+   "description": "Short lessons on how this site checks itself, each with a live demonstration, the code as the repository has it, and tasks with answers.",
+   "type": "collection",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/academy.png",
+   "keywords": [
+    "Academy",
+    "Tutorials",
+    "Property-based testing",
+    "Rust",
+    "WebAssembly",
+    "Lean",
+    "Tomas Korcak"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/academy/a-floor-you-can-prove/",
+   "lang": "en",
+   "title": "A floor you can prove · Tomas Korcak",
+   "description": "Build a quality gate that padding cannot cheat: measure in Rust, judge by a Rhai script, run it in the browser and prove the definition in Lean.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/academy-a-floor-you-can-prove.png",
+   "keywords": [
+    "Academy",
+    "Tutorial",
+    "Rust",
+    "Rhai",
+    "WebAssembly",
+    "Lean",
+    "Quality gate"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/academy/picture-from-text/",
+   "lang": "en",
+   "title": "A picture nobody draws · Tomas Korcak",
+   "description": "Turn a text into its own picture: read its diagram, table or code, draw it as SVG and refuse a picture that no longer matches the words.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/academy-picture-from-text.png",
+   "keywords": [
+    "Academy",
+    "Tutorial",
+    "SVG",
+    "Open Graph image",
+    "Markdown",
+    "Derived content"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/academy/property-that-bites/",
+   "lang": "en",
+   "title": "A test that can fail · Tomas Korcak",
+   "description": "State what must hold for every input, let the machine look for a counterexample, and prove that your test is able to fail before you trust it.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/academy-property-that-bites.png",
+   "keywords": [
+    "Academy",
+    "Tutorial",
+    "Property-based testing",
+    "Shrinking",
+    "async await",
+    "Test quality"
+   ]
+  },
+  {
    "url": "https://korczis.github.io/blog/",
    "lang": "en",
    "title": "Blog: notes on evidence, AI agents and the tools behind this site",
@@ -841,6 +911,76 @@
     "Elixir",
     "Rust",
     "open source"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/academy/",
+   "lang": "cs",
+   "title": "Akademie · Tomáš Korčák",
+   "description": "Krátké lekce o tom, jak se tento web sám kontroluje. Každá má živou ukázku, kód přímo z repozitáře a úkoly s odpověďmi.",
+   "type": "collection",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-academy.png",
+   "keywords": [
+    "Akademie",
+    "Tutoriály",
+    "Testování vlastností",
+    "Rust",
+    "WebAssembly",
+    "Lean",
+    "Tomáš Korčák"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/academy/a-floor-you-can-prove/",
+   "lang": "cs",
+   "title": "Práh, který se dá dokázat · Tomáš Korčák",
+   "description": "Postavte bránu kvality, kterou neošidí vata: měří ji Rust, soudí skript v Rhai, běží i v prohlížeči a její definici dokazuje Lean.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-academy-a-floor-you-can-prove.png",
+   "keywords": [
+    "Akademie",
+    "Tutoriál",
+    "Rust",
+    "Rhai",
+    "WebAssembly",
+    "Lean",
+    "Brána kvality"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/academy/picture-from-text/",
+   "lang": "cs",
+   "title": "Obrázek, který nikdo nekreslí · Tomáš Korčák",
+   "description": "Udělejte z textu jeho vlastní obrázek: přečtěte diagram, tabulku nebo kód, nakreslete ho jako SVG a odmítněte obrázek, který už neodpovídá slovům.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-academy-picture-from-text.png",
+   "keywords": [
+    "Akademie",
+    "Tutoriál",
+    "SVG",
+    "Náhledový obrázek",
+    "Markdown",
+    "Odvozený obsah"
+   ]
+  },
+  {
+   "url": "https://korczis.github.io/cs/academy/property-that-bites/",
+   "lang": "cs",
+   "title": "Test, který umí selhat · Tomáš Korčák",
+   "description": "Řekněte, co musí platit pro každý vstup, nechte stroj hledat protipříklad a dokažte, že váš test umí selhat, než mu začnete věřit.",
+   "type": "lesson",
+   "category": null,
+   "og_image": "https://korczis.github.io/og/cs-academy-property-that-bites.png",
+   "keywords": [
+    "Akademie",
+    "Tutoriál",
+    "Testování vlastností",
+    "Zmenšování protipříkladu",
+    "async await",
+    "Kvalita testů"
    ]
   },
   {

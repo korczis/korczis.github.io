@@ -1,0 +1,128 @@
+# The academy (content/academy/, templates/academy.html, lesson.html, partials/academy-demo.html).
+[nav_academy]
+en = "Academy"
+cs = "Akademie"
+
+[hint_academy]
+en = "Lessons with live demonstrations and the repository's own code"
+cs = "Lekce s živými ukázkami a kódem přímo z repozitáře"
+
+[academy_all]
+en = "All lessons"
+cs = "Všechny lekce"
+
+[lesson_number]
+en = "Lesson {n}"
+cs = "Lekce {n}"
+
+[lesson_minutes]
+en = "about {n} minutes"
+cs = "asi {n} minut"
+
+[lesson_demo_mark]
+en = "live demonstration"
+cs = "živá ukázka"
+
+[lesson_open]
+en = "Open the lesson"
+cs = "Otevřít lekci"
+
+[lesson_toc]
+en = "In this lesson"
+cs = "V této lekci"
+
+[lesson_tasks]
+en = "Try it"
+cs = "Vyzkoušejte"
+
+[lesson_tasks_lead]
+en = "Settle each question in the demonstration first, then open the answer."
+cs = "Každou otázku nejdřív rozhodněte v ukázce, pak otevřete odpověď."
+
+[lesson_answer]
+en = "Answer"
+cs = "Odpověď"
+
+[lesson_order]
+en = "Lessons in order"
+cs = "Lekce popořadě"
+
+[demo_picture_title]
+en = "Type a text, watch its picture"
+cs = "Pište text a sledujte jeho obrázek"
+
+[demo_picture_lead]
+en = "The code that draws every post's picture, running in your browser."
+cs = "Kód, který kreslí obrázek ke každému článku, běží ve vašem prohlížeči."
+
+[demo_picture_text]
+en = "Text in Markdown"
+cs = "Text v Markdownu"
+
+[demo_picture_kind]
+en = "Drawn as"
+cs = "Nakresleno jako"
+
+[demo_picture_noscript]
+en = "The demonstration needs JavaScript. The lesson below stands without it."
+cs = "Ukázka potřebuje JavaScript. Lekce pod ní se obejde bez něj."
+
+[demo_property_title]
+en = "Catch the defect, or miss it"
+cs = "Chyťte chybu, nebo ji přehlédněte"
+
+[demo_property_lead]
+en = "The property: a shortened text is never longer than its limit. It runs on a thousand random texts."
+cs = "Vlastnost: zkrácený text není nikdy delší než limit. Zkouší se na tisíci náhodných textů."
+
+[demo_property_wrong]
+en = "The function has the defect"
+cs = "Funkce obsahuje chybu"
+
+[demo_property_awaited]
+en = "The test waits for the check (await)"
+cs = "Test na kontrolu čeká (await)"
+
+[demo_property_seed]
+en = "Seed"
+cs = "Semínko"
+
+[demo_property_run]
+en = "Run the test"
+cs = "Spustit test"
+
+[demo_property_passed]
+en = "The test passed."
+cs = "Test prošel."
+
+[demo_property_failed]
+en = "The test failed."
+cs = "Test selhal."
+
+[demo_property_clean]
+en = "The check found no counterexample."
+cs = "Kontrola nenašla žádný protipříklad."
+
+[demo_property_found]
+en = "The check found a counterexample."
+cs = "Kontrola našla protipříklad."
+
+[demo_property_first]
+en = "First failing text"
+cs = "První text, který selhal"
+
+[demo_property_smallest]
+en = "The smallest one"
+cs = "Ten nejmenší"
+
+[demo_property_got]
+en = "What the function returned"
+cs = "Co funkce vrátila"
+
+[demo_property_length]
+en = "length"
+cs = "délka"
+
+[demo_property_limit]
+en = "limit"
+cs = "limit"

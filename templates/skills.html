@@ -22,7 +22,7 @@
       <li class="flex">
         <a href="{{ p.permalink }}" class="group flex w-full flex-col rounded-lg bg-white p-5 shadow hover:shadow-lg focus:outline-none focus:ring-4 focus:ring-primary-300 dark:bg-gray-800 dark:focus:ring-primary-800">
           <span class="font-semibold text-gray-900 group-hover:text-primary-700 dark:text-white dark:group-hover:text-primary-300">{{ p.title }}</span>
-          <span class="mt-1 text-sm text-gray-600 line-clamp-3 dark:text-gray-400">{{ p.description }}</span>
+          <span class="mt-1 text-sm text-gray-600 line-clamp-3 dark:text-gray-400" data-quoted>{{ p.description }}</span>
           <span class="tabular mt-auto flex flex-wrap gap-3 pt-3 text-xs text-gray-600 dark:text-gray-400">
             {%- if se.services | length > 0 %}
             <span>{{ trans(key="skill_services", lang=lang) }}: <b class="text-gray-900 dark:text-white">{{ se.services | length }}</b></span>{% endif %}

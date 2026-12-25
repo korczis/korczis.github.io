@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Přenositelný binární formát instrukcí, ve kterém běží v prohlížeči kód zkompilovaný z C, C++, Rustu a dalších jazyků téměř nativní rychlostí."
 aliases = ["Wasm"]
 reference = { title = "MDN: WebAssembly", url = "https://developer.mozilla.org/en-US/docs/WebAssembly" }
-pages = ["blog/guess-first-then-run-both.cs.md", "blog/one-wrong-bit-makes-two.cs.md", "blog/read-the-punch-before-the-filter.cs.md", "blog/unknown-is-not-silence.cs.md", "projects/ai.cs.md", "projects/science.cs.md", "projects/security.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md"]
-related = ["rust", "javascript", "repository", "alpine-js", "apache-echarts", "flowbite-pro", "html", "rhai"]
+pages = ["academy/_index.cs.md", "academy/a-floor-you-can-prove.cs.md", "blog/guess-first-then-run-both.cs.md", "blog/one-wrong-bit-makes-two.cs.md", "blog/read-the-punch-before-the-filter.cs.md", "blog/unknown-is-not-silence.cs.md", "projects/ai.cs.md", "projects/science.cs.md", "projects/security.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md"]
+related = ["rust", "javascript", "repository", "rhai", "alpine-js", "apache-echarts", "flowbite-pro", "html"]
 og_title = "WebAssembly: slovník"
 og_image = "og/cs-glossary-webassembly.png"
 keywords = ["WebAssembly", "Technologie", "Slovník", "Tomáš Korčák"]

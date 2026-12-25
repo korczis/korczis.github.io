@@ -117,6 +117,14 @@ Client work under confidentiality agreements, anonymised: sector and roles decla
 - [Real-estate developer: LLM agents](https://korczis.github.io/cases/real-estate/): Anonymised case study, real-estate developer: architect, lead engineer, AI engineer and data engineer; LLM agents and decision support.
 - [Investment group: OSINT investigation](https://korczis.github.io/cases/financial-group/): Anonymised case study, financial and investment group: investigator and advisor; OSINT investigation and due diligence.
 
+## Academy
+
+Lessons in English and Czech on how this site checks itself, each with a live demonstration, the code from the repository and tasks with answers.
+
+- [A picture nobody draws](https://korczis.github.io/academy/picture-from-text/): Turn a text into its own picture: read its diagram, table or code, draw it as SVG and refuse a picture that no longer matches the words.
+- [A test that can fail](https://korczis.github.io/academy/property-that-bites/): State what must hold for every input, let the machine look for a counterexample, and prove that your test is able to fail before you trust it.
+- [A floor you can prove](https://korczis.github.io/academy/a-floor-you-can-prove/): Build a quality gate that padding cannot cheat: measure in Rust, judge by a Rhai script, run it in the browser and prove the definition in Lean.
+
 ## Blog
 
 Short dated posts, each in English and Czech; Atom feeds https://korczis.github.io/atom.xml and https://korczis.github.io/cs/atom.xml.
@@ -159,6 +167,7 @@ Short dated posts, each in English and Czech; Atom feeds https://korczis.github.
 
 - [Tomas Korcak](https://korczis.github.io/): Tomas Korcak, staff engineer for AI agent infrastructure (Elixir, Rust): technical due diligence before a deal, and AI agents whose work you can check.
 - [About](https://korczis.github.io/about/): Tomas Korcak (korczis), staff engineer for AI agent infrastructure in Brno, open to remote roles: the CV, my languages over the years, and where to find the work.
+- [Academy](https://korczis.github.io/academy/): Short lessons on how this site checks itself, each with a live demonstration, the code as the repository has it, and tasks with answers.
 - [Blog](https://korczis.github.io/blog/): Short dated posts on evidence, AI agents and the tools behind this site, each in English and Czech, tagged and in one Atom feed per language.
 - [Case studies](https://korczis.github.io/cases/): Anonymised client work under confidentiality agreements: sector, my role, measured scale and what was delivered; every figure labelled measured or inferred.
 - [Glossary](https://korczis.github.io/glossary/): The 286 terms this site explains itself with: languages, technologies and concepts, each defined, sourced and linked to every page that uses it.

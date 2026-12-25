@@ -16,8 +16,8 @@ kind = "language"
 definition = "Textový jazyk pro diagramy (vývojové diagramy, sekvence, stavové automaty) vykreslované ze zdroje podobného Markdownu."
 aliases = []
 reference = { title = "Mermaid documentation", url = "https://mermaid.js.org/intro/" }
-pages = ["blog/daily-bilingual-blog.cs.md", "work/algoglyph.cs.md", "work/comtesse.cs.md", "work/homenet-public.cs.md", "work/prismatic-majordomus.cs.md"]
-related = ["commit", "open-source", "repository", "apache-echarts", "flowbite-pro", "github-actions", "github-pages", "javascript"]
+pages = ["academy/picture-from-text.cs.md", "blog/daily-bilingual-blog.cs.md", "work/algoglyph.cs.md", "work/comtesse.cs.md", "work/homenet-public.cs.md", "work/prismatic-majordomus.cs.md"]
+related = ["commit", "javascript", "open-source", "repository", "apache-echarts", "flowbite-pro", "github-actions", "github-pages"]
 og_title = "Mermaid: slovník"
 og_image = "og/cs-glossary-mermaid.png"
 keywords = ["Mermaid", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

@@ -93,14 +93,56 @@
             "case",
             "page",
             "blog",
-            "post"
+            "post",
+            "lesson"
           ],
-          "description": "Which JSON-LD page type templates/partials/seo.html emits. blog: the blog (a Blog of BlogPostings); post: one blog post (a BlogPosting). page: a plain WebPage."
+          "description": "Which JSON-LD page type templates/partials/seo.html emits. blog: the blog (a Blog of BlogPostings); post: one blog post (a BlogPosting). lesson: one lesson of the academy (a LearningResource). page: a plain WebPage."
         },
         "category": {
           "type": "string",
           "pattern": "^[a-z]+$",
           "description": "Category pages only: a key of [categories] in data/projects.toml."
+        },
+        "demo": {
+          "enum": [
+            "picture",
+            "property",
+            "depth"
+          ],
+          "description": "Lessons only: the demonstration of templates/partials/academy-demo.html."
+        },
+        "minutes": {
+          "type": "integer",
+          "minimum": 5,
+          "description": "Lessons only: how long the lesson takes with its demonstration and tasks."
+        },
+        "tasks": {
+          "type": "array",
+          "minItems": 3,
+          "description": "Lessons only: what the reader tries, with the answer to check oneself by.",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "ask",
+              "answer"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z-]+$"
+              },
+              "ask": {
+                "type": "string",
+                "minLength": 20
+              },
+              "answer": {
+                "type": "string",
+                "minLength": 20
+              }
+            }
+          }
         },
         "keywords": {
           "type": "array",

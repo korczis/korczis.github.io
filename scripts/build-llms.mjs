@@ -144,6 +144,7 @@ const sectionPages = (dir) => contentPages()
 for (const [dir, heading, note] of [
   ['services', '## Services', `What I offer: each page says when the service fits, its method step by step, its sources, deliverables and limits, answers questions and links the evidence. In full: ${base}/llms-full.txt.`],
   ['cases', '## Case studies', 'Client work under confidentiality agreements, anonymised: sector and roles declared, period and scale measured and rounded, capabilities inferred (labelled so).'],
+  ['academy', '## Academy', 'Lessons in English and Czech on how this site checks itself, each with a live demonstration, the code from the repository and tasks with answers.'],
   ['blog', '## Blog', `Short dated posts, each in English and Czech; Atom feeds ${base}/atom.xml and ${base}/cs/atom.xml.`],
 ]) {
   const list = sectionPages(dir);

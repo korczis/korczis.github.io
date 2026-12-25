@@ -1,0 +1,66 @@
+{#- The demonstration of a lesson, by its front matter (extra.demo): "picture" and "property" compute
+    with scripts/lib/demos.mjs through static/js/components/academy.js, "depth" is the laboratory of
+    /quality/. All three run the site's own code in the reader's browser. -#}
+{%- set demo = page.extra.demo -%}
+{%- set field = "block w-full rounded-lg border border-gray-300 bg-gray-50 p-3 text-gray-900 focus:border-primary-500 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white" -%}
+{%- if demo == "depth" %}{% include "partials/depth-lab.html" %}{% else %}
+{%- if demo == "picture" %}{% set mount = "pictureDemo" %}{% else %}{% set mount = "propertyDemo" %}{% endif %}
+{% <card labelledby="demo-title" attrs={'data-demo="' ~ demo ~ '" x-data="' ~ mount ~ '" data-title="' ~ page.title ~ '"'}> %}
+  {{ <card_head id="demo-title" title={trans(key="demo_" ~ demo ~ "_title", lang=lang)} lead={trans(key="demo_" ~ demo ~ "_lead", lang=lang)} /> }}
+  <noscript><p class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="demo_picture_noscript", lang=lang) }}</p></noscript>
+  {%- if demo == "picture" %}
+  <template x-ref="sample">{% if lang == "cs" %}## Trasa
+
+| Mapa | Kroky |
+| --- | --- |
+| Bludiště | 219 |
+| Město | 84 |
+| Louka | 17 |{% else %}## The route
+
+| Map | Steps |
+| --- | --- |
+| Maze | 219 |
+| Town | 84 |
+| Meadow | 17 |{% endif %}</template>
+  <div class="grid grid-cols-1 gap-4 xl:grid-cols-2">
+    <div>
+      <label for="demo-text" class="mb-2 block text-sm font-medium text-gray-900 dark:text-white">{{ trans(key="demo_picture_text", lang=lang) }}</label>
+      <textarea id="demo-text" x-model.debounce.200ms="text" rows="11" spellcheck="false" class="{{ field }} font-mono text-base"></textarea>
+    </div>
+    <figure aria-live="polite">
+      <img x-cloak x-show="src" :src="src" :alt="alt" width="1200" height="630" class="aspect-[1200/630] w-full rounded-lg bg-gray-900 object-contain">
+      <figcaption class="mt-2 text-sm text-gray-600 dark:text-gray-400">{{ trans(key="demo_picture_kind", lang=lang) }}: <code x-text="kind" data-demo-kind></code></figcaption>
+    </figure>
+  </div>
+  {%- else %}
+  <form class="grid grid-cols-1 gap-4 xl:grid-cols-2" @submit.prevent="run()">
+    <div class="space-y-3">
+      {%- for o in ["wrong", "awaited"] %}
+      <label class="flex min-h-11 cursor-pointer items-center gap-3 text-gray-900 dark:text-white"><input type="checkbox" x-model="{{ o }}" name="{{ o }}" class="h-5 w-5 rounded border-gray-300 bg-gray-50 text-primary-700 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-700">{{ trans(key="demo_property_" ~ o, lang=lang) }}</label>
+      {%- endfor %}
+      <div class="flex items-end gap-3">
+        <div class="min-w-0 flex-1"><label for="demo-seed" class="mb-2 block text-sm font-medium text-gray-900 dark:text-white">{{ trans(key="demo_property_seed", lang=lang) }}</label>
+        <input id="demo-seed" type="number" min="0" x-model="seed" class="{{ field }} tabular min-h-11 text-base"></div>
+        <button type="submit" class="min-h-11 rounded-lg bg-primary-700 px-5 text-sm font-medium text-white hover:bg-primary-800 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:bg-primary-600 dark:hover:bg-primary-700 dark:focus:ring-primary-800">{{ trans(key="demo_property_run", lang=lang) }}</button>
+      </div>
+    </div>
+    <div aria-live="polite" class="min-w-0">
+      <template x-if="result">
+        <div data-demo-result class="space-y-3">
+          <p class="text-lg font-semibold" :class="result.passed ? 'text-green-700 dark:text-green-400' : 'text-red-700 dark:text-red-400'"><span x-show="result.passed">{{ trans(key="demo_property_passed", lang=lang) }}</span><span x-show="!result.passed">{{ trans(key="demo_property_failed", lang=lang) }}</span></p>
+          <p class="text-gray-900 dark:text-white"><span x-show="result.found.ok">{{ trans(key="demo_property_clean", lang=lang) }}</span><span x-show="!result.found.ok">{{ trans(key="demo_property_found", lang=lang) }}</span></p>
+          <template x-if="!result.found.ok">
+            <dl class="space-y-2 text-sm">
+              {%- for k in ["first", "smallest", "got"] %}
+              <div><dt class="text-gray-600 dark:text-gray-400">{{ trans(key="demo_property_" ~ k, lang=lang) }} ({{ trans(key="demo_property_length", lang=lang) }} <span x-text="`${result.found.{{ k }}.length}`"></span>, {{ trans(key="demo_property_limit", lang=lang) }} <span x-text="result.found.max"></span>)</dt><dd class="break-words font-mono text-gray-900 dark:text-white" x-text="result.found.{{ k }}"></dd></div>
+              {%- endfor %}
+            </dl>
+          </template>
+        </div>
+      </template>
+    </div>
+  </form>
+  {%- endif %}
+{% </card> %}
+<script src="{{ get_url(path='js/components/academy.js', cachebust=true) }}" defer></script>
+{%- endif %}

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Formát prostého textu, jehož jednoduché značky (nadpisy, seznamy, odkazy) se vykreslují jako HTML; píšou se v něm README i stránky tohoto webu."
 aliases = []
 reference = { title = "CommonMark", url = "https://commonmark.org/" }
-pages = ["blog/_index.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/one-paragraph-on-sixty-pages.cs.md", "blog/three-programs-called-awk.cs.md", "work/books.cs.md", "work/corvidae.cs.md", "work/datasciencecoursera.cs.md", "work/ght.cs.md", "work/ideas.cs.md", "work/marketing-ideas.cs.md", "work/past.cs.md", "work/prismatic-blog.cs.md", "work/reading.cs.md", "work/tinder-nomics.cs.md"]
-related = ["commit", "open-source", "repository", "blog", "zola", "github-actions", "i18n", "majordomus"]
+pages = ["academy/_index.cs.md", "academy/picture-from-text.cs.md", "blog/_index.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/one-paragraph-on-sixty-pages.cs.md", "blog/three-programs-called-awk.cs.md", "work/books.cs.md", "work/corvidae.cs.md", "work/datasciencecoursera.cs.md", "work/ght.cs.md", "work/ideas.cs.md", "work/marketing-ideas.cs.md", "work/past.cs.md", "work/prismatic-blog.cs.md", "work/reading.cs.md", "work/tinder-nomics.cs.md"]
+related = ["commit", "open-source", "repository", "blog", "zola", "github-actions", "i18n", "javascript"]
 og_title = "Markdown: slovník"
 og_image = "og/cs-glossary-markdown.png"
 keywords = ["Markdown", "Technologie", "Slovník", "Tomáš Korčák"]
