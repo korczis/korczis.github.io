@@ -119,4 +119,4 @@ Stejný zvyk funguje u každé kontroly. Linter dostane soubor s chybou. Brána 
 
 ## Kam dál
 
-Náhodné vstupy najdou protipříklad, ale nikdy nedokážou, že žádný není. U malé definice můžete mít i důkaz a ten vznikne v [poslední lekci](@/academy/a-floor-you-can-prove.cs.md).
+Náhodné vstupy najdou protipříklad, ale nikdy nedokážou, že žádný není. U malé definice můžete mít i důkaz a ten vznikne v [další lekci](@/academy/a-floor-you-can-prove.cs.md).

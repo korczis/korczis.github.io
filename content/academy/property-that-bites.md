@@ -119,4 +119,4 @@ The same habit works for any check. A linter gets a file with the mistake. A dep
 
 ## Where to go next
 
-Random inputs find a counterexample; they never prove that there is none. For a small definition you can have the proof as well, and [the last lesson](@/academy/a-floor-you-can-prove.md) does it.
+Random inputs find a counterexample; they never prove that there is none. For a small definition you can have the proof as well, and [the next lesson](@/academy/a-floor-you-can-prove.md) does it.

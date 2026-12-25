@@ -39,18 +39,18 @@
       "sources": 7,
       "words": 400
     },
-    "pages": 8,
+    "pages": 10,
     "parts": {
       "figures": {
         "least": 1,
         "median": 1
       },
       "own": {
-        "least": 345,
-        "median": 1054
+        "least": 380,
+        "median": 1045
       },
       "sections": {
-        "least": 8,
+        "least": 9,
         "median": 12
       },
       "sources": {
@@ -58,7 +58,7 @@
         "median": 8
       },
       "words": {
-        "least": 425,
+        "least": 470,
         "median": 1150
       }
     }
@@ -206,8 +206,8 @@
         "median": 19
       },
       "own": {
-        "least": 6103,
-        "median": 6200
+        "least": 6105,
+        "median": 6202
       },
       "sections": {
         "least": 32,
@@ -218,8 +218,8 @@
         "median": 95
       },
       "words": {
-        "least": 7016,
-        "median": 7356
+        "least": 7023,
+        "median": 7363
       }
     }
   },

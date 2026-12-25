@@ -11,7 +11,7 @@ import { lessons } from './build-academy.mjs';
 import { blockOf, commandsMissing, embed } from './lib/academy.mjs';
 import { cliArgs } from './lib/cli.mjs';
 import { clip } from './lib/clip.mjs';
-import { CUTS, pictureOf, property, random, report } from './lib/demos.mjs';
+import { CUTS, entries, pictureOf, property, random, ratchet, report, shrink } from './lib/demos.mjs';
 
 if (!process.env.NODE_TEST_CONTEXT) cliArgs();
 const check = (p) => fc.assert(p, { seed: 20261225, numRuns: 300 });
@@ -99,6 +99,20 @@ test('without await the test passes whatever the check finds', async () => {
   assert.deepEqual(await outcome('wrong', false), [true, false]);
   assert.deepEqual(await outcome('right', true), [true, true]);
   assert.deepEqual(await outcome('right', false), [true, true]);
+});
+
+test('a tolerated list refuses what is new and what is gone, and only ever shrinks', async () => {
+  assert.deepEqual(entries(' a \n\nb\na\n'), ['a', 'b']);
+  assert.deepEqual(ratchet(['a', 'c'], ['a', 'b']), { ok: false, added: ['c'], stale: ['b'] });
+  assert.equal(ratchet(['a'], ['a']).ok, true);
+  const list = fc.uniqueArray(fc.constantFrom('a', 'b', 'c', 'd', 'e'));
+  await check(fc.asyncProperty(list, list, async (found, tolerated) => {
+    const kept = shrink(found, tolerated);
+    assert.ok(kept.every((x) => tolerated.includes(x)), 'nothing new enters');
+    assert.deepEqual(shrink(found, kept), kept, 'writing twice changes nothing');
+    const after = ratchet(found, kept);
+    assert.deepEqual([after.stale, after.added], [[], found.filter((x) => !tolerated.includes(x))], 'what was refused stays refused');
+  }));
 });
 
 test('a cut stays within its limit, counted or measured, and ends between words', async () => {

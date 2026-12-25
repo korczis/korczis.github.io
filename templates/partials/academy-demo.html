@@ -1,10 +1,10 @@
-{#- The demonstration of a lesson, by its front matter (extra.demo): "picture" and "property" compute
+{#- The demonstration of a lesson, by its front matter (extra.demo): "picture", "property" and "ratchet" compute
     with scripts/lib/demos.mjs through static/js/components/academy.js, "depth" is the laboratory of
-    /quality/. All three run the site's own code in the reader's browser. -#}
+    /quality/. All of them run the site's own code in the reader's browser. -#}
 {%- set demo = page.extra.demo -%}
 {%- set field = "block w-full rounded-lg border border-gray-300 bg-gray-50 p-3 text-gray-900 focus:border-primary-500 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white" -%}
 {%- if demo == "depth" %}{% include "partials/depth-lab.html" %}{% else %}
-{%- if demo == "picture" %}{% set mount = "pictureDemo" %}{% else %}{% set mount = "propertyDemo" %}{% endif %}
+{%- set mount = demo ~ "Demo" %}
 {% <card labelledby="demo-title" attrs={'data-demo="' ~ demo ~ '" x-data="' ~ mount ~ '" data-title="' ~ page.title ~ '"'}> %}
   {{ <card_head id="demo-title" title={trans(key="demo_" ~ demo ~ "_title", lang=lang)} lead={trans(key="demo_" ~ demo ~ "_lead", lang=lang)} /> }}
   <noscript><p class="text-sm text-gray-600 dark:text-gray-400">{{ trans(key="demo_picture_noscript", lang=lang) }}</p></noscript>
@@ -19,6 +19,29 @@
       <img x-cloak x-show="src" :src="src" :alt="alt" width="1200" height="630" class="aspect-[1200/630] w-full rounded-lg bg-gray-900 object-contain">
       <figcaption class="mt-2 text-sm text-gray-600 dark:text-gray-400">{{ trans(key="demo_picture_kind", lang=lang) }}: <code x-text="kind" data-demo-kind></code></figcaption>
     </figure>
+  </div>
+  {%- elif demo == "ratchet" %}
+  <div class="grid grid-cols-1 gap-4 xl:grid-cols-2">
+    {%- for k in ["found", "tolerated"] %}
+    <div>
+      <label for="demo-{{ k }}" class="mb-2 block text-sm font-medium text-gray-900 dark:text-white">{{ trans(key="demo_ratchet_" ~ k, lang=lang) }}</label>
+      <textarea id="demo-{{ k }}" x-model.debounce.200ms="{{ k }}" rows="6" spellcheck="false" class="{{ field }} font-mono text-base"></textarea>
+    </div>
+    {%- endfor %}
+  </div>
+  <div aria-live="polite" class="mt-4 space-y-3">
+    <template x-if="result">
+      <div data-demo-result class="space-y-3">
+        <p class="text-lg font-semibold" :class="result.ok ? 'text-green-700 dark:text-green-400' : 'text-red-700 dark:text-red-400'"><span x-show="result.ok">{{ trans(key="demo_ratchet_passed", lang=lang) }}</span><span x-show="!result.ok">{{ trans(key="demo_ratchet_refused", lang=lang) }}</span></p>
+        {%- for k in ["added", "stale"] %}
+        <div x-show="result.{{ k }}.length" data-demo-{{ k }}>
+          <p class="text-gray-900 dark:text-white">{{ trans(key="demo_ratchet_" ~ k, lang=lang) }}</p>
+          <ul class="ml-5 list-disc text-gray-700 dark:text-gray-300"><template x-for="x in result.{{ k }}" :key="x"><li><code class="break-words" x-text="x"></code></li></template></ul>
+        </div>
+        {%- endfor %}
+      </div>
+    </template>
+    <button type="button" @click="write()" class="min-h-11 rounded-lg bg-primary-700 px-5 text-sm font-medium text-white hover:bg-primary-800 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:bg-primary-600 dark:hover:bg-primary-700 dark:focus:ring-primary-800">{{ trans(key="demo_ratchet_write", lang=lang) }}</button>
   </div>
   {%- else %}
   <form class="grid grid-cols-1 gap-4 xl:grid-cols-2" @submit.prevent="run()">

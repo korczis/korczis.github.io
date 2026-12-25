@@ -1,7 +1,7 @@
 // What the academy's demonstrations compute, bundled for the browser as KorczisDemos
 // (scripts/vendor.mjs) and tested in Node (scripts/check-academy.mjs): the picture of a text the
-// reader types, by the code that draws every post's picture, and a property check whose defect and
-// whose missing `await` the reader switches on.
+// reader types, by the code that draws every post's picture, a property check whose defect and whose
+// missing `await` the reader switches on, and a list of tolerated findings that may only shrink.
 import { clip } from './clip.mjs';
 import { accentOf, cover, describe, figureOf } from './post-art.mjs';
 
@@ -55,3 +55,17 @@ export async function report(cut, { awaited, ...options }) {
   const found = await check;
   return { passed: found.ok, found };
 }
+
+// The lines of a list as a person types it: trimmed, without empty ones, each once.
+export const entries = (text) => [...new Set(text.split('\n').map((line) => line.trim()).filter(Boolean))];
+
+// What a gate finds against the list it tolerates. A finding outside the list is refused, and so is
+// an entry nobody finds any more: left in, it would excuse the same defect when it comes back.
+export function ratchet(found, tolerated) {
+  const added = found.filter((x) => !tolerated.includes(x));
+  const stale = tolerated.filter((x) => !found.includes(x));
+  return { ok: !added.length && !stale.length, added, stale };
+}
+
+// The list a person may write back: what it held and is still found. Nothing new ever enters.
+export const shrink = (found, tolerated) => tolerated.filter((x) => found.includes(x));
