@@ -44,7 +44,7 @@ PHP jsem psal ve 2 veřejných repozitářích, od roku 2019 do 2026.
 
 K čemu to sloužilo: [Systémy a infrastruktura](@/projects/systems.cs.md) (1) a [Web](@/projects/web.cs.md) (1).
 
-Naposledy: [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, surovými daty, JSON API a opravou vlastního prvního výsledku; [docks](@/work/docks.cs.md).
+Naposledy: [Nette benchmark](@/work/nette-benchmark.cs.md): Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku; [docks](@/work/docks.cs.md).
 
 1 z těchto projektů běží jako živý web.
 

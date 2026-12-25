@@ -44,7 +44,7 @@ I have written PHP in 2 public repositories, from 2019 to 2026.
 
 What it was for: [Systems and infrastructure](@/projects/systems.md) (1) and [Web](@/projects/web.md) (1).
 
-Most recently: [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result; [docks](@/work/docks.md): Repository containing useful Dockerfile(s).
+Most recently: [Nette benchmark](@/work/nette-benchmark.md): A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result; [docks](@/work/docks.md): Repository containing useful Dockerfile(s).
 
 1 of these projects runs as a live site.
 

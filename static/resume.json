@@ -712,7 +712,7 @@
   },
   {
    "name": "Nette benchmark",
-   "description": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, a response cache and static files, on several machines with intervals. With a paper, the raw data, a JSON API and the correction of its own first result.",
+   "description": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
    "url": "https://korczis.github.io/nette-benchmark/",
    "keywords": [
     "PHP",

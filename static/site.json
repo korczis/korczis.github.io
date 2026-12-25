@@ -9697,7 +9697,7 @@
    "url": "https://korczis.github.io/cs/work/nette-benchmark/",
    "lang": "cs",
    "title": "Nette benchmark: Web, JavaScript, 2026 · Tomáš Korčák",
-   "description": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly.",
+   "description": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-nette-benchmark.png",
