@@ -14,6 +14,8 @@ seo_title = "Haskell (programming language)"
 term = "haskell"
 kind = "language"
 definition = "A purely functional language with lazy evaluation and a strong type system; a place to learn to think in types."
+how = "Nothing is computed until its value is needed, so an endless list is an ordinary thing. Functions cannot have hidden effects: reading a file shows in the type. Type classes say what operations a type supports, and types are mostly inferred."
+limits = "Laziness makes memory use hard to predict, because unevaluated work piles up. Real programs lean on many language extensions. The way to the first useful program is long, though what is learned applies elsewhere."
 aliases = ["Cabal"]
 reference = { title = "haskell.org", url = "https://www.haskell.org/" }
 pages = ["projects/learning.md", "projects/science.md", "work/happ.md", "work/haskell-world.md", "work/skull-haskell.md"]

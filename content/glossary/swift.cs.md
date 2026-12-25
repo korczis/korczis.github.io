@@ -14,6 +14,8 @@ seo_title = "Swift (programovací jazyk)"
 term = "swift"
 kind = "language"
 definition = "Jazyk Applu pro aplikace na iOS a macOS."
+how = "Hodnoty, jako jsou struktury, se kopírují, třídy se sdílejí a paměť se uvolní podle počtu odkazů, když zmizí poslední. Typ optional říká, že hodnota může chybět, a nutí kód to řešit. Od verze 6 umí překladač ověřit, že vlákna nesdílejí data nebezpečně."
+limits = "Dva objekty, které na sebe ukazují, se nikdy neuvolní, pokud jeden odkaz není slabý. Dlouhé výrazy umí typovou kontrolu udolat. Běží i na Linuxu a Windows, většina knihoven ale počítá se systémy Applu."
 aliases = []
 reference = { title = "swift.org", url = "https://www.swift.org/documentation/" }
 pages = ["projects/knowledge.cs.md", "projects/tools.cs.md", "work/bc-apple.cs.md", "work/happ.cs.md", "work/minervaeye.cs.md", "work/oscilla.cs.md", "work/readingphonenumbersinrealtime.cs.md"]

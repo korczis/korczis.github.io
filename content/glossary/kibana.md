@@ -14,6 +14,8 @@ seo_title = "Kibana (technology)"
 term = "kibana"
 kind = "technology"
 definition = "The dashboard and exploration interface of the Elastic stack, over data stored in Elasticsearch."
+how = "Each view is a query sent to Elasticsearch and drawn in the browser. A time range and filters at the top apply to all panels of a dashboard. In the exploring view one reads single documents and narrows them down step by step."
+limits = "It reads only that one kind of store, and its version must match. Counts of distinct values are approximate. Dashboards are saved in the cluster, so they should be exported and kept with the code."
 aliases = []
 reference = { title = "Kibana Guide", url = "https://www.elastic.co/guide/en/kibana/current/index.html" }
 pages = ["work/cluster-kubernetes.md", "work/happ.md", "work/microcrawler-js.md", "work/server-ansible.md", "work/test-elixir.md"]

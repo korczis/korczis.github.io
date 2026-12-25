@@ -14,6 +14,8 @@ seo_title = "Velké jazykové modely"
 term = "llm"
 kind = "technology"
 definition = "Velké jazykové modely: neuronové sítě trénované na textu, které generují, shrnují, klasifikují a vytěžují přirozený jazyk, používané přes prompty a nástroje."
+how = "Text se rozdělí na tokeny a síť spočítá, jak pravděpodobně který následuje, s vahou všeho předchozího. Jeden se vybere, přidá a krok se opakuje. Po učení z obrovského množství textu se model podle hodnocení lidí doladí, aby plnil pokyny."
+limits = "Vyrábí pravděpodobné, ne pravdivé, a spolehlivě nepozná, kdy hádá. O tom, co přišlo po učení, neví, pokud to nedostane. Na stejnou otázku může odpovědět různě, takže se kvalita měří na mnoha příkladech, ne na jednom."
 aliases = ["LLM prompting", "large language model"]
 reference = { title = "Anthropic: Claude documentation", url = "https://docs.anthropic.com/" }
 pages = ["hire-machines.cs.md", "skills/media-forensics.cs.md", "work/comtesse.cs.md", "work/edna.cs.md", "work/past.cs.md"]

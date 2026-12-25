@@ -14,6 +14,8 @@ seo_title = "OSINT (koncept)"
 term = "osint"
 kind = "concept"
 definition = "Zpravodajství z otevřených zdrojů: poznání vystavěné z veřejně dostupných zdrojů, kde každé tvrzení vede ke svému zdroji."
+how = "Otázka se převede na věci, které lze dohledat, vyberou se zdroje a každá odpověď se uloží s adresou a časem. Zjištění se pak porovnají mezi zdroji, které neopisují jeden od druhého, a co zůstává nejisté, se tak i zapíše."
+limits = "Veřejné neznamená volně použitelné: na údaje o lidech se dál vztahuje ochrana osobních údajů. Dva weby, které opakují jeden článek, jsou jediný zdroj. Prázdný výsledek může jen ukazovat, kde nikdo nehledal."
 aliases = []
 reference = { title = "OSINT (Wikipedia)", url = "https://en.wikipedia.org/wiki/Open-source_intelligence" }
 pages = ["_index.cs.md", "about.cs.md", "cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "hire.cs.md", "projects/_index.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/digital-investigation.cs.md", "services/reputation-intelligence.cs.md", "skills/_index.cs.md", "skills/osint-investigation.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

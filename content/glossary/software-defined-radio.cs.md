@@ -14,6 +14,8 @@ seo_title = "Software-defined radio (technologie)"
 term = "software-defined-radio"
 kind = "technology"
 definition = "Rádio, ve kterém filtrování a demodulace běží v softwaru nad surovými vzorky z levných přijímačů jako RTL-SDR a HackRF."
+how = "Přijímač posune pásmo kmitočtů dolů a převede ho na dvojice čísel, miliony za sekundu. Zbytek je výpočet: filtr vybere stanici a demodulátor ze změn fáze nebo síly udělá zvuk či bity. Jiný program z něj udělá jiné rádio."
+limits = "Levný přijímač má osm bitů, takže silný soused slabý signál přehluší; anténa rozhoduje víc než program. Rychlost vzorkování omezuje šířku, kterou je najednou vidět. Příjem a hlavně vysílání upravuje zákon."
 aliases = ["SDR", "HackRF", "RTL-SDR", "liquid-dsp"]
 reference = { title = "GNU Radio: what is SDR", url = "https://wiki.gnuradio.org/index.php/What_Is_GNU_Radio" }
 pages = ["blog/one-wrong-bit-makes-two.cs.md", "work/magic.cs.md", "work/waveglass.cs.md"]

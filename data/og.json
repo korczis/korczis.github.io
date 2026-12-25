@@ -7,6 +7,31 @@
    "png": "78ab6998cb292662",
    "by": "pngquant 3.0.3"
   },
+  "academy": {
+   "svg": "3dc2a1b4b1e06f0c",
+   "png": "cd844f0f519b8a6c",
+   "by": "pngquant 3.0.3"
+  },
+  "academy-a-floor-you-can-prove": {
+   "svg": "8fbfac6fadd8af2f",
+   "png": "2a5d11d96e93381f",
+   "by": "pngquant 3.0.3"
+  },
+  "academy-a-list-that-only-shrinks": {
+   "svg": "4ebec1694c871979",
+   "png": "d1e6a728a09afc9b",
+   "by": "pngquant 3.0.3"
+  },
+  "academy-picture-from-text": {
+   "svg": "82aaf44a23544cd9",
+   "png": "58f4e2a88af2cedc",
+   "by": "pngquant 3.0.3"
+  },
+  "academy-property-that-bites": {
+   "svg": "8af93e88194bc217",
+   "png": "ba43b8d14cf47990",
+   "by": "pngquant 3.0.3"
+  },
   "blog": {
    "svg": "488fb387a44b5bab",
    "png": "bb8bc0a2e2e4178c",
@@ -250,6 +275,31 @@
   "cs-about": {
    "svg": "a425233f26af46e6",
    "png": "b3222ae5ef145b76",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-academy": {
+   "svg": "54fd74736ae4e620",
+   "png": "e37e99547f3f941e",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-academy-a-floor-you-can-prove": {
+   "svg": "d1d2071ea31e71c8",
+   "png": "a24a77ae92244d9f",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-academy-a-list-that-only-shrinks": {
+   "svg": "a954f627d2d64331",
+   "png": "6c79a965039ba370",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-academy-picture-from-text": {
+   "svg": "c603cdb14aec455c",
+   "png": "f32a41cec751a6ea",
+   "by": "pngquant 3.0.3"
+  },
+  "cs-academy-property-that-bites": {
+   "svg": "9b3c5d71c1d0342b",
+   "png": "9050e49b53f6fa9d",
    "by": "pngquant 3.0.3"
   },
   "cs-blog": {

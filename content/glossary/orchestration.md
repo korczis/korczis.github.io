@@ -14,6 +14,8 @@ seo_title = "Orchestration (concept)"
 term = "orchestration"
 kind = "concept"
 definition = "Coordinating many automated steps, services or agents (queues, workflows, schedules) so they run in the right order and recover when one fails."
+how = "The work is described as steps with their dependencies, and one component keeps the state of each: waiting, running, done or failed. It starts what is ready, repeats what failed after a growing pause, and after its own restart continues from the stored state."
+limits = "Repeating is safe only when a step may run twice without harm. The coordinator is one more thing that can fail. Steps that merely follow each other need a script, not an orchestrator."
 aliases = []
 reference = { title = "Orchestration in computing (Wikipedia)", url = "https://en.wikipedia.org/wiki/Orchestration_(computing)" }
 pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/when-silence-means-consent.md", "cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/ai-engineering-governance.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "skills/_index.md", "skills/orchestration.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

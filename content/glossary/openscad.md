@@ -14,6 +14,8 @@ seo_title = "OpenSCAD (programming language)"
 term = "openscad"
 kind = "language"
 definition = "A language for solid 3D models described as code: shapes combined by union, difference and transformation, ready for 3D printing."
+how = "Modules call other modules, and the result is a tree of shapes with operations over them. The preview draws an approximation quickly; the full rendering computes the exact solid and exports it. Parameters at the top turn one file into a family of parts."
+limits = "Variables cannot change their value, which surprises programmers. Rounded edges are laborious and slow to compute. For sculpted shapes or drawings with dimensions other programs fit better."
 aliases = []
 reference = { title = "OpenSCAD documentation", url = "https://openscad.org/documentation.html" }
 pages = ["projects/tools.md", "work/3d-print.md"]

@@ -8,8 +8,11 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | --- | --- |
 | `audit-refusals.mjs` | The browser audit is proven against the build it must refuse (rule project.new-code-tested) |
 | `audit-ui.mjs` | UI gate (rule project.ui-quality-gate) |
+| `bench.mjs` | The benchmarks of what this site computes (rule project.rust-core) |
+| `build-academy.mjs` | Writes the code of every lesson of content/academy/ from the files it teaches, and refuses a lesson that has drifted (rule project.academy-in-sync) |
 | `build-cases.mjs` | Derives the case studies |
 | `build-categories.mjs` | Derives one Zola page per category and language, content/projects/&lt;key>[.&lt;lang>].md, from [categories.&lt;key>] in data/projects.toml and data/index.json |
+| `build-core.mjs` | Builds the Rust core (crates/, rule project.rust-core) |
 | `build-glossary.mjs` | Derives the glossary, content/glossary/, from data/glossary.toml |
 | `build-i18n.mjs` | Writes the site's translations from i18n/strings.toml (one table per key, one value per language) into zola.toml, between generated markers |
 | `build-interfaces.mjs` | The site's machine interfaces, derived |
@@ -21,10 +24,13 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `build-resume.mjs` | Derives the owner's CV as JSON Resume 1.0.0 (https://jsonresume.org/schema), one file per language |
 | `build-services.mjs` | Derives the services and the skills |
 | `build-site-json.mjs` | Derives static/site.json |
+| `build-tags.mjs` | Derives data/tags.json, what each tag page says beyond its list of pages (rule project.pages-are-papers) |
 | `build-twins.mjs` | Writes the markdown twin of every built page that declares one (rule project.bot-discoverability) |
 | `build-work.mjs` | Derives one Zola page per original repository, content/work/&lt;slug>.md in every language, and the list page, from data/recent.json (which holds every original repository of data/index.json, the one set |
+| `check-academy.mjs` | Tests of the academy (rule project.academy-in-sync) |
 | `check-blog.mjs` | Gate for rule project.blog-bilingual over content/blog/ |
 | `check-boundary.mjs` | Tests of the publication boundary (scripts/check-nda.mjs, scripts/lib/nda.mjs) with made-up names |
+| `check-core.mjs` | Runs the tests of the Rust core (crates/, rule project.rust-core) with every line counted, and refuses a line of crates/*/src no test ran |
 | `check-data.mjs` | Gate for the site's data, offline |
 | `check-deployed.mjs` | Tests of the deployed-is-current check (scripts/deployed.mjs, rule project.deployed-is-current), offline |
 | `check-derive.mjs` | Unit checks of the derivation's pure rules (scripts/lib/repos.mjs, scripts/lib/derive.mjs), offline, against the fixtures in scripts/fixtures/derive/ |
@@ -39,6 +45,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-i18n.mjs` | Gate for rule project.i18n-everywhere |
 | `check-integrations.mjs` | Tests of the measured relations between projects (scripts/integrations.mjs) on recorded answers, no network |
 | `check-landing.mjs` | Gate for rule project.landing-contract over the built landing (public/index.html and every language's twin, or SITE_DIR) |
+| `check-languages.mjs` | The languages this repository's tooling is written in (rule project.rust-core) |
 | `check-link-graph.mjs` | node --test scripts/check-link-graph.mjs |
 | `check-live.mjs` | Every live project, reached as a reader reaches it, in a real browser (Playwright) |
 | `check-local-ui.mjs` | Proves in a real browser what the local Majordomus UI does with this repository's intents (issue I0004) |
@@ -47,12 +54,14 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `check-noise.mjs` | Unit tests of scripts/lib/noise.mjs, the console errors the browser audit leaves out, on the messages Chrome writes |
 | `check-numerals.mjs` | Number agreement over the built site (rule project.numerals-agree) |
 | `check-og.mjs` | Tests of the social card rules of a built site (scripts/lib/og-site.mjs) on small fixture sites |
+| `check-papers.mjs` | Tests of what makes every page checkable (rules project.pages-are-papers, project.rust-core) |
 | `check-pf.mjs` | Tests of the New Year card (scripts/lib/pf.mjs) on a scratch tree, with a renderer that writes only a PNG header |
 | `check-pictures.mjs` | Tests of the picture gate (scripts/pictures.mjs, rule project.pictures-are-png) on scratch trees |
 | `check-pool.mjs` | Tests of the worker pool the browser audit walks its pages with (scripts/lib/pool.mjs) |
 | `check-posts.mjs` | Tests of the pictures of the blog posts (rule project.blog-pictures) |
 | `check-pre-push.mjs` | Tests of the pre-push hook (.githooks/pre-push) in a scratch repository, with majordomus and npm replaced by recorders |
 | `check-profile.mjs` | Profile gate over the built site (rule project.hire-surfaces) |
+| `check-proofs.mjs` | Checks every Lean proof under crates/*/lean (rule project.rust-core) with the compiler, a warning being an error, and asks of every theorem which axioms it rests on |
 | `check-quality.mjs` | Tests of the quality ratchet (scripts/quality.mjs, rule project.quality-ratchet), offline, on the fixtures in scripts/fixtures/quality/ (a data/ tree and a built site) |
 | `check-refusals.mjs` | Every gate is proven against the build it must refuse (rule project.new-code-tested) |
 | `check-routes.mjs` | Tests of the route derivation and its judgement (scripts/routes.mjs, rule project.every-route-tested) on scratch builds |
@@ -82,6 +91,7 @@ Every generator, fetcher and gate. gates.mjs is the one list of gates; every scr
 | `quality.mjs` | The quality ratchet (rule project.quality-ratchet) |
 | `routes.mjs` | Every route of the built site, derived for the browser suite in tests/e2e |
 | `screens.mjs` | Measures the screens a project publishes and copies them here, so its work page shows the project's own interface in light and in dark (rule project.data-measured |
+| `serve.mjs` | Serves a built site on this machine as GitHub Pages serves it (scripts/routes.mjs answer |
 | `spotlight.mjs` | The landing's spotlight, measured |
 | `vendor.mjs` | Copies the pinned browser bundles and the Inter font out of node_modules so the site self-hosts them (no CDN) |
 | `verify-all.sh` | Runs locally every gate of the one manifest (scripts/gates.mjs |

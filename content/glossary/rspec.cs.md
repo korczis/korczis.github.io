@@ -14,6 +14,8 @@ seo_title = "RSpec (technologie)"
 term = "rspec"
 kind = "technology"
 definition = "Testovací framework pro Ruby ve stylu BDD, se specifikacemi, které se čtou skoro jako běžná angličtina."
+how = "Describe a context staví vnořené skupiny, každý příklad začíná s čistým objektem a let definuje hodnotu spočítanou při prvním použití. Matchery se čtou jako věty a vysvětlí, v čem je rozdíl. Zástupné objekty umí ověřit, že skutečný objekt metodu má."
+limits = "Hluboké vnoření a sdílené pomůcky roztrousí test po celém souboru. Mnoho zástupných objektů testuje napodobeninu, ne program. Věty vypadají jako specifikace, ale zda jsou správné, pozná jen člověk."
 aliases = []
 reference = { title = "RSpec", url = "https://rspec.info/" }
 pages = ["work/apollon.cs.md", "work/csv2psql.cs.md", "work/esri.cs.md", "work/gooddata-connectors-metadata.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "JSON-LD (koncept)"
 term = "json-ld"
 kind = "concept"
 definition = "Propojená data ve formátu JSON vložená do stránky, která vyhledávačům a strojům říkají, o čem stránka je (schema.org)."
+how = "Kontext převádí krátká jména na adresy pojmů, obvykle ze schema.org. Identifikátor dovolí, aby jedna stránka mluvila o téže osobě či věci jako jiná. Je v prvku script, který prohlížeč nespouští a vyhledávač čte."
+limits = "Musí popisovat to, co vidí i návštěvník; tvrzení, která na stránce nejsou, porušují pravidla vyhledávačů. Platná data neslibují bohatší výsledek. Slovník je široký a viditelný účinek má jen malá část."
 aliases = []
 reference = { title = "json-ld.org", url = "https://json-ld.org/" }
 pages = ["_index.cs.md", "blog/daily-bilingual-blog.cs.md", "hire-machines.cs.md", "interfaces.cs.md", "quality.cs.md", "work/sonic-playground.cs.md", "work/vomaste-cz.cs.md"]

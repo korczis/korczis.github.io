@@ -181,7 +181,7 @@
         {%- for b in se.posts %}{% set bp = get_page(path="blog/" ~ b.slug ~ ".md", lang=lang) %}
         <li><p class="text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">{{ trans(key="service_post", lang=lang) }}</p>
           <a class="tap-box {{ link }} inline-flex min-h-6 items-center" href="{{ bp.permalink }}">{{ bp.title }}</a>
-          <p class="text-sm text-gray-600 dark:text-gray-400">{{ bp.description }}</p></li>
+          <p class="text-sm text-gray-600 dark:text-gray-400" data-quoted>{{ bp.description }}</p></li>
         {%- endfor %}
       </ul>
     {% </card> %}

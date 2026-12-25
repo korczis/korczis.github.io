@@ -14,6 +14,8 @@ seo_title = "Flow (technologie)"
 term = "flow"
 kind = "technology"
 definition = "Statický typový checker pro JavaScript od Mety: typové anotace kontrolované před spuštěním a odstraněné při buildu."
+how = "Soubory označené komentářem kontroluje server, který drží typy projektu v paměti a po úpravě znovu projde jen to, čeho se týká. Sleduje, jak se hodnota mění v podmínkách. Anotace odstraní krok sestavení."
+limits = "Mimo Metu skoro všichni zvolili TypeScript, takže typy pro knihovny i pomoc se hledají těžko. Nové verze často rozbijí stávající kód. Kontroluje před spuštěním a nezanechá nic, co by hlídalo data zvenčí."
 aliases = []
 reference = { title = "Flow documentation", url = "https://flow.org/en/docs/" }
 pages = ["skills/chain-of-custody.cs.md", "work/bcnode-old.cs.md"]

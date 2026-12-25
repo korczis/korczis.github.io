@@ -14,6 +14,8 @@ seo_title = "WebSocket (technologie)"
 term = "websocket"
 kind = "technology"
 definition = "Protokol pro trvalé obousměrné spojení mezi prohlížečem a serverem přes jeden TCP socket."
+how = "Spojení začne jako požadavek HTTP, který žádá o povýšení. Jakmile server souhlasí, posílají obě strany zprávy v rámcích, kdy chtějí. Jedno spojení nahradí opakované dotazování a malá zpráva má režii jen několik bajtů."
+limits = "Po přerušení se nic nedoručí znovu: obnovit spojení a dohnat zameškané musí aplikace. Otevřená spojení drží paměť serveru a komplikují rozkládání zátěže. Když mluví jen server, jsou jednodušší server-sent events."
 aliases = []
 reference = { title = "MDN: The WebSocket API", url = "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API" }
 pages = ["work/openttd-prismatic-bridge.cs.md"]

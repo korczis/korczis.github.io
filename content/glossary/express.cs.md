@@ -14,6 +14,8 @@ seo_title = "Express (technologie)"
 term = "express"
 kind = "technology"
 definition = "Minimalistický webový framework pro Node.js: routy a middleware pro HTTP servery a API."
+how = "Aplikace je seznam funkcí. Každá dostane požadavek, odpověď a možnost předat dál a může odpovědět nebo něco připravit pro další. Pořadí v souboru je pořadí provádění a chyby přebírá funkce se čtyřmi parametry."
+limits = "Struktura, ověřování a bezpečnostní hlavičky zůstávají na vás. Před verzí 5 se odmítnutý promise v obsluze ztratil a požadavek visel. Kde záleží na rychlosti nebo typech, jsou novější volbou Fastify a Hono."
 aliases = ["Express.js"]
 reference = { title = "Express", url = "https://expressjs.com/" }
 pages = ["work/annasabatova-cz.cs.md", "work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/docker-conf2015.cs.md", "work/gooddata-proxy.cs.md", "work/lethe-it.cs.md", "work/microscratch.cs.md", "work/node-proxy-upload.cs.md"]

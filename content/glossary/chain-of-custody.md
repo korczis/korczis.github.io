@@ -14,6 +14,8 @@ seo_title = "Chain of custody (concept)"
 term = "chain-of-custody"
 kind = "concept"
 definition = "The record of who acquired a piece of evidence, when and how, and every hand it passed through, so its integrity can be proven."
+how = "When evidence is taken, it gets a number, a description and, if digital, a hash. Each handover is signed by both sides with the time and reason. Whoever presents it later can show an unbroken line back to the moment it was found."
+limits = "It proves that the thing did not change, not that it was true when taken. One missing entry can cost the evidence its weight in court. A web page saved without a time and a hash starts with a gap."
 aliases = []
 reference = { title = "NIST CSRC: chain of custody", url = "https://csrc.nist.gov/glossary/term/chain_of_custody" }
 pages = ["services/_index.md", "services/digital-forensics.md", "skills/_index.md", "skills/chain-of-custody.md"]

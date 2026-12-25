@@ -6,8 +6,12 @@ What the scripts share, so none keeps its own copy.
 
 | File | What it is |
 | --- | --- |
+| `academy.mjs` | The academy's lessons kept in step with the code they teach (rule project.academy-in-sync) |
 | `card-text.mjs` | How wide a text is and where its lines break on a picture drawn without a browser |
 | `cli.mjs` | The command-line contract every script in scripts/ shares, so none of them can be misread |
+| `clip.mjs` | Cutting a text to a length or a width |
+| `core.mjs` | One request to the Rust core as WebAssembly (crates/page-depth/src/wasm.rs), through its plain memory |
+| `demos.mjs` | What the academy's demonstrations compute, bundled for the browser as KorczisDemos (scripts/vendor.mjs) and tested in Node (scripts/check-academy.mjs) |
 | `derive.mjs` | What every generator and gate of the site shares, so none keeps its own copy (audit F10) |
 | `discoverability.mjs` | The discoverability of the site to answer engines, crawlers and sourcing tools, measured per channel on a built site (rule project.bot-discoverability) |
 | `dossiers.mjs` | Which repository dossiers (data/dossiers/&lt;repo>.json, rule project.dossiers-inferred) are behind their repository's measured head, as pure functions over the data, so that scripts/dossiers-stale.mjs and its fixtures (scripts/check-derive.mjs) judge the same way |
@@ -32,6 +36,7 @@ What the scripts share, so none keeps its own copy.
 | `services.mjs` | What the owner offers (data/services.toml |
 | `skills.mjs` | The evidence behind every language and technology the site names |
 | `strings.mjs` | The site's interface texts, grouped by feature |
+| `tags.mjs` | What a tag says about the pages that carry it (rule project.pages-are-papers), derived from the front matter of content/ alone |
 | `terms.mjs` | The glossary as a library |
 | `v8lines.mjs` | V8 coverage to lines, shared by the browser audit (scripts/audit-ui.mjs --coverage, the Chrome DevTools Protocol's Profiler.takePreciseCoverage) and scripts/coverage.mjs (Node's own NODE_V8_COVERAGE files) |
 | `viz.mjs` | One [[extra.viz]] block of TOML front matter, as the generators declare visuals (rule project.viz-component-layer |

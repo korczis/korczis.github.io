@@ -14,6 +14,8 @@ seo_title = "Rayon (technology)"
 term = "rayon"
 kind = "technology"
 definition = "A data-parallelism library for Rust: turn an iterator into a parallel one and the work-stealing pool spreads it across cores."
+how = "Work is halved again and again, and each half may be taken by an idle thread; if none is free, the same thread goes on. The compiler ensures that closures share nothing unsafely. Results come back in the original order when collected."
+limits = "Very small tasks cost more to divide than to do. It is for computing, not for waiting: a thread blocked on a file is lost to the others. A sum of decimal numbers can differ slightly between runs, because the order of adding changes."
 aliases = ["rayon"]
 reference = { title = "Rayon on docs.rs", url = "https://docs.rs/rayon/" }
 pages = ["work/streamflow.md"]

@@ -14,6 +14,8 @@ seo_title = "Puppeteer (technologie)"
 term = "puppeteer"
 kind = "technology"
 definition = "Knihovna pro Node.js, která ovládá Chrome přes protokol DevTools: snímky obrazovky, PDF, scraping a nahrávané relace prohlížeče."
+how = "Skript otevře spojení s prohlížečem a posílá mu příkazy: přejdi na adresu, klikni, spusť funkci uvnitř stránky a vrať výsledek. Čekání na prvek nebo odpověď sítě nahrazuje odhadované pauzy. Požadavky lze cestou sledovat i měnit."
+limits = "Každý prohlížeč zabere stovky megabajtů, takže robot, kterému stačí HTML, ho spouštět nemá. Selektory se rozbijí, když se stránka změní. Pro testy ve více prohlížečích nabízí víc Playwright, včetně automatického čekání."
 aliases = []
 reference = { title = "Puppeteer documentation", url = "https://pptr.dev/" }
 pages = ["work/majordomus-reel.cs.md"]

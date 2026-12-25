@@ -14,6 +14,8 @@ seo_title = "Java (programming language)"
 term = "java"
 kind = "language"
 definition = "An object-oriented language on the Java Virtual Machine, long the default of enterprise software."
+how = "Classes are compiled to bytecode that the virtual machine loads on demand, watches and recompiles where the program spends its time. Memory is collected automatically. Since version 21, virtual threads make waiting cheap without callbacks."
+limits = "It starts slowly and takes more memory than a native program, unless compiled ahead with GraalVM. Generic types are erased, so they are unknown at run time. Many companies stay on versions a decade old."
 aliases = []
 reference = { title = "dev.java", url = "https://dev.java/learn/" }
 pages = ["projects/learning.md", "work/ares-api.md", "work/docker-datasciencetoolbox.md", "work/docker-dstk.md", "work/magic.md", "work/skull-java.md"]

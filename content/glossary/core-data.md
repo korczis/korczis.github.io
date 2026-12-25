@@ -14,6 +14,8 @@ seo_title = "Core Data (technology)"
 term = "core-data"
 kind = "technology"
 definition = "Apple's framework for an app's object graph and its persistence, usually in SQLite."
+how = "A model file describes entities and their relations. Objects are loaded into a context, a scratchpad where changes wait until it is saved, and related objects are fetched only when touched. Small changes to the model can be migrated automatically."
+limits = "An object belongs to the thread of its context, and using it elsewhere corrupts data or crashes. It is an object graph that happens to be stored, not a database to query freely. SwiftData is the newer layer above it; SQLite alone suits plain tables."
 aliases = []
 reference = { title = "Core Data documentation", url = "https://developer.apple.com/documentation/coredata" }
 pages = ["work/minervaeye.md"]

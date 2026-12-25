@@ -14,6 +14,8 @@ seo_title = "Regulatory compliance (concept)"
 term = "regulatory-compliance"
 kind = "concept"
 definition = "Meeting the obligations a regulation sets, and being able to show it with evidence, for example under NIS2 for cybersecurity."
+how = "A regulation is broken into single obligations, each gets an owner, a measure that meets it and a proof that the measure works. The proofs are collected while the work is done, and a gap is recorded with a date by which it will be closed."
+limits = "Meeting the rule and being safe are two things; a certificate covers what was examined. Texts leave room for interpretation, which is a lawyer's work. Evidence made up a week before the audit fools mostly its authors."
 aliases = []
 reference = { title = "EU NIS2 Directive", url = "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive" }
 pages = ["services/_index.md", "services/attack-surface.md", "services/compliance-screening.md", "skills/_index.md", "skills/compliance-mapping.md"]

@@ -14,6 +14,8 @@ seo_title = "Vizualizace dat (koncept)"
 term = "data-visualisation"
 kind = "concept"
 definition = "Převod čísel na obrazy, které lze přečíst jedním pohledem: tady spirály, bubliny, proudy a grafy, každý nakreslený ze změřených dat."
+how = "Hodnoty se vážou na značky: polohu, délku, barvu, velikost. Nejpřesněji lidé porovnávají polohu a délku, hůř plochu nebo barvu, a to určuje formu. Titulek, který řekne zjištění, čtenáři napoví, na co se dívat."
+limits = "Sloupcový graf, který nezačíná nulou, přehání. Asi osm procent mužů si plete červenou a zelenou, takže význam nesmí nést jen barva. U tří čísel je věta lepší než obrázek."
 aliases = []
 reference = { title = "Data visualization (Wikipedia)", url = "https://en.wikipedia.org/wiki/Data_and_information_visualization" }
 pages = ["_index.cs.md", "blog/a-grammar-from-music-to-picture.cs.md", "blog/guess-first-then-run-both.cs.md", "blog/six-push-ups-counted-as-fifteen.cs.md", "projects/_index.cs.md", "projects/media.cs.md", "projects/science.cs.md", "services/_index.cs.md", "services/interactive-data-products.cs.md", "skills/_index.cs.md", "skills/interactive-visualisation.cs.md", "work/algoglyph.cs.md", "work/algorithms-ruby.cs.md", "work/algorithms.cs.md", "work/big-png.cs.md", "work/brepta.cs.md", "work/catharsis-as-a-service.cs.md", "work/distance-calculator.cs.md", "work/dj-schnapps.cs.md", "work/graph-flow.cs.md", "work/haskell-world.cs.md", "work/majordomus-reel.cs.md", "work/maze-js.cs.md", "work/maze-rs.cs.md", "work/maze.cs.md", "work/openttd-prismatic-bridge.cs.md", "work/oscilla.cs.md", "work/prismatic-blog.cs.md", "work/prismatic-boxer.cs.md", "work/rustas.cs.md", "work/sonic-playground.cs.md", "work/talkie.cs.md", "work/waveglass.cs.md"]

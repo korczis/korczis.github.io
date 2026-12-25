@@ -14,6 +14,8 @@ seo_title = "clap (technologie)"
 term = "clap"
 kind = "technology"
 definition = "Parser argumentů příkazové řádky v Rustu: podpříkazy, přepínače, validace a generovaná nápověda z typované definice."
+how = "Struktura s anotacemi popíše argumenty a makro při překladu napíše parser. Volba se stane nepovinným polem, seznam vektorem, sada příkazů výčtem. Komentáře u polí se stanou nápovědou a u překlepu přijde návrh."
+limits = "K překladu přidá sekundy a k programu stovky kilobajtů. Malému nástroji může víc sedět lexopt nebo prosté čtení argumentů. Pravidla mezi více volbami zapsat jde, brzy se ale čtou hůř než kontrola v kódu."
 aliases = []
 reference = { title = "clap documentation", url = "https://docs.rs/clap/" }
 pages = ["skills/change-monitoring.cs.md", "work/charon.cs.md", "work/graph-flow.cs.md", "work/maze-rs.cs.md", "work/sli2dli.cs.md", "work/streamflow.cs.md", "work/wims.cs.md"]

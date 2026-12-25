@@ -14,6 +14,8 @@ seo_title = "Smarty (programming language)"
 term = "smarty"
 kind = "language"
 definition = "A template engine for PHP that keeps presentation apart from application logic."
+how = "A template is compiled once to a PHP file and run from there until it changes. Tags print values, repeat blocks and pass a value through modifiers, such as one for dates. A child template replaces named blocks of its parent."
+limits = "Values are not escaped by default, so every forgotten modifier is an opening for injected scripts. It is met mainly in older shops and systems. Newer PHP projects use Twig, Blade or Latte, which escape on their own."
 aliases = []
 reference = { title = "smarty.net", url = "https://www.smarty.net/" }
 pages = ["work/cluster-kubernetes.md"]

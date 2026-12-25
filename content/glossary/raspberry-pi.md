@@ -14,6 +14,8 @@ seo_title = "Raspberry Pi (technology)"
 term = "raspberry-pi"
 kind = "technology"
 definition = "A credit-card-sized single-board Linux computer with GPIO pins, used for hardware projects and small servers."
+how = "One chip holds the processor, graphics and memory controller, and the system starts from a memory card or a disk. Pins carry digital signals and simple buses, so a sensor is read by a few lines of code. Models with a small microcontroller, called Pico, run without a system."
+limits = "Memory cards wear out by writing, so logs belong elsewhere and copies are needed. The pins bear 3.3 volts and no analogue input. Linux does not promise exact timing. A weak power supply causes faults that look like software."
 aliases = []
 reference = { title = "Raspberry Pi documentation", url = "https://www.raspberrypi.com/documentation/" }
 pages = ["work/malina.md"]

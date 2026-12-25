@@ -14,6 +14,8 @@ seo_title = "PostgreSQL (technology)"
 term = "postgresql"
 kind = "technology"
 definition = "An open-source relational database known for correctness and extensions."
+how = "Every change writes a new version of the row, so readers and writers do not wait for each other. A log written first makes a committed change survive a crash. The planner compares ways to answer a query from statistics about the data."
+limits = "Old row versions must be vacuumed, or tables swell. Each connection is a process, so many clients need a pooler. Writes go to one server; spreading them over several takes an extension or another system."
 aliases = ["postgres"]
 reference = { title = "postgresql.org", url = "https://www.postgresql.org/about/" }
 pages = ["hire.md", "projects/tools.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/m-and-a.md", "skills/document-extraction.md", "work/cluster-kubernetes.md", "work/crisis-map.md", "work/csv2psql.md", "work/data-atlas.md", "work/docker-dstk.md", "work/edna.md", "work/esri.md", "work/gooddata-lcm-tool.md", "work/happ.md", "work/jetel.md", "work/kanec.md", "work/llm.md", "work/mapoffacts.md", "work/pdf-renderer.md", "work/prismatic.md", "work/sandbox.md", "work/server-ansible.md", "work/test-elixir.md", "work/the-psycho.md", "work/tosh.md", "work/wangsta.md", "work/zaas.md", "_index.md"]

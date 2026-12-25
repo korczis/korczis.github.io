@@ -248,7 +248,7 @@
           <span data-spotlight-phase class="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-medium text-amber-900 dark:bg-amber-900 dark:text-amber-100"><span class="h-2 w-2 rounded-full bg-amber-500" aria-hidden="true"></span>{{ trans(key="spotlight_phase", lang=lang) }}</span>
         </div>
         <h2 id="spotlight-title" class="text-2xl font-extrabold leading-tight tracking-tight text-gray-900 dark:text-white sm:text-3xl"><a href="{{ sp_work | default(value=base ~ "projects/?project=" ~ spot.repo) }}" class="tap hover:underline">{{ sp.name }}</a></h2>
-        <p class="mt-2 text-lg text-gray-700 dark:text-gray-300">{{ sp["tagline" ~ sfx] | default(value=sp.tagline) }}</p>
+        <p class="mt-2 text-lg text-gray-700 dark:text-gray-300" data-quoted>{{ sp["tagline" ~ sfx] | default(value=sp.tagline) }}</p>
         <p class="mt-3 text-gray-700 dark:text-gray-300" data-spotlight-honest>{{ trans(key="spotlight_honest", lang=lang) }}</p>
         <ul class="mt-6 space-y-5">
           <li class="flex gap-3">
@@ -301,7 +301,7 @@
           <div class="min-w-0">
             <p class="mb-2 font-mono text-xs font-medium uppercase tracking-wider text-primary-700 dark:text-primary-400">{{ trans(key="case_eyebrow", lang=lang) }}</p>
             <h2 id="majordomus-title" class="text-2xl font-extrabold leading-tight text-gray-900 dark:text-white"><a href="{{ mj_work }}" class="tap hover:underline">Majordomus</a></h2>
-            {%- if mj %}<p class="mt-2 text-lg text-gray-700 dark:text-gray-300">{{ mj["tagline" ~ sfx] | default(value=mj.tagline) }}</p>{% endif %}
+            {%- if mj %}<p class="mt-2 text-lg text-gray-700 dark:text-gray-300" data-quoted>{{ mj["tagline" ~ sfx] | default(value=mj.tagline) }}</p>{% endif %}
           </div>
           <span class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-gray-100 px-2.5 py-1 text-xs font-medium text-gray-800 dark:bg-gray-700 dark:text-gray-300">
             <span class="h-2 w-2 rounded-full" :class="state === 'live' ? 'bg-green-500' : 'bg-gray-400'"></span>
@@ -410,7 +410,7 @@
         <h3 class="text-lg font-bold leading-tight text-gray-900 dark:text-white"><a href="{{ wp.permalink }}" class="after:absolute after:inset-0 focus:outline-none group-hover:underline" data-selected-work>{{ p.name }}</a></h3>
         <dl class="mt-3 space-y-2 text-sm">
           <div><dt class="font-semibold text-gray-900 dark:text-white">{{ trans(key="instruments_problem", lang=lang) }}</dt><dd class="text-gray-600 dark:text-gray-400">{{ pick["problem" ~ sfx] }}</dd></div>
-          <div><dt class="font-semibold text-gray-900 dark:text-white">{{ trans(key="instruments_capability", lang=lang) }}</dt><dd class="text-gray-600 dark:text-gray-400">{{ p["tagline" ~ sfx] }}</dd></div>
+          <div><dt class="font-semibold text-gray-900 dark:text-white">{{ trans(key="instruments_capability", lang=lang) }}</dt><dd class="text-gray-600 dark:text-gray-400" data-quoted>{{ p["tagline" ~ sfx] }}</dd></div>
         </dl>
         <div class="mt-3">{{ <production_state repo={p.repo} lang={xd} /> }}</div>
         <div class="relative z-10 mt-auto flex flex-wrap items-center gap-x-4 gap-y-1 pt-4">
@@ -496,7 +496,7 @@
             <span class="tabular flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary-100 text-sm font-semibold text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ loop.index }}</span>
             <span class="min-w-0 flex-1">
               <span class="block font-semibold text-gray-900 group-hover:underline dark:text-white">{{ rpage.title }}</span>
-              <span class="block text-sm text-gray-600 dark:text-gray-400">{{ rpage.description }}</span>
+              <span class="block text-sm text-gray-600 dark:text-gray-400" data-quoted>{{ rpage.description }}</span>
             </span>
             <span class="tabular shrink-0 text-xs text-gray-600 dark:text-gray-400">{{ trans(key="home_path_minutes", lang=lang) | replace(from="{n}", to=rpage.reading_time ~ "") }}</span>
           </a></li>
@@ -744,6 +744,22 @@
         {%- endif %}{% endfor %}
       </div>
     </div>
+    {#- The academy's lessons (content/academy/), in their order. #}
+    {%- if lang == config.default_language %}{% set ha = get_section(path="academy/_index.md") %}{% else %}{% set ha = get_section(path="academy/_index." ~ lang ~ ".md") %}{% endif %}
+    <div data-academy>
+      <div class="mb-3 flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h3 class="text-xl font-bold text-gray-900 dark:text-white">{{ ha.title }}</h3>
+          <p class="mt-1 text-sm text-gray-600 dark:text-gray-400" data-quoted>{{ ha.description }}</p>
+        </div>
+        <a href="{{ ha.permalink }}" class="tap font-medium text-primary-700 hover:underline dark:text-primary-400">{{ trans(key="academy_all", lang=lang) }}</a>
+      </div>
+      <div class="grid grid-cols-1 gap-4 lg:grid-cols-3">
+        {%- for p in ha.pages %}
+        {{ <link_card href={p.permalink} title={p.title} note={p.description} eyebrow={trans(key="lesson_number", lang=lang) | replace(from="{n}", to=loop.index ~ "")} /> }}
+        {%- endfor %}
+      </div>
+    </div>
   </section>
 
   {#- 13. Shipping now: the pulse of the last weeks (the page's only live GitHub poller). The newest
@@ -803,7 +819,7 @@
               <a href="{{ base }}projects/?project={{ repo }}" class="tap hover:underline">{{ p.name }}</a>
               {{ <status_badge activity={f.activity} lang={lang} /> }}
             </h4>
-            <p class="text-sm text-gray-600 dark:text-gray-400">{{ p["tagline" ~ sfx] }}</p>
+            <p class="text-sm text-gray-600 dark:text-gray-400" data-quoted>{{ p["tagline" ~ sfx] }}</p>
           </li>
           {%- endif %}{% endfor %}
           {%- endif %}{% endfor %}

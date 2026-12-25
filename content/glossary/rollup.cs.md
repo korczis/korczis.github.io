@@ -14,6 +14,8 @@ seo_title = "Rollup (technologie)"
 term = "rollup"
 kind = "technology"
 definition = "Bundler JavaScriptových modulů, který tree-shakingem skládá ES moduly do kompaktních balíků, častý u knihoven."
+how = "Začne ve vstupním souboru, sleduje statické importy a použitý kód všech modulů složí do jednoho prostoru, takže kolem nich nezůstane žádný zavaděč. Co nikdo neimportuje, to vypadne. Doplňky hledají balíčky, převádějí soubory a dělí výstup."
+limits = "Balíčky CommonJS vyžadují doplněk a občas ho přemohou. Kód s vedlejšími účinky musí zůstat, takže nedbalý balíček zůstane celý. Vývojový server nemá; přidává ho Vite, který přechází na Rolldown, přepis v Rustu."
 aliases = []
 reference = { title = "Rollup documentation", url = "https://rollupjs.org/introduction/" }
 pages = ["work/dispatcher.cs.md"]

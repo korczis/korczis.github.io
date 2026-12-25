@@ -14,6 +14,8 @@ seo_title = "RabbitMQ (technology)"
 term = "rabbitmq"
 kind = "technology"
 definition = "A message broker that routes messages between producers and consumers through exchanges and queues (AMQP)."
+how = "A producer sends to an exchange, which copies the message to queues by rules called bindings. A consumer confirms each message when it is done; without that the broker gives it to another. A limit on unconfirmed messages keeps a slow consumer from being flooded."
+limits = "A message can come twice, so the work must bear repetition. Queues are meant to be nearly empty; millions of waiting messages slow everything. Once read a message is gone, so replaying history calls for streams or Kafka."
 aliases = ["AMQP"]
 reference = { title = "RabbitMQ documentation", url = "https://www.rabbitmq.com/docs" }
 pages = ["work/apollo-crawler.md", "work/ares.md", "work/cluster-kubernetes.md", "work/docks.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/pdf-renderer.md"]

@@ -14,6 +14,8 @@ seo_title = "CoffeeScript (programming language)"
 term = "coffeescript"
 kind = "language"
 definition = "A small language with a terser syntax that compiles one to one into JavaScript."
+how = "Indentation replaces braces, almost everything is an expression with a value, and functions are written with an arrow. The compiler prints readable JavaScript, so there is nothing extra at run time."
+limits = "Its best ideas (arrow functions, classes, destructuring) moved into JavaScript itself, and with them the reason to use it. Optional punctuation lets a line mean something other than it seems. TypeScript took its place for new code."
 aliases = []
 reference = { title = "coffeescript.org", url = "https://coffeescript.org/" }
 pages = ["work/gooddata-rails-app.md"]

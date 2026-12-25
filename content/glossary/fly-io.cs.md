@@ -14,6 +14,8 @@ seo_title = "Fly.io (technologie)"
 term = "fly-io"
 kind = "technology"
 definition = "Platforma, která spouští aplikace jako mikro-VM blízko uživatelům, nasazované z Dockerfile."
+how = "Obraz z Dockerfilu se převede na malý virtuální stroj, který nastartuje do sekundy. Všechna místa ohlašují stejnou adresu, takže návštěvník dojde k nejbližšímu. Stroje jedné aplikace se vidí přes soukromou síť."
+limits = "Svazek leží na jednom fyzickém stroji a sám se nekopíruje, takže databáze potřebuje kopie a zálohy. Data na jednom místě a programy na mnoha znamenají pomalé zápisy. Platforma mívala výpadky a odchod má zůstat možný."
 aliases = []
 reference = { title = "Fly.io documentation", url = "https://fly.io/docs/" }
 pages = ["work/el-magico-cache.cs.md", "work/korczis-gitlab-io.cs.md"]

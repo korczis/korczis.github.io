@@ -14,6 +14,8 @@ seo_title = "Mergers and acquisitions (concept)"
 term = "mergers-and-acquisitions"
 kind = "concept"
 definition = "Transactions in which companies combine or one buys another; each is prepared by screening the target, its parties and its financing."
+how = "Interest is set down in a letter of intent, the target is examined, and the price and guarantees are negotiated from what was found. After signing come approvals of authorities, then the closing, when money and shares change hands, and the joining of two organisations."
+limits = "Many deals fail to deliver the promised gain, most often because the joining was planned late. What a warranty covers depends on what the buyer already knew. The numbers in the model are assumptions made by people who want the deal."
 aliases = ["M&A"]
 reference = { title = "Mergers and acquisitions (Wikipedia)", url = "https://en.wikipedia.org/wiki/Mergers_and_acquisitions" }
 pages = ["cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "hire.md", "projects/security.md", "services/_index.md", "services/m-and-a.md", "skills/_index.md", "skills/m-and-a-screening.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

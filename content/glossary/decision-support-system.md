@@ -14,6 +14,8 @@ seo_title = "Decision support system (concept)"
 term = "decision-support-system"
 kind = "concept"
 definition = "Software that gathers data and analysis into reports and views that help people make a decision, rather than making it for them."
+how = "Data from several sources is brought to one shape, a model or a set of rules is applied, and the result is shown with the assumptions that led to it. The person can change an assumption and see at once what it does to the answer."
+limits = "People lean on a number shown with confidence, so the display must show doubt as well. It answers the question it was built for, which may not be today's. Someone must own the decision; the system does not."
 aliases = []
 reference = { title = "Decision support system (Wikipedia)", url = "https://en.wikipedia.org/wiki/Decision_support_system" }
 pages = ["blog/the-locomotive-without-power.md", "blog/when-the-docstring-is-wrong.md", "cases/_index.md", "cases/financial-group.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/decision-support-ai.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md", "skills/decision-support.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

@@ -14,6 +14,8 @@ seo_title = "XSLT (programming language)"
 term = "xslt"
 kind = "language"
 definition = "A language that transforms XML documents into other XML, HTML or text by templates matched against the input tree."
+how = "The processor walks the input tree and for each node picks the most specific template whose pattern matches. The template writes output and says where to continue. Nothing is changed in place: variables are set once, and repetition is done by matching or recursion."
+limits = "Its own notation is XML, which makes even short logic long. Free processors mostly stop at version 1.0, while 3.0 lives in Saxon. Browser makers plan to remove it, so transforming belongs on the server."
 aliases = []
 reference = { title = "W3C XSLT 3.0", url = "https://www.w3.org/TR/xslt-30/" }
 pages = ["projects/data.md", "work/solr-core-minimal.md"]

@@ -14,6 +14,8 @@ seo_title = "Grafana (technologie)"
 term = "grafana"
 kind = "technology"
 definition = "Dashboard pro pozorovatelnost nad metrikami, logy a trasami z mnoha datových zdrojů."
+how = "Sama žádná měření neukládá: každý panel pošle dotaz zdroji, třeba Prometheu nebo PostgreSQL, a odpověď nakreslí. Proměnné udělají z jednoho přehledu mnoho. Pravidla upozornění vyhodnocují stejné dotazy v pravidelném čase a při překročení meze pošlou zprávu."
+limits = "Přehled je tak pravdivý jako jeho dotaz a průměr umí schovat právě tu důležitou chvíli. Naklikané panely se rozcházejí, pokud nejsou uložené jako soubory. Zeď grafů bez otázky neodpovídá na nic."
 aliases = []
 reference = { title = "Grafana documentation", url = "https://grafana.com/docs/grafana/latest/" }
 pages = ["work/bcnode-extra-scripts.cs.md", "work/cluster-kubernetes.cs.md", "work/server-ansible.cs.md"]

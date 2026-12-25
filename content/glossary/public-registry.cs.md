@@ -14,6 +14,8 @@ seo_title = "Veřejný rejstřík (koncept)"
 term = "public-registry"
 kind = "concept"
 definition = "Úřední rejstřík, který stát vede veřejně: firmy, insolvence, nemovitosti, skuteční majitelé; primární zdroj každé due diligence."
+how = "Zákon říká, co se musí zapsat, kdo to udělá a do kdy. Zápis má číslo, které subjekt určuje napříč rejstříky, a starší stavy obvykle zůstávají čitelné. Čím dál víc rejstříků nabízí data i programům."
+limits = "Zápis často opakuje, co kdo ohlásil, a nikdo to neověřil. Povinnosti se plní pozdě, některé nikdy. Země se liší v tom, co je veřejné, takže prázdná odpověď z ciziny může vypovídat víc o jejich zákonech než o firmě."
 aliases = []
 reference = { title = "Open Ownership: registers", url = "https://www.openownership.org/en/topics/beneficial-ownership-registers/" }
 pages = ["services/_index.cs.md", "services/continuous-monitoring.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "skills/_index.cs.md", "skills/registry-intelligence.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "OpenCL (technology)"
 term = "opencl"
 kind = "technology"
 definition = "An open standard for parallel computing on GPUs, CPUs and other accelerators, with kernels written in a C dialect."
+how = "The program sends source code of a kernel to the driver, which compiles it for whatever device is present. The kernel then runs once for every point of a grid, in groups that share fast local memory, and queues order the copies and computations."
+limits = "Code that runs everywhere is rarely fast everywhere, so tuning is done per device. Apple has deprecated it in favour of Metal, and much of the field uses CUDA. Copying data to the card can cost more than the computation saves."
 aliases = []
 reference = { title = "Khronos: OpenCL", url = "https://www.khronos.org/opencl/" }
 pages = ["work/magic.md", "work/streamflow.md"]

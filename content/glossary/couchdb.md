@@ -14,6 +14,8 @@ seo_title = "CouchDB (technology)"
 term = "couchdb"
 kind = "technology"
 definition = "Apache's document database: JSON documents over HTTP, MapReduce views and multi-master replication."
+how = "Every document carries a revision, and an update must name the one it changes, or it is refused as a conflict. Views are built by map and reduce functions and updated step by step. Replication copies changes between any two databases, even after a long time offline."
+limits = "Replication keeps conflicting versions and picks a winner, but merging them is left to the application. A view's first build over much data is slow. Deleted documents leave a marker behind, and the file needs compaction."
 aliases = []
 reference = { title = "Apache CouchDB documentation", url = "https://docs.couchdb.org/" }
 pages = ["skills/change-monitoring.md", "work/microcrawler-couchapp.md", "work/microscratch.md"]

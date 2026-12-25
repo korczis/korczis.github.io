@@ -14,6 +14,8 @@ seo_title = "NumPy (technologie)"
 term = "numpy"
 kind = "technology"
 definition = "Knihovna polí pod vědeckým Pythonem: n-rozměrná pole a vektorizovaná matematika, která běží jako kompilovaný kód."
+how = "Pole je jeden blok paměti s tvarem a typem, takže operace proběhne jako přeložená smyčka přes celek. Výřez je pohled do stejné paměti, ne kopie. Pole různých tvarů se na sebe roztáhnou pravidly broadcastingu."
+limits = "Změna výřezu změní originál, což lidi překvapuje. Celá čísla mají pevnou velikost a přetečou bez varování. Celé pole se musí vejít do paměti a počítá procesor; pro grafické karty je CuPy, JAX nebo PyTorch."
 aliases = []
 reference = { title = "NumPy documentation", url = "https://numpy.org/doc/stable/" }
 pages = ["work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/waveglass.cs.md"]

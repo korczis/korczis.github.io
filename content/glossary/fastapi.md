@@ -14,6 +14,8 @@ seo_title = "FastAPI (technology)"
 term = "fastapi"
 kind = "technology"
 definition = "A Python web framework for HTTP APIs, typed with Pydantic models that validate requests and generate the OpenAPI description."
+how = "The parameters of a function and their types say where each value comes from: the address, the query or the body. Values are converted and checked before the function runs. The same types produce the documentation, and shared needs are passed in as dependencies."
+limits = "A blocking call inside an async function stops the whole worker. There is no database layer, administration or accounts; one assembles them. A tutorial project fits one file, a larger one needs its own structure."
 aliases = []
 reference = { title = "FastAPI documentation", url = "https://fastapi.tiangolo.com/" }
 pages = ["skills/ai-transformation.md", "skills/data-room.md", "skills/document-extraction.md", "skills/entity-resolution.md", "skills/insolvency-monitoring.md", "skills/m-and-a-screening.md", "skills/market-intelligence.md", "skills/risk-scoring.md", "work/openttd-prismatic-bridge.md", "_index.md"]

@@ -14,6 +14,8 @@ seo_title = "Credo (technology)"
 term = "credo"
 kind = "technology"
 definition = "A static analysis tool for Elixir focused on consistency and teaching: it flags readability, design and refactoring issues."
+how = "It parses the source into a syntax tree and runs its checks over it without compiling. Findings are sorted by how much they matter, and each can explain itself with an example. A project's file switches checks on and off and may add its own."
+limits = "It sees the text of the code, not its types, so real type errors are left to the compiler and Dialyzer. Layout belongs to the formatter. In an old project it is best started strict only for changed files."
 aliases = []
 reference = { title = "Credo on HexDocs", url = "https://hexdocs.pm/credo/overview.html" }
 pages = ["work/job-processor.md", "work/kuzu-ex.md"]

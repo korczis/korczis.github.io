@@ -1,0 +1,17 @@
+[package]
+name = "page-depth"
+description = "How deep each page of a built site is, judged by a Rhai policy; native and WebAssembly"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+rhai = { version = "=1.27.0", default-features = false, features = ["std", "no_time"] }
+serde_json = "=1.0.145"
+
+[dev-dependencies]
+proptest = { version = "=1.8.0", default-features = false, features = ["std"] }

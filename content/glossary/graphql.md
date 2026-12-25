@@ -14,6 +14,8 @@ seo_title = "GraphQL (technology)"
 term = "graphql"
 kind = "technology"
 definition = "A query language for APIs in which the client asks for exactly the fields it needs, against a typed schema."
+how = "The schema lists types and the fields between them. The client writes a query in the shape of the answer it wants, the server checks it against the schema and calls a function for each field. Reading, changing and subscribing share one address."
+limits = "Ordinary HTTP caching does not work, because everything is sent to one address. A nested query can be very expensive, so depth and cost need limits. Errors arrive with status 200. With one client, plain addresses are simpler."
 aliases = []
 reference = { title = "GraphQL", url = "https://graphql.org/learn/" }
 pages = ["blog/every-flag-of-masscan-typed.md", "projects/security.md", "work/babel-plugin-transform-graphql.md", "work/gooddata-graphql.md", "work/mapoffacts.md", "work/masscan.md", "work/the-scratch.md", "work/zaas.md"]

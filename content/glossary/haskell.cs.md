@@ -14,6 +14,8 @@ seo_title = "Haskell (programovací jazyk)"
 term = "haskell"
 kind = "language"
 definition = "Čistě funkcionální jazyk s líným vyhodnocováním a silným typovým systémem; místo, kde se učí myslet v typech."
+how = "Nic se nepočítá, dokud hodnota není potřeba, takže nekonečný seznam je běžná věc. Funkce nemohou mít skryté účinky: čtení souboru je vidět v typu. Typové třídy říkají, jaké operace typ umí, a typy se většinou odvodí."
+limits = "Kvůli lenosti se těžko odhaduje spotřeba paměti, protože se hromadí nevyhodnocená práce. Skutečné programy stojí na mnoha rozšířeních jazyka. Cesta k prvnímu užitečnému programu je dlouhá, naučené se ale hodí i jinde."
 aliases = ["Cabal"]
 reference = { title = "haskell.org", url = "https://www.haskell.org/" }
 pages = ["projects/learning.cs.md", "projects/science.cs.md", "work/happ.cs.md", "work/haskell-world.cs.md", "work/skull-haskell.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "OpenAI API (technologie)"
 term = "openai-api"
 kind = "technology"
 definition = "API společnosti OpenAI k jejím jazykovým a embeddingovým modelům, používané pro generování textu, extrakci a vyhledávání."
+how = "Program pošle konverzaci a nastavení přes HTTP a dostane odpověď modelu celou, nebo po částech. Odpověď lze svázat JSON schématem, nebo v ní model jmenuje funkci, kterou má program zavolat a vrátit její výsledek. Embeddingy převádějí text na vektor pro hledání podle významu."
+limits = "Model si sám nic nepamatuje a umí s jistotou tvrdit nepravdu, takže důležitá odpověď potřebuje zdroj a kontrolu. Modely mají datum vyřazení. Co odešlete, opustí váš stroj, a to důvěrný materiál někdy nesmí."
 aliases = []
 reference = { title = "OpenAI API documentation", url = "https://platform.openai.com/docs/overview" }
 pages = ["_index.cs.md"]

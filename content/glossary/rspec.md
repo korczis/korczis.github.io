@@ -14,6 +14,8 @@ seo_title = "RSpec (technology)"
 term = "rspec"
 kind = "technology"
 definition = "A behaviour-driven testing framework for Ruby, with specs that read close to plain English."
+how = "Describe and context build nested groups, each example starts with a fresh object, and let defines a value computed when first used. Matchers read as sentences and explain what differed. Doubles stand in for other objects and can verify that the real one has the method."
+limits = "Deep nesting and shared helpers scatter a test over the file. Many doubles test the imitation rather than the program. The sentences look like a specification, but only a person can say whether they are the right ones."
 aliases = []
 reference = { title = "RSpec", url = "https://rspec.info/" }
 pages = ["work/apollon.md", "work/csv2psql.md", "work/esri.md", "work/gooddata-connectors-metadata.md"]

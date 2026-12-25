@@ -14,6 +14,8 @@ seo_title = "Web Workers (technology)"
 term = "web-workers"
 kind = "technology"
 definition = "Browser threads that run JavaScript or WebAssembly off the page's main thread, so heavy computation does not freeze the interface."
+how = "A worker is a separate script with its own memory and no access to the page. The two exchange messages, and data is copied, unless its ownership is handed over, which costs nothing. With certain headers from the server they may share memory."
+limits = "Starting one takes time and memory, so it pays only for work longer than a few tens of milliseconds. A running computation cannot be interrupted except by ending the worker. Errors inside must be sent out, or nobody learns of them."
 aliases = ["Web Worker"]
 reference = { title = "MDN Web Docs: Web Workers API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API" }
 pages = ["work/oscilla.md", "work/waveglass.md"]

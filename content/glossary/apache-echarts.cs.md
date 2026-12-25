@@ -14,6 +14,8 @@ seo_title = "Apache ECharts (technologie)"
 term = "apache-echarts"
 kind = "technology"
 definition = "Projekt Apache pro interaktivní grafy: kalendáře, sunbursty, mapy a velké datové sady."
+how = "Celý graf popisuje jeden objekt: data, osy, řady a jejich vzhled. Po předání nového objektu knihovna najde rozdíly a přejde k nim animací. Kreslí na plátno nebo jako SVG a řady mohou sdílet jednu datovou sadu."
+limits = "Celý balík má kolem megabajtu, takže se mají načítat jen potřebné části a až ve chvíli, kdy je graf blízko. Voleb jsou stovky a překlep se tiše přejde. Obraz na plátně potřebuje pro některé čtenáře vedle sebe tabulku."
 aliases = ["ECharts", "echarts"]
 reference = { title = "echarts.apache.org", url = "https://echarts.apache.org/en/index.html" }
 pages = ["_index.cs.md", "projects/knowledge.cs.md", "projects/science.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "quality.cs.md", "services/interactive-data-products.cs.md", "skills/compliance-mapping.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "skills/orchestration.cs.md", "skills/policy-as-code.cs.md", "stack.cs.md", "work/algoglyph.cs.md", "work/homenet-public.cs.md", "work/kompendium-epistemicke-anihilace.cs.md", "work/korczis-github-io.cs.md", "work/majordomus-reel.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-flipperzero.cs.md", "work/prismatic-majordomus.cs.md", "work/prismatic-site.cs.md", "work/sig.cs.md", "work/sonic-playground.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]

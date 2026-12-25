@@ -14,6 +14,8 @@ seo_title = "Handlebars (technologie)"
 term = "handlebars"
 kind = "technology"
 definition = "Šablonovací jazyk bez logiky, který plní HTML šablony daty pomocí výrazů {{…}}."
+how = "Šablona se přeloží na funkci v JavaScriptu, která dostane data a vrátí text. Hodnoty se ošetřují, pokud nejsou ve třech závorkách. Logika žije v pomocných funkcích registrovaných pod jménem, opakované kusy v partials. S překladem předem zůstane jen malé běhové jádro."
+limits = "Vyrábí text a změny nesleduje, takže živá stránka musí vyměňovat celé části. Trojité závorky otevírají dveře vloženému kódu. Šablony od cizích lidí se nesmí překládat vůbec."
 aliases = []
 reference = { title = "Handlebars", url = "https://handlebarsjs.com/" }
 pages = ["skills/change-monitoring.cs.md", "work/apollocrawler-com.cs.md", "work/craftsmen.cs.md", "work/microcrawler-couchapp.cs.md", "work/microscratch.cs.md"]

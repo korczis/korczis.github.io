@@ -14,6 +14,8 @@ seo_title = "Software-defined radio (technology)"
 term = "software-defined-radio"
 kind = "technology"
 definition = "Radio where filtering and demodulation run in software on raw samples from cheap receivers such as RTL-SDR and HackRF."
+how = "The receiver shifts a band of frequencies down and turns it into pairs of numbers, millions a second. Everything else is computation: a filter picks the station, a demodulator turns changes of phase or strength into sound or bits. Another program makes another radio of it."
+limits = "A cheap receiver has eight bits, so a strong neighbour drowns a weak signal; the antenna matters more than the software. The rate of samples limits the width seen at once. Receiving and above all transmitting are regulated by law."
 aliases = ["SDR", "HackRF", "RTL-SDR", "liquid-dsp"]
 reference = { title = "GNU Radio: what is SDR", url = "https://wiki.gnuradio.org/index.php/What_Is_GNU_Radio" }
 pages = ["blog/one-wrong-bit-makes-two.md", "work/magic.md", "work/waveglass.md"]

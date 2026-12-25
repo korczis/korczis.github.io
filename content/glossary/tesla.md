@@ -14,6 +14,8 @@ seo_title = "Tesla (technology)"
 term = "tesla"
 kind = "technology"
 definition = "An HTTP client for Elixir built from middleware, with swappable adapters."
+how = "A client is a list of middleware that each request passes through: base address, headers, JSON, retries, logging. The adapter at the end does the actual sending, and in a test it is replaced by a mock without changing the rest."
+limits = "The default adapter is the client built into Erlang, whose old defaults for checking certificates are a reason to choose another. The order of middleware changes the result. For a single simple call Req asks for less setup."
 aliases = []
 reference = { title = "Tesla documentation", url = "https://hexdocs.pm/tesla/" }
 pages = ["work/distance-calculator.md", "work/kuzu-ex.md", "work/simple-geocoder.md"]

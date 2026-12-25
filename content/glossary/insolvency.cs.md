@@ -14,6 +14,8 @@ seo_title = "Insolvence (koncept)"
 term = "insolvency"
 kind = "concept"
 definition = "Stav dlužníka, který nedokáže splácet své dluhy; insolvenční řízení a přihlášky věřitelů v nich se zapisují do veřejných rejstříků."
+how = "Soud rozhodne, zda je dlužník v úpadku, ustanoví insolvenčního správce a vyzve věřitele k přihlášení pohledávek. Výsledkem je prodej majetku, reorganizace, nebo u člověka oddlužení. Český insolvenční rejstřík zveřejňuje každý krok i s dokumenty."
+limits = "Návrh ještě není úpadek: podat ho může každý a některé soud odmítne. Rejstřík mluví až od podání, potíže se ale ukážou dřív, v opožděných závěrkách a exekucích. Záznamy se po čase mažou, takže prázdná odpověď popisuje dnešek."
 aliases = []
 reference = { title = "Insolvency (Wikipedia)", url = "https://en.wikipedia.org/wiki/Insolvency" }
 pages = ["cases/_index.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/continuous-monitoring.cs.md", "skills/_index.cs.md", "skills/insolvency-monitoring.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

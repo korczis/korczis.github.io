@@ -14,6 +14,8 @@ seo_title = "KuzuDB (technologie)"
 term = "kuzudb"
 kind = "technology"
 definition = "Vestavěná grafová databáze s dotazy v Cypheru a sloupcovým úložištěm, stavěná pro analytické dotazy nad velkými grafy."
+how = "Databáze je knihovna uvnitř programu. Uzly a vztahy mají uvedené typy a ukládají se po sloupcích, se seřazenými seznamy sousedů. Dotaz přes mnoho kroků se počítá nad celými bloky hodnot a vyhýbá se dlouhým mezivýsledkům."
+limits = "Firma za ní vývoj v říjnu 2025 ukončila a repozitář archivovala, takže nová práce se má podívat na forky nebo jinam. Zapisuje vždy jeden proces. Formát souboru se mezi verzemi měnil."
 aliases = []
 reference = { title = "Kuzu on GitHub", url = "https://github.com/kuzudb/kuzu" }
 pages = ["work/kuzu-ex.cs.md", "work/prism.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "OpenApiSpex (technology)"
 term = "open-api-spex"
 kind = "technology"
 definition = "An Elixir library that describes a Phoenix API in OpenAPI 3, validates requests against it and serves the spec and Swagger UI."
+how = "Schemas are modules, and an operation is described beside the controller's action. The description is assembled from the router, so it covers what truly exists. A plug checks and converts incoming parameters by it, and a helper lets tests compare answers with the schema."
+limits = "Answers are not checked in operation, only in tests that ask for it. The notation is long and repeats what Ecto schemas already say. An action without a description is left out with a warning at most."
 aliases = []
 reference = { title = "OpenApiSpex on HexDocs", url = "https://hexdocs.pm/open_api_spex/readme.html" }
 pages = ["work/el-magico-cache.md"]

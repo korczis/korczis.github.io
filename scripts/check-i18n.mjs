@@ -30,7 +30,7 @@ const rel = (p) => p.slice(ROOT.length + 1);
 // Names, identifiers and code: the same in every language.
 const VERBATIM = new Set(['Majordomus', 'GitHub', 'GitLab', 'majordomus.dev', 'gh', 'glab', 'majordomus.dev/build.json',
   'llms.txt', 'llms-full.txt', '.ai/manifest.yaml', 'Tomas Korcak · korczis', 'curl -fsSL https://majordomus.dev/install.sh | sh',
-  'Tomas Korcak', 'korczis.github.io/oscilla/', 'github.com/', 'Esc', 'Enter', 'GL', 'data/projects.toml', '⌘K']);
+  'Tomas Korcak', 'korczis.github.io/oscilla/', 'github.com/', 'Esc', 'Enter', 'GL', 'data/projects.toml', '⌘K', 'BibTeX', 'ms']);
 
 for (const file of walk(join(ROOT, 'templates'), '.html')) {
   const raw = readFileSync(file, 'utf8');
@@ -51,7 +51,7 @@ for (const file of walk(join(ROOT, 'templates'), '.html')) {
     .replace(/(<code\b[^>]*>)[^<{]*(<\/code>)/g, '$1$2')
     .replace(/\{%[\s\S]*?%\}/g, '\u0000').replace(/\{\{[\s\S]*?\}\}/g, '\u0000');
   const texts = [];
-  for (const m of s.matchAll(/(?:aria-label|placeholder|title|alt|aria-description)="([^"]*)"/g)) texts.push(m[1]);
+  for (const m of s.matchAll(/(?<![:\w-])(?:aria-label|placeholder|title|alt|aria-description)="([^"]*)"/g)) texts.push(m[1]);
   for (const node of s.replace(/<[^>]+>/g, '\u0001').split('\u0001')) for (const part of node.split('\u0000')) texts.push(part);
   for (const t of texts) {
     const v = t.replace(/\u0000/g, '').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();

@@ -77,16 +77,17 @@ else
 fi
 
 printf '\n== %s\n' "Accessibility, layout, visuals and links (axe-core WCAG 2.2 AA, CLS, overflow)"
-port=$(python3 -c 'import socket; s=socket.socket(); s.bind(("127.0.0.1", 0)); print(s.getsockname()[1]); s.close()')
+port=$(node scripts/serve.mjs --free-port)
 root=$(mktemp -d "${TMPDIR:-/tmp}/korczis-hub-verify.XXXXXX")
 npm run --silent assets
 zola build --base-url "http://127.0.0.1:$port" --output-dir "$root/site" >/dev/null
 node scripts/build-twins.mjs --site "$root/site" >/dev/null
+target/release/page-depth "$root/site" --own "$root/site/depth.json" --report-only >/dev/null
 # The NDA gate also reads the build the audit serves. Its verdict is held until the audit has run,
 # so a missing denylist (CI without the secret) does not hide the audit's verdicts.
 nda=0
 node scripts/check-nda.mjs --site "$root/site" || nda=$?
-python3 -m http.server "$port" --bind 127.0.0.1 --directory "$root/site" >/dev/null 2>&1 &
+node scripts/serve.mjs --dir "$root/site" --port "$port" >/dev/null 2>&1 &
 server=$!
 for _ in $(seq 1 50); do curl -fs -o /dev/null "http://127.0.0.1:$port/" && break; sleep 0.2; done
 # The browser's coverage is recorded when it will be judged: here after a full run, or by the caller

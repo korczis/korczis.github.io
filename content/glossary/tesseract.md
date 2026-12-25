@@ -14,6 +14,8 @@ seo_title = "Tesseract (technology)"
 term = "tesseract"
 kind = "technology"
 definition = "An open-source OCR engine that reads text from scanned documents and images in many languages."
+how = "The page is first split into blocks, lines and words, then a recurrent neural network reads each line as a sequence. A trained file per language supplies the characters and their likely order. Beside plain text it can return the position and a confidence for each word."
+limits = "It was made for printed text. Handwriting, photographs taken at an angle and dense tables come out badly unless the image is straightened and cleaned first. A confidence is not a proof: a number that matters is checked against its source."
 aliases = ["OCR"]
 reference = { title = "Tesseract documentation", url = "https://tesseract-ocr.github.io/" }
 pages = ["_index.md"]

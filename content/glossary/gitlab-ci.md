@@ -14,6 +14,8 @@ seo_title = "GitLab CI (technology)"
 term = "gitlab-ci"
 kind = "technology"
 definition = "GitLab's built-in pipelines: jobs declared in .gitlab-ci.yml run on every push and merge request."
+how = "Jobs belong to stages; those in one stage run together, and the next starts when they pass. With declared needs a job can start earlier. Each runs in a container on a runner, artifacts pass files on, and files of rules can be shared by many projects."
+limits = "Rules for when a job runs combine in ways that surprise, up to two pipelines for one change. A cache may be missing at any time, so a job must work without it. A runner of one's own is a machine that runs code from every branch."
 aliases = ["GitLab CI/CD"]
 reference = { title = "GitLab CI/CD", url = "https://docs.gitlab.com/ee/ci/" }
 pages = ["skills/media-forensics.md", "work/dispatcher.md", "work/distance-calculator.md", "work/dj-schnapps.md", "work/happ.md", "work/hydra.md", "work/job-processor.md", "work/korczis-gitlab-io.md", "work/kuzu-ex.md", "work/llm.md", "work/meili-rsex.md", "work/prismatic.md", "work/u-tygra.md"]

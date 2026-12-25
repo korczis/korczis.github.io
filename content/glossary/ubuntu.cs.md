@@ -14,6 +14,8 @@ seo_title = "Ubuntu (technologie)"
 term = "ubuntu"
 kind = "technology"
 definition = "Distribuce Linuxu založená na Debianu, běžná na serverech, v kontejnerech a v CI runnerech."
+how = "Balíčky pocházejí z Debianu a pro vydání se zmrazí. Každý druhý rok v dubnu dostane jedno z nich pět let bezpečnostních oprav, které se vracejí do starých verzí, místo aby přinesly nové, takže se programy chovají stále stejně."
+limits = "Verze v dlouhém vydání zestárnou a novější se přidávají odjinud. Některé programy přicházejí jako snap, který startuje pomaleji a nesedí každému. Obraz se jménem latest se vám pod rukama změní; jmenujte vydání."
 aliases = []
 reference = { title = "Ubuntu documentation", url = "https://help.ubuntu.com/" }
 pages = ["blog/an-installer-that-runs-what-it-installs.cs.md", "blog/three-programs-called-awk.cs.md", "work/apollo-box.cs.md", "work/docker-datasciencetoolbox.cs.md", "work/docker-dstk.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Prolog (programming language)"
 term = "prolog"
 kind = "language"
 definition = "A logic programming language: a program is a set of facts and rules, and running it means asking a question the system proves by search and unification."
+how = "To answer a question, the system looks for a rule whose head fits, makes the two equal by filling in variables and then has to prove the body. When a way fails, it returns to the last choice and tries the next. One relation can be asked in several directions."
+limits = "The order of rules decides about speed and even about whether it ever ends. What cannot be proved counts as false, which is not the same as untrue. Numbers need a different notation, unless one uses constraints."
 aliases = []
 reference = { title = "SWI-Prolog manual", url = "https://www.swi-prolog.org/pldoc/doc_for?object=manual" }
 pages = ["work/happ.md", "work/mindscape.md"]

@@ -14,6 +14,8 @@ seo_title = "Flipper Zero (technology)"
 term = "flipper-zero"
 kind = "technology"
 definition = "A pocket multi-tool for radio protocols and hardware with a 128x64 screen; its firmware runs third-party apps written in C."
+how = "A small processor controls separate chips for radio below one gigahertz, contactless cards and infrared, with pins for other electronics. Applications are compiled for one firmware version, loaded from the memory card and share a few buttons and the screen."
+limits = "Working memory is about 256 kilobytes for everything. Rolling codes of cars and modern encrypted cards are not opened by replaying them. The law still applies: a signal or a card may be tested only with its owner's consent."
 aliases = []
 reference = { title = "Flipper Zero developer documentation", url = "https://developer.flipper.net/flipperzero/doxygen/" }
 pages = ["blog/waiting-for-the-right-newline.md", "blog/when-the-docstring-is-wrong.md", "projects/knowledge.md", "work/prismatic-flipperzero.md"]

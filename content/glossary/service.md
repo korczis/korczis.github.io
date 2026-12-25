@@ -14,6 +14,8 @@ seo_title = "Service (concept)"
 term = "service"
 kind = "concept"
 definition = "Something the owner offers a client: a problem it solves, the principle it rests on, the method and what is delivered."
+how = "Each service names the question a client comes with, the skills it draws on and what is handed over at the end. The evidence beside it is measured: public repositories that use the same technologies, and anonymised cases where the same work was done."
+limits = "A page can show what was done, not promise how the next case ends. Client work is described by sector and method only, so some proof exists that cannot be shown here. Scope and price are agreed for each piece of work."
 aliases = []
 reference = { title = "Schema.org: Service", url = "https://schema.org/Service" }
 pages = ["services/_index.md", "services/ai-engineering-governance.md", "services/attack-surface.md", "services/compliance-screening.md", "services/continuous-monitoring.md", "services/decision-support-ai.md", "services/digital-forensics.md", "services/digital-investigation.md", "services/due-diligence.md", "services/interactive-data-products.md", "services/m-and-a.md", "services/reputation-intelligence.md", "skills/_index.md"]

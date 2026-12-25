@@ -14,6 +14,8 @@ seo_title = "Insolvency (concept)"
 term = "insolvency"
 kind = "concept"
 definition = "The state of a debtor who cannot pay their debts; insolvency proceedings and the creditors' claims in them are recorded in public registers."
+how = "A court decides whether the debtor is insolvent, appoints an administrator and calls on creditors to file claims. The outcome is a sale of assets, a reorganisation or, for a person, a plan of repayments. The Czech register publishes every step with its documents."
+limits = "A petition is not insolvency: anyone may file one, and some are thrown out. The register speaks only from the filing on, while trouble shows earlier in late accounts and enforcement. Records are deleted after a time, so an empty answer describes today."
 aliases = []
 reference = { title = "Insolvency (Wikipedia)", url = "https://en.wikipedia.org/wiki/Insolvency" }
 pages = ["cases/_index.md", "cases/real-estate.md", "projects/security.md", "services/_index.md", "services/continuous-monitoring.md", "skills/_index.md", "skills/insolvency-monitoring.md", "work/grand-finale.md", "work/magic.md", "work/masscan.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/peacemaker.md", "work/prismatic-site.md", "work/ratnet.md", "work/zlown.md"]

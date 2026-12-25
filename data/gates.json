@@ -632,6 +632,142 @@
       ]
     },
     {
+      "id": "languages",
+      "name": "No Python is tracked or called, and every crate has tests and a Lean proof",
+      "rule": "project.rust-core",
+      "rule_file": ".ai/repo/rules/project/rust-core.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "languages-lib",
+      "name": "A Python file, a call of it, an untested crate and an open proof are each refused",
+      "rule": "project.rust-core",
+      "rule_file": ".ai/repo/rules/project/rust-core.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "academy-lib",
+      "name": "Lessons are held to the code they teach, and the demonstrations compute what they show; every line of the three modules run",
+      "rule": "project.academy-in-sync",
+      "rule_file": ".ai/repo/rules/project/academy-in-sync.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "academy",
+      "name": "Every lesson shows the code as the repository has it, in every language, with a demonstration and tasks",
+      "rule": "project.academy-in-sync",
+      "rule_file": ".ai/repo/rules/project/academy-in-sync.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "name": "Tag profiles, the local server and the benchmark ledger behave, with properties; every line of scripts/lib/tags.mjs run",
+      "rule": "project.pages-are-papers",
+      "rule_file": ".ai/repo/rules/project/pages-are-papers.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "tags",
+      "name": "The profile of every tag is current with the pages that carry it",
+      "rule": "project.pages-are-papers",
+      "rule_file": ".ai/repo/rules/project/pages-are-papers.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "depth-core",
+      "name": "The Rust core reads, measures and refuses as stated: examples, properties against the proven definition, every refusal; every line of it run",
+      "rule": "project.rust-core",
+      "rule_file": ".ai/repo/rules/project/rust-core.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "proofs",
+      "name": "What the core states is proven in Lean, and a false statement is refused",
+      "rule": "project.rust-core",
+      "rule_file": ".ai/repo/rules/project/rust-core.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
       "id": "posts-lib",
       "name": "A post's picture is drawn from its own text: properties over generated posts, each defect refused, drawn within its budget; every line of the drawing and the blog data run",
       "rule": "project.blog-pictures",
@@ -1180,6 +1316,40 @@
       "name": "The landing keeps its contract: sections, links, CTA budget, nothing hidden",
       "rule": "project.landing-contract",
       "rule_file": ".ai/repo/rules/project/landing-contract.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "depth",
+      "name": "No stub: every page of the sitemap has text of its own, sections, sources, a figure and its citation above the floors of data/page-depth.rhai",
+      "rule": "project.pages-are-papers",
+      "rule_file": ".ai/repo/rules/project/pages-are-papers.v1.md",
+      "ci": true,
+      "where": [
+        {
+          "kind": "ci",
+          "file": ".github/workflows/ci.yml"
+        },
+        {
+          "kind": "prepush",
+          "file": ".githooks/pre-push"
+        }
+      ]
+    },
+    {
+      "id": "bench",
+      "name": "Every benchmark is within its budget, and the ledger /quality/ shows lists each",
+      "rule": "project.rust-core",
+      "rule_file": ".ai/repo/rules/project/rust-core.v1.md",
       "ci": true,
       "where": [
         {

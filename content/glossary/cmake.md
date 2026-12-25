@@ -14,6 +14,8 @@ seo_title = "CMake (programming language)"
 term = "cmake"
 kind = "language"
 definition = "A build-system generator for C and C++: one description of a project produces Makefiles, Ninja files or IDE projects on any platform."
+how = "The project is described by targets and what each needs. The first step inspects the compiler and libraries and writes files for a real build tool, the second runs that tool. Settings passed to a target spread to those that use it."
+limits = "The language treats everything as text and surprises even experienced people. Old advice still found online sets things globally and causes trouble. It finds libraries but does not fetch them; vcpkg or Conan do that."
 aliases = []
 reference = { title = "CMake documentation", url = "https://cmake.org/cmake/help/latest/" }
 pages = ["projects/learning.md", "skills/infrastructure-osint.md", "work/algorithms.md", "work/happ.md", "work/peacemaker.md", "work/skull-c.md", "work/skull-cpp.md"]

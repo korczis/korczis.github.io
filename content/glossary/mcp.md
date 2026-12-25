@@ -14,6 +14,8 @@ seo_title = "MCP (technology)"
 term = "mcp"
 kind = "technology"
 definition = "The Model Context Protocol: an open protocol through which AI applications reach tools and data."
+how = "A server announces its tools, each with a description and a JSON schema of its input, and also resources to read and prepared prompts. The client passes the list to a model, runs what the model asks for and returns the result. Messages are JSON-RPC over a pipe or HTTP."
+limits = "A description comes from the server and can try to steer the model, so a server is trusted like a program one installs. Every tool takes space in the context. What a tool returns is data to be judged, never an instruction."
 aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
 pages = ["_index.md", "blog/agents-that-leave-records.md", "blog/every-flag-of-masscan-typed.md", "hire.md", "interfaces.md", "projects/ai.md", "projects/data.md", "projects/security.md", "projects/systems.md", "services/ai-engineering-governance.md", "services/decision-support-ai.md", "skills/geospatial-analysis.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "work/algoglyph.md", "work/crisis-map.md", "work/data-atlas.md", "work/homenet-public.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-majordomus.md", "work/sig.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]

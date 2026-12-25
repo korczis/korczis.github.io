@@ -14,6 +14,8 @@ seo_title = "Yeoman (technologie)"
 term = "yeoman"
 kind = "technology"
 definition = "Nástroj pro generování kostry webových projektů: generátory vytvářejí ze šablony soubory projektu, nastavení buildu a konvence."
+how = "Generátor je balíček npm, který položí otázky, odpověďmi doplní šablony a zapíše soubory. Když soubor už existuje, ukáže rozdíl a před přepsáním se zeptá. Generátory se umí volat navzájem, takže velký se skládá z malých."
+limits = "Pomůže jednou, na začátku: pozdější vylepšení šablony už projekt nepřevezme. Mnoho generátorů je opuštěných a vytváří zastaralé nastavení. Většina frameworků má dnes vlastní příkaz create."
 aliases = []
 reference = { title = "Yeoman", url = "https://yeoman.io/" }
 pages = ["work/generator-microscratch.cs.md", "work/generator-the-scratch.cs.md"]

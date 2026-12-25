@@ -14,6 +14,8 @@ seo_title = "Ztotožnění subjektů (koncept)"
 term = "record-linkage"
 kind = "concept"
 definition = "Hledání záznamů napříč zdroji, které se týkají téže firmy nebo osoby, nejdřív podle společných identifikátorů, pak podle podobných jmen a adres."
+how = "Porovnat každou dvojici je příliš, takže se záznamy nejdřív rozdělí podle hrubého klíče, třeba PSČ. Ve skupině každé pole svědčí pro shodu, nebo proti ní, s vahou podle vzácnosti hodnoty, a součet rozhodne: shoda, neshoda, nebo se podívá člověk."
+limits = "Falešná shoda spojí dva lidi v jednoho a je horší než přehlédnutá, protože ji zdědí každý další krok. Hrubý klíč schová dvojice, které oddělí. Dva prahy a zápis důvodů drží rozhodnutí vratné."
 aliases = ["record linkage"]
 reference = { title = "Record linkage (Wikipedia)", url = "https://en.wikipedia.org/wiki/Record_linkage" }
 pages = ["cases/_index.cs.md", "cases/financial-group.cs.md", "cases/real-estate.cs.md", "projects/security.cs.md", "services/_index.cs.md", "services/compliance-screening.cs.md", "services/continuous-monitoring.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "skills/_index.cs.md", "skills/entity-resolution.cs.md", "work/grand-finale.cs.md", "work/magic.cs.md", "work/masscan.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/peacemaker.cs.md", "work/prismatic-site.cs.md", "work/ratnet.cs.md", "work/zlown.cs.md"]

@@ -14,6 +14,8 @@ seo_title = "Couchbase (technology)"
 term = "couchbase"
 kind = "technology"
 definition = "A distributed document database with a memory-first cache and a SQL-like query language, N1QL."
+how = "Documents are spread over the nodes by a hash of their key, and the client knows which node to ask. A write is confirmed from memory and saved to disk right after. Indexes, queries and search are separate services that can run on machines of their own."
+limits = "A query right after a write may not see it, unless a stricter setting is asked for. Reading by key is far faster than by query. It is heavy for a small project, and the licence of newer versions limits free use."
 aliases = []
 reference = { title = "Couchbase documentation", url = "https://docs.couchbase.com/home/index.html" }
 pages = ["skills/web-automation.md", "work/cluster-kubernetes.md", "work/docks.md", "work/gauc-ex.md", "work/jetel.md", "work/microcrawler-elixir.md", "work/microcrawler-js.md", "work/the-scratch.md", "work/wangsta.md"]

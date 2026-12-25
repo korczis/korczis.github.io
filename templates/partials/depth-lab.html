@@ -1,0 +1,39 @@
+{#- The depth laboratory: any page of the site measured in the browser by the gate's own code
+    (static/js/components/page-depth.js), judged by a policy the reader may change. On /quality/ and
+    in the academy's lesson on that gate. -#}
+{%- set parts = ["words", "own", "sections", "sources", "figures"] -%}
+{% <card labelledby="lab-title" attrs={'id="depth-lab" x-data="pageDepth" data-base="' ~ config.base_url ~ '" data-first="' ~ page.path ~ '" data-unknown="' ~ trans(key="depth_unknown", lang=lang) ~ '" data-pass="' ~ trans(key="depth_pass", lang=lang) ~ '"'}> %}
+  {{ <card_head id="lab-title" title={trans(key="depth_lab_title", lang=lang)} lead={trans(key="depth_lab_lead", lang=lang)} action={trans(key="depth_lab_code", lang=lang)} href={config.extra.repo_url ~ "/tree/master/crates/page-depth"} /> }}
+  <form class="grid grid-cols-1 gap-4 xl:grid-cols-2" @submit.prevent="measure()">
+    <div>
+      <label for="depth-path" class="mb-2 block text-sm font-medium text-gray-900 dark:text-white">{{ trans(key="depth_lab_path", lang=lang) }}</label>
+      <div class="flex gap-2">
+        <input id="depth-path" type="text" x-model="path" placeholder="{{ page.path }}" autocomplete="off" spellcheck="false" class="block min-h-11 w-full rounded-lg border border-gray-300 bg-gray-50 px-3 font-mono text-base text-gray-900 focus:border-primary-500 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:placeholder-gray-400 sm:text-sm">
+        <button type="submit" :disabled="busy" class="min-h-11 rounded-lg bg-primary-700 px-5 text-sm font-medium text-white hover:bg-primary-800 focus:outline-none focus:ring-4 focus:ring-primary-300 disabled:opacity-60 dark:bg-primary-600 dark:hover:bg-primary-700 dark:focus:ring-primary-800">{{ trans(key="depth_lab_run", lang=lang) }}</button>
+      </div>
+      <div aria-live="polite" class="mt-4">
+        <p x-cloak x-show="error" x-text="error" data-depth-error class="rounded-lg bg-red-50 p-3 text-sm text-red-800 dark:bg-gray-900 dark:text-red-400"></p>
+        <template x-if="result">
+          <div data-depth-result>
+            <p class="mb-3 text-sm font-semibold" :class="result.findings.length ? 'text-red-700 dark:text-red-400' : 'text-green-700 dark:text-green-400'" x-text="result.findings.length ? result.findings.join(' ') : $root.dataset.pass"></p>
+            <dl class="space-y-3">
+              <template x-for="r in rows" :key="r.id">
+                <div>
+                  <div class="mb-1 flex justify-between gap-3 text-sm"><dt class="text-gray-600 dark:text-gray-400" x-text="$root.querySelector(`[data-part='${r.id}']`).textContent"></dt><dd class="tabular font-semibold text-gray-900 dark:text-white" x-text="`${r.has} ≥ ${r.floor}`"></dd></div>
+                  <div class="h-1.5 rounded-full bg-gray-200 dark:bg-gray-700"><div class="h-1.5 rounded-full" :class="r.ok ? 'bg-primary-600 dark:bg-primary-500' : 'bg-red-600 dark:bg-red-500'" :style="{ width: r.width }"></div></div>
+                </div>
+              </template>
+            </dl>
+            <p class="mt-3 text-xs text-gray-600 dark:text-gray-400" x-text="`${ms.toFixed(1)} ms · WebAssembly`"></p>
+          </div>
+        </template>
+      </div>
+      <div hidden>{% for p in parts %}<span data-part="{{ p }}">{{ trans(key="depth_part_" ~ p, lang=lang) }}</span>{% endfor %}</div>
+    </div>
+    <div>
+      <label for="depth-policy" class="mb-2 block text-sm font-medium text-gray-900 dark:text-white">{{ trans(key="depth_lab_policy", lang=lang) }}</label>
+      <textarea id="depth-policy" x-model="policy" rows="14" spellcheck="false" placeholder="{{ trans(key='depth_lab_policy_hint', lang=lang) }}" class="block w-full rounded-lg border border-gray-300 bg-gray-50 p-3 font-mono text-xs text-gray-900 focus:border-primary-500 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:placeholder-gray-300"></textarea>
+    </div>
+  </form>
+{% </card> %}
+<script src="{{ get_url(path='js/components/page-depth.js', cachebust=true) }}" defer></script>

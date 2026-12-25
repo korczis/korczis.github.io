@@ -14,6 +14,8 @@ seo_title = "Crossbeam (technology)"
 term = "crossbeam"
 kind = "technology"
 definition = "Rust tools for concurrent programming: channels, scoped threads, lock-free queues and epoch-based memory reclamation."
+how = "Its channels allow many senders and many receivers and can wait for several at once. Queues work with atomic operations instead of locks. Memory that another thread may still be reading is put aside and freed only when all have moved on."
+limits = "The standard library has since taken over scoped threads and better channels, so the reason to add it should be concrete. A structure without locks is not automatically faster. In async code its waiting would block the whole thread."
 aliases = ["crossbeam"]
 reference = { title = "Crossbeam on docs.rs", url = "https://docs.rs/crossbeam/" }
 pages = ["skills/change-monitoring.md", "work/streamflow.md"]

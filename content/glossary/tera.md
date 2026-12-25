@@ -14,6 +14,8 @@ seo_title = "Tera (technology)"
 term = "tera"
 kind = "technology"
 definition = "A template engine for Rust inspired by Jinja2: inheritance, macros, filters; the static-site generator Zola renders its pages with it."
+how = "Templates are parsed once and joined by inheritance: a child fills the blocks of its parent. The program passes a context of values, and filters change them on the way out. In files with an HTML ending, printed values are escaped."
+limits = "Mistakes in names show only when the page is rendered, unlike with templates compiled into the program, such as Askama. Harder computations are clumsy and belong in the data. The second version changed the syntax, so older templates need rewriting."
 aliases = []
 reference = { title = "Tera documentation", url = "https://keats.github.io/tera/docs/" }
 pages = ["blog/one-paragraph-on-sixty-pages.md", "work/korczis-github-io.md", "work/prismatic-site.md", "work/u-tygra.md", "work/vomaste-cz.md"]

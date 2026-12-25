@@ -14,6 +14,8 @@ seo_title = "HTTPX (technologie)"
 term = "httpx"
 kind = "technology"
 definition = "HTTP klient pro Python se synchronním i asynchronním API a podporou HTTP/2."
+how = "Objekt klienta drží zásobu otevřených spojení, takže opakované požadavky na stejný server neplatí za navázání spojení. Totéž rozhraní existuje blokující i asynchronní. V testu umí klient zavolat webovou aplikaci v Pythonu přímo, bez sítě."
+limits = "Požadavek bez dalšího nastavení vyprší po pěti sekundách a přesměrování se samo nesleduje, což překvapí toho, kdo přichází z knihovny requests. HTTP/2 je volitelný doplněk. Opakování po chybné odpovědi zůstává na volajícím."
 aliases = ["httpx"]
 reference = { title = "HTTPX", url = "https://www.python-httpx.org/" }
 pages = ["work/openttd-prismatic-bridge.cs.md"]

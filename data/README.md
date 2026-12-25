@@ -6,6 +6,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 
 | File | What it is |
 | --- | --- |
+| `bench.json` |  |
 | `category-fixtures.toml` | Repositories with the category they belong in, judged by a person from the name and the description, so a change to the inference rules ([inference] and [categories.*] keywords in data/projects.toml) that misplaces one fails scripts/check-data.mjs |
 | `coverage-exemptions.toml` | Lines the coverage gate (scripts/coverage.mjs, rule project.new-code-tested) does not require a test to run, each with the written reason why no test can |
 | `crawlers.toml` | The crawlers and answer-engine fetchers this site admits by name (rule project.bot-discoverability, ADR 0007) |
@@ -17,6 +18,7 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `experience.json` |  |
 | `gates.json` |  |
 | `github.json` |  |
+| `glossary-notes.toml` | What a definition leaves out, for the terms of data/glossary.toml |
 | `glossary.toml` | The glossary |
 | `index.json` |  |
 | `integrations.json` |  |
@@ -24,6 +26,8 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `link-graph.json` |  |
 | `nav.toml` | The site's navigation, once |
 | `og.json` |  |
+| `page-depth.json` |  |
+| `page-depth.rhai` | The floors every page of the site stands on (rule project.pages-are-papers), read by crates/page-depth |
 | `pf.json` |  |
 | `pf.toml` | The New Year card, /pf/ (scripts/build-pf.mjs, scripts/lib/pf.mjs) |
 | `pictures.toml` | Pictures this site shows from another host (rule project.pictures-are-png, gate no-jpeg-site) |
@@ -42,4 +46,5 @@ The facts pages are derived from: measured snapshots (never edited by hand) and 
 | `sources.toml` | The public sources and techniques the services read (data/services.toml, [[services.steps]] sources), each once |
 | `spotlight.json` |  |
 | `spotlight.toml` | The one project the landing spotlights (owner decision 2026-12-18 |
+| `tags.json` |  |
 | `ui.toml` | The colours of the shared components (templates/components.html), as data |

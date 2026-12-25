@@ -14,6 +14,8 @@ seo_title = "Qt (technologie)"
 term = "qt"
 kind = "technology"
 definition = "Multiplatformní framework pro grafické aplikace v C++: widgety, QML, signály a sloty."
+how = "Objekty ohlašují události signály a každý připojený slot se při signálu zavolá, v případě potřeby i mezi vlákny. Kód k tomu před překladem vygeneruje nástroj moc. Rozhraní se píše pomocí widgetů v C++, nebo se popíše v QML."
+limits = "Je velký a přináší vlastní řetězce, kontejnery i zvyklosti překladu. Open-source licence má povinnosti, které si uzavřený produkt musí pečlivě přečíst, nebo zaplatit komerční. Pro jedinou platformu sedí lépe její nativní nástroje."
 aliases = []
 reference = { title = "Qt documentation", url = "https://doc.qt.io/" }
 pages = ["work/happ.cs.md"]

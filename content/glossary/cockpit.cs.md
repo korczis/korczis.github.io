@@ -14,6 +14,8 @@ seo_title = "Cockpit (technologie)"
 term = "cockpit"
 kind = "technology"
 definition = "Webová konzole pro linuxové servery: služby, logy, úložiště, síť a kontejnery spravované z prohlížeče."
+how = "Stránka mluví přes malou webovou službu s procesem, který běží pod přihlášeným uživatelem a volá stejná rozhraní jako příkazová řádka, především systemd. Vlastní stav neuchovává, takže změny z terminálu jsou hned vidět."
+limits = "Spravuje jeden stroj a nezapisuje nic, co by šlo zopakovat jinde; to je práce Ansible. Jeho port nemá být bez ochrany vystavený do internetu. Historie měření potřebuje další balíček."
 aliases = []
 reference = { title = "Cockpit project", url = "https://cockpit-project.org/" }
 pages = ["skills/ai-transformation.cs.md", "work/server-archlinux.cs.md", "work/server-atomic.cs.md"]

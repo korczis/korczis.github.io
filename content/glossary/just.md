@@ -14,6 +14,8 @@ seo_title = "Just (programming language)"
 term = "just"
 kind = "language"
 definition = "A command runner: named recipes in a justfile, like make without the build semantics; the entry point of most of these repositories."
+how = "A recipe has a name, optional parameters and lines handed to a shell. It may depend on other recipes, and a comment above it becomes its help in the list. The file is found from any folder inside the project."
+limits = "It does not look at files, so everything runs every time. Each line starts a new shell unless the recipe is a script, so a changed folder is forgotten. It has to be installed, while make is usually already there."
 aliases = ["justfile"]
 reference = { title = "just manual", url = "https://just.systems/man/en/" }
 pages = ["projects/tools.md", "work/comtesse.md", "work/data-atlas.md", "work/osint-case-ratcliffe-moscow-2026.md", "work/prismatic-flipperzero.md", "work/vomaste-cz.md", "work/znojemska-trzni-ochrana.md"]

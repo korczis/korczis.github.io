@@ -14,6 +14,8 @@ seo_title = "gulp (technology)"
 term = "gulp"
 kind = "technology"
 definition = "A streaming JavaScript build system whose tasks are code: files flow through plugins."
+how = "A task reads files into a stream, pipes them through small plugins and writes the result once at the end. Tasks are JavaScript functions joined in series or in parallel, and a watcher runs them again when a file changes."
+limits = "It knows nothing about imports, so it cannot replace a bundler for an application. Many plugins are no longer maintained. An error inside a stream can end a watcher unless it is handled."
 aliases = []
 reference = { title = "gulp.js", url = "https://gulpjs.com/docs/en/getting-started/quick-start" }
 pages = ["work/lethe-it.md", "work/microcrawler-browser.md", "work/microscratch.md"]

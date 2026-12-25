@@ -14,6 +14,8 @@ seo_title = "PostgreSQL (technologie)"
 term = "postgresql"
 kind = "technology"
 definition = "Open-source relační databáze známá svou korektností a rozšířeními."
+how = "Každá změna zapíše novou verzi řádku, takže čtení a zápis na sebe nečekají. Díky předem zapsanému záznamu potvrzená změna přežije pád. Plánovač porovná způsoby, jak na dotaz odpovědět, podle statistik o datech."
+limits = "Staré verze řádků se musí uklízet, jinak tabulky nabobtnají. Každé spojení je proces, takže mnoho klientů potřebuje pooler. Zapisuje se na jeden server; rozložení na více vyžaduje rozšíření nebo jiný systém."
 aliases = ["postgres"]
 reference = { title = "postgresql.org", url = "https://www.postgresql.org/about/" }
 pages = ["hire.cs.md", "projects/tools.cs.md", "services/attack-surface.cs.md", "services/compliance-screening.cs.md", "services/continuous-monitoring.cs.md", "services/digital-forensics.cs.md", "services/digital-investigation.cs.md", "services/due-diligence.cs.md", "services/m-and-a.cs.md", "skills/document-extraction.cs.md", "work/cluster-kubernetes.cs.md", "work/crisis-map.cs.md", "work/csv2psql.cs.md", "work/data-atlas.cs.md", "work/docker-dstk.cs.md", "work/edna.cs.md", "work/esri.cs.md", "work/gooddata-lcm-tool.cs.md", "work/happ.cs.md", "work/jetel.cs.md", "work/kanec.cs.md", "work/llm.cs.md", "work/mapoffacts.cs.md", "work/pdf-renderer.cs.md", "work/prismatic.cs.md", "work/sandbox.cs.md", "work/server-ansible.cs.md", "work/test-elixir.cs.md", "work/the-psycho.cs.md", "work/tosh.cs.md", "work/wangsta.cs.md", "work/zaas.cs.md", "_index.cs.md"]

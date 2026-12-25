@@ -14,6 +14,8 @@ seo_title = "Boost (technology)"
 term = "boost"
 kind = "technology"
 definition = "Peer-reviewed C++ libraries for containers, algorithms, concurrency and more; several became part of the standard."
+how = "It is a collection of separate libraries under one licence, each reviewed in public before it is accepted. Most are headers only: including the file is enough. Smart pointers, the filesystem library and regular expressions entered the C++ standard from here."
+limits = "Templates in headers make compilation slow and error messages long. Where the standard library has since adopted a feature, the standard version is the better default. Taking one library often brings several others along."
 aliases = []
 reference = { title = "Boost documentation", url = "https://www.boost.org/doc/" }
 pages = ["work/peacemaker.md"]

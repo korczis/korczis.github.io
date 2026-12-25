@@ -14,6 +14,8 @@ seo_title = "JSON (technologie)"
 term = "json"
 kind = "technology"
 definition = "Textový formát pro strukturovaná data (objekty, pole, řetězce, čísla), který čte a zapisuje téměř každý jazyk."
+how = "Stačí šest druhů hodnot: objekt, pole, text, číslo, pravda či nepravda a null. Objekty a pole se vnořují bez omezení. Gramatika se vejde na stránku, proto má každý jazyk čtečku, a text je vždy Unicode."
+limits = "Nemá komentáře, data ani binární obsah. Velká celá čísla v JavaScriptu ztratí číslice, takže identifikátory je lepší posílat jako text. Opakovaný klíč čtou různé programy různě a obří soubor se obvykle musí číst celý."
 aliases = []
 reference = { title = "RFC 8259: The JSON Data Interchange Format", url = "https://www.rfc-editor.org/rfc/rfc8259" }
 pages = ["blog/the-checker-that-read-another-source.cs.md", "blog/the-pages-nobody-could-reach.cs.md", "work/apollo-schemas.cs.md", "work/bubbler.cs.md", "work/gdc-dumpator.cs.md", "work/jetel-modules.cs.md", "work/nosqlight.cs.md", "work/zeman-ucet.cs.md"]
