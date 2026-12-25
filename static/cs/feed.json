@@ -14,6 +14,34 @@
  ],
  "items": [
   {
+   "id": "https://korczis.github.io/cs/blog/the-property-nobody-waited-for/",
+   "url": "https://korczis.github.io/cs/blog/the-property-nobody-waited-for/",
+   "language": "cs",
+   "title": "Vlastnost, na kterou nikdo nečekal",
+   "summary": "Každý článek si tu kreslí obrázek z vlastního textu. Testy vlastností prošly hned napoprvé a s nimi i většina schválně vložených chyb.",
+   "content_text": "Každý článek si tu kreslí obrázek z vlastního textu. Testy vlastností prošly hned napoprvé a s nimi i většina schválně vložených chyb.",
+   "image": "https://korczis.github.io/og/cs-blog-the-property-nobody-waited-for.png",
+   "banner_image": "https://korczis.github.io/covers/cs-the-property-nobody-waited-for.svg",
+   "date_published": "2026-12-25T00:00:00Z",
+   "tags": [
+    "Testování",
+    "JavaScript",
+    "Web"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Tabulka: Vložená chyba → Předtím · Potom. Uzly širší než obrázek: prošla · odmítnuta; Uříznuté popisky: prošla · odmítnuta; Sloupec dlouhý jako odmocnina čísla: odmítnuta · odmítnuta.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/48f3e471"
+    ],
+    "works": [],
+    "translations": {
+     "en": "https://korczis.github.io/blog/the-property-nobody-waited-for/"
+    }
+   }
+  },
+  {
    "id": "https://korczis.github.io/cs/blog/why-would-your-time-be-worth-more/",
    "url": "https://korczis.github.io/cs/blog/why-would-your-time-be-worth-more/",
    "language": "cs",

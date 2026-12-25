@@ -88,10 +88,52 @@
     }
    }
   },
+  "/cs/feed.json": {
+   "get": {
+    "operationId": "cs_feed_json",
+    "summary": "Krátké články o důkazech, AI agentech a nástrojích za tímto webem, česky i anglicky",
+    "tags": [
+     "data"
+    ],
+    "responses": {
+     "200": {
+      "description": "The file, as published",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
   "/cs/resume.json": {
    "get": {
     "operationId": "cs_resume_json",
     "summary": "JSON Resume of Tomáš Korčák: Staff engineer pro infrastrukturu AI agentů, Elixir a Rust",
+    "tags": [
+     "data"
+    ],
+    "responses": {
+     "200": {
+      "description": "The file, as published",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/feed.json": {
+   "get": {
+    "operationId": "feed_json",
+    "summary": "Short posts on evidence, AI agents and the tools behind this site, in English and Czech",
     "tags": [
      "data"
     ],

@@ -14,6 +14,34 @@
  ],
  "items": [
   {
+   "id": "https://korczis.github.io/blog/the-property-nobody-waited-for/",
+   "url": "https://korczis.github.io/blog/the-property-nobody-waited-for/",
+   "language": "en",
+   "title": "The property nobody waited for",
+   "summary": "Every post here now draws its picture from its own text. Its property tests passed at once, and most of the defects planted to test them passed too.",
+   "content_text": "Every post here now draws its picture from its own text. Its property tests passed at once, and most of the defects planted to test them passed too.",
+   "image": "https://korczis.github.io/og/blog-the-property-nobody-waited-for.png",
+   "banner_image": "https://korczis.github.io/covers/the-property-nobody-waited-for.svg",
+   "date_published": "2026-12-25T00:00:00Z",
+   "tags": [
+    "Testing",
+    "JavaScript",
+    "Web"
+   ],
+   "_korczis": {
+    "about": "https://korczis.github.io/interfaces/",
+    "figure": "pairs",
+    "image_alt": "Table: Planted defect → Before · After. Nodes wider than the picture: passed · refused; Labels cut short: passed · refused; A bar as long as the root of its number: refused · refused.",
+    "commits": [
+     "https://github.com/korczis/korczis.github.io/commit/48f3e471"
+    ],
+    "works": [],
+    "translations": {
+     "cs": "https://korczis.github.io/cs/blog/the-property-nobody-waited-for/"
+    }
+   }
+  },
+  {
    "id": "https://korczis.github.io/blog/why-would-your-time-be-worth-more/",
    "url": "https://korczis.github.io/blog/why-would-your-time-be-worth-more/",
    "language": "en",
