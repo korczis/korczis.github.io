@@ -111,7 +111,7 @@
       },
       "own": {
         "least": 200,
-        "median": 457
+        "median": 451
       },
       "sections": {
         "least": 4,
@@ -130,10 +130,10 @@
   "glossary": {
     "floors": {
       "figures": 1,
-      "own": 21,
+      "own": 95,
       "sections": 5,
       "sources": 1,
-      "words": 120
+      "words": 210
     },
     "pages": 578,
     "parts": {
@@ -142,8 +142,8 @@
         "median": 3
       },
       "own": {
-        "least": 28,
-        "median": 57
+        "least": 101,
+        "median": 138
       },
       "sections": {
         "least": 5,
@@ -154,8 +154,8 @@
         "median": 11
       },
       "words": {
-        "least": 158,
-        "median": 382
+        "least": 223,
+        "median": 467
       }
     }
   },
