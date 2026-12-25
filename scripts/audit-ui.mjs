@@ -279,11 +279,7 @@ async function measure(browser, name, rel, width, scheme, full) {
     }
     const half = [...sizes.values()].reduce((a, b) => a + b, 0) / 2;
     let seen = 0;
-    for (const [size, length] of [...sizes].sort((a, b) => a[0] - b[0])) {
-      seen += length;
-      if (seen >= half) return size;
-    }
-    return null;
+    return [...sizes].sort((a, b) => a[0] - b[0]).find(([, length]) => (seen += length) >= half)?.[0] ?? null;
   }) : null;
 
   let vizFailures = [];
