@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Model Context Protocol: otevřený protokol, kterým AI aplikace přistupují k nástrojům a datům."
 aliases = ["model-context-protocol", "Model Context Protocol"]
 reference = { title = "modelcontextprotocol.io", url = "https://modelcontextprotocol.io/" }
-pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "blog/every-flag-of-masscan-typed.cs.md", "hire.cs.md", "interfaces.cs.md", "projects/ai.cs.md", "projects/data.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/geospatial-analysis.cs.md", "skills/interactive-visualisation.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/homenet-public.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["javascript", "github-pages", "html", "repository", "rust", "apache-echarts", "flowbite-pro", "github-actions"]
+pages = ["_index.cs.md", "blog/agents-that-leave-records.cs.md", "blog/every-flag-of-masscan-typed.cs.md", "hire.cs.md", "interfaces.cs.md", "projects/ai.cs.md", "projects/data.cs.md", "projects/security.cs.md", "projects/systems.cs.md", "services/ai-engineering-governance.cs.md", "services/decision-support-ai.cs.md", "skills/geospatial-analysis.cs.md", "skills/knowledge-graph.cs.md", "skills/llm-agents.cs.md", "work/algoglyph.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/homenet-public.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["javascript", "repository", "github-pages", "html", "rust", "apache-echarts", "flowbite-pro", "github-actions"]
 og_title = "MCP: slovník"
 og_image = "og/cs-glossary-mcp.png"
 keywords = ["MCP", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ MCP je součástí 10 mých veřejných repozitářů, od roku 2014 do 2026.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (3), [Věda a vizualizace](@/projects/science.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (1).
 
-Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
+Naposledy: [algoglyph](@/work/algoglyph.cs.md): Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem; [homenet](@/work/homenet-public.cs.md): DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP; [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.
 
 10 z těchto projektů běží jako živé weby.
 

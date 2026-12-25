@@ -13,7 +13,7 @@ skill = "interactive-visualisation"
 og_title = "Interaktivní vizualizace: dovednosti"
 og_image = "og/cs-skill-interactive-visualisation.png"
 schema = "skill"
-terms = ["skill", "data-visualisation", "javascript", "html", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "playwright", "rust", "apache-echarts", "mcp"]
+terms = ["skill", "data-visualisation", "javascript", "html", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "playwright", "rust", "apache-echarts", "dockerfile"]
 keywords = ["Interaktivní vizualizace", "Interaktivní datové produkty a simulátory", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -33,6 +33,6 @@ Služby, které z ní čerpají: [Interaktivní datové produkty a simulátory](
 
 Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Playwright](@/glossary/playwright.cs.md) a [Rust](@/glossary/rust.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [masscan](https://github.com/korczis/masscan), [algoglyph](https://github.com/korczis/algoglyph), [grand-finale](https://github.com/korczis/grand-finale) a [waveglass](https://github.com/korczis/waveglass).
+Veřejná práce, jejíž vlastní slova ji dokládají: [masscan](https://github.com/korczis/masscan), [algoglyph](https://github.com/korczis/algoglyph), [grand-finale](https://github.com/korczis/grand-finale) a [gooddata-graphql](https://github.com/korczis/gooddata-graphql).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

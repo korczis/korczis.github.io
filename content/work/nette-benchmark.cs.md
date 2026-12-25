@@ -4,7 +4,7 @@ title = "Nette benchmark"
 description = "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, cache odpovědí a statickým souborům, na několika strojích a s intervaly."
 template = "work.html"
 weight = 1
-updated = "2026-12-25T11:03:09Z"
+updated = "2026-12-25T13:22:55Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "Latte", "PHP"]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Nette benchmark** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (33,3 %), dále [Latte](@/glossary/latte.cs.md), [PHP](@/glossary/php.cs.md) a [Shell](@/glossary/shell.cs.md).
+**Nette benchmark** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (42,1 %), dále [Latte](@/glossary/latte.cs.md), [PHP](@/glossary/php.cs.md) a [Shell](@/glossary/shell.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. prosince 2026. Zní „<span data-verbatim>Merge pull request \#2 from korczis/feat/results-simulator</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. prosince 2026. Zní „<span data-verbatim>Merge pull request \#4 from korczis/feat/academy</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Nette](@/glossary/nette.cs.md) a [Docker](@/glossary/dockerfile.cs.md).
 
@@ -41,4 +41,4 @@ Zdrojový kód: [GitHub](https://github.com/korczis/nette-benchmark).
 
 Související práce v kategorii [Web](@/projects/web.cs.md): [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [U Tygra](@/work/u-tygra.cs.md) (2024–2026), [tosh](@/work/tosh.cs.md) (2019) a [craftsmen](@/work/craftsmen.cs.md) (2014).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 29 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

@@ -121,8 +121,8 @@
    "url": "https://korczis.github.io/cs/glossary/javascript/",
    "keywords": [
     "nette-benchmark",
-    "oscilla",
-    "waveglass"
+    "waveglass",
+    "oscilla"
    ]
   },
   {
@@ -757,6 +757,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/cs/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-25T11:14:55Z"
+  "lastModified": "2026-12-25T13:26:40Z"
  }
 }

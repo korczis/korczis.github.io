@@ -402,7 +402,7 @@
         {
           "name": "nette-benchmark",
           "title": "Nette benchmark",
-          "score": 4.2,
+          "score": 3.9,
           "slug": "nette-benchmark",
           "url": "https://github.com/korczis/nette-benchmark",
           "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
@@ -1393,18 +1393,6 @@
           "skill": "media-forensics"
         },
         {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 2,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25",
-          "skill": "audit-trail"
-        },
-        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "score": 2,
@@ -1495,7 +1483,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 11
+          "n": 10
         },
         {
           "id": "html",
@@ -1508,18 +1496,18 @@
           "n": 7
         },
         {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 6
+        },
+        {
           "id": "python",
           "name": "Python",
-          "n": 7
+          "n": 6
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 7
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
           "n": 6
         },
         {
@@ -1530,11 +1518,6 @@
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 5
-        },
-        {
-          "id": "dockerfile",
-          "name": "Dockerfile",
           "n": 5
         },
         {
@@ -1550,6 +1533,11 @@
         {
           "id": "nodejs",
           "name": "Node.js",
+          "n": 5
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
           "n": 5
         },
         {
@@ -3245,18 +3233,6 @@
           "skill": "decision-support"
         },
         {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 2,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25",
-          "skill": "audit-trail"
-        },
-        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "score": 2,
@@ -3353,7 +3329,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 28
+          "n": 27
         },
         {
           "id": "html",
@@ -3388,7 +3364,7 @@
         {
           "id": "shell",
           "name": "Shell",
-          "n": 18
+          "n": 17
         },
         {
           "id": "github-pages",
@@ -3398,12 +3374,12 @@
         {
           "id": "python",
           "name": "Python",
-          "n": 16
+          "n": 15
         },
         {
-          "id": "dockerfile",
-          "name": "Dockerfile",
-          "n": 9
+          "id": "rust",
+          "name": "Rust",
+          "n": 8
         },
         {
           "id": "apache-echarts",
@@ -3416,6 +3392,11 @@
           "n": 6
         },
         {
+          "id": "dockerfile",
+          "name": "Dockerfile",
+          "n": 6
+        },
+        {
           "id": "majordomus",
           "name": "Majordomus",
           "n": 6
@@ -3423,11 +3404,6 @@
         {
           "id": "claude-code",
           "name": "Claude Code",
-          "n": 5
-        },
-        {
-          "id": "css",
-          "name": "CSS",
           "n": 5
         }
       ],
@@ -3525,7 +3501,7 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 5,
+          "n": 8,
           "declared": true
         },
         {
@@ -3587,18 +3563,6 @@
           "skill": "policy-as-code"
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "score": 5,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://majordomus.dev",
-          "pushed": "2026-12-25",
-          "skill": "policy-as-code"
-        },
-        {
           "name": "masscan",
           "title": "masscan surfaces",
           "score": 4.8,
@@ -3620,6 +3584,18 @@
           "category": "ai",
           "site": "https://korczis.github.io/sig/",
           "pushed": "2026-12-16",
+          "skill": "policy-as-code"
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 4,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-25",
           "skill": "policy-as-code"
         },
         {
@@ -3743,18 +3719,6 @@
           "skill": "llm-agents"
         },
         {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 2,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25",
-          "skill": "audit-trail"
-        },
-        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "score": 2,
@@ -3763,7 +3727,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-24",
+          "pushed": "2026-12-25",
           "skill": "policy-as-code"
         },
         {
@@ -3872,7 +3836,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 34
+          "n": 33
         },
         {
           "id": "html",
@@ -3907,7 +3871,7 @@
         {
           "id": "shell",
           "name": "Shell",
-          "n": 23
+          "n": 22
         },
         {
           "id": "apache-echarts",
@@ -3925,19 +3889,14 @@
           "n": 11
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 11
-        },
-        {
           "id": "zola",
           "name": "Zola",
           "n": 11
         },
         {
-          "id": "dockerfile",
-          "name": "Dockerfile",
-          "n": 6
+          "id": "python",
+          "name": "Python",
+          "n": 10
         },
         {
           "id": "p5-js",
@@ -3948,6 +3907,11 @@
           "id": "claude-code",
           "name": "Claude Code",
           "n": 5
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 3
         }
       ],
       "related": [
@@ -4044,7 +4008,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 6,
+          "n": 5,
           "declared": true
         },
         {
@@ -4056,7 +4020,7 @@
         {
           "id": "p5-js",
           "name": "p5.js",
-          "n": 0,
+          "n": 2,
           "declared": true
         },
         {
@@ -4171,18 +4135,6 @@
           "skill": "geospatial-analysis"
         },
         {
-          "name": "waveglass",
-          "title": "waveglass",
-          "score": 2.6,
-          "slug": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "category": "science",
-          "site": "https://korczis.github.io/waveglass/",
-          "pushed": "2026-12-25",
-          "skill": "interactive-visualisation"
-        },
-        {
           "name": "openttd-prismatic-bridge",
           "title": "openttd-prismatic-bridge",
           "score": 2.6,
@@ -4233,7 +4185,7 @@
         {
           "name": "nette-benchmark",
           "title": "Nette benchmark",
-          "score": 2.3,
+          "score": 2,
           "slug": "nette-benchmark",
           "url": "https://github.com/korczis/nette-benchmark",
           "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
@@ -4443,41 +4395,36 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 31
+          "n": 30
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 18
+          "n": 17
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 14
+          "n": 13
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 13
+          "n": 12
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 13
+          "n": 12
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 12
+          "n": 11
         },
         {
           "id": "nodejs",
           "name": "Node.js",
-          "n": 11
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
           "n": 11
         },
         {
@@ -4488,7 +4435,7 @@
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 10
+          "n": 9
         },
         {
           "id": "shell",
@@ -4496,28 +4443,33 @@
           "n": 9
         },
         {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 8
+        },
+        {
           "id": "python",
           "name": "Python",
-          "n": 8
+          "n": 7
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 6
         },
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 7
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
-          "n": 6
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
           "n": 6
         },
         {
           "id": "elixir",
           "name": "Elixir",
+          "n": 5
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
           "n": 5
         }
       ],
@@ -5096,7 +5048,7 @@
         {
           "name": "nette-benchmark",
           "title": "Nette benchmark",
-          "score": 4.2,
+          "score": 3.9,
           "slug": "nette-benchmark",
           "url": "https://github.com/korczis/nette-benchmark",
           "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
@@ -6260,17 +6212,6 @@
           "pushed": "2026-12-13"
         },
         {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 2,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25"
-        },
-        {
           "name": "data-atlas",
           "title": "Data Atlas",
           "score": 2,
@@ -6327,13 +6268,13 @@
       ],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 9
-        },
-        {
           "id": "html",
           "name": "HTML",
+          "n": 8
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
           "n": 8
         },
         {
@@ -6342,18 +6283,18 @@
           "n": 6
         },
         {
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 5
+        },
+        {
           "id": "python",
           "name": "Python",
-          "n": 6
+          "n": 5
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 6
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
           "n": 5
         },
         {
@@ -6392,11 +6333,6 @@
           "n": 3
         },
         {
-          "id": "dockerfile",
-          "name": "Dockerfile",
-          "n": 3
-        },
-        {
           "id": "nodejs",
           "name": "Node.js",
           "n": 3
@@ -6404,6 +6340,11 @@
         {
           "id": "postgresql",
           "name": "PostgreSQL",
+          "n": 3
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
           "n": 3
         }
       ]
@@ -8006,17 +7947,6 @@
           "pushed": "2026-12-16"
         },
         {
-          "name": "prismatic-majordomus",
-          "title": "Majordomus",
-          "score": 5,
-          "slug": "prismatic-majordomus",
-          "url": "https://github.com/korczis/prismatic-majordomus",
-          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
-          "category": "ai",
-          "site": "https://majordomus.dev",
-          "pushed": "2026-12-25"
-        },
-        {
           "name": "sig",
           "title": "SIG",
           "score": 4.8,
@@ -8037,6 +7967,17 @@
           "category": "web",
           "site": "https://korczis.github.io/u-tygra/",
           "pushed": "2026-12-14"
+        },
+        {
+          "name": "prismatic-majordomus",
+          "title": "Majordomus",
+          "score": 4,
+          "slug": "prismatic-majordomus",
+          "url": "https://github.com/korczis/prismatic-majordomus",
+          "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
+          "category": "ai",
+          "site": "https://majordomus.dev",
+          "pushed": "2026-12-25"
         },
         {
           "name": "algoglyph",
@@ -8102,7 +8043,7 @@
           "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
           "category": "web",
           "site": null,
-          "pushed": "2026-12-24"
+          "pushed": "2026-12-25"
         },
         {
           "name": "prismatic-boxer",
@@ -8263,17 +8204,6 @@
           "pushed": "2026-12-25"
         },
         {
-          "name": "waveglass",
-          "title": "waveglass",
-          "score": 2.6,
-          "slug": "waveglass",
-          "url": "https://github.com/korczis/waveglass",
-          "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
-          "category": "science",
-          "site": "https://korczis.github.io/waveglass/",
-          "pushed": "2026-12-25"
-        },
-        {
           "name": "gooddata-graphql",
           "title": "gooddata-graphql",
           "score": 2.6,
@@ -8285,17 +8215,6 @@
           "pushed": "2016-12-19"
         },
         {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 2.3,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25"
-        },
-        {
           "name": "astronomists",
           "title": "astronomists",
           "score": 2.3,
@@ -8305,6 +8224,17 @@
           "category": "tools",
           "site": "https://korczis.github.io/astronomists/",
           "pushed": "2026-12-21"
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "score": 2,
+          "slug": "nette-benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "category": "web",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "pushed": "2026-12-25"
         }
       ],
       "engagements": [],
@@ -8312,81 +8242,81 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 7
+          "n": 6
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 5
+          "n": 4
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 4
+          "n": 3
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 4
+          "n": 3
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 4
+          "n": 3
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 4
+          "n": 3
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 4
+          "n": 3
         },
         {
           "id": "rust",
           "name": "Rust",
-          "n": 4
+          "n": 3
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 3
-        },
-        {
-          "id": "mcp",
-          "name": "MCP",
-          "n": 3
-        },
-        {
-          "id": "python",
-          "name": "Python",
-          "n": 3
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 3
-        },
-        {
-          "id": "webassembly",
-          "name": "WebAssembly",
-          "n": 3
-        },
-        {
-          "id": "webmcp",
-          "name": "WebMCP",
-          "n": 3
-        },
-        {
-          "id": "axe-core",
-          "name": "axe-core",
           "n": 2
         },
         {
           "id": "dockerfile",
           "name": "Dockerfile",
+          "n": 2
+        },
+        {
+          "id": "graphql",
+          "name": "GraphQL",
+          "n": 2
+        },
+        {
+          "id": "lean",
+          "name": "Lean",
+          "n": 2
+        },
+        {
+          "id": "majordomus",
+          "name": "Majordomus",
+          "n": 2
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
+          "n": 2
+        },
+        {
+          "id": "p5-js",
+          "name": "p5.js",
+          "n": 2
+        },
+        {
+          "id": "python",
+          "name": "Python",
           "n": 2
         }
       ]

@@ -4,7 +4,7 @@ title = "Nette benchmark"
 description = "What rendering a page on every request costs, measured instead of argued."
 template = "work.html"
 weight = 1
-updated = "2026-12-25T11:03:09Z"
+updated = "2026-12-25T13:22:55Z"
 
 [taxonomies]
 tags = ["Web", "JavaScript", "Latte", "PHP"]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Nette benchmark** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (33.3 %), with [Latte](@/glossary/latte.md), [PHP](@/glossary/php.md) and [Shell](@/glossary/shell.md).
+**Nette benchmark** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (42.1 %), with [Latte](@/glossary/latte.md), [PHP](@/glossary/php.md) and [Shell](@/glossary/shell.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2026; its latest [commit](@/glossary/commit.md) is from 25 December 2026. It reads “<span data-verbatim>Merge pull request \#2 from korczis/feat/results-simulator</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2026; its latest [commit](@/glossary/commit.md) is from 25 December 2026. It reads “<span data-verbatim>Merge pull request \#4 from korczis/feat/academy</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Nette](@/glossary/nette.md) and [Docker](@/glossary/dockerfile.md).
 
@@ -41,4 +41,4 @@ Its source is on [GitHub](https://github.com/korczis/nette-benchmark).
 
 Related work in [Web](@/projects/web.md): [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [U Tygra](@/work/u-tygra.md) (2024–2026), [tosh](@/work/tosh.md) (2019) and [craftsmen](@/work/craftsmen.md) (2014).
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 29 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
