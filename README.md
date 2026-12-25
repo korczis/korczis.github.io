@@ -401,7 +401,8 @@ branch push does not run it a second time. A branch without a pull request is ch
 pre-push hook, or on demand with `gh workflow run ci.yml --ref <branch>`.
 
 `.github/workflows/monitor.yml` repeats that production check every day, and you can also start
-it by hand from the Actions tab.
+it by hand from the Actions tab. It checks out the commit production serves (`revision.txt`), so a
+deploy waiting for a runner never reads as a defect of the site.
 
 The repository is public and declares `ui.kit: flowbite-pro`. Because of that, CI's
 `majordomus doctor` fails closed until the owner stores the licence evidence. Do it once:

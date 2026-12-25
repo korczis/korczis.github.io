@@ -96,6 +96,10 @@ test('the server runs as a program: it says its address, stops when told, and re
   const home = await fetch(String(said).match(/http:\S+/)[0]).then((a) => a.text()).finally(() => child.kill('SIGTERM'));
   assert.deepEqual(await once(child, 'exit'), [0, null]);
   assert.equal(home, 'home');
+  const port = Number(spawnSync(process.execPath, [program, '--free-port'], { encoding: 'utf8' }).stdout);
+  const again = await serve(site, port);
+  again.server.close();
+  assert.equal(again.port, port, 'the port it names is free');
   const bare = spawnSync(process.execPath, [program], { encoding: 'utf8' });
   assert.equal(bare.status, 2);
   assert.match(bare.stderr, /name --dir <site> or --free-port/);
