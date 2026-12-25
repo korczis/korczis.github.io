@@ -1111,6 +1111,11 @@ async function checkAcademy(browser) {
     };
     await page.goto(`${BASE}${prefix}academy/`, { waitUntil: 'load' });
     const lessons = await page.locator('[data-lessons] a').evaluateAll((list) => list.map((a) => a.href));
+    for (const from of ['quality/', 'blog/the-property-nobody-waited-for/']) {
+      await page.goto(`${BASE}${prefix}${from}`, { waitUntil: 'load' });
+      const led = await page.locator('[data-learn] a').evaluateAll((list) => list.map((a) => a.href));
+      await expect(`${from} leads to no lesson, to more than two, or to one that is not there`, async () => led.length > 0 && led.length < 3 && led.every((href) => lessons.includes(href)));
+    }
     for (const [i, href] of lessons.entries()) {
       await page.goto(BASE + new URL(href).pathname.slice(1), { waitUntil: 'load' });
       await expect(`lesson ${i + 1} (${href}) does not say its number`, async () => await page.locator('[data-lesson-number]').getAttribute('data-lesson-number') === String(i + 1));

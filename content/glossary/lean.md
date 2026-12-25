@@ -18,8 +18,8 @@ how = "A statement is a type and its proof a value of that type, so checking a p
 limits = "It proves what was stated, and a badly stated theorem is proved just as firmly. The proof concerns a model; that the running program matches it is another claim, supported by tests. Proofs take much longer than the code they speak about."
 aliases = ["Lean 4"]
 reference = { title = "Lean documentation", url = "https://lean-lang.org/documentation/" }
-pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md"]
-related = ["rhai", "rust", "webassembly", "javascript", "audit-trail", "commit", "github-actions", "html"]
+pages = ["academy/_index.md", "academy/a-floor-you-can-prove.md", "blog/a-proof-with-a-hole-is-a-goal.md", "quality.md", "services/digital-forensics.md", "work/algoglyph.md", "work/grand-finale.md"]
+related = ["rhai", "rust", "webassembly", "commit", "github-actions", "javascript", "repository", "apache-echarts"]
 og_title = "Lean: glossary"
 og_image = "og/glossary-lean.png"
 keywords = ["Lean", "Programming language", "Glossary", "Tomas Korcak"]

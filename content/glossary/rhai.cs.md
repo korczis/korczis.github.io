@@ -18,8 +18,8 @@ how = "Hostitelský program vytvoří engine, zaregistruje funkce a typy, které
 limits = "Prochází syntaktický strom a je mnohem pomalejší než Rust, takže patří k rozhodnutím, ne do vnitřních smyček. Typové chyby se ukážou, až když řádek proběhne. Meze jsou vypnuté, dokud je hostitel nenastaví."
 aliases = []
 reference = { title = "The Rhai Book", url = "https://rhai.rs/book/" }
-pages = ["academy/_index.cs.md", "academy/a-floor-you-can-prove.cs.md", "blog/a-proof-with-a-hole-is-a-goal.cs.md", "blog/a-receptionist-that-cites-and-waits.cs.md", "blog/unknown-is-not-silence.cs.md", "projects/ai.cs.md", "projects/security.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md"]
-related = ["rust", "webassembly", "javascript", "repository", "html", "mcp", "alpine-js", "apache-echarts"]
+pages = ["academy/_index.cs.md", "academy/a-floor-you-can-prove.cs.md", "blog/a-proof-with-a-hole-is-a-goal.cs.md", "blog/a-receptionist-that-cites-and-waits.cs.md", "blog/unknown-is-not-silence.cs.md", "projects/ai.cs.md", "projects/security.cs.md", "quality.cs.md", "work/algoglyph.cs.md", "work/grand-finale.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md"]
+related = ["rust", "webassembly", "javascript", "repository", "apache-echarts", "commit", "github-actions", "html"]
 og_title = "Rhai: slovník"
 og_image = "og/cs-glossary-rhai.png"
 keywords = ["Rhai", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -31,6 +31,11 @@ its reader finds out.
 - **A command exists.** Every `npm run x` and every path under `scripts/`, `crates/`, `data/` or
   `static/` a lesson names is there.
 
+- **A page leads to its lessons.** Under the references of every page stand at most two lessons, those
+  that share the most glossary terms with it (`templates/partials/references.html`). The list comes
+  from the front matter, so a new lesson appears on its pages by itself; the browser audit opens a
+  post and `/quality/` and refuses a page that leads to none.
+
 # What it does not judge
 
 Whether the prose around a block still explains it. The gate says that the code moved; a person or an

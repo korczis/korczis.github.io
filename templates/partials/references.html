@@ -1,7 +1,7 @@
 {#- What makes a page checkable, on every page and derived (rule project.pages-are-papers):
     1. "References": the source of every concept the page builds on, from the glossary (a page's
        extra.terms, a term's related terms, a tag's builds_on in data/tags.json); a number leads to
-       the source, the term beside it to its own page.
+       the source, the term beside it to its own page. Under them the academy's lessons on these terms.
     2. "Cite and check this page": the citation, BibTeX, the file the page is made from, its history
        and the day of the data. crates/page-depth reads data-cite and leaves this card out of
        the page's own text, so it can never make a thin page look deep. -#}
@@ -38,6 +38,25 @@
       <li><a class="tap {{ rlink }}" href="{{ rp.extra.reference.url }}" rel="noopener">{{ rp.extra.reference.title }}</a>. <a class="tap underline hover:no-underline" href="{{ rp.permalink }}">{{ rp.title }}</a></li>
       {%- endif %}{% endfor %}
     </ol>
+    {#- The lessons that share the most of these terms, at most two; a term's own page lists its lessons already. #}
+    {%- if not (rfm and rfm.extra.term is defined) %}
+    {%- set academy = get_section(path="academy/_index" ~ rlp ~ ".md") %}{% set_global learn = [] %}
+    {%- for k in [4, 3, 2, 1] %}{% for l in academy.pages %}
+    {%- set_global both = 0 %}{% for t in l.extra.terms %}{% if t in rids %}{% set_global both = both + 1 %}{% endif %}{% endfor %}
+    {%- if both > 4 %}{% set_global both = 4 %}{% endif %}
+    {%- if both == k and l.permalink != rurl and learn | length < 2 %}{% set_global learn = [...learn, l] %}{% endif %}
+    {%- endfor %}{% endfor %}
+    {%- if learn | length > 0 %}
+    <div class="mt-4 border-t border-gray-200 pt-4 dark:border-gray-700" data-learn>
+      <h3 class="text-sm font-semibold text-gray-900 dark:text-white">{{ trans(key="references_learn", lang=lang) }}</h3>
+      <ul class="mt-2 space-y-2 text-sm">
+        {%- for l in learn %}
+        <li><a class="tap {{ rlink }}" href="{{ l.permalink }}">{{ l.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endif %}
+    {%- endif %}
   {% </card> %}
   {%- endif %}
   {% <card labelledby="cite-title" attrs={'data-colophon data-cite="' ~ rurl ~ '"'}> %}

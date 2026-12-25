@@ -18,7 +18,7 @@ how = "Pravidlo vezme navrhovaný stav jako data a odpoví povolit, nebo odmítn
 limits = "Rozhodnout lze jen to, co se dá přečíst z dat; úsudek ne. Pravidlo bez možnosti výjimky se nakonec vypne celé. Je třeba také doložit, že odmítne, co má, jinak možná propouští všechno."
 aliases = []
 reference = { title = "Open Policy Agent: policy as code", url = "https://www.openpolicyagent.org/docs/latest/" }
-pages = ["academy/a-list-that-only-shrinks.cs.md", "blog/the-gate-that-demanded-the-leak.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "skills/_index.cs.md", "skills/policy-as-code.cs.md"]
+pages = ["academy/a-list-that-only-shrinks.cs.md", "blog/the-gate-that-demanded-the-leak.cs.md", "quality.cs.md", "services/_index.cs.md", "services/ai-engineering-governance.cs.md", "skills/_index.cs.md", "skills/policy-as-code.cs.md"]
 related = ["github-actions", "javascript", "ai-agent", "alpine-js", "attack-surface", "audit-trail", "contestability", "flowbite-pro"]
 og_title = "Pravidla jako kód: slovník"
 og_image = "og/cs-glossary-policy-as-code.png"

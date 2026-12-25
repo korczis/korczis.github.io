@@ -166,3 +166,7 @@ cs = "Položky, které už nikdo nenašel a musí zmizet:"
 [demo_ratchet_write]
 en = "Write the list back"
 cs = "Zapsat seznam zpět"
+
+[references_learn]
+en = "Try it in a lesson"
+cs = "Vyzkoušejte si to v lekci"

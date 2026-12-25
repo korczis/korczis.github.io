@@ -26,8 +26,8 @@
         "median": 15
       },
       "words": {
-        "least": 1603,
-        "median": 1656
+        "least": 1616,
+        "median": 1670
       }
     }
   },
@@ -46,7 +46,7 @@
         "median": 1
       },
       "own": {
-        "least": 380,
+        "least": 377,
         "median": 1045
       },
       "sections": {
@@ -58,8 +58,8 @@
         "median": 8
       },
       "words": {
-        "least": 470,
-        "median": 1150
+        "least": 484,
+        "median": 1165
       }
     }
   },
@@ -90,7 +90,7 @@
         "median": 9
       },
       "words": {
-        "least": 632,
+        "least": 645,
         "median": 829
       }
     }
@@ -123,7 +123,7 @@
       },
       "words": {
         "least": 409,
-        "median": 806
+        "median": 820
       }
     }
   },
@@ -186,8 +186,8 @@
         "median": 24
       },
       "words": {
-        "least": 1391,
-        "median": 2246
+        "least": 1400,
+        "median": 2256
       }
     }
   },
@@ -218,8 +218,8 @@
         "median": 95
       },
       "words": {
-        "least": 7023,
-        "median": 7363
+        "least": 7037,
+        "median": 7377
       }
     }
   },
@@ -282,8 +282,8 @@
         "median": 10
       },
       "words": {
-        "least": 413,
-        "median": 480
+        "least": 422,
+        "median": 489
       }
     }
   },
@@ -302,8 +302,8 @@
         "median": 1
       },
       "own": {
-        "least": 938,
-        "median": 983
+        "least": 935,
+        "median": 980
       },
       "sections": {
         "least": 4,
@@ -314,8 +314,8 @@
         "median": 75
       },
       "words": {
-        "least": 1014,
-        "median": 1065
+        "least": 1028,
+        "median": 1080
       }
     }
   },
@@ -346,8 +346,8 @@
         "median": 27
       },
       "words": {
-        "least": 302,
-        "median": 610
+        "least": 315,
+        "median": 624
       }
     }
   },
@@ -366,20 +366,20 @@
         "median": 3
       },
       "own": {
-        "least": 1165,
-        "median": 1281
+        "least": 1171,
+        "median": 1287
       },
       "sections": {
         "least": 8,
         "median": 8
       },
       "sources": {
-        "least": 20,
-        "median": 20
+        "least": 24,
+        "median": 24
       },
       "words": {
-        "least": 1249,
-        "median": 1377
+        "least": 1297,
+        "median": 1425
       }
     }
   },
@@ -431,7 +431,7 @@
       },
       "own": {
         "least": 424,
-        "median": 783
+        "median": 781
       },
       "sections": {
         "least": 15,
@@ -442,8 +442,8 @@
         "median": 29
       },
       "words": {
-        "least": 868,
-        "median": 1541
+        "least": 882,
+        "median": 1556
       }
     }
   },
@@ -475,7 +475,7 @@
       },
       "words": {
         "least": 250,
-        "median": 464
+        "median": 479
       }
     }
   },
@@ -527,7 +527,7 @@
       },
       "own": {
         "least": 26,
-        "median": 65
+        "median": 64
       },
       "sections": {
         "least": 4,
@@ -539,7 +539,7 @@
       },
       "words": {
         "least": 179,
-        "median": 308
+        "median": 321
       }
     }
   },
@@ -571,7 +571,7 @@
       },
       "words": {
         "least": 434,
-        "median": 719
+        "median": 724
       }
     }
   }
