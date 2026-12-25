@@ -18,6 +18,7 @@ import { addedBy, droppedSince, inferCategory, linksHome, matchKind, measureShar
 import { batch, judge, refreshSubjects, shaOf, staleDossiers, verdict } from './lib/dossiers.mjs';
 import { hireLead } from './lib/hire.mjs';
 import { majordomusPin } from './lib/pins.mjs';
+import { measuredNames, unexplained } from './lib/skills.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
 cliArgs();
@@ -53,6 +54,20 @@ check('a public repository is measured', readAs(() => ({ visibility: 'public' })
 check('a private one is refused', readAs(() => ({ visibility: 'private' })), 'r is not public');
 check('a 404 is refused as not public', readAs(answering('gh: Not Found (HTTP 404)')), 'r is not public');
 check('another failure stays itself', readAs(answering('gh: Bad gateway (HTTP 502)')), 'gh failed');
+
+// A language without a glossary term stops a change that wrote it, never the refresh that measured
+// it (2026-12-25: Latte, in a new repository, held all the data back).
+const named = measuredNames({
+  index: { languages: [{ name: 'Known' }, { name: 'Counted' }] },
+  recent: { repos: [{ name: 'new-repo', languages: [{ name: 'Latte', share: 40 }, { name: 'Both', share: 5 }, { name: 'Stray', share: 0.2 }] }] },
+  catalogue: { projects: [{ repo: 'new-repo', stack: ['Both', 'Typed'] }] },
+  experience: { engagements: [] },
+  dossiers: new Map([['a', ['Mined']], ['b', ['Mined', 'Once']]]),
+});
+const gaps = unexplained({ byName: new Map([['known', 'known']]) }, named);
+check('a language only the measurement found', gaps.measured.map((m) => m.name), ['Counted', 'Latte']);
+check('a name a person wrote or mined', gaps.written.map((m) => m.name), ['Both', 'Typed', 'Mined']);
+check('a missing term says where the name comes from', gaps.measured[1].from, ['data/recent.json new-repo']);
 
 // Contributors are read page by page to the end, not the first 10 or 20.
 const pages = [1, 2, 3].map((n) => fixture(`github-contributors-${n}.json`));

@@ -7,14 +7,20 @@
 //   - article bodies link to the glossary only through @/ links (Zola checks those);
 //   - every language and technology the measured data names (repositories' languages, curated
 //     stacks, the mined engagements' technologies; scripts/lib/skills.mjs) has a term, so every
-//     one has its own page with its evidence.
+//     one has its own page with its evidence. A language only the measurement found (a new
+//     repository's) is a warning here, so the refresh still lands, and a failure with --strict,
+//     which the daily monitor runs (.github/workflows/monitor.yml).
+//
+// usage: node scripts/check-glossary.mjs [--strict] [--recent <file>]
+//        exit 0 when it all holds, 1 with each finding; --recent judges another measurement than
+//        data/recent.json (scripts/check-refusals.mjs plants an unknown language in one)
 import { ROOT, contentPages, identity, readJson } from './lib/derive.mjs';
 import { linksHome } from './lib/repos.mjs';
 import { loadGlossary } from './lib/terms.mjs';
-import { loadSources, measuredNames, renderedTerms } from './lib/skills.mjs';
+import { loadSources, measuredNames, renderedTerms, unexplained } from './lib/skills.mjs';
 import { cliArgs } from './lib/cli.mjs';
 
-cliArgs();
+const opts = cliArgs({ '--strict': true, '--recent': '<file>' });
 
 const g = loadGlossary(ROOT);
 const me = identity();
@@ -30,10 +36,12 @@ for (const t of g.terms) {
   if (!/^https:\/\//.test(t.reference?.url ?? '') || !t.reference?.title) findings.push(`data/glossary.toml: ${t.id} needs a reference with a title and an https url`);
 }
 
-const sources = loadSources();
-for (const [name, from] of measuredNames(sources)) {
-  if (!g.byName.has(name.toLowerCase())) findings.push(`${name} (${from.slice(0, 2).join(', ')}) has no term in data/glossary.toml: add one (or an alias), so it gets its own page`);
-}
+const sources = loadSources(opts.recent ?? 'data/recent.json');
+const missing = unexplained(g, measuredNames(sources));
+const owes = ({ name, from }) => `${name} (${from.slice(0, 2).join(', ')}) has no term in data/glossary.toml: add one (or an alias), so it gets its own page`;
+findings.push(...missing.written.map(owes));
+if (opts.strict) findings.push(...missing.measured.map(owes));
+else for (const m of missing.measured) console.warn(`${process.env.GITHUB_ACTIONS ? '::warning::' : '! '}${owes(m)}`);
 
 const used = new Set();
 let pages = 0;

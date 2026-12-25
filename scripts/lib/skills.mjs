@@ -38,6 +38,22 @@ export function measuredNames({ index, recent, catalogue, experience, services, 
   return names;
 }
 
+// Where only a measurement names a language: the six-hourly refresh writes these files, no person.
+const MEASURED = /^data\/(index|recent)\.json /;
+
+// The names without a glossary term, by who can add it. `written`: a person typed the name (a
+// curated stack, a service, an engagement, a mined dossier), so the change that brings it brings
+// the term too. `measured`: only the measurement found it (a new repository's language), so it
+// may not stop the data from landing; pages show it as plain text until its term exists.
+export function unexplained(g, names) {
+  const out = { written: [], measured: [] };
+  for (const [name, from] of names) {
+    if (g.byName.has(name.toLowerCase())) continue;
+    out[from.every((f) => MEASURED.test(f)) ? 'measured' : 'written'].push({ name, from });
+  }
+  return out;
+}
+
 // Terms a page names through data its template renders rather than through its front matter: the
 // landing page's experience section (templates/partials/experience.html) links every technology of
 // the mined engagements to its term. Page (Zola path without the language) -> term ids.
@@ -46,10 +62,10 @@ export function renderedTerms(g, { experience }) {
   return new Map([['_index', [...ids].sort()]]);
 }
 
-export function loadSources() {
+export function loadSources(recent = 'data/recent.json') {
   return {
     index: readJson('data/index.json'),
-    recent: readJson('data/recent.json'),
+    recent: readJson(recent),
     catalogue: readToml('data/projects.toml'),
     experience: readJson('data/experience.json'),
     services: readToml('data/services.toml'),
