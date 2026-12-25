@@ -3,7 +3,7 @@
 title = "Redux"
 description = "Předvídatelný kontejner stavu: celý stav v jednom storu, měněný jen akcemi přes čisté funkce reducerů."
 template = "term.html"
-weight = 192
+weight = 194
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

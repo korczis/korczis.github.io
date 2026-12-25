@@ -131,6 +131,13 @@
    "colour": "#f97316"
   },
   {
+   "repo": "nette-benchmark",
+   "name": "Nette benchmark",
+   "category": "web",
+   "url": "https://korczis.github.io/nette-benchmark/",
+   "colour": "#f97316"
+  },
+  {
    "repo": "maze-rs",
    "name": "maze-rs",
    "category": "science",
@@ -151,49 +158,49 @@
     "path": "pf/wide-en.png",
     "width": 2400,
     "height": 1260,
-    "bytes": 93371,
+    "bytes": 98096,
     "drawn": {
      "width": 1200,
      "height": 630
     },
-    "svg": "bf6e82924fb71249",
-    "png": "92491c89a1069d92"
+    "svg": "f1c214fc4f0a79da",
+    "png": "bf139fca5e7b8843"
    },
    "square": {
     "path": "pf/square-en.png",
     "width": 2160,
     "height": 2160,
-    "bytes": 110018,
+    "bytes": 114624,
     "drawn": {
      "width": 1080,
      "height": 1080
     },
-    "svg": "96c22c11c74cba67",
-    "png": "90bce0fac130076d"
+    "svg": "0e5573736dddf7b1",
+    "png": "d1eb7811a720a527"
    },
    "story": {
     "path": "pf/story-en.png",
     "width": 2160,
     "height": 3840,
-    "bytes": 146954,
+    "bytes": 153106,
     "drawn": {
      "width": 1080,
      "height": 1920
     },
-    "svg": "e69dd8ec50a925e4",
-    "png": "9ea19fe1ff056286"
+    "svg": "e592e663d83f9de8",
+    "png": "c460212571525b7b"
    },
    "wallpaper": {
     "path": "pf/wallpaper-en.png",
     "width": 3840,
     "height": 2160,
-    "bytes": 161448,
+    "bytes": 169181,
     "drawn": {
      "width": 1920,
      "height": 1080
     },
-    "svg": "74bde70242ecb07e",
-    "png": "bc8ac8abb7d4bcd1"
+    "svg": "4276268d08da2fd3",
+    "png": "4d85a81307fdbe81"
    }
   },
   "cs": {
@@ -201,49 +208,49 @@
     "path": "pf/wide-cs.png",
     "width": 2400,
     "height": 1260,
-    "bytes": 95473,
+    "bytes": 99998,
     "drawn": {
      "width": 1200,
      "height": 630
     },
-    "svg": "db4365923f8e97e8",
-    "png": "9716bb1882f3cafa"
+    "svg": "9b77e52c1185433e",
+    "png": "1ebe73610a0a21b6"
    },
    "square": {
     "path": "pf/square-cs.png",
     "width": 2160,
     "height": 2160,
-    "bytes": 113059,
+    "bytes": 115620,
     "drawn": {
      "width": 1080,
      "height": 1080
     },
-    "svg": "db4ea38f9399ca2c",
-    "png": "fc12a9946148328f"
+    "svg": "728cd19ec21e61d2",
+    "png": "1299f2f603cf6575"
    },
    "story": {
     "path": "pf/story-cs.png",
     "width": 2160,
     "height": 3840,
-    "bytes": 149110,
+    "bytes": 155594,
     "drawn": {
      "width": 1080,
      "height": 1920
     },
-    "svg": "bf2a81bf174f0e1b",
-    "png": "0c5545db542798e6"
+    "svg": "6a58cf1b1cd70bcd",
+    "png": "4e2ad06ba60dfd54"
    },
    "wallpaper": {
     "path": "pf/wallpaper-cs.png",
     "width": 3840,
     "height": 2160,
-    "bytes": 165605,
+    "bytes": 171599,
     "drawn": {
      "width": 1920,
      "height": 1080
     },
-    "svg": "b38e4a431d28d659",
-    "png": "178c3c258190fa30"
+    "svg": "b87771d1f6d23853",
+    "png": "fb4613a9279d8e35"
    }
   }
  }

@@ -3,7 +3,7 @@
 title = "Next.js"
 description = "A React framework that renders pages ahead of time; a static export is plain files any host serves, with no server of its own."
 template = "term.html"
-weight = 156
+weight = 158
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

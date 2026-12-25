@@ -3,7 +3,7 @@
 title = "GIS"
 description = "Geographic information systems: data tied to places, stored, analysed and drawn as maps."
 template = "term.html"
-weight = 259
+weight = 261
 
 [taxonomies]
 tags = ["Glossary", "Concept"]

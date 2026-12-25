@@ -3,7 +3,7 @@
 title = "Vite"
 description = "A front-end build tool with a dev server on native ES modules and production bundles from Rollup."
 template = "term.html"
-weight = 225
+weight = 227
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

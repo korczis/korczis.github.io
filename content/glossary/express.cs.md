@@ -3,7 +3,7 @@
 title = "Express"
 description = "Minimalistický webový framework pro Node.js: routy a middleware pro HTTP servery a API."
 template = "term.html"
-weight = 94
+weight = 95
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

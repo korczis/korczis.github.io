@@ -3,7 +3,7 @@
 title = "Rollup"
 description = "A JavaScript module bundler that tree-shakes ES modules into compact bundles, common for libraries."
 template = "term.html"
-weight = 196
+weight = 198
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

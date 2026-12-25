@@ -3,7 +3,7 @@
 title = "env_logger"
 description = "Logger pro Rust nastavovaný proměnnou prostředí RUST_LOG."
 template = "term.html"
-weight = 89
+weight = 90
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

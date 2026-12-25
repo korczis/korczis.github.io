@@ -3,7 +3,7 @@
 title = "Google Test"
 description = "Testovací framework Googlu pro C++: testovací případy, fixtury, aserce a mocky (s Google Mock)."
 template = "term.html"
-weight = 116
+weight = 117
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

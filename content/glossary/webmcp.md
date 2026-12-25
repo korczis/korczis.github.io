@@ -3,7 +3,7 @@
 title = "WebMCP"
 description = "A proposed browser API through which a web page registers its own tools, so that an AI agent in the browser can call them in the page instead of reading the screen."
 template = "term.html"
-weight = 232
+weight = 234
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

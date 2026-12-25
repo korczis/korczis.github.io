@@ -3,7 +3,7 @@
 title = "R (programovací jazyk)"
 description = "Jazyk a prostředí pro statistiku a analýzu dat, s grafy a rozsáhlou knihovnou statistických metod."
 template = "term.html"
-weight = 32
+weight = 33
 
 [taxonomies]
 tags = ["Slovník", "Programovací jazyk"]

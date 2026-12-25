@@ -3,7 +3,7 @@
 title = "Cheerio"
 description = "A fast HTML parser for Node.js with a jQuery-like API, used to extract data from fetched pages."
 template = "term.html"
-weight = 61
+weight = 62
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -3,7 +3,7 @@
 title = "Claude Code"
 description = "Anthropic's agentic coding tool: it reads a repository, edits files and runs commands from the terminal or the IDE."
 template = "term.html"
-weight = 64
+weight = 65
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

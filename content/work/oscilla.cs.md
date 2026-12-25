@@ -3,7 +3,7 @@
 title = "Oscilla"
 description = "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu."
 template = "work.html"
-weight = 8
+weight = 9
 updated = "2026-12-19T04:20:19Z"
 
 [taxonomies]
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/oscilla).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [waveglass](@/work/waveglass.cs.md) (2026), [maze](@/work/maze.cs.md) (2016) a [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [maze](@/work/maze.cs.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [waveglass](@/work/waveglass.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [waveglass](@/work/waveglass.cs.md).
 

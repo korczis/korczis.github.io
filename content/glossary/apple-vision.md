@@ -3,7 +3,7 @@
 title = "Vision, Apple's computer-vision framework"
 description = "Apple's on-device computer-vision framework: text recognition, barcode and face detection, image analysis without a server."
 template = "term.html"
-weight = 224
+weight = 226
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

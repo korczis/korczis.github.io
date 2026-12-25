@@ -3,7 +3,7 @@
 title = "Ubuntu"
 description = "A Debian-based Linux distribution, common on servers, in containers and in CI runners."
 template = "term.html"
-weight = 218
+weight = 220
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

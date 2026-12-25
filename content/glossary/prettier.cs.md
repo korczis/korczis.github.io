@@ -3,7 +3,7 @@
 title = "Prettier"
 description = "Formátovač kódu s pevným názorem pro JavaScript, CSS, Markdown a další: jeden styl, žádné debaty."
 template = "term.html"
-weight = 180
+weight = 182
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

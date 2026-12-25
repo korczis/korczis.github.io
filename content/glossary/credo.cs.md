@@ -3,7 +3,7 @@
 title = "Credo"
 description = "Nástroj statické analýzy pro Elixir zaměřený na konzistenci a výuku: upozorňuje na problémy čitelnosti, návrhu a refaktoringu."
 template = "term.html"
-weight = 72
+weight = 73
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

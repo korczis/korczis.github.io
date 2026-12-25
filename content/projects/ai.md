@@ -4,7 +4,7 @@ title = "AI engineering"
 description = "Supervision for AI coding agents: one policy for every tool, scoped tasks, and work that lands only when it is proven."
 template = "category.html"
 weight = 1
-updated = "2026-12-24T03:48:32Z"
+updated = "2026-12-25T09:54:40Z"
 
 [taxonomies]
 tags = ["AI engineering", "Majordomus", "SIG", "znojemska-trzni-ochrana", "llm"]

@@ -3,7 +3,7 @@
 title = "rand"
 description = "Rust's standard crate for random numbers: generators, distributions and seedable generators such as ChaCha, so that a seed always gives the same sequence."
 template = "term.html"
-weight = 188
+weight = 190
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

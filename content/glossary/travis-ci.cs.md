@@ -3,7 +3,7 @@
 title = "Travis CI"
 description = "Hostovaná služba průběžné integrace, která při každém pushi sestavovala a testovala open-source repozitáře; nastavuje se souborem .travis.yml."
 template = "term.html"
-weight = 217
+weight = 219
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

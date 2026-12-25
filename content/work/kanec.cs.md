@@ -3,7 +3,7 @@
 title = "kanec"
 description = "kanec: projekt z kategorie Nástroje, hlavní jazyk Elixir, poslední commit 14. prosince 2026."
 template = "work.html"
-weight = 22
+weight = 23
 updated = "2026-12-14T21:21:13Z"
 
 [taxonomies]

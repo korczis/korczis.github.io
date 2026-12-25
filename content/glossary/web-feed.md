@@ -3,7 +3,7 @@
 title = "Web feed (Atom)"
 description = "A machine-readable list of a site's newest entries that a feed reader polls, so readers follow the site without visiting it"
 template = "term.html"
-weight = 228
+weight = 230
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

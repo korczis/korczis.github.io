@@ -3,7 +3,7 @@
 title = "Arch Linux"
 description = "A minimal, rolling-release Linux distribution configured by hand, with the pacman package manager."
 template = "term.html"
-weight = 48
+weight = 49
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

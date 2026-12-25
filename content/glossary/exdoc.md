@@ -3,7 +3,7 @@
 title = "ExDoc"
 description = "Elixir's documentation generator: it turns module docs and guides into the HTML and EPUB documentation on HexDocs."
 template = "term.html"
-weight = 93
+weight = 94
 
 [taxonomies]
 tags = ["Glossary", "Technology"]

@@ -3,7 +3,7 @@
 title = "Ansible"
 description = "Nástroj pro automatizaci bez agentů, který konfiguruje servery přes SSH podle deklarativních playbooků v YAML."
 template = "term.html"
-weight = 46
+weight = 47
 
 [taxonomies]
 tags = ["Slovník", "Technologie"]

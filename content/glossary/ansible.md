@@ -3,7 +3,7 @@
 title = "Ansible"
 description = "An agentless automation tool that configures servers over SSH from declarative YAML playbooks."
 template = "term.html"
-weight = 46
+weight = 47
 
 [taxonomies]
 tags = ["Glossary", "Technology"]
