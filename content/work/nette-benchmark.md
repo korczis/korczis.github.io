@@ -3,11 +3,11 @@
 title = "Nette benchmark"
 description = "What rendering a page on every request costs, measured instead of argued."
 template = "work.html"
-weight = 1
-updated = "2026-12-25T13:22:55Z"
+weight = 8
+updated = "2026-12-25T17:45:28Z"
 
 [taxonomies]
-tags = ["Web", "JavaScript", "Latte", "PHP"]
+tags = ["Web", "JavaScript", "Latte", "HTML"]
 
 [extra]
 repo = "nette-benchmark"
@@ -16,8 +16,8 @@ og_title = "Nette benchmark: What rendering a page on every request costs, measu
 og_description = "What rendering a page on every request costs, measured instead of argued. Live site. Source on GitHub."
 og_image = "og/work-nette-benchmark.png"
 schema = "project"
-keywords = ["Nette benchmark", "nette-benchmark", "Web", "JavaScript", "Latte", "PHP", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["javascript", "latte", "php", "shell", "dockerfile", "python", "nette", "static-site-generator", "github-pages", "repository", "commit", "open-source"]
+keywords = ["Nette benchmark", "nette-benchmark", "Web", "JavaScript", "Latte", "HTML", "benchmark", "elixir", "lean4", "nette", "php", "reproducible-research", "2026", "GitHub", "Tomas Korcak", "korczis"]
+terms = ["javascript", "latte", "html", "php", "rust", "elixir", "nette", "dockerfile", "static-site-generator", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Nette benchmark** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (42.1 %), with [Latte](@/glossary/latte.md), [PHP](@/glossary/php.md) and [Shell](@/glossary/shell.md).
+**Nette benchmark** is a project in [Web](@/projects/web.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (30.6 %), with [Latte](@/glossary/latte.md), [HTML](@/glossary/html.md) and [PHP](@/glossary/php.md).
 
-The [repository](@/glossary/repository.md) was created on 24 December 2026; its latest [commit](@/glossary/commit.md) is from 25 December 2026. It reads “<span data-verbatim>Merge pull request \#4 from korczis/feat/academy</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 24 December 2026; its latest [commit](@/glossary/commit.md) is from 25 December 2026. It reads “<span data-verbatim>Merge pull request \#5 from korczis/feat/rust-elixir</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Nette](@/glossary/nette.md) and [Docker](@/glossary/dockerfile.md).
 
@@ -39,6 +39,6 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/nette-benchmark).
 
-Related work in [Web](@/projects/web.md): [korczis.github.io](@/work/korczis-github-io.md) (2024–2026), [U Tygra](@/work/u-tygra.md) (2024–2026), [tosh](@/work/tosh.md) (2019) and [craftsmen](@/work/craftsmen.md) (2014).
+Related work in [Web](@/projects/web.md): [the-scratch](@/work/the-scratch.md) (2017–2018), [tosh](@/work/tosh.md) (2019), [web-spa](@/work/web-spa.md) (2017) and [weapon-ceh-site](@/work/weapon-ceh-site.md) (2026).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -13,7 +13,7 @@ skill = "interactive-visualisation"
 og_title = "Interaktivní vizualizace: dovednosti"
 og_image = "og/cs-skill-interactive-visualisation.png"
 schema = "skill"
-terms = ["skill", "data-visualisation", "javascript", "html", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "playwright", "rust", "apache-echarts", "dockerfile"]
+terms = ["skill", "data-visualisation", "javascript", "html", "rust", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "playwright", "apache-echarts", "dockerfile"]
 keywords = ["Interaktivní vizualizace", "Interaktivní datové produkty a simulátory", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ Pojem, na kterém stojí: [Vizualizace dat](@/glossary/data-visualisation.cs.md)
 
 Služby, které z ní čerpají: [Interaktivní datové produkty a simulátory](@/services/interactive-data-products.cs.md).
 
-Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Playwright](@/glossary/playwright.cs.md) a [Rust](@/glossary/rust.cs.md).
+Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md), [Rust](@/glossary/rust.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md) a [Playwright](@/glossary/playwright.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [masscan](https://github.com/korczis/masscan), [algoglyph](https://github.com/korczis/algoglyph), [nette-benchmark](https://github.com/korczis/nette-benchmark) a [grand-finale](https://github.com/korczis/grand-finale).
+Veřejná práce, jejíž vlastní slova ji dokládají: [algoglyph](https://github.com/korczis/algoglyph), [masscan](https://github.com/korczis/masscan), [grand-finale](https://github.com/korczis/grand-finale) a [nette-benchmark](https://github.com/korczis/nette-benchmark).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

@@ -3,7 +3,7 @@
 title = "korczis.gitlab.io"
 description = "Kita is a clean, elegant and simple blog theme for Zola."
 template = "work.html"
-weight = 37
+weight = 39
 updated = "2025-08-22T20:21:57Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ The [repository](@/glossary/repository.md) was created on 22 August 2025; its la
 
 Its source is on [GitLab](https://gitlab.com/korczis/korczis.gitlab.io).
 
-Related work in [Web](@/projects/web.md): [tosh](@/work/tosh.md) (2019), [U Tygra](@/work/u-tygra.md) (2024–2026), [korczis.github.io](@/work/korczis-github-io.md) (2024–2026) and [nestravenkam](@/work/nestravenkam.md) (2019).
+Related work in [Web](@/projects/web.md): [tosh](@/work/tosh.md) (2019), [U Tygra](@/work/u-tygra.md) (2024–2026), [Nette benchmark](@/work/nette-benchmark.md) (2026) and [korczis.github.io](@/work/korczis-github-io.md) (2024–2026).
 
 Its dossier, inferred from its files, relates it to [korczis-github-com](@/work/korczis-github-com.md), [korczis.github.io](@/work/korczis-github-io.md), [prismatic-blog](@/work/prismatic-blog.md) and [Sonic Playground](@/work/sonic-playground.md).
 

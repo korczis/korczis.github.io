@@ -3,7 +3,7 @@
 title = "korczis.gitlab.io"
 description = "korczis.gitlab.io: projekt z kategorie Web, hlavní jazyk CSS, poslední commit 22. srpna 2025."
 template = "work.html"
-weight = 37
+weight = 39
 updated = "2025-08-22T20:21:57Z"
 
 [taxonomies]
@@ -46,7 +46,7 @@ vars = { cadence = "každých 6 hodin" }
 
 Zdrojový kód: [GitLab](https://gitlab.com/korczis/korczis.gitlab.io).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [tosh](@/work/tosh.cs.md) (2019), [U Tygra](@/work/u-tygra.cs.md) (2024–2026), [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026) a [nestravenkam](@/work/nestravenkam.cs.md) (2019).
+Související práce v kategorii [Web](@/projects/web.cs.md): [tosh](@/work/tosh.cs.md) (2019), [U Tygra](@/work/u-tygra.cs.md) (2024–2026), [Nette benchmark](@/work/nette-benchmark.cs.md) (2026) a [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis-github-com](@/work/korczis-github-com.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [prismatic-blog](@/work/prismatic-blog.cs.md) a [Sonic Playground](@/work/sonic-playground.cs.md).
 

@@ -3,9 +3,9 @@
  "encoder": "pngquant 16 --speed 1 --strip --nofs",
  "images": {
   "about": {
-   "svg": "0be5cd94810d2cf5",
-   "png": "78ab6998cb292662",
-   "by": "pngquant 3.0.3"
+   "svg": "c321a79c6be8c6c7",
+   "png": "ba094787959e2e56",
+   "by": "pngquant 4.0.3"
   },
   "blog": {
    "svg": "488fb387a44b5bab",
@@ -238,19 +238,19 @@
    "by": "pngquant 3.0.3"
   },
   "category-tools": {
-   "svg": "dfb0638d9d0682c0",
-   "png": "6b9216127825caf6",
-   "by": "pngquant 3.0.3"
+   "svg": "9425767cb6eb32f5",
+   "png": "30ab20fcad24e6d8",
+   "by": "pngquant 4.0.3"
   },
   "category-web": {
-   "svg": "7df6fef070b8e5db",
-   "png": "8f49fdcd4fa22500",
-   "by": "pngquant 3.0.3"
+   "svg": "1756ad96674d159f",
+   "png": "901ca027aaa49a42",
+   "by": "pngquant 4.0.3"
   },
   "cs-about": {
-   "svg": "a425233f26af46e6",
-   "png": "b3222ae5ef145b76",
-   "by": "pngquant 3.0.3"
+   "svg": "7a3ed31846e0ff38",
+   "png": "c636ba6e47dfed3d",
+   "by": "pngquant 4.0.3"
   },
   "cs-blog": {
    "svg": "e0ce7260890e900d",
@@ -483,14 +483,14 @@
    "by": "pngquant 3.0.3"
   },
   "cs-category-tools": {
-   "svg": "813ecdc66b533835",
-   "png": "1619ce8361d7bbec",
-   "by": "pngquant 3.0.3"
+   "svg": "6527b186e41547af",
+   "png": "1d6db76220601b88",
+   "by": "pngquant 4.0.3"
   },
   "cs-category-web": {
-   "svg": "95d3828991f423c9",
-   "png": "eb07316e332c9e7e",
-   "by": "pngquant 3.0.3"
+   "svg": "50dfb92b50c001cf",
+   "png": "c71ab1a84d207064",
+   "by": "pngquant 4.0.3"
   },
   "cs-glossary": {
    "svg": "cb6001c3f6a0c3e4",
@@ -1938,9 +1938,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-hire": {
-   "svg": "b2dfc27a8811ddb3",
-   "png": "b7a15f0412b2624a",
-   "by": "pngquant 3.0.3"
+   "svg": "b762ef449a1fa280",
+   "png": "075da485179b760c",
+   "by": "pngquant 4.0.3"
   },
   "cs-hire-machines": {
    "svg": "307e0a15a08c3a81",
@@ -1948,9 +1948,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-home": {
-   "svg": "9a9a381664b9b2a2",
-   "png": "044d773c08289365",
-   "by": "pngquant 3.0.3"
+   "svg": "41fc6d6d77407bfd",
+   "png": "68c7f5d7fdc901b4",
+   "by": "pngquant 4.0.3"
   },
   "cs-interfaces": {
    "svg": "91a627baee9fa9cc",
@@ -1968,9 +1968,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-projects": {
-   "svg": "1ae6075a3ef6b0a8",
-   "png": "c7d5dfbcee3468f7",
-   "by": "pngquant 3.0.3"
+   "svg": "e2ecb26e285e3e0a",
+   "png": "886cf51056aaee0d",
+   "by": "pngquant 4.0.3"
   },
   "cs-quality": {
    "svg": "7f9bb5843c2654a8",
@@ -2252,11 +2252,6 @@
    "png": "59d6ba85f7627b0c",
    "by": "pngquant 3.0.3"
   },
-  "cs-tag-astronomists": {
-   "svg": "5dbc9996785a9115",
-   "png": "8f2fedca3982792d",
-   "by": "pngquant 3.0.3"
-  },
   "cs-tag-auditni-stopa": {
    "svg": "3cf44037e107eb09",
    "png": "a8cb2fdc16a937ef",
@@ -2408,9 +2403,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-html": {
-   "svg": "739c0fb9034167fd",
-   "png": "6fd416da0069f8ae",
-   "by": "pngquant 3.0.3"
+   "svg": "f38ac4f7cb78cb68",
+   "png": "8b1a44da5cfcf9be",
+   "by": "pngquant 4.0.3"
   },
   "cs-tag-html-eex": {
    "svg": "01c83d20c8018475",
@@ -2448,9 +2443,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-javascript": {
-   "svg": "5de96aaf8e622521",
-   "png": "bd907a809ab7ad5f",
-   "by": "pngquant 3.0.3"
+   "svg": "309b0d4c22a6ecfd",
+   "png": "b5bf7e6cd65a65ec",
+   "by": "pngquant 4.0.3"
   },
   "cs-tag-json2csv": {
    "svg": "d133071424e80ef9",
@@ -2485,11 +2480,6 @@
   "cs-tag-korczis-github-io": {
    "svg": "9e213d238bdb1fbc",
    "png": "c116399ab8919592",
-   "by": "pngquant 3.0.3"
-  },
-  "cs-tag-korczis-gitlab-io": {
-   "svg": "adff8772abb3fcba",
-   "png": "4f0595407ef4866c",
    "by": "pngquant 3.0.3"
   },
   "cs-tag-kuzu-ex": {
@@ -2553,9 +2543,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-nastroje": {
-   "svg": "8f8c72d32c3cccce",
-   "png": "941373fc6478e0dd",
-   "by": "pngquant 3.0.3"
+   "svg": "fd4bc573c7001c70",
+   "png": "905f52b32a5332c5",
+   "by": "pngquant 4.0.3"
   },
   "cs-tag-nette-benchmark": {
    "svg": "fc165b158a3819e2",
@@ -2603,9 +2593,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-php": {
-   "svg": "7ff8e96c044f811e",
-   "png": "8a80c0e03bb5bf4d",
-   "by": "pngquant 3.0.3"
+   "svg": "d0cbb7ac7e74663e",
+   "png": "109b079e67f5ccb2",
+   "by": "pngquant 4.0.3"
   },
   "cs-tag-podpora-rozhodovani": {
    "svg": "ed0076e236e126de",
@@ -2683,9 +2673,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-rust": {
-   "svg": "faf0efa2d1c96334",
-   "png": "1783f3e831fe3e0b",
-   "by": "pngquant 3.0.3"
+   "svg": "f1c98efdaf096992",
+   "png": "09faa24c224a6edc",
+   "by": "pngquant 4.0.3"
   },
   "cs-tag-rustler-test": {
    "svg": "b14cc834823a81d1",
@@ -2822,10 +2812,20 @@
    "png": "616ed672143d8b9c",
    "by": "pngquant 3.0.3"
   },
+  "cs-tag-weapon": {
+   "svg": "2f8acce6dde8e985",
+   "png": "e98f9a94d19f02b6",
+   "by": "pngquant 4.0.3"
+  },
+  "cs-tag-weapon-ceh-site": {
+   "svg": "9dfd5d95d039af3c",
+   "png": "c4b4427780a2f831",
+   "by": "pngquant 4.0.3"
+  },
   "cs-tag-web": {
-   "svg": "ea8373dfe91a30b6",
-   "png": "42b51c65da42c2ee",
-   "by": "pngquant 3.0.3"
+   "svg": "75a8828898b083b5",
+   "png": "b5579e593081f3fe",
+   "by": "pngquant 4.0.3"
   },
   "cs-tag-xslt": {
    "svg": "4d97984a28451e7a",
@@ -2863,9 +2863,9 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work": {
-   "svg": "3e5432a65173486f",
-   "png": "76e583bc82e2b0e2",
-   "by": "pngquant 3.0.3"
+   "svg": "b0566e29ae29219d",
+   "png": "0cc2b96cf44ec1d3",
+   "by": "pngquant 4.0.3"
   },
   "cs-work-3d-print": {
    "svg": "7b633f5fecf8ffc0",
@@ -3896,6 +3896,16 @@
    "svg": "c4cd0d761cb69944",
    "png": "af1d4c10868485ed",
    "by": "pngquant 3.0.3"
+  },
+  "cs-work-weapon": {
+   "svg": "c4b5028d06db5069",
+   "png": "102bcaccd8a03777",
+   "by": "pngquant 4.0.3"
+  },
+  "cs-work-weapon-ceh-site": {
+   "svg": "930d6efe77826015",
+   "png": "f966d6df143fd267",
+   "by": "pngquant 4.0.3"
   },
   "cs-work-web-spa": {
    "svg": "6699605a48716ad4",
@@ -5378,9 +5388,9 @@
    "by": "pngquant 3.0.3"
   },
   "hire": {
-   "svg": "98d5728dfe7c9dce",
-   "png": "95730c36df80cfb4",
-   "by": "pngquant 3.0.3"
+   "svg": "7fa2100d6004f9ec",
+   "png": "09c0b602ac1ec34e",
+   "by": "pngquant 4.0.3"
   },
   "hire-machines": {
    "svg": "0c6f11f5972a9a05",
@@ -5388,9 +5398,9 @@
    "by": "pngquant 3.0.3"
   },
   "home": {
-   "svg": "2244d751fa86a7f2",
-   "png": "f23fd66c784223e6",
-   "by": "pngquant 3.0.3"
+   "svg": "2d67650638a110c1",
+   "png": "b7575a9cecbda9c5",
+   "by": "pngquant 4.0.3"
   },
   "interfaces": {
    "svg": "80beda1eafad6ec0",
@@ -5408,9 +5418,9 @@
    "by": "pngquant 3.0.3"
   },
   "projects": {
-   "svg": "a4d3a426c6803272",
-   "png": "29c5451d44c8743d",
-   "by": "pngquant 3.0.3"
+   "svg": "f20e86688ac73c15",
+   "png": "466f09d05a1c8e37",
+   "by": "pngquant 4.0.3"
   },
   "quality": {
    "svg": "aefd6ebf5e44ef09",
@@ -5682,11 +5692,6 @@
    "png": "767c33a0b99b4950",
    "by": "pngquant 3.0.3"
   },
-  "tag-astronomists": {
-   "svg": "0cee621d8d341031",
-   "png": "b802a4ab6324b7ca",
-   "by": "pngquant 3.0.3"
-  },
   "tag-audit-trail": {
    "svg": "01de5c36bd0e6d0c",
    "png": "ab59f1e7663cfaa1",
@@ -5873,9 +5878,9 @@
    "by": "pngquant 3.0.3"
   },
   "tag-html": {
-   "svg": "d9944e3ac7c2a0a9",
-   "png": "2856ed1e1c91c71e",
-   "by": "pngquant 3.0.3"
+   "svg": "46dded2d4fb3f925",
+   "png": "5aecc45265ba5013",
+   "by": "pngquant 4.0.3"
   },
   "tag-html-eex": {
    "svg": "ad3d4b2ea8268a26",
@@ -5908,9 +5913,9 @@
    "by": "pngquant 3.0.3"
   },
   "tag-javascript": {
-   "svg": "cb9b1959aaaa40a1",
-   "png": "10aa23b6cbb97aa1",
-   "by": "pngquant 3.0.3"
+   "svg": "cc501b6cb77ae0eb",
+   "png": "468a119e1c7da2b1",
+   "by": "pngquant 4.0.3"
   },
   "tag-json2csv": {
    "svg": "0f421890cc66c78f",
@@ -5940,11 +5945,6 @@
   "tag-korczis-github-io": {
    "svg": "f1f2ae30164453ba",
    "png": "cf435099f927546d",
-   "by": "pngquant 3.0.3"
-  },
-  "tag-korczis-gitlab-io": {
-   "svg": "087fa0f4aedaf403",
-   "png": "0ce6dff053782091",
    "by": "pngquant 3.0.3"
   },
   "tag-kuzu-ex": {
@@ -6078,9 +6078,9 @@
    "by": "pngquant 3.0.3"
   },
   "tag-php": {
-   "svg": "c50fe977d2dbb20d",
-   "png": "876ece9866ff324e",
-   "by": "pngquant 3.0.3"
+   "svg": "f359f58bbec3cc9d",
+   "png": "f959029c66ff2d29",
+   "by": "pngquant 4.0.3"
   },
   "tag-policy-as-code": {
    "svg": "a3f92f62748bcada",
@@ -6138,9 +6138,9 @@
    "by": "pngquant 3.0.3"
   },
   "tag-rust": {
-   "svg": "9b2073a915d45a01",
-   "png": "23e24aab96fd2b51",
-   "by": "pngquant 3.0.3"
+   "svg": "32fa994cc9b75d76",
+   "png": "cc4c8aec0e9fd787",
+   "by": "pngquant 4.0.3"
   },
   "tag-rustler-test": {
    "svg": "54fd0671ce589169",
@@ -6248,9 +6248,9 @@
    "by": "pngquant 3.0.3"
   },
   "tag-tools": {
-   "svg": "1359a32b0a95f035",
-   "png": "3d47c7b5e4f36fa4",
-   "by": "pngquant 3.0.3"
+   "svg": "f8d02b98e73615db",
+   "png": "18ca86ee06ffb637",
+   "by": "pngquant 4.0.3"
   },
   "tag-typescript": {
    "svg": "711b58f9490ea3e3",
@@ -6267,10 +6267,20 @@
    "png": "3e2721dc742357d5",
    "by": "pngquant 3.0.3"
   },
+  "tag-weapon": {
+   "svg": "e0c07cbd881ba367",
+   "png": "e74a0b5c6e1c6e98",
+   "by": "pngquant 4.0.3"
+  },
+  "tag-weapon-ceh-site": {
+   "svg": "319073f6a54349ca",
+   "png": "d44b90e46c9f238d",
+   "by": "pngquant 4.0.3"
+  },
   "tag-web": {
-   "svg": "cb3bf9a70496279e",
-   "png": "3650e2c53b743102",
-   "by": "pngquant 3.0.3"
+   "svg": "0a8a600dda38319c",
+   "png": "31b232d6dfff2263",
+   "by": "pngquant 4.0.3"
   },
   "tag-web-and-media-forensics": {
    "svg": "2c471784810fadf5",
@@ -6303,9 +6313,9 @@
    "by": "pngquant 3.0.3"
   },
   "work": {
-   "svg": "0bc952a5f8e631e9",
-   "png": "43d24478d8c4536f",
-   "by": "pngquant 3.0.3"
+   "svg": "cb371b542b7bcb64",
+   "png": "af4f47ecc3796c37",
+   "by": "pngquant 4.0.3"
   },
   "work-3d-print": {
    "svg": "cdfa551c152d6909",
@@ -7336,6 +7346,16 @@
    "svg": "15024b09c9e9bbca",
    "png": "73ab20317ef3dd6b",
    "by": "pngquant 3.0.3"
+  },
+  "work-weapon": {
+   "svg": "1be48f1abf9d5d61",
+   "png": "c52844a79b8db907",
+   "by": "pngquant 4.0.3"
+  },
+  "work-weapon-ceh-site": {
+   "svg": "2ef96c757973294d",
+   "png": "fd4238ee82b225e2",
+   "by": "pngquant 4.0.3"
   },
   "work-web-spa": {
    "svg": "3d3670e1a25189bc",

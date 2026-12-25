@@ -3,7 +3,7 @@
 title = "web-spa"
 description = "web-spa: archivní projekt z kategorie Web, hlavní jazyk JavaScript, 2017; poslední commit 19. července 2017."
 template = "work.html"
-weight = 99
+weight = 101
 updated = "2017-07-19T21:25:17Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/web-spa) a [GitLab](https://gitlab.com/korczis/web-spa).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [the-scratch](@/work/the-scratch.cs.md) (2017–2018), [tosh](@/work/tosh.cs.md) (2019), [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015) a [korczis-com](@/work/korczis-com.cs.md) (2014–2015).
+Související práce v kategorii [Web](@/projects/web.cs.md): [the-scratch](@/work/the-scratch.cs.md) (2017–2018), [tosh](@/work/tosh.cs.md) (2019), [Nette benchmark](@/work/nette-benchmark.cs.md) (2026) a [korczis-github-com](@/work/korczis-github-com.cs.md) (2014–2015).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [mapoffacts](@/work/mapoffacts.cs.md), [microscratch](@/work/microscratch.cs.md), [the-scratch](@/work/the-scratch.cs.md) a [zaas](@/work/zaas.cs.md).
 

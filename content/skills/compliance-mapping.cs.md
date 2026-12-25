@@ -13,7 +13,7 @@ skill = "compliance-mapping"
 og_title = "Mapování regulatorní shody: dovednosti"
 og_image = "og/cs-skill-compliance-mapping.png"
 schema = "skill"
-terms = ["skill", "regulatory-compliance", "javascript", "alpine-js", "axe-core", "flowbite-pro", "github-actions", "github-pages", "html", "playwright", "shell", "apache-echarts"]
+terms = ["skill", "regulatory-compliance", "alpine-js", "axe-core", "flowbite-pro", "github-actions", "github-pages", "html", "javascript", "playwright", "shell", "apache-echarts"]
 keywords = ["Mapování regulatorní shody", "Sankční a PEP prověrky a skuteční majitelé", "Hodnocení vnější útočné plochy a kybernetické expozice", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,8 +31,8 @@ Pojem, na kterém stojí: [Regulatorní shoda](@/glossary/regulatory-compliance.
 
 Služby, které z ní čerpají: [Sankční a PEP prověrky a skuteční majitelé](@/services/compliance-screening.cs.md) a [Hodnocení vnější útočné plochy a kybernetické expozice](@/services/attack-surface.cs.md).
 
-Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [axe-core](@/glossary/axe-core.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [HTML](@/glossary/html.cs.md) a [Playwright](@/glossary/playwright.cs.md).
+Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [axe-core](@/glossary/axe-core.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Playwright](@/glossary/playwright.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [algoglyph](https://github.com/korczis/algoglyph), [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site) a [nette-benchmark](https://github.com/korczis/nette-benchmark).
+Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site) a [u-tygra](https://github.com/korczis/u-tygra).
 
 Jak číst tuto stránku: definice pochází ze slovníku zkušeností; služby, technologie, veřejné [repozitáře](@/glossary/repository.cs.md) a případy užití jsou odvozené a každá položka vede na svou stránku.

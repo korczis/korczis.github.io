@@ -3,7 +3,7 @@
 title = "Kompendium"
 description = "A defensive taxonomy of epistemic and cognitive manipulation (Czech)."
 template = "work.html"
-weight = 20
+weight = 22
 updated = "2026-12-15T15:35:48Z"
 
 [taxonomies]

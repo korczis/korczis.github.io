@@ -17,7 +17,7 @@ definition = "A PHP framework from the Czech Republic for server-rendered web ap
 aliases = []
 reference = { title = "Nette documentation", url = "https://doc.nette.org/en/" }
 pages = ["projects/web.md", "work/nette-benchmark.md"]
-related = ["dockerfile", "javascript", "php", "repository", "static-site-generator", "alpine-js", "apacheconf", "commit"]
+related = ["dockerfile", "elixir", "html", "javascript", "php", "repository", "static-site-generator", "alpine-js"]
 og_title = "Nette: glossary"
 og_image = "og/glossary-nette.png"
 keywords = ["Nette", "Technology", "Glossary", "Tomas Korcak"]

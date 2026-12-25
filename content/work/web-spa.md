@@ -3,7 +3,7 @@
 title = "web-spa"
 description = "web-spa: Single Page Application written in Elm with Elixir/Phoenix Backend. Archive, 2017; web."
 template = "work.html"
-weight = 99
+weight = 101
 updated = "2017-07-19T21:25:17Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 9 July 2017; its lates
 
 Its source is on [GitHub](https://github.com/korczis/web-spa) and [GitLab](https://gitlab.com/korczis/web-spa).
 
-Related work in [Web](@/projects/web.md): [the-scratch](@/work/the-scratch.md) (2017–2018), [tosh](@/work/tosh.md) (2019), [korczis-github-com](@/work/korczis-github-com.md) (2014–2015) and [korczis-com](@/work/korczis-com.md) (2014–2015).
+Related work in [Web](@/projects/web.md): [the-scratch](@/work/the-scratch.md) (2017–2018), [tosh](@/work/tosh.md) (2019), [Nette benchmark](@/work/nette-benchmark.md) (2026) and [korczis-github-com](@/work/korczis-github-com.md) (2014–2015).
 
 Its dossier, inferred from its files, relates it to [mapoffacts](@/work/mapoffacts.md), [microscratch](@/work/microscratch.md), [the-scratch](@/work/the-scratch.md) and [zaas](@/work/zaas.md).
 

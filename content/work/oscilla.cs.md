@@ -4,7 +4,7 @@ title = "Oscilla"
 description = "Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu."
 template = "work.html"
 weight = 9
-updated = "2026-12-19T04:20:19Z"
+updated = "2026-12-25T16:23:51Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "JavaScript", "HTML", "CSS"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **Oscilla** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (97 %), dále [HTML](@/glossary/html.cs.md), [CSS](@/glossary/css.cs.md) a [Swift](@/glossary/swift.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 1. října 2026; poslední [commit](@/glossary/commit.cs.md) je z 19. prosince 2026. Zní „<span data-verbatim>fix(mesh): publish no address in the mesh declaration (\#715)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 1. října 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. prosince 2026. Zní „<span data-verbatim>feat(synth): kruh rytmu v kartě Bicí, soubory MIDI a důkazy k bicím (W021, K118; nese \#744 a \#746) (\#745)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Web Audio](@/glossary/web-audio.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/oscilla).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [maze](@/work/maze.cs.md) (2016), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026) a [waveglass](@/work/waveglass.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [maze-rs](@/work/maze-rs.cs.md) (2016–2026), [maze](@/work/maze.cs.md) (2016), [waveglass](@/work/waveglass.cs.md) (2026) a [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [algoglyph](@/work/algoglyph.cs.md), [korczis.github.io](@/work/korczis-github-io.cs.md), [Majordomus](@/work/prismatic-majordomus.cs.md), [Sonic Playground](@/work/sonic-playground.cs.md) a [waveglass](@/work/waveglass.cs.md).
 

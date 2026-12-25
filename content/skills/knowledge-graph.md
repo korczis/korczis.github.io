@@ -33,7 +33,7 @@ Services that draw on it: [Digital investigation and OSINT dossiers](@/services/
 
 Practised with: [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [JavaScript](@/glossary/javascript.md), [Playwright](@/glossary/playwright.md), [Apache ECharts](@/glossary/apache-echarts.md), [GitHub Pages](@/glossary/github-pages.md) and [HTML](@/glossary/html.md).
 
-Public work whose own words show it: [masscan](https://github.com/korczis/masscan) and [algoglyph](https://github.com/korczis/algoglyph).
+Public work whose own words show it: [algoglyph](https://github.com/korczis/algoglyph) and [masscan](https://github.com/korczis/masscan).
 
 It was applied in client work in Real-estate developer; the use cases below give the principle and the intent, without names or numbers.
 

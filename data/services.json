@@ -402,10 +402,10 @@
         {
           "name": "nette-benchmark",
           "title": "Nette benchmark",
-          "score": 3.9,
+          "score": 3.2,
           "slug": "nette-benchmark",
           "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
           "category": "web",
           "site": "https://korczis.github.io/nette-benchmark/",
           "pushed": "2026-12-25",
@@ -446,6 +446,18 @@
           "site": null,
           "pushed": "2026-12-13",
           "skill": "decision-support"
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 2.3,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-25",
+          "skill": "market-intelligence"
         },
         {
           "name": "crisis-map",
@@ -519,29 +531,39 @@
       ],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 15
-        },
-        {
           "id": "html",
           "name": "HTML",
-          "n": 14
+          "n": 16
         },
         {
-          "id": "python",
-          "name": "Python",
-          "n": 11
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 16
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 9
+          "n": 10
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 10
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 8
+          "n": 9
+        },
+        {
+          "id": "github-actions",
+          "name": "GitHub Actions",
+          "n": 9
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "n": 9
         },
         {
           "id": "dockerfile",
@@ -549,28 +571,13 @@
           "n": 8
         },
         {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 8
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
           "n": 8
         },
         {
           "id": "fastapi",
           "name": "FastAPI",
-          "n": 7
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
-          "n": 7
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
           "n": 6
         },
         {
@@ -579,14 +586,19 @@
           "n": 5
         },
         {
-          "id": "kubernetes",
-          "name": "Kubernetes",
-          "n": 4
-        },
-        {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 4
+          "n": 5
+        },
+        {
+          "id": "shell",
+          "name": "Shell",
+          "n": 5
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
+          "n": 3
         },
         {
           "id": "css",
@@ -757,6 +769,18 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.9,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-25",
+          "skill": "knowledge-graph"
+        },
+        {
           "name": "gooddata_connectors_metadata",
           "title": "gooddata_connectors_metadata",
           "score": 3.9,
@@ -802,18 +826,6 @@
           "category": "security",
           "site": "https://korczis.github.io/masscan/",
           "pushed": "2026-12-19",
-          "skill": "knowledge-graph"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 3.2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-25",
           "skill": "knowledge-graph"
         },
         {
@@ -2031,18 +2043,6 @@
       ],
       "repos": [
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2.8,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-25",
-          "skill": "compliance-mapping"
-        },
-        {
           "name": "sig",
           "title": "SIG",
           "score": 2.8,
@@ -2064,18 +2064,6 @@
           "category": "security",
           "site": "https://korczis.github.io/prismatic-site/",
           "pushed": "2026-12-16",
-          "skill": "compliance-mapping"
-        },
-        {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 2.3,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25",
           "skill": "compliance-mapping"
         },
         {
@@ -2120,63 +2108,48 @@
       ],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 8
-        },
-        {
           "id": "html",
           "name": "HTML",
-          "n": 7
+          "n": 6
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 6
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 6
+          "n": 5
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 6
+          "n": 5
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 6
+          "n": 5
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 6
+          "n": 5
         },
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 5
+          "n": 4
         },
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 4
-        },
-        {
-          "id": "dockerfile",
-          "name": "Dockerfile",
-          "n": 4
+          "n": 3
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 4
-        },
-        {
-          "id": "shell",
-          "name": "Shell",
-          "n": 4
-        },
-        {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
           "n": 3
         },
         {
@@ -2185,18 +2158,33 @@
           "n": 3
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
+          "id": "shell",
+          "name": "Shell",
           "n": 3
         },
         {
-          "id": "typescript",
-          "name": "TypeScript",
-          "n": 3
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 2
         },
         {
           "id": "claude-api",
           "name": "Claude API",
+          "n": 2
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "n": 2
+        },
+        {
+          "id": "dockerfile",
+          "name": "Dockerfile",
+          "n": 2
+        },
+        {
+          "id": "fastapi",
+          "name": "FastAPI",
           "n": 2
         }
       ],
@@ -2634,18 +2622,6 @@
           "skill": "web-automation"
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2.8,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-25",
-          "skill": "compliance-mapping"
-        },
-        {
           "name": "sig",
           "title": "SIG",
           "score": 2.8,
@@ -2680,18 +2656,6 @@
           "site": null,
           "pushed": "2025-12-20",
           "skill": "web-automation"
-        },
-        {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 2.3,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25",
-          "skill": "compliance-mapping"
         },
         {
           "name": "streamflow",
@@ -2869,52 +2833,42 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 19
+          "n": 17
         },
         {
           "id": "nodejs",
           "name": "Node.js",
-          "n": 10
+          "n": 12
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 7
+          "n": 6
         },
         {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 6
+          "n": 5
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 6
+          "n": 5
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 6
+          "n": 5
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 6
+          "n": 5
         },
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 5
-        },
-        {
-          "id": "github-pages",
-          "name": "GitHub Pages",
-          "n": 5
-        },
-        {
-          "id": "playwright",
-          "name": "Playwright",
-          "n": 5
+          "n": 4
         },
         {
           "id": "cheerio",
@@ -2927,24 +2881,34 @@
           "n": 4
         },
         {
-          "id": "dockerfile",
-          "name": "Dockerfile",
+          "id": "github-pages",
+          "name": "GitHub Pages",
+          "n": 4
+        },
+        {
+          "id": "playwright",
+          "name": "Playwright",
           "n": 4
         },
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 4
+          "n": 3
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 3
+          "n": 2
         },
         {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 3
+          "id": "bootstrap",
+          "name": "Bootstrap",
+          "n": 2
+        },
+        {
+          "id": "bower",
+          "name": "Bower",
+          "n": 2
         }
       ],
       "related": [
@@ -3056,7 +3020,7 @@
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 5,
+          "n": 6,
           "declared": true
         },
         {
@@ -3109,6 +3073,18 @@
           "description": "AI agents say the work is done; Majordomus makes them prove it. One policy for every AI tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; never invokes a model.",
           "category": "ai",
           "site": "https://majordomus.dev",
+          "pushed": "2026-12-25",
+          "skill": "llm-agents"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "category": "tools",
+          "site": "https://korczis.github.io/weapon/",
           "pushed": "2026-12-25",
           "skill": "llm-agents"
         },
@@ -3329,12 +3305,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 27
+          "n": 28
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 25
+          "n": 26
         },
         {
           "id": "flowbite-pro",
@@ -3379,7 +3355,7 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 8
+          "n": 9
         },
         {
           "id": "apache-echarts",
@@ -3402,9 +3378,9 @@
           "n": 6
         },
         {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "n": 5
+          "id": "openapi",
+          "name": "OpenAPI",
+          "n": 6
         }
       ],
       "related": [
@@ -3501,13 +3477,13 @@
         {
           "id": "rust",
           "name": "Rust",
-          "n": 8,
+          "n": 9,
           "declared": true
         },
         {
           "id": "mcp",
           "name": "MCP",
-          "n": 12,
+          "n": 13,
           "declared": true
         },
         {
@@ -3611,6 +3587,18 @@
           "skill": "policy-as-code"
         },
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 3.6,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-25",
+          "skill": "policy-as-code"
+        },
+        {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
           "score": 3.6,
@@ -3621,6 +3609,18 @@
           "site": "https://korczis.github.io/kompendium-epistemicke-anihilace/",
           "pushed": "2026-12-15",
           "skill": "policy-as-code"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "category": "tools",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-25",
+          "skill": "llm-agents"
         },
         {
           "name": "data-atlas",
@@ -3717,18 +3717,6 @@
           "site": "https://korczis.github.io/prismatic-boxer/",
           "pushed": "2026-12-22",
           "skill": "llm-agents"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 2,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-25",
-          "skill": "policy-as-code"
         },
         {
           "name": "crisis-map",
@@ -3836,12 +3824,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 33
+          "n": 34
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 30
+          "n": 31
         },
         {
           "id": "flowbite-pro",
@@ -3886,7 +3874,7 @@
         {
           "id": "openapi",
           "name": "OpenAPI",
-          "n": 11
+          "n": 12
         },
         {
           "id": "zola",
@@ -4008,7 +3996,7 @@
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 5,
+          "n": 4,
           "declared": true
         },
         {
@@ -4051,6 +4039,18 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 4.9,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-25",
+          "skill": "interactive-visualisation"
+        },
+        {
           "name": "masscan",
           "title": "masscan surfaces",
           "score": 4.3,
@@ -4060,18 +4060,6 @@
           "category": "security",
           "site": "https://korczis.github.io/masscan/",
           "pushed": "2026-12-19",
-          "skill": "interactive-visualisation"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 4.2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-25",
           "skill": "interactive-visualisation"
         },
         {
@@ -4099,18 +4087,6 @@
           "skill": "data-integration"
         },
         {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 3,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25",
-          "skill": "interactive-visualisation"
-        },
-        {
           "name": "grand-finale",
           "title": "Grand Finale",
           "score": 3,
@@ -4119,6 +4095,18 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
+          "pushed": "2026-12-25",
+          "skill": "interactive-visualisation"
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "score": 3,
+          "slug": "nette-benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "category": "web",
+          "site": "https://korczis.github.io/nette-benchmark/",
           "pushed": "2026-12-25",
           "skill": "interactive-visualisation"
         },
@@ -4395,12 +4383,12 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 30
+          "n": 31
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 17
+          "n": 19
         },
         {
           "id": "playwright",
@@ -4443,19 +4431,24 @@
           "n": 9
         },
         {
+          "id": "rust",
+          "name": "Rust",
+          "n": 8
+        },
+        {
           "id": "tailwind-css",
           "name": "Tailwind CSS",
           "n": 8
         },
         {
-          "id": "python",
-          "name": "Python",
+          "id": "elixir",
+          "name": "Elixir",
           "n": 7
         },
         {
           "id": "majordomus",
           "name": "Majordomus",
-          "n": 6
+          "n": 7
         },
         {
           "id": "mcp",
@@ -4463,13 +4456,8 @@
           "n": 6
         },
         {
-          "id": "elixir",
-          "name": "Elixir",
-          "n": 5
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
+          "id": "python",
+          "name": "Python",
           "n": 5
         }
       ],
@@ -5048,10 +5036,10 @@
         {
           "name": "nette-benchmark",
           "title": "Nette benchmark",
-          "score": 3.9,
+          "score": 3.2,
           "slug": "nette-benchmark",
           "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
           "category": "web",
           "site": "https://korczis.github.io/nette-benchmark/",
           "pushed": "2026-12-25"
@@ -5066,6 +5054,17 @@
           "category": "learning",
           "site": null,
           "pushed": "2014-01-07"
+        },
+        {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 2.3,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-25"
         }
       ],
       "engagements": [
@@ -5088,28 +5087,58 @@
       ],
       "technologies": [
         {
+          "id": "html",
+          "name": "HTML",
+          "n": 3
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 3
+        },
+        {
+          "id": "alpine-js",
+          "name": "Alpine.js",
+          "n": 2
+        },
+        {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 2
         },
         {
-          "id": "javascript",
-          "name": "JavaScript",
+          "id": "flowbite-pro",
+          "name": "Flowbite Pro",
           "n": 2
         },
         {
-          "id": "python",
-          "name": "Python",
+          "id": "github-actions",
+          "name": "GitHub Actions",
           "n": 2
         },
         {
-          "id": "shell",
-          "name": "Shell",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 2
         },
         {
-          "id": "alpine-js",
-          "name": "Alpine.js",
+          "id": "playwright",
+          "name": "Playwright",
+          "n": 2
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 2
+        },
+        {
+          "id": "apache-echarts",
+          "name": "Apache ECharts",
+          "n": 1
+        },
+        {
+          "id": "axe-core",
+          "name": "axe-core",
           "n": 1
         },
         {
@@ -5123,48 +5152,18 @@
           "n": 1
         },
         {
+          "id": "cytoscape-js",
+          "name": "Cytoscape.js",
+          "n": 1
+        },
+        {
+          "id": "d3",
+          "name": "D3.js",
+          "n": 1
+        },
+        {
           "id": "dotnet",
           "name": ".NET",
-          "n": 1
-        },
-        {
-          "id": "fastapi",
-          "name": "FastAPI",
-          "n": 1
-        },
-        {
-          "id": "flowbite-pro",
-          "name": "Flowbite Pro",
-          "n": 1
-        },
-        {
-          "id": "github-actions",
-          "name": "GitHub Actions",
-          "n": 1
-        },
-        {
-          "id": "html",
-          "name": "HTML",
-          "n": 1
-        },
-        {
-          "id": "kubernetes",
-          "name": "Kubernetes",
-          "n": 1
-        },
-        {
-          "id": "latte",
-          "name": "Latte",
-          "n": 1
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 1
-        },
-        {
-          "id": "nette",
-          "name": "Nette",
           "n": 1
         }
       ]
@@ -5772,6 +5771,17 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 3.9,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-25"
+        },
+        {
           "name": "masscan",
           "title": "masscan surfaces",
           "score": 3.3,
@@ -5781,17 +5791,6 @@
           "category": "security",
           "site": "https://korczis.github.io/masscan/",
           "pushed": "2026-12-19"
-        },
-        {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 3.2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-25"
         }
       ],
       "engagements": [
@@ -6024,6 +6023,17 @@
           "pushed": "2025-12-20"
         },
         {
+          "name": "grand-finale",
+          "title": "Grand Finale",
+          "score": 2,
+          "slug": "grand-finale",
+          "url": "https://github.com/korczis/grand-finale",
+          "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
+          "category": "security",
+          "site": "https://ifever.dev/en/",
+          "pushed": "2026-12-25"
+        },
+        {
           "name": "lethe.it",
           "title": "lethe.it",
           "score": 2,
@@ -6068,7 +6078,7 @@
         {
           "id": "javascript",
           "name": "JavaScript",
-          "n": 13
+          "n": 14
         },
         {
           "id": "nodejs",
@@ -6081,13 +6091,18 @@
           "n": 4
         },
         {
+          "id": "html",
+          "name": "HTML",
+          "n": 4
+        },
+        {
           "id": "dockerfile",
           "name": "Dockerfile",
           "n": 3
         },
         {
-          "id": "html",
-          "name": "HTML",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 3
         },
         {
@@ -6116,11 +6131,6 @@
           "n": 2
         },
         {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 2
-        },
-        {
           "id": "playwright",
           "name": "Playwright",
           "n": 2
@@ -6136,14 +6146,14 @@
           "n": 2
         },
         {
-          "id": "typescript",
-          "name": "TypeScript",
+          "id": "rhai",
+          "name": "Rhai",
           "n": 2
         },
         {
-          "id": "apache-echarts",
-          "name": "Apache ECharts",
-          "n": 1
+          "id": "rust",
+          "name": "Rust",
+          "n": 2
         }
       ]
     },
@@ -6501,6 +6511,17 @@
           "pushed": "2026-12-25"
         },
         {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 3,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "category": "tools",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-25"
+        },
+        {
           "name": "osint-case-ratcliffe-moscow-2026",
           "title": "osint-case-ratcliffe-moscow-2026",
           "score": 3,
@@ -6587,6 +6608,11 @@
       ],
       "technologies": [
         {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 9
+        },
+        {
           "id": "alpine-js",
           "name": "Alpine.js",
           "n": 8
@@ -6602,13 +6628,13 @@
           "n": 8
         },
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 8
-        },
-        {
           "id": "github-pages",
           "name": "GitHub Pages",
+          "n": 7
+        },
+        {
+          "id": "html",
+          "name": "HTML",
           "n": 7
         },
         {
@@ -6617,8 +6643,18 @@
           "n": 7
         },
         {
-          "id": "html",
-          "name": "HTML",
+          "id": "mcp",
+          "name": "MCP",
+          "n": 6
+        },
+        {
+          "id": "openapi",
+          "name": "OpenAPI",
+          "n": 6
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
           "n": 6
         },
         {
@@ -6632,23 +6668,8 @@
           "n": 5
         },
         {
-          "id": "mcp",
-          "name": "MCP",
-          "n": 5
-        },
-        {
-          "id": "openapi",
-          "name": "OpenAPI",
-          "n": 5
-        },
-        {
           "id": "python",
           "name": "Python",
-          "n": 5
-        },
-        {
-          "id": "rust",
-          "name": "Rust",
           "n": 5
         },
         {
@@ -7778,17 +7799,6 @@
       ],
       "repos": [
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 2.8,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-25"
-        },
-        {
           "name": "sig",
           "title": "SIG",
           "score": 2.8,
@@ -7811,17 +7821,6 @@
           "pushed": "2026-12-16"
         },
         {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 2.3,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25"
-        },
-        {
           "name": "u-tygra",
           "title": "U Tygra",
           "score": 2,
@@ -7836,69 +7835,54 @@
       "engagements": [],
       "technologies": [
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "n": 5
-        },
-        {
           "id": "alpine-js",
           "name": "Alpine.js",
-          "n": 4
+          "n": 3
         },
         {
           "id": "axe-core",
           "name": "axe-core",
-          "n": 4
+          "n": 3
         },
         {
           "id": "flowbite-pro",
           "name": "Flowbite Pro",
-          "n": 4
+          "n": 3
         },
         {
           "id": "github-actions",
           "name": "GitHub Actions",
-          "n": 4
+          "n": 3
         },
         {
           "id": "github-pages",
           "name": "GitHub Pages",
-          "n": 4
+          "n": 3
         },
         {
           "id": "html",
           "name": "HTML",
-          "n": 4
+          "n": 3
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "n": 3
         },
         {
           "id": "playwright",
           "name": "Playwright",
-          "n": 4
+          "n": 3
         },
         {
           "id": "shell",
           "name": "Shell",
-          "n": 4
+          "n": 3
         },
         {
           "id": "apache-echarts",
           "name": "Apache ECharts",
-          "n": 3
-        },
-        {
-          "id": "majordomus",
-          "name": "Majordomus",
-          "n": 3
-        },
-        {
-          "id": "tailwind-css",
-          "name": "Tailwind CSS",
-          "n": 3
-        },
-        {
-          "id": "typescript",
-          "name": "TypeScript",
-          "n": 3
+          "n": 2
         },
         {
           "id": "css",
@@ -7906,13 +7890,28 @@
           "n": 2
         },
         {
-          "id": "dockerfile",
-          "name": "Dockerfile",
+          "id": "majordomus",
+          "name": "Majordomus",
           "n": 2
         },
         {
-          "id": "mcp",
-          "name": "MCP",
+          "id": "nodejs",
+          "name": "Node.js",
+          "n": 2
+        },
+        {
+          "id": "tailwind-css",
+          "name": "Tailwind CSS",
+          "n": 2
+        },
+        {
+          "id": "tera",
+          "name": "Tera",
+          "n": 2
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
           "n": 2
         }
       ]
@@ -7991,6 +7990,17 @@
           "pushed": "2026-12-25"
         },
         {
+          "name": "korczis.github.io",
+          "title": "korczis.github.io",
+          "score": 3.6,
+          "slug": "korczis-github-io",
+          "url": "https://github.com/korczis/korczis.github.io",
+          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+          "category": "web",
+          "site": null,
+          "pushed": "2026-12-25"
+        },
+        {
           "name": "kompendium-epistemicke-anihilace",
           "title": "Kompendium",
           "score": 3.6,
@@ -8033,17 +8043,6 @@
           "category": "media",
           "site": "https://korczis.github.io/catharsis-as-a-service/",
           "pushed": "2026-12-21"
-        },
-        {
-          "name": "korczis.github.io",
-          "title": "korczis.github.io",
-          "score": 2,
-          "slug": "korczis-github-io",
-          "url": "https://github.com/korczis/korczis.github.io",
-          "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-          "category": "web",
-          "site": null,
-          "pushed": "2026-12-25"
         },
         {
           "name": "prismatic-boxer",
@@ -8171,6 +8170,17 @@
       ],
       "repos": [
         {
+          "name": "algoglyph",
+          "title": "algoglyph",
+          "score": 4.9,
+          "slug": "algoglyph",
+          "url": "https://github.com/korczis/algoglyph",
+          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+          "category": "science",
+          "site": "https://korczis.github.io/algoglyph/",
+          "pushed": "2026-12-25"
+        },
+        {
           "name": "masscan",
           "title": "masscan surfaces",
           "score": 4.3,
@@ -8182,28 +8192,6 @@
           "pushed": "2026-12-19"
         },
         {
-          "name": "algoglyph",
-          "title": "algoglyph",
-          "score": 4.2,
-          "slug": "algoglyph",
-          "url": "https://github.com/korczis/algoglyph",
-          "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-          "category": "science",
-          "site": "https://korczis.github.io/algoglyph/",
-          "pushed": "2026-12-25"
-        },
-        {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "score": 3,
-          "slug": "nette-benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "category": "web",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "pushed": "2026-12-25"
-        },
-        {
           "name": "grand-finale",
           "title": "Grand Finale",
           "score": 3,
@@ -8212,6 +8200,17 @@
           "description": "Actions you authorize in advance, run after loss of contact: declared plans, signed evidence, quorum and coordination, simulated end to end.",
           "category": "security",
           "site": "https://ifever.dev/en/",
+          "pushed": "2026-12-25"
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "score": 3,
+          "slug": "nette-benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "category": "web",
+          "site": "https://korczis.github.io/nette-benchmark/",
           "pushed": "2026-12-25"
         },
         {
@@ -8247,6 +8246,11 @@
         {
           "id": "html",
           "name": "HTML",
+          "n": 5
+        },
+        {
+          "id": "rust",
+          "name": "Rust",
           "n": 4
         },
         {
@@ -8275,11 +8279,6 @@
           "n": 3
         },
         {
-          "id": "rust",
-          "name": "Rust",
-          "n": 3
-        },
-        {
           "id": "apache-echarts",
           "name": "Apache ECharts",
           "n": 2
@@ -8287,6 +8286,11 @@
         {
           "id": "dockerfile",
           "name": "Dockerfile",
+          "n": 2
+        },
+        {
+          "id": "elixir",
+          "name": "Elixir",
           "n": 2
         },
         {
@@ -8312,11 +8316,6 @@
         {
           "id": "p5-js",
           "name": "p5.js",
-          "n": 2
-        },
-        {
-          "id": "python",
-          "name": "Python",
           "n": 2
         }
       ]

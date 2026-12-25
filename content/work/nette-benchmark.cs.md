@@ -3,11 +3,11 @@
 title = "Nette benchmark"
 description = "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům."
 template = "work.html"
-weight = 1
-updated = "2026-12-25T13:22:55Z"
+weight = 8
+updated = "2026-12-25T17:45:28Z"
 
 [taxonomies]
-tags = ["Web", "JavaScript", "Latte", "PHP"]
+tags = ["Web", "JavaScript", "Latte", "HTML"]
 
 [extra]
 repo = "nette-benchmark"
@@ -16,8 +16,8 @@ og_title = "Nette benchmark: Kolik stojí vykreslit stránku při každém poža
 og_description = "Kolik stojí vykreslit stránku při každém požadavku: změřeno, ne odhadnuto. Živý web. Zdrojový kód: GitHub."
 og_image = "og/cs-work-nette-benchmark.png"
 schema = "project"
-keywords = ["Nette benchmark", "nette-benchmark", "Web", "JavaScript", "Latte", "PHP", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "latte", "php", "shell", "dockerfile", "python", "nette", "static-site-generator", "github-pages", "repository", "commit", "open-source"]
+keywords = ["Nette benchmark", "nette-benchmark", "Web", "JavaScript", "Latte", "HTML", "benchmark", "elixir", "lean4", "nette", "php", "reproducible-research", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+terms = ["javascript", "latte", "html", "php", "rust", "elixir", "nette", "dockerfile", "static-site-generator", "github-pages", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Nette benchmark** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (42,1 %), dále [Latte](@/glossary/latte.cs.md), [PHP](@/glossary/php.cs.md) a [Shell](@/glossary/shell.cs.md).
+**Nette benchmark** je projekt z kategorie [Web](@/projects/web.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (30,6 %), dále [Latte](@/glossary/latte.cs.md), [HTML](@/glossary/html.cs.md) a [PHP](@/glossary/php.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 24. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. prosince 2026. Zní „<span data-verbatim>Merge pull request \#4 from korczis/feat/academy</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 24. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. prosince 2026. Zní „<span data-verbatim>Merge pull request \#5 from korczis/feat/rust-elixir</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Nette](@/glossary/nette.cs.md) a [Docker](@/glossary/dockerfile.cs.md).
 
@@ -39,6 +39,6 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/nette-benchmark).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026), [U Tygra](@/work/u-tygra.cs.md) (2024–2026), [tosh](@/work/tosh.cs.md) (2019) a [craftsmen](@/work/craftsmen.cs.md) (2014).
+Související práce v kategorii [Web](@/projects/web.cs.md): [the-scratch](@/work/the-scratch.cs.md) (2017–2018), [tosh](@/work/tosh.cs.md) (2019), [web-spa](@/work/web-spa.cs.md) (2017) a [weapon-ceh-site](@/work/weapon-ceh-site.cs.md) (2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

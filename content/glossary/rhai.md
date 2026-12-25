@@ -40,12 +40,12 @@ span = 3
 height = "md"
 tone = "night"
 +++
-Rhai is part of 5 of my public repositories, from 2026 to 2026.
+Rhai is part of 6 of my public repositories, from 2026 to 2026.
 
-What it was for: [AI engineering](@/projects/ai.md) (2), [Science and visualisation](@/projects/science.md) (2) and [Security and OSINT](@/projects/security.md) (1).
+What it was for: [AI engineering](@/projects/ai.md) (2), [Science and visualisation](@/projects/science.md) (2), [Security and OSINT](@/projects/security.md) (1) and [Tools](@/projects/tools.md) (1).
 
 Most recently: [algoglyph](@/work/algoglyph.md): Seeded, interactive p5.js plates: sorting, graphs, fractals, chaos, waves and gravity in 2D and 3D, each with measured readouts and a tested core; [Grand Finale](@/work/grand-finale.md): A self-hostable, simulation-first safeguard for continuity, safety and digital legacy. A person declares in advance when to check in, whom to ask, how to verify and what to do; a deterministic Rust engine with Rhai policies evaluates the plan against signed evidence. Loss of contact is a workflow condition, never a declaration of death, and every real effect is inert: it is simulated, never executed; [Majordomus](@/work/prismatic-majordomus.md): One policy for every AI coding tool, scoped tasks with a finish contract, a mesh for many sessions and machines, and an integration queue that lands only verified work. Local; it never invokes a model.
 
-5 of these projects run as live sites.
+6 of these projects run as live sites.
 
 How to read the evidence: every [repository](@/glossary/repository.md) below is measured from GitHub and GitLab (every 6 hours) and says how it uses Rhai: as the main language, as a measured share of its code, in its declared stack or as a topic. The reference graph links Rhai to the repositories and to the other languages and technologies they use together.

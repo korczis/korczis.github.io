@@ -3,7 +3,7 @@
 title = "Prismatic site"
 description = "The public site of an OSINT platform, every page mined from its own source."
 template = "work.html"
-weight = 27
+weight = 29
 updated = "2026-12-14T20:45:02Z"
 
 [taxonomies]

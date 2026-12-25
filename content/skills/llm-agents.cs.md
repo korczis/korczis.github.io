@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "Agenti s LLM: dovednosti"
 og_image = "og/cs-skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "alpine-js", "flowbite-pro", "github-actions", "javascript", "github-pages", "playwright", "html", "tailwind-css", "apache-echarts", "mcp"]
+terms = ["skill", "ai-agent", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "playwright", "mcp", "openapi", "rust"]
 keywords = ["Agenti s LLM", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]
@@ -31,9 +31,9 @@ Pojem, na kterém stojí: [AI agent](@/glossary/ai-agent.cs.md).
 
 Služby, které z ní čerpají: [Podpora rozhodování a AI agenti pro analytiky](@/services/decision-support-ai.cs.md) a [Řízený vývoj softwaru s AI](@/services/ai-engineering-governance.cs.md).
 
-Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [JavaScript](@/glossary/javascript.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Playwright](@/glossary/playwright.cs.md), [HTML](@/glossary/html.cs.md) a [Tailwind CSS](@/glossary/tailwind-css.cs.md).
+Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [HTML](@/glossary/html.cs.md), [Playwright](@/glossary/playwright.cs.md) a [MCP](@/glossary/mcp.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [masscan](https://github.com/korczis/masscan), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026) a [llm](https://gitlab.com/korczis/llm).
+Veřejná práce, jejíž vlastní slova ji dokládají: [masscan](https://github.com/korczis/masscan), [prismatic-majordomus](https://github.com/korczis/prismatic-majordomus), [weapon](https://github.com/korczis/weapon) a [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

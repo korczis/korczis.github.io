@@ -4,18 +4,18 @@ title = "Web"
 description = "Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends."
 template = "category.html"
 weight = 8
-updated = "2026-12-25T13:21:24Z"
+updated = "2026-12-25T19:19:58Z"
 
 [taxonomies]
-tags = ["Web", "U Tygra", "Nette benchmark", "korczis.github.io", "korczis.gitlab.io"]
+tags = ["Web", "U Tygra", "Nette benchmark", "korczis.github.io", "weapon-ceh-site"]
 
 [extra]
 category = "web"
-og_title = "Web: 16 repositories."
+og_title = "Web: 17 repositories."
 og_image = "og/category-web.png"
 schema = "collection"
 terms = ["static-site-generator", "javascript", "css", "html", "apacheconf", "elixir", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "php", "nette", "dockerfile", "repository"]
-keywords = ["Web", "U Tygra", "Nette benchmark", "korczis.github.io", "korczis.gitlab.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "nestravenkam", "Tomas Korcak"]
+keywords = ["Web", "U Tygra", "Nette benchmark", "korczis.github.io", "weapon-ceh-site", "korczis.gitlab.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
 
-The category holds 16 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md), [HTML](@/glossary/html.md), [ApacheConf](@/glossary/apacheconf.md) and [Elixir](@/glossary/elixir.md). Featured: **U Tygra** and **Nette benchmark**.
+The category holds 17 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [CSS](@/glossary/css.md), [HTML](@/glossary/html.md), [ApacheConf](@/glossary/apacheconf.md) and [Elixir](@/glossary/elixir.md). Featured: **U Tygra** and **Nette benchmark**.
 
 Key concept: [Static site generator](@/glossary/static-site-generator.md).
 

@@ -1,23 +1,23 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-25T13:26:57.157Z",
+  "measured_at": "2026-12-25T21:17:24.980Z",
   "max_gaps": 1,
   "totals": {
     "live": 21,
     "deploy": {
-      "current": 17,
-      "deploying": 3,
-      "stale": 1,
+      "current": 20,
+      "deploying": 1,
+      "stale": 0,
       "hand": 0,
       "none": 0,
       "unknown": 0
     },
     "verify": {
       "verified": 18,
-      "verifying": 0,
+      "verifying": 1,
       "gap": 1,
       "failed": 0,
-      "unrun": 2,
+      "unrun": 1,
       "undeclared": 0
     }
   },
@@ -29,10 +29,10 @@
       "source": "https://github.com/korczis/prismatic-majordomus",
       "trunk": "master",
       "head": "d523ca7568f2b6f2f1e2db4caceba405ae2fdb7a",
-      "served": "92b4e5fe038e7d049acf206452f2162fc4698ceb",
+      "served": "d523ca7568f2b6f2f1e2db4caceba405ae2fdb7a",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 92b4e5fe, trunk master d523ca75: 353 commit(s) ahead, undeployed since 2026-12-24T21:30:35Z (15 h)",
+        "state": "current",
+        "detail": "production d523ca75, trunk master d523ca75",
         "failing": false
       },
       "verify": {
@@ -49,19 +49,19 @@
       "repo": "oscilla",
       "source": "https://github.com/korczis/oscilla",
       "trunk": "main",
-      "head": "c2c9a57b9c5cfbbfe9b1070aaeaceb1a6aebba6a",
-      "served": "c2c9a57b9c5cfbbfe9b1070aaeaceb1a6aebba6a",
+      "head": "16a60af0556d00bcac5dca4ed0ac4bc8372cb822",
+      "served": "16a60af0556d00bcac5dca4ed0ac4bc8372cb822",
       "deploy": {
         "state": "current",
-        "detail": "production c2c9a57b, trunk main c2c9a57b",
+        "detail": "production 16a60af0, trunk main 16a60af0",
         "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "no Public smoke job ran on the served c2c9a57b",
+        "state": "verified",
+        "detail": "Public smoke (3 jobs, run 51814036139) on the served 16a60af0",
         "job": "Public smoke",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/oscilla/actions/runs/51814036139",
+        "failing": false
       }
     },
     {
@@ -91,18 +91,18 @@
       "repo": "algoglyph",
       "source": "https://github.com/korczis/algoglyph",
       "trunk": "main",
-      "head": "91e235731c838116070d276e5a57ec92f78ab544",
-      "served": "91e235731c838116070d276e5a57ec92f78ab544",
+      "head": "0f8c0c7ccb290fc04ab0a5f75e9d9b04c8311715",
+      "served": "dad1709c88f96a2f0d131f6e8e0347711c429efd",
       "deploy": {
-        "state": "current",
-        "detail": "production 91e23573 (revision.txt), trunk main 91e23573",
+        "state": "deploying",
+        "detail": "production dad1709c (revision.txt), trunk main 0f8c0c7c: 2 commit(s) ahead, undeployed since 2026-12-25T19:43:23Z (1 h)",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 51777491270) on the served 91e23573",
+        "detail": "Verify production (1 job, run 51806368942) on the served dad1709c",
         "job": "Verify production",
-        "run": "https://github.com/korczis/algoglyph/actions/runs/51777491270",
+        "run": "https://github.com/korczis/algoglyph/actions/runs/51806368942",
         "failing": false
       }
     },
@@ -112,18 +112,18 @@
       "repo": "waveglass",
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
-      "head": "6775eb6da812e65a5d0cd614a3881d30222ac755",
-      "served": "0fea833b0f675fd536ad6711fb18a01c5a2c212d",
+      "head": "409f6259a91c30c5e64d8a48e7ae56eb53bb7a63",
+      "served": "409f6259a91c30c5e64d8a48e7ae56eb53bb7a63",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 0fea833b (revision.txt), trunk main 6775eb6d: 4 commit(s) ahead, undeployed since 2026-12-25T11:58:01Z (1 h)",
+        "state": "current",
+        "detail": "production 409f6259 (revision.txt), trunk main 409f6259",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 51772006198) on the served 0fea833b",
+        "state": "verifying",
+        "detail": "Verify production (1 job, run 51833531603) on the served 409f6259: still running",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/51772006198",
+        "run": "https://github.com/korczis/waveglass/actions/runs/51833531603",
         "failing": false
       }
     },
@@ -162,11 +162,11 @@
         "failing": false
       },
       "verify": {
-        "state": "unrun",
-        "detail": "no Verify production job ran on the served b38c4ed6",
+        "state": "verified",
+        "detail": "Verify production (1 job, run 49583065988) on the served b38c4ed6",
         "job": "Verify production",
-        "run": null,
-        "failing": true
+        "run": "https://github.com/korczis/data-atlas/actions/runs/49583065988",
+        "failing": false
       }
     },
     {
@@ -196,18 +196,18 @@
       "repo": "homenet-public",
       "source": "https://github.com/korczis/homenet-public",
       "trunk": "main",
-      "head": "cf3cee47a6d644e0e818873592bc5f9ba140f3ec",
-      "served": "0630758f6837e68c8e4c69c49a54b1e08d7d384f",
+      "head": "f9f1bdbdf71d112d33ce126dafc1ea91a1b7464a",
+      "served": "f9f1bdbdf71d112d33ce126dafc1ea91a1b7464a",
       "deploy": {
-        "state": "stale",
-        "detail": "production 0630758f (revision.txt), trunk main cf3cee47: 2 commit(s) ahead, undeployed since 2026-12-20T10:51:31Z (122 h)",
-        "failing": true
+        "state": "current",
+        "detail": "production f9f1bdbd (revision.txt), trunk main f9f1bdbd",
+        "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production (1 job, run 50556447780) on the served 0630758f",
+        "detail": "Verify production (1 job, run 51833953171) on the served f9f1bdbd",
         "job": "Verify production",
-        "run": "https://github.com/korczis/homenet-public/actions/runs/50556447780",
+        "run": "https://github.com/korczis/homenet-public/actions/runs/51833953171",
         "failing": false
       }
     },
@@ -343,19 +343,19 @@
       "repo": "grand-finale",
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
-      "head": "14972884e633c2f284804066d5ff9fffd0b0b555",
-      "served": "14972884e633c2f284804066d5ff9fffd0b0b555",
+      "head": "e7ed2321aecaadeb25d22bc74952f4809b6518e2",
+      "served": "e7ed2321aecaadeb25d22bc74952f4809b6518e2",
       "deploy": {
         "state": "current",
-        "detail": "production 14972884, trunk main 14972884",
+        "detail": "production e7ed2321, trunk main e7ed2321",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "verify (1 job, run 51772143246) on the served 14972884",
+        "state": "unrun",
+        "detail": "no verify job ran on the served e7ed2321",
         "job": "verify",
-        "run": "https://github.com/korczis/grand-finale/actions/runs/51772143246",
-        "failing": false
+        "run": null,
+        "failing": true
       }
     },
     {
@@ -406,18 +406,18 @@
       "repo": "nette-benchmark",
       "source": "https://github.com/korczis/nette-benchmark",
       "trunk": "main",
-      "head": "4e4c33854aa657ad7a6650ad8ebd604e1582a2ec",
-      "served": "4d107c168f988c26fa33f10c8a3356904226fe17",
+      "head": "487946f2d2c0ed97916dd772aaf7a3936707a18f",
+      "served": "487946f2d2c0ed97916dd772aaf7a3936707a18f",
       "deploy": {
-        "state": "deploying",
-        "detail": "production 4d107c16, trunk main 4e4c3385: 9 commit(s) ahead, undeployed since 2026-12-25T13:21:24Z (0 h)",
+        "state": "current",
+        "detail": "production 487946f2, trunk main 487946f2",
         "failing": false
       },
       "verify": {
         "state": "verified",
-        "detail": "Verify production in a browser (1 job, run 51774764021) on the served 4d107c16",
+        "detail": "Verify production in a browser (1 job, run 51824040300) on the served 487946f2",
         "job": "Verify production in a browser",
-        "run": "https://github.com/korczis/nette-benchmark/actions/runs/51774764021",
+        "run": "https://github.com/korczis/nette-benchmark/actions/runs/51824040300",
         "failing": false
       }
     },

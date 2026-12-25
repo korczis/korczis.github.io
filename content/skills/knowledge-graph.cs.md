@@ -33,7 +33,7 @@ Služby, které z ní čerpají: [Digitální vyšetřování a OSINT dossier](@
 
 Praktikovaná s: [Alpine.js](@/glossary/alpine-js.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [GitHub Actions](@/glossary/github-actions.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Playwright](@/glossary/playwright.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md) a [HTML](@/glossary/html.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [masscan](https://github.com/korczis/masscan) a [algoglyph](https://github.com/korczis/algoglyph).
+Veřejná práce, jejíž vlastní slova ji dokládají: [algoglyph](https://github.com/korczis/algoglyph) a [masscan](https://github.com/korczis/masscan).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

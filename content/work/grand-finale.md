@@ -3,8 +3,8 @@
 title = "Grand Finale"
 description = "Actions you authorize in advance, run after loss of contact, simulated end to end."
 template = "work.html"
-weight = 6
-updated = "2026-12-25T10:41:20Z"
+weight = 7
+updated = "2026-12-25T18:47:00Z"
 
 [taxonomies]
 tags = ["Security and OSINT", "Rust", "JavaScript", "HTML"]
@@ -17,7 +17,7 @@ og_description = "Actions you authorize in advance, run after loss of contact, s
 og_image = "og/work-grand-finale.png"
 schema = "project"
 keywords = ["Grand Finale", "grand-finale", "Security and OSINT", "Rust", "JavaScript", "HTML", "dead-mans-switch", "majordomus", "zola", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["rust", "javascript", "html", "lean", "python", "css", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "lean", "css", "shell", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (56.7 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
+**Grand Finale** is a project in [Security and OSINT](@/projects/security.md). Its code is written mainly in [Rust](@/glossary/rust.md) (57.2 %), with [JavaScript](@/glossary/javascript.md), [HTML](@/glossary/html.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 25 December 2026. It reads “<span data-verbatim>Merge pull request \#186 from korczis/chore/close-algoglyph-issues</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 17 December 2026; its latest [commit](@/glossary/commit.md) is from 25 December 2026. It reads “<span data-verbatim>Merge pull request \#188 from korczis/feature/algorithms-explained</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Rhai](@/glossary/rhai.md), [WebAssembly](@/glossary/webassembly.md) and [Zola](@/glossary/zola.md).
 

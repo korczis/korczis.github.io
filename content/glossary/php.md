@@ -17,7 +17,7 @@ definition = "A scripting language made for the web, run on the server to produc
 aliases = []
 reference = { title = "php.net", url = "https://www.php.net/" }
 pages = ["projects/web.md", "work/docks.md", "work/nette-benchmark.md"]
-related = ["dockerfile", "repository", "commit", "javascript", "nette", "open-source", "shell", "static-site-generator"]
+related = ["dockerfile", "repository", "commit", "elixir", "html", "javascript", "nette", "open-source"]
 og_title = "PHP: glossary"
 og_image = "og/glossary-php.png"
 keywords = ["PHP", "Programming language", "Glossary", "Tomas Korcak"]

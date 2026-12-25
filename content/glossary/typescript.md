@@ -17,7 +17,7 @@ definition = "JavaScript with static types, checked before the code runs and com
 aliases = []
 reference = { title = "TypeScript handbook", url = "https://www.typescriptlang.org/docs/" }
 pages = ["projects/science.md", "projects/tools.md", "work/algoglyph.md", "work/astronomists.md", "work/dispatcher.md", "work/homenet-public.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/sig.md", "work/sonic-playground.md", "work/ts-logger.md", "work/u-tygra.md", "_index.md"]
-related = ["repository", "javascript", "open-source", "commit", "flowbite-pro", "github-actions", "github-pages", "apache-echarts"]
+related = ["repository", "javascript", "open-source", "commit", "flowbite-pro", "github-actions", "github-pages", "html"]
 og_title = "TypeScript: glossary"
 og_image = "og/glossary-typescript.png"
 keywords = ["TypeScript", "Programming language", "Glossary", "Tomas Korcak"]

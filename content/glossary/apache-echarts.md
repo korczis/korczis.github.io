@@ -16,8 +16,8 @@ kind = "technology"
 definition = "An Apache project for interactive charts: calendars, sunbursts, maps and large data sets."
 aliases = ["ECharts", "echarts"]
 reference = { title = "echarts.apache.org", url = "https://echarts.apache.org/en/index.html" }
-pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "projects/systems.md", "quality.md", "services/interactive-data-products.md", "skills/compliance-mapping.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/llm-agents.md", "skills/orchestration.md", "skills/policy-as-code.md", "stack.md", "work/algoglyph.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
-related = ["flowbite-pro", "javascript", "alpine-js", "github-actions", "github-pages", "html", "repository", "playwright"]
+pages = ["_index.md", "projects/knowledge.md", "projects/science.md", "projects/security.md", "projects/systems.md", "quality.md", "services/interactive-data-products.md", "skills/compliance-mapping.md", "skills/interactive-visualisation.md", "skills/knowledge-graph.md", "skills/market-intelligence.md", "skills/orchestration.md", "skills/policy-as-code.md", "stack.md", "work/algoglyph.md", "work/homenet-public.md", "work/kompendium-epistemicke-anihilace.md", "work/korczis-github-io.md", "work/majordomus-reel.md", "work/masscan.md", "work/prismatic-boxer.md", "work/prismatic-flipperzero.md", "work/prismatic-majordomus.md", "work/prismatic-site.md", "work/sig.md", "work/sonic-playground.md", "work/waveglass.md", "work/znojemska-trzni-ochrana.md"]
+related = ["flowbite-pro", "javascript", "alpine-js", "github-actions", "html", "repository", "github-pages", "playwright"]
 og_title = "Apache ECharts: glossary"
 og_image = "og/glossary-apache-echarts.png"
 keywords = ["Apache ECharts", "Technology", "Glossary", "Tomas Korcak"]

@@ -35,7 +35,7 @@ It is built with [Elixir](@/glossary/elixir.md), [PostgreSQL](@/glossary/postgre
 
 The technologies behind it, measured from the work that shows those skills: [JavaScript](@/glossary/javascript.md), [Node.js](@/glossary/nodejs.md), [HTML](@/glossary/html.md), [Alpine.js](@/glossary/alpine-js.md), [Flowbite Pro](@/glossary/flowbite-pro.md), [GitHub Actions](@/glossary/github-actions.md), [Shell](@/glossary/shell.md) and [axe-core](@/glossary/axe-core.md).
 
-19 public repositories show its skills.
+17 public repositories show its skills.
 
 It was delivered in client work under confidentiality agreements, in Real-estate developer, as Architect, Lead engineer, AI engineer and Data engineer; the use cases describe the principle and the intent, never a client, person, date or number.
 

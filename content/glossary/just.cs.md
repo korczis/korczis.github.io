@@ -16,8 +16,8 @@ kind = "language"
 definition = "Spouštěč příkazů: pojmenované recepty v souboru justfile, jako make bez buildovací logiky; vstupní bod většiny těchto repozitářů."
 aliases = ["justfile"]
 reference = { title = "just manual", url = "https://just.systems/man/en/" }
-pages = ["projects/tools.cs.md", "work/comtesse.cs.md", "work/data-atlas.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-flipperzero.cs.md", "work/vomaste-cz.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
-related = ["open-source", "repository", "shell", "commit", "javascript", "github-pages", "html", "playwright"]
+pages = ["projects/tools.cs.md", "work/comtesse.cs.md", "work/data-atlas.cs.md", "work/osint-case-ratcliffe-moscow-2026.cs.md", "work/prismatic-flipperzero.cs.md", "work/vomaste-cz.cs.md", "work/weapon.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+related = ["open-source", "repository", "shell", "commit", "html", "javascript", "github-pages", "playwright"]
 og_title = "Just: slovník"
 og_image = "og/cs-glossary-just.png"
 keywords = ["Just", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

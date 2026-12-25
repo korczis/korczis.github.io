@@ -3,8 +3,8 @@
 title = "Grand Finale"
 description = "Samostatně hostovatelná pojistka pro kontinuitu, bezpečí a digitální odkaz, postavená na simulaci."
 template = "work.html"
-weight = 6
-updated = "2026-12-25T10:41:20Z"
+weight = 7
+updated = "2026-12-25T18:47:00Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "HTML"]
@@ -17,7 +17,7 @@ og_description = "Akce schválené předem, spuštěné po ztrátě kontaktu, ce
 og_image = "og/cs-work-grand-finale.png"
 schema = "project"
 keywords = ["Grand Finale", "grand-finale", "Bezpečnost a OSINT", "Rust", "JavaScript", "HTML", "dead-mans-switch", "majordomus", "zola", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["rust", "javascript", "html", "lean", "python", "css", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
+terms = ["rust", "javascript", "html", "lean", "css", "shell", "rhai", "webassembly", "zola", "osint", "due-diligence", "mergers-and-acquisitions", "virtual-data-room", "risk-assessment", "market-intelligence", "decision-support-system", "insolvency", "record-linkage", "knowledge-graph", "data-integration", "audit-trail", "information-extraction", "orchestration", "repository", "commit", "open-source"]
 related_work = []
 
 [[extra.viz]]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**Grand Finale** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (56,7 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
+**Grand Finale** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (57,2 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 17. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. prosince 2026. Zní „<span data-verbatim>Merge pull request \#186 from korczis/chore/close-algoglyph-issues</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 17. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. prosince 2026. Zní „<span data-verbatim>Merge pull request \#188 from korczis/feature/algorithms-explained</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Rhai](@/glossary/rhai.cs.md), [WebAssembly](@/glossary/webassembly.cs.md) a [Zola](@/glossary/zola.cs.md).
 

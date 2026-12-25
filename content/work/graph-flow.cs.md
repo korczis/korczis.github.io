@@ -3,7 +3,7 @@
 title = "graph-flow"
 description = "graph-flow: archivní projekt z kategorie Věda a vizualizace, hlavní jazyk Rust, 2017; poslední commit 16. dubna 2017."
 template = "work.html"
-weight = 104
+weight = 106
 updated = "2017-04-16T23:02:47Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/graph-flow) a [GitLab](https://gitlab.com/korczis/graph-flow).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [rustas](@/work/rustas.cs.md) (2018), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [algoglyph](@/work/algoglyph.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [rustas](@/work/rustas.cs.md) (2018), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [waveglass](@/work/waveglass.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [jetel](@/work/jetel.cs.md) a [streamflow](@/work/streamflow.cs.md).
 

@@ -4,18 +4,18 @@ title = "Web"
 description = "Weby a webové aplikace: single-page aplikace, frontendy v Phoenixu a Elmu, landing pages a weby přátel."
 template = "category.html"
 weight = 8
-updated = "2026-12-25T13:21:24Z"
+updated = "2026-12-25T19:19:58Z"
 
 [taxonomies]
-tags = ["Web", "U Tygra", "Nette benchmark", "korczis.github.io", "korczis.gitlab.io"]
+tags = ["Web", "U Tygra", "Nette benchmark", "korczis.github.io", "weapon-ceh-site"]
 
 [extra]
 category = "web"
-og_title = "Web: 16 repozitářů."
+og_title = "Web: 17 repozitářů."
 og_image = "og/cs-category-web.png"
 schema = "collection"
 terms = ["static-site-generator", "javascript", "css", "html", "apacheconf", "elixir", "zola", "alpine-js", "flowbite-pro", "firebase", "playwright", "php", "nette", "dockerfile", "repository"]
-keywords = ["Web", "U Tygra", "Nette benchmark", "korczis.github.io", "korczis.gitlab.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "nestravenkam", "Tomáš Korčák"]
+keywords = ["Web", "U Tygra", "Nette benchmark", "korczis.github.io", "weapon-ceh-site", "korczis.gitlab.io", "ApolloCrawler-github-io", "korczis-com", "korczis-github-com", "Tomáš Korčák"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Weby a webové aplikace: single-page aplikace, frontendy v Phoenixu a Elmu, landing pages a weby přátel.
 
-Kategorie má 16 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [CSS](@/glossary/css.cs.md), [HTML](@/glossary/html.cs.md), [ApacheConf](@/glossary/apacheconf.cs.md) a [Elixir](@/glossary/elixir.cs.md). Vybrané projekty: **U Tygra** a **Nette benchmark**.
+Kategorie má 17 repozitářů; nejčastějšími jazyky jsou [JavaScript](@/glossary/javascript.cs.md), [CSS](@/glossary/css.cs.md), [HTML](@/glossary/html.cs.md), [ApacheConf](@/glossary/apacheconf.cs.md) a [Elixir](@/glossary/elixir.cs.md). Vybrané projekty: **U Tygra** a **Nette benchmark**.
 
 Klíčový pojem: [Generátor statických webů](@/glossary/static-site-generator.cs.md).
 

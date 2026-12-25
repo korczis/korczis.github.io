@@ -17,7 +17,7 @@ definition = "The template language of the Nette framework. It compiles template
 aliases = []
 reference = { title = "Latte documentation", url = "https://latte.nette.org/en/" }
 pages = ["work/nette-benchmark.md"]
-related = ["commit", "dockerfile", "github-pages", "javascript", "nette", "open-source", "php", "python"]
+related = ["commit", "dockerfile", "elixir", "github-pages", "html", "javascript", "nette", "open-source"]
 og_title = "Latte: glossary"
 og_image = "og/glossary-latte.png"
 keywords = ["Latte", "Programming language", "Glossary", "Tomas Korcak"]

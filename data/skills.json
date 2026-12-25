@@ -79,6 +79,11 @@
       "repos": 12
     },
     {
+      "id": "mcp",
+      "name": "MCP",
+      "repos": 11
+    },
+    {
       "id": "webpack",
       "name": "webpack",
       "repos": 11
@@ -89,9 +94,9 @@
       "repos": 10
     },
     {
-      "id": "mcp",
-      "name": "MCP",
-      "repos": 10
+      "id": "openapi",
+      "name": "OpenAPI",
+      "repos": 9
     },
     {
       "id": "p5-js",
@@ -121,11 +126,6 @@
     {
       "id": "express",
       "name": "Express",
-      "repos": 8
-    },
-    {
-      "id": "openapi",
-      "name": "OpenAPI",
       "repos": 8
     },
     {
@@ -189,6 +189,11 @@
       "repos": 6
     },
     {
+      "id": "rhai",
+      "name": "Rhai",
+      "repos": 6
+    },
+    {
       "id": "ansible",
       "name": "Ansible",
       "repos": 5
@@ -236,11 +241,6 @@
     {
       "id": "react",
       "name": "React",
-      "repos": 5
-    },
-    {
-      "id": "rhai",
-      "name": "Rhai",
       "repos": 5
     },
     {
@@ -964,10 +964,10 @@
       "name": "JavaScript",
       "kind": "language",
       "counts": {
-        "repos": 89,
+        "repos": 90,
         "primary": 50,
-        "sites": 26,
-        "work": 89,
+        "sites": 27,
+        "work": 90,
         "engagements": 2
       },
       "first": 2013,
@@ -979,7 +979,7 @@
         },
         {
           "key": "tools",
-          "n": 18
+          "n": 19
         },
         {
           "key": "web",
@@ -1109,7 +1109,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-25",
           "primary": true,
-          "share": 72.8,
+          "share": 72.9,
           "via": [
             "primary",
             "code"
@@ -1146,7 +1146,7 @@
           "created": "2024-12-24",
           "pushed": "2026-12-25",
           "primary": true,
-          "share": 69.6,
+          "share": 70.2,
           "via": [
             "primary",
             "code"
@@ -1181,13 +1181,13 @@
           "slug": "nette-benchmark",
           "site": "https://korczis.github.io/nette-benchmark/",
           "category": "web",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
           "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
           "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
           "created": "2026-12-24",
           "pushed": "2026-12-25",
           "primary": true,
-          "share": 42.1,
+          "share": 30.6,
           "via": [
             "primary",
             "code"
@@ -1196,11 +1196,12 @@
           "uses": [
             "JavaScript",
             "Latte",
+            "HTML",
             "PHP",
-            "Shell",
-            "Dockerfile",
-            "Python",
-            "Nette"
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile"
           ]
         },
         {
@@ -1302,7 +1303,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-25",
           "primary": true,
-          "share": 70.9,
+          "share": 69.4,
           "via": [
             "primary",
             "code",
@@ -1332,6 +1333,34 @@
             "systemd",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "tools",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 7,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "HTML",
+            "Rust",
+            "JavaScript",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -3998,7 +4027,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-25",
           "primary": true,
-          "share": 67.8,
+          "share": 67.2,
           "via": [
             "primary",
             "code",
@@ -4048,7 +4077,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": 26.7,
+          "share": 26.6,
           "via": [
             "code",
             "files"
@@ -5291,10 +5320,10 @@
       "name": "Elixir",
       "kind": "language",
       "counts": {
-        "repos": 41,
+        "repos": 42,
         "primary": 25,
-        "sites": 4,
-        "work": 41,
+        "sites": 5,
+        "work": 42,
         "engagements": 0
       },
       "first": 2016,
@@ -5309,11 +5338,11 @@
           "n": 6
         },
         {
-          "key": "learning",
-          "n": 4
+          "key": "web",
+          "n": 5
         },
         {
-          "key": "web",
+          "key": "learning",
           "n": 4
         },
         {
@@ -5346,6 +5375,37 @@
         }
       ],
       "repos": [
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 3.5,
+          "via": [
+            "code",
+            "topic"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile"
+          ]
+        },
         {
           "name": "kanec",
           "title": "kanec",
@@ -7082,10 +7142,10 @@
       "name": "Rust",
       "kind": "language",
       "counts": {
-        "repos": 39,
+        "repos": 41,
         "primary": 13,
-        "sites": 10,
-        "work": 39,
+        "sites": 12,
+        "work": 41,
         "engagements": 0
       },
       "first": 2014,
@@ -7093,7 +7153,7 @@
       "categories": [
         {
           "key": "tools",
-          "n": 12
+          "n": 13
         },
         {
           "key": "science",
@@ -7104,15 +7164,15 @@
           "n": 4
         },
         {
+          "key": "web",
+          "n": 4
+        },
+        {
           "key": "learning",
           "n": 3
         },
         {
           "key": "security",
-          "n": 3
-        },
-        {
-          "key": "web",
           "n": 3
         },
         {
@@ -7151,7 +7211,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": 12.6,
+          "share": 13.2,
           "via": [
             "code",
             "files"
@@ -7198,7 +7258,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-25",
           "primary": true,
-          "share": 56.7,
+          "share": 57.2,
           "via": [
             "primary",
             "code",
@@ -7215,6 +7275,37 @@
             "WebAssembly",
             "Zola",
             "Majordomus"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 4,
+          "via": [
+            "code",
+            "topic"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile"
           ]
         },
         {
@@ -7280,8 +7371,9 @@
           "created": "2026-12-13",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": null,
+          "share": 3.6,
           "via": [
+            "code",
             "stack",
             "files"
           ],
@@ -7308,6 +7400,35 @@
             "systemd",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "tools",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 22.7,
+          "via": [
+            "code",
+            "topic"
+          ],
+          "supervised": false,
+          "uses": [
+            "HTML",
+            "Rust",
+            "JavaScript",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -8431,10 +8552,10 @@
       "name": "Python",
       "kind": "language",
       "counts": {
-        "repos": 22,
+        "repos": 21,
         "primary": 5,
-        "sites": 11,
-        "work": 22,
+        "sites": 10,
+        "work": 21,
         "engagements": 2
       },
       "first": 2014,
@@ -8471,42 +8592,9 @@
         {
           "key": "security",
           "n": 1
-        },
-        {
-          "key": "web",
-          "n": 1
         }
       ],
       "repos": [
-        {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "work": true,
-          "slug": "nette-benchmark",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "category": "web",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
-          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
-          "created": "2026-12-24",
-          "pushed": "2026-12-25",
-          "primary": false,
-          "share": 1.5,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "Latte",
-            "PHP",
-            "Shell",
-            "Dockerfile",
-            "Python",
-            "Nette"
-          ]
-        },
         {
           "name": "waveglass",
           "title": "waveglass",
@@ -8521,7 +8609,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": 19.8,
+          "share": 18.7,
           "via": [
             "code",
             "stack",
@@ -9280,10 +9368,10 @@
       "name": "Shell",
       "kind": "language",
       "counts": {
-        "repos": 45,
+        "repos": 44,
         "primary": 13,
-        "sites": 13,
-        "work": 45,
+        "sites": 12,
+        "work": 44,
         "engagements": 1
       },
       "first": 2013,
@@ -9322,48 +9410,19 @@
           "n": 2
         },
         {
-          "key": "web",
-          "n": 2
-        },
-        {
           "key": "libraries",
           "n": 1
         },
         {
           "key": "science",
           "n": 1
+        },
+        {
+          "key": "web",
+          "n": 1
         }
       ],
       "repos": [
-        {
-          "name": "nette-benchmark",
-          "title": "Nette benchmark",
-          "url": "https://github.com/korczis/nette-benchmark",
-          "work": true,
-          "slug": "nette-benchmark",
-          "site": "https://korczis.github.io/nette-benchmark/",
-          "category": "web",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
-          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
-          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
-          "created": "2026-12-24",
-          "pushed": "2026-12-25",
-          "primary": false,
-          "share": 6.2,
-          "via": [
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "Latte",
-            "PHP",
-            "Shell",
-            "Dockerfile",
-            "Python",
-            "Nette"
-          ]
-        },
         {
           "name": "prismatic-majordomus",
           "title": "Majordomus",
@@ -10815,26 +10874,26 @@
       "name": "HTML",
       "kind": "language",
       "counts": {
-        "repos": 44,
-        "primary": 5,
-        "sites": 22,
-        "work": 44,
+        "repos": 47,
+        "primary": 7,
+        "sites": 25,
+        "work": 47,
         "engagements": 2
       },
       "first": 2014,
       "last": 2026,
       "categories": [
         {
+          "key": "web",
+          "n": 11
+        },
+        {
           "key": "data",
           "n": 9
         },
         {
-          "key": "web",
-          "n": 9
-        },
-        {
           "key": "tools",
-          "n": 7
+          "n": 8
         },
         {
           "key": "media",
@@ -10922,7 +10981,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": 8,
+          "share": 8.1,
           "via": [
             "code"
           ],
@@ -10952,7 +11011,7 @@
           "created": "2024-12-24",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": 28.2,
+          "share": 27.7,
           "via": [
             "code"
           ],
@@ -10976,6 +11035,36 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
+          ]
+        },
+        {
+          "name": "nette-benchmark",
+          "title": "Nette benchmark",
+          "url": "https://github.com/korczis/nette-benchmark",
+          "work": true,
+          "slug": "nette-benchmark",
+          "site": "https://korczis.github.io/nette-benchmark/",
+          "category": "web",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
+          "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
+          "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
+          "created": "2026-12-24",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": 18.9,
+          "via": [
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "Latte",
+            "HTML",
+            "PHP",
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile"
           ]
         },
         {
@@ -11073,7 +11162,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": 7.6,
+          "share": 6.9,
           "via": [
             "code"
           ],
@@ -11100,6 +11189,59 @@
             "systemd",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "tools",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-25",
+          "primary": true,
+          "share": 68.2,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "HTML",
+            "Rust",
+            "JavaScript",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
+          ]
+        },
+        {
+          "name": "weapon-ceh-site",
+          "title": "weapon-ceh-site",
+          "url": "https://github.com/korczis/weapon-ceh-site",
+          "work": true,
+          "slug": "weapon-ceh-site",
+          "site": "https://korczis.github.io/weapon-ceh-site/",
+          "category": "web",
+          "description": "Public, derived site for the CEH defensive technique catalog (generated from a private source). Study/detection only.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-25",
+          "primary": true,
+          "share": 99.3,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "HTML"
           ]
         },
         {
@@ -14664,26 +14806,26 @@
           "slug": "nette-benchmark",
           "site": "https://korczis.github.io/nette-benchmark/",
           "category": "web",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
           "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
           "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
           "created": "2026-12-24",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": 2.3,
+          "share": null,
           "via": [
-            "code",
             "stack"
           ],
           "supervised": false,
           "uses": [
             "JavaScript",
             "Latte",
+            "HTML",
             "PHP",
-            "Shell",
-            "Dockerfile",
-            "Python",
-            "Nette"
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile"
           ]
         },
         {
@@ -20668,10 +20810,10 @@
       "name": "OpenAPI",
       "kind": "technology",
       "counts": {
-        "repos": 8,
+        "repos": 9,
         "primary": 0,
-        "sites": 8,
-        "work": 8,
+        "sites": 9,
+        "work": 9,
         "engagements": 0
       },
       "first": 2014,
@@ -20691,6 +20833,10 @@
         },
         {
           "key": "security",
+          "n": 1
+        },
+        {
+          "key": "tools",
           "n": 1
         }
       ],
@@ -20781,6 +20927,34 @@
             "systemd",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "tools",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": false,
+          "uses": [
+            "HTML",
+            "Rust",
+            "JavaScript",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -21029,10 +21203,10 @@
       "name": "MCP",
       "kind": "technology",
       "counts": {
-        "repos": 10,
+        "repos": 11,
         "primary": 0,
-        "sites": 10,
-        "work": 10,
+        "sites": 11,
+        "work": 11,
         "engagements": 0
       },
       "first": 2014,
@@ -21056,6 +21230,10 @@
         },
         {
           "key": "systems",
+          "n": 1
+        },
+        {
+          "key": "tools",
           "n": 1
         }
       ],
@@ -21232,6 +21410,34 @@
             "systemd",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "tools",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": false,
+          "uses": [
+            "HTML",
+            "Rust",
+            "JavaScript",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -23968,10 +24174,10 @@
       "name": "Rhai",
       "kind": "technology",
       "counts": {
-        "repos": 5,
+        "repos": 6,
         "primary": 0,
-        "sites": 5,
-        "work": 5,
+        "sites": 6,
+        "work": 6,
         "engagements": 0
       },
       "first": 2026,
@@ -23987,6 +24193,10 @@
         },
         {
           "key": "security",
+          "n": 1
+        },
+        {
+          "key": "tools",
           "n": 1
         }
       ],
@@ -24111,6 +24321,34 @@
             "p5.js",
             "GitHub Actions",
             "GitHub Pages"
+          ]
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "work": true,
+          "slug": "weapon",
+          "site": "https://korczis.github.io/weapon/",
+          "category": "tools",
+          "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+          "summary": null,
+          "summary_cs": null,
+          "created": "2026-12-25",
+          "pushed": "2026-12-25",
+          "primary": false,
+          "share": null,
+          "via": [
+            "topic"
+          ],
+          "supervised": false,
+          "uses": [
+            "HTML",
+            "Rust",
+            "JavaScript",
+            "MCP",
+            "OpenAPI",
+            "Rhai"
           ]
         },
         {
@@ -29642,7 +29880,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": 5.1,
+          "share": 5,
           "via": [
             "code"
           ],
@@ -30071,26 +30309,28 @@
           "slug": "nette-benchmark",
           "site": "https://korczis.github.io/nette-benchmark/",
           "category": "web",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
           "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
           "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
           "created": "2026-12-24",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": 16.3,
+          "share": 10.5,
           "via": [
             "code",
-            "stack"
+            "stack",
+            "topic"
           ],
           "supervised": false,
           "uses": [
             "JavaScript",
             "Latte",
+            "HTML",
             "PHP",
-            "Shell",
-            "Dockerfile",
-            "Python",
-            "Nette"
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile"
           ]
         },
         {
@@ -51676,7 +51916,7 @@
           "slug": "nette-benchmark",
           "site": "https://korczis.github.io/nette-benchmark/",
           "category": "web",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
           "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
           "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
           "created": "2026-12-24",
@@ -51684,17 +51924,19 @@
           "primary": false,
           "share": null,
           "via": [
-            "stack"
+            "stack",
+            "topic"
           ],
           "supervised": false,
           "uses": [
             "JavaScript",
             "Latte",
+            "HTML",
             "PHP",
-            "Shell",
-            "Dockerfile",
-            "Python",
-            "Nette"
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile"
           ]
         }
       ],
@@ -51727,13 +51969,13 @@
           "slug": "nette-benchmark",
           "site": "https://korczis.github.io/nette-benchmark/",
           "category": "web",
-          "description": "Benchmark: a Nette (PHP) reimplementation of a korczis.github.io subset vs. an identical static baseline — reproducible load sweep, security probe, derived results.",
+          "description": "What does rendering a page on every request cost? Nette measured against bare PHP, Rust, Elixir, a response cache and static files on ten machines. Paper, academy, raw data.",
           "summary": "A subset of this hub reimplemented in the Nette framework and measured against bare PHP, Rust, Elixir, a response cache and static files, on several machines with intervals. With a paper, an academy of interactive lessons, the raw data and the correction of its own first result.",
           "summary_cs": "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům, na několika strojích a s intervaly. S článkem, akademií interaktivních lekcí, surovými daty a opravou vlastního prvního výsledku.",
           "created": "2026-12-24",
           "pushed": "2026-12-25",
           "primary": false,
-          "share": 30.5,
+          "share": 27.8,
           "via": [
             "code"
           ],
@@ -51741,11 +51983,12 @@
           "uses": [
             "JavaScript",
             "Latte",
+            "HTML",
             "PHP",
-            "Shell",
-            "Dockerfile",
-            "Python",
-            "Nette"
+            "Rust",
+            "Elixir",
+            "Nette",
+            "Dockerfile"
           ]
         }
       ],

@@ -17,7 +17,7 @@ definition = "Šablonovací jazyk frameworku Nette. Šablony kompiluje do PHP a 
 aliases = []
 reference = { title = "Latte documentation", url = "https://latte.nette.org/en/" }
 pages = ["work/nette-benchmark.cs.md"]
-related = ["commit", "dockerfile", "github-pages", "javascript", "nette", "open-source", "php", "python"]
+related = ["commit", "dockerfile", "elixir", "github-pages", "html", "javascript", "nette", "open-source"]
 og_title = "Latte: slovník"
 og_image = "og/cs-glossary-latte.png"
 keywords = ["Latte", "Programovací jazyk", "Slovník", "Tomáš Korčák"]

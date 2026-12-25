@@ -4,18 +4,18 @@ title = "Tools"
 description = "Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search."
 template = "category.html"
 weight = 11
-updated = "2026-12-23T06:19:32Z"
+updated = "2026-12-25T20:30:02Z"
 
 [taxonomies]
-tags = ["Tools", "json2csv", "csv2psql", "kanec", "astronomists"]
+tags = ["Tools", "json2csv", "csv2psql", "weapon", "kanec"]
 
 [extra]
 category = "tools"
-og_title = "Tools: 61 repositories."
+og_title = "Tools: 62 repositories."
 og_image = "og/category-tools.png"
 schema = "collection"
-terms = ["open-source", "javascript", "elixir", "ruby", "rust", "python", "shell", "typescript", "csharp", "cpp", "just", "openscad", "swift", "tex", "postgresql", "repository"]
-keywords = ["Tools", "json2csv", "csv2psql", "kanec", "astronomists", "vomaste.cz", "the-psycho", "simple_geocoder", "job-processor", "Tomas Korcak"]
+terms = ["open-source", "javascript", "elixir", "ruby", "rust", "python", "shell", "typescript", "csharp", "cpp", "html", "just", "openscad", "swift", "tex", "postgresql", "repository"]
+keywords = ["Tools", "json2csv", "csv2psql", "weapon", "kanec", "astronomists", "vomaste.cz", "the-psycho", "simple_geocoder", "Tomas Korcak"]
 
 [[extra.viz]]
 kind = "constellation"
@@ -28,7 +28,7 @@ tone = "night"
 +++
 Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.
 
-The category holds 61 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [Elixir](@/glossary/elixir.md), [Ruby](@/glossary/ruby.md), [Rust](@/glossary/rust.md) and [Python](@/glossary/python.md). Featured: **json2csv** and **csv2psql**.
+The category holds 62 original repositories, written most often in [JavaScript](@/glossary/javascript.md), [Elixir](@/glossary/elixir.md), [Ruby](@/glossary/ruby.md), [Rust](@/glossary/rust.md) and [Python](@/glossary/python.md). Featured: **json2csv** and **csv2psql**.
 
 Key concept: [Open source](@/glossary/open-source.md).
 

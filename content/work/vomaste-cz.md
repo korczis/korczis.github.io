@@ -3,7 +3,7 @@
 title = "vomaste.cz"
 description = "vomaste.cz: a project in Tools, main language JavaScript, last commit on 14 December 2026."
 template = "work.html"
-weight = 24
+weight = 26
 updated = "2026-12-14T21:08:41Z"
 
 [taxonomies]
@@ -47,7 +47,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/vomaste.cz).
 
-Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [csv2psql](@/work/csv2psql.md) (2014–2026), [prismatic](@/work/prismatic.md) (2025) and [kanec](@/work/kanec.md) (2019–2026).
+Related work in [Tools](@/projects/tools.md): [astronomists](@/work/astronomists.md) (2026), [csv2psql](@/work/csv2psql.md) (2014–2026), [weapon](@/work/weapon.md) (2026) and [prismatic](@/work/prismatic.md) (2025).
 
 Its dossier, inferred from its files, relates it to [Data Atlas](@/work/data-atlas.md), [korczis.github.io](@/work/korczis-github-io.md) and [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md).
 

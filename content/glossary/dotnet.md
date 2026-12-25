@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Microsoft's runtime and libraries for C# and other languages, across Windows, Linux and macOS."
 aliases = ["System.Reflection"]
 reference = { title = ".NET documentation", url = "https://learn.microsoft.com/en-us/dotnet/" }
-pages = ["skills/market-intelligence.md", "work/cs-benchmark.md", "work/reflex.md", "work/rocnikac4.md"]
-related = ["csharp", "commit", "open-source", "repository", "alpine-js", "claude-api", "dockerfile", "fastapi"]
+pages = ["work/cs-benchmark.md", "work/reflex.md", "work/rocnikac4.md"]
+related = ["commit", "csharp", "open-source", "repository", "xml"]
 og_title = ".NET: glossary"
 og_image = "og/glossary-dotnet.png"
 keywords = [".NET", "Technology", "Glossary", "Tomas Korcak"]

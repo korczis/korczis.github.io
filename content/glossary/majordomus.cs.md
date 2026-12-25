@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Vlastníkova dohledová vrstva pro práci s AI: jedna politika pro každého agenta, vymezené úkoly a dokončení, která musí být doložena."
 aliases = []
 reference = { title = "majordomus.dev", url = "https://majordomus.dev" }
-pages = ["about.cs.md", "blog/agents-that-leave-records.cs.md", "blog/an-installer-that-runs-what-it-installs.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/the-checker-that-read-another-source.cs.md", "blog/the-lock-that-forgot-who-was-alive.cs.md", "blog/three-programs-called-awk.cs.md", "blog/when-silence-means-consent.cs.md", "hire.cs.md", "interfaces.cs.md", "pf.cs.md", "production.cs.md", "quality.cs.md", "services/ai-engineering-governance.cs.md", "skills/data-room.cs.md", "skills/insolvency-monitoring.cs.md", "skills/knowledge-graph.cs.md", "skills/risk-scoring.cs.md", "stack.cs.md", "_index.cs.md"]
-related = ["github-actions", "ai-agent", "blog", "rust", "alpine-js", "flowbite-pro", "javascript", "mcp"]
+pages = ["about.cs.md", "blog/agents-that-leave-records.cs.md", "blog/an-installer-that-runs-what-it-installs.cs.md", "blog/daily-bilingual-blog.cs.md", "blog/the-checker-that-read-another-source.cs.md", "blog/the-lock-that-forgot-who-was-alive.cs.md", "blog/three-programs-called-awk.cs.md", "blog/when-silence-means-consent.cs.md", "hire.cs.md", "interfaces.cs.md", "pf.cs.md", "production.cs.md", "quality.cs.md", "services/ai-engineering-governance.cs.md", "skills/data-integration.cs.md", "skills/data-room.cs.md", "skills/insolvency-monitoring.cs.md", "skills/knowledge-graph.cs.md", "skills/market-intelligence.cs.md", "skills/risk-scoring.cs.md", "stack.cs.md", "_index.cs.md"]
+related = ["github-actions", "ai-agent", "alpine-js", "blog", "flowbite-pro", "javascript", "html", "rust"]
 og_title = "Majordomus: slovník"
 og_image = "og/cs-glossary-majordomus.png"
 keywords = ["Majordomus", "Technologie", "Slovník", "Tomáš Korčák"]

@@ -3,7 +3,7 @@
 title = "bcnode-old"
 description = "bcnode-old: archivní projekt z kategorie Nástroje, hlavní jazyk JavaScript, 2018; poslední commit 12. dubna 2018."
 template = "work.html"
-weight = 86
+weight = 88
 updated = "2018-04-12T17:34:21Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ tone = "night"
 
 Zdrojový kód: [GitHub](https://github.com/korczis/bcnode-old) a [GitLab](https://gitlab.com/korczis/bcnode-old).
 
-Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [zaas](@/work/zaas.cs.md) (2017), [mapoffacts](@/work/mapoffacts.cs.md) (2017), [streamflow](@/work/streamflow.cs.md) (2017) a [sli2dli](@/work/sli2dli.cs.md) (2017).
+Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [weapon](@/work/weapon.cs.md) (2026), [zaas](@/work/zaas.cs.md) (2017), [mapoffacts](@/work/mapoffacts.cs.md) (2017) a [streamflow](@/work/streamflow.cs.md) (2017).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [bc-apple](@/work/bc-apple.cs.md), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.cs.md) a [js-libp2p-umbrella](@/work/js-libp2p-umbrella.cs.md).
 

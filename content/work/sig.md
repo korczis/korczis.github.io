@@ -3,7 +3,7 @@
 title = "SIG"
 description = "A receptionist that answers from the projects' own records, every fact with its file."
 template = "work.html"
-weight = 13
+weight = 15
 updated = "2026-12-16T20:13:58Z"
 
 [taxonomies]

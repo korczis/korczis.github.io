@@ -120,9 +120,9 @@
    "name": "JavaScript",
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
-    "nette-benchmark",
     "waveglass",
-    "oscilla"
+    "oscilla",
+    "korczis.github.io"
    ]
   },
   {
@@ -162,21 +162,21 @@
    ]
   },
   {
+   "name": "HTML",
+   "url": "https://korczis.github.io/glossary/html/",
+   "keywords": [
+    "weapon",
+    "weapon-ceh-site",
+    "catharsis-as-a-service"
+   ]
+  },
+  {
    "name": "C++",
    "url": "https://korczis.github.io/glossary/cpp/",
    "keywords": [
     "happ",
     "algorithms-ruby",
     "iCave"
-   ]
-  },
-  {
-   "name": "HTML",
-   "url": "https://korczis.github.io/glossary/html/",
-   "keywords": [
-    "catharsis-as-a-service",
-    "osint-case-ratcliffe-moscow-2026",
-    "ApolloCrawler-github-io"
    ]
   },
   {
@@ -757,6 +757,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-25T13:26:40Z"
+  "lastModified": "2026-12-25T21:17:03Z"
  }
 }

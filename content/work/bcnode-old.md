@@ -3,7 +3,7 @@
 title = "bcnode-old"
 description = "Mining node with built-in block rover and DHT. Archive, 2018; tools."
 template = "work.html"
-weight = 86
+weight = 88
 updated = "2018-04-12T17:34:21Z"
 
 [taxonomies]
@@ -45,7 +45,7 @@ The [repository](@/glossary/repository.md) was created on 7 January 2018; its la
 
 Its source is on [GitHub](https://github.com/korczis/bcnode-old) and [GitLab](https://gitlab.com/korczis/bcnode-old).
 
-Related work in [Tools](@/projects/tools.md): [zaas](@/work/zaas.md) (2017), [mapoffacts](@/work/mapoffacts.md) (2017), [streamflow](@/work/streamflow.md) (2017) and [sli2dli](@/work/sli2dli.md) (2017).
+Related work in [Tools](@/projects/tools.md): [weapon](@/work/weapon.md) (2026), [zaas](@/work/zaas.md) (2017), [mapoffacts](@/work/mapoffacts.md) (2017) and [streamflow](@/work/streamflow.md) (2017).
 
 Its dossier, inferred from its files, relates it to [bc-apple](@/work/bc-apple.md), [bcnode-extra-scripts](@/work/bcnode-extra-scripts.md) and [js-libp2p-umbrella](@/work/js-libp2p-umbrella.md).
 

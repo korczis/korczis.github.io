@@ -17,7 +17,7 @@ definition = "PHP framework z Česka pro webové aplikace vykreslované na serve
 aliases = []
 reference = { title = "Nette documentation", url = "https://doc.nette.org/en/" }
 pages = ["projects/web.cs.md", "work/nette-benchmark.cs.md"]
-related = ["dockerfile", "javascript", "php", "repository", "static-site-generator", "alpine-js", "apacheconf", "commit"]
+related = ["dockerfile", "elixir", "html", "javascript", "php", "repository", "static-site-generator", "alpine-js"]
 og_title = "Nette: slovník"
 og_image = "og/cs-glossary-nette.png"
 keywords = ["Nette", "Technologie", "Slovník", "Tomáš Korčák"]
