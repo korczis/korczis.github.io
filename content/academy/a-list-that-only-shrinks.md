@@ -1,6 +1,6 @@
 +++
 title = "A list that only shrinks"
-description = "Bring a strict rule to a project that breaks it in a hundred places: tolerate the old debt by name, refuse every new one, and keep daily data out of the list."
+description = "Bring a strict rule to an old project that breaks it everywhere: tolerate the old debt by name, refuse every new one, and keep daily data out of the list."
 template = "lesson.html"
 weight = 4
 

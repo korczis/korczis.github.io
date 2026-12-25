@@ -127,7 +127,7 @@ Lessons in English and Czech on how this site checks itself, each with a live de
 - [A picture nobody draws](https://korczis.github.io/academy/picture-from-text/): Turn a text into its own picture: read its diagram, table or code, draw it as SVG and refuse a picture that no longer matches the words.
 - [A test that can fail](https://korczis.github.io/academy/property-that-bites/): State what must hold for every input, let the machine look for a counterexample, and prove that your test is able to fail before you trust it.
 - [A floor you can prove](https://korczis.github.io/academy/a-floor-you-can-prove/): Build a quality gate that padding cannot cheat: measure in Rust, judge by a Rhai script, run it in the browser and prove the definition in Lean.
-- [A list that only shrinks](https://korczis.github.io/academy/a-list-that-only-shrinks/): Bring a strict rule to a project that breaks it in a hundred places: tolerate the old debt by name, refuse every new one, and keep daily data out of the list.
+- [A list that only shrinks](https://korczis.github.io/academy/a-list-that-only-shrinks/): Bring a strict rule to an old project that breaks it everywhere: tolerate the old debt by name, refuse every new one, and keep daily data out of the list.
 
 ## Blog
 

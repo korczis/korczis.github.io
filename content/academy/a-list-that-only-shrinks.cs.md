@@ -1,6 +1,6 @@
 +++
 title = "Seznam, který se jen zkracuje"
-description = "Zaveďte přísné pravidlo v projektu, který ho na sto místech porušuje: starý dluh tolerujte jmenovitě, nový odmítněte a denní data do seznamu nepouštějte."
+description = "Zaveďte přísné pravidlo ve starém projektu, který ho porušuje všude: starý dluh tolerujte jmenovitě, nový odmítněte a denní data do seznamu nepouštějte."
 template = "lesson.html"
 weight = 4
 
