@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-26T08:58:01Z",
-  "index": "2026-12-26T09:03:47Z"
+  "snapshot": "2026-12-26T16:18:15Z",
+  "index": "2026-12-26T16:23:55Z"
  },
  "pages": [
   {
@@ -7021,12 +7021,12 @@
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "grand-finale",
-    "waveglass",
-    "homenet-public",
     "weapon",
-    "korczis.github.io",
+    "grand-finale",
+    "homenet-public",
     "algoglyph",
+    "waveglass",
+    "korczis.github.io",
     "nette-benchmark",
     "oscilla"
    ]
@@ -8875,7 +8875,7 @@
    "url": "https://korczis.github.io/cs/work/korczis-github-io/",
    "lang": "cs",
    "title": "korczis.github.io: Web, JavaScript, 2024–2026 · Tomáš Korčák",
-   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 25. prosince 2026.",
+   "description": "korczis.github.io: projekt z kategorie Web, hlavní jazyk JavaScript, poslední commit 26. prosince 2026.",
    "type": "project",
    "category": "web",
    "og_image": "https://korczis.github.io/og/cs-work-korczis-github-io.png",
@@ -16768,12 +16768,12 @@
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "grand-finale",
-    "waveglass",
-    "homenet-public",
     "weapon",
-    "korczis.github.io",
+    "grand-finale",
+    "homenet-public",
     "algoglyph",
+    "waveglass",
+    "korczis.github.io",
     "nette-benchmark",
     "oscilla"
    ]
@@ -21410,29 +21410,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-26T08:55:05Z",
-   "last_commit": "2026-12-26T06:32:57Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "category": "science",
-   "page": "https://korczis.github.io/work/algoglyph/",
-   "pages": {
-    "en": "https://korczis.github.io/work/algoglyph/",
-    "cs": "https://korczis.github.io/cs/work/algoglyph/"
-   },
-   "github": "https://github.com/korczis/algoglyph",
-   "gitlab": null,
-   "site": "https://korczis.github.io/algoglyph/",
-   "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-26T08:52:57Z",
-   "last_commit": "2026-12-25T19:43:23Z",
+   "active": "2026-12-26T16:18:12Z",
+   "last_commit": "2026-12-26T10:52:43Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21452,8 +21431,50 @@
    "gitlab": null,
    "site": "https://ifever.dev/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-26T07:42:09Z",
-   "last_commit": "2026-12-26T07:42:08Z",
+   "active": "2026-12-26T15:57:06Z",
+   "last_commit": "2026-12-26T15:29:07Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "weapon",
+   "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+   "language": "HTML",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/weapon/",
+   "pages": {
+    "en": "https://korczis.github.io/work/weapon/",
+    "cs": "https://korczis.github.io/cs/work/weapon/"
+   },
+   "github": "https://github.com/korczis/weapon",
+   "gitlab": null,
+   "site": "https://korczis.github.io/weapon/",
+   "created": "2026-12-25T14:14:42Z",
+   "active": "2026-12-26T15:37:06Z",
+   "last_commit": "2026-12-26T15:37:04Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "category": "science",
+   "page": "https://korczis.github.io/work/algoglyph/",
+   "pages": {
+    "en": "https://korczis.github.io/work/algoglyph/",
+    "cs": "https://korczis.github.io/cs/work/algoglyph/"
+   },
+   "github": "https://github.com/korczis/algoglyph",
+   "gitlab": null,
+   "site": "https://korczis.github.io/algoglyph/",
+   "created": "2026-11-11T18:09:38Z",
+   "active": "2026-12-26T15:11:45Z",
+   "last_commit": "2026-12-26T12:41:04Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21473,8 +21494,8 @@
    "gitlab": null,
    "site": "https://korczis.github.io/homenet-public/",
    "created": "2026-12-13T16:00:05Z",
-   "active": "2026-12-26T06:22:19Z",
-   "last_commit": "2026-12-26T06:22:16Z",
+   "active": "2026-12-26T14:25:30Z",
+   "last_commit": "2026-12-26T14:25:27Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -21494,32 +21515,11 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-26T05:31:28Z",
+   "active": "2026-12-26T13:41:27Z",
    "last_commit": "2026-12-25T04:06:51Z",
    "period": 12,
    "archive": false,
    "stars": 1,
-   "supervised": true
-  },
-  {
-   "name": "weapon",
-   "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-   "language": "HTML",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/weapon/",
-   "pages": {
-    "en": "https://korczis.github.io/work/weapon/",
-    "cs": "https://korczis.github.io/cs/work/weapon/"
-   },
-   "github": "https://github.com/korczis/weapon",
-   "gitlab": null,
-   "site": "https://korczis.github.io/weapon/",
-   "created": "2026-12-25T14:14:42Z",
-   "active": "2026-12-26T01:58:11Z",
-   "last_commit": "2026-12-26T01:58:11Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
    "supervised": true
   },
   {
@@ -21536,8 +21536,8 @@
    "gitlab": null,
    "site": null,
    "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-25T21:21:45Z",
-   "last_commit": "2026-12-25T21:19:35Z",
+   "active": "2026-12-26T09:08:54Z",
+   "last_commit": "2026-12-26T09:06:23Z",
    "period": 12,
    "archive": false,
    "stars": 0,
@@ -25903,8 +25903,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "8ce59f5aa3deb6b6004e0edc8a51de9e908758db",
-   "proof": "https://github.com/korczis/waveglass/blob/8ce59f5aa3deb6b6004e0edc8a51de9e908758db/native/Cargo.toml#L20"
+   "commit": "d3d7da2f2d57625ece63a2d0d29a413ccef6c70d",
+   "proof": "https://github.com/korczis/waveglass/blob/d3d7da2f2d57625ece63a2d0d29a413ccef6c70d/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -25917,8 +25917,8 @@
    },
    "path": "Cargo.toml",
    "line": 23,
-   "commit": "f88047b37557e5e13e5023c7dd3b59fceb81b7cf",
-   "proof": "https://github.com/korczis/grand-finale/blob/f88047b37557e5e13e5023c7dd3b59fceb81b7cf/Cargo.toml#L23"
+   "commit": "815b756d1538441384f0f1bb96a7d8cb1bb0969a",
+   "proof": "https://github.com/korczis/grand-finale/blob/815b756d1538441384f0f1bb96a7d8cb1bb0969a/Cargo.toml#L23"
   },
   {
    "id": "sig-service-algoglyph",
@@ -25987,8 +25987,8 @@
    },
    "path": "crates/algoglyph-kernels/Cargo.toml",
    "line": 78,
-   "commit": "0f8c0c7ccb290fc04ab0a5f75e9d9b04c8311715",
-   "proof": "https://github.com/korczis/algoglyph/blob/0f8c0c7ccb290fc04ab0a5f75e9d9b04c8311715/crates/algoglyph-kernels/Cargo.toml#L78"
+   "commit": "625c7694db21a401279eb9818eeb7e63b643fdde",
+   "proof": "https://github.com/korczis/algoglyph/blob/625c7694db21a401279eb9818eeb7e63b643fdde/crates/algoglyph-kernels/Cargo.toml#L78"
   }
  ],
  "counts": {

@@ -16,8 +16,8 @@ kind = "technology"
 definition = "Rust tools for concurrent programming: channels, scoped threads, lock-free queues and epoch-based memory reclamation."
 aliases = ["crossbeam"]
 reference = { title = "Crossbeam on docs.rs", url = "https://docs.rs/crossbeam/" }
-pages = ["skills/change-monitoring.md", "work/streamflow.md"]
-related = ["clap", "csv", "bootstrap", "bower", "change-detection", "commit", "couchdb", "css"]
+pages = ["work/streamflow.md"]
+related = ["clap", "commit", "csv", "makefile", "open-source", "opencl", "rayon", "repository"]
 og_title = "Crossbeam: glossary"
 og_image = "og/glossary-crossbeam.png"
 keywords = ["Crossbeam", "Technology", "Glossary", "Tomas Korcak"]

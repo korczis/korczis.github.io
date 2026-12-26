@@ -3,8 +3,8 @@
 title = "weapon"
 description = "weapon: projekt z kategorie Nástroje, hlavní jazyk HTML, poslední commit 26. prosince 2026."
 template = "work.html"
-weight = 4
-updated = "2026-12-26T01:58:11Z"
+weight = 1
+updated = "2026-12-26T15:37:04Z"
 
 [taxonomies]
 tags = ["Nástroje", "HTML", "Rust", "JavaScript"]
@@ -31,7 +31,7 @@ tone = "night"
 +++
 **weapon** je projekt z kategorie [Nástroje](@/projects/tools.cs.md). Jeho kód je napsaný hlavně v jazyce [HTML](@/glossary/html.cs.md) (62 %), dále [Rust](@/glossary/rust.cs.md), [JavaScript](@/glossary/javascript.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 26. prosince 2026. Zní „<span data-verbatim>fix(ci): make the production-verify job install playwright over TLS (\#10)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 26. prosince 2026. Zní „<span data-verbatim>fix(ci): bust the build.json poll per attempt so verify sees the fresh deploy (\#15)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/weapon/>.
 
@@ -39,4 +39,4 @@ Zdrojový kód: [GitHub](https://github.com/korczis/weapon).
 
 Související práce v kategorii [Nástroje](@/projects/tools.cs.md): [vomaste.cz](@/work/vomaste-cz.cs.md) (2026), [csv2psql](@/work/csv2psql.cs.md) (2014–2026), [astronomists](@/work/astronomists.cs.md) (2026) a [comtesse](@/work/comtesse.cs.md) (2025).
 
-*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 18 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).
+*Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 22 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

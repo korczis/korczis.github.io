@@ -3,8 +3,8 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 2
-updated = "2026-12-26T06:32:57Z"
+weight = 5
+updated = "2026-12-26T10:52:43Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "JavaScript", "Python", "Rust"]
@@ -41,7 +41,7 @@ tone = "night"
 +++
 **waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (66.8 %), with [Python](@/glossary/python.md), [Rust](@/glossary/rust.md) and [HTML](@/glossary/html.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 26 December 2026. It reads “<span data-verbatim>feat(proofs): prove the gap-first framing shift of the decoder's rows() (\#97)</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 26 December 2026. It reads “<span data-verbatim>Merge pull request \#99 from korczis/feature/python-gone</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [WebAssembly](@/glossary/webassembly.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

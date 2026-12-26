@@ -33,7 +33,7 @@ Služby, které z ní čerpají: [Interaktivní datové produkty a simulátory](
 
 Praktikovaná s: [JavaScript](@/glossary/javascript.cs.md), [Node.js](@/glossary/nodejs.cs.md), [Cheerio](@/glossary/cheerio.cs.md), [HTML](@/glossary/html.cs.md), [Dockerfile](@/glossary/dockerfile.cs.md), [Majordomus](@/glossary/majordomus.cs.md), [Shell](@/glossary/shell.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [microcrawler-crawler-all](https://gitlab.com/korczis/microcrawler-crawler-all), [grand-finale](https://github.com/korczis/grand-finale), [microcrawler-crawler-sreality-cz](https://gitlab.com/korczis/microcrawler-crawler-sreality-cz) a [microcrawler-crawler-xkcd-com](https://gitlab.com/korczis/microcrawler-crawler-xkcd-com).
+Veřejná práce, jejíž vlastní slova ji dokládají: [microcrawler-crawler-all](https://gitlab.com/korczis/microcrawler-crawler-all), [microcrawler-crawler-sreality-cz](https://gitlab.com/korczis/microcrawler-crawler-sreality-cz), [microcrawler-crawler-xkcd-com](https://gitlab.com/korczis/microcrawler-crawler-xkcd-com) a [llm](https://gitlab.com/korczis/llm).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

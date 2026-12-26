@@ -4,7 +4,7 @@ title = "Tools"
 description = "Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search."
 template = "category.html"
 weight = 11
-updated = "2026-12-26T01:58:11Z"
+updated = "2026-12-26T15:37:06Z"
 
 [taxonomies]
 tags = ["Tools", "json2csv", "csv2psql", "weapon", "kanec"]
