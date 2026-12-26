@@ -3,7 +3,7 @@
 title = "Nette benchmark"
 description = "Část tohoto rozcestníku přepsaná ve frameworku Nette a změřená proti holému PHP, Rustu, Elixiru, cache odpovědí a statickým souborům."
 template = "work.html"
-weight = 8
+weight = 7
 updated = "2026-12-25T17:45:28Z"
 
 [taxonomies]
@@ -39,6 +39,6 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/nette-benchmark).
 
-Související práce v kategorii [Web](@/projects/web.cs.md): [the-scratch](@/work/the-scratch.cs.md) (2017–2018), [tosh](@/work/tosh.cs.md) (2019), [web-spa](@/work/web-spa.cs.md) (2017) a [weapon-ceh-site](@/work/weapon-ceh-site.cs.md) (2026).
+Související práce v kategorii [Web](@/projects/web.cs.md): [the-scratch](@/work/the-scratch.cs.md) (2017–2018), [tosh](@/work/tosh.cs.md) (2019), [web-spa](@/work/web-spa.cs.md) (2017) a [korczis.github.io](@/work/korczis-github-io.cs.md) (2024–2026).
 
 *Jak číst tuto stránku:* fakta vedle článku jsou změřená z GitHubu a GitLabu, podíly jazyků podle objemu kódu. Puls ukazuje posledních 30 commitů jako tep, jeden pruh na typ commitu (feat, fix, docs…); na GitHubu se obnovuje živě z vašeho prohlížeče. Pojmy níže vysvětluje [slovník](@/glossary/_index.cs.md).

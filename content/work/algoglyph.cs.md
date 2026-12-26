@@ -3,7 +3,7 @@
 title = "algoglyph"
 description = "Seedované interaktivní plakáty v p5.js: řazení, grafy, fraktály, chaos, vlny a gravitace ve 2D i 3D, každý se změřenými údaji a otestovaným jádrem."
 template = "work.html"
-weight = 1
+weight = 6
 updated = "2026-12-25T19:43:23Z"
 
 [taxonomies]
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/algoglyph).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [waveglass](@/work/waveglass.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [waveglass](@/work/waveglass.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
 
 Jeho zdrojový kód dokládá, na čem staví: [maze-rs](@/work/maze-rs.cs.md) (přepis, ne závislost).
 

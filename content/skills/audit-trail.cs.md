@@ -33,7 +33,7 @@ Služby, které z ní čerpají: [Digitální forenzní analýza a zajištění 
 
 Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Playwright](@/glossary/playwright.cs.md), [GitHub Pages](@/glossary/github-pages.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site), [grand-finale](https://github.com/korczis/grand-finale) a [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service).
+Veřejná práce, jejíž vlastní slova ji dokládají: [sig](https://github.com/korczis/sig), [prismatic-site](https://github.com/korczis/prismatic-site), [catharsis-as-a-service](https://github.com/korczis/catharsis-as-a-service) a [llm](https://gitlab.com/korczis/llm).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí a Finanční a investiční skupina; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 

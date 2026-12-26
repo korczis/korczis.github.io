@@ -3,8 +3,8 @@
 title = "weapon"
 description = "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai."
 template = "work.html"
-weight = 3
-updated = "2026-12-25T19:10:54Z"
+weight = 4
+updated = "2026-12-26T01:58:11Z"
 
 [taxonomies]
 tags = ["Tools", "HTML", "Rust", "JavaScript"]
@@ -17,7 +17,7 @@ og_description = "A CEH / purple-team toolkit for authorized dev workspaces: dis
 og_image = "og/work-weapon.png"
 schema = "project"
 keywords = ["weapon", "Tools", "HTML", "Rust", "JavaScript", "ceh", "ethical-hacking", "mcp", "openapi", "purple-team", "rhai", "2026", "GitHub", "Tomas Korcak", "korczis"]
-terms = ["html", "rust", "javascript", "shell", "lean", "just", "open-source", "github-pages", "repository", "commit"]
+terms = ["html", "rust", "javascript", "lean", "shell", "just", "open-source", "github-pages", "repository", "commit"]
 related_work = []
 
 [[extra.viz]]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [HTML](@/glossary/html.md) (68.2 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [Shell](@/glossary/shell.md).
+**weapon** is a project in [Tools](@/projects/tools.md). Its code is written mainly in [HTML](@/glossary/html.md) (62 %), with [Rust](@/glossary/rust.md), [JavaScript](@/glossary/javascript.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 25 December 2026. It reads “<span data-verbatim>feat(site): reframe weapon as a CEH / purple-team toolkit and expand the landing</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 25 December 2026; its latest [commit](@/glossary/commit.md) is from 26 December 2026. It reads “<span data-verbatim>fix(ci): make the production-verify job install playwright over TLS (\#10)</span>”. That places it among the projects active in the last 12 months.
 
 It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://korczis.github.io/weapon/>.
 
@@ -39,4 +39,4 @@ Its source is on [GitHub](https://github.com/korczis/weapon).
 
 Related work in [Tools](@/projects/tools.md): [vomaste.cz](@/work/vomaste-cz.md) (2026), [csv2psql](@/work/csv2psql.md) (2014–2026), [astronomists](@/work/astronomists.md) (2026) and [comtesse](@/work/comtesse.md) (2025).
 
-*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 12 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).
+*How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 18 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

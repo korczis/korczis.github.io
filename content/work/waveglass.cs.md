@@ -3,11 +3,11 @@
 title = "waveglass"
 description = "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči."
 template = "work.html"
-weight = 6
-updated = "2026-12-25T19:03:40Z"
+weight = 2
+updated = "2026-12-26T06:32:57Z"
 
 [taxonomies]
-tags = ["Věda a vizualizace", "JavaScript", "Python", "HTML"]
+tags = ["Věda a vizualizace", "JavaScript", "Python", "Rust"]
 
 [extra]
 repo = "waveglass"
@@ -16,8 +16,8 @@ og_title = "waveglass: Softwarově definované rádio v prohlížeči: WFM, NFM 
 og_description = "Softwarově definované rádio v prohlížeči: WFM, NFM a AM, které uslyšíte. Živý web. Zdrojový kód: GitHub. Pod dohledem Majordomu."
 og_image = "og/cs-work-waveglass.png"
 schema = "project"
-keywords = ["waveglass", "Věda a vizualizace", "JavaScript", "Python", "HTML", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomáš Korčák", "korczis"]
-terms = ["javascript", "python", "html", "rust", "rhai", "css", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
+keywords = ["waveglass", "Věda a vizualizace", "JavaScript", "Python", "Rust", "echarts", "fm-radio", "hackrf", "mcp", "sdr", "soapysdr", "2026", "GitHub", "Tomáš Korčák", "korczis"]
+terms = ["javascript", "python", "rust", "html", "lean", "rhai", "webassembly", "apache-echarts", "flowbite-pro", "numpy", "software-defined-radio", "web-audio", "web-workers", "mcp", "webmcp", "openapi", "tailwind-css", "alpine-js", "playwright", "axe-core", "systemd", "github-actions", "github-pages", "data-visualisation", "repository", "commit", "open-source"]
 related_work = ["algoglyph", "oscilla", "prismatic-majordomus"]
 
 [[extra.viz]]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (69,4 %), dále [Python](@/glossary/python.cs.md), [HTML](@/glossary/html.cs.md) a [Rust](@/glossary/rust.cs.md).
+**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (66,8 %), dále [Python](@/glossary/python.cs.md), [Rust](@/glossary/rust.cs.md) a [HTML](@/glossary/html.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 25. prosince 2026. Zní „<span data-verbatim>Merge pull request \#53 from korczis/feature/aircraft</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 26. prosince 2026. Zní „<span data-verbatim>feat(proofs): prove the gap-first framing shift of the decoder's rows() (\#97)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [WebAssembly](@/glossary/webassembly.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 
@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/waveglass).
 
-Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [algoglyph](@/work/algoglyph.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
+Související práce v kategorii [Věda a vizualizace](@/projects/science.cs.md): [algoglyph](@/work/algoglyph.cs.md) (2026), [Prismatic BoxER](@/work/prismatic-boxer.cs.md) (2026), [maze-rs](@/work/maze-rs.cs.md) (2016–2026) a [Oscilla](@/work/oscilla.cs.md) (2026).
 
 Jeho zdrojový kód dokládá, na čem staví: [algoglyph](@/work/algoglyph.cs.md) (knihovna).
 

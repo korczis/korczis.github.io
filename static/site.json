@@ -122,8 +122,8 @@
  ],
  "front_matter_schema": "https://korczis.github.io/schemas/front-matter.schema.json",
  "data_as_of": {
-  "snapshot": "2026-12-25T21:11:14Z",
-  "index": "2026-12-25T21:17:03Z"
+  "snapshot": "2026-12-26T08:58:01Z",
+  "index": "2026-12-26T09:03:47Z"
  },
  "pages": [
   {
@@ -6187,7 +6187,7 @@
   {
    "url": "https://korczis.github.io/cs/projects/web/",
    "lang": "cs",
-   "title": "Web: 17 repozitářů · Tomáš Korčák",
+   "title": "Web: 16 repozitářů · Tomáš Korčák",
    "description": "Weby a webové aplikace: single-page aplikace, frontendy v Phoenixu a Elmu, landing pages a weby přátel.",
    "type": "collection",
    "category": "web",
@@ -6197,11 +6197,11 @@
     "U Tygra",
     "Nette benchmark",
     "korczis.github.io",
-    "weapon-ceh-site",
     "korczis.gitlab.io",
     "ApolloCrawler-github-io",
     "korczis-com",
     "korczis-github-com",
+    "nestravenkam",
     "Tomáš Korčák"
    ]
   },
@@ -7013,22 +7013,22 @@
   {
    "url": "https://korczis.github.io/cs/work/",
    "lang": "cs",
-   "title": "Práce: 215 projektů od roku 2012 · Tomáš Korčák",
-   "description": "215 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 56 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
+   "title": "Práce: 214 projektů od roku 2012 · Tomáš Korčák",
+   "description": "214 vlastních repozitářů z GitHubu a GitLabu od roku 2012, každý s vlastní stránkou: 55 aktivních za posledních 48 měsíců, zbytek v datovaném archivu.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/cs-work.png",
    "keywords": [
     "Tomáš Korčák: projekty",
     "korczis",
-    "algoglyph",
-    "korczis.github.io",
-    "weapon",
-    "weapon-ceh-site",
-    "homenet-public",
-    "waveglass",
     "grand-finale",
-    "nette-benchmark"
+    "waveglass",
+    "homenet-public",
+    "weapon",
+    "korczis.github.io",
+    "algoglyph",
+    "nette-benchmark",
+    "oscilla"
    ]
   },
   {
@@ -11076,7 +11076,7 @@
     "Věda a vizualizace",
     "JavaScript",
     "Python",
-    "HTML",
+    "Rust",
     "echarts",
     "fm-radio",
     "hackrf",
@@ -11090,29 +11090,10 @@
    ]
   },
   {
-   "url": "https://korczis.github.io/cs/work/weapon-ceh-site/",
-   "lang": "cs",
-   "title": "weapon-ceh-site: Web, HTML, 2026 · Tomáš Korčák",
-   "description": "weapon-ceh-site: projekt z kategorie Web, hlavní jazyk HTML, poslední commit 25. prosince 2026.",
-   "type": "project",
-   "category": "web",
-   "og_image": "https://korczis.github.io/og/cs-work-weapon-ceh-site.png",
-   "keywords": [
-    "weapon-ceh-site",
-    "Web",
-    "HTML",
-    "JavaScript",
-    "2026",
-    "GitHub",
-    "Tomáš Korčák",
-    "korczis"
-   ]
-  },
-  {
    "url": "https://korczis.github.io/cs/work/weapon/",
    "lang": "cs",
    "title": "weapon: Nástroje, HTML, 2026 · Tomáš Korčák",
-   "description": "weapon: projekt z kategorie Nástroje, hlavní jazyk HTML, poslední commit 25. prosince 2026.",
+   "description": "weapon: projekt z kategorie Nástroje, hlavní jazyk HTML, poslední commit 26. prosince 2026.",
    "type": "project",
    "category": "tools",
    "og_image": "https://korczis.github.io/og/cs-work-weapon.png",
@@ -15953,7 +15934,7 @@
   {
    "url": "https://korczis.github.io/projects/web/",
    "lang": "en",
-   "title": "Web: 17 repositories · Tomas Korcak",
+   "title": "Web: 16 repositories · Tomas Korcak",
    "description": "Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.",
    "type": "collection",
    "category": "web",
@@ -15963,11 +15944,11 @@
     "U Tygra",
     "Nette benchmark",
     "korczis.github.io",
-    "weapon-ceh-site",
     "korczis.gitlab.io",
     "ApolloCrawler-github-io",
     "korczis-com",
     "korczis-github-com",
+    "nestravenkam",
     "Tomas Korcak"
    ]
   },
@@ -16779,22 +16760,22 @@
   {
    "url": "https://korczis.github.io/work/",
    "lang": "en",
-   "title": "Work: 215 projects since 2012 · Tomas Korcak",
-   "description": "All 215 original repositories on GitHub and GitLab since 2012, each with its own page: 56 active in the last 48 months, the rest as dated archive.",
+   "title": "Work: 214 projects since 2012 · Tomas Korcak",
+   "description": "All 214 original repositories on GitHub and GitLab since 2012, each with its own page: 55 active in the last 48 months, the rest as dated archive.",
    "type": "collection",
    "category": null,
    "og_image": "https://korczis.github.io/og/work.png",
    "keywords": [
     "Tomas Korcak projects",
     "korczis",
-    "algoglyph",
-    "korczis.github.io",
-    "weapon",
-    "weapon-ceh-site",
-    "homenet-public",
-    "waveglass",
     "grand-finale",
-    "nette-benchmark"
+    "waveglass",
+    "homenet-public",
+    "weapon",
+    "korczis.github.io",
+    "algoglyph",
+    "nette-benchmark",
+    "oscilla"
    ]
   },
   {
@@ -20842,32 +20823,13 @@
     "Science and visualisation",
     "JavaScript",
     "Python",
-    "HTML",
+    "Rust",
     "echarts",
     "fm-radio",
     "hackrf",
     "mcp",
     "sdr",
     "soapysdr",
-    "2026",
-    "GitHub",
-    "Tomas Korcak",
-    "korczis"
-   ]
-  },
-  {
-   "url": "https://korczis.github.io/work/weapon-ceh-site/",
-   "lang": "en",
-   "title": "weapon-ceh-site: Web in HTML, 2026 · Tomas Korcak",
-   "description": "Public, derived site for the CEH defensive technique catalog (generated from a private source). Study/detection only.",
-   "type": "project",
-   "category": "web",
-   "og_image": "https://korczis.github.io/og/work-weapon-ceh-site.png",
-   "keywords": [
-    "weapon-ceh-site",
-    "Web",
-    "HTML",
-    "JavaScript",
     "2026",
     "GitHub",
     "Tomas Korcak",
@@ -21102,7 +21064,7 @@
    "name": "Web",
    "description": "Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.",
    "url": "https://korczis.github.io/projects/web/",
-   "repositories": 17
+   "repositories": 16
   },
   {
    "key": "libraries",
@@ -21448,33 +21410,12 @@
    "gitlab": null,
    "site": "https://korczis.github.io/waveglass/",
    "created": "2026-12-13T20:59:22Z",
-   "active": "2026-12-25T21:05:38Z",
-   "last_commit": "2026-12-25T19:03:40Z",
+   "active": "2026-12-26T08:55:05Z",
+   "last_commit": "2026-12-26T06:32:57Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
-  },
-  {
-   "name": "weapon",
-   "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-   "language": "HTML",
-   "category": "tools",
-   "page": "https://korczis.github.io/work/weapon/",
-   "pages": {
-    "en": "https://korczis.github.io/work/weapon/",
-    "cs": "https://korczis.github.io/cs/work/weapon/"
-   },
-   "github": "https://github.com/korczis/weapon",
-   "gitlab": null,
-   "site": "https://korczis.github.io/weapon/",
-   "created": "2026-12-25T14:14:42Z",
-   "active": "2026-12-25T20:30:02Z",
-   "last_commit": "2026-12-25T19:10:54Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "algoglyph",
@@ -21490,7 +21431,7 @@
    "gitlab": null,
    "site": "https://korczis.github.io/algoglyph/",
    "created": "2026-11-11T18:09:38Z",
-   "active": "2026-12-25T20:14:30Z",
+   "active": "2026-12-26T08:52:57Z",
    "last_commit": "2026-12-25T19:43:23Z",
    "period": 12,
    "archive": false,
@@ -21511,12 +21452,33 @@
    "gitlab": null,
    "site": "https://ifever.dev/en/",
    "created": "2026-12-17T21:40:03Z",
-   "active": "2026-12-25T19:55:04Z",
-   "last_commit": "2026-12-25T18:47:00Z",
+   "active": "2026-12-26T07:42:09Z",
+   "last_commit": "2026-12-26T07:42:08Z",
    "period": 12,
    "archive": false,
    "stars": 0,
    "supervised": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "category": "systems",
+   "page": "https://korczis.github.io/work/homenet-public/",
+   "pages": {
+    "en": "https://korczis.github.io/work/homenet-public/",
+    "cs": "https://korczis.github.io/cs/work/homenet-public/"
+   },
+   "github": "https://github.com/korczis/homenet-public",
+   "gitlab": null,
+   "site": "https://korczis.github.io/homenet-public/",
+   "created": "2026-12-13T16:00:05Z",
+   "active": "2026-12-26T06:22:19Z",
+   "last_commit": "2026-12-26T06:22:16Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": false
   },
   {
    "name": "prismatic-majordomus",
@@ -21532,11 +21494,53 @@
    "gitlab": null,
    "site": "https://majordomus.dev",
    "created": "2026-09-03T20:24:57Z",
-   "active": "2026-12-25T19:52:43Z",
+   "active": "2026-12-26T05:31:28Z",
    "last_commit": "2026-12-25T04:06:51Z",
    "period": 12,
    "archive": false,
    "stars": 1,
+   "supervised": true
+  },
+  {
+   "name": "weapon",
+   "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+   "language": "HTML",
+   "category": "tools",
+   "page": "https://korczis.github.io/work/weapon/",
+   "pages": {
+    "en": "https://korczis.github.io/work/weapon/",
+    "cs": "https://korczis.github.io/cs/work/weapon/"
+   },
+   "github": "https://github.com/korczis/weapon",
+   "gitlab": null,
+   "site": "https://korczis.github.io/weapon/",
+   "created": "2026-12-25T14:14:42Z",
+   "active": "2026-12-26T01:58:11Z",
+   "last_commit": "2026-12-26T01:58:11Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
+   "supervised": true
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "category": "web",
+   "page": "https://korczis.github.io/work/korczis-github-io/",
+   "pages": {
+    "en": "https://korczis.github.io/work/korczis-github-io/",
+    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
+   },
+   "github": "https://github.com/korczis/korczis.github.io",
+   "gitlab": null,
+   "site": null,
+   "created": "2024-12-24T16:48:15Z",
+   "active": "2026-12-25T21:21:45Z",
+   "last_commit": "2026-12-25T21:19:35Z",
+   "period": 12,
+   "archive": false,
+   "stars": 0,
    "supervised": true
   },
   {
@@ -21559,69 +21563,6 @@
    "archive": false,
    "stars": 2,
    "supervised": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "category": "web",
-   "page": "https://korczis.github.io/work/korczis-github-io/",
-   "pages": {
-    "en": "https://korczis.github.io/work/korczis-github-io/",
-    "cs": "https://korczis.github.io/cs/work/korczis-github-io/"
-   },
-   "github": "https://github.com/korczis/korczis.github.io",
-   "gitlab": null,
-   "site": null,
-   "created": "2024-12-24T16:48:15Z",
-   "active": "2026-12-25T19:19:58Z",
-   "last_commit": "2026-12-25T19:19:55Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": true
-  },
-  {
-   "name": "weapon-ceh-site",
-   "description": "Public, derived site for the CEH defensive technique catalog (generated from a private source). Study/detection only.",
-   "language": "HTML",
-   "category": "web",
-   "page": "https://korczis.github.io/work/weapon-ceh-site/",
-   "pages": {
-    "en": "https://korczis.github.io/work/weapon-ceh-site/",
-    "cs": "https://korczis.github.io/cs/work/weapon-ceh-site/"
-   },
-   "github": "https://github.com/korczis/weapon-ceh-site",
-   "gitlab": null,
-   "site": "https://korczis.github.io/weapon-ceh-site/",
-   "created": "2026-12-25T18:49:41Z",
-   "active": "2026-12-25T19:08:28Z",
-   "last_commit": "2026-12-25T19:08:25Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "category": "systems",
-   "page": "https://korczis.github.io/work/homenet-public/",
-   "pages": {
-    "en": "https://korczis.github.io/work/homenet-public/",
-    "cs": "https://korczis.github.io/cs/work/homenet-public/"
-   },
-   "github": "https://github.com/korczis/homenet-public",
-   "gitlab": null,
-   "site": "https://korczis.github.io/homenet-public/",
-   "created": "2026-12-13T16:00:05Z",
-   "active": "2026-12-25T19:07:08Z",
-   "last_commit": "2026-12-25T19:07:06Z",
-   "period": 12,
-   "archive": false,
-   "stars": 0,
-   "supervised": false
   },
   {
    "name": "nette-benchmark",
@@ -25962,8 +25903,8 @@
    },
    "path": "native/Cargo.toml",
    "line": 20,
-   "commit": "409f6259a91c30c5e64d8a48e7ae56eb53bb7a63",
-   "proof": "https://github.com/korczis/waveglass/blob/409f6259a91c30c5e64d8a48e7ae56eb53bb7a63/native/Cargo.toml#L20"
+   "commit": "8ce59f5aa3deb6b6004e0edc8a51de9e908758db",
+   "proof": "https://github.com/korczis/waveglass/blob/8ce59f5aa3deb6b6004e0edc8a51de9e908758db/native/Cargo.toml#L20"
   },
   {
    "id": "grand-finale-library-algoglyph",
@@ -25976,8 +25917,8 @@
    },
    "path": "Cargo.toml",
    "line": 23,
-   "commit": "e7ed2321aecaadeb25d22bc74952f4809b6518e2",
-   "proof": "https://github.com/korczis/grand-finale/blob/e7ed2321aecaadeb25d22bc74952f4809b6518e2/Cargo.toml#L23"
+   "commit": "f88047b37557e5e13e5023c7dd3b59fceb81b7cf",
+   "proof": "https://github.com/korczis/grand-finale/blob/f88047b37557e5e13e5023c7dd3b59fceb81b7cf/Cargo.toml#L23"
   },
   {
    "id": "sig-service-algoglyph",
@@ -26054,13 +25995,13 @@
   "github": 460,
   "gitlab": 416,
   "merged": 510,
-  "own": 215,
+  "own": 214,
   "forks": 250,
-  "mirrors": 36,
+  "mirrors": 37,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
-  "mirrors_measured": 20,
-  "supervised": 18
+  "mirrors_measured": 21,
+  "supervised": 19
  }
 }

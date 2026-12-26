@@ -1,24 +1,29 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-25T21:17:03Z",
+ "generated_at": "2026-12-26T09:03:47Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 460,
   "gitlab": 416,
   "merged": 510,
-  "own": 215,
+  "own": 214,
   "forks": 250,
-  "mirrors": 36,
+  "mirrors": 37,
   "empty": 3,
   "unmeasured": 0,
   "hidden": 6,
-  "mirrors_measured": 20,
-  "supervised": 18
+  "mirrors_measured": 21,
+  "supervised": 19
  },
- "dropped": [],
+ "dropped": [
+  {
+   "name": "weapon-ceh-site",
+   "now": "mirror"
+  }
+ ],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-25T21:17:03Z",
+  "measured_at": "2026-12-26T09:03:47Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +65,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-25T20:14:30Z",
+   "pushed_at": "2026-12-26T08:52:57Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1347,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-25T19:55:04Z",
+   "pushed_at": "2026-12-26T07:42:09Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1436,7 +1441,7 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-25T19:07:08Z",
+   "pushed_at": "2026-12-26T06:22:19Z",
    "archived": false,
    "share": 0.89,
    "hosts": {
@@ -1687,7 +1692,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-25T19:19:58Z",
+   "pushed_at": "2026-12-25T21:21:45Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -2577,7 +2582,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-25T19:52:43Z",
+   "pushed_at": "2026-12-26T05:31:28Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -3581,7 +3586,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-25T21:05:38Z",
+   "pushed_at": "2026-12-26T08:55:05Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3608,33 +3613,15 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-25T20:30:02Z",
+   "pushed_at": "2026-12-26T01:58:11Z",
    "archived": false,
    "share": 1,
    "hosts": {
     "github": "https://github.com/korczis/weapon"
    },
    "site": "https://korczis.github.io/weapon/",
-   "supervised": false,
+   "supervised": true,
    "category": "tools",
-   "curated": false
-  },
-  {
-   "name": "weapon-ceh-site",
-   "description": "Public, derived site for the CEH defensive technique catalog (generated from a private source). Study/detection only.",
-   "language": "HTML",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-25T18:49:41Z",
-   "pushed_at": "2026-12-25T19:08:28Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/weapon-ceh-site"
-   },
-   "site": "https://korczis.github.io/weapon-ceh-site/",
-   "supervised": false,
-   "category": "web",
    "curated": false
   },
   {
@@ -4593,11 +4580,11 @@
  ],
  "by_category": {
   "science": 14,
-  "tools": 62,
   "security": 8,
-  "ai": 6,
-  "web": 17,
   "systems": 18,
+  "ai": 6,
+  "tools": 62,
+  "web": 16,
   "media": 8,
   "data": 49,
   "knowledge": 6,
@@ -4611,28 +4598,10 @@
    "top_language": "JavaScript",
    "since": "2014"
   },
-  "tools": {
-   "repos": 62,
-   "sites": 5,
-   "top_language": "JavaScript",
-   "since": "2012"
-  },
   "security": {
    "repos": 8,
    "sites": 4,
    "top_language": "Rust",
-   "since": "2014"
-  },
-  "ai": {
-   "repos": 6,
-   "sites": 3,
-   "top_language": "Rust",
-   "since": "2025"
-  },
-  "web": {
-   "repos": 17,
-   "sites": 3,
-   "top_language": "JavaScript",
    "since": "2014"
   },
   "systems": {
@@ -4640,6 +4609,24 @@
    "sites": 2,
    "top_language": "Shell",
    "since": "2013"
+  },
+  "ai": {
+   "repos": 6,
+   "sites": 3,
+   "top_language": "Rust",
+   "since": "2025"
+  },
+  "tools": {
+   "repos": 62,
+   "sites": 5,
+   "top_language": "JavaScript",
+   "since": "2012"
+  },
+  "web": {
+   "repos": 16,
+   "sites": 2,
+   "top_language": "JavaScript",
+   "since": "2014"
   },
   "media": {
    "repos": 8,
@@ -4694,11 +4681,11 @@
    "repos": 13
   },
   {
-   "name": "HTML",
-   "repos": 7
+   "name": "C++",
+   "repos": 6
   },
   {
-   "name": "C++",
+   "name": "HTML",
    "repos": 6
   },
   {
@@ -4870,9 +4857,9 @@
   },
   "2026": {
    "JavaScript": 9,
-   "HTML": 4,
    "TypeScript": 2,
    "Rust": 3,
+   "HTML": 3,
    "Python": 3,
    "Elixir": 3,
    "C": 1
@@ -4889,8 +4876,8 @@
       "url": "https://github.com/korczis/waveglass"
      },
      {
-      "name": "oscilla",
-      "url": "https://github.com/korczis/oscilla"
+      "name": "homenet-public",
+      "url": "https://github.com/korczis/homenet-public"
      },
      {
       "name": "korczis.github.io",
@@ -4971,24 +4958,6 @@
     ]
    },
    {
-    "name": "HTML",
-    "repos": 7,
-    "evidence": [
-     {
-      "name": "weapon",
-      "url": "https://github.com/korczis/weapon"
-     },
-     {
-      "name": "weapon-ceh-site",
-      "url": "https://github.com/korczis/weapon-ceh-site"
-     },
-     {
-      "name": "catharsis-as-a-service",
-      "url": "https://github.com/korczis/catharsis-as-a-service"
-     }
-    ]
-   },
-   {
     "name": "C++",
     "repos": 6,
     "evidence": [
@@ -5003,6 +4972,24 @@
      {
       "name": "iCave",
       "url": "https://github.com/korczis/iCave"
+     }
+    ]
+   },
+   {
+    "name": "HTML",
+    "repos": 6,
+    "evidence": [
+     {
+      "name": "weapon",
+      "url": "https://github.com/korczis/weapon"
+     },
+     {
+      "name": "catharsis-as-a-service",
+      "url": "https://github.com/korczis/catharsis-as-a-service"
+     },
+     {
+      "name": "osint-case-ratcliffe-moscow-2026",
+      "url": "https://github.com/korczis/osint-case-ratcliffe-moscow-2026"
      }
     ]
    },
@@ -5610,13 +5597,31 @@
  },
  "recent": {
   "size": 100,
-  "from": "2019-02-12T05:51:09Z",
-  "to": "2026-12-25T21:05:38Z",
+  "from": "2019-02-06T06:42:19Z",
+  "to": "2026-12-26T08:55:05Z",
   "mix": {
    "science": {
     "JavaScript": 3,
     "TypeScript": 2,
     "Elixir": 1
+   },
+   "security": {
+    "Rust": 1,
+    "C": 1,
+    "JavaScript": 1,
+    "HTML": 1
+   },
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 3,
+    "Unspecified": 2
+   },
+   "ai": {
+    "Rust": 2,
+    "JavaScript": 1,
+    "Elixir": 1,
+    "Unspecified": 2
    },
    "tools": {
     "HTML": 1,
@@ -5630,28 +5635,10 @@
     "OpenSCAD": 1,
     "Shell": 1
    },
-   "security": {
-    "Rust": 1,
-    "C": 1,
-    "JavaScript": 1,
-    "HTML": 1
-   },
-   "ai": {
-    "Rust": 2,
-    "JavaScript": 1,
-    "Elixir": 1,
-    "Unspecified": 2
-   },
    "web": {
     "JavaScript": 3,
-    "HTML": 3,
-    "CSS": 3
-   },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 2,
-    "Unspecified": 2
+    "CSS": 3,
+    "HTML": 2
    },
    "media": {
     "HTML": 1,
@@ -5698,7 +5685,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-25T21:05:38Z",
+   "pushed_at": "2026-12-26T08:55:05Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5708,33 +5695,6 @@
    "supervised": true,
    "category": "science",
    "curated": true
-  },
-  {
-   "name": "weapon",
-   "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
-   "language": "HTML",
-   "topics": [
-    "ceh",
-    "ethical-hacking",
-    "mcp",
-    "openapi",
-    "purple-team",
-    "rhai",
-    "rust",
-    "security-tools"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-25T20:30:02Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/weapon"
-   },
-   "site": "https://korczis.github.io/weapon/",
-   "supervised": false,
-   "category": "tools",
-   "curated": false
   },
   {
    "name": "algoglyph",
@@ -5756,7 +5716,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-25T20:14:30Z",
+   "pushed_at": "2026-12-26T08:52:57Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5779,7 +5739,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-25T19:55:04Z",
+   "pushed_at": "2026-12-26T07:42:09Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5788,6 +5748,24 @@
    "site": "https://ifever.dev/en/",
    "supervised": true,
    "category": "security",
+   "curated": true
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-26T06:22:19Z",
+   "archived": false,
+   "share": 0.89,
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
    "curated": true
   },
   {
@@ -5817,7 +5795,7 @@
    ],
    "stars": 1,
    "created_at": "2026-09-03T20:24:57Z",
-   "pushed_at": "2026-12-25T19:52:43Z",
+   "pushed_at": "2026-12-26T05:31:28Z",
    "archived": false,
    "share": 0.99,
    "hosts": {
@@ -5827,6 +5805,66 @@
    "supervised": true,
    "category": "ai",
    "curated": true
+  },
+  {
+   "name": "weapon",
+   "description": "A CEH / purple-team toolkit for authorized dev workspaces: discover their capabilities and re-expose them over MCP, OpenAPI/Swagger, a CLI and Rhai.",
+   "language": "HTML",
+   "topics": [
+    "ceh",
+    "ethical-hacking",
+    "mcp",
+    "openapi",
+    "purple-team",
+    "rhai",
+    "rust",
+    "security-tools"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-25T14:14:42Z",
+   "pushed_at": "2026-12-26T01:58:11Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/weapon"
+   },
+   "site": "https://korczis.github.io/weapon/",
+   "supervised": true,
+   "category": "tools",
+   "curated": false
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-25T21:21:45Z",
+   "archived": false,
+   "share": 0.87,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
   },
   {
    "name": "oscilla",
@@ -5854,75 +5892,6 @@
    "site": "https://korczis.github.io/oscilla/",
    "supervised": true,
    "category": "science",
-   "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-25T19:19:58Z",
-   "archived": false,
-   "share": 0.87,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
-  },
-  {
-   "name": "weapon-ceh-site",
-   "description": "Public, derived site for the CEH defensive technique catalog (generated from a private source). Study/detection only.",
-   "language": "HTML",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-25T18:49:41Z",
-   "pushed_at": "2026-12-25T19:08:28Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/weapon-ceh-site"
-   },
-   "site": "https://korczis.github.io/weapon-ceh-site/",
-   "supervised": false,
-   "category": "web",
-   "curated": false
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-25T19:07:08Z",
-   "archived": false,
-   "share": 0.89,
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
    "curated": true
   },
   {

@@ -3,7 +3,7 @@
 title = "Nette benchmark"
 description = "What rendering a page on every request costs, measured instead of argued."
 template = "work.html"
-weight = 8
+weight = 7
 updated = "2026-12-25T17:45:28Z"
 
 [taxonomies]
@@ -39,6 +39,6 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/nette-benchmark).
 
-Related work in [Web](@/projects/web.md): [the-scratch](@/work/the-scratch.md) (2017–2018), [tosh](@/work/tosh.md) (2019), [web-spa](@/work/web-spa.md) (2017) and [weapon-ceh-site](@/work/weapon-ceh-site.md) (2026).
+Related work in [Web](@/projects/web.md): [the-scratch](@/work/the-scratch.md) (2017–2018), [tosh](@/work/tosh.md) (2019), [web-spa](@/work/web-spa.md) (2017) and [korczis.github.io](@/work/korczis-github-io.md) (2024–2026).
 
 *How to read this page:* the facts beside this article are measured from GitHub and GitLab, the language shares by bytes of code. The pulse draws the latest 30 commits as a heartbeat, one lane per commit type (feat, fix, docs…), refreshed live from your browser on GitHub. The concepts below are explained in the [glossary](@/glossary/_index.md).

@@ -3,7 +3,7 @@
 title = "znojemska-trzni-ochrana"
 description = "Znojemská tržní ochrana: fiktivní adventní ceník, 7× bordel a 7× klid. Zola + Flowbite, JSON API, MCP, Playwright."
 template = "work.html"
-weight = 17
+weight = 16
 updated = "2026-12-15T21:40:56Z"
 
 [taxonomies]

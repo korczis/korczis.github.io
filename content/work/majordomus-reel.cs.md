@@ -3,7 +3,7 @@
 title = "Majordomus reel"
 description = "Hlas, snímky, hudba i zvuk, vše generované a verzované jako software."
 template = "work.html"
-weight = 24
+weight = 23
 updated = "2026-12-15T15:35:36Z"
 
 [taxonomies]

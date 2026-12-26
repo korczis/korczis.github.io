@@ -17,7 +17,7 @@ definition = "Vlákna prohlížeče, která spouštějí JavaScript nebo WebAsse
 aliases = ["Web Worker"]
 reference = { title = "MDN Web Docs: Web Workers API", url = "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API" }
 pages = ["work/oscilla.cs.md", "work/waveglass.cs.md"]
-related = ["alpine-js", "axe-core", "commit", "css", "data-visualisation", "flowbite-pro", "github-actions", "github-pages"]
+related = ["alpine-js", "axe-core", "commit", "data-visualisation", "flowbite-pro", "github-actions", "github-pages", "html"]
 og_title = "Web Workers: slovník"
 og_image = "og/cs-glossary-web-workers.png"
 keywords = ["Web Workers", "Technologie", "Slovník", "Tomáš Korčák"]
@@ -44,7 +44,7 @@ Web Workers je součástí 2 mých veřejných repozitářů, od roku 2026 do 20
 
 K čemu to sloužilo: [Věda a vizualizace](@/projects/science.cs.md) (2).
 
-Naposledy: [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP.
+Naposledy: [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [Oscilla](@/work/oscilla.cs.md): Generujte, měřte a opakujte zvukové experimenty a vězte, jak moc lze kterému výsledku věřit. Každý údaj nese svou nejistotu.
 
 2 z těchto projektů běží jako živé weby.
 

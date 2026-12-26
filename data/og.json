@@ -3,8 +3,8 @@
  "encoder": "pngquant 16 --speed 1 --strip --nofs",
  "images": {
   "about": {
-   "svg": "c321a79c6be8c6c7",
-   "png": "ba094787959e2e56",
+   "svg": "f7b5629e8378e7fe",
+   "png": "ba90f47891fda058",
    "by": "pngquant 4.0.3"
   },
   "blog": {
@@ -243,13 +243,13 @@
    "by": "pngquant 4.0.3"
   },
   "category-web": {
-   "svg": "1756ad96674d159f",
-   "png": "901ca027aaa49a42",
+   "svg": "7df6fef070b8e5db",
+   "png": "81ba57a0df5594d8",
    "by": "pngquant 4.0.3"
   },
   "cs-about": {
-   "svg": "7a3ed31846e0ff38",
-   "png": "c636ba6e47dfed3d",
+   "svg": "f8991828098fba10",
+   "png": "b081519faa2b9519",
    "by": "pngquant 4.0.3"
   },
   "cs-blog": {
@@ -488,8 +488,8 @@
    "by": "pngquant 4.0.3"
   },
   "cs-category-web": {
-   "svg": "50dfb92b50c001cf",
-   "png": "c71ab1a84d207064",
+   "svg": "95d3828991f423c9",
+   "png": "d5adab224380d606",
    "by": "pngquant 4.0.3"
   },
   "cs-glossary": {
@@ -1938,8 +1938,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-hire": {
-   "svg": "b762ef449a1fa280",
-   "png": "075da485179b760c",
+   "svg": "c8275049a650ab10",
+   "png": "2440c0ec09550195",
    "by": "pngquant 4.0.3"
   },
   "cs-hire-machines": {
@@ -1948,8 +1948,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-home": {
-   "svg": "41fc6d6d77407bfd",
-   "png": "68c7f5d7fdc901b4",
+   "svg": "7cdf4be58865ad0f",
+   "png": "8ca967c1292aa7a8",
    "by": "pngquant 4.0.3"
   },
   "cs-interfaces": {
@@ -1968,8 +1968,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-projects": {
-   "svg": "e2ecb26e285e3e0a",
-   "png": "886cf51056aaee0d",
+   "svg": "0ce012c7060054d6",
+   "png": "e61b26a189e3ed18",
    "by": "pngquant 4.0.3"
   },
   "cs-quality": {
@@ -2403,8 +2403,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-html": {
-   "svg": "f38ac4f7cb78cb68",
-   "png": "8b1a44da5cfcf9be",
+   "svg": "8fdf0d1077e79e91",
+   "png": "bf5fcf3dc02762e8",
    "by": "pngquant 4.0.3"
   },
   "cs-tag-html-eex": {
@@ -2443,8 +2443,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-javascript": {
-   "svg": "309b0d4c22a6ecfd",
-   "png": "b5bf7e6cd65a65ec",
+   "svg": "c780260e46778c1a",
+   "png": "e5676283473a1e06",
    "by": "pngquant 4.0.3"
   },
   "cs-tag-json2csv": {
@@ -2481,6 +2481,11 @@
    "svg": "9e213d238bdb1fbc",
    "png": "c116399ab8919592",
    "by": "pngquant 3.0.3"
+  },
+  "cs-tag-korczis-gitlab-io": {
+   "svg": "adff8772abb3fcba",
+   "png": "a0b9255dbed6565d",
+   "by": "pngquant 4.0.3"
   },
   "cs-tag-kuzu-ex": {
    "svg": "ed46be6906a6817d",
@@ -2673,8 +2678,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-tag-rust": {
-   "svg": "f1c98efdaf096992",
-   "png": "09faa24c224a6edc",
+   "svg": "e454e75ca4a1a82b",
+   "png": "64cebc5c7da80f1b",
    "by": "pngquant 4.0.3"
   },
   "cs-tag-rustler-test": {
@@ -2817,14 +2822,9 @@
    "png": "e98f9a94d19f02b6",
    "by": "pngquant 4.0.3"
   },
-  "cs-tag-weapon-ceh-site": {
-   "svg": "9dfd5d95d039af3c",
-   "png": "c4b4427780a2f831",
-   "by": "pngquant 4.0.3"
-  },
   "cs-tag-web": {
-   "svg": "75a8828898b083b5",
-   "png": "b5579e593081f3fe",
+   "svg": "ea8373dfe91a30b6",
+   "png": "f72e2eb0ca7c2042",
    "by": "pngquant 4.0.3"
   },
   "cs-tag-xslt": {
@@ -2863,8 +2863,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work": {
-   "svg": "b0566e29ae29219d",
-   "png": "0cc2b96cf44ec1d3",
+   "svg": "fe1a578de711f3d8",
+   "png": "740709e9b78fc312",
    "by": "pngquant 4.0.3"
   },
   "cs-work-3d-print": {
@@ -3898,13 +3898,8 @@
    "by": "pngquant 3.0.3"
   },
   "cs-work-weapon": {
-   "svg": "c4b5028d06db5069",
-   "png": "102bcaccd8a03777",
-   "by": "pngquant 4.0.3"
-  },
-  "cs-work-weapon-ceh-site": {
-   "svg": "930d6efe77826015",
-   "png": "f966d6df143fd267",
+   "svg": "52e3d3bbec0c0d34",
+   "png": "09d31b9dbc0f9ed8",
    "by": "pngquant 4.0.3"
   },
   "cs-work-web-spa": {
@@ -5388,8 +5383,8 @@
    "by": "pngquant 3.0.3"
   },
   "hire": {
-   "svg": "7fa2100d6004f9ec",
-   "png": "09c0b602ac1ec34e",
+   "svg": "ec438ba46303d25f",
+   "png": "bd901fa742f2f97f",
    "by": "pngquant 4.0.3"
   },
   "hire-machines": {
@@ -5398,8 +5393,8 @@
    "by": "pngquant 3.0.3"
   },
   "home": {
-   "svg": "2d67650638a110c1",
-   "png": "b7575a9cecbda9c5",
+   "svg": "e5bbb40f3948d6ba",
+   "png": "6c5c7f479e5f5507",
    "by": "pngquant 4.0.3"
   },
   "interfaces": {
@@ -5418,8 +5413,8 @@
    "by": "pngquant 3.0.3"
   },
   "projects": {
-   "svg": "f20e86688ac73c15",
-   "png": "466f09d05a1c8e37",
+   "svg": "f1994a5e57eda10a",
+   "png": "d1dce25ae1e9bc65",
    "by": "pngquant 4.0.3"
   },
   "quality": {
@@ -5878,8 +5873,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-html": {
-   "svg": "46dded2d4fb3f925",
-   "png": "5aecc45265ba5013",
+   "svg": "2ce1d1912f578e62",
+   "png": "e296044ac38e0a73",
    "by": "pngquant 4.0.3"
   },
   "tag-html-eex": {
@@ -5913,8 +5908,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-javascript": {
-   "svg": "cc501b6cb77ae0eb",
-   "png": "468a119e1c7da2b1",
+   "svg": "3e10ce2297102b7d",
+   "png": "77eeb729f4b236d1",
    "by": "pngquant 4.0.3"
   },
   "tag-json2csv": {
@@ -5946,6 +5941,11 @@
    "svg": "f1f2ae30164453ba",
    "png": "cf435099f927546d",
    "by": "pngquant 3.0.3"
+  },
+  "tag-korczis-gitlab-io": {
+   "svg": "087fa0f4aedaf403",
+   "png": "d51bb75acfa94a4e",
+   "by": "pngquant 4.0.3"
   },
   "tag-kuzu-ex": {
    "svg": "544dd086102ad638",
@@ -6138,8 +6138,8 @@
    "by": "pngquant 3.0.3"
   },
   "tag-rust": {
-   "svg": "32fa994cc9b75d76",
-   "png": "cc4c8aec0e9fd787",
+   "svg": "9e2c1f1e4af19d01",
+   "png": "d8de01e2123d3aa3",
    "by": "pngquant 4.0.3"
   },
   "tag-rustler-test": {
@@ -6272,14 +6272,9 @@
    "png": "e74a0b5c6e1c6e98",
    "by": "pngquant 4.0.3"
   },
-  "tag-weapon-ceh-site": {
-   "svg": "319073f6a54349ca",
-   "png": "d44b90e46c9f238d",
-   "by": "pngquant 4.0.3"
-  },
   "tag-web": {
-   "svg": "0a8a600dda38319c",
-   "png": "31b232d6dfff2263",
+   "svg": "cb3bf9a70496279e",
+   "png": "ff99a2b7b45ff974",
    "by": "pngquant 4.0.3"
   },
   "tag-web-and-media-forensics": {
@@ -6313,8 +6308,8 @@
    "by": "pngquant 3.0.3"
   },
   "work": {
-   "svg": "cb371b542b7bcb64",
-   "png": "af4f47ecc3796c37",
+   "svg": "15c0e3d48c11a21b",
+   "png": "1feaaa277dc268c5",
    "by": "pngquant 4.0.3"
   },
   "work-3d-print": {
@@ -7348,13 +7343,8 @@
    "by": "pngquant 3.0.3"
   },
   "work-weapon": {
-   "svg": "1be48f1abf9d5d61",
-   "png": "c52844a79b8db907",
-   "by": "pngquant 4.0.3"
-  },
-  "work-weapon-ceh-site": {
-   "svg": "2ef96c757973294d",
-   "png": "fd4238ee82b225e2",
+   "svg": "3392143e42f9323e",
+   "png": "12958551d6deb549",
    "by": "pngquant 4.0.3"
   },
   "work-web-spa": {

@@ -3,7 +3,7 @@
 title = "node-proxy-upload"
 description = "Simple example how to upload multipart files via node http proxy."
 template = "work.html"
-weight = 145
+weight = 144
 updated = "2016-04-13T16:09:59Z"
 
 [taxonomies]
