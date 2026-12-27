@@ -16,7 +16,7 @@ kind = "technology"
 definition = "Standardní, na jazyce nezávislý popis HTTP rozhraní: jeho cest, operací a dat, čitelný pro lidi i nástroje jako Swagger UI."
 aliases = ["Swagger"]
 reference = { title = "OpenAPI Specification", url = "https://spec.openapis.org/oas/latest.html" }
-pages = ["blog/every-flag-of-masscan-typed.cs.md", "interfaces.cs.md", "projects/security.cs.md", "services/compliance-screening.cs.md", "skills/geospatial-analysis.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
+pages = ["blog/every-flag-of-masscan-typed.cs.md", "interfaces.cs.md", "projects/security.cs.md", "services/compliance-screening.cs.md", "skills/geospatial-analysis.cs.md", "skills/llm-agents.cs.md", "skills/registry-intelligence.cs.md", "work/crisis-map.cs.md", "work/data-atlas.cs.md", "work/masscan.cs.md", "work/prismatic-boxer.cs.md", "work/prismatic-majordomus.cs.md", "work/sig.cs.md", "work/waveglass.cs.md", "work/znojemska-trzni-ochrana.cs.md"]
 related = ["mcp", "html", "javascript", "github-pages", "alpine-js", "flowbite-pro", "repository", "commit"]
 og_title = "OpenAPI: slovník"
 og_image = "og/cs-glossary-openapi.png"

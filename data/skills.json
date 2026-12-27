@@ -1079,7 +1079,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 27.5,
+          "share": 27.4,
           "via": [
             "code"
           ],
@@ -1093,6 +1093,43 @@
             "WebAssembly",
             "Zola",
             "Majordomus"
+          ]
+        },
+        {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": true,
+          "share": 71.5,
+          "via": [
+            "primary",
+            "code"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
           ]
         },
         {
@@ -1150,7 +1187,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-27",
           "primary": true,
-          "share": 50,
+          "share": 51.1,
           "via": [
             "primary",
             "code",
@@ -1198,7 +1235,7 @@
           "created": "2026-12-25",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 14.7,
+          "share": 13.3,
           "via": [
             "code"
           ],
@@ -1213,43 +1250,6 @@
             "MCP",
             "OpenAPI",
             "Rhai"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": true,
-          "share": 71.5,
-          "via": [
-            "primary",
-            "code"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -4032,7 +4032,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-27",
           "primary": true,
-          "share": 60.7,
+          "share": 60.5,
           "via": [
             "primary",
             "code",
@@ -4080,7 +4080,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": 28.1,
           "via": [
@@ -7216,7 +7216,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 15.3,
+          "share": 15.2,
           "via": [
             "code",
             "files"
@@ -7263,7 +7263,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-27",
           "primary": true,
-          "share": 57.9,
+          "share": 58.1,
           "via": [
             "primary",
             "code",
@@ -7296,7 +7296,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 29.2,
+          "share": 28.7,
           "via": [
             "code",
             "stack",
@@ -7343,7 +7343,7 @@
           "created": "2026-12-25",
           "pushed": "2026-12-27",
           "primary": true,
-          "share": 69.8,
+          "share": 70.3,
           "via": [
             "primary",
             "code",
@@ -9449,7 +9449,7 @@
           "created": "2026-12-25",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 1.4,
+          "share": 1.6,
           "via": [
             "code"
           ],
@@ -11094,7 +11094,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 3.8,
+          "share": 3.7,
           "via": [
             "code"
           ],
@@ -11139,7 +11139,7 @@
           "created": "2026-12-25",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 9.4,
+          "share": 10.4,
           "via": [
             "code"
           ],
@@ -12628,7 +12628,7 @@
           "created": "2026-12-25",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 2,
+          "share": 1.9,
           "via": [
             "code"
           ],
@@ -16082,6 +16082,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -16164,42 +16200,6 @@
             "Playwright",
             "axe-core",
             "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -16992,6 +16992,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -17073,42 +17109,6 @@
             "Playwright",
             "axe-core",
             "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -18646,6 +18646,42 @@
       ],
       "repos": [
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -18683,42 +18719,6 @@
             "Playwright",
             "axe-core",
             "GitHub Actions"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -18976,6 +18976,43 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -19059,43 +19096,6 @@
             "Playwright",
             "axe-core",
             "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -21344,6 +21344,43 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "stack",
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "url": "https://github.com/korczis/waveglass",
@@ -21418,43 +21455,6 @@
             "MCP",
             "OpenAPI",
             "Rhai"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "stack",
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
-            "GitHub Actions",
-            "GitHub Pages"
           ]
         },
         {
@@ -23110,6 +23110,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -23191,42 +23227,6 @@
             "Playwright",
             "axe-core",
             "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -24358,7 +24358,7 @@
           "created": "2026-12-13",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 11.4,
+          "share": 10.9,
           "via": [
             "code"
           ],
@@ -26089,7 +26089,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -26436,7 +26436,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -26631,7 +26631,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [
@@ -26757,6 +26757,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -26837,42 +26873,6 @@
             "Playwright",
             "axe-core",
             "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -27838,6 +27838,42 @@
           ]
         },
         {
+          "name": "homenet-public",
+          "title": "homenet",
+          "url": "https://github.com/korczis/homenet-public",
+          "work": true,
+          "slug": "homenet-public",
+          "site": "https://korczis.github.io/homenet-public/",
+          "category": "systems",
+          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
+          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
+          "created": "2026-12-13",
+          "pushed": "2026-12-27",
+          "primary": false,
+          "share": null,
+          "via": [
+            "files"
+          ],
+          "supervised": false,
+          "uses": [
+            "JavaScript",
+            "TypeScript",
+            "Next.js",
+            "React",
+            "Apache ECharts",
+            "MCP",
+            "Tailwind CSS",
+            "Flowbite Pro",
+            "Cytoscape.js",
+            "Mermaid",
+            "Vitest",
+            "Playwright",
+            "GitHub Actions",
+            "GitHub Pages"
+          ]
+        },
+        {
           "name": "korczis.github.io",
           "title": "korczis.github.io",
           "url": "https://github.com/korczis/korczis.github.io",
@@ -27918,42 +27954,6 @@
             "Playwright",
             "axe-core",
             "systemd",
-            "GitHub Actions",
-            "GitHub Pages"
-          ]
-        },
-        {
-          "name": "homenet-public",
-          "title": "homenet",
-          "url": "https://github.com/korczis/homenet-public",
-          "work": true,
-          "slug": "homenet-public",
-          "site": "https://korczis.github.io/homenet-public/",
-          "category": "systems",
-          "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-          "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
-          "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
-          "created": "2026-12-13",
-          "pushed": "2026-12-26",
-          "primary": false,
-          "share": null,
-          "via": [
-            "files"
-          ],
-          "supervised": false,
-          "uses": [
-            "JavaScript",
-            "TypeScript",
-            "Next.js",
-            "React",
-            "Apache ECharts",
-            "MCP",
-            "Tailwind CSS",
-            "Flowbite Pro",
-            "Cytoscape.js",
-            "Mermaid",
-            "Vitest",
-            "Playwright",
             "GitHub Actions",
             "GitHub Pages"
           ]
@@ -29951,7 +29951,7 @@
           "created": "2026-11-11",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 6.7,
+          "share": 6.9,
           "via": [
             "code",
             "files"
@@ -29998,7 +29998,7 @@
           "created": "2026-12-17",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 5.8,
+          "share": 5.7,
           "via": [
             "code"
           ],
@@ -30073,7 +30073,7 @@
           "created": "2026-12-25",
           "pushed": "2026-12-27",
           "primary": false,
-          "share": 2.5,
+          "share": 2.2,
           "via": [
             "code"
           ],
@@ -44339,7 +44339,7 @@
           "summary": "DNS views, probes, alert rules, routes, dashboards and docs derived from one inventory, with a page per machine, link, service and alert, what-if simulators, SQL in the browser, a JSON API and MCP.",
           "summary_cs": "DNS pohledy, sondy, pravidla alertů, trasy, dashboardy a dokumentace odvozené z jednoho inventáře, se stránkou pro každý stroj, linku, službu a alert, simulátory „co kdyby“, SQL v prohlížeči, JSON API a MCP.",
           "created": "2026-12-13",
-          "pushed": "2026-12-26",
+          "pushed": "2026-12-27",
           "primary": false,
           "share": null,
           "via": [

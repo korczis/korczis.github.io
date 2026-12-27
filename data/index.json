@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-27T06:12:54Z",
+ "generated_at": "2026-12-27T13:58:31Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 460,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-27T06:12:54Z",
+  "measured_at": "2026-12-27T13:58:31Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-27T05:53:44Z",
+   "pushed_at": "2026-12-27T10:59:31Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1342,7 +1342,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-27T05:27:10Z",
+   "pushed_at": "2026-12-27T13:37:50Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1436,9 +1436,9 @@
    "topics": [],
    "stars": 0,
    "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-26T17:05:59Z",
+   "pushed_at": "2026-12-27T11:50:36Z",
    "archived": false,
-   "share": 0.89,
+   "share": 0.87,
    "hosts": {
     "github": "https://github.com/korczis/homenet-public"
    },
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-27T00:08:42Z",
+   "pushed_at": "2026-12-27T06:19:11Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -3581,7 +3581,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-27T05:31:05Z",
+   "pushed_at": "2026-12-27T13:50:15Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3608,7 +3608,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-27T05:36:11Z",
+   "pushed_at": "2026-12-27T13:26:26Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4576,9 +4576,9 @@
  "by_category": {
   "science": 14,
   "security": 9,
+  "systems": 18,
   "web": 16,
   "ai": 6,
-  "systems": 18,
   "tools": 61,
   "media": 8,
   "data": 49,
@@ -4599,6 +4599,12 @@
    "top_language": "Rust",
    "since": "2014"
   },
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
+  },
   "web": {
    "repos": 16,
    "sites": 2,
@@ -4610,12 +4616,6 @@
    "sites": 3,
    "top_language": "Rust",
    "since": "2025"
-  },
-  "systems": {
-   "repos": 18,
-   "sites": 2,
-   "top_language": "Shell",
-   "since": "2013"
   },
   "tools": {
    "repos": 61,
@@ -4851,9 +4851,9 @@
    "Dockerfile": 1
   },
   "2026": {
-   "TypeScript": 2,
-   "Rust": 4,
    "JavaScript": 9,
+   "Rust": 4,
+   "TypeScript": 2,
    "HTML": 2,
    "Python": 3,
    "Elixir": 3,
@@ -4871,12 +4871,12 @@
       "url": "https://github.com/korczis/waveglass"
      },
      {
-      "name": "korczis.github.io",
-      "url": "https://github.com/korczis/korczis.github.io"
-     },
-     {
       "name": "homenet-public",
       "url": "https://github.com/korczis/homenet-public"
+     },
+     {
+      "name": "korczis.github.io",
+      "url": "https://github.com/korczis/korczis.github.io"
      }
     ]
    },
@@ -4921,12 +4921,12 @@
     "repos": 14,
     "evidence": [
      {
-      "name": "weapon",
-      "url": "https://github.com/korczis/weapon"
-     },
-     {
       "name": "grand-finale",
       "url": "https://github.com/korczis/grand-finale"
+     },
+     {
+      "name": "weapon",
+      "url": "https://github.com/korczis/weapon"
      },
      {
       "name": "prismatic-majordomus",
@@ -5593,11 +5593,11 @@
  "recent": {
   "size": 100,
   "from": "2019-02-06T06:42:19Z",
-  "to": "2026-12-27T05:53:44Z",
+  "to": "2026-12-27T13:50:15Z",
   "mix": {
    "science": {
-    "TypeScript": 2,
     "JavaScript": 3,
+    "TypeScript": 2,
     "Elixir": 1
    },
    "security": {
@@ -5605,6 +5605,12 @@
     "C": 1,
     "JavaScript": 1,
     "HTML": 1
+   },
+   "systems": {
+    "JavaScript": 1,
+    "Dockerfile": 3,
+    "Shell": 3,
+    "Unspecified": 2
    },
    "web": {
     "JavaScript": 3,
@@ -5615,12 +5621,6 @@
     "Rust": 2,
     "JavaScript": 1,
     "Elixir": 1,
-    "Unspecified": 2
-   },
-   "systems": {
-    "JavaScript": 1,
-    "Dockerfile": 3,
-    "Shell": 3,
     "Unspecified": 2
    },
    "tools": {
@@ -5664,64 +5664,6 @@
  },
  "repos": [
   {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-27T05:53:44Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
-   "name": "weapon",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-   "language": "Rust",
-   "topics": [
-    "ceh",
-    "ethical-hacking",
-    "mcp",
-    "openapi",
-    "purple-team",
-    "rhai",
-    "rust",
-    "security-tools"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-27T05:36:11Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/weapon"
-   },
-   "site": "https://korczis.github.io/weapon/",
-   "supervised": true,
-   "category": "security",
-   "curated": false
-  },
-  {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
@@ -5737,7 +5679,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-27T05:31:05Z",
+   "pushed_at": "2026-12-27T13:50:15Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5760,7 +5702,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-17T21:40:03Z",
-   "pushed_at": "2026-12-27T05:27:10Z",
+   "pushed_at": "2026-12-27T13:37:50Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5769,6 +5711,82 @@
    "site": "https://ifever.dev/en/",
    "supervised": true,
    "category": "security",
+   "curated": true
+  },
+  {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+   "language": "Rust",
+   "topics": [
+    "ceh",
+    "ethical-hacking",
+    "mcp",
+    "openapi",
+    "purple-team",
+    "rhai",
+    "rust",
+    "security-tools"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-25T14:14:42Z",
+   "pushed_at": "2026-12-27T13:26:26Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/weapon"
+   },
+   "site": "https://korczis.github.io/weapon/",
+   "supervised": true,
+   "category": "security",
+   "curated": false
+  },
+  {
+   "name": "homenet-public",
+   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
+   "language": "JavaScript",
+   "topics": [],
+   "stars": 0,
+   "created_at": "2026-12-13T16:00:05Z",
+   "pushed_at": "2026-12-27T11:50:36Z",
+   "archived": false,
+   "share": 0.87,
+   "hosts": {
+    "github": "https://github.com/korczis/homenet-public"
+   },
+   "site": "https://korczis.github.io/homenet-public/",
+   "supervised": false,
+   "category": "systems",
+   "curated": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-27T10:59:31Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "supervised": true,
+   "category": "science",
    "curated": true
   },
   {
@@ -5793,7 +5811,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-27T00:08:42Z",
+   "pushed_at": "2026-12-27T06:19:11Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -5840,24 +5858,6 @@
    "site": "https://majordomus.dev",
    "supervised": true,
    "category": "ai",
-   "curated": true
-  },
-  {
-   "name": "homenet-public",
-   "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
-   "language": "JavaScript",
-   "topics": [],
-   "stars": 0,
-   "created_at": "2026-12-13T16:00:05Z",
-   "pushed_at": "2026-12-26T17:05:59Z",
-   "archived": false,
-   "share": 0.89,
-   "hosts": {
-    "github": "https://github.com/korczis/homenet-public"
-   },
-   "site": "https://korczis.github.io/homenet-public/",
-   "supervised": false,
-   "category": "systems",
    "curated": true
   },
   {

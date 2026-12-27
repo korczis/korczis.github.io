@@ -49,7 +49,7 @@ Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https
 
 Zdrojový kód: [GitHub](https://github.com/korczis/prismatic-site).
 
-Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [Grand Finale](@/work/grand-finale.cs.md) (2026) a [weapon](@/work/weapon.cs.md) (2026).
+Související práce v kategorii [Bezpečnost a OSINT](@/projects/security.cs.md): [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md) (2026), [masscan surfaces](@/work/masscan.cs.md) (2014–2026), [weapon](@/work/weapon.cs.md) (2026) a [Grand Finale](@/work/grand-finale.cs.md) (2026).
 
 Jeho dossier, odvozené z jeho souborů, ho spojuje s projekty [korczis.github.io](@/work/korczis-github-io.cs.md), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.cs.md), [prismatic](@/work/prismatic.cs.md), [Prismatic BoxER](@/work/prismatic-boxer.cs.md), [Prismatic Pocket](@/work/prismatic-flipperzero.cs.md) a [Majordomus](@/work/prismatic-majordomus.cs.md).
 

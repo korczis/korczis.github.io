@@ -121,8 +121,8 @@
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
     "waveglass",
-    "korczis.github.io",
-    "homenet-public"
+    "homenet-public",
+    "korczis.github.io"
    ]
   },
   {
@@ -147,8 +147,8 @@
    "name": "Rust",
    "url": "https://korczis.github.io/glossary/rust/",
    "keywords": [
-    "weapon",
     "grand-finale",
+    "weapon",
     "prismatic-majordomus"
    ]
   },
@@ -757,6 +757,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-27T06:12:54Z"
+  "lastModified": "2026-12-27T13:58:31Z"
  }
 }

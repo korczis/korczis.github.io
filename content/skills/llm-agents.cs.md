@@ -13,7 +13,7 @@ skill = "llm-agents"
 og_title = "Agenti s LLM: dovednosti"
 og_image = "og/cs-skill-llm-agents.png"
 schema = "skill"
-terms = ["skill", "ai-agent", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "playwright", "mcp", "rust", "tailwind-css"]
+terms = ["skill", "ai-agent", "javascript", "alpine-js", "flowbite-pro", "github-actions", "github-pages", "html", "playwright", "mcp", "openapi", "rust"]
 keywords = ["Agenti s LLM", "Podpora rozhodování a AI agenti pro analytiky", "Řízený vývoj softwaru s AI", "Tomáš Korčák"]
 
 [[extra.viz]]

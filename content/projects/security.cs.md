@@ -4,7 +4,7 @@ title = "Bezpečnost a OSINT"
 description = "Zpravodajství z otevřených zdrojů, výzkum rádiové a síťové bezpečnosti: případy, proof of concept a nástroje kolem nich."
 template = "category.html"
 weight = 6
-updated = "2026-12-27T05:36:11Z"
+updated = "2026-12-27T13:37:50Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "masscan surfaces", "Prismatic site", "Grand Finale", "weapon"]

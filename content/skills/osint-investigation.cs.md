@@ -33,7 +33,7 @@ Služby, které z ní čerpají: [Digitální vyšetřování a OSINT dossier](@
 
 Praktikovaná s: [HTML](@/glossary/html.cs.md), [JavaScript](@/glossary/javascript.cs.md), [Flowbite Pro](@/glossary/flowbite-pro.cs.md), [Playwright](@/glossary/playwright.cs.md), [Python](@/glossary/python.cs.md), [Shell](@/glossary/shell.cs.md), [Tailwind CSS](@/glossary/tailwind-css.cs.md) a [Alpine.js](@/glossary/alpine-js.cs.md).
 
-Veřejná práce, jejíž vlastní slova ji dokládají: [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026), [data-atlas](https://github.com/korczis/data-atlas), [crisis-map](https://github.com/korczis/crisis-map) a [prismatic-site](https://github.com/korczis/prismatic-site).
+Veřejná práce, jejíž vlastní slova ji dokládají: [osint-case-ratcliffe-moscow-2026](https://github.com/korczis/osint-case-ratcliffe-moscow-2026), [data-atlas](https://github.com/korczis/data-atlas), [crisis-map](https://github.com/korczis/crisis-map) a [weapon](https://github.com/korczis/weapon).
 
 Byla použita v klientské práci v odvětví: Developer nemovitostí a Finanční a investiční skupina; případy užití níže uvádějí princip a záměr, bez jmen a čísel.
 
