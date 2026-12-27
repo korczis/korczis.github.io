@@ -1,6 +1,6 @@
 {
   "schema": "korczis-hub-production/v1",
-  "measured_at": "2026-12-27T13:58:43.622Z",
+  "measured_at": "2026-12-27T19:04:39.971Z",
   "max_gaps": 1,
   "totals": {
     "live": 21,
@@ -14,9 +14,9 @@
     },
     "verify": {
       "verified": 18,
-      "verifying": 1,
+      "verifying": 0,
       "gap": 1,
-      "failed": 1,
+      "failed": 2,
       "unrun": 0,
       "undeclared": 0
     }
@@ -112,19 +112,19 @@
       "repo": "waveglass",
       "source": "https://github.com/korczis/waveglass",
       "trunk": "main",
-      "head": "83e2225fa3502977843872a5f11a7d97ba483b08",
-      "served": "cac1ae8c942f4daec639e0778805c10f5518aa6f",
+      "head": "0274b5b39fcd699a67e0acc49eaa28cde644227d",
+      "served": "609257d2de196f80fb7b7fc72f57de62bb58d950",
       "deploy": {
         "state": "deploying",
-        "detail": "production cac1ae8c (revision.txt), trunk main 83e2225f: 19 commit(s) ahead, undeployed since 2026-12-27T12:12:50Z (1 h)",
+        "detail": "production 609257d2 (revision.txt), trunk main 0274b5b3: 21 commit(s) ahead, undeployed since 2026-12-27T17:59:15Z (1 h)",
         "failing": false
       },
       "verify": {
-        "state": "verified",
-        "detail": "Verify production (1 job, run 52106709397) on the served cac1ae8c",
+        "state": "failed",
+        "detail": "Verify production (1 job, run 52148839540) on the served 609257d2: Verify production failure",
         "job": "Verify production",
-        "run": "https://github.com/korczis/waveglass/actions/runs/52106709397",
-        "failing": false
+        "run": "https://github.com/korczis/waveglass/actions/runs/52148839540",
+        "failing": true
       }
     },
     {
@@ -344,17 +344,17 @@
       "source": "https://github.com/korczis/grand-finale",
       "trunk": "main",
       "head": "744d4ed488acc422bc4b2ca8edf98a27ff1d6606",
-      "served": "24fba59e9846dab120841a6c5c47b527e6a7c72d",
+      "served": "744d4ed488acc422bc4b2ca8edf98a27ff1d6606",
       "deploy": {
         "state": "current",
-        "detail": "production 24fba59e, trunk main 744d4ed4: 3 commit(s) ahead change documentation only",
+        "detail": "production 744d4ed4, trunk main 744d4ed4",
         "failing": false
       },
       "verify": {
-        "state": "verifying",
-        "detail": "verify (1 job, run 52110555625) on the served 24fba59e: still running",
+        "state": "verified",
+        "detail": "verify (1 job, run 52116769777) on the served 744d4ed4",
         "job": "verify",
-        "run": "https://github.com/korczis/grand-finale/actions/runs/52110555625",
+        "run": "https://github.com/korczis/grand-finale/actions/runs/52116769777",
         "failing": false
       }
     },

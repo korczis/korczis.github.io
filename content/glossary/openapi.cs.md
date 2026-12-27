@@ -44,7 +44,7 @@ OpenAPI je součástí 9 mých veřejných repozitářů, od roku 2014 do 2026.
 
 K čemu to sloužilo: [Inženýrství AI](@/projects/ai.cs.md) (3), [Data a GIS](@/projects/data.cs.md) (2), [Věda a vizualizace](@/projects/science.cs.md) (2) a [Bezpečnost a OSINT](@/projects/security.cs.md) (2).
 
-Naposledy: [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md); [Majordomus](@/work/prismatic-majordomus.cs.md): Jedna politika pro každý AI nástroj pro programování, vymezené úkoly se smlouvou o dokončení, síť pro mnoho sezení a strojů a integrační fronta, která pustí jen ověřenou práci. Lokální; nikdy nevolá model.
+Naposledy: [Prismatic BoxER](@/work/prismatic-boxer.cs.md): Tréninkový deník, který se dívá kamerou: rozpoznávání pózy běží v prohlížeči (MediaPipe s jádrem v Rustu a WebAssembly), pojmenuje chyby techniky a z tréninku udělá jeden zápis. Žádný snímek neopustí zařízení; [waveglass](@/work/waveglass.cs.md): Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči. HTTP API a nástroje MCP; [weapon](@/work/weapon.cs.md).
 
 9 z těchto projektů běží jako živé weby.
 

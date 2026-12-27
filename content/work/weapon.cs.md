@@ -4,7 +4,7 @@ title = "weapon"
 description = "weapon: projekt z kategorie Bezpečnost a OSINT, hlavní jazyk Rust, poslední commit 27. prosince 2026."
 template = "work.html"
 weight = 2
-updated = "2026-12-27T13:19:02Z"
+updated = "2026-12-27T16:09:03Z"
 
 [taxonomies]
 tags = ["Bezpečnost a OSINT", "Rust", "JavaScript", "HTML"]
@@ -29,9 +29,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**weapon** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (70,3 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
+**weapon** je projekt z kategorie [Bezpečnost a OSINT](@/projects/security.cs.md). Jeho kód je napsaný hlavně v jazyce [Rust](@/glossary/rust.cs.md) (70,6 %), dále [JavaScript](@/glossary/javascript.cs.md), [HTML](@/glossary/html.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 27. prosince 2026. Zní „<span data-verbatim>fix(site): delete the dead recorded-scan demo and repair the look fault test (\#31)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 25. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 27. prosince 2026. Zní „<span data-verbatim>feat(site): deepen the grey and dark cases to full papers (\#37)</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Běží jako živý web na [GitHub Pages](@/glossary/github-pages.cs.md): <https://korczis.github.io/weapon/>.
 

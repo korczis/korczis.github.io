@@ -3,8 +3,8 @@
 title = "waveglass"
 description = "Spektrum, vodopád a přijímač pro HackRF se stereem a RDS, demodulovaný DSP z algoglyph na serveru, nebo jako wasm ve Workeru přímo ve vašem prohlížeči."
 template = "work.html"
-weight = 3
-updated = "2026-12-27T12:25:15Z"
+weight = 1
+updated = "2026-12-27T18:59:04Z"
 
 [taxonomies]
 tags = ["Věda a vizualizace", "JavaScript", "Rust", "Rhai"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (51,1 %), dále [Rust](@/glossary/rust.cs.md), [Rhai](@/glossary/rhai.cs.md) a [Lean](@/glossary/lean.cs.md).
+**waveglass** je projekt z kategorie [Věda a vizualizace](@/projects/science.cs.md). Jeho kód je napsaný hlavně v jazyce [JavaScript](@/glossary/javascript.cs.md) (51 %), dále [Rust](@/glossary/rust.cs.md), [Rhai](@/glossary/rhai.cs.md) a [Lean](@/glossary/lean.cs.md).
 
-[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 27. prosince 2026. Zní „<span data-verbatim>Merge pull request \#132 from korczis/fix/production-check-has-time</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
+[Repozitář](@/glossary/repository.cs.md) vznikl 13. prosince 2026; poslední [commit](@/glossary/commit.cs.md) je z 27. prosince 2026. Zní „<span data-verbatim>Merge pull request \#119 from korczis/fix/map-survives-no-tiles</span>“. Patří tak mezi projekty aktivní za posledních 12 měsíců.
 
 Je postavený na [Python](@/glossary/python.cs.md), [WebAssembly](@/glossary/webassembly.cs.md), [Apache ECharts](@/glossary/apache-echarts.cs.md) a [Flowbite Pro](@/glossary/flowbite-pro.cs.md).
 

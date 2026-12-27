@@ -51,7 +51,7 @@ It runs as a live site on [GitHub Pages](@/glossary/github-pages.md): <https://k
 
 Its source is on [GitHub](https://github.com/korczis/masscan) and [GitLab](https://gitlab.com/korczis/masscan).
 
-Related work in [Security and OSINT](@/projects/security.md): [weapon](@/work/weapon.md) (2026), [Grand Finale](@/work/grand-finale.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
+Related work in [Security and OSINT](@/projects/security.md): [Grand Finale](@/work/grand-finale.md) (2026), [weapon](@/work/weapon.md) (2026), [osint-case-ratcliffe-moscow-2026](@/work/osint-case-ratcliffe-moscow-2026.md) (2026) and [Prismatic site](@/work/prismatic-site.md) (2026).
 
 Its dossier, inferred from its files, relates it to [homenet](@/work/homenet-public.md), [korczis.github.io](@/work/korczis-github-io.md) and [Majordomus](@/work/prismatic-majordomus.md).
 

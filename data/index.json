@@ -1,6 +1,6 @@
 {
  "schema": "korczis-hub-index/v1",
- "generated_at": "2026-12-27T13:58:31Z",
+ "generated_at": "2026-12-27T19:04:22Z",
  "rule": "original = the owner wrote at least half of the listed commits; a fork is listed only when the catalogue names its upstream, judged by the commits it adds; other forks and mirrors are counted, not listed",
  "counts": {
   "github": 460,
@@ -18,7 +18,7 @@
  "dropped": [],
  "supervision": {
   "marker": ".ai/manifest.yaml",
-  "measured_at": "2026-12-27T13:58:31Z",
+  "measured_at": "2026-12-27T19:04:22Z",
   "kept": 0
  },
  "all_repos": [
@@ -60,7 +60,7 @@
    ],
    "stars": 0,
    "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-27T10:59:31Z",
+   "pushed_at": "2026-12-27T16:36:07Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -1687,7 +1687,7 @@
    ],
    "stars": 0,
    "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-27T06:19:11Z",
+   "pushed_at": "2026-12-27T14:02:10Z",
    "archived": false,
    "share": 0.87,
    "hosts": {
@@ -2521,7 +2521,7 @@
    ],
    "stars": 1,
    "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-22T18:41:44Z",
+   "pushed_at": "2026-12-27T18:56:54Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3581,7 +3581,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-27T13:50:15Z",
+   "pushed_at": "2026-12-27T18:40:01Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -3608,7 +3608,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-27T13:26:26Z",
+   "pushed_at": "2026-12-27T16:35:47Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -4576,8 +4576,8 @@
  "by_category": {
   "science": 14,
   "security": 9,
-  "systems": 18,
   "web": 16,
+  "systems": 18,
   "ai": 6,
   "tools": 61,
   "media": 8,
@@ -4599,17 +4599,17 @@
    "top_language": "Rust",
    "since": "2014"
   },
-  "systems": {
-   "repos": 18,
-   "sites": 2,
-   "top_language": "Shell",
-   "since": "2013"
-  },
   "web": {
    "repos": 16,
    "sites": 2,
    "top_language": "JavaScript",
    "since": "2014"
+  },
+  "systems": {
+   "repos": 18,
+   "sites": 2,
+   "top_language": "Shell",
+   "since": "2013"
   },
   "ai": {
    "repos": 6,
@@ -4851,9 +4851,9 @@
    "Dockerfile": 1
   },
   "2026": {
+   "TypeScript": 2,
    "JavaScript": 9,
    "Rust": 4,
-   "TypeScript": 2,
    "HTML": 2,
    "Python": 3,
    "Elixir": 3,
@@ -4871,12 +4871,12 @@
       "url": "https://github.com/korczis/waveglass"
      },
      {
-      "name": "homenet-public",
-      "url": "https://github.com/korczis/homenet-public"
-     },
-     {
       "name": "korczis.github.io",
       "url": "https://github.com/korczis/korczis.github.io"
+     },
+     {
+      "name": "homenet-public",
+      "url": "https://github.com/korczis/homenet-public"
      }
     ]
    },
@@ -4921,12 +4921,12 @@
     "repos": 14,
     "evidence": [
      {
-      "name": "grand-finale",
-      "url": "https://github.com/korczis/grand-finale"
-     },
-     {
       "name": "weapon",
       "url": "https://github.com/korczis/weapon"
+     },
+     {
+      "name": "grand-finale",
+      "url": "https://github.com/korczis/grand-finale"
      },
      {
       "name": "prismatic-majordomus",
@@ -5047,12 +5047,12 @@
     "repos": 4,
     "evidence": [
      {
-      "name": "algoglyph",
-      "url": "https://github.com/korczis/algoglyph"
-     },
-     {
       "name": "prismatic-boxer",
       "url": "https://github.com/korczis/prismatic-boxer"
+     },
+     {
+      "name": "algoglyph",
+      "url": "https://github.com/korczis/algoglyph"
      },
      {
       "name": "dispatcher",
@@ -5593,11 +5593,11 @@
  "recent": {
   "size": 100,
   "from": "2019-02-06T06:42:19Z",
-  "to": "2026-12-27T13:50:15Z",
+  "to": "2026-12-27T18:56:54Z",
   "mix": {
    "science": {
-    "JavaScript": 3,
     "TypeScript": 2,
+    "JavaScript": 3,
     "Elixir": 1
    },
    "security": {
@@ -5606,16 +5606,16 @@
     "JavaScript": 1,
     "HTML": 1
    },
+   "web": {
+    "JavaScript": 3,
+    "CSS": 3,
+    "HTML": 2
+   },
    "systems": {
     "JavaScript": 1,
     "Dockerfile": 3,
     "Shell": 3,
     "Unspecified": 2
-   },
-   "web": {
-    "JavaScript": 3,
-    "CSS": 3,
-    "HTML": 2
    },
    "ai": {
     "Rust": 2,
@@ -5664,6 +5664,31 @@
  },
  "repos": [
   {
+   "name": "prismatic-boxer",
+   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+   "language": "TypeScript",
+   "topics": [
+    "boxing",
+    "fitness",
+    "github-pages",
+    "mediapipe",
+    "pose-estimation",
+    "typescript"
+   ],
+   "stars": 1,
+   "created_at": "2026-12-06T16:52:20Z",
+   "pushed_at": "2026-12-27T18:56:54Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/prismatic-boxer"
+   },
+   "site": "https://korczis.github.io/prismatic-boxer/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
    "name": "waveglass",
    "description": "A software-defined radio in your browser: spectrum, waterfall and a WFM/NFM/AM receiver for HackRF and SoapySDR, with an HTTP API and an MCP server",
    "language": "JavaScript",
@@ -5679,7 +5704,7 @@
    ],
    "stars": 0,
    "created_at": "2026-12-13T20:59:22Z",
-   "pushed_at": "2026-12-27T13:50:15Z",
+   "pushed_at": "2026-12-27T18:40:01Z",
    "archived": false,
    "share": 1,
    "hosts": {
@@ -5689,6 +5714,97 @@
    "supervised": true,
    "category": "science",
    "curated": true
+  },
+  {
+   "name": "algoglyph",
+   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
+   "language": "TypeScript",
+   "topics": [
+    "algorithms",
+    "alpinejs",
+    "creative-coding",
+    "data-visualization",
+    "flowbite",
+    "generative-art",
+    "majordomus",
+    "p5js",
+    "physics-simulation",
+    "tailwindcss",
+    "typescript",
+    "webgl"
+   ],
+   "stars": 0,
+   "created_at": "2026-11-11T18:09:38Z",
+   "pushed_at": "2026-12-27T16:36:07Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/algoglyph"
+   },
+   "site": "https://korczis.github.io/algoglyph/",
+   "supervised": true,
+   "category": "science",
+   "curated": true
+  },
+  {
+   "name": "weapon",
+   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+   "language": "Rust",
+   "topics": [
+    "ceh",
+    "ethical-hacking",
+    "mcp",
+    "openapi",
+    "purple-team",
+    "rhai",
+    "rust",
+    "security-tools"
+   ],
+   "stars": 0,
+   "created_at": "2026-12-25T14:14:42Z",
+   "pushed_at": "2026-12-27T16:35:47Z",
+   "archived": false,
+   "share": 1,
+   "hosts": {
+    "github": "https://github.com/korczis/weapon"
+   },
+   "site": "https://korczis.github.io/weapon/",
+   "supervised": true,
+   "category": "security",
+   "curated": false
+  },
+  {
+   "name": "korczis.github.io",
+   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "ai-agents",
+    "alpinejs",
+    "chartjs",
+    "cytoscape",
+    "echarts",
+    "flowbite",
+    "github-pages",
+    "majordomus",
+    "p5js",
+    "personal-website",
+    "portfolio",
+    "tailwindcss",
+    "zola"
+   ],
+   "stars": 0,
+   "created_at": "2024-12-24T16:48:15Z",
+   "pushed_at": "2026-12-27T14:02:10Z",
+   "archived": false,
+   "share": 0.87,
+   "hosts": {
+    "github": "https://github.com/korczis/korczis.github.io"
+   },
+   "site": null,
+   "supervised": true,
+   "category": "web",
+   "curated": false
   },
   {
    "name": "grand-finale",
@@ -5714,33 +5830,6 @@
    "curated": true
   },
   {
-   "name": "weapon",
-   "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-   "language": "Rust",
-   "topics": [
-    "ceh",
-    "ethical-hacking",
-    "mcp",
-    "openapi",
-    "purple-team",
-    "rhai",
-    "rust",
-    "security-tools"
-   ],
-   "stars": 0,
-   "created_at": "2026-12-25T14:14:42Z",
-   "pushed_at": "2026-12-27T13:26:26Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/weapon"
-   },
-   "site": "https://korczis.github.io/weapon/",
-   "supervised": true,
-   "category": "security",
-   "curated": false
-  },
-  {
    "name": "homenet-public",
    "description": "A home network, explained from its own data: interactive site, derived README, generic leak gate",
    "language": "JavaScript",
@@ -5757,70 +5846,6 @@
    "supervised": false,
    "category": "systems",
    "curated": true
-  },
-  {
-   "name": "algoglyph",
-   "description": "Algorithms and physics drawn as glyphs: seeded, interactive p5.js visualisations (sorting, graphs, fractals, chaos, waves, gravity, 2D and 3D) with measured readouts and tested cores.",
-   "language": "TypeScript",
-   "topics": [
-    "algorithms",
-    "alpinejs",
-    "creative-coding",
-    "data-visualization",
-    "flowbite",
-    "generative-art",
-    "majordomus",
-    "p5js",
-    "physics-simulation",
-    "tailwindcss",
-    "typescript",
-    "webgl"
-   ],
-   "stars": 0,
-   "created_at": "2026-11-11T18:09:38Z",
-   "pushed_at": "2026-12-27T10:59:31Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/algoglyph"
-   },
-   "site": "https://korczis.github.io/algoglyph/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
-  },
-  {
-   "name": "korczis.github.io",
-   "description": "Tomas Korcak (korczis): software that proves its work. Projects, live sites and the stack behind them. Zola + Flowbite Pro on GitHub Pages, supervised by Majordomus.",
-   "language": "JavaScript",
-   "topics": [
-    "accessibility",
-    "ai-agents",
-    "alpinejs",
-    "chartjs",
-    "cytoscape",
-    "echarts",
-    "flowbite",
-    "github-pages",
-    "majordomus",
-    "p5js",
-    "personal-website",
-    "portfolio",
-    "tailwindcss",
-    "zola"
-   ],
-   "stars": 0,
-   "created_at": "2024-12-24T16:48:15Z",
-   "pushed_at": "2026-12-27T06:19:11Z",
-   "archived": false,
-   "share": 0.87,
-   "hosts": {
-    "github": "https://github.com/korczis/korczis.github.io"
-   },
-   "site": null,
-   "supervised": true,
-   "category": "web",
-   "curated": false
   },
   {
    "name": "prismatic-majordomus",
@@ -5933,31 +5958,6 @@
    "supervised": false,
    "category": "tools",
    "curated": false
-  },
-  {
-   "name": "prismatic-boxer",
-   "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-   "language": "TypeScript",
-   "topics": [
-    "boxing",
-    "fitness",
-    "github-pages",
-    "mediapipe",
-    "pose-estimation",
-    "typescript"
-   ],
-   "stars": 1,
-   "created_at": "2026-12-06T16:52:20Z",
-   "pushed_at": "2026-12-22T18:41:44Z",
-   "archived": false,
-   "share": 1,
-   "hosts": {
-    "github": "https://github.com/korczis/prismatic-boxer"
-   },
-   "site": "https://korczis.github.io/prismatic-boxer/",
-   "supervised": true,
-   "category": "science",
-   "curated": true
   },
   {
    "name": "catharsis-as-a-service",

@@ -121,8 +121,8 @@
    "url": "https://korczis.github.io/glossary/javascript/",
    "keywords": [
     "waveglass",
-    "homenet-public",
-    "korczis.github.io"
+    "korczis.github.io",
+    "homenet-public"
    ]
   },
   {
@@ -147,8 +147,8 @@
    "name": "Rust",
    "url": "https://korczis.github.io/glossary/rust/",
    "keywords": [
-    "grand-finale",
     "weapon",
+    "grand-finale",
     "prismatic-majordomus"
    ]
   },
@@ -210,8 +210,8 @@
    "name": "TypeScript",
    "url": "https://korczis.github.io/glossary/typescript/",
    "keywords": [
-    "algoglyph",
     "prismatic-boxer",
+    "algoglyph",
     "dispatcher"
    ]
   },
@@ -757,6 +757,6 @@
  "meta": {
   "canonical": "https://korczis.github.io/resume.json",
   "version": "v1.0.0",
-  "lastModified": "2026-12-27T13:58:31Z"
+  "lastModified": "2026-12-27T19:04:22Z"
  }
 }

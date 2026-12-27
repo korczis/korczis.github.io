@@ -3,8 +3,8 @@
 title = "waveglass"
 description = "A software-defined radio in the browser: WFM, NFM and AM you can hear."
 template = "work.html"
-weight = 3
-updated = "2026-12-27T12:25:15Z"
+weight = 1
+updated = "2026-12-27T18:59:04Z"
 
 [taxonomies]
 tags = ["Science and visualisation", "JavaScript", "Rust", "Rhai"]
@@ -39,9 +39,9 @@ span = 3
 height = "md"
 tone = "night"
 +++
-**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (51.1 %), with [Rust](@/glossary/rust.md), [Rhai](@/glossary/rhai.md) and [Lean](@/glossary/lean.md).
+**waveglass** is a project in [Science and visualisation](@/projects/science.md). Its code is written mainly in [JavaScript](@/glossary/javascript.md) (51 %), with [Rust](@/glossary/rust.md), [Rhai](@/glossary/rhai.md) and [Lean](@/glossary/lean.md).
 
-The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 27 December 2026. It reads “<span data-verbatim>Merge pull request \#132 from korczis/fix/production-check-has-time</span>”. That places it among the projects active in the last 12 months.
+The [repository](@/glossary/repository.md) was created on 13 December 2026; its latest [commit](@/glossary/commit.md) is from 27 December 2026. It reads “<span data-verbatim>Merge pull request \#119 from korczis/fix/map-survives-no-tiles</span>”. That places it among the projects active in the last 12 months.
 
 It is built with [Python](@/glossary/python.md), [WebAssembly](@/glossary/webassembly.md), [Apache ECharts](@/glossary/apache-echarts.md) and [Flowbite Pro](@/glossary/flowbite-pro.md).
 

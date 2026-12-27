@@ -3209,6 +3209,18 @@
           "skill": "decision-support"
         },
         {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "score": 2.3,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-27",
+          "skill": "llm-agents"
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "score": 2.3,
@@ -3218,18 +3230,6 @@
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
           "pushed": "2026-12-27",
-          "skill": "llm-agents"
-        },
-        {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
-          "score": 2.3,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-          "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-22",
           "skill": "llm-agents"
         },
         {
@@ -3719,6 +3719,18 @@
           "skill": "audit-trail"
         },
         {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "score": 2.3,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-27",
+          "skill": "llm-agents"
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "score": 2.3,
@@ -3728,18 +3740,6 @@
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
           "pushed": "2026-12-27",
-          "skill": "llm-agents"
-        },
-        {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
-          "score": 2.3,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-          "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-22",
           "skill": "llm-agents"
         },
         {
@@ -6568,6 +6568,17 @@
           "pushed": "2026-12-13"
         },
         {
+          "name": "prismatic-boxer",
+          "title": "Prismatic BoxER",
+          "score": 2.3,
+          "slug": "prismatic-boxer",
+          "url": "https://github.com/korczis/prismatic-boxer",
+          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
+          "category": "science",
+          "site": "https://korczis.github.io/prismatic-boxer/",
+          "pushed": "2026-12-27"
+        },
+        {
           "name": "waveglass",
           "title": "waveglass",
           "score": 2.3,
@@ -6577,17 +6588,6 @@
           "category": "science",
           "site": "https://korczis.github.io/waveglass/",
           "pushed": "2026-12-27"
-        },
-        {
-          "name": "prismatic-boxer",
-          "title": "Prismatic BoxER",
-          "score": 2.3,
-          "slug": "prismatic-boxer",
-          "url": "https://github.com/korczis/prismatic-boxer",
-          "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
-          "category": "science",
-          "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-22"
         },
         {
           "name": "astronomists",
@@ -8058,17 +8058,6 @@
           "pushed": "2026-12-15"
         },
         {
-          "name": "weapon",
-          "title": "weapon",
-          "score": 2.3,
-          "slug": "weapon",
-          "url": "https://github.com/korczis/weapon",
-          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
-          "category": "security",
-          "site": "https://korczis.github.io/weapon/",
-          "pushed": "2026-12-27"
-        },
-        {
           "name": "catharsis-as-a-service",
           "title": "Catharsis as a Service",
           "score": 2.3,
@@ -8088,7 +8077,18 @@
           "description": "Prismatic BoxER - turn on the camera and your training is recognised, counted and diagnosed in the browser (MediaPipe pose, guided routine, journal).",
           "category": "science",
           "site": "https://korczis.github.io/prismatic-boxer/",
-          "pushed": "2026-12-22"
+          "pushed": "2026-12-27"
+        },
+        {
+          "name": "weapon",
+          "title": "weapon",
+          "score": 2,
+          "slug": "weapon",
+          "url": "https://github.com/korczis/weapon",
+          "description": "Penetration testing tool in Rust: drives masscan, a software radio and your own scripts as one. Scans start only inside the scope the client agreed to.",
+          "category": "security",
+          "site": "https://korczis.github.io/weapon/",
+          "pushed": "2026-12-27"
         },
         {
           "name": "crisis-map",
